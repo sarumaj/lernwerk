@@ -1,0 +1,324 @@
+#BZ1
+- Prokaryonten = Bakterien und Archaeen: Einzeller ohne Zellkern
+- DNA: ein ringförmiges Chromosom frei im Zytoplasma (Nukleoid), dazu oft kleine Ringe (Plasmide)
+- Keine membranumhüllten Organellen (keine Mitochondrien, kein ER); Ribosomen vom Typ 70S
+- Zellwand aus Murein (Peptidoglykan); Gram-positiv = dicke, Gram-negativ = dünne Mureinschicht plus äußere Membran
+- Vermehrung durch Zweiteilung, sehr schnell (Generationszeit teils 20 min)
+! Merke: kein Kern, keine Organellen, 70S-Ribosomen, Murein.
+? Falle: Antibiotika wirken auf bakterielle Strukturen (Zellwand, 70S-Ribosomen), nicht auf Viren.
+
+#BZ2
+- Eukaryonten (Tiere, Pflanzen, Pilze): Zellen mit Zellkern und Organellen
+- Zellkern: enthält die DNA; Nucleolus bildet Ribosomen-Bausteine
+- Raues ER: Ribosomen an der Membran, stellt Proteine für Export und Membran her
+- Glattes ER: Lipidsynthese, Entgiftung, Ca²⁺-Speicher (im Muskel: sarkoplasmatisches Retikulum)
+- Golgi-Apparat: verändert, sortiert und verpackt Proteine
+- Mitochondrien: Zellatmung, ATP-Gewinnung; Lysosomen: Abbau; Peroxisomen: Fettsäure- und H₂O₂-Abbau
+- Ribosomen im Zytosol: 80S
+! Merke: Weg eines Exportproteins: raues ER → Golgi → Vesikel → Zellmembran.
+? Falle: Ribosomen und Zytoskelett sind keine membranumhüllten Organellen.
+
+#BZ3
+- Biomembran = Doppelschicht aus Phospholipiden mit eingelagerten Proteinen (Flüssig-Mosaik-Modell)
+- Durchlässig für kleine unpolare Teilchen (O₂, CO₂); Ionen und große polare Moleküle brauchen Kanäle oder Carrier
+- Diffusion: entlang des Konzentrationsgefälles, ohne Energie
+- Osmose: Diffusion von Wasser durch eine halbdurchlässige Membran zur höheren Teilchenkonzentration
+- Aktiver Transport: gegen das Gefälle, verbraucht ATP
+- Na⁺/K⁺-ATPase: 3 Na⁺ hinaus, 2 K⁺ hinein pro ATP
+! Merke: hypoton außen → Zelle schwillt; hyperton außen → Zelle schrumpft.
+? Falle: Erleichterte Diffusion nutzt Proteine, bleibt aber passiv (kein ATP).
+
+#BZ4
+- Zellzyklus: Interphase (G1 Wachstum, S DNA-Verdopplung, G2 Vorbereitung) und Mitose
+- Prophase: Chromosomen kondensieren, Spindel entsteht, Kernhülle löst sich auf
+- Metaphase: Chromosomen in der Äquatorialebene
+- Anaphase: Schwesterchromatiden werden getrennt
+- Telophase: neue Kernhüllen; danach Zytokinese (Teilung des Zellleibs)
+- Ergebnis: 2 genetisch identische diploide Zellen (Mensch: 46 Chromosomen)
+! Merke: P-M-A-T; getrennt wird in der Anaphase.
+? Falle: Die DNA wird in der S-Phase der Interphase verdoppelt, nicht in der Mitose.
+
+#BZ5
+- Meiose bildet Keimzellen: aus 1 diploiden Zelle (2n = 46) entstehen 4 haploide (n = 23)
+- Meiose I (Reduktionsteilung): homologe Chromosomen werden getrennt → 23 Chromosomen mit je 2 Chromatiden
+- Meiose II (Äquationsteilung): Schwesterchromatiden werden getrennt, wie in einer Mitose
+- Crossing-over in der Prophase I: Austausch zwischen homologen Chromosomen → neue Kombinationen
+- Mann: 4 Spermien pro Meiose; Frau: 1 Eizelle und Polkörperchen
+! Merke: Meiose I trennt Homologe, Meiose II trennt Chromatiden.
+? Falle: Chromosomenzahl und Chromatidenzahl nicht verwechseln (nach Meiose I: 23 Chromosomen, 46 Chromatiden).
+
+#BZ6
+- AB0-System: Antigene A und B auf den Erythrozyten
+- Im Plasma liegen Antikörper gegen die Antigene, die man selbst nicht hat
+- A: Anti-B · B: Anti-A · AB: keine · 0: Anti-A und Anti-B
+- Erythrozytenspende: 0 ist Universalspender, AB Universalempfänger
+- Rhesusfaktor: Rh-positiv trägt Antigen D; Anti-D entsteht erst nach Kontakt
+! Merke: Blutgruppe 0 = keine Antigene, aber beide Antikörper.
+? Falle: Für Plasma gilt die Spenderregel umgekehrt (AB-Plasma passt für alle).
+
+#BZ7
+- Viren: Nukleinsäure (DNA oder RNA) in einer Proteinhülle (Kapsid), teils zusätzlich Lipidhülle
+- Kein eigener Stoffwechsel, keine Ribosomen → Vermehrung nur in Wirtszellen
+- Ablauf: Anheften, Eindringen, Vermehrung des Genoms, Zusammenbau, Freisetzung
+- Bakteriophagen: Viren, die Bakterien befallen (lytischer und lysogener Zyklus)
+- Retroviren (HIV): RNA wird durch reverse Transkriptase in DNA umgeschrieben und ins Wirtsgenom eingebaut
+! Merke: Viren sind keine Zellen; Antibiotika wirken nicht.
+? Falle: Ein Virus enthält DNA oder RNA, nie beides.
+
+#BS1
+- Lichtweg: Hornhaut → Kammerwasser → Pupille → Linse → Glaskörper → Netzhaut
+- Hornhaut bricht am stärksten; die Linse stellt scharf (Akkommodation)
+- Nah: Ziliarmuskel kontrahiert, Zonulafasern locker, Linse runder, Brechkraft höher
+- Fern: Ziliarmuskel entspannt, Linse flach
+- Stäbchen: Hell-Dunkel, sehr lichtempfindlich; Zapfen: Farben (drei Typen), dicht in der Fovea
+- Kurzsichtig: Bild vor der Netzhaut → Zerstreuungslinse; weitsichtig: Bild dahinter → Sammellinse
+! Merke: Nahsehen = Muskel an, Fasern locker, Linse kugelig.
+? Falle: Am blinden Fleck (Sehnervaustritt) gibt es keine Sinneszellen.
+
+#BS2
+- Außenohr: Ohrmuschel, Gehörgang, Trommelfell
+- Mittelohr: Hammer, Amboss, Steigbügel verstärken und übertragen auf das ovale Fenster; Ohrtrompete gleicht den Druck aus
+- Innenohr: Cochlea mit Flüssigkeit; Wanderwelle lenkt die Basilarmembran aus
+- Corti-Organ: Haarzellen wandeln die Auslenkung in elektrische Signale um
+- Hohe Töne nahe dem ovalen Fenster (Basis), tiefe an der Spitze
+- Hörbereich etwa 20 Hz bis 20 kHz
+! Merke: Luft → Knöchelchen → Flüssigkeit → Haarzellen → Hörnerv.
+? Falle: Die Signalumwandlung geschieht im Innenohr, nicht am Trommelfell.
+
+#BS3
+- Liegt im Innenohr neben der Cochlea
+- Drei Bogengänge: registrieren Drehbeschleunigung (träge Endolymphe lenkt die Cupula aus)
+- Utriculus und Sacculus (Makulaorgane): registrieren Linearbeschleunigung und Lage zur Schwerkraft über Otolithen
+- Sinneszellen sind Haarzellen wie im Hörorgan
+- Das Gehirn verrechnet die Signale mit Augen und Muskelsinn
+! Merke: Bogengang = Drehung, Makula = geradlinig und Schwerkraft.
+? Falle: Gemessen wird Beschleunigung, nicht gleichförmige Geschwindigkeit.
+
+#BS4
+- Hormone: Botenstoffe, die über das Blut zu Zielzellen mit passendem Rezeptor gelangen
+- Wasserlösliche Hormone (Peptide, Adrenalin): Rezeptor in der Zellmembran → second messenger (z. B. cAMP) → schnelle Wirkung
+- Fettlösliche Hormone (Steroide wie Cortisol, Testosteron; Schilddrüsenhormone): Rezeptor in der Zelle → verändern die Genexpression → langsam, lang anhaltend
+- Regelkreis: Hypothalamus → Hypophyse → Drüse; das Endhormon hemmt die oberen Stufen (negative Rückkopplung)
+- Insulin senkt den Blutzucker, Glukagon und Adrenalin heben ihn
+! Merke: wasserlöslich = Membranrezeptor, fettlöslich = Rezeptor in der Zelle.
+? Falle: Hormone wirken nur auf Zellen mit passendem Rezeptor, obwohl sie überall hinkommen.
+
+#BS5
+- Ruhepotenzial etwa −70 mV: innen viel K⁺, außen viel Na⁺; Membran in Ruhe vor allem für K⁺ durchlässig
+- Aktionspotenzial: Schwelle (ca. −55 mV) → Na⁺-Kanäle öffnen → Na⁺-Einstrom → Depolarisation bis ca. +30 mV
+- Dann: Na⁺-Kanäle inaktiv, K⁺-Kanäle offen → K⁺-Ausstrom → Repolarisation, kurze Hyperpolarisation
+- Alles-oder-nichts: Reizstärke wird über die Frequenz codiert, nicht über die Höhe
+- Refraktärzeit: verhindert Rücklauf und begrenzt die Frequenz
+- Myelin: saltatorische Leitung von Schnürring zu Schnürring, viel schneller
+- Synapse: Ca²⁺-Einstrom → Transmitterausschüttung → Rezeptor an der Folgezelle
+! Merke: Na⁺ rein = Aufstrich, K⁺ raus = Abstrich.
+? Falle: Die Na⁺/K⁺-Pumpe erzeugt nicht das einzelne Aktionspotenzial, sie hält nur die Gradienten.
+
+#BM1
+- Enzyme sind Biokatalysatoren (meist Proteine): senken die Aktivierungsenergie, werden nicht verbraucht
+- Substrat bindet im aktiven Zentrum (Schlüssel-Schloss, induzierte Passform); substrat- und wirkungsspezifisch
+- Vmax: Höchstgeschwindigkeit bei Substratsättigung; Km: Substratkonzentration bei halber Vmax (kleines Km = hohe Affinität)
+- Abhängig von Temperatur und pH: Optimum, darüber Denaturierung
+- Kompetitive Hemmung: Hemmstoff im aktiven Zentrum → Km steigt, Vmax gleich
+- Nichtkompetitive Hemmung: Bindung an anderer Stelle → Vmax sinkt, Km gleich
+! Merke: kompetitiv lässt sich durch viel Substrat überwinden.
+? Falle: Enzyme verschieben kein Gleichgewicht, sie beschleunigen nur seine Einstellung.
+
+#BM2
+- Stoffwechselwege werden an Schlüsselenzymen geregelt
+- Allosterie: Regler bindet außerhalb des aktiven Zentrums und ändert die Enzymform
+- Endprodukthemmung (negative Rückkopplung): das Endprodukt bremst ein frühes Enzym
+- Beispiel: viel ATP hemmt die Phosphofruktokinase der Glykolyse, viel AMP/ADP aktiviert sie
+- Schnelles An- und Abschalten durch Phosphorylierung (Kinasen, Phosphatasen)
+- Langsame Regelung über die Enzymmenge (Genexpression)
+! Merke: Die Zelle produziert nur, was gerade fehlt.
+? Falle: Allosterische Hemmung ist nicht kompetitiv, da der Regler nicht im aktiven Zentrum sitzt.
+
+#BM3
+- ATP = Adenin + Ribose + 3 Phosphate; universeller Energieüberträger
+- ATP + H₂O → ADP + Pᵢ setzt etwa 30 kJ/mol frei
+- Kopplung: endergone Vorgänge (Muskelkontraktion, Pumpen, Synthesen) laufen durch ATP-Spaltung ab
+- Der Vorrat reicht nur für Sekunden, ATP wird ständig neu gebildet
+- Reihenfolge im Muskel: Kreatinphosphat (Sekunden) → anaerobe Glykolyse (bis etwa 1 bis 2 min) → aerober Abbau von Glucose und Fettsäuren (Dauerleistung)
+! Merke: Sprint = Kreatinphosphat, 400 m = Glykolyse und Laktat, Marathon = aerob.
+? Falle: ATP ist kein Speicher, sondern ein Überträger.
+
+#BM4
+- NAD⁺ nimmt beim Abbau von Nährstoffen 2 Elektronen und 1 H⁺ auf → NADH (reduzierte Form)
+- NADH liefert die Elektronen an die Atmungskette und wird wieder zu NAD⁺
+- FAD/FADH₂ arbeitet ähnlich; NADPH dient dem Aufbau (z. B. Fettsäuresynthese)
+- Ohne Sauerstoff staut sich NADH: Pyruvat + NADH → Lactat + NAD⁺, so läuft die Glykolyse weiter
+! Merke: Oxidation des Nährstoffs = Reduktion von NAD⁺.
+? Falle: Die Lactatbildung liefert kein ATP, sie regeneriert nur NAD⁺.
+
+#BM5
+- Ort: Zytosol; braucht keinen Sauerstoff
+- Glucose (C₆) → 2 Pyruvat (C₃)
+- Bilanz pro Glucose: 2 ATP netto (4 gebildet, 2 investiert) und 2 NADH
+- Aerob: Pyruvat → Mitochondrium → Acetyl-CoA (dabei CO₂ und NADH)
+- Anaerob: Pyruvat → Lactat (Muskel) bzw. Ethanol und CO₂ (Hefe)
+- Schlüsselenzym: Phosphofruktokinase
+! Merke: Glykolyse = 2 ATP, 2 NADH, 2 Pyruvat, im Zytosol.
+? Falle: 4 ATP ist der Bruttowert, netto sind es 2.
+
+#BM6
+- Ort: Mitochondrienmatrix
+- Acetyl-CoA (C₂) + Oxalacetat (C₄) → Citrat (C₆); am Ende entsteht wieder Oxalacetat
+- Pro Acetyl-CoA: 2 CO₂, 3 NADH, 1 FADH₂, 1 GTP (≈ ATP)
+- Pro Glucose läuft der Zyklus zweimal
+- Auch Fettsäuren (β-Oxidation) und Aminosäuren münden als Acetyl-CoA ein
+! Merke: Hier entsteht das meiste CO₂, das wir ausatmen.
+? Falle: Der Zyklus verbraucht selbst keinen Sauerstoff, läuft aber nur, wenn die Atmungskette NAD⁺ nachliefert.
+
+#BM7
+- Ort: innere Mitochondrienmembran
+- NADH und FADH₂ geben Elektronen an die Komplexe I bis IV; Endakzeptor ist O₂ → H₂O
+- Die freiwerdende Energie pumpt H⁺ in den Intermembranraum → Protonengradient
+- ATP-Synthase: H⁺ strömt zurück und treibt die ATP-Bildung an (oxidative Phosphorylierung)
+- Ausbeute: etwa 30 bis 32 ATP pro Glucose insgesamt
+- Entkoppler: Gradient bricht zusammen → Wärme statt ATP; Cyanid blockiert Komplex IV
+! Merke: Elektronen fließen zum Sauerstoff, Protonen treiben die ATP-Synthase.
+? Falle: Der Sauerstoff landet im Wasser, nicht im CO₂.
+
+#BG1
+- Gen = Erbanlage; Allel = Variante eines Gens; Genotyp = Allelkombination; Phänotyp = Erscheinungsbild
+- Homozygot: zwei gleiche Allele; heterozygot: zwei verschiedene
+- 1. Regel (Uniformität): AA × aa → alle Aa, einheitlich
+- 2. Regel (Spaltung): Aa × Aa → Genotyp 1 : 2 : 1, Phänotyp 3 : 1 (dominant-rezessiv)
+- 3. Regel (Unabhängigkeit): ungekoppelte Gene werden unabhängig vererbt → dihybrid 9 : 3 : 3 : 1
+- Wahrscheinlichkeiten unabhängiger Gene multiplizieren
+! Merke: Kreuzungsschema (Punnett-Quadrat) zeichnen, dann abzählen.
+? Falle: Die 3. Regel gilt nicht für Gene, die nah beieinander auf demselben Chromosom liegen.
+
+#BG2
+- Gilt für große Populationen ohne Selektion, Mutation, Wanderung und mit zufälliger Paarung
+- Allelhäufigkeiten: p + q = 1
+- Genotyphäufigkeiten: p² (AA) + 2pq (Aa) + q² (aa) = 1
+- Vorgehen bei rezessiven Erkrankungen: Häufigkeit der Kranken = q² → Wurzel ziehen → q → p = 1 − q → Träger = 2pq
+- Bei seltenen Krankheiten gilt näherungsweise 2pq ≈ 2q
+! Merke: krank 1 : 10 000 → q = 1/100 → Träger etwa 1 : 50.
+? Falle: Erst die Wurzel ziehen, nicht die Krankheitshäufigkeit verdoppeln.
+
+#BG3
+- Autosomal-dominant: tritt in jeder Generation auf, Betroffene haben einen betroffenen Elternteil
+- Autosomal-rezessiv: gesunde Eltern (beide Träger) können kranke Kinder haben; Risiko 1/4
+- X-chromosomal-rezessiv: fast nur Männer betroffen; Übertragung über gesunde Konduktorinnen; nie vom Vater auf den Sohn
+- X-chromosomal-dominant: ein betroffener Vater hat nur betroffene Töchter
+- Im Stammbaum: Kreis = Frau, Quadrat = Mann, ausgefüllt = betroffen
+! Merke: gesundes Kind zweier Träger ist mit 2/3 selbst Träger.
+? Falle: Bei bedingten Wahrscheinlichkeiten den ausgeschlossenen Fall (aa) erst streichen.
+
+#BG4
+- Drei Allele: A, B, 0; A und B sind kodominant, beide dominant über 0
+- Genotypen: Blutgruppe A = AA oder A0, B = BB oder B0, AB = AB, 0 = 00
+- A0 × B0 → A, B, AB und 0 je 1/4
+- AB × 0 → nur A oder B
+- 0 × 0 → nur 0
+- Rhesus: D dominant über d; Rh-negativ = dd
+! Merke: Ein Kind mit Blutgruppe 0 braucht von beiden Eltern ein 0-Allel.
+? Falle: Blutgruppe A sagt nicht, ob AA oder A0 vorliegt.
+
+#BN1
+- Nukleotid = Phosphat + Zucker (Desoxyribose) + Base
+- Basen: Adenin, Thymin, Guanin, Cytosin; Paarung A=T (2 H-Brücken), G≡C (3 H-Brücken)
+- Doppelhelix aus zwei antiparallelen Strängen (5'→3' und 3'→5')
+- Chargaff: Anteil A = T und G = C
+- RNA: Ribose, Uracil statt Thymin, meist einzelsträngig
+- Gen: DNA-Abschnitt für ein Produkt; Eukaryonten-Gene enthalten Exons (codierend) und Introns
+- Mensch: etwa 3 Milliarden Basenpaare, 46 Chromosomen, DNA um Histone gewickelt
+! Merke: 30 % A → 30 % T → je 20 % G und C.
+? Falle: Die Chargaff-Regel gilt nur für doppelsträngige DNA.
+
+#BN2
+- Replikation ist semikonservativ: jede neue Doppelhelix hat einen alten und einen neuen Strang
+- Helikase öffnet die Doppelhelix; Primase setzt RNA-Primer
+- DNA-Polymerase baut nur in 5'→3'-Richtung an
+- Leitstrang durchgehend, Folgestrang in Okazaki-Fragmenten; Ligase verbindet
+- Korrekturlesen durch die Polymerase; Reparatursysteme schneiden Schäden heraus (z. B. UV-Schäden)
+! Merke: Meselson-Stahl: nach 1 Generation alles hybrid, nach 2 Generationen halb hybrid, halb leicht.
+? Falle: Die Polymerase kann nicht ohne Primer starten.
+
+#BN3
+- Drei Wege des Gentransfers bei Bakterien
+- Konjugation: DNA-Übertragung (meist Plasmid) über direkten Zellkontakt (Sexpilus)
+- Transformation: Aufnahme freier DNA aus der Umgebung
+- Transduktion: Übertragung durch Bakteriophagen
+- Bedeutung: schnelle Verbreitung von Antibiotikaresistenzen
+! Merke: Konjugation = Kontakt, Transformation = freie DNA, Transduktion = Phage.
+? Falle: Konjugation ist keine Fortpflanzung, die Zellzahl bleibt gleich.
+
+#BN4
+- Transkription: DNA → mRNA, im Zellkern
+- RNA-Polymerase bindet am Promotor und liest den Matrizenstrang in 3'→5'-Richtung
+- Die mRNA wächst in 5'→3'-Richtung, komplementär zur Matrize, mit U statt T
+- Eukaryonten: Reifung der prä-mRNA: Kappe am 5'-Ende, Poly-A-Schwanz, Spleißen (Introns raus)
+- Prokaryonten: keine Reifung, Translation beginnt sofort
+! Merke: Die mRNA gleicht dem codierenden Strang, nur mit U statt T.
+? Falle: Auf die Richtung achten: Matrize 3'-TAC-5' ergibt mRNA 5'-AUG-3'.
+
+#BN5
+- Translation: mRNA → Protein, am Ribosom im Zytoplasma
+- Codon = 3 Basen = 1 Aminosäure; 64 Codons für 20 Aminosäuren (Code ist degeneriert, aber eindeutig)
+- Start: AUG (Methionin); Stopp: UAA, UAG, UGA
+- tRNA bringt die Aminosäure und erkennt das Codon mit ihrem Anticodon
+- Ribosom wandert in 5'→3'-Richtung und knüpft Peptidbindungen
+- Länge: Aminosäurezahl × 3 = Nukleotide des codierenden Bereichs
+! Merke: 3 Basen pro Aminosäure.
+? Falle: Das Stoppcodon codiert keine Aminosäure.
+
+#BN6
+- Mutation: bleibende Änderung der DNA
+- Punktmutation (Basenaustausch): still (gleiche Aminosäure), Missense (andere Aminosäure), Nonsense (Stoppcodon)
+- Insertion oder Deletion: verschiebt das Leseraster, wenn die Zahl nicht durch 3 teilbar ist
+- Chromosomenmutationen: Deletion, Duplikation, Inversion, Translokation
+- Genommutation: veränderte Chromosomenzahl, z. B. Trisomie 21
+- Nur Mutationen in Keimzellen werden vererbt
+! Merke: Rasterverschiebung ist meist schwerwiegender als ein Basenaustausch.
+? Falle: Eine Deletion von 3 Basen entfernt nur eine Aminosäure, ohne Rasterverschiebung.
+
+#BT1
+- PCR vervielfältigt einen DNA-Abschnitt im Reagenzglas
+- Zutaten: Vorlage, zwei Primer, Nukleotide, hitzestabile Taq-Polymerase
+- Zyklus: Denaturierung (ca. 95 °C) → Primeranlagerung (ca. 55 °C) → Verlängerung (ca. 72 °C)
+- Pro Zyklus Verdopplung: nach n Zyklen 2ⁿ Kopien
+- Anwendungen: Erregernachweis, genetischer Fingerabdruck, Diagnostik
+! Merke: 2¹⁰ ≈ 1000, 2²⁰ ≈ 1 Million.
+? Falle: Das Wachstum ist exponentiell, nicht linear.
+
+#BT2
+- Reverse Transkriptase schreibt RNA in DNA um (stammt aus Retroviren)
+- Aus reifer mRNA entsteht cDNA (komplementäre DNA)
+- cDNA enthält keine Introns und keinen Promotor
+- Nutzen: Bakterien können nicht spleißen, cDNA-Gene lassen sich dort trotzdem ablesen (z. B. Insulin)
+- RT-PCR: RNA-Nachweis über Umschreiben und anschließende PCR
+! Merke: cDNA = Gen ohne Introns.
+? Falle: cDNA ist DNA und enthält Thymin, nicht Uracil.
+
+#BT3
+- Ziel: ein Gen in einen Vektor einbauen und in Zellen vermehren
+- Restriktionsenzyme schneiden DNA an bestimmten, oft palindromischen Sequenzen; es entstehen klebrige Enden
+- Ligase verknüpft Fremd-DNA und Plasmid
+- Transformation: Bakterien nehmen das Plasmid auf
+- Selektion über ein Resistenzgen: nur Zellen mit Plasmid wachsen auf Antibiotikum
+- Gelelektrophorese trennt DNA-Stücke nach Größe (kleine wandern weiter)
+! Merke: schneiden (Restriktionsenzym), kleben (Ligase), einschleusen, auslesen.
+? Falle: DNA ist negativ geladen und wandert zum Pluspol.
+
+#BV1
+- Variation: Individuen unterscheiden sich; Ursache sind zufällige Mutationen und Rekombination
+- Überproduktion von Nachkommen → Konkurrenz
+- Natürliche Selektion: besser Angepasste haben mehr Nachkommen
+- Über Generationen ändern sich Allelhäufigkeiten → Anpassung, Artbildung
+- Weitere Faktoren: Gendrift (Zufall in kleinen Populationen), Isolation
+- Lamarck (überholt): erworbene Eigenschaften würden vererbt
+! Merke: Mutationen entstehen zufällig, Selektion wirkt gerichtet.
+? Falle: Organismen passen sich nicht gezielt an; die Umwelt liest vorhandene Varianten aus.
+
+#BV2
+- Mitochondrien und Chloroplasten stammen von aufgenommenen Bakterien ab
+- Belege: eigene ringförmige DNA ohne Histone, 70S-Ribosomen, Doppelmembran, Vermehrung durch Teilung
+- Mitochondrien: aus aeroben Bakterien; Chloroplasten: aus Cyanobakterien
+- Viele Gene sind inzwischen in den Zellkern gewandert
+- Mitochondriale DNA wird fast nur über die Mutter vererbt
+! Merke: Mitochondrien sehen aus wie Bakterien in der Zelle.
+? Falle: Mitochondrien können nicht neu aus anderen Organellen entstehen.

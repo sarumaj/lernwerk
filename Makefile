@@ -5,5 +5,5 @@ content:
 app: content
 	cd app && npm install --no-audit --no-fund && npx vite build
 pdf: content
-	python3 scripts/build_pdf.py 1
+	python3 scripts/build_pdf.py tmsnat 1
 .PHONY: all content app pdf

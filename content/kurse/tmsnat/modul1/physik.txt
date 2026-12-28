@@ -441,3 +441,143 @@ a Hier wurde halbiert.
 b Hier wurde durch √2 geteilt statt multipliziert.
 c Effektivwert und Scheitelwert sind nur bei Gleichspannung identisch.
 e Hier wurde mit 2 statt mit √2 multipliziert.
+
+#PM1
+Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? (g = 10 m/s², ohne Luftwiderstand, √2 ≈ 1,4)
+A 5 m/s
+B 10 m/s
+C 12 m/s
+D* 14 m/s
+E 20 m/s
+L Fallzeit: h = ½·g·t² → t = √(2 × 5 : 10) s = 1 s. Vertikal: v = g·t = 10 m/s. Horizontal bleibt 10 m/s. Betrag: √(10² + 10²) m/s = 10·√2 m/s ≈ 14 m/s.
+K (10**2+10**2)**0.5 ~ 14.1
+a Dieser Wert ist kleiner als die Abwurfgeschwindigkeit; der Ball wird aber schneller.
+b 10 m/s ist nur die horizontale (oder nur die vertikale) Komponente.
+c Die Komponenten werden über den Satz des Pythagoras verknüpft, nicht geschätzt.
+e Hier wurden die Komponenten einfach addiert.
+
+#PM3
+Q Eine 80 kg schwere Skifahrerin fährt aus dem Stand einen Hang mit 20 m Höhenunterschied hinab und erreicht unten 16 m/s. Wie viel Energie ging durch Reibung verloren? (g = 10 m/s²)
+A 2560 J
+B* 5760 J
+C 10 240 J
+D 16 000 J
+E 26 240 J
+L Potenzielle Energie oben: 80 × 10 × 20 = 16 000 J. Kinetische Energie unten: ½ × 80 × 16² = 40 × 256 = 10 240 J. Differenz: 16 000 − 10 240 = 5760 J.
+K 80*10*20-0.5*80*16**2 ~ 5760
+a Hier wurde 16² ohne die Masse falsch verrechnet (10 × 256).
+c 10 240 J ist die kinetische Energie unten.
+d 16 000 J ist die gesamte potenzielle Energie.
+e Hier wurden die Energien addiert statt subtrahiert.
+
+#PM4
+Q Bei der hydrostatischen Körperfettbestimmung wiegt ein 75 kg schwerer Athlet vollständig unter Wasser scheinbar nur noch 3 kg. Wie groß ist seine mittlere Körperdichte? (Dichte des Wassers 1,00 kg/l, Restluft vernachlässigt)
+A 0,96 kg/l
+B 1,00 kg/l
+C* 1,04 kg/l
+D 1,10 kg/l
+E 25 kg/l
+L Der Auftrieb entspricht 75 − 3 = 72 kg verdrängtem Wasser, also 72 l Körpervolumen. Dichte = 75 kg : 72 l ≈ 1,04 kg/l.
+K 75/72 ~ 1.04
+a Hier wurde das Verhältnis umgekehrt (72 : 75); dann würde der Körper schwimmen.
+b Bei 1,00 kg/l würde er unter Wasser gar nichts wiegen.
+d 1,10 kg/l entspräche einem Volumen von etwa 68 l.
+e 25 = 75 : 3; die scheinbare Masse ist nicht das Volumen.
+
+#PM2
+Q Ein Hammerwerfer bewegt die Kugel (m = 7 kg) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Welche Zentripetalkraft muss er aufbringen?
+A 70 N
+B 140 N
+C 700 N
+D* 1400 N
+E 2800 N
+L F = m·v²/r = 7 kg × (20 m/s)² : 2 m = 7 × 400 : 2 N = 1400 N.
+K 7*20**2/2 ~ 1400
+a 70 N = m·v/r; die Geschwindigkeit geht quadratisch ein.
+b 140 N = m·v; das ist der Impuls, keine Kraft.
+c Hier wurde durch r² geteilt.
+e Hier wurde nicht durch den Radius geteilt.
+
+#PW4
+Q Eine Luftblase hat in 30 m Wassertiefe ein Volumen von 2 l. Welches Volumen hat sie an der Oberfläche bei gleicher Temperatur? (Luftdruck 1 bar, 1 bar je 10 m Wassertiefe)
+A 0,5 l
+B 2 l
+C 4 l
+D 6 l
+E* 8 l
+L In 30 m Tiefe herrschen 1 bar + 3 bar = 4 bar. Bei konstanter Temperatur gilt p₁·V₁ = p₂·V₂: V₂ = 4 bar × 2 l : 1 bar = 8 l.
+K (1+3)*2/1 ~ 8
+a Hier wurde durch 4 geteilt; beim Aufsteigen dehnt sich das Gas aus.
+b Das Volumen bleibt nur bei gleichem Druck erhalten.
+c Hier wurde mit dem Faktor 2 gerechnet.
+d Hier wurde der Luftdruck vergessen (3 bar statt 4 bar).
+
+#PW2
+Q 200 g Wasser von 80 °C werden mit 300 g Wasser von 20 °C gemischt. Welche Mischtemperatur stellt sich ohne Wärmeverluste ein?
+A 40 °C
+B* 44 °C
+C 50 °C
+D 56 °C
+E 60 °C
+L Abgegebene Wärme = aufgenommene Wärme. Bei gleichem Stoff: T = (m₁·T₁ + m₂·T₂) : (m₁ + m₂) = (200 × 80 + 300 × 20) : 500 °C = 22 000 : 500 °C = 44 °C.
+K (200*80+300*20)/500 ~ 44
+a Die Temperatur liegt näher an der der größeren Wassermenge, aber nicht so tief.
+c 50 °C ergäbe sich nur bei gleichen Massen.
+d Hier wurden die Massen vertauscht.
+e Hier wurde die Differenz der Temperaturen angegeben.
+
+#PL4
+Q Ein Widerstand von 6 Ω ist in Reihe mit einer Parallelschaltung aus 12 Ω und 4 Ω an 18 V angeschlossen. Welcher Strom fließt durch den 12-Ω-Widerstand?
+A* 0,5 A
+B 1,0 A
+C 1,5 A
+D 2,0 A
+E 3,0 A
+L Parallel: 12 × 4 : (12 + 4) = 3 Ω. Gesamt: 6 Ω + 3 Ω = 9 Ω. Gesamtstrom: 18 V : 9 Ω = 2 A. Spannung an der Parallelschaltung: 2 A × 3 Ω = 6 V. Strom durch 12 Ω: 6 V : 12 Ω = 0,5 A.
+K 18/(6+12*4/16)*(12*4/16)/12 ~ 0.5
+b Bei 1,0 A wäre der Strom gleichmäßig geteilt; das gälte nur für gleiche Widerstände.
+c 1,5 A fließen durch den 4-Ω-Widerstand.
+d 2,0 A ist der Gesamtstrom.
+e 3,0 A flössen ohne die Parallelschaltung (18 V : 6 Ω).
+
+#PO1
+Q Licht läuft in einem Medium mit der Brechzahl n = 2,0 auf die Grenzfläche zu Luft (n = 1,0). Ab welchem Einfallswinkel tritt Totalreflexion auf?
+A* 30°
+B 45°
+C 60°
+D 90°
+E Totalreflexion ist hier nicht möglich.
+L Grenzwinkel: sin α = n₂/n₁ = 1,0 : 2,0 = 0,5, also α = 30°. Für größere Einfallswinkel wird das Licht vollständig reflektiert (Prinzip des Lichtleiters im Endoskop).
+K 1/2 ~ 0.5
+b 45° gälte für n ≈ 1,41.
+c sin 60° ≈ 0,87; hier wurde Sinus mit Kosinus verwechselt.
+d 90° ist der Brechungswinkel im Grenzfall, nicht der Einfallswinkel.
+e Nicht möglich wäre sie nur beim Übergang ins optisch dichtere Medium.
+
+#PO7
+Q Ein Gehörschutz dämpft den Schallpegel um 30 dB. Auf welchen Bruchteil sinkt dabei die Schallintensität?
+A 1/3
+B 1/30
+C 1/100
+D 1/300
+E* 1/1000
+L Je 10 dB ändert sich die Intensität um den Faktor 10. 30 dB entsprechen 10³ = 1000, die Intensität sinkt auf 1/1000.
+K 10**(30/10) ~ 1000
+a Die Dezibel-Skala ist logarithmisch; 30 dB sind kein Faktor 3.
+b Der Pegelwert ist nicht der Intensitätsfaktor.
+c 1/100 entspricht 20 dB.
+d Dieser Wert ergibt sich aus keiner Zehnerpotenz.
+
+#PL1
+Q Über einer 7 nm dicken Zellmembran liegt eine Spannung von 70 mV. Wie groß ist die elektrische Feldstärke in der Membran (Näherung: Plattenkondensator)?
+A 10 V/m
+B 10³ V/m
+C 10⁵ V/m
+D* 10⁷ V/m
+E 10⁹ V/m
+L E = U : d = 70 · 10⁻³ V : (7 · 10⁻⁹ m) = 10 · 10⁶ V/m = 10⁷ V/m.
+K 70e-3/7e-9 ~ 1e7
+a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).
+b Hier wurde mit Mikrometern statt Nanometern gerechnet und zusätzlich falsch gekürzt.
+c Hier wurde mit 7 · 10⁻⁷ m gerechnet.
+e Hier wurde die Spannung in Volt statt Millivolt eingesetzt.

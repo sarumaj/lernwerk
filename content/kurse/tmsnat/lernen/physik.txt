@@ -1,0 +1,256 @@
+#PE1
+- Sieben SI-Basiseinheiten: Meter (m), Kilogramm (kg), Sekunde (s), Ampere (A), Kelvin (K), Mol (mol), Candela (cd)
+- Abgeleitete Einheiten: Newton N = kg·m/s² · Joule J = N·m = kg·m²/s² · Watt W = J/s · Pascal Pa = N/m²
+- Elektrisch: Coulomb C = A·s · Volt V = J/C · Ohm Ω = V/A · Farad F = C/V · Hertz Hz = 1/s
+- Einheitenprobe: Stimmen die Einheiten des Ergebnisses, stimmt meist auch die Formel
+- Umrechnungen: 1 bar = 10⁵ Pa · 1 l = 1 dm³ = 10⁻³ m³ · 1 kWh = 3,6 · 10⁶ J · 1 m/s = 3,6 km/h
+! Merke: Im Zweifel alles in Basiseinheiten umrechnen, dann rechnen.
+? Falle: Kilogramm (nicht Gramm) ist die Basiseinheit der Masse.
+
+#PE2
+- Vollwinkel: 360° = 2π rad; 180° = π rad
+- Umrechnung: rad = Grad · π/180; Grad = rad · 180/π
+- Wichtige Werte: 30° = π/6 · 45° = π/4 · 60° = π/3 · 90° = π/2
+- Bogenlänge: s = r · φ (φ in rad)
+- sin 30° = 0,5 · cos 60° = 0,5 · sin 90° = 1 · sin 45° ≈ 0,71
+! Merke: 1 rad ≈ 57°.
+? Falle: In Formeln wie s = r·φ oder ω = 2π·f muss der Winkel im Bogenmaß stehen.
+
+#PE3
+- Giga G 10⁹ · Mega M 10⁶ · Kilo k 10³
+- Dezi d 10⁻¹ · Zenti c 10⁻² · Milli m 10⁻³ · Mikro µ 10⁻⁶ · Nano n 10⁻⁹ · Piko p 10⁻¹²
+- Bei Quotienten kürzen sich gleiche Präfixe: mg/ml = µg/µl = g/l
+- Flächen und Volumen: Präfix wird mitpotenziert: 1 cm² = 10⁻⁴ m², 1 cm³ = 10⁻⁶ m³ = 1 ml
+> Beispiel: 250 nm = 2,5 · 10⁻⁷ m; 0,3 mg/ml = 0,3 µg/µl.
+! Merke: Jeder Präfixschritt zwischen Milli, Mikro, Nano ist Faktor 1000.
+? Falle: 1 m³ sind 1000 Liter, nicht 100.
+
+#PM1
+- Gleichförmig: v = s/t
+- Gleichmäßig beschleunigt aus der Ruhe: v = a·t und s = ½·a·t²; ohne Zeit: v² = 2·a·s
+- Freier Fall: a = g ≈ 10 m/s²
+- Waagerechter Wurf: horizontal gleichförmig, vertikal freier Fall, beide unabhängig
+- Impuls p = m·v; Kraftstoß F·Δt = Δp
+- Impulserhaltung bei Stößen: Gesamtimpuls bleibt gleich
+> Beispiel: Ball 0,45 kg, in 0,01 s von 0 auf 20 m/s: F = 9 kg·m/s : 0,01 s = 900 N.
+! Merke: Der Weg wächst quadratisch mit der Zeit.
+? Falle: s = v·t gilt nur bei konstanter Geschwindigkeit.
+
+#PM2
+- Frequenz f = Umdrehungen pro Sekunde; Periodendauer T = 1/f
+- Winkelgeschwindigkeit ω = 2π·f = 2π/T (rad/s)
+- Bahngeschwindigkeit v = ω·r
+- Zentripetalkraft F = m·v²/r = m·ω²·r, zeigt zum Mittelpunkt
+- Drehmoment M = F·r (Kraft mal senkrechter Hebelarm), Einheit N·m
+- Gleichgewicht: Summe der linksdrehenden = Summe der rechtsdrehenden Momente
+> Beispiel: 90 Umdrehungen/min = 1,5 Hz → ω = 3π rad/s ≈ 9,4 rad/s.
+! Merke: Erst in Umdrehungen pro Sekunde umrechnen.
+? Falle: Bei gleicher Winkelgeschwindigkeit ist der äußere Punkt schneller.
+
+#PM3
+- Newton: F = m·a; Gewichtskraft F = m·g
+- Arbeit W = F·s (Kraft in Wegrichtung), Einheit Joule
+- Hubarbeit/potenzielle Energie: E = m·g·h; kinetische Energie: E = ½·m·v²
+- Energieerhaltung: Summe bleibt gleich; mit Reibung geht ein Teil in Wärme
+- Leistung P = W/t = F·v, Einheit Watt
+- Wirkungsgrad η = Nutzen / Aufwand
+> Beispiel: 80 kg, 15 m hoch in 20 s: W = 12 000 J, P = 600 W.
+! Merke: Doppelte Geschwindigkeit = vierfache kinetische Energie.
+? Falle: Masse (kg) und Gewichtskraft (N) nicht verwechseln.
+
+#PM4
+- Dichte ρ = m/V; Wasser 1000 kg/m³ = 1 g/cm³ = 1 kg/l
+- Druck p = F/A, Einheit Pascal; 1 bar = 10⁵ Pa ≈ Luftdruck
+- Hydrostatischer Druck p = ρ·g·h: in Wasser etwa 1 bar je 10 m
+- Gesamtdruck unter Wasser = Luftdruck + Wasserdruck
+- Auftrieb = Gewichtskraft der verdrängten Flüssigkeit: F = ρ(Flüssigkeit)·g·V
+- Ein Körper schwimmt, wenn seine Dichte kleiner ist als die der Flüssigkeit
+> Beispiel: 20 m Tiefe: 2 bar Wasser + 1 bar Luft = 3 bar.
+! Merke: Blutdruck 120 mmHg ≈ 16 kPa.
+? Falle: Den Luftdruck beim Gesamtdruck nicht vergessen.
+
+#PM5
+- Hebelgesetz: Kraft × Kraftarm = Last × Lastarm
+- Einseitiger Hebel: beide Kräfte auf derselben Seite der Drehachse (Unterarm mit Bizeps)
+- Feder (Hooke): F = D·s; Spannenergie E = ½·D·s²
+- Feste Rolle: lenkt nur um; lose Rolle: halbe Kraft, doppelter Weg
+- Flaschenzug mit n tragenden Seilen: F = Last/n, Zugweg = n × Hubweg
+- Goldene Regel: Was an Kraft gespart wird, muss an Weg zugesetzt werden
+> Beispiel: 100 N in 35 cm Abstand, Bizeps bei 5 cm: F = 100 · 35/5 = 700 N.
+! Merke: Muskeln arbeiten meist am kurzen Hebel und brauchen große Kräfte.
+? Falle: Federkonstante in N/m: Zentimeter erst in Meter umrechnen.
+
+#PW1
+- Temperatur: Maß für die mittlere Bewegungsenergie der Teilchen
+- T in Kelvin = Temperatur in °C + 273
+- Absoluter Nullpunkt: 0 K = −273 °C
+- Temperaturdifferenzen sind in K und °C gleich groß
+- Wärme fließt von selbst nur von warm nach kalt
+! Merke: In Gasgleichungen immer Kelvin einsetzen.
+? Falle: „Doppelt so warm" gilt nur auf der Kelvin-Skala.
+
+#PW2
+- Wärmemenge Q = m·c·ΔT; c = spezifische Wärmekapazität
+- Wasser: c = 4,2 kJ/(kg·K), sehr hoch
+- Schmelz- und Verdampfungswärme: Q = m·q, ohne Temperaturänderung
+- Mischungsregel: abgegebene Wärme = aufgenommene Wärme
+- Wärmetransport: Leitung, Konvektion (Strömung), Strahlung; dazu Verdunstung
+> Beispiel: 200 g Wasser (80 °C) + 300 g (20 °C): (200·80 + 300·20) : 500 = 44 °C.
+! Merke: Bei gleichem Stoff ist die Mischtemperatur der massengewichtete Mittelwert.
+? Falle: 1 kcal = 4,2 kJ; Nährwertangaben stehen oft in kcal.
+
+#PW3
+- 0. Hauptsatz: Körper im Kontakt gleichen ihre Temperatur an
+- 1. Hauptsatz (Energieerhaltung): ΔU = Q + W; zugeführte Wärme und Arbeit positiv
+- 2. Hauptsatz: Wärme fließt von selbst nur von warm nach kalt; Entropie nimmt in abgeschlossenen Systemen zu; kein Wirkungsgrad von 100 %
+- Wirkungsgrad η = abgegebene Nutzarbeit / zugeführte Energie
+- Muskel: η etwa 20 bis 25 %, der Rest wird Wärme
+> Beispiel: 200 W mechanisch bei η = 25 % → Umsatz 800 W → 600 W Wärme.
+! Merke: Nutzleistung : Wirkungsgrad = Gesamtumsatz.
+? Falle: Auf das Vorzeichen achten: Arbeit, die das System abgibt, ist negativ.
+
+#PW4
+- Ideales Gas: p·V = n·R·T (R = 8,31 J/(mol·K), T in Kelvin)
+- Für eine feste Gasmenge: p₁·V₁/T₁ = p₂·V₂/T₂
+- T konstant (Boyle-Mariotte): p·V = konstant
+- p konstant (Gay-Lussac): V/T = konstant; V konstant: p/T = konstant
+- Molvolumen bei 0 °C und 1 bar: 22,4 l/mol
+- Partialdruck: Anteil × Gesamtdruck (O₂ in Luft: 21 %)
+> Beispiel: 2 l Luft in 30 m Tiefe (4 bar) → an der Oberfläche (1 bar) 8 l.
+! Merke: Halber Druck = doppeltes Volumen.
+? Falle: Celsius statt Kelvin einzusetzen ist der häufigste Fehler.
+
+#PO1
+- Reflexion: Einfallswinkel = Ausfallswinkel (gegen das Lot gemessen)
+- Brechzahl n = c(Vakuum)/c(Medium); Luft 1,0 · Wasser 1,33 · Glas etwa 1,5
+- Brechungsgesetz: n₁·sin α = n₂·sin β
+- Ins optisch dichtere Medium: zum Lot hin; ins dünnere: vom Lot weg
+- Frequenz bleibt gleich; Geschwindigkeit und Wellenlänge sinken im dichteren Medium
+- Totalreflexion beim Übergang ins dünnere Medium ab dem Grenzwinkel: sin α = n₂/n₁ (Lichtleiter, Endoskop)
+- Dispersion: Blau wird stärker gebrochen als Rot
+> Beispiel: n = 2,0 gegen Luft: sin α = 0,5 → Grenzwinkel 30°.
+! Merke: dichter = langsamer = zum Lot.
+? Falle: Totalreflexion gibt es nur vom dichteren ins dünnere Medium.
+
+#PO2
+- Sammellinse (konvex): bündelt paralleles Licht im Brennpunkt; Zerstreuungslinse (konkav): zerstreut
+- Konstruktionsstrahlen: Parallelstrahl → Brennpunktstrahl; Mittelpunktstrahl geradeaus; Brennpunktstrahl → Parallelstrahl
+- Sammellinse: g > 2f: reell, umgekehrt, verkleinert (Auge, Kamera)
+- f < g < 2f: reell, umgekehrt, vergrößert (Projektor)
+- g < f: virtuell, aufrecht, vergrößert (Lupe)
+- Zerstreuungslinse: immer virtuell, aufrecht, verkleinert
+! Merke: Reelle Bilder stehen auf dem Kopf, virtuelle aufrecht.
+? Falle: Bei g = f entsteht kein Bild (Strahlen laufen parallel).
+
+#PO3
+- Linsengleichung: 1/f = 1/g + 1/b (f Brennweite, g Gegenstandsweite, b Bildweite)
+- Abbildungsmaßstab: B/G = b/g
+- Brechkraft D = 1/f in Dioptrien (dpt = 1/m), f in Metern
+- Sammellinse: f und D positiv; Zerstreuungslinse: negativ
+- Dünne Linsen hintereinander: Brechkräfte addieren
+- Auge: Gesamtbrechkraft etwa 60 dpt; kurzsichtig → Minusglas, weitsichtig → Plusglas
+> Beispiel: f = 10 cm, g = 30 cm: 1/b = 1/10 − 1/30 = 2/30 → b = 15 cm, Bild halb so groß.
+! Merke: Kehrwerte rechnen, am Ende wieder umkehren.
+? Falle: Für Dioptrien die Brennweite in Metern einsetzen.
+
+#PO4
+- Schwingung: periodische Bewegung um eine Ruhelage
+- Periodendauer T, Frequenz f = 1/T (Hz), Amplitude = größte Auslenkung
+- Fadenpendel: T = 2π·√(l/g), unabhängig von Masse und (kleiner) Amplitude
+- Federpendel: T = 2π·√(m/D)
+- Dämpfung: Amplitude nimmt ab; Resonanz: Anregung mit der Eigenfrequenz gibt große Amplituden
+> Beispiel: Vierfache Pendellänge → doppelte Schwingungsdauer.
+! Merke: T hängt über die Wurzel von Länge bzw. Masse ab.
+? Falle: Die Masse spielt beim Fadenpendel keine Rolle, beim Federpendel schon.
+
+#PO5
+- Welle: sich ausbreitende Schwingung; transportiert Energie, keine Materie
+- Grundgleichung: c = λ·f
+- Transversal (Auslenkung quer): Licht, Seilwelle; longitudinal (längs): Schall
+- Schall: in Luft etwa 340 m/s, in Wasser und Gewebe etwa 1500 m/s; nicht im Vakuum
+- Licht: 3 · 10⁸ m/s im Vakuum; sichtbar etwa 400 nm (violett) bis 750 nm (rot)
+- Beim Wechsel des Mediums bleibt f gleich, λ ändert sich
+- Ultraschall: über 20 kHz; Doppler-Effekt: Annäherung → höhere Frequenz
+> Beispiel: 2 MHz im Gewebe: λ = 1500 : 2 000 000 m = 0,75 mm.
+! Merke: höhere Frequenz = kürzere Wellenlänge = bessere Auflösung, geringere Eindringtiefe.
+? Falle: MHz in Hz umrechnen (10⁶), bevor geteilt wird.
+
+#PO6
+- Interferenz: Überlagerung von Wellen
+- Konstruktiv (Verstärkung): Gangunterschied 0, λ, 2λ …
+- Destruktiv (Auslöschung): Gangunterschied λ/2, 3λ/2, 5λ/2 …
+- Voraussetzung für ein stabiles Muster: kohärente Wellen (feste Phasenbeziehung)
+- Beugung: Wellen dringen hinter Hindernissen in den Schattenraum
+- Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2
+! Merke: ganze Wellenlängen verstärken, halbe löschen aus.
+? Falle: Interferenz ändert weder Frequenz noch Wellenlänge.
+
+#PO7
+- Schallintensität I: Leistung pro Fläche (W/m²); nimmt mit dem Quadrat des Abstands ab
+- Schallpegel L = 10 · lg (I/I₀) in Dezibel; I₀ = Hörschwelle
+- +10 dB = 10-fache Intensität; +20 dB = 100-fach; +3 dB ≈ doppelt
+- Dämpfung in dB wird addiert, Intensitätsfaktoren werden multipliziert
+- Hörschwelle 0 dB, Gespräch etwa 60 dB, Schmerzgrenze etwa 130 dB
+> Beispiel: Gehörschutz mit 30 dB → Intensität auf 1/1000.
+! Merke: je 10 dB eine Zehnerpotenz.
+? Falle: Zwei gleich laute Quellen ergeben +3 dB, nicht den doppelten Pegel.
+
+#PL1
+- Ladung Q in Coulomb; Elementarladung e = 1,6 · 10⁻¹⁹ C; gleichnamige Ladungen stoßen sich ab
+- Elektrisches Feld E = F/Q; im Plattenkondensator E = U/d (V/m)
+- Spannung U = Energie pro Ladung (V = J/C)
+- Kapazität C = Q/U in Farad
+- Energie im Kondensator: W = ½·C·U²
+- Die Zellmembran wirkt wie ein Kondensator
+> Beispiel: 70 mV über 7 nm Membran: E = 0,07 V : 7 · 10⁻⁹ m = 10⁷ V/m.
+! Merke: Q = C·U und W = ½·C·U².
+? Falle: µF in F umrechnen (10⁻⁶).
+
+#PL2
+- Kraft zwischen zwei Punktladungen: F = k·Q₁·Q₂/r²
+- Proportional zu beiden Ladungen, umgekehrt proportional zum Quadrat des Abstands
+- Doppelter Abstand → ein Viertel der Kraft; doppelte Ladung → doppelte Kraft
+- Gleiche Form wie das Gravitationsgesetz
+> Beispiel: beide Ladungen verdoppelt und Abstand verdoppelt: 2·2/2² = 1 → Kraft unverändert.
+! Merke: Änderungsfaktoren einzeln einsetzen und multiplizieren.
+? Falle: Der Abstand geht quadratisch ein.
+
+#PL3
+- Stromstärke I = Q/t in Ampere; Spannung U in Volt; Widerstand R in Ohm
+- Ohmsches Gesetz: U = R·I
+- Widerstand eines Drahts: R = ρ·l/A (länger → größer, dicker → kleiner)
+- Technische Stromrichtung: von Plus nach Minus; Elektronen fließen umgekehrt
+- Leitwert G = 1/R in Siemens
+> Beispiel: 230 V an 1 kΩ: I = 0,23 A = 230 mA.
+! Merke: Dreieck U = R·I.
+? Falle: kΩ und mA umrechnen, bevor geteilt wird.
+
+#PL4
+- Reihenschaltung: gleicher Strom überall; R = R₁ + R₂; Spannungen teilen sich im Verhältnis der Widerstände
+- Parallelschaltung: gleiche Spannung; 1/R = 1/R₁ + 1/R₂; Ströme teilen sich umgekehrt zu den Widerständen
+- Zwei parallele Widerstände: R = R₁·R₂/(R₁ + R₂)
+- Parallel ist der Gesamtwiderstand kleiner als der kleinste Einzelwiderstand
+- Gemischte Schaltung: von innen nach außen zusammenfassen
+- Kirchhoff: Knotenregel (Ströme), Maschenregel (Spannungen)
+> Beispiel: 60 Ω ∥ 30 Ω = 1800/90 = 20 Ω.
+! Merke: Reihe addiert Widerstände, parallel addiert Leitwerte.
+? Falle: In Reihe fällt am größeren Widerstand die größere Spannung ab.
+
+#PL5
+- Elektrische Leistung: P = U·I = R·I² = U²/R (Watt)
+- Elektrische Arbeit/Energie: W = P·t = U·I·t (Joule = Wattsekunde)
+- 1 kWh = 3,6 · 10⁶ J
+- Stromwärme: Im Widerstand wird elektrische Energie zu Wärme
+> Beispiel: 230 V, 2 A, 30 min: P = 460 W → W = 0,46 kW · 0,5 h = 0,23 kWh.
+! Merke: kWh = kW × Stunden.
+? Falle: Minuten in Stunden umrechnen.
+
+#PL6
+- Wechselstrom ändert periodisch Richtung und Stärke (sinusförmig)
+- Frequenz im Netz: 50 Hz → Periodendauer 20 ms
+- Amplitude (Scheitelwert) Û; Effektivwert U_eff = Û/√2
+- Netz: U_eff = 230 V → Û ≈ 325 V
+- Der Effektivwert entspricht der Gleichspannung mit gleicher Heizleistung
+- Transformator: Spannungen verhalten sich wie die Windungszahlen
+! Merke: Scheitelwert = Effektivwert × 1,41.
+? Falle: Die „230 V" der Steckdose sind der Effektivwert, nicht die Amplitude.

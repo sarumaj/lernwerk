@@ -1,0 +1,42 @@
+#M1
+- Potenzgesetze: aᵐ·aⁿ = aᵐ⁺ⁿ · aᵐ/aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐ·ⁿ · a⁻ⁿ = 1/aⁿ · a⁰ = 1
+- Wurzel als Potenz: √a = a hoch ½
+- Zehnerpotenzen: Zahlen und Exponenten getrennt rechnen
+- Logarithmus: lg x ist die Hochzahl zur Basis 10: lg 1000 = 3, lg 0,01 = −2
+- Rechenregeln: lg (a·b) = lg a + lg b · lg (a/b) = lg a − lg b · lg aⁿ = n·lg a
+- Stützwerte: lg 2 ≈ 0,3 · lg 3 ≈ 0,48 · lg 5 ≈ 0,7
+> Beispiel: (2·10⁻³ · 6·10⁵) : (4·10⁻²) = 3 · 10⁴.
+! Merke: Mit lg 2 und lg 3 lassen sich fast alle Werte abschätzen (lg 6 = 0,3 + 0,48).
+? Falle: lg (a + b) ist nicht lg a + lg b.
+
+#M2
+- Prozentwert = Grundwert × Prozentsatz/100
+- Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen multiplizieren
+- Prozent und Prozentpunkte unterscheiden (von 20 % auf 25 % = +5 Punkte = +25 %)
+- Dreisatz: erst auf 1 rechnen, dann auf die gesuchte Menge
+- Proportional: Quotient konstant; antiproportional: Produkt konstant
+> Beispiel: +25 %, danach −20 %: 1,25 · 0,8 = 1,0 → unverändert.
+! Merke: Immer fragen: Prozent wovon?
+? Falle: Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), neu berechnen.
+
+#M3
+- Rechteck A = a·b · Dreieck A = ½·g·h · Kreis A = π·r², Umfang U = 2π·r
+- Quader V = a·b·c · Zylinder V = π·r²·h · Kugel V = 4/3·π·r³, Oberfläche O = 4π·r²
+- Skalierung um Faktor k: Längen × k, Flächen × k², Volumen × k³
+- Oberfläche/Volumen sinkt mit der Größe
+- 1 cm³ = 1 ml; 1 dm³ = 1 l
+> Beispiel: Spritze r = 1 cm, h = 5 cm: V = π·1·5 ≈ 15,7 ml.
+! Merke: doppelter Radius → 4-fache Fläche, 8-faches Volumen.
+? Falle: Durchmesser und Radius nicht verwechseln.
+
+#M4
+- Wahrscheinlichkeit = günstige / mögliche Fälle
+- „Und" bei unabhängigen Ereignissen: multiplizieren; „oder" bei sich ausschließenden: addieren
+- Gegenereignis: P(mindestens einmal) = 1 − P(keinmal)
+- Kombinatorik: n! Reihenfolgen; Auswahl von k aus n ohne Reihenfolge: n! / (k!·(n−k)!)
+- Mittelwert: Summe / Anzahl; Median: mittlerer Wert der geordneten Reihe; Modus: häufigster Wert
+- Standardabweichung: Maß für die Streuung um den Mittelwert
+- Testgüte: Sensitivität = Anteil erkannter Kranker; Spezifität = Anteil erkannter Gesunder
+> Beispiel: 3 aus 10: (10·9·8) : (3·2·1) = 120.
+! Merke: Ausreißer ziehen den Mittelwert, kaum den Median.
+? Falle: „Mindestens eine" immer über das Gegenereignis rechnen.

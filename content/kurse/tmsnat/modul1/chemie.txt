@@ -574,3 +574,129 @@ a Hier wurde quadriert statt die Wurzel gezogen.
 b Das ist der Zahlenwert von KL selbst.
 d Hier wurde KL halbiert, statt die Wurzel zu ziehen.
 e Beim Wurzelziehen wird der Exponent halbiert, nicht durch 5 geteilt.
+
+#CR1
+Q 4 g Wasserstoff (H₂, M = 2 g/mol) und 16 g Sauerstoff (O₂, M = 32 g/mol) reagieren nach 2 H₂ + O₂ → 2 H₂O. Wie viel Wasser (M = 18 g/mol) kann höchstens entstehen?
+A* 18 g
+B 20 g
+C 27 g
+D 36 g
+E 72 g
+L n(H₂) = 4 : 2 = 2 mol, n(O₂) = 16 : 32 = 0,5 mol. Für 2 mol H₂ wäre 1 mol O₂ nötig; Sauerstoff begrenzt. Aus 0,5 mol O₂ entstehen 2 × 0,5 = 1 mol H₂O = 18 g. Es bleibt 1 mol H₂ übrig.
+K 16/32*2*18 ~ 18
+b 20 g wäre die Summe der Massen; ein Teil des Wasserstoffs reagiert aber nicht.
+c 27 g entspräche 1,5 mol Wasser; dafür reicht der Sauerstoff nicht.
+d 36 g ergäbe sich, wenn der Wasserstoff vollständig reagierte (2 mol H₂O).
+e Hier wurde zusätzlich mit dem Koeffizienten 2 multipliziert.
+
+#CR1
+Q 5 g Calciumcarbonat (CaCO₃, M = 100 g/mol) reagieren vollständig mit Salzsäure: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. Welches CO₂-Volumen entsteht bei Normbedingungen (22,4 l/mol)?
+A 0,56 l
+B* 1,12 l
+C 2,24 l
+D 11,2 l
+E 22,4 l
+L n(CaCO₃) = 5 g : 100 g/mol = 0,05 mol. Pro Formeleinheit entsteht 1 CO₂: n(CO₂) = 0,05 mol. V = 0,05 mol × 22,4 l/mol = 1,12 l.
+K 5/100*22.4 ~ 1.12
+a Hier wurde die Stoffmenge halbiert; das Verhältnis CaCO₃ : CO₂ ist 1 : 1.
+c Hier wurde mit dem Koeffizienten 2 der Salzsäure multipliziert.
+d 11,2 l entspräche 0,5 mol, also 50 g Calciumcarbonat.
+e 22,4 l entsteht aus 1 mol, also 100 g.
+
+#CS1
+Q Welchen pH-Wert hat Essigsäure der Konzentration 0,1 mol/l (pKs = 4,75) näherungsweise?
+A 1,0
+B 2,4
+C* 2,9
+D 3,75
+E 4,75
+L Für schwache Säuren gilt pH ≈ ½ · (pKs − lg c) = ½ · (4,75 − (−1)) = ½ · 5,75 ≈ 2,9. Nur etwa 1 % der Moleküle ist dissoziiert.
+K 0.5*(4.75+1) ~ 2.875
+a pH 1 hätte eine starke Säure gleicher Konzentration.
+b 2,4 ist nur der halbe pKs; die Konzentration wurde nicht berücksichtigt.
+d 3,75 = pKs − 1; das wäre die Puffergleichung mit dem Verhältnis 1 : 10.
+e pH = pKs gilt nur, wenn Säure und konjugierte Base in gleicher Menge vorliegen.
+
+#CS2
+Q Ein Liter Puffer enthält je 0,1 mol Essigsäure und Acetat (pKs = 4,75). Es werden 0,05 mol HCl zugegeben (Volumen unverändert). Welcher pH-Wert stellt sich ein? (lg 3 ≈ 0,48)
+A 1,30
+B* 4,27
+C 4,45
+D 4,75
+E 5,23
+L Die starke Säure protoniert Acetat: n(Acetat) = 0,1 − 0,05 = 0,05 mol; n(Essigsäure) = 0,1 + 0,05 = 0,15 mol. pH = 4,75 + lg (0,05/0,15) = 4,75 − lg 3 = 4,75 − 0,48 = 4,27.
+K 4.75-0.48 ~ 4.27
+a 1,30 wäre der pH von 0,05 mol/l HCl ohne Puffer.
+c Hier wurde nur das Acetat verringert, die Essigsäure aber nicht erhöht (Verhältnis 1 : 2).
+d Der pH bleibt nicht exakt gleich; das Verhältnis hat sich von 1 : 1 auf 1 : 3 verschoben.
+e Hier wurde das Verhältnis umgekehrt eingesetzt; durch Säurezugabe kann der pH nicht steigen.
+
+#CS6
+Q 20 ml Schwefelsäure unbekannter Konzentration werden mit Natronlauge (c = 0,2 mol/l) titriert. Bis zum Äquivalenzpunkt werden 30 ml verbraucht. Welche Konzentration hat die Schwefelsäure?
+A 0,075 mol/l
+B 0,133 mol/l
+C* 0,15 mol/l
+D 0,30 mol/l
+E 0,60 mol/l
+L n(NaOH) = 0,2 mol/l × 0,030 l = 6 mmol. H₂SO₄ gibt zwei Protonen ab: n(H₂SO₄) = 6 mmol : 2 = 3 mmol. c = 3 mmol : 20 ml = 0,15 mol/l.
+K 0.2*30/2/20 ~ 0.15
+a Hier wurde zweimal durch 2 geteilt.
+b Hier wurden die Volumina vertauscht (20 : 30).
+d 0,30 mol/l gälte für eine einprotonige Säure.
+e Hier wurde mit 2 multipliziert statt geteilt.
+
+#CO1
+Q In saurer Lösung gilt: MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O. Welche Stoffmenge Fe²⁺ wird von 0,02 mol Permanganat oxidiert?
+A 0,004 mol
+B 0,02 mol
+C 0,04 mol
+D 0,06 mol
+E* 0,1 mol
+L Mangan geht von +7 auf +2 und nimmt 5 Elektronen auf; jedes Fe²⁺ gibt 1 Elektron ab. Verhältnis 1 : 5, also 0,02 mol × 5 = 0,1 mol.
+K 0.02*5 ~ 0.1
+a Hier wurde durch 5 geteilt statt multipliziert.
+b Ein Verhältnis 1 : 1 würde die Elektronenbilanz nicht ausgleichen.
+c Faktor 2 gälte bei einer Aufnahme von nur 2 Elektronen.
+d Faktor 3 gälte für die Reduktion bis MnO₂ (+7 → +4).
+
+#CC2
+Q Welche der folgenden Lösungen hat die höchste Osmolarität (vollständige Dissoziation der Salze)?
+A* 0,1 mol/l CaCl₂
+B 0,1 mol/l NaCl
+C 0,12 mol/l KCl
+D 0,15 mol/l Harnstoff
+E 0,25 mol/l Glucose
+L Osmolarität = Konzentration × Teilchenzahl. CaCl₂: 0,1 × 3 = 0,30; NaCl: 0,1 × 2 = 0,20; KCl: 0,12 × 2 = 0,24; Harnstoff: 0,15; Glucose: 0,25 osmol/l.
+K 0.1*3 ~ 0.3
+b NaCl zerfällt in 2 Ionen: 0,20 osmol/l.
+c KCl zerfällt in 2 Ionen: 0,24 osmol/l.
+d Harnstoff dissoziiert nicht: 0,15 osmol/l.
+e Glucose dissoziiert nicht: 0,25 osmol/l, trotz der höchsten Stoffmengenkonzentration.
+
+#CG9
+Q Offenkettige Glucose besitzt vier Chiralitätszentren. Wie viele Stereoisomere dieser Aldohexose sind höchstens möglich?
+A 4
+B 6
+C 8
+D* 16
+E 32
+L Jedes Chiralitätszentrum kann in zwei Konfigurationen vorliegen: 2⁴ = 16 Stereoisomere (8 D- und 8 L-Formen).
+K 2**4 ~ 16
+a 4 ist die Zahl der Chiralitätszentren.
+b 6 ist die Zahl der C-Atome.
+c 8 = 2³ ist nur die Zahl der D-Aldohexosen.
+e 32 = 2⁵ gälte bei fünf Chiralitätszentren.
+
+#CR5
+Q Ein Wirkstoff wird nach einer Kinetik 1. Ordnung mit einer Halbwertszeit von 20 Minuten abgebaut. Welcher Anteil ist nach 60 Minuten umgesetzt?
+A 12,5 %
+B 33 %
+C 67 %
+D 75 %
+E* 87,5 %
+L 60 min sind 3 Halbwertszeiten. Es verbleiben (1/2)³ = 1/8 = 12,5 %; umgesetzt sind 100 % − 12,5 % = 87,5 %.
+K 100-100*0.5**3 ~ 87.5
+a 12,5 % ist der verbleibende, nicht der umgesetzte Anteil.
+b Der Abbau verläuft exponentiell, nicht in gleichen Dritteln.
+c Auch zwei Drittel ergeben sich aus keinem exponentiellen Schritt.
+d 75 % sind nach zwei Halbwertszeiten (40 min) umgesetzt.

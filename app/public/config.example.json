@@ -1,0 +1,8 @@
+{
+  "oidc": {
+    "authority": "https://id.example.org/application/o/lernwerk/",
+    "clientId": "lernwerk",
+    "scope": "openid profile email"
+  },
+  "syncUrl": ""
+}

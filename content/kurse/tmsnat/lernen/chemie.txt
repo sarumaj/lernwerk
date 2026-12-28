@@ -1,0 +1,390 @@
+#CA1
+- Atomkern: Protonen (+) und Neutronen (neutral); Hülle: Elektronen (−)
+- Ordnungszahl Z = Protonenzahl = bestimmt das Element; Massenzahl A = Protonen + Neutronen
+- Neutrales Atom: Elektronen = Protonen; Kation: weniger Elektronen, Anion: mehr
+- Schalenmodell: K 2, L 8, M 18 Elektronen; Valenzelektronen in der äußersten Schale
+- Edelgaskonfiguration (8 Außenelektronen) ist besonders stabil (Oktettregel)
+> Beispiel: ⁴⁰Ca²⁺ (Z = 20): 20 Protonen, 20 Neutronen, 18 Elektronen.
+! Merke: Neutronen = A − Z; Ladung = Protonen − Elektronen.
+? Falle: Bei der Ionenbildung ändert sich nur die Elektronenzahl, nie die Protonenzahl.
+
+#CA2
+- Isotope: gleiche Protonenzahl, verschiedene Neutronenzahl (z. B. ¹²C, ¹³C, ¹⁴C)
+- Chemisch nahezu gleich, verschiedene Masse
+- Atommasse im Periodensystem = gewichteter Mittelwert der natürlichen Isotope
+- Einheit u: 1 u = 1/12 der Masse von ¹²C; Zahlenwert in u = molare Masse in g/mol
+> Beispiel: Chlor: 0,75 · 35 u + 0,25 · 37 u = 35,5 u.
+! Merke: gewichteter Mittelwert, nicht einfacher Mittelwert.
+? Falle: Isotope unterscheiden sich in den Neutronen, Ionen in den Elektronen.
+
+#CA3
+- Elektronegativität (EN): Stärke, mit der ein Atom Bindungselektronen anzieht
+- Steigt im Periodensystem nach rechts und nach oben; Fluor ist am höchsten (4,0)
+- Wichtige Werte: F 4,0 · O 3,5 · N 3,0 · Cl 3,0 · C 2,5 · H 2,2 · Na 0,9
+- Differenz ΔEN: unter 0,5 unpolar, 0,5 bis 1,7 polare Atombindung, über 1,7 Ionenbindung (Faustregel)
+- Polare Bindungen tragen Teilladungen δ+ und δ−
+! Merke: F > O > N ≈ Cl > C > H.
+? Falle: Ein Molekül mit polaren Bindungen kann insgesamt unpolar sein (CO₂, CCl₄).
+
+#CA4
+- Ordnung nach steigender Protonenzahl
+- Perioden (Zeilen) = Zahl der besetzten Schalen; Hauptgruppen (Spalten) = Zahl der Valenzelektronen
+- 1. Gruppe Alkalimetalle (+1), 2. Erdalkalimetalle (+2), 7. Halogene (−1), 8. Edelgase
+- Trends: Atomradius nimmt nach unten zu und nach rechts ab; Metallcharakter nimmt nach links unten zu
+- Elemente einer Gruppe reagieren ähnlich
+> Beispiel: Phosphor (Z = 15): Schalen 2 | 8 | 5 → 3. Periode, 5. Hauptgruppe.
+! Merke: Gruppe = Außenelektronen, Periode = Schalen.
+? Falle: Die Hauptgruppennummer ist nicht die Ordnungszahl.
+
+#CA5
+- Instabile Kerne zerfallen unter Aussendung von Strahlung
+- α-Zerfall: Heliumkern (2 p, 2 n) → Massenzahl −4, Ordnungszahl −2
+- β⁻-Zerfall: Neutron → Proton + Elektron → Massenzahl gleich, Ordnungszahl +1
+- γ-Strahlung: energiereiche elektromagnetische Welle, Kern bleibt gleich
+- Durchdringung: α (Papier) < β (Aluminium) < γ (Blei)
+- Halbwertszeit: Zeit, in der die Hälfte zerfällt; nach n Halbwertszeiten bleibt (1/2)ⁿ
+> Beispiel: ⁹⁹ᵐTc, Halbwertszeit 6 h: nach 24 h (4 Halbwertszeiten) noch 1/16.
+! Merke: Zahl der Halbwertszeiten = Zeit : Halbwertszeit, dann (1/2)ⁿ.
+? Falle: Der Zerfall ist exponentiell; nach zwei Halbwertszeiten ist nicht alles weg, sondern 1/4 übrig.
+
+#CB1
+- Ionenbindung: Metall gibt Elektronen an Nichtmetall ab → Kationen und Anionen ziehen sich an
+- Es entsteht ein Ionengitter, kein Molekül
+- Eigenschaften der Salze: hoher Schmelzpunkt, spröde, leiten als Schmelze oder Lösung den Strom
+- Formel ergibt sich aus dem Ladungsausgleich
+> Beispiel: Mg²⁺ und Cl⁻ → MgCl₂; Al³⁺ und O²⁻ → Al₂O₃.
+! Merke: Metall + Nichtmetall = Salz.
+? Falle: In Wasser gelöst zerfallen Salze in Ionen (Dissoziation); das zählt für die Osmolarität.
+
+#CB2
+- Atombindung: Nichtmetallatome teilen sich Elektronenpaare
+- Einfach-, Doppel-, Dreifachbindung: 1, 2, 3 gemeinsame Paare (H–H, O=O, N≡N)
+- Bindigkeit: H 1, O 2, N 3, C 4
+- Räumlicher Bau: CH₄ tetraedrisch (109,5°), NH₃ pyramidal, H₂O gewinkelt (104,5°), CO₂ linear
+- Dipolmolekül: polare Bindungen, deren Dipole sich nicht aufheben (H₂O, NH₃)
+! Merke: Kohlenstoff ist immer vierbindig.
+? Falle: CO₂ hat polare Bindungen, ist aber wegen des linearen Baus kein Dipol.
+
+#CB3
+- Wasserstoffbrücke: Anziehung zwischen einem H an N, O oder F und einem freien Elektronenpaar an N, O oder F
+- Stärkste zwischenmolekulare Kraft, aber viel schwächer als eine Atombindung
+- Folgen bei Wasser: hoher Siedepunkt, hohe Wärmekapazität, Eis schwimmt
+- In der Biologie: Basenpaarung der DNA, α-Helix und β-Faltblatt der Proteine
+> Beispiel: Ethanol (78 °C) siedet viel höher als Dimethylether (−24 °C) bei gleicher Summenformel.
+! Merke: H-Brücke braucht H an N, O oder F.
+? Falle: C–H-Gruppen bilden keine Wasserstoffbrücken.
+
+#CB4
+- Van-der-Waals-Kräfte: schwache Anziehung zwischen allen Molekülen durch kurzzeitige Ladungsverschiebungen
+- Wachsen mit Molekülgröße und Oberfläche
+- Folge: Siedepunkte der Alkane steigen mit der Kettenlänge; verzweigte Isomere sieden tiefer
+- Reihenfolge der Stärke: Ionenbindung > Wasserstoffbrücke > Dipol-Dipol > Van-der-Waals
+! Merke: größer und gestreckter = höherer Siedepunkt.
+? Falle: Beim Sieden brechen keine Bindungen im Molekül, nur Kräfte zwischen Molekülen.
+
+#CZ1
+- Aggregatzustände: fest, flüssig, gasförmig
+- Schmelzen/Erstarren, Verdampfen/Kondensieren, Sublimieren/Resublimieren
+- Übergänge nach oben (fest → flüssig → gasförmig) brauchen Energie, nach unten setzen sie Energie frei
+- Während des Übergangs bleibt die Temperatur konstant
+- Siedepunkt hängt vom Druck ab (in der Höhe siedet Wasser früher)
+> Beispiel: Verdunstender Schweiß entzieht der Haut etwa 2400 kJ pro kg.
+! Merke: Verdampfen kühlt, Kondensieren wärmt.
+? Falle: Verdunsten geschieht auch unterhalb des Siedepunkts.
+
+#CZ2
+- Reinstoff: Element oder Verbindung; Gemisch: mehrere Stoffe
+- Homogen (einheitlich): Lösung, Gasgemisch, Legierung
+- Heterogen: Suspension (fest in flüssig), Emulsion (flüssig in flüssig), Aerosol (in Gas), Schaum
+- Lösung: Lösemittel + gelöster Stoff; gesättigt, wenn nichts mehr gelöst wird
+- Trennverfahren: Filtrieren, Destillieren, Zentrifugieren, Chromatografie
+> Beispiel: Blut ist eine Suspension von Zellen im Plasma; Milch ist eine Emulsion.
+! Merke: Emulsion = zwei Flüssigkeiten, Suspension = Feststoff in Flüssigkeit.
+? Falle: Eine echte Lösung ist klar; trüb bedeutet heterogen.
+
+#CZ3
+- Hydrophil: wasserliebend (polar, geladen, viele OH-Gruppen); hydrophob/lipophil: wassermeidend (unpolar)
+- Regel: Gleiches löst sich in Gleichem
+- Amphiphil: ein polarer Kopf und ein unpolarer Schwanz (Seifen, Phospholipide) → Mizellen, Membranen
+- Löslichkeit von Feststoffen steigt meist mit der Temperatur, die von Gasen sinkt
+- Löslichkeit von Gasen steigt mit dem Druck (Henry-Gesetz; Taucherkrankheit)
+! Merke: polar löst polar, unpolar löst unpolar.
+? Falle: Lange Kohlenwasserstoffketten machen auch Moleküle mit einer OH-Gruppe schlecht wasserlöslich.
+
+#CR1
+- Reaktionsgleichung: links Edukte, rechts Produkte; Atomzahl jedes Elements muss auf beiden Seiten gleich sein
+- Ausgleichen nur über die Koeffizienten vor den Formeln
+- Koeffizienten geben die Stoffmengenverhältnisse an
+- Rechenweg: Masse → Stoffmenge (n = m/M) → Verhältnis aus der Gleichung → Stoffmenge → Masse oder Volumen
+- Begrenzender Stoff: derjenige, der zuerst verbraucht ist
+- Gase: 1 mol nimmt bei Normbedingungen 22,4 l ein
+> Beispiel: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O; 90 g Glucose = 0,5 mol → 3 mol CO₂ = 132 g.
+! Merke: Immer über die Stoffmenge rechnen, nie Massen direkt ins Verhältnis setzen.
+? Falle: Erst prüfen, welcher Ausgangsstoff begrenzt.
+
+#CR2
+- Enthalpie ΔH: Wärmeumsatz; exotherm ΔH < 0 (gibt Wärme ab), endotherm ΔH > 0
+- Freie Enthalpie ΔG = ΔH − T·ΔS entscheidet, ob eine Reaktion freiwillig abläuft
+- Exergon ΔG < 0: läuft freiwillig; endergon ΔG > 0: braucht Energiezufuhr
+- Entropie S: Maß für Unordnung; nimmt zu bei Lösen, Verdampfen, mehr Teilchen
+- Endotherme Vorgänge können freiwillig sein, wenn die Entropie stark zunimmt
+> Beispiel: Kühlbeutel: Salz löst sich freiwillig (exergon) und nimmt Wärme auf (endotherm).
+! Merke: exotherm/endotherm = Wärme, exergon/endergon = Freiwilligkeit.
+? Falle: Exotherm ist nicht dasselbe wie exergon.
+
+#CR3
+- Im Gleichgewicht laufen Hin- und Rückreaktion gleich schnell; die Konzentrationen bleiben konstant
+- Massenwirkungsgesetz für a A + b B ⇌ c C + d D: K = [C]ᶜ·[D]ᵈ / ([A]ᵃ·[B]ᵇ)
+- K > 1: Produkte überwiegen; K < 1: Edukte überwiegen
+- Le Chatelier: Das System weicht einem Zwang aus
+- Konzentration erhöhen → Verbrauch dieses Stoffes; Druck erhöhen → Seite mit weniger Gasteilchen; Temperatur erhöhen → endotherme Richtung
+- Nur die Temperatur ändert den Wert von K
+> Beispiel: CO₂ + H₂O ⇌ H⁺ + HCO₃⁻: CO₂ abatmen → Gleichgewicht nach links → weniger H⁺ → pH steigt.
+! Merke: Produkte in den Zähler, Koeffizienten als Exponenten.
+? Falle: Ein Katalysator verschiebt das Gleichgewicht nicht.
+
+#CR4
+- Aktivierungsenergie: Energieberg, der für den Start überwunden werden muss
+- Katalysator: senkt die Aktivierungsenergie über einen anderen Reaktionsweg
+- Beschleunigt Hin- und Rückreaktion gleichermaßen, wird nicht verbraucht
+- Ändert weder ΔH noch ΔG noch die Lage des Gleichgewichts
+- Enzyme sind Biokatalysatoren
+! Merke: Katalysator = schneller ans gleiche Ziel.
+? Falle: Ein Katalysator macht keine endergone Reaktion freiwillig.
+
+#CR5
+- Reaktionsgeschwindigkeit: Konzentrationsänderung pro Zeit
+- Steigt mit Konzentration, Temperatur, Oberfläche und durch Katalysatoren
+- RGT-Regel: +10 K verdoppelt bis vervierfacht die Geschwindigkeit
+- Reaktion 1. Ordnung: konstante Halbwertszeit, exponentieller Abfall (wie beim radioaktiven Zerfall, bei vielen Medikamenten)
+- Reaktion 0. Ordnung: konstante Menge pro Zeit (z. B. Alkoholabbau)
+> Beispiel: Faktor 2 je 10 K, 30 K mehr → 2³ = 8-fach.
+! Merke: Faktoren je Schritt multiplizieren (Potenz), nicht addieren.
+? Falle: Bei 1. Ordnung fällt pro Halbwertszeit immer die Hälfte des Restes weg, nicht immer dieselbe Menge.
+
+#CC1
+- Stoffmenge n in mol; 1 mol = 6,022 · 10²³ Teilchen (Avogadro-Konstante)
+- Molare Masse M in g/mol = Summe der Atommassen
+- Grundformel: n = m / M
+- Häufige Atommassen: H 1, C 12, N 14, O 16, Na 23, Cl 35,5, Ca 40
+> Beispiel: Glucose C₆H₁₂O₆: 6·12 + 12·1 + 6·16 = 180 g/mol; 45 g sind 0,25 mol.
+! Merke: Dreieck m = n · M.
+? Falle: Indizes in der Formel mitzählen (H₁₂ sind 12 H-Atome).
+
+#CC2
+- Stoffmengenkonzentration c = n / V in mol/l (Molarität)
+- Massenkonzentration β = m / V in g/l; Umrechnung: c = β / M
+- Prozentangaben: 0,9 % (m/V) = 0,9 g pro 100 ml = 9 g/l
+- Osmolarität: Konzentration aller gelösten Teilchen; Salze zählen mit der Zahl ihrer Ionen
+- Blutplasma: etwa 300 mosmol/l; isoton = gleiche Osmolarität
+> Beispiel: 9 g/l NaCl : 58,5 g/mol = 0,154 mol/l → × 2 Ionen = 308 mosmol/l.
+! Merke: Osmolarität = c × Teilchenzahl pro Formeleinheit (Glucose 1, NaCl 2, CaCl₂ 3).
+? Falle: Isoton zu Blut ist 0,9 % NaCl, aber 5 % Glucose, weil Glucose nicht zerfällt und schwerer ist.
+
+#CC3
+- Beim Verdünnen bleibt die Stoffmenge gleich: c₁·V₁ = c₂·V₂
+- Verdünnungsfaktor = c₁ / c₂ = V₂ / V₁
+- Zuzugebendes Wasser = V₂ − V₁
+- Verdünnungsreihe: Faktoren multiplizieren (dreimal 1 : 10 = 1 : 1000)
+> Beispiel: 50 ml mit 2 mol/l auf 0,25 mol/l: V₂ = 400 ml, also 350 ml Wasser zugeben.
+! Merke: Endvolumen und Zugabe unterscheiden.
+? Falle: „1 : 10 verdünnen" heißt 1 Teil auf 10 Teile Endvolumen, also 9 Teile Wasser.
+
+#CO1
+- Oxidation = Elektronenabgabe (Oxidationszahl steigt); Reduktion = Elektronenaufnahme (sinkt)
+- Beide laufen immer gemeinsam ab: Redoxreaktion
+- Oxidationsmittel nimmt Elektronen auf und wird selbst reduziert
+- Reduktionsmittel gibt Elektronen ab und wird selbst oxidiert
+- Zahl abgegebener Elektronen = Zahl aufgenommener Elektronen
+> Beispiel: Zn + Cu²⁺ → Zn²⁺ + Cu: Zn ist Reduktionsmittel, Cu²⁺ Oxidationsmittel.
+! Merke: OIL RIG: Oxidation Is Loss, Reduction Is Gain (von Elektronen).
+? Falle: Das Oxidationsmittel wird reduziert, nicht oxidiert.
+
+#CO2
+- Elemente: 0 (auch H₂, O₂, Fe)
+- Einatomige Ionen: gleich der Ladung
+- H meist +1, O meist −2 (in H₂O₂: −1), Alkalimetalle +1, Erdalkalimetalle +2, F −1
+- Summe in neutraler Verbindung = 0, in einem Ion = Ladung
+- Organisch: jedes C einzeln; Bindung zu O zählt +1, zu H −1, zu C 0
+> Beispiel: KMnO₄: +1 + x + 4·(−2) = 0 → Mn = +7.
+! Merke: Unbekannte als x ansetzen und Gleichung lösen.
+? Falle: Ladung des Ions nicht vergessen (MnO₄⁻: Summe = −1).
+
+#CO3
+- Galvanisches Element: zwei Halbzellen, verbunden durch Draht und Salzbrücke; wandelt chemische in elektrische Energie
+- Anode: Oxidation, im galvanischen Element der Minuspol (das unedlere Metall)
+- Kathode: Reduktion, Pluspol (das edlere Metall)
+- Elektronen fließen im Draht von der Anode zur Kathode
+- Salzbrücke gleicht die Ladungen aus
+> Beispiel: Daniell-Element: Zn → Zn²⁺ + 2 e⁻ (Anode), Cu²⁺ + 2 e⁻ → Cu (Kathode).
+! Merke: Anode = Oxidation, Kathode = Reduktion (gilt immer).
+? Falle: Bei der Elektrolyse sind die Vorzeichen der Pole umgekehrt, die Zuordnung Anode = Oxidation bleibt.
+
+#CO4
+- Standardpotenzial E°: Maß für das Bestreben, Elektronen aufzunehmen (gegen die Wasserstoffelektrode, 0 V)
+- Unedel (negativ): Na, Mg, Zn (−0,76 V), Fe; edel (positiv): Cu (+0,34 V), Ag (+0,80 V), Au
+- Das unedlere Metall gibt Elektronen an Ionen des edleren ab
+- Zellspannung U = E°(Kathode) − E°(Anode)
+- Unedle Metalle lösen sich in Säure unter H₂-Bildung, edle nicht
+> Beispiel: Zn/Ag: 0,80 V − (−0,76 V) = 1,56 V.
+! Merke: größeres Potenzial minus kleineres.
+? Falle: Potenziale werden nicht mit Koeffizienten multipliziert.
+
+#CG1
+- Kohlenstoff ist vierbindig und bildet Ketten, Ringe, Mehrfachbindungen
+- Funktionelle Gruppe bestimmt die Stoffklasse und die Reaktionen
+- Hydroxy –OH (Alkohol) · Aldehyd –CHO · Keto C=O (Keton) · Carboxy –COOH (Carbonsäure)
+- Ester –COO– · Ether –O– · Amino –NH₂ (Amin) · Amid –CO–NH–
+- Thiol –SH · Phosphat (in ATP, DNA)
+> Beispiel: Milchsäure CH₃–CH(OH)–COOH: Hydroxy- und Carboxygruppe.
+! Merke: Carbonyl in der Kette = Keton, am Ende mit H = Aldehyd.
+? Falle: –COOH ist eine eigene Gruppe, nicht „Keton plus Alkohol".
+
+#CG2
+- Alkane: nur Einfachbindungen, CₙH₂ₙ₊₂, gesättigt, reaktionsträge (Substitution)
+- Alkene: eine Doppelbindung, CₙH₂ₙ; Alkine: Dreifachbindung, CₙH₂ₙ₋₂; ungesättigt, typische Reaktion Addition
+- Namen: Methan, Ethan, Propan, Butan, Pentan, Hexan (1 bis 6 C)
+- Nachweis von Doppelbindungen: Entfärbung von Bromwasser
+- Cycloalkane haben ebenfalls CₙH₂ₙ
+! Merke: -an gesättigt, -en Doppel-, -in Dreifachbindung.
+? Falle: C₄H₈ kann Buten oder Cyclobutan sein.
+
+#CG3
+- Alkohole R–OH: primär, sekundär, tertiär (je nach Zahl der C-Nachbarn am C mit OH)
+- Oxidation: primärer Alkohol → Aldehyd → Carbonsäure
+- Sekundärer Alkohol → Keton (nicht weiter)
+- Tertiärer Alkohol: wird nicht oxidiert
+- Aldehyde wirken reduzierend (Fehling-, Tollens-Probe positiv), Ketone nicht
+> Beispiel: Ethanol → Ethanal → Essigsäure; Propan-2-ol → Propanon (Aceton).
+! Merke: primär → Aldehyd → Säure; sekundär → Keton.
+? Falle: Aus einem sekundären Alkohol entsteht nie ein Aldehyd.
+
+#CG4
+- Carbonsäuren R–COOH: schwache Säuren, geben H⁺ ab → Carboxylat R–COO⁻
+- Beispiele: Ameisen- (C1), Essig- (C2), Milch-, Citronensäure; Fettsäuren sind langkettig
+- Veresterung: Säure + Alkohol ⇌ Ester + Wasser (Kondensation, säurekatalysiert, Gleichgewicht)
+- Esterspaltung mit Wasser = Hydrolyse; mit Lauge = Verseifung
+- Fette sind Ester aus Glycerin und drei Fettsäuren
+! Merke: Säure + Alkohol → Ester + Wasser.
+? Falle: Bei der Veresterung wird Wasser abgespalten, kein Wasserstoff.
+
+#CG5
+- Benzol C₆H₆: ebener Sechsring, sechs delokalisierte π-Elektronen
+- Alle C–C-Bindungen gleich lang (zwischen Einfach- und Doppelbindung)
+- Mesomerie: Die wahre Struktur liegt zwischen mehreren Grenzformeln und ist stabiler als jede einzelne
+- Typische Reaktion: elektrophile Substitution, keine Addition
+- Aromaten im Körper: Phenylalanin, Tyrosin, die Basen der DNA
+! Merke: Mesomerie stabilisiert.
+? Falle: Grenzformeln sind keine Isomere, die sich ineinander umwandeln.
+
+#CG6
+- Monosaccharide: Glucose (Aldose), Fructose (Ketose), Galactose; alle C₆H₁₂O₆
+- Disaccharide: Saccharose = Glucose + Fructose, Lactose = Galactose + Glucose, Maltose = 2 Glucose
+- Verknüpfung über glykosidische Bindung unter Wasserabspaltung
+- Polysaccharide aus Glucose: Stärke (Amylose α-1,4; Amylopektin verzweigt), Glykogen (stark verzweigt, α-1,4 und α-1,6), Cellulose (β-1,4, unverdaulich)
+- Glykogen: Speicher in Leber und Muskel
+! Merke: α-Bindungen sind verdaulich, β-1,4 der Cellulose nicht.
+? Falle: Saccharose ist nicht reduzierend, Glucose und Maltose schon.
+
+#CG7
+- Aminosäure: zentrales C mit –NH₂, –COOH, H und Rest R; 20 proteinogene, alle außer Glycin chiral (L-Form)
+- Peptidbindung: –CO–NH– zwischen Carboxy- und Aminogruppe, unter Wasserabspaltung
+- Primärstruktur: Reihenfolge der Aminosäuren
+- Sekundärstruktur: α-Helix, β-Faltblatt (H-Brücken im Rückgrat)
+- Tertiärstruktur: räumliche Faltung (Seitenketten: Disulfidbrücken, Ionenbindungen, hydrophobe Kräfte); Quartärstruktur: mehrere Ketten (Hämoglobin)
+- Denaturierung: Verlust der Faltung durch Hitze, Säure; Primärstruktur bleibt
+! Merke: Die Form bestimmt die Funktion.
+? Falle: Beim Denaturieren werden keine Peptidbindungen gespalten.
+
+#CG8
+- Fett (Triglycerid): Ester aus Glycerin und drei Fettsäuren
+- Gesättigte Fettsäuren: keine Doppelbindung, fest (z. B. Palmitin-, Stearinsäure)
+- Ungesättigte: cis-Doppelbindungen knicken die Kette → flüssig (Ölsäure, Linolsäure)
+- Phospholipide: Glycerin + 2 Fettsäuren + Phosphatgruppe → amphiphil, bilden Membranen
+- Verseifung: Fett + Lauge → Glycerin + Seifen (Fettsäuresalze)
+- Energiegehalt: Fett etwa 39 kJ/g, Kohlenhydrate und Proteine etwa 17 kJ/g
+! Merke: mehr Doppelbindungen = niedrigerer Schmelzpunkt.
+? Falle: Cholesterin ist ein Lipid, aber kein Fett (kein Ester mit Glycerin).
+
+#CG9
+- Isomere: gleiche Summenformel, verschiedene Struktur
+- Konstitutionsisomere: Atome verschieden verknüpft (Butan/Isobutan; Glucose/Fructose)
+- Stereoisomere: gleiche Verknüpfung, verschiedene räumliche Anordnung
+- cis-trans-Isomere an Doppelbindungen
+- Enantiomere: Bild und Spiegelbild; Voraussetzung ist ein Chiralitätszentrum (C mit vier verschiedenen Resten)
+- Bei n Chiralitätszentren höchstens 2ⁿ Stereoisomere
+> Beispiel: Milchsäure hat 1 Chiralitätszentrum → 2 Enantiomere (im Muskel entsteht L-Lactat).
+! Merke: vier verschiedene Reste am C = chiral.
+? Falle: Enantiomere haben gleiche Schmelz- und Siedepunkte, wirken im Körper aber oft verschieden.
+
+#CS1
+- pH = −lg [H⁺]; [H⁺] = 10⁻ᵖᴴ mol/l
+- pH + pOH = 14 (bei 25 °C); neutral pH 7, sauer < 7, basisch > 7
+- Starke Säure (HCl): [H⁺] = Säurekonzentration → 0,01 mol/l hat pH 2
+- Starke Base (NaOH): pOH = −lg c, dann pH = 14 − pOH
+- Schwache Säure: pH ≈ ½ · (pKs − lg c)
+- 1 pH-Einheit = Faktor 10; 0,3 Einheiten ≈ Faktor 2
+- Blut: pH 7,40 ± 0,05
+> Beispiel: 0,1 mol/l Essigsäure (pKs 4,75): pH ≈ ½ · (4,75 + 1) ≈ 2,9.
+! Merke: kleinerer pH = mehr H⁺, logarithmisch.
+? Falle: Verdünnt man eine starke Säure 1 : 10, steigt der pH um 1, nicht um das Zehnfache.
+
+#CS2
+- Puffer: Gemisch aus schwacher Säure HA und ihrer konjugierten Base A⁻; hält den pH nahezu konstant
+- Henderson-Hasselbalch: pH = pKs + lg ([A⁻]/[HA])
+- Bei [A⁻] = [HA] gilt pH = pKs; dort ist die Pufferwirkung am größten (Bereich pKs ± 1)
+- Zugabe von H⁺: A⁻ + H⁺ → HA; Zugabe von OH⁻: HA + OH⁻ → A⁻ + H₂O
+- Blutpuffer: Kohlensäure/Hydrogencarbonat (offenes System: CO₂ wird abgeatmet), dazu Hämoglobin, Phosphat
+> Beispiel: je 0,1 mol Acetat und Essigsäure, dazu 0,05 mol HCl → 0,05 : 0,15 → pH = 4,75 + lg (1/3) ≈ 4,27.
+! Merke: Verhältnis 10 : 1 → pKs + 1; 1 : 10 → pKs − 1.
+? Falle: Erst die Stoffmengen nach der Zugabe neu berechnen, dann die Formel anwenden.
+
+#CS3
+- Brönsted: Säure = Protonendonator, Base = Protonenakzeptor
+- Konjugiertes Paar: Säure und ihre Base unterscheiden sich um ein H⁺ (HCl/Cl⁻, NH₄⁺/NH₃, H₂CO₃/HCO₃⁻)
+- Eine Säure-Base-Reaktion ist eine Protonenübertragung zwischen zwei Paaren
+- Ampholyt: kann H⁺ aufnehmen und abgeben (H₂O, HCO₃⁻, H₂PO₄⁻, Aminosäuren)
+- Starke Säure ↔ sehr schwache konjugierte Base
+! Merke: Säure gibt, Base nimmt.
+? Falle: Ob ein Ampholyt als Säure oder Base reagiert, hängt vom Partner ab.
+
+#CS4
+- Wasser reagiert mit sich selbst: 2 H₂O ⇌ H₃O⁺ + OH⁻
+- Ionenprodukt: Kw = [H⁺]·[OH⁻] = 10⁻¹⁴ mol²/l² (25 °C)
+- In reinem Wasser: [H⁺] = [OH⁻] = 10⁻⁷ mol/l → pH 7
+- Gilt in jeder wässrigen Lösung: mehr H⁺ bedeutet weniger OH⁻
+> Beispiel: pH 3 → [H⁺] = 10⁻³ → [OH⁻] = 10⁻¹¹ mol/l.
+! Merke: Exponenten ergänzen sich zu −14.
+? Falle: Kw steigt mit der Temperatur; neutral ist bei 37 °C etwa pH 6,8.
+
+#CS5
+- Säurekonstante Ks: Gleichgewichtskonstante der Protonenabgabe; pKs = −lg Ks
+- Je kleiner der pKs, desto stärker die Säure
+- Starke Säuren (pKs < 0): HCl, H₂SO₄, HNO₃, vollständig dissoziiert
+- Schwache Säuren: Milchsäure 3,9 · Essigsäure 4,75 · Kohlensäure 6,4 · NH₄⁺ 9,25
+- pKs + pKb = 14 für ein konjugiertes Paar
+- Ist pH > pKs, liegt überwiegend die Base A⁻ vor
+> Beispiel: Milchsäure (pKs 3,9) liegt bei pH 7,4 fast vollständig als Lactat vor.
+! Merke: kleiner pKs = starke Säure = schwache konjugierte Base.
+? Falle: pKs ist eine Stoffeigenschaft, pH hängt zusätzlich von der Konzentration ab.
+
+#CS6
+- Säuren: HCl Salzsäure, H₂SO₄ Schwefelsäure, HNO₃ Salpetersäure, H₃PO₄ Phosphorsäure, H₂CO₃ Kohlensäure, CH₃COOH Essigsäure
+- Basen: NaOH Natronlauge, KOH Kalilauge, Ca(OH)₂, NH₃ Ammoniak
+- Neutralisation: Säure + Base → Salz + Wasser; H⁺ + OH⁻ → H₂O
+- Titration: n(H⁺) = n(OH⁻) am Äquivalenzpunkt; mehrprotonige Säuren zählen mehrfach
+- Salzlösungen: starke Säure + starke Base → neutral; schwache Säure + starke Base → basisch; starke Säure + schwache Base → sauer
+> Beispiel: 20 ml H₂SO₄ verbrauchen 30 ml NaOH (0,2 mol/l): 6 mmol OH⁻ → 3 mmol H₂SO₄ → 0,15 mol/l.
+! Merke: Anionen: Chlorid, Sulfat, Nitrat, Phosphat, Carbonat, Acetat.
+? Falle: H₂SO₄ liefert zwei H⁺ pro Molekül.
+
+#CS7
+- Löslichkeitsprodukt KL: Produkt der Ionenkonzentrationen in gesättigter Lösung
+- AB ⇌ A⁺ + B⁻: KL = [A⁺]·[B⁻]; Löslichkeit = √KL
+- Ist das Ionenprodukt größer als KL, fällt Salz aus
+- Gleichioniger Zusatz senkt die Löslichkeit
+- Wasserhärte: Gehalt an Ca²⁺ und Mg²⁺; temporäre Härte (Hydrogencarbonat) fällt beim Kochen als Kalk CaCO₃ aus
+- Kalk löst sich in Säure unter CO₂-Bildung
+> Beispiel: AgCl, KL = 10⁻¹⁰ mol²/l² → Löslichkeit 10⁻⁵ mol/l.
+! Merke: Wurzel ziehen = Exponent halbieren.
+? Falle: Bei Salzen wie CaF₂ gilt KL = [Ca²⁺]·[F⁻]², nicht einfach die Wurzel.

@@ -1,5 +1,7 @@
-// Fortschritt liegt ausschließlich im localStorage dieses Browsers; Export/Import dient als Sicherung.
-const KEY = 'tmsnat-trainer-v1'
+import { accessToken, syncUrl } from './auth.js'
+
+// Fortschritt je Profil und Kurs im localStorage; optional Abgleich mit einem Sync-Server (siehe server/).
+const key = (profil, kurs) => `lernwerk:${profil}:${kurs}`
 
 /** Lokaler Tageszähler (Tage seit 1970 in der Zeitzone des Geräts). */
 export const today = () => {
@@ -7,18 +9,40 @@ export const today = () => {
   return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5)
 }
 
-export const empty = () => ({ v: 1, cards: {}, days: {}, goal: 20, exams: [] })
+export const empty = () => ({ v: 1, cards: {}, days: {}, goal: 20, exams: [], read: {}, mito: true, updated: 0 })
 
-export const load = () => {
+const read = (k) => {
   try {
-    const s = JSON.parse(localStorage.getItem(KEY))
+    const s = JSON.parse(localStorage.getItem(k))
     if (s && s.v === 1) return { ...empty(), ...s }
-  } catch { /* defekter oder gesperrter Speicher: mit leerem Stand starten */ }
-  return empty()
+  } catch { /* defekter oder gesperrter Speicher */ }
+  return null
 }
 
-export const save = (s) => {
-  try { localStorage.setItem(KEY, JSON.stringify(s)) } catch { /* privater Modus: nur im Speicher */ }
+/** Lädt den Stand; ein angemeldetes Profil ohne eigenen Stand übernimmt einmalig den Gast-Stand. */
+export const load = (profil, kurs) =>
+  read(key(profil, kurs)) || (profil !== 'gast' && read(key('gast', kurs))) || read('tmsnat-trainer-v1') || empty()
+
+export const save = (profil, kurs, s) => {
+  try { localStorage.setItem(key(profil, kurs), JSON.stringify(s)) } catch { /* privater Modus: nur im Speicher */ }
+}
+
+/** Holt den Stand vom Sync-Server; null, wenn kein Server konfiguriert, nicht angemeldet oder nicht erreichbar. */
+export async function pull(kurs) {
+  const base = syncUrl(), token = await accessToken()
+  if (!base || !token) return null
+  try {
+    const r = await fetch(`${base}/progress/${kurs}`, { headers: { Authorization: `Bearer ${token}` } })
+    return r.ok ? { ...empty(), ...(await r.json()) } : null
+  } catch { return null }
+}
+
+export async function push(kurs, s) {
+  const base = syncUrl(), token = await accessToken()
+  if (!base || !token) return
+  try {
+    await fetch(`${base}/progress/${kurs}`, { method: 'PUT', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify(s) })
+  } catch { /* offline: der lokale Stand bleibt maßgeblich */ }
 }
 
 // Leitner-System: Abstand in Tagen bis zur nächsten Wiederholung je Fach 1–5.
@@ -26,7 +50,7 @@ export const INTERVALS = [0, 1, 3, 7, 21]
 
 /**
  * Bewertet eine Antwort und gibt den neuen Zustand zurück.
- * conf: 'sicher' | 'unsicher' | 'geraten' | null (Prüfungsmodus).
+ * conf: 'sicher' | 'unsicher' | 'geraten' | null (Prüfung, Blitz).
  * Falsch -> Fach 1. Richtig geraten -> Fach bleibt, morgen erneut. Richtig -> ein Fach höher
  * (beim ersten Mal und sicher: direkt Fach 3, damit Bekanntes nicht aufhält).
  */
@@ -42,6 +66,12 @@ export function grade(state, id, ok, conf, ms) {
   const log = [...c.log, { t, ok, conf, ms }].slice(-6)
   const card = { box, due, seen: c.seen + 1, right: c.right + (ok ? 1 : 0), log }
   return { ...state, cards: { ...state.cards, [id]: card }, days: { ...state.days, [t]: (state.days[t] || 0) + 1 } }
+}
+
+/** Zählt eine bearbeitete Aufgabe für Tagesziel und Serie, ohne die Lernkartei zu verändern. */
+export const touch = (state) => {
+  const t = today()
+  return { ...state, days: { ...state.days, [t]: (state.days[t] || 0) + 1 } }
 }
 
 export const streak = (state) => {

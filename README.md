@@ -1,38 +1,43 @@
-# TMSnat-Trainer
+# Lernwerk
 
-Vorbereitungspaket für den TMSnat (erster Termin geplant: 8./9. Mai 2027). Eine Aufgabenbasis,
-zwei Ausgaben: druckfertige PDFs und eine statische Lern-App.
+Statische Lern-App mit Kursen. Der erste Kurs ist **TMSnat** (Medizinertest, erster Termin geplant
+für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfertige PDFs.
 
 ## Stand
 
-| Modul | Inhalt | Stand |
+| Kurs | Inhalt | Stand |
 |---|---|---|
-| 1 | Naturwissenschaftliche Kenntnisse | 121 Aufgaben, alle 103 Themen des HAM-Nat-Katalogs abgedeckt |
-| 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | offen |
-| 3 | Diagramme und Tabellen | offen |
-| 4 | MedNat und Textverständnis | offen |
-| 5 | Fakten lernen, Testtag-Plan, Quellenverzeichnis | offen |
+| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben und 103 Lerneinheiten, alle 103 Themen des HAM-Nat-Katalogs abgedeckt, 24 Videos |
+| TMSnat, Module 2–5 | Quanti/Arithmetik, Diagramme, MedNat/Text, Fakten/Testtag | offen |
 
 ## Benutzen
 
-- App: `dist/app/index.html` im Browser öffnen (eine Datei, kein Server nötig) oder auf einen beliebigen
-  statischen Host legen. Der Fortschritt liegt im `localStorage` des Browsers; unter „Einstellungen“
-  lässt er sich als Datei sichern und auf einem anderen Gerät laden.
-- PDF: `dist/pdf/`.
+- **App:** `dist/app/index.html` (eine Datei). Läuft per Doppelklick; eingebettete YouTube-Videos und die
+  Anmeldung brauchen einen Webserver (beliebiger statischer Host).
+- **PDF:** `dist/pdf/` (Aufgabenband mit Antwortbogen und Lösungen, Lernskript).
 
 ## Bauen
 
-    make            # prüft die Aufgaben, baut App und PDF
+    make            # prüft die Inhalte, baut App und PDFs
 
 Voraussetzungen: Python 3, Node 20+, Google Chrome (für den PDF-Druck).
 
 ## Aufbau
 
-    content/katalog.tsv        Themenkatalog (Schlüssel, Fach, Oberthema, Thema)
-    content/modulN/*.txt       Aufgaben im Textformat
-    scripts/build_content.py   prüft die Aufgaben und schreibt app/src/data.json
-    scripts/build_pdf.py       erzeugt das PDF eines Moduls
-    app/                       React-App (Vite, Ausgabe als einzelne HTML-Datei)
+    content/kurse/<id>/kurs.json      Titel, Fächer (Name, Icon, Farbe), Prüfungsformat, Quellen
+    content/kurse/<id>/katalog.tsv    Themen: Schlüssel, Fach, Oberthema, Thema
+    content/kurse/<id>/modulN/*.txt   Aufgaben
+    content/kurse/<id>/lernen/*.txt   Lerneinheiten
+    content/kurse/<id>/videos.tsv     Schlüssel, YouTube-ID, Titel
+    scripts/build_content.py          prüft alle Kurse, schreibt app/src/data.json
+    scripts/build_pdf.py              PDFs eines Kurses
+    app/                              React-App (Vite, Ausgabe als einzelne HTML-Datei)
+    server/                           optionaler Sync-Server (Node)
+
+### Einen Kurs hinzufügen
+
+Ordner `content/kurse/<id>/` mit den Dateien oben anlegen und `make` ausführen. Die App zeigt den Kurs
+in der Kursübersicht; Navigation, Lernkartei, Übungsformen und Fortschritt gelten je Kurs.
 
 ### Aufgabenformat
 
@@ -43,21 +48,51 @@ Voraussetzungen: Python 3, Node 20+, Google Chrome (für den PDF-Druck).
     K 80*10*15/20 ~ 600        optional: Rechenkontrolle, wird beim Bauen nachgerechnet
     a Warum A falsch ist       je falscher Option eine Erklärung
 
-Das Prüfskript bricht ab bei: nicht genau fünf Optionen, nicht genau einer richtigen Antwort,
-doppelten Optionen, fehlender Distraktor-Erklärung, abweichender Rechenkontrolle oder unbekanntem
-Katalogschlüssel. Es meldet außerdem die Katalogabdeckung und die Verteilung der richtigen Antworten.
+### Format der Lerneinheiten
+
+    #BZ4
+    - Stichpunkt               mindestens drei
+    > Beispiel: ...            optional
+    ! Merke: ...
+    ? Falle: ...
+
+Das Prüfskript bricht ab bei: nicht genau fünf Optionen, nicht genau einer richtigen Antwort, doppelten
+Optionen, fehlender Distraktor-Erklärung, abweichender Rechenkontrolle, unbekanntem Schlüssel, Thema ohne
+Aufgabe oder ohne Lerneinheit.
+
+## Profile und Anmeldung (OIDC)
+
+Ohne Konfiguration läuft die App im Gastmodus; der Fortschritt liegt im `localStorage`, getrennt nach
+Profil und Kurs, und lässt sich unter „Mehr“ als Datei sichern.
+
+Für persönliche Profile `config.example.json` als `config.json` neben die `index.html` legen:
+
+    { "oidc": { "authority": "https://id.example.org/...", "clientId": "lernwerk", "scope": "openid profile email" },
+      "syncUrl": "https://lernen.example.org/api" }
+
+- Beim Anbieter einen **öffentlichen Client** mit Authorization Code und PKCE anlegen; Redirect-URI ist die
+  Adresse der App (Ursprung plus Pfad der `index.html`).
+- Das Profil ist der Claim `sub`. Beim ersten Anmelden wird der Gast-Stand übernommen.
+- `syncUrl` ist optional. Ist es gesetzt, gleicht die App den Stand mit `server/sync-server.mjs` ab
+  (`GET`/`PUT /progress/<kurs>` mit Bearer-Token; der neuere Stand gewinnt).
+
+      cd server && npm install
+      OIDC_ISSUER=https://id.example.org/... CORS_ORIGIN=https://lernen.example.org node sync-server.mjs
+
+Getestet sind: Weiterleitung zum Anbieter mit PKCE (gegen einen nachgebauten Discovery-Endpunkt) und der
+Sync-Server mit selbst signierten Tokens. Der vollständige Login gegen einen echten Anbieter ist noch nicht getestet.
 
 ## Lernprinzipien der App
 
-- Abrufen statt Wiederlesen: jede Aufgabe verlangt erst eine Antwort, dann kommt die Erklärung.
+- Erst lernen, dann abrufen: Lerneinheit in Stichpunkten, danach Mini-Check.
+- Abrufen statt Wiederlesen, in vier Formen: Multiple Choice, freies Abrufen, Wahr/Falsch-Blitz, Prüfung.
 - Verteiltes Wiederholen: Lernkartei mit fünf Fächern (Abstände 0, 1, 3, 7, 21 Tage).
 - Vermischtes Üben: Sitzungen wechseln reihum zwischen den Fächern.
-- Selbsteinschätzung: vor der Auflösung „sicher / unsicher / geraten“; sicher und trotzdem falsch
-  wird eigens ausgewiesen.
-- Fehler kommen am Ende derselben Sitzung noch einmal und am nächsten Tag zuerst.
-- Tagesziel und Serie halten die Einheiten klein und regelmäßig.
+- Selbsteinschätzung „sicher / unsicher / geraten“; sicher und trotzdem falsch wird eigens ausgewiesen.
+- Tagesziel und Serie halten die Einheiten klein und regelmäßig. Maskottchen Mito lässt sich abschalten.
 
 ## Rechtliches
 
-Alle Aufgaben sind neu geschrieben. Es sind keine offiziellen Testaufgaben und keine Altfragen
-enthalten; diese sind in der App unter „Quellen“ verlinkt.
+Alle Aufgaben und Lerneinheiten sind neu geschrieben. Es sind keine offiziellen Testaufgaben und keine
+Altfragen enthalten; diese sind in der App unter „Quellen“ verlinkt. Videos werden von YouTube eingebettet
+und erst nach einem Klick geladen.
