@@ -1,0 +1,90 @@
+import React, { useMemo, useState } from 'react'
+import { grade, touch, shuffle } from './store.js'
+import { say } from './Mascot.jsx'
+import { K, subjectStyle } from './course.js'
+import { LETTERS } from './Question.jsx'
+import { t } from './i18n.js'
+
+/** Free recall: the question without options; answer first, then compare and rate yourself. */
+export function Recall({ qs, setState, go }) {
+  const { CAT, ICON } = K
+  const [i, setI] = useState(0), [revealed, setRevealed] = useState(false), [text, setText] = useState(''), [tally, setTally] = useState([0, 0, 0])
+  const q = qs[i]
+  if (!q) return (
+    <section className="card"><h1>{t('recall.done')}</h1>
+      <p className="big">{t('recall.score', { a: tally[0], b: tally[1], c: tally[2] })}</p>
+      <p className="muted">{t('recall.note')}</p>
+      <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div></section>
+  )
+  const entry = CAT[q.cat]
+  // level: 0 known, 1 partly, 2 not known
+  const rate = (level) => {
+    setState((s) => grade(s, q.id, level < 2, level === 0 ? 'sure' : 'guess', 0))
+    say(level === 2 ? 'wrong' : 'right', level === 2 ? 'oops' : 'happy')
+    setTally(tally.map((x, j) => x + (j === level ? 1 : 0))); setI(i + 1); setRevealed(false); setText(''); window.scrollTo(0, 0)
+  }
+  return (
+    <section className="card run" style={subjectStyle(entry.subject)}>
+      <div className="run-head"><span className="chip">{ICON[entry.subject]} {entry.subject}</span><span className="muted small">{entry.topic}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
+      <div className="track"><i style={{ width: `${(i / qs.length) * 100}%` }} /></div>
+      <p className="muted small">{t('recall.count', { i: i + 1, n: qs.length })}</p>
+      <h2 className="question">{q.q}</h2>
+      {!revealed ? (
+        <>
+          <textarea rows="3" placeholder={t('recall.placeholder')} value={text} onChange={(e) => setText(e.target.value)} />
+          <div className="row"><button className="primary" onClick={() => setRevealed(true)}>{t('recall.reveal')}</button></div>
+        </>
+      ) : (
+        <div className="feedback">
+          {text && <p className="muted"><b>{t('recall.yours')}</b> {text}</p>}
+          <div className="verdict ok">{q.opts[q.a]}</div>
+          <p>{q.sol}</p>
+          <div className="conf"><span>{t('recall.rate')}</span>
+            <button onClick={() => rate(0)}>{t('recall.known')}</button><button onClick={() => rate(1)}>{t('recall.partly')}</button><button onClick={() => rate(2)}>{t('recall.unknown')}</button>
+          </div>
+        </div>
+      )}
+    </section>
+  )
+}
+
+/** True/false blitz: a question plus a single option; decide quickly whether it is the correct one. */
+export function Blitz({ qs, setState, go }) {
+  const { CAT } = K
+  const items = useMemo(() => shuffle(qs).slice(0, 12).map((q) => {
+    const isTrue = Math.random() < 0.5
+    const shown = isTrue ? q.a : shuffle([0, 1, 2, 3, 4].filter((x) => x !== q.a))[0]
+    return { q, shown, isTrue }
+  }), [qs])
+  const [i, setI] = useState(0), [result, setResult] = useState(null), [correct, setCorrect] = useState(0), [run, setRun] = useState(0)
+  const item = items[i]
+  if (!item) return (
+    <section className="card"><h1>{t('blitz.done')}</h1><p className="big">{t('blitz.score', { c: correct, n: items.length })}</p>
+      <div className="row"><button className="primary" onClick={() => go('blitz', { qs, round: Date.now() })}>{t('blitz.again')}</button><button onClick={() => go('start')}>{t('overview')}</button></div></section>
+  )
+  const entry = CAT[item.q.cat]
+  const answer = (saidTrue) => {
+    const ok = saidTrue === item.isTrue
+    setResult(ok); setCorrect(correct + (ok ? 1 : 0)); setRun(ok ? run + 1 : 0)
+    setState((s) => (ok ? touch(s) : grade(s, item.q.id, false, null, 0)))
+    if (ok && (run + 1) % 3 === 0) say('streak', 'party'); else say(ok ? 'right' : 'wrong', ok ? 'happy' : 'oops')
+  }
+  return (
+    <section className="card run blitz" style={subjectStyle(entry.subject)}>
+      <div className="run-head"><span className="chip">⚡ Blitz</span><span className="muted small">{t('blitz.count', { i: i + 1, n: items.length, s: run })}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
+      <div className="track"><i style={{ width: `${(i / items.length) * 100}%` }} /></div>
+      <p className="question compact">{item.q.q}</p>
+      <div className="statement">{item.q.opts[item.shown]}</div>
+      {result === null ? (
+        <div className="tf"><button className="btn-true" onClick={() => answer(true)}>{t('blitz.true')}</button><button className="btn-false" onClick={() => answer(false)}>{t('blitz.false')}</button></div>
+      ) : (
+        <div className="feedback">
+          <div className={`verdict ${result ? 'ok' : 'no'}`}>{t(result ? 'blitz.right' : 'blitz.wrong')} · {t(item.isTrue ? 'blitz.is.true' : 'blitz.is.false')}</div>
+          <p>{item.isTrue ? item.q.sol : item.q.why[item.shown]}</p>
+          {!item.isTrue && <p className="muted">{t('blitz.would')} {LETTERS[item.q.a]} {item.q.opts[item.q.a]}</p>}
+          <div className="row"><button className="primary" onClick={() => { setI(i + 1); setResult(null) }}>{t('next')}</button></div>
+        </div>
+      )}
+    </section>
+  )
+}

@@ -1,127 +1,265 @@
 #!/usr/bin/env python3
-"""Liest alle Kurse (content/kurse/<id>/), prüft sie und schreibt app/src/data.json.
+"""Reads every course under content/courses/<id>/, validates it and writes app/src/data.json.
 
-Prüfungen: genau 5 Optionen, genau eine richtige, keine doppelten Optionen,
-Erklärung zu jedem Distraktor, Rechenkontrolle (K-Zeile), Katalogabdeckung.
+Course content is plain text; the line tags are mnemonic letters of the (German) authoring format.
+
+Question files (questions/<module>/*.txt), blocks separated by a blank line:
+    #KEY            catalog key of the topic
+    X text          optional stimulus paragraph shown above the question (repeatable)
+    P id            optional reference to a shared reading passage
+    G {json}        optional chart or table (see render_graphic)
+    Q text          the question
+    A..E text       the five options; the correct one is marked with * (e.g. "C* text")
+    L text          worked solution
+    K expr ~ value  optional arithmetic check, both sides are evaluated and must agree within 1 %
+    a..e text       why the wrong option with that letter is wrong
+    @id Title       starts a passage block instead of a question; every following line is a paragraph
+
+Lesson files (lessons/*.txt):
+    #KEY, Z goal, E introduction, = section title, - bullet, B file | caption, T term | definition,
+    > example, ! key point, ? pitfall, F self-test question | answer
+
+Validation: five distinct options, exactly one correct, an explanation for every distractor, arithmetic
+checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 """
-import json, re, shutil, sys, pathlib, collections
+import collections, html, json, pathlib, re, shutil, sys
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-def build(KD):
-    meta = json.loads((KD/'kurs.json').read_text(encoding='utf8'))
-    print(f"== Kurs {meta['id']} ==")
-    kat = {}
-    for line in (KD/'katalog.tsv').read_text(encoding='utf8').splitlines():
-        k, fach, ober, thema = line.split('\t'); kat[k] = dict(fach=fach, ober=ober, thema=thema)
-    errors, qs, count = [], [], collections.Counter()
-    for f in sorted(KD.glob('modul*/*.txt')):
-        modul = int(re.search(r'modul(\d+)', str(f)).group(1))
-        for block in re.split(r'\n\s*\n', f.read_text(encoding='utf8').strip()):
-            lines = block.strip().split('\n'); key = lines[0][1:].strip()
-            count[key] += 1; qid = f'{key}-{count[key]}'
-            q = dict(id=qid, modul=modul, cat=key, opts=[], why=[''] * 5, a=None, q='', sol='')
-            calc = None
-            for l in lines[1:]:
-                tag, _, text = l.partition(' ')
+LETTERS = 'ABCDE'
+SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
+SERIES_DASH = ['', '7 4', '2 4', '10 3 2 3']
+
+
+def nice_ticks(lo, hi):
+    """Axis ticks covering lo..hi with a step of 1, 2 or 5 times a power of ten."""
+    span = (hi - lo) or 1
+    step = 10 ** len(str(int(span))) / 10
+    for factor in (0.1, 0.2, 0.5, 1, 2, 5):
+        if span / (step * factor) <= 8:
+            step *= factor
+            break
+    first = int(lo // step) * step
+    ticks = []
+    while first <= hi + 1e-9:
+        ticks.append(round(first, 6))
+        first += step
+    if ticks[-1] < hi: ticks.append(round(ticks[-1] + step, 6))
+    return ticks
+
+
+def fmt(v):
+    """Number in German notation (decimal comma), without a trailing ,0."""
+    return (f'{v:g}' if isinstance(v, float) and not v.is_integer() else str(int(v)) if isinstance(v, (int, float)) else str(v)).replace('.', ',')
+
+
+def render_graphic(spec):
+    """Turns a G line into markup: {"t":"table","h":[..],"r":[[..]]} becomes an HTML table,
+    {"t":"line"|"bar","x":[..],"s":{name:[..]},"xl":..,"yl":..,"y":[min,max]} an SVG chart.
+    Series differ in colour, dash pattern and marker so the chart also works in black and white."""
+    e = html.escape
+    if spec['t'] == 'table':
+        head = ''.join(f'<th>{e(str(h))}</th>' for h in spec['h'])
+        rows = ''.join('<tr>' + ''.join(f'<td>{e(fmt(c))}</td>' for c in r) + '</tr>' for r in spec['r'])
+        cap = f'<caption>{e(spec["cap"])}</caption>' if spec.get('cap') else ''
+        return f'<table class="data">{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>'
+    W, H, L, R, T, B = 560, 320, 62, 16, 34 if spec.get('s') and len(spec['s']) > 1 else 16, 50
+    xs, series = spec['x'], spec['s']
+    values = [v for vals in series.values() for v in vals if v is not None]
+    lo, hi = spec.get('y', [min(0, min(values)), max(values)])
+    ticks = nice_ticks(lo, hi); lo, hi = ticks[0], ticks[-1]
+    py = lambda v: T + (H - T - B) * (1 - (v - lo) / (hi - lo))
+    numeric = spec['t'] == 'line' and all(isinstance(x, (int, float)) for x in xs)
+    if numeric:
+        x0, x1 = min(xs), max(xs)
+        px = lambda i: L + (W - L - R) * (xs[i] - x0) / ((x1 - x0) or 1)
+    else:
+        slot = (W - L - R) / len(xs)
+        px = lambda i: L + slot * (i + 0.5)
+    o = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" class="chart" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" fill="#fff"/>']
+    for t in ticks:
+        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(t):.1f}" y2="{py(t):.1f}" stroke="#d4d4d8"/><text x="{L - 7}" y="{py(t) + 4:.1f}" text-anchor="end" fill="#222">{fmt(t)}</text>')
+    for i, x in enumerate(xs):
+        o.append(f'<text x="{px(i):.1f}" y="{H - B + 17}" text-anchor="middle" fill="#222">{e(fmt(x))}</text>')
+        if numeric: o.append(f'<line x1="{px(i):.1f}" x2="{px(i):.1f}" y1="{H - B}" y2="{H - B + 4}" stroke="#222"/>')
+    o.append(f'<path d="M{L} {T}V{H - B}H{W - R}" fill="none" stroke="#222" stroke-width="1.5"/>')
+    o.append(f'<text x="{(L + W - R) / 2}" y="{H - 10}" text-anchor="middle" fill="#222" font-weight="bold">{e(spec.get("xl", ""))}</text>')
+    o.append(f'<text transform="translate(15 {(T + H - B) / 2}) rotate(-90)" text-anchor="middle" fill="#222" font-weight="bold">{e(spec.get("yl", ""))}</text>')
+    legend_x = L
+    for n, (name, vals) in enumerate(series.items()):
+        color = SERIES_COLORS[n % 4]
+        if spec['t'] == 'bar':
+            width = slot * 0.72 / len(series)
+            for i, v in enumerate(vals):
+                x = px(i) - slot * 0.36 + n * width
+                o.append(f'<rect x="{x:.1f}" y="{py(v):.1f}" width="{width - 2:.1f}" height="{py(lo) - py(v):.1f}" fill="{color}" fill-opacity="{1 - 0.3 * (n % 2)}" stroke="#222"/>')
+        else:
+            pts = [(px(i), py(v)) for i, v in enumerate(vals) if v is not None]
+            o.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{color}" stroke-width="2.4" stroke-dasharray="{SERIES_DASH[n % 4]}"/>')
+            for x, y in pts:
+                o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{"#fff" if n % 2 else color}" stroke="{color}" stroke-width="2"/>' if n < 2 else
+                         f'<rect x="{x - 4:.1f}" y="{y - 4:.1f}" width="8" height="8" fill="{"#fff" if n % 2 else color}" stroke="{color}" stroke-width="2"/>')
+        if len(series) > 1:
+            o.append(f'<line x1="{legend_x}" x2="{legend_x + 26}" y1="14" y2="14" stroke="{color}" stroke-width="{8 if spec["t"] == "bar" else 2.4}" stroke-dasharray="{"" if spec["t"] == "bar" else SERIES_DASH[n % 4]}"/>'
+                     f'<text x="{legend_x + 32}" y="18" fill="#222">{e(name)}</text>')
+            legend_x += 44 + 7.2 * len(name)
+    return ''.join(o) + '</svg>'
+
+
+def read_questions(course_dir, catalog, errors):
+    """Parses all question files. Returns (questions, passages)."""
+    questions, passages, count = [], {}, collections.Counter()
+    for path in sorted(course_dir.glob('questions/*/*.txt'), key=lambda p: (int(p.parent.name), p.name)):
+        module = int(path.parent.name)
+        for block in re.split(r'\n\s*\n', path.read_text(encoding='utf8').strip()):
+            lines = block.strip().split('\n')
+            if lines[0].startswith('@'):
+                pid, _, title = lines[0][1:].partition(' ')
+                passages[pid] = dict(title=title, text=lines[1:])
+                continue
+            key = lines[0][1:].strip()
+            count[key] += 1
+            qid = f'{key}-{count[key]}'
+            q = dict(id=qid, module=module, cat=key, opts=[], why=[''] * 5, a=None, q='', sol='')
+            check = None
+            for line in lines[1:]:
+                tag, _, text = line.partition(' ')
                 if tag == 'Q': q['q'] = text
                 elif tag == 'L': q['sol'] = text
-                elif tag == 'K': calc = text
-                elif tag.rstrip('*') in list('ABCDE'):
+                elif tag == 'K': check = text
+                elif tag == 'X': q.setdefault('stem', []).append(text)
+                elif tag == 'P': q['passage'] = text.strip()
+                elif tag == 'G':
+                    try: q['fig'] = render_graphic(json.loads(text))
+                    except Exception as err: errors.append(f'{qid}: graphic: {err!r}')
+                elif tag.rstrip('*') in list(LETTERS):
                     if tag.endswith('*'):
-                        if q['a'] is not None: errors.append(f'{qid}: mehrere richtige Antworten')
+                        if q['a'] is not None: errors.append(f'{qid}: more than one correct option')
                         q['a'] = len(q['opts'])
                     q['opts'].append(text)
                 elif tag in list('abcde'): q['why']['abcde'.index(tag)] = text
-                else: errors.append(f'{qid}: unbekannte Zeile {l[:30]!r}')
-            if key not in kat: errors.append(f'{qid}: Schlüssel nicht im Katalog')
-            if len(q['opts']) != 5: errors.append(f'{qid}: {len(q["opts"])} Optionen')
-            if len(set(q['opts'])) != len(q['opts']): errors.append(f'{qid}: doppelte Option')
-            if q['a'] is None: errors.append(f'{qid}: keine richtige Antwort')
-            if not q['q'] or not q['sol']: errors.append(f'{qid}: Frage oder Lösung fehlt')
+                else: errors.append(f'{qid}: unknown line {line[:30]!r}')
+            if key not in catalog: errors.append(f'{qid}: key not in catalog')
+            if len(q['opts']) != 5: errors.append(f'{qid}: {len(q["opts"])} options')
+            if len(set(q['opts'])) != len(q['opts']): errors.append(f'{qid}: duplicate option')
+            if q['a'] is None: errors.append(f'{qid}: no correct option')
+            if not q['q'] or not q['sol']: errors.append(f'{qid}: question or solution missing')
             for i in range(5):
-                if i != q['a'] and not q['why'][i]: errors.append(f'{qid}: Erklärung zu {"ABCDE"[i]} fehlt')
-                if i == q['a'] and q['why'][i]: errors.append(f'{qid}: Erklärung bei richtiger Option')
-            if calc:
-                expr, _, want = calc.partition('~')
+                if i != q['a'] and not q['why'][i]: errors.append(f'{qid}: explanation for {LETTERS[i]} missing')
+                if i == q['a'] and q['why'][i]: errors.append(f'{qid}: explanation given for the correct option')
+            if check:
+                expr, _, want = check.partition('~')
                 got, want = eval(expr), eval(want)
-                if abs(got - want) > 0.01 * abs(want) + 1e-12: errors.append(f'{qid}: Rechnung {expr.strip()} = {got}, erwartet {want}')
-                q['calc'] = True
-            qs.append(q)
-    missing = [k for k in kat if count[k] == 0]
-    pos = collections.Counter('ABCDE'[q['a']] for q in qs if q['a'] is not None)
-    fach = collections.Counter(kat[q['cat']]['fach'] for q in qs if q['cat'] in kat)
-    print(f'{len(qs)} Aufgaben | {dict(fach)}')
-    print(f'Katalogabdeckung: {len(kat) - len(missing)}/{len(kat)} Themen' + (f' | fehlend: {missing}' if missing else ''))
-    print(f'Rechenkontrollen: {sum(1 for q in qs if q.get("calc"))} | Lage der richtigen Antwort: {dict(sorted(pos.items()))}')
-    if errors:
-        print('\n'.join(errors)); return None
-    # Lektionen: Lernziele (Z), Einstieg (E), Abschnitte (=) mit Stichpunkten (-), Abbildungen (B datei | Text),
-    # Begriffe (T Begriff | Erklärung), Beispiel (>), Merksatz (!), Falle (?), Selbsttest (F Frage | Antwort), optional Video.
-    videos = {}
-    for line in (KD/'videos.tsv').read_text(encoding='utf8').splitlines():
-        k, vid, titel = line.split('\t'); videos[k] = dict(id=vid, titel=titel)
-        if k not in kat: errors.append(f'Video: Schlüssel {k} nicht im Katalog')
-    lernen = {}; offen = set()
-    extern = dict(l.split('\t') for l in (KD/'bilder/extern.tsv').read_text(encoding='utf8').splitlines() if l.strip()) if (KD/'bilder/extern.tsv').exists() else {}
-    nf = KD/'bilder/extern/nachweise.json'
-    nachweise = json.loads(nf.read_text(encoding='utf8')) if nf.exists() else {}
-    for f in sorted((KD/'lernen').glob('*.txt')):
-        for block in re.split(r'\n\s*\n', f.read_text(encoding='utf8').strip()):
-            lines = block.strip().split('\n'); key = lines[0][1:].strip()
-            e = dict(ziele=[], einstieg='', abschnitte=[], bilder=[], begriffe=[], beispiel='', merke='', falle='', test=[])
-            for l in lines[1:]:
-                tag, _, text = l.partition(' ')
-                teil = [x.strip() for x in text.split(' | ')]
-                if tag == '=': e['abschnitte'].append(dict(titel=text, punkte=[]))
-                elif tag == '-':
-                    if not e['abschnitte']: e['abschnitte'].append(dict(titel='Das Wichtigste', punkte=[]))
-                    e['abschnitte'][-1]['punkte'].append(text)
-                elif tag == 'Z': e['ziele'].append(text)
-                elif tag == 'E': e['einstieg'] = text
-                elif tag == 'B':
-                    # Reihenfolge: von Commons geladene Datei (bilder/extern/, mit Nachweis) vor eigener Zeichnung (bilder/).
-                    ext = KD/'bilder/extern'/teil[0]; eigen = KD/'bilder'/teil[0]
-                    if teil[0] in nachweise and ext.exists():
-                        n = nachweise[teil[0]]
-                        ziel = ROOT/'app/public/bilder'/meta['id']; ziel.mkdir(parents=True, exist_ok=True); shutil.copy(ext, ziel/teil[0])
-                        e['bilder'].append(dict(src=f"./bilder/{meta['id']}/{teil[0]}", datei=str(ext), text=teil[1] if len(teil) > 1 else '',
-                                                nachweis=f"{n['autor']}, {n['lizenz']}, via Wikimedia Commons", link=n['seite'], nach=len(e['abschnitte']) - 1))
-                    elif eigen.exists():
-                        if eigen.suffix != '.svg': errors.append(f'Lernen {key}: eigene Abbildungen müssen SVG sein ({teil[0]})'); continue
-                        e['bilder'].append(dict(svg=eigen.read_text(encoding='utf8'), text=teil[1] if len(teil) > 1 else '', nachweis='Eigene Darstellung', nach=len(e['abschnitte']) - 1))
-                    elif teil[0] in extern: offen.add(teil[0])          # in extern.tsv vorgesehen, aber noch nicht geladen
-                    else: errors.append(f'Lernen {key}: Abbildung {teil[0]} fehlt')
-                elif tag == 'T' and len(teil) == 2: e['begriffe'].append(teil)
-                elif tag == 'F' and len(teil) == 2: e['test'].append(teil)
-                elif tag == '>': e['beispiel'] = text.removeprefix('Beispiel: ')
-                elif tag == '!': e['merke'] = text.removeprefix('Merke: ')
-                elif tag == '?': e['falle'] = text.removeprefix('Falle: ')
-                else: errors.append(f'Lernen {key}: unbekannte Zeile {l[:30]!r}')
-            e['punkte'] = [p for a in e['abschnitte'] for p in a['punkte']]
-            if key in videos: e['video'] = videos[key]
-            if key not in kat or key in lernen: errors.append(f'Lernen {key}: unbekannt oder doppelt')
-            if len(e['punkte']) < 3 or not e['merke'] or not e['falle']: errors.append(f'Lernen {key}: unvollständig')
-            lernen[key] = e
-    ohne = [k for k in kat if k not in lernen]
-    voll = sum(1 for e in lernen.values() if e['ziele'] and e['test'])
-    print(f'Lektionen: {len(lernen)}/{len(kat)} (davon {voll} ausgebaut, {sum(len(e["bilder"]) for e in lernen.values())} Abbildungen)' + (f' | fehlend: {ohne}' if ohne else '') + f' | Videos: {len(videos)}')
-    if extern: print(f'Fremde Abbildungen: {len(nachweise)} geladen' + (f' | noch nicht geladen (scripts/hole_bilder.py): {sorted(set(extern) - set(nachweise))}' if set(extern) - set(nachweise) else ''))
-    if errors or ohne:
-        print('\n'.join(errors)); return None
-    faecher = {f['name'] for f in meta['faecher']}
-    fremd = {k['fach'] for k in kat.values()} - faecher
-    if fremd: print('Fach ohne Eintrag in kurs.json:', fremd); return None
-    # Abschnitte für Lernzettel: je Fach (f1, f2 …) und je Oberthema (s01, s02 …), sofern ein Fach mehrere hat.
-    zettel = []
-    for i, f in enumerate(meta['faecher'], 1):
-        keys = [k for k in kat if kat[k]['fach'] == f['name']]
-        zettel.append(dict(id=f'f{i}', fach=f['name'], titel=f['name'], keys=keys))
-        ober = list(dict.fromkeys(kat[k]['ober'] for k in keys))
-        if len(ober) > 1:
-            for o in ober: zettel.append(dict(id=f's{len(zettel):02d}', fach=f['name'], titel=o, keys=[k for k in keys if kat[k]['ober'] == o]))
-    return dict(meta, katalog=kat, fragen=qs, lernen=lernen, zettel=zettel)
+                if abs(got - want) > 0.01 * abs(want) + 1e-12: errors.append(f'{qid}: check {expr.strip()} = {got}, expected {want}')
+                q['checked'] = True
+            questions.append(q)
+    for q in questions:
+        if q.get('passage') and q['passage'] not in passages: errors.append(f'{q["id"]}: passage {q["passage"]} missing')
+    return questions, passages
 
-kurse = [build(d) for d in sorted((ROOT/'content/kurse').iterdir()) if (d/'kurs.json').exists()]
-if None in kurse: sys.exit(1)
-out = ROOT/'app/src/data.json'; out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(json.dumps(dict(kurse=kurse), ensure_ascii=False), encoding='utf8')
-print('OK ->', out.relative_to(ROOT))
+
+def read_lessons(course_dir, course_id, catalog, errors):
+    """Parses all lesson files. External figures (figures/external/, fetched by fetch_figures.py) take
+    precedence over the course's own SVG drawing of the same name and carry their credit line."""
+    videos = {}
+    for line in (course_dir/'videos.tsv').read_text(encoding='utf8').splitlines():
+        key, video_id, title = line.split('\t')
+        videos[key] = dict(id=video_id, title=title)
+        if key not in catalog: errors.append(f'video: key {key} not in catalog')
+    planned_file, credits_file = course_dir/'figures/external.tsv', course_dir/'figures/external/credits.json'
+    planned = dict(l.split('\t') for l in planned_file.read_text(encoding='utf8').splitlines() if l.strip()) if planned_file.exists() else {}
+    credits = json.loads(credits_file.read_text(encoding='utf8')) if credits_file.exists() else {}
+    lessons = {}
+    for path in sorted((course_dir/'lessons').glob('*.txt')):
+        for block in re.split(r'\n\s*\n', path.read_text(encoding='utf8').strip()):
+            lines = block.strip().split('\n')
+            key = lines[0][1:].strip()
+            lesson = dict(goals=[], intro='', sections=[], figures=[], terms=[], example='', remember='', pitfall='', quiz=[])
+            for line in lines[1:]:
+                tag, _, text = line.partition(' ')
+                parts = [x.strip() for x in text.split(' | ')]
+                if tag == '=': lesson['sections'].append(dict(title=text, points=[]))
+                elif tag == '-':
+                    if not lesson['sections']: lesson['sections'].append(dict(title='Das Wichtigste', points=[]))
+                    lesson['sections'][-1]['points'].append(text)
+                elif tag == 'Z': lesson['goals'].append(text)
+                elif tag == 'E': lesson['intro'] = text
+                elif tag == 'B':
+                    name, caption, after = parts[0], parts[1] if len(parts) > 1 else '', len(lesson['sections']) - 1
+                    external, own = course_dir/'figures/external'/name, course_dir/'figures'/name
+                    if name in credits and external.exists():
+                        c = credits[name]
+                        target = ROOT/'app/public/figures'/course_id
+                        target.mkdir(parents=True, exist_ok=True)
+                        shutil.copy(external, target/name)
+                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{name}', file=str(external), caption=caption,
+                                                      credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
+                    elif own.exists() and own.suffix == '.svg':
+                        lesson['figures'].append(dict(svg=own.read_text(encoding='utf8'), caption=caption, credit='Eigene Darstellung', after=after))
+                    elif name not in planned: errors.append(f'lesson {key}: figure {name} missing')
+                elif tag == 'T' and len(parts) == 2: lesson['terms'].append(parts)
+                elif tag == 'F' and len(parts) == 2: lesson['quiz'].append(parts)
+                elif tag == '>': lesson['example'] = text.removeprefix('Beispiel: ')
+                elif tag == '!': lesson['remember'] = text.removeprefix('Merke: ')
+                elif tag == '?': lesson['pitfall'] = text.removeprefix('Falle: ')
+                else: errors.append(f'lesson {key}: unknown line {line[:30]!r}')
+            if key in videos: lesson['video'] = videos[key]
+            if key not in catalog or key in lessons: errors.append(f'lesson {key}: unknown or duplicate')
+            if sum(len(s['points']) for s in lesson['sections']) < 3 or not lesson['remember'] or not lesson['pitfall']: errors.append(f'lesson {key}: incomplete')
+            lessons[key] = lesson
+    return lessons, videos, planned, credits
+
+
+def build(course_dir):
+    course = json.loads((course_dir/'course.json').read_text(encoding='utf8'))
+    print(f"== course {course['id']} ==")
+    catalog = {}
+    for line in (course_dir/'catalog.tsv').read_text(encoding='utf8').splitlines():
+        key, subject, section, topic = line.split('\t')
+        catalog[key] = dict(subject=subject, section=section, topic=topic)
+    errors = []
+    subjects = {s['name']: s for s in course['subjects']}
+    for key, entry in catalog.items():
+        if entry['subject'] not in subjects: errors.append(f'{key}: subject {entry["subject"]!r} not in course.json')
+    questions, passages = read_questions(course_dir, catalog, errors)
+    asked = collections.Counter(q['cat'] for q in questions)
+    uncovered = [k for k, e in catalog.items() if not asked[k] and not subjects.get(e['subject'], {}).get('generated')]
+    position = collections.Counter(LETTERS[q['a']] for q in questions if q['a'] is not None)
+    per_subject = collections.Counter(catalog[q['cat']]['subject'] for q in questions if q['cat'] in catalog)
+    print(f'{len(questions)} questions | {dict(per_subject)}')
+    print(f'catalog coverage: {len(catalog) - len(uncovered)}/{len(catalog)} topics' + (f' | missing: {uncovered}' if uncovered else ''))
+    print(f'arithmetic checks: {sum(1 for q in questions if q.get("checked"))} | position of the correct option: {dict(sorted(position.items()))}')
+    lessons, videos, planned, credits = read_lessons(course_dir, course['id'], catalog, errors)
+    without_lesson = [k for k in catalog if k not in lessons]
+    full = sum(1 for l in lessons.values() if l['goals'] and l['quiz'])
+    print(f'lessons: {len(lessons)}/{len(catalog)} ({full} in full format, {sum(len(l["figures"]) for l in lessons.values())} figures)'
+          + (f' | missing: {without_lesson}' if without_lesson else '') + f' | videos: {len(videos)}')
+    if planned:
+        pending = sorted(set(planned) - set(credits))
+        print(f'external figures: {len(credits)} fetched' + (f' | not fetched yet (scripts/fetch_figures.py): {pending}' if pending else ''))
+    for exam in course['exams']:
+        pool = [q for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects']]
+        if exam.get('kind') != 'facts' and len(pool) < exam['count']: errors.append(f'exam {exam["name"]}: only {len(pool)} of {exam["count"]} questions')
+    if errors or without_lesson or uncovered:
+        print('\n'.join(errors))
+        return None
+    # Printable collections of lessons: one per subject (f1, f2 …) and one per section (s01 …) where a subject has several.
+    sheets = []
+    for i, subject in enumerate(course['subjects'], 1):
+        keys = [k for k in catalog if catalog[k]['subject'] == subject['name']]
+        if not keys: continue
+        sheets.append(dict(id=f'f{i}', subject=subject['name'], title=subject['name'], keys=keys))
+        sections = list(dict.fromkeys(catalog[k]['section'] for k in keys))
+        if len(sections) > 1:
+            for section in sections:
+                sheets.append(dict(id=f's{len(sheets):02d}', subject=subject['name'], title=section, keys=[k for k in keys if catalog[k]['section'] == section]))
+    return dict(course, catalog=catalog, questions=questions, passages=passages, lessons=lessons, sheets=sheets)
+
+
+if __name__ == '__main__':
+    courses = [build(d) for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
+    if None in courses: sys.exit(1)
+    out = ROOT/'app/src/data.json'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(dict(courses=courses), ensure_ascii=False), encoding='utf8')
+    print('OK ->', out.relative_to(ROOT))

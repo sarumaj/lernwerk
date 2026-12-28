@@ -1,0 +1,156 @@
+{
+  "id": "tmsnat",
+  "lang": "de",
+  "title": "TMSnat",
+  "subtitle": "Medizinertest ab Mai 2027",
+  "description": "Alle sieben Aufgabengruppen: Lektionen mit Lernzetteln, Aufgaben mit Lösungswegen und der ganze Testtag als Simulation.",
+  "icon": "🩺",
+  "color": "#6c3bff",
+  "subjects": [
+    {
+      "name": "Biologie",
+      "icon": "🧬",
+      "color": "#12a15f"
+    },
+    {
+      "name": "Chemie",
+      "icon": "⚗️",
+      "color": "#f2600c"
+    },
+    {
+      "name": "Physik",
+      "icon": "⚡",
+      "color": "#1f7ae0"
+    },
+    {
+      "name": "Mathematik",
+      "icon": "📐",
+      "color": "#d6339a"
+    },
+    {
+      "name": "Quantitative und formale Probleme",
+      "icon": "🧮",
+      "color": "#5c940d"
+    },
+    {
+      "name": "Arithmetisches Problemlösen",
+      "icon": "🔢",
+      "color": "#862e9c"
+    }
+  ],
+  "note": "Eigene Übungsaufgaben und Lernzettel · keine offiziellen Testaufgaben",
+  "sources": [
+    {
+      "title": "Geplante Zusammensetzung des TMSnat",
+      "by": "TMS-Koordinationsstelle (tms-info.org)",
+      "url": "https://www.tms-info.org/wp-content/uploads/geplante-TMSnat-Aufgaben.pdf",
+      "cost": "free",
+      "for": "Struktur",
+      "text": "Offizielle Tabelle aller Aufgabengruppen mit Aufgabenzahl und Zeit."
+    },
+    {
+      "title": "Beispielaufgaben zur Vorbereitung (ITB-Broschüre)",
+      "by": "ITB Consulting / tms-info.org",
+      "url": "https://www.tms-info.org/wp-content/uploads/informationsbroschuere_tms.pdf",
+      "cost": "free",
+      "for": "MedNat, Quanti, Text, Diagramme, Fakten",
+      "text": "Originalnahe Aufgaben zu den aus dem TMS übernommenen Gruppen."
+    },
+    {
+      "title": "viaMINT: HAM-Nat-Altfragen und Lernmodule",
+      "by": "HAW Hamburg",
+      "url": "https://viamint.haw-hamburg.de",
+      "cost": "account",
+      "for": "NaWi, Mathematik",
+      "text": "Echte Altfragen unter „Auswahltests“; kostenloses Konto nötig.",
+      "primary": true
+    },
+    {
+      "title": "Themenkatalog HAM-Nat",
+      "by": "Auswahltestzentrale",
+      "url": "https://www.auswahltestzentrale.de/medicine2026F/dokuments/Themenkatalog_HAM_Nat_2024_Herbst_20240612.pdf",
+      "cost": "free",
+      "for": "NaWi-Stoffabgrenzung",
+      "text": "Grundlage der Themenabdeckung in diesem Kurs."
+    },
+    {
+      "title": "TMSnat-Übungstest (online)",
+      "by": "Profiling Institut",
+      "url": "https://www.profiling-institut.de/medizinertest/",
+      "cost": "free",
+      "for": "alle Gruppen",
+      "text": "Übungsrunden und komplette Simulation im Browser, ohne Anmeldung."
+    },
+    {
+      "title": "Übungsaufgaben Naturwissenschaften (PDF)",
+      "by": "Profiling Institut",
+      "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-1-naturwissenschaften.pdf",
+      "cost": "free",
+      "for": "NaWi",
+      "text": "Kurzes Aufgabenset zum Drucken, eher Einstiegsniveau."
+    },
+    {
+      "title": "TMSnat-Probetest auf Papier (PDF)",
+      "by": "Profiling Institut",
+      "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-probetest-papier.pdf",
+      "cost": "free",
+      "for": "alle Gruppen",
+      "text": "Kompakter Probetest zum Ausdrucken."
+    }
+  ],
+  "exams": [
+    {
+      "name": "Naturwissenschaftliche Kenntnisse",
+      "subjects": [
+        "Biologie",
+        "Chemie",
+        "Physik",
+        "Mathematik"
+      ],
+      "count": 40,
+      "minutes": 60
+    },
+    {
+      "name": "Quantitative und formale Probleme",
+      "subjects": [
+        "Quantitative und formale Probleme"
+      ],
+      "count": 20,
+      "minutes": 50
+    },
+    {
+      "name": "Arithmetisches Problemlösen",
+      "subjects": [
+        "Arithmetisches Problemlösen"
+      ],
+      "count": 16,
+      "minutes": 25
+    }
+  ],
+  "modules": {
+    "1": {
+      "title": "Naturwissenschaftliche Kenntnisse",
+      "pace": "Im Test stehen für 40 Aufgaben 60 Minuten zur Verfügung, also 90 Sekunden pro Aufgabe. Bearbeite die Aufgaben in Blöcken von 40 mit Stoppuhr.",
+      "basis": "Die Aufgaben folgen dem HAM-Nat-Themenkatalog (Stand Juli 2024), der die Grundlage des naturwissenschaftlichen Teils bildet; jedes Katalogthema ist mit mindestens einer Aufgabe vertreten."
+    },
+    "2": {
+      "title": "Quantitative und formale Probleme, Arithmetisches Problemlösen",
+      "pace": "Im Test: 20 quantitative Aufgaben in 50 Minuten (150 Sekunden pro Aufgabe) und 16 Arithmetik-Aufgaben in 25 Minuten (etwa 94 Sekunden pro Aufgabe). Bearbeite beide Blöcke getrennt mit Stoppuhr.",
+      "basis": "Für diese beiden Aufgabengruppen gibt es keinen offiziellen Themenkatalog; die Gliederung ist eine eigene Einteilung nach Aufgabentypen."
+    }
+  },
+  "testDay": [
+    {
+      "exam": "Naturwissenschaftliche Kenntnisse"
+    },
+    {
+      "exam": "Quantitative und formale Probleme"
+    },
+    {
+      "break": 60
+    },
+    {
+      "exam": "Arithmetisches Problemlösen"
+    }
+  ]
+}

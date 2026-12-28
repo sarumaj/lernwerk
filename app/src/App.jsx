@@ -1,112 +1,129 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
-import { KURSE, K, setKurs, css, soll } from './kurs.js'
+import { COURSES, K, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
 import { initAuth, login, logout } from './auth.js'
-import { load, save, pull, push, empty, grade, today, streak, shuffle, INTERVALS } from './store.js'
-import Mito, { say } from './Mito.jsx'
-import { Lernen, Thema } from './Lernen.jsx'
-import { Abruf, Blitz } from './Extra.jsx'
+import { load, save, pull, push, empty, migrate, grade, today, streak, shuffle, INTERVALS } from './store.js'
+import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
+import Mascot, { say } from './Mascot.jsx'
+import { Learn, Lesson } from './Learn.jsx'
+import { Recall, Blitz } from './Practice.jsx'
+import { LETTERS, QuestionBody, needsMaterial } from './Question.jsx'
+import { generatePatients, factQuestions } from './facts.js'
 
-const BUCHSTABEN = 'ABCDE'
-const fachVon = (q) => K.KAT[q.cat].fach
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
-/** Mischt die Fächer reihum (Interleaving), statt sie blockweise abzufragen. */
+/** Rotates through the subjects (interleaving) instead of asking them block by block. */
 function interleave(qs) {
-  const groups = K.FAECHER.map((f) => qs.filter((q) => fachVon(q) === f))
+  const groups = K.SUBJECTS.map((s) => qs.filter((q) => subjectOf(q) === s))
   const out = []
   for (let i = 0; out.length < qs.length; i++) groups.forEach((g) => g[i] && out.push(g[i]))
   return out
 }
 
-/** Sitzung: zuerst fällige Wiederholungen, dann neue Aufgaben, zuletzt die schwächsten bekannten. */
-function buildSession(state, fach, size) {
-  const t = today()
-  const pool = K.FRAGEN.filter((q) => !fach || fachVon(q) === fach)
+/** Session: due repetitions first, then new questions, finally the weakest known ones. */
+function buildSession(state, subject, size) {
+  const now = today()
+  const pool = K.QUESTIONS.filter((q) => !subject || subjectOf(q) === subject)
   const byBox = (a, b) => state.cards[a.id].box - state.cards[b.id].box
-  const due = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due <= t)).sort(byBox)
+  const due = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due <= now)).sort(byBox)
   const fresh = interleave(shuffle(pool.filter((q) => !state.cards[q.id])))
-  const later = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due > t)).sort(byBox)
+  const later = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due > now)).sort(byBox)
   return interleave([...due, ...fresh, ...later].slice(0, size))
 }
 
-/** Prüfung nach einem Format aus kurs.json, Fächer im Verhältnis des Aufgabenbestands. */
-function buildExam(ex) {
-  const pool = K.FRAGEN.filter((q) => ex.faecher.includes(fachVon(q)))
-  const n = Math.min(ex.anzahl, pool.length)
-  const picked = ex.faecher.flatMap((f) => {
-    const g = shuffle(pool.filter((q) => fachVon(q) === f))
-    return g.slice(0, Math.round((g.length / pool.length) * n))
+/**
+ * Draws the questions for one exam format from course.json.
+ * Default: subjects in proportion to the pool, shuffled. kind "grouped": whole reading passages in
+ * random order, their questions kept together and in file order.
+ */
+function buildExam(exam) {
+  const pool = K.QUESTIONS.filter((q) => exam.subjects.includes(subjectOf(q)))
+  const n = Math.min(exam.count, pool.length)
+  if (exam.kind === 'grouped') {
+    const ids = shuffle([...new Set(pool.map((q) => q.passage))])
+    return ids.flatMap((id) => pool.filter((q) => q.passage === id)).slice(0, n)
+  }
+  const picked = exam.subjects.flatMap((s) => {
+    const group = shuffle(pool.filter((q) => subjectOf(q) === s))
+    return group.slice(0, Math.round((group.length / pool.length) * n))
   })
   const rest = shuffle(pool.filter((q) => !picked.includes(q)))
   return shuffle([...picked, ...rest].slice(0, n))
 }
 
 function stats(state) {
-  const t = today()
-  const per = Object.fromEntries(K.FAECHER.map((f) => [f, { total: 0, seen: 0, solid: 0 }]))
-  let due = 0, sicherOk = 0, sicherAll = 0
-  const fallen = []
-  for (const q of K.FRAGEN) {
-    const p = per[fachVon(q)], c = state.cards[q.id]
+  const now = today()
+  const per = Object.fromEntries(K.SUBJECTS.map((s) => [s, { total: 0, seen: 0, solid: 0 }]))
+  let due = 0, sureRight = 0, sureAll = 0
+  const traps = []                       // last answer wrong although marked "sure"
+  for (const q of K.QUESTIONS) {
+    const p = per[subjectOf(q)], card = state.cards[q.id]
     p.total++
-    if (!c) continue
+    if (!card) continue
     p.seen++
-    if (c.box >= 3) p.solid++
-    if (c.due <= t) due++
-    for (const l of c.log) if (l.conf === 'sicher') { sicherAll++; if (l.ok) sicherOk++ }
-    const last = c.log[c.log.length - 1]
-    if (last && !last.ok && last.conf === 'sicher') fallen.push(q)
+    if (card.box >= 3) p.solid++
+    if (card.due <= now) due++
+    for (const entry of card.log) if (entry.conf === 'sure') { sureAll++; if (entry.ok) sureRight++ }
+    const last = card.log[card.log.length - 1]
+    if (last && !last.ok && last.conf === 'sure') traps.push(q)
   }
-  const seen = K.FAECHER.reduce((s, f) => s + per[f].seen, 0)
-  const solid = K.FAECHER.reduce((s, f) => s + per[f].solid, 0)
-  return { per, due, seen, solid, sicherOk, sicherAll, fallen, doneToday: state.days[t] || 0 }
+  const seen = K.SUBJECTS.reduce((sum, s) => sum + per[s].seen, 0)
+  const solid = K.SUBJECTS.reduce((sum, s) => sum + per[s].solid, 0)
+  return { per, due, seen, solid, sureRight, sureAll, traps, doneToday: state.days[now] || 0 }
 }
 
-/** Einstieg: Anmeldung klären, Kurs wählen, dann die Kursansicht öffnen. */
+/** Entry point: resolve sign-in, pick a course, then open the course view. */
 export default function Root() {
   const [auth, setAuth] = useState(null)
-  const [kursId, setKursId] = useState(() => { try { return localStorage.getItem('lernwerk:kurs') } catch { return null } })
+  const [, setLanguage] = useState(getLang())
+  const [courseId, setCourseId] = useState(() => { try { return localStorage.getItem('lernwerk:course') || localStorage.getItem('lernwerk:kurs') } catch { return null } })
   useEffect(() => { initAuth().then(setAuth) }, [])
-  if (!auth) return <div className="shell"><p className="muted center">Lädt …</p></div>
-  const profil = auth.user ? `oidc:${auth.user.profile.sub}` : 'gast'
-  const name = auth.user ? (auth.user.profile.name || auth.user.profile.preferred_username || auth.user.profile.email || 'Profil') : 'Gast'
-  const kurs = KURSE.find((k) => k.id === kursId)
-  const waehle = (id) => { try { id ? localStorage.setItem('lernwerk:kurs', id) : localStorage.removeItem('lernwerk:kurs') } catch { /* egal */ } setKursId(id) }
-  if (!kurs) return <Kurse profil={profil} name={name} auth={auth} waehle={waehle} />
-  setKurs(kurs)
-  return <KursApp key={`${profil}:${kurs.id}`} profil={profil} name={name} auth={auth} zurueck={() => waehle(null)} />
+  useEffect(() => onLangChange(setLanguage), [])
+  if (!auth) return <div className="shell"><p className="muted center">{t('loading')}</p></div>
+  const profile = auth.user ? `oidc:${auth.user.profile.sub}` : 'guest'
+  const name = auth.user ? (auth.user.profile.name || auth.user.profile.preferred_username || auth.user.profile.email || t('profile')) : null
+  const course = COURSES.find((c) => c.id === courseId)
+  const choose = (id) => { try { id ? localStorage.setItem('lernwerk:course', id) : localStorage.removeItem('lernwerk:course') } catch { /* private mode */ } setCourseId(id) }
+  if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} />
+  setCourse(course)
+  return <CourseApp key={`${profile}:${course.id}`} profile={profile} name={name} auth={auth} leave={() => choose(null)} />
 }
 
-function Profil({ name, auth }) {
+function LangSwitch() {
+  return <span className="lang">{LANGUAGES.map((l) => <button key={l} className={getLang() === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>)}</span>
+}
+
+function Profile({ name, auth }) {
+  const shown = name || t('guest')
   return (
-    <span className="profil">
-      <span className="avatar">{name.slice(0, 1).toUpperCase()}</span>
-      <span className="pname">{name}</span>
-      {auth.enabled && (auth.user ? <button className="mini" onClick={logout}>Abmelden</button> : <button className="mini" onClick={login}>Anmelden</button>)}
+    <span className="profile">
+      <LangSwitch />
+      <span className="avatar">{shown.slice(0, 1).toUpperCase()}</span>
+      <span className="profile-name">{shown}</span>
+      {auth.enabled && (auth.user ? <button className="mini" onClick={logout}>{t('signOut')}</button> : <button className="mini" onClick={login}>{t('signIn')}</button>)}
     </span>
   )
 }
 
-function Kurse({ profil, name, auth, waehle }) {
+function CourseList({ profile, name, auth, choose }) {
   return (
     <div className="shell">
-      <header className="top"><span className="brand">Lern<span>werk</span></span><Profil name={name} auth={auth} /></header>
+      <header className="top"><span className="brand">Lern<span>werk</span></span><span className="spacer" /><Profile name={name} auth={auth} /></header>
       <main>
-        <section className="card hero-kurse">
-          <h1>Hallo {name === 'Gast' ? '' : name}! Was lernst du heute?</h1>
-          <p className="muted">Jeder Kurs hat eigene Lerneinheiten, Aufgaben und einen eigenen Fortschritt.{!auth.enabled && ' Du lernst gerade als Gast; der Fortschritt bleibt in diesem Browser.'}</p>
+        <section className="card">
+          <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
+          <p className="muted">{t('courses.intro')}{!auth.enabled && t('courses.guest')}</p>
         </section>
-        <div className="kursgrid">
-          {KURSE.map((k) => {
-            const s = load(profil, k.id), seen = k.fragen.filter((q) => s.cards[q.id]).length
+        <div className="course-grid">
+          {COURSES.map((c) => {
+            const s = load(profile, c.id), seen = c.questions.filter((q) => s.cards[q.id]).length
             return (
-              <button key={k.id} className="kurs" style={{ '--f': k.farbe }} onClick={() => waehle(k.id)}>
-                <span className="kicon">{k.icon}</span>
-                <strong>{k.titel}</strong>
-                <span className="muted small">{k.untertitel}</span>
-                <p>{k.beschreibung}</p>
-                <span className="bar"><i style={{ width: `${(seen / k.fragen.length) * 100}%` }} /></span>
-                <span className="muted small">{seen} von {k.fragen.length} Aufgaben bearbeitet · {Object.keys(k.katalog).length} Themen</span>
+              <button key={c.id} className="course" style={{ '--f': c.color }} onClick={() => choose(c.id)}>
+                <span className="course-icon">{c.icon}</span>
+                <strong>{c.title}</strong>
+                <span className="muted small">{c.subtitle}</span>
+                <p>{c.description}</p>
+                <span className="bar"><i style={{ width: `${(seen / c.questions.length) * 100}%` }} /></span>
+                <span className="muted small">{t('courses.stats', { seen, total: c.questions.length, topics: Object.keys(c.catalog).length })}</span>
               </button>
             )
           })}
@@ -116,53 +133,55 @@ function Kurse({ profil, name, auth, waehle }) {
   )
 }
 
-const NAV = [['start', '🏠', 'Heute'], ['lernen', '📖', 'Lernen'], ['fortschritt', '📈', 'Fortschritt'], ['quellen', '🔗', 'Quellen'], ['einstellungen', '⚙️', 'Mehr']]
+const NAV = [['start', '🏠', 'nav.today'], ['learn', '📖', 'nav.learn'], ['progress', '📈', 'nav.progress'], ['sources', '🔗', 'nav.sources'], ['settings', '⚙️', 'nav.more']]
+const RUN_VIEWS = ['session', 'exam', 'recall', 'blitz', 'testday', 'facts']
 
-function KursApp({ profil, name, auth, zurueck }) {
-  const [state, setState] = useState(() => load(profil, K.kurs.id))
+function CourseApp({ profile, name, auth, leave }) {
+  const [state, setState] = useState(() => load(profile, K.course.id))
   const [view, setView] = useState({ name: 'start' })
   const first = useRef(true), timer = useRef(null)
-  // Beim Öffnen: neueren Stand vom Sync-Server übernehmen (falls konfiguriert und angemeldet).
-  useEffect(() => { pull(K.kurs.id).then((r) => r && r.updated > state.updated && setState(r)) }, [])
+  // On opening: take over a newer copy from the sync server (if configured and signed in).
+  useEffect(() => { pull(K.course.id).then((remote) => remote && remote.updated > state.updated && setState(remote)) }, [])
   useEffect(() => {
     if (first.current) { first.current = false; return }
     const s = { ...state, updated: Date.now() }
-    save(profil, K.kurs.id, s)
+    save(profile, K.course.id, s)
     clearTimeout(timer.current)
-    timer.current = setTimeout(() => push(K.kurs.id, s), 1500)
+    timer.current = setTimeout(() => push(K.course.id, s), 1500)
   }, [state])
-  const go = (n, props = {}) => { setView({ name: n, ...props }); window.scrollTo(0, 0) }
-  const inRun = ['session', 'exam', 'abruf', 'blitz', 'testtag'].includes(view.name)
-  const tab = view.name === 'thema' ? 'lernen' : view.name
+  const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
+  const inRun = RUN_VIEWS.includes(view.name)
+  const tab = view.name === 'lesson' ? 'learn' : view.name
   return (
-    <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--kurs': K.kurs.farbe }}>
+    <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--course': K.course.color }}>
       <header className="top">
-        <button className="brand" onClick={zurueck} title="Zur Kursübersicht">Lern<span>werk</span></button>
-        <button className="kurswahl" onClick={zurueck}>{K.kurs.icon} {K.kurs.titel} <i>▾</i></button>
+        <button className="brand" onClick={leave} title={t('courses.back')}>Lern<span>werk</span></button>
+        <button className="course-switch" onClick={leave}>{K.course.icon} {K.course.title} <i>▾</i></button>
         <span className="spacer" />
-        <Profil name={name} auth={auth} />
+        <Profile name={name} auth={auth} />
       </header>
       {!inRun && (
         <nav className="tabsbar">
-          {NAV.map(([n, icon, label]) => <button key={n} className={tab === n ? 'on' : ''} onClick={() => go(n)}><span>{icon}</span>{label}</button>)}
+          {NAV.map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => go(id)}><span>{icon}</span>{t(label)}</button>)}
         </nav>
       )}
       <main>
         {view.name === 'start' && <Start state={state} go={go} name={name} />}
-        {view.name === 'lernen' && <Lernen fach={view.fach} state={state} go={go} />}
-        {view.name === 'thema' && <Thema k={view.k} state={state} setState={setState} go={go} />}
-        {view.name === 'session' && <Session key={view.titel} state={state} setState={setState} qs={view.qs} titel={view.titel} go={go} />}
-        {view.name === 'abruf' && <Abruf qs={view.qs} setState={setState} go={go} />}
-        {view.name === 'blitz' && <Blitz key={view.runde || 0} qs={view.qs} setState={setState} go={go} />}
-        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} ex={view.ex} go={go} />}
-        {view.name === 'ergebnis' && <Ergebnis r={view.r} go={go} />}
-        {view.name === 'testtag' && <Testtag setState={setState} go={go} />}
-        {view.name === 'fortschritt' && <Fortschritt state={state} go={go} />}
-        {view.name === 'quellen' && <Quellen />}
-        {view.name === 'einstellungen' && <Einstellungen state={state} setState={setState} />}
+        {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
+        {view.name === 'lesson' && <Lesson k={view.k} state={state} setState={setState} go={go} />}
+        {view.name === 'session' && <Session key={view.title} state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
+        {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
+        {view.name === 'blitz' && <Blitz key={view.round || 0} qs={view.qs} setState={setState} go={go} />}
+        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} exam={view.exam} go={go} />}
+        {view.name === 'facts' && <FactsDrill setState={setState} go={go} />}
+        {view.name === 'result' && <Result r={view.r} go={go} />}
+        {view.name === 'testday' && <TestDay setState={setState} go={go} />}
+        {view.name === 'progress' && <Progress state={state} go={go} />}
+        {view.name === 'sources' && <Sources />}
+        {view.name === 'settings' && <Settings state={state} setState={setState} />}
       </main>
-      <footer>{K.kurs.hinweis}</footer>
-      <Mito aktiv={state.mito && view.name !== 'testtag'} />
+      <footer>{K.course.note}</footer>
+      <Mascot active={state.mascot && !['testday', 'facts', 'exam'].includes(view.name)} />
     </div>
   )
 }
@@ -174,79 +193,82 @@ function Ring({ value, max, label }) {
       <circle cx="40" cy="40" r={r} className="ring-bg" />
       {p > 0 && <circle cx="40" cy="40" r={r} className="ring-fg" strokeDasharray={`${c * p} ${c}`} transform="rotate(-90 40 40)" />}
       <text x="40" y="39" textAnchor="middle" className="ring-n">{value}</text>
-      <text x="40" y="52" textAnchor="middle" className="ring-m">von {max}</text>
+      <text x="40" y="52" textAnchor="middle" className="ring-m">{t('of', { n: max })}</text>
     </svg>
   )
 }
 
 function Start({ state, go, name }) {
   const s = useMemo(() => stats(state), [state])
-  const rest = Math.max(0, state.goal - s.doneToday)
-  const zielGefeiert = useRef(rest === 0)
-  useEffect(() => { if (rest === 0 && !zielGefeiert.current) { zielGefeiert.current = true; say('ziel', 'party') } }, [rest])
-  const start = (fach) => go('session', { qs: buildSession(state, fach, fach ? 10 : Math.max(5, rest || state.goal)), titel: fach || 'Tagessitzung' })
-  const wrong = K.FRAGEN.filter((q) => state.cards[q.id]?.box === 1)
-  const next = K.PFAD.find((k) => !state.read[k])
-  const bekannt = K.FRAGEN.filter((q) => state.cards[q.id])
-  const pool = bekannt.length >= 8 ? bekannt : K.FRAGEN
-  const h = new Date().getHours(), gruss = h < 11 ? 'Guten Morgen' : h < 18 ? 'Hallo' : 'Guten Abend'
+  const left = Math.max(0, state.goal - s.doneToday)
+  const goalCelebrated = useRef(left === 0)
+  useEffect(() => { if (left === 0 && !goalCelebrated.current) { goalCelebrated.current = true; say('goal', 'party') } }, [left])
+  const start = (subject) => go('session', { qs: buildSession(state, subject, subject ? 10 : Math.max(5, left || state.goal)), title: subject || t('session.daily') })
+  const wrong = K.QUESTIONS.filter((q) => state.cards[q.id]?.box === 1)
+  const nextLesson = K.PATH.find((k) => !state.read[k])
+  const quick = K.QUESTIONS.filter((q) => !needsMaterial(q))
+  const known = quick.filter((q) => state.cards[q.id])
+  const pool = known.length >= 8 ? known : quick
+  const hour = new Date().getHours(), greeting = t(hour < 11 ? 'greet.morning' : hour < 18 ? 'greet.day' : 'greet.evening')
+  const days = streak(state), lastExam = state.exams.at(-1)
   return (
     <>
       <section className="card hero">
-        <Ring value={s.doneToday} max={state.goal} label="Tagesziel" />
+        <Ring value={s.doneToday} max={state.goal} label={t('goal.label')} />
         <div className="hero-text">
-          <p className="eyebrow">{gruss}{name !== 'Gast' ? `, ${name}` : ''} · Serie: {streak(state)} {streak(state) === 1 ? 'Tag' : 'Tage'} 🔥</p>
-          <h1>{rest > 0 ? `Noch ${rest} Aufgaben bis zum Tagesziel` : 'Tagesziel erreicht 🎉'}</h1>
+          <p className="eyebrow">{greeting}{name ? `, ${name}` : ''} · {t('streak', { n: days, unit: unit('day', days) })} 🔥</p>
+          <h1>{left > 0 ? t('goal.left', { n: left }) : t('goal.done')}</h1>
           <p>
-            {s.due > 0 ? `${s.due} Wiederholungen sind heute fällig. ` : 'Keine Wiederholung fällig. '}
-            {K.FRAGEN.length - s.seen > 0 ? `${K.FRAGEN.length - s.seen} Aufgaben sind noch neu.` : 'Alle Aufgaben wurden mindestens einmal bearbeitet.'}
+            {s.due > 0 ? t('due.some', { n: s.due }) : t('due.none')}
+            {K.QUESTIONS.length - s.seen > 0 ? t('new.some', { n: K.QUESTIONS.length - s.seen }) : t('new.none')}
           </p>
-          <div className="row"><button className="primary" onClick={() => start(null)}>Tagessitzung starten</button></div>
+          <div className="row"><button className="primary" onClick={() => start(null)}>{t('session.start')}</button></div>
         </div>
       </section>
 
-      {next && (
-        <section className="card weiter" style={css(K.KAT[next].fach)}>
+      {nextLesson && (
+        <section className="card next-lesson" style={subjectStyle(K.CAT[nextLesson].subject)}>
           <div>
-            <p className="eyebrow">{K.ICON[K.KAT[next].fach]} Weiterlernen · {K.KAT[next].fach}</p>
-            <h2>{K.KAT[next].thema}</h2>
-            <p className="muted small">{Object.keys(state.read).length} von {Object.keys(K.KAT).length} Lektionen gelesen</p>
+            <p className="eyebrow">{K.ICON[K.CAT[nextLesson].subject]} {t('continue.eyebrow')} · {K.CAT[nextLesson].subject}</p>
+            <h2>{K.CAT[nextLesson].topic}</h2>
+            <p className="muted small">{t('continue.read', { n: Object.keys(state.read).length, total: K.PATH.length })}</p>
           </div>
-          <button className="primary" onClick={() => go('thema', { k: next })}>Lektion öffnen</button>
+          <button className="primary" onClick={() => go('lesson', { k: nextLesson })}>{t('continue.open')}</button>
         </section>
       )}
 
       <section className="card">
-        <h2>Übungsformen</h2>
-        <div className="formen">
-          <button onClick={() => start(null)}><span>🎯</span><strong>Multiple Choice</strong><small>Wie im Test, mit Lösungsweg und Erklärung zu jeder Option</small></button>
-          <button onClick={() => go('abruf', { qs: interleave(shuffle(pool)).slice(0, 8) })}><span>🧠</span><strong>Freies Abrufen</strong><small>Ohne Antwortoptionen antworten, dann vergleichen</small></button>
-          <button onClick={() => go('blitz', { qs: pool })}><span>⚡</span><strong>Wahr/Falsch-Blitz</strong><small>12 schnelle Entscheidungen zum Aufwärmen</small></button>
-          <button disabled={!wrong.length} onClick={() => go('session', { qs: shuffle(wrong).slice(0, 15), titel: 'Fehlerstapel' })}><span>🩹</span><strong>Fehlerstapel</strong><small>{wrong.length ? `${wrong.length} Aufgaben nach einem Fehler wiederholen` : 'Gerade leer'}</small></button>
+        <h2>{t('modes.title')}</h2>
+        <div className="modes">
+          <button onClick={() => start(null)}><span>🎯</span><strong>{t('modes.mc')}</strong><small>{t('modes.mc.sub')}</small></button>
+          <button onClick={() => go('recall', { qs: interleave(shuffle(pool)).slice(0, 8) })}><span>🧠</span><strong>{t('modes.recall')}</strong><small>{t('modes.recall.sub')}</small></button>
+          <button onClick={() => go('blitz', { qs: pool })}><span>⚡</span><strong>{t('modes.blitz')}</strong><small>{t('modes.blitz.sub')}</small></button>
+          <button disabled={!wrong.length} onClick={() => go('session', { qs: shuffle(wrong).slice(0, 15), title: t('modes.errors') })}><span>🩹</span><strong>{t('modes.errors')}</strong><small>{wrong.length ? t('modes.errors.some', { n: wrong.length }) : t('modes.errors.none')}</small></button>
+          {K.FACTS && <button onClick={() => go('facts')}><span>🗂️</span><strong>{t('modes.facts')}</strong><small>{t('modes.facts.sub')}</small></button>}
         </div>
       </section>
 
       <section className="card">
-        <h2>Prüfungssimulation</h2>
-        <p className="muted small">Mit Uhr und ohne Rückmeldung, die Auswertung kommt am Ende.{state.exams.length ? ` Zuletzt: ${state.exams.at(-1).richtig} von ${state.exams.at(-1).gesamt}.` : ''}</p>
-        <div className="formen">
-          {K.EXAMS.map((ex) => (
-            <button key={ex.name} onClick={() => go('exam', { qs: buildExam(ex), ex })}><span>⏱️</span><strong>{ex.name}</strong><small>{ex.anzahl} Aufgaben in {ex.minuten} Minuten</small></button>
+        <h2>{t('sim.title')}</h2>
+        <p className="muted small">{t('sim.sub')}{lastExam ? t('sim.last', { c: lastExam.correct, n: lastExam.total }) : ''}</p>
+        <div className="modes">
+          {K.EXAMS.map((exam) => (
+            <button key={exam.name} onClick={() => (exam.kind === 'facts' ? go('facts') : go('exam', { qs: buildExam(exam), exam }))}>
+              <span>⏱️</span><strong>{exam.name}</strong><small>{t('sim.format', { n: exam.count, min: exam.minutes })}</small>
+            </button>
           ))}
         </div>
-        {K.TESTTAG.length > 0 && (
-          <div className="row"><button className="primary" onClick={() => go('testtag')}>🗓️ Ganzer Testtag unter Prüfungsbedingungen</button></div>
-        )}
+        {K.TESTDAY.length > 0 && <div className="row"><button className="primary" onClick={() => go('testday')}>{t('sim.testday')}</button></div>}
       </section>
 
       <section className="card">
-        <h2>Gezielt ein Fach üben</h2>
-        <div className="faecher">
-          {K.FAECHER.map((f) => (
-            <button key={f} className="fach" style={css(f)} onClick={() => start(f)}>
-              <strong>{K.ICON[f]} {f}</strong>
-              <span className="bar"><i style={{ width: `${(s.per[f].solid / s.per[f].total) * 100}%` }} /></span>
-              <span className="muted small">{s.per[f].solid} von {s.per[f].total} gefestigt</span>
+        <h2>{t('subject.title')}</h2>
+        <div className="subjects">
+          {K.SUBJECTS.filter((subject) => s.per[subject].total > 0).map((subject) => (
+            <button key={subject} className="subject" style={subjectStyle(subject)} onClick={() => start(subject)}>
+              <strong>{K.ICON[subject]} {subject}</strong>
+              <span className="bar"><i style={{ width: `${(s.per[subject].solid / s.per[subject].total) * 100}%` }} /></span>
+              <span className="muted small">{t('subject.solid', { n: s.per[subject].solid, total: s.per[subject].total })}</span>
             </button>
           ))}
         </div>
@@ -255,41 +277,42 @@ function Start({ state, go, name }) {
   )
 }
 
-function Session({ state, setState, qs, titel, go }) {
+/** Practice session with immediate feedback: pick an option, rate your confidence, read the solution. */
+function Session({ state, setState, qs, title, go }) {
   const [queue, setQueue] = useState(qs)
   const [i, setI] = useState(0)
   const [pick, setPick] = useState(null)
-  const [done, setDone] = useState(null)          // { ok, conf, sek }
-  const [sek, setSek] = useState(0)
+  const [done, setDone] = useState(null)          // { ok, conf, secs }
+  const [secs, setSecs] = useState(0)
   const [log, setLog] = useState([])
-  const t0 = useRef(Date.now()), late = useRef(false), fertig = useRef(false)
+  const startedAt = useRef(Date.now()), warnedSlow = useRef(false), celebrated = useRef(false)
   const q = queue[i]
 
   useEffect(() => {
     if (done || !q) return
     const id = setInterval(() => {
-      const s = (Date.now() - t0.current) / 1000
-      if (s > soll(q) && !late.current) { late.current = true; say('langsam', 'denk') }
-      setSek(s)
+      const elapsed = (Date.now() - startedAt.current) / 1000
+      if (elapsed > targetSecs(q) && !warnedSlow.current) { warnedSlow.current = true; say('slow', 'think') }
+      setSecs(elapsed)
     }, 500)
     return () => clearInterval(id)
   }, [done, q])
 
   const submit = (conf) => {
-    const ok = pick === q.a, used = (Date.now() - t0.current) / 1000
+    const ok = pick === q.a, used = (Date.now() - startedAt.current) / 1000
     setState((s) => grade(s, q.id, ok, conf, Math.round(used * 1000)))
-    setDone({ ok, conf, sek: used })
-    say(ok ? 'richtig' : conf === 'sicher' ? 'sicherFalsch' : 'falsch', ok ? 'froh' : 'ups')
+    setDone({ ok, conf, secs: used })
+    say(ok ? 'right' : conf === 'sure' ? 'sureWrong' : 'wrong', ok ? 'happy' : 'oops')
     setLog((l) => [...l, { q, ok, conf }])
-    // Falsch beantwortete Aufgaben kommen am Ende der Sitzung genau einmal wieder.
-    if (!ok && queue.filter((x) => x.id === q.id).length < 2) setQueue((qq) => [...qq, q])
+    // A wrongly answered question returns exactly once at the end of the session.
+    if (!ok && queue.filter((x) => x.id === q.id).length < 2) setQueue((old) => [...old, q])
   }
-  const next = () => { setI(i + 1); setPick(null); setDone(null); setSek(0); t0.current = Date.now(); late.current = false; window.scrollTo(0, 0) }
+  const next = () => { setI(i + 1); setPick(null); setDone(null); setSecs(0); startedAt.current = Date.now(); warnedSlow.current = false; window.scrollTo(0, 0) }
 
   useEffect(() => {
     const onKey = (e) => {
       if (!q) return
-      const k = e.key.toUpperCase(), n = BUCHSTABEN.indexOf(k) >= 0 ? BUCHSTABEN.indexOf(k) : '12345'.indexOf(k)
+      const key = e.key.toUpperCase(), n = LETTERS.indexOf(key) >= 0 ? LETTERS.indexOf(key) : '12345'.indexOf(key)
       if (!done && n >= 0) setPick(n)
       if (done && e.key === 'Enter') next()
     }
@@ -298,183 +321,176 @@ function Session({ state, setState, qs, titel, go }) {
   })
 
   if (!q) {
-    if (!fertig.current) { fertig.current = true; setTimeout(() => say('fertig', 'party'), 200) }
-    const first = log.filter((l, n) => log.findIndex((x) => x.q.id === l.q.id) === n)
-    const ok = first.filter((l) => l.ok).length
-    const trap = first.filter((l) => !l.ok && l.conf === 'sicher')
+    if (!celebrated.current) { celebrated.current = true; setTimeout(() => say('finished', 'party'), 200) }
+    const firstTries = log.filter((entry, n) => log.findIndex((x) => x.q.id === entry.q.id) === n)
+    const traps = firstTries.filter((entry) => !entry.ok && entry.conf === 'sure')
     return (
       <section className="card">
-        <h1>{titel} abgeschlossen</h1>
-        <p className="big">{ok} von {first.length} im ersten Versuch richtig</p>
-        {trap.length > 0 && (
+        <h1>{t('done.title', { title })}</h1>
+        <p className="big">{t('done.first', { n: firstTries.filter((entry) => entry.ok).length, total: firstTries.length })}</p>
+        {traps.length > 0 && (
           <div className="note warn">
-            <strong>Sicher gewesen, trotzdem falsch ({trap.length}):</strong> Diese Themen zuerst nachlernen, hier täuscht das Gefühl.
-            <ul>{trap.map((l) => <li key={l.q.id}>{K.KAT[l.q.cat].ober}: {K.KAT[l.q.cat].thema}</li>)}</ul>
+            <strong>{t('done.trap', { n: traps.length })}</strong> {t('done.trap.sub')}
+            <ul>{traps.map((entry) => <li key={entry.q.id}>{K.CAT[entry.q.cat].section}: {K.CAT[entry.q.cat].topic}</li>)}</ul>
           </div>
         )}
-        <p className="muted">Falsche Antworten liegen jetzt im ersten Fach und kommen in der nächsten Sitzung zuerst.</p>
-        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+        <p className="muted">{t('done.note')}</p>
+        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
       </section>
     )
   }
 
-  const k = K.KAT[q.cat]
+  const entry = K.CAT[q.cat]
   return (
-    <section className="card run" style={css(k.fach)}>
+    <section className="card run" style={subjectStyle(entry.subject)}>
       <div className="run-head">
-        <span className="chip">{K.ICON[k.fach]} {k.fach}</span>
-        <span className="muted small">{k.ober} · {k.thema}</span>
+        <span className="chip">{K.ICON[entry.subject]} {entry.subject}</span>
+        <span className="muted small">{entry.section} · {entry.topic}</span>
         <span className="spacer" />
-        <span className={`clock ${!done && sek > soll(q) ? 'late' : ''}`} title="Richtwert pro Aufgabe">{mmss(done ? done.sek : sek)}</span>
-        <button className="link" onClick={() => go('start')}>Beenden</button>
+        <span className={`clock ${!done && secs > targetSecs(q) ? 'late' : ''}`} title={t('run.target')}>{mmss(done ? done.secs : secs)}</span>
+        <button className="link" onClick={() => go('start')}>{t('quit')}</button>
       </div>
       <div className="track"><i style={{ width: `${(i / queue.length) * 100}%` }} /></div>
-      <p className="muted small">Aufgabe {i + 1} von {queue.length}</p>
-      <h2 className="frage">{q.q}</h2>
+      <p className="muted small">{t('run.count', { i: i + 1, n: queue.length })}</p>
+      <QuestionBody q={q} />
 
       <div className="opts">
-        {q.opts.map((o, n) => {
+        {q.opts.map((option, n) => {
           const cls = done ? (n === q.a ? 'right' : n === pick ? 'wrong' : 'dim') : n === pick ? 'sel' : ''
-          return (
-            <button key={n} className={`opt ${cls}`} disabled={!!done} onClick={() => setPick(n)}>
-              <b>{BUCHSTABEN[n]}</b><span>{o}</span>
-            </button>
-          )
+          return <button key={n} className={`opt ${cls}`} disabled={!!done} onClick={() => setPick(n)}><b>{LETTERS[n]}</b><span>{option}</span></button>
         })}
       </div>
 
       {!done && (
         <div className="conf">
-          <span>Wie sicher bist du?</span>
-          {[['sicher', 'Sicher'], ['unsicher', 'Unsicher'], ['geraten', 'Geraten']].map(([c, label]) => (
-            <button key={c} disabled={pick === null} onClick={() => submit(c)}>{label}</button>
-          ))}
+          <span>{t('conf.ask')}</span>
+          {['sure', 'unsure', 'guess'].map((c) => <button key={c} disabled={pick === null} onClick={() => submit(c)}>{t(`conf.${c}`)}</button>)}
         </div>
       )}
 
       {done && (
         <div className="feedback">
           <div className={`verdict ${done.ok ? 'ok' : 'no'}`}>
-            {done.ok ? 'Richtig' : `Falsch, richtig ist ${BUCHSTABEN[q.a]}`}
-            {done.ok && done.conf === 'geraten' && ' (geraten: kommt morgen noch einmal)'}
-            {!done.ok && done.conf === 'sicher' && ' · du warst dir sicher: genau hier lohnt das Nachlesen'}
-            {done.sek > soll(q) && ` · ${Math.round(done.sek)} s, Richtwert ${Math.round(soll(q))} s`}
+            {done.ok ? t('fb.right') : t('fb.wrong', { l: LETTERS[q.a] })}
+            {done.ok && done.conf === 'guess' && t('fb.guess')}
+            {!done.ok && done.conf === 'sure' && t('fb.sure')}
+            {done.secs > targetSecs(q) && t('fb.slow', { s: Math.round(done.secs), t: Math.round(targetSecs(q)) })}
           </div>
-          <h3>Lösungsweg</h3>
+          <h3>{t('fb.solution')}</h3>
           <p>{q.sol}</p>
-          <h3>Warum die anderen Antworten falsch sind</h3>
+          <h3>{t('fb.why')}</h3>
           <ul className="why">
-            {q.opts.map((o, n) => n !== q.a && (
-              <li key={n} className={n === pick ? 'mine' : ''}><b>{BUCHSTABEN[n]}</b> {q.why[n]}</li>
-            ))}
+            {q.opts.map((_, n) => n !== q.a && <li key={n} className={n === pick ? 'mine' : ''}><b>{LETTERS[n]}</b> {q.why[n]}</li>)}
           </ul>
-          <p className="muted small">
-            Nachlernen: <a href={K.NACHLERNEN.url} target="_blank" rel="noreferrer">{K.NACHLERNEN.titel}</a> · Thema „{k.thema}“
-          </p>
-          <div className="row"><button className="primary" onClick={next}>{i + 1 < queue.length ? 'Weiter' : 'Sitzung beenden'}</button><span className="muted small">Enter</span></div>
+          <p className="muted small">{t('fb.study')} <a href={K.PRIMARY.url} target="_blank" rel="noreferrer">{K.PRIMARY.title}</a> · {t('fb.topic', { t: entry.topic })}</p>
+          <div className="row"><button className="primary" onClick={next}>{i + 1 < queue.length ? t('next') : t('run.end')}</button><span className="muted small">Enter</span></div>
         </div>
       )}
     </section>
   )
 }
 
-function Exam({ setState, qs, ex, go, onFinish }) {
-  const TOTAL = Math.round((ex.minuten * 60 * qs.length) / ex.anzahl)
-  const [ans, setAns] = useState({})
-  const [flag, setFlag] = useState({})
+/** Timed exam without feedback. Hands the result to onFinish (test day, fact drill) or opens the result view. */
+function Exam({ setState, qs, exam, go, onFinish }) {
+  const TOTAL = Math.round((exam.minutes * 60 * qs.length) / exam.count)
+  const [answers, setAnswers] = useState({})
+  const [flags, setFlags] = useState({})
   const [i, setI] = useState(0)
   const [left, setLeft] = useState(TOTAL)
-  const end = useRef(Date.now() + TOTAL * 1000)
+  const endsAt = useRef(Date.now() + TOTAL * 1000)
   const finish = () => {
-    const richtig = qs.filter((q) => ans[q.id] === q.a).length
-    const per = Object.fromEntries(K.FAECHER.map((f) => {
-      const g = qs.filter((q) => fachVon(q) === f)
-      return [f, [g.filter((q) => ans[q.id] === q.a).length, g.length]]
+    const isRight = (q) => answers[q.id] === q.a
+    const per = Object.fromEntries(K.SUBJECTS.map((s) => {
+      const group = qs.filter((q) => subjectOf(q) === s)
+      return [s, [group.filter(isRight).length, group.length]]
     }))
-    const r = { t: today(), name: ex.name, soll: Math.round((ex.minuten * 60) / ex.anzahl), richtig, gesamt: qs.length, sek: TOTAL - Math.max(0, Math.round((end.current - Date.now()) / 1000)), per }
+    const r = { t: today(), name: exam.name, target: Math.round((exam.minutes * 60) / exam.count), correct: qs.filter(isRight).length, total: qs.length,
+      secs: TOTAL - Math.max(0, Math.round((endsAt.current - Date.now()) / 1000)), per }
     setState((s) => {
-      let n = { ...s, exams: [...s.exams, r].slice(-20) }
-      for (const q of qs) n = grade(n, q.id, ans[q.id] === q.a, ans[q.id] === q.a ? 'unsicher' : null, 0)
-      return n
+      let next = { ...s, exams: [...s.exams, r].slice(-20) }
+      // Generated questions (fact learning) have no card; everything else is filed into the card boxes.
+      for (const q of qs) if (!q.generated) next = grade(next, q.id, isRight(q), isRight(q) ? 'unsure' : null, 0)
+      return next
     })
-    if (onFinish) onFinish({ ...r, qs, ans }); else go('ergebnis', { r: { ...r, qs, ans } })
+    if (onFinish) onFinish({ ...r, qs, answers }); else go('result', { r: { ...r, qs, answers } })
   }
   useEffect(() => {
     const id = setInterval(() => {
-      const l = Math.round((end.current - Date.now()) / 1000)
-      setLeft(l)
-      if (l <= 0) { clearInterval(id); finish() }
+      const remaining = Math.round((endsAt.current - Date.now()) / 1000)
+      setLeft(remaining)
+      if (remaining <= 0) { clearInterval(id); finish() }
     }, 500)
     return () => clearInterval(id)
   })
-  const q = qs[i], k = K.KAT[q.cat], offen = qs.length - Object.keys(ans).length
+  const q = qs[i], open = qs.length - Object.keys(answers).length
   return (
     <section className="card run">
       <div className="run-head">
-        <span className="chip dark">{ex.name}</span>
-        <span className="muted small">Aufgabe {i + 1} von {qs.length} · {offen} offen</span>
+        <span className="chip dark">{exam.name}</span>
+        <span className="muted small">{t('exam.count', { i: i + 1, n: qs.length, open })}</span>
         <span className="spacer" />
-        <span className={`clock ${left < 300 ? 'late' : ''}`}>{mmss(Math.max(0, left))}</span>
+        <span className={`clock ${left < TOTAL / 10 ? 'late' : ''}`}>{mmss(Math.max(0, left))}</span>
       </div>
       <div className="navgrid">
         {qs.map((x, n) => (
-          <button key={x.id} className={`${n === i ? 'cur' : ''} ${ans[x.id] !== undefined ? 'done' : ''} ${flag[x.id] ? 'flag' : ''}`} onClick={() => setI(n)}>{n + 1}</button>
+          <button key={x.id} className={`${n === i ? 'cur' : ''} ${answers[x.id] !== undefined ? 'done' : ''} ${flags[x.id] ? 'flag' : ''}`} onClick={() => setI(n)}>{n + 1}</button>
         ))}
       </div>
-      <p className="muted small">{k.fach}</p>
-      <h2 className="frage">{q.q}</h2>
+      <p className="muted small">{subjectOf(q)}</p>
+      <QuestionBody q={q} />
       <div className="opts">
-        {q.opts.map((o, n) => (
-          <button key={n} className={`opt ${ans[q.id] === n ? 'sel' : ''}`} onClick={() => setAns({ ...ans, [q.id]: n })}><b>{BUCHSTABEN[n]}</b><span>{o}</span></button>
+        {q.opts.map((option, n) => (
+          <button key={n} className={`opt ${answers[q.id] === n ? 'sel' : ''}`} onClick={() => setAnswers({ ...answers, [q.id]: n })}><b>{LETTERS[n]}</b><span>{option}</span></button>
         ))}
       </div>
       <div className="row">
-        <button disabled={i === 0} onClick={() => setI(i - 1)}>Zurück</button>
-        <button onClick={() => setFlag({ ...flag, [q.id]: !flag[q.id] })}>{flag[q.id] ? 'Markierung entfernen' : 'Markieren'}</button>
-        <button disabled={i === qs.length - 1} onClick={() => setI(i + 1)}>Weiter</button>
+        <button disabled={i === 0} onClick={() => setI(i - 1)}>{t('previous')}</button>
+        <button onClick={() => setFlags({ ...flags, [q.id]: !flags[q.id] })}>{t(flags[q.id] ? 'exam.unflag' : 'exam.flag')}</button>
+        <button disabled={i === qs.length - 1} onClick={() => setI(i + 1)}>{t('next')}</button>
         <span className="spacer" />
-        <button className="primary" onClick={() => (offen === 0 || window.confirm(`${offen} Aufgaben sind noch offen. Trotzdem abgeben?`)) && finish()}>Abgeben</button>
+        <button className="primary" onClick={() => (open === 0 || window.confirm(t('exam.confirm', { n: open }))) && finish()}>{t('exam.submit')}</button>
       </div>
     </section>
   )
 }
 
-function Ergebnis({ r, go }) {
+function Result({ r, go }) {
   const [open, setOpen] = useState(null)
   return (
     <>
       <section className="card">
-        <h1>Ergebnis der Simulation</h1>
+        <h1>{t('res.title')}</h1>
         <p className="eyebrow">{r.name}</p>
-        <p className="big">{r.richtig} von {r.gesamt} richtig ({Math.round((r.richtig / r.gesamt) * 100)} %)</p>
-        <p className="muted">Benötigte Zeit: {mmss(r.sek)} · im Schnitt {Math.round(r.sek / r.gesamt)} s pro Aufgabe (Richtwert {r.soll} s)</p>
-        <div className="faecher">
-          {K.FAECHER.filter((f) => r.per[f][1] > 0).map((f) => (
-            <div key={f} className="fach static" style={css(f)}>
-              <strong>{f}</strong>
-              <span className="bar"><i style={{ width: `${r.per[f][1] ? (r.per[f][0] / r.per[f][1]) * 100 : 0}%` }} /></span>
-              <span className="muted small">{r.per[f][0]} von {r.per[f][1]}</span>
+        <p className="big">{t('res.score', { c: r.correct, n: r.total, p: Math.round((r.correct / r.total) * 100) })}</p>
+        <p className="muted">{t('res.time', { t: mmss(r.secs), s: Math.round(r.secs / r.total), g: r.target })}</p>
+        <div className="subjects">
+          {K.SUBJECTS.filter((s) => r.per[s]?.[1] > 0).map((s) => (
+            <div key={s} className="subject static" style={subjectStyle(s)}>
+              <strong>{s}</strong>
+              <span className="bar"><i style={{ width: `${(r.per[s][0] / r.per[s][1]) * 100}%` }} /></span>
+              <span className="muted small">{r.per[s][0]} / {r.per[s][1]}</span>
             </div>
           ))}
         </div>
-        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
       </section>
       <section className="card">
-        <h2>Aufgaben im Einzelnen</h2>
-        <p className="muted small">Falsche und offene Aufgaben liegen jetzt im Fehlerstapel.</p>
+        <h2>{t('res.items')}</h2>
+        <p className="muted small">{t('res.items.sub')}</p>
         <ul className="review">
           {r.qs.map((q, n) => {
-            const a = r.ans[q.id], ok = a === q.a
+            const given = r.answers[q.id], ok = given === q.a
             return (
               <li key={q.id}>
                 <button className="link" onClick={() => setOpen(open === n ? null : n)}>
-                  <span className={`dot ${ok ? 'ok' : a === undefined ? 'skip' : 'no'}`} />{n + 1}. {q.q}
+                  <span className={`dot ${ok ? 'ok' : given === undefined ? 'skip' : 'no'}`} />{n + 1}. {q.q}
                 </button>
                 {open === n && (
                   <div className="feedback">
-                    <p><b>Deine Antwort:</b> {a === undefined ? 'keine' : `${BUCHSTABEN[a]} ${q.opts[a]}`}<br /><b>Richtig:</b> {BUCHSTABEN[q.a]} {q.opts[q.a]}</p>
+                    {needsMaterial(q) && <QuestionBody q={q} compact />}
+                    <p><b>{t('res.yours')}</b> {given === undefined ? t('res.none') : `${LETTERS[given]} ${q.opts[given]}`}<br /><b>{t('res.correct')}</b> {LETTERS[q.a]} {q.opts[q.a]}</p>
                     <p>{q.sol}</p>
-                    {a !== undefined && !ok && <p className="muted">{q.why[a]}</p>}
+                    {given !== undefined && !ok && q.why[given] && <p className="muted">{q.why[given]}</p>}
                   </div>
                 )}
               </li>
@@ -486,53 +502,50 @@ function Ergebnis({ r, go }) {
   )
 }
 
-function Fortschritt({ state, go }) {
+function Progress({ state, go }) {
   const s = useMemo(() => stats(state), [state])
-  const boxes = [0, 1, 2, 3, 4, 5].map((b) => K.FRAGEN.filter((q) => (state.cards[q.id]?.box || 0) === b).length)
-  const sections = [...new Set(Object.values(K.KAT).map((k) => `${k.fach}|${k.ober}`))]
+  const boxes = [0, 1, 2, 3, 4, 5].map((b) => K.QUESTIONS.filter((q) => (state.cards[q.id]?.box || 0) === b).length)
+  const asked = new Set(K.QUESTIONS.map((q) => q.cat))
+  const sections = [...new Set(K.PATH.filter((k) => asked.has(k)).map((k) => `${K.CAT[k].subject}|${K.CAT[k].section}`))]
   return (
     <>
       <section className="card">
-        <h1>Fortschritt</h1>
+        <h1>{t('prog.title')}</h1>
         <div className="kpis">
-          <div><b>{s.seen}</b><span>von {K.FRAGEN.length} bearbeitet</span></div>
-          <div><b>{s.solid}</b><span>gefestigt (ab Fach 3)</span></div>
-          <div><b>{s.sicherAll ? `${Math.round((s.sicherOk / s.sicherAll) * 100)} %` : '–'}</b><span>richtig, wenn „sicher“</span></div>
-          <div><b>{streak(state)}</b><span>Tage in Folge</span></div>
+          <div><b>{s.seen}</b><span>{t('prog.worked', { n: K.QUESTIONS.length })}</span></div>
+          <div><b>{s.solid}</b><span>{t('prog.solid')}</span></div>
+          <div><b>{s.sureAll ? `${Math.round((s.sureRight / s.sureAll) * 100)} %` : '–'}</b><span>{t('prog.sure')}</span></div>
+          <div><b>{streak(state)}</b><span>{t('prog.days')}</span></div>
         </div>
-        <h3>Lernkartei</h3>
+        <h3>{t('prog.boxes')}</h3>
         <div className="boxes">
           {boxes.map((n, b) => (
-            <div key={b}><i style={{ height: `${6 + (n / K.FRAGEN.length) * 90}px` }} /><b>{n}</b><span>{b === 0 ? 'neu' : `Fach ${b}`}</span><span className="muted small">{b === 0 ? '' : INTERVALS[b - 1] === 0 ? 'sofort' : `${INTERVALS[b - 1]} T.`}</span></div>
+            <div key={b}><i style={{ height: `${6 + (n / K.QUESTIONS.length) * 90}px` }} /><b>{n}</b><span>{b === 0 ? t('prog.new') : t('prog.box', { n: b })}</span>
+              <span className="muted small">{b === 0 ? '' : INTERVALS[b - 1] === 0 ? t('prog.now') : t('prog.d', { n: INTERVALS[b - 1] })}</span></div>
           ))}
         </div>
-        <p className="muted small">Richtige Antworten wandern ein Fach weiter und kommen in größerem Abstand wieder. Fehler fallen zurück in Fach 1.</p>
+        <p className="muted small">{t('prog.boxes.sub')}</p>
       </section>
-      {s.fallen.length > 0 && (
+      {s.traps.length > 0 && (
         <section className="card">
-          <h2>Sicher gewesen, aber falsch</h2>
-          <p className="muted">Bei diesen Aufgaben war die letzte Antwort falsch, obwohl du „sicher“ gewählt hast.</p>
-          <ul>{s.fallen.map((q) => <li key={q.id}>{K.KAT[q.cat].fach} · {K.KAT[q.cat].thema}</li>)}</ul>
-          <button onClick={() => go('session', { qs: shuffle(s.fallen), titel: 'Trugschlüsse' })}>Diese Aufgaben wiederholen</button>
+          <h2>{t('prog.trap')}</h2>
+          <p className="muted">{t('prog.trap.sub')}</p>
+          <ul>{s.traps.map((q) => <li key={q.id}>{subjectOf(q)} · {K.CAT[q.cat].topic}</li>)}</ul>
+          <button onClick={() => go('session', { qs: shuffle(s.traps), title: t('prog.trap.title') })}>{t('prog.trap.repeat')}</button>
         </section>
       )}
       <section className="card">
-        <h2>Themen nach Katalog</h2>
-        {sections.map((sec) => {
-          const [f, o] = sec.split('|')
+        <h2>{t('prog.topics')}</h2>
+        {sections.map((id) => {
+          const [subject, section] = id.split('|')
           return (
-            <div key={sec} className="sec">
-              <h3>{f === o ? f : `${f} · ${o}`}</h3>
-              {Object.entries(K.KAT).filter(([, k]) => k.fach === f && k.ober === o).map(([key, k]) => {
-                const qs = K.FRAGEN.filter((q) => q.cat === key)
-                const best = qs.filter((q) => (state.cards[q.id]?.box || 0) >= 3).length
+            <div key={id} className="sec">
+              <h3>{subject === section ? subject : `${subject} · ${section}`}</h3>
+              {K.PATH.filter((k) => K.CAT[k].subject === subject && K.CAT[k].section === section && asked.has(k)).map((k) => {
+                const qs = K.QUESTIONS.filter((q) => q.cat === k)
+                const solid = qs.filter((q) => (state.cards[q.id]?.box || 0) >= 3).length
                 const seen = qs.filter((q) => state.cards[q.id]).length
-                return (
-                  <div key={key} className="topic">
-                    <span>{k.thema}</span>
-                    <span className={`pill ${best === qs.length ? 'ok' : seen ? 'mid' : ''}`}>{best}/{qs.length}</span>
-                  </div>
-                )
+                return <div key={k} className="topic"><span>{K.CAT[k].topic}</span><span className={`pill ${solid === qs.length ? 'ok' : seen ? 'mid' : ''}`}>{solid}/{qs.length}</span></div>
               })}
             </div>
           )
@@ -542,20 +555,19 @@ function Fortschritt({ state, go }) {
   )
 }
 
-function Quellen() {
-  if (!K.QUELLEN.length) return <section className="card"><h1>Quellen</h1><p className="muted">Für diesen Kurs sind keine Quellen hinterlegt.</p></section>
-  const label = { frei: 'kostenlos', konto: 'kostenlos, Konto nötig', bezahlt: 'kostenpflichtig' }
+function Sources() {
+  if (!K.SOURCES.length) return <section className="card"><h1>{t('src.title')}</h1><p className="muted">{t('src.none')}</p></section>
   return (
     <section className="card">
-      <h1>Quellen und Originalaufgaben</h1>
-      <p className="muted">Die Aufgaben in diesem Trainer sind neu geschrieben. Echte Altfragen und offizielle Beispiele stehen bei den folgenden Anbietern.</p>
-      <ul className="quellen">
-        {K.QUELLEN.map((q) => (
-          <li key={q.url}>
-            <a href={q.url} target="_blank" rel="noreferrer">{q.titel}</a>
-            <span className={`pill ${q.kosten === 'frei' ? 'ok' : 'mid'}`}>{label[q.kosten]}</span>
-            <p>{q.text}</p>
-            <p className="muted small">{q.wer} · passt zu: {q.fuer}</p>
+      <h1>{t('src.title')}</h1>
+      <p className="muted">{t('src.sub')}</p>
+      <ul className="sources">
+        {K.SOURCES.map((source) => (
+          <li key={source.url}>
+            <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a>
+            <span className={`pill ${source.cost === 'free' ? 'ok' : 'mid'}`}>{t(`src.${source.cost}`)}</span>
+            <p>{source.text}</p>
+            <p className="muted small">{source.by} · {t('src.for', { f: source.for })}</p>
           </li>
         ))}
       </ul>
@@ -563,144 +575,208 @@ function Quellen() {
   )
 }
 
-function Einstellungen({ state, setState }) {
+function Settings({ state, setState }) {
   const [msg, setMsg] = useState('')
   const file = useRef(null)
-  const exportieren = () => {
+  const exportBackup = () => {
     const a = document.createElement('a')
     a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }))
-    a.download = `${K.kurs.id}-fortschritt.json`
+    a.download = `${K.course.id}-progress.json`
     a.click()
     URL.revokeObjectURL(a.href)
   }
-  const importieren = async (e) => {
+  const importBackup = async (e) => {
     try {
-      const s = JSON.parse(await e.target.files[0].text())
-      if (s.v !== 1 || typeof s.cards !== 'object') throw new Error()
-      setState({ ...empty(), ...s }); setMsg('Fortschritt wurde geladen.')
-    } catch { setMsg('Die Datei ist keine gültige Sicherung.') }
+      const loaded = migrate(JSON.parse(await e.target.files[0].text()))
+      if (!loaded) throw new Error('unknown format')
+      setState(loaded); setMsg(t('set.loaded'))
+    } catch { setMsg(t('set.invalid')) }
     e.target.value = ''
   }
   return (
     <section className="card">
-      <h1>Einstellungen</h1>
-      <h3>Tagesziel</h3>
+      <h1>{t('set.title')}</h1>
+      <h3>{t('set.lang')}</h3>
       <div className="row">
-        {[10, 20, 30, 40].map((n) => <button key={n} className={state.goal === n ? 'on' : ''} onClick={() => setState({ ...state, goal: n })}>{n} Aufgaben</button>)}
+        {LANGUAGES.map((l) => <button key={l} className={getLang() === l ? 'on' : ''} onClick={() => setLang(l)}>{{ en: 'English', de: 'Deutsch' }[l] || l}</button>)}
       </div>
-      <h3>Maskottchen</h3>
+      <h3>{t('set.goal')}</h3>
       <div className="row">
-        <button className={state.mito ? 'on' : ''} onClick={() => setState({ ...state, mito: true })}>Mito zeigen</button>
-        <button className={!state.mito ? 'on' : ''} onClick={() => setState({ ...state, mito: false })}>Mito ausblenden</button>
+        {[10, 20, 30, 40].map((n) => <button key={n} className={state.goal === n ? 'on' : ''} onClick={() => setState({ ...state, goal: n })}>{t('set.goal.n', { n })}</button>)}
       </div>
-      <h3>Fortschritt sichern</h3>
-      <p className="muted">Der Fortschritt wird in diesem Browser gespeichert, getrennt nach Profil und Kurs. Mit einer Sicherungsdatei lässt er sich auf ein anderes Gerät übertragen.</p>
+      <h3>{t('set.mascot')}</h3>
       <div className="row">
-        <button onClick={exportieren}>Sicherung herunterladen</button>
-        <button onClick={() => file.current.click()}>Sicherung laden</button>
-        <input ref={file} type="file" accept="application/json" hidden onChange={importieren} />
+        <button className={state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: true })}>{t('set.mascot.on')}</button>
+        <button className={!state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: false })}>{t('set.mascot.off')}</button>
+      </div>
+      <h3>{t('set.backup')}</h3>
+      <p className="muted">{t('set.backup.sub')}</p>
+      <div className="row">
+        <button onClick={exportBackup}>{t('set.export')}</button>
+        <button onClick={() => file.current.click()}>{t('set.import')}</button>
+        <input ref={file} type="file" accept="application/json" hidden onChange={importBackup} />
       </div>
       {msg && <p className="note">{msg}</p>}
-      <h3>Zurücksetzen</h3>
-      <button className="danger" onClick={() => window.confirm('Den gesamten Fortschritt löschen? Das lässt sich nicht rückgängig machen.') && setState(empty())}>Fortschritt löschen</button>
+      <h3>{t('set.reset')}</h3>
+      <button className="danger" onClick={() => window.confirm(t('set.reset.confirm')) && setState(empty())}>{t('set.reset.btn')}</button>
     </section>
   )
 }
 
-/** Testtag: alle Aufgabengruppen in der Reihenfolge und mit den Zeiten des Tests, ohne Rückmeldung, Auswertung am Ende. */
-function Testtag({ setState, go }) {
-  const schritte = K.TESTTAG.map((s) => {
-    const ex = s.gruppe && K.EXAMS.find((e) => e.name === s.gruppe)
-    return ex ? { art: 'gruppe', name: ex.name, ex } : s.pause ? { art: 'pause', name: 'Pause', minuten: s.pause } : { art: 'fehlt', name: s.fehlt, anzahl: s.anzahl, minuten: s.minuten }
-  })
-  const [i, setI] = useState(-1)                 // -1 Vorbereitung, schritte.length = Auswertung
-  const [pause, setPause] = useState('test')     // test | kurz | keine
-  const [res, setRes] = useState([])
-  const [rest, setRest] = useState(0)
-  const ende = useRef(0)
-  const aktiv = schritte.map((s) => s.art === 'gruppe' || (s.art === 'pause' && pause !== 'keine'))
-  const weiter = (von) => { let n = von + 1; while (n < schritte.length && !aktiv[n]) n++; setI(n); window.scrollTo(0, 0) }
-  const s = schritte[i]
-  const qs = useMemo(() => (s?.art === 'gruppe' ? buildExam(s.ex) : null), [i])
+/** Memorising phase of fact learning: the patient list with a countdown. onDone fires when the time is up (or on the optional button). */
+function Memorize({ patients, minutes, onDone, allowSkip }) {
+  const [left, setLeft] = useState(minutes * 60)
+  const endsAt = useRef(Date.now() + minutes * 60000)
   useEffect(() => {
-    if (s?.art !== 'pause') return
-    const sek = (pause === 'kurz' ? 10 : s.minuten) * 60
-    ende.current = Date.now() + sek * 1000; setRest(sek)
-    const id = setInterval(() => { const r = Math.round((ende.current - Date.now()) / 1000); setRest(r); if (r <= 0) { clearInterval(id); weiter(i) } }, 500)
+    const id = setInterval(() => {
+      const remaining = Math.round((endsAt.current - Date.now()) / 1000)
+      setLeft(remaining)
+      if (remaining <= 0) { clearInterval(id); onDone() }
+    }, 500)
+    return () => clearInterval(id)
+  }, [])
+  return (
+    <section className="card run">
+      <div className="run-head"><span className="chip dark">{t('facts.title')}</span><span className="spacer" /><span className={`clock ${left < 60 ? 'late' : ''}`}>{mmss(Math.max(0, left))}</span></div>
+      <h2>{t('facts.memorize', { t: mmss(Math.max(0, left)) })}</h2>
+      <p className="muted small">{t('facts.memorize.sub')}</p>
+      <table className="facts-table">
+        <tbody>
+          {patients.map((p, n) => (
+            <React.Fragment key={p.name}>
+              {n > 0 && n % 3 === 0 && <tr className="gap"><td colSpan="5" /></tr>}
+              <tr><td>{p.name}</td><td>{p.age}</td><td>{p.job}</td><td>{p.trait}</td><td>{p.diagnosis}</td></tr>
+            </React.Fragment>
+          ))}
+        </tbody>
+      </table>
+      {allowSkip && <div className="row"><button onClick={onDone}>{t('facts.early')}</button></div>}
+    </section>
+  )
+}
+
+/** Stand-alone fact-learning drill: memorise, then answer the recall questions straight away. */
+function FactsDrill({ setState, go }) {
+  const exam = K.EXAMS.find((e) => e.kind === 'facts')
+  const [phase, setPhase] = useState('intro')             // intro | memorize | recall
+  const patients = useMemo(() => generatePatients(K.FACTS), [])
+  const qs = useMemo(() => factQuestions(K.FACTS, patients, exam.count), [patients])
+  if (phase === 'memorize') return <Memorize patients={patients} minutes={K.FACTS.minutes} allowSkip onDone={() => { setPhase('recall'); window.scrollTo(0, 0) }} />
+  if (phase === 'recall') return <><p className="muted small">{t('facts.gap')}</p><Exam setState={setState} qs={qs} exam={exam} go={go} /></>
+  return (
+    <section className="card">
+      <div className="row tight"><button className="link" onClick={() => go('start')}>{t('back')}</button></div>
+      <h1>{t('facts.title')}</h1>
+      <p>{t('facts.intro', { n: patients.length, m: K.FACTS.minutes, q: exam.count, r: exam.minutes })}</p>
+      <div className="row"><button className="primary" onClick={() => setPhase('memorize')}>{t('facts.start')}</button></div>
+    </section>
+  )
+}
+
+/** Test day: all task groups in the order and with the times of the test, no feedback, evaluation at the end. */
+function TestDay({ setState, go }) {
+  const steps = K.TESTDAY.map((step) => {
+    if (step.break) return { type: 'break', name: t('td.break'), minutes: step.break }
+    if (step.memorize) return { type: 'memorize', name: t('td.memorize', { name: step.memorize }), minutes: K.FACTS.minutes }
+    const exam = K.EXAMS.find((e) => e.name === step.exam)
+    return { type: 'exam', name: exam.kind === 'facts' ? t('td.recall', { name: exam.name }) : exam.name, exam, minutes: exam.minutes }
+  })
+  const [i, setI] = useState(-1)                 // -1 preparation, steps.length = evaluation
+  const [breakMode, setBreakMode] = useState('test')   // test | short | none
+  const [results, setResults] = useState([])
+  const [left, setLeft] = useState(0)
+  const endsAt = useRef(0), patients = useRef(null)
+  const breakMinutes = (step) => (breakMode === 'short' ? 10 : step.minutes)
+  const active = steps.map((step) => step.type !== 'break' || breakMode !== 'none')
+  const advance = (from) => { let n = from + 1; while (n < steps.length && !active[n]) n++; setI(n); window.scrollTo(0, 0) }
+  const step = steps[i]
+  if (step?.type === 'memorize' && !patients.current) patients.current = generatePatients(K.FACTS)
+  const qs = useMemo(() => {
+    if (step?.type !== 'exam') return null
+    if (step.exam.kind !== 'facts') return buildExam(step.exam)
+    patients.current ||= generatePatients(K.FACTS)
+    return factQuestions(K.FACTS, patients.current, step.exam.count)
+  }, [i])
+  useEffect(() => {
+    if (step?.type !== 'break') return
+    const total = breakMinutes(step) * 60
+    endsAt.current = Date.now() + total * 1000; setLeft(total)
+    const id = setInterval(() => { const remaining = Math.round((endsAt.current - Date.now()) / 1000); setLeft(remaining); if (remaining <= 0) { clearInterval(id); advance(i) } }, 500)
     return () => clearInterval(id)
   }, [i])
   useEffect(() => {
-    if (i < 0 || i >= schritte.length) return
+    if (i < 0 || i >= steps.length) return
     const warn = (e) => { e.preventDefault(); e.returnValue = '' }
     window.addEventListener('beforeunload', warn)
     return () => window.removeEventListener('beforeunload', warn)
   }, [i])
-  const Ablauf = () => (
-    <ol className="ablauf">
-      {schritte.map((x, n) => (
-        <li key={n} className={`${!aktiv[n] ? 'aus' : ''} ${n === i ? 'jetzt' : ''} ${n < i && aktiv[n] ? 'fertig' : ''}`}>
-          <span>{x.art === 'pause' ? '☕' : x.art === 'fehlt' ? '🚧' : '📝'}</span>
-          <span>{x.name}{x.art === 'fehlt' && ' (folgt mit einem späteren Modul)'}</span>
+  const Schedule = () => (
+    <ol className="schedule">
+      {steps.map((x, n) => (
+        <li key={n} className={`${!active[n] ? 'off' : ''} ${n === i ? 'now' : ''} ${n < i && active[n] ? 'finished' : ''}`}>
+          <span>{x.type === 'break' ? '☕' : x.type === 'memorize' ? '👀' : '📝'}</span>
+          <span>{x.name}</span>
           <span className="spacer" />
-          <span className="zeit">{x.art === 'gruppe' ? `${x.ex.anzahl} Aufgaben · ${x.ex.minuten} min` : x.art === 'pause' ? (pause === 'keine' ? 'entfällt' : `${pause === 'kurz' ? 10 : x.minuten} min`) : `${x.anzahl ? `${x.anzahl} Aufgaben · ` : ''}${x.minuten} min`}</span>
+          <span className="time">{x.type === 'exam' ? `${x.exam.count} ${unit('question', x.exam.count)} · ${x.minutes} min` : x.type === 'break' ? (breakMode === 'none' ? t('td.break.skipped') : `${breakMinutes(x)} min`) : `${x.minutes} min`}</span>
         </li>
       ))}
     </ol>
   )
   if (i < 0) {
-    const gesamt = schritte.reduce((m, x, n) => m + (!aktiv[n] ? 0 : x.art === 'gruppe' ? x.ex.minuten : pause === 'kurz' ? 10 : x.minuten), 0)
+    const total = steps.reduce((sum, x, n) => sum + (!active[n] ? 0 : x.type === 'break' ? breakMinutes(x) : x.minutes), 0)
+    const testBreak = steps.find((x) => x.type === 'break')
     return (
       <section className="card">
-        <div className="row tight"><button className="link" onClick={() => go('start')}>← Zurück</button></div>
-        <h1>Testtag unter Prüfungsbedingungen</h1>
-        <p className="muted">Die Aufgabengruppen laufen in der Reihenfolge und mit den Zeiten des Tests. Die Aufgaben stammen aus dem eigenen Aufgabenbestand dieses Kurses.</p>
-        <ul className="punkte">
-          <li>Jede Gruppe hat ihre eigene Uhr. Läuft sie ab, wird automatisch abgegeben.</li>
-          <li>Innerhalb einer Gruppe kannst du springen und markieren, zu einer abgegebenen Gruppe kommst du nicht zurück.</li>
-          <li>Keine Rückmeldung, keine Lösungen und kein Maskottchen bis zur Auswertung am Ende.</li>
-          <li>Ohne Taschenrechner und Formelsammlung. Lege Papier und Stift bereit und schalte das Handy stumm.</li>
-        </ul>
-        <h3>Ablauf</h3>
-        <Ablauf />
-        <h3>Pause</h3>
-        <div className="row">
-          {[['test', 'Wie im Test (60 min)'], ['kurz', '10 Minuten'], ['keine', 'Ohne Pause']].map(([p, l]) => <button key={p} className={pause === p ? 'on' : ''} onClick={() => setPause(p)}>{l}</button>)}
-        </div>
-        <div className="row"><button className="primary" onClick={() => weiter(-1)}>Testtag starten ({Math.floor(gesamt / 60)} h {gesamt % 60} min)</button></div>
+        <div className="row tight"><button className="link" onClick={() => go('start')}>{t('back')}</button></div>
+        <h1>{t('td.title')}</h1>
+        <p className="muted">{t('td.sub')}</p>
+        <ul className="points">{[1, 2, 3, 4].map((n) => <li key={n}>{t(`td.rule${n}`)}</li>)}</ul>
+        <h3>{t('td.schedule')}</h3>
+        <Schedule />
+        {testBreak && (<>
+          <h3>{t('td.break')}</h3>
+          <div className="row">
+            {[['test', t('td.break.test', { n: testBreak.minutes })], ['short', t('td.break.short')], ['none', t('td.break.none')]].map(([mode, label]) => <button key={mode} className={breakMode === mode ? 'on' : ''} onClick={() => setBreakMode(mode)}>{label}</button>)}
+          </div>
+        </>)}
+        <div className="row"><button className="primary" onClick={() => advance(-1)}>{t('td.start', { h: Math.floor(total / 60), m: total % 60 })}</button></div>
       </section>
     )
   }
-  if (i >= schritte.length) {
-    const richtig = res.reduce((m, r) => m + r.richtig, 0), gesamt = res.reduce((m, r) => m + r.gesamt, 0)
+  if (i >= steps.length) {
+    const correct = results.reduce((sum, r) => sum + r.correct, 0), total = results.reduce((sum, r) => sum + r.total, 0)
     return (
       <section className="card">
-        <h1>Auswertung des Testtags</h1>
-        <p className="big">{richtig} von {gesamt} richtig ({gesamt ? Math.round((richtig / gesamt) * 100) : 0} %)</p>
-        <table className="tt">
-          <thead><tr><th>Aufgabengruppe</th><th>Richtig</th><th>Zeit</th><th>pro Aufgabe</th></tr></thead>
-          <tbody>{res.map((r) => <tr key={r.name}><td>{r.name}</td><td>{r.richtig} / {r.gesamt}</td><td>{mmss(r.sek)}</td><td>{Math.round(r.sek / r.gesamt)} s (Richtwert {r.soll} s)</td></tr>)}</tbody>
+        <h1>{t('td.eval')}</h1>
+        <p className="big">{t('res.score', { c: correct, n: total, p: total ? Math.round((correct / total) * 100) : 0 })}</p>
+        <table className="testday-table">
+          <thead><tr><th>{t('td.group')}</th><th>{t('td.correct')}</th><th>{t('td.time')}</th><th>{t('td.per')}</th></tr></thead>
+          <tbody>{results.map((r) => <tr key={r.name}><td>{r.name}</td><td>{r.correct} / {r.total}</td><td>{mmss(r.secs)}</td><td>{t('td.per.v', { s: Math.round(r.secs / r.total), g: r.target })}</td></tr>)}</tbody>
         </table>
-        <p className="muted small">Für den TMSnat gibt es noch keine Normwerte; ein Testwert lässt sich aus den Rohpunkten deshalb nicht ableiten. Falsche und offene Aufgaben liegen jetzt im Fehlerstapel.</p>
-        <h3>Aufgaben ansehen</h3>
-        <div className="row">{res.map((r) => <button key={r.name} onClick={() => go('ergebnis', { r })}>{r.name}</button>)}</div>
-        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+        <p className="muted small">{t('td.norm')}</p>
+        <h3>{t('td.view')}</h3>
+        <div className="row">{results.map((r) => <button key={r.name} onClick={() => go('result', { r })}>{r.name}</button>)}</div>
+        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
       </section>
     )
   }
-  if (s.art === 'pause') return (
+  if (step.type === 'break') return (
     <section className="card">
-      <h1>Pause</h1>
-      <p className="muted">Steh auf, iss und trink etwas. Danach geht es mit der nächsten Aufgabengruppe weiter.</p>
-      <div className="pausenuhr">{mmss(Math.max(0, rest))}</div>
-      <Ablauf />
-      <div className="row"><button onClick={() => weiter(i)}>Pause beenden</button></div>
+      <h1>{t('td.break')}</h1>
+      <p className="muted">{t('td.break.sub')}</p>
+      <div className="break-clock">{mmss(Math.max(0, left))}</div>
+      <Schedule />
+      <div className="row"><button onClick={() => advance(i)}>{t('td.break.end')}</button></div>
     </section>
   )
+  const part = <p className="muted small">{t('td.part', { i: active.slice(0, i + 1).filter(Boolean).length, n: active.filter(Boolean).length })}</p>
+  const abort = <div className="row"><button className="link" onClick={() => window.confirm(t('td.abort.confirm')) && go('start')}>{t('td.abort')}</button></div>
+  if (step.type === 'memorize') return <>{part}<Memorize key={i} patients={patients.current} minutes={step.minutes} onDone={() => advance(i)} />{abort}</>
   return (
     <>
-      <p className="muted small">Testtag · Abschnitt {aktiv.slice(0, i + 1).filter(Boolean).length} von {aktiv.filter(Boolean).length}</p>
-      <Exam key={i} setState={setState} qs={qs} ex={s.ex} go={go} onFinish={(r) => { setRes((x) => [...x, r]); weiter(i) }} />
-      <div className="row"><button className="link" onClick={() => window.confirm('Testtag abbrechen? Die bisherigen Abschnitte bleiben gewertet.') && go('start')}>Testtag abbrechen</button></div>
+      {part}
+      <Exam key={i} setState={setState} qs={qs} exam={step.exam} go={go} onFinish={(r) => { setResults((old) => [...old, r]); advance(i) }} />
+      {abort}
     </>
   )
 }

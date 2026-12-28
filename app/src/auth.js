@@ -1,7 +1,8 @@
+import { t } from './i18n.js'
 import { UserManager, WebStorageStateStore } from 'oidc-client-ts'
 
-// Anmeldung über OpenID Connect (Authorization Code mit PKCE, öffentlicher Client).
-// Konfiguration zur Laufzeit aus config.json neben der index.html; ohne Datei läuft die App im Gastmodus.
+// Sign-in via OpenID Connect (authorization code with PKCE, public client).
+// Configured at runtime from config.json next to index.html; without that file the app runs in guest mode.
 let mgr = null
 let cfg = {}
 
@@ -9,7 +10,7 @@ export async function initAuth() {
   try {
     const r = await fetch('./config.json', { cache: 'no-store' })
     if (r.ok) cfg = await r.json()
-  } catch { /* file:// oder keine Datei: Gastmodus */ }
+  } catch { /* file:// or no file: guest mode */ }
   if (!cfg.oidc?.authority || !cfg.oidc?.clientId) return { enabled: false, user: null, cfg }
   const here = window.location.origin + window.location.pathname
   mgr = new UserManager({
@@ -33,13 +34,13 @@ export async function initAuth() {
       if (user?.expired) user = await mgr.signinSilent().catch(() => null)
     }
   } catch (e) {
-    console.warn('OIDC-Anmeldung fehlgeschlagen:', e)
+    console.warn('OIDC sign-in failed:', e)
     window.history.replaceState({}, '', here)
   }
   return { enabled: true, user, cfg }
 }
 
-export const login = () => mgr.signinRedirect().catch((e) => window.alert(`Anmeldung nicht möglich: ${e.message}`))
+export const login = () => mgr.signinRedirect().catch((e) => window.alert(t('auth.failed', { msg: e.message })))
 export const logout = () => mgr.signoutRedirect().catch(() => mgr.removeUser().then(() => window.location.reload()))
 export const accessToken = async () => (await mgr?.getUser())?.access_token
 export const syncUrl = () => (cfg.syncUrl || '').replace(/\/$/, '')

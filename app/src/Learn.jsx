@@ -1,0 +1,141 @@
+import React, { useEffect, useState } from 'react'
+import { say } from './Mascot.jsx'
+import { K, subjectStyle } from './course.js'
+import { t, unit } from './i18n.js'
+
+/** YouTube embed that is only loaded after a click; from file:// YouTube refuses playback, so a new tab opens instead. */
+function Video({ video, topic }) {
+  const [playing, setPlaying] = useState(false)
+  const local = window.location.protocol === 'file:'
+  const search = `https://www.youtube.com/results?search_query=${encodeURIComponent(t('video.query', { t: topic }))}`
+  if (!video) return <p className="muted small">{t('video.none')} <a href={search} target="_blank" rel="noreferrer">{t('video.search')}</a></p>
+  const url = `https://www.youtube.com/watch?v=${video.id}`
+  return (
+    <div className="video">
+      {playing && !local
+        ? <iframe src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`} title={video.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
+        : <button className="video-play" onClick={() => { say('video'); local ? window.open(url, '_blank', 'noopener') : setPlaying(true) }}><span>▶</span>{video.title}</button>}
+      <p className="muted small">
+        {t(local ? 'video.local' : 'video.click')}
+        <a href={url} target="_blank" rel="noreferrer">{t('video.open')}</a> · <a href={search} target="_blank" rel="noreferrer">{t('video.more')}</a>
+      </p>
+    </div>
+  )
+}
+
+/** Path of the PDF version (study sheet) of a lesson or a collection of lessons. */
+const pdf = (id) => `./sheets/${K.course.id}/${id}.pdf`
+
+function Quiz({ items }) {
+  const [open, setOpen] = useState({})
+  return (
+    <ol className="quiz">
+      {items.map(([question, answer], n) => (
+        <li key={n}>
+          <span>{question}</span>
+          {open[n] ? <p className="answer">{answer}</p> : <button className="mini noprint" onClick={() => setOpen({ ...open, [n]: true })}>{t('lesson.reveal')}</button>}
+          <p className="answer printonly">{answer}</p>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+/** One lesson: goals, introduction, sections with figures, terms, key point, self-test, video, mini check. */
+export function Lesson({ k, state, setState, go }) {
+  const { CAT, LESSONS, QUESTIONS, ICON } = K
+  const entry = CAT[k], lesson = LESSONS[k], i = K.PATH.indexOf(k)
+  const inSubject = K.PATH.filter((x) => CAT[x].subject === entry.subject)
+  const qs = QUESTIONS.filter((q) => q.cat === k)
+  const isFacts = K.FACTS && K.FACTS.subject === entry.subject
+  const minutes = Math.max(2, Math.round((JSON.stringify(lesson).replace(/<svg.*?<\/svg>/g, '').split(' ').length) / 130))
+  useEffect(() => { say('learn', 'think') }, [k])
+  const markRead = () => setState((s) => ({ ...s, read: { ...s.read, [k]: true } }))
+  return (
+    <section className="card lesson" style={subjectStyle(entry.subject)}>
+      <div className="row tight noprint">
+        <button className="link" onClick={() => go('learn', { subject: entry.subject })}>← {entry.subject}</button>
+        <span className="spacer" />
+        {state.read[k] && <span className="pill ok">{t('lesson.read')}</span>}
+        <a className="btn" href={pdf(k)} download={`Lernzettel ${entry.topic}.pdf`}>{t('learn.sheet')}</a>
+      </div>
+      <p className="eyebrow">{ICON[entry.subject]} {entry.section} · {t('lesson.eyebrow', { i: inSubject.indexOf(k) + 1, n: inSubject.length, m: minutes })}</p>
+      <h1>{entry.topic}</h1>
+      {lesson.goals.length > 0 && <div className="box goals"><b>{t('lesson.goals')}</b><ul>{lesson.goals.map((g, n) => <li key={n}>{g}</li>)}</ul></div>}
+      {lesson.intro && <p className="intro">{lesson.intro}</p>}
+      {lesson.sections.map((section, n) => (
+        <React.Fragment key={n}>
+          <h2 className="section-title"><i>{n + 1}</i>{section.title}</h2>
+          <ul className="points">{section.points.map((p, m) => <li key={m}>{p}</li>)}</ul>
+          {lesson.figures.filter((f) => f.after === n).map((f, m) => (
+            <figure key={m}>
+              {f.src ? <div><img src={f.src} alt={f.caption} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
+              <figcaption>{f.caption} <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}</span></figcaption>
+            </figure>
+          ))}
+        </React.Fragment>
+      ))}
+      {lesson.terms.length > 0 && (<><h3>{t('lesson.terms')}</h3><dl className="terms">{lesson.terms.map(([term, text]) => <div key={term}><dt>{term}</dt><dd>{text}</dd></div>)}</dl></>)}
+      {lesson.example && <div className="box example"><b>{t('lesson.example')}</b>{lesson.example}</div>}
+      <div className="box remember"><b>{t('lesson.remember')}</b>{lesson.remember}</div>
+      <div className="box pitfall"><b>{t('lesson.pitfall')}</b>{lesson.pitfall}</div>
+      {lesson.quiz.length > 0 && (<><h3>{t('lesson.quiz')}</h3><p className="muted small noprint">{t('lesson.quiz.sub')}</p><Quiz items={lesson.quiz} /></>)}
+      <div className="noprint">
+        <h3>{t('lesson.video')}</h3>
+        <Video video={lesson.video} topic={entry.topic} />
+        <div className="row">
+          {qs.length > 0 && <button className="primary" onClick={() => { markRead(); go('session', { qs, title: t('minicheck', { t: entry.topic }) }) }}>{t('lesson.check', { n: qs.length, unit: unit('question', qs.length) })}</button>}
+          {qs.length === 0 && isFacts && <button className="primary" onClick={() => { markRead(); go('facts') }}>{t('modes.facts')}</button>}
+          {K.PATH[i + 1] && <button onClick={() => { markRead(); go('lesson', { k: K.PATH[i + 1] }) }}>{t('lesson.next')}</button>}
+          <button onClick={() => window.print()}>{t('lesson.print')}</button>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** Lesson list of one subject, grouped by catalog section, with links to the printable collections. */
+export function Learn({ subject, state, go }) {
+  const { CAT, QUESTIONS, ICON } = K
+  const subjects = K.SUBJECTS.filter((s) => K.PATH.some((k) => CAT[k].subject === s))
+  const [current, setCurrent] = useState(subject || subjects[0])
+  const keys = K.PATH.filter((k) => CAT[k].subject === current)
+  const sections = [...new Set(keys.map((k) => CAT[k].section))]
+  const read = keys.filter((k) => state.read[k]).length
+  const sheet = (title, prefix) => K.SHEETS.find((s) => s.subject === current && s.title === title && s.id.startsWith(prefix))
+  return (
+    <>
+      <section className="card" style={subjectStyle(current)}>
+        <h1>{t('learn.title')}</h1>
+        <p className="muted">{t('learn.sub')}</p>
+        <div className="tabs">
+          {subjects.map((s) => <button key={s} style={subjectStyle(s)} className={s === current ? 'on' : ''} onClick={() => setCurrent(s)}>{ICON[s]} {s}</button>)}
+        </div>
+        <div className="track big"><i style={{ width: `${(read / keys.length) * 100}%` }} /></div>
+        <div className="row">
+          <span className="muted small">{t('learn.read', { n: read, total: keys.length })}</span><span className="spacer" />
+          <a className="btn" href={pdf(sheet(current, 'f').id)} download={`Lernzettel ${current}.pdf`}>{t('learn.all', { s: current })}</a>
+        </div>
+      </section>
+      {sections.map((section) => (
+        <section key={section} className="card" style={subjectStyle(current)}>
+          <div className="row tight"><h2>{section}</h2><span className="spacer" />
+            {sheet(section, 's') && <a className="btn mini" href={pdf(sheet(section, 's').id)} download={`Lernzettel ${section.replace('/', '-')}.pdf`}>{t('learn.sheet')}</a>}
+          </div>
+          <div className="lesson-list">
+            {keys.filter((k) => CAT[k].section === section).map((k) => {
+              const qs = QUESTIONS.filter((q) => q.cat === k), solid = qs.filter((q) => (state.cards[q.id]?.box || 0) >= 3).length
+              return (
+                <button key={k} className={`lesson-link ${state.read[k] ? 'read' : ''}`} onClick={() => go('lesson', { k })}>
+                  <span className="check">{state.read[k] ? '✓' : ''}</span>
+                  <span className="name">{CAT[k].topic}</span>
+                  {qs.length > 0 && <span className="pill">{solid}/{qs.length}</span>}
+                </button>
+              )
+            })}
+          </div>
+        </section>
+      ))}
+    </>
+  )
+}
