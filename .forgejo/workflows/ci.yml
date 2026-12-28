@@ -1,6 +1,7 @@
 ---
 # Content validation, the app's and the sync server's dependencies (lock files in sync with
-# package.json, a clean install, the audit of what ships), the app build, and the Markdown's lint.
+# package.json, a clean install, the audit of what ships), the app build, and the Markdown's lint
+# and spelling.
 name: CI
 # A failed job mails whoever started the run. Renovate's bot has no mailbox: when its
 # branch fails, Renovate opens a pull request, which mails the repository's watchers.
@@ -74,3 +75,7 @@ jobs:
 
       - name: markdownlint
         run: npx --yes markdownlint-cli2@0.25.0
+
+      # The Markdown's English (cspell.json: British spelling, the German course words).
+      - name: cspell
+        run: npx --yes cspell@10.7.0 --no-progress
