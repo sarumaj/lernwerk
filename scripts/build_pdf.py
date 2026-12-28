@@ -62,7 +62,7 @@ def print_pdf(parts, pdf, extra_css=''):
 def figure_markup(figure):
     """The course's own SVG drawing inline, an external file as an embedded image."""
     if 'svg' in figure: return figure['svg']
-    f = pathlib.Path(figure['file'])
+    f = ROOT/figure['file']
     mime = 'svg+xml' if f.suffix == '.svg' else f.suffix[1:].replace('jpg', 'jpeg')
     return f'<img alt="" src="data:image/{mime};base64,{base64.b64encode(f.read_bytes()).decode()}">'
 

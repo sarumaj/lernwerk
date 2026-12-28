@@ -208,7 +208,7 @@ def read_lessons(course_dir, course_id, catalog, errors):
                         target = ROOT/'app/public/figures'/course_id
                         target.mkdir(parents=True, exist_ok=True)
                         shutil.copy(external, target/external.name)
-                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{external.name}', file=str(external), caption=caption,
+                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{external.name}', file=external.relative_to(ROOT).as_posix(), caption=caption,
                                                       credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
                     elif own.exists() and own.suffix == '.svg':
                         lesson['figures'].append(dict(svg=own.read_text(encoding='utf8'), caption=caption, credit='Eigene Darstellung', after=after))
