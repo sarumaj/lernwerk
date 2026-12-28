@@ -60,13 +60,21 @@ async function handle(req, send) {
   if (!safe(sub)) return send(403, { error: 'no usable profile' })
   const file = path.join(DATA_DIR, sub.replace(/[^\w.-]/g, '_'), `${m[1]}.json`)
   if (req.method === 'GET') {
-    try { return send(200, JSON.parse(await readFile(file, 'utf8'))) } catch { return send(404, { error: 'no progress stored' }) }
+    let stored
+    try { stored = await readFile(file, 'utf8') } catch (err) {
+      if (err.code === 'ENOENT') return send(404, { error: 'no progress stored' })
+      throw err
+    }
+    // A damaged file is an error, not "nothing stored": the client would replace it with its own copy.
+    return send(200, JSON.parse(stored))
   }
   if (req.method === 'PUT') {
-    let raw = ''
-    for await (const chunk of req) { raw += chunk; if (raw.length > MAX_BYTES) return send(413, { error: 'too large' }) }
+    // Bytes are collected and decoded once: a character split across two chunks stays intact.
+    const chunks = []
+    let size = 0
+    for await (const chunk of req) { size += chunk.length; if (size > MAX_BYTES) return send(413, { error: 'too large' }); chunks.push(chunk) }
     let data
-    try { data = JSON.parse(raw) } catch { return send(400, { error: 'not JSON' }) }
+    try { data = JSON.parse(Buffer.concat(chunks).toString('utf8')) } catch { return send(400, { error: 'not JSON' }) }
     if (![1, 2].includes(data?.v) || typeof data.cards !== 'object') return send(400, { error: 'unknown format' })
     await mkdir(path.dirname(file), { recursive: true })
     // Write beside the file and rename: a crash mid-write never leaves a truncated progress file.
