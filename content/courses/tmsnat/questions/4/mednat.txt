@@ -71,7 +71,7 @@ L Das Zurückpumpen des Calciums in den Speicher verbraucht ATP; ohne diesen Sch
 b Calcium bindet an Troponin.
 c Die Fäden werden von den Myosinköpfen verschoben; Tropomyosin gibt nur die Bindungsstellen frei.
 d Calcium strömt erst nach dem Nervenimpuls ins Zellinnere und wird zum Erschlaffen zurückgepumpt.
-e Der Impuls löst die Freisetzung von Calcium aus; ATP spalten die Myosinköpfe erst nach der Bindung an Aktin.
+e Laut Text löst der Impuls nur die Freisetzung von Calcium aus; ATP verbrauchen die Myosinköpfe.
 
 #MN2
 I MN2-3
@@ -204,7 +204,7 @@ D* Unter einem Hemmstoff der Acetylcholinesterase bleibt Acetylcholin länger an
 E Acetylcholinesterase ist für das Auslösen der Erregung notwendig.
 L Wird das abbauende Enzym gehemmt, bleibt Acetylcholin im Spalt und erregt die Faser weiter.
 a Curare besetzt die Rezeptoren der Muskelfaser; die Freisetzung betrifft es nicht.
-b Bleibt Acetylcholin wirksam, hält die Erregung an; schlaff wird der Muskel unter Curare.
+b Laut Text bleibt Acetylcholin wirksam, die Erregung hält also an; eine schlaffe Lähmung lässt sich aus dem Text nur für Curare ableiten.
 c Curare löst keine Erregung aus und versperrt dem Acetylcholin die Rezeptoren.
 e Das Enzym beendet die Erregung; ausgelöst wird sie durch Acetylcholin am Rezeptor.
 

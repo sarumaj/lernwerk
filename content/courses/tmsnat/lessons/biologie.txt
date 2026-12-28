@@ -69,7 +69,7 @@ E Jede Zelle ist von einer Membran umgeben, die bestimmt, was hinein- und hinaus
 - Doppelschicht aus Phospholipiden: hydrophile Köpfe außen, hydrophobe Schwänze innen
 - Eingelagerte Proteine als Kanäle, Carrier, Pumpen und Rezeptoren
 - Die Bausteine sind seitlich beweglich (Flüssig-Mosaik-Modell); Cholesterin stabilisiert
-B membran.svg | Transportwege durch die Membran. Nur die Pumpe arbeitet gegen das Konzentrationsgefälle und verbraucht ATP.
+B membran.svg | Transportwege durch die Membran. Nur primär aktiver Transport wie die Pumpe verbraucht direkt ATP.
 = Passiver Transport (ohne Energie, mit dem Gefälle)
 - Einfache Diffusion: kleine unpolare Teilchen wie O₂ und CO₂ gehen direkt durch die Lipidschicht
 - Erleichterte Diffusion: Ionen und polare Moleküle nutzen Kanäle oder Carrier (z. B. Glucose)
@@ -77,6 +77,7 @@ B membran.svg | Transportwege durch die Membran. Nur die Pumpe arbeitet gegen da
 = Aktiver Transport (mit Energie, gegen das Gefälle)
 - Na⁺/K⁺-ATPase: 3 Na⁺ hinaus, 2 K⁺ hinein pro ATP
 - Sie hält die Ionengradienten aufrecht, die Nerven und Muskeln zum Arbeiten brauchen
+- Sekundär aktiver Transport nutzt das Na⁺-Gefälle, das die Pumpe aufbaut: Der Na⁺-Glucose-Symporter in Darm und Niere bringt Glucose gegen ihr Gefälle in die Zelle, ohne selbst ATP zu spalten
 = Osmose an Zellen
 - Isoton (gleiche Teilchenkonzentration, z. B. 0,9 % NaCl): die Zelle bleibt unverändert
 - Hypoton (außen weniger Teilchen): Wasser strömt ein, die Zelle schwillt und kann platzen
@@ -292,7 +293,7 @@ E Hormone sind Botenstoffe, die über das Blut verteilt werden. Sie steuern Stof
 - Hormondrüsen geben Hormone ins Blut ab
 - Nur Zellen mit dem passenden Rezeptor reagieren (Schlüssel-Schloss-Prinzip)
 = Zwei Wirkwege
-- Wasserlösliche Hormone (Peptide wie Insulin, Adrenalin): Rezeptor in der Zellmembran, im Zellinneren entsteht ein second messenger (z. B. cAMP), Wirkung in Sekunden bis Minuten
+- Wasserlösliche Hormone (Peptidhormone wie Insulin und Glukagon, Catecholamine wie Adrenalin): Rezeptor in der Zellmembran, Wirkung in Sekunden bis Minuten. Adrenalin und Glukagon wirken über einen second messenger (cAMP), Insulin über einen Rezeptor, der selbst eine Tyrosinkinase ist
 - Fettlösliche Hormone (Steroide wie Cortisol und Testosteron, Schilddrüsenhormone): gelangen in die Zelle, binden einen Rezeptor im Inneren und verändern die Genexpression, Wirkung nach Stunden, lang anhaltend
 B hormone.svg | Wirkweg eines wasserlöslichen und eines fettlöslichen Hormons im Vergleich.
 = Regelkreis
@@ -644,7 +645,7 @@ B dna.svg | Basenpaarung in der DNA, als entdrillte Leiter gezeichnet.
 - RNA: Ribose statt Desoxyribose, Uracil statt Thymin, meist einzelsträngig
 = Gen und Genom
 - Gen: Abschnitt mit der Information für ein Produkt; Exons codieren, Introns werden entfernt
-- Mensch: etwa 3 Milliarden Basenpaare auf 46 Chromosomen, um Histone gewickelt
+- Mensch: etwa 3 Milliarden Basenpaare pro einfachem (haploidem) Chromosomensatz aus 23 Chromosomen, in einer Körperzelle mit 46 Chromosomen also etwa 6 Milliarden; die DNA ist um Histone gewickelt
 T Nukleotid | Baustein aus Phosphat, Zucker und Base
 T komplementär | zueinander passend nach der Basenpaarung
 T Histone | Proteine, um die die DNA gewickelt ist
