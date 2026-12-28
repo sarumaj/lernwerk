@@ -9,23 +9,24 @@ is written in the language of the course (TMSnat: German, because the test is he
 
 ## What the TMSnat course contains
 
-| Part | Lessons | Questions |
-|---|---|---|
-| Biologie, Chemie, Physik, Mathematik | 103 | 140 |
-| Quantitative und formale Probleme | 6 | 34 |
-| Arithmetisches Problemlösen | 5 | 30 |
-| Diagramme und Tabellen | 5 | 24 |
-| Medizinisch-naturwissenschaftliches Grundverständnis | 4 | 24 |
-| Textverständnis | 3 | 25 (5 texts) |
-| Fakten lernen | 3 | generated in the app |
-| Strategie und Testtag | 4 | none |
+| Part                                                 | Lessons | Questions            |
+|------------------------------------------------------|---------|----------------------|
+| Biologie, Chemie, Physik, Mathematik                 | 103     | 140                  |
+| Quantitative und formale Probleme                    | 6       | 34                   |
+| Arithmetisches Problemlösen                          | 5       | 30                   |
+| Diagramme und Tabellen                               | 5       | 24                   |
+| Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 24                   |
+| Textverständnis                                      | 3       | 25 (5 texts)         |
+| Fakten lernen                                        | 3       | generated in the app |
+| Strategie und Testtag                                | 4       | none                 |
 
 - 133 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
-  self-test; 59 figures (5 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also a PDF study sheet (Lernzettel).
-- 277 questions, each with a worked solution and a note on every wrong option. 169 carry an arithmetic
-  check that the build evaluates.
-- All seven task groups can be simulated with their real size and time, and the whole test day runs in
-  the order of the test (156 questions, 298 minutes, one break).
+  self-test; 59 figures (5 of them from Wikimedia Commons); 23 embedded videos. Every lesson is
+  also a PDF study sheet (Lernzettel).
+- 277 questions, each with a worked solution and a note on every wrong option. 169 carry an
+  arithmetic check that the build evaluates.
+- All seven task groups can be simulated with their real size and time, and the whole test day
+  runs in the order of the test (156 questions, 298 minutes, one break).
 
 All questions and texts are written for this project. They are not official test items. The data in
 the charts and tables is invented for practice.
@@ -38,22 +39,24 @@ The folder contains the app (one HTML file), the study sheets (`sheets/`) and th
 (`figures/`). Progress is stored in the browser (localStorage), per profile and course; it can be
 exported and imported as a file under "More".
 
-Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video opens in
-a new tab instead, because YouTube refuses playback there.
+Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video
+opens in a new tab instead, because YouTube refuses playback there.
 
 ## Architecture
 
 - `app/` React 18 + Vite, bundled into a single HTML file. No server-side logic: selection of
-  questions, grading, spaced repetition, timers, the fact-learning generator and all statistics run in
-  the browser.
-- `content/courses/<id>/` course content as text files (format documented in `scripts/build_content.py`).
+  questions, grading, spaced repetition, timers, the fact-learning generator and all statistics run
+  in the browser.
+- `content/courses/<id>/` course content as text files (format documented in
+  `scripts/build_content.py`).
 - `scripts/build_content.py` validates the content and writes `app/src/data.json`.
-- `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless Chrome.
+- `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless
+  Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
 - `scripts/fetch_figures.py` fetches figures from Wikimedia Commons together with author and licence.
 - `server/sync-server.mjs` optional: stores the progress per signed-in profile (about 70 lines, Node).
 
-```
+```sh
 make            # content -> app -> PDFs
 make content    # validate only
 ```
@@ -87,8 +90,8 @@ Without configuration the app runs in guest mode. To enable profiles, put a `con
   "syncUrl": "https://lernwerk.example.org/api" }
 ```
 
-The app is a public client using the authorization code flow with PKCE. The redirect URI is the URL of
-`index.html`. Progress is keyed by the `sub` claim; guest progress is taken over on first sign-in.
+The app is a public client using the authorization code flow with PKCE. The redirect URI is the
+URL of `index.html`. Progress is keyed by the `sub` claim; guest progress is taken over on first sign-in.
 `syncUrl` is optional and points to the sync server.
 
 Authelia client (verify the keys against the Authelia version in use):
