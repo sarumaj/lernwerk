@@ -37,7 +37,7 @@ D 300 µg/µl
 E 3000 µg/µl
 L 1 mg = 1000 µg und 1 ml = 1000 µl. Zähler und Nenner werden mit demselben Faktor multipliziert, der Zahlenwert bleibt: 0,3 mg/ml = 300 µg / 1000 µl = 0,3 µg/µl.
 K 0.3*1000/1000 ~ 0.3
-a Hier wurde nur der Nenner umgerechnet und zusätzlich durch 1000 geteilt.
+a Hier wurde nur der Nenner umgerechnet (ml → µl), der Zähler blieb in mg: 0,3 mg / 1000 µl = 0,0003 mg/µl.
 c Ein Faktor 10 tritt bei den Präfixen Milli und Mikro nicht auf.
 d 300 ist der Wert in µg/ml.
 e Hier wurde mit 10⁴ multipliziert.
@@ -616,7 +616,7 @@ A 10 V/m
 B 10³ V/m
 C 10⁵ V/m
 D* 10⁷ V/m
-E 10⁹ V/m
+E 10¹⁰ V/m
 L E = U : d = 70 · 10⁻³ V : (7 · 10⁻⁹ m) = 10 · 10⁶ V/m = 10⁷ V/m.
 K 70e-3/7e-9 ~ 1e7
 a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).

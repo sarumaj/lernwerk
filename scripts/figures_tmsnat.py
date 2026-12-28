@@ -433,7 +433,7 @@ hill = lambda top: [(120 + t * 4.6, (e0 if t < 20 else e1 if t > 80 else None) o
 b = [axes(120, 370, 600, 50, 'Reaktionsverlauf', 'Energie', 40), curve(hill(80), PUR), curve(hill(150), GRN, 4, '9 6'),
      txt(150, e0 - 12, 'Edukte', size=13, bold=True), txt(550, e1 - 12, 'Produkte', size=13, bold=True),
      line(212, e0, 330, e0, GRY, 1.3, '5 5'), arrow(350, e0, 350, 84, 2), arrow(350, 84, 350, e0, 2), txt(132, 112, 'Aktivierungsenergie', 'start', 13, True), line(262, 116, 346, 150, INK, 1.4),
-     line(488, e0, 640, e0, GRY, 1.3, '5 5'), arrow(620, e0, 620, e1, 2), txt(632, 280, 'ΔH < 0', 'start', 13, True),
+     line(488, e0, 640, e0, GRY, 1.3, '5 5'), arrow(620, e0, 620, e1, 2), txt(632, 280, 'ΔH &lt; 0', 'start', 13, True),
      line(650, 96, 680, 96, PUR, 4), txt(688, 101, 'ohne Katalysator', 'start', 13), line(650, 126, 680, 126, GRN, 4, '9 6'), txt(688, 131, 'mit Katalysator', 'start', 13)]
 save('energiediagramm', 830, 420, b)
 
@@ -565,7 +565,7 @@ b = [f'<rect x="40" y="200" width="620" height="170" fill="#d0ebff"/>', line(40,
      f'<path d="M350 140 A60 60 0 0 1 395 160" fill="none" stroke="{GRY}" stroke-width="2.5"/>', txt(382, 132, 'α', size=17, bold=True, fill='#868e96'),
      f'<path d="M350 270 A70 70 0 0 0 386 260" fill="none" stroke="{GRN}" stroke-width="2.5"/>', txt(374, 292, 'β', size=17, bold=True, fill=GRN),
      txt(60, 184, 'Luft, n = 1,0', 'start', 14, True), txt(60, 226, 'Wasser, n = 1,33', 'start', 14, True), txt(200, 52, 'einfallender Strahl', size=13), txt(540, 62, 'reflektierter Strahl', size=13), txt(520, 340, 'gebrochener Strahl', size=13),
-     txt(520, 260, 'n₁ · sin α = n₂ · sin β', size=14, bold=True), txt(520, 282, 'β < α: zum Lot hin', size=13)]
+     txt(520, 260, 'n₁ · sin α = n₂ · sin β', size=14, bold=True), txt(520, 282, 'β &lt; α: zum Lot hin', size=13)]
 save('brechung', 700, 385, b)
 
 # 40 Ray diagram of a converging lens (g > 2f): f = 90, g = 250 -> b = 140.6, B/G = 0.5625

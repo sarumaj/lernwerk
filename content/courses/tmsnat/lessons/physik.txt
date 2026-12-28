@@ -305,7 +305,7 @@ E Gase lassen sich zusammendrücken, dehnen sich beim Erwärmen aus und mischen 
 B gas.svg | Boyle-Mariotte: Bei konstanter Temperatur ist das Produkt aus Druck und Volumen konstant.
 - Einatmen: Das Zwerchfell vergrößert das Lungenvolumen, der Druck sinkt unter den Außendruck, Luft strömt ein
 = Gasgemische
-- Molvolumen bei 0 °C und 1 bar: 22,4 l/mol
+- Molvolumen bei 0 °C und 1013 hPa: 22,4 l/mol (bei 0 °C und 1 bar: 22,7 l/mol)
 - Partialdruck: Anteil × Gesamtdruck (O₂ in Luft: 21 %)
 - Gesamtdruck = Summe der Partialdrücke (Dalton)
 - In 5500 m Höhe ist der Luftdruck halbiert und damit auch der Sauerstoffpartialdruck
@@ -473,7 +473,7 @@ B interferenz.svg | Konstruktive Interferenz bei gleicher Phase, destruktive Int
 = Beugung und stehende Wellen
 - Beugung: Wellen dringen hinter Hindernissen in den Schattenraum
 - Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2
-- Beugung begrenzt die Auflösung: Zwei Punkte lassen sich nur trennen, wenn ihr Abstand etwa der halben Wellenlänge entspricht
+- Beugung begrenzt die Auflösung: Zwei Punkte lassen sich nur trennen, wenn ihr Abstand mindestens d = λ / (2 · NA) beträgt (Abbe; NA ist die numerische Apertur des Objektivs, höchstens etwa 1,4, die Grenze liegt also bei gut einem Drittel der Wellenlänge)
 - Aktive Geräuschunterdrückung in Kopfhörern nutzt destruktive Interferenz
 T Gangunterschied | Wegdifferenz zweier Wellen bis zum Beobachtungspunkt
 T Kohärenz | feste Phasenbeziehung zwischen Wellen

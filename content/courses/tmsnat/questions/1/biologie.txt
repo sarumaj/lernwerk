@@ -67,7 +67,7 @@ K 23*2 ~ 46
 a Das ist der Zustand vor der Meiose I (nach der S-Phase).
 b Das entspricht einer diploiden Zelle in der G1-Phase.
 d Dieser Zustand liegt erst nach der Meiose II vor.
-e Eine solche Zahl kommt in normalen menschlichen Zellen nicht vor.
+e 92 Chromosomen gibt es nur kurz in der Anaphase der Mitose (und in polyploiden Zellen); die Meiose I halbiert die Chromosomenzahl, statt sie zu verdoppeln.
 
 #BZ6
 I BZ6-1
@@ -403,13 +403,13 @@ Q Der Matrizenstrang eines Gens lautet 3'-TAC GGA-5'. Welche mRNA entsteht bei d
 A 5'-UAC GGA-3'
 B 5'-ATG CCT-3'
 C 3'-AUG CCU-5'
-D 5'-UCC GUA-3'
+D 5'-AUG GGA-3'
 E* 5'-AUG CCU-3'
 L Die RNA-Polymerase liest die Matrize in 3'→5'-Richtung und synthetisiert komplementär und antiparallel in 5'→3'-Richtung: T→A, A→U, C→G, G→C ergibt 5'-AUG CCU-3'.
 a Hier wurde nur T durch U ersetzt, aber nicht komplementär gepaart.
 b Das ist der codierende DNA-Strang; RNA enthält Uracil statt Thymin.
 c Die Basenfolge stimmt, die Polarität ist jedoch falsch angegeben.
-d Diese Folge ist nicht komplementär zur Matrize.
+d Nur das erste Triplett wurde komplementär umgeschrieben; GGA wurde unverändert aus der Matrize übernommen.
 
 #BN5
 I BN5-1

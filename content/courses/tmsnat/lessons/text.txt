@@ -3,7 +3,7 @@ Z Du kannst einen längeren Fachtext in einem Durchgang so lesen und markieren, 
 Z Du kannst die Zeit für Text und Fragen einteilen.
 E Im Textverständnis liest du längere wissenschaftliche Texte und beantwortest mehrere Fragen zu jedem Text. Die Texte sind dicht und enthalten viele Fachbegriffe, die erklärt werden. Du musst dir nichts merken, denn der Text liegt die ganze Zeit vor dir. Entscheidend ist, dass du ihn so bearbeitest, dass du jede Angabe in Sekunden wiederfindest.
 = Zeit einteilen
-- 50 Minuten für 20 Aufgaben; bei vier Texten sind das etwa 12 Minuten je Text mit seinen Fragen
+- 50 Minuten für 20 Aufgaben. Wie viele Texte es sind, ist für den TMSnat noch nicht veröffentlicht (im bisherigen TMS: 4 Texte mit je 6 Fragen in 60 Minuten); die App rechnet mit vier Texten, also etwa 12 Minuten je Text mit seinen Fragen
 - Etwa 4 bis 5 Minuten lesen und markieren, dann gut 1 Minute pro Frage
 - Nicht zweimal vollständig lesen: einmal gründlich, danach nur noch gezielt nachschlagen
 = Beim Lesen markieren
@@ -22,7 +22,7 @@ T Kernaussage | wichtigste Aussage eines Absatzes
 > Beispiel: Randnotizen zu einem Text über die Niere: „Aufbau Nephron", „Filtration", „Rückresorption", „Hormone", „Nierenversagen". Eine Frage zur Wirkung von ADH führt direkt zum vierten Absatz.
 ! Merke: Einmal gründlich lesen und so markieren, dass du nichts suchen musst.
 ? Falle: Zuerst alle Fragen lesen und dann den Text nur noch überfliegen; dabei gehen die Zusammenhänge verloren, die für Schlussfolgerungen nötig sind.
-F Wie viel Zeit planst du für einen Text mit seinen Fragen ein? | Etwa 12 Minuten.
+F Wie viel Zeit planst du für einen Text mit seinen Fragen ein? | Bei vier Texten etwa 12 Minuten; die Aufteilung im TMSnat ist noch nicht veröffentlicht.
 F Was schreibst du beim Lesen an den Rand? | Zu jedem Absatz ein Stichwort, das den Inhalt benennt.
 F Warum sind Wörter wie „nur" und „außer" wichtig? | Sie schränken eine Aussage ein; genau an solchen Stellen setzen viele Fragen an.
 
@@ -38,7 +38,7 @@ E Die Fragen übernehmen den Text fast nie wörtlich. Sie sagen dasselbe mit and
 = Umformulierungen prüfen
 - Gleichbedeutend: Aktiv wird Passiv, ein Begriff wird durch seine Definition ersetzt
 - Verändert: andere Richtung, anderer Akteur, andere Menge, andere Reihenfolge
-- Verneinungen zählen: „nicht unwahrscheinlich" bedeutet „wahrscheinlich"
+- Verneinungen zählen: „nicht unwahrscheinlich“ heißt nicht „wahrscheinlich“; es schließt nur aus, dass etwas unwahrscheinlich ist, und legt keine Wahrscheinlichkeit fest
 - Zahlenangaben mit Einheit und Bezugsgröße vergleichen
 = Fragetypen
 - Einzelangabe: Eine Tatsache aus einer Textstelle

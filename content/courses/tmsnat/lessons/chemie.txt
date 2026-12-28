@@ -534,7 +534,10 @@ E Oxidationszahlen sind ein Buchhaltungstrick. Man tut so, als gehörten die Bin
 = Die Regeln in Reihenfolge
 - Elemente: 0 (auch H₂, O₂, Fe)
 - Einatomige Ionen: gleich der Ladung
-- H meist +1, O meist −2 (in H₂O₂: −1), Alkalimetalle +1, Erdalkalimetalle +2, F −1
+- F immer −1
+- Alkalimetalle +1, Erdalkalimetalle +2
+- H +1 (in Metallhydriden wie NaH −1, weil die Metallregel vorgeht)
+- O −2 (in Peroxiden wie H₂O₂ −1, in OF₂ +2, weil die Fluorregel vorgeht)
 - Summe in neutraler Verbindung = 0, in einem Ion = Ladung
 - Die Regeln werden von oben nach unten angewendet; die frühere Regel hat Vorrang
 = Organische Moleküle
@@ -665,10 +668,10 @@ E Alkohole, Aldehyde, Ketone und Carbonsäuren hängen über Oxidationen zusamme
 - Tertiärer Alkohol: wird nicht oxidiert
 - Die Umkehrung ist die Reduktion: Aldehyd → primärer Alkohol, Keton → sekundärer Alkohol
 = Aldehyd oder Keton?
-- Aldehyde wirken reduzierend (Fehling-, Tollens-Probe positiv), Ketone nicht
+- Aldehyde wirken reduzierend (Fehling-, Tollens-Probe positiv), einfache Ketone wie Aceton nicht. Ausnahme Fructose: Sie lagert sich im Alkalischen über ein Endiol in eine Aldose um und ist deshalb reduzierend
 T Primärer Alkohol | das C-Atom mit der OH-Gruppe hat einen C-Nachbarn
 T Sekundärer Alkohol | das C-Atom mit der OH-Gruppe hat zwei C-Nachbarn
-T Fehling-Probe | Nachweis reduzierender Stoffe (Aldehyde): blaue Lösung wird ziegelrot
+T Fehling-Probe | Nachweis reduzierender Stoffe (Aldehyde, auch Fructose): in der blauen Lösung fällt ziegelrotes Kupfer(I)-oxid aus
 > Beispiel: Ethanol → Ethanal → Essigsäure; Propan-2-ol → Propanon (Aceton).
 ! Merke: primär → Aldehyd → Säure; sekundär → Keton.
 ? Falle: Aus einem sekundären Alkohol entsteht nie ein Aldehyd.
@@ -740,18 +743,18 @@ E Kohlenhydrate sind der schnellste Energielieferant des Körpers. Im Sport ents
 - Verknüpfung über glykosidische Bindung unter Wasserabspaltung
 - Enzyme im Dünndarm (Lactase, Maltase, Saccharase) spalten sie; fehlt Lactase, entsteht Lactoseintoleranz
 = Vielfachzucker
-- Polysaccharide aus Glucose: Stärke (Amylose α-1,4; Amylopektin verzweigt), Glykogen (stark verzweigt, α-1,4 und α-1,6), Cellulose (β-1,4, unverdaulich)
+- Polysaccharide aus Glucose: Stärke (Amylose α-1,4; Amylopektin verzweigt), Glykogen (stark verzweigt, α-1,4 und α-1,6), Cellulose (β-1,4; für den Menschen unverdaulich, weil ihm eine Cellulase fehlt)
 - Glykogen: Speicher in Leber und Muskel
 - Glykogen ist stark verzweigt, damit an vielen Enden gleichzeitig Glucose abgespalten werden kann
 T Monosaccharid | Einfachzucker, nicht weiter spaltbar
 T Glykosidische Bindung | Verknüpfung zweier Zucker über ein Sauerstoffatom
 T Glykogen | Speicherform der Glucose bei Tier und Mensch
-T Reduzierender Zucker | Zucker mit freier Aldehydgruppe in der offenen Form; Fehling-Probe positiv
+T Reduzierender Zucker | Zucker, der in der offenen Form eine Aldehydgruppe hat oder sich im Alkalischen in eine solche umlagert (Fructose); Fehling-Probe positiv
 > Beispiel: Ein Erwachsener speichert etwa 400 g Glykogen im Muskel und 100 g in der Leber. Das reicht für rund 90 Minuten intensive Ausdauerbelastung.
-! Merke: α-Bindungen sind verdaulich, β-1,4 der Cellulose nicht.
-? Falle: Saccharose ist nicht reduzierend, Glucose und Maltose schon.
+! Merke: Der Mensch kann Cellulose nicht verdauen, weil ihm das Enzym Cellulase fehlt. β-1,4-Bindungen an sich sind spaltbar: Lactase spaltet die β-1,4-Bindung der Lactose.
+? Falle: Saccharose ist nicht reduzierend, Glucose, Fructose und Maltose schon.
 F Aus welchen Bausteinen besteht Lactose? | Aus Galactose und Glucose.
-F Warum kann der Mensch Cellulose nicht verdauen? | Ihm fehlt ein Enzym, das β-1,4-glykosidische Bindungen spaltet.
+F Warum kann der Mensch Cellulose nicht verdauen? | Ihm fehlt eine Cellulase, das Enzym, das die β-1,4-Bindungen zwischen Glucose-Einheiten spaltet. Andere β-1,4-Bindungen kann der Mensch durchaus spalten: Lactase spaltet die β-1,4-Bindung der Lactose.
 F Welches Organ hält mit seinem Glykogen den Blutzucker konstant? | Die Leber; Muskelglykogen dient nur dem Muskel selbst.
 
 #CG7
@@ -884,6 +887,7 @@ B puffer.svg | Titrationskurve einer schwachen Säure: Im Pufferbereich um den p
 - Zugabe von H⁺: A⁻ + H⁺ → HA; Zugabe von OH⁻: HA + OH⁻ → A⁻ + H₂O
 - Blutpuffer: Kohlensäure/Hydrogencarbonat (offenes System: CO₂ wird abgeatmet), dazu Hämoglobin, Phosphat
 - Blut: pH = 6,1 + lg ([HCO₃⁻] / (0,03 · pCO₂)); normal 24 mmol/l zu 1,2 mmol/l, also 20 : 1
+- 6,1 ist der scheinbare pK von CO₂/HCO₃⁻ im Plasma bei 37 °C; der scheinbare pKs1 des Systems CO₂/HCO₃⁻ in Wasser bei 25 °C ist 6,35 (gerundet 6,4)
 - Lunge regelt CO₂ (schnell), Niere regelt HCO₃⁻ (langsam)
 T Puffer | Lösung, deren pH sich bei Zugabe von Säure oder Base nur wenig ändert
 T Pufferkapazität | Menge an Säure oder Base, die ein Puffer abfangen kann
@@ -951,7 +955,7 @@ E Säuren geben ihr Proton unterschiedlich leicht ab. Salzsäure tut es vollstä
 - Ks = [H⁺]·[A⁻] / [HA]
 = Starke und schwache Säuren
 - Starke Säuren (pKs < 0): HCl, H₂SO₄, HNO₃, vollständig dissoziiert
-- Schwache Säuren: Milchsäure 3,9 · Essigsäure 4,75 · Kohlensäure 6,4 · NH₄⁺ 9,25
+- Schwache Säuren: Milchsäure 3,9 · Essigsäure 4,75 · Kohlensäure 6,4 (pKs1, 25 °C) · NH₄⁺ 9,25
 - pKs + pKb = 14 für ein konjugiertes Paar
 - Mehrprotonige Säuren: Jede Stufe hat einen eigenen pKs, und jede ist schwächer als die vorige (Phosphorsäure 2,1 · 7,2 · 12,3)
 = Protoniert oder deprotoniert?

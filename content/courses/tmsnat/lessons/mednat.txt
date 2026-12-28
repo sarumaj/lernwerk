@@ -3,14 +3,14 @@ Z Du kannst den Aufbau einer Aufgabe zum medizinisch-naturwissenschaftlichen Gru
 Z Du kannst jede Antwortoption als „steht im Text", „widerspricht dem Text" oder „steht nicht im Text" einordnen.
 E Diese Aufgabengruppe gibt dir einen kurzen Text über einen Vorgang im Körper, den du nicht kennen musst. Danach sollst du entscheiden, welche Aussage sich aus dem Text ableiten lässt. Geprüft wird nicht dein Wissen, sondern ob du einen unbekannten Sachverhalt genau liest und richtig schließt. Vorwissen kann sogar stören, wenn der Text etwas vereinfacht darstellt.
 = So sind die Aufgaben gebaut
-- Ein Text von etwa 80 bis 150 Wörtern beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
+- Ein Text von meist 100 bis 250 Wörtern (die Übungstexte dieser App sind noch kürzer) beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
 - Darauf folgt eine Frage wie „Welche Aussage lässt sich aus dem Text ableiten?"
 - Fünf Antwortoptionen, genau eine ist richtig
 - Zeit: 50 Minuten für 20 Aufgaben, also 2,5 Minuten pro Aufgabe
 = Die drei Sorten von Aussagen
 - Belegt: Die Aussage steht so im Text oder folgt zwingend aus zwei Textstellen
 - Widerlegt: Der Text sagt das Gegenteil
-- Offen: Der Text sagt dazu nichts; solche Aussagen sind nie richtig, auch wenn sie fachlich stimmen
+- Offen: Der Text sagt dazu nichts; solche Aussagen sind nie ableitbar, auch wenn sie fachlich stimmen. Fragt die Aufgabe, was sich NICHT ableiten lässt, ist genau eine solche Aussage gesucht
 = Arbeitsweise
 - Text einmal vollständig lesen und dabei die Akteure markieren (Organe, Stoffe, Zellen)
 - Beziehungen notieren: A fördert B (A → + B), A hemmt B (A → − B)
@@ -104,8 +104,8 @@ E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern 
 - Nach 3 Minuten ohne Lösung: beste Vermutung ankreuzen, Aufgabe markieren, weiter
 = Wenn zwei Optionen übrig bleiben
 - Wort für Wort mit dem Text vergleichen; meist steckt der Fehler in einem einzelnen Wort
-- Die Option mit der vorsichtigeren Formulierung ist öfter richtig
-- Kein Kreuz offen lassen: Für falsche Antworten gibt es keinen Abzug
+- Die Beziehungswörter beider Optionen unterstreichen (fördert, hemmt, erhöht, nur) und mit der Pfeilskizze vergleichen: Richtig ist die Option, deren Pfeile der Text trägt
+- Kein Kreuz offen lassen: Im bisherigen TMS gab es für falsche Antworten keinen Abzug (die Wertung des TMSnat ist noch nicht veröffentlicht)
 T Übergeneralisierung | Aussage, die mehr behauptet, als der Text hergibt
 T Zuordnungsfehler | Eigenschaft wird dem falschen Akteur zugeschrieben
 T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt
@@ -114,4 +114,4 @@ T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt
 ? Falle: Zu lange an einer Aufgabe hängen und dafür am Ende leichte Aufgaben nicht mehr erreichen.
 F Woran erkennst du eine Übertreibung? | An absoluten Wörtern wie „immer", „nur", „alle", die im Text nicht stehen.
 F Was tust du nach 3 Minuten ohne Lösung? | Die beste Vermutung ankreuzen, markieren und weitergehen.
-F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten nicht bestraft werden; ein geratenes Kreuz kann nur nützen.
+F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten im bisherigen TMS nicht bestraft wurden; gilt das auch im TMSnat, kann ein geratenes Kreuz nur nützen.

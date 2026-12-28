@@ -6,24 +6,24 @@ E Der TMSnat ist auch ein Test der Zeiteinteilung. In keiner Aufgabengruppe reic
 - Naturwissenschaftliche Kenntnisse: 40 Aufgaben in 60 Minuten → 90 Sekunden
 - Medizinisch-naturwissenschaftliches Grundverständnis: 20 in 50 Minuten → 2,5 Minuten
 - Quantitative und formale Probleme: 20 in 50 Minuten → 2,5 Minuten
-- Textverständnis: 20 in 50 Minuten → etwa 12 Minuten je Text mit Fragen
+- Textverständnis: 20 in 50 Minuten → 2,5 Minuten pro Aufgabe; wie viele Texte es sind, ist für den TMSnat nicht veröffentlicht (bei vier Texten etwa 12 Minuten je Text mit Fragen)
 - Fakten lernen: 6 Minuten einprägen, später 20 Fragen in 7 Minuten → 21 Sekunden
 - Diagramme und Tabellen: 20 in 50 Minuten → 2,5 Minuten
 - Arithmetisches Problemlösen: 16 in 25 Minuten → etwa 94 Sekunden
 B zeitplan.svg | Ablauf des Testtags nach dem veröffentlichten Planungsstand: sieben Aufgabengruppen, 156 Aufgaben, 298 Minuten reine Testzeit, eine Stunde Pause.
 = Die Abbruchregel
-- Jede Aufgabe ist einen Punkt wert, die leichte wie die schwere
+- Im bisherigen TMS war jede Aufgabe einen Punkt wert, die leichte wie die schwere; die Wertung des TMSnat ist noch nicht veröffentlicht
 - Nach dem Anderthalbfachen des Richtwerts ohne Lösungsweg: beste Vermutung ankreuzen, markieren, weiter
 - Zwei Durchgänge: erst alle Aufgaben, die sofort gehen; dann die markierten
 - Die letzten zwei Minuten einer Gruppe gehören dem Antwortbogen: alles übertragen, keine Lücken
 = Zwischenzeiten
 - Vor Beginn Zwischenziele festlegen, z. B. bei 40 Aufgaben in 60 Minuten: nach 20 Minuten bei Aufgabe 14, nach 40 Minuten bei Aufgabe 28
-- Eigene Uhren waren im bisherigen TMS nicht erlaubt; die Testleitung sagt die verbleibende Zeit an. Deshalb das Zeitgefühl in Simulationen trainieren
+- Armbanduhren sind verboten, einfache Wecker und Stoppuhren ohne Rechnerfunktion (nicht tickend, nicht blinkend) erlaubt, und im Testraum hängt keine Uhr (tms-info.org, „Wichtiges am Testtag“, Stand 2026). Deshalb mit einer einfachen Stoppuhr üben und die Zwischenziele an ihr ablesen
 T Richtwert | durchschnittlich verfügbare Zeit pro Aufgabe
 T Zwischenziel | Aufgabennummer, die zu einer bestimmten Uhrzeit erreicht sein soll
 T Abbruchregel | vorab festgelegte Grenze, nach der eine Aufgabe verlassen wird
 > Beispiel: Wer in den Naturwissenschaften an drei Aufgaben je 4 Minuten hängt, verliert die Zeit für fünf weitere Aufgaben. Selbst wenn er die drei löst, steht es 3 zu 5.
-! Merke: Jede Aufgabe zählt gleich viel. Zeit ist die knappe Größe, nicht Wissen.
+! Merke: Im bisherigen TMS brachte eine leichte Aufgabe so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
 ? Falle: Aus Ehrgeiz an einer schweren Aufgabe festhalten.
 F Wie viel Zeit hast du pro Aufgabe in den Naturwissenschaftlichen Kenntnissen? | 90 Sekunden.
 F Was tust du, wenn du nach dem Anderthalbfachen des Richtwerts keinen Lösungsweg hast? | Raten, markieren, weitergehen.
@@ -32,17 +32,17 @@ F Wofür sind die letzten zwei Minuten jeder Gruppe da? | Für den Antwortbogen:
 #ST2
 Z Du kannst begründen, warum du jede Aufgabe ankreuzen solltest.
 Z Du kannst durch Ausschluss die Trefferquote beim Raten erhöhen.
-E Im TMSnat gibt jede richtige Antwort einen Punkt. Für falsche Antworten wird nichts abgezogen. Daraus folgt eine einfache Regel, die viele trotzdem nicht befolgen: Am Ende darf kein Feld leer sein.
+E Im bisherigen TMS gab jede richtige Antwort einen Punkt, und für falsche Antworten wurde nichts abgezogen. Die Wertung des TMSnat ist noch nicht veröffentlicht (Stand Dezember 2026); sie steht dann in den Teilnahmeinformationen auf tms-info.org. Bleibt es dabei, folgt eine einfache Regel, die viele trotzdem nicht befolgen: Am Ende darf kein Feld leer sein.
 = Raten mit System
 - Reines Raten bei fünf Optionen: 20 % Trefferquote
 - Eine Option sicher ausgeschlossen: 25 %; zwei: 33 %; drei: 50 %
 - Deshalb auch bei Zeitnot erst kurz ausschließen, dann raten
 - Für alle nicht mehr erreichten Aufgaben denselben Buchstaben wählen; das ist nicht besser als Zufall, aber schneller
 = Ausschließen
-- Optionen mit absoluten Wörtern („immer", „nie", „ausschließlich") sind häufiger falsch
+- Absolute Wörter („immer“, „nie“, „ausschließlich“) genau prüfen: Sie stimmen nur, wenn der Text oder dein Wissen sie trägt
 - Bei Rechenaufgaben: Größenordnung und Einheit prüfen; oft bleiben nur zwei Optionen
 - Zwei Optionen, die dasselbe bedeuten, sind beide falsch
-- Zwei Optionen, die sich genau widersprechen: Oft ist eine davon richtig
+- Bei Text- und MedNat-Aufgaben: vor dem Lesen die Fragen überfliegen, beim Lesen die Beziehungswörter (fördert, hemmt, erhöht, nur) unterstreichen und jede Option an ihrer Textstelle prüfen
 = Der Antwortbogen
 - Im bisherigen TMS zählten nur die Markierungen auf dem Antwortbogen, nicht die Kreuze im Testheft; die Regeln für den TMSnat stehen in den Teilnahmeinformationen
 - Am sichersten: nach jeder Aufgabe oder jeder Doppelseite übertragen, nicht erst am Ende
@@ -55,7 +55,7 @@ T Verrutschen | Übertragungsfehler, bei dem alle folgenden Antworten in der fal
 ! Merke: Kein Feld bleibt leer.
 ? Falle: Im Antwortbogen um eine Zeile verrutschen und es erst am Ende merken.
 F Wie groß ist die Trefferquote, wenn du drei von fünf Optionen ausschließen kannst? | 50 %.
-F Warum lohnt es sich, auch nicht bearbeitete Aufgaben anzukreuzen? | Falsche Antworten geben keinen Abzug, richtige einen Punkt.
+F Warum lohnt es sich, auch nicht bearbeitete Aufgaben anzukreuzen? | Im bisherigen TMS gaben falsche Antworten keinen Abzug, richtige einen Punkt; für den TMSnat die veröffentlichte Wertung prüfen.
 F Wann überträgst du die Antworten auf den Bogen? | Laufend, nach jeder Aufgabe oder Doppelseite.
 
 #ST3
@@ -102,12 +102,12 @@ E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die 
 - Schlafrhythmus an die Startzeit anpassen
 - Am Vortag nicht lernen
 = Am Testtag
-- Im bisherigen TMS waren mitzubringen: Einladung, gültiger Lichtbildausweis, Bleistifte und Radiergummi; eigene Uhren, Taschenrechner und Handys waren im Testraum nicht erlaubt. Für den TMSnat die aktuelle Liste auf tms-info.org prüfen
+- Mitzubringen (tms-info.org, „Wichtiges am Testtag“, Stand 2026): Einladung, gültiger amtlicher Lichtbildausweis, zwei Bleistifte (HB, B oder 2B) und ein Radiergummi, denn auf dem Antwortbogen wird nur mit Bleistift markiert. Erlaubt sind einfache Wecker oder Stoppuhren ohne Rechnerfunktion; Armbanduhren aller Art, Handys und Taschenrechner sind verboten. Für den TMSnat die aktuelle Liste prüfen
 - Essen und Trinken für die Pause mitnehmen: leicht verdaulich, nichts Unbekanntes
 - In der Pause nicht über die Aufgaben sprechen; essen, trinken, kurz an die frische Luft
-- Nach einer schwachen Aufgabengruppe abhaken: Jede Gruppe wird für sich gewertet, die nächste beginnt bei null
+- Nach einer schwachen Aufgabengruppe abhaken und in der nächsten neu ansetzen: Im bisherigen TMS wurden die Rohpunkte aller Gruppen zusammengezählt, eine schwache Gruppe lässt sich also ausgleichen
 T Teilnahmeinformationen | verbindliche Regeln der Testorganisation zu Ablauf und erlaubten Gegenständen
-T Testwert | normierter Wert, in den die Punktzahl umgerechnet wird (Mittelwert 100, Standardabweichung 10)
+T Testwert | normierter Wert, in den die Punktzahl umgerechnet wird (im bisherigen TMS: Mittelwert 100, Standardabweichung 10; für den TMSnat noch nicht veröffentlicht)
 T Rohpunkte | Zahl der richtig gelösten Aufgaben
 > Beispiel: Fakten lernen rahmt das Textverständnis ein: Die Patientenliste wird direkt nach der Pause gelernt und erst nach dem Textverständnis abgefragt. In der Simulation der App läuft es genauso.
 ! Merke: Der Ablauf ist bekannt. Übe ihn mindestens dreimal vollständig.

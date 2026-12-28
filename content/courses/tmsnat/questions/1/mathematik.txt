@@ -8,7 +8,7 @@ D* 3 · 10⁴
 E 3 · 10⁶
 L Zahlen und Zehnerpotenzen getrennt rechnen: 2 × 6 : 4 = 3. Exponenten: −3 + 5 − (−2) = 4. Ergebnis: 3 · 10⁴.
 K 2e-3*6e5/4e-2 ~ 3e4
-a Hier wurde der Exponent 5 des Zählers mit negativem Vorzeichen eingesetzt und der Nenner ebenfalls abgezogen.
+a Hier wurden die Vorzeichen aller Exponenten vertauscht: 3 − 5 − 2 = −4 statt −3 + 5 + 2 = 4.
 b Hier wurden die Exponenten falsch zusammengefasst; richtig ist −3 + 5 + 2 = 4.
 c 10² ergibt sich aus −3 + 5; der Exponent −2 des Nenners fehlt.
 e 10⁶ ergibt sich, wenn −(−2) doppelt addiert wird.
@@ -30,7 +30,7 @@ e Hier wurde lg 0,001 als +3 gerechnet und 2 addiert.
 
 #M2
 I M2-1
-Q Ein Ringer wiegt 80 kg bei einem Körperfettanteil von 20 %. Er verliert 4 kg reine Fettmasse. Wie hoch ist sein Körperfettanteil danach ungefähr?
+Q Ein Ringer wiegt 80 kg bei einem Körperfettanteil von 20 %. Er verliert 4 kg reine Fettmasse. Wie hoch ist sein Körperfettanteil danach (auf eine Nachkommastelle gerundet)?
 A 15,0 %
 B* 15,8 %
 C 16,0 %

@@ -24,7 +24,7 @@ Lesson files (lessons/*.txt):
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 """
-import ast, collections, html, json, operator, pathlib, re, shutil, sys
+import ast, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LETTERS = 'ABCDE'
@@ -222,6 +222,9 @@ def read_lessons(course_dir, course_id, catalog, errors):
                         lesson['figures'].append(dict(src=f'./figures/{course_id}/{external.name}', file=external.relative_to(ROOT).as_posix(), caption=caption,
                                                       credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
                     elif own.exists() and own.suffix == '.svg':
+                        # Inline in HTML a stray "<" still renders; as a file (PDF, <img>, other tools) it does not.
+                        try: xml.etree.ElementTree.parse(own)
+                        except xml.etree.ElementTree.ParseError as err: errors.append(f'lesson {key}: figure {name} is not valid XML: {err}')
                         lesson['figures'].append(dict(svg=own.read_text(encoding='utf8'), caption=caption, credit='Eigene Darstellung', after=after))
                     elif name not in planned: errors.append(f'lesson {key}: figure {name} missing')
                 elif tag == 'T' and len(parts) == 2: lesson['terms'].append(parts)

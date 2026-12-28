@@ -421,16 +421,16 @@ e Bei gleichem Widerstand müsste der Druck auf 300 mmHg steigen.
 #QF4
 I QF4-4
 Q 300 ml Glucoselösung mit 5 % werden mit 200 ml Glucoselösung mit 20 % gemischt. Welche Konzentration hat die Mischung?
-A 8 %
+A 5,5 %
 B* 11 %
 C 12,5 %
 D 14 %
 E 25 %
 L Glucose: 300 · 0,05 = 15 g und 200 · 0,20 = 40 g, zusammen 55 g in 500 ml. 55 : 500 = 11 %.
 K (300*0.05+200*0.20)/500 ~ 0.11
-a 8 % ergibt sich, wenn die Volumina vertauscht werden.
+a Hier wurden die 55 g Glucose auf 1 l bezogen statt auf die 500 ml der Mischung.
 c 12,5 % ist der einfache Mittelwert von 5 und 20 %, ohne die Volumina zu gewichten.
-d 14 % gehört zu einem Mischungsverhältnis von 2 : 3.
+d 14 % ergibt sich, wenn die Volumina vertauscht werden (200 ml mit 5 %, 300 ml mit 20 %).
 e 25 % ist die Summe der beiden Prozentwerte.
 
 #QF4
