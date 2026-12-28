@@ -169,7 +169,7 @@ function CourseApp({ profile, name, auth, leave }) {
       <main>
         {view.name === 'start' && <Start state={state} go={go} name={name} />}
         {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
-        {view.name === 'lesson' && <Lesson k={view.k} state={state} setState={setState} go={go} />}
+        {view.name === 'lesson' && <Lesson key={view.k} k={view.k} state={state} setState={setState} go={go} />}
         {view.name === 'session' && <Session key={view.title} state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
         {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
         {view.name === 'blitz' && <Blitz key={view.round || 0} qs={view.qs} setState={setState} go={go} />}
