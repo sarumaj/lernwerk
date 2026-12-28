@@ -155,12 +155,14 @@ callback's `try` leaves the app on "Loading" *(2nd review)*. *Fix:* moot with fo
 OIDC mode `mgr.signinCallback()`, a fixed redirect URI from the config, check `r.ok` in `push`,
 and a sync state in the header.
 
-**M2. Question ids depend on their position.** `scripts/build_content.py:135-136`. The id is
+**M2. (fixed) Question ids depend on their position.** `scripts/build_content.py:135-136`. The id is
 `<topic key>-<n-th question of that key>` in file order. Inserting, deleting or moving a question
 renumbers the following ones, and the learner's boxes and error pile attach to other questions.
 The content review's fixes and the larger pool will do exactly that. *Fix:* an explicit id line
 per question (`I …`), generated once by a script that gives the existing questions their current
-ids, so stored progress stays valid; validated as unique.
+ids, so stored progress stays valid; validated as unique. *Fixed:* every question has an `I` line;
+the existing ones kept their positional ids, so no stored progress needed migrating, and
+`scripts/assign_ids.py` gives new questions `<key>-<random hex>`.
 
 **M3. Start-up and health.** `server/sync-server.mjs:17`. Discovery runs once at top level; an
 unreachable provider ends the process. There is no health endpoint. *Fix:* retry with backoff and

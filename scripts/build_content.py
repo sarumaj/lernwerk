@@ -5,6 +5,8 @@ Course content is plain text; the line tags are mnemonic letters of the (German)
 
 Question files (questions/<module>/*.txt), blocks separated by a blank line:
     #KEY            catalog key of the topic
+    I id            the question's id, unique within the course and never changed (stored progress
+                    refers to it); scripts/assign_ids.py gives new questions one
     X text          optional stimulus paragraph shown above the question (repeatable)
     P id            optional reference to a shared reading passage
     G {json}        optional chart or table (see render_graphic)
@@ -19,13 +21,14 @@ Lesson files (lessons/*.txt):
     #KEY, Z goal, E introduction, = section title, - bullet, B file | caption, T term | definition,
     > example, ! key point, ? pitfall, F self-test question | answer
 
-Validation: five distinct options, exactly one correct, an explanation for every distractor, arithmetic
+Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 """
 import ast, collections, html, json, operator, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LETTERS = 'ABCDE'
+QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
 SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
 SERIES_DASH = ['', '7 4', '2 4', '10 3 2 3']
 
@@ -122,7 +125,7 @@ def render_graphic(spec):
 
 def read_questions(course_dir, catalog, errors):
     """Parses all question files. Returns (questions, passages)."""
-    questions, passages, count = [], {}, collections.Counter()
+    questions, passages, ids = [], {}, set()
     for path in sorted(course_dir.glob('questions/*/*.txt'), key=lambda p: (int(p.parent.name), p.name)):
         module = int(path.parent.name)
         for block in re.split(r'\n\s*\n', path.read_text(encoding='utf8').strip()):
@@ -132,13 +135,21 @@ def read_questions(course_dir, catalog, errors):
                 passages[pid] = dict(title=title, text=lines[1:])
                 continue
             key = lines[0][1:].strip()
-            count[key] += 1
-            qid = f'{key}-{count[key]}'
+            given = [line[2:].strip() for line in lines[1:] if line.startswith('I ')]
+            qid = given[0] if given else None
+            if len(given) > 1: errors.append(f'{qid}: more than one id line')
+            if qid is None:
+                errors.append(f'{path.relative_to(course_dir).as_posix()}: question {key} without id (run scripts/assign_ids.py)')
+                qid = f'{key}-?'
+            elif not QUESTION_ID.match(qid): errors.append(f'{qid}: id must look like KEY-x (letters, digits, one hyphen)')
+            elif qid in ids: errors.append(f'{qid}: duplicate id')
+            ids.add(qid)
             q = dict(id=qid, module=module, cat=key, opts=[], why=[''] * 5, a=None, q='', sol='')
             check = None
             for line in lines[1:]:
                 tag, _, text = line.partition(' ')
-                if tag == 'Q': q['q'] = text
+                if tag == 'I': continue
+                elif tag == 'Q': q['q'] = text
                 elif tag == 'L': q['sol'] = text
                 elif tag == 'K': check = text
                 elif tag == 'X': q.setdefault('stem', []).append(text)

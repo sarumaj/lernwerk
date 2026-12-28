@@ -3,3 +3,4 @@ app/src/data.json
 server/data/
 app/public/figures/
 dist/
+__pycache__/

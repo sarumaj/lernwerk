@@ -1,4 +1,5 @@
 #QF1
+I QF1-1
 Q Ein Kind (20 kg) soll täglich 6 mg eines Wirkstoffs pro kg Körpermasse erhalten, verteilt auf drei gleiche Einzeldosen. Der Saft enthält 40 mg Wirkstoff in 5 ml. Wie viel Saft wird pro Einzeldosis gegeben?
 A* 5 ml
 B 7,5 ml
@@ -13,6 +14,7 @@ d 15 ml ist die gesamte Tagesmenge.
 e 20 ml entsprächen 160 mg und lägen über der Tagesdosis.
 
 #QF1
+I QF1-2
 Q Ein Wirkstoff soll mit 0,05 mg pro kg Körpermasse und Minute infundiert werden. Der Patient wiegt 80 kg, die Lösung enthält 2 mg/ml. Welche Infusionsrate ist einzustellen?
 A 12 ml/h
 B 24 ml/h
@@ -27,6 +29,7 @@ c Hier wurde durch 4 mg/ml geteilt bzw. nur mit 30 Minuten gerechnet.
 e Hier wurde nicht durch die Konzentration geteilt (4 mg/min × 60).
 
 #QF1
+I QF1-3
 Q Sechs gleich schnelle Pflegekräfte benötigen für die Versorgung einer Station 4 Stunden. Wie lange brauchen acht Pflegekräfte bei gleichem Arbeitstempo?
 A* 3 h
 B 3,5 h
@@ -41,6 +44,7 @@ d Hier wurde proportional gerechnet (4 × 8 : 6).
 e Hier wurde die Differenz der Personenzahl zur Zeit addiert.
 
 #QF1
+I QF1-4
 Q Nach dem Fickschen Prinzip gilt: Herzzeitvolumen = Sauerstoffaufnahme : arteriovenöse Sauerstoffdifferenz. In Ruhe nimmt ein Sportler 250 ml O₂/min auf, bei einer Differenz von 50 ml O₂ pro Liter Blut. Unter Belastung nimmt er 3000 ml O₂/min auf, bei einer Differenz von 150 ml/l. Auf das Wievielfache steigt das Herzzeitvolumen?
 A 2-fach
 B 3-fach
@@ -55,6 +59,7 @@ d Hier wurde 12 nur halbiert statt durch 3 geteilt.
 e 12 ist der Faktor der Sauerstoffaufnahme.
 
 #QF2
+I QF2-1
 Q Ein Mikroliter Blut enthält etwa 5 · 10⁶ Erythrozyten. Wie viele Erythrozyten enthalten 5 Liter Blut?
 A 2,5 · 10⁷
 B 2,5 · 10⁹
@@ -69,6 +74,7 @@ c Hier wurde mit Millilitern gerechnet (1 l = 10³ ml) statt mit Mikrolitern.
 d Hier fehlt eine Zehnerpotenz: 25 · 10¹² = 2,5 · 10¹³.
 
 #QF2
+I QF2-2
 Q Das Herzzeitvolumen beträgt 5 l/min. Wie groß ist dieser Fluss in ml/s?
 A 0,083 ml/s
 B 0,83 ml/s
@@ -83,6 +89,7 @@ c Hier fehlt eine Zehnerpotenz.
 e Hier wurde mit 60 multipliziert statt geteilt (5 × 60).
 
 #QF2
+I QF2-3
 Q Ein Blutzuckerwert beträgt 180 mg/dl. Wie groß ist er in mmol/l? (M(Glucose) = 180 g/mol)
 A 1 mmol/l
 B* 10 mmol/l
@@ -97,6 +104,7 @@ d Hier wurde mit der molaren Masse multipliziert statt geteilt.
 e Hier wurde mit 1 l = 100 dl gerechnet.
 
 #QF3
+I QF3-1
 Q Der Strömungswiderstand eines Gefäßes ist umgekehrt proportional zur vierten Potenz seines Radius. Durch eine Engstelle sinkt der Radius um 20 %. Um etwa wie viel Prozent nimmt die Durchblutung bei gleichem Druck ab? (0,8⁴ ≈ 0,41)
 A 20 %
 B 36 %
@@ -111,6 +119,7 @@ c 49 % gälte bei kubischer Abhängigkeit (1 − 0,51).
 e 80 % ist der verbleibende Radius, nicht die Abnahme des Flusses.
 
 #QF3
+I QF3-2
 Q Der Body-Mass-Index ist definiert als Körpermasse (kg) geteilt durch das Quadrat der Körpergröße (m). Eine 1,80 m große Person möchte ihren BMI von 30 auf 25 senken. Wie viel muss sie abnehmen?
 A 5 kg
 B 9 kg
@@ -125,6 +134,7 @@ d Dieser Wert ergibt sich aus keiner richtigen Umformung.
 e Hier wurde mit 10 BMI-Punkten gerechnet.
 
 #QF3
+I QF3-3
 Q Die Kreatinin-Clearance berechnet sich als C = U · V : P (U Urinkonzentration, V Urinfluss, P Plasmakonzentration). Bei P = 1,0 mg/dl beträgt sie 120 ml/min. Welche Clearance ergibt sich, wenn P auf 1,5 mg/dl steigt und die ausgeschiedene Menge U · V gleich bleibt?
 A 60 ml/min
 B* 80 ml/min
@@ -139,6 +149,7 @@ d Die Clearance bleibt nicht gleich, wenn P steigt.
 e Hier wurde mit 1,5 multipliziert statt geteilt.
 
 #QF3
+I QF3-4
 Q Der Bremsweg eines Fahrzeugs ist proportional zum Quadrat der Geschwindigkeit. Um wie viel Prozent verlängert er sich, wenn die Geschwindigkeit um 50 % erhöht wird?
 A 25 %
 B 50 %
@@ -153,6 +164,7 @@ c 100 % entspräche einer Verdopplung, also dem Faktor √2 ≈ 1,41 bei der Ges
 d Hier wurde das Ergebnis halbiert.
 
 #QF4
+I QF4-1
 Q Aus Ethanol mit 96 Volumenprozent und Wasser sollen 500 ml Desinfektionslösung mit 70 Volumenprozent hergestellt werden. Wie viel 96-prozentiges Ethanol wird ungefähr benötigt? (Volumenänderung beim Mischen vernachlässigt)
 A 135 ml
 B 300 ml
@@ -167,6 +179,7 @@ c 350 ml ist die Menge an reinem Ethanol; die Ausgangslösung ist aber nur 96-pr
 e 480 ml wären 96 % von 500 ml.
 
 #QF4
+I QF4-2
 Q Ein Patient hat 5 Liter Blut mit einem Hämatokrit von 45 %. Er verliert 500 ml Blut, das vollständig durch Kochsalzlösung ersetzt wird. Welcher Hämatokrit stellt sich ein?
 A* 40,5 %
 B 42 %
@@ -181,6 +194,7 @@ d Hier wurde um einen Prozentpunkt verringert.
 e Unverändert bliebe der Hämatokrit nur ohne Volumenersatz.
 
 #QF4
+I QF4-3
 Q Eine Krankheit hat eine Häufigkeit von 1 %. Ein Test erkennt 90 % der Kranken (Sensitivität) und stuft 90 % der Gesunden richtig als gesund ein (Spezifität). Mit welcher Wahrscheinlichkeit ist eine Person mit positivem Testergebnis tatsächlich krank?
 A 1 %
 B* etwa 8 %
@@ -195,6 +209,7 @@ d 90 % ist die Sensitivität, also die Wahrscheinlichkeit eines positiven Tests 
 e 99 % ist der Anteil der Gesunden in der Bevölkerung.
 
 #QF5
+I QF5-1
 Q Die Plasmakonzentration eines Medikaments fällt innerhalb von 6 Stunden exponentiell von 80 mg/l auf 10 mg/l. Wie groß ist die Halbwertszeit?
 A 0,75 h
 B 1 h
@@ -209,6 +224,7 @@ c Bei 1,5 h wären es vier Halbierungen, also 5 mg/l.
 e Bei 3 h wären es zwei Halbierungen, also 20 mg/l.
 
 #QF5
+I QF5-2
 Q Eine Bakterienkultur verdoppelt ihre Zellzahl alle 30 Minuten. Nach welcher Zeit ist sie von 10³ auf etwa 10⁶ Zellen angewachsen? (2¹⁰ ≈ 10³)
 A* 5 h
 B 10 h
@@ -223,6 +239,7 @@ d Hier wurde mit 50 Verdopplungen gerechnet.
 e Hier wurde linear gerechnet (1000 × 0,5 h).
 
 #QF5
+I QF5-3
 Q Die Extinktion einer Lösung ist definiert als E = lg (I₀ / I), wobei I₀ die eingestrahlte und I die durchgelassene Lichtintensität ist. Welcher Anteil des Lichts wird bei E = 2 durchgelassen?
 A 0,01 %
 B 0,2 %
@@ -237,6 +254,7 @@ c Hier wurde 1 durch 2 geteilt; die Extinktion ist aber ein Logarithmus.
 e Die Extinktion ist kein Prozentwert.
 
 #QF6
+I QF6-1
 Q Ein Medikament wird mit konstanter Rate von 20 mg/h infundiert. Der Körper entfernt es mit einer Clearance von 4 l/h. Im Fließgleichgewicht ist die Zufuhr gleich der Ausscheidung (Clearance × Konzentration). Welche Plasmakonzentration stellt sich ein?
 A 0,2 mg/l
 B 0,8 mg/l
@@ -251,6 +269,7 @@ c Hier wurde mit der doppelten Clearance gerechnet.
 d 4 ist der Zahlenwert der Clearance.
 
 #QF6
+I QF6-2
 Q Ein 70 kg schwerer Läufer verbraucht etwa 1 kcal pro kg Körpermasse und Kilometer. Bei einem Marathon (42 km) stammen 40 % der Energie aus Fett (9 kcal/g). Wie viel Fett wird ungefähr verbrannt?
 A 33 g
 B 65 g
@@ -265,6 +284,7 @@ d 327 g ergäbe sich, wenn die gesamte Energie aus Fett stammte.
 e Hier wurde durch 4 kcal/g geteilt und der Anteil nicht berücksichtigt.
 
 #QF6
+I QF6-3
 Q Die alveoläre Ventilation ist (Atemzugvolumen − Totraum) × Atemfrequenz; der Totraum beträgt 150 ml. Eine Person atmet erst ruhig (500 ml, 12 Atemzüge/min), dann flach und schnell (250 ml, 24 Atemzüge/min). Um wie viel sinkt die alveoläre Ventilation, obwohl das Atemminutenvolumen gleich bleibt?
 A* 1,8 l/min
 B 2,4 l/min
@@ -279,6 +299,7 @@ d 3,6 l/min ist die Totraumventilation bei flacher Atmung (150 ml × 24).
 e 4,2 l/min ist die alveoläre Ventilation bei ruhiger Atmung.
 
 #QF1
+I QF1-5
 Q Eine Infusion von 1000 ml soll in 8 Stunden einlaufen. Das Infusionsbesteck liefert 20 Tropfen pro Milliliter. Wie viele Tropfen pro Minute sind einzustellen?
 A* etwa 42
 B etwa 21
@@ -293,6 +314,7 @@ d 125 ist die Rate in ml pro Stunde, nicht in Tropfen pro Minute.
 e 250 entsteht, wenn 20 000 Tropfen auf 80 statt 480 Minuten verteilt werden.
 
 #QF1
+I QF1-6
 Q Eine Sauerstoffflasche mit 10 Litern Rauminhalt ist auf 200 bar gefüllt. Ein Patient erhält 4 Liter Sauerstoff pro Minute (bei 1 bar). Wie lange reicht der Vorrat ungefähr, wenn die Temperatur gleich bleibt?
 A 50 Minuten
 B* 8 Stunden 20 Minuten
@@ -307,6 +329,7 @@ d 300 Minuten gehören zu einem Vorrat von 1200 Litern.
 e 2000 Minuten entstehen, wenn mit 1 Liter pro Minute gerechnet wird.
 
 #QF2
+I QF2-4
 Q Ein Wirkstoff wird mit 0,5 µg pro kg Körpermasse und Minute infundiert. Welche Menge erhält ein 70 kg schwerer Patient in 24 Stunden?
 A 0,84 mg
 B 5,04 mg
@@ -321,6 +344,7 @@ c 504 mg ist um den Faktor 10 zu groß.
 d 2,1 mg ist die Menge in einer Stunde.
 
 #QF2
+I QF2-5
 Q Eine Läuferin läuft jeden Kilometer in 4 Minuten. Wie groß ist ihre Geschwindigkeit?
 A 2,4 m/s
 B 3,6 m/s
@@ -335,6 +359,7 @@ c 0,25 ist die Geschwindigkeit in Kilometern pro Minute.
 e 15 ist der Wert in km/h, nicht in m/s.
 
 #QF2
+I QF2-6
 Q Ein Mensch setzt am Tag 2000 kcal um (1 kcal ≈ 4,2 kJ). Welcher mittleren Leistung entspricht das ungefähr?
 A 2,3 W
 B* etwa 100 W
@@ -349,6 +374,7 @@ d 350 W entsteht, wenn auf einen Tag von 24 000 Sekunden bezogen wird.
 e 8400 ist die Energie in kJ, keine Leistung.
 
 #QF3
+I QF3-5
 Q Die Leistung, die ein Radfahrer gegen den Luftwiderstand aufbringen muss, ist proportional zur dritten Potenz der Geschwindigkeit. Um wie viel Prozent steigt sie, wenn er statt 30 km/h nun 36 km/h fährt?
 A um 20 %
 B um 44 %
@@ -363,6 +389,7 @@ c 100 % wäre eine Verdopplung; dafür müsste der Faktor 1,26 betragen.
 d 173 % verwechselt den Faktor 1,73 mit der Zunahme.
 
 #QF3
+I QF3-6
 Q Die Zeit, die ein Molekül für eine Strecke durch Diffusion benötigt, ist proportional zum Quadrat der Strecke. Für 1 µm braucht ein Molekül 1 ms. Wie lange braucht es für 1 mm?
 A 1 Sekunde
 B 10 Sekunden
@@ -377,6 +404,7 @@ c 100 Sekunden wären das 10⁵-Fache.
 e 28 Stunden wären das 10⁸-Fache.
 
 #QF3
+I QF3-7
 Q Für den Kreislauf gilt vereinfacht: Blutdruck = Herzzeitvolumen × Gefäßwiderstand. Bei Belastung steigt das Herzzeitvolumen von 5 auf 15 l/min, der mittlere Blutdruck von 100 auf 120 mmHg. Wie ändert sich der Gefäßwiderstand?
 A Er steigt um 20 %.
 B Er sinkt um 20 %.
@@ -391,6 +419,7 @@ d 40 % ist der verbleibende Anteil, nicht die Abnahme.
 e Bei gleichem Widerstand müsste der Druck auf 300 mmHg steigen.
 
 #QF4
+I QF4-4
 Q 300 ml Glucoselösung mit 5 % werden mit 200 ml Glucoselösung mit 20 % gemischt. Welche Konzentration hat die Mischung?
 A 8 %
 B* 11 %
@@ -405,6 +434,7 @@ d 14 % gehört zu einem Mischungsverhältnis von 2 : 3.
 e 25 % ist die Summe der beiden Prozentwerte.
 
 #QF4
+I QF4-5
 Q Ein Sportler wiegt 90 kg bei einem Körperfettanteil von 30 %. Er möchte auf 20 % kommen und verliert dabei nur Fett. Wie viel muss er abnehmen?
 A* 11,25 kg
 B 9 kg
@@ -419,6 +449,7 @@ d 18 kg sind 20 % von 90 kg.
 e 27 kg ist die gesamte Fettmasse zu Beginn.
 
 #QF5
+I QF5-4
 Q Ein Medikament hat eine Halbwertszeit von 8 Stunden. Ein Patient erhält einmalig 200 mg. Wie viel ist nach 24 Stunden noch im Körper?
 A 12,5 mg
 B 50 mg
@@ -433,6 +464,7 @@ c 67 mg ergibt sich, wenn durch 3 geteilt statt dreimal halbiert wird.
 d 100 mg ist der Wert nach einer Halbwertszeit.
 
 #QF5
+I QF5-5
 Q Ultraschall wird im Gewebe um etwa 1 dB pro Zentimeter und pro Megahertz gedämpft. Ein Schallkopf arbeitet mit 5 MHz. Der Schall läuft zu einer 4 cm tiefen Struktur und zurück. Auf welchen Bruchteil ist die Intensität dabei gesunken?
 A auf 1/40
 B auf 1/100
@@ -447,6 +479,7 @@ c 1/1000 entspricht 30 dB.
 e 1/20 verwechselt Dezibel mit einem linearen Faktor für den Hinweg.
 
 #QF6
+I QF6-4
 Q Flüssigkeitsbilanz eines Tages. Zufuhr: Getränke 1,5 l, Nahrung 0,7 l, im Stoffwechsel gebildetes Wasser 0,3 l. Abgabe: Urin 1,4 l, Haut und Lunge 0,9 l, Stuhl 0,1 l. Wie groß ist die Bilanz?
 A −0,4 l
 B −0,1 l
@@ -461,6 +494,7 @@ c Die Zufuhr ist um 0,1 l größer als die Abgabe.
 d +0,4 l ergibt sich, wenn die Abgabe über Haut und Lunge zu niedrig angesetzt wird.
 
 #QF6
+I QF6-5
 Q Bei maximaler Belastung beträgt das Herzzeitvolumen einer 75 kg schweren Person 20 l/min. Jeder Liter Blut gibt 150 ml Sauerstoff an das Gewebe ab. Wie groß ist die Sauerstoffaufnahme pro kg Körpermasse?
 A* 40 ml/(kg·min)
 B 4 ml/(kg·min)

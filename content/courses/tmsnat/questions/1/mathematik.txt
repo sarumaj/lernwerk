@@ -1,4 +1,5 @@
 #M1
+I M1-1
 Q Welchen Wert hat der Term (2 · 10⁻³ × 6 · 10⁵) : (4 · 10⁻²)?
 A 3 · 10⁻⁴
 B 3 · 10⁰
@@ -13,6 +14,7 @@ c 10² ergibt sich aus −3 + 5; der Exponent −2 des Nenners fehlt.
 e 10⁶ ergibt sich, wenn −(−2) doppelt addiert wird.
 
 #M1
+I M1-2
 Q Welchen Wert hat lg 0,001 + lg 100?
 A −6
 B −5
@@ -27,6 +29,7 @@ d Hier wurde lg 0,001 als +3 gerechnet und 2 abgezogen.
 e Hier wurde lg 0,001 als +3 gerechnet und 2 addiert.
 
 #M2
+I M2-1
 Q Ein Ringer wiegt 80 kg bei einem Körperfettanteil von 20 %. Er verliert 4 kg reine Fettmasse. Wie hoch ist sein Körperfettanteil danach ungefähr?
 A 15,0 %
 B* 15,8 %
@@ -41,6 +44,7 @@ d 17,5 % entspräche nur 2 kg Fettverlust bezogen auf 80 kg (14 : 80).
 e Ein Verlust von 4 kg Fett senkt den Anteil deutlich stärker als um einen Prozentpunkt.
 
 #M2
+I M2-2
 Q Die Laktatkonzentration steigt zunächst um 25 % und fällt anschließend um 20 % des erreichten Wertes. Wie hat sie sich insgesamt verändert?
 A Sie ist um 5 % gesunken.
 B Sie ist um 2,5 % gesunken.
@@ -55,6 +59,7 @@ d Hier wurde die Differenz der Prozentsätze (5 %) halbiert; Prozentsätze werde
 e Hier wurde einfach 25 % − 20 % gerechnet; die Grundwerte sind aber verschieden.
 
 #M2
+I M2-3
 Q Eine Infusion von 500 ml soll in 4 Stunden einlaufen. 20 Tropfen entsprechen 1 ml. Welche Tropfgeschwindigkeit ist einzustellen?
 A 21 Tropfen/min
 B* 42 Tropfen/min
@@ -69,6 +74,7 @@ d Hier wurde mit 2 Stunden gerechnet.
 e 125 ist die Rate in ml pro Stunde.
 
 #M3
+I M3-1
 Q Der Radius einer kugelförmigen Zelle verdoppelt sich. Wie ändert sich das Verhältnis von Oberfläche zu Volumen?
 A Es verdoppelt sich.
 B Es bleibt gleich.
@@ -83,6 +89,7 @@ d Ein Viertel ergäbe sich, wenn die Oberfläche gleich bliebe und das Volumen u
 e Ein Achtel wäre der Kehrwert des Volumenfaktors allein.
 
 #M3
+I M3-2
 Q Der Kolben einer Spritze hat einen Innenradius von 1 cm und wird 5 cm weit zurückgezogen. Welches Volumen wird aufgezogen? (π ≈ 3,14)
 A 5,0 ml
 B 10,0 ml
@@ -97,6 +104,7 @@ d Hier wurde mit dem Mantel 2π·r·h gerechnet.
 e Hier wurden Radius und Höhe vertauscht (π × 5² × 1).
 
 #M4
+I M4-1
 Q Ein fairer Würfel wird zweimal geworfen. Wie groß ist die Wahrscheinlichkeit, mindestens eine Sechs zu würfeln?
 A 1/36
 B 1/6
@@ -111,6 +119,7 @@ d 1/6 + 1/6 zählt den Fall zweier Sechsen doppelt.
 e 25/36 ist die Wahrscheinlichkeit des Gegenereignisses.
 
 #M4
+I M4-2
 Q Fünf Athleten erreichen im Test folgende Laktatwerte (mmol/l): 2, 3, 3, 5, 12. Welche Aussage trifft zu?
 A Mittelwert 3, Median 5
 B Mittelwert 5, Median 5
@@ -125,6 +134,7 @@ d 3 ist Median und häufigster Wert, aber nicht der Mittelwert.
 e Die Summe 25 wird durch die Anzahl 5 geteilt; das ergibt 5, nicht 6.
 
 #M4
+I M4-3
 Q Aus 10 Athleten werden 3 für eine Dopingkontrolle ausgelost. Wie viele verschiedene Dreiergruppen sind möglich?
 A 30
 B* 120
