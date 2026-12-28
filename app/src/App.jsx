@@ -144,10 +144,11 @@ function CourseApp({ profile, name, auth, leave }) {
   useEffect(() => { pull(K.course.id).then((remote) => remote && remote.updated > state.updated && setState(remote)) }, [])
   useEffect(() => {
     if (first.current) { first.current = false; return }
-    const s = { ...state, updated: Date.now() }
-    save(profile, K.course.id, s)
+    const s = { ...state, updated: Date.now() }, course = K.course.id
+    save(profile, course, s)
     clearTimeout(timer.current)
-    timer.current = setTimeout(() => push(K.course.id, s), 1500)
+    // The course id is taken now: K follows the open course, and the timer may fire after a switch.
+    timer.current = setTimeout(() => push(course, s), 1500)
   }, [state])
   const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
   const inRun = RUN_VIEWS.includes(view.name)
