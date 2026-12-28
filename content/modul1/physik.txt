@@ -1,0 +1,443 @@
+#PE1
+Q Wie lässt sich die Einheit Watt durch SI-Basiseinheiten ausdrücken?
+A kg·m·s⁻²
+B kg·m²·s⁻²
+C kg·m²·s⁻¹
+D kg·m⁻¹·s⁻²
+E* kg·m²·s⁻³
+L Leistung = Arbeit : Zeit. 1 J = 1 N·m = 1 kg·m²·s⁻², also 1 W = 1 J/s = 1 kg·m²·s⁻³.
+a Das ist das Newton (Kraft).
+b Das ist das Joule (Arbeit, Energie).
+c Das ist die Einheit des Drehimpulses.
+d Das ist das Pascal (Druck).
+
+#PE2
+Q Im Kniegelenk wird ein Beugewinkel von 60° gemessen. Wie groß ist dieser Winkel im Bogenmaß?
+A π/6
+B π/4
+C* π/3
+D π/2
+E 2π/3
+L 180° entsprechen π rad. 60° = 60/180 · π = π/3 rad.
+K 60/180 ~ 1/3
+a π/6 entspricht 30°.
+b π/4 entspricht 45°.
+d π/2 entspricht 90°.
+e 2π/3 entspricht 120°.
+
+#PE3
+Q Eine Lösung hat die Konzentration 0,3 mg/ml. Wie groß ist dieser Wert in µg/µl?
+A 0,0003 µg/µl
+B* 0,3 µg/µl
+C 3 µg/µl
+D 300 µg/µl
+E 3000 µg/µl
+L 1 mg = 1000 µg und 1 ml = 1000 µl. Zähler und Nenner werden mit demselben Faktor multipliziert, der Zahlenwert bleibt: 0,3 mg/ml = 300 µg / 1000 µl = 0,3 µg/µl.
+K 0.3*1000/1000 ~ 0.3
+a Hier wurde nur der Nenner umgerechnet und zusätzlich durch 1000 geteilt.
+c Ein Faktor 10 tritt bei den Präfixen Milli und Mikro nicht auf.
+d 300 ist der Wert in µg/ml.
+e Hier wurde mit 10⁴ multipliziert.
+
+#PM1
+Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit 4 m/s². Welche Strecke legt er in dieser Zeit zurück?
+A 2 m
+B 4 m
+C* 8 m
+D 12 m
+E 16 m
+L Gleichmäßig beschleunigte Bewegung aus der Ruhe: s = ½·a·t² = ½ × 4 m/s² × (2 s)² = 8 m.
+K 0.5*4*2**2 ~ 8
+a Hier wurde s = ½·t² ohne die Beschleunigung gerechnet.
+b Hier wurde t nicht quadriert: ½ × 4 × 2.
+d Dieser Wert ergibt sich aus keiner der Bewegungsgleichungen.
+e Hier fehlt der Faktor ½; 16 m = v·t mit der Endgeschwindigkeit 8 m/s.
+
+#PM1
+Q Ein ruhender Fußball (m = 0,45 kg) verlässt den Fuß nach einer Kontaktzeit von 0,01 s mit 20 m/s. Wie groß ist die mittlere Kraft auf den Ball?
+A 9 N
+B 90 N
+C 450 N
+D* 900 N
+E 9000 N
+L Kraftstoß = Impulsänderung: F·Δt = m·Δv. F = 0,45 kg × 20 m/s : 0,01 s = 9 kg·m/s : 0,01 s = 900 N.
+K 0.45*20/0.01 ~ 900
+a 9 kg·m/s ist der Impuls, noch nicht durch die Zeit geteilt.
+b Hier wurde durch 0,1 s geteilt.
+c Hier wurde mit halber Geschwindigkeit gerechnet.
+e Hier wurde durch 0,001 s geteilt.
+
+#PM2
+Q Eine Radsportlerin tritt mit einer Frequenz von 90 Kurbelumdrehungen pro Minute. Wie groß ist die Winkelgeschwindigkeit der Kurbel?
+A 1,5 rad/s
+B 1,5π rad/s
+C* 3π rad/s
+D 90π rad/s
+E 180π rad/s
+L f = 90 : 60 s = 1,5 Hz. ω = 2π·f = 2π × 1,5 s⁻¹ = 3π rad/s ≈ 9,4 rad/s.
+K 2*90/60 ~ 3
+a 1,5 s⁻¹ ist die Frequenz, nicht die Winkelgeschwindigkeit.
+b Hier fehlt der Faktor 2 (eine Umdrehung = 2π).
+d Hier wurde nicht von Minuten in Sekunden umgerechnet und der Faktor 2 fehlt.
+e 180π ist der Winkel pro Minute, nicht pro Sekunde.
+
+#PM3
+Q Ein 80 kg schwerer Athlet läuft in 20 s eine Treppe mit 15 m Höhenunterschied hinauf. Welche mittlere Hubleistung erbringt er? (g = 10 m/s²)
+A 60 W
+B 120 W
+C* 600 W
+D 1200 W
+E 12 000 W
+L Hubarbeit W = m·g·h = 80 kg × 10 m/s² × 15 m = 12 000 J. Leistung P = W : t = 12 000 J : 20 s = 600 W.
+K 80*10*15/20 ~ 600
+a Hier wurde g vergessen (80 × 15 : 20).
+b Hier wurde g vergessen und durch 10 s geteilt (80 × 15 : 10).
+d Hier wurde durch 10 s geteilt.
+e 12 000 J ist die Arbeit, nicht die Leistung.
+
+#PM3
+Q Eine Volleyballspielerin springt mit einer senkrechten Abfluggeschwindigkeit von 3 m/s ab. Wie hoch steigt ihr Körperschwerpunkt? (g = 10 m/s², ohne Luftwiderstand)
+A 0,15 m
+B 0,30 m
+C* 0,45 m
+D 0,90 m
+E 4,5 m
+L Energieerhaltung: ½·m·v² = m·g·h, also h = v² : (2g) = 9 m²/s² : 20 m/s² = 0,45 m.
+K 3**2/(2*10) ~ 0.45
+a Hier wurde v : (2g) gerechnet, ohne zu quadrieren.
+b Hier wurde v : g gerechnet.
+d Hier fehlt der Faktor ½: v² : g.
+e Hier wurde nicht durch g geteilt.
+
+#PM4
+Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, g = 10 m/s²)
+A 1 bar
+B 2 bar
+C* 3 bar
+D 20 bar
+E 21 bar
+L Hydrostatischer Druck: p = ρ·g·h = 1000 kg/m³ × 10 m/s² × 20 m = 200 000 Pa = 2 bar. Dazu kommt der Luftdruck: 2 bar + 1 bar = 3 bar.
+K 1000*10*20/1e5+1 ~ 3
+a 1 bar herrscht an der Wasseroberfläche.
+b 2 bar ist nur der Druck der Wassersäule.
+d Je 10 m Wassertiefe kommt 1 bar hinzu, nicht je 1 m.
+e Auch hier wurde mit 1 bar pro Meter gerechnet.
+
+#PM5
+Q Der Unterarm wird waagerecht gehalten, in der Hand liegt eine Hantel mit 100 N Gewichtskraft, 35 cm vom Ellenbogengelenk entfernt. Der Bizeps setzt 5 cm vom Gelenk entfernt an und zieht senkrecht nach oben. Welche Kraft muss er aufbringen? (Eigengewicht des Unterarms vernachlässigt)
+A 14 N
+B 100 N
+C 350 N
+D* 700 N
+E 3500 N
+L Momentengleichgewicht um das Gelenk: F·5 cm = 100 N·35 cm, also F = 100 N × 35 : 5 = 700 N. Der Muskel arbeitet am kurzen Hebelarm und braucht das Siebenfache der Last.
+K 100*35/5 ~ 700
+a Hier wurden die Hebelarme vertauscht (100 × 5 : 35).
+b Gleich groß wären Kraft und Last nur bei gleichen Hebelarmen.
+c Hier wurde durch 10 statt durch 5 geteilt.
+e 3500 N·cm ist das Drehmoment, nicht die Kraft.
+
+#PM5
+Q Ein elastisches Trainingsband verhält sich wie eine Feder und wird durch eine Kraft von 20 N um 4 cm gedehnt. Wie groß ist seine Federkonstante?
+A 5 N/m
+B 80 N/m
+C* 500 N/m
+D 800 N/m
+E 5000 N/m
+L Hookesches Gesetz: F = D·s, also D = F : s = 20 N : 0,04 m = 500 N/m.
+K 20/0.04 ~ 500
+a 5 N/cm ist richtig, aber in N/m umgerechnet sind das 500, nicht 5.
+b Hier wurde multipliziert statt geteilt (20 × 4).
+d Hier wurde mit 0,025 m gerechnet.
+e Hier wurde mit 4 mm statt 4 cm gerechnet.
+
+#PM5
+Q Eine Last von 600 N hängt an einem Flaschenzug mit vier tragenden Seilabschnitten. Welche Zugkraft ist nötig, und wie viel Seil muss gezogen werden, um die Last um 1 m zu heben? (Reibung und Rollengewicht vernachlässigt)
+A 600 N und 1 m
+B 300 N und 2 m
+C* 150 N und 4 m
+D 150 N und 1 m
+E 2400 N und 0,25 m
+L Die Last verteilt sich auf vier Seilabschnitte: F = 600 N : 4 = 150 N. Die Arbeit bleibt gleich (goldene Regel der Mechanik), daher vierfacher Weg: 4 m.
+K 600/4 ~ 150
+a Das gilt für eine einzelne feste Rolle.
+b Das gilt für zwei tragende Seilabschnitte (eine lose Rolle).
+d Kraft sparen ohne längeren Weg würde die Energieerhaltung verletzen.
+e Kraft und Weg sind vertauscht.
+
+#PW1
+Q Die Körperkerntemperatur einer Läuferin steigt im Wettkampf von 37 °C auf 39 °C. Wie groß ist die Temperaturänderung in Kelvin?
+A 0,007 K
+B* 2 K
+C 275 K
+D 312 K
+E 546 K
+L Kelvin- und Celsiusskala haben die gleiche Schrittweite und sind nur um 273 K verschoben. Eine Differenz von 2 °C ist eine Differenz von 2 K.
+K 39-37 ~ 2
+a Hier wurde die Differenz durch 273 geteilt.
+c Bei Differenzen wird 273 nicht addiert.
+d 312 K ist die Endtemperatur, nicht die Änderung.
+e Hier wurde 273 für beide Werte addiert und doppelt gezählt.
+
+#PW2
+Q Ein 70 kg schwerer Läufer verdunstet 0,5 kg Schweiß (Verdampfungswärme 2400 kJ/kg). Um wie viel wäre seine Körpertemperatur zusätzlich gestiegen, wenn diese Wärme im Körper geblieben wäre? (spezifische Wärmekapazität des Körpers 3,5 kJ/(kg·K))
+A 0,5 K
+B 1,7 K
+C 3,4 K
+D* 4,9 K
+E 17 K
+L Abgeführte Wärme: Q = 0,5 kg × 2400 kJ/kg = 1200 kJ. Wärmekapazität des Körpers: 70 kg × 3,5 kJ/(kg·K) = 245 kJ/K. ΔT = 1200 kJ : 245 kJ/K ≈ 4,9 K.
+K 0.5*2400/(70*3.5) ~ 4.9
+a Dieser Wert ist um den Faktor 10 zu klein.
+b Hier wurde nur durch die Masse und einen Faktor 10 geteilt (1200 : 700).
+c Hier wurde durch 350 statt durch 245 geteilt.
+e 17 K ergibt sich, wenn die Wärmekapazität nicht berücksichtigt wird (1200 : 70).
+
+#PW3
+Q Ein Gas nimmt 500 J Wärme auf und verrichtet dabei 200 J Volumenarbeit an der Umgebung. Wie ändert sich seine innere Energie?
+A −700 J
+B −300 J
+C +200 J
+D* +300 J
+E +700 J
+L Erster Hauptsatz: ΔU = Q + W. Zugeführte Wärme zählt positiv, vom Gas abgegebene Arbeit negativ: ΔU = 500 J − 200 J = +300 J.
+K 500-200 ~ 300
+a Hier wurden beide Beträge mit negativem Vorzeichen addiert.
+b Das Vorzeichen ist vertauscht.
+c 200 J ist die abgegebene Arbeit.
+e Hier wurde die Arbeit addiert statt abgezogen.
+
+#PW3
+Q Ein Radfahrer leistet am Ergometer 200 W mechanisch. Der Wirkungsgrad seiner Muskelarbeit beträgt 25 %. Wie viel Wärme pro Sekunde entsteht dabei in seinem Körper?
+A 50 W
+B 150 W
+C 200 W
+D* 600 W
+E 800 W
+L Gesamter Energieumsatz: 200 W : 0,25 = 800 W. Davon werden 200 W mechanisch abgegeben, der Rest ist Wärme: 800 W − 200 W = 600 W.
+K 200/0.25-200 ~ 600
+a 50 W sind 25 % von 200 W; die 200 W sind aber bereits der Nutzanteil.
+b 150 W sind 75 % von 200 W; Bezugsgröße ist der Gesamtumsatz.
+c Wärme und mechanische Leistung wären nur bei 50 % Wirkungsgrad gleich.
+e 800 W ist der Gesamtumsatz einschließlich der mechanischen Leistung.
+
+#PW4
+Q 5 Liter eines idealen Gases werden bei konstantem Druck von 300 K auf 360 K erwärmt. Welches Volumen nimmt das Gas danach ein?
+A 4,2 l
+B 5,6 l
+C* 6,0 l
+D 6,5 l
+E 10 l
+L Bei konstantem Druck gilt V/T = konstant: V₂ = V₁·T₂/T₁ = 5 l × 360 K : 300 K = 5 l × 1,2 = 6,0 l.
+K 5*360/300 ~ 6
+a Hier wurde mit T₁/T₂ gerechnet; beim Erwärmen dehnt sich das Gas aus.
+b Hier wurde mit dem Faktor 1,12 statt 1,2 gerechnet.
+d Hier wurde mit dem Faktor 1,3 gerechnet.
+e Eine Verdopplung erfordert die doppelte absolute Temperatur (600 K).
+
+#PO1
+Q Ein Lichtstrahl tritt schräg aus Luft in Wasser über. Welche Aussage trifft zu?
+A Er wird vom Lot weg gebrochen, seine Frequenz nimmt ab.
+B* Er wird zum Lot hin gebrochen; Geschwindigkeit und Wellenlänge nehmen ab, die Frequenz bleibt gleich.
+C Er wird zum Lot hin gebrochen, seine Frequenz nimmt zu.
+D Er wird zum Lot hin gebrochen, seine Wellenlänge nimmt zu.
+E Er läuft ohne Richtungsänderung weiter, nur langsamer.
+L Wasser ist optisch dichter (n ≈ 1,33). Die Lichtgeschwindigkeit sinkt auf c/n; da die Frequenz erhalten bleibt, sinkt die Wellenlänge im gleichen Verhältnis. Nach dem Brechungsgesetz wird der Strahl zum Lot hin gebrochen.
+a Vom Lot weg wird beim Übergang ins optisch dünnere Medium gebrochen; die Frequenz ändert sich nie.
+c Die Frequenz ist durch die Lichtquelle festgelegt.
+d Die Wellenlänge nimmt mit der Geschwindigkeit ab.
+e Ohne Richtungsänderung läuft nur ein senkrecht auftreffender Strahl weiter.
+
+#PO2
+Q Ein Gegenstand steht zwischen einer Sammellinse und deren Brennpunkt (Gegenstandsweite kleiner als die Brennweite). Welches Bild entsteht?
+A Reell, umgekehrt, verkleinert
+B Reell, umgekehrt, vergrößert
+C Reell, aufrecht, vergrößert
+D* Virtuell, aufrecht, vergrößert
+E Virtuell, aufrecht, verkleinert
+L Die Strahlen verlassen die Linse divergent; ihre rückwärtigen Verlängerungen schneiden sich auf der Gegenstandsseite. Es entsteht ein virtuelles, aufrechtes, vergrößertes Bild (Prinzip der Lupe).
+a Das gilt für Gegenstandsweiten größer als die doppelte Brennweite.
+b Das gilt für Gegenstandsweiten zwischen einfacher und doppelter Brennweite.
+c Reelle Bilder einer einzelnen Sammellinse stehen immer auf dem Kopf.
+e Das beschreibt das Bild einer Zerstreuungslinse.
+
+#PO3
+Q Ein Gegenstand steht 30 cm vor einer Sammellinse mit der Brennweite 10 cm. In welcher Entfernung hinter der Linse entsteht das scharfe Bild?
+A 7,5 cm
+B* 15 cm
+C 20 cm
+D 30 cm
+E 40 cm
+L Linsengleichung: 1/f = 1/g + 1/b. 1/b = 1/10 cm − 1/30 cm = 3/30 cm − 1/30 cm = 2/30 cm, also b = 15 cm. Das Bild ist halb so groß wie der Gegenstand (b/g = 0,5).
+K 1/(1/10-1/30) ~ 15
+a Hier wurden die Kehrwerte addiert: 1/b = 1/10 + 1/30.
+c Hier wurde b = g − f gerechnet.
+d b = g gilt nur für g = 2f = 20 cm.
+e Hier wurde b = g + f gerechnet.
+
+#PO3
+Q Eine Schwimmerin trägt eine Schwimmbrille mit Korrekturgläsern von −2 dpt. Welche Aussage trifft zu?
+A Sammellinsen mit f = 2 m; sie ist weitsichtig.
+B Sammellinsen mit f = 0,5 m; sie ist weitsichtig.
+C Zerstreuungslinsen mit f = −2 m; sie ist kurzsichtig.
+D* Zerstreuungslinsen mit f = −0,5 m; sie ist kurzsichtig.
+E Zerstreuungslinsen mit f = −0,5 m; sie ist weitsichtig.
+L Brechkraft D = 1/f, also f = 1 : (−2 m⁻¹) = −0,5 m. Negative Brechkraft bedeutet Zerstreuungslinse. Sie korrigiert die Kurzsichtigkeit, bei der das Bild ferner Objekte vor der Netzhaut entsteht.
+K 1/(-2) ~ -0.5
+a Das Vorzeichen ist negativ, und f ist der Kehrwert der Brechkraft.
+b Positive Brennweiten haben Sammellinsen (Plusgläser).
+c Die Brennweite ist der Kehrwert: −0,5 m, nicht −2 m.
+e Weitsichtigkeit wird mit Sammellinsen korrigiert.
+
+#PO4
+Q Die Länge eines Fadenpendels wird vervierfacht. Wie ändert sich seine Schwingungsdauer (kleine Auslenkungen)?
+A Sie halbiert sich.
+B Sie bleibt gleich.
+C* Sie verdoppelt sich.
+D Sie vervierfacht sich.
+E Sie versechzehnfacht sich.
+L T = 2π·√(l/g). Die Schwingungsdauer ist proportional zur Wurzel aus der Länge: √4 = 2.
+K 4**0.5 ~ 2
+a Halbiert wird die Frequenz, nicht die Schwingungsdauer.
+b Unabhängig ist T von der Masse, nicht von der Länge.
+d T wächst mit der Wurzel der Länge, nicht linear.
+e Hier wurde quadriert statt die Wurzel gezogen.
+
+#PO5
+Q Ein Ultraschallkopf zur Untersuchung einer Muskelverletzung arbeitet mit 2 MHz. Die Schallgeschwindigkeit im Gewebe beträgt 1500 m/s. Wie groß ist die Wellenlänge?
+A 0,075 mm
+B 0,3 mm
+C* 0,75 mm
+D 3 mm
+E 7,5 mm
+L λ = c : f = 1500 m/s : (2 · 10⁶ s⁻¹) = 7,5 · 10⁻⁴ m = 0,75 mm. Die Wellenlänge begrenzt die erreichbare Auflösung.
+K 1500/2e6*1000 ~ 0.75
+a Dieser Wert ist um eine Zehnerpotenz zu klein (das wären 20 MHz).
+b Hier wurde mit 5 MHz gerechnet.
+d Hier wurde mit 0,5 MHz gerechnet.
+e Dieser Wert ist um eine Zehnerpotenz zu groß (das wären 0,2 MHz).
+
+#PO6
+Q Zwei kohärente Wellen gleicher Amplitude und Wellenlänge λ überlagern sich an einem Punkt mit dem Gangunterschied 1,5 λ. Was ist dort zu beobachten?
+A* Auslöschung
+B Verstärkung auf die 1,5-fache Amplitude
+C Maximale Verstärkung
+D Eine Welle mit halber Wellenlänge
+E Eine Welle mit 1,5-facher Frequenz
+L Destruktive Interferenz tritt bei Gangunterschieden von ungeradzahligen Vielfachen von λ/2 auf (0,5 λ; 1,5 λ; 2,5 λ …). Wellenberg trifft auf Wellental, die Amplituden heben sich auf.
+b Der Gangunterschied ist kein Faktor für die Amplitude.
+c Maximale Verstärkung tritt bei ganzzahligen Vielfachen von λ auf.
+d Interferenz ändert die Wellenlänge nicht.
+e Interferenz ändert die Frequenz nicht.
+
+#PO7
+Q In einer Sporthalle steigt die Schallintensität auf das Hundertfache. Um wie viel erhöht sich der Schallpegel?
+A 2 dB
+B 10 dB
+C* 20 dB
+D 100 dB
+E 200 dB
+L ΔL = 10 · lg (I₂/I₁) dB = 10 · lg 100 dB = 10 × 2 dB = 20 dB.
+K 10*2 ~ 20
+a 2 ist nur der Logarithmus von 100; der Faktor 10 fehlt.
+b 10 dB entsprechen der zehnfachen Intensität.
+d Der Pegel ist ein logarithmisches Maß, nicht proportional zur Intensität.
+e Hier wurde 2 × 100 gerechnet.
+
+#PL1
+Q Der Kondensator eines Defibrillators (C = 50 µF) wird auf 4000 V aufgeladen. Welche Energie ist gespeichert?
+A 0,1 J
+B 100 J
+C 200 J
+D* 400 J
+E 800 J
+L W = ½·C·U² = ½ × 50 · 10⁻⁶ F × (4000 V)² = ½ × 50 · 10⁻⁶ × 16 · 10⁶ J = 400 J.
+K 0.5*50e-6*4000**2 ~ 400
+a Hier wurde U nicht quadriert: ½ × 50 · 10⁻⁶ × 4000.
+b Dieser Wert ergäbe sich bei halber Spannung (2000 V).
+c 200 J ergäbe sich bei halber Kapazität (25 µF).
+e Hier fehlt der Faktor ½.
+
+#PL2
+Q Zwei Punktladungen stoßen sich mit der Kraft F ab. Nun werden beide Ladungen verdoppelt und zugleich ihr Abstand verdoppelt. Wie groß ist die Kraft jetzt?
+A F/4
+B F/2
+C* F
+D 2F
+E 4F
+L Coulombsches Gesetz: F ~ Q₁·Q₂ / r². Der Zähler wächst um 2 × 2 = 4, der Nenner um 2² = 4. Die Kraft bleibt unverändert.
+K 2*2/2**2 ~ 1
+a F/4 ergäbe sich, wenn nur der Abstand verdoppelt würde.
+b Hier wurde nur eine Ladung verdoppelt und der Abstand quadratisch berücksichtigt.
+d Hier wurde der Abstand nur linear berücksichtigt.
+e 4F ergäbe sich, wenn nur die Ladungen verdoppelt würden.
+
+#PL3
+Q An einem Widerstand von 1 kΩ liegt eine Spannung von 230 V an. Welcher Strom fließt?
+A 2,3 mA
+B 23 mA
+C* 230 mA
+D 2,3 A
+E 4,3 A
+L Ohmsches Gesetz: I = U : R = 230 V : 1000 Ω = 0,23 A = 230 mA.
+K 230/1000*1000 ~ 230
+a Hier wurde mit 100 kΩ gerechnet.
+b Hier wurde mit 10 kΩ gerechnet.
+d Hier wurde mit 100 Ω gerechnet.
+e Hier wurde R : U gerechnet (1000 : 230).
+
+#PL4
+Q Zwei Widerstände von 100 Ω und 300 Ω sind in Reihe an eine 12-V-Spannungsquelle angeschlossen. Welche Spannung fällt am 300-Ω-Widerstand ab?
+A 3 V
+B 4 V
+C 6 V
+D* 9 V
+E 12 V
+L Gesamtwiderstand: 400 Ω. Strom: I = 12 V : 400 Ω = 0,03 A. Teilspannung: U = 300 Ω × 0,03 A = 9 V. Die Spannungen teilen sich im Verhältnis der Widerstände (1 : 3).
+K 12/(100+300)*300 ~ 9
+a 3 V fallen am 100-Ω-Widerstand ab.
+b 4 V ergäben sich bei einer Teilung im Verhältnis 1 : 2.
+c 6 V ergäben sich nur bei zwei gleichen Widerständen.
+e 12 V ist die Gesamtspannung.
+
+#PL4
+Q Zwei Widerstände von 60 Ω und 30 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?
+A 15 Ω
+B* 20 Ω
+C 45 Ω
+D 60 Ω
+E 90 Ω
+L 1/R = 1/60 Ω + 1/30 Ω = 1/60 Ω + 2/60 Ω = 3/60 Ω, also R = 20 Ω. Der Gesamtwiderstand einer Parallelschaltung ist stets kleiner als der kleinste Einzelwiderstand.
+K 1/(1/60+1/30) ~ 20
+a 15 Ω ergäben sich bei zwei parallelen 30-Ω-Widerständen.
+c 45 Ω ist der Mittelwert der beiden Widerstände.
+d Der Gesamtwiderstand muss kleiner sein als 30 Ω.
+e 90 Ω ergibt die Reihenschaltung.
+
+#PL5
+Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten?
+A 0,023 kWh
+B 0,115 kWh
+C* 0,23 kWh
+D 0,46 kWh
+E 13,8 kWh
+L P = U·I = 230 V × 2 A = 460 W = 0,46 kW. W = P·t = 0,46 kW × 0,5 h = 0,23 kWh.
+K 230*2/1000*0.5 ~ 0.23
+a Dieser Wert ist um den Faktor 10 zu klein.
+b Hier wurde mit 1 A gerechnet.
+d 0,46 kWh wäre der Verbrauch in einer ganzen Stunde.
+e Hier wurde mit 30 statt 0,5 Stunden gerechnet (0,46 × 30).
+
+#PL6
+Q Die Netzspannung hat einen Effektivwert von 230 V bei 50 Hz. Wie groß ist ungefähr ihr Scheitelwert (Amplitude)? (√2 ≈ 1,41)
+A 115 V
+B 163 V
+C 230 V
+D* 325 V
+E 460 V
+L Für sinusförmige Wechselspannung gilt Û = U_eff · √2 = 230 V × 1,41 ≈ 325 V. Die Periodendauer beträgt 1 : 50 Hz = 20 ms.
+K 230*2**0.5 ~ 325
+a Hier wurde halbiert.
+b Hier wurde durch √2 geteilt statt multipliziert.
+c Effektivwert und Scheitelwert sind nur bei Gleichspannung identisch.
+e Hier wurde mit 2 statt mit √2 multipliziert.

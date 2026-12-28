@@ -1,0 +1,498 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react'
+import data from './data.json'
+import { QUELLEN, NACHLERNEN } from './sources.js'
+import { load, save, empty, grade, today, streak, shuffle, INTERVALS } from './store.js'
+
+const { katalog: KAT, fragen: FRAGEN } = data
+const FAECHER = ['Biologie', 'Chemie', 'Physik', 'Mathematik']
+const BUCHSTABEN = 'ABCDE'
+const SOLL_SEK = 90                       // 40 Aufgaben in 60 Minuten
+const fachVon = (q) => KAT[q.cat].fach
+const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+
+/** Mischt die Fächer reihum (Interleaving), statt sie blockweise abzufragen. */
+function interleave(qs) {
+  const groups = FAECHER.map((f) => qs.filter((q) => fachVon(q) === f))
+  const out = []
+  for (let i = 0; out.length < qs.length; i++) groups.forEach((g) => g[i] && out.push(g[i]))
+  return out
+}
+
+/** Sitzung: zuerst fällige Wiederholungen, dann neue Aufgaben, zuletzt die schwächsten bekannten. */
+function buildSession(state, fach, size) {
+  const t = today()
+  const pool = FRAGEN.filter((q) => !fach || fachVon(q) === fach)
+  const due = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due <= t))
+    .sort((a, b) => state.cards[a.id].box - state.cards[b.id].box)
+  const fresh = interleave(shuffle(pool.filter((q) => !state.cards[q.id])))
+  const later = shuffle(pool.filter((q) => state.cards[q.id] && state.cards[q.id].due > t))
+    .sort((a, b) => state.cards[a.id].box - state.cards[b.id].box)
+  return interleave([...due, ...fresh, ...later].slice(0, size))
+}
+
+/** Prüfung: 40 Aufgaben, Fächer im Verhältnis des Aufgabenbestands. */
+function buildExam(n = 40) {
+  const picked = FAECHER.flatMap((f) => {
+    const g = shuffle(FRAGEN.filter((q) => fachVon(q) === f))
+    return g.slice(0, Math.round((g.length / FRAGEN.length) * n))
+  })
+  const rest = shuffle(FRAGEN.filter((q) => !picked.includes(q)))
+  return shuffle([...picked, ...rest].slice(0, n))
+}
+
+function stats(state) {
+  const t = today()
+  const per = Object.fromEntries(FAECHER.map((f) => [f, { total: 0, seen: 0, solid: 0 }]))
+  let due = 0, sicherOk = 0, sicherAll = 0
+  const fallen = []
+  for (const q of FRAGEN) {
+    const p = per[fachVon(q)], c = state.cards[q.id]
+    p.total++
+    if (!c) continue
+    p.seen++
+    if (c.box >= 3) p.solid++
+    if (c.due <= t) due++
+    for (const l of c.log) if (l.conf === 'sicher') { sicherAll++; if (l.ok) sicherOk++ }
+    const last = c.log[c.log.length - 1]
+    if (last && !last.ok && last.conf === 'sicher') fallen.push(q)
+  }
+  const seen = FAECHER.reduce((s, f) => s + per[f].seen, 0)
+  const solid = FAECHER.reduce((s, f) => s + per[f].solid, 0)
+  return { per, due, seen, solid, sicherOk, sicherAll, fallen, doneToday: state.days[t] || 0 }
+}
+
+export default function App() {
+  const [state, setState] = useState(load)
+  const [view, setView] = useState({ name: 'start' })
+  useEffect(() => save(state), [state])
+  const go = (name, props = {}) => { setView({ name, ...props }); window.scrollTo(0, 0) }
+  const inRun = view.name === 'session' || view.name === 'exam'
+
+  return (
+    <div className="shell">
+      <header className="top">
+        <button className="brand" onClick={() => !inRun && go('start')}>TMSnat<span>Trainer</span></button>
+        {!inRun && (
+          <nav>
+            {[['start', 'Heute'], ['fortschritt', 'Fortschritt'], ['quellen', 'Quellen'], ['einstellungen', 'Einstellungen']].map(([n, label]) => (
+              <button key={n} className={view.name === n ? 'on' : ''} onClick={() => go(n)}>{label}</button>
+            ))}
+          </nav>
+        )}
+      </header>
+      <main>
+        {view.name === 'start' && <Start state={state} go={go} />}
+        {view.name === 'session' && <Session state={state} setState={setState} qs={view.qs} titel={view.titel} go={go} />}
+        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} go={go} />}
+        {view.name === 'ergebnis' && <Ergebnis r={view.r} go={go} />}
+        {view.name === 'fortschritt' && <Fortschritt state={state} go={go} />}
+        {view.name === 'quellen' && <Quellen />}
+        {view.name === 'einstellungen' && <Einstellungen state={state} setState={setState} />}
+      </main>
+      <footer>Eigene Übungsaufgaben nach dem HAM-Nat-Themenkatalog · keine offiziellen Testaufgaben</footer>
+    </div>
+  )
+}
+
+function Ring({ value, max, label }) {
+  const r = 34, c = 2 * Math.PI * r, p = Math.min(1, max ? value / max : 0)
+  return (
+    <svg className="ring" viewBox="0 0 80 80" role="img" aria-label={label}>
+      <circle cx="40" cy="40" r={r} className="ring-bg" />
+      {p > 0 && <circle cx="40" cy="40" r={r} className="ring-fg" strokeDasharray={`${c * p} ${c}`} transform="rotate(-90 40 40)" />}
+      <text x="40" y="38" textAnchor="middle" className="ring-n">{value}</text>
+      <text x="40" y="52" textAnchor="middle" className="ring-m">von {max}</text>
+    </svg>
+  )
+}
+
+function Start({ state, go }) {
+  const s = useMemo(() => stats(state), [state])
+  const rest = Math.max(0, state.goal - s.doneToday)
+  const start = (fach) => go('session', { qs: buildSession(state, fach, fach ? 10 : Math.max(5, rest || state.goal)), titel: fach || 'Tagessitzung' })
+  const wrong = FRAGEN.filter((q) => state.cards[q.id]?.box === 1)
+  return (
+    <>
+      <section className="card hero">
+        <Ring value={s.doneToday} max={state.goal} label="Tagesziel" />
+        <div className="hero-text">
+          <h1>{rest > 0 ? `Noch ${rest} Aufgaben bis zum Tagesziel` : 'Tagesziel erreicht'}</h1>
+          <p>
+            {s.due > 0 ? `${s.due} Wiederholungen sind heute fällig. ` : 'Keine Wiederholung fällig. '}
+            {FRAGEN.length - s.seen > 0 ? `${FRAGEN.length - s.seen} Aufgaben sind noch neu.` : 'Alle Aufgaben wurden mindestens einmal bearbeitet.'}
+          </p>
+          <div className="row">
+            <button className="primary" onClick={() => start(null)}>Tagessitzung starten</button>
+            <span className="muted">Serie: {streak(state)} {streak(state) === 1 ? 'Tag' : 'Tage'}</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="grid2">
+        <div className="card">
+          <h2>Prüfungssimulation</h2>
+          <p>40 Aufgaben in 60 Minuten, wie die Aufgabengruppe „Naturwissenschaftliche Kenntnisse“. Auswertung erst am Ende.</p>
+          <button onClick={() => go('exam', { qs: buildExam() })}>Simulation starten</button>
+          {state.exams.length > 0 && <p className="muted small">Letztes Ergebnis: {state.exams.at(-1).richtig} von {state.exams.at(-1).gesamt}</p>}
+        </div>
+        <div className="card">
+          <h2>Fehlerstapel</h2>
+          <p>{wrong.length ? `${wrong.length} Aufgaben liegen nach einem Fehler wieder im ersten Fach.` : 'Im ersten Fach liegt gerade keine Aufgabe.'}</p>
+          <button disabled={!wrong.length} onClick={() => go('session', { qs: shuffle(wrong).slice(0, 15), titel: 'Fehlerstapel' })}>Fehler wiederholen</button>
+        </div>
+      </section>
+
+      <section className="card">
+        <h2>Gezielt ein Fach üben</h2>
+        <div className="faecher">
+          {FAECHER.map((f) => (
+            <button key={f} className="fach" onClick={() => start(f)}>
+              <strong>{f}</strong>
+              <span className="bar"><i style={{ width: `${(s.per[f].solid / s.per[f].total) * 100}%` }} /></span>
+              <span className="muted small">{s.per[f].solid} von {s.per[f].total} gefestigt</span>
+            </button>
+          ))}
+        </div>
+      </section>
+    </>
+  )
+}
+
+function Session({ state, setState, qs, titel, go }) {
+  const [queue, setQueue] = useState(qs)
+  const [i, setI] = useState(0)
+  const [pick, setPick] = useState(null)
+  const [done, setDone] = useState(null)          // { ok, conf, sek }
+  const [sek, setSek] = useState(0)
+  const [log, setLog] = useState([])
+  const t0 = useRef(Date.now())
+  const q = queue[i]
+
+  useEffect(() => {
+    if (done || !q) return
+    const id = setInterval(() => setSek((Date.now() - t0.current) / 1000), 500)
+    return () => clearInterval(id)
+  }, [done, q])
+
+  const submit = (conf) => {
+    const ok = pick === q.a, used = (Date.now() - t0.current) / 1000
+    setState((s) => grade(s, q.id, ok, conf, Math.round(used * 1000)))
+    setDone({ ok, conf, sek: used })
+    setLog((l) => [...l, { q, ok, conf }])
+    // Falsch beantwortete Aufgaben kommen am Ende der Sitzung genau einmal wieder.
+    if (!ok && queue.filter((x) => x.id === q.id).length < 2) setQueue((qq) => [...qq, q])
+  }
+  const next = () => { setI(i + 1); setPick(null); setDone(null); setSek(0); t0.current = Date.now(); window.scrollTo(0, 0) }
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (!q) return
+      const k = e.key.toUpperCase(), n = BUCHSTABEN.indexOf(k) >= 0 ? BUCHSTABEN.indexOf(k) : '12345'.indexOf(k)
+      if (!done && n >= 0) setPick(n)
+      if (done && e.key === 'Enter') next()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
+
+  if (!q) {
+    const first = log.filter((l, n) => log.findIndex((x) => x.q.id === l.q.id) === n)
+    const ok = first.filter((l) => l.ok).length
+    const trap = first.filter((l) => !l.ok && l.conf === 'sicher')
+    return (
+      <section className="card">
+        <h1>{titel} abgeschlossen</h1>
+        <p className="big">{ok} von {first.length} im ersten Versuch richtig</p>
+        {trap.length > 0 && (
+          <div className="note warn">
+            <strong>Sicher gewesen, trotzdem falsch ({trap.length}):</strong> Diese Themen zuerst nachlernen, hier täuscht das Gefühl.
+            <ul>{trap.map((l) => <li key={l.q.id}>{KAT[l.q.cat].ober}: {KAT[l.q.cat].thema}</li>)}</ul>
+          </div>
+        )}
+        <p className="muted">Falsche Antworten liegen jetzt im ersten Fach und kommen in der nächsten Sitzung zuerst.</p>
+        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+      </section>
+    )
+  }
+
+  const k = KAT[q.cat]
+  return (
+    <section className="card run">
+      <div className="run-head">
+        <span className="chip">{k.fach}</span>
+        <span className="muted small">{k.ober} · {k.thema}</span>
+        <span className="spacer" />
+        <span className={`clock ${!done && sek > SOLL_SEK ? 'late' : ''}`} title="Richtwert: 90 Sekunden pro Aufgabe">{mmss(done ? done.sek : sek)}</span>
+        <button className="link" onClick={() => go('start')}>Beenden</button>
+      </div>
+      <div className="track"><i style={{ width: `${(i / queue.length) * 100}%` }} /></div>
+      <p className="muted small">Aufgabe {i + 1} von {queue.length}</p>
+      <h2 className="frage">{q.q}</h2>
+
+      <div className="opts">
+        {q.opts.map((o, n) => {
+          const cls = done ? (n === q.a ? 'right' : n === pick ? 'wrong' : 'dim') : n === pick ? 'sel' : ''
+          return (
+            <button key={n} className={`opt ${cls}`} disabled={!!done} onClick={() => setPick(n)}>
+              <b>{BUCHSTABEN[n]}</b><span>{o}</span>
+            </button>
+          )
+        })}
+      </div>
+
+      {!done && (
+        <div className="conf">
+          <span>Wie sicher bist du?</span>
+          {[['sicher', 'Sicher'], ['unsicher', 'Unsicher'], ['geraten', 'Geraten']].map(([c, label]) => (
+            <button key={c} disabled={pick === null} onClick={() => submit(c)}>{label}</button>
+          ))}
+        </div>
+      )}
+
+      {done && (
+        <div className="feedback">
+          <div className={`verdict ${done.ok ? 'ok' : 'no'}`}>
+            {done.ok ? 'Richtig' : `Falsch, richtig ist ${BUCHSTABEN[q.a]}`}
+            {done.ok && done.conf === 'geraten' && ' (geraten: kommt morgen noch einmal)'}
+            {!done.ok && done.conf === 'sicher' && ' · du warst dir sicher: genau hier lohnt das Nachlesen'}
+            {done.sek > SOLL_SEK && ` · ${Math.round(done.sek)} s, Richtwert 90 s`}
+          </div>
+          <h3>Lösungsweg</h3>
+          <p>{q.sol}</p>
+          <h3>Warum die anderen Antworten falsch sind</h3>
+          <ul className="why">
+            {q.opts.map((o, n) => n !== q.a && (
+              <li key={n} className={n === pick ? 'mine' : ''}><b>{BUCHSTABEN[n]}</b> {q.why[n]}</li>
+            ))}
+          </ul>
+          <p className="muted small">
+            Nachlernen: <a href={NACHLERNEN[k.fach].url} target="_blank" rel="noreferrer">{NACHLERNEN[k.fach].titel}</a> · Thema „{k.thema}“
+          </p>
+          <div className="row"><button className="primary" onClick={next}>{i + 1 < queue.length ? 'Weiter' : 'Sitzung beenden'}</button><span className="muted small">Enter</span></div>
+        </div>
+      )}
+    </section>
+  )
+}
+
+function Exam({ setState, qs, go }) {
+  const TOTAL = Math.round((qs.length / 40) * 3600)
+  const [ans, setAns] = useState({})
+  const [flag, setFlag] = useState({})
+  const [i, setI] = useState(0)
+  const [left, setLeft] = useState(TOTAL)
+  const end = useRef(Date.now() + TOTAL * 1000)
+  const finish = () => {
+    const richtig = qs.filter((q) => ans[q.id] === q.a).length
+    const per = Object.fromEntries(FAECHER.map((f) => {
+      const g = qs.filter((q) => fachVon(q) === f)
+      return [f, [g.filter((q) => ans[q.id] === q.a).length, g.length]]
+    }))
+    const r = { t: today(), richtig, gesamt: qs.length, sek: TOTAL - Math.max(0, Math.round((end.current - Date.now()) / 1000)), per }
+    setState((s) => {
+      let n = { ...s, exams: [...s.exams, r].slice(-20) }
+      for (const q of qs) n = grade(n, q.id, ans[q.id] === q.a, ans[q.id] === q.a ? 'unsicher' : null, 0)
+      return n
+    })
+    go('ergebnis', { r: { ...r, qs, ans } })
+  }
+  useEffect(() => {
+    const id = setInterval(() => {
+      const l = Math.round((end.current - Date.now()) / 1000)
+      setLeft(l)
+      if (l <= 0) { clearInterval(id); finish() }
+    }, 500)
+    return () => clearInterval(id)
+  })
+  const q = qs[i], k = KAT[q.cat], offen = qs.length - Object.keys(ans).length
+  return (
+    <section className="card run">
+      <div className="run-head">
+        <span className="chip dark">Prüfung</span>
+        <span className="muted small">Aufgabe {i + 1} von {qs.length} · {offen} offen</span>
+        <span className="spacer" />
+        <span className={`clock ${left < 300 ? 'late' : ''}`}>{mmss(Math.max(0, left))}</span>
+      </div>
+      <div className="navgrid">
+        {qs.map((x, n) => (
+          <button key={x.id} className={`${n === i ? 'cur' : ''} ${ans[x.id] !== undefined ? 'done' : ''} ${flag[x.id] ? 'flag' : ''}`} onClick={() => setI(n)}>{n + 1}</button>
+        ))}
+      </div>
+      <p className="muted small">{k.fach}</p>
+      <h2 className="frage">{q.q}</h2>
+      <div className="opts">
+        {q.opts.map((o, n) => (
+          <button key={n} className={`opt ${ans[q.id] === n ? 'sel' : ''}`} onClick={() => setAns({ ...ans, [q.id]: n })}><b>{BUCHSTABEN[n]}</b><span>{o}</span></button>
+        ))}
+      </div>
+      <div className="row">
+        <button disabled={i === 0} onClick={() => setI(i - 1)}>Zurück</button>
+        <button onClick={() => setFlag({ ...flag, [q.id]: !flag[q.id] })}>{flag[q.id] ? 'Markierung entfernen' : 'Markieren'}</button>
+        <button disabled={i === qs.length - 1} onClick={() => setI(i + 1)}>Weiter</button>
+        <span className="spacer" />
+        <button className="primary" onClick={() => (offen === 0 || window.confirm(`${offen} Aufgaben sind noch offen. Trotzdem abgeben?`)) && finish()}>Abgeben</button>
+      </div>
+    </section>
+  )
+}
+
+function Ergebnis({ r, go }) {
+  const [open, setOpen] = useState(null)
+  return (
+    <>
+      <section className="card">
+        <h1>Ergebnis der Simulation</h1>
+        <p className="big">{r.richtig} von {r.gesamt} richtig ({Math.round((r.richtig / r.gesamt) * 100)} %)</p>
+        <p className="muted">Benötigte Zeit: {mmss(r.sek)} · im Schnitt {Math.round(r.sek / r.gesamt)} s pro Aufgabe (Richtwert 90 s)</p>
+        <div className="faecher">
+          {FAECHER.map((f) => (
+            <div key={f} className="fach static">
+              <strong>{f}</strong>
+              <span className="bar"><i style={{ width: `${r.per[f][1] ? (r.per[f][0] / r.per[f][1]) * 100 : 0}%` }} /></span>
+              <span className="muted small">{r.per[f][0]} von {r.per[f][1]}</span>
+            </div>
+          ))}
+        </div>
+        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+      </section>
+      <section className="card">
+        <h2>Aufgaben im Einzelnen</h2>
+        <p className="muted small">Falsche und offene Aufgaben liegen jetzt im Fehlerstapel.</p>
+        <ul className="review">
+          {r.qs.map((q, n) => {
+            const a = r.ans[q.id], ok = a === q.a
+            return (
+              <li key={q.id}>
+                <button className="link" onClick={() => setOpen(open === n ? null : n)}>
+                  <span className={`dot ${ok ? 'ok' : a === undefined ? 'skip' : 'no'}`} />{n + 1}. {q.q}
+                </button>
+                {open === n && (
+                  <div className="feedback">
+                    <p><b>Deine Antwort:</b> {a === undefined ? 'keine' : `${BUCHSTABEN[a]} ${q.opts[a]}`}<br /><b>Richtig:</b> {BUCHSTABEN[q.a]} {q.opts[q.a]}</p>
+                    <p>{q.sol}</p>
+                    {a !== undefined && !ok && <p className="muted">{q.why[a]}</p>}
+                  </div>
+                )}
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+    </>
+  )
+}
+
+function Fortschritt({ state, go }) {
+  const s = useMemo(() => stats(state), [state])
+  const boxes = [0, 1, 2, 3, 4, 5].map((b) => FRAGEN.filter((q) => (state.cards[q.id]?.box || 0) === b).length)
+  const sections = [...new Set(Object.values(KAT).map((k) => `${k.fach}|${k.ober}`))]
+  return (
+    <>
+      <section className="card">
+        <h1>Fortschritt</h1>
+        <div className="kpis">
+          <div><b>{s.seen}</b><span>von {FRAGEN.length} bearbeitet</span></div>
+          <div><b>{s.solid}</b><span>gefestigt (ab Fach 3)</span></div>
+          <div><b>{s.sicherAll ? `${Math.round((s.sicherOk / s.sicherAll) * 100)} %` : '–'}</b><span>richtig, wenn „sicher“</span></div>
+          <div><b>{streak(state)}</b><span>Tage in Folge</span></div>
+        </div>
+        <h3>Lernkartei</h3>
+        <div className="boxes">
+          {boxes.map((n, b) => (
+            <div key={b}><i style={{ height: `${6 + (n / FRAGEN.length) * 90}px` }} /><b>{n}</b><span>{b === 0 ? 'neu' : `Fach ${b}`}</span><span className="muted small">{b === 0 ? '' : INTERVALS[b - 1] === 0 ? 'sofort' : `${INTERVALS[b - 1]} T.`}</span></div>
+          ))}
+        </div>
+        <p className="muted small">Richtige Antworten wandern ein Fach weiter und kommen in größerem Abstand wieder. Fehler fallen zurück in Fach 1.</p>
+      </section>
+      {s.fallen.length > 0 && (
+        <section className="card">
+          <h2>Sicher gewesen, aber falsch</h2>
+          <p className="muted">Bei diesen Aufgaben war die letzte Antwort falsch, obwohl du „sicher“ gewählt hast.</p>
+          <ul>{s.fallen.map((q) => <li key={q.id}>{KAT[q.cat].fach} · {KAT[q.cat].thema}</li>)}</ul>
+          <button onClick={() => go('session', { qs: shuffle(s.fallen), titel: 'Trugschlüsse' })}>Diese Aufgaben wiederholen</button>
+        </section>
+      )}
+      <section className="card">
+        <h2>Themen nach Katalog</h2>
+        {sections.map((sec) => {
+          const [f, o] = sec.split('|')
+          return (
+            <div key={sec} className="sec">
+              <h3>{f === o ? f : `${f} · ${o}`}</h3>
+              {Object.entries(KAT).filter(([, k]) => k.fach === f && k.ober === o).map(([key, k]) => {
+                const qs = FRAGEN.filter((q) => q.cat === key)
+                const best = qs.filter((q) => (state.cards[q.id]?.box || 0) >= 3).length
+                const seen = qs.filter((q) => state.cards[q.id]).length
+                return (
+                  <div key={key} className="topic">
+                    <span>{k.thema}</span>
+                    <span className={`pill ${best === qs.length ? 'ok' : seen ? 'mid' : ''}`}>{best}/{qs.length}</span>
+                  </div>
+                )
+              })}
+            </div>
+          )
+        })}
+      </section>
+    </>
+  )
+}
+
+function Quellen() {
+  const label = { frei: 'kostenlos', konto: 'kostenlos, Konto nötig', bezahlt: 'kostenpflichtig' }
+  return (
+    <section className="card">
+      <h1>Quellen und Originalaufgaben</h1>
+      <p className="muted">Die Aufgaben in diesem Trainer sind neu geschrieben. Echte Altfragen und offizielle Beispiele stehen bei den folgenden Anbietern.</p>
+      <ul className="quellen">
+        {QUELLEN.map((q) => (
+          <li key={q.url}>
+            <a href={q.url} target="_blank" rel="noreferrer">{q.titel}</a>
+            <span className={`pill ${q.kosten === 'frei' ? 'ok' : 'mid'}`}>{label[q.kosten]}</span>
+            <p>{q.text}</p>
+            <p className="muted small">{q.wer} · passt zu: {q.fuer}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+function Einstellungen({ state, setState }) {
+  const [msg, setMsg] = useState('')
+  const file = useRef(null)
+  const exportieren = () => {
+    const a = document.createElement('a')
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }))
+    a.download = 'tmsnat-fortschritt.json'
+    a.click()
+    URL.revokeObjectURL(a.href)
+  }
+  const importieren = async (e) => {
+    try {
+      const s = JSON.parse(await e.target.files[0].text())
+      if (s.v !== 1 || typeof s.cards !== 'object') throw new Error()
+      setState({ ...empty(), ...s }); setMsg('Fortschritt wurde geladen.')
+    } catch { setMsg('Die Datei ist keine gültige Sicherung.') }
+    e.target.value = ''
+  }
+  return (
+    <section className="card">
+      <h1>Einstellungen</h1>
+      <h3>Tagesziel</h3>
+      <div className="row">
+        {[10, 20, 30, 40].map((n) => <button key={n} className={state.goal === n ? 'on' : ''} onClick={() => setState({ ...state, goal: n })}>{n} Aufgaben</button>)}
+      </div>
+      <h3>Fortschritt sichern</h3>
+      <p className="muted">Der Fortschritt wird nur in diesem Browser gespeichert. Mit einer Sicherungsdatei lässt er sich auf ein anderes Gerät übertragen.</p>
+      <div className="row">
+        <button onClick={exportieren}>Sicherung herunterladen</button>
+        <button onClick={() => file.current.click()}>Sicherung laden</button>
+        <input ref={file} type="file" accept="application/json" hidden onChange={importieren} />
+      </div>
+      {msg && <p className="note">{msg}</p>}
+      <h3>Zurücksetzen</h3>
+      <button className="danger" onClick={() => window.confirm('Den gesamten Fortschritt löschen? Das lässt sich nicht rückgängig machen.') && setState(empty())}>Fortschritt löschen</button>
+    </section>
+  )
+}

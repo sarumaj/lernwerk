@@ -1,0 +1,103 @@
+M1	Mathematik	Mathematik	Potenzrechnung, Logarithmus
+M2	Mathematik	Mathematik	Prozentrechnung, Dreisatz
+M3	Mathematik	Mathematik	Flächen- und Volumenberechnungen
+M4	Mathematik	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik
+PE1	Physik	Größen und Einheiten	SI-Einheiten (Basis und abgeleitet)
+PE2	Physik	Größen und Einheiten	Winkelmaße (Grad und Radiant)
+PE3	Physik	Größen und Einheiten	SI-Präfixe
+PM1	Physik	Mechanik	Geschwindigkeit, Beschleunigung, Impuls
+PM2	Physik	Mechanik	Rotation, Winkelgeschwindigkeit, Drehmoment
+PM3	Physik	Mechanik	Kraft, Arbeit, Leistung, Energie
+PM4	Physik	Mechanik	Druck, Dichte
+PM5	Physik	Mechanik	Hebel, Feder, Flaschenzug
+PW1	Physik	Wärme	Temperatur
+PW2	Physik	Wärme	Wärme, Wärmekapazität
+PW3	Physik	Wärme	Hauptsätze der Wärmelehre
+PW4	Physik	Wärme	Allgemeine Gasgleichung
+PO1	Physik	Wellen und Optik	Brechung, Reflexion
+PO2	Physik	Wellen und Optik	Strahlengang an Linsen
+PO3	Physik	Wellen und Optik	Linsengleichung
+PO4	Physik	Wellen und Optik	Schwingungen, Frequenz
+PO5	Physik	Wellen und Optik	Wellenlänge, Wellengeschwindigkeit
+PO6	Physik	Wellen und Optik	Interferenz
+PO7	Physik	Wellen und Optik	Akustik, Dämpfung (dB)
+PL1	Physik	Elektrizität	Ladung, Feld, Kapazität
+PL2	Physik	Elektrizität	Coulombsches Gesetz
+PL3	Physik	Elektrizität	Stromstärke, Spannung, Widerstand
+PL4	Physik	Elektrizität	Serien- und Parallelschaltung
+PL5	Physik	Elektrizität	Elektrische Leistung, Arbeit, Energie
+PL6	Physik	Elektrizität	Wechselstrom
+CA1	Chemie	Atombau	Atomkern, Elektronenhülle, Ordnungszahl
+CA2	Chemie	Atombau	Atommasse, Isotope
+CA3	Chemie	Atombau	Elektronegativität
+CA4	Chemie	Atombau	Periodensystem
+CA5	Chemie	Atombau	Radioaktivität
+CB1	Chemie	Chemische Bindung	Ionische Bindung
+CB2	Chemie	Chemische Bindung	Kovalente Bindung
+CB3	Chemie	Chemische Bindung	Wasserstoffbrücken
+CB4	Chemie	Chemische Bindung	Van-der-Waals-Kräfte
+CZ1	Chemie	Zustandsformen der Materie	Phasen und Phasenübergänge
+CZ2	Chemie	Zustandsformen der Materie	Stoffe, Gemische, Lösungen
+CZ3	Chemie	Zustandsformen der Materie	Hydrophil/hydrophob, Löslichkeit
+CR1	Chemie	Chemische Reaktionen	Formelschreibweise, Stöchiometrie
+CR2	Chemie	Chemische Reaktionen	Exotherm/endotherm, exergon/endergon
+CR3	Chemie	Chemische Reaktionen	Massenwirkungsgesetz, Gleichgewichte
+CR4	Chemie	Chemische Reaktionen	Aktivierungsenergie, Katalysator
+CR5	Chemie	Chemische Reaktionen	Reaktionsgeschwindigkeit
+CC1	Chemie	Chemische Berechnungen	Stoffmenge, molare Masse
+CC2	Chemie	Chemische Berechnungen	Konzentration, Molarität, Osmolarität
+CC3	Chemie	Chemische Berechnungen	Verdünnungen
+CO1	Chemie	Oxidation/Reduktion	Redoxreaktionen
+CO2	Chemie	Oxidation/Reduktion	Oxidationszahlen
+CO3	Chemie	Oxidation/Reduktion	Galvanisches Element
+CO4	Chemie	Oxidation/Reduktion	Spannungsreihe
+CG1	Chemie	Organische Moleküle	Kohlenstoff, funktionelle Gruppen
+CG2	Chemie	Organische Moleküle	Alkane, Alkene, Alkine
+CG3	Chemie	Organische Moleküle	Alkohole, Aldehyde, Ketone
+CG4	Chemie	Organische Moleküle	Carbonsäuren, Ester
+CG5	Chemie	Organische Moleküle	Aromaten, Mesomerie
+CG6	Chemie	Organische Moleküle	Kohlenhydrate
+CG7	Chemie	Organische Moleküle	Proteine
+CG8	Chemie	Organische Moleküle	Fette
+CG9	Chemie	Organische Moleküle	Isomerie
+CS1	Chemie	Säure/Base	pH-Wert
+CS2	Chemie	Säure/Base	Henderson-Hasselbalch, Puffer
+CS3	Chemie	Säure/Base	Säuren/Basen nach Brönsted
+CS4	Chemie	Säure/Base	Autoprotolyse, Ionenprodukt des Wassers
+CS5	Chemie	Säure/Base	Säurestärke
+CS6	Chemie	Säure/Base	Häufige Säuren, Basen, Salze
+CS7	Chemie	Säure/Base	Wasserhärte, Löslichkeitsprodukt
+BZ1	Biologie	Zellbiologie	Prokaryonten
+BZ2	Biologie	Zellbiologie	Eukaryonten, Organellen
+BZ3	Biologie	Zellbiologie	Membranen
+BZ4	Biologie	Zellbiologie	Zellteilung, Mitose
+BZ5	Biologie	Zellbiologie	Meiose, Keimzellen
+BZ6	Biologie	Zellbiologie	Blutgruppen
+BZ7	Biologie	Zellbiologie	Viren
+BS1	Biologie	Sinne und Signalweiterleitung	Auge
+BS2	Biologie	Sinne und Signalweiterleitung	Ohr
+BS3	Biologie	Sinne und Signalweiterleitung	Gleichgewichtsorgan
+BS4	Biologie	Sinne und Signalweiterleitung	Hormonelle Signalweiterleitung
+BS5	Biologie	Sinne und Signalweiterleitung	Nerven, Aktionspotenzial
+BM1	Biologie	Prinzipien des Stoffwechsels	Enzymatische Reaktionen
+BM2	Biologie	Prinzipien des Stoffwechsels	Regulationsprinzipien
+BM3	Biologie	Prinzipien des Stoffwechsels	Energieübertragung durch ATP
+BM4	Biologie	Prinzipien des Stoffwechsels	Elektronenübertragung durch NAD⁺
+BM5	Biologie	Prinzipien des Stoffwechsels	Glykolyse
+BM6	Biologie	Prinzipien des Stoffwechsels	Citratzyklus
+BM7	Biologie	Prinzipien des Stoffwechsels	Atmungskette
+BG1	Biologie	Klassische Genetik	Mendelsche Regeln
+BG2	Biologie	Klassische Genetik	Hardy-Weinberg-Gesetz
+BG3	Biologie	Klassische Genetik	Erbgänge, Stammbäume
+BG4	Biologie	Klassische Genetik	Vererbung der Blutgruppen
+BN1	Biologie	Molekulargenetik	Aufbau von DNA, Genen und Genom
+BN2	Biologie	Molekulargenetik	DNA-Replikation und -Reparatur
+BN3	Biologie	Molekulargenetik	Konjugation
+BN4	Biologie	Molekulargenetik	Transkription
+BN5	Biologie	Molekulargenetik	Translation
+BN6	Biologie	Molekulargenetik	Mutationen
+BT1	Biologie	Gentechnik	Polymerasekettenreaktion
+BT2	Biologie	Gentechnik	Reverse Transkriptase, cDNA
+BT3	Biologie	Gentechnik	Klonierung
+BV1	Biologie	Evolution	Darwinsche Theorie
+BV2	Biologie	Evolution	Endosymbiontentheorie

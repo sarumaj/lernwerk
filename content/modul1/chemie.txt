@@ -1,0 +1,576 @@
+#CA1
+Q Calcium hat die Ordnungszahl 20. Wie viele Protonen, Neutronen und Elektronen enthält das Ion ⁴⁰Ca²⁺?
+A 20 Protonen, 20 Neutronen, 20 Elektronen
+B 20 Protonen, 20 Neutronen, 22 Elektronen
+C* 20 Protonen, 20 Neutronen, 18 Elektronen
+D 18 Protonen, 22 Neutronen, 18 Elektronen
+E 22 Protonen, 18 Neutronen, 20 Elektronen
+L Ordnungszahl = Protonenzahl = 20. Neutronen = Massenzahl − Protonen = 40 − 20 = 20. Die Ladung 2+ bedeutet zwei Elektronen weniger als Protonen: 18.
+K 40-20 ~ 20
+a Das beschreibt das neutrale Atom.
+b Zwei zusätzliche Elektronen ergäben ein Anion Ca²⁻.
+d Die Protonenzahl ändert sich bei der Ionenbildung nicht.
+e Mit 22 Protonen läge Titan vor, nicht Calcium.
+
+#CA2
+Q Natürliches Chlor besteht zu etwa 75 % aus ³⁵Cl und zu 25 % aus ³⁷Cl. Welche mittlere Atommasse ergibt sich?
+A 35,0 u
+B 35,25 u
+C* 35,5 u
+D 36,0 u
+E 36,5 u
+L Gewichteter Mittelwert: 0,75 × 35 u + 0,25 × 37 u = 26,25 u + 9,25 u = 35,5 u.
+K 0.75*35+0.25*37 ~ 35.5
+a Das ist die Masse des häufigeren Isotops allein.
+b Hier wurde das schwere Isotop nur mit 12,5 % gewichtet.
+d 36,0 u ist der ungewichtete Mittelwert.
+e Hier wurden die Häufigkeiten vertauscht.
+
+#CA3
+Q Welche der folgenden Bindungen ist am stärksten polar?
+A C–H
+B N–H
+C O–H
+D Cl–Cl
+E* H–F
+L Die Polarität wächst mit der Differenz der Elektronegativitäten. Fluor ist das elektronegativste Element (EN 4,0; H 2,2), die Differenz ist bei H–F am größten.
+a C und H unterscheiden sich kaum (2,5 und 2,2); die Bindung ist nahezu unpolar.
+b Die Differenz bei N–H (3,0 und 2,2) ist kleiner als bei O–H und H–F.
+c O–H ist deutlich polar (3,5 und 2,2), aber weniger als H–F.
+d Zwischen gleichen Atomen ist die Differenz null.
+
+#CA4
+Q Phosphor hat die Ordnungszahl 15. Wie viele Valenzelektronen besitzt ein Phosphoratom?
+A 2
+B 3
+C* 5
+D 8
+E 15
+L Elektronenverteilung auf den Schalen: 2, 8, 5. In der äußeren Schale befinden sich 5 Elektronen; Phosphor steht in der 5. Hauptgruppe.
+K 15-2-8 ~ 5
+a 2 Elektronen enthält die innerste Schale.
+b 3 ist die Zahl der besetzten Schalen (3. Periode) bzw. die übliche Bindigkeit.
+d 8 Elektronen enthält die zweite Schale.
+e 15 ist die Gesamtzahl der Elektronen.
+
+#CA5
+Q ²²⁶Ra (Ordnungszahl 88) zerfällt unter Aussendung eines α-Teilchens. Welches Nuklid entsteht?
+A ²²⁶Ac (Z = 89)
+B ²²²Ra (Z = 88)
+C ²²⁴Rn (Z = 86)
+D* ²²²Rn (Z = 86)
+E ²²²Po (Z = 84)
+L Ein α-Teilchen ist ein Heliumkern (2 Protonen, 2 Neutronen). Massenzahl: 226 − 4 = 222; Ordnungszahl: 88 − 2 = 86 (Radon).
+K 226-4 ~ 222
+a Das wäre das Produkt eines β⁻-Zerfalls (Z + 1, Massenzahl gleich).
+b Die Ordnungszahl muss um 2 sinken.
+c Die Massenzahl sinkt um 4, nicht um 2.
+e Die Ordnungszahl sinkt um 2, nicht um 4.
+
+#CA5
+Q Für eine Skelettszintigrafie erhält ein Sportler ⁹⁹ᵐTc mit einer Halbwertszeit von 6 Stunden. Welcher Anteil der Ausgangsaktivität ist nach 24 Stunden allein durch radioaktiven Zerfall noch vorhanden?
+A 1/4
+B 1/8
+C* 1/16
+D 1/24
+E 1/32
+L 24 h entsprechen 4 Halbwertszeiten: (1/2)⁴ = 1/16 ≈ 6 %.
+K 0.5**4 ~ 1/16
+a 1/4 liegt nach 2 Halbwertszeiten (12 h) vor.
+b 1/8 liegt nach 3 Halbwertszeiten (18 h) vor.
+d Der Zerfall verläuft exponentiell, nicht proportional zur Stundenzahl.
+e 1/32 liegt erst nach 5 Halbwertszeiten (30 h) vor.
+
+#CB1
+Q In welcher der folgenden Verbindungen liegt eine Ionenbindung vor?
+A HCl
+B* MgO
+C CH₄
+D NH₃
+E CO₂
+L Ionenbindungen entstehen zwischen einem Metall und einem Nichtmetall mit großer Elektronegativitätsdifferenz. Magnesium gibt zwei Elektronen an Sauerstoff ab: Mg²⁺ und O²⁻ bilden ein Ionengitter.
+a HCl ist ein Molekül mit polarer Atombindung.
+c Methan enthält nahezu unpolare Atombindungen.
+d Ammoniak enthält polare Atombindungen.
+e CO₂ besteht aus zwei Nichtmetallen mit Atombindungen.
+
+#CB2
+Q Warum ist das CO₂-Molekül insgesamt unpolar, obwohl jede C=O-Bindung polar ist?
+A Kohlenstoff und Sauerstoff haben die gleiche Elektronegativität.
+B Das Molekül ist gewinkelt gebaut.
+C Doppelbindungen sind grundsätzlich unpolar.
+D Das Molekül enthält freie Elektronenpaare am Kohlenstoff.
+E* Das Molekül ist linear gebaut, die Bindungsdipole heben sich gegenseitig auf.
+L Im linearen O=C=O sind die beiden gleich großen Bindungsdipole entgegengesetzt gerichtet. Ihre Vektorsumme ist null, das Molekül hat kein Dipolmoment.
+a Sauerstoff (3,5) ist deutlich elektronegativer als Kohlenstoff (2,5).
+b Gewinkelt ist H₂O; dort addieren sich die Dipole, Wasser ist ein Dipol.
+c Die Polarität hängt von der Elektronegativitätsdifferenz ab, nicht von der Bindungsordnung.
+d Der Kohlenstoff im CO₂ trägt keine freien Elektronenpaare.
+
+#CB3
+Q Welche der folgenden Verbindungen hat den höchsten Siedepunkt?
+A* Ethanol (CH₃–CH₂–OH)
+B Ethen (C₂H₄)
+C Propan (C₃H₈)
+D Dimethylether (CH₃–O–CH₃)
+E Ethan (C₂H₆)
+L Nur Ethanol besitzt ein an Sauerstoff gebundenes H-Atom und kann Wasserstoffbrücken zwischen den Molekülen bilden. Es siedet bei 78 °C, die anderen Stoffe sind bei Raumtemperatur gasförmig.
+b Auch Ethen ist unpolar und siedet sehr tief.
+c Propan ist unpolar; es siedet bei etwa −42 °C.
+d Der Ether hat die gleiche Summenformel wie Ethanol, aber kein O–H; er kann untereinander keine H-Brücken bilden.
+e Zwischen Ethanmolekülen wirken nur schwache Van-der-Waals-Kräfte.
+
+#CB4
+Q Pentan (C₅H₁₂) siedet bei 36 °C, Methan (CH₄) bei −162 °C. Worauf beruht dieser Unterschied?
+A* Zwischen den größeren Pentanmolekülen wirken stärkere Van-der-Waals-Kräfte.
+B Pentan ist ein starker Dipol.
+C Die C–H-Bindungen im Pentan sind stabiler.
+D Pentan bildet Wasserstoffbrücken.
+E Pentan bildet Ionenbindungen aus.
+L Van-der-Waals-Kräfte (London-Kräfte) nehmen mit der Moleküloberfläche und der Zahl der Elektronen zu. Deshalb steigen die Siedepunkte in der homologen Reihe der Alkane.
+b Alkane sind praktisch unpolar.
+c Beim Sieden werden keine Bindungen im Molekül gebrochen, nur Kräfte zwischen den Molekülen überwunden.
+d Alkane haben keine an N, O oder F gebundenen H-Atome.
+e Alkane sind Molekülverbindungen ohne Ionen.
+
+#CZ1
+Q Bei welchem der folgenden Phasenübergänge wird Wärme an die Umgebung abgegeben?
+A Schmelzen
+B Verdampfen
+C Sublimieren
+D Verdunsten
+E* Kondensieren
+L Beim Übergang in einen geordneteren Zustand (gasförmig → flüssig) wird Energie frei. Alle anderen genannten Übergänge benötigen Energie; deshalb kühlt verdunstender Schweiß die Haut.
+a Schmelzen (fest → flüssig) erfordert Schmelzwärme.
+b Verdampfen (flüssig → gasförmig) erfordert Verdampfungswärme.
+c Sublimieren (fest → gasförmig) erfordert Energie.
+d Verdunsten ist Verdampfen unterhalb des Siedepunkts und entzieht der Umgebung Wärme.
+
+#CZ2
+Q Milch enthält fein verteilte Fetttröpfchen in einer wässrigen Phase. Um welche Art von Gemisch handelt es sich?
+A Echte Lösung
+B* Emulsion
+C Suspension
+D Aerosol
+E Legierung
+L Eine Emulsion ist ein heterogenes Gemisch zweier nicht mischbarer Flüssigkeiten, von denen eine fein in der anderen verteilt ist.
+a In einer echten Lösung liegen die Teilchen einzeln gelöst vor; das Gemisch ist homogen und klar.
+c Eine Suspension enthält feste Teilchen in einer Flüssigkeit.
+d Ein Aerosol enthält feste oder flüssige Teilchen in einem Gas.
+e Eine Legierung ist ein Gemisch von Metallen.
+
+#CZ3
+Q Welcher der folgenden Stoffe löst sich am besten in Wasser?
+A Hexan
+B* Glucose
+C Cholesterin
+D Ein Triglycerid (Neutralfett)
+E Benzol
+L Gleiches löst sich in Gleichem: Glucose trägt fünf Hydroxygruppen, die Wasserstoffbrücken zu Wasser bilden, und ist damit stark hydrophil.
+a Hexan ist ein unpolarer Kohlenwasserstoff.
+c Cholesterin hat nur eine OH-Gruppe an einem großen unpolaren Gerüst.
+d Triglyceride sind durch ihre langen Kohlenwasserstoffketten hydrophob.
+e Benzol ist unpolar und mischt sich kaum mit Wasser.
+
+#CR1
+Q Wie viel Gramm CO₂ entstehen bei der vollständigen Oxidation von 90 g Glucose (C₆H₁₂O₆, M = 180 g/mol)? M(CO₂) = 44 g/mol.
+A 44 g
+B 66 g
+C 88 g
+D* 132 g
+E 264 g
+L C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. n(Glucose) = 90 g : 180 g/mol = 0,5 mol. n(CO₂) = 6 × 0,5 mol = 3 mol. m = 3 mol × 44 g/mol = 132 g.
+K 90/180*6*44 ~ 132
+a 44 g entspricht nur 1 mol CO₂.
+b 66 g entspricht 1,5 mol CO₂; hier wurde mit dem Faktor 3 statt 6 gerechnet.
+c 88 g entspricht 2 mol CO₂.
+e 264 g entstünden aus 1 mol (180 g) Glucose.
+
+#CR2
+Q Ein Sofort-Kühlbeutel wird kalt, sobald sich das enthaltene Salz spontan in Wasser löst. Wie lässt sich dieser Vorgang beschreiben?
+A* Endotherm und exergon
+B Exotherm und endergon
+C Exotherm und exergon
+D Endotherm und endergon
+E Weder Wärmeumsatz noch Änderung der freien Enthalpie
+L Der Beutel nimmt Wärme aus der Umgebung auf (ΔH > 0, endotherm). Dass der Vorgang freiwillig abläuft, bedeutet ΔG < 0 (exergon); treibende Kraft ist die Entropiezunahme (ΔG = ΔH − T·ΔS).
+b Der Vorgang ist weder wärmeabgebend noch unfreiwillig.
+c Ein exothermer Vorgang würde den Beutel erwärmen.
+d Ein endergoner Vorgang liefe nicht von selbst ab.
+e Die Abkühlung zeigt einen Wärmeumsatz an.
+
+#CR3
+Q Für die Reaktion A + B ⇌ C liegen im Gleichgewicht folgende Konzentrationen vor: [A] = 0,5 mol/l, [B] = 0,2 mol/l, [C] = 0,4 mol/l. Wie groß ist die Gleichgewichtskonstante K?
+A 0,25 l/mol
+B 0,4 l/mol
+C 2,5 l/mol
+D* 4 l/mol
+E 10 l/mol
+L Massenwirkungsgesetz: K = [C] / ([A]·[B]) = 0,4 / (0,5 × 0,2) = 0,4 / 0,1 = 4 l/mol.
+K 0.4/(0.5*0.2) ~ 4
+a Das ist der Kehrwert (Konstante der Rückreaktion).
+b Hier wurde nur [C] eingesetzt.
+c 2,5 ist der Kehrwert von [C] (1 : 0,4); [A] und [B] wurden nicht berücksichtigt.
+e 10 ergibt sich aus 1 : ([A]·[B]); der Zähler [C] fehlt.
+
+#CR3
+Q Im Blut gilt: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Ein Sportler hyperventiliert vor dem Start und atmet vermehrt CO₂ ab. Welche Folge ergibt sich nach dem Prinzip von Le Chatelier?
+A Das Gleichgewicht verschiebt sich nach rechts, der pH-Wert sinkt.
+B Das Gleichgewicht verschiebt sich nach rechts, der pH-Wert steigt.
+C Das Gleichgewicht verschiebt sich nach links, der pH-Wert sinkt.
+D Das Gleichgewicht bleibt unverändert.
+E* Das Gleichgewicht verschiebt sich nach links, der pH-Wert steigt.
+L Wird CO₂ entzogen, weicht das System aus und bildet CO₂ nach: H⁺ und HCO₃⁻ werden verbraucht. Die H⁺-Konzentration sinkt, der pH-Wert steigt (respiratorische Alkalose).
+a Nach rechts verschiebt es sich bei CO₂-Zunahme, z. B. beim Luftanhalten.
+b Verschiebung nach rechts würde H⁺ bilden und den pH senken.
+c Bei Verschiebung nach links wird H⁺ verbraucht; der pH kann nicht sinken.
+d Eine Konzentrationsänderung stört das Gleichgewicht immer.
+
+#CR4
+Q Welche Aussage über einen Katalysator trifft zu?
+A Er verschiebt die Lage des Gleichgewichts zu den Produkten.
+B Er macht die Reaktion stärker exergon.
+C Er wird bei der Reaktion verbraucht.
+D Er beschleunigt nur die Hinreaktion.
+E* Er senkt die Aktivierungsenergie und beschleunigt Hin- und Rückreaktion.
+L Ein Katalysator eröffnet einen Reaktionsweg mit niedrigerer Aktivierungsenergie. Das Gleichgewicht stellt sich schneller ein, seine Lage und ΔG bleiben gleich. Enzyme sind Biokatalysatoren.
+a Die Gleichgewichtskonstante hängt nur von ΔG (und der Temperatur) ab.
+b Die Energie von Edukten und Produkten wird nicht verändert.
+c Er liegt nach der Reaktion unverändert vor.
+d Der Übergangszustand ist für beide Richtungen derselbe.
+
+#CR5
+Q Nach der RGT-Regel verdoppelt sich eine Reaktionsgeschwindigkeit bei einer Temperaturerhöhung um 10 K. Um welchen Faktor läuft die Reaktion bei 50 °C schneller ab als bei 20 °C?
+A 3
+B 6
+C* 8
+D 9
+E 30
+L 30 K Unterschied entsprechen drei Schritten von je 10 K: 2 × 2 × 2 = 2³ = 8.
+K 2**3 ~ 8
+a 3 ist die Zahl der 10-K-Schritte, nicht der Faktor.
+b 6 = 2 × 3; die Faktoren multiplizieren sich, sie addieren sich nicht.
+d 9 = 3²; Basis und Exponent sind vertauscht.
+e 30 ist die Temperaturdifferenz in Kelvin.
+
+#CC1
+Q Welche Masse haben 0,25 mol Glucose (C₆H₁₂O₆)? Atommassen: C = 12 u, H = 1 u, O = 16 u.
+A 18 g
+B 36 g
+C* 45 g
+D 72 g
+E 90 g
+L M = 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol. m = n × M = 0,25 mol × 180 g/mol = 45 g.
+K 0.25*(6*12+12+6*16) ~ 45
+a 18 g entspricht 0,1 mol.
+b 36 g entspricht 0,2 mol.
+d 72 g ist der Massenanteil des Kohlenstoffs in 1 mol Glucose.
+e 90 g entspricht 0,5 mol.
+
+#CC2
+Q Physiologische Kochsalzlösung enthält 9 g NaCl pro Liter (M = 58,5 g/mol). Welche Osmolarität hat sie ungefähr, wenn NaCl vollständig dissoziiert?
+A 77 mosmol/l
+B 154 mosmol/l
+C* 308 mosmol/l
+D 462 mosmol/l
+E 900 mosmol/l
+L c = 9 g/l : 58,5 g/mol ≈ 0,154 mol/l = 154 mmol/l. Jede Formeleinheit liefert zwei Teilchen (Na⁺ und Cl⁻): 2 × 154 = 308 mosmol/l, was etwa der Osmolarität des Blutplasmas entspricht.
+K 9/58.5*2*1000 ~ 308
+a Hier wurde halbiert statt verdoppelt.
+b 154 mmol/l ist die Stoffmengenkonzentration von NaCl, nicht die Teilchenkonzentration.
+d Der Faktor 3 gälte für ein Salz mit drei Ionen, z. B. CaCl₂.
+e 0,9 % bedeutet 9 g/l; das ist eine Massen-, keine Teilchenkonzentration.
+
+#CC3
+Q Aus 50 ml einer Glucoselösung mit c = 2 mol/l soll eine Lösung mit c = 0,25 mol/l hergestellt werden. Wie viel Wasser muss zugegeben werden?
+A 200 ml
+B 300 ml
+C* 350 ml
+D 400 ml
+E 450 ml
+L c₁·V₁ = c₂·V₂, also V₂ = 2 mol/l × 50 ml : 0,25 mol/l = 400 ml Endvolumen. Zuzugeben sind 400 ml − 50 ml = 350 ml.
+K 2*50/0.25-50 ~ 350
+a 200 ml Zugabe ergäbe 250 ml und damit 0,4 mol/l.
+b 300 ml Zugabe ergäbe 350 ml und damit etwa 0,29 mol/l.
+d 400 ml ist das Endvolumen, nicht die Zugabe.
+e Hier wurden die 50 ml addiert statt abgezogen.
+
+#CO1
+Q Ein Zinkblech taucht in eine Kupfersulfatlösung: Zn + Cu²⁺ → Zn²⁺ + Cu. Welches Teilchen ist das Oxidationsmittel?
+A Zn
+B* Cu²⁺
+C Cu
+D Zn²⁺
+E SO₄²⁻
+L Das Oxidationsmittel nimmt Elektronen auf und wird selbst reduziert: Cu²⁺ + 2 e⁻ → Cu. Zink gibt die Elektronen ab und ist das Reduktionsmittel.
+a Zn gibt Elektronen ab; es ist das Reduktionsmittel.
+c Cu ist das Produkt der Reduktion.
+d Zn²⁺ ist das Produkt der Oxidation.
+e Sulfat nimmt an der Redoxreaktion nicht teil.
+
+#CO2
+Q Welche Oxidationszahl hat Mangan in Kaliumpermanganat (KMnO₄)?
+A +2
+B +4
+C +5
+D +6
+E* +7
+L Die Summe der Oxidationszahlen ist null: K (+1) + Mn (x) + 4 × O (−2) = 0, also x = +7.
+K 4*2-1 ~ 7
+a +2 hat Mangan im Mn²⁺-Ion.
+b +4 hat Mangan im Braunstein MnO₂.
+c Hier wurde mit nur drei Sauerstoffatomen gerechnet.
+d +6 hat Mangan im Manganat MnO₄²⁻.
+
+#CO3
+Q In einem Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) fließt Strom. Welche Aussage trifft zu?
+A* An der Zinkelektrode (Anode, Minuspol) wird Zink oxidiert.
+B An der Zinkelektrode findet die Reduktion statt.
+C Die Elektronen fließen im äußeren Draht vom Kupfer zum Zink.
+D Die Kupferelektrode ist der Minuspol.
+E Die Masse der Kupferelektrode nimmt ab.
+L Das unedlere Zink geht als Zn²⁺ in Lösung und gibt Elektronen ab (Oxidation an der Anode). Die Elektronen fließen zum Kupfer, wo Cu²⁺ abgeschieden wird (Reduktion an der Kathode).
+b Am Zink findet die Oxidation statt.
+c Die Elektronen fließen vom Zink zum Kupfer.
+d Kupfer ist im galvanischen Element der Pluspol.
+e An der Kupferelektrode scheidet sich Kupfer ab, sie wird schwerer.
+
+#CO4
+Q Standardpotenziale: E°(Zn²⁺/Zn) = −0,76 V, E°(Ag⁺/Ag) = +0,80 V. Welche Spannung liefert ein galvanisches Element aus diesen beiden Halbzellen unter Standardbedingungen?
+A 0,04 V
+B 0,76 V
+C 0,80 V
+D* 1,56 V
+E 2,36 V
+L U = E°(Kathode) − E°(Anode) = +0,80 V − (−0,76 V) = 1,56 V.
+K 0.80-(-0.76) ~ 1.56
+a Hier wurden die Beträge voneinander abgezogen.
+b Das ist nur der Betrag des Zinkpotenzials.
+c Das ist nur das Silberpotenzial.
+e Das Silberpotenzial wird nicht verdoppelt, auch wenn 2 Ag⁺ pro Zn reagieren.
+
+#CG1
+Q Milchsäure ist 2-Hydroxypropansäure. Welche funktionellen Gruppen enthält das Molekül?
+A* Hydroxy- und Carboxygruppe
+B Keto- und Carboxygruppe
+C Aldehyd- und Hydroxygruppe
+D Amino- und Carboxygruppe
+E Ester- und Hydroxygruppe
+L CH₃–CH(OH)–COOH trägt am C2 eine Hydroxygruppe (–OH) und am C1 eine Carboxygruppe (–COOH).
+b Keto- und Carboxygruppe hat Brenztraubensäure (Pyruvat), das Oxidationsprodukt.
+c Aldehyd- und Hydroxygruppen kennzeichnen z. B. Glycerinaldehyd.
+d Amino- und Carboxygruppe kennzeichnen Aminosäuren wie Alanin.
+e Eine Estergruppe liegt nicht vor.
+
+#CG2
+Q Welche Summenformel gehört zu einem offenkettigen Alken mit genau einer Doppelbindung?
+A C₄H₁₀
+B* C₄H₈
+C C₄H₆
+D C₆H₆
+E C₄H₁₀O
+L Allgemeine Formeln: Alkane CₙH₂ₙ₊₂, Alkene mit einer Doppelbindung CₙH₂ₙ, Alkine CₙH₂ₙ₋₂. Für n = 4 ergibt sich C₄H₈ (Buten).
+a C₄H₁₀ ist Butan, ein Alkan.
+c C₄H₆ passt zu einem Alkin (Butin) oder einem Dien.
+d C₆H₆ ist Benzol, ein Aromat.
+e C₄H₁₀O ist ein Alkohol oder Ether.
+
+#CG3
+Q Welches Produkt entsteht bei der Oxidation von Propan-2-ol?
+A Propanal
+B Propan-1-ol
+C Propansäure
+D Propen
+E* Propanon (Aceton)
+L Sekundäre Alkohole werden zu Ketonen oxidiert: CH₃–CH(OH)–CH₃ → CH₃–CO–CH₃. Eine Weiteroxidation ist ohne Bruch von C–C-Bindungen nicht möglich.
+a Aldehyde entstehen aus primären Alkoholen (hier: aus Propan-1-ol).
+b Das ist ein Konstitutionsisomer, kein Oxidationsprodukt.
+c Carbonsäuren entstehen durch Weiteroxidation von Aldehyden.
+d Propen entsteht durch Wasserabspaltung (Eliminierung), keine Oxidation.
+
+#CG4
+Q Ethansäure (Essigsäure) reagiert unter Säurekatalyse mit Ethanol. Welche Produkte entstehen?
+A Diethylether und Wasser
+B* Ethansäureethylester und Wasser
+C Ethanal und Wasser
+D Butansäure und Wasserstoff
+E Ethansäureethylester und Wasserstoff
+L Carbonsäure + Alkohol ⇌ Ester + Wasser (Veresterung, eine Kondensationsreaktion): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+a Ether entstehen aus zwei Alkoholmolekülen.
+c Ethanal entsteht durch Oxidation von Ethanol.
+d Es wird keine C–C-Bindung geknüpft.
+e Abgespalten wird Wasser, nicht Wasserstoff.
+
+#CG5
+Q Welche Aussage über Benzol (C₆H₆) trifft zu?
+A Im Ring wechseln sich kurze Doppel- und lange Einfachbindungen ab.
+B Jedes C-Atom trägt zwei H-Atome.
+C Benzol addiert leicht Brom wie ein Alken.
+D Das Molekül ist sesselförmig gebaut.
+E* Alle C–C-Bindungen sind gleich lang, die sechs π-Elektronen sind delokalisiert.
+L Die mesomeren Grenzformeln beschreiben einen Zustand mit gleichmäßig über den Ring verteilten π-Elektronen. Das stabilisiert das Molekül; typisch ist daher die elektrophile Substitution statt der Addition.
+a Die Grenzformeln sind nur Schreibhilfen; real sind alle Bindungen gleich.
+b Jedes C-Atom trägt genau ein H-Atom.
+c Eine Addition würde das stabile aromatische System zerstören.
+d Benzol ist planar; sesselförmig ist Cyclohexan.
+
+#CG6
+Q Glykogen ist der Kohlenhydratspeicher der Muskulatur. Wie ist es aufgebaut?
+A* Glucose, α-1,4-verknüpft mit α-1,6-Verzweigungen
+B Glucose, α-1,4-verknüpft, unverzweigt
+C Glucose, β-1,4-verknüpft, unverzweigt
+D Glucose und Fructose im Wechsel
+E Galactose, α-1,4-verknüpft
+L Glykogen ist ein stark verzweigtes Polymer der α-D-Glucose. Die vielen Kettenenden erlauben einen schnellen Abbau bei Belastung.
+b Das beschreibt Amylose, einen Bestandteil der Stärke.
+c Das beschreibt Cellulose.
+d Glucose und Fructose bilden das Disaccharid Saccharose.
+e Galactose kommt z. B. in Lactose vor, nicht im Glykogen.
+
+#CG7
+Q Wodurch wird eine α-Helix als Sekundärstruktur eines Proteins stabilisiert?
+A* Durch Wasserstoffbrücken zwischen C=O- und N–H-Gruppen des Peptidrückgrats
+B Durch Ionenbindungen zwischen Seitenketten
+C Durch Peptidbindungen zwischen den Seitenketten
+D Durch Disulfidbrücken zwischen Cysteinresten
+E Durch hydrophobe Wechselwirkungen der Seitenketten
+L Sekundärstrukturen (α-Helix, β-Faltblatt) beruhen auf Wasserstoffbrücken innerhalb des Rückgrats. Wechselwirkungen der Seitenketten bestimmen die Tertiärstruktur.
+b Ionenbindungen zwischen Seitenketten gehören zur Tertiärstruktur.
+c Peptidbindungen verknüpfen die Aminosäuren im Rückgrat (Primärstruktur).
+d Disulfidbrücken stabilisieren die Tertiär- und Quartärstruktur.
+e Hydrophobe Wechselwirkungen prägen die Tertiärstruktur.
+
+#CG8
+Q Ein Triglycerid wird mit Natronlauge gekocht (Verseifung). Welche Produkte entstehen?
+A Glycerin und drei freie Fettsäuren
+B Glycerin und drei Fettalkohole
+C Drei Monoglyceride
+D Glucose und Fettsäuren
+E* Glycerin und drei Fettsäuresalze (Seifen)
+L Die drei Esterbindungen werden alkalisch gespalten. Es entstehen Glycerin und die Natriumsalze der Fettsäuren, die als Seifen wirken.
+a Freie Fettsäuren entstehen bei saurer oder enzymatischer Hydrolyse; in Lauge liegen sie als Salze vor.
+b Fettalkohole entstünden durch Reduktion, nicht durch Hydrolyse.
+c Ein Triglycerid enthält nur ein Glycerinmolekül.
+d Fette enthalten keine Glucose.
+
+#CG9
+Q Glucose und Fructose haben beide die Summenformel C₆H₁₂O₆. In welchem Verhältnis stehen sie zueinander?
+A Enantiomere
+B* Konstitutionsisomere
+C cis-trans-Isomere
+D Isotope
+E Mesomere Grenzformeln
+L Bei gleicher Summenformel sind die Atome unterschiedlich verknüpft: Glucose ist eine Aldose (Aldehydgruppe an C1), Fructose eine Ketose (Ketogruppe an C2).
+a Enantiomere haben die gleiche Verknüpfung und verhalten sich wie Bild und Spiegelbild (z. B. D- und L-Glucose).
+c cis-trans-Isomerie setzt eine Doppelbindung oder einen Ring mit gleicher Verknüpfung voraus.
+d Isotope sind Atome eines Elements mit verschiedener Neutronenzahl.
+e Grenzformeln beschreiben ein und dasselbe Molekül.
+
+#CS1
+Q Welchen pH-Wert hat Natronlauge der Konzentration 0,01 mol/l bei 25 °C?
+A 2
+B 7
+C 10
+D* 12
+E 14
+L NaOH dissoziiert vollständig: [OH⁻] = 10⁻² mol/l, pOH = 2. pH = 14 − pOH = 12.
+K 14-2 ~ 12
+a 2 ist der pOH-Wert bzw. der pH einer gleich konzentrierten starken Säure.
+b pH 7 hat reines Wasser.
+c pH 10 entspräche 0,0001 mol/l.
+e pH 14 entspräche 1 mol/l.
+
+#CS1
+Q Bei erschöpfender Belastung kann der pH-Wert im arbeitenden Muskel von 7,1 auf 6,8 fallen. Um welchen Faktor steigt dabei die H⁺-Konzentration? (lg 2 ≈ 0,3)
+A 0,3
+B 1,3
+C* 2
+D 3
+E 10
+L pH = −lg [H⁺]. Ein Abfall um 0,3 Einheiten bedeutet [H⁺] × 10^0,3 ≈ 2: Die Konzentration verdoppelt sich.
+K 10**0.3 ~ 2
+a 0,3 ist die pH-Differenz, kein Faktor.
+b Die Skala ist logarithmisch; 0,3 Einheiten entsprechen nicht 30 %.
+d Faktor 3 entspräche etwa 0,5 pH-Einheiten.
+e Faktor 10 entspräche einer ganzen pH-Einheit.
+
+#CS2
+Q Ein Puffer enthält Acetat und Essigsäure (pKs = 4,75) im Stoffmengenverhältnis 10 : 1. Welchen pH-Wert hat er?
+A 3,75
+B 4,75
+C* 5,75
+D 6,75
+E 14,75
+L Henderson-Hasselbalch: pH = pKs + lg ([A⁻]/[HA]) = 4,75 + lg 10 = 4,75 + 1 = 5,75.
+K 4.75+1 ~ 5.75
+a 3,75 ergäbe sich beim Verhältnis 1 : 10.
+b pH = pKs gilt beim Verhältnis 1 : 1.
+d 6,75 ergäbe sich beim Verhältnis 100 : 1.
+e Hier wurde das Verhältnis 10 addiert statt sein Logarithmus.
+
+#CS3
+Q Welches der folgenden Teilchen kann nach Brönsted sowohl als Säure als auch als Base reagieren (Ampholyt)?
+A Cl⁻
+B NH₄⁺
+C CH₄
+D* HCO₃⁻
+E Na⁺
+L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen (→ H₂CO₃). Darauf beruht seine Pufferwirkung im Blut.
+a Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
+b Ammonium kann nur ein Proton abgeben.
+c Methan gibt in Wasser weder Protonen ab noch nimmt es welche auf.
+e Na⁺ besitzt kein Proton und nimmt keines auf.
+
+#CS4
+Q Eine wässrige Lösung hat bei 25 °C den pH-Wert 3. Wie groß ist die Konzentration der OH⁻-Ionen?
+A 10⁻³ mol/l
+B 10⁻⁷ mol/l
+C* 10⁻¹¹ mol/l
+D 10⁻¹⁴ mol/l
+E 0 mol/l
+L Ionenprodukt des Wassers: [H⁺]·[OH⁻] = 10⁻¹⁴ mol²/l². Mit [H⁺] = 10⁻³ mol/l folgt [OH⁻] = 10⁻¹¹ mol/l.
+K 1e-14/1e-3 ~ 1e-11
+a Das ist die H⁺-Konzentration.
+b 10⁻⁷ mol/l gilt nur in neutraler Lösung.
+d Das ist der Zahlenwert des Ionenprodukts.
+e Auch in saurer Lösung sind stets OH⁻-Ionen vorhanden.
+
+#CS5
+Q Fünf Säuren liegen jeweils in der Konzentration 0,1 mol/l vor. Welche Lösung hat den niedrigsten pH-Wert?
+A* Milchsäure (pKs = 3,9)
+B Essigsäure (pKs = 4,75)
+C Kohlensäure (pKs = 6,4)
+D Ammonium-Ion (pKs = 9,25)
+E Phenol (pKs = 10)
+L Je kleiner der pKs-Wert, desto stärker die Säure und desto mehr H⁺ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten pKs.
+b Essigsäure ist knapp eine Zehnerpotenz schwächer als Milchsäure.
+c Kohlensäure ist deutlich schwächer.
+d Das Ammonium-Ion ist eine sehr schwache Säure.
+e Phenol ist die schwächste Säure der Auswahl.
+
+#CS6
+Q Welches der folgenden Salze ergibt beim Lösen in Wasser eine basische Lösung?
+A NaCl
+B NH₄Cl
+C KNO₃
+D* CH₃COONa
+E CaCl₂
+L Natriumacetat ist das Salz einer schwachen Säure und einer starken Base. Das Acetat-Ion nimmt von Wasser Protonen auf: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
+a Salz aus starker Säure und starker Base: neutral.
+b Das Ammonium-Ion gibt Protonen ab: die Lösung reagiert sauer.
+c Salz aus starker Säure und starker Base: neutral.
+e Chlorid ist das Anion einer starken Säure und reagiert nicht basisch.
+
+#CS7
+Q Das Löslichkeitsprodukt von Silberchlorid beträgt KL = 10⁻¹⁰ mol²/l². Wie groß ist die Sättigungskonzentration von AgCl in reinem Wasser?
+A 10⁻²⁰ mol/l
+B 10⁻¹⁰ mol/l
+C* 10⁻⁵ mol/l
+D 5 · 10⁻¹¹ mol/l
+E 10⁻² mol/l
+L AgCl ⇌ Ag⁺ + Cl⁻ mit [Ag⁺] = [Cl⁻] = x. KL = x², also x = √(10⁻¹⁰) mol/l = 10⁻⁵ mol/l.
+K (1e-10)**0.5 ~ 1e-5
+a Hier wurde quadriert statt die Wurzel gezogen.
+b Das ist der Zahlenwert von KL selbst.
+d Hier wurde KL halbiert, statt die Wurzel zu ziehen.
+e Beim Wurzelziehen wird der Exponent halbiert, nicht durch 5 geteilt.
