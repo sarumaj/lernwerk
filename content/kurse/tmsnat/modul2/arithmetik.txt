@@ -1,0 +1,223 @@
+#AP1
+Q Die Summe zweier Zahlen ist 50, ihre Differenz 14. Wie groß ist die größere Zahl?
+A 14
+B 18
+C 25
+D* 32
+E 36
+L x + y = 50 und x − y = 14. Addieren: 2x = 64, also x = 32 (und y = 18).
+K (50+14)/2 ~ 32
+a 14 ist die Differenz.
+b 18 ist die kleinere Zahl.
+c 25 wäre die Hälfte der Summe; dann wäre die Differenz null.
+e 36 + 14 = 50, aber die Differenz wäre 22.
+
+#AP1
+Q Ein Vater ist heute dreimal so alt wie sein Sohn. In 12 Jahren wird er doppelt so alt sein wie der Sohn. Wie alt ist der Vater heute?
+A 24
+B 30
+C* 36
+D 42
+E 48
+L Sohn heute x, Vater 3x. In 12 Jahren: 3x + 12 = 2 · (x + 12) → 3x + 12 = 2x + 24 → x = 12. Vater: 36.
+K 3*12 ~ 36
+a Mit 24 und 8 Jahren wäre der Vater in 12 Jahren 36 und der Sohn 20.
+b Mit 30 und 10 Jahren wären es 42 und 22.
+d Mit 42 und 14 Jahren wären es 54 und 26.
+e Mit 48 und 16 Jahren wären es 60 und 28.
+
+#AP1
+Q Drei Hefte und zwei Stifte kosten zusammen 5,60 €. Zwei Hefte und drei Stifte kosten 5,40 €. Wie viel kostet ein Heft?
+A 1,00 €
+B* 1,20 €
+C 1,40 €
+D 1,60 €
+E 2,20 €
+L Addieren: 5 Hefte + 5 Stifte = 11,00 €, also Heft + Stift = 2,20 €. Subtrahieren: Heft − Stift = 0,20 €. Daraus: 2 Hefte = 2,40 €, ein Heft = 1,20 €.
+K (2.2+0.2)/2 ~ 1.2
+a 1,00 € ist der Preis eines Stifts.
+c Mit 1,40 € ergäbe die erste Gleichung einen Stiftpreis von 0,70 €, die zweite stimmte dann nicht.
+d Dieser Preis erfüllt keine der beiden Gleichungen zusammen mit der anderen.
+e 2,20 € kosten ein Heft und ein Stift zusammen.
+
+#AP1
+Q Das Dreifache einer Zahl, vermindert um 7, ist gleich dem Doppelten der Zahl, vermehrt um 5. Wie heißt die Zahl?
+A 2
+B 4
+C 6
+D 8
+E* 12
+L 3x − 7 = 2x + 5 → x = 12. Probe: 36 − 7 = 29 und 24 + 5 = 29.
+K 5+7 ~ 12
+a Probe: 6 − 7 = −1, aber 4 + 5 = 9.
+b Probe: 12 − 7 = 5, aber 8 + 5 = 13.
+c Probe: 18 − 7 = 11, aber 12 + 5 = 17.
+d Probe: 24 − 7 = 17, aber 16 + 5 = 21.
+
+#AP2
+Q 240 € werden im Verhältnis 2 : 3 : 5 auf drei Personen verteilt. Wie viel erhält die Person mit dem größten Anteil?
+A 48 €
+B 72 €
+C 80 €
+D* 120 €
+E 150 €
+L Zusammen 2 + 3 + 5 = 10 Teile; ein Teil = 24 €. Größter Anteil: 5 × 24 € = 120 €.
+K 240/10*5 ~ 120
+a 48 € ist der kleinste Anteil (2 Teile).
+b 72 € ist der mittlere Anteil (3 Teile).
+c 80 € wäre ein Drittel bei gleichmäßiger Verteilung.
+e Hier wurde durch 8 statt durch 10 Teile geteilt.
+
+#AP2
+Q In einer Trainingsgruppe verhalten sich die Zahlen der Mädchen und Jungen wie 3 : 2. Nachdem vier Mädchen die Gruppe verlassen haben, sind es gleich viele Mädchen und Jungen. Wie viele Kinder waren es am Anfang?
+A* 20
+B 24
+C 25
+D 30
+E 40
+L Mädchen 3k, Jungen 2k. 3k − 4 = 2k → k = 4. Anfangs: 12 Mädchen + 8 Jungen = 20 Kinder.
+K 5*4 ~ 20
+b Bei 24 Kindern wäre das Verhältnis 3 : 2 nicht ganzzahlig.
+c Bei 25 Kindern (15 und 10) blieben 11 Mädchen und 10 Jungen.
+d Bei 30 Kindern (18 und 12) blieben 14 Mädchen und 12 Jungen.
+e Bei 40 Kindern (24 und 16) blieben 20 Mädchen und 16 Jungen.
+
+#AP2
+Q Nach vier Tests hat eine Schülerin einen Durchschnitt von 70 Punkten. Nach dem fünften Test liegt ihr Durchschnitt bei 72 Punkten. Wie viele Punkte hat sie im fünften Test erreicht?
+A 72
+B 74
+C 76
+D 78
+E* 80
+L Summe nach vier Tests: 4 × 70 = 280. Summe nach fünf Tests: 5 × 72 = 360. Fünfter Test: 360 − 280 = 80.
+K 5*72-4*70 ~ 80
+a Mit 72 Punkten läge der neue Durchschnitt bei 70,4.
+b 74 wäre richtig, wenn nur zwei Tests gemittelt würden.
+c Mit 76 Punkten läge der Durchschnitt bei 71,2.
+d Mit 78 Punkten läge der Durchschnitt bei 71,6.
+
+#AP3
+Q Zwei Läufer starten gleichzeitig an den Enden einer 30 km langen Strecke und laufen aufeinander zu, der eine mit 12 km/h, der andere mit 8 km/h. Nach welcher Zeit treffen sie sich?
+A 1 h
+B* 1,5 h
+C 2,5 h
+D 3 h
+E 3,75 h
+L Die Geschwindigkeiten addieren sich: 12 + 8 = 20 km/h. 30 km : 20 km/h = 1,5 h.
+K 30/(12+8) ~ 1.5
+a Nach 1 h haben beide zusammen erst 20 km zurückgelegt.
+c 2,5 h bräuchte der schnellere Läufer allein.
+d Hier wurde durch die Durchschnittsgeschwindigkeit 10 km/h geteilt.
+e 3,75 h bräuchte der langsamere Läufer allein.
+
+#AP3
+Q Pumpe A füllt ein Becken allein in 6 Stunden, Pumpe B allein in 3 Stunden. Wie lange dauert es, wenn beide gleichzeitig arbeiten?
+A* 2 h
+B 3 h
+C 4,5 h
+D 9 h
+E 18 h
+L Pro Stunde schafft A 1/6, B 1/3 = 2/6 des Beckens; zusammen 3/6 = 1/2. Also 2 Stunden.
+K 1/(1/6+1/3) ~ 2
+b 3 h braucht B allein; mit Hilfe von A muss es schneller gehen.
+c 4,5 h ist der Mittelwert der beiden Zeiten.
+d 9 h ist die Summe der Zeiten.
+e 18 h ist das Produkt der Zeiten.
+
+#AP3
+Q Eine Radfahrerin fährt eine Strecke mit 60 km/h hin und dieselbe Strecke mit 40 km/h zurück. Wie groß ist ihre Durchschnittsgeschwindigkeit für die gesamte Fahrt?
+A 45 km/h
+B* 48 km/h
+C 50 km/h
+D 52 km/h
+E 100 km/h
+L Mit einer Strecke von 120 km je Richtung: hin 2 h, zurück 3 h. Gesamt: 240 km in 5 h = 48 km/h. Auf dem langsamen Abschnitt verbringt sie mehr Zeit.
+K 2*60*40/(60+40) ~ 48
+a Dieser Wert liegt zu tief; die Rechnung über Strecke und Zeit ergibt 48 km/h.
+c 50 km/h wäre der Mittelwert der Geschwindigkeiten; gemittelt wird aber über die Zeit.
+d Die Durchschnittsgeschwindigkeit liegt näher an der langsameren Geschwindigkeit.
+e 100 km/h ist die Summe der Geschwindigkeiten.
+
+#AP3
+Q Ein Läufer startet mit 10 km/h. 30 Minuten später folgt ihm ein Radfahrer mit 25 km/h auf derselben Strecke. Wie lange nach seinem eigenen Start holt der Radfahrer den Läufer ein?
+A 12 min
+B 15 min
+C* 20 min
+D 30 min
+E 50 min
+L Vorsprung des Läufers: 10 km/h × 0,5 h = 5 km. Der Radfahrer holt pro Stunde 25 − 10 = 15 km auf. 5 km : 15 km/h = 1/3 h = 20 min.
+K 5/(25-10)*60 ~ 20
+a 12 min ergäbe sich, wenn der Läufer stehen bliebe (5 km : 25 km/h).
+b Hier wurde durch 20 km/h geteilt.
+d 30 min ist der zeitliche Vorsprung des Läufers.
+e 50 min ist die Laufzeit des Läufers bis zum Einholen.
+
+#AP4
+Q Wie lautet das nächste Glied der Folge 2, 6, 12, 20, 30, …?
+A 36
+B 40
+C* 42
+D 44
+E 56
+L Die Abstände wachsen jeweils um 2: +4, +6, +8, +10, also als Nächstes +12: 30 + 12 = 42. (Bildungsgesetz: n · (n + 1).)
+K 6*7 ~ 42
+a Hier wurde nur +6 gerechnet.
+b Hier wurde der letzte Abstand +10 wiederholt.
+d Hier wurde +14 gerechnet.
+e 56 = 7 · 8 ist das übernächste Glied.
+
+#AP4
+Q Medikament A wird alle 6 Stunden gegeben, Medikament B alle 8 Stunden. Beide werden um 8:00 Uhr gleichzeitig gegeben. Wann fallen die beiden Gaben das nächste Mal zusammen?
+A Um 14:00 Uhr desselben Tages
+B Um 20:00 Uhr desselben Tages
+C Um 2:00 Uhr des nächsten Tages
+D* Um 8:00 Uhr des nächsten Tages
+E Um 8:00 Uhr des übernächsten Tages
+L Gesucht ist das kleinste gemeinsame Vielfache von 6 und 8: 24. Nach 24 Stunden, also um 8:00 Uhr des nächsten Tages.
+K 24 ~ 24
+a Um 14:00 Uhr (nach 6 h) wird nur A gegeben.
+b Um 20:00 Uhr (nach 12 h) wird nur A gegeben.
+c Um 2:00 Uhr (nach 18 h) wird nur A gegeben.
+e 48 h = 6 · 8 ist ein gemeinsames Vielfaches, aber nicht das kleinste.
+
+#AP4
+Q Eine zweistellige Zahl hat die Quersumme 9. Vertauscht man ihre Ziffern, entsteht eine um 27 größere Zahl. Wie heißt die ursprüngliche Zahl?
+A 27
+B* 36
+C 45
+D 54
+E 63
+L Zehnerziffer a, Einerziffer b: a + b = 9 und (10b + a) − (10a + b) = 9 · (b − a) = 27, also b − a = 3. Daraus a = 3, b = 6: die Zahl 36 (63 − 36 = 27).
+K 63-36 ~ 27
+a 72 − 27 = 45, nicht 27.
+c 54 − 45 = 9, nicht 27.
+d Vertauscht entsteht 45, eine kleinere Zahl.
+e Vertauscht entsteht 36, eine kleinere Zahl.
+
+#AP5
+Q Welchen Wert hat 0,48 × 0,25 : 0,06?
+A* 2
+B 5
+C 12
+D 20
+E 50
+L 0,48 × 0,25 = 0,48 : 4 = 0,12. 0,12 : 0,06 = 2.
+K 0.48*0.25/0.06 ~ 2
+b Dieser Wert ergibt sich aus keinem der Rechenschritte.
+c 0,12 ist das Zwischenergebnis; die Ziffernfolge 12 wurde hier als Ergebnis genommen.
+d Hier wurde das Komma um eine Stelle verschoben.
+e Hier wurde durch 0,0024 statt durch 0,06 geteilt.
+
+#AP5
+Q Welchen Wert hat 3/8 + 5/12 − 1/6?
+A 1/2
+B 7/12
+C* 5/8
+D 3/4
+E 19/24
+L Hauptnenner 24: 9/24 + 10/24 − 4/24 = 15/24 = 5/8.
+K 3/8+5/12-1/6 ~ 5/8
+a 1/2 = 12/24; die Summe der Zähler ist aber 15.
+b 7/12 = 14/24; hier fehlt ein Vierundzwanzigstel.
+d 3/4 = 18/24; hier wurde 1/6 nur als 1/24 abgezogen.
+e 19/24 ist die Summe der ersten beiden Brüche ohne Abzug.

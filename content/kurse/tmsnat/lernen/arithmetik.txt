@@ -1,0 +1,53 @@
+#AP1
+- Unbekannte benennen (x), jede Textaussage in eine Gleichung übersetzen
+- „Das Dreifache vermindert um 7" = 3x − 7; „um 5 größer als" = + 5
+- Zwei Unbekannte: Gleichungen addieren oder subtrahieren
+- Summe und Differenz gegeben: größere Zahl = (Summe + Differenz) : 2
+- Altersaufgaben: Tabelle heute / später anlegen; alle werden gleich viel älter
+- Am Ende die Probe im Text machen
+> Beispiel: 3x + 12 = 2 · (x + 12) → x = 12 → Vater 36.
+! Merke: Bei Zeitdruck die Antwortoptionen einsetzen, beginnend mit der mittleren.
+? Falle: Die Frage genau lesen: gesucht ist oft die andere Größe (Vater statt Sohn).
+
+#AP2
+- Verhältnis a : b : c → Gesamtzahl der Teile bilden, Wert eines Teils berechnen
+- Verhältnis mit Vielfachem ansetzen: 3 : 2 → 3k und 2k
+- Durchschnitt × Anzahl = Summe; mit Summen rechnen, nicht mit Durchschnitten
+- Neuer Wert = neue Summe − alte Summe
+- Gewichteter Durchschnitt: jede Gruppe mit ihrer Größe gewichten
+> Beispiel: Schnitt 70 nach 4 Tests, 72 nach 5 Tests → 360 − 280 = 80.
+! Merke: Durchschnitte lassen sich nicht einfach mitteln, Summen schon addieren.
+? Falle: Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
+
+#AP3
+- Grundformel: Weg = Geschwindigkeit × Zeit
+- Aufeinander zu: Geschwindigkeiten addieren; Einholen: Geschwindigkeiten subtrahieren
+- Vorsprung = Geschwindigkeit des Ersten × Zeitvorsprung
+- Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit (nicht der Mittelwert der Geschwindigkeiten)
+- Gemeinsame Arbeit: Leistungen pro Zeit addieren (1/a + 1/b), dann Kehrwert
+- Zwei Arbeiter mit Zeiten a und b: gemeinsam a·b : (a + b)
+> Beispiel: 6 h und 3 h → 18 : 9 = 2 h.
+! Merke: Für die Durchschnittsgeschwindigkeit eine bequeme Strecke annehmen (kleinstes gemeinsames Vielfaches).
+? Falle: Gemeinsam dauert es immer kürzer als beim Schnellsten allein.
+
+#AP4
+- Folgen: zuerst die Differenzen bilden, dann die Differenzen der Differenzen; sonst Quotienten prüfen
+- Typische Muster: +n, ×n, Quadratzahlen, n·(n+1), abwechselnde Regeln
+- Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die letzten zwei Ziffern teilbar sind
+- Kleinstes gemeinsames Vielfaches für „wann wieder gleichzeitig"; größter gemeinsamer Teiler für „größte gleiche Portion"
+- Zweistellige Zahl: 10a + b; Ziffern vertauschen ändert die Zahl um 9 · (b − a)
+> Beispiel: 2, 6, 12, 20, 30 → Differenzen 4, 6, 8, 10 → nächste 12 → 42.
+! Merke: kgV(6, 8) = 24, nicht 48.
+? Falle: Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber selten das kleinste.
+
+#AP5
+- Dezimalzahlen als Brüche sehen: 0,25 = 1/4 · 0,125 = 1/8 · 0,2 = 1/5 · 0,75 = 3/4
+- × 5 = × 10 : 2 · × 25 = × 100 : 4 · : 0,5 = × 2
+- Kommas erst weglassen, am Ende die Größenordnung per Überschlag setzen
+- Brüche: Hauptnenner über das kleinste gemeinsame Vielfache; vor dem Multiplizieren kürzen
+- Quadratzahlen bis 20² und 2er-Potenzen bis 2¹⁰ auswendig
+- Prozent tauschen: 16 % von 25 = 25 % von 16 = 4
+- Überschlag reicht oft: Die Optionen liegen meist weit auseinander
+> Beispiel: 0,48 × 0,25 : 0,06 = 0,12 : 0,06 = 2.
+! Merke: Erst vereinfachen, dann rechnen.
+? Falle: Kommafehler: Am Ende mit gerundeten Zahlen gegenprüfen.

@@ -162,3 +162,17 @@ textarea { width: 100%; font: inherit; color: var(--ink); background: var(--soft
 @media (max-width: 700px) { .mito { right: 8px; bottom: 74px; } .mito-btn { width: 68px; } .in-run .mito { bottom: 8px; } .bubble { max-width: 200px; font-size: .85rem; } }
 @media (prefers-reduced-motion: reduce) { .m-all, .m-eyes, .clock.late, .bubble { animation: none !important; } }
 footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 12px 0; }
+
+/* Lernzettel und Druck */
+a.btn { display: inline-block; text-decoration: none; color: var(--ink) !important; background: var(--sun); border: 2.5px solid var(--edge); border-radius: 14px; padding: 9px 16px; box-shadow: 3px 3px 0 var(--edge); font-weight: 800; }
+@media (prefers-color-scheme: dark) { a.btn { color: #1c1642 !important; } }
+.row.tight h2 { margin: 0; }
+.zgrid { columns: 2 320px; column-gap: 22px; margin-top: 10px; }
+.zgrid article { break-inside: avoid; margin: 0 0 16px; padding: 12px 14px; border: 2px solid var(--edge); border-radius: 14px; border-top: 8px solid var(--f); }
+.zgrid h4 { margin: 0 0 6px; font-size: 1rem; font-weight: 900; } .zgrid ul { margin: 0 0 8px; padding-left: 18px; font-size: .9rem; } .zgrid li { margin-bottom: 3px; }
+.zgrid p { margin: 0 0 5px; font-size: .88rem; padding: 5px 9px; border-radius: 9px; } .zb { background: var(--soft); } .zm { background: var(--sun); color: #1c1642; } .zf { background: var(--no-soft); }
+@media print {
+  body { background: #fff; } .top, .tabsbar, .mito, footer, .noprint { display: none !important; }
+  .shell { max-width: none; padding: 0; } .card { border: 0; box-shadow: none; padding: 0; margin: 0; }
+  .zgrid article { border-width: 1px; border-top-width: 5px; } .zgrid { columns: 2; }
+}

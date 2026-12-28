@@ -1,0 +1,279 @@
+#QF1
+Q Ein Kind (20 kg) soll täglich 6 mg eines Wirkstoffs pro kg Körpermasse erhalten, verteilt auf drei gleiche Einzeldosen. Der Saft enthält 40 mg Wirkstoff in 5 ml. Wie viel Saft wird pro Einzeldosis gegeben?
+A* 5 ml
+B 7,5 ml
+C 10 ml
+D 15 ml
+E 20 ml
+L Tagesdosis: 6 mg/kg × 20 kg = 120 mg. Einzeldosis: 120 mg : 3 = 40 mg. 40 mg entsprechen genau 5 ml Saft.
+K 6*20/3/40*5 ~ 5
+b 7,5 ml entsprächen 60 mg; das wäre eine Verteilung auf zwei Dosen.
+c 10 ml entsprächen 80 mg.
+d 15 ml ist die gesamte Tagesmenge.
+e 20 ml entsprächen 160 mg und lägen über der Tagesdosis.
+
+#QF1
+Q Ein Wirkstoff soll mit 0,05 mg pro kg Körpermasse und Minute infundiert werden. Der Patient wiegt 80 kg, die Lösung enthält 2 mg/ml. Welche Infusionsrate ist einzustellen?
+A 12 ml/h
+B 24 ml/h
+C 60 ml/h
+D* 120 ml/h
+E 240 ml/h
+L Dosis: 0,05 mg/(kg·min) × 80 kg = 4 mg/min. Volumen: 4 mg/min : 2 mg/ml = 2 ml/min. Pro Stunde: 2 ml/min × 60 = 120 ml/h.
+K 0.05*80/2*60 ~ 120
+a Hier wurde mit 0,005 mg/(kg·min) gerechnet.
+b Hier wurde durch 10 mg/ml geteilt.
+c Hier wurde durch 4 mg/ml geteilt bzw. nur mit 30 Minuten gerechnet.
+e Hier wurde nicht durch die Konzentration geteilt (4 mg/min × 60).
+
+#QF1
+Q Sechs gleich schnelle Pflegekräfte benötigen für die Versorgung einer Station 4 Stunden. Wie lange brauchen acht Pflegekräfte bei gleichem Arbeitstempo?
+A* 3 h
+B 3,5 h
+C 4,5 h
+D 5,3 h
+E 6 h
+L Der Arbeitsumfang bleibt gleich: 6 × 4 h = 24 Personenstunden. 24 : 8 = 3 h (antiproportional: mehr Personen, weniger Zeit).
+K 6*4/8 ~ 3
+b Hier wurde nur geschätzt; das Produkt aus Personen und Zeit muss konstant sein.
+c Mehr Personen können nicht länger brauchen.
+d Hier wurde proportional gerechnet (4 × 8 : 6).
+e Hier wurde die Differenz der Personenzahl zur Zeit addiert.
+
+#QF1
+Q Nach dem Fickschen Prinzip gilt: Herzzeitvolumen = Sauerstoffaufnahme : arteriovenöse Sauerstoffdifferenz. In Ruhe nimmt ein Sportler 250 ml O₂/min auf, bei einer Differenz von 50 ml O₂ pro Liter Blut. Unter Belastung nimmt er 3000 ml O₂/min auf, bei einer Differenz von 150 ml/l. Auf das Wievielfache steigt das Herzzeitvolumen?
+A 2-fach
+B 3-fach
+C* 4-fach
+D 6-fach
+E 12-fach
+L Ruhe: 250 : 50 = 5 l/min. Belastung: 3000 : 150 = 20 l/min. 20 : 5 = 4. Der Rest der zwölffachen Sauerstoffaufnahme wird durch die dreifache Ausschöpfung gedeckt.
+K (3000/150)/(250/50) ~ 4
+a Dieser Faktor ergibt sich aus keiner der Größen.
+b 3 ist der Faktor der Sauerstoffdifferenz.
+d Hier wurde 12 nur halbiert statt durch 3 geteilt.
+e 12 ist der Faktor der Sauerstoffaufnahme.
+
+#QF2
+Q Ein Mikroliter Blut enthält etwa 5 · 10⁶ Erythrozyten. Wie viele Erythrozyten enthalten 5 Liter Blut?
+A 2,5 · 10⁷
+B 2,5 · 10⁹
+C 2,5 · 10¹⁰
+D 2,5 · 10¹²
+E* 2,5 · 10¹³
+L 5 l = 5 · 10⁶ µl. Anzahl: 5 · 10⁶ pro µl × 5 · 10⁶ µl = 25 · 10¹² = 2,5 · 10¹³.
+K 5e6*5e6 ~ 2.5e13
+a Hier wurden die Liter gar nicht umgerechnet.
+b Hier wurde mit 1 l = 100 µl gerechnet.
+c Hier wurde mit Millilitern gerechnet (1 l = 10³ ml) statt mit Mikrolitern.
+d Hier fehlt eine Zehnerpotenz: 25 · 10¹² = 2,5 · 10¹³.
+
+#QF2
+Q Das Herzzeitvolumen beträgt 5 l/min. Wie groß ist dieser Fluss in ml/s?
+A 0,083 ml/s
+B 0,83 ml/s
+C 8,3 ml/s
+D* 83 ml/s
+E 300 ml/s
+L 5 l = 5000 ml, 1 min = 60 s: 5000 ml : 60 s ≈ 83 ml/s.
+K 5000/60 ~ 83.3
+a Hier wurde durch 60 geteilt, aber nicht in Milliliter umgerechnet.
+b Hier fehlen zwei Zehnerpotenzen.
+c Hier fehlt eine Zehnerpotenz.
+e Hier wurde mit 60 multipliziert statt geteilt (5 × 60).
+
+#QF2
+Q Ein Blutzuckerwert beträgt 180 mg/dl. Wie groß ist er in mmol/l? (M(Glucose) = 180 g/mol)
+A 1 mmol/l
+B* 10 mmol/l
+C 18 mmol/l
+D 32,4 mmol/l
+E 100 mmol/l
+L 180 mg/dl = 1800 mg/l = 1,8 g/l. 1,8 g/l : 180 g/mol = 0,01 mol/l = 10 mmol/l.
+K 180*10/180 ~ 10
+a Hier wurde nicht von Deziliter auf Liter umgerechnet.
+c 18 ist der Umrechnungsfaktor zwischen mg/dl und mmol/l, nicht das Ergebnis.
+d Hier wurde mit der molaren Masse multipliziert statt geteilt.
+e Hier wurde mit 1 l = 100 dl gerechnet.
+
+#QF3
+Q Der Strömungswiderstand eines Gefäßes ist umgekehrt proportional zur vierten Potenz seines Radius. Durch eine Engstelle sinkt der Radius um 20 %. Um etwa wie viel Prozent nimmt die Durchblutung bei gleichem Druck ab? (0,8⁴ ≈ 0,41)
+A 20 %
+B 36 %
+C 49 %
+D* 59 %
+E 80 %
+L Der Fluss ist proportional zu r⁴. Neuer Radius: 0,8 r. Neuer Fluss: 0,8⁴ ≈ 0,41 des alten. Abnahme: 1 − 0,41 = 0,59 = 59 %.
+K (1-0.8**4)*100 ~ 59
+a 20 % gälte bei linearer Abhängigkeit vom Radius.
+b 36 % gälte bei quadratischer Abhängigkeit (1 − 0,64).
+c 49 % gälte bei kubischer Abhängigkeit (1 − 0,51).
+e 80 % ist der verbleibende Radius, nicht die Abnahme des Flusses.
+
+#QF3
+Q Der Body-Mass-Index ist definiert als Körpermasse (kg) geteilt durch das Quadrat der Körpergröße (m). Eine 1,80 m große Person möchte ihren BMI von 30 auf 25 senken. Wie viel muss sie abnehmen?
+A 5 kg
+B 9 kg
+C* 16,2 kg
+D 25 kg
+E 32,4 kg
+L m = BMI × h². h² = 1,8² = 3,24 m². Differenz: (30 − 25) × 3,24 = 5 × 3,24 = 16,2 kg.
+K 5*1.8**2 ~ 16.2
+a 5 ist die BMI-Differenz, noch nicht die Masse.
+b Hier wurde mit der Größe statt mit ihrem Quadrat multipliziert (5 × 1,8).
+d Dieser Wert ergibt sich aus keiner richtigen Umformung.
+e Hier wurde mit 10 BMI-Punkten gerechnet.
+
+#QF3
+Q Die Kreatinin-Clearance berechnet sich als C = U · V : P (U Urinkonzentration, V Urinfluss, P Plasmakonzentration). Bei P = 1,0 mg/dl beträgt sie 120 ml/min. Welche Clearance ergibt sich, wenn P auf 1,5 mg/dl steigt und die ausgeschiedene Menge U · V gleich bleibt?
+A 60 ml/min
+B* 80 ml/min
+C 90 ml/min
+D 120 ml/min
+E 180 ml/min
+L Bei P = 1,0 ist U · V = 120. Mit P = 1,5: C = 120 : 1,5 = 80 ml/min. Die Clearance ist umgekehrt proportional zu P.
+K 120/1.5 ~ 80
+a 60 ml/min ergäbe sich bei einer Verdopplung von P.
+c Hier wurde 120 um ein Viertel statt um ein Drittel verringert.
+d Die Clearance bleibt nicht gleich, wenn P steigt.
+e Hier wurde mit 1,5 multipliziert statt geteilt.
+
+#QF3
+Q Der Bremsweg eines Fahrzeugs ist proportional zum Quadrat der Geschwindigkeit. Um wie viel Prozent verlängert er sich, wenn die Geschwindigkeit um 50 % erhöht wird?
+A 25 %
+B 50 %
+C 100 %
+D 112,5 %
+E* 125 %
+L Faktor der Geschwindigkeit: 1,5. Faktor des Bremswegs: 1,5² = 2,25. Zunahme: 2,25 − 1 = 1,25 = 125 %.
+K (1.5**2-1)*100 ~ 125
+a 25 % ist 0,5²; quadriert wird der gesamte Faktor 1,5.
+b 50 % gälte bei linearer Abhängigkeit.
+c 100 % entspräche einer Verdopplung, also dem Faktor √2 ≈ 1,41 bei der Geschwindigkeit.
+d Hier wurde das Ergebnis halbiert.
+
+#QF4
+Q Aus Ethanol mit 96 Volumenprozent und Wasser sollen 500 ml Desinfektionslösung mit 70 Volumenprozent hergestellt werden. Wie viel 96-prozentiges Ethanol wird ungefähr benötigt? (Volumenänderung beim Mischen vernachlässigt)
+A 135 ml
+B 300 ml
+C 350 ml
+D* 365 ml
+E 480 ml
+L Benötigtes reines Ethanol: 70 % von 500 ml = 350 ml. Diese Menge muss in der 96-prozentigen Lösung enthalten sein: 350 ml : 0,96 ≈ 365 ml. Der Rest (135 ml) ist Wasser.
+K 500*0.7/0.96 ~ 364.6
+a 135 ml ist die Wassermenge.
+b Dieser Wert ergibt sich aus keiner richtigen Bilanz.
+c 350 ml ist die Menge an reinem Ethanol; die Ausgangslösung ist aber nur 96-prozentig.
+e 480 ml wären 96 % von 500 ml.
+
+#QF4
+Q Ein Patient hat 5 Liter Blut mit einem Hämatokrit von 45 %. Er verliert 500 ml Blut, das vollständig durch Kochsalzlösung ersetzt wird. Welcher Hämatokrit stellt sich ein?
+A* 40,5 %
+B 42 %
+C 43,5 %
+D 44 %
+E 45 %
+L Mit dem Blut gehen 10 % der Zellen verloren; das Gesamtvolumen wird wieder auf 5 l aufgefüllt. Neuer Hämatokrit: 45 % × 0,9 = 40,5 %.
+K 45*4.5/5 ~ 40.5
+b Hier wurde ein fester Betrag statt eines Anteils abgezogen.
+c Hier wurde nur ein Drittel des Verlusts berücksichtigt.
+d Hier wurde um einen Prozentpunkt verringert.
+e Unverändert bliebe der Hämatokrit nur ohne Volumenersatz.
+
+#QF4
+Q Eine Krankheit hat eine Häufigkeit von 1 %. Ein Test erkennt 90 % der Kranken (Sensitivität) und stuft 90 % der Gesunden richtig als gesund ein (Spezifität). Mit welcher Wahrscheinlichkeit ist eine Person mit positivem Testergebnis tatsächlich krank?
+A 1 %
+B* etwa 8 %
+C 50 %
+D 90 %
+E 99 %
+L Von 1000 Personen sind 10 krank, davon 9 testpositiv. Von 990 Gesunden sind 10 %, also 99, falsch positiv. Anteil der Kranken unter den Positiven: 9 : (9 + 99) = 9 : 108 ≈ 8 %.
+K 9/(9+99)*100 ~ 8.3
+a 1 % ist die Häufigkeit vor dem Test; ein positiver Test erhöht die Wahrscheinlichkeit.
+c Gleich viele richtig und falsch Positive gäbe es nur bei viel höherer Häufigkeit.
+d 90 % ist die Sensitivität, also die Wahrscheinlichkeit eines positiven Tests bei Kranken.
+e 99 % ist der Anteil der Gesunden in der Bevölkerung.
+
+#QF5
+Q Die Plasmakonzentration eines Medikaments fällt innerhalb von 6 Stunden exponentiell von 80 mg/l auf 10 mg/l. Wie groß ist die Halbwertszeit?
+A 0,75 h
+B 1 h
+C 1,5 h
+D* 2 h
+E 3 h
+L 80 → 40 → 20 → 10: Das sind drei Halbierungen. 6 h : 3 = 2 h.
+K 6/3 ~ 2
+a Hier wurde 6 durch den Faktor 8 geteilt.
+b Bei 1 h wären nach 6 h nur noch 1,25 mg/l vorhanden.
+c Bei 1,5 h wären es vier Halbierungen, also 5 mg/l.
+e Bei 3 h wären es zwei Halbierungen, also 20 mg/l.
+
+#QF5
+Q Eine Bakterienkultur verdoppelt ihre Zellzahl alle 30 Minuten. Nach welcher Zeit ist sie von 10³ auf etwa 10⁶ Zellen angewachsen? (2¹⁰ ≈ 10³)
+A* 5 h
+B 10 h
+C 15 h
+D 25 h
+E 500 h
+L Gesuchter Faktor: 10⁶ : 10³ = 10³ ≈ 2¹⁰, also 10 Verdopplungen. 10 × 30 min = 300 min = 5 h.
+K 10*30/60 ~ 5
+b Hier wurde mit einer Verdopplungszeit von 1 h gerechnet.
+c Hier wurde mit 30 Verdopplungen gerechnet.
+d Hier wurde mit 50 Verdopplungen gerechnet.
+e Hier wurde linear gerechnet (1000 × 0,5 h).
+
+#QF5
+Q Die Extinktion einer Lösung ist definiert als E = lg (I₀ / I), wobei I₀ die eingestrahlte und I die durchgelassene Lichtintensität ist. Welcher Anteil des Lichts wird bei E = 2 durchgelassen?
+A 0,01 %
+B 0,2 %
+C 0,5 %
+D* 1 %
+E 2 %
+L E = 2 bedeutet I₀ / I = 10² = 100. Also I = I₀ / 100 = 1 % der eingestrahlten Intensität.
+K 100/10**2 ~ 1
+a 0,01 % entspräche E = 4.
+b Dieser Wert ergibt sich aus keiner Zehnerpotenz.
+c Hier wurde 1 durch 2 geteilt; die Extinktion ist aber ein Logarithmus.
+e Die Extinktion ist kein Prozentwert.
+
+#QF6
+Q Ein Medikament wird mit konstanter Rate von 20 mg/h infundiert. Der Körper entfernt es mit einer Clearance von 4 l/h. Im Fließgleichgewicht ist die Zufuhr gleich der Ausscheidung (Clearance × Konzentration). Welche Plasmakonzentration stellt sich ein?
+A 0,2 mg/l
+B 0,8 mg/l
+C 2,5 mg/l
+D 4 mg/l
+E* 5 mg/l
+L Zufuhr = Clearance × Konzentration, also c = 20 mg/h : 4 l/h = 5 mg/l.
+K 20/4 ~ 5
+a Hier wurde 4 : 20 gerechnet.
+b Hier wurde zusätzlich durch 5 geteilt.
+c Hier wurde mit der doppelten Clearance gerechnet.
+d 4 ist der Zahlenwert der Clearance.
+
+#QF6
+Q Ein 70 kg schwerer Läufer verbraucht etwa 1 kcal pro kg Körpermasse und Kilometer. Bei einem Marathon (42 km) stammen 40 % der Energie aus Fett (9 kcal/g). Wie viel Fett wird ungefähr verbrannt?
+A 33 g
+B 65 g
+C* 131 g
+D 327 g
+E 735 g
+L Gesamtenergie: 70 × 42 = 2940 kcal. Anteil aus Fett: 40 % = 1176 kcal. Fettmenge: 1176 kcal : 9 kcal/g ≈ 131 g.
+K 70*42*0.4/9 ~ 130.7
+a Hier wurde mit 10 % statt 40 % gerechnet.
+b Hier wurde mit 20 % gerechnet.
+d 327 g ergäbe sich, wenn die gesamte Energie aus Fett stammte.
+e Hier wurde durch 4 kcal/g geteilt und der Anteil nicht berücksichtigt.
+
+#QF6
+Q Die alveoläre Ventilation ist (Atemzugvolumen − Totraum) × Atemfrequenz; der Totraum beträgt 150 ml. Eine Person atmet erst ruhig (500 ml, 12 Atemzüge/min), dann flach und schnell (250 ml, 24 Atemzüge/min). Um wie viel sinkt die alveoläre Ventilation, obwohl das Atemminutenvolumen gleich bleibt?
+A* 1,8 l/min
+B 2,4 l/min
+C 3,0 l/min
+D 3,6 l/min
+E 4,2 l/min
+L Ruhig: (500 − 150) ml × 12 = 4200 ml/min. Flach: (250 − 150) ml × 24 = 2400 ml/min. Differenz: 1800 ml/min = 1,8 l/min.
+K ((500-150)*12-(250-150)*24)/1000 ~ 1.8
+b 2,4 l/min ist die alveoläre Ventilation bei flacher Atmung, nicht die Abnahme.
+c 3,0 l/min ergibt sich aus keiner der beiden Rechnungen.
+d 3,6 l/min ist die Totraumventilation bei flacher Atmung (150 ml × 24).
+e 4,2 l/min ist die alveoläre Ventilation bei ruhiger Atmung.

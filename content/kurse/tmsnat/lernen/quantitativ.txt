@@ -1,0 +1,64 @@
+#QF1
+- Proportional: doppelt so viel A → doppelt so viel B; der Quotient bleibt gleich
+- Antiproportional: doppelt so viel A → halb so viel B; das Produkt bleibt gleich
+- Dreisatz: auf eine Einheit herunterrechnen, dann hochrechnen
+- Dosierungen: mg/kg × Körpermasse → Tagesdosis → durch Zahl der Gaben → mit der Konzentration in ml umrechnen
+- Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (× 60)
+- Formel aus dem Text übernehmen und nur die gegebenen Größen einsetzen
+> Beispiel: 6 Kräfte brauchen 4 h → 24 Personenstunden → 8 Kräfte brauchen 3 h.
+! Merke: Vor dem Rechnen entscheiden: Quotient konstant oder Produkt konstant?
+? Falle: Antiproportionale Aufgaben proportional rechnen (mehr Personen, mehr Zeit).
+
+#QF2
+- Volumen: 1 l = 10 dl = 1000 ml = 10⁶ µl
+- Masse: 1 g = 1000 mg = 10⁶ µg; Zeit: 1 h = 60 min = 3600 s
+- Zusammengesetzte Einheiten Schritt für Schritt umrechnen, Zähler und Nenner getrennt
+- mg/dl → g/l: × 10 und : 1000, dann durch die molare Masse → mol/l
+- Zehnerpotenzen: Vorfaktoren multiplizieren, Exponenten addieren
+- Plausibilität: Größenordnung am Ende prüfen (5 l Blut, 5 Millionen Erythrozyten pro µl, Herzzeitvolumen 5 l/min)
+> Beispiel: 5 l/min = 5000 ml : 60 s ≈ 83 ml/s.
+! Merke: Einheiten mitschreiben und kürzen wie Zahlen.
+? Falle: Deziliter übersehen: mg/dl ist das Zehnfache in mg/l.
+
+#QF3
+- Formel aus dem Aufgabentext entnehmen; Vorwissen ist meist nicht nötig
+- Nach der gesuchten Größe umstellen, erst dann einsetzen
+- Potenzabhängigkeit: y ~ xⁿ → Faktor k bei x gibt Faktor kⁿ bei y
+- y ~ 1/x: Faktor k bei x gibt Faktor 1/k bei y
+- Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
+- Bleibt ein Produkt konstant (z. B. U · V), als eine Größe behandeln
+> Beispiel: Fluss ~ r⁴, Radius −20 % → 0,8⁴ ≈ 0,41 → Fluss −59 %.
+! Merke: Mit Faktoren rechnen, nicht mit Prozenten.
+? Falle: Nur die Änderung potenzieren (0,5² statt 1,5²).
+
+#QF4
+- Bilanz aufstellen: Menge des gelösten Stoffs vorher = nachher
+- Verdünnen: c₁·V₁ = c₂·V₂; reiner Stoff = Anteil × Volumen
+- Mischen zweier Lösungen: (c₁·V₁ + c₂·V₂) : (V₁ + V₂)
+- Austausch (Blutverlust mit Ersatz): Der Anteil sinkt um den Bruchteil des ausgetauschten Volumens
+- Testgüte: mit 1000 Personen eine Vierfeldertafel aufstellen (krank/gesund × positiv/negativ)
+- Positiver Vorhersagewert = richtig Positive : alle Positiven
+> Beispiel: Häufigkeit 1 %, Sensitivität und Spezifität 90 %: 9 richtig und 99 falsch Positive → etwa 8 %.
+! Merke: Bei seltenen Krankheiten sind die meisten positiven Tests falsch positiv.
+? Falle: Sensitivität mit dem Vorhersagewert verwechseln.
+
+#QF5
+- Exponentiell: pro Zeitschritt gleicher Faktor (nicht gleicher Betrag)
+- Halbwertszeit: Zahl der Halbierungen zählen (80 → 40 → 20 → 10 = 3)
+- Verdopplung: 2¹⁰ ≈ 10³, 2²⁰ ≈ 10⁶
+- Logarithmische Größen (pH, dB, Extinktion): je Einheit eine Zehnerpotenz bzw. je 10 dB
+- lg 2 ≈ 0,3: Verdopplung = +0,3 auf der Logarithmus-Skala
+- Nach etwa 5 Halbwertszeiten sind noch rund 3 % übrig
+> Beispiel: Extinktion 2 → I₀/I = 100 → 1 % wird durchgelassen.
+! Merke: Erst die Zahl der Schritte bestimmen, dann mit der Schrittdauer multiplizieren.
+? Falle: Linear statt exponentiell rechnen.
+
+#QF6
+- Rate = Menge pro Zeit; Bilanz: Zufuhr − Abgabe = Änderung
+- Fließgleichgewicht: Zufuhr = Abgabe, die Menge bleibt konstant
+- Clearance: Plasmavolumen, das pro Zeit vom Stoff befreit wird; Ausscheidung = Clearance × Konzentration
+- Energieumsatz: Gesamtenergie → Anteil eines Brennstoffs → durch den Brennwert (Fett 9, Kohlenhydrate 4 kcal/g)
+- Atmung: Atemminutenvolumen = Atemzugvolumen × Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
+> Beispiel: 20 mg/h Zufuhr, Clearance 4 l/h → 5 mg/l im Gleichgewicht.
+! Merke: Im Gleichgewicht gilt Zufuhr = Abgabe; daraus folgt die gesuchte Größe direkt.
+? Falle: Gleiche Gesamtmenge heißt nicht gleiche Wirkung (flache Atmung ventiliert vor allem den Totraum).

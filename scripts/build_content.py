@@ -82,7 +82,15 @@ def build(KD):
     faecher = {f['name'] for f in meta['faecher']}
     fremd = {k['fach'] for k in kat.values()} - faecher
     if fremd: print('Fach ohne Eintrag in kurs.json:', fremd); return None
-    return dict(meta, katalog=kat, fragen=qs, lernen=lernen)
+    # Abschnitte für Lernzettel: je Fach (f1, f2 …) und je Oberthema (s01, s02 …), sofern ein Fach mehrere hat.
+    zettel = []
+    for i, f in enumerate(meta['faecher'], 1):
+        keys = [k for k in kat if kat[k]['fach'] == f['name']]
+        zettel.append(dict(id=f'f{i}', fach=f['name'], titel=f['name'], keys=keys))
+        ober = list(dict.fromkeys(kat[k]['ober'] for k in keys))
+        if len(ober) > 1:
+            for o in ober: zettel.append(dict(id=f's{len(zettel):02d}', fach=f['name'], titel=o, keys=[k for k in keys if kat[k]['ober'] == o]))
+    return dict(meta, katalog=kat, fragen=qs, lernen=lernen, zettel=zettel)
 
 kurse = [build(d) for d in sorted((ROOT/'content/kurse').iterdir()) if (d/'kurs.json').exists()]
 if None in kurse: sys.exit(1)

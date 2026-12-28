@@ -1,9 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
-import { KURSE, K, setKurs, css } from './kurs.js'
+import { KURSE, K, setKurs, css, soll } from './kurs.js'
 import { initAuth, login, logout } from './auth.js'
 import { load, save, pull, push, empty, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import Mito, { say } from './Mito.jsx'
-import { Lernen, Thema } from './Lernen.jsx'
+import { Lernen, Thema, Zettel } from './Lernen.jsx'
 import { Abruf, Blitz } from './Extra.jsx'
 
 const BUCHSTABEN = 'ABCDE'
@@ -29,14 +29,15 @@ function buildSession(state, fach, size) {
   return interleave([...due, ...fresh, ...later].slice(0, size))
 }
 
-/** Prüfung laut Kurskonfiguration, Fächer im Verhältnis des Aufgabenbestands. */
-function buildExam() {
-  const n = Math.min(K.EXAM.anzahl, K.FRAGEN.length)
-  const picked = K.FAECHER.flatMap((f) => {
-    const g = shuffle(K.FRAGEN.filter((q) => fachVon(q) === f))
-    return g.slice(0, Math.round((g.length / K.FRAGEN.length) * n))
+/** Prüfung nach einem Format aus kurs.json, Fächer im Verhältnis des Aufgabenbestands. */
+function buildExam(ex) {
+  const pool = K.FRAGEN.filter((q) => ex.faecher.includes(fachVon(q)))
+  const n = Math.min(ex.anzahl, pool.length)
+  const picked = ex.faecher.flatMap((f) => {
+    const g = shuffle(pool.filter((q) => fachVon(q) === f))
+    return g.slice(0, Math.round((g.length / pool.length) * n))
   })
-  const rest = shuffle(K.FRAGEN.filter((q) => !picked.includes(q)))
+  const rest = shuffle(pool.filter((q) => !picked.includes(q)))
   return shuffle([...picked, ...rest].slice(0, n))
 }
 
@@ -132,7 +133,7 @@ function KursApp({ profil, name, auth, zurueck }) {
   }, [state])
   const go = (n, props = {}) => { setView({ name: n, ...props }); window.scrollTo(0, 0) }
   const inRun = ['session', 'exam', 'abruf', 'blitz'].includes(view.name)
-  const tab = view.name === 'thema' ? 'lernen' : view.name
+  const tab = ['thema', 'zettel'].includes(view.name) ? 'lernen' : view.name
   return (
     <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--kurs': K.kurs.farbe }}>
       <header className="top">
@@ -153,7 +154,8 @@ function KursApp({ profil, name, auth, zurueck }) {
         {view.name === 'session' && <Session key={view.titel} state={state} setState={setState} qs={view.qs} titel={view.titel} go={go} />}
         {view.name === 'abruf' && <Abruf qs={view.qs} setState={setState} go={go} />}
         {view.name === 'blitz' && <Blitz key={view.runde || 0} qs={view.qs} setState={setState} go={go} />}
-        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} go={go} />}
+        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} ex={view.ex} go={go} />}
+        {view.name === 'zettel' && <Zettel id={view.id} go={go} />}
         {view.name === 'ergebnis' && <Ergebnis r={view.r} go={go} />}
         {view.name === 'fortschritt' && <Fortschritt state={state} go={go} />}
         {view.name === 'quellen' && <Quellen />}
@@ -220,8 +222,17 @@ function Start({ state, go, name }) {
           <button onClick={() => start(null)}><span>🎯</span><strong>Multiple Choice</strong><small>Wie im Test, mit Lösungsweg und Erklärung zu jeder Option</small></button>
           <button onClick={() => go('abruf', { qs: interleave(shuffle(pool)).slice(0, 8) })}><span>🧠</span><strong>Freies Abrufen</strong><small>Ohne Antwortoptionen antworten, dann vergleichen</small></button>
           <button onClick={() => go('blitz', { qs: pool })}><span>⚡</span><strong>Wahr/Falsch-Blitz</strong><small>12 schnelle Entscheidungen zum Aufwärmen</small></button>
-          <button onClick={() => go('exam', { qs: buildExam() })}><span>⏱️</span><strong>Prüfungssimulation</strong><small>{K.EXAM.anzahl} Aufgaben in {K.EXAM.minuten} Minuten{state.exams.length ? ` · zuletzt ${state.exams.at(-1).richtig}/${state.exams.at(-1).gesamt}` : ''}</small></button>
           <button disabled={!wrong.length} onClick={() => go('session', { qs: shuffle(wrong).slice(0, 15), titel: 'Fehlerstapel' })}><span>🩹</span><strong>Fehlerstapel</strong><small>{wrong.length ? `${wrong.length} Aufgaben nach einem Fehler wiederholen` : 'Gerade leer'}</small></button>
+        </div>
+      </section>
+
+      <section className="card">
+        <h2>Prüfungssimulation</h2>
+        <p className="muted small">Mit Uhr und ohne Rückmeldung, die Auswertung kommt am Ende.{state.exams.length ? ` Zuletzt: ${state.exams.at(-1).richtig} von ${state.exams.at(-1).gesamt}.` : ''}</p>
+        <div className="formen">
+          {K.EXAMS.map((ex) => (
+            <button key={ex.name} onClick={() => go('exam', { qs: buildExam(ex), ex })}><span>⏱️</span><strong>{ex.name}</strong><small>{ex.anzahl} Aufgaben in {ex.minuten} Minuten</small></button>
+          ))}
         </div>
       </section>
 
@@ -255,7 +266,7 @@ function Session({ state, setState, qs, titel, go }) {
     if (done || !q) return
     const id = setInterval(() => {
       const s = (Date.now() - t0.current) / 1000
-      if (s > K.SOLL_SEK && !late.current) { late.current = true; say('langsam', 'denk') }
+      if (s > soll(q) && !late.current) { late.current = true; say('langsam', 'denk') }
       setSek(s)
     }, 500)
     return () => clearInterval(id)
@@ -311,7 +322,7 @@ function Session({ state, setState, qs, titel, go }) {
         <span className="chip">{K.ICON[k.fach]} {k.fach}</span>
         <span className="muted small">{k.ober} · {k.thema}</span>
         <span className="spacer" />
-        <span className={`clock ${!done && sek > K.SOLL_SEK ? 'late' : ''}`} title="Richtwert pro Aufgabe">{mmss(done ? done.sek : sek)}</span>
+        <span className={`clock ${!done && sek > soll(q) ? 'late' : ''}`} title="Richtwert pro Aufgabe">{mmss(done ? done.sek : sek)}</span>
         <button className="link" onClick={() => go('start')}>Beenden</button>
       </div>
       <div className="track"><i style={{ width: `${(i / queue.length) * 100}%` }} /></div>
@@ -344,7 +355,7 @@ function Session({ state, setState, qs, titel, go }) {
             {done.ok ? 'Richtig' : `Falsch, richtig ist ${BUCHSTABEN[q.a]}`}
             {done.ok && done.conf === 'geraten' && ' (geraten: kommt morgen noch einmal)'}
             {!done.ok && done.conf === 'sicher' && ' · du warst dir sicher: genau hier lohnt das Nachlesen'}
-            {done.sek > K.SOLL_SEK && ` · ${Math.round(done.sek)} s, Richtwert ${Math.round(K.SOLL_SEK)} s`}
+            {done.sek > soll(q) && ` · ${Math.round(done.sek)} s, Richtwert ${Math.round(soll(q))} s`}
           </div>
           <h3>Lösungsweg</h3>
           <p>{q.sol}</p>
@@ -364,8 +375,8 @@ function Session({ state, setState, qs, titel, go }) {
   )
 }
 
-function Exam({ setState, qs, go }) {
-  const TOTAL = Math.round(qs.length * K.SOLL_SEK)
+function Exam({ setState, qs, ex, go }) {
+  const TOTAL = Math.round((ex.minuten * 60 * qs.length) / ex.anzahl)
   const [ans, setAns] = useState({})
   const [flag, setFlag] = useState({})
   const [i, setI] = useState(0)
@@ -377,7 +388,7 @@ function Exam({ setState, qs, go }) {
       const g = qs.filter((q) => fachVon(q) === f)
       return [f, [g.filter((q) => ans[q.id] === q.a).length, g.length]]
     }))
-    const r = { t: today(), richtig, gesamt: qs.length, sek: TOTAL - Math.max(0, Math.round((end.current - Date.now()) / 1000)), per }
+    const r = { t: today(), name: ex.name, soll: Math.round((ex.minuten * 60) / ex.anzahl), richtig, gesamt: qs.length, sek: TOTAL - Math.max(0, Math.round((end.current - Date.now()) / 1000)), per }
     setState((s) => {
       let n = { ...s, exams: [...s.exams, r].slice(-20) }
       for (const q of qs) n = grade(n, q.id, ans[q.id] === q.a, ans[q.id] === q.a ? 'unsicher' : null, 0)
@@ -397,7 +408,7 @@ function Exam({ setState, qs, go }) {
   return (
     <section className="card run">
       <div className="run-head">
-        <span className="chip dark">Prüfung</span>
+        <span className="chip dark">{ex.name}</span>
         <span className="muted small">Aufgabe {i + 1} von {qs.length} · {offen} offen</span>
         <span className="spacer" />
         <span className={`clock ${left < 300 ? 'late' : ''}`}>{mmss(Math.max(0, left))}</span>
@@ -431,10 +442,11 @@ function Ergebnis({ r, go }) {
     <>
       <section className="card">
         <h1>Ergebnis der Simulation</h1>
+        <p className="eyebrow">{r.name}</p>
         <p className="big">{r.richtig} von {r.gesamt} richtig ({Math.round((r.richtig / r.gesamt) * 100)} %)</p>
-        <p className="muted">Benötigte Zeit: {mmss(r.sek)} · im Schnitt {Math.round(r.sek / r.gesamt)} s pro Aufgabe (Richtwert {Math.round(K.SOLL_SEK)} s)</p>
+        <p className="muted">Benötigte Zeit: {mmss(r.sek)} · im Schnitt {Math.round(r.sek / r.gesamt)} s pro Aufgabe (Richtwert {r.soll} s)</p>
         <div className="faecher">
-          {K.FAECHER.map((f) => (
+          {K.FAECHER.filter((f) => r.per[f][1] > 0).map((f) => (
             <div key={f} className="fach static" style={css(f)}>
               <strong>{f}</strong>
               <span className="bar"><i style={{ width: `${r.per[f][1] ? (r.per[f][0] / r.per[f][1]) * 100 : 0}%` }} /></span>

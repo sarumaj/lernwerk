@@ -21,9 +21,15 @@ export function setKurs(kurs) {
     FARBE: Object.fromEntries(kurs.faecher.map((f) => [f.name, f.farbe])),
     // Lernpfad: Themen in der Reihenfolge der Fächer aus kurs.json, innerhalb des Fachs wie im Katalog.
     PFAD: kurs.faecher.flatMap((f) => Object.keys(kurs.katalog).filter((k) => kurs.katalog[k].fach === f.name)),
-    EXAM: kurs.pruefung,
-    SOLL_SEK: (kurs.pruefung.minuten * 60) / kurs.pruefung.anzahl,
+    EXAMS: kurs.pruefungen,
+    ZETTEL: kurs.zettel,
   })
 }
 /** Inline-Style, der die Fachfarbe als CSS-Variable --f setzt. */
 export const css = (fach) => ({ '--f': K.FARBE[fach] })
+
+/** Richtzeit in Sekunden für eine Aufgabe, aus dem Prüfungsformat ihres Fachs. */
+export const soll = (q) => {
+  const ex = K.EXAMS.find((e) => e.faecher.includes(K.KAT[q.cat].fach)) || K.EXAMS[0]
+  return (ex.minuten * 60) / ex.anzahl
+}

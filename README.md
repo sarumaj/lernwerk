@@ -7,14 +7,17 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 
 | Kurs | Inhalt | Stand |
 |---|---|---|
-| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben und 103 Lerneinheiten, alle 103 Themen des HAM-Nat-Katalogs abgedeckt, 24 Videos |
-| TMSnat, Module 2–5 | Quanti/Arithmetik, Diagramme, MedNat/Text, Fakten/Testtag | offen |
+| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lerneinheiten (alle Themen des HAM-Nat-Katalogs), 24 Videos |
+| TMSnat, Modul 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | 36 Aufgaben, 11 Lerneinheiten |
+| TMSnat, Module 3–5 | Diagramme, MedNat/Text, Fakten/Testtag | offen |
 
 ## Benutzen
 
 - **App:** `dist/app/index.html` (eine Datei). Läuft per Doppelklick; eingebettete YouTube-Videos und die
   Anmeldung brauchen einen Webserver (beliebiger statischer Host).
-- **PDF:** `dist/pdf/` (Aufgabenband mit Antwortbogen und Lösungen, Lernskript).
+- **PDF:** `dist/pdf/` (Aufgabenband je Modul mit Antwortbogen und Lösungen, Lernskript).
+- **Lernzettel:** je Fach und Abschnitt in der App (Lernen → Lernzettel), zum Drucken und als PDF unter
+  `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
 
 ## Bauen
 
@@ -24,7 +27,7 @@ Voraussetzungen: Python 3, Node 20+, Google Chrome (für den PDF-Druck).
 
 ## Aufbau
 
-    content/kurse/<id>/kurs.json      Titel, Fächer (Name, Icon, Farbe), Prüfungsformat, Quellen
+    content/kurse/<id>/kurs.json      Titel, Fächer (Name, Icon, Farbe), Prüfungsformate, Module, Quellen
     content/kurse/<id>/katalog.tsv    Themen: Schlüssel, Fach, Oberthema, Thema
     content/kurse/<id>/modulN/*.txt   Aufgaben
     content/kurse/<id>/lernen/*.txt   Lerneinheiten
@@ -79,8 +82,46 @@ Für persönliche Profile `config.example.json` als `config.json` neben die `ind
       cd server && npm install
       OIDC_ISSUER=https://id.example.org/... CORS_ORIGIN=https://lernen.example.org node sync-server.mjs
 
-Getestet sind: Weiterleitung zum Anbieter mit PKCE (gegen einen nachgebauten Discovery-Endpunkt) und der
-Sync-Server mit selbst signierten Tokens. Der vollständige Login gegen einen echten Anbieter ist noch nicht getestet.
+Der Sync-Server prüft JWT-Tokens lokal über die Schlüssel des Anbieters und opake Tokens über dessen
+UserInfo-Endpunkt.
+
+### Authelia
+
+Client in der Authelia-Konfiguration (Beispiel, Adressen anpassen):
+
+    identity_providers:
+      oidc:
+        cors:
+          endpoints: ['authorization', 'token', 'revocation', 'introspection', 'userinfo']
+          allowed_origins: ['https://lernen.example.org']
+        clients:
+          - client_id: 'lernwerk'
+            client_name: 'Lernwerk'
+            public: true
+            authorization_policy: 'one_factor'
+            require_pkce: true
+            pkce_challenge_method: 'S256'
+            redirect_uris: ['https://lernen.example.org/']
+            scopes: ['openid', 'profile', 'email']
+            response_types: ['code']
+            grant_types: ['authorization_code']
+            token_endpoint_auth_method: 'none'
+
+`config.json` der App: `"authority": "https://auth.example.org"`, `"clientId": "lernwerk"`.
+
+- Die App ruft Token- und UserInfo-Endpunkt aus dem Browser auf, deshalb braucht Authelia den CORS-Eintrag
+  für die Adresse der App. Der `cors`-Block ist aus dem Gedächtnis notiert; bitte gegen die Doku der
+  eingesetzten Authelia-Version prüfen.
+- Authelia stellt Access-Tokens standardmäßig opak aus. Der Sync-Server kommt damit zurecht (UserInfo).
+  Wer JWT-Tokens möchte, setzt am Client `access_token_signed_response_alg: 'RS256'`.
+- Ohne den Scope `offline_access` gibt es kein Refresh-Token; nach Ablauf des Tokens meldet man sich neu an.
+  Der lokale Fortschritt bleibt dabei erhalten.
+
+### Teststand
+
+Getestet: Weiterleitung zum Anbieter mit PKCE (gegen einen nachgebauten Discovery-Endpunkt) und der
+Sync-Server mit selbst signierten JWTs sowie mit einem nachgebauten UserInfo-Endpunkt. Der vollständige
+Login gegen Authelia ist noch nicht getestet.
 
 ## Lernprinzipien der App
 
