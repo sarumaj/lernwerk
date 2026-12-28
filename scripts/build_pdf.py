@@ -34,7 +34,7 @@ table { border-collapse: collapse; } td, th { border: .5pt solid #999; padding: 
 .v { font-size: 8.5pt; color: #555; }
 .t h5 { font-size: 10pt; margin: 2.5mm 0 1mm; break-after: avoid; } .ab { break-inside: avoid; } .ein { margin: 0 0 2mm; }
 .b.z { border-color: #666; background: #f1f3f5; } .b.z ul { margin: .5mm 0 0; }
-figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg { width: 100%; height: auto; border: .5pt solid #999; border-radius: 2mm; } figcaption { font-size: 8pt; color: #555; }
+figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg, figure img { width: 100%; height: auto; border: .5pt solid #999; border-radius: 2mm; } figcaption { font-size: 8pt; color: #555; }
 .bg { width: 100%; margin: 0 0 2mm; break-inside: avoid; } .bg th { width: 28%; background: #f1f3f5; }
 .st { break-inside: avoid; margin-top: 2mm; } .st ol { margin: 1mm 0 0; padding-left: 5mm; } .st li { margin-bottom: 1mm; } .st span { color: #555; font-size: 8.5pt; }
 '''
@@ -59,7 +59,7 @@ def einheit(k):
     for n, a in enumerate(le['abschnitte']):
         h.append('<div class="ab">' + (f'<h5>{n + 1}. {e(a["titel"])}</h5>' if mehrere else '') + '<ul>' + ''.join(f'<li>{e(x)}</li>' for x in a['punkte']) + '</ul></div>')
         for bild in le['bilder']:
-            if bild['nach'] == n: h.append(f'<figure>{bild["svg"]}<figcaption>{e(bild["text"])}</figcaption></figure>')
+            if bild['nach'] == n: h.append(f'<figure>{bild["svg"]}<figcaption>{e(bild["text"])} Abbildung: {e(bild["nachweis"])}</figcaption></figure>')
     if le['begriffe']: h.append('<table class="bg">' + ''.join(f'<tr><th>{e(x)}</th><td>{e(y)}</td></tr>' for x, y in le['begriffe']) + '</table>')
     if le['beispiel']: h.append(f'<p class="b"><b>Beispiel:</b> {e(le["beispiel"])}</p>')
     h.append(f'<p class="b m"><b>Merke:</b> {e(le["merke"])}</p><p class="b f"><b>Typische Falle:</b> {e(le["falle"])}</p>')

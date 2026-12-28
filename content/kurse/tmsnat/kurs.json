@@ -137,5 +137,43 @@
       "takt": "Im Test: 20 quantitative Aufgaben in 50 Minuten (150 Sekunden pro Aufgabe) und 16 Arithmetik-Aufgaben in 25 Minuten (etwa 94 Sekunden pro Aufgabe). Bearbeite beide Blöcke getrennt mit Stoppuhr.",
       "basis": "Für diese beiden Aufgabengruppen gibt es keinen offiziellen Themenkatalog; die Gliederung ist eine eigene Einteilung nach Aufgabentypen."
     }
-  }
+  },
+  "testtag": [
+    {
+      "gruppe": "Naturwissenschaftliche Kenntnisse"
+    },
+    {
+      "fehlt": "Medizinisch-naturwissenschaftliches Grundverständnis",
+      "anzahl": 20,
+      "minuten": 50
+    },
+    {
+      "gruppe": "Quantitative und formale Probleme"
+    },
+    {
+      "pause": 60
+    },
+    {
+      "fehlt": "Fakten lernen (Einprägephase)",
+      "minuten": 6
+    },
+    {
+      "fehlt": "Textverständnis",
+      "anzahl": 20,
+      "minuten": 50
+    },
+    {
+      "fehlt": "Fakten lernen (Reproduktionsphase)",
+      "anzahl": 20,
+      "minuten": 7
+    },
+    {
+      "fehlt": "Diagramme und Tabellen",
+      "anzahl": 20,
+      "minuten": 50
+    },
+    {
+      "gruppe": "Arithmetisches Problemlösen"
+    }
+  ]
 }

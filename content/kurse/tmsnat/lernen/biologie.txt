@@ -204,259 +204,697 @@ F Warum wirken Antibiotika nicht gegen Viren? | Viren haben keine Zellwand, kein
 F Was leistet die reverse Transkriptase? | Sie schreibt RNA in DNA um.
 
 #BS1
-- Lichtweg: Hornhaut → Kammerwasser → Pupille → Linse → Glaskörper → Netzhaut
-- Hornhaut bricht am stärksten; die Linse stellt scharf (Akkommodation)
-- Nah: Ziliarmuskel kontrahiert, Zonulafasern locker, Linse runder, Brechkraft höher
-- Fern: Ziliarmuskel entspannt, Linse flach
-- Stäbchen: Hell-Dunkel, sehr lichtempfindlich; Zapfen: Farben (drei Typen), dicht in der Fovea
-- Kurzsichtig: Bild vor der Netzhaut → Zerstreuungslinse; weitsichtig: Bild dahinter → Sammellinse
+Z Du kannst die Teile des Auges benennen und den Weg des Lichts beschreiben.
+Z Du kannst erklären, wie das Auge auf nah und fern scharf stellt und wie Fehlsichtigkeit korrigiert wird.
+E Das Auge arbeitet wie eine Kamera: Hornhaut und Linse bündeln das Licht, die Netzhaut ist der Sensor. Die Lektion verbindet Biologie mit der Optik aus der Physik.
+= Weg des Lichts
+- Hornhaut → Kammerwasser → Pupille → Linse → Glaskörper → Netzhaut
+- Die Hornhaut bricht das Licht am stärksten, die Linse übernimmt die Feineinstellung
+- Die Iris regelt über die Pupillenweite, wie viel Licht einfällt
+B auge.svg | Schnitt durch das Auge. Das Licht wird auf die Fovea gebündelt.
+= Scharfstellen (Akkommodation)
+- Nah: Ziliarmuskel spannt sich an, Zonulafasern werden locker, die Linse wird runder, die Brechkraft steigt
+- Fern: Ziliarmuskel entspannt, Zonulafasern ziehen die Linse flach
+- Im Alter wird die Linse steifer, das Nahsehen fällt schwerer (Altersweitsichtigkeit)
+= Netzhaut
+- Stäbchen: Hell-Dunkel-Sehen, sehr lichtempfindlich, vor allem am Rand
+- Zapfen: Farbsehen mit drei Typen, dicht gepackt in der Fovea
+- Blinder Fleck: Austritt des Sehnervs, dort gibt es keine Sinneszellen
+= Fehlsichtigkeit
+- Kurzsichtig: Bild entsteht vor der Netzhaut → Zerstreuungslinse (Minusglas)
+- Weitsichtig: Bild entstünde hinter der Netzhaut → Sammellinse (Plusglas)
+T Akkommodation | Anpassung der Linsenbrechkraft an die Entfernung
+T Fovea | Stelle des schärfsten Sehens in der Netzhautmitte
+T Dioptrie | Einheit der Brechkraft, Kehrwert der Brennweite in Metern
 ! Merke: Nahsehen = Muskel an, Fasern locker, Linse kugelig.
 ? Falle: Am blinden Fleck (Sehnervaustritt) gibt es keine Sinneszellen.
+F Welche Struktur bricht das Licht am stärksten? | Die Hornhaut.
+F Was macht der Ziliarmuskel beim Nahsehen? | Er spannt sich an, die Zonulafasern erschlaffen, die Linse wölbt sich.
+F Welche Linse korrigiert Kurzsichtigkeit? | Eine Zerstreuungslinse (Minusglas).
 
 #BS2
-- Außenohr: Ohrmuschel, Gehörgang, Trommelfell
-- Mittelohr: Hammer, Amboss, Steigbügel verstärken und übertragen auf das ovale Fenster; Ohrtrompete gleicht den Druck aus
-- Innenohr: Cochlea mit Flüssigkeit; Wanderwelle lenkt die Basilarmembran aus
-- Corti-Organ: Haarzellen wandeln die Auslenkung in elektrische Signale um
-- Hohe Töne nahe dem ovalen Fenster (Basis), tiefe an der Spitze
-- Hörbereich etwa 20 Hz bis 20 kHz
+Z Du kannst Außen-, Mittel- und Innenohr mit ihren Aufgaben beschreiben.
+Z Du kannst angeben, wo Schall in ein Nervensignal umgewandelt wird.
+E Schall ist eine Druckwelle in der Luft. Das Ohr leitet sie weiter, verstärkt sie und wandelt sie im Innenohr in elektrische Signale um.
+= Außenohr und Mittelohr
+- Ohrmuschel und Gehörgang leiten den Schall zum Trommelfell
+- Hammer, Amboss und Steigbügel übertragen die Schwingung auf das ovale Fenster und verstärken den Druck
+- Die Ohrtrompete verbindet Mittelohr und Rachen und gleicht den Druck aus
+B ohr.svg | Aufbau des Ohrs, schematisch.
+= Innenohr
+- Die Schnecke (Cochlea) ist mit Flüssigkeit gefüllt
+- Die Schwingung läuft als Wanderwelle über die Basilarmembran
+- Im Corti-Organ werden Haarzellen ausgelenkt und erzeugen elektrische Signale
+- Der Hörnerv leitet sie zum Gehirn
+= Tonhöhe und Lautstärke
+- Hohe Töne erregen den Anfang der Schnecke, tiefe Töne die Spitze
+- Hörbereich: etwa 20 Hz bis 20 kHz
+- Lautstärke wird in Dezibel angegeben
+T Corti-Organ | Sinnesorgan in der Schnecke mit den Haarzellen
+T Haarzelle | Sinneszelle, die mechanische Auslenkung in ein elektrisches Signal wandelt
+T Wanderwelle | Welle, die entlang der Basilarmembran läuft
 ! Merke: Luft → Knöchelchen → Flüssigkeit → Haarzellen → Hörnerv.
 ? Falle: Die Signalumwandlung geschieht im Innenohr, nicht am Trommelfell.
+F Welche Aufgabe haben die Gehörknöchelchen? | Sie übertragen und verstärken die Schwingung vom Trommelfell zum ovalen Fenster.
+F Wo sitzen die Sinneszellen des Hörens? | Im Corti-Organ der Schnecke.
+F Wozu dient die Ohrtrompete? | Zum Druckausgleich zwischen Mittelohr und Rachen.
 
 #BS3
-- Liegt im Innenohr neben der Cochlea
-- Drei Bogengänge: registrieren Drehbeschleunigung (träge Endolymphe lenkt die Cupula aus)
-- Utriculus und Sacculus (Makulaorgane): registrieren Linearbeschleunigung und Lage zur Schwerkraft über Otolithen
-- Sinneszellen sind Haarzellen wie im Hörorgan
-- Das Gehirn verrechnet die Signale mit Augen und Muskelsinn
+Z Du kannst Bogengänge und Makulaorgane unterscheiden.
+Z Du kannst angeben, welche Bewegung welches Organ meldet.
+E Das Gleichgewichtsorgan sitzt im Innenohr neben der Schnecke. Es meldet dem Gehirn Drehungen und die Lage des Kopfes. Im Sport ist es bei jeder Drehung, jedem Sprung und jeder Landung beteiligt.
+= Bogengänge
+- Drei Bogengänge stehen etwa senkrecht zueinander, einer für jede Raumrichtung
+- Sie sind mit Flüssigkeit (Endolymphe) gefüllt
+- Bei Drehbeschleunigung bleibt die Flüssigkeit träge zurück und lenkt die Cupula mit den Haarzellen aus
+B ohr.svg | Die Bogengänge liegen im Innenohr oberhalb der Schnecke.
+= Makulaorgane
+- Utriculus und Sacculus enthalten Haarzellen unter einer Gallertschicht mit kleinen Kristallen (Otolithen)
+- Sie melden Linearbeschleunigung und die Lage zur Schwerkraft
+- Utriculus: vor allem waagerecht; Sacculus: vor allem senkrecht
+= Verrechnung im Gehirn
+- Das Gehirn kombiniert die Signale mit den Augen und dem Muskelsinn
+- Widersprechen sich die Meldungen, entstehen Schwindel und Übelkeit (Reisekrankheit)
+T Endolymphe | Flüssigkeit in Bogengängen und Schnecke
+T Cupula | Gallertkappe im Bogengang, die bei Drehung ausgelenkt wird
+T Otolithen | Kristalle auf der Makula, die bei Beschleunigung träge reagieren
 ! Merke: Bogengang = Drehung, Makula = geradlinig und Schwerkraft.
 ? Falle: Gemessen wird Beschleunigung, nicht gleichförmige Geschwindigkeit.
+F Was messen die Bogengänge? | Drehbeschleunigungen.
+F Welche Organe melden die Lage zur Schwerkraft? | Die Makulaorgane Utriculus und Sacculus.
+F Warum dreht sich nach einer Pirouette scheinbar alles weiter? | Die Endolymphe bewegt sich träge nach und lenkt die Cupula weiter aus.
 
 #BS4
-- Hormone: Botenstoffe, die über das Blut zu Zielzellen mit passendem Rezeptor gelangen
-- Wasserlösliche Hormone (Peptide, Adrenalin): Rezeptor in der Zellmembran → second messenger (z. B. cAMP) → schnelle Wirkung
-- Fettlösliche Hormone (Steroide wie Cortisol, Testosteron; Schilddrüsenhormone): Rezeptor in der Zelle → verändern die Genexpression → langsam, lang anhaltend
-- Regelkreis: Hypothalamus → Hypophyse → Drüse; das Endhormon hemmt die oberen Stufen (negative Rückkopplung)
-- Insulin senkt den Blutzucker, Glukagon und Adrenalin heben ihn
+Z Du kannst die zwei Wirkwege von Hormonen unterscheiden.
+Z Du kannst einen Regelkreis mit negativer Rückkopplung beschreiben.
+E Hormone sind Botenstoffe, die über das Blut verteilt werden. Sie steuern Stoffwechsel, Wachstum und die Anpassung an Belastung. Entscheidend ist, ob ein Hormon wasser- oder fettlöslich ist.
+= Grundprinzip
+- Hormondrüsen geben Hormone ins Blut ab
+- Nur Zellen mit dem passenden Rezeptor reagieren (Schlüssel-Schloss-Prinzip)
+= Zwei Wirkwege
+- Wasserlösliche Hormone (Peptide wie Insulin, Adrenalin): Rezeptor in der Zellmembran, im Zellinneren entsteht ein second messenger (z. B. cAMP), Wirkung in Sekunden bis Minuten
+- Fettlösliche Hormone (Steroide wie Cortisol und Testosteron, Schilddrüsenhormone): gelangen in die Zelle, binden einen Rezeptor im Inneren und verändern die Genexpression, Wirkung nach Stunden, lang anhaltend
+B hormone.svg | Wirkweg eines wasserlöslichen und eines fettlöslichen Hormons im Vergleich.
+= Regelkreis
+- Hypothalamus → Hypophyse → Hormondrüse → Hormon
+- Das Endhormon hemmt Hypothalamus und Hypophyse (negative Rückkopplung)
+- So bleibt der Hormonspiegel in einem engen Bereich
+= Blutzucker als Beispiel
+- Insulin (aus den B-Zellen der Bauchspeicheldrüse) senkt den Blutzucker
+- Glukagon und Adrenalin heben ihn, wichtig bei langer Belastung
+T Rezeptor | Protein, das ein Hormon erkennt und das Signal weitergibt
+T second messenger | Botenstoff im Zellinneren, der das Signal eines Membranrezeptors weiterträgt
+T negative Rückkopplung | das Ergebnis eines Vorgangs bremst seine eigene Auslösung
 ! Merke: wasserlöslich = Membranrezeptor, fettlöslich = Rezeptor in der Zelle.
 ? Falle: Hormone wirken nur auf Zellen mit passendem Rezeptor, obwohl sie überall hinkommen.
+F Wo sitzt der Rezeptor für Adrenalin? | In der Zellmembran.
+F Warum wirken Steroidhormone langsam? | Sie verändern die Genexpression; es müssen erst neue Proteine gebildet werden.
+F Welches Hormon senkt den Blutzucker? | Insulin.
 
 #BS5
-- Ruhepotenzial etwa −70 mV: innen viel K⁺, außen viel Na⁺; Membran in Ruhe vor allem für K⁺ durchlässig
-- Aktionspotenzial: Schwelle (ca. −55 mV) → Na⁺-Kanäle öffnen → Na⁺-Einstrom → Depolarisation bis ca. +30 mV
-- Dann: Na⁺-Kanäle inaktiv, K⁺-Kanäle offen → K⁺-Ausstrom → Repolarisation, kurze Hyperpolarisation
-- Alles-oder-nichts: Reizstärke wird über die Frequenz codiert, nicht über die Höhe
-- Refraktärzeit: verhindert Rücklauf und begrenzt die Frequenz
-- Myelin: saltatorische Leitung von Schnürring zu Schnürring, viel schneller
-- Synapse: Ca²⁺-Einstrom → Transmitterausschüttung → Rezeptor an der Folgezelle
+Z Du kannst das Ruhepotenzial erklären und die Phasen des Aktionspotenzials zuordnen.
+Z Du kannst begründen, warum myelinisierte Fasern schneller leiten.
+E Nervenzellen übertragen Informationen als elektrische Signale. Grundlage sind ungleich verteilte Ionen an der Zellmembran und Kanäle, die sich bei bestimmten Spannungen öffnen.
+= Ruhepotenzial
+- Innen viel K⁺, außen viel Na⁺ (aufrechterhalten durch die Na⁺/K⁺-ATPase)
+- In Ruhe ist die Membran vor allem für K⁺ durchlässig; K⁺ strömt aus und lässt innen negative Ladung zurück
+- Ergebnis: etwa −70 mV, innen negativ
+= Aktionspotenzial
+- Schwelle bei etwa −55 mV: spannungsgesteuerte Na⁺-Kanäle öffnen
+- Depolarisation: Na⁺ strömt ein, das Potenzial steigt auf etwa +30 mV
+- Repolarisation: Na⁺-Kanäle schließen, K⁺-Kanäle öffnen, K⁺ strömt aus
+- Hyperpolarisation: kurzzeitig negativer als das Ruhepotenzial
+B aktionspotenzial.svg | Verlauf eines Aktionspotenzials.
+= Eigenschaften
+- Alles-oder-nichts: Die Höhe ist immer gleich; die Reizstärke steckt in der Frequenz
+- Refraktärzeit: Kurz danach ist kein neues Aktionspotenzial möglich, das Signal läuft nur in eine Richtung
+= Weiterleitung und Synapse
+- Myelinscheide isoliert; das Signal springt von Schnürring zu Schnürring (saltatorisch) und ist viel schneller
+- An der Synapse: Ca²⁺ strömt ein, Transmitter wird ausgeschüttet und bindet an Rezeptoren der nächsten Zelle
+- Motorische Endplatte: Transmitter Acetylcholin löst die Muskelkontraktion aus
+T Depolarisation | das Membranpotenzial wird weniger negativ bzw. positiv
+T Refraktärzeit | Zeitspanne, in der die Zelle nicht erneut erregbar ist
+T saltatorisch | sprunghaft von Schnürring zu Schnürring
 ! Merke: Na⁺ rein = Aufstrich, K⁺ raus = Abstrich.
 ? Falle: Die Na⁺/K⁺-Pumpe erzeugt nicht das einzelne Aktionspotenzial, sie hält nur die Gradienten.
+F Welche Ionen strömen bei der Depolarisation? | Na⁺ strömt in die Zelle ein.
+F Wie wird ein stärkerer Reiz codiert? | Durch eine höhere Frequenz der Aktionspotenziale.
+F Warum leiten myelinisierte Fasern schneller? | Aktionspotenziale entstehen nur an den Schnürringen und springen von Ring zu Ring.
 
 #BM1
-- Enzyme sind Biokatalysatoren (meist Proteine): senken die Aktivierungsenergie, werden nicht verbraucht
-- Substrat bindet im aktiven Zentrum (Schlüssel-Schloss, induzierte Passform); substrat- und wirkungsspezifisch
-- Vmax: Höchstgeschwindigkeit bei Substratsättigung; Km: Substratkonzentration bei halber Vmax (kleines Km = hohe Affinität)
-- Abhängig von Temperatur und pH: Optimum, darüber Denaturierung
-- Kompetitive Hemmung: Hemmstoff im aktiven Zentrum → Km steigt, Vmax gleich
-- Nichtkompetitive Hemmung: Bindung an anderer Stelle → Vmax sinkt, Km gleich
+Z Du kannst erklären, wie Enzyme Reaktionen beschleunigen.
+Z Du kannst Vmax und Km deuten und kompetitive von nichtkompetitiver Hemmung unterscheiden.
+E Fast jede Reaktion im Körper läuft nur mit einem Enzym schnell genug ab. Enzyme sind Biokatalysatoren, und ihre Hemmung ist das Wirkprinzip vieler Medikamente.
+= Was Enzyme tun
+- Sie senken die Aktivierungsenergie und werden selbst nicht verbraucht
+- Das Substrat bindet im aktiven Zentrum (Schlüssel-Schloss, induzierte Passform)
+- Enzyme sind spezifisch für ihr Substrat und für eine Reaktion
+= Kenngrößen
+- Vmax: Höchstgeschwindigkeit, wenn alle Enzymmoleküle besetzt sind
+- Km: Substratkonzentration bei halber Vmax; kleines Km bedeutet hohe Affinität
+B enzymkinetik.svg | Reaktionsgeschwindigkeit in Abhängigkeit von der Substratkonzentration, ohne und mit Hemmstoff.
+= Einflüsse
+- Temperatur: schneller bis zum Optimum, darüber Denaturierung
+- pH-Wert: jedes Enzym hat sein Optimum (Pepsin im Magen sauer, Trypsin im Darm leicht basisch)
+= Hemmung
+- Kompetitiv: Hemmstoff besetzt das aktive Zentrum; Km steigt, Vmax bleibt; mit viel Substrat überwindbar
+- Nichtkompetitiv: Hemmstoff bindet an anderer Stelle; Vmax sinkt, Km bleibt
+T aktives Zentrum | Bindungs- und Reaktionsort des Enzyms
+T Affinität | Stärke der Bindung zwischen Enzym und Substrat
+T Denaturierung | Verlust der räumlichen Struktur und damit der Funktion
 ! Merke: kompetitiv lässt sich durch viel Substrat überwinden.
 ? Falle: Enzyme verschieben kein Gleichgewicht, sie beschleunigen nur seine Einstellung.
+F Was bedeutet ein kleiner Km-Wert? | Hohe Affinität: Schon wenig Substrat reicht für die halbe Höchstgeschwindigkeit.
+F Wie ändert ein kompetitiver Hemmstoff Km und Vmax? | Km steigt, Vmax bleibt gleich.
+F Warum arbeitet ein Enzym bei zu hoher Temperatur nicht mehr? | Es denaturiert, die Form des aktiven Zentrums geht verloren.
 
 #BM2
-- Stoffwechselwege werden an Schlüsselenzymen geregelt
-- Allosterie: Regler bindet außerhalb des aktiven Zentrums und ändert die Enzymform
-- Endprodukthemmung (negative Rückkopplung): das Endprodukt bremst ein frühes Enzym
-- Beispiel: viel ATP hemmt die Phosphofruktokinase der Glykolyse, viel AMP/ADP aktiviert sie
-- Schnelles An- und Abschalten durch Phosphorylierung (Kinasen, Phosphatasen)
-- Langsame Regelung über die Enzymmenge (Genexpression)
+Z Du kannst erklären, wie die Zelle Stoffwechselwege an- und abschaltet.
+Z Du kannst Endprodukthemmung an einem Beispiel beschreiben.
+E Eine Zelle stellt nur her, was sie gerade braucht. Dafür werden einzelne Schlüsselenzyme gebremst oder aktiviert, je nach Bedarf.
+= Schnelle Regelung
+- Allosterie: Ein Regler bindet außerhalb des aktiven Zentrums und ändert die Enzymform
+- Endprodukthemmung: Das Endprodukt bremst ein frühes Enzym des eigenen Wegs (negative Rückkopplung)
+- Phosphorylierung: Anhängen einer Phosphatgruppe schaltet Enzyme an oder ab (Kinasen, Phosphatasen)
+= Langsame Regelung
+- Die Zelle bildet mehr oder weniger Enzym über die Genexpression
+- Hormone lösen solche Anpassungen aus, etwa durch Training
+= Beispiel Glykolyse
+- Schlüsselenzym: Phosphofruktokinase
+- Viel ATP: Hemmung, die Zelle hat genug Energie
+- Viel ADP und AMP: Aktivierung, die Zelle braucht Energie
+- Bei Belastung fällt die Hemmung weg, die Glykolyse läuft um ein Vielfaches schneller
+T Allosterie | Regelung über eine Bindungsstelle außerhalb des aktiven Zentrums
+T Schlüsselenzym | Enzym, das die Geschwindigkeit eines ganzen Stoffwechselwegs bestimmt
+T Kinase | Enzym, das Phosphatgruppen überträgt
 ! Merke: Die Zelle produziert nur, was gerade fehlt.
 ? Falle: Allosterische Hemmung ist nicht kompetitiv, da der Regler nicht im aktiven Zentrum sitzt.
+F Was ist Endprodukthemmung? | Das Endprodukt eines Stoffwechselwegs hemmt ein frühes Enzym dieses Wegs.
+F Wie wirkt viel ATP auf die Phosphofruktokinase? | Hemmend.
+F Wo bindet ein allosterischer Regler? | Außerhalb des aktiven Zentrums.
 
 #BM3
-- ATP = Adenin + Ribose + 3 Phosphate; universeller Energieüberträger
-- ATP + H₂O → ADP + Pᵢ setzt etwa 30 kJ/mol frei
-- Kopplung: endergone Vorgänge (Muskelkontraktion, Pumpen, Synthesen) laufen durch ATP-Spaltung ab
-- Der Vorrat reicht nur für Sekunden, ATP wird ständig neu gebildet
-- Reihenfolge im Muskel: Kreatinphosphat (Sekunden) → anaerobe Glykolyse (bis etwa 1 bis 2 min) → aerober Abbau von Glucose und Fettsäuren (Dauerleistung)
+Z Du kannst erklären, warum ATP der Energieüberträger der Zelle ist.
+Z Du kannst die drei Wege der ATP-Bereitstellung im Muskel zeitlich einordnen.
+E Jede Muskelkontraktion verbraucht ATP. Der Vorrat reicht nur für wenige Sekunden, deshalb muss ATP ständig nachgebildet werden. Welcher Weg dominiert, hängt von Dauer und Intensität ab, und genau das unterscheidet Sprint, Mittelstrecke und Marathon.
+= ATP
+- Aufbau: Adenin, Ribose und drei Phosphatgruppen
+- Spaltung ATP → ADP + Phosphat setzt etwa 30 kJ/mol frei
+- Diese Energie treibt Muskelarbeit, Ionenpumpen und Synthesen an
+= Drei Wege der Nachlieferung
+- Kreatinphosphat: überträgt sein Phosphat direkt auf ADP, sofort verfügbar, reicht für etwa 10 Sekunden
+- Anaerobe Glykolyse: Glucose → Lactat, schnell, 2 ATP pro Glucose, dominiert bis etwa 1 bis 2 Minuten
+- Aerober Abbau: Glucose und Fettsäuren mit Sauerstoff, langsam, aber etwa 30 ATP pro Glucose und fast unbegrenzt
+B energiesysteme.svg | Anteil der drei Systeme an der Energiebereitstellung bei maximaler Belastung.
+= Folgen für das Training
+- Sprint und Kraft: Kreatinphosphat
+- 400 bis 800 m: hohe Laktatwerte durch Glykolyse
+- Ausdauer: aerober Stoffwechsel, trainierbar über mehr Mitochondrien
+T ATP | Adenosintriphosphat, universeller Energieüberträger
+T Kreatinphosphat | schnell verfügbarer Phosphatspeicher im Muskel
+T anaerob / aerob | ohne bzw. mit Sauerstoff
 ! Merke: Sprint = Kreatinphosphat, 400 m = Glykolyse und Laktat, Marathon = aerob.
 ? Falle: ATP ist kein Speicher, sondern ein Überträger.
+F Welches System liefert in den ersten Sekunden ATP? | Kreatinphosphat.
+F Wie viel ATP liefert die anaerobe Glykolyse pro Glucose? | 2 ATP netto.
+F Warum reicht der ATP-Vorrat nicht für einen 100-m-Lauf? | Er ist nach wenigen Sekunden verbraucht und muss laufend nachgebildet werden.
 
 #BM4
-- NAD⁺ nimmt beim Abbau von Nährstoffen 2 Elektronen und 1 H⁺ auf → NADH (reduzierte Form)
-- NADH liefert die Elektronen an die Atmungskette und wird wieder zu NAD⁺
-- FAD/FADH₂ arbeitet ähnlich; NADPH dient dem Aufbau (z. B. Fettsäuresynthese)
-- Ohne Sauerstoff staut sich NADH: Pyruvat + NADH → Lactat + NAD⁺, so läuft die Glykolyse weiter
+Z Du kannst die Aufgabe von NAD⁺ und NADH im Stoffwechsel beschreiben.
+Z Du kannst erklären, warum der Muskel unter Sauerstoffmangel Lactat bildet.
+E Beim Abbau von Nährstoffen werden Elektronen frei. Sie werden nicht direkt auf Sauerstoff übertragen, sondern zuerst von einem Zwischenträger aufgenommen: NAD⁺.
+= NAD⁺ und NADH
+- NAD⁺ nimmt zwei Elektronen und ein H⁺ auf und wird zu NADH (reduzierte Form)
+- NADH gibt die Elektronen an die Atmungskette ab und wird wieder zu NAD⁺
+- FAD und FADH₂ arbeiten nach dem gleichen Prinzip
+- NADPH liefert Elektronen für Aufbaureaktionen
+= Warum Lactat entsteht
+- Die Glykolyse braucht ständig NAD⁺
+- Fehlt Sauerstoff oder ist der Bedarf sehr hoch, kommt die Atmungskette nicht nach und NADH staut sich
+- Ausweg: Pyruvat + NADH → Lactat + NAD⁺
+- So kann die Glykolyse weiterlaufen und weiter ATP liefern
+= Was mit dem Lactat geschieht
+- Es wird ins Blut abgegeben und in Herz, Leber und ruhender Muskulatur weiterverwertet
+- Die Leber kann daraus wieder Glucose aufbauen
+T Reduktion | Aufnahme von Elektronen
+T Oxidation | Abgabe von Elektronen
+T Lactat | Salz der Milchsäure, Endprodukt der anaeroben Glykolyse im Muskel
 ! Merke: Oxidation des Nährstoffs = Reduktion von NAD⁺.
 ? Falle: Die Lactatbildung liefert kein ATP, sie regeneriert nur NAD⁺.
+F Was ist die reduzierte Form von NAD⁺? | NADH.
+F Wozu dient die Lactatbildung? | Zur Regeneration von NAD⁺, damit die Glykolyse weiterlaufen kann.
+F Wohin gibt NADH seine Elektronen unter aeroben Bedingungen ab? | An die Atmungskette.
 
 #BM5
-- Ort: Zytosol; braucht keinen Sauerstoff
-- Glucose (C₆) → 2 Pyruvat (C₃)
-- Bilanz pro Glucose: 2 ATP netto (4 gebildet, 2 investiert) und 2 NADH
-- Aerob: Pyruvat → Mitochondrium → Acetyl-CoA (dabei CO₂ und NADH)
-- Anaerob: Pyruvat → Lactat (Muskel) bzw. Ethanol und CO₂ (Hefe)
-- Schlüsselenzym: Phosphofruktokinase
+Z Du kannst Ort, Ausgangsstoff, Produkte und Bilanz der Glykolyse angeben.
+Z Du kannst den aeroben und den anaeroben Weg des Pyruvats unterscheiden.
+E Die Glykolyse ist der erste Schritt des Glucoseabbaus und läuft in jeder Zelle ab. Sie braucht keinen Sauerstoff und ist deshalb die schnelle Energiequelle bei hoher Belastung.
+= Überblick
+- Ort: Zytosol
+- Glucose (6 C-Atome) wird in zwei Pyruvat (je 3 C-Atome) gespalten
+- Erst werden 2 ATP investiert, dann 4 ATP gewonnen
+- Bilanz pro Glucose: 2 ATP netto und 2 NADH
+B zellatmung.svg | Die Glykolyse im Zusammenhang der Zellatmung.
+= Was mit dem Pyruvat geschieht
+- Mit Sauerstoff: Transport ins Mitochondrium, Umbau zu Acetyl-CoA (dabei CO₂ und NADH), weiter in den Citratzyklus
+- Ohne Sauerstoff: Reduktion zu Lactat im Muskel; Hefen bilden Ethanol und CO₂
+= Regelung
+- Schlüsselenzym Phosphofruktokinase: gehemmt durch ATP, aktiviert durch ADP und AMP
+T Pyruvat | Endprodukt der Glykolyse (Salz der Brenztraubensäure)
+T Substratkettenphosphorylierung | ATP-Bildung direkt in einem Stoffwechselschritt, ohne Atmungskette
+T Gärung | Abbau ohne Sauerstoff, z. B. zu Lactat oder Ethanol
 ! Merke: Glykolyse = 2 ATP, 2 NADH, 2 Pyruvat, im Zytosol.
 ? Falle: 4 ATP ist der Bruttowert, netto sind es 2.
+F Wo läuft die Glykolyse ab? | Im Zytosol.
+F Wie lautet die Nettobilanz pro Glucose? | 2 ATP und 2 NADH, dazu 2 Pyruvat.
+F Was wird im Muskel ohne Sauerstoff aus Pyruvat? | Lactat.
 
 #BM6
+Z Du kannst Ort und Produkte des Citratzyklus angeben.
+Z Du kannst erklären, warum der Zyklus die Drehscheibe des Stoffwechsels ist.
+E Im Citratzyklus wird der Kohlenstoff der Nährstoffe vollständig zu CO₂ abgebaut. Die Energie steckt danach in NADH und FADH₂, die sie an die Atmungskette weitergeben.
+= Ablauf im Überblick
 - Ort: Mitochondrienmatrix
-- Acetyl-CoA (C₂) + Oxalacetat (C₄) → Citrat (C₆); am Ende entsteht wieder Oxalacetat
-- Pro Acetyl-CoA: 2 CO₂, 3 NADH, 1 FADH₂, 1 GTP (≈ ATP)
+- Acetyl-CoA (2 C) verbindet sich mit Oxalacetat (4 C) zu Citrat (6 C)
+- In mehreren Schritten werden zwei CO₂ abgespalten; am Ende steht wieder Oxalacetat
+B zellatmung.svg | Der Citratzyklus liegt zwischen Glykolyse und Atmungskette.
+= Bilanz pro Acetyl-CoA
+- 2 CO₂
+- 3 NADH und 1 FADH₂
+- 1 GTP (entspricht 1 ATP)
 - Pro Glucose läuft der Zyklus zweimal
-- Auch Fettsäuren (β-Oxidation) und Aminosäuren münden als Acetyl-CoA ein
+= Drehscheibe
+- Auch Fettsäuren (über die β-Oxidation) und viele Aminosäuren werden zu Acetyl-CoA abgebaut
+- Zwischenprodukte dienen als Bausteine für Synthesen
+T Acetyl-CoA | aktivierte Essigsäure, Eintrittsstoff des Citratzyklus
+T Matrix | Innenraum des Mitochondriums
+T β-Oxidation | Abbau von Fettsäuren zu Acetyl-CoA
 ! Merke: Hier entsteht das meiste CO₂, das wir ausatmen.
 ? Falle: Der Zyklus verbraucht selbst keinen Sauerstoff, läuft aber nur, wenn die Atmungskette NAD⁺ nachliefert.
+F Wo läuft der Citratzyklus ab? | In der Mitochondrienmatrix.
+F Was entsteht pro Acetyl-CoA? | 2 CO₂, 3 NADH, 1 FADH₂ und 1 GTP.
+F Wie oft läuft der Zyklus pro Glucose? | Zweimal.
 
 #BM7
+Z Du kannst erklären, wie die Atmungskette ATP gewinnt.
+Z Du kannst die Wirkung von Entkopplern und Hemmstoffen vorhersagen.
+E Die Atmungskette ist der Schritt, für den wir Sauerstoff brauchen. Hier entsteht der größte Teil des ATP.
+= Elektronentransport
 - Ort: innere Mitochondrienmembran
-- NADH und FADH₂ geben Elektronen an die Komplexe I bis IV; Endakzeptor ist O₂ → H₂O
-- Die freiwerdende Energie pumpt H⁺ in den Intermembranraum → Protonengradient
-- ATP-Synthase: H⁺ strömt zurück und treibt die ATP-Bildung an (oxidative Phosphorylierung)
-- Ausbeute: etwa 30 bis 32 ATP pro Glucose insgesamt
-- Entkoppler: Gradient bricht zusammen → Wärme statt ATP; Cyanid blockiert Komplex IV
+- NADH und FADH₂ geben ihre Elektronen an eine Kette von Proteinkomplexen (I bis IV)
+- Am Ende nimmt Sauerstoff die Elektronen auf und wird zu Wasser
+= Protonengradient und ATP-Synthase
+- Die Komplexe pumpen H⁺ aus der Matrix in den Intermembranraum
+- Es entsteht ein Protonengradient, vergleichbar mit einem Stausee
+- H⁺ strömt durch die ATP-Synthase zurück und treibt die ATP-Bildung an (oxidative Phosphorylierung)
+B zellatmung.svg | Die Atmungskette verwertet NADH und FADH₂ aus Glykolyse und Citratzyklus.
+= Bilanz
+- Etwa 26 bis 28 ATP aus der Atmungskette, insgesamt etwa 30 bis 32 ATP pro Glucose
+= Störungen
+- Entkoppler machen die Membran für H⁺ durchlässig: Sauerstoffverbrauch steigt, ATP-Bildung sinkt, Wärme entsteht
+- Cyanid blockiert Komplex IV: Die Kette steht, es entsteht kein ATP mehr
+T oxidative Phosphorylierung | ATP-Bildung mit Hilfe des Protonengradienten
+T ATP-Synthase | Enzym, das mit dem Protonenstrom ATP bildet
+T Entkoppler | Stoff, der den Protonengradienten abbaut
 ! Merke: Elektronen fließen zum Sauerstoff, Protonen treiben die ATP-Synthase.
 ? Falle: Der Sauerstoff landet im Wasser, nicht im CO₂.
+F Was ist der Endakzeptor der Elektronen? | Sauerstoff; er wird zu Wasser reduziert.
+F Was treibt die ATP-Synthase an? | Der Rückstrom der Protonen entlang des Gradienten.
+F Was bewirkt ein Entkoppler? | Mehr Sauerstoffverbrauch und Wärme, weniger ATP.
 
 #BG1
-- Gen = Erbanlage; Allel = Variante eines Gens; Genotyp = Allelkombination; Phänotyp = Erscheinungsbild
-- Homozygot: zwei gleiche Allele; heterozygot: zwei verschiedene
-- 1. Regel (Uniformität): AA × aa → alle Aa, einheitlich
-- 2. Regel (Spaltung): Aa × Aa → Genotyp 1 : 2 : 1, Phänotyp 3 : 1 (dominant-rezessiv)
-- 3. Regel (Unabhängigkeit): ungekoppelte Gene werden unabhängig vererbt → dihybrid 9 : 3 : 3 : 1
-- Wahrscheinlichkeiten unabhängiger Gene multiplizieren
+Z Du kannst die Grundbegriffe der Vererbung erklären.
+Z Du kannst mit einem Kreuzungsschema Genotyp- und Phänotypverhältnisse bestimmen.
+E Die Mendelschen Regeln beschreiben, wie Merkmale von den Eltern auf die Kinder übergehen. Mit einem Kreuzungsschema lassen sich die Wahrscheinlichkeiten abzählen.
+= Grundbegriffe
+- Gen: Erbanlage für ein Merkmal; Allel: Variante eines Gens
+- Jeder Mensch hat von jedem Gen zwei Allele, eines von jedem Elternteil
+- Homozygot: zwei gleiche Allele (AA, aa); heterozygot: zwei verschiedene (Aa)
+- Dominant (A) setzt sich durch; rezessiv (a) zeigt sich nur bei aa
+= Die drei Regeln
+- Uniformität: AA × aa ergibt nur Aa, alle Nachkommen sind gleich
+- Spaltung: Aa × Aa ergibt AA : Aa : aa = 1 : 2 : 1, im Erscheinungsbild 3 : 1
+- Unabhängigkeit: Gene auf verschiedenen Chromosomen werden unabhängig vererbt (zwei Merkmale: 9 : 3 : 3 : 1)
+B kreuzungsschema.svg | Kreuzungsschema für zwei heterozygote Eltern.
+= Rechnen mit Wahrscheinlichkeiten
+- Jedes Feld im Schema hat die gleiche Wahrscheinlichkeit
+- Bei mehreren unabhängigen Genen die Wahrscheinlichkeiten multiplizieren
+T Genotyp | Kombination der Allele
+T Phänotyp | sichtbares Merkmal
+T kodominant | beide Allele prägen sich aus (z. B. Blutgruppe AB)
+> Beispiel: Zwei dominante Merkmale bei AaBb × AaBb: 3/4 · 3/4 = 9/16.
 ! Merke: Kreuzungsschema (Punnett-Quadrat) zeichnen, dann abzählen.
 ? Falle: Die 3. Regel gilt nicht für Gene, die nah beieinander auf demselben Chromosom liegen.
+F Was bedeutet heterozygot? | Zwei verschiedene Allele eines Gens (Aa).
+F Welches Phänotypverhältnis ergibt Aa × Aa? | 3 : 1.
+F Wie groß ist der Anteil doppelt rezessiver Nachkommen bei AaBb × AaBb? | 1/16.
 
 #BG2
-- Gilt für große Populationen ohne Selektion, Mutation, Wanderung und mit zufälliger Paarung
-- Allelhäufigkeiten: p + q = 1
-- Genotyphäufigkeiten: p² (AA) + 2pq (Aa) + q² (aa) = 1
-- Vorgehen bei rezessiven Erkrankungen: Häufigkeit der Kranken = q² → Wurzel ziehen → q → p = 1 − q → Träger = 2pq
-- Bei seltenen Krankheiten gilt näherungsweise 2pq ≈ 2q
+Z Du kannst aus der Häufigkeit einer rezessiven Erkrankung die Häufigkeit der Anlageträger berechnen.
+E Das Hardy-Weinberg-Gesetz verbindet die Häufigkeit von Allelen mit der Häufigkeit von Genotypen in einer Bevölkerung. Im Test taucht es fast immer als dieselbe Rechnung auf.
+= Die zwei Gleichungen
+- Allele: p + q = 1 (p Häufigkeit von A, q Häufigkeit von a)
+- Genotypen: p² (AA) + 2pq (Aa) + q² (aa) = 1
+= Rechenweg in vier Schritten
+- Häufigkeit der Kranken ist q²
+- Wurzel ziehen ergibt q
+- p = 1 − q
+- Anlageträger: 2pq
+= Voraussetzungen
+- Große Population, zufällige Paarung
+- Keine Selektion, keine Mutation, keine Zu- oder Abwanderung
+T Allelfrequenz | Anteil eines Allels an allen Allelen eines Gens in der Population
+T Anlageträger | gesunde heterozygote Person (Aa)
+> Beispiel: Krankheit 1 : 10 000 → q² = 0,0001 → q = 0,01 → p = 0,99 → 2pq ≈ 0,02 = 1 : 50.
 ! Merke: krank 1 : 10 000 → q = 1/100 → Träger etwa 1 : 50.
 ? Falle: Erst die Wurzel ziehen, nicht die Krankheitshäufigkeit verdoppeln.
+F Wofür steht q²? | Für die Häufigkeit der homozygot Rezessiven (aa), also der Kranken.
+F Wie häufig sind Träger bei einer Krankheitshäufigkeit von 1 : 2500? | q = 1/50, also etwa 2q = 1 : 25.
+F Welche Formel gibt die Heterozygoten an? | 2pq.
 
 #BG3
-- Autosomal-dominant: tritt in jeder Generation auf, Betroffene haben einen betroffenen Elternteil
-- Autosomal-rezessiv: gesunde Eltern (beide Träger) können kranke Kinder haben; Risiko 1/4
-- X-chromosomal-rezessiv: fast nur Männer betroffen; Übertragung über gesunde Konduktorinnen; nie vom Vater auf den Sohn
-- X-chromosomal-dominant: ein betroffener Vater hat nur betroffene Töchter
-- Im Stammbaum: Kreis = Frau, Quadrat = Mann, ausgefüllt = betroffen
+Z Du kannst die vier wichtigsten Erbgänge an ihren Merkmalen im Stammbaum erkennen.
+Z Du kannst Erkrankungsrisiken für Kinder berechnen.
+E Aus einem Familienstammbaum lässt sich oft ablesen, wie eine Krankheit vererbt wird. Daraus folgt das Risiko für weitere Kinder.
+= Symbole
+- Quadrat: Mann; Kreis: Frau; ausgefüllt: betroffen
+- Punkt oder halbe Füllung: gesunder Anlageträger
+B stammbaum.svg | Beispiel für einen autosomal-rezessiven Erbgang.
+= Autosomale Erbgänge
+- Dominant: tritt in jeder Generation auf; jeder Betroffene hat einen betroffenen Elternteil; Risiko für Kinder 1/2
+- Rezessiv: überspringt Generationen; gesunde Eltern können ein krankes Kind haben; bei zwei Trägern Risiko 1/4
+= X-chromosomale Erbgänge
+- Rezessiv: fast nur Männer betroffen; Mütter sind gesunde Überträgerinnen; Söhne einer Überträgerin erkranken mit 1/2
+- Keine Vererbung vom Vater auf den Sohn (der Sohn bekommt das Y-Chromosom)
+- Dominant: Ein betroffener Vater hat nur betroffene Töchter und keine betroffenen Söhne
+= Vorgehen im Test
+- Erst dominant oder rezessiv entscheiden (gesunde Eltern, krankes Kind → rezessiv)
+- Dann autosomal oder X-chromosomal (Geschlechterverteilung, Vater-Sohn-Übertragung)
+T autosomal | auf einem der 22 Nicht-Geschlechtschromosomen
+T Konduktorin | gesunde Überträgerin eines X-chromosomal-rezessiven Merkmals
+> Beispiel: Gesundes Kind zweier Träger: AA, Aa, Aa bleiben übrig → mit 2/3 Träger.
 ! Merke: gesundes Kind zweier Träger ist mit 2/3 selbst Träger.
 ? Falle: Bei bedingten Wahrscheinlichkeiten den ausgeschlossenen Fall (aa) erst streichen.
+F Woran erkennt man einen rezessiven Erbgang? | Gesunde Eltern haben ein betroffenes Kind.
+F Warum gibt es bei X-chromosomalen Erbgängen keine Vater-Sohn-Übertragung? | Der Sohn erhält vom Vater das Y-Chromosom.
+F Wie groß ist das Risiko für ein krankes Kind zweier Träger? | 1/4.
 
 #BG4
-- Drei Allele: A, B, 0; A und B sind kodominant, beide dominant über 0
-- Genotypen: Blutgruppe A = AA oder A0, B = BB oder B0, AB = AB, 0 = 00
-- A0 × B0 → A, B, AB und 0 je 1/4
-- AB × 0 → nur A oder B
-- 0 × 0 → nur 0
-- Rhesus: D dominant über d; Rh-negativ = dd
+Z Du kannst aus den Blutgruppen der Eltern die möglichen Blutgruppen der Kinder ableiten.
+E Die Blutgruppen sind das Standardbeispiel für ein Gen mit drei Allelen. Wer die Genotypen kennt, löst jede Aufgabe mit einem kleinen Kreuzungsschema.
+= Allele und Genotypen
+- Drei Allele: A, B und 0
+- A und B sind kodominant, beide dominant über 0
+- Blutgruppe A: AA oder A0; Blutgruppe B: BB oder B0; Blutgruppe AB: AB; Blutgruppe 0: 00
+= Typische Kreuzungen
+- A0 × B0: A, B, AB und 0 mit je 1/4
+- AB × 0: nur A oder B
+- 0 × 0: nur 0
+- A × A kann ein Kind mit 0 ergeben, wenn beide A0 sind
+= Rhesusfaktor
+- D ist dominant über d; Rh-negativ bedeutet dd
+- Zwei Rh-positive Eltern (Dd) können ein Rh-negatives Kind haben
+T kodominant | beide Allele werden nebeneinander ausgeprägt
+T multiple Allele | ein Gen kommt in der Bevölkerung in mehr als zwei Varianten vor
+> Beispiel: Kind mit 0, Mutter A: Die Mutter ist A0, der Vater muss ebenfalls ein 0-Allel tragen; ein Vater mit AB scheidet aus.
 ! Merke: Ein Kind mit Blutgruppe 0 braucht von beiden Eltern ein 0-Allel.
 ? Falle: Blutgruppe A sagt nicht, ob AA oder A0 vorliegt.
+F Welche Genotypen kann Blutgruppe B haben? | BB oder B0.
+F Welche Blutgruppen können Kinder von AB × 0 haben? | A oder B.
+F Können zwei Eltern mit Blutgruppe A ein Kind mit 0 bekommen? | Ja, wenn beide den Genotyp A0 haben.
 
 #BN1
-- Nukleotid = Phosphat + Zucker (Desoxyribose) + Base
-- Basen: Adenin, Thymin, Guanin, Cytosin; Paarung A=T (2 H-Brücken), G≡C (3 H-Brücken)
-- Doppelhelix aus zwei antiparallelen Strängen (5'→3' und 3'→5')
-- Chargaff: Anteil A = T und G = C
-- RNA: Ribose, Uracil statt Thymin, meist einzelsträngig
-- Gen: DNA-Abschnitt für ein Produkt; Eukaryonten-Gene enthalten Exons (codierend) und Introns
-- Mensch: etwa 3 Milliarden Basenpaare, 46 Chromosomen, DNA um Histone gewickelt
+Z Du kannst den Aufbau der DNA beschreiben und die Basenpaarung anwenden.
+Z Du kannst DNA und RNA unterscheiden.
+E Die DNA ist der Bauplan der Zelle. Ihr Aufbau erklärt, wie Information gespeichert, kopiert und abgelesen wird.
+= Bausteine
+- Ein Nukleotid besteht aus Phosphat, Zucker (Desoxyribose) und einer Base
+- Vier Basen: Adenin (A), Thymin (T), Guanin (G), Cytosin (C)
+- Zucker und Phosphat bilden das Rückgrat, die Basen zeigen nach innen
+= Doppelhelix
+- Zwei Stränge, über Wasserstoffbrücken zwischen den Basen verbunden
+- A paart mit T (2 Brücken), G paart mit C (3 Brücken)
+- Die Stränge laufen gegenläufig: einer von 5' nach 3', der andere von 3' nach 5'
+B dna.svg | Basenpaarung in der DNA, als entdrillte Leiter gezeichnet.
+= Chargaff-Regel
+- In doppelsträngiger DNA gilt: Anteil A = T und G = C
+= DNA und RNA im Vergleich
+- RNA: Ribose statt Desoxyribose, Uracil statt Thymin, meist einzelsträngig
+= Gen und Genom
+- Gen: Abschnitt mit der Information für ein Produkt; Exons codieren, Introns werden entfernt
+- Mensch: etwa 3 Milliarden Basenpaare auf 46 Chromosomen, um Histone gewickelt
+T Nukleotid | Baustein aus Phosphat, Zucker und Base
+T komplementär | zueinander passend nach der Basenpaarung
+T Histone | Proteine, um die die DNA gewickelt ist
+> Beispiel: 30 % Adenin → 30 % Thymin → zusammen 60 % → Guanin und Cytosin je 20 %.
 ! Merke: 30 % A → 30 % T → je 20 % G und C.
 ? Falle: Die Chargaff-Regel gilt nur für doppelsträngige DNA.
+F Welche Basen paaren miteinander? | Adenin mit Thymin, Guanin mit Cytosin.
+F Wodurch unterscheidet sich RNA von DNA? | Ribose statt Desoxyribose, Uracil statt Thymin, meist einzelsträngig.
+F Wie viel Cytosin enthält DNA mit 20 % Thymin? | 30 %.
 
 #BN2
-- Replikation ist semikonservativ: jede neue Doppelhelix hat einen alten und einen neuen Strang
-- Helikase öffnet die Doppelhelix; Primase setzt RNA-Primer
-- DNA-Polymerase baut nur in 5'→3'-Richtung an
-- Leitstrang durchgehend, Folgestrang in Okazaki-Fragmenten; Ligase verbindet
-- Korrekturlesen durch die Polymerase; Reparatursysteme schneiden Schäden heraus (z. B. UV-Schäden)
+Z Du kannst den Ablauf der DNA-Replikation mit den beteiligten Enzymen beschreiben.
+Z Du kannst das Ergebnis des Meselson-Stahl-Versuchs erklären.
+E Vor jeder Zellteilung muss die DNA verdoppelt werden. Dabei dient jeder alte Strang als Vorlage für einen neuen.
+= Prinzip
+- Semikonservativ: Jede neue Doppelhelix besteht aus einem alten und einem neuen Strang
+= Ablauf
+- Helikase öffnet die Doppelhelix
+- Primase setzt kurze RNA-Startstücke (Primer)
+- DNA-Polymerase hängt passende Nukleotide an, immer in Richtung 5' nach 3'
+- Leitstrang: wird durchgehend gebildet
+- Folgestrang: entsteht in Stücken (Okazaki-Fragmente), die die Ligase verbindet
+= Fehlerkontrolle
+- Die Polymerase liest Korrektur und ersetzt falsche Basen
+- Reparaturenzyme schneiden beschädigte Stellen heraus, etwa nach UV-Strahlung
+= Meselson-Stahl-Versuch
+- Bakterien mit schwerer DNA (¹⁵N) wachsen in leichtem Medium (¹⁴N)
+- Nach 1 Generation: nur mittelschwere DNA
+- Nach 2 Generationen: je zur Hälfte mittelschwer und leicht
+T semikonservativ | halb bewahrend: ein Strang alt, ein Strang neu
+T Primer | kurzes Startstück, an das die Polymerase anknüpft
+T Ligase | Enzym, das DNA-Stücke verbindet
 ! Merke: Meselson-Stahl: nach 1 Generation alles hybrid, nach 2 Generationen halb hybrid, halb leicht.
 ? Falle: Die Polymerase kann nicht ohne Primer starten.
+F In welche Richtung baut die DNA-Polymerase? | Von 5' nach 3'.
+F Was sind Okazaki-Fragmente? | Die Teilstücke des Folgestrangs.
+F Was bedeutet semikonservativ? | Jede Tochter-DNA enthält einen alten und einen neuen Strang.
 
 #BN3
-- Drei Wege des Gentransfers bei Bakterien
-- Konjugation: DNA-Übertragung (meist Plasmid) über direkten Zellkontakt (Sexpilus)
-- Transformation: Aufnahme freier DNA aus der Umgebung
-- Transduktion: Übertragung durch Bakteriophagen
-- Bedeutung: schnelle Verbreitung von Antibiotikaresistenzen
+Z Du kannst die drei Wege unterscheiden, auf denen Bakterien DNA austauschen.
+E Bakterien geben Gene nicht nur an ihre Nachkommen weiter, sondern auch an Nachbarzellen. So verbreiten sich Antibiotikaresistenzen sehr schnell.
+= Drei Wege des Gentransfers
+- Konjugation: Eine Spenderzelle überträgt DNA, meist ein Plasmid, über eine Plasmabrücke (Sexpilus) auf eine Empfängerzelle
+- Transformation: Eine Zelle nimmt freie DNA aus der Umgebung auf
+- Transduktion: Ein Bakteriophage überträgt DNA von einer Zelle zur nächsten
+= Bedeutung
+- Resistenzgene liegen oft auf Plasmiden und wandern auch zwischen verschiedenen Arten
+- Die Gentechnik nutzt Plasmide und Transformation, um Gene in Bakterien einzuschleusen
+T Plasmid | kleiner DNA-Ring außerhalb des Bakterienchromosoms
+T Bakteriophage | Virus, das Bakterien befällt
+T horizontaler Gentransfer | Weitergabe von Genen zwischen Zellen derselben Generation
 ! Merke: Konjugation = Kontakt, Transformation = freie DNA, Transduktion = Phage.
 ? Falle: Konjugation ist keine Fortpflanzung, die Zellzahl bleibt gleich.
+F Was wird bei der Konjugation meist übertragen? | Ein Plasmid.
+F Wie heißt die Aufnahme freier DNA? | Transformation.
+F Welcher Weg braucht einen Phagen? | Die Transduktion.
 
 #BN4
-- Transkription: DNA → mRNA, im Zellkern
-- RNA-Polymerase bindet am Promotor und liest den Matrizenstrang in 3'→5'-Richtung
-- Die mRNA wächst in 5'→3'-Richtung, komplementär zur Matrize, mit U statt T
-- Eukaryonten: Reifung der prä-mRNA: Kappe am 5'-Ende, Poly-A-Schwanz, Spleißen (Introns raus)
-- Prokaryonten: keine Reifung, Translation beginnt sofort
+Z Du kannst den Ablauf der Transkription beschreiben.
+Z Du kannst zu einem DNA-Matrizenstrang die mRNA mit richtiger Richtung angeben.
+E Die DNA verlässt den Zellkern nicht. Für jedes Protein wird eine Arbeitskopie hergestellt, die mRNA. Diesen Vorgang nennt man Transkription.
+= Ablauf
+- Ort: Zellkern
+- Die RNA-Polymerase bindet an den Promotor vor dem Gen
+- Sie liest den Matrizenstrang von 3' nach 5' und baut die mRNA von 5' nach 3'
+- Paarung: A → U, T → A, G → C, C → G
+B proteinbiosynthese.svg | Von der DNA zum Protein am Beispiel von zwei Codons.
+= Reifung der mRNA bei Eukaryonten
+- Kappe am 5'-Ende und Poly-A-Schwanz am 3'-Ende schützen die mRNA
+- Spleißen: Introns werden herausgeschnitten, Exons verbunden
+- Erst die reife mRNA verlässt den Kern
+= Bei Bakterien
+- Keine Reifung; die Translation beginnt schon während der Transkription
+T Promotor | Startstelle für die RNA-Polymerase
+T Matrizenstrang | der DNA-Strang, der abgelesen wird
+T Spleißen | Entfernen der Introns aus der Vorläufer-mRNA
+> Beispiel: Matrize 3'-TAC GGA-5' → mRNA 5'-AUG CCU-3'.
 ! Merke: Die mRNA gleicht dem codierenden Strang, nur mit U statt T.
 ? Falle: Auf die Richtung achten: Matrize 3'-TAC-5' ergibt mRNA 5'-AUG-3'.
+F Welches Enzym stellt die mRNA her? | Die RNA-Polymerase.
+F Welche Base ersetzt in der RNA das Thymin? | Uracil.
+F Was wird beim Spleißen entfernt? | Die Introns.
 
 #BN5
-- Translation: mRNA → Protein, am Ribosom im Zytoplasma
-- Codon = 3 Basen = 1 Aminosäure; 64 Codons für 20 Aminosäuren (Code ist degeneriert, aber eindeutig)
-- Start: AUG (Methionin); Stopp: UAA, UAG, UGA
-- tRNA bringt die Aminosäure und erkennt das Codon mit ihrem Anticodon
-- Ribosom wandert in 5'→3'-Richtung und knüpft Peptidbindungen
-- Länge: Aminosäurezahl × 3 = Nukleotide des codierenden Bereichs
+Z Du kannst den Ablauf der Translation beschreiben.
+Z Du kannst aus der Zahl der Aminosäuren die Länge der mRNA berechnen und umgekehrt.
+E Bei der Translation wird die Basenfolge der mRNA in eine Kette von Aminosäuren übersetzt. Das geschieht an den Ribosomen.
+= Der genetische Code
+- Drei Basen (Codon) stehen für eine Aminosäure
+- 64 Codons für 20 Aminosäuren: mehrere Codons können dieselbe Aminosäure bedeuten
+- Startcodon AUG (Methionin); Stoppcodons UAA, UAG, UGA
+= Ablauf am Ribosom
+- Das Ribosom setzt am Startcodon an und wandert von 5' nach 3'
+- Jede tRNA trägt eine Aminosäure und erkennt mit ihrem Anticodon das passende Codon
+- Das Ribosom verknüpft die Aminosäuren über Peptidbindungen
+- Am Stoppcodon löst sich die fertige Kette
+B proteinbiosynthese.svg | Die tRNA bringt die passende Aminosäure zum Codon.
+= Rechnen
+- Zahl der Aminosäuren × 3 = Nukleotide des codierenden Bereichs
+- Das Stoppcodon kommt hinzu, codiert aber keine Aminosäure
+T Codon | Dreiergruppe von Basen auf der mRNA
+T Anticodon | passende Dreiergruppe auf der tRNA
+T tRNA | Transfer-RNA, bringt Aminosäuren zum Ribosom
+> Beispiel: 120 Aminosäuren → 360 Nukleotide, mit Stoppcodon 363.
 ! Merke: 3 Basen pro Aminosäure.
 ? Falle: Das Stoppcodon codiert keine Aminosäure.
+F Wie heißt das Startcodon? | AUG (Methionin).
+F Was erkennt das Anticodon? | Das passende Codon der mRNA.
+F Wie viele Aminosäuren codieren 300 Nukleotide? | 100.
 
 #BN6
-- Mutation: bleibende Änderung der DNA
-- Punktmutation (Basenaustausch): still (gleiche Aminosäure), Missense (andere Aminosäure), Nonsense (Stoppcodon)
-- Insertion oder Deletion: verschiebt das Leseraster, wenn die Zahl nicht durch 3 teilbar ist
-- Chromosomenmutationen: Deletion, Duplikation, Inversion, Translokation
-- Genommutation: veränderte Chromosomenzahl, z. B. Trisomie 21
-- Nur Mutationen in Keimzellen werden vererbt
+Z Du kannst Mutationstypen unterscheiden und ihre Folgen abschätzen.
+E Mutationen sind dauerhafte Veränderungen der DNA. Die meisten bleiben ohne Folgen, einige verursachen Krankheiten, und sie sind zugleich die Grundlage der Evolution.
+= Genmutationen
+- Stille Mutation: Basenaustausch ohne Änderung der Aminosäure
+- Missense-Mutation: eine andere Aminosäure wird eingebaut (Beispiel Sichelzellanämie)
+- Nonsense-Mutation: Es entsteht ein Stoppcodon, das Protein ist verkürzt
+- Rasterverschiebung: Einfügen oder Verlust von Basen, deren Zahl nicht durch 3 teilbar ist; ab dort ist alles verändert
+= Chromosomen- und Genommutationen
+- Chromosomenmutation: Verlust, Verdopplung, Umkehr oder Verlagerung von Abschnitten
+- Genommutation: veränderte Chromosomenzahl, etwa Trisomie 21
+= Ursachen und Weitergabe
+- Spontane Fehler bei der Replikation, Strahlung, chemische Stoffe
+- Nur Mutationen in Keimzellen werden vererbt; Mutationen in Körperzellen können Krebs auslösen
+T Leseraster | Einteilung der mRNA in Dreiergruppen ab dem Startcodon
+T Mutagen | Stoff oder Strahlung, die Mutationen auslöst
+T Trisomie | ein Chromosom liegt dreifach vor
 ! Merke: Rasterverschiebung ist meist schwerwiegender als ein Basenaustausch.
 ? Falle: Eine Deletion von 3 Basen entfernt nur eine Aminosäure, ohne Rasterverschiebung.
+F Was ist eine stille Mutation? | Ein Basenaustausch, der die Aminosäure nicht verändert.
+F Wann verschiebt sich das Leseraster? | Wenn die Zahl der eingefügten oder verlorenen Basen nicht durch 3 teilbar ist.
+F Welche Mutationen werden vererbt? | Nur Mutationen in Keimzellen.
 
 #BT1
-- PCR vervielfältigt einen DNA-Abschnitt im Reagenzglas
-- Zutaten: Vorlage, zwei Primer, Nukleotide, hitzestabile Taq-Polymerase
-- Zyklus: Denaturierung (ca. 95 °C) → Primeranlagerung (ca. 55 °C) → Verlängerung (ca. 72 °C)
-- Pro Zyklus Verdopplung: nach n Zyklen 2ⁿ Kopien
-- Anwendungen: Erregernachweis, genetischer Fingerabdruck, Diagnostik
+Z Du kannst die drei Schritte eines PCR-Zyklus beschreiben.
+Z Du kannst die Kopienzahl nach n Zyklen berechnen.
+E Mit der PCR lässt sich ein DNA-Abschnitt in wenigen Stunden millionenfach kopieren. Sie ist die Grundlage von Erregernachweisen und genetischen Tests.
+= Zutaten
+- DNA-Vorlage, zwei Primer, Nukleotide und eine hitzestabile Polymerase (Taq)
+= Ein Zyklus
+- Denaturierung bei etwa 95 °C: Die Doppelstränge trennen sich
+- Primeranlagerung bei etwa 55 °C: Die Primer binden an die Enden des Zielabschnitts
+- Verlängerung bei etwa 72 °C: Die Polymerase ergänzt den zweiten Strang
+B pcr.svg | Temperaturverlauf eines Zyklus und Verdopplung der Kopienzahl.
+= Rechnen
+- Jeder Zyklus verdoppelt die Kopien: nach n Zyklen 2ⁿ
+- 2¹⁰ ≈ 1000, 2²⁰ ≈ 1 Million, 2³⁰ ≈ 1 Milliarde
+= Anwendungen
+- Nachweis von Erregern, genetischer Fingerabdruck, Diagnostik von Erbkrankheiten
+T Primer | kurze DNA-Stücke, die den Startpunkt festlegen
+T Taq-Polymerase | hitzestabile DNA-Polymerase aus einem Bakterium heißer Quellen
+T Denaturierung | Trennung der beiden DNA-Stränge durch Hitze
+> Beispiel: 10 Kopien, 20 Zyklen: 10 · 2²⁰ ≈ 10⁷ Kopien.
 ! Merke: 2¹⁰ ≈ 1000, 2²⁰ ≈ 1 Million.
 ? Falle: Das Wachstum ist exponentiell, nicht linear.
+F Bei welcher Temperatur trennen sich die Stränge? | Bei etwa 95 °C.
+F Warum braucht man eine hitzestabile Polymerase? | Sie muss die 95 °C der Denaturierung in jedem Zyklus überstehen.
+F Wie viele Kopien entstehen aus einer nach 10 Zyklen? | Etwa 1000.
 
 #BT2
-- Reverse Transkriptase schreibt RNA in DNA um (stammt aus Retroviren)
-- Aus reifer mRNA entsteht cDNA (komplementäre DNA)
-- cDNA enthält keine Introns und keinen Promotor
-- Nutzen: Bakterien können nicht spleißen, cDNA-Gene lassen sich dort trotzdem ablesen (z. B. Insulin)
-- RT-PCR: RNA-Nachweis über Umschreiben und anschließende PCR
+Z Du kannst erklären, was cDNA ist und wozu man sie braucht.
+E Bakterien können Gene mit Introns nicht richtig ablesen. Deshalb verwendet die Gentechnik eine intronfreie Kopie des Gens, die cDNA.
+= Reverse Transkriptase
+- Enzym aus Retroviren, das RNA in DNA umschreibt
+- Normale Richtung: DNA → RNA; hier umgekehrt
+= Herstellung von cDNA
+- Ausgangsstoff: reife, gespleißte mRNA
+- Die reverse Transkriptase bildet dazu einen DNA-Strang, der zum Doppelstrang ergänzt wird
+- cDNA enthält nur Exons, keinen Promotor und keine Introns
+= Anwendungen
+- Herstellung menschlicher Proteine in Bakterien, zum Beispiel Insulin
+- RT-PCR: Nachweis von RNA (etwa von RNA-Viren) durch Umschreiben und anschließende PCR
+T cDNA | komplementäre DNA, hergestellt aus mRNA
+T Retrovirus | RNA-Virus, das sein Erbgut in DNA umschreibt (z. B. HIV)
+T Exon / Intron | codierender bzw. nicht codierender Abschnitt eines Gens
 ! Merke: cDNA = Gen ohne Introns.
 ? Falle: cDNA ist DNA und enthält Thymin, nicht Uracil.
+F Was leistet die reverse Transkriptase? | Sie schreibt RNA in DNA um.
+F Warum enthält cDNA keine Introns? | Sie wird von gespleißter mRNA abgeschrieben.
+F Wozu dient die RT-PCR? | Zum Nachweis von RNA.
 
 #BT3
-- Ziel: ein Gen in einen Vektor einbauen und in Zellen vermehren
-- Restriktionsenzyme schneiden DNA an bestimmten, oft palindromischen Sequenzen; es entstehen klebrige Enden
-- Ligase verknüpft Fremd-DNA und Plasmid
-- Transformation: Bakterien nehmen das Plasmid auf
-- Selektion über ein Resistenzgen: nur Zellen mit Plasmid wachsen auf Antibiotikum
-- Gelelektrophorese trennt DNA-Stücke nach Größe (kleine wandern weiter)
+Z Du kannst die Schritte der Klonierung eines Gens beschreiben.
+Z Du kannst die Aufgabe von Restriktionsenzym, Ligase und Selektionsmarker angeben.
+E Bei der Klonierung wird ein Gen in Bakterien eingebracht und dort vermehrt. Auf diese Weise wird zum Beispiel Insulin hergestellt.
+= Werkzeuge
+- Restriktionsenzyme schneiden DNA an bestimmten Erkennungssequenzen, oft mit überstehenden „klebrigen" Enden
+- Ligase verbindet DNA-Enden
+- Plasmid als Vektor: trägt das Gen in die Zelle und wird dort vervielfältigt
+= Ablauf
+- Gen und Plasmid mit demselben Restriktionsenzym schneiden
+- Mit Ligase verbinden
+- Plasmid in Bakterien einschleusen (Transformation)
+- Auf Nährboden mit Antibiotikum wachsen nur Zellen mit Plasmid (Selektion)
+= Gelelektrophorese
+- Trennt DNA-Stücke nach Größe im elektrischen Feld
+- DNA ist negativ geladen und wandert zum Pluspol; kleine Stücke wandern weiter
+T Vektor | Träger-DNA, die ein fremdes Gen in eine Zelle bringt
+T Erkennungssequenz | Basenfolge, an der ein Restriktionsenzym schneidet
+T Selektionsmarker | Gen (meist Antibiotikaresistenz), mit dem sich erfolgreiche Zellen auslesen lassen
 ! Merke: schneiden (Restriktionsenzym), kleben (Ligase), einschleusen, auslesen.
 ? Falle: DNA ist negativ geladen und wandert zum Pluspol.
+F Welches Enzym verbindet Gen und Plasmid? | Die DNA-Ligase.
+F Wozu dient das Resistenzgen auf dem Plasmid? | Zur Selektion der Bakterien, die das Plasmid aufgenommen haben.
+F Welche DNA-Stücke wandern im Gel am weitesten? | Die kleinsten.
 
 #BV1
-- Variation: Individuen unterscheiden sich; Ursache sind zufällige Mutationen und Rekombination
-- Überproduktion von Nachkommen → Konkurrenz
-- Natürliche Selektion: besser Angepasste haben mehr Nachkommen
-- Über Generationen ändern sich Allelhäufigkeiten → Anpassung, Artbildung
-- Weitere Faktoren: Gendrift (Zufall in kleinen Populationen), Isolation
-- Lamarck (überholt): erworbene Eigenschaften würden vererbt
+Z Du kannst die Evolutionstheorie nach Darwin in ihren Schritten wiedergeben.
+Z Du kannst Darwins und Lamarcks Erklärung unterscheiden.
+E Die Evolutionstheorie erklärt, wie Arten entstehen und sich an ihre Umwelt anpassen. In der Medizin begegnet sie uns täglich, etwa bei resistenten Bakterien.
+= Darwins Erklärung in vier Schritten
+- Variation: Individuen einer Art unterscheiden sich; Ursache sind zufällige Mutationen und Neukombination
+- Überproduktion: Es entstehen mehr Nachkommen, als überleben können
+- Selektion: Besser Angepasste überleben häufiger und haben mehr Nachkommen
+- Vererbung: Vorteilhafte Merkmale werden über Generationen häufiger
+= Weitere Evolutionsfaktoren
+- Gendrift: zufällige Änderungen, stark in kleinen Populationen
+- Isolation: getrennte Gruppen entwickeln sich auseinander, neue Arten entstehen
+= Lamarck zum Vergleich
+- Annahme: Im Leben erworbene Eigenschaften werden vererbt
+- Das ist widerlegt; trainierte Muskeln werden nicht vererbt
+= Beispiel Antibiotikaresistenz
+- Einzelne Bakterien sind zufällig resistent
+- Unter Antibiotikum überleben nur sie und vermehren sich
+T Selektion | Auslese durch die Umwelt
+T Fitness | Fortpflanzungserfolg eines Individuums
+T Gendrift | zufällige Veränderung der Allelhäufigkeiten
 ! Merke: Mutationen entstehen zufällig, Selektion wirkt gerichtet.
 ? Falle: Organismen passen sich nicht gezielt an; die Umwelt liest vorhandene Varianten aus.
+F Was liefert die Variation in einer Population? | Zufällige Mutationen und die Neukombination bei der Fortpflanzung.
+F Worin irrte Lamarck? | Erworbene Eigenschaften werden nicht vererbt.
+F Wie entsteht eine Antibiotikaresistenz in einer Population? | Zufällig resistente Bakterien überleben die Behandlung und vermehren sich.
 
 #BV2
-- Mitochondrien und Chloroplasten stammen von aufgenommenen Bakterien ab
-- Belege: eigene ringförmige DNA ohne Histone, 70S-Ribosomen, Doppelmembran, Vermehrung durch Teilung
-- Mitochondrien: aus aeroben Bakterien; Chloroplasten: aus Cyanobakterien
+Z Du kannst die Endosymbiontentheorie erklären und ihre Belege nennen.
+E Mitochondrien waren einmal eigenständige Bakterien. Die Endosymbiontentheorie beschreibt, wie sie zu einem Teil unserer Zellen wurden.
+= Die Theorie
+- Eine frühe Zelle nahm ein aerobes Bakterium auf, ohne es zu verdauen
+- Beide profitierten: Schutz und Nährstoffe gegen ATP
+- Aus dem Bakterium wurde das Mitochondrium; Chloroplasten entstanden ebenso aus Cyanobakterien
+= Belege
+- Eigene, ringförmige DNA ohne Histone
+- Eigene Ribosomen vom Typ 70S
+- Doppelmembran: innere vom Bakterium, äußere von der Wirtszelle
+- Vermehrung durch Teilung, unabhängig vom Zellzyklus
+= Folgen
 - Viele Gene sind inzwischen in den Zellkern gewandert
-- Mitochondriale DNA wird fast nur über die Mutter vererbt
+- Mitochondriale DNA wird fast nur über die Eizelle, also mütterlich, vererbt
+T Endosymbiose | Zusammenleben, bei dem ein Partner im anderen lebt
+T mitochondriale DNA | eigenes kleines Erbgut der Mitochondrien
 ! Merke: Mitochondrien sehen aus wie Bakterien in der Zelle.
 ? Falle: Mitochondrien können nicht neu aus anderen Organellen entstehen.
+F Welche Ribosomen haben Mitochondrien? | 70S-Ribosomen wie Bakterien.
+F Über welchen Elternteil wird mitochondriale DNA vererbt? | Über die Mutter.
+F Nenne zwei Belege für die Theorie. | Zum Beispiel ringförmige eigene DNA und die Doppelmembran.

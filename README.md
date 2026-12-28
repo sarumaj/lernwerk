@@ -7,7 +7,7 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 
 | Kurs | Inhalt | Stand |
 |---|---|---|
-| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lektionen (alle Themen des HAM-Nat-Katalogs), davon 7 ausgebaut (Zellbiologie, mit Abbildungen), 24 Videos |
+| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lektionen (alle Themen des HAM-Nat-Katalogs), davon 34 ausgebaut (gesamte Biologie, 19 Abbildungen), 24 Videos |
 | TMSnat, Modul 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | 36 Aufgaben, 11 Lektionen |
 | TMSnat, Module 3–5 | Diagramme, MedNat/Text, Fakten/Testtag | offen |
 
@@ -18,6 +18,12 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 - **PDF:** `dist/pdf/` (Aufgabenband je Modul mit Antwortbogen und Lösungen, Lernskript).
 - **Lernzettel:** die PDF-Fassung jeder Lektion (Knopf in der Lektion), dazu Sammlungen je Fach und
   Abschnitt, unter `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
+
+## Testtag-Simulation
+
+`testtag` in `kurs.json` legt die Reihenfolge der Aufgabengruppen und die Pause fest. Die App spielt die
+vorhandenen Gruppen mit ihren Originalzeiten ab, ohne Rückmeldung, mit automatischer Abgabe und Auswertung
+am Ende. Gruppen ohne Aufgabenbestand (`fehlt`) werden angezeigt und übersprungen, bis ihr Modul existiert.
 
 ## Architektur
 
@@ -64,7 +70,9 @@ in der Kursübersicht; Navigation, Lernkartei, Übungsformen und Fortschritt gel
     E Einstiegstext                optional
     = Abschnittsüberschrift        optional; ohne Abschnitt landen die Stichpunkte unter „Das Wichtigste“
     - Stichpunkt                   mindestens drei je Lektion
-    B datei.svg | Bildunterschrift Abbildung aus bilder/, erscheint nach dem laufenden Abschnitt
+    B datei | Bildunterschrift | Bildnachweis   Abbildung aus bilder/ (SVG, PNG, JPG), erscheint nach dem
+                                   laufenden Abschnitt; der Nachweis (Urheber, Lizenz, Quelle) ist bei
+                                   fremden Bildern Pflicht, ohne Angabe steht „Eigene Darstellung“
     T Begriff | Erklärung          Glossar
     > Beispiel: ...                optional
     ! Merke: ...

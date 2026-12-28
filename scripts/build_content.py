@@ -4,7 +4,7 @@
 Prüfungen: genau 5 Optionen, genau eine richtige, keine doppelten Optionen,
 Erklärung zu jedem Distraktor, Rechenkontrolle (K-Zeile), Katalogabdeckung.
 """
-import json, re, sys, pathlib, collections
+import base64, json, re, sys, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 def build(KD):
     meta = json.loads((KD/'kurs.json').read_text(encoding='utf8'))
@@ -78,7 +78,11 @@ def build(KD):
                     f = KD/'bilder'/teil[0]
                     if not f.exists(): errors.append(f'Lernen {key}: Abbildung {teil[0]} fehlt'); continue
                     # Position: nach dem Abschnitt, hinter dem die B-Zeile steht
-                    e['bilder'].append(dict(svg=f.read_text(encoding='utf8'), text=teil[1] if len(teil) > 1 else '', nach=len(e['abschnitte']) - 1))
+                    # SVG wird direkt eingebettet, Rasterbilder als Data-URI. Drittes Feld: Bildnachweis (Urheber, Lizenz, Quelle).
+                    if f.suffix == '.svg': bild = f.read_text(encoding='utf8')
+                    else: bild = f'<img alt="" src="data:image/{f.suffix[1:].replace("jpg", "jpeg")};base64,{base64.b64encode(f.read_bytes()).decode()}">'
+                    if f.suffix != '.svg' and len(teil) < 3: errors.append(f'Lernen {key}: Bildnachweis für {teil[0]} fehlt')
+                    e['bilder'].append(dict(svg=bild, text=teil[1] if len(teil) > 1 else '', nachweis=teil[2] if len(teil) > 2 else 'Eigene Darstellung', nach=len(e['abschnitte']) - 1))
                 elif tag == 'T' and len(teil) == 2: e['begriffe'].append(teil)
                 elif tag == 'F' and len(teil) == 2: e['test'].append(teil)
                 elif tag == '>': e['beispiel'] = text.removeprefix('Beispiel: ')

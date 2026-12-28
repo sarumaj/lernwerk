@@ -67,7 +67,7 @@ export function Thema({ k, state, setState, go }) {
           <h2 className="abschnitt"><i>{n + 1}</i>{a.titel}</h2>
           <ul className="punkte">{a.punkte.map((p, m) => <li key={m}>{p}</li>)}</ul>
           {e.bilder.filter((b) => b.nach === n).map((b, m) => (
-            <figure key={m}><div dangerouslySetInnerHTML={{ __html: b.svg }} /><figcaption>{b.text}</figcaption></figure>
+            <figure key={m}><div dangerouslySetInnerHTML={{ __html: b.svg }} /><figcaption>{b.text} <span className="nachweis">Abbildung: {b.nachweis}</span></figcaption></figure>
           ))}
         </React.Fragment>
       ))}

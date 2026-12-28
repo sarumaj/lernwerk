@@ -132,7 +132,7 @@ function KursApp({ profil, name, auth, zurueck }) {
     timer.current = setTimeout(() => push(K.kurs.id, s), 1500)
   }, [state])
   const go = (n, props = {}) => { setView({ name: n, ...props }); window.scrollTo(0, 0) }
-  const inRun = ['session', 'exam', 'abruf', 'blitz'].includes(view.name)
+  const inRun = ['session', 'exam', 'abruf', 'blitz', 'testtag'].includes(view.name)
   const tab = view.name === 'thema' ? 'lernen' : view.name
   return (
     <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--kurs': K.kurs.farbe }}>
@@ -156,12 +156,13 @@ function KursApp({ profil, name, auth, zurueck }) {
         {view.name === 'blitz' && <Blitz key={view.runde || 0} qs={view.qs} setState={setState} go={go} />}
         {view.name === 'exam' && <Exam setState={setState} qs={view.qs} ex={view.ex} go={go} />}
         {view.name === 'ergebnis' && <Ergebnis r={view.r} go={go} />}
+        {view.name === 'testtag' && <Testtag setState={setState} go={go} />}
         {view.name === 'fortschritt' && <Fortschritt state={state} go={go} />}
         {view.name === 'quellen' && <Quellen />}
         {view.name === 'einstellungen' && <Einstellungen state={state} setState={setState} />}
       </main>
       <footer>{K.kurs.hinweis}</footer>
-      <Mito aktiv={state.mito} />
+      <Mito aktiv={state.mito && view.name !== 'testtag'} />
     </div>
   )
 }
@@ -233,6 +234,9 @@ function Start({ state, go, name }) {
             <button key={ex.name} onClick={() => go('exam', { qs: buildExam(ex), ex })}><span>⏱️</span><strong>{ex.name}</strong><small>{ex.anzahl} Aufgaben in {ex.minuten} Minuten</small></button>
           ))}
         </div>
+        {K.TESTTAG.length > 0 && (
+          <div className="row"><button className="primary" onClick={() => go('testtag')}>🗓️ Ganzer Testtag unter Prüfungsbedingungen</button></div>
+        )}
       </section>
 
       <section className="card">
@@ -374,7 +378,7 @@ function Session({ state, setState, qs, titel, go }) {
   )
 }
 
-function Exam({ setState, qs, ex, go }) {
+function Exam({ setState, qs, ex, go, onFinish }) {
   const TOTAL = Math.round((ex.minuten * 60 * qs.length) / ex.anzahl)
   const [ans, setAns] = useState({})
   const [flag, setFlag] = useState({})
@@ -393,7 +397,7 @@ function Exam({ setState, qs, ex, go }) {
       for (const q of qs) n = grade(n, q.id, ans[q.id] === q.a, ans[q.id] === q.a ? 'unsicher' : null, 0)
       return n
     })
-    go('ergebnis', { r: { ...r, qs, ans } })
+    if (onFinish) onFinish({ ...r, qs, ans }); else go('ergebnis', { r: { ...r, qs, ans } })
   }
   useEffect(() => {
     const id = setInterval(() => {
@@ -600,5 +604,103 @@ function Einstellungen({ state, setState }) {
       <h3>Zurücksetzen</h3>
       <button className="danger" onClick={() => window.confirm('Den gesamten Fortschritt löschen? Das lässt sich nicht rückgängig machen.') && setState(empty())}>Fortschritt löschen</button>
     </section>
+  )
+}
+
+/** Testtag: alle Aufgabengruppen in der Reihenfolge und mit den Zeiten des Tests, ohne Rückmeldung, Auswertung am Ende. */
+function Testtag({ setState, go }) {
+  const schritte = K.TESTTAG.map((s) => {
+    const ex = s.gruppe && K.EXAMS.find((e) => e.name === s.gruppe)
+    return ex ? { art: 'gruppe', name: ex.name, ex } : s.pause ? { art: 'pause', name: 'Pause', minuten: s.pause } : { art: 'fehlt', name: s.fehlt, anzahl: s.anzahl, minuten: s.minuten }
+  })
+  const [i, setI] = useState(-1)                 // -1 Vorbereitung, schritte.length = Auswertung
+  const [pause, setPause] = useState('test')     // test | kurz | keine
+  const [res, setRes] = useState([])
+  const [rest, setRest] = useState(0)
+  const ende = useRef(0)
+  const aktiv = schritte.map((s) => s.art === 'gruppe' || (s.art === 'pause' && pause !== 'keine'))
+  const weiter = (von) => { let n = von + 1; while (n < schritte.length && !aktiv[n]) n++; setI(n); window.scrollTo(0, 0) }
+  const s = schritte[i]
+  const qs = useMemo(() => (s?.art === 'gruppe' ? buildExam(s.ex) : null), [i])
+  useEffect(() => {
+    if (s?.art !== 'pause') return
+    const sek = (pause === 'kurz' ? 10 : s.minuten) * 60
+    ende.current = Date.now() + sek * 1000; setRest(sek)
+    const id = setInterval(() => { const r = Math.round((ende.current - Date.now()) / 1000); setRest(r); if (r <= 0) { clearInterval(id); weiter(i) } }, 500)
+    return () => clearInterval(id)
+  }, [i])
+  useEffect(() => {
+    if (i < 0 || i >= schritte.length) return
+    const warn = (e) => { e.preventDefault(); e.returnValue = '' }
+    window.addEventListener('beforeunload', warn)
+    return () => window.removeEventListener('beforeunload', warn)
+  }, [i])
+  const Ablauf = () => (
+    <ol className="ablauf">
+      {schritte.map((x, n) => (
+        <li key={n} className={`${!aktiv[n] ? 'aus' : ''} ${n === i ? 'jetzt' : ''} ${n < i && aktiv[n] ? 'fertig' : ''}`}>
+          <span>{x.art === 'pause' ? '☕' : x.art === 'fehlt' ? '🚧' : '📝'}</span>
+          <span>{x.name}{x.art === 'fehlt' && ' (folgt mit einem späteren Modul)'}</span>
+          <span className="spacer" />
+          <span className="zeit">{x.art === 'gruppe' ? `${x.ex.anzahl} Aufgaben · ${x.ex.minuten} min` : x.art === 'pause' ? (pause === 'keine' ? 'entfällt' : `${pause === 'kurz' ? 10 : x.minuten} min`) : `${x.anzahl ? `${x.anzahl} Aufgaben · ` : ''}${x.minuten} min`}</span>
+        </li>
+      ))}
+    </ol>
+  )
+  if (i < 0) {
+    const gesamt = schritte.reduce((m, x, n) => m + (!aktiv[n] ? 0 : x.art === 'gruppe' ? x.ex.minuten : pause === 'kurz' ? 10 : x.minuten), 0)
+    return (
+      <section className="card">
+        <div className="row tight"><button className="link" onClick={() => go('start')}>← Zurück</button></div>
+        <h1>Testtag unter Prüfungsbedingungen</h1>
+        <p className="muted">Die Aufgabengruppen laufen in der Reihenfolge und mit den Zeiten des Tests. Die Aufgaben stammen aus dem eigenen Aufgabenbestand dieses Kurses.</p>
+        <ul className="punkte">
+          <li>Jede Gruppe hat ihre eigene Uhr. Läuft sie ab, wird automatisch abgegeben.</li>
+          <li>Innerhalb einer Gruppe kannst du springen und markieren, zu einer abgegebenen Gruppe kommst du nicht zurück.</li>
+          <li>Keine Rückmeldung, keine Lösungen und kein Maskottchen bis zur Auswertung am Ende.</li>
+          <li>Ohne Taschenrechner und Formelsammlung. Lege Papier und Stift bereit und schalte das Handy stumm.</li>
+        </ul>
+        <h3>Ablauf</h3>
+        <Ablauf />
+        <h3>Pause</h3>
+        <div className="row">
+          {[['test', 'Wie im Test (60 min)'], ['kurz', '10 Minuten'], ['keine', 'Ohne Pause']].map(([p, l]) => <button key={p} className={pause === p ? 'on' : ''} onClick={() => setPause(p)}>{l}</button>)}
+        </div>
+        <div className="row"><button className="primary" onClick={() => weiter(-1)}>Testtag starten ({Math.floor(gesamt / 60)} h {gesamt % 60} min)</button></div>
+      </section>
+    )
+  }
+  if (i >= schritte.length) {
+    const richtig = res.reduce((m, r) => m + r.richtig, 0), gesamt = res.reduce((m, r) => m + r.gesamt, 0)
+    return (
+      <section className="card">
+        <h1>Auswertung des Testtags</h1>
+        <p className="big">{richtig} von {gesamt} richtig ({gesamt ? Math.round((richtig / gesamt) * 100) : 0} %)</p>
+        <table className="tt">
+          <thead><tr><th>Aufgabengruppe</th><th>Richtig</th><th>Zeit</th><th>pro Aufgabe</th></tr></thead>
+          <tbody>{res.map((r) => <tr key={r.name}><td>{r.name}</td><td>{r.richtig} / {r.gesamt}</td><td>{mmss(r.sek)}</td><td>{Math.round(r.sek / r.gesamt)} s (Richtwert {r.soll} s)</td></tr>)}</tbody>
+        </table>
+        <p className="muted small">Für den TMSnat gibt es noch keine Normwerte; ein Testwert lässt sich aus den Rohpunkten deshalb nicht ableiten. Falsche und offene Aufgaben liegen jetzt im Fehlerstapel.</p>
+        <h3>Aufgaben ansehen</h3>
+        <div className="row">{res.map((r) => <button key={r.name} onClick={() => go('ergebnis', { r })}>{r.name}</button>)}</div>
+        <div className="row"><button className="primary" onClick={() => go('start')}>Zur Übersicht</button></div>
+      </section>
+    )
+  }
+  if (s.art === 'pause') return (
+    <section className="card">
+      <h1>Pause</h1>
+      <p className="muted">Steh auf, iss und trink etwas. Danach geht es mit der nächsten Aufgabengruppe weiter.</p>
+      <div className="pausenuhr">{mmss(Math.max(0, rest))}</div>
+      <Ablauf />
+      <div className="row"><button onClick={() => weiter(i)}>Pause beenden</button></div>
+    </section>
+  )
+  return (
+    <>
+      <p className="muted small">Testtag · Abschnitt {aktiv.slice(0, i + 1).filter(Boolean).length} von {aktiv.filter(Boolean).length}</p>
+      <Exam key={i} setState={setState} qs={qs} ex={s.ex} go={go} onFinish={(r) => { setRes((x) => [...x, r]); weiter(i) }} />
+      <div className="row"><button className="link" onClick={() => window.confirm('Testtag abbrechen? Die bisherigen Abschnitte bleiben gewertet.') && go('start')}>Testtag abbrechen</button></div>
+    </>
   )
 }

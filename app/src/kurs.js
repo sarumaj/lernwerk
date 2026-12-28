@@ -23,6 +23,7 @@ export function setKurs(kurs) {
     PFAD: kurs.faecher.flatMap((f) => Object.keys(kurs.katalog).filter((k) => kurs.katalog[k].fach === f.name)),
     EXAMS: kurs.pruefungen,
     ZETTEL: kurs.zettel,
+    TESTTAG: kurs.testtag || [],
   })
 }
 /** Inline-Style, der die Fachfarbe als CSS-Variable --f setzt. */

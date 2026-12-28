@@ -172,7 +172,7 @@ a.btn.mini { padding: 4px 10px; font-size: .8rem; border-radius: 10px; box-shado
 .abschnitt { display: flex; align-items: center; gap: 10px; margin: 22px 0 10px; }
 .abschnitt i { font-style: normal; flex: none; width: 30px; height: 30px; border-radius: 10px; background: var(--f); color: #fff; display: grid; place-items: center; font-size: .9rem; border: 2px solid var(--edge); }
 figure { margin: 6px 0 16px; } figure > div { border: 2.5px solid var(--edge); border-radius: 16px; overflow: hidden; background: #fff; line-height: 0; }
-figure svg { width: 100%; height: auto; display: block; } figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+figure svg, figure img { width: 100%; height: auto; display: block; } .nachweis { opacity: .75; white-space: nowrap; } figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
 .begriffe { margin: 0 0 14px; display: grid; gap: 6px; } .begriffe div { display: grid; grid-template-columns: minmax(110px, 30%) 1fr; gap: 12px; padding: 8px 12px; background: var(--soft); border-radius: 12px; }
 .begriffe dt { font-weight: 800; } .begriffe dd { margin: 0; }
 @media (max-width: 520px) { .begriffe div { grid-template-columns: 1fr; gap: 0; } }
@@ -183,3 +183,11 @@ figure svg { width: 100%; height: auto; display: block; } figcaption { font-size
   .shell { max-width: none; padding: 0; } .card { border: 0; box-shadow: none; padding: 0; margin: 0; }
   .punkte li, .box, .begriffe div { break-inside: avoid; } figure { break-inside: avoid; }
 }
+
+/* Testtag */
+.ablauf { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 6px; counter-reset: s; }
+.ablauf li { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 12px; background: var(--soft); }
+.ablauf li.aus { opacity: .55; } .ablauf li.jetzt { background: var(--sun); color: #1c1642; font-weight: 800; } .ablauf li.fertig { background: var(--ok-soft); }
+.ablauf .zeit { font-variant-numeric: tabular-nums; font-size: .85rem; white-space: nowrap; }
+.pausenuhr { font-size: 3.4rem; font-weight: 900; font-variant-numeric: tabular-nums; text-align: center; margin: 18px 0; }
+table.tt { width: 100%; border-collapse: collapse; margin: 10px 0; } table.tt td, table.tt th { text-align: left; padding: 8px 6px; border-bottom: 2px dashed var(--soft); } table.tt td:not(:first-child), table.tt th:not(:first-child) { text-align: right; white-space: nowrap; }
