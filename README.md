@@ -7,8 +7,8 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 
 | Kurs | Inhalt | Stand |
 |---|---|---|
-| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lerneinheiten (alle Themen des HAM-Nat-Katalogs), 24 Videos |
-| TMSnat, Modul 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | 36 Aufgaben, 11 Lerneinheiten |
+| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lektionen (alle Themen des HAM-Nat-Katalogs), davon 7 ausgebaut (Zellbiologie, mit Abbildungen), 24 Videos |
+| TMSnat, Modul 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | 36 Aufgaben, 11 Lektionen |
 | TMSnat, Module 3–5 | Diagramme, MedNat/Text, Fakten/Testtag | offen |
 
 ## Benutzen
@@ -16,14 +16,20 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 - **App:** `dist/app/index.html` (eine Datei). Läuft per Doppelklick; eingebettete YouTube-Videos und die
   Anmeldung brauchen einen Webserver (beliebiger statischer Host).
 - **PDF:** `dist/pdf/` (Aufgabenband je Modul mit Antwortbogen und Lösungen, Lernskript).
-- **Lernzettel:** je Fach und Abschnitt in der App (Lernen → Lernzettel), zum Drucken und als PDF unter
-  `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
+- **Lernzettel:** die PDF-Fassung jeder Lektion (Knopf in der Lektion), dazu Sammlungen je Fach und
+  Abschnitt, unter `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
+
+## Architektur
+
+Die App ist rein statisch: eine HTML-Datei plus vorab erzeugte PDFs. Aufgabenwahl, Lernkartei, Auswertung
+und Speicherung laufen im Browser. Der Server liefert nur Dateien aus. Der optionale Sync-Server speichert
+und liefert je Profil eine JSON-Datei und rechnet nichts.
 
 ## Bauen
 
     make            # prüft die Inhalte, baut App und PDFs
 
-Voraussetzungen: Python 3, Node 20+, Google Chrome (für den PDF-Druck).
+Voraussetzungen: Python 3 mit Playwright, Node 20+, Google Chrome (für den PDF-Druck).
 
 ## Aufbau
 
@@ -51,13 +57,23 @@ in der Kursübersicht; Navigation, Lernkartei, Übungsformen und Fortschritt gel
     K 80*10*15/20 ~ 600        optional: Rechenkontrolle, wird beim Bauen nachgerechnet
     a Warum A falsch ist       je falscher Option eine Erklärung
 
-### Format der Lerneinheiten
+### Format der Lektionen
 
     #BZ4
-    - Stichpunkt               mindestens drei
-    > Beispiel: ...            optional
+    Z Lernziel                     optional, mehrfach
+    E Einstiegstext                optional
+    = Abschnittsüberschrift        optional; ohne Abschnitt landen die Stichpunkte unter „Das Wichtigste“
+    - Stichpunkt                   mindestens drei je Lektion
+    B datei.svg | Bildunterschrift Abbildung aus bilder/, erscheint nach dem laufenden Abschnitt
+    T Begriff | Erklärung          Glossar
+    > Beispiel: ...                optional
     ! Merke: ...
     ? Falle: ...
+    F Frage | Antwort              Selbsttest
+
+Die App zeigt daraus die Lektion; der Build erzeugt dieselbe Lektion als Lernzettel-PDF
+(`dist/app/lernzettel/<kurs>/<Schlüssel>.pdf`) sowie Sammlungen je Fach und Abschnitt. Abbildungen sind
+eigene SVG-Schemata; `scripts/bilder_tmsnat.py` zeichnet sie. Videos stehen in `videos.tsv`.
 
 Das Prüfskript bricht ab bei: nicht genau fünf Optionen, nicht genau einer richtigen Antwort, doppelten
 Optionen, fehlender Distraktor-Erklärung, abweichender Rechenkontrolle, unbekanntem Schlüssel, Thema ohne

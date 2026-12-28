@@ -3,11 +3,11 @@
 
     dist/pdf/<Kurs>-Modul<N>-Aufgaben.pdf    Aufgaben, Antwortbogen, Lösungsschlüssel, Lösungswege
     dist/pdf/<Kurs>-Lernskript.pdf           alle Lerneinheiten
-    dist/app/lernzettel/<kurs>/<id>.pdf      Lernzettel je Fach und Abschnitt (die App verlinkt sie)
+    dist/app/lernzettel/<kurs>/<id>.pdf      Lernzettel: je Lektion (<Schlüssel>.pdf) und als Sammlung je Fach/Abschnitt
 
 Aufruf: build_pdf.py [kurs-id]. Muss nach dem App-Build laufen, weil dieser dist/app leert.
 """
-import json, html, pathlib, subprocess, sys
+import json, html, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 kurs_id = sys.argv[1] if len(sys.argv) > 1 else 'tmsnat'
 data = next(k for k in json.loads((ROOT/'app/src/data.json').read_text(encoding='utf8'))['kurse'] if k['id'] == kurs_id)
@@ -29,26 +29,43 @@ table { border-collapse: collapse; } td, th { border: .5pt solid #999; padding: 
 .box { display: inline-block; width: 3.6mm; height: 3.6mm; border: .6pt solid #333; margin-left: 1.6mm; vertical-align: -0.6mm; font-size: 6pt; text-align: center; line-height: 3.6mm; color: #999; }
 .key { columns: 6; font-size: 10pt; } .s { break-inside: avoid; margin-bottom: 4.5mm; font-size: 9.5pt; } .s p { margin: 0 0 1mm; }
 .s .w { margin-left: 5mm; color: #333; } .meta { color: #666; font-size: 8.5pt; }
-.t { break-inside: avoid; margin: 0 0 6mm; } .t h4 { font-size: 11.5pt; margin: 0 0 1.5mm; } .t ul { margin: 0 0 1.5mm; padding-left: 5mm; } .t li { margin-bottom: .7mm; }
+.t { margin: 0 0 6mm; } .t h4 { font-size: 11.5pt; margin: 0 0 1.5mm; } .t ul { margin: 0 0 1.5mm; padding-left: 5mm; } .t li { margin-bottom: .7mm; }
 .b { margin: 0 0 1mm; padding: 1.2mm 2.5mm; border-left: 2.5pt solid #999; } .b.m { border-color: #e0a800; background: #fff6d6; } .b.f { border-color: #d9480f; background: #ffe8e0; }
 .v { font-size: 8.5pt; color: #555; }
+.t h5 { font-size: 10pt; margin: 2.5mm 0 1mm; break-after: avoid; } .ab { break-inside: avoid; } .ein { margin: 0 0 2mm; }
+.b.z { border-color: #666; background: #f1f3f5; } .b.z ul { margin: .5mm 0 0; }
+figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg { width: 100%; height: auto; border: .5pt solid #999; border-radius: 2mm; } figcaption { font-size: 8pt; color: #555; }
+.bg { width: 100%; margin: 0 0 2mm; break-inside: avoid; } .bg th { width: 28%; background: #f1f3f5; }
+.st { break-inside: avoid; margin-top: 2mm; } .st ol { margin: 1mm 0 0; padding-left: 5mm; } .st li { margin-bottom: 1mm; } .st span { color: #555; font-size: 8.5pt; }
 '''
 
+from playwright.sync_api import sync_playwright
+_pw = sync_playwright().start()
+_browser = _pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+_page = _browser.new_page()
+
 def drucke(teile, pdf, extra=''):
-    """Schreibt die HTML-Teile in eine Zwischendatei und druckt sie mit Chrome als PDF."""
+    """Druckt die HTML-Teile mit Chrome als PDF (eine Browser-Sitzung für alle Dateien)."""
     pdf.parent.mkdir(parents=True, exist_ok=True)
-    h = pdf.with_suffix('.html')
-    h.write_text(f'<!doctype html><html lang="de"><meta charset="utf-8"><title>{e(pdf.stem)}</title><style>{CSS}{extra}</style>' + '\n'.join(teile), encoding='utf8')
-    subprocess.run(['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer', f'--print-to-pdf={pdf}', h.as_uri()], check=True, capture_output=True)
-    h.unlink()
+    _page.set_content(f'<!doctype html><html lang="de"><meta charset="utf-8"><title>{e(pdf.stem)}</title><style>{CSS}{extra}</style>' + '\n'.join(teile))
+    _page.pdf(path=str(pdf), prefer_css_page_size=True, print_background=True)
 
 def einheit(k):
-    """Eine Lerneinheit als HTML-Block."""
-    le = lernen[k]
-    return (f'<div class="t"><h4>{e(kat[k]["thema"])}</h4><ul>' + ''.join(f'<li>{e(x)}</li>' for x in le['punkte']) + '</ul>'
-            + (f'<p class="b"><b>Beispiel:</b> {e(le["beispiel"])}</p>' if le['beispiel'] else '')
-            + f'<p class="b m"><b>Merke:</b> {e(le["merke"])}</p><p class="b f"><b>Typische Falle:</b> {e(le["falle"])}</p>'
-            + (f'<p class="v">Video: {e(le["video"]["titel"])} · youtube.com/watch?v={le["video"]["id"]}</p>' if le.get('video') else '') + '</div>')
+    """Eine Lektion als HTML-Block: Lernziele, Einstieg, Abschnitte mit Abbildungen, Begriffe, Merksatz, Selbsttest."""
+    le = lernen[k]; h = [f'<div class="t"><h4>{e(kat[k]["thema"])}</h4>']
+    if le['ziele']: h.append('<div class="b z"><b>Lernziele</b><ul>' + ''.join(f'<li>{e(x)}</li>' for x in le['ziele']) + '</ul></div>')
+    if le['einstieg']: h.append(f'<p class="ein">{e(le["einstieg"])}</p>')
+    mehrere = len(le['abschnitte']) > 1
+    for n, a in enumerate(le['abschnitte']):
+        h.append('<div class="ab">' + (f'<h5>{n + 1}. {e(a["titel"])}</h5>' if mehrere else '') + '<ul>' + ''.join(f'<li>{e(x)}</li>' for x in a['punkte']) + '</ul></div>')
+        for bild in le['bilder']:
+            if bild['nach'] == n: h.append(f'<figure>{bild["svg"]}<figcaption>{e(bild["text"])}</figcaption></figure>')
+    if le['begriffe']: h.append('<table class="bg">' + ''.join(f'<tr><th>{e(x)}</th><td>{e(y)}</td></tr>' for x, y in le['begriffe']) + '</table>')
+    if le['beispiel']: h.append(f'<p class="b"><b>Beispiel:</b> {e(le["beispiel"])}</p>')
+    h.append(f'<p class="b m"><b>Merke:</b> {e(le["merke"])}</p><p class="b f"><b>Typische Falle:</b> {e(le["falle"])}</p>')
+    if le['test']: h.append('<div class="st"><b>Selbsttest</b><ol>' + ''.join(f'<li>{e(f)}<br><span>{e(a)}</span></li>' for f, a in le['test']) + '</ol></div>')
+    if le.get('video'): h.append(f'<p class="v">Video: {e(le["video"]["titel"])} · youtube.com/watch?v={le["video"]["id"]}</p>')
+    return ''.join(h) + '</div>'
 
 # 1. Aufgabenband je Modul
 for modul in sorted({q['modul'] for q in data['fragen']}):
@@ -75,7 +92,7 @@ for modul in sorted({q['modul'] for q in data['fragen']}):
     for n, q in enumerate(qs, 1):
         k = kat[q['cat']]
         out.append(f'<div class="s"><p><b>{n}. Richtig: {L[q["a"]]}</b> <span class="meta">{e(k["ober"])} · {e(k["thema"])}</span></p><p>{e(q["sol"])}</p>' + ''.join(f'<p class="w"><b>{L[i]}</b> {e(w)}</p>' for i, w in enumerate(q['why']) if i != q['a']) + '</div>')
-    pdf = ROOT/f'dist/pdf/{titel}-Modul{modul}-Aufgaben.pdf'; drucke(out, pdf); print('OK ->', pdf.relative_to(ROOT))
+    pdf = ROOT/f'dist/pdf/{titel}-Modul{modul}-Aufgaben.pdf'; drucke(out, pdf, '@page { size: A4; }'); print('OK ->', pdf.relative_to(ROOT))
 
 # 2. Lernskript: alle Einheiten in der Reihenfolge des Lernpfads
 sk = [f'<div class="cover"><h1>{e(titel)}-Lernskript</h1><div class="sub">{len(lernen)} Lerneinheiten in Stichpunkten</div>'
@@ -89,12 +106,17 @@ for f in FAECHER:
         sk.append(einheit(k))
 pdf = ROOT/f'dist/pdf/{titel}-Lernskript.pdf'; drucke(sk, pdf); print('OK ->', pdf.relative_to(ROOT))
 
-# 3. Lernzettel je Fach und Abschnitt: zweispaltig, kompakt, mit Fachfarbe
+# 3. Lernzettel: je Lektion eine PDF-Datei, dazu Sammlungen je Fach und Abschnitt
+def zettel_css(farbe):
+    return (f'@page {{ margin: 13mm 14mm 14mm; }} body {{ font-size: 10pt; }} .kopf {{ border-bottom: 3pt solid {farbe}; margin-bottom: 4mm; padding-bottom: 2mm; }}'
+            f' .kopf h1 {{ font-size: 18pt; margin: 0; }} .kopf p {{ margin: 0; color: #555; font-size: 8.5pt; }}'
+            f' .t h4 {{ font-size: 13pt; border-left: 4pt solid {farbe}; padding-left: 2.5mm; margin-bottom: 2.5mm; }} .t h5 {{ color: {farbe}; }}')
+ziel = ROOT/f'dist/app/lernzettel/{kurs_id}'
+for k, t in kat.items():
+    kopf = f'<div class="kopf"><p>Lernzettel · {e(titel)} · {e(t["fach"])}' + (f' · {e(t["ober"])}' if t['ober'] != t['fach'] else '') + '</p></div>'
+    drucke([kopf + einheit(k)], ziel/f'{k}.pdf', zettel_css(FARBE[t['fach']]))
 for z in data['zettel']:
-    farbe = FARBE[z['fach']]
-    extra = (f'@page {{ margin: 12mm 12mm 14mm; }} body {{ font-size: 9pt; }} .kopf {{ border-bottom: 3pt solid {farbe}; margin-bottom: 4mm; padding-bottom: 2mm; }}'
-             f' .kopf h1 {{ font-size: 17pt; margin: 0; }} .kopf p {{ margin: 0; color: #555; font-size: 8.5pt; }} .sp {{ columns: 2; column-gap: 7mm; }}'
-             f' .t {{ border-top: 3pt solid {farbe}; padding-top: 1.5mm; margin-bottom: 4.5mm; }} .t h4 {{ font-size: 10.5pt; }} .v {{ display: none; }}')
-    teile = [f'<div class="kopf"><p>Lernzettel · {e(titel)} · {e(z["fach"])}</p><h1>{e(z["titel"])}</h1></div><div class="sp">' + ''.join(einheit(k) for k in z['keys']) + '</div>']
-    drucke(teile, ROOT/f'dist/app/lernzettel/{kurs_id}/{z["id"]}.pdf', extra)
-print(f'OK -> dist/app/lernzettel/{kurs_id}/ ({len(data["zettel"])} Lernzettel)')
+    kopf = f'<div class="kopf"><p>Lernzettel · {e(titel)} · {e(z["fach"])}</p><h1>{e(z["titel"])}</h1></div>'
+    drucke([kopf + ''.join(einheit(k) for k in z['keys'])], ziel/f'{z["id"]}.pdf', zettel_css(FARBE[z['fach']]))
+print(f'OK -> dist/app/lernzettel/{kurs_id}/ ({len(kat)} Lektionen, {len(data["zettel"])} Sammlungen)')
+_browser.close(); _pw.stop()

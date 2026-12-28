@@ -54,7 +54,8 @@ def build(KD):
     print(f'Rechenkontrollen: {sum(1 for q in qs if q.get("calc"))} | Lage der richtigen Antwort: {dict(sorted(pos.items()))}')
     if errors:
         print('\n'.join(errors)); return None
-    # Lerneinheiten: je Katalogthema Stichpunkte (-), Beispiel (>), Merksatz (!), Falle (?) und optional ein Video.
+    # Lektionen: Lernziele (Z), Einstieg (E), Abschnitte (=) mit Stichpunkten (-), Abbildungen (B datei | Text),
+    # Begriffe (T Begriff | Erklärung), Beispiel (>), Merksatz (!), Falle (?), Selbsttest (F Frage | Antwort), optional Video.
     videos = {}
     for line in (KD/'videos.tsv').read_text(encoding='utf8').splitlines():
         k, vid, titel = line.split('\t'); videos[k] = dict(id=vid, titel=titel)
@@ -63,20 +64,35 @@ def build(KD):
     for f in sorted((KD/'lernen').glob('*.txt')):
         for block in re.split(r'\n\s*\n', f.read_text(encoding='utf8').strip()):
             lines = block.strip().split('\n'); key = lines[0][1:].strip()
-            e = dict(punkte=[], beispiel='', merke='', falle='')
+            e = dict(ziele=[], einstieg='', abschnitte=[], bilder=[], begriffe=[], beispiel='', merke='', falle='', test=[])
             for l in lines[1:]:
                 tag, _, text = l.partition(' ')
-                if tag == '-': e['punkte'].append(text)
+                teil = [x.strip() for x in text.split(' | ')]
+                if tag == '=': e['abschnitte'].append(dict(titel=text, punkte=[]))
+                elif tag == '-':
+                    if not e['abschnitte']: e['abschnitte'].append(dict(titel='Das Wichtigste', punkte=[]))
+                    e['abschnitte'][-1]['punkte'].append(text)
+                elif tag == 'Z': e['ziele'].append(text)
+                elif tag == 'E': e['einstieg'] = text
+                elif tag == 'B':
+                    f = KD/'bilder'/teil[0]
+                    if not f.exists(): errors.append(f'Lernen {key}: Abbildung {teil[0]} fehlt'); continue
+                    # Position: nach dem Abschnitt, hinter dem die B-Zeile steht
+                    e['bilder'].append(dict(svg=f.read_text(encoding='utf8'), text=teil[1] if len(teil) > 1 else '', nach=len(e['abschnitte']) - 1))
+                elif tag == 'T' and len(teil) == 2: e['begriffe'].append(teil)
+                elif tag == 'F' and len(teil) == 2: e['test'].append(teil)
                 elif tag == '>': e['beispiel'] = text.removeprefix('Beispiel: ')
                 elif tag == '!': e['merke'] = text.removeprefix('Merke: ')
                 elif tag == '?': e['falle'] = text.removeprefix('Falle: ')
                 else: errors.append(f'Lernen {key}: unbekannte Zeile {l[:30]!r}')
+            e['punkte'] = [p for a in e['abschnitte'] for p in a['punkte']]
             if key in videos: e['video'] = videos[key]
             if key not in kat or key in lernen: errors.append(f'Lernen {key}: unbekannt oder doppelt')
             if len(e['punkte']) < 3 or not e['merke'] or not e['falle']: errors.append(f'Lernen {key}: unvollständig')
             lernen[key] = e
     ohne = [k for k in kat if k not in lernen]
-    print(f'Lerneinheiten: {len(lernen)}/{len(kat)}' + (f' | fehlend: {ohne}' if ohne else '') + f' | Videos: {len(videos)}')
+    voll = sum(1 for e in lernen.values() if e['ziele'] and e['test'])
+    print(f'Lektionen: {len(lernen)}/{len(kat)} (davon {voll} ausgebaut, {sum(len(e["bilder"]) for e in lernen.values())} Abbildungen)' + (f' | fehlend: {ohne}' if ohne else '') + f' | Videos: {len(videos)}')
     if errors or ohne:
         print('\n'.join(errors)); return None
     faecher = {f['name'] for f in meta['faecher']}

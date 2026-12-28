@@ -3,7 +3,7 @@ import { KURSE, K, setKurs, css, soll } from './kurs.js'
 import { initAuth, login, logout } from './auth.js'
 import { load, save, pull, push, empty, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import Mito, { say } from './Mito.jsx'
-import { Lernen, Thema, Zettel } from './Lernen.jsx'
+import { Lernen, Thema } from './Lernen.jsx'
 import { Abruf, Blitz } from './Extra.jsx'
 
 const BUCHSTABEN = 'ABCDE'
@@ -133,7 +133,7 @@ function KursApp({ profil, name, auth, zurueck }) {
   }, [state])
   const go = (n, props = {}) => { setView({ name: n, ...props }); window.scrollTo(0, 0) }
   const inRun = ['session', 'exam', 'abruf', 'blitz'].includes(view.name)
-  const tab = ['thema', 'zettel'].includes(view.name) ? 'lernen' : view.name
+  const tab = view.name === 'thema' ? 'lernen' : view.name
   return (
     <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--kurs': K.kurs.farbe }}>
       <header className="top">
@@ -155,7 +155,6 @@ function KursApp({ profil, name, auth, zurueck }) {
         {view.name === 'abruf' && <Abruf qs={view.qs} setState={setState} go={go} />}
         {view.name === 'blitz' && <Blitz key={view.runde || 0} qs={view.qs} setState={setState} go={go} />}
         {view.name === 'exam' && <Exam setState={setState} qs={view.qs} ex={view.ex} go={go} />}
-        {view.name === 'zettel' && <Zettel id={view.id} go={go} />}
         {view.name === 'ergebnis' && <Ergebnis r={view.r} go={go} />}
         {view.name === 'fortschritt' && <Fortschritt state={state} go={go} />}
         {view.name === 'quellen' && <Quellen />}
@@ -210,9 +209,9 @@ function Start({ state, go, name }) {
           <div>
             <p className="eyebrow">{K.ICON[K.KAT[next].fach]} Weiterlernen · {K.KAT[next].fach}</p>
             <h2>{K.KAT[next].thema}</h2>
-            <p className="muted small">{Object.keys(state.read).length} von {Object.keys(K.KAT).length} Lerneinheiten gelesen</p>
+            <p className="muted small">{Object.keys(state.read).length} von {Object.keys(K.KAT).length} Lektionen gelesen</p>
           </div>
-          <button className="primary" onClick={() => go('thema', { k: next })}>Einheit öffnen</button>
+          <button className="primary" onClick={() => go('thema', { k: next })}>Lektion öffnen</button>
         </section>
       )}
 

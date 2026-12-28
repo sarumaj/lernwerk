@@ -1,69 +1,207 @@
 #BZ1
-- Prokaryonten = Bakterien und Archaeen: Einzeller ohne Zellkern
-- DNA: ein ringförmiges Chromosom frei im Zytoplasma (Nukleoid), dazu oft kleine Ringe (Plasmide)
-- Keine membranumhüllten Organellen (keine Mitochondrien, kein ER); Ribosomen vom Typ 70S
-- Zellwand aus Murein (Peptidoglykan); Gram-positiv = dicke, Gram-negativ = dünne Mureinschicht plus äußere Membran
-- Vermehrung durch Zweiteilung, sehr schnell (Generationszeit teils 20 min)
+Z Du kannst die Merkmale einer Bakterienzelle nennen und in einer Abbildung zuordnen.
+Z Du kannst begründen, warum Antibiotika Bakterien treffen, menschliche Zellen und Viren aber nicht.
+E Lebewesen bestehen aus Zellen. Es gibt zwei Bauarten: die einfache Zelle ohne Zellkern (Prokaryont) und die komplexe Zelle mit Zellkern (Eukaryont). Bakterien gehören zur ersten Gruppe. Im Test geht es fast immer um den Vergleich der beiden Bauarten.
+= Was ist ein Prokaryont?
+- Prokaryonten sind Einzeller ohne Zellkern: Bakterien und Archaeen
+- Sie sind klein, etwa 1 bis 5 µm, also rund zehnmal kleiner als menschliche Zellen
+- Sie vermehren sich durch Zweiteilung, manche alle 20 Minuten
+= Aufbau der Bakterienzelle
+- Erbgut: ein ringförmiges Chromosom, das frei im Zytoplasma liegt (Nukleoid)
+- Plasmide: kleine zusätzliche DNA-Ringe, oft mit Resistenzgenen
+- Ribosomen vom Typ 70S stellen die Proteine her
+- Keine membranumhüllten Organellen: keine Mitochondrien, kein endoplasmatisches Retikulum
+- Zellmembran und darüber eine Zellwand aus Murein (Peptidoglykan)
+- Manche tragen Geißeln zur Fortbewegung und Pili zum Anheften
+B bakterium.svg | Aufbau einer Bakterienzelle. Das Erbgut liegt ohne Kernhülle im Zytoplasma.
+= Gram-Färbung
+- Gram-positiv: dicke Mureinschicht, färbt sich blauviolett
+- Gram-negativ: dünne Mureinschicht und zusätzlich eine äußere Membran, färbt sich rot
+= Warum das medizinisch wichtig ist
+- Antibiotika greifen Strukturen an, die nur Bakterien haben: Penicillin die Zellwand, andere die 70S-Ribosomen
+- Menschliche Zellen haben weder Murein noch 70S-Ribosomen im Zytosol und bleiben verschont
+T Nukleoid | Bereich im Zytoplasma, in dem das Bakterienchromosom liegt
+T Plasmid | kleiner DNA-Ring außerhalb des Chromosoms
+T Murein | Baustoff der bakteriellen Zellwand (Peptidoglykan)
+T 70S / 80S | Größenangabe für Ribosomen: 70S bei Bakterien, 80S im Zytosol von Eukaryonten
 ! Merke: kein Kern, keine Organellen, 70S-Ribosomen, Murein.
-? Falle: Antibiotika wirken auf bakterielle Strukturen (Zellwand, 70S-Ribosomen), nicht auf Viren.
+? Falle: Antibiotika wirken auf bakterielle Strukturen, nicht auf Viren.
+F Wo liegt die DNA einer Bakterienzelle? | Frei im Zytoplasma, als ringförmiges Chromosom im Nukleoid, dazu oft Plasmide.
+F Woraus besteht die bakterielle Zellwand? | Aus Murein (Peptidoglykan).
+F Warum schadet Penicillin menschlichen Zellen nicht? | Es hemmt den Aufbau der Mureinzellwand, und menschliche Zellen haben keine Zellwand.
 
 #BZ2
-- Eukaryonten (Tiere, Pflanzen, Pilze): Zellen mit Zellkern und Organellen
-- Zellkern: enthält die DNA; Nucleolus bildet Ribosomen-Bausteine
-- Raues ER: Ribosomen an der Membran, stellt Proteine für Export und Membran her
-- Glattes ER: Lipidsynthese, Entgiftung, Ca²⁺-Speicher (im Muskel: sarkoplasmatisches Retikulum)
-- Golgi-Apparat: verändert, sortiert und verpackt Proteine
-- Mitochondrien: Zellatmung, ATP-Gewinnung; Lysosomen: Abbau; Peroxisomen: Fettsäure- und H₂O₂-Abbau
-- Ribosomen im Zytosol: 80S
+Z Du kannst die Organellen einer Tierzelle benennen und jedem eine Aufgabe zuordnen.
+Z Du kannst den Weg eines Proteins vom Ribosom bis zur Zellmembran beschreiben.
+E Menschliche Zellen sind Eukaryonten: Sie besitzen einen Zellkern und viele abgegrenzte Räume, die Organellen. Jedes Organell hat eine Aufgabe, ähnlich wie die Abteilungen eines Betriebs. Wer die Zuordnung kennt, löst die meisten Fragen der Zellbiologie.
+= Zellkern
+- Enthält das Erbgut (DNA), umgeben von einer doppelten Kernhülle mit Poren
+- Im Nucleolus (Kernkörperchen) entstehen die Bausteine der Ribosomen
+= Herstellung und Versand von Proteinen
+- Ribosomen (80S) bauen Proteine, frei im Zytoplasma oder am rauen ER
+- Raues endoplasmatisches Retikulum (ER): mit Ribosomen besetzt, stellt Proteine für Export und Membran her
+- Golgi-Apparat: verändert, sortiert und verpackt die Proteine in Vesikel
+- Weg eines Exportproteins: raues ER → Golgi-Apparat → Vesikel → Zellmembran
+B tierzelle.svg | Tierzelle im Schnitt. Die Abbildung ist vereinfacht und nicht maßstabsgetreu.
+= Energie, Abbau und Speicher
+- Mitochondrien: Zellatmung, liefern den größten Teil des ATP; in Muskelzellen besonders zahlreich
+- Lysosomen: bauen Makromoleküle und alte Zellbestandteile ab
+- Peroxisomen: bauen Fettsäuren und Wasserstoffperoxid ab
+- Glattes ER: Lipidsynthese, Entgiftung, Calciumspeicher (im Muskel: sarkoplasmatisches Retikulum)
+= Gerüst und Teilung
+- Zytoskelett: Proteinfasern für Form, Transport und Bewegung
+- Zentriolen: organisieren den Spindelapparat bei der Zellteilung
+T Organell | abgegrenzter Raum der Zelle mit eigener Aufgabe
+T Vesikel | kleines, von Membran umhülltes Transportbläschen
+T Zytoplasma | gesamter Zellinhalt außerhalb des Kerns; die Flüssigkeit darin heißt Zytosol
+> Beispiel: Ausdauertraining erhöht die Zahl der Mitochondrien in Muskelfasern, die Zelle kann dann mehr ATP aerob bilden.
 ! Merke: Weg eines Exportproteins: raues ER → Golgi → Vesikel → Zellmembran.
-? Falle: Ribosomen und Zytoskelett sind keine membranumhüllten Organellen.
+? Falle: Ribosomen und Zytoskelett haben keine Membran und zählen nicht zu den membranumhüllten Organellen.
+F Welches Organell sortiert und verpackt Proteine? | Der Golgi-Apparat.
+F Wodurch unterscheiden sich raues und glattes ER? | Das raue ER trägt Ribosomen und stellt Proteine her, das glatte ER bildet Lipide, entgiftet und speichert Calcium.
+F Wo entsteht der größte Teil des ATP? | In den Mitochondrien.
 
 #BZ3
-- Biomembran = Doppelschicht aus Phospholipiden mit eingelagerten Proteinen (Flüssig-Mosaik-Modell)
-- Durchlässig für kleine unpolare Teilchen (O₂, CO₂); Ionen und große polare Moleküle brauchen Kanäle oder Carrier
-- Diffusion: entlang des Konzentrationsgefälles, ohne Energie
-- Osmose: Diffusion von Wasser durch eine halbdurchlässige Membran zur höheren Teilchenkonzentration
-- Aktiver Transport: gegen das Gefälle, verbraucht ATP
+Z Du kannst den Aufbau einer Biomembran beschreiben.
+Z Du kannst passiven und aktiven Transport unterscheiden und Osmose auf Zellen anwenden.
+E Jede Zelle ist von einer Membran umgeben, die bestimmt, was hinein- und hinausgelangt. Auf diesem Prinzip beruhen Nervenleitung, Muskelkontraktion und die Wirkung von Infusionen.
+= Aufbau
+- Doppelschicht aus Phospholipiden: hydrophile Köpfe außen, hydrophobe Schwänze innen
+- Eingelagerte Proteine als Kanäle, Carrier, Pumpen und Rezeptoren
+- Die Bausteine sind seitlich beweglich (Flüssig-Mosaik-Modell); Cholesterin stabilisiert
+B membran.svg | Transportwege durch die Membran. Nur die Pumpe arbeitet gegen das Konzentrationsgefälle und verbraucht ATP.
+= Passiver Transport (ohne Energie, mit dem Gefälle)
+- Einfache Diffusion: kleine unpolare Teilchen wie O₂ und CO₂ gehen direkt durch die Lipidschicht
+- Erleichterte Diffusion: Ionen und polare Moleküle nutzen Kanäle oder Carrier (z. B. Glucose)
+- Osmose: Wasser wandert zur Seite mit der höheren Teilchenkonzentration
+= Aktiver Transport (mit Energie, gegen das Gefälle)
 - Na⁺/K⁺-ATPase: 3 Na⁺ hinaus, 2 K⁺ hinein pro ATP
+- Sie hält die Ionengradienten aufrecht, die Nerven und Muskeln zum Arbeiten brauchen
+= Osmose an Zellen
+- Isoton (gleiche Teilchenkonzentration, z. B. 0,9 % NaCl): die Zelle bleibt unverändert
+- Hypoton (außen weniger Teilchen): Wasser strömt ein, die Zelle schwillt und kann platzen
+- Hyperton (außen mehr Teilchen): Wasser strömt aus, die Zelle schrumpft
+T Diffusion | Teilchenbewegung vom Ort hoher zum Ort niedriger Konzentration
+T Carrier | Membranprotein, das ein Teilchen bindet und durch Formänderung hindurchschleust
+T Gradient | Konzentrationsunterschied zwischen zwei Seiten
+> Beispiel: Rote Blutkörperchen in reinem Wasser platzen (Hämolyse), weil Wasser einströmt.
 ! Merke: hypoton außen → Zelle schwillt; hyperton außen → Zelle schrumpft.
-? Falle: Erleichterte Diffusion nutzt Proteine, bleibt aber passiv (kein ATP).
+? Falle: Erleichterte Diffusion nutzt Proteine, bleibt aber passiv und verbraucht kein ATP.
+F Welche Teilchen gelangen ohne Hilfe durch die Lipidschicht? | Kleine unpolare Teilchen wie O₂ und CO₂.
+F Was transportiert die Na⁺/K⁺-ATPase pro ATP? | 3 Na⁺ nach außen und 2 K⁺ nach innen.
+F Was passiert mit einer Zelle in hypertoner Lösung? | Sie gibt Wasser ab und schrumpft.
 
 #BZ4
-- Zellzyklus: Interphase (G1 Wachstum, S DNA-Verdopplung, G2 Vorbereitung) und Mitose
-- Prophase: Chromosomen kondensieren, Spindel entsteht, Kernhülle löst sich auf
-- Metaphase: Chromosomen in der Äquatorialebene
-- Anaphase: Schwesterchromatiden werden getrennt
-- Telophase: neue Kernhüllen; danach Zytokinese (Teilung des Zellleibs)
-- Ergebnis: 2 genetisch identische diploide Zellen (Mensch: 46 Chromosomen)
+Z Du kannst die Phasen des Zellzyklus und der Mitose in der richtigen Reihenfolge beschreiben.
+Z Du kannst angeben, wann die DNA verdoppelt und wann sie verteilt wird.
+E Aus einer befruchteten Eizelle entstehen Billionen Körperzellen, und täglich werden Zellen ersetzt, etwa in Haut, Darm und Blut. Dafür sorgt die Mitose: Sie verteilt das zuvor verdoppelte Erbgut exakt auf zwei Tochterzellen.
+= Zellzyklus
+- Interphase: G1 (Wachstum), S (Verdopplung der DNA), G2 (Vorbereitung)
+- Nach der S-Phase besteht jedes Chromosom aus zwei identischen Schwesterchromatiden
+- Darauf folgt die Mitose (Kernteilung) und die Zytokinese (Teilung des Zellleibs)
+= Die vier Phasen der Mitose
+- Prophase: Chromosomen verdichten sich, der Spindelapparat entsteht, die Kernhülle löst sich auf
+- Metaphase: Chromosomen ordnen sich in der Äquatorialebene an
+- Anaphase: Schwesterchromatiden werden getrennt und zu den Polen gezogen
+- Telophase: neue Kernhüllen entstehen, die Chromosomen lockern sich
+B mitose.svg | Die vier Phasen der Mitose, vereinfacht mit vier Chromosomen.
+= Ergebnis
+- Zwei genetisch identische, diploide Tochterzellen
+- Beim Menschen je 46 Chromosomen
+T Chromatid | einer der beiden identischen Längsstränge eines verdoppelten Chromosoms
+T Zentromer | Stelle, an der die Schwesterchromatiden zusammenhängen und die Spindel ansetzt
+T diploid (2n) | jeder Chromosomentyp ist doppelt vorhanden, einmal von der Mutter, einmal vom Vater
 ! Merke: P-M-A-T; getrennt wird in der Anaphase.
 ? Falle: Die DNA wird in der S-Phase der Interphase verdoppelt, nicht in der Mitose.
+F In welcher Phase wird die DNA verdoppelt? | In der S-Phase der Interphase.
+F Was geschieht in der Metaphase? | Die Chromosomen liegen in der Äquatorialebene.
+F Wie viele Chromosomen hat eine menschliche Tochterzelle nach der Mitose? | 46.
 
 #BZ5
-- Meiose bildet Keimzellen: aus 1 diploiden Zelle (2n = 46) entstehen 4 haploide (n = 23)
-- Meiose I (Reduktionsteilung): homologe Chromosomen werden getrennt → 23 Chromosomen mit je 2 Chromatiden
-- Meiose II (Äquationsteilung): Schwesterchromatiden werden getrennt, wie in einer Mitose
-- Crossing-over in der Prophase I: Austausch zwischen homologen Chromosomen → neue Kombinationen
-- Mann: 4 Spermien pro Meiose; Frau: 1 Eizelle und Polkörperchen
+Z Du kannst Meiose I und Meiose II unterscheiden.
+Z Du kannst Chromosomen- und Chromatidenzahl für jede Stufe angeben.
+E Bei der Befruchtung verschmelzen zwei Zellen. Damit sich der Chromosomensatz dabei nicht verdoppelt, müssen Ei- und Samenzellen nur den halben Satz tragen. Das leistet die Meiose, und sie mischt das Erbgut zugleich neu.
+= Ablauf
+- Vorher: Verdopplung der DNA (wie vor der Mitose)
+- Meiose I (Reduktionsteilung): die homologen Chromosomen werden getrennt
+- Meiose II (Äquationsteilung): die Schwesterchromatiden werden getrennt, wie in einer Mitose
+- Ergebnis: vier haploide Zellen, die genetisch verschieden sind
+B meiose.svg | Meiose am Beispiel eines Chromosomenpaars.
+= Zahlen beim Menschen
+- Vor der Meiose I: 46 Chromosomen, 92 Chromatiden
+- Nach der Meiose I: 23 Chromosomen, 46 Chromatiden
+- Nach der Meiose II: 23 Chromosomen, 23 Chromatiden
+= Quellen der Vielfalt
+- Crossing-over in der Prophase I: homologe Chromosomen tauschen Abschnitte aus
+- Zufällige Verteilung der mütterlichen und väterlichen Chromosomen: 2²³ Möglichkeiten
+= Keimzellbildung
+- Mann: aus einer Vorläuferzelle entstehen vier Spermien
+- Frau: eine Eizelle und Polkörperchen, die zugrunde gehen
+T homologe Chromosomen | die beiden Chromosomen eines Paars, eines von der Mutter, eines vom Vater
+T haploid (n) | jeder Chromosomentyp ist nur einmal vorhanden
+T Crossing-over | Austausch von Abschnitten zwischen homologen Chromosomen
 ! Merke: Meiose I trennt Homologe, Meiose II trennt Chromatiden.
 ? Falle: Chromosomenzahl und Chromatidenzahl nicht verwechseln (nach Meiose I: 23 Chromosomen, 46 Chromatiden).
+F Was wird in der Meiose I getrennt? | Die homologen Chromosomen.
+F Wie viele Chromatiden hat eine menschliche Zelle nach der Meiose I? | 46 (23 Chromosomen mit je zwei Chromatiden).
+F Wodurch entsteht genetische Vielfalt? | Durch Crossing-over und die zufällige Verteilung der Chromosomen.
 
 #BZ6
-- AB0-System: Antigene A und B auf den Erythrozyten
-- Im Plasma liegen Antikörper gegen die Antigene, die man selbst nicht hat
-- A: Anti-B · B: Anti-A · AB: keine · 0: Anti-A und Anti-B
-- Erythrozytenspende: 0 ist Universalspender, AB Universalempfänger
-- Rhesusfaktor: Rh-positiv trägt Antigen D; Anti-D entsteht erst nach Kontakt
+Z Du kannst für jede Blutgruppe Antigene und Antikörper angeben.
+Z Du kannst entscheiden, welche Erythrozytenspende zu welchem Empfänger passt.
+E Vor jeder Bluttransfusion wird die Blutgruppe bestimmt. Passt sie nicht, verklumpen die übertragenen Blutkörperchen. Die Regel dahinter ist kurz und wird im Test gern abgefragt.
+= Das AB0-System
+- Auf den roten Blutkörperchen sitzen Antigene: A, B, beide oder keines
+- Im Plasma befinden sich Antikörper gegen die Antigene, die man selbst nicht hat
+- A hat Anti-B, B hat Anti-A, AB hat keine, 0 hat Anti-A und Anti-B
+B blutgruppen.svg | Antigene und Antikörper der vier Blutgruppen.
+= Transfusion von Erythrozyten
+- Entscheidend: Der Empfänger darf keine Antikörper gegen die gespendeten Zellen haben
+- Blutgruppe 0: Universalspender (keine Antigene)
+- Blutgruppe AB: Universalempfänger (keine Antikörper)
+= Rhesusfaktor
+- Rh-positiv: Antigen D vorhanden; Rh-negativ: nicht vorhanden
+- Antikörper gegen D entstehen erst nach Kontakt mit Rh-positivem Blut
+- Bedeutung in der Schwangerschaft: Rh-negative Mutter und Rh-positives Kind
+T Antigen | Oberflächenmerkmal, gegen das Antikörper gebildet werden können
+T Antikörper | Abwehrprotein im Plasma, das an ein bestimmtes Antigen bindet
+T Agglutination | Verklumpen der Blutkörperchen durch Antikörper
 ! Merke: Blutgruppe 0 = keine Antigene, aber beide Antikörper.
-? Falle: Für Plasma gilt die Spenderregel umgekehrt (AB-Plasma passt für alle).
+? Falle: Für Plasmaspenden gilt die Regel umgekehrt: AB-Plasma passt für alle.
+F Welche Antikörper hat Blutgruppe B? | Anti-A.
+F Warum ist 0 Universalspender für Erythrozyten? | Die Zellen tragen weder Antigen A noch B.
+F Welche Blutgruppe hat keine AB0-Antikörper im Plasma? | AB.
 
 #BZ7
-- Viren: Nukleinsäure (DNA oder RNA) in einer Proteinhülle (Kapsid), teils zusätzlich Lipidhülle
-- Kein eigener Stoffwechsel, keine Ribosomen → Vermehrung nur in Wirtszellen
-- Ablauf: Anheften, Eindringen, Vermehrung des Genoms, Zusammenbau, Freisetzung
-- Bakteriophagen: Viren, die Bakterien befallen (lytischer und lysogener Zyklus)
-- Retroviren (HIV): RNA wird durch reverse Transkriptase in DNA umgeschrieben und ins Wirtsgenom eingebaut
+Z Du kannst den Aufbau eines Virus beschreiben und von einer Zelle abgrenzen.
+Z Du kannst die Schritte der Virusvermehrung nennen.
+E Viren verursachen Erkältung, Grippe und viele andere Krankheiten, sind aber keine Lebewesen im engeren Sinn. Sie können sich nicht selbst vermehren und brauchen dafür eine Wirtszelle.
+= Aufbau
+- Erbgut: entweder DNA oder RNA, nie beides
+- Kapsid: Hülle aus Proteinen um das Erbgut
+- Manche Viren tragen zusätzlich eine Lipidhülle mit Oberflächenproteinen (Spikes)
+- Kein eigener Stoffwechsel, keine Ribosomen
+B virus.svg | Aufbau eines behüllten Virus und die fünf Schritte der Vermehrung.
+= Vermehrung
+- Anheften an einen passenden Rezeptor der Wirtszelle
+- Eindringen und Freisetzen des Erbguts
+- Die Wirtszelle vervielfältigt das Erbgut und baut Virusproteine
+- Zusammenbau neuer Viruspartikel
+- Freisetzung durch Zerstörung der Zelle oder durch Abschnüren
+= Besondere Gruppen
+- Bakteriophagen befallen Bakterien: lytischer Zyklus (Zelle platzt) oder lysogener Zyklus (Erbgut ruht im Bakterienchromosom)
+- Retroviren wie HIV schreiben ihre RNA mit der reversen Transkriptase in DNA um und bauen sie ins Wirtsgenom ein
+= Behandlung
+- Antibiotika wirken nicht, weil Viren weder Zellwand noch Ribosomen haben
+- Virostatika hemmen einzelne Schritte der Vermehrung; Impfungen beugen vor
+T Kapsid | Proteinhülle eines Virus
+T Wirtszelle | Zelle, in der sich ein Virus vermehrt
+T reverse Transkriptase | Enzym, das RNA in DNA umschreibt
 ! Merke: Viren sind keine Zellen; Antibiotika wirken nicht.
 ? Falle: Ein Virus enthält DNA oder RNA, nie beides.
+F Woraus besteht ein Virus mindestens? | Aus Erbgut (DNA oder RNA) und einem Kapsid.
+F Warum wirken Antibiotika nicht gegen Viren? | Viren haben keine Zellwand, keine Ribosomen und keinen eigenen Stoffwechsel.
+F Was leistet die reverse Transkriptase? | Sie schreibt RNA in DNA um.
 
 #BS1
 - Lichtweg: Hornhaut → Kammerwasser → Pupille → Linse → Glaskörper → Netzhaut

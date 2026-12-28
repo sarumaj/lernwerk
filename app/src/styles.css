@@ -163,16 +163,23 @@ textarea { width: 100%; font: inherit; color: var(--ink); background: var(--soft
 @media (prefers-reduced-motion: reduce) { .m-all, .m-eyes, .clock.late, .bubble { animation: none !important; } }
 footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 12px 0; }
 
-/* Lernzettel und Druck */
-a.btn { display: inline-block; text-decoration: none; color: var(--ink) !important; background: var(--sun); border: 2.5px solid var(--edge); border-radius: 14px; padding: 9px 16px; box-shadow: 3px 3px 0 var(--edge); font-weight: 800; }
-@media (prefers-color-scheme: dark) { a.btn { color: #1c1642 !important; } }
+/* Lektion: Abschnitte, Abbildungen, Begriffe, Selbsttest, Druck */
+a.btn { display: inline-block; text-decoration: none; color: #1c1642 !important; background: var(--sun); border: 2.5px solid var(--edge); border-radius: 14px; padding: 9px 16px; box-shadow: 3px 3px 0 var(--edge); font-weight: 800; }
+a.btn.mini { padding: 4px 10px; font-size: .8rem; border-radius: 10px; box-shadow: 2px 2px 0 var(--edge); }
 .row.tight h2 { margin: 0; }
-.zgrid { columns: 2 320px; column-gap: 22px; margin-top: 10px; }
-.zgrid article { break-inside: avoid; margin: 0 0 16px; padding: 12px 14px; border: 2px solid var(--edge); border-radius: 14px; border-top: 8px solid var(--f); }
-.zgrid h4 { margin: 0 0 6px; font-size: 1rem; font-weight: 900; } .zgrid ul { margin: 0 0 8px; padding-left: 18px; font-size: .9rem; } .zgrid li { margin-bottom: 3px; }
-.zgrid p { margin: 0 0 5px; font-size: .88rem; padding: 5px 9px; border-radius: 9px; } .zb { background: var(--soft); } .zm { background: var(--sun); color: #1c1642; } .zf { background: var(--no-soft); }
+.einstieg { font-size: 1.05rem; max-width: 68ch; }
+.box.ziele { background: color-mix(in srgb, var(--f) 12%, var(--card)); } .box.ziele ul { margin: 4px 0 0; padding-left: 20px; }
+.abschnitt { display: flex; align-items: center; gap: 10px; margin: 22px 0 10px; }
+.abschnitt i { font-style: normal; flex: none; width: 30px; height: 30px; border-radius: 10px; background: var(--f); color: #fff; display: grid; place-items: center; font-size: .9rem; border: 2px solid var(--edge); }
+figure { margin: 6px 0 16px; } figure > div { border: 2.5px solid var(--edge); border-radius: 16px; overflow: hidden; background: #fff; line-height: 0; }
+figure svg { width: 100%; height: auto; display: block; } figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+.begriffe { margin: 0 0 14px; display: grid; gap: 6px; } .begriffe div { display: grid; grid-template-columns: minmax(110px, 30%) 1fr; gap: 12px; padding: 8px 12px; background: var(--soft); border-radius: 12px; }
+.begriffe dt { font-weight: 800; } .begriffe dd { margin: 0; }
+@media (max-width: 520px) { .begriffe div { grid-template-columns: 1fr; gap: 0; } }
+.selbsttest { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 10px; } .selbsttest li span { font-weight: 700; margin-right: 10px; }
+.antwort { margin: 4px 0 0; padding: 6px 10px; background: var(--ok-soft); border-radius: 10px; } .printonly { display: none; }
 @media print {
-  body { background: #fff; } .top, .tabsbar, .mito, footer, .noprint { display: none !important; }
+  body { background: #fff; color: #000; } .top, .tabsbar, .mito, footer, .noprint { display: none !important; } .printonly { display: block; }
   .shell { max-width: none; padding: 0; } .card { border: 0; box-shadow: none; padding: 0; margin: 0; }
-  .zgrid article { border-width: 1px; border-top-width: 5px; } .zgrid { columns: 2; }
+  .punkte li, .box, .begriffe div { break-inside: avoid; } figure { break-inside: avoid; }
 }

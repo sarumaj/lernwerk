@@ -23,32 +23,67 @@ function Video({ v, thema }) {
   )
 }
 
+/** Pfad zur PDF-Fassung (Lernzettel) einer Lektion oder eines Abschnitts. */
+const pdf = (id) => `./lernzettel/${K.kurs.id}/${id}.pdf`
+
+function Selbsttest({ test }) {
+  const [offen, setOffen] = useState({})
+  return (
+    <ol className="selbsttest">
+      {test.map(([f, a], n) => (
+        <li key={n}>
+          <span>{f}</span>
+          {offen[n] ? <p className="antwort">{a}</p> : <button className="mini noprint" onClick={() => setOffen({ ...offen, [n]: true })}>Antwort zeigen</button>}
+          <p className="antwort printonly">{a}</p>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+/** Eine Lektion: Lernziele, Einstieg, Abschnitte mit Abbildungen, Begriffe, Merksatz, Selbsttest, Video, Mini-Check. */
 export function Thema({ k, state, setState, go }) {
   const { KAT, LERNEN, FRAGEN, ICON } = K
   const t = KAT[k], e = LERNEN[k], keys = K.PFAD, i = keys.indexOf(k)
+  const imFach = keys.filter((x) => KAT[x].fach === t.fach)
   const qs = FRAGEN.filter((q) => q.cat === k)
+  const minuten = Math.max(2, Math.round((JSON.stringify(e).replace(/<svg.*?<\/svg>/g, '').split(' ').length) / 130))
   useEffect(() => { say('lernen', 'denk') }, [k])
   const gelesen = () => setState((s) => ({ ...s, read: { ...s.read, [k]: true } }))
   return (
     <section className="card lesson" style={css(t.fach)}>
-      <div className="row tight">
+      <div className="row tight noprint">
         <button className="link" onClick={() => go('lernen', { fach: t.fach })}>← {t.fach}</button>
         <span className="spacer" />
         {state.read[k] && <span className="pill ok">gelesen</span>}
+        <a className="btn" href={pdf(k)} download={`Lernzettel ${t.thema}.pdf`}>📄 Lernzettel (PDF)</a>
       </div>
-      <p className="eyebrow">{ICON[t.fach]} {t.ober}</p>
+      <p className="eyebrow">{ICON[t.fach]} {t.ober} · Lektion {imFach.indexOf(k) + 1} von {imFach.length} · etwa {minuten} min</p>
       <h1>{t.thema}</h1>
-      <h3>Das Wichtigste</h3>
-      <ul className="punkte">{e.punkte.map((p, n) => <li key={n}>{p}</li>)}</ul>
+      {e.ziele.length > 0 && <div className="box ziele"><b>Lernziele</b><ul>{e.ziele.map((z, n) => <li key={n}>{z}</li>)}</ul></div>}
+      {e.einstieg && <p className="einstieg">{e.einstieg}</p>}
+      {e.abschnitte.map((a, n) => (
+        <React.Fragment key={n}>
+          <h2 className="abschnitt"><i>{n + 1}</i>{a.titel}</h2>
+          <ul className="punkte">{a.punkte.map((p, m) => <li key={m}>{p}</li>)}</ul>
+          {e.bilder.filter((b) => b.nach === n).map((b, m) => (
+            <figure key={m}><div dangerouslySetInnerHTML={{ __html: b.svg }} /><figcaption>{b.text}</figcaption></figure>
+          ))}
+        </React.Fragment>
+      ))}
+      {e.begriffe.length > 0 && (<><h3>Begriffe</h3><dl className="begriffe">{e.begriffe.map(([x, y]) => <div key={x}><dt>{x}</dt><dd>{y}</dd></div>)}</dl></>)}
       {e.beispiel && <div className="box bsp"><b>Beispiel</b>{e.beispiel}</div>}
       <div className="box merke"><b>Merke</b>{e.merke}</div>
       <div className="box falle"><b>Typische Falle</b>{e.falle}</div>
-      <h3>Video dazu</h3>
-      <Video v={e.video} thema={t.thema} />
-      <div className="row">
-        <button className="primary" onClick={() => { gelesen(); go('session', { qs, titel: `Mini-Check: ${t.thema}` }) }}>Mini-Check ({qs.length} {qs.length === 1 ? 'Aufgabe' : 'Aufgaben'})</button>
-        {keys[i + 1] && <button onClick={() => { gelesen(); go('thema', { k: keys[i + 1] }) }}>Nächstes Thema →</button>}
-        <button onClick={() => go('zettel', { id: (K.ZETTEL.find((z) => z.id.startsWith('s') && z.keys.includes(k)) || K.ZETTEL.find((z) => z.keys.includes(k))).id })}>📄 Lernzettel zum Abschnitt</button>
+      {e.test.length > 0 && (<><h3>Selbsttest</h3><p className="muted small noprint">Erst im Kopf antworten, dann aufdecken.</p><Selbsttest test={e.test} /></>)}
+      <div className="noprint">
+        <h3>Video dazu</h3>
+        <Video v={e.video} thema={t.thema} />
+        <div className="row">
+          <button className="primary" onClick={() => { gelesen(); go('session', { qs, titel: `Mini-Check: ${t.thema}` }) }}>Mini-Check ({qs.length} {qs.length === 1 ? 'Aufgabe' : 'Aufgaben'})</button>
+          {keys[i + 1] && <button onClick={() => { gelesen(); go('thema', { k: keys[i + 1] }) }}>Nächste Lektion →</button>}
+          <button onClick={() => window.print()}>Drucken</button>
+        </div>
       </div>
     </section>
   )
@@ -64,20 +99,20 @@ export function Lernen({ fach, state, go }) {
     <>
       <section className="card" style={css(f)}>
         <h1>Lernen</h1>
-        <p className="muted">Kurze Einheiten in Stichpunkten, mit Merksatz, typischer Falle und Video. Danach folgt ein Mini-Check.</p>
+        <p className="muted">Lektionen mit Lernzielen, Abbildungen, Merksatz und Selbsttest, danach ein Mini-Check. Jede Lektion gibt es als Lernzettel zum Herunterladen.</p>
         <div className="tabs">
           {FAECHER.map((x) => <button key={x} style={css(x)} className={x === f ? 'on' : ''} onClick={() => setF(x)}>{ICON[x]} {x}</button>)}
         </div>
         <div className="track big"><i style={{ width: `${(done / keys.length) * 100}%` }} /></div>
         <div className="row">
-          <span className="muted small">{done} von {keys.length} Einheiten gelesen</span><span className="spacer" />
-          <button onClick={() => go('zettel', { id: K.ZETTEL.find((z) => z.fach === f).id })}>📄 Lernzettel {f}</button>
+          <span className="muted small">{done} von {keys.length} Lektionen gelesen</span><span className="spacer" />
+          <a className="btn" href={pdf(K.ZETTEL.find((z) => z.fach === f).id)} download={`Lernzettel ${f}.pdf`}>📄 Alle Lernzettel {f} (PDF)</a>
         </div>
       </section>
       {sections.map((sec) => (
         <section key={sec} className="card" style={css(f)}>
           <div className="row tight"><h2>{sec}</h2><span className="spacer" />
-            {K.ZETTEL.find((z) => z.fach === f && z.titel === sec && z.id.startsWith('s')) && <button className="mini" onClick={() => go('zettel', { id: K.ZETTEL.find((z) => z.fach === f && z.titel === sec && z.id.startsWith('s')).id })}>📄 Lernzettel</button>}
+            {K.ZETTEL.find((z) => z.fach === f && z.titel === sec && z.id.startsWith('s')) && <a className="btn mini" href={pdf(K.ZETTEL.find((z) => z.fach === f && z.titel === sec && z.id.startsWith('s')).id)} download={`Lernzettel ${sec.replace('/', '-')}.pdf`}>📄 Lernzettel (PDF)</a>}
           </div>
           <div className="themen">
             {keys.filter((k) => KAT[k].ober === sec).map((k) => {
@@ -97,35 +132,3 @@ export function Lernen({ fach, state, go }) {
   )
 }
 
-/** Lernzettel: alle Einheiten eines Fachs oder Abschnitts kompakt auf einer druckbaren Seite. */
-export function Zettel({ id, go }) {
-  const z = K.ZETTEL.find((x) => x.id === id)
-  const pdf = `./lernzettel/${K.kurs.id}/${z.id}.pdf`
-  return (
-    <section className="card zettel" style={css(z.fach)}>
-      <div className="row tight noprint">
-        <button className="link" onClick={() => go('lernen', { fach: z.fach })}>← {z.fach}</button>
-        <span className="spacer" />
-        <a className="btn" href={pdf} download={`Lernzettel ${K.kurs.titel} ${z.titel}.pdf`}>PDF herunterladen</a>
-        <button onClick={() => window.print()}>Drucken</button>
-      </div>
-      <p className="eyebrow">{K.ICON[z.fach]} Lernzettel · {K.kurs.titel}</p>
-      <h1>{z.titel}</h1>
-      <div className="zgrid">
-        {z.keys.map((k) => {
-          const e = K.LERNEN[k]
-          return (
-            <article key={k}>
-              <h4>{K.KAT[k].thema}</h4>
-              <ul>{e.punkte.map((p, n) => <li key={n}>{p}</li>)}</ul>
-              {e.beispiel && <p className="zb"><b>Beispiel:</b> {e.beispiel}</p>}
-              <p className="zm"><b>Merke:</b> {e.merke}</p>
-              <p className="zf"><b>Falle:</b> {e.falle}</p>
-            </article>
-          )
-        })}
-      </div>
-      <p className="muted small noprint">Die PDF-Datei liegt im Ordner „lernzettel“ neben der App. Fehlt der Ordner, hilft „Drucken“ und im Druckdialog „Als PDF speichern“.</p>
-    </section>
-  )
-}
