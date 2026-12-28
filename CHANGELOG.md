@@ -1,0 +1,33 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The release bot
+writes each version's section from the commits (Conventional Commits) and the hand-written
+Unreleased section.
+
+<!-- markdownlint-disable MD013 -->
+
+## Unreleased
+
+### Added
+
+- **content**: more quantitative and arithmetic questions, balanced answer positions, figures from Wikimedia Commons
+- **content**: modules 3 to 5 (charts and tables, MedNat, reading comprehension, fact learning, strategy) and the full test day
+- **content**: physics, mathematics and module 2, all lessons in full format with 15 figures
+- **content**: chemistry, all 40 lessons in full format with 15 figures
+- bilingual UI (en/de), question material (passages, stimuli, charts), fact learning and progress format v2
+- **figures**: import figures from Wikimedia Commons with their licence credits
+- biology as full lessons with 19 figures, figure credits and the test-day simulation
+- **lessons**: goals, sections, figures, terms and self-test; a study-sheet PDF per lesson; more cell biology
+- module 2, study sheets (app, print, PDF), several exam formats, OIDC client docs and sync with opaque tokens
+- course structure, lessons, videos, new practice modes, mascot, OIDC profiles and sync server
+- TMSnat module 1 with 121 science questions, study app and PDF
+
+### Fixed
+
+- **sync**: keep damaged progress and decode request bodies whole
+- **a11y**: show the focus outline on link buttons
+- **lessons**: start each lesson with fresh state
+- **sync**: upload progress to the course it belongs to
+- **sync**: answer 500 on storage errors and write progress atomically
+- **content**: keep build paths out of the app bundle
+- **content**: evaluate arithmetic checks without eval
