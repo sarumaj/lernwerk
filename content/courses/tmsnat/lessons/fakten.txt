@@ -3,23 +3,24 @@ Z Du kannst den Ablauf der Aufgabengruppe „Fakten lernen" mit Einprägephase u
 Z Du kannst angeben, welche Merkmale der Patientenliste abgefragt werden.
 E „Fakten lernen" prüft das Gedächtnis für Einzelheiten, die keinen inneren Zusammenhang haben. Du bekommst eine Liste erfundener Patienten und hast wenige Minuten, sie dir einzuprägen. Erst nach einer anderen Aufgabengruppe wirst du dazu befragt. Ohne Technik behält man davon wenig, mit Technik ist es eine der am besten trainierbaren Gruppen.
 = Der Ablauf
-- Einprägephase: 6 Minuten für 15 Patienten
+- Einprägephase: 6 Minuten. Die Planung nennt für den TMSnat 20 Aufgaben („Geplante Zusammensetzung des TMSnat“, Stand 26.06.2026); im bisherigen TMS waren es 15 Patienten. Ob 20 Patienten zu lernen sind, ist noch nicht bestätigt: Die App übt deshalb mit 20 und bietet 15 als leichtere Stufe
 - Dazwischen liegt eine andere Aufgabengruppe (Textverständnis, 50 Minuten)
 - Reproduktionsphase: 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage
-- Notizen sind in der Einprägephase nicht erlaubt
+- Keine Notizen zur Patientenliste, weder beim Einprägen noch bei der Abfrage (ITB-Broschüre, S. 19; tms-info.org „Testregeln“ erlaubt Notizen nur in der Reproduktionsphase, was dem widerspricht: auf Notizen nicht verlassen)
 = Die Liste
-- Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose
-- 15 Patienten in 5 Altersgruppen zu je 3 Personen
+- Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose; das Geschlecht steckt in der Berufsbezeichnung (Lehrerin, Lehrer) und wird mit abgefragt
+- Die Patienten stehen in Altersgruppen (im Beispiel der Broschüre etwa 20, 25, 35, 45 und 50 Jahre), bei 15 Patienten zu je 3, bei 20 zu je 4 Personen
+- Manche Merkmale kommen zweimal vor, etwa dieselbe Diagnose bei zwei Patienten (ITB-Broschüre, S. 19–20): Eine Diagnose allein nennt dann nicht immer eine Person
 - Innerhalb einer Gruppe klingen die Namen ähnlich und die Berufe sind verwandt; das macht die Zuordnung schwer und zugleich lernbar
 = Die Fragen
 - Ein Merkmal ist gegeben, ein anderes gesucht: „Welche Diagnose hat die Lehrerin?"
 - Die falschen Optionen stammen von den anderen Patienten der Liste
-- Gefragt wird in jede Richtung: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter
+- Gefragt wird in jede Richtung: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter, und über Alter und Geschlecht: „Welche Diagnose hat die Frau der Altersgruppe ca. 35 Jahre?“
 T Einprägephase | Zeit, in der die Liste gelernt wird
 T Reproduktionsphase | Zeit, in der die Fragen zur Liste beantwortet werden
 T Interferenz | gegenseitige Störung ähnlicher Gedächtnisinhalte
-> Beispiel: „Bergmann, ca. 30 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch." Mögliche Frage: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?"
-! Merke: Fünf Merkmale pro Person, 15 Personen, 6 Minuten: Das geht nur mit Technik.
+> Beispiel: „Bergmann, ca. 25 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch." Mögliche Frage: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?"
+! Merke: Fünf Merkmale pro Person, bis zu 20 Personen, 6 Minuten: Das geht nur mit Technik.
 ? Falle: Die Liste nur wiederholt durchlesen; reines Lesen hält nicht über 50 Minuten.
 F Wie lang ist die Einprägephase? | 6 Minuten.
 F Was liegt zwischen Einprägen und Abfrage? | Eine andere Aufgabengruppe von 50 Minuten.
@@ -36,17 +37,17 @@ E Das Gedächtnis behält Bilder und Geschichten viel besser als Listen. Die bew
 - Alles in einem einzigen Bild verbinden, nicht in vier einzelnen
 = Altersgruppen verankern
 - Jeder Altersgruppe einen festen Ort oder ein Symbol geben, das du schon vor dem Test festlegst
-- Vorschlag: 20 Jahre → Universität, 30 → Büro, 40 → Einfamilienhaus, 50 → Schrebergarten, 60 → Kreuzfahrtschiff
+- Vorschlag: 20 Jahre → Universität, 25 → erste Wohnung, 35 → Büro, 45 → Einfamilienhaus, 50 → Schrebergarten; ändern sich die Altersgruppen, die Orte nach der Reihenfolge vergeben
 - Das Merkbild spielt an diesem Ort; so ist das Alter mitgelernt, ohne eigene Mühe
 = Zeit einteilen
-- Etwa 20 Sekunden pro Patient, das sind 5 Minuten für alle 15
+- Etwa 15 Sekunden pro Patient bei 20 Patienten (5 Minuten), 20 Sekunden bei 15
 - Die letzte Minute für einen schnellen zweiten Durchgang nutzen: Name ansehen, Bild abrufen
 - Gruppenweise vorgehen; die drei verwandten Berufe einer Gruppe gleich gegeneinander abgrenzen
 - Bilder für häufige Diagnosen und Berufe vorher festlegen (fester Bilderkatalog)
 T Mnemotechnik | Merktechnik, die Inhalte mit Bildern, Orten oder Geschichten verknüpft
 T Loci-Methode | Merktechnik, bei der Inhalte an bekannten Orten abgelegt werden
 T Bilderkatalog | vorab festgelegte Bilder für häufige Namen, Berufe und Diagnosen
-> Beispiel: „Sommer, ca. 60 Jahre, Kapitän, hat einen Hund, Gicht": Auf dem Kreuzfahrtschiff (60) steht der Kapitän unter einem Sonnenschirm (Sommer), sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht).
+> Beispiel: „Sommer, ca. 50 Jahre, Kapitän, hat einen Hund, Gicht": Im Schrebergarten (50) steht der Kapitän unter einem Sonnenschirm (Sommer), sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht).
 ! Merke: Ein Bild pro Person, an einem festen Ort für die Altersgruppe.
 ? Falle: Zu lange an einem perfekten Bild feilen; ein schnelles, grobes Bild für jeden ist besser als fünf gute und zehn fehlende.
 F Womit verankerst du die Altersgruppe? | Mit einem festen Ort oder Symbol, an dem das Merkbild spielt.

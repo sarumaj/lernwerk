@@ -125,6 +125,14 @@
       "text": "Kompakter Probetest zum Ausdrucken."
     },
     {
+      "title": "Satzung zur Durchführung des TMSnat",
+      "by": "Universität Heidelberg (heiTEST)",
+      "url": "https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Satzung vom 03.02.2026 (Lesefassung 21.05.2026): Zulassung, Ausweis, Täuschung, Wiederholung, Wertung (ein Punkt je richtige Antwort, Rasch-Modell, Testwert und Prozentrang)."
+    },
+    {
       "title": "Wichtiges am Testtag",
       "by": "TMS-Koordinationsstelle (tms-info.org)",
       "url": "https://www.tms-info.org/wichtiges-am-testtag/",
@@ -259,12 +267,17 @@
     "topic": "FL1",
     "subject": "Fakten lernen",
     "minutes": 6,
+    "cases": 20,
+    "caseOptions": [15, 20],
+    "female": "in",
+    "genders": { "f": "die Frau der Altersgruppe", "m": "der Mann der Altersgruppe" },
+    "repeatedDiagnoses": 3,
     "ages": [
       "ca. 20 Jahre",
-      "ca. 30 Jahre",
-      "ca. 40 Jahre",
-      "ca. 50 Jahre",
-      "ca. 60 Jahre"
+      "ca. 25 Jahre",
+      "ca. 35 Jahre",
+      "ca. 45 Jahre",
+      "ca. 50 Jahre"
     ],
     "nameSets": [
       [
@@ -321,49 +334,57 @@
         "Bäckerin",
         "Koch",
         "Konditorin",
-        "Metzger"
+        "Metzger",
+      "Brauerin"
       ],
       [
         "Maurer",
         "Dachdeckerin",
         "Zimmermann",
-        "Malerin"
+        "Malerin",
+      "Glaser"
       ],
       [
         "Lehrerin",
         "Erzieher",
         "Dozentin",
-        "Schulleiter"
+        "Schulleiter",
+      "Ausbilderin"
       ],
       [
         "Pilotin",
         "Lokführer",
         "Busfahrerin",
-        "Kapitän"
+        "Kapitän",
+      "Fluglotsin"
       ],
       [
         "Richterin",
         "Anwalt",
         "Notarin",
-        "Polizist"
+        "Polizist",
+      "Staatsanwältin"
       ],
       [
         "Gärtner",
         "Floristin",
         "Förster",
-        "Landwirtin"
+        "Landwirtin",
+      "Winzer"
       ],
       [
         "Programmierer",
         "Elektrikerin",
         "Mechaniker",
-        "Ingenieurin"
+        "Ingenieurin",
+      "Techniker"
       ],
       [
         "Musikerin",
         "Schauspieler",
         "Fotografin",
-        "Tänzer"
+        "Tänzer",
+      "Sängerin"
       ]
     ],
     "traits": [
@@ -434,7 +455,9 @@
       "job-diagnosis": "Welche Diagnose hat die Person mit dem Beruf {x}?",
       "trait-diagnosis": "Welche Diagnose hat die Person mit dem Merkmal „{x}“?",
       "diagnosis-age": "Wie alt ist die Person mit der Diagnose {x}?",
-      "name-trait": "Welches Merkmal gehört zu {x}?"
+      "name-trait": "Welches Merkmal gehört zu {x}?",
+      "person-diagnosis": "Welche Diagnose hat {x}?",
+      "person-trait": "Welches Merkmal hat {x}?"
     }
   }
 }

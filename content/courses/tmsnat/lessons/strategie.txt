@@ -12,7 +12,7 @@ E Der TMSnat ist auch ein Test der Zeiteinteilung. In keiner Aufgabengruppe reic
 - Arithmetisches Problemlösen: 16 in 25 Minuten → etwa 94 Sekunden
 B zeitplan.svg | Ablauf des Testtags nach dem veröffentlichten Planungsstand: sieben Aufgabengruppen, 156 Aufgaben, 298 Minuten reine Testzeit, eine Stunde Pause.
 = Die Abbruchregel
-- Im bisherigen TMS war jede Aufgabe einen Punkt wert, die leichte wie die schwere; die Wertung des TMSnat ist noch nicht veröffentlicht
+- Jede richtige Antwort bringt einen Punkt, die leichte wie die schwere; falsche Antworten kosten nichts (Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026, § 10 Abs. 1)
 - Nach dem Anderthalbfachen des Richtwerts ohne Lösungsweg: beste Vermutung ankreuzen, markieren, weiter
 - Zwei Durchgänge: erst alle Aufgaben, die sofort gehen; dann die markierten
 - Die letzten zwei Minuten einer Gruppe gehören dem Antwortbogen: alles übertragen, keine Lücken
@@ -23,7 +23,7 @@ T Richtwert | durchschnittlich verfügbare Zeit pro Aufgabe
 T Zwischenziel | Aufgabennummer, die zu einer bestimmten Uhrzeit erreicht sein soll
 T Abbruchregel | vorab festgelegte Grenze, nach der eine Aufgabe verlassen wird
 > Beispiel: Wer in den Naturwissenschaften an drei Aufgaben je 4 Minuten hängt, verliert die Zeit für fünf weitere Aufgaben. Selbst wenn er die drei löst, steht es 3 zu 5.
-! Merke: Im bisherigen TMS brachte eine leichte Aufgabe so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
+! Merke: Eine leichte Aufgabe bringt so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
 ? Falle: Aus Ehrgeiz an einer schweren Aufgabe festhalten.
 F Wie viel Zeit hast du pro Aufgabe in den Naturwissenschaftlichen Kenntnissen? | 90 Sekunden.
 F Was tust du, wenn du nach dem Anderthalbfachen des Richtwerts keinen Lösungsweg hast? | Raten, markieren, weitergehen.
@@ -32,7 +32,7 @@ F Wofür sind die letzten zwei Minuten jeder Gruppe da? | Für den Antwortbogen:
 #ST2
 Z Du kannst begründen, warum du jede Aufgabe ankreuzen solltest.
 Z Du kannst durch Ausschluss die Trefferquote beim Raten erhöhen.
-E Im bisherigen TMS gab jede richtige Antwort einen Punkt, und für falsche Antworten wurde nichts abgezogen. Die Wertung des TMSnat ist noch nicht veröffentlicht (Stand Dezember 2026); sie steht dann in den Teilnahmeinformationen auf tms-info.org. Bleibt es dabei, folgt eine einfache Regel, die viele trotzdem nicht befolgen: Am Ende darf kein Feld leer sein.
+E Für die Punkte jeder Aufgabengruppe zählt nur die Zahl der richtigen Antworten: Jede richtige Antwort bringt einen Punkt, eine falsche oder fehlende bringt keinen, abgezogen wird nichts (Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026, § 10 Abs. 1). Daraus folgt eine einfache Regel, die viele trotzdem nicht befolgen: Am Ende darf kein Feld leer sein.
 = Raten mit System
 - Reines Raten bei fünf Optionen: 20 % Trefferquote
 - Eine Option sicher ausgeschlossen: 25 %; zwei: 33 %; drei: 50 %
@@ -44,7 +44,7 @@ E Im bisherigen TMS gab jede richtige Antwort einen Punkt, und für falsche Antw
 - Zwei Optionen, die dasselbe bedeuten, sind beide falsch
 - Bei Text- und MedNat-Aufgaben: vor dem Lesen die Fragen überfliegen, beim Lesen die Beziehungswörter (fördert, hemmt, erhöht, nur) unterstreichen und jede Option an ihrer Textstelle prüfen
 = Der Antwortbogen
-- Im bisherigen TMS zählten nur die Markierungen auf dem Antwortbogen, nicht die Kreuze im Testheft; die Regeln für den TMSnat stehen in den Teilnahmeinformationen
+- Gewertet wird der Antwortbogen, nicht das Testheft (im bisherigen TMS ausdrücklich so; im TMSnat gibt es laut Satzung ebenfalls getrennte Antwortbögen für Vormittag und Nachmittag)
 - Am sichersten: nach jeder Aufgabe oder jeder Doppelseite übertragen, nicht erst am Ende
 - Beim Überspringen einer Aufgabe die Zeile im Bogen ebenfalls überspringen und die Nummer prüfen
 - Sauber markieren und Korrekturen eindeutig machen, weil der Bogen maschinell gelesen wird
@@ -55,7 +55,7 @@ T Verrutschen | Übertragungsfehler, bei dem alle folgenden Antworten in der fal
 ! Merke: Kein Feld bleibt leer.
 ? Falle: Im Antwortbogen um eine Zeile verrutschen und es erst am Ende merken.
 F Wie groß ist die Trefferquote, wenn du drei von fünf Optionen ausschließen kannst? | 50 %.
-F Warum lohnt es sich, auch nicht bearbeitete Aufgaben anzukreuzen? | Im bisherigen TMS gaben falsche Antworten keinen Abzug, richtige einen Punkt; für den TMSnat die veröffentlichte Wertung prüfen.
+F Warum lohnt es sich, auch nicht bearbeitete Aufgaben anzukreuzen? | Falsche Antworten kosten nichts, jede richtige bringt einen Punkt (Satzung zum TMSnat, § 10).
 F Wann überträgst du die Antworten auf den Bogen? | Laufend, nach jeder Aufgabe oder Doppelseite.
 
 #ST3
@@ -89,25 +89,28 @@ F Was ist wirksamer: täglich eine Stunde oder einmal pro Woche sieben Stunden? 
 #ST4
 Z Du kannst den Ablauf des Testtags mit Reihenfolge der Aufgabengruppen und Pause beschreiben.
 Z Du kannst die Tage vor dem Test und den Testtag selbst sinnvoll planen.
-E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die Simulation in der App bildet ihn nach. Was organisatorisch gilt, etwa erlaubte Gegenstände, steht verbindlich nur in den Teilnahmeinformationen der Testorganisation. Die folgenden Punkte beruhen auf dem Planungsstand und auf den Regeln des bisherigen TMS.
+E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die Simulation in der App bildet ihn nach. Was organisatorisch gilt, etwa erlaubte Gegenstände, steht verbindlich nur in den Teilnahmeinformationen der Testorganisation. Die Regeln zu Zulassung, Täuschung und Wertung stehen in der Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026; die übrigen Punkte beruhen auf dem Planungsstand und auf den Regeln des bisherigen TMS.
 = Der Ablauf
 - Vormittag: Naturwissenschaftliche Kenntnisse (60 min), Medizinisch-naturwissenschaftliches Grundverständnis (50 min), Quantitative und formale Probleme (50 min)
 - Pause: 60 Minuten
 - Nachmittag: Fakten lernen einprägen (6 min), Textverständnis (50 min), Fakten lernen abfragen (7 min), Diagramme und Tabellen (50 min), Arithmetisches Problemlösen (25 min)
 - Zusammen 156 Aufgaben in 298 Minuten reiner Testzeit; mit Einlass, Erklärungen und Pause dauert der Tag deutlich länger
-- Erster Termin laut Planung: 8. und 9. Mai 2027; Anmeldung voraussichtlich ab Februar 2027; Teilnahmegebühr 100 Euro
+- Erster Termin laut Planung: 8. und 9. Mai 2027; der Termin im November 2027 ist noch nicht veröffentlicht. Anmeldung voraussichtlich ab Februar 2027 über ein eigenes Benutzerkonto; die Anmeldefristen sind Ausschlussfristen (§ 4). Teilnahmegebühr 100 Euro, fristgerecht zu zahlen
+- Der Test darf beliebig oft wiederholt werden, jedes Mal mit neuer Anmeldung (§ 6 Abs. 2); wie lange ein Ergebnis gilt, regelt jede Hochschule selbst
 = Die Woche davor
 - Keine neuen Themen mehr; nur wiederholen und eine letzte Simulation spätestens vier Tage vorher
-- Anfahrt und Dauer prüfen, Einladung und Ausweis bereitlegen
+- Anfahrt und Dauer prüfen, Einladung und Ausweis bereitlegen: zugelassen wird nur mit amtlichem Lichtbildausweis (Personalausweis, Reisepass oder Führerschein), und wer nach dem Ende der Registrierung kommt, kann nicht mehr teilnehmen (§ 5 Abs. 1)
 - Schlafrhythmus an die Startzeit anpassen
 - Am Vortag nicht lernen
 = Am Testtag
 - Mitzubringen (tms-info.org, „Wichtiges am Testtag“, Stand 2026): Einladung, gültiger amtlicher Lichtbildausweis, zwei Bleistifte (HB, B oder 2B) und ein Radiergummi, denn auf dem Antwortbogen wird nur mit Bleistift markiert. Erlaubt sind einfache Wecker oder Stoppuhren ohne Rechnerfunktion; Armbanduhren aller Art, Handys und Taschenrechner sind verboten. Für den TMSnat die aktuelle Liste prüfen
 - Essen und Trinken für die Pause mitnehmen: leicht verdaulich, nichts Unbekanntes
 - In der Pause nicht über die Aufgaben sprechen; essen, trinken, kurz an die frische Luft
-- Nach einer schwachen Aufgabengruppe abhaken und in der nächsten neu ansetzen: Im bisherigen TMS wurden die Rohpunkte aller Gruppen zusammengezählt, eine schwache Gruppe lässt sich also ausgleichen
+- Nur an der aufgerufenen Aufgabengruppe arbeiten: Wer eine Gruppe außerhalb ihrer Zeit bearbeitet, täuscht im Sinne der Satzung und kann mit 0 Punkten gewertet werden (§ 8 Abs. 2)
+- Nach einer schwachen Aufgabengruppe abhaken und in der nächsten neu ansetzen: Die Ergebnisse aller Gruppen gehen, nach ihrer Aufgabenzahl gewichtet, in den Gesamtwert ein (§ 10 Abs. 1); eine schwache Gruppe lässt sich also ausgleichen
 T Teilnahmeinformationen | verbindliche Regeln der Testorganisation zu Ablauf und erlaubten Gegenständen
-T Testwert | normierter Wert, in den die Punktzahl umgerechnet wird (im bisherigen TMS: Mittelwert 100, Standardabweichung 10; für den TMSnat noch nicht veröffentlicht)
+T Testwert | normierter Wert mit Mittelwert 100 und Standardabweichung 10, bezogen auf die TMSnat-Norm; die Punkte jeder Aufgabengruppe werden dafür mit einem Rasch-Modell ausgewertet (§ 10)
+T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Testwert, dazu die Hälfte derer mit gleichem Testwert, in Prozent; der Testbericht nennt Testwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12)
 T Rohpunkte | Zahl der richtig gelösten Aufgaben
 > Beispiel: Fakten lernen rahmt das Textverständnis ein: Die Patientenliste wird direkt nach der Pause gelernt und erst nach dem Textverständnis abgefragt. In der Simulation der App läuft es genauso.
 ! Merke: Der Ablauf ist bekannt. Übe ihn mindestens dreimal vollständig.
