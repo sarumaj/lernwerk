@@ -7,7 +7,7 @@
 
 Aufruf: build_pdf.py [kurs-id]. Muss nach dem App-Build laufen, weil dieser dist/app leert.
 """
-import json, html, pathlib, sys
+import base64, json, html, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 kurs_id = sys.argv[1] if len(sys.argv) > 1 else 'tmsnat'
 data = next(k for k in json.loads((ROOT/'app/src/data.json').read_text(encoding='utf8'))['kurse'] if k['id'] == kurs_id)
@@ -50,6 +50,12 @@ def drucke(teile, pdf, extra=''):
     _page.set_content(f'<!doctype html><html lang="de"><meta charset="utf-8"><title>{e(pdf.stem)}</title><style>{CSS}{extra}</style>' + '\n'.join(teile))
     _page.pdf(path=str(pdf), prefer_css_page_size=True, print_background=True)
 
+def grafik(bild):
+    """Eigene SVG-Zeichnung direkt, fremde Datei als eingebettetes Bild."""
+    if 'svg' in bild: return bild['svg']
+    f = pathlib.Path(bild['datei']); typ = 'svg+xml' if f.suffix == '.svg' else f.suffix[1:].replace('jpg', 'jpeg')
+    return f'<img alt="" src="data:image/{typ};base64,{base64.b64encode(f.read_bytes()).decode()}">'
+
 def einheit(k):
     """Eine Lektion als HTML-Block: Lernziele, Einstieg, Abschnitte mit Abbildungen, Begriffe, Merksatz, Selbsttest."""
     le = lernen[k]; h = [f'<div class="t"><h4>{e(kat[k]["thema"])}</h4>']
@@ -59,7 +65,7 @@ def einheit(k):
     for n, a in enumerate(le['abschnitte']):
         h.append('<div class="ab">' + (f'<h5>{n + 1}. {e(a["titel"])}</h5>' if mehrere else '') + '<ul>' + ''.join(f'<li>{e(x)}</li>' for x in a['punkte']) + '</ul></div>')
         for bild in le['bilder']:
-            if bild['nach'] == n: h.append(f'<figure>{bild["svg"]}<figcaption>{e(bild["text"])} Abbildung: {e(bild["nachweis"])}</figcaption></figure>')
+            if bild['nach'] == n: h.append(f'<figure>{grafik(bild)}<figcaption>{e(bild["text"])} Abbildung: {e(bild["nachweis"])}' + (f' · {e(bild["link"])}' if bild.get('link') else '') + '</figcaption></figure>')
     if le['begriffe']: h.append('<table class="bg">' + ''.join(f'<tr><th>{e(x)}</th><td>{e(y)}</td></tr>' for x, y in le['begriffe']) + '</table>')
     if le['beispiel']: h.append(f'<p class="b"><b>Beispiel:</b> {e(le["beispiel"])}</p>')
     h.append(f'<p class="b m"><b>Merke:</b> {e(le["merke"])}</p><p class="b f"><b>Typische Falle:</b> {e(le["falle"])}</p>')

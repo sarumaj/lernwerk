@@ -332,6 +332,7 @@ B aktionspotenzial.svg | Verlauf eines Aktionspotenzials.
 - Myelinscheide isoliert; das Signal springt von Schnürring zu Schnürring (saltatorisch) und ist viel schneller
 - An der Synapse: Ca²⁺ strömt ein, Transmitter wird ausgeschüttet und bindet an Rezeptoren der nächsten Zelle
 - Motorische Endplatte: Transmitter Acetylcholin löst die Muskelkontraktion aus
+B neuron.svg | Aufbau einer Nervenzelle mit Dendriten, Zellkörper, Axon und Myelinscheide.
 T Depolarisation | das Membranpotenzial wird weniger negativ bzw. positiv
 T Refraktärzeit | Zeitspanne, in der die Zelle nicht erneut erregbar ist
 T saltatorisch | sprunghaft von Schnürring zu Schnürring
@@ -507,6 +508,7 @@ E Die Atmungskette ist der Schritt, für den wir Sauerstoff brauchen. Hier entst
 - Die Komplexe pumpen H⁺ aus der Matrix in den Intermembranraum
 - Es entsteht ein Protonengradient, vergleichbar mit einem Stausee
 - H⁺ strömt durch die ATP-Synthase zurück und treibt die ATP-Bildung an (oxidative Phosphorylierung)
+B mitochondrium.svg | Aufbau eines Mitochondriums: äußere und innere Membran, Cristae, Matrix.
 B zellatmung.svg | Die Atmungskette verwertet NADH und FADH₂ aus Glykolyse und Citratzyklus.
 = Bilanz
 - Etwa 26 bis 28 ATP aus der Atmungskette, insgesamt etwa 30 bis 32 ATP pro Glucose

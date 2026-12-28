@@ -4,7 +4,7 @@
 Prüfungen: genau 5 Optionen, genau eine richtige, keine doppelten Optionen,
 Erklärung zu jedem Distraktor, Rechenkontrolle (K-Zeile), Katalogabdeckung.
 """
-import base64, json, re, sys, pathlib, collections
+import json, re, shutil, sys, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 def build(KD):
     meta = json.loads((KD/'kurs.json').read_text(encoding='utf8'))
@@ -60,7 +60,10 @@ def build(KD):
     for line in (KD/'videos.tsv').read_text(encoding='utf8').splitlines():
         k, vid, titel = line.split('\t'); videos[k] = dict(id=vid, titel=titel)
         if k not in kat: errors.append(f'Video: Schlüssel {k} nicht im Katalog')
-    lernen = {}
+    lernen = {}; offen = set()
+    extern = dict(l.split('\t') for l in (KD/'bilder/extern.tsv').read_text(encoding='utf8').splitlines() if l.strip()) if (KD/'bilder/extern.tsv').exists() else {}
+    nf = KD/'bilder/extern/nachweise.json'
+    nachweise = json.loads(nf.read_text(encoding='utf8')) if nf.exists() else {}
     for f in sorted((KD/'lernen').glob('*.txt')):
         for block in re.split(r'\n\s*\n', f.read_text(encoding='utf8').strip()):
             lines = block.strip().split('\n'); key = lines[0][1:].strip()
@@ -75,14 +78,18 @@ def build(KD):
                 elif tag == 'Z': e['ziele'].append(text)
                 elif tag == 'E': e['einstieg'] = text
                 elif tag == 'B':
-                    f = KD/'bilder'/teil[0]
-                    if not f.exists(): errors.append(f'Lernen {key}: Abbildung {teil[0]} fehlt'); continue
-                    # Position: nach dem Abschnitt, hinter dem die B-Zeile steht
-                    # SVG wird direkt eingebettet, Rasterbilder als Data-URI. Drittes Feld: Bildnachweis (Urheber, Lizenz, Quelle).
-                    if f.suffix == '.svg': bild = f.read_text(encoding='utf8')
-                    else: bild = f'<img alt="" src="data:image/{f.suffix[1:].replace("jpg", "jpeg")};base64,{base64.b64encode(f.read_bytes()).decode()}">'
-                    if f.suffix != '.svg' and len(teil) < 3: errors.append(f'Lernen {key}: Bildnachweis für {teil[0]} fehlt')
-                    e['bilder'].append(dict(svg=bild, text=teil[1] if len(teil) > 1 else '', nachweis=teil[2] if len(teil) > 2 else 'Eigene Darstellung', nach=len(e['abschnitte']) - 1))
+                    # Reihenfolge: von Commons geladene Datei (bilder/extern/, mit Nachweis) vor eigener Zeichnung (bilder/).
+                    ext = KD/'bilder/extern'/teil[0]; eigen = KD/'bilder'/teil[0]
+                    if teil[0] in nachweise and ext.exists():
+                        n = nachweise[teil[0]]
+                        ziel = ROOT/'app/public/bilder'/meta['id']; ziel.mkdir(parents=True, exist_ok=True); shutil.copy(ext, ziel/teil[0])
+                        e['bilder'].append(dict(src=f"./bilder/{meta['id']}/{teil[0]}", datei=str(ext), text=teil[1] if len(teil) > 1 else '',
+                                                nachweis=f"{n['autor']}, {n['lizenz']}, via Wikimedia Commons", link=n['seite'], nach=len(e['abschnitte']) - 1))
+                    elif eigen.exists():
+                        if eigen.suffix != '.svg': errors.append(f'Lernen {key}: eigene Abbildungen müssen SVG sein ({teil[0]})'); continue
+                        e['bilder'].append(dict(svg=eigen.read_text(encoding='utf8'), text=teil[1] if len(teil) > 1 else '', nachweis='Eigene Darstellung', nach=len(e['abschnitte']) - 1))
+                    elif teil[0] in extern: offen.add(teil[0])          # in extern.tsv vorgesehen, aber noch nicht geladen
+                    else: errors.append(f'Lernen {key}: Abbildung {teil[0]} fehlt')
                 elif tag == 'T' and len(teil) == 2: e['begriffe'].append(teil)
                 elif tag == 'F' and len(teil) == 2: e['test'].append(teil)
                 elif tag == '>': e['beispiel'] = text.removeprefix('Beispiel: ')
@@ -97,6 +104,7 @@ def build(KD):
     ohne = [k for k in kat if k not in lernen]
     voll = sum(1 for e in lernen.values() if e['ziele'] and e['test'])
     print(f'Lektionen: {len(lernen)}/{len(kat)} (davon {voll} ausgebaut, {sum(len(e["bilder"]) for e in lernen.values())} Abbildungen)' + (f' | fehlend: {ohne}' if ohne else '') + f' | Videos: {len(videos)}')
+    if extern: print(f'Fremde Abbildungen: {len(nachweise)} geladen' + (f' | noch nicht geladen (scripts/hole_bilder.py): {sorted(set(extern) - set(nachweise))}' if set(extern) - set(nachweise) else ''))
     if errors or ohne:
         print('\n'.join(errors)); return None
     faecher = {f['name'] for f in meta['faecher']}

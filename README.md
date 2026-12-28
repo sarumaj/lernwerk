@@ -19,6 +19,19 @@ für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfert
 - **Lernzettel:** die PDF-Fassung jeder Lektion (Knopf in der Lektion), dazu Sammlungen je Fach und
   Abschnitt, unter `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
 
+## Abbildungen aus fremden Quellen
+
+`content/kurse/<id>/bilder/extern.tsv` nennt je Zeile einen lokalen Dateinamen und den Dateititel auf
+Wikimedia Commons. Einmalig laden:
+
+    python3 scripts/hole_bilder.py tmsnat && make
+
+Das Skript lädt die Dateien nach `bilder/extern/` und liest Urheber, Lizenz und Quellseite aus den
+Metadaten von Commons. Es bricht ab, wenn eine Lizenz nicht frei verwendbar ist. Der Build nimmt eine
+geladene Datei anstelle der gleichnamigen eigenen Zeichnung und setzt den Nachweis mit Link unter die
+Abbildung (App und Lernzettel). Ohne geladene Dateien bleibt es bei den eigenen Zeichnungen.
+Die geladenen Dateien werden nicht eingecheckt (`.gitignore`).
+
 ## Testtag-Simulation
 
 `testtag` in `kurs.json` legt die Reihenfolge der Aufgabengruppen und die Pause fest. Die App spielt die

@@ -1,3 +1,5 @@
 node_modules/
 app/src/data.json
 server/data/
+content/kurse/*/bilder/extern/
+app/public/bilder/
