@@ -1,176 +1,134 @@
 # Lernwerk
 
-Statische Lern-App mit Kursen. Der erste Kurs ist **TMSnat** (Medizinertest, erster Termin geplant
-für 8./9. Mai 2027). Aus derselben Inhaltsbasis entstehen die App und druckfertige PDFs.
+A static, client-side study app with printable course material. The first course is **TMSnat**, the
+German admission test for medical studies (first date planned for May 2027). The app is built to hold
+further courses; a course is a folder of plain-text content.
 
-## Stand
+The source code is in English. The user interface is available in English and German. Course content
+is written in the language of the course (TMSnat: German, because the test is held in German).
 
-| Kurs | Inhalt | Stand |
+## What the TMSnat course contains
+
+| Part | Lessons | Questions |
 |---|---|---|
-| TMSnat, Modul 1 | Naturwissenschaftliche Kenntnisse | 140 Aufgaben, 103 Lektionen (alle Themen des HAM-Nat-Katalogs), davon 34 ausgebaut (gesamte Biologie, 19 Abbildungen), 24 Videos |
-| TMSnat, Modul 2 | Quantitative und formale Probleme, Arithmetisches Problemlösen | 36 Aufgaben, 11 Lektionen |
-| TMSnat, Module 3–5 | Diagramme, MedNat/Text, Fakten/Testtag | offen |
+| Biologie, Chemie, Physik, Mathematik | 103 | 140 |
+| Quantitative und formale Probleme | 6 | 34 |
+| Arithmetisches Problemlösen | 5 | 30 |
+| Diagramme und Tabellen | 5 | 24 |
+| Medizinisch-naturwissenschaftliches Grundverständnis | 4 | 24 |
+| Textverständnis | 3 | 25 (5 texts) |
+| Fakten lernen | 3 | generated in the app |
+| Strategie und Testtag | 4 | none |
 
-## Benutzen
+- 133 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
+  self-test; 59 figures (5 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also a PDF study sheet (Lernzettel).
+- 277 questions, each with a worked solution and a note on every wrong option. 169 carry an arithmetic
+  check that the build evaluates.
+- All seven task groups can be simulated with their real size and time, and the whole test day runs in
+  the order of the test (156 questions, 298 minutes, one break).
 
-- **App:** `dist/app/index.html` (eine Datei). Läuft per Doppelklick; eingebettete YouTube-Videos und die
-  Anmeldung brauchen einen Webserver (beliebiger statischer Host).
-- **PDF:** `dist/pdf/` (Aufgabenband je Modul mit Antwortbogen und Lösungen, Lernskript).
-- **Lernzettel:** die PDF-Fassung jeder Lektion (Knopf in der Lektion), dazu Sammlungen je Fach und
-  Abschnitt, unter `dist/app/lernzettel/<kurs>/`. Der Ordner muss neben der `index.html` liegen, damit der Download-Knopf funktioniert.
+All questions and texts are written for this project. They are not official test items. The data in
+the charts and tables is invented for practice.
 
-## Abbildungen aus fremden Quellen
+## Using the app
 
-`content/kurse/<id>/bilder/extern.tsv` nennt je Zeile einen lokalen Dateinamen und den Dateititel auf
-Wikimedia Commons. Einmalig laden:
+Open `dist/app/index.html` in a browser, or serve the folder `dist/app` from any static web server.
+The folder contains the app (one HTML file), the study sheets (`sheets/`) and the external figures
+(`figures/`). Progress is stored in the browser (localStorage), per profile and course; it can be
+exported and imported as a file under "More".
 
-    python3 scripts/hole_bilder.py tmsnat && make
+Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video opens in
+a new tab instead, because YouTube refuses playback there.
 
-Das Skript lädt die Dateien nach `bilder/extern/` und liest Urheber, Lizenz und Quellseite aus den
-Metadaten von Commons. Es bricht ab, wenn eine Lizenz nicht frei verwendbar ist. Der Build nimmt eine
-geladene Datei anstelle der gleichnamigen eigenen Zeichnung und setzt den Nachweis mit Link unter die
-Abbildung (App und Lernzettel). Ohne geladene Dateien bleibt es bei den eigenen Zeichnungen.
-Die geladenen Dateien werden nicht eingecheckt (`.gitignore`).
+## Architecture
 
-## Testtag-Simulation
+- `app/` React 18 + Vite, bundled into a single HTML file. No server-side logic: selection of
+  questions, grading, spaced repetition, timers, the fact-learning generator and all statistics run in
+  the browser.
+- `content/courses/<id>/` course content as text files (format documented in `scripts/build_content.py`).
+- `scripts/build_content.py` validates the content and writes `app/src/data.json`.
+- `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless Chrome.
+- `scripts/figures_tmsnat.py` draws the course's own SVG figures.
+- `scripts/fetch_figures.py` fetches figures from Wikimedia Commons together with author and licence.
+- `server/sync-server.mjs` optional: stores the progress per signed-in profile (about 70 lines, Node).
 
-`testtag` in `kurs.json` legt die Reihenfolge der Aufgabengruppen und die Pause fest. Die App spielt die
-vorhandenen Gruppen mit ihren Originalzeiten ab, ohne Rückmeldung, mit automatischer Abgabe und Auswertung
-am Ende. Gruppen ohne Aufgabenbestand (`fehlt`) werden angezeigt und übersprungen, bis ihr Modul existiert.
+```
+make            # content -> app -> PDFs
+make content    # validate only
+```
 
-## Architektur
+Requirements for building: Python 3 with Playwright and Google Chrome (PDFs), Node 18+ (app).
 
-Die App ist rein statisch: eine HTML-Datei plus vorab erzeugte PDFs. Aufgabenwahl, Lernkartei, Auswertung
-und Speicherung laufen im Browser. Der Server liefert nur Dateien aus. Der optionale Sync-Server speichert
-und liefert je Profil eine JSON-Datei und rechnet nichts.
+### Adding a course
 
-## Bauen
+Create `content/courses/<id>/` with `course.json` (title, subjects, exam formats, test-day order),
+`catalog.tsv` (key, subject, section, topic), `lessons/*.txt`, `questions/<module>/*.txt` and
+`videos.tsv`. Run `make`. The course appears on the start page.
 
-    make            # prüft die Inhalte, baut App und PDFs
+### Figures and credits
 
-Voraussetzungen: Python 3 mit Playwright, Node 20+, Google Chrome (für den PDF-Druck).
+A lesson refers to a figure by name (`B name.svg | caption`). If `figures/external.tsv` lists that name
+with a file title on Wikimedia Commons, `python3 scripts/fetch_figures.py <id>` stores a rendering under
+`figures/external/` and records author, licence and source page in `credits.json`. The build then uses
+it instead of the course's own drawing and prints the credit below the figure, in the app and in the
+PDFs. Only public-domain, CC0, CC BY and CC BY-SA files are accepted. Five figures of the TMSnat course
+come from Commons (animal cell, bacterium, ear, neuron, mitochondrion); all others are own drawings.
 
-## Aufbau
+## Sign-in with OpenID Connect (optional)
 
-    content/kurse/<id>/kurs.json      Titel, Fächer (Name, Icon, Farbe), Prüfungsformate, Module, Quellen
-    content/kurse/<id>/katalog.tsv    Themen: Schlüssel, Fach, Oberthema, Thema
-    content/kurse/<id>/modulN/*.txt   Aufgaben
-    content/kurse/<id>/lernen/*.txt   Lerneinheiten
-    content/kurse/<id>/videos.tsv     Schlüssel, YouTube-ID, Titel
-    scripts/build_content.py          prüft alle Kurse, schreibt app/src/data.json
-    scripts/build_pdf.py              PDFs eines Kurses
-    app/                              React-App (Vite, Ausgabe als einzelne HTML-Datei)
-    server/                           optionaler Sync-Server (Node)
+Without configuration the app runs in guest mode. To enable profiles, put a `config.json` next to
+`index.html` (see `app/public/config.example.json`):
 
-### Einen Kurs hinzufügen
+```json
+{ "oidc": { "authority": "https://auth.example.org", "clientId": "lernwerk", "scope": "openid profile email" },
+  "syncUrl": "https://lernwerk.example.org/api" }
+```
 
-Ordner `content/kurse/<id>/` mit den Dateien oben anlegen und `make` ausführen. Die App zeigt den Kurs
-in der Kursübersicht; Navigation, Lernkartei, Übungsformen und Fortschritt gelten je Kurs.
+The app is a public client using the authorization code flow with PKCE. The redirect URI is the URL of
+`index.html`. Progress is keyed by the `sub` claim; guest progress is taken over on first sign-in.
+`syncUrl` is optional and points to the sync server.
 
-### Aufgabenformat
+Authelia client (verify the keys against the Authelia version in use):
 
-    #BZ4                       Katalogschlüssel
-    Q Fragetext
-    A Option                   fünf Optionen, die richtige mit Stern (z. B. `C* ...`)
-    L Lösungsweg
-    K 80*10*15/20 ~ 600        optional: Rechenkontrolle, wird beim Bauen nachgerechnet
-    a Warum A falsch ist       je falscher Option eine Erklärung
+```yaml
+identity_providers:
+  oidc:
+    clients:
+      - client_id: 'lernwerk'
+        client_name: 'Lernwerk'
+        public: true
+        authorization_policy: 'one_factor'
+        require_pkce: true
+        pkce_challenge_method: 'S256'
+        redirect_uris: ['https://lernwerk.example.org/']
+        scopes: ['openid', 'profile', 'email']
+        grant_types: ['authorization_code']
+        response_types: ['code']
+        token_endpoint_auth_method: 'none'
+```
 
-### Format der Lektionen
+Sync server: `OIDC_ISSUER=https://auth.example.org CORS_ORIGIN=https://lernwerk.example.org node server/sync-server.mjs`.
+JWT access tokens are verified against the provider's keys; opaque tokens (Authelia's default) through
+the UserInfo endpoint.
 
-    #BZ4
-    Z Lernziel                     optional, mehrfach
-    E Einstiegstext                optional
-    = Abschnittsüberschrift        optional; ohne Abschnitt landen die Stichpunkte unter „Das Wichtigste“
-    - Stichpunkt                   mindestens drei je Lektion
-    B datei | Bildunterschrift | Bildnachweis   Abbildung aus bilder/ (SVG, PNG, JPG), erscheint nach dem
-                                   laufenden Abschnitt; der Nachweis (Urheber, Lizenz, Quelle) ist bei
-                                   fremden Bildern Pflicht, ohne Angabe steht „Eigene Darstellung“
-    T Begriff | Erklärung          Glossar
-    > Beispiel: ...                optional
-    ! Merke: ...
-    ? Falle: ...
-    F Frage | Antwort              Selbsttest
+## What has been tested, and what has not
 
-Die App zeigt daraus die Lektion; der Build erzeugt dieselbe Lektion als Lernzettel-PDF
-(`dist/app/lernzettel/<kurs>/<Schlüssel>.pdf`) sowie Sammlungen je Fach und Abschnitt. Abbildungen sind
-eigene SVG-Schemata; `scripts/bilder_tmsnat.py` zeichnet sie. Videos stehen in `videos.tsv`.
+Tested here: content validation; app build; in a browser (Chrome via Playwright) both languages, lessons,
+all practice modes, every exam format, fact learning, a complete test day, migration of progress from
+the previous data format, external figures in app and PDF, the mobile layout; the sync server against
+mock tokens (in an earlier revision; since then only messages and the accepted format versions changed).
 
-Das Prüfskript bricht ab bei: nicht genau fünf Optionen, nicht genau einer richtigen Antwort, doppelten
-Optionen, fehlender Distraktor-Erklärung, abweichender Rechenkontrolle, unbekanntem Schlüssel, Thema ohne
-Aufgabe oder ohne Lerneinheit.
+Not tested: sign-in against a real Authelia instance; video playback (only the existence and
+embeddability of the 23 videos was checked through YouTube's oEmbed endpoint); the level of the
+questions against real past papers.
 
-## Profile und Anmeldung (OIDC)
+## Learning principles built into the app
 
-Ohne Konfiguration läuft die App im Gastmodus; der Fortschritt liegt im `localStorage`, getrennt nach
-Profil und Kurs, und lässt sich unter „Mehr“ als Datei sichern.
+Retrieval practice instead of re-reading, spaced repetition in five boxes (0, 1, 3, 7, 21 days),
+interleaving of subjects, confidence ratings with a list of "sure but wrong" answers, a daily goal with
+streak, and wrong answers that return at the end of a session.
 
-Für persönliche Profile `config.example.json` als `config.json` neben die `index.html` legen:
+## Legal
 
-    { "oidc": { "authority": "https://id.example.org/...", "clientId": "lernwerk", "scope": "openid profile email" },
-      "syncUrl": "https://lernen.example.org/api" }
-
-- Beim Anbieter einen **öffentlichen Client** mit Authorization Code und PKCE anlegen; Redirect-URI ist die
-  Adresse der App (Ursprung plus Pfad der `index.html`).
-- Das Profil ist der Claim `sub`. Beim ersten Anmelden wird der Gast-Stand übernommen.
-- `syncUrl` ist optional. Ist es gesetzt, gleicht die App den Stand mit `server/sync-server.mjs` ab
-  (`GET`/`PUT /progress/<kurs>` mit Bearer-Token; der neuere Stand gewinnt).
-
-      cd server && npm install
-      OIDC_ISSUER=https://id.example.org/... CORS_ORIGIN=https://lernen.example.org node sync-server.mjs
-
-Der Sync-Server prüft JWT-Tokens lokal über die Schlüssel des Anbieters und opake Tokens über dessen
-UserInfo-Endpunkt.
-
-### Authelia
-
-Client in der Authelia-Konfiguration (Beispiel, Adressen anpassen):
-
-    identity_providers:
-      oidc:
-        cors:
-          endpoints: ['authorization', 'token', 'revocation', 'introspection', 'userinfo']
-          allowed_origins: ['https://lernen.example.org']
-        clients:
-          - client_id: 'lernwerk'
-            client_name: 'Lernwerk'
-            public: true
-            authorization_policy: 'one_factor'
-            require_pkce: true
-            pkce_challenge_method: 'S256'
-            redirect_uris: ['https://lernen.example.org/']
-            scopes: ['openid', 'profile', 'email']
-            response_types: ['code']
-            grant_types: ['authorization_code']
-            token_endpoint_auth_method: 'none'
-
-`config.json` der App: `"authority": "https://auth.example.org"`, `"clientId": "lernwerk"`.
-
-- Die App ruft Token- und UserInfo-Endpunkt aus dem Browser auf, deshalb braucht Authelia den CORS-Eintrag
-  für die Adresse der App. Der `cors`-Block ist aus dem Gedächtnis notiert; bitte gegen die Doku der
-  eingesetzten Authelia-Version prüfen.
-- Authelia stellt Access-Tokens standardmäßig opak aus. Der Sync-Server kommt damit zurecht (UserInfo).
-  Wer JWT-Tokens möchte, setzt am Client `access_token_signed_response_alg: 'RS256'`.
-- Ohne den Scope `offline_access` gibt es kein Refresh-Token; nach Ablauf des Tokens meldet man sich neu an.
-  Der lokale Fortschritt bleibt dabei erhalten.
-
-### Teststand
-
-Getestet: Weiterleitung zum Anbieter mit PKCE (gegen einen nachgebauten Discovery-Endpunkt) und der
-Sync-Server mit selbst signierten JWTs sowie mit einem nachgebauten UserInfo-Endpunkt. Der vollständige
-Login gegen Authelia ist noch nicht getestet.
-
-## Lernprinzipien der App
-
-- Erst lernen, dann abrufen: Lerneinheit in Stichpunkten, danach Mini-Check.
-- Abrufen statt Wiederlesen, in vier Formen: Multiple Choice, freies Abrufen, Wahr/Falsch-Blitz, Prüfung.
-- Verteiltes Wiederholen: Lernkartei mit fünf Fächern (Abstände 0, 1, 3, 7, 21 Tage).
-- Vermischtes Üben: Sitzungen wechseln reihum zwischen den Fächern.
-- Selbsteinschätzung „sicher / unsicher / geraten“; sicher und trotzdem falsch wird eigens ausgewiesen.
-- Tagesziel und Serie halten die Einheiten klein und regelmäßig. Maskottchen Mito lässt sich abschalten.
-
-## Rechtliches
-
-Alle Aufgaben und Lerneinheiten sind neu geschrieben. Es sind keine offiziellen Testaufgaben und keine
-Altfragen enthalten; diese sind in der App unter „Quellen“ verlinkt. Videos werden von YouTube eingebettet
-und erst nach einem Klick geladen.
+Past papers and official sample questions are linked under "Sources" and are not copied. Figures from
+Wikimedia Commons carry their credit; see `content/courses/tmsnat/figures/external/credits.json`.

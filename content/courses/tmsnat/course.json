@@ -123,6 +123,22 @@
       "cost": "free",
       "for": "alle Gruppen",
       "text": "Kompakter Probetest zum Ausdrucken."
+    },
+    {
+      "title": "Wichtiges am Testtag",
+      "by": "TMS-Koordinationsstelle (tms-info.org)",
+      "url": "https://www.tms-info.org/wichtiges-am-testtag/",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Verbindliche Liste der erlaubten und verbotenen Gegenstände; vor dem Test die aktuelle Fassung prüfen."
+    },
+    {
+      "title": "Fristen und Termine",
+      "by": "TMS-Koordinationsstelle (tms-info.org)",
+      "url": "https://www.tms-info.org/fristen-und-termine/",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Anmeldezeitraum und Testtermine."
     }
   ],
   "exams": [

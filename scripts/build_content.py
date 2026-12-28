@@ -167,7 +167,7 @@ def read_lessons(course_dir, course_id, catalog, errors):
         videos[key] = dict(id=video_id, title=title)
         if key not in catalog: errors.append(f'video: key {key} not in catalog')
     planned_file, credits_file = course_dir/'figures/external.tsv', course_dir/'figures/external/credits.json'
-    planned = dict(l.split('\t') for l in planned_file.read_text(encoding='utf8').splitlines() if l.strip()) if planned_file.exists() else {}
+    planned = {l.split('\t')[0]: l.split('\t')[1] for l in planned_file.read_text(encoding='utf8').splitlines() if l.strip()} if planned_file.exists() else {}
     credits = json.loads(credits_file.read_text(encoding='utf8')) if credits_file.exists() else {}
     lessons = {}
     for path in sorted((course_dir/'lessons').glob('*.txt')):
@@ -186,13 +186,13 @@ def read_lessons(course_dir, course_id, catalog, errors):
                 elif tag == 'E': lesson['intro'] = text
                 elif tag == 'B':
                     name, caption, after = parts[0], parts[1] if len(parts) > 1 else '', len(lesson['sections']) - 1
-                    external, own = course_dir/'figures/external'/name, course_dir/'figures'/name
-                    if name in credits and external.exists():
-                        c = credits[name]
+                    c = credits.get(name)
+                    external, own = course_dir/'figures/external'/(c['file'] if c else name), course_dir/'figures'/name
+                    if c and external.exists():
                         target = ROOT/'app/public/figures'/course_id
                         target.mkdir(parents=True, exist_ok=True)
-                        shutil.copy(external, target/name)
-                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{name}', file=str(external), caption=caption,
+                        shutil.copy(external, target/external.name)
+                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{external.name}', file=str(external), caption=caption,
                                                       credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
                     elif own.exists() and own.suffix == '.svg':
                         lesson['figures'].append(dict(svg=own.read_text(encoding='utf8'), caption=caption, credit='Eigene Darstellung', after=after))

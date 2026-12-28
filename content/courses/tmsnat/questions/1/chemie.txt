@@ -14,15 +14,15 @@ e Mit 22 Protonen läge Titan vor, nicht Calcium.
 
 #CA2
 Q Natürliches Chlor besteht zu etwa 75 % aus ³⁵Cl und zu 25 % aus ³⁷Cl. Welche mittlere Atommasse ergibt sich?
-A 35,0 u
+A* 35,5 u
 B 35,25 u
-C* 35,5 u
+C 35,0 u
 D 36,0 u
 E 36,5 u
 L Gewichteter Mittelwert: 0,75 × 35 u + 0,25 × 37 u = 26,25 u + 9,25 u = 35,5 u.
 K 0.75*35+0.25*37 ~ 35.5
-a Das ist die Masse des häufigeren Isotops allein.
 b Hier wurde das schwere Isotop nur mit 12,5 % gewichtet.
+c Das ist die Masse des häufigeren Isotops allein.
 d 36,0 u ist der ungewichtete Mittelwert.
 e Hier wurden die Häufigkeiten vertauscht.
 
@@ -255,15 +255,15 @@ e 30 ist die Temperaturdifferenz in Kelvin.
 
 #CC1
 Q Welche Masse haben 0,25 mol Glucose (C₆H₁₂O₆)? Atommassen: C = 12 u, H = 1 u, O = 16 u.
-A 18 g
+A* 45 g
 B 36 g
-C* 45 g
+C 18 g
 D 72 g
 E 90 g
 L M = 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol. m = n × M = 0,25 mol × 180 g/mol = 45 g.
 K 0.25*(6*12+12+6*16) ~ 45
-a 18 g entspricht 0,1 mol.
 b 36 g entspricht 0,2 mol.
+c 18 g entspricht 0,1 mol.
 d 72 g ist der Massenanteil des Kohlenstoffs in 1 mol Glucose.
 e 90 g entspricht 0,5 mol.
 
@@ -496,29 +496,29 @@ e Faktor 10 entspräche einer ganzen pH-Einheit.
 
 #CS2
 Q Ein Puffer enthält Acetat und Essigsäure (pKs = 4,75) im Stoffmengenverhältnis 10 : 1. Welchen pH-Wert hat er?
-A 3,75
+A* 5,75
 B 4,75
-C* 5,75
+C 3,75
 D 6,75
 E 14,75
 L Henderson-Hasselbalch: pH = pKs + lg ([A⁻]/[HA]) = 4,75 + lg 10 = 4,75 + 1 = 5,75.
 K 4.75+1 ~ 5.75
-a 3,75 ergäbe sich beim Verhältnis 1 : 10.
 b pH = pKs gilt beim Verhältnis 1 : 1.
+c 3,75 ergäbe sich beim Verhältnis 1 : 10.
 d 6,75 ergäbe sich beim Verhältnis 100 : 1.
 e Hier wurde das Verhältnis 10 addiert statt sein Logarithmus.
 
 #CS3
 Q Welches der folgenden Teilchen kann nach Brönsted sowohl als Säure als auch als Base reagieren (Ampholyt)?
-A Cl⁻
+A* HCO₃⁻
 B NH₄⁺
 C CH₄
-D* HCO₃⁻
+D Cl⁻
 E Na⁺
 L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen (→ H₂CO₃). Darauf beruht seine Pufferwirkung im Blut.
-a Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
 b Ammonium kann nur ein Proton abgeben.
 c Methan gibt in Wasser weder Protonen ab noch nimmt es welche auf.
+d Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
 e Na⁺ besitzt kein Proton und nimmt keines auf.
 
 #CS4
@@ -550,15 +550,15 @@ e Phenol ist die schwächste Säure der Auswahl.
 
 #CS6
 Q Welches der folgenden Salze ergibt beim Lösen in Wasser eine basische Lösung?
-A NaCl
+A* CH₃COONa
 B NH₄Cl
 C KNO₃
-D* CH₃COONa
+D NaCl
 E CaCl₂
 L Natriumacetat ist das Salz einer schwachen Säure und einer starken Base. Das Acetat-Ion nimmt von Wasser Protonen auf: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
-a Salz aus starker Säure und starker Base: neutral.
 b Das Ammonium-Ion gibt Protonen ab: die Lösung reagiert sauer.
 c Salz aus starker Säure und starker Base: neutral.
+d Salz aus starker Säure und starker Base: neutral.
 e Chlorid ist das Anion einer starken Säure und reagiert nicht basisch.
 
 #CS7
@@ -633,15 +633,15 @@ e Hier wurde das Verhältnis umgekehrt eingesetzt; durch Säurezugabe kann der p
 
 #CS6
 Q 20 ml Schwefelsäure unbekannter Konzentration werden mit Natronlauge (c = 0,2 mol/l) titriert. Bis zum Äquivalenzpunkt werden 30 ml verbraucht. Welche Konzentration hat die Schwefelsäure?
-A 0,075 mol/l
+A* 0,15 mol/l
 B 0,133 mol/l
-C* 0,15 mol/l
+C 0,075 mol/l
 D 0,30 mol/l
 E 0,60 mol/l
 L n(NaOH) = 0,2 mol/l × 0,030 l = 6 mmol. H₂SO₄ gibt zwei Protonen ab: n(H₂SO₄) = 6 mmol : 2 = 3 mmol. c = 3 mmol : 20 ml = 0,15 mol/l.
 K 0.2*30/2/20 ~ 0.15
-a Hier wurde zweimal durch 2 geteilt.
 b Hier wurden die Volumina vertauscht (20 : 30).
+c Hier wurde zweimal durch 2 geteilt.
 d 0,30 mol/l gälte für eine einprotonige Säure.
 e Hier wurde mit 2 multipliziert statt geteilt.
 

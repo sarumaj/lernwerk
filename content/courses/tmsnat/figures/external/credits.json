@@ -1,0 +1,42 @@
+{
+  "tierzelle.svg": {
+    "title": "Animal cell structure de.svg",
+    "file": "tierzelle.png",
+    "author": "LadyofHats (Mariana ruiz)",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_de.svg"
+  },
+  "bakterium.svg": {
+    "title": "Average prokaryote cell- de.svg",
+    "file": "bakterium.png",
+    "author": "LadyofHats, german text by NEUROtiker",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Average_prokaryote_cell-_de.svg"
+  },
+  "ohr.svg": {
+    "title": "Anatomy of the Human Ear.svg",
+    "file": "ohr.png",
+    "author": "Lars Chittka; Axel Brockmann",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg"
+  },
+  "neuron.svg": {
+    "title": "Complete neuron cell diagram de.svg",
+    "file": "neuron.png",
+    "author": "LadyofHats (English original); NEUROtiker (German translation)",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Complete_neuron_cell_diagram_de.svg"
+  },
+  "mitochondrium.svg": {
+    "title": "Animal mitochondrion diagram de.svg",
+    "file": "mitochondrium.png",
+    "author": "translated by Tirkfl, original by LadyofHats",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_de.svg"
+  }
+}

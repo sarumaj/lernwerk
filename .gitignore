@@ -1,5 +1,4 @@
 node_modules/
 app/src/data.json
 server/data/
-content/courses/*/figures/external/
 app/public/figures/

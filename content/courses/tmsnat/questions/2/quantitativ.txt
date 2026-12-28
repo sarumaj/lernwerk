@@ -277,3 +277,199 @@ b 2,4 l/min ist die alveoläre Ventilation bei flacher Atmung, nicht die Abnahme
 c 3,0 l/min ergibt sich aus keiner der beiden Rechnungen.
 d 3,6 l/min ist die Totraumventilation bei flacher Atmung (150 ml × 24).
 e 4,2 l/min ist die alveoläre Ventilation bei ruhiger Atmung.
+
+#QF1
+Q Eine Infusion von 1000 ml soll in 8 Stunden einlaufen. Das Infusionsbesteck liefert 20 Tropfen pro Milliliter. Wie viele Tropfen pro Minute sind einzustellen?
+A* etwa 42
+B etwa 21
+C etwa 63
+D etwa 125
+E etwa 250
+L 1000 ml · 20 Tropfen/ml = 20 000 Tropfen. 8 h = 480 min. 20 000 : 480 ≈ 42 Tropfen pro Minute.
+K 1000*20/(8*60) ~ 41.67
+b 21 ergibt sich, wenn mit 10 Tropfen pro Milliliter gerechnet wird.
+c 63 gehört zu einer Laufzeit von gut 5 Stunden.
+d 125 ist die Rate in ml pro Stunde, nicht in Tropfen pro Minute.
+e 250 entsteht, wenn 20 000 Tropfen auf 80 statt 480 Minuten verteilt werden.
+
+#QF1
+Q Eine Sauerstoffflasche mit 10 Litern Rauminhalt ist auf 200 bar gefüllt. Ein Patient erhält 4 Liter Sauerstoff pro Minute (bei 1 bar). Wie lange reicht der Vorrat ungefähr, wenn die Temperatur gleich bleibt?
+A 50 Minuten
+B* 8 Stunden 20 Minuten
+C 2 Stunden 5 Minuten
+D 5 Stunden
+E 33 Stunden 20 Minuten
+L Druck mal Volumen bleibt gleich: 10 l · 200 bar entsprechen 2000 l bei 1 bar. 2000 l : 4 l/min = 500 min = 8 h 20 min.
+K 10*200/4 ~ 500
+a 50 Minuten ergibt sich, wenn 200 l statt 2000 l angesetzt werden.
+c 125 Minuten gehören zu einem Verbrauch von 16 Litern pro Minute.
+d 300 Minuten gehören zu einem Vorrat von 1200 Litern.
+e 2000 Minuten entstehen, wenn mit 1 Liter pro Minute gerechnet wird.
+
+#QF2
+Q Ein Wirkstoff wird mit 0,5 µg pro kg Körpermasse und Minute infundiert. Welche Menge erhält ein 70 kg schwerer Patient in 24 Stunden?
+A 0,84 mg
+B 5,04 mg
+C 504 mg
+D 2,1 mg
+E* 50,4 mg
+L 0,5 µg · 70 = 35 µg pro Minute. 24 h = 1440 min. 35 · 1440 = 50 400 µg = 50,4 mg.
+K 0.5*70*1440/1000 ~ 50.4
+a 0,84 mg ist die Menge in 24 Minuten.
+b 5,04 mg ist um den Faktor 10 zu klein.
+c 504 mg ist um den Faktor 10 zu groß.
+d 2,1 mg ist die Menge in einer Stunde.
+
+#QF2
+Q Eine Läuferin läuft jeden Kilometer in 4 Minuten. Wie groß ist ihre Geschwindigkeit?
+A 2,4 m/s
+B 3,6 m/s
+C 0,25 m/s
+D* etwa 4,2 m/s
+E 15 m/s
+L 1000 m in 240 s: 1000 : 240 ≈ 4,2 m/s (das sind 15 km/h).
+K 1000/240 ~ 4.167
+a 2,4 ergibt sich, wenn 240 durch 100 geteilt wird.
+b 3,6 ist der Umrechnungsfaktor zwischen m/s und km/h.
+c 0,25 ist die Geschwindigkeit in Kilometern pro Minute.
+e 15 ist der Wert in km/h, nicht in m/s.
+
+#QF2
+Q Ein Mensch setzt am Tag 2000 kcal um (1 kcal ≈ 4,2 kJ). Welcher mittleren Leistung entspricht das ungefähr?
+A 2,3 W
+B* etwa 100 W
+C 23 W
+D 350 W
+E 8400 W
+L 2000 kcal ≈ 8400 kJ = 8,4 · 10⁶ J. Ein Tag hat 86 400 s. 8,4 · 10⁶ : 86 400 ≈ 97 W.
+K 2000*4200/86400 ~ 97.2
+a 2,3 W ist um den Faktor 40 zu klein.
+c 23 W ergibt sich, wenn die Umrechnung von kcal in kJ vergessen wird.
+d 350 W entsteht, wenn auf einen Tag von 24 000 Sekunden bezogen wird.
+e 8400 ist die Energie in kJ, keine Leistung.
+
+#QF3
+Q Die Leistung, die ein Radfahrer gegen den Luftwiderstand aufbringen muss, ist proportional zur dritten Potenz der Geschwindigkeit. Um wie viel Prozent steigt sie, wenn er statt 30 km/h nun 36 km/h fährt?
+A um 20 %
+B um 44 %
+C um 100 %
+D um 173 %
+E* um etwa 73 %
+L Faktor der Geschwindigkeit: 36 : 30 = 1,2. Dritte Potenz: 1,2³ = 1,728. Das sind etwa 73 % mehr.
+K 1.2**3 ~ 1.728
+a 20 % ist nur die Zunahme der Geschwindigkeit.
+b 44 % gehört zur zweiten Potenz (1,2² = 1,44).
+c 100 % wäre eine Verdopplung; dafür müsste der Faktor 1,26 betragen.
+d 173 % verwechselt den Faktor 1,73 mit der Zunahme.
+
+#QF3
+Q Die Zeit, die ein Molekül für eine Strecke durch Diffusion benötigt, ist proportional zum Quadrat der Strecke. Für 1 µm braucht ein Molekül 1 ms. Wie lange braucht es für 1 mm?
+A 1 Sekunde
+B 10 Sekunden
+C 100 Sekunden
+D* etwa 17 Minuten
+E etwa 28 Stunden
+L 1 mm ist das 1000-Fache von 1 µm. Die Zeit wächst mit dem Quadrat: 1000² = 10⁶. 10⁶ ms = 1000 s ≈ 17 min.
+K 1000**2/1000/60 ~ 16.67
+a 1 Sekunde ergibt sich bei linearer Abhängigkeit (1000 · 1 ms).
+b 10 Sekunden wären das 10⁴-Fache.
+c 100 Sekunden wären das 10⁵-Fache.
+e 28 Stunden wären das 10⁸-Fache.
+
+#QF3
+Q Für den Kreislauf gilt vereinfacht: Blutdruck = Herzzeitvolumen × Gefäßwiderstand. Bei Belastung steigt das Herzzeitvolumen von 5 auf 15 l/min, der mittlere Blutdruck von 100 auf 120 mmHg. Wie ändert sich der Gefäßwiderstand?
+A Er steigt um 20 %.
+B Er sinkt um 20 %.
+C* Er sinkt um 60 %.
+D Er sinkt um 40 %.
+E Er bleibt gleich.
+L Widerstand = Druck : Herzzeitvolumen. In Ruhe 100 : 5 = 20, bei Belastung 120 : 15 = 8. 8 : 20 = 0,4, also 60 % weniger.
+K 1-(120/15)/(100/5) ~ 0.6
+a 20 % ist die Zunahme des Blutdrucks.
+b Der Widerstand sinkt, aber auf 40 % des Ausgangswerts, nicht um 20 %.
+d 40 % ist der verbleibende Anteil, nicht die Abnahme.
+e Bei gleichem Widerstand müsste der Druck auf 300 mmHg steigen.
+
+#QF4
+Q 300 ml Glucoselösung mit 5 % werden mit 200 ml Glucoselösung mit 20 % gemischt. Welche Konzentration hat die Mischung?
+A 8 %
+B* 11 %
+C 12,5 %
+D 14 %
+E 25 %
+L Glucose: 300 · 0,05 = 15 g und 200 · 0,20 = 40 g, zusammen 55 g in 500 ml. 55 : 500 = 11 %.
+K (300*0.05+200*0.20)/500 ~ 0.11
+a 8 % ergibt sich, wenn die Volumina vertauscht werden.
+c 12,5 % ist der einfache Mittelwert von 5 und 20 %, ohne die Volumina zu gewichten.
+d 14 % gehört zu einem Mischungsverhältnis von 2 : 3.
+e 25 % ist die Summe der beiden Prozentwerte.
+
+#QF4
+Q Ein Sportler wiegt 90 kg bei einem Körperfettanteil von 30 %. Er möchte auf 20 % kommen und verliert dabei nur Fett. Wie viel muss er abnehmen?
+A* 11,25 kg
+B 9 kg
+C 10 kg
+D 18 kg
+E 27 kg
+L Die fettfreie Masse bleibt 63 kg. Sie soll 80 % der neuen Masse sein: 63 : 0,8 = 78,75 kg. Abnahme: 90 − 78,75 = 11,25 kg.
+K 90-90*0.7/0.8 ~ 11.25
+b 9 kg sind 10 % der Ausgangsmasse; dabei wird übersehen, dass auch die Gesamtmasse sinkt.
+c 10 kg ist ein gerundeter Schätzwert ohne Rechnung.
+d 18 kg sind 20 % von 90 kg.
+e 27 kg ist die gesamte Fettmasse zu Beginn.
+
+#QF5
+Q Ein Medikament hat eine Halbwertszeit von 8 Stunden. Ein Patient erhält einmalig 200 mg. Wie viel ist nach 24 Stunden noch im Körper?
+A 12,5 mg
+B 50 mg
+C 67 mg
+D 100 mg
+E* 25 mg
+L 24 Stunden sind drei Halbwertszeiten: 200 → 100 → 50 → 25 mg.
+K 200*0.5**3 ~ 25
+a 12,5 mg wären vier Halbwertszeiten.
+b 50 mg wären zwei Halbwertszeiten.
+c 67 mg ergibt sich, wenn durch 3 geteilt statt dreimal halbiert wird.
+d 100 mg ist der Wert nach einer Halbwertszeit.
+
+#QF5
+Q Ultraschall wird im Gewebe um etwa 1 dB pro Zentimeter und pro Megahertz gedämpft. Ein Schallkopf arbeitet mit 5 MHz. Der Schall läuft zu einer 4 cm tiefen Struktur und zurück. Auf welchen Bruchteil ist die Intensität dabei gesunken?
+A auf 1/40
+B auf 1/100
+C auf 1/1000
+D* auf 1/10 000
+E auf 1/20
+L Weg hin und zurück: 8 cm. Dämpfung: 1 dB · 8 · 5 = 40 dB. Je 10 dB eine Zehnerpotenz: 10⁻⁴.
+K 10**(-(1*8*5)/10) ~ 1e-4
+a 40 ist die Dämpfung in Dezibel, kein Intensitätsverhältnis.
+b 1/100 entspricht 20 dB, also nur dem Hinweg.
+c 1/1000 entspricht 30 dB.
+e 1/20 verwechselt Dezibel mit einem linearen Faktor für den Hinweg.
+
+#QF6
+Q Flüssigkeitsbilanz eines Tages. Zufuhr: Getränke 1,5 l, Nahrung 0,7 l, im Stoffwechsel gebildetes Wasser 0,3 l. Abgabe: Urin 1,4 l, Haut und Lunge 0,9 l, Stuhl 0,1 l. Wie groß ist die Bilanz?
+A −0,4 l
+B −0,1 l
+C ausgeglichen
+D +0,4 l
+E* +0,1 l
+L Zufuhr 1,5 + 0,7 + 0,3 = 2,5 l. Abgabe 1,4 + 0,9 + 0,1 = 2,4 l. Bilanz: +0,1 l.
+K (1.5+0.7+0.3)-(1.4+0.9+0.1) ~ 0.1
+a −0,4 l ergibt sich, wenn das Wasser aus Nahrung und Stoffwechsel teilweise vergessen wird.
+b −0,1 l hat das falsche Vorzeichen.
+c Die Zufuhr ist um 0,1 l größer als die Abgabe.
+d +0,4 l ergibt sich, wenn die Abgabe über Haut und Lunge zu niedrig angesetzt wird.
+
+#QF6
+Q Bei maximaler Belastung beträgt das Herzzeitvolumen einer 75 kg schweren Person 20 l/min. Jeder Liter Blut gibt 150 ml Sauerstoff an das Gewebe ab. Wie groß ist die Sauerstoffaufnahme pro kg Körpermasse?
+A* 40 ml/(kg·min)
+B 4 ml/(kg·min)
+C 20 ml/(kg·min)
+D 60 ml/(kg·min)
+E 267 ml/(kg·min)
+L 20 l/min · 150 ml/l = 3000 ml/min. 3000 : 75 = 40 ml/(kg·min).
+K 20*150/75 ~ 40
+b 4 ist um den Faktor 10 zu klein.
+c 20 ist das Herzzeitvolumen in l/min.
+d 60 ergibt sich bei 50 kg Körpermasse.
+e 267 entsteht, wenn 20 000 ml durch 75 geteilt werden, ohne die Sauerstoffabgabe zu berücksichtigen.

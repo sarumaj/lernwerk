@@ -3,9 +3,9 @@
 
     python3 scripts/fetch_figures.py [course-id]
 
-Each line of external.tsv: local file name <tab> file title on Commons. The file is stored as
-figures/external/<local file name>; author, licence and source page are read from the Commons metadata
-and written to figures/external/credits.json. The content build then uses a fetched file instead of the
+Each line of external.tsv: figure name used in the lessons <tab> file title on Commons [<tab> language
+code for a multilingual SVG]. A rendering 1280 pixels wide is stored under figures/external/; author,
+licence and source page are read from the Commons metadata and written to figures/external/credits.json. The content build then uses a fetched file instead of the
 course's own drawing of the same name and prints the credit below the figure.
 
 Stops if a file is missing or its licence is not freely reusable (allowed: public domain, CC0, CC BY,
@@ -33,20 +33,26 @@ def plain(value):
     """A Commons metadata field (HTML) as plain text."""
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', value or ''))).strip()
 
+WIDTH = 1280   # one of the standard thumbnail widths; Wikimedia throttles downloads of original files and of odd sizes
+
 credits = {}
 for line in (FIGURES/'external.tsv').read_text(encoding='utf8').splitlines():
     if not line.strip(): continue
-    local, title = line.split('\t')
+    local, title, *lang = line.split('\t')
     time.sleep(2)
-    api = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(dict(action='query', titles=f'File:{title}', prop='imageinfo', iiprop='url|extmetadata', format='json', redirects=1))
-    page = next(iter(json.loads(fetch(api))['query']['pages'].values()))
+    params = dict(action='query', titles=f'File:{title}', prop='imageinfo', iiprop='url|extmetadata', iiurlwidth=WIDTH, format='json', redirects=1)
+    if lang: params['iiurlparam'] = f'lang{lang[0]}-{WIDTH}px'      # multilingual SVG: render the labels in this language
+    page = next(iter(json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(params)))['query']['pages'].values()))
     if 'imageinfo' not in page: sys.exit(f'{title}: not found on Commons')
-    info = page['imageinfo'][0]; meta = info['extmetadata']
+    info = page['imageinfo'][0]
+    meta = info['extmetadata']
     licence = plain(meta.get('LicenseShortName', {}).get('value'))
     if not FREE.match(licence): sys.exit(f'{title}: licence "{licence}" is not on the list of allowed licences')
-    (TARGET/local).write_bytes(fetch(info['url']))
-    credits[local] = dict(title=title, author=plain(meta.get('Artist', {}).get('value')) or 'unbekannt', license=licence,
-                            license_url=plain(meta.get('LicenseUrl', {}).get('value')), page=info['descriptionurl'])
-    print(f'OK  {local:22} {licence:16} {credits[local]["author"][:60]}')
+    url = info.get('thumburl') or info['url']
+    stored = pathlib.Path(local).stem + pathlib.Path(urllib.parse.urlparse(url).path).suffix.lower()
+    (TARGET/stored).write_bytes(fetch(url))
+    credits[local] = dict(title=title, file=stored, author=plain(meta.get('Artist', {}).get('value')) or 'unbekannt', license=licence,
+                          license_url=plain(meta.get('LicenseUrl', {}).get('value')), page=info['descriptionurl'])
+    print(f'OK  {stored:22} {licence:16} {credits[local]["author"][:60]}')
 (TARGET/'credits.json').write_text(json.dumps(credits, ensure_ascii=False, indent=2), encoding='utf8')
 print(f'{len(credits)} figures fetched. Now run "make".')

@@ -41,15 +41,15 @@ e Hier wurde mit 10⁴ multipliziert.
 
 #PM1
 Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit 4 m/s². Welche Strecke legt er in dieser Zeit zurück?
-A 2 m
+A* 8 m
 B 4 m
-C* 8 m
+C 2 m
 D 12 m
 E 16 m
 L Gleichmäßig beschleunigte Bewegung aus der Ruhe: s = ½·a·t² = ½ × 4 m/s² × (2 s)² = 8 m.
 K 0.5*4*2**2 ~ 8
-a Hier wurde s = ½·t² ohne die Beschleunigung gerechnet.
 b Hier wurde t nicht quadriert: ½ × 4 × 2.
+c Hier wurde s = ½·t² ohne die Beschleunigung gerechnet.
 d Dieser Wert ergibt sich aus keiner der Bewegungsgleichungen.
 e Hier fehlt der Faktor ½; 16 m = v·t mit der Endgeschwindigkeit 8 m/s.
 
@@ -111,15 +111,15 @@ e Hier wurde nicht durch g geteilt.
 
 #PM4
 Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, g = 10 m/s²)
-A 1 bar
+A* 3 bar
 B 2 bar
-C* 3 bar
+C 1 bar
 D 20 bar
 E 21 bar
 L Hydrostatischer Druck: p = ρ·g·h = 1000 kg/m³ × 10 m/s² × 20 m = 200 000 Pa = 2 bar. Dazu kommt der Luftdruck: 2 bar + 1 bar = 3 bar.
 K 1000*10*20/1e5+1 ~ 3
-a 1 bar herrscht an der Wasseroberfläche.
 b 2 bar ist nur der Druck der Wassersäule.
+c 1 bar herrscht an der Wasseroberfläche.
 d Je 10 m Wassertiefe kommt 1 bar hinzu, nicht je 1 m.
 e Auch hier wurde mit 1 bar pro Meter gerechnet.
 
@@ -250,15 +250,15 @@ e Ohne Richtungsänderung läuft nur ein senkrecht auftreffender Strahl weiter.
 
 #PO2
 Q Ein Gegenstand steht zwischen einer Sammellinse und deren Brennpunkt (Gegenstandsweite kleiner als die Brennweite). Welches Bild entsteht?
-A Reell, umgekehrt, verkleinert
+A* Virtuell, aufrecht, vergrößert
 B Reell, umgekehrt, vergrößert
 C Reell, aufrecht, vergrößert
-D* Virtuell, aufrecht, vergrößert
+D Reell, umgekehrt, verkleinert
 E Virtuell, aufrecht, verkleinert
 L Die Strahlen verlassen die Linse divergent; ihre rückwärtigen Verlängerungen schneiden sich auf der Gegenstandsseite. Es entsteht ein virtuelles, aufrechtes, vergrößertes Bild (Prinzip der Lupe).
-a Das gilt für Gegenstandsweiten größer als die doppelte Brennweite.
 b Das gilt für Gegenstandsweiten zwischen einfacher und doppelter Brennweite.
 c Reelle Bilder einer einzelnen Sammellinse stehen immer auf dem Kopf.
+d Das gilt für Gegenstandsweiten größer als die doppelte Brennweite.
 e Das beschreibt das Bild einer Zerstreuungslinse.
 
 #PO3
