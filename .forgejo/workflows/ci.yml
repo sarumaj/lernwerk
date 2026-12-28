@@ -1,0 +1,81 @@
+---
+# Content validation, the app's and the sync server's dependencies (lock files in sync with
+# package.json, a clean install, the audit of what ships), the app build, and the Markdown's lint
+# and spelling.
+name: CI
+# A failed job mails whoever started the run. Renovate's bot has no mailbox: when its
+# branch fails, Renovate opens a pull request, which mails the repository's watchers.
+# yaml-language-server-disable Property enable-email-notifications is not allowed.
+enable-email-notifications: true
+"on":
+  push:
+    # renovate/all-patch: patches merge without a pull request once CI passes.
+    branches: [main, renovate/all-patch]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: docker
+    # Node 24 (.nvmrc) with Python 3 for the content build.
+    container: docker.io/library/node:24-bookworm
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        run: &checkout |
+          git init -q . && git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
+          auth=$(printf 'ci:%s' "${{ github.token }}" | base64 -w0)
+          git -c http.extraHeader="Authorization: Basic $auth" fetch -q --depth 1 origin "${{ github.sha }}"
+          git checkout -q FETCH_HEAD
+
+      # The figures are Git LFS objects, not fetched here: the build copies their pointers, which
+      # is enough to validate the content and build the bundle.
+      - name: Validate the content
+        run: python3 -I scripts/build_content.py
+
+      # npm ci refuses a lock file that does not match package.json; the lock-only install below
+      # also catches a lock file that npm would write differently (a field missing, a stale entry).
+      - name: Lock files in sync
+        run: |
+          for dir in app server; do
+            (cd "$dir" && npm install --package-lock-only --ignore-scripts --no-audit --no-fund)
+          done
+          git diff --exit-code -- app/package-lock.json server/package-lock.json
+
+      - name: Install
+        run: |
+          (cd app && npm ci --ignore-scripts --no-fund)
+          (cd server && npm ci --ignore-scripts --no-fund)
+
+      # Only what ships: the dev tools' advisories (vite's dev server) come through Renovate.
+      - name: Audit
+        run: |
+          (cd app && npm audit --omit=dev)
+          (cd server && npm audit --omit=dev)
+
+      - name: Build the app
+        working-directory: app
+        run: npx vite build
+
+      - name: Check the sync server
+        working-directory: server
+        run: node --check sync-server.mjs
+
+  markdown:
+    runs-on: docker
+    container: docker.io/library/node:24-bookworm
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        run: *checkout
+
+      - name: markdownlint
+        run: npx --yes markdownlint-cli2@0.25.0
+
+      # The Markdown's English (cspell.json: British spelling, the German course words).
+      - name: cspell
+        run: npx --yes cspell@10.7.0 --no-progress

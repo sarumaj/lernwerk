@@ -144,10 +144,11 @@ function CourseApp({ profile, name, auth, leave }) {
   useEffect(() => { pull(K.course.id).then((remote) => remote && remote.updated > state.updated && setState(remote)) }, [])
   useEffect(() => {
     if (first.current) { first.current = false; return }
-    const s = { ...state, updated: Date.now() }
-    save(profile, K.course.id, s)
+    const s = { ...state, updated: Date.now() }, course = K.course.id
+    save(profile, course, s)
     clearTimeout(timer.current)
-    timer.current = setTimeout(() => push(K.course.id, s), 1500)
+    // The course id is taken now: K follows the open course, and the timer may fire after a switch.
+    timer.current = setTimeout(() => push(course, s), 1500)
   }, [state])
   const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
   const inRun = RUN_VIEWS.includes(view.name)
@@ -168,7 +169,7 @@ function CourseApp({ profile, name, auth, leave }) {
       <main>
         {view.name === 'start' && <Start state={state} go={go} name={name} />}
         {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
-        {view.name === 'lesson' && <Lesson k={view.k} state={state} setState={setState} go={go} />}
+        {view.name === 'lesson' && <Lesson key={view.k} k={view.k} state={state} setState={setState} go={go} />}
         {view.name === 'session' && <Session key={view.title} state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
         {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
         {view.name === 'blitz' && <Blitz key={view.round || 0} qs={view.qs} setState={setState} go={go} />}

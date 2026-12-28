@@ -2,3 +2,4 @@ node_modules/
 app/src/data.json
 server/data/
 app/public/figures/
+dist/

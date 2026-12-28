@@ -1,0 +1,240 @@
+# AGENTS.md
+
+Guidance for anyone (human or AI agent) continuing work on this project. It records the decisions
+made so far, the conventions that hold the project together, and what is still open.
+
+## What this project is
+
+**Lernwerk** is a static, client-side study app plus printable material (repository `lernwerk`).
+It has two courses, both for one learner:
+
+1. **TMSnat**, the German admission test for medical studies (human medicine). The test is first
+   held on 8/9 May 2027; the learner sits it in **November 2027**, after his Abitur, with May 2028
+   as a second chance. He is aiming at sports medicine, did not have biology at school (his science
+   level is basic: GK/Mittelstufe, so lessons come before questions), asked for more depth in
+   chemistry and physics, and learns best from clearly structured content.
+2. **Abitur Hessen 2027** (Landesabitur, per the Hessian *Abiturerlass* and *Kerncurriculum*), for
+   his subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport (GK and LK), Ethik (GK).
+   Not yet built.
+
+These two courses are the scope. Lernwerk is not a general course system: the app must hold both
+courses cleanly (content per course, progress per course and person), but generalising beyond them
+does not pay off, because the Abitur course ages out after 2027.
+
+Users for now: the learner and the owner (as admin). Sign-in comes from a single sign-on in front
+of the app; progress is stored per person.
+
+## Requirements that were set and must keep holding
+
+1. **Language.** Source code is English: identifiers, comments, file and folder names, README. The
+   user interface is bilingual (English and German). Course content is in the course's language;
+   both courses are German because the test and the Abitur are in German.
+2. **Client-side only.** The app must stay light on the server: a static bundle, all computing in the
+   browser. The only server component is the optional sync server, and it only stores JSON.
+3. **Courses are content.** Nothing course-specific belongs in `app/src`; it goes into
+   `content/courses/<id>/`. Where the app still carries TMS specifics (texts in `i18n.js`, the
+   multiple-choice-only question model), see `docs/REVIEW-technical.md`, section "Several courses".
+4. **Lessons are real lessons.** Every topic is a lesson (goals, introduction, sections, terms,
+   example, key point, pitfall, self-test), not a bullet list. The "Lernzettel" is the PDF version of
+   the same lesson. This applies to every module.
+5. **Media depend on the content.** Lessons get figures and videos where they help. Anatomy and other
+   figures that need textbook quality are taken from free sources instead of being drawn by hand; any
+   external figure needs author, licence and source, shown below the figure.
+6. **Exam realism.** Questions are at exam level, exactly one correct option, a worked solution and
+   an explanation for every distractor. The test-day simulation follows the real order and times.
+7. **No copied exam material.** Past papers and official samples (viaMINT, ITB brochure, Profiling
+   Institut) are linked under "Sources", never copied. All questions and texts are written for this
+   project. Free sources and the official paid material (TMS brochure, ITB *Originalversionen*) may
+   be planned into the course at the right time, as links and study plan steps.
+8. **AI-assisted content is checked and marked.** New questions may be written with AI help; each
+   one is checked independently (answer, explanation, source, difficulty) before it goes in, and is
+   marked as such in the data.
+9. **Look and feel.** Friendly and colourful, deliberately not the cream/teal look of earlier drafts:
+   violet and yellow, thick outlines, hard offset shadows, the mascot "Mito" (a mitochondrion). Must
+   work on phones. The mascot stays hidden during exams and the test day.
+10. **Sign-in is generic and configurable.** Either a trusted header set by an authenticating reverse
+    proxy (forward auth) or OpenID Connect (authorization code + PKCE, public client). Guest mode
+    must keep working without any configuration.
+11. **Learning psychology.** Retrieval practice, spaced repetition, interleaving, confidence ratings,
+    daily goal and streak are part of the design, not decoration. Keep them when changing flows.
+
+## Owner rules for the repository
+
+- **Licence:** AGPL-3.0-or-later, holder Dawid Ciepiela (`LICENSE`). The repository is private.
+- **Commits:** Conventional Commits (`type(scope): …`), configured by `.cz.toml` (commitizen). The
+  release bot tags releases and writes `CHANGELOG.md` from the commits; keep its `## Unreleased`
+  section for hand-written notes.
+- **Dependencies:** Renovate (`renovate.json`) keeps every dependency current with its upstream:
+  npm packages and lock files, the Python build packages (`requirements.txt`), Node (`.nvmrc`),
+  container images (with digests) and the tools CI runs. Nothing is bundled statically without a
+  Renovate-tracked version: prefer a package; vendor only where none exists, and then with a pinned
+  version and checksum that a Renovate custom manager updates.
+- **Binaries** (PNG and other images) go through Git LFS (`.gitattributes`).
+- **Pull requests:** run CI's commands locally before handing over (content build, lock files in
+  sync, install, audit, app build, `markdownlint-cli2`); do not wait for CI runs.
+- **Generic repository:** no names of the hosting environment (hosts, domains, identity provider
+  instances). Hosting is an app of an app platform: a `Dockerfile` and compose files, all
+  configuration from the environment. The integration lives outside this repository.
+
+## Layout
+
+```text
+app/                      React 18 + Vite, bundled into one HTML file (vite-plugin-singlefile)
+  src/App.jsx             root, course list, start page, session, exam, result, progress, settings,
+                          fact-learning drill, test day
+  src/Learn.jsx           lesson list and lesson view
+  src/Practice.jsx        free recall, true/false blitz
+  src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
+  src/Mascot.jsx          the mascot and the say() event channel
+  src/course.js           the active course (K) and helpers
+  src/store.js            progress state, migration, Leitner grading, sync client
+  src/facts.js            generator for fact-learning patients and questions
+  src/i18n.js             all UI strings (en, de), t(), unit(), language switch
+  src/auth.js             OIDC sign-in
+  src/data.json           generated by build_content.py (not committed)
+content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questions/<module>/, figures/
+scripts/build_content.py  validates content, writes app/src/data.json
+scripts/build_pdf.py      question booklets, script, study sheets (Chromium via Playwright)
+scripts/figures_tmsnat.py draws the course's own SVG figures
+scripts/fetch_figures.py  fetches figures from Wikimedia Commons with credits
+server/sync-server.mjs    optional progress sync, verifies OIDC tokens
+docs/REVIEW-technical.md  technical review with ranked findings and proposals
+dist/                     build output, not committed: dist/app (app, sheets/, figures/), dist/pdf
+```
+
+## Commands
+
+```sh
+make            # content -> app -> PDFs (PDFs must come after the app build, which empties dist/app)
+make content    # validate content only; run this after every content edit
+python3 scripts/figures_tmsnat.py        # regenerate own SVG figures
+python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figures/external.tsv
+```
+
+Building needs Node 24 (`.nvmrc`) and Python 3 with `requirements.txt` (Playwright). The PDFs use
+Playwright's Chromium (`python3 -m playwright install chromium`) or the browser `CHROME_PATH`
+names. Everything in `dist/` must come out of `make`; nothing in it is committed.
+
+## Content formats
+
+The authoritative description is the docstring of `scripts/build_content.py`. In short:
+
+- `catalog.tsv`: key, subject, section, topic. Keys M1–M4, `P*`, `C*`, `B*` follow the HAM-Nat
+  topic catalogue (July 2024), which is the basis of the science part. `QF*`, `AP*`, `DT*`, `MN*`,
+  `TV*`, `FL*`, `ST*` are this project's own breakdown, because no official catalogue exists for
+  those groups.
+- Lessons (`lessons/*.txt`): `#KEY`, `Z` goal, `E` introduction, `=` section, `-` bullet,
+  `B file | caption`, `T term | definition`, `>` example, `!` key point, `?` pitfall,
+  `F question | answer`.
+- Questions (`questions/<module>/*.txt`): `#KEY`, optional `X` stimulus paragraph, `P` passage id,
+  `G` chart/table spec (JSON), `Q`, options `A`–`E` with `*` on the correct one, `L` solution,
+  `K expr ~ value` arithmetic check (plain arithmetic only: numbers, `+ - * / **`, parentheses),
+  `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading passage.
+- `course.json`: subjects (with `generated: true` for subjects without stored questions), exam
+  formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts` word
+  lists, sources, module texts for the booklets.
+
+The build fails on: not exactly five distinct options, not exactly one correct option, a missing
+distractor explanation, a failed `K` check (tolerance 1 %), an unknown key, a topic without lesson,
+a topic without question (unless its subject is generated), an exam with too few questions, a missing
+figure.
+
+Question ids are positional (`<key>-<n>`): inserting or moving a question renumbers the following
+ones and moves stored progress to other questions. Stable ids are a proposal of the technical
+review; until then, add new questions at the end of a key's block.
+
+### Rules for writing content
+
+- Give every calculation question a `K` line. Recompute by hand as well; the check only catches what
+  it is told to compute.
+- Each distractor should correspond to a specific, typical mistake, and its explanation should name
+  that mistake.
+- MedNat and reading questions must be answerable from the text alone. Options that are true in
+  reality but not stated in the text are deliberate distractors; say so in the explanation.
+- Reading passages currently have five questions each, and the exam draws four passages. That split
+  is an assumption; only the total of 20 questions is published.
+- Data in charts and tables is invented. Keep it plausible and say nothing that reads like a study
+  result.
+- Keep the position of the correct option balanced (the build prints the distribution; currently
+  53–57 per letter).
+- Use sport and exercise-physiology contexts where they fit naturally. Do not lower the level for it.
+- German typography in content: decimal comma, „…“ quotes, real minus sign in formulas.
+
+## Code conventions
+
+- English everywhere in code. No German identifiers, comments or class names.
+- Every user-visible string goes through `t()` / `unit()` with entries in both `en` and `de` in
+  `i18n.js`. Strings that come from course data are not translated.
+- The printed labels in `build_pdf.py` ("Lernziele", "Merke" …) are German on purpose: they belong to
+  the German courses, not to the UI.
+- Progress state has a version (`v: 2`). Any change of its shape needs a step in `migrate()` in
+  `store.js`; the sync server accepts versions 1 and 2. Version 1 used German field values.
+- localStorage keys: `lernwerk:<profile>:<course>`, `lernwerk:course`, `lernwerk:lang`. The old guest
+  key `lernwerk:gast:<course>` is still read for migration.
+- The single-file bundle is intentional. Study sheets and external figures live next to it in
+  `dist/app/sheets` and `dist/app/figures`; the app refers to them with relative paths.
+- Own figures: add a block to `figures_tmsnat.py` using the existing helpers (`svg`, `txt`, `lab`,
+  `arrow`, `axes`, `curve`, `box`, `rect`, `ring`, `line`, `save`). Always render and look at a new
+  figure; label overlaps were the most common defect.
+- External figures: add `name.svg<TAB>File title on Commons[<TAB>language]` to `figures/external.tsv`
+  and run the fetch script. It downloads a 1280-pixel rendering, because Wikimedia throttles original
+  files and non-standard sizes, and it stops on licences other than public domain, CC0, CC BY,
+  CC BY-SA. Wikimedia also rate-limits the API; wait rather than retry in a loop.
+
+## Testing
+
+CI (`.forgejo/workflows/ci.yml`) validates the content, checks the lock files, audits the shipped
+dependencies, builds the app and lints the Markdown. There are no unit or browser tests yet. Every
+change so far was also verified by:
+
+1. `make content` (validation output must show full catalogue coverage and no errors);
+2. `make`, then serving `dist/app` from a local static server;
+3. ad-hoc Playwright scripts against Chromium that click through: both languages, a lesson, a
+   practice session, each exam format, the fact-learning drill, and a complete test day.
+   Playwright's `page.clock` was used to skip the six-minute memorising phase. Note that an installed
+   clock freezes CSS transitions, so screenshots taken that way can show half-applied styles;
+4. rendering PDF pages to images and looking at them.
+
+The first proposal: turn step 3 into a committed Playwright test suite (run in CI), next to unit
+tests for `store.js`, `facts.js` and the sync server (see the technical review).
+
+Not tested at all: sign-in against a real identity provider, actual video playback.
+
+## Known gaps and open work
+
+- **Content errors first.** The content review (2026-12-28) found 14 high-severity items that teach
+  a wrong fact or a wrong calculation (in lesson lines, distractor explanations and one reading
+  rule), 13 medium and about 50 low ones; no answer key is wrong. Fix the high-severity items before
+  anything else. It also lists the topic gaps (immunology, organ physiology, muscle, nuclear
+  physics, magnetism, fluid flow, ideal gas law, reaction mechanisms, sugar stereochemistry) and the
+  missing "Aussagen I–III" answer format.
+- **Technical review** (`docs/REVIEW-technical.md`): sync can lose progress across devices (H1), the
+  sync server's authentication and limits need hardening before it faces the internet, and the
+  proposals for hosting, tests and the Abitur course.
+- The level of the questions has not been compared against real past papers (viaMINT needs an
+  account).
+- Videos: 23 topics have a video (existence and embeddability checked through YouTube's oEmbed
+  endpoint, playback not). All other topics show a YouTube search link. The channels the learner
+  named (Khan Academy DE, Elise hat Zeit, physik-mathe einfach) were not researched systematically.
+- Source list: TMS Buddies and Anki decks are not researched and not listed.
+- External figures: five so far (animal cell, bacterium, ear, neuron, mitochondrion). The eye is still
+  an own drawing; membrane, mitosis, meiosis and DNA are candidates for replacement.
+- Question pools are modest for the non-science groups (24–34 each), so simulations repeat after a
+  few runs. Reading comprehension has five passages for four slots.
+- The OIDC client example in the README is written from memory; check its keys against the
+  identity provider's version in use.
+- Organisational facts about the test (date, registration, fee, permitted items) come from the
+  published planning status and secondary sources and may change. The lesson ST4 and the sources point
+  to tms-info.org as the binding reference. An agent watches it on a schedule and opens an issue on
+  changes (official practice items, scoring and rules are expected in early 2027); the course is
+  updated from that issue and reviewed by the owner.
+- No standard score is shown for simulations, because no norm values exist for TMSnat yet.
+- The Abitur course does not exist yet; what the app needs for it is in the technical review.
+
+## Working agreements
+
+- Verify before claiming: run the build, look at the rendered result, and report what was and was not
+  tested.
+- Progress reports to the project owner include concrete excerpts or screenshots.
+- Do not copy copyrighted exam questions or figures without a free licence into the repository.
+- Keep deliverables reproducible from the repository: anything in `dist/` must come out of `make`.

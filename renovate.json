@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>dawid/renovate-config",
+    "docker:pinDigests"
+  ],
+  "lockFileMaintenance": {
+    "description": "The lock files' indirect dependencies too (app/ and server/): refreshed weekly in a pull request of their own, so nothing the bundle inlines stays behind its upstream",
+    "enabled": true
+  },
+  "customManagers": [
+    {
+      "description": "The npm tools CI runs at a pinned release (npx --yes package@X.Y.Z)",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^\\.forgejo/workflows/.+\\.ya?ml$/"
+      ],
+      "matchStrings": [
+        "npx --yes (?<depName>@?[a-z0-9][a-z0-9./-]*)@(?<currentValue>\\d+\\.\\d+\\.\\d+)"
+      ],
+      "datasourceTemplate": "npm"
+    }
+  ]
+}

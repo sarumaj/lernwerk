@@ -1,0 +1,3 @@
+# Python packages of the build (scripts/): build_pdf.py prints the PDFs with Playwright.
+# After installing: python3 -m playwright install chromium (or set CHROME_PATH to a Chrome).
+playwright==1.66.1

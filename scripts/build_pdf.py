@@ -8,7 +8,7 @@
 Usage: build_pdf.py [course-id]. Must run after the app build, because that build empties dist/app.
 The printed labels are German because the course itself is German; they are not user-interface strings.
 """
-import base64, html, json, pathlib, sys
+import base64, html, json, os, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 course_id = sys.argv[1] if len(sys.argv) > 1 else 'tmsnat'
@@ -48,7 +48,8 @@ svg.chart { width: 105mm; height: auto; display: block; margin: 1mm 0 2mm; }
 
 from playwright.sync_api import sync_playwright
 _playwright = sync_playwright().start()
-_browser = _playwright.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+# Playwright's own Chromium (python3 -m playwright install chromium), or the browser CHROME_PATH names.
+_browser = _playwright.chromium.launch(executable_path=os.environ.get('CHROME_PATH') or None, args=['--no-sandbox'])
 _page = _browser.new_page()
 
 
@@ -62,7 +63,7 @@ def print_pdf(parts, pdf, extra_css=''):
 def figure_markup(figure):
     """The course's own SVG drawing inline, an external file as an embedded image."""
     if 'svg' in figure: return figure['svg']
-    f = pathlib.Path(figure['file'])
+    f = ROOT/figure['file']
     mime = 'svg+xml' if f.suffix == '.svg' else f.suffix[1:].replace('jpg', 'jpeg')
     return f'<img alt="" src="data:image/{mime};base64,{base64.b64encode(f.read_bytes()).decode()}">'
 
