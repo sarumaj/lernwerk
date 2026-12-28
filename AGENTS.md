@@ -142,7 +142,7 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
 The build fails on: a missing, malformed or duplicate id, not exactly five distinct options, not
 exactly one correct option, a missing distractor explanation, a failed `K` check (tolerance 1 %), an
 unknown key, a topic without lesson, a topic without question (unless its subject is generated), an
-exam with too few questions, a missing figure.
+exam with too few questions, a missing figure, an own SVG figure that is not valid XML.
 
 Question ids are explicit (`I <id>` below `#KEY`) and stored progress refers to them, so questions
 can be inserted, moved and edited freely. Never change or reuse an id: a question that changes its
@@ -210,12 +210,14 @@ Not tested at all: sign-in against a real identity provider, actual video playba
 
 ## Known gaps and open work
 
-- **Content errors first.** The content review (2026-12-28) found 14 high-severity items that teach
-  a wrong fact or a wrong calculation (in lesson lines, distractor explanations and one reading
-  rule), 13 medium and about 50 low ones; no answer key is wrong. Fix the high-severity items before
-  anything else. It also lists the topic gaps (immunology, organ physiology, muscle, nuclear
-  physics, magnetism, fluid flow, ideal gas law, reaction mechanisms, sugar stereochemistry) and the
-  missing "Aussagen I–III" answer format.
+- **Content review** (2026-12-28): its 14 high-severity items (a wrong fact or calculation in
+  lesson lines, distractor explanations and one reading rule) and 12 of its 13 medium ones are
+  fixed; no answer key was wrong. Open: the answer-length cue (the longest option is the correct
+  one in 72 % of the biology and 56 % of the chemistry items; rebalance when editing them), about
+  50 low items, the topic gaps (immunology, organ physiology, muscle, nuclear physics, magnetism,
+  fluid flow, ideal gas law, reaction mechanisms, sugar stereochemistry) and the missing
+  "Aussagen I–III" answer format. Test rules that are not published for the TMSnat yet (scoring,
+  text split) are stated as old-TMS rules; update them when tms-info.org publishes the TMSnat ones.
 - **Technical review** (`docs/REVIEW-technical.md`): sync can lose progress across devices (H1), the
   sync server's authentication and limits need hardening before it faces the internet, and the
   proposals for hosting, tests and the Abitur course.
