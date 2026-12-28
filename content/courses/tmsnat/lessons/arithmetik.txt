@@ -1,53 +1,124 @@
 #AP1
+Z Du kannst Textaussagen in Gleichungen übersetzen und diese lösen.
+Z Du kannst bei Zeitdruck die Antwortoptionen zum Rückwärtsrechnen nutzen.
+E Im arithmetischen Problemlösen sind die Rechnungen einfach, die Zeit ist knapp: etwa anderthalb Minuten pro Aufgabe. Entscheidend ist, einen Text schnell in eine Gleichung zu verwandeln. Dafür gibt es feste Übersetzungen.
+= Vom Text zur Gleichung
 - Unbekannte benennen (x), jede Textaussage in eine Gleichung übersetzen
 - „Das Dreifache vermindert um 7" = 3x − 7; „um 5 größer als" = + 5
+- „Halb so viel wie" = x/2; „20 % mehr als" = 1,2·x; „zusammen" = Summe
+= Zwei Unbekannte
 - Zwei Unbekannte: Gleichungen addieren oder subtrahieren
 - Summe und Differenz gegeben: größere Zahl = (Summe + Differenz) : 2
+- Einsetzen: eine Gleichung nach einer Unbekannten auflösen und in die andere einsetzen
+= Typische Aufgaben und Kontrolle
 - Altersaufgaben: Tabelle heute / später anlegen; alle werden gleich viel älter
 - Am Ende die Probe im Text machen
+T Variable | Platzhalter für die gesuchte Zahl
+T Gleichungssystem | mehrere Gleichungen, die gleichzeitig gelten
+T Probe | Einsetzen des Ergebnisses in den Ausgangstext
 > Beispiel: 3x + 12 = 2 · (x + 12) → x = 12 → Vater 36.
 ! Merke: Bei Zeitdruck die Antwortoptionen einsetzen, beginnend mit der mittleren.
 ? Falle: Die Frage genau lesen: gesucht ist oft die andere Größe (Vater statt Sohn).
+F Das Doppelte einer Zahl, vermehrt um 6, ergibt 20. Wie heißt die Zahl? | 7.
+F Zwei Zahlen haben die Summe 30 und die Differenz 4. Wie heißen sie? | 17 und 13.
+F Anna ist heute dreimal so alt wie Ben. In 10 Jahren ist sie doppelt so alt. Wie alt ist Ben? | 10 Jahre (Anna 30).
 
 #AP2
+Z Du kannst Mengen nach einem Verhältnis aufteilen.
+Z Du kannst mit Durchschnitten über die zugehörigen Summen rechnen.
+E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehlerquelle. Zwei Gewohnheiten helfen: bei Verhältnissen zuerst die Gesamtzahl der Teile bilden, bei Durchschnitten immer auf die Summe zurückgehen.
+= Verhältnisse
 - Verhältnis a : b : c → Gesamtzahl der Teile bilden, Wert eines Teils berechnen
 - Verhältnis mit Vielfachem ansetzen: 3 : 2 → 3k und 2k
+- Verhältnisse verketten: a : b = 2 : 3 und b : c = 3 : 4 → a : b : c = 2 : 3 : 4; bei ungleichem b erst erweitern
+= Durchschnitte
 - Durchschnitt × Anzahl = Summe; mit Summen rechnen, nicht mit Durchschnitten
 - Neuer Wert = neue Summe − alte Summe
 - Gewichteter Durchschnitt: jede Gruppe mit ihrer Größe gewichten
+- Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt, sonst fällt er
+T Verhältnis | Vergleich zweier Größen durch Division
+T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
+T Gewichtetes Mittel | Mittelwert, bei dem jeder Wert mit seiner Häufigkeit zählt
 > Beispiel: Schnitt 70 nach 4 Tests, 72 nach 5 Tests → 360 − 280 = 80.
 ! Merke: Durchschnitte lassen sich nicht einfach mitteln, Summen schon addieren.
 ? Falle: Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
+F 60 Bonbons werden im Verhältnis 2 : 3 geteilt. Wie viele bekommt der Erste? | 24.
+F Der Durchschnitt von fünf Zahlen ist 8. Wie groß ist ihre Summe? | 40.
+F Zehn Personen wiegen im Schnitt 70 kg, zwanzig im Schnitt 76 kg. Wie groß ist der Gesamtdurchschnitt? | (700 + 1520) : 30 = 74 kg.
 
 #AP3
+Z Du kannst Bewegungsaufgaben mit Begegnen, Einholen und Durchschnittsgeschwindigkeit lösen.
+Z Du kannst Aufgaben zur gemeinsamen Arbeit über Leistungen pro Zeit lösen.
+E Bewegungs- und Arbeitsaufgaben folgen demselben Muster: Eine Menge (Weg oder Arbeit) ist Rate mal Zeit. Wer die Raten richtig addiert oder subtrahiert, hat die Aufgabe im Griff.
+= Bewegung
 - Grundformel: Weg = Geschwindigkeit × Zeit
 - Aufeinander zu: Geschwindigkeiten addieren; Einholen: Geschwindigkeiten subtrahieren
 - Vorsprung = Geschwindigkeit des Ersten × Zeitvorsprung
 - Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit (nicht der Mittelwert der Geschwindigkeiten)
+- Strömung und Rückenwind: mit der Strömung addieren, gegen die Strömung subtrahieren
+= Arbeit
 - Gemeinsame Arbeit: Leistungen pro Zeit addieren (1/a + 1/b), dann Kehrwert
 - Zwei Arbeiter mit Zeiten a und b: gemeinsam a·b : (a + b)
+- Füllen und Leeren gleichzeitig: Raten subtrahieren
+T Relativgeschwindigkeit | Geschwindigkeit, mit der sich der Abstand zweier Körper ändert
+T Durchschnittsgeschwindigkeit | Gesamtweg geteilt durch Gesamtzeit
+T Arbeitsrate | Anteil der Arbeit, der pro Zeiteinheit erledigt wird
 > Beispiel: 6 h und 3 h → 18 : 9 = 2 h.
 ! Merke: Für die Durchschnittsgeschwindigkeit eine bequeme Strecke annehmen (kleinstes gemeinsames Vielfaches).
 ? Falle: Gemeinsam dauert es immer kürzer als beim Schnellsten allein.
+F Zwei Züge fahren aus 300 km Entfernung mit 60 und 90 km/h aufeinander zu. Wann treffen sie sich? | Nach 2 Stunden.
+F Hin mit 60 km/h, dieselbe Strecke zurück mit 30 km/h. Wie groß ist die Durchschnittsgeschwindigkeit? | 40 km/h.
+F A braucht für eine Arbeit 4 h, B 12 h. Wie lange brauchen beide zusammen? | 3 h.
 
 #AP4
+Z Du kannst das Bildungsgesetz einer Zahlenfolge finden.
+Z Du kannst Teilbarkeitsregeln, ggT und kgV anwenden.
+E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. Es gibt nur eine Handvoll Muster. Wer sie in fester Reihenfolge prüft, findet die Regel schnell.
+= Folgen
 - Folgen: zuerst die Differenzen bilden, dann die Differenzen der Differenzen; sonst Quotienten prüfen
 - Typische Muster: +n, ×n, Quadratzahlen, n·(n+1), abwechselnde Regeln
+- Auch möglich: zwei ineinander verschachtelte Folgen (jedes zweite Glied getrennt betrachten) oder Fibonacci-Muster (Summe der beiden Vorgänger)
+= Teilbarkeit
 - Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die letzten zwei Ziffern teilbar sind
 - Kleinstes gemeinsames Vielfaches für „wann wieder gleichzeitig"; größter gemeinsamer Teiler für „größte gleiche Portion"
+- Durch 2: letzte Ziffer gerade; durch 5: letzte Ziffer 0 oder 5; durch 6: durch 2 und 3 teilbar
+- Primzahlen bis 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+= Ziffernaufgaben
 - Zweistellige Zahl: 10a + b; Ziffern vertauschen ändert die Zahl um 9 · (b − a)
+T Arithmetische Folge | Folge mit gleicher Differenz zwischen den Gliedern
+T Geometrische Folge | Folge mit gleichem Quotienten zwischen den Gliedern
+T ggT | größter gemeinsamer Teiler
+T kgV | kleinstes gemeinsames Vielfaches
 > Beispiel: 2, 6, 12, 20, 30 → Differenzen 4, 6, 8, 10 → nächste 12 → 42.
 ! Merke: kgV(6, 8) = 24, nicht 48.
 ? Falle: Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber selten das kleinste.
+F Wie geht die Folge 3, 6, 12, 24 weiter? | 48 (jeweils mal 2).
+F Ist 738 durch 9 teilbar? | Ja, die Quersumme 18 ist durch 9 teilbar.
+F Zwei Busse fahren alle 12 und alle 18 Minuten. Nach wie vielen Minuten fahren sie wieder gleichzeitig? | Nach 36 Minuten.
 
 #AP5
+Z Du kannst mit Brüchen, Dezimalzahlen und Prozenten schnell im Kopf rechnen.
+Z Du kannst Ergebnisse überschlagen und so falsche Optionen ausschließen.
+E Der ganze Test läuft ohne Taschenrechner. Schnelles, sicheres Kopfrechnen spart in jeder Aufgabengruppe Zeit. Es beruht weniger auf Begabung als auf ein paar Tricks und auswendig gelernten Werten.
+= Geschicktes Umformen
 - Dezimalzahlen als Brüche sehen: 0,25 = 1/4 · 0,125 = 1/8 · 0,2 = 1/5 · 0,75 = 3/4
 - × 5 = × 10 : 2 · × 25 = × 100 : 4 · : 0,5 = × 2
 - Kommas erst weglassen, am Ende die Größenordnung per Überschlag setzen
+- Zerlegen: 17 · 6 = 10 · 6 + 7 · 6; 49 · 8 = 50 · 8 − 8
+= Brüche und feste Werte
 - Brüche: Hauptnenner über das kleinste gemeinsame Vielfache; vor dem Multiplizieren kürzen
 - Quadratzahlen bis 20² und 2er-Potenzen bis 2¹⁰ auswendig
+- Bruch in Prozent: 1/3 ≈ 33 %, 1/6 ≈ 17 %, 1/7 ≈ 14 %, 1/8 = 12,5 %, 1/9 ≈ 11 %
+= Überschlagen
 - Prozent tauschen: 16 % von 25 = 25 % von 16 = 4
 - Überschlag reicht oft: Die Optionen liegen meist weit auseinander
+- Zähler und Nenner in dieselbe Richtung runden, damit sich die Fehler aufheben
+T Überschlag | Rechnung mit gerundeten Zahlen zur Kontrolle der Größenordnung
+T Kürzen | Zähler und Nenner durch dieselbe Zahl teilen
+T Hauptnenner | gemeinsamer Nenner mehrerer Brüche
 > Beispiel: 0,48 × 0,25 : 0,06 = 0,12 : 0,06 = 2.
 ! Merke: Erst vereinfachen, dann rechnen.
 ? Falle: Kommafehler: Am Ende mit gerundeten Zahlen gegenprüfen.
+F Was ist 25 % von 48? | 12.
+F Was ergibt 3/4 + 5/6? | 9/12 + 10/12 = 19/12.
+F Schätze 198 · 51. | Etwa 200 · 50 = 10 000 (genau 10 098).

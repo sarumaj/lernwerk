@@ -1,64 +1,156 @@
 #QF1
+Z Du kannst erkennen, ob zwei Größen proportional oder antiproportional zusammenhängen.
+Z Du kannst mehrstufige Dosierungs- und Infusionsaufgaben in Einzelschritte zerlegen.
+E Die Aufgabengruppe „Quantitative und formale Probleme" prüft, ob du mit Größen, Einheiten und Formeln sicher umgehst. Vorwissen wird kaum verlangt; alles Nötige steht im Text. Der häufigste Aufgabentyp ist der Dreisatz in medizinischer Verkleidung.
+= Zwei Grundmuster
 - Proportional: doppelt so viel A → doppelt so viel B; der Quotient bleibt gleich
 - Antiproportional: doppelt so viel A → halb so viel B; das Produkt bleibt gleich
 - Dreisatz: auf eine Einheit herunterrechnen, dann hochrechnen
+B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: Hyperbel, das Produkt bleibt gleich.
+= Dosierung und Infusion
 - Dosierungen: mg/kg × Körpermasse → Tagesdosis → durch Zahl der Gaben → mit der Konzentration in ml umrechnen
 - Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (× 60)
+- Tropfgeschwindigkeit: ml/h × Tropfen pro ml : 60 = Tropfen pro Minute
+= Arbeitsweise
 - Formel aus dem Text übernehmen und nur die gegebenen Größen einsetzen
+- Zwischenergebnisse mit Einheit notieren; so sieht man, welcher Schritt fehlt
+- Zeitrichtwert: 2,5 Minuten pro Aufgabe; schwere Aufgaben markieren und später lösen
+T Proportionalitätsfaktor | fester Quotient zweier proportionaler Größen
+T Dosis | Wirkstoffmenge, oft pro kg Körpermasse angegeben
+T Infusionsrate | zugeführtes Volumen pro Zeit, meist in ml/h
 > Beispiel: 6 Kräfte brauchen 4 h → 24 Personenstunden → 8 Kräfte brauchen 3 h.
 ! Merke: Vor dem Rechnen entscheiden: Quotient konstant oder Produkt konstant?
 ? Falle: Antiproportionale Aufgaben proportional rechnen (mehr Personen, mehr Zeit).
+F Ein Kind (20 kg) erhält 15 mg/kg pro Tag in 3 Gaben. Wie viel mg pro Gabe? | 300 mg pro Tag, also 100 mg pro Gabe.
+F 500 ml sollen in 4 h einlaufen. Welche Rate ist einzustellen? | 125 ml/h.
+F Eine Lösung enthält 50 mg in 2 ml. Wie viel ml enthalten 125 mg? | 5 ml.
 
 #QF2
+Z Du kannst zusammengesetzte Einheiten schrittweise umrechnen.
+Z Du kannst Ergebnisse an bekannten Größenordnungen des Körpers prüfen.
+E Viele Aufgaben sind rechnerisch leicht, aber die Angaben stehen in unterschiedlichen Einheiten. Wer die Umrechnung sauber aufschreibt, löst sie sicher. Wer sie im Kopf macht, liegt oft um den Faktor 10 oder 1000 daneben, und genau diese Fehler stehen als Antwortoptionen da.
+= Umrechnen
 - Volumen: 1 l = 10 dl = 1000 ml = 10⁶ µl
 - Masse: 1 g = 1000 mg = 10⁶ µg; Zeit: 1 h = 60 min = 3600 s
 - Zusammengesetzte Einheiten Schritt für Schritt umrechnen, Zähler und Nenner getrennt
+- Trick: mit einem Bruch multiplizieren, der den Wert 1 hat, z. B. (1000 mg / 1 g) oder (60 s / 1 min)
+= Konzentrationen
 - mg/dl → g/l: × 10 und : 1000, dann durch die molare Masse → mol/l
+- mmol/l × molare Masse (g/mol) = mg/l
+= Zehnerpotenzen und Plausibilität
 - Zehnerpotenzen: Vorfaktoren multiplizieren, Exponenten addieren
 - Plausibilität: Größenordnung am Ende prüfen (5 l Blut, 5 Millionen Erythrozyten pro µl, Herzzeitvolumen 5 l/min)
+- Weitere Richtwerte: Ruhepuls 60 bis 80 pro Minute, Atemzugvolumen 0,5 l, Körperwasser etwa 60 % der Körpermasse
+T Zusammengesetzte Einheit | Einheit aus mehreren Einheiten, z. B. mg/(kg·h)
+T Größenordnung | Zehnerpotenz, in der ein Wert liegt
+T Plausibilitätsprüfung | Vergleich des Ergebnisses mit einem bekannten Richtwert
 > Beispiel: 5 l/min = 5000 ml : 60 s ≈ 83 ml/s.
 ! Merke: Einheiten mitschreiben und kürzen wie Zahlen.
 ? Falle: Deziliter übersehen: mg/dl ist das Zehnfache in mg/l.
+F Rechne 90 mg/dl in g/l um. | 0,9 g/l.
+F Wie viele Sekunden hat ein Tag? | 86 400.
+F Rechne 72 km/h in m/s um. | 20 m/s.
 
 #QF3
+Z Du kannst eine im Text gegebene Formel nach jeder Größe umstellen.
+Z Du kannst mit Faktoren vorhersagen, wie sich das Ergebnis ändert, wenn eine Eingangsgröße sich ändert.
+E Viele Aufgaben geben eine Formel vor und fragen, was passiert, wenn eine Größe sich ändert. Zahlenwerte braucht man dafür oft gar nicht. Es genügt zu wissen, mit welcher Potenz die Größe in die Formel eingeht.
+= Formeln lesen und umstellen
 - Formel aus dem Aufgabentext entnehmen; Vorwissen ist meist nicht nötig
 - Nach der gesuchten Größe umstellen, erst dann einsetzen
+- Umstellen: auf beiden Seiten dasselbe tun; die gesuchte Größe allein auf eine Seite bringen
+= Verhältnisse
 - Potenzabhängigkeit: y ~ xⁿ → Faktor k bei x gibt Faktor kⁿ bei y
 - y ~ 1/x: Faktor k bei x gibt Faktor 1/k bei y
 - Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
 - Bleibt ein Produkt konstant (z. B. U · V), als eine Größe behandeln
+- Mehrere Änderungen gleichzeitig: jeden Faktor einzeln bestimmen, dann alle multiplizieren
+- Wurzelabhängigkeit: y ~ √x → vierfaches x gibt doppeltes y
+T Proportional zu (~) | ändert sich im gleichen Verhältnis
+T Potenzabhängigkeit | eine Größe geht mit einem Exponenten in die Formel ein
+T Konstante | Größe, die sich in der Aufgabe nicht ändert
 > Beispiel: Fluss ~ r⁴, Radius −20 % → 0,8⁴ ≈ 0,41 → Fluss −59 %.
 ! Merke: Mit Faktoren rechnen, nicht mit Prozenten.
 ? Falle: Nur die Änderung potenzieren (0,5² statt 1,5²).
+F y ist proportional zu x². Wie ändert sich y, wenn x verdreifacht wird? | y wird neunmal so groß.
+F Stelle p·V = n·R·T nach T um. | T = p·V / (n·R).
+F Der Widerstand ist proportional zu 1/r⁴. Was bewirkt eine Verdopplung des Radius? | Der Widerstand sinkt auf 1/16.
 
 #QF4
+Z Du kannst Misch- und Verdünnungsaufgaben über eine Mengenbilanz lösen.
+Z Du kannst aus Sensitivität, Spezifität und Häufigkeit den Vorhersagewert eines Tests berechnen.
+E Bei Mischungen und Anteilen hilft immer derselbe Gedanke: Die Menge des betrachteten Stoffs geht nicht verloren. Derselbe Bilanzgedanke löst auch die Aufgaben zu diagnostischen Tests, bei denen die Intuition fast immer danebenliegt.
+= Mischen und Verdünnen
 - Bilanz aufstellen: Menge des gelösten Stoffs vorher = nachher
 - Verdünnen: c₁·V₁ = c₂·V₂; reiner Stoff = Anteil × Volumen
 - Mischen zweier Lösungen: (c₁·V₁ + c₂·V₂) : (V₁ + V₂)
 - Austausch (Blutverlust mit Ersatz): Der Anteil sinkt um den Bruchteil des ausgetauschten Volumens
+- Mischungskreuz: Die Volumina verhalten sich umgekehrt wie die Abstände der Konzentrationen zur Zielkonzentration
+= Diagnostische Tests
 - Testgüte: mit 1000 Personen eine Vierfeldertafel aufstellen (krank/gesund × positiv/negativ)
 - Positiver Vorhersagewert = richtig Positive : alle Positiven
+B vierfelder.svg | Vierfeldertafel für 1000 Personen bei 1 % Häufigkeit, 90 % Sensitivität und 90 % Spezifität.
+- Negativer Vorhersagewert = richtig Negative : alle Negativen
+T Mengenbilanz | Gleichung: Menge vorher = Menge nachher
+T Prävalenz | Anteil der Erkrankten in der untersuchten Gruppe
+T Positiver Vorhersagewert | Wahrscheinlichkeit, bei positivem Test wirklich krank zu sein
+T Falsch positiv | gesund, aber Test positiv
 > Beispiel: Häufigkeit 1 %, Sensitivität und Spezifität 90 %: 9 richtig und 99 falsch Positive → etwa 8 %.
 ! Merke: Bei seltenen Krankheiten sind die meisten positiven Tests falsch positiv.
 ? Falle: Sensitivität mit dem Vorhersagewert verwechseln.
+F 200 ml einer 10-%-Lösung werden mit 300 ml Wasser gemischt. Welche Konzentration entsteht? | 4 %.
+F Wie viel reiner Alkohol steckt in 0,5 l Bier mit 5 Vol.-%? | 25 ml.
+F Warum ist der Vorhersagewert bei seltenen Krankheiten niedrig? | Weil die vielen Gesunden auch bei kleiner Fehlerquote mehr falsch positive Ergebnisse liefern, als es Kranke gibt.
 
 #QF5
+Z Du kannst exponentielle Zu- und Abnahme über die Zahl der Verdopplungen oder Halbierungen berechnen.
+Z Du kannst logarithmische Größen in Faktoren übersetzen.
+E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Das alles sind exponentielle Vorgänge. Sie lassen sich im Kopf rechnen, wenn man in Schritten denkt. Verwandt sind die logarithmischen Skalen wie pH und Dezibel.
+= Exponentiell rechnen
 - Exponentiell: pro Zeitschritt gleicher Faktor (nicht gleicher Betrag)
 - Halbwertszeit: Zahl der Halbierungen zählen (80 → 40 → 20 → 10 = 3)
 - Verdopplung: 2¹⁰ ≈ 10³, 2²⁰ ≈ 10⁶
+B zerfall.svg | Exponentielle Abnahme: In gleichen Zeitabständen halbiert sich der jeweilige Rest.
+- Zinseszins-Muster: Wachstum um p % pro Schritt bedeutet Faktor (1 + p/100) hoch Zahl der Schritte
+= Logarithmische Skalen
 - Logarithmische Größen (pH, dB, Extinktion): je Einheit eine Zehnerpotenz bzw. je 10 dB
 - lg 2 ≈ 0,3: Verdopplung = +0,3 auf der Logarithmus-Skala
+- Lambert-Beer: Extinktion E = lg (I₀/I) ist proportional zu Konzentration und Schichtdicke
+= Abschätzen
 - Nach etwa 5 Halbwertszeiten sind noch rund 3 % übrig
+- 70er-Regel: Verdopplungszeit ≈ 70 : Wachstumsrate in Prozent
+T Exponentielles Wachstum | Zunahme um einen festen Faktor pro Zeitschritt
+T Verdopplungszeit | Zeit, in der sich eine Größe verdoppelt
+T Extinktion | logarithmisches Maß für die Abschwächung von Licht in einer Lösung
 > Beispiel: Extinktion 2 → I₀/I = 100 → 1 % wird durchgelassen.
 ! Merke: Erst die Zahl der Schritte bestimmen, dann mit der Schrittdauer multiplizieren.
 ? Falle: Linear statt exponentiell rechnen.
+F Eine Bakterienkultur verdoppelt sich alle 20 min. Wie viele Bakterien entstehen aus einem in 2 h? | 2⁶ = 64.
+F Nach wie vielen Halbwertszeiten sind von 160 mg noch 5 mg übrig? | Nach fünf.
+F Um welchen Faktor unterscheidet sich die H⁺-Konzentration bei pH 5 und pH 7? | Um den Faktor 100.
 
 #QF6
+Z Du kannst mit Zufuhr- und Abgaberaten Bilanzen aufstellen.
+Z Du kannst Fließgleichgewicht, Clearance und Energieumsatz berechnen.
+E Der Körper ist ein System im Fließgleichgewicht: Ständig kommt etwas hinzu und etwas geht ab. Aufgaben dazu sehen kompliziert aus, folgen aber einer einzigen Gleichung. Wer sie aufschreibt, hat die Aufgabe meist schon gelöst.
+= Die Bilanzgleichung
 - Rate = Menge pro Zeit; Bilanz: Zufuhr − Abgabe = Änderung
 - Fließgleichgewicht: Zufuhr = Abgabe, die Menge bleibt konstant
+B bilanz.svg | Bilanz wie bei einer Badewanne: Die Menge ändert sich um die Differenz aus Zufluss und Abfluss.
+- Änderung der Menge = (Zufuhr − Abgabe) × Zeit
+= Anwendungen
 - Clearance: Plasmavolumen, das pro Zeit vom Stoff befreit wird; Ausscheidung = Clearance × Konzentration
 - Energieumsatz: Gesamtenergie → Anteil eines Brennstoffs → durch den Brennwert (Fett 9, Kohlenhydrate 4 kcal/g)
 - Atmung: Atemminutenvolumen = Atemzugvolumen × Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
+- Herzzeitvolumen = Schlagvolumen × Herzfrequenz (in Ruhe etwa 70 ml × 70/min ≈ 5 l/min)
+- Fick-Prinzip: Sauerstoffaufnahme = Herzzeitvolumen × Differenz des Sauerstoffgehalts zwischen arteriellem und venösem Blut
+T Rate | Menge pro Zeit
+T Fließgleichgewicht | Zustand, in dem Zufuhr und Abgabe gleich groß sind
+T Clearance | Plasmavolumen, das pro Zeit von einem Stoff befreit wird
+T Totraum | Teil des Atemzugvolumens, der nicht am Gasaustausch teilnimmt (etwa 150 ml)
 > Beispiel: 20 mg/h Zufuhr, Clearance 4 l/h → 5 mg/l im Gleichgewicht.
 ! Merke: Im Gleichgewicht gilt Zufuhr = Abgabe; daraus folgt die gesuchte Größe direkt.
 ? Falle: Gleiche Gesamtmenge heißt nicht gleiche Wirkung (flache Atmung ventiliert vor allem den Totraum).
+F In einen Behälter fließen 3 l/min, 2 l/min fließen ab. Wie ändert sich der Inhalt in 10 min? | Er nimmt um 10 l zu.
+F Wie groß ist das Herzzeitvolumen bei 100 ml Schlagvolumen und 150 Schlägen pro Minute? | 15 l/min.
+F Wie groß ist die alveoläre Ventilation bei 500 ml Atemzug, 150 ml Totraum und 12 Zügen pro Minute? | 350 ml · 12 = 4,2 l/min.
