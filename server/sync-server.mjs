@@ -7,8 +7,9 @@
 // Access tokens in JWT format are verified locally against the provider's keys. Opaque tokens
 // (the default with Authelia) are verified through the provider's UserInfo endpoint; the result is cached for 60 s.
 import http from 'node:http'
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import { randomUUID } from 'node:crypto'
 import { createRemoteJWKSet, jwtVerify } from 'jose'
 
 const { OIDC_ISSUER, OIDC_AUDIENCE, CORS_ORIGIN = '*', PORT = 8787, DATA_DIR = './data' } = process.env
@@ -43,6 +44,14 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(code, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': CORS_ORIGIN, 'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Allow-Methods': 'GET, PUT, OPTIONS' })
     res.end(body === undefined ? '' : JSON.stringify(body))
   }
+  // A rejected promise in this handler would end the process (unhandled rejection): answer 500 instead.
+  try { await handle(req, send) } catch (err) {
+    console.error('request failed:', err)
+    if (!res.headersSent) send(500, { error: 'internal error' })
+  }
+})
+
+async function handle(req, send) {
   if (req.method === 'OPTIONS') return send(204)
   const m = /^\/progress\/([^/]+)$/.exec(new URL(req.url, 'http://x').pathname)
   if (!m || !safe(m[1])) return send(404, { error: 'unknown path' })
@@ -60,9 +69,12 @@ const server = http.createServer(async (req, res) => {
     try { data = JSON.parse(raw) } catch { return send(400, { error: 'not JSON' }) }
     if (![1, 2].includes(data?.v) || typeof data.cards !== 'object') return send(400, { error: 'unknown format' })
     await mkdir(path.dirname(file), { recursive: true })
-    await writeFile(file, JSON.stringify(data))
+    // Write beside the file and rename: a crash mid-write never leaves a truncated progress file.
+    const partial = `${file}.${randomUUID()}.tmp`
+    await writeFile(partial, JSON.stringify(data))
+    await rename(partial, file)
     return send(200, { ok: true })
   }
   send(405, { error: 'method not allowed' })
-})
+}
 server.listen(PORT, () => console.log(`Lernwerk sync on port ${PORT}, provider ${discovery.issuer}`))
