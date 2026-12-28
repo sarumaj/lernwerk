@@ -27,7 +27,7 @@ button { font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); ba
 button:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--edge); }
 button:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--edge); }
 button:disabled { opacity: .45; cursor: not-allowed; }
-button:focus-visible, a:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+button:focus-visible, button.link:focus-visible, a:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
 button.primary { background: var(--f); color: #fff; }
 button.on { background: var(--sun); color: #1c1642; }
 button.danger { color: var(--no); }
