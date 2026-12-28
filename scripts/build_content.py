@@ -22,12 +22,26 @@ Lesson files (lessons/*.txt):
 Validation: five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 """
-import collections, html, json, pathlib, re, shutil, sys
+import ast, collections, html, json, operator, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LETTERS = 'ABCDE'
 SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
 SERIES_DASH = ['', '7 4', '2 4', '10 3 2 3']
+
+
+OPERATORS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
+             ast.Pow: operator.pow, ast.USub: operator.neg, ast.UAdd: operator.pos}
+
+
+def arithmetic(expr):
+    """Value of a K check side: numbers, + - * / ** and parentheses only, so content cannot run code."""
+    def value(node):
+        if isinstance(node, ast.Constant) and type(node.value) in (int, float): return node.value
+        if isinstance(node, ast.BinOp) and type(node.op) in OPERATORS: return OPERATORS[type(node.op)](value(node.left), value(node.right))
+        if isinstance(node, ast.UnaryOp) and type(node.op) in OPERATORS: return OPERATORS[type(node.op)](value(node.operand))
+        raise ValueError(f'not plain arithmetic: {ast.unparse(node)}')
+    return value(ast.parse(expr.strip(), mode='eval').body)
 
 
 def nice_ticks(lo, hi):
@@ -149,9 +163,11 @@ def read_questions(course_dir, catalog, errors):
                 if i == q['a'] and q['why'][i]: errors.append(f'{qid}: explanation given for the correct option')
             if check:
                 expr, _, want = check.partition('~')
-                got, want = eval(expr), eval(want)
-                if abs(got - want) > 0.01 * abs(want) + 1e-12: errors.append(f'{qid}: check {expr.strip()} = {got}, expected {want}')
-                q['checked'] = True
+                try: got, want = arithmetic(expr), arithmetic(want)
+                except (SyntaxError, ValueError, ZeroDivisionError, OverflowError) as err: errors.append(f'{qid}: check {check.strip()!r}: {err}')
+                else:
+                    if abs(got - want) > 0.01 * abs(want) + 1e-12: errors.append(f'{qid}: check {expr.strip()} = {got}, expected {want}')
+                    q['checked'] = True
             questions.append(q)
     for q in questions:
         if q.get('passage') and q['passage'] not in passages: errors.append(f'{q["id"]}: passage {q["passage"]} missing')
