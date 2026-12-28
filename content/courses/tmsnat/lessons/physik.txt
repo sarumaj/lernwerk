@@ -473,7 +473,7 @@ B interferenz.svg | Konstruktive Interferenz bei gleicher Phase, destruktive Int
 = Beugung und stehende Wellen
 - Beugung: Wellen dringen hinter Hindernissen in den Schattenraum
 - Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2
-- Beugung begrenzt die Auflösung: Zwei Punkte lassen sich nur trennen, wenn ihr Abstand mindestens etwa eine halbe Wellenlänge beträgt (Abbe)
+- Beugung begrenzt die Auflösung: Zwei Punkte lassen sich nur trennen, wenn ihr Abstand mindestens d = λ / (2 · NA) beträgt (Abbe; NA ist die numerische Apertur des Objektivs, höchstens etwa 1,4, die Grenze liegt also bei gut einem Drittel der Wellenlänge)
 - Aktive Geräuschunterdrückung in Kopfhörern nutzt destruktive Interferenz
 T Gangunterschied | Wegdifferenz zweier Wellen bis zum Beobachtungspunkt
 T Kohärenz | feste Phasenbeziehung zwischen Wellen

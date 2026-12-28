@@ -293,7 +293,7 @@ E Hormone sind Botenstoffe, die über das Blut verteilt werden. Sie steuern Stof
 - Hormondrüsen geben Hormone ins Blut ab
 - Nur Zellen mit dem passenden Rezeptor reagieren (Schlüssel-Schloss-Prinzip)
 = Zwei Wirkwege
-- Wasserlösliche Hormone (Peptidhormone wie Insulin und Glukagon, Catecholamine wie Adrenalin): Rezeptor in der Zellmembran, Wirkung in Sekunden bis Minuten. Adrenalin und Glukagon wirken über einen second messenger (cAMP), Insulin über einen Rezeptor, der selbst eine Tyrosinkinase ist
+- Wasserlösliche Hormone (Peptidhormone wie Insulin und Glukagon, Catecholamine wie Adrenalin): Rezeptor in der Zellmembran, Wirkung in Sekunden bis Minuten. Glukagon und Adrenalin (an β-Rezeptoren) wirken über den second messenger cAMP; der Insulinrezeptor ist selbst eine Tyrosinkinase
 - Fettlösliche Hormone (Steroide wie Cortisol und Testosteron, Schilddrüsenhormone): gelangen in die Zelle, binden einen Rezeptor im Inneren und verändern die Genexpression, Wirkung nach Stunden, lang anhaltend
 B hormone.svg | Wirkweg eines wasserlöslichen und eines fettlöslichen Hormons im Vergleich.
 = Regelkreis

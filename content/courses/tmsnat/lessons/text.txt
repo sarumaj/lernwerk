@@ -38,7 +38,7 @@ E Die Fragen übernehmen den Text fast nie wörtlich. Sie sagen dasselbe mit and
 = Umformulierungen prüfen
 - Gleichbedeutend: Aktiv wird Passiv, ein Begriff wird durch seine Definition ersetzt
 - Verändert: andere Richtung, anderer Akteur, andere Menge, andere Reihenfolge
-- Verneinungen zählen: „nicht unwahrscheinlich“ bedeutet nur „möglich“, nicht „wahrscheinlich“
+- Verneinungen zählen: „nicht unwahrscheinlich“ heißt nicht „wahrscheinlich“; es schließt nur aus, dass etwas unwahrscheinlich ist, und legt keine Wahrscheinlichkeit fest
 - Zahlenangaben mit Einheit und Bezugsgröße vergleichen
 = Fragetypen
 - Einzelangabe: Eine Tatsache aus einer Textstelle

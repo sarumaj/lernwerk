@@ -23,7 +23,7 @@ T Richtwert | durchschnittlich verfügbare Zeit pro Aufgabe
 T Zwischenziel | Aufgabennummer, die zu einer bestimmten Uhrzeit erreicht sein soll
 T Abbruchregel | vorab festgelegte Grenze, nach der eine Aufgabe verlassen wird
 > Beispiel: Wer in den Naturwissenschaften an drei Aufgaben je 4 Minuten hängt, verliert die Zeit für fünf weitere Aufgaben. Selbst wenn er die drei löst, steht es 3 zu 5.
-! Merke: Eine leichte Aufgabe bringt so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
+! Merke: Im bisherigen TMS brachte eine leichte Aufgabe so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
 ? Falle: Aus Ehrgeiz an einer schweren Aufgabe festhalten.
 F Wie viel Zeit hast du pro Aufgabe in den Naturwissenschaftlichen Kenntnissen? | 90 Sekunden.
 F Was tust du, wenn du nach dem Anderthalbfachen des Richtwerts keinen Lösungsweg hast? | Raten, markieren, weitergehen.

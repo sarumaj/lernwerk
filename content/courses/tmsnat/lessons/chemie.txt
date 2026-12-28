@@ -671,7 +671,7 @@ E Alkohole, Aldehyde, Ketone und Carbonsäuren hängen über Oxidationen zusamme
 - Aldehyde wirken reduzierend (Fehling-, Tollens-Probe positiv), einfache Ketone wie Aceton nicht. Ausnahme Fructose: Sie lagert sich im Alkalischen über ein Endiol in eine Aldose um und ist deshalb reduzierend
 T Primärer Alkohol | das C-Atom mit der OH-Gruppe hat einen C-Nachbarn
 T Sekundärer Alkohol | das C-Atom mit der OH-Gruppe hat zwei C-Nachbarn
-T Fehling-Probe | Nachweis reduzierender Stoffe (Aldehyde, auch Fructose): blaue Lösung wird ziegelrot
+T Fehling-Probe | Nachweis reduzierender Stoffe (Aldehyde, auch Fructose): in der blauen Lösung fällt ziegelrotes Kupfer(I)-oxid aus
 > Beispiel: Ethanol → Ethanal → Essigsäure; Propan-2-ol → Propanon (Aceton).
 ! Merke: primär → Aldehyd → Säure; sekundär → Keton.
 ? Falle: Aus einem sekundären Alkohol entsteht nie ein Aldehyd.
@@ -751,10 +751,10 @@ T Glykosidische Bindung | Verknüpfung zweier Zucker über ein Sauerstoffatom
 T Glykogen | Speicherform der Glucose bei Tier und Mensch
 T Reduzierender Zucker | Zucker, der in der offenen Form eine Aldehydgruppe hat oder sich im Alkalischen in eine solche umlagert (Fructose); Fehling-Probe positiv
 > Beispiel: Ein Erwachsener speichert etwa 400 g Glykogen im Muskel und 100 g in der Leber. Das reicht für rund 90 Minuten intensive Ausdauerbelastung.
-! Merke: Cellulose ist für den Menschen unverdaulich, weil ihm eine Cellulase fehlt, nicht weil β-1,4-Bindungen grundsätzlich unspaltbar wären: Lactase spaltet die β-1,4-Bindung der Lactose.
+! Merke: Der Mensch kann Cellulose nicht verdauen, weil ihm das Enzym Cellulase fehlt. β-1,4-Bindungen an sich sind spaltbar: Lactase spaltet die β-1,4-Bindung der Lactose.
 ? Falle: Saccharose ist nicht reduzierend, Glucose, Fructose und Maltose schon.
 F Aus welchen Bausteinen besteht Lactose? | Aus Galactose und Glucose.
-F Warum kann der Mensch Cellulose nicht verdauen? | Ihm fehlt eine Cellulase, das Enzym, das die β-1,4-Bindungen zwischen Glucose-Einheiten spaltet. Andere β-1,4-Bindungen spaltet er sehr wohl, etwa die Lactase die der Lactose.
+F Warum kann der Mensch Cellulose nicht verdauen? | Ihm fehlt eine Cellulase, das Enzym, das die β-1,4-Bindungen zwischen Glucose-Einheiten spaltet. Andere β-1,4-Bindungen kann der Mensch durchaus spalten: Lactase spaltet die β-1,4-Bindung der Lactose.
 F Welches Organ hält mit seinem Glykogen den Blutzucker konstant? | Die Leber; Muskelglykogen dient nur dem Muskel selbst.
 
 #CG7
@@ -887,7 +887,7 @@ B puffer.svg | Titrationskurve einer schwachen Säure: Im Pufferbereich um den p
 - Zugabe von H⁺: A⁻ + H⁺ → HA; Zugabe von OH⁻: HA + OH⁻ → A⁻ + H₂O
 - Blutpuffer: Kohlensäure/Hydrogencarbonat (offenes System: CO₂ wird abgeatmet), dazu Hämoglobin, Phosphat
 - Blut: pH = 6,1 + lg ([HCO₃⁻] / (0,03 · pCO₂)); normal 24 mmol/l zu 1,2 mmol/l, also 20 : 1
-- 6,1 ist der scheinbare pK von CO₂/HCO₃⁻ im Plasma bei 37 °C; der pKs1 der Kohlensäure in Wasser bei 25 °C ist 6,35 (gerundet 6,4)
+- 6,1 ist der scheinbare pK von CO₂/HCO₃⁻ im Plasma bei 37 °C; der scheinbare pKs1 des Systems CO₂/HCO₃⁻ in Wasser bei 25 °C ist 6,35 (gerundet 6,4)
 - Lunge regelt CO₂ (schnell), Niere regelt HCO₃⁻ (langsam)
 T Puffer | Lösung, deren pH sich bei Zugabe von Säure oder Base nur wenig ändert
 T Pufferkapazität | Menge an Säure oder Base, die ein Puffer abfangen kann
