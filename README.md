@@ -58,7 +58,9 @@ make            # content -> app -> PDFs
 make content    # validate only
 ```
 
-Requirements for building: Python 3 with Playwright and Google Chrome (PDFs), Node 18+ (app).
+Requirements for building: Node 24 (`.nvmrc`) for the app; Python 3 with the packages of
+`requirements.txt` and Playwright's Chromium (`python3 -m playwright install chromium`, or
+`CHROME_PATH` pointing to a Chrome) for the PDFs.
 
 ### Adding a course
 
