@@ -32,7 +32,8 @@ the charts and tables is invented for practice.
 
 ## Using the app
 
-Open `dist/app/index.html` in a browser, or serve the folder `dist/app` from any static web server.
+Build it first (`make`, see below; `dist/` is not kept in the repository), then open
+`dist/app/index.html` in a browser, or serve the folder `dist/app` from any static web server.
 The folder contains the app (one HTML file), the study sheets (`sheets/`) and the external figures
 (`figures/`). Progress is stored in the browser (localStorage), per profile and course; it can be
 exported and imported as a file under "More".
