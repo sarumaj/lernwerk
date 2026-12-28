@@ -133,3 +133,9 @@ streak, and wrong answers that return at the end of a session.
 
 Past papers and official sample questions are linked under "Sources" and are not copied. Figures from
 Wikimedia Commons carry their credit; see `content/courses/tmsnat/figures/external/credits.json`.
+
+## Licence
+
+Copyright (C) 2026 Dawid Ciepiela. [AGPL-3.0-or-later](LICENSE). Whoever runs a modified version
+for users over a network must offer them its source. Figures from Wikimedia Commons keep their own
+licences (see above).
