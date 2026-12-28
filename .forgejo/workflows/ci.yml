@@ -37,6 +37,9 @@ jobs:
       - name: Validate the content
         run: python3 -I scripts/build_content.py
 
+      - name: Unit tests
+        run: python3 -I -m unittest discover -s tests
+
       # npm ci refuses a lock file that does not match package.json; the lock-only install below
       # also catches a lock file that npm would write differently (a field missing, a stale entry).
       - name: Lock files in sync

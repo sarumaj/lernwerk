@@ -6,6 +6,7 @@ Die Henle-Schleife baut im Nierenmark eine hohe Salzkonzentration auf. Das Samme
 Als Maß für die Filterleistung dient das Kreatinin, ein Abbauprodukt des Muskelstoffwechsels. Es wird frei filtriert und kaum zurückgeholt. Sinkt die Filterleistung, steigt seine Konzentration im Blut, allerdings erst deutlich, wenn mehr als die Hälfte der Filterleistung verloren ist. Menschen mit großer Muskelmasse haben auch bei gesunder Niere höhere Kreatininwerte.
 
 #TV1
+I TV1-1
 P T1
 Q In welcher Reihenfolge durchläuft die filtrierte Flüssigkeit nach dem Text die Abschnitte?
 A Glomerulus, Sammelrohr, Henle-Schleife, Tubulus, Kapsel
@@ -20,6 +21,7 @@ d Der erste Tubulusabschnitt liegt vor der Henle-Schleife.
 e Das Sammelrohr nimmt die Tubuli auf und liegt deshalb hinter dem letzten Abschnitt.
 
 #TV2
+I TV2-1
 P T1
 Q Welche Aussage trifft nach dem Text zu?
 A Der Primärharn enthält rote Blutkörperchen.
@@ -34,6 +36,7 @@ c Die Wasserkanäle baut ADH ein; Aldosteron steigert die Rückgewinnung von Nat
 e Gefiltert wird im Nierenkörperchen; die Henle-Schleife baut die Salzkonzentration im Mark auf.
 
 #TV3
+I TV3-1
 P T1
 Q Bei einer Person beträgt der Blutzucker 15 mmol/l. Was ist nach dem Text zu erwarten?
 A Der Filter des Glomerulus lässt keine Glucose mehr durch.
@@ -48,6 +51,7 @@ d ADH betrifft die Rückgewinnung von Wasser.
 e Die Filtration hängt vom Blutdruck ab, nicht vom Blutzucker.
 
 #TV2
+I TV2-2
 P T1
 Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
 A Aldosteron fördert die Ausscheidung von Kalium.
@@ -62,6 +66,7 @@ c Absatz 2: Der Filter hält große Eiweiße zurück.
 d Absatz 4: Das Wasser folgt dem Konzentrationsgefälle zum salzreichen Mark.
 
 #TV3
+I TV3-2
 P T1
 Q Welche Aussage zum Kreatinin lässt sich aus dem Text ableiten?
 A* Ein Verlust von einem Drittel der Filterleistung kann bei unauffälligem Kreatininwert vorliegen.
@@ -83,6 +88,7 @@ Vom Sportherz zu unterscheiden ist die krankhafte Vergrößerung, etwa bei langj
 Reines Krafttraining belastet das Herz anders. Es führt kurzzeitig zu sehr hohem Blutdruck und allenfalls zu einer geringen Verdickung der Wand, nicht aber zu einem größeren Innenraum. Die Sauerstoffaufnahme des Körpers hängt außer vom Herzzeitvolumen davon ab, wie viel Sauerstoff die Muskeln dem Blut entnehmen. Auch diese Ausschöpfung steigt durch Ausdauertraining, weil die Muskeln mehr Kapillaren und mehr Mitochondrien bilden.
 
 #TV1
+I TV1-2
 P T2
 Q Worauf beruht nach dem Text vor allem das höhere maximale Herzzeitvolumen von Ausdauertrainierten?
 A auf einer höheren maximalen Herzfrequenz
@@ -97,6 +103,7 @@ c Der niedrige Ruhepuls ist eine Folge des großen Schlagvolumens, nicht die Urs
 e Hoher Blutdruck wird im Text als Ursache der krankhaften Vergrößerung genannt.
 
 #TV3
+I TV3-3
 P T2
 Q Ein Ausdauersportler hat in Ruhe ein Schlagvolumen von 125 Millilitern. Welche Ruhefrequenz ergibt sich nach dem Text bei einem Herzzeitvolumen von 5 Litern pro Minute?
 A 30 pro Minute
@@ -112,6 +119,7 @@ d 63 ergibt sich, wenn man 125 durch 2 teilt, statt 5000 durch 125 zu teilen.
 e 70 pro Minute gehören zum Schlagvolumen von 70 Millilitern des Untrainierten.
 
 #TV2
+I TV2-3
 P T2
 Q Welche Aussage über die krankhafte Herzvergrößerung trifft nach dem Text zu?
 A Sie bildet sich nach Senkung des Blutdrucks innerhalb von Monaten von selbst zurück.
@@ -126,6 +134,7 @@ d Die Füllung wird behindert.
 e Das gleichmäßige Wachstum kennzeichnet das Sportherz.
 
 #TV3
+I TV3-4
 P T2
 Q Ein Ausdauersportler erreicht bei höchster Belastung ein Herzzeitvolumen von 36 Litern pro Minute bei einer Herzfrequenz von 180 pro Minute. Wie groß ist sein Schlagvolumen dabei?
 A 100 Milliliter
@@ -141,6 +150,7 @@ c 250 Milliliter ergäben 45 Liter pro Minute.
 d 360 ergibt sich, wenn nur das Komma verschoben wird.
 
 #TV2
+I TV2-4
 P T2
 Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
 A* Krafttraining vergrößert den Innenraum der Herzkammern stärker als Ausdauertraining.
@@ -162,6 +172,7 @@ Aktivierte T-Helferzellen geben Botenstoffe ab. Sie regen B-Zellen an, sich zu v
 Antikörper binden an Erreger, die sich außerhalb von Zellen befinden. Sie markieren sie für Fresszellen und machen Gifte unwirksam. Viren, die bereits in Zellen eingedrungen sind, erreichen sie nicht. Das HI-Virus befällt und zerstört T-Helferzellen.
 
 #TV1
+I TV1-3
 P T3
 Q Wie unterscheidet sich nach dem Text die erworbene von der angeborenen Abwehr?
 A Sie reagiert schneller und erkennt Merkmale, die vielen Erregern gemeinsam sind.
@@ -176,6 +187,7 @@ c Das gilt für die angeborene Abwehr.
 d Eine solche Aufteilung nennt der Text nicht.
 
 #TV2
+I TV2-5
 P T3
 Q Welche Zellen töten nach dem Text von Viren befallene Körperzellen ab?
 A Plasmazellen
@@ -190,6 +202,7 @@ d Dendritische Zellen zeigen Bruchstücke und aktivieren T-Helferzellen.
 e B-Zellen vermehren sich und werden zu Plasmazellen.
 
 #TV3
+I TV3-5
 P T3
 Q Das HI-Virus zerstört T-Helferzellen. Welche Folge lässt sich aus dem Text ableiten?
 A Nur die angeborene Abwehr ist beeinträchtigt.
@@ -204,6 +217,7 @@ c Die Aufnahme von Erregern durch dendritische Zellen hängt nach dem Text nicht
 e Fresszellen gehören zur angeborenen Abwehr und erkennen Erreger selbst.
 
 #TV3
+I TV3-6
 P T3
 Q Manche Viren bewirken, dass die befallene Zelle keine MHC-I-Moleküle mehr an ihrer Oberfläche trägt. Welche Folge lässt sich aus dem Text ableiten?
 A Antikörper können in die Zelle eindringen.
@@ -218,6 +232,7 @@ d Ohne Erkennungszeichen wird die Zelle gerade nicht erkannt.
 e Die Umwandlung der B-Zellen hängt von den T-Helferzellen ab.
 
 #TV2
+I TV2-6
 P T3
 Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
 A Fresszellen reagieren innerhalb von Stunden.
@@ -239,6 +254,7 @@ Körperliche Aktivität senkt den Blutzucker auf zwei Wegen. Arbeitende Muskeln 
 Zur Verlaufskontrolle dient der HbA1c-Wert. Glucose bindet dauerhaft an Hämoglobin; der Anteil des so veränderten Hämoglobins spiegelt den mittleren Blutzucker der letzten acht bis zwölf Wochen wider. Ein einzelner Blutzuckerwert ist dagegen eine Momentaufnahme. Ist im Verhältnis zu Nahrung und Bewegung zu viel Insulin im Körper, fällt der Blutzucker zu tief. Zeichen einer solchen Unterzuckerung sind Zittern, Schwitzen und schließlich Bewusstlosigkeit.
 
 #TV1
+I TV1-4
 P T4
 Q Worin liegt nach dem Text der grundlegende Unterschied zwischen beiden Formen?
 A* Bei Typ 1 fehlt Insulin, bei Typ 2 wirkt es schlechter.
@@ -253,6 +269,7 @@ d Die Ursachen sind vertauscht.
 e Eine Zerstörung der B-Zellen durch das Immunsystem beschreibt der Text nur für Typ 1.
 
 #TV2
+I TV2-7
 P T4
 Q Wie verhält sich nach dem Text die Insulinbildung in den ersten Jahren eines Diabetes Typ 2?
 A Sie ist erloschen.
@@ -267,6 +284,7 @@ c Die B-Zellen bilden zunächst mehr, nicht gleich viel.
 e Über Tagesschwankungen sagt der Text nichts.
 
 #TV3
+I TV3-7
 P T4
 Q Eine Person mit Diabetes Typ 1 spritzt ihre gewohnte Insulindosis und läuft anschließend ungewohnt lange, ohne zusätzlich zu essen. Welche Gefahr lässt sich aus dem Text ableiten?
 A eine Ketoazidose, weil die Muskeln Fett abbauen
@@ -281,6 +299,7 @@ c Training erhöht die Empfindlichkeit für Insulin.
 d Der Text nennt zwei Wege, auf denen Bewegung den Blutzucker senkt.
 
 #TV3
+I TV3-8
 P T4
 Q Bei einer Person ist der morgendliche Blutzucker am Untersuchungstag unauffällig, der HbA1c-Wert aber deutlich erhöht. Welche Aussage lässt sich aus dem Text ableiten?
 A Der HbA1c-Wert muss falsch gemessen sein.
@@ -295,6 +314,7 @@ d Der Wert beschreibt die Vergangenheit; eine Vorhersage erlaubt der Text nicht.
 e Der HbA1c-Wert unterscheidet die beiden Formen nach dem Text nicht.
 
 #TV2
+I TV2-8
 P T4
 Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
 A Ketonkörper entstehen in der Leber aus Fettsäuren.
@@ -316,6 +336,7 @@ Bei der Multiplen Sklerose greift das Immunsystem die Myelinscheiden in Gehirn u
 Örtliche Betäubungsmittel blockieren die Natriumkanäle. Dünne Fasern, die Schmerz leiten, werden dabei früher blockiert als dicke Fasern, die Muskeln ansteuern. Nach jedem Aktionspotenzial sind die Natriumkanäle für kurze Zeit nicht erregbar. Diese Refraktärzeit sorgt dafür, dass die Erregung nur in eine Richtung läuft, und begrenzt die Zahl der Aktionspotenziale pro Sekunde.
 
 #TV1
+I TV1-5
 P T5
 Q Warum leiten markhaltige Fasern nach dem Text schneller als marklose?
 A Weil ihr Axon auf ganzer Länge dicht mit Natriumkanälen besetzt ist.
@@ -330,6 +351,7 @@ d Markhaltige Fasern sparen nach dem Text Energie.
 e Über den Durchmesser markhaltiger Fasern im Vergleich sagt der Text nichts.
 
 #TV2
+I TV2-9
 P T5
 Q Welche Zellen bilden nach dem Text die Myelinscheiden in Gehirn und Rückenmark?
 A Schwann-Zellen
@@ -344,6 +366,7 @@ c Das Immunsystem greift bei der Multiplen Sklerose das Myelin an.
 e Schnürringe sind die Unterbrechungen der Myelinscheide, keine Zellen.
 
 #TV3
+I TV3-9
 P T5
 Q Welche Fasern sind nach dem Text bei der Multiplen Sklerose betroffen?
 A marklose Fasern in den Nerven des Körpers
@@ -358,6 +381,7 @@ d Betroffen sind die Myelinscheiden in Gehirn und Rückenmark.
 e Der Text nennt Sehstörungen, Taubheitsgefühle und Lähmungen, also verschiedene Fasern.
 
 #TV3
+I TV3-10
 P T5
 Q Eine Person mit Multipler Sklerose bemerkt nach einem heißen Bad für einige Stunden stärkere Beschwerden. Welche Aussage lässt sich aus dem Text ableiten?
 A Das heiße Bad hat einen neuen Schub ausgelöst.
@@ -372,6 +396,7 @@ c Der Text nennt die Wirkung der Wärme vorübergehend.
 d Wärme verschlechtert die Leitung.
 
 #TV2
+I TV2-10
 P T5
 Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
 A In markhaltigen Fasern sitzen die Natriumkanäle fast nur an den Schnürringen.

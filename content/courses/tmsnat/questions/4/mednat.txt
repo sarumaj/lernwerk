@@ -1,4 +1,5 @@
 #MN2
+I MN2-1
 X Sinkt der Blutdruck in der Niere, setzt sie das Enzym Renin frei. Renin spaltet aus dem Bluteiweiß Angiotensinogen das Angiotensin I ab. Das Enzym ACE wandelt Angiotensin I in Angiotensin II um. Angiotensin II verengt die Blutgefäße und regt die Nebenniere an, Aldosteron abzugeben. Aldosteron lässt die Niere mehr Natrium und Wasser zurückhalten. Beides erhöht den Blutdruck. Ein erhöhter Blutdruck hemmt die Freisetzung von Renin.
 Q Ein Medikament hemmt das Enzym ACE. Welche Aussage lässt sich aus dem Text ableiten?
 A Die Menge an Angiotensin I im Blut sinkt.
@@ -13,6 +14,7 @@ d Renin wirkt vor ACE und wird durch den Hemmstoff nicht blockiert.
 e Die Gefäßverengung geht von Angiotensin II aus, das jetzt fehlt.
 
 #MN2
+I MN2-2
 X Der Hypothalamus bildet das Hormon TRH. TRH regt die Hirnanhangsdrüse an, TSH auszuschütten. TSH bringt die Schilddrüse dazu, die Hormone T3 und T4 zu bilden; dafür braucht sie Jod. T3 und T4 steigern den Energieumsatz der Zellen. Zugleich hemmen sie die Ausschüttung von TRH und TSH. Bei der Hashimoto-Erkrankung zerstört das Immunsystem nach und nach Schilddrüsengewebe.
 Q Was ist nach dem Text bei einer fortgeschrittenen Hashimoto-Erkrankung zu erwarten?
 A T3 und T4 sind erhöht, TSH ist erniedrigt.
@@ -27,6 +29,7 @@ c Der Text beschreibt eine Zerstörung des Gewebes; normale Hormonwerte sind dan
 e Viel TSH bei zerstörter Drüse führt nicht zu hohen Hormonwerten, weil das bildende Gewebe fehlt.
 
 #MN3
+I MN3-1
 X Mehrere Gerinnungsfaktoren werden in der Leber gebildet und müssen dort mit Hilfe von Vitamin K aktiviert werden. Ohne diese Aktivierung sind sie wirkungslos. Dabei wird Vitamin K verbraucht und anschließend von einem Enzym wieder in seine wirksame Form zurückgeführt. Der Wirkstoff Phenprocoumon hemmt dieses Enzym. Die Wirkung setzt erst nach ein bis zwei Tagen ein, weil die bereits aktivierten Faktoren zunächst weiter im Blut vorhanden sind.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Phenprocoumon zerstört aktivierte Gerinnungsfaktoren im Blut.
@@ -41,6 +44,7 @@ d Der Text nennt eine Verzögerung von ein bis zwei Tagen.
 e Die Faktoren werden gebildet, aber nicht aktiviert.
 
 #MN1
+I MN1-1
 X Die Bauchspeicheldrüse enthält A-Zellen und B-Zellen. Steigt der Blutzucker nach einer Mahlzeit, geben die B-Zellen Insulin ab. Insulin lässt Muskel- und Fettzellen Glucose aufnehmen und regt die Leber an, Glucose als Glykogen zu speichern. Sinkt der Blutzucker, geben die A-Zellen Glukagon ab. Glukagon bringt die Leber dazu, Glykogen abzubauen und Glucose ins Blut abzugeben. Auf Muskelzellen wirkt Glukagon nicht.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Glukagon fördert die Aufnahme von Glucose in Muskelzellen.
@@ -55,6 +59,7 @@ c Laut Text wirkt Glukagon nicht auf Muskelzellen.
 d Insulin fördert die Speicherung; den Abbau löst Glukagon aus.
 
 #MN1
+I MN1-2
 X In der ruhenden Muskelfaser verdecken die Eiweiße Troponin und Tropomyosin die Bindungsstellen auf dem Aktinfaden. Trifft ein Nervenimpuls ein, strömt Calcium aus einem Speicher der Zelle ins Zellinnere. Calcium bindet an Troponin, das daraufhin Tropomyosin zur Seite zieht. Jetzt können die Myosinköpfe am Aktin angreifen und unter Verbrauch von ATP die Fäden gegeneinander verschieben. Zum Erschlaffen pumpt die Zelle das Calcium unter ATP-Verbrauch in den Speicher zurück.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A* Auch für das Erschlaffen des Muskels wird ATP benötigt.
@@ -69,6 +74,7 @@ d Calcium strömt erst nach dem Nervenimpuls ins Zellinnere und wird zum Erschla
 e Der Impuls löst die Freisetzung von Calcium aus; ATP spalten die Myosinköpfe erst nach der Bindung an Aktin.
 
 #MN2
+I MN2-3
 X Die Niere misst den Sauerstoffgehalt ihres Gewebes. Sinkt er, bildet sie mehr Erythropoetin (EPO). EPO regt das Knochenmark an, rote Blutkörperchen zu bilden. Bis neue Zellen im Blut erscheinen, vergehen einige Tage. Mehr rote Blutkörperchen können mehr Sauerstoff transportieren; dadurch steigt der Sauerstoffgehalt im Nierengewebe, und die EPO-Bildung geht zurück. In großer Höhe ist der Sauerstoffgehalt der Luft und damit des Blutes vermindert.
 Q Eine Sportlerin kehrt nach drei Wochen Höhentraining ins Flachland zurück. Was ist nach dem Text unmittelbar nach der Rückkehr zu erwarten?
 A Die EPO-Bildung ist höher als vor dem Höhenaufenthalt.
@@ -83,6 +89,7 @@ c Von einer Erschöpfung des Knochenmarks sagt der Text nichts.
 e Viele rote Blutkörperchen bedeuten viel Sauerstoff im Nierengewebe und damit wenig EPO.
 
 #MN3
+I MN3-2
 X Beim Abbau alter roter Blutkörperchen entsteht Bilirubin. In dieser Form ist es nicht wasserlöslich und wird im Blut an das Eiweiß Albumin gebunden zur Leber gebracht. Die Leberzellen koppeln es an Glucuronsäure; erst dadurch wird es wasserlöslich und kann mit der Galle in den Darm ausgeschieden werden. Sammelt sich Bilirubin im Körper an, färben sich Haut und Augen gelb (Gelbsucht). Bei Neugeborenen arbeitet das koppelnde Enzym der Leber noch langsam.
 Q Ein Gallenstein verschließt den Gallengang vollständig. Welche Aussage lässt sich aus dem Text ableiten?
 A Es entsteht kein Bilirubin mehr.
@@ -97,6 +104,7 @@ d Staut sich Bilirubin, entsteht nach dem Text eine Gelbsucht, gleich in welcher
 e Über einen Mangel an Albumin sagt der Text nichts.
 
 #MN1
+I MN1-3
 X Hämoglobin bindet in der Lunge Sauerstoff und gibt ihn im Gewebe wieder ab. Wie fest es den Sauerstoff hält, hängt von der Umgebung ab: Bei niedrigem pH-Wert, hoher CO₂-Konzentration und erhöhter Temperatur gibt Hämoglobin den Sauerstoff leichter ab. Arbeitende Muskeln bilden CO₂ und Milchsäure und erwärmen sich. Der Blutfarbstoff des ungeborenen Kindes, das fetale Hämoglobin, bindet Sauerstoff bei gleichen Bedingungen fester als das Hämoglobin der Mutter.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Im arbeitenden Muskel hält Hämoglobin den Sauerstoff fester als im ruhenden.
@@ -111,6 +119,7 @@ d Die Abgabe wird durch einen niedrigen pH-Wert erleichtert.
 e In der Lunge wird Sauerstoff gebunden, nicht abgegeben.
 
 #MN2
+I MN2-4
 X Das Hormon ADH wird im Gehirn gebildet und ausgeschüttet, wenn die Konzentration gelöster Teilchen im Blut steigt, etwa bei Wassermangel. In der Niere bewirkt ADH, dass in die Wand der Sammelrohre Wasserkanäle eingebaut werden. Durch sie strömt Wasser aus dem Harn zurück ins Blut; es entsteht wenig, konzentrierter Harn. Ohne ADH bleiben die Sammelrohre fast wasserdicht. Alkohol hemmt die Ausschüttung von ADH.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Nach reichlichem Wassertrinken steigt die ADH-Ausschüttung.
@@ -125,6 +134,7 @@ c Wenig, konzentrierter Harn entsteht mit ADH.
 d ADH sorgt für den Einbau von Wasserkanälen, es verschließt sie nicht.
 
 #MN1
+I MN1-4
 X Beim ersten Kontakt mit einem Erreger dauert es etwa eine Woche, bis passende B-Zellen sich vermehrt haben und Antikörper in größerer Menge abgeben. Ein Teil dieser Zellen wird zu langlebigen Gedächtniszellen. Beim zweiten Kontakt mit demselben Erreger vermehren sich die Gedächtniszellen sofort; schon nach zwei bis drei Tagen sind viel mehr Antikörper vorhanden als beim ersten Mal. Eine Impfung ahmt den ersten Kontakt nach, ohne die Krankheit auszulösen.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Eine Impfung liefert dem Körper fertige Antikörper.
@@ -139,6 +149,7 @@ d Auch beim ersten Kontakt entstehen Antikörper, nur später und in geringerer 
 e Der Text spricht vom zweiten Kontakt mit demselben Erreger.
 
 #MN1
+I MN1-5
 X Bei intensiver Belastung bildet der Muskel aus Glucose mehr Pyruvat, als seine Mitochondrien verarbeiten können. Der Überschuss wird zu Laktat umgewandelt und ins Blut abgegeben. Die Leber nimmt Laktat auf und baut daraus unter Verbrauch von ATP wieder Glucose auf, die sie ins Blut abgibt. Auch das Herz und wenig beanspruchte Muskeln nehmen Laktat auf; sie wandeln es in Pyruvat zurück und verbrennen es in ihren Mitochondrien.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Laktat ist ein Abfallstoff, den der Körper nur über die Niere ausscheiden kann.
@@ -153,6 +164,7 @@ c Laut Text nimmt das Herz Laktat auf; abgegeben wird es vom stark arbeitenden M
 e Laktat entsteht aus dem Pyruvat, das die Mitochondrien nicht mehr verarbeiten können.
 
 #MN3
+I MN3-3
 X Für eine Muskelkontraktion wird ATP gespalten. Der Vorrat an ATP reicht nur für ein bis zwei Sekunden. In den ersten Sekunden einer maximalen Belastung wird ATP aus Kreatinphosphat nachgebildet: Ein Enzym überträgt dessen Phosphatgruppe auf ADP. Sauerstoff ist dafür nicht nötig, und es entsteht kein Laktat. Der Vorrat an Kreatinphosphat ist nach etwa zehn Sekunden weitgehend verbraucht. In der Erholung wird er unter Verbrauch von ATP aus der Zellatmung wieder aufgefüllt.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Ein 100-Meter-Sprint wird überwiegend durch Zellatmung gedeckt.
@@ -167,6 +179,7 @@ c Die Phosphatgruppe wird auf ADP übertragen; gespalten wird bei der Kontraktio
 d Sauerstoff ist für diesen Schritt ausdrücklich nicht nötig.
 
 #MN2
+I MN2-5
 X Sinkt die Calciumkonzentration im Blut, geben die Nebenschilddrüsen Parathormon ab. Parathormon setzt Calcium aus dem Knochen frei, lässt die Niere weniger Calcium ausscheiden und regt die Niere an, Vitamin D in seine wirksame Form umzuwandeln. Wirksames Vitamin D steigert die Aufnahme von Calcium aus dem Darm. Steigt die Calciumkonzentration im Blut, wird weniger Parathormon abgegeben.
 Q Ein Mensch nimmt über lange Zeit zu wenig Vitamin D auf und bildet auch in der Haut keines. Was ist nach dem Text zu erwarten?
 A* Es wird dauerhaft mehr Parathormon abgegeben, und der Knochen verliert Calcium.
@@ -181,6 +194,7 @@ d Die Aufnahme aus dem Darm hängt vom wirksamen Vitamin D ab, das hier fehlt.
 e Parathormon setzt Calcium aus dem Knochen frei, es lagert keines ein.
 
 #MN3
+I MN3-4
 X An der Verbindung von Nerv und Muskel setzt das Nervenende Acetylcholin frei. Acetylcholin bindet an Rezeptoren der Muskelfaser und löst dort eine Erregung aus, die zur Kontraktion führt. Das Enzym Acetylcholinesterase spaltet Acetylcholin innerhalb von Millisekunden; damit endet die Erregung. Das Pfeilgift Curare besetzt die Rezeptoren, ohne eine Erregung auszulösen. Bestimmte Insektengifte hemmen die Acetylcholinesterase.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Curare verhindert die Freisetzung von Acetylcholin.
@@ -195,6 +209,7 @@ c Curare löst keine Erregung aus und versperrt dem Acetylcholin die Rezeptoren.
 e Das Enzym beendet die Erregung; ausgelöst wird sie durch Acetylcholin am Rezeptor.
 
 #MN4
+I MN4-1
 X Das Herz passt die Menge Blut, die es pro Schlag auswirft, selbstständig an die Füllung an. Strömt mehr Blut in die Kammer, werden ihre Muskelfasern stärker gedehnt. Gedehnte Fasern ziehen sich kräftiger zusammen, sodass die Kammer das zusätzliche Blut auswirft. Dieser Mechanismus arbeitet ohne Nerven und Hormone. Wird die Kammer jedoch über ein bestimmtes Maß hinaus gedehnt, nimmt die Kraft wieder ab.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Je stärker die Kammer gedehnt wird, desto größer ist in jedem Fall ihre Kraft.
@@ -209,6 +224,7 @@ d Der Text behandelt das Schlagvolumen; über die Frequenz sagt er nichts.
 e Weniger Füllung bedeutet weniger Dehnung und damit weniger Kraft.
 
 #MN2
+I MN2-6
 X In der Wand der Halsschlagadern liegen Druckfühler. Steigt der Blutdruck, senden sie mehr Signale an das Kreislaufzentrum im Hirnstamm. Dieses senkt daraufhin die Herzfrequenz und erweitert die Blutgefäße; der Blutdruck fällt. Sinkt der Blutdruck, senden die Druckfühler weniger Signale, und das Kreislaufzentrum steigert Herzfrequenz und Gefäßspannung. Beim schnellen Aufstehen versackt Blut in den Beinen, und der Druck in den Halsschlagadern fällt kurzzeitig ab.
 Q Was geschieht nach dem Text unmittelbar nach schnellem Aufstehen?
 A Die Druckfühler senden mehr Signale, die Herzfrequenz sinkt.
@@ -223,6 +239,7 @@ c Bei fallendem Druck senden die Fühler weniger Signale.
 d Der Text beschreibt die Reaktion auf jeden Druckabfall; eine Mindestdauer nennt er nicht.
 
 #MN4
+I MN4-2
 X Manche Bakterien tragen neben ihrem Chromosom kleine DNA-Ringe, die Plasmide. Auf Plasmiden liegen häufig Gene für Enzyme, die Antibiotika zerstören. Bakterien können Plasmide über eine Zellbrücke an andere Bakterien weitergeben, auch an Bakterien einer anderen Art. Wird ein Antibiotikum eingesetzt, sterben die empfindlichen Bakterien ab, während die resistenten sich weiter vermehren. Das Antibiotikum selbst erzeugt keine Resistenzgene.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Antibiotika lösen in Bakterien die Bildung von Resistenzgenen aus.
@@ -237,6 +254,7 @@ d Der Text beschreibt die Weitergabe über eine Zellbrücke an andere Bakterien.
 e Die resistenten Bakterien überleben und vermehren sich.
 
 #MN4
+I MN4-3
 X Die Körpertemperatur wird im Hypothalamus geregelt. Dort ist ein Sollwert von etwa 37 °C eingestellt. Liegt die Körpertemperatur unter dem Sollwert, verengen sich die Hautgefäße, und die Muskeln zittern; liegt sie darüber, erweitern sich die Hautgefäße, und der Körper schwitzt. Bei einer Infektion setzen Abwehrzellen Botenstoffe frei, die den Sollwert anheben. Fiebersenkende Mittel hemmen die Bildung dieser Botenstoffe.
 Q Zu Beginn eines Fieberanstiegs beträgt die Körpertemperatur noch 37 °C, der Sollwert liegt bereits bei 39 °C. Was ist nach dem Text zu erwarten?
 A Die Person schwitzt, und die Hautgefäße sind erweitert.
@@ -251,6 +269,7 @@ c Die Regelung arbeitet weiter, nur mit höherem Sollwert.
 e Solange die Temperatur unter dem Sollwert liegt, erzeugt und spart der Körper Wärme.
 
 #MN2
+I MN2-7
 X Das Hormon Hepcidin wird in der Leber gebildet und steuert den Eisenhaushalt. Es hemmt die Abgabe von Eisen aus den Darmzellen ins Blut. Bei gefüllten Eisenspeichern bildet die Leber viel Hepcidin, bei Eisenmangel wenig. Auch bei Entzündungen steigt die Hepcidinbildung an, unabhängig vom Füllstand der Speicher. Nach intensiven Trainingseinheiten ist Hepcidin für einige Stunden erhöht.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Bei Eisenmangel wird weniger Eisen aus dem Darm ins Blut abgegeben.
@@ -265,6 +284,7 @@ c Der Text sagt nur, dass Hepcidin bei Entzündung unabhängig vom Speicher stei
 d Hepcidin stammt aus der Leber und wirkt an den Darmzellen.
 
 #MN4
+I MN4-4
 X Skelettmuskeln enthalten zwei Hauptarten von Fasern. Typ-I-Fasern ziehen sich langsam zusammen, enthalten viele Mitochondrien und ermüden spät. Mitochondrien gewinnen Energie mit Hilfe von Sauerstoff. Typ-II-Fasern ziehen sich schnell und kräftig zusammen, gewinnen ihre Energie überwiegend ohne Sauerstoff und ermüden rasch. Das Verhältnis der Fasertypen ist überwiegend erblich festgelegt. Durch Ausdauertraining nimmt in beiden Fasertypen die Zahl der Mitochondrien zu.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Ausdauertraining wandelt Typ-II-Fasern in Typ-I-Fasern um.
@@ -279,6 +299,7 @@ c Über Sprinter und über „ausschließlich" sagt der Text nichts.
 e Das Verhältnis ist laut Text überwiegend erblich festgelegt.
 
 #MN3
+I MN3-5
 X Nahrungsfette sind nicht wasserlöslich und bilden im Darm große Tropfen. Gallensäuren aus der Leber zerteilen sie in feine Tröpfchen. Erst dadurch entsteht genug Oberfläche, an der das Enzym Lipase aus der Bauchspeicheldrüse angreifen kann. Lipase spaltet die Fette in Fettsäuren und Monoglyceride, die von den Darmzellen aufgenommen werden. Die fettlöslichen Vitamine A, D, E und K werden zusammen mit den Fetten aufgenommen.
 Q Bei einem Menschen gelangt keine Galle mehr in den Darm. Welche Aussage lässt sich aus dem Text ableiten?
 A Die Bauchspeicheldrüse bildet keine Lipase mehr.
@@ -293,6 +314,7 @@ d Der Text nennt nur die fettlöslichen Vitamine.
 e Die Spaltung ist Aufgabe der Lipase; Gallensäuren zerteilen die Tropfen nur.
 
 #MN4
+I MN4-5
 X Das Atemzentrum im Hirnstamm passt die Atmung vor allem an die CO₂-Konzentration des Blutes an. Steigt sie, wird die Atmung tiefer und schneller, bis das überschüssige CO₂ abgeatmet ist. Ein Abfall der Sauerstoffkonzentration steigert die Atmung erst, wenn er sehr ausgeprägt ist. Wer vor dem Tauchen absichtlich sehr schnell und tief atmet, senkt seine CO₂-Konzentration stark, erhöht seinen Sauerstoffvorrat aber kaum.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Der Atemreiz entsteht vor allem durch Sauerstoffmangel.
@@ -307,6 +329,7 @@ d Eine hohe CO₂-Konzentration steigert die Atmung.
 e Die Sauerstoffkonzentration wirkt erst bei ausgeprägtem Abfall.
 
 #MN3
+I MN3-6
 X Der Hypothalamus gibt das Hormon CRH ab, das die Hirnanhangsdrüse zur Ausschüttung von ACTH anregt. ACTH regt die Nebennierenrinde an, Cortisol zu bilden, und erhält zugleich ihr Gewebe. Cortisol hemmt die Abgabe von CRH und ACTH. Cortisolähnliche Medikamente wirken auf Hypothalamus und Hirnanhangsdrüse wie Cortisol. Nimmt ein Mensch solche Medikamente über Monate in hoher Dosis ein, bildet sich seine Nebennierenrinde zurück.
 Q Warum darf ein solches Medikament nach monatelanger Einnahme nach dem Text nicht plötzlich abgesetzt werden?
 A Weil die Hirnanhangsdrüse dann zu viel ACTH ausschüttet und die Nebenniere zu viel Cortisol bildet.
@@ -321,6 +344,7 @@ c Das Medikament hemmt die Abgabe von CRH.
 d Der Text beschreibt eine Hemmung der ACTH-Abgabe durch Cortisol, keine Verstärkung der Wirkung.
 
 #MN1
+I MN1-6
 X Knochen wird ständig umgebaut. Osteoklasten lösen alte Knochensubstanz auf, Osteoblasten bauen neue auf. Mechanische Belastung regt die Osteoblasten an. Das Hormon Östrogen bremst die Osteoklasten. Bei längerer Bettruhe oder in der Schwerelosigkeit überwiegt der Abbau. Nach den Wechseljahren sinkt der Östrogenspiegel.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Östrogen regt die Osteoblasten an.

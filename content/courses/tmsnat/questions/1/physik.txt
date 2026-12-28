@@ -1,4 +1,5 @@
 #PE1
+I PE1-1
 Q Wie lässt sich die Einheit Watt durch SI-Basiseinheiten ausdrücken?
 A kg·m·s⁻²
 B kg·m²·s⁻²
@@ -12,6 +13,7 @@ c Das ist die Einheit des Drehimpulses.
 d Das ist das Pascal (Druck).
 
 #PE2
+I PE2-1
 Q Im Kniegelenk wird ein Beugewinkel von 60° gemessen. Wie groß ist dieser Winkel im Bogenmaß?
 A π/6
 B π/4
@@ -26,6 +28,7 @@ d π/2 entspricht 90°.
 e 2π/3 entspricht 120°.
 
 #PE3
+I PE3-1
 Q Eine Lösung hat die Konzentration 0,3 mg/ml. Wie groß ist dieser Wert in µg/µl?
 A 0,0003 µg/µl
 B* 0,3 µg/µl
@@ -40,6 +43,7 @@ d 300 ist der Wert in µg/ml.
 e Hier wurde mit 10⁴ multipliziert.
 
 #PM1
+I PM1-1
 Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit 4 m/s². Welche Strecke legt er in dieser Zeit zurück?
 A* 8 m
 B 4 m
@@ -54,6 +58,7 @@ d Dieser Wert ergibt sich aus keiner der Bewegungsgleichungen.
 e Hier fehlt der Faktor ½; 16 m = v·t mit der Endgeschwindigkeit 8 m/s.
 
 #PM1
+I PM1-2
 Q Ein ruhender Fußball (m = 0,45 kg) verlässt den Fuß nach einer Kontaktzeit von 0,01 s mit 20 m/s. Wie groß ist die mittlere Kraft auf den Ball?
 A 9 N
 B 90 N
@@ -68,6 +73,7 @@ c Hier wurde mit halber Geschwindigkeit gerechnet.
 e Hier wurde durch 0,001 s geteilt.
 
 #PM2
+I PM2-1
 Q Eine Radsportlerin tritt mit einer Frequenz von 90 Kurbelumdrehungen pro Minute. Wie groß ist die Winkelgeschwindigkeit der Kurbel?
 A 1,5 rad/s
 B 1,5π rad/s
@@ -82,6 +88,7 @@ d Hier wurde nicht von Minuten in Sekunden umgerechnet und der Faktor 2 fehlt.
 e 180π ist der Winkel pro Minute, nicht pro Sekunde.
 
 #PM3
+I PM3-1
 Q Ein 80 kg schwerer Athlet läuft in 20 s eine Treppe mit 15 m Höhenunterschied hinauf. Welche mittlere Hubleistung erbringt er? (g = 10 m/s²)
 A 60 W
 B 120 W
@@ -96,6 +103,7 @@ d Hier wurde durch 10 s geteilt.
 e 12 000 J ist die Arbeit, nicht die Leistung.
 
 #PM3
+I PM3-2
 Q Eine Volleyballspielerin springt mit einer senkrechten Abfluggeschwindigkeit von 3 m/s ab. Wie hoch steigt ihr Körperschwerpunkt? (g = 10 m/s², ohne Luftwiderstand)
 A 0,15 m
 B 0,30 m
@@ -110,6 +118,7 @@ d Hier fehlt der Faktor ½: v² : g.
 e Hier wurde nicht durch g geteilt.
 
 #PM4
+I PM4-1
 Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, g = 10 m/s²)
 A* 3 bar
 B 2 bar
@@ -124,6 +133,7 @@ d Je 10 m Wassertiefe kommt 1 bar hinzu, nicht je 1 m.
 e Auch hier wurde mit 1 bar pro Meter gerechnet.
 
 #PM5
+I PM5-1
 Q Der Unterarm wird waagerecht gehalten, in der Hand liegt eine Hantel mit 100 N Gewichtskraft, 35 cm vom Ellenbogengelenk entfernt. Der Bizeps setzt 5 cm vom Gelenk entfernt an und zieht senkrecht nach oben. Welche Kraft muss er aufbringen? (Eigengewicht des Unterarms vernachlässigt)
 A 14 N
 B 100 N
@@ -138,6 +148,7 @@ c Hier wurde durch 10 statt durch 5 geteilt.
 e 3500 N·cm ist das Drehmoment, nicht die Kraft.
 
 #PM5
+I PM5-2
 Q Ein elastisches Trainingsband verhält sich wie eine Feder und wird durch eine Kraft von 20 N um 4 cm gedehnt. Wie groß ist seine Federkonstante?
 A 5 N/m
 B 80 N/m
@@ -152,6 +163,7 @@ d Hier wurde mit 0,025 m gerechnet.
 e Hier wurde mit 4 mm statt 4 cm gerechnet.
 
 #PM5
+I PM5-3
 Q Eine Last von 600 N hängt an einem Flaschenzug mit vier tragenden Seilabschnitten. Welche Zugkraft ist nötig, und wie viel Seil muss gezogen werden, um die Last um 1 m zu heben? (Reibung und Rollengewicht vernachlässigt)
 A 600 N und 1 m
 B 300 N und 2 m
@@ -166,6 +178,7 @@ d Kraft sparen ohne längeren Weg würde die Energieerhaltung verletzen.
 e Kraft und Weg sind vertauscht.
 
 #PW1
+I PW1-1
 Q Die Körperkerntemperatur einer Läuferin steigt im Wettkampf von 37 °C auf 39 °C. Wie groß ist die Temperaturänderung in Kelvin?
 A 0,007 K
 B* 2 K
@@ -180,6 +193,7 @@ d 312 K ist die Endtemperatur, nicht die Änderung.
 e Hier wurde 273 für beide Werte addiert und doppelt gezählt.
 
 #PW2
+I PW2-1
 Q Ein 70 kg schwerer Läufer verdunstet 0,5 kg Schweiß (Verdampfungswärme 2400 kJ/kg). Um wie viel wäre seine Körpertemperatur zusätzlich gestiegen, wenn diese Wärme im Körper geblieben wäre? (spezifische Wärmekapazität des Körpers 3,5 kJ/(kg·K))
 A 0,5 K
 B 1,7 K
@@ -194,6 +208,7 @@ c Hier wurde durch 350 statt durch 245 geteilt.
 e 17 K ergibt sich, wenn die Wärmekapazität nicht berücksichtigt wird (1200 : 70).
 
 #PW3
+I PW3-1
 Q Ein Gas nimmt 500 J Wärme auf und verrichtet dabei 200 J Volumenarbeit an der Umgebung. Wie ändert sich seine innere Energie?
 A −700 J
 B −300 J
@@ -208,6 +223,7 @@ c 200 J ist die abgegebene Arbeit.
 e Hier wurde die Arbeit addiert statt abgezogen.
 
 #PW3
+I PW3-2
 Q Ein Radfahrer leistet am Ergometer 200 W mechanisch. Der Wirkungsgrad seiner Muskelarbeit beträgt 25 %. Wie viel Wärme pro Sekunde entsteht dabei in seinem Körper?
 A 50 W
 B 150 W
@@ -222,6 +238,7 @@ c Wärme und mechanische Leistung wären nur bei 50 % Wirkungsgrad gleich.
 e 800 W ist der Gesamtumsatz einschließlich der mechanischen Leistung.
 
 #PW4
+I PW4-1
 Q 5 Liter eines idealen Gases werden bei konstantem Druck von 300 K auf 360 K erwärmt. Welches Volumen nimmt das Gas danach ein?
 A 4,2 l
 B 5,6 l
@@ -236,6 +253,7 @@ d Hier wurde mit dem Faktor 1,3 gerechnet.
 e Eine Verdopplung erfordert die doppelte absolute Temperatur (600 K).
 
 #PO1
+I PO1-1
 Q Ein Lichtstrahl tritt schräg aus Luft in Wasser über. Welche Aussage trifft zu?
 A Er wird vom Lot weg gebrochen, seine Frequenz nimmt ab.
 B* Er wird zum Lot hin gebrochen; Geschwindigkeit und Wellenlänge nehmen ab, die Frequenz bleibt gleich.
@@ -249,6 +267,7 @@ d Die Wellenlänge nimmt mit der Geschwindigkeit ab.
 e Ohne Richtungsänderung läuft nur ein senkrecht auftreffender Strahl weiter.
 
 #PO2
+I PO2-1
 Q Ein Gegenstand steht zwischen einer Sammellinse und deren Brennpunkt (Gegenstandsweite kleiner als die Brennweite). Welches Bild entsteht?
 A* Virtuell, aufrecht, vergrößert
 B Reell, umgekehrt, vergrößert
@@ -262,6 +281,7 @@ d Das gilt für Gegenstandsweiten größer als die doppelte Brennweite.
 e Das beschreibt das Bild einer Zerstreuungslinse.
 
 #PO3
+I PO3-1
 Q Ein Gegenstand steht 30 cm vor einer Sammellinse mit der Brennweite 10 cm. In welcher Entfernung hinter der Linse entsteht das scharfe Bild?
 A 7,5 cm
 B* 15 cm
@@ -276,6 +296,7 @@ d b = g gilt nur für g = 2f = 20 cm.
 e Hier wurde b = g + f gerechnet.
 
 #PO3
+I PO3-2
 Q Eine Schwimmerin trägt eine Schwimmbrille mit Korrekturgläsern von −2 dpt. Welche Aussage trifft zu?
 A Sammellinsen mit f = 2 m; sie ist weitsichtig.
 B Sammellinsen mit f = 0,5 m; sie ist weitsichtig.
@@ -290,6 +311,7 @@ c Die Brennweite ist der Kehrwert: −0,5 m, nicht −2 m.
 e Weitsichtigkeit wird mit Sammellinsen korrigiert.
 
 #PO4
+I PO4-1
 Q Die Länge eines Fadenpendels wird vervierfacht. Wie ändert sich seine Schwingungsdauer (kleine Auslenkungen)?
 A Sie halbiert sich.
 B Sie bleibt gleich.
@@ -304,6 +326,7 @@ d T wächst mit der Wurzel der Länge, nicht linear.
 e Hier wurde quadriert statt die Wurzel gezogen.
 
 #PO5
+I PO5-1
 Q Ein Ultraschallkopf zur Untersuchung einer Muskelverletzung arbeitet mit 2 MHz. Die Schallgeschwindigkeit im Gewebe beträgt 1500 m/s. Wie groß ist die Wellenlänge?
 A 0,075 mm
 B 0,3 mm
@@ -318,6 +341,7 @@ d Hier wurde mit 0,5 MHz gerechnet.
 e Dieser Wert ist um eine Zehnerpotenz zu groß (das wären 0,2 MHz).
 
 #PO6
+I PO6-1
 Q Zwei kohärente Wellen gleicher Amplitude und Wellenlänge λ überlagern sich an einem Punkt mit dem Gangunterschied 1,5 λ. Was ist dort zu beobachten?
 A* Auslöschung
 B Verstärkung auf die 1,5-fache Amplitude
@@ -331,6 +355,7 @@ d Interferenz ändert die Wellenlänge nicht.
 e Interferenz ändert die Frequenz nicht.
 
 #PO7
+I PO7-1
 Q In einer Sporthalle steigt die Schallintensität auf das Hundertfache. Um wie viel erhöht sich der Schallpegel?
 A 2 dB
 B 10 dB
@@ -345,6 +370,7 @@ d Der Pegel ist ein logarithmisches Maß, nicht proportional zur Intensität.
 e Hier wurde 2 × 100 gerechnet.
 
 #PL1
+I PL1-1
 Q Der Kondensator eines Defibrillators (C = 50 µF) wird auf 4000 V aufgeladen. Welche Energie ist gespeichert?
 A 0,1 J
 B 100 J
@@ -359,6 +385,7 @@ c 200 J ergäbe sich bei halber Kapazität (25 µF).
 e Hier fehlt der Faktor ½.
 
 #PL2
+I PL2-1
 Q Zwei Punktladungen stoßen sich mit der Kraft F ab. Nun werden beide Ladungen verdoppelt und zugleich ihr Abstand verdoppelt. Wie groß ist die Kraft jetzt?
 A F/4
 B F/2
@@ -373,6 +400,7 @@ d Hier wurde der Abstand nur linear berücksichtigt.
 e 4F ergäbe sich, wenn nur die Ladungen verdoppelt würden.
 
 #PL3
+I PL3-1
 Q An einem Widerstand von 1 kΩ liegt eine Spannung von 230 V an. Welcher Strom fließt?
 A 2,3 mA
 B 23 mA
@@ -387,6 +415,7 @@ d Hier wurde mit 100 Ω gerechnet.
 e Hier wurde R : U gerechnet (1000 : 230).
 
 #PL4
+I PL4-1
 Q Zwei Widerstände von 100 Ω und 300 Ω sind in Reihe an eine 12-V-Spannungsquelle angeschlossen. Welche Spannung fällt am 300-Ω-Widerstand ab?
 A 3 V
 B 4 V
@@ -401,6 +430,7 @@ c 6 V ergäben sich nur bei zwei gleichen Widerständen.
 e 12 V ist die Gesamtspannung.
 
 #PL4
+I PL4-2
 Q Zwei Widerstände von 60 Ω und 30 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?
 A 15 Ω
 B* 20 Ω
@@ -415,6 +445,7 @@ d Der Gesamtwiderstand muss kleiner sein als 30 Ω.
 e 90 Ω ergibt die Reihenschaltung.
 
 #PL5
+I PL5-1
 Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten?
 A 0,023 kWh
 B 0,115 kWh
@@ -429,6 +460,7 @@ d 0,46 kWh wäre der Verbrauch in einer ganzen Stunde.
 e Hier wurde mit 30 statt 0,5 Stunden gerechnet (0,46 × 30).
 
 #PL6
+I PL6-1
 Q Die Netzspannung hat einen Effektivwert von 230 V bei 50 Hz. Wie groß ist ungefähr ihr Scheitelwert (Amplitude)? (√2 ≈ 1,41)
 A 115 V
 B 163 V
@@ -443,6 +475,7 @@ c Effektivwert und Scheitelwert sind nur bei Gleichspannung identisch.
 e Hier wurde mit 2 statt mit √2 multipliziert.
 
 #PM1
+I PM1-3
 Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? (g = 10 m/s², ohne Luftwiderstand, √2 ≈ 1,4)
 A 5 m/s
 B 10 m/s
@@ -457,6 +490,7 @@ c Die Komponenten werden über den Satz des Pythagoras verknüpft, nicht geschä
 e Hier wurden die Komponenten einfach addiert.
 
 #PM3
+I PM3-3
 Q Eine 80 kg schwere Skifahrerin fährt aus dem Stand einen Hang mit 20 m Höhenunterschied hinab und erreicht unten 16 m/s. Wie viel Energie ging durch Reibung verloren? (g = 10 m/s²)
 A 2560 J
 B* 5760 J
@@ -471,6 +505,7 @@ d 16 000 J ist die gesamte potenzielle Energie.
 e Hier wurden die Energien addiert statt subtrahiert.
 
 #PM4
+I PM4-2
 Q Bei der hydrostatischen Körperfettbestimmung wiegt ein 75 kg schwerer Athlet vollständig unter Wasser scheinbar nur noch 3 kg. Wie groß ist seine mittlere Körperdichte? (Dichte des Wassers 1,00 kg/l, Restluft vernachlässigt)
 A 0,96 kg/l
 B 1,00 kg/l
@@ -485,6 +520,7 @@ d 1,10 kg/l entspräche einem Volumen von etwa 68 l.
 e 25 = 75 : 3; die scheinbare Masse ist nicht das Volumen.
 
 #PM2
+I PM2-2
 Q Ein Hammerwerfer bewegt die Kugel (m = 7 kg) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Welche Zentripetalkraft muss er aufbringen?
 A 70 N
 B 140 N
@@ -499,6 +535,7 @@ c Hier wurde durch r² geteilt.
 e Hier wurde nicht durch den Radius geteilt.
 
 #PW4
+I PW4-2
 Q Eine Luftblase hat in 30 m Wassertiefe ein Volumen von 2 l. Welches Volumen hat sie an der Oberfläche bei gleicher Temperatur? (Luftdruck 1 bar, 1 bar je 10 m Wassertiefe)
 A 0,5 l
 B 2 l
@@ -513,6 +550,7 @@ c Hier wurde mit dem Faktor 2 gerechnet.
 d Hier wurde der Luftdruck vergessen (3 bar statt 4 bar).
 
 #PW2
+I PW2-2
 Q 200 g Wasser von 80 °C werden mit 300 g Wasser von 20 °C gemischt. Welche Mischtemperatur stellt sich ohne Wärmeverluste ein?
 A 40 °C
 B* 44 °C
@@ -527,6 +565,7 @@ d Hier wurden die Massen vertauscht.
 e Hier wurde die Differenz der Temperaturen angegeben.
 
 #PL4
+I PL4-3
 Q Ein Widerstand von 6 Ω ist in Reihe mit einer Parallelschaltung aus 12 Ω und 4 Ω an 18 V angeschlossen. Welcher Strom fließt durch den 12-Ω-Widerstand?
 A* 0,5 A
 B 1,0 A
@@ -541,6 +580,7 @@ d 2,0 A ist der Gesamtstrom.
 e 3,0 A flössen ohne die Parallelschaltung (18 V : 6 Ω).
 
 #PO1
+I PO1-2
 Q Licht läuft in einem Medium mit der Brechzahl n = 2,0 auf die Grenzfläche zu Luft (n = 1,0). Ab welchem Einfallswinkel tritt Totalreflexion auf?
 A* 30°
 B 45°
@@ -555,6 +595,7 @@ d 90° ist der Brechungswinkel im Grenzfall, nicht der Einfallswinkel.
 e Nicht möglich wäre sie nur beim Übergang ins optisch dichtere Medium.
 
 #PO7
+I PO7-2
 Q Ein Gehörschutz dämpft den Schallpegel um 30 dB. Auf welchen Bruchteil sinkt dabei die Schallintensität?
 A 1/3
 B 1/30
@@ -569,6 +610,7 @@ c 1/100 entspricht 20 dB.
 d Dieser Wert ergibt sich aus keiner Zehnerpotenz.
 
 #PL1
+I PL1-2
 Q Über einer 7 nm dicken Zellmembran liegt eine Spannung von 70 mV. Wie groß ist die elektrische Feldstärke in der Membran (Näherung: Plattenkondensator)?
 A 10 V/m
 B 10³ V/m

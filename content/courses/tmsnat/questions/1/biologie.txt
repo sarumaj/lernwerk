@@ -1,4 +1,5 @@
 #BZ1
+I BZ1-1
 Q Welche Aussage über Bakterien trifft zu?
 A* Sie besitzen 70S-Ribosomen, aber keine membranumhüllten Organellen.
 B Sie gewinnen ATP in kleinen Mitochondrien.
@@ -12,6 +13,7 @@ d Die bakterielle Zellwand besteht aus Murein (Peptidoglykan); Cellulose ist typ
 e Bakterien teilen sich durch Zweiteilung; Mitose setzt einen Spindelapparat und Zellkern voraus.
 
 #BZ2
+I BZ2-1
 Q In welchem Organell werden sekretorische Proteine abschließend modifiziert, sortiert und in Vesikel verpackt?
 A* Golgi-Apparat
 B Glattes endoplasmatisches Retikulum
@@ -25,6 +27,7 @@ d Im Nucleolus entstehen rRNA und Ribosomenuntereinheiten.
 e Lysosomen bauen Makromoleküle ab; sie sind ein Zielort, keine Sortierstation.
 
 #BZ3
+I BZ3-1
 Q Die Na⁺/K⁺-ATPase hält das Ruhemembranpotenzial von Muskel- und Nervenzellen aufrecht. Was transportiert sie pro gespaltenem ATP?
 A 2 Na⁺ nach außen, 3 K⁺ nach innen
 B 1 Na⁺ nach außen, 1 K⁺ nach innen
@@ -38,6 +41,7 @@ c Die Richtungen sind vertauscht; Na⁺ ist außen, K⁺ innen angereichert.
 d K⁺ wird in die Zelle gepumpt, nicht hinaus.
 
 #BZ4
+I BZ4-1
 Q In welcher Phase der Mitose werden die Schwesterchromatiden voneinander getrennt?
 A Prophase
 B Metaphase
@@ -51,6 +55,7 @@ c In der Telophase bilden sich neue Kernhüllen, die Chromosomen dekondensieren.
 d Die Interphase (G1, S, G2) gehört nicht zur Mitose; hier wird die DNA verdoppelt.
 
 #BZ5
+I BZ5-1
 Q Wie viele Chromosomen und Chromatiden enthält eine menschliche Zelle unmittelbar nach Abschluss der ersten Reifeteilung (Meiose I)?
 A 46 Chromosomen, 92 Chromatiden
 B 46 Chromosomen, 46 Chromatiden
@@ -65,6 +70,7 @@ d Dieser Zustand liegt erst nach der Meiose II vor.
 e Eine solche Zahl kommt in normalen menschlichen Zellen nicht vor.
 
 #BZ6
+I BZ6-1
 Q Welche Blutgruppen-Antikörper des AB0-Systems finden sich im Plasma einer Person mit Blutgruppe AB?
 A* Weder Anti-A noch Anti-B
 B Nur Anti-B
@@ -78,6 +84,7 @@ d Anti-A haben Personen mit Blutgruppe B (und 0).
 e Ein Anti-0 gibt es im AB0-System nicht; 0 bedeutet das Fehlen von A und B.
 
 #BZ7
+I BZ7-1
 Q Welche Aussage über Viren trifft zu?
 A* Sie haben keinen eigenen Stoffwechsel und vermehren sich nur in Wirtszellen.
 B Ihre Vermehrung lässt sich mit Penicillin hemmen.
@@ -91,6 +98,7 @@ d Viren besitzen keine Ribosomen.
 e Ein Viruspartikel enthält entweder DNA oder RNA als Genom.
 
 #BS1
+I BS1-1
 Q Ein Handballtorwart fixiert einen nahen Ball. Was geschieht bei dieser Nahakkommodation im Auge?
 A Der Ziliarmuskel erschlafft, die Linse flacht ab.
 B Der Augapfel wird durch die äußeren Augenmuskeln verlängert.
@@ -104,6 +112,7 @@ c Bei Kontraktion des Ziliarmuskels entspannen sich die Zonulafasern.
 d Die Hornhaut hat eine feste Brechkraft; akkommodiert wird nur über die Linse.
 
 #BS2
+I BS2-1
 Q Wo werden im Ohr mechanische Schwingungen in elektrische Signale umgewandelt?
 A Am Trommelfell
 B In den Gehörknöchelchen
@@ -117,6 +126,7 @@ c Die Bogengänge gehören zum Gleichgewichtsorgan.
 d Die Ohrtrompete dient dem Druckausgleich zwischen Mittelohr und Rachen.
 
 #BS3
+I BS3-1
 Q Eine Eiskunstläuferin beginnt eine Pirouette. Welche Struktur registriert in erster Linie diese Drehbeschleunigung?
 A* Bogengänge
 B Sacculus
@@ -130,6 +140,7 @@ d Die Cochlea ist das Hörorgan.
 e Das Trommelfell überträgt Schall.
 
 #BS4
+I BS4-1
 Q Testosteron ist ein Steroidhormon. Wie entfaltet es typischerweise seine Wirkung in der Zielzelle?
 A Es bindet an einen Rezeptor in der Zellmembran und aktiviert ein G-Protein.
 B Es öffnet direkt einen ligandengesteuerten Ionenkanal.
@@ -143,6 +154,7 @@ c Endozytose und lysosomale Aktivierung sind kein Wirkprinzip von Steroidhormone
 d Hormone sind Signalstoffe, sie katalysieren selbst keine Reaktion.
 
 #BS5
+I BS5-1
 Q Wodurch entsteht der Aufstrich (Depolarisation) eines Aktionspotenzials am Axon?
 A* Durch Na⁺-Einstrom über spannungsgesteuerte Na⁺-Kanäle
 B Durch K⁺-Ausstrom über spannungsgesteuerte K⁺-Kanäle
@@ -156,6 +168,7 @@ d Die Pumpe hält langfristig die Gradienten aufrecht, sie ist für den Aufstric
 e K⁺ strömt entlang seines Gradienten aus, nicht ein.
 
 #BS5
+I BS5-2
 Q Warum leiten myelinisierte Nervenfasern Aktionspotenziale schneller als gleich dicke marklose Fasern?
 A* Aktionspotenziale entstehen nur an den Ranvier-Schnürringen und springen von Ring zu Ring.
 B Die Myelinscheide senkt den Widerstand der Membran.
@@ -169,6 +182,7 @@ d Das Ruhepotenzial wird durch Myelin nicht verändert.
 e Chemisch übertragen wird an Synapsen, nicht entlang des Axons.
 
 #BM1
+I BM1-1
 Q Wie verändert ein kompetitiver Hemmstoff die Kenngrößen eines Enzyms nach Michaelis-Menten?
 A Km sinkt, Vmax bleibt gleich.
 B Km bleibt gleich, Vmax sinkt.
@@ -182,6 +196,7 @@ c Das beschreibt die unkompetitive Hemmung.
 d Ein Hemmstoff erhöht Vmax nie.
 
 #BM2
+I BM2-1
 Q Eine hohe ATP-Konzentration hemmt die Phosphofruktokinase, ein frühes Schlüsselenzym der Glykolyse, durch Bindung außerhalb des aktiven Zentrums. Wie heißt dieses Regulationsprinzip?
 A Kompetitive Hemmung
 B Positive Rückkopplung
@@ -195,6 +210,7 @@ c Die Hemmung ist reversibel und konzentrationsabhängig.
 d Induktion meint vermehrte Enzymsynthese über die Genexpression.
 
 #BM3
+I BM3-1
 Q Welches System regeneriert im Muskel in den ersten Sekunden eines 100-m-Sprints ATP am schnellsten?
 A* Übertragung der Phosphatgruppe von Kreatinphosphat auf ADP
 B β-Oxidation von Fettsäuren
@@ -208,6 +224,7 @@ d Die aerobe Oxidation liefert viel ATP, läuft aber deutlich langsamer an.
 e Aminosäuren tragen nur wenig und langsam zur Energiegewinnung bei.
 
 #BM4
+I BM4-1
 Q Bei hoher Belastungsintensität reduziert der Muskel Pyruvat zu Lactat. Welchen Hauptzweck hat diese Reaktion?
 A* Regeneration von NAD⁺, damit die Glykolyse weiterlaufen kann
 B Direkte Gewinnung von zusätzlichem ATP
@@ -221,6 +238,7 @@ d Sauerstoff speichert im Muskel das Myoglobin.
 e Glykogen wird aus Glucose aufgebaut, nicht durch Lactatbildung.
 
 #BM5
+I BM5-1
 Q Wie viel ATP gewinnt eine Zelle netto, wenn sie ein Molekül Glucose anaerob zu zwei Molekülen Lactat abbaut?
 A 1 ATP
 B* 2 ATP
@@ -235,6 +253,7 @@ d Dieser Wert kommt in der Bilanz der Glykolyse nicht vor.
 e Etwa 30 ATP entstehen nur bei vollständiger aerober Oxidation.
 
 #BM6
+I BM6-1
 Q Welche Produkte entstehen im Citratzyklus pro umgesetztem Acetyl-CoA?
 A 1 NADH, 3 FADH₂, 1 GTP, 2 CO₂
 B 2 NADH, 2 FADH₂, 2 GTP, 1 CO₂
@@ -248,6 +267,7 @@ c Eine Acetylgruppe hat nur zwei C-Atome, es können nur 2 CO₂ entstehen.
 d Es entstehen 3 NADH und 1 GTP.
 
 #BM7
+I BM7-1
 Q Ein Entkoppler macht die innere Mitochondrienmembran für Protonen durchlässig. Welche Folge ist zu erwarten?
 A Sauerstoffverbrauch und ATP-Synthese sinken.
 B Der Sauerstoffverbrauch sinkt, die ATP-Synthese steigt.
@@ -261,6 +281,7 @@ c Der Gradient wird abgebaut, nicht verstärkt.
 d Stillstand tritt bei Hemmung eines Komplexes ein (z. B. Cyanid an Komplex IV).
 
 #BG1
+I BG1-1
 Q Zwei Individuen mit dem Genotyp AaBb werden gekreuzt (zwei ungekoppelte Gene, jeweils dominant-rezessiver Erbgang). Welcher Anteil der Nachkommen zeigt in beiden Merkmalen den dominanten Phänotyp?
 A 1/16
 B 3/16
@@ -275,6 +296,7 @@ c 1/4 ist der Anteil des Genotyps AaBb.
 e 3/4 gilt für ein einzelnes Gen.
 
 #BG2
+I BG2-1
 Q Eine autosomal-rezessive Erkrankung tritt in einer Bevölkerung mit einer Häufigkeit von 1 : 10 000 auf. Wie häufig sind nach dem Hardy-Weinberg-Gesetz ungefähr heterozygote Anlageträger?
 A 1 : 25
 B* 1 : 50
@@ -289,6 +311,7 @@ d Hier wurde q halbiert statt verdoppelt.
 e Hier wurde die Krankheitshäufigkeit verdoppelt, statt die Wurzel zu ziehen.
 
 #BG3
+I BG3-1
 Q Beide Eltern sind gesunde heterozygote Träger einer autosomal-rezessiven Erkrankung. Ihr Kind ist gesund. Mit welcher Wahrscheinlichkeit ist es Anlageträger?
 A 1/4
 B 1/3
@@ -303,6 +326,7 @@ c 1/2 gilt ohne die Information, dass das Kind gesund ist.
 e 3/4 ist die Wahrscheinlichkeit, überhaupt gesund zu sein.
 
 #BG3
+I BG3-2
 Q Eine Frau ist Konduktorin einer X-chromosomal-rezessiven Muskeldystrophie, ihr Partner ist gesund. Mit welcher Wahrscheinlichkeit ist das nächste Kind ein erkrankter Sohn?
 A 0
 B 1/8
@@ -317,6 +341,7 @@ d 1/2 gilt nur, wenn bereits feststeht, dass es ein Sohn ist.
 e Die Mutter gibt nur in der Hälfte der Fälle das mutierte X weiter.
 
 #BG4
+I BG4-1
 Q Ein Elternteil hat Blutgruppe AB, der andere Blutgruppe 0. Welche Blutgruppen können die gemeinsamen Kinder haben?
 A* A oder B
 B Nur 0
@@ -330,6 +355,7 @@ d Alle vier Gruppen sind z. B. bei den Eltern A0 × B0 möglich.
 e Weder AB noch 0 sind möglich, siehe oben.
 
 #BN1
+I BN1-1
 Q In einer doppelsträngigen DNA sind 30 % der Basen Adenin. Wie hoch ist der Anteil an Guanin?
 A 15 %
 B* 20 %
@@ -344,6 +370,7 @@ d 40 % ist der gemeinsame Anteil von G und C.
 e 70 % ist der Anteil aller Basen außer Adenin.
 
 #BN2
+I BN2-1
 Q Bakterien mit vollständig ¹⁵N-markierter DNA wachsen für genau zwei Generationen in ¹⁴N-Medium. Wie verteilt sich die DNA danach (semikonservative Replikation)?
 A 100 % Hybrid-DNA (¹⁵N/¹⁴N)
 B* 50 % Hybrid-DNA, 50 % leichte DNA
@@ -357,6 +384,7 @@ d Dieses Verhältnis liegt nach drei Generationen vor.
 e Das würde eine konservative Replikation ergeben.
 
 #BN3
+I BN3-1
 Q Was versteht man unter bakterieller Konjugation?
 A* Übertragung von DNA, meist eines Plasmids, über einen Zell-Zell-Kontakt (Sexpilus)
 B Übertragung von DNA durch Bakteriophagen
@@ -370,6 +398,7 @@ d Das ist die normale Vermehrung, kein Gentransfer.
 e Das ist Crossing-over; Bakterien durchlaufen keine Meiose.
 
 #BN4
+I BN4-1
 Q Der Matrizenstrang eines Gens lautet 3'-TAC GGA-5'. Welche mRNA entsteht bei der Transkription?
 A 5'-UAC GGA-3'
 B 5'-ATG CCT-3'
@@ -383,6 +412,7 @@ c Die Basenfolge stimmt, die Polarität ist jedoch falsch angegeben.
 d Diese Folge ist nicht komplementär zur Matrize.
 
 #BN5
+I BN5-1
 Q Wie viele Nukleotide umfasst der codierende Abschnitt einer mRNA (ohne Stoppcodon) für ein Peptid aus 120 Aminosäuren?
 A 40
 B 120
@@ -397,6 +427,7 @@ c Der Code ist ein Triplett-, kein Duplettcode.
 e 363 wäre die Länge einschließlich Stoppcodon, das ausdrücklich nicht mitzählt.
 
 #BN6
+I BN6-1
 Q Welche der folgenden Mutationen im codierenden Bereich eines Gens verschiebt das Leseraster?
 A Austausch eines Nukleotids
 B Deletion von drei aufeinanderfolgenden Nukleotiden
@@ -410,6 +441,7 @@ c Die Länge ändert sich nicht, nur das betroffene Codon.
 d Es kommen zwei Aminosäuren hinzu, das Raster bleibt erhalten.
 
 #BT1
+I BT1-1
 Q Eine Probe enthält 10 Kopien eines DNA-Abschnitts. Wie viele Kopien liegen nach 20 idealen PCR-Zyklen ungefähr vor?
 A 2 · 10²
 B 4 · 10³
@@ -424,6 +456,7 @@ c Hier wurde 2²⁰ um zwei Größenordnungen zu klein geschätzt.
 e Hier wurde 10²⁰ statt 2²⁰ gerechnet.
 
 #BT2
+I BT2-1
 Q Wodurch unterscheidet sich die cDNA eines eukaryontischen Gens von dessen genomischer DNA?
 A Sie enthält Uracil statt Thymin.
 B* Sie enthält keine Introns.
@@ -437,6 +470,7 @@ d Der Promotor wird nicht transkribiert und fehlt in der mRNA und cDNA.
 e Die RNA-Polymerase stellt RNA her; cDNA entsteht durch die reverse Transkriptase.
 
 #BT3
+I BT3-1
 Q Wozu dient das Antibiotikaresistenzgen auf einem Klonierungsplasmid?
 A* Es ermöglicht die Selektion der Bakterien, die das Plasmid aufgenommen haben.
 B Es verknüpft Fremd-DNA und Plasmid.
@@ -450,6 +484,7 @@ d Das leisten Restriktionsenzyme.
 e Vor eigenen Restriktionsenzymen schützt die Methylierung der DNA.
 
 #BV1
+I BV1-1
 Q In einer Bakterienpopulation breitet sich unter Antibiotikatherapie eine Resistenz aus. Welche Erklärung entspricht der Evolutionstheorie nach Darwin?
 A* Zufällig bereits vorhandene resistente Varianten überleben und vermehren sich bevorzugt.
 B Die Bakterien passen sich aktiv an und vererben die erworbene Anpassung.
@@ -463,6 +498,7 @@ d Selektion wirkt auf Unterschiede zwischen Individuen, nicht auf alle gleich.
 e Gerade zu niedrige Dosen und zu kurze Therapien begünstigen die Selektion.
 
 #BV2
+I BV2-1
 Q Welcher Befund stützt die Endosymbiontentheorie zur Entstehung der Mitochondrien?
 A Mitochondrien besitzen 80S-Ribosomen wie das Zytosol.
 B* Mitochondrien besitzen eine eigene, ringförmige DNA und 70S-Ribosomen.

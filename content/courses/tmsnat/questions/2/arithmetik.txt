@@ -1,4 +1,5 @@
 #AP1
+I AP1-1
 Q Die Summe zweier Zahlen ist 50, ihre Differenz 14. Wie groß ist die größere Zahl?
 A 14
 B 18
@@ -13,6 +14,7 @@ c 25 wäre die Hälfte der Summe; dann wäre die Differenz null.
 e 36 + 14 = 50, aber die Differenz wäre 22.
 
 #AP1
+I AP1-2
 Q Ein Vater ist heute dreimal so alt wie sein Sohn. In 12 Jahren wird er doppelt so alt sein wie der Sohn. Wie alt ist der Vater heute?
 A 24
 B 30
@@ -27,6 +29,7 @@ d Mit 42 und 14 Jahren wären es 54 und 26.
 e Mit 48 und 16 Jahren wären es 60 und 28.
 
 #AP1
+I AP1-3
 Q Drei Hefte und zwei Stifte kosten zusammen 5,60 €. Zwei Hefte und drei Stifte kosten 5,40 €. Wie viel kostet ein Heft?
 A 1,00 €
 B* 1,20 €
@@ -41,6 +44,7 @@ d Dieser Preis erfüllt keine der beiden Gleichungen zusammen mit der anderen.
 e 2,20 € kosten ein Heft und ein Stift zusammen.
 
 #AP1
+I AP1-4
 Q Das Dreifache einer Zahl, vermindert um 7, ist gleich dem Doppelten der Zahl, vermehrt um 5. Wie heißt die Zahl?
 A 2
 B 4
@@ -55,6 +59,7 @@ c Probe: 18 − 7 = 11, aber 12 + 5 = 17.
 d Probe: 24 − 7 = 17, aber 16 + 5 = 21.
 
 #AP2
+I AP2-1
 Q 240 € werden im Verhältnis 2 : 3 : 5 auf drei Personen verteilt. Wie viel erhält die Person mit dem größten Anteil?
 A 48 €
 B 72 €
@@ -69,6 +74,7 @@ c 80 € wäre ein Drittel bei gleichmäßiger Verteilung.
 e Hier wurde durch 8 statt durch 10 Teile geteilt.
 
 #AP2
+I AP2-2
 Q In einer Trainingsgruppe verhalten sich die Zahlen der Mädchen und Jungen wie 3 : 2. Nachdem vier Mädchen die Gruppe verlassen haben, sind es gleich viele Mädchen und Jungen. Wie viele Kinder waren es am Anfang?
 A* 20
 B 24
@@ -83,6 +89,7 @@ d Bei 30 Kindern (18 und 12) blieben 14 Mädchen und 12 Jungen.
 e Bei 40 Kindern (24 und 16) blieben 20 Mädchen und 16 Jungen.
 
 #AP2
+I AP2-3
 Q Nach vier Tests hat eine Schülerin einen Durchschnitt von 70 Punkten. Nach dem fünften Test liegt ihr Durchschnitt bei 72 Punkten. Wie viele Punkte hat sie im fünften Test erreicht?
 A 72
 B 74
@@ -97,6 +104,7 @@ c Mit 76 Punkten läge der Durchschnitt bei 71,2.
 d Mit 78 Punkten läge der Durchschnitt bei 71,6.
 
 #AP3
+I AP3-1
 Q Zwei Läufer starten gleichzeitig an den Enden einer 30 km langen Strecke und laufen aufeinander zu, der eine mit 12 km/h, der andere mit 8 km/h. Nach welcher Zeit treffen sie sich?
 A 1 h
 B* 1,5 h
@@ -111,6 +119,7 @@ d Hier wurde durch die Durchschnittsgeschwindigkeit 10 km/h geteilt.
 e 3,75 h bräuchte der langsamere Läufer allein.
 
 #AP3
+I AP3-2
 Q Pumpe A füllt ein Becken allein in 6 Stunden, Pumpe B allein in 3 Stunden. Wie lange dauert es, wenn beide gleichzeitig arbeiten?
 A* 2 h
 B 3 h
@@ -125,6 +134,7 @@ d 9 h ist die Summe der Zeiten.
 e 18 h ist das Produkt der Zeiten.
 
 #AP3
+I AP3-3
 Q Eine Radfahrerin fährt eine Strecke mit 60 km/h hin und dieselbe Strecke mit 40 km/h zurück. Wie groß ist ihre Durchschnittsgeschwindigkeit für die gesamte Fahrt?
 A 45 km/h
 B* 48 km/h
@@ -139,6 +149,7 @@ d Die Durchschnittsgeschwindigkeit liegt näher an der langsameren Geschwindigke
 e 100 km/h ist die Summe der Geschwindigkeiten.
 
 #AP3
+I AP3-4
 Q Ein Läufer startet mit 10 km/h. 30 Minuten später folgt ihm ein Radfahrer mit 25 km/h auf derselben Strecke. Wie lange nach seinem eigenen Start holt der Radfahrer den Läufer ein?
 A 12 min
 B 15 min
@@ -153,6 +164,7 @@ d 30 min ist der zeitliche Vorsprung des Läufers.
 e 50 min ist die Laufzeit des Läufers bis zum Einholen.
 
 #AP4
+I AP4-1
 Q Wie lautet das nächste Glied der Folge 2, 6, 12, 20, 30, …?
 A 36
 B 40
@@ -167,6 +179,7 @@ d Hier wurde +14 gerechnet.
 e 56 = 7 · 8 ist das übernächste Glied.
 
 #AP4
+I AP4-2
 Q Medikament A wird alle 6 Stunden gegeben, Medikament B alle 8 Stunden. Beide werden um 8:00 Uhr gleichzeitig gegeben. Wann fallen die beiden Gaben das nächste Mal zusammen?
 A Um 14:00 Uhr desselben Tages
 B Um 20:00 Uhr desselben Tages
@@ -181,6 +194,7 @@ c Um 2:00 Uhr (nach 18 h) wird nur A gegeben.
 e 48 h = 6 · 8 ist ein gemeinsames Vielfaches, aber nicht das kleinste.
 
 #AP4
+I AP4-3
 Q Eine zweistellige Zahl hat die Quersumme 9. Vertauscht man ihre Ziffern, entsteht eine um 27 größere Zahl. Wie heißt die ursprüngliche Zahl?
 A 27
 B* 36
@@ -195,6 +209,7 @@ d Vertauscht entsteht 45, eine kleinere Zahl.
 e Vertauscht entsteht 36, eine kleinere Zahl.
 
 #AP5
+I AP5-1
 Q Welchen Wert hat 0,48 × 0,25 : 0,06?
 A* 2
 B 5
@@ -209,6 +224,7 @@ d Hier wurde das Komma um eine Stelle verschoben.
 e Hier wurde durch 0,0024 statt durch 0,06 geteilt.
 
 #AP5
+I AP5-2
 Q Welchen Wert hat 3/8 + 5/12 − 1/6?
 A 1/2
 B 7/12
@@ -223,6 +239,7 @@ d 3/4 = 18/24; hier wurde 1/6 nur als 1/24 abgezogen.
 e 19/24 ist die Summe der ersten beiden Brüche ohne Abzug.
 
 #AP1
+I AP1-5
 Q Eine Flasche und ein Korken kosten zusammen 1,10 €. Die Flasche kostet 1,00 € mehr als der Korken. Wie viel kostet der Korken?
 A* 0,05 €
 B 0,10 €
@@ -237,6 +254,7 @@ d Bei 0,50 € ergäbe sich eine Summe von 2,00 €.
 e 1,00 € ist der Preisunterschied, nicht der Preis des Korkens.
 
 #AP1
+I AP1-6
 Q Anna hat doppelt so viel Geld wie Ben. Gibt sie ihm 15 €, haben beide gleich viel. Wie viel hatte Anna zu Beginn?
 A 30 €
 B 45 €
@@ -251,6 +269,7 @@ c Bei 75 € hätte Ben 37,50 €; nach der Übergabe wären es 60 € und 52,50
 d Bei 90 € hätte Ben 45 €; nach der Übergabe wären es 75 € und 60 €.
 
 #AP2
+I AP2-4
 Q Die 12 Spieler einer Mannschaft sind im Durchschnitt 25 Jahre alt. Rechnet man den Trainer mit, steigt der Durchschnitt auf 26 Jahre. Wie alt ist der Trainer?
 A 26 Jahre
 B 27 Jahre
@@ -265,6 +284,7 @@ c 39 ergibt sich, wenn mit 13 · 27 − 12 · 26 gerechnet wird.
 e 51 ist die Summe der beiden Durchschnitte.
 
 #AP2
+I AP2-5
 Q Eine Saftschorle wird aus Saft und Wasser im Verhältnis 1 : 4 gemischt. Wie viel Saft enthalten 3 Liter Schorle?
 A 0,25 l
 B* 0,6 l
@@ -279,6 +299,7 @@ d 1 l wäre ein Drittel der Schorle.
 e 2,4 l ist die Menge des Wassers.
 
 #AP2
+I AP2-6
 Q Nach einem Rabatt von 20 % kostet ein Paar Laufschuhe 96 €. Wie hoch war der ursprüngliche Preis?
 A 115,20 €
 B 116 €
@@ -293,6 +314,7 @@ c 124 € liegt über dem richtigen Wert; 80 % davon wären 99,20 €.
 d 76,80 € zieht noch einmal 20 % ab.
 
 #AP3
+I AP3-5
 Q Ein Boot fährt in ruhigem Wasser 12 km/h. Der Fluss strömt mit 4 km/h. Wie lange dauert eine Fahrt 16 km flussabwärts und wieder zurück?
 A 2 Stunden
 B 2 Stunden 40 Minuten
@@ -307,6 +329,7 @@ c 2 Stunden 15 Minuten hat keine Grundlage in den Angaben.
 e 4 Stunden ergibt sich, wenn beide Strecken mit 8 km/h gerechnet werden.
 
 #AP3
+I AP3-6
 Q Drei gleiche Maschinen erledigen einen Auftrag in 8 Stunden. Nach 2 Stunden fällt eine Maschine aus. Wie lange brauchen die beiden übrigen noch?
 A 6 Stunden
 B* 9 Stunden
@@ -321,6 +344,7 @@ d 12 Stunden bräuchten zwei Maschinen für den ganzen Auftrag.
 e 4 Stunden nimmt an, dass weniger Maschinen schneller fertig sind.
 
 #AP3
+I AP3-7
 Q Ein 200 m langer Zug fährt mit 72 km/h durch einen 400 m langen Tunnel. Wie lange dauert es von der Einfahrt der Lok bis zur Ausfahrt des letzten Wagens?
 A* 30 Sekunden
 B 10 Sekunden
@@ -335,6 +359,7 @@ d 8 Sekunden ergeben sich, wenn 600 m durch 72 geteilt werden, ohne umzurechnen.
 e 40 Sekunden gehören zu einer Strecke von 800 m.
 
 #AP4
+I AP4-4
 Q Wie lautet das nächste Glied der Folge 3, 5, 9, 17, 33, …?
 A 49
 B 57
@@ -349,6 +374,7 @@ c 66 verdoppelt nur, ohne 1 abzuziehen.
 d 67 verdoppelt und addiert 1, statt 1 abzuziehen.
 
 #AP4
+I AP4-5
 Q 84 rote und 126 blaue Kugeln sollen so auf Beutel verteilt werden, dass jeder Beutel gleich viele rote und gleich viele blaue Kugeln enthält und keine Kugel übrig bleibt. Wie viele Beutel sind höchstens möglich?
 A 6
 B 14
@@ -363,6 +389,7 @@ c 21 ist ein gemeinsamer Teiler, aber nicht der größte.
 e 63 teilt 126, aber nicht 84.
 
 #AP4
+I AP4-6
 Q Welche der folgenden Zahlen ist sowohl durch 4 als auch durch 9 teilbar?
 A 1638
 B* 2736
@@ -377,6 +404,7 @@ d Quersumme 10 und Endung 42: weder durch 9 noch durch 4 teilbar.
 e Quersumme 9, aber die Endung 30 ist nicht durch 4 teilbar.
 
 #AP5
+I AP5-3
 Q Welchen Wert hat 0,125 × 64 + 0,75 × 16?
 A 16
 B 18
@@ -391,6 +419,7 @@ c 24 ergibt sich, wenn der zweite Summand als 16 gerechnet wird.
 d 56 ergibt sich, wenn 0,125 · 64 als 44 gerechnet wird.
 
 #AP5
+I AP5-4
 Q Welchen Wert hat 2/3 : 4/9?
 A 8/27
 B 2/3
@@ -405,6 +434,7 @@ c 6 ergibt sich, wenn nur 2 · 9 : 3 gerechnet und nicht durch 4 geteilt wird.
 e 3/8 hat Zähler und Nenner falsch kombiniert.
 
 #AP5
+I AP5-5
 Q Welcher Wert liegt am nächsten bei 4,98 × 20,1 : 0,25?
 A* 400
 B 4
