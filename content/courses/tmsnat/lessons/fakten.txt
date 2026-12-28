@@ -1,0 +1,82 @@
+#FL1
+Z Du kannst den Ablauf der Aufgabengruppe „Fakten lernen" mit Einprägephase und späterer Abfrage beschreiben.
+Z Du kannst angeben, welche Merkmale der Patientenliste abgefragt werden.
+E „Fakten lernen" prüft das Gedächtnis für Einzelheiten, die keinen inneren Zusammenhang haben. Du bekommst eine Liste erfundener Patienten und hast wenige Minuten, sie dir einzuprägen. Erst nach einer anderen Aufgabengruppe wirst du dazu befragt. Ohne Technik behält man davon wenig, mit Technik ist es eine der am besten trainierbaren Gruppen.
+= Der Ablauf
+- Einprägephase: 6 Minuten für 15 Patienten
+- Dazwischen liegt eine andere Aufgabengruppe (Textverständnis, 50 Minuten)
+- Reproduktionsphase: 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage
+- Notizen sind in der Einprägephase nicht erlaubt
+= Die Liste
+- Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose
+- 15 Patienten in 5 Altersgruppen zu je 3 Personen
+- Innerhalb einer Gruppe klingen die Namen ähnlich und die Berufe sind verwandt; das macht die Zuordnung schwer und zugleich lernbar
+= Die Fragen
+- Ein Merkmal ist gegeben, ein anderes gesucht: „Welche Diagnose hat die Lehrerin?"
+- Die falschen Optionen stammen von den anderen Patienten der Liste
+- Gefragt wird in jede Richtung: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter
+T Einprägephase | Zeit, in der die Liste gelernt wird
+T Reproduktionsphase | Zeit, in der die Fragen zur Liste beantwortet werden
+T Interferenz | gegenseitige Störung ähnlicher Gedächtnisinhalte
+> Beispiel: „Bergmann, ca. 30 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch." Mögliche Frage: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?"
+! Merke: Fünf Merkmale pro Person, 15 Personen, 6 Minuten: Das geht nur mit Technik.
+? Falle: Die Liste nur wiederholt durchlesen; reines Lesen hält nicht über 50 Minuten.
+F Wie lang ist die Einprägephase? | 6 Minuten.
+F Was liegt zwischen Einprägen und Abfrage? | Eine andere Aufgabengruppe von 50 Minuten.
+F Warum sind die Namen innerhalb einer Altersgruppe ähnlich? | Damit sie leicht verwechselt werden; zugleich hilft die Ähnlichkeit, die Gruppe zu erkennen.
+
+#FL2
+Z Du kannst zu einem Patienten in Sekunden ein Merkbild aus Name, Beruf, Merkmal und Diagnose bilden.
+Z Du kannst die Altersgruppen über feste Orte oder Symbole verankern.
+E Das Gedächtnis behält Bilder und Geschichten viel besser als Listen. Die bewährte Technik für diese Aufgabengruppe macht deshalb aus jedem Patienten ein kleines, möglichst merkwürdiges Bild. Je übertriebener, bewegter und komischer das Bild, desto besser hält es.
+= Das Merkbild
+- Name: in ein Bild übersetzen, das ähnlich klingt (Bergmann → Mann auf einem Berg, Sommer → Sonnenschirm)
+- Beruf: als handelnde Figur (die Dachdeckerin balanciert auf dem First)
+- Merkmal und Diagnose: als Ereignis in der Szene (sie ist allein dort oben und bricht sich das Schlüsselbein)
+- Alles in einem einzigen Bild verbinden, nicht in vier einzelnen
+= Altersgruppen verankern
+- Jeder Altersgruppe einen festen Ort oder ein Symbol geben, das du schon vor dem Test festlegst
+- Vorschlag: 20 Jahre → Universität, 30 → Büro, 40 → Einfamilienhaus, 50 → Schrebergarten, 60 → Kreuzfahrtschiff
+- Das Merkbild spielt an diesem Ort; so ist das Alter mitgelernt, ohne eigene Mühe
+= Zeit einteilen
+- Etwa 20 Sekunden pro Patient, das sind 5 Minuten für alle 15
+- Die letzte Minute für einen schnellen zweiten Durchgang nutzen: Name ansehen, Bild abrufen
+- Gruppenweise vorgehen; die drei verwandten Berufe einer Gruppe gleich gegeneinander abgrenzen
+- Bilder für häufige Diagnosen und Berufe vorher festlegen (fester Bilderkatalog)
+T Mnemotechnik | Merktechnik, die Inhalte mit Bildern, Orten oder Geschichten verknüpft
+T Loci-Methode | Merktechnik, bei der Inhalte an bekannten Orten abgelegt werden
+T Bilderkatalog | vorab festgelegte Bilder für häufige Namen, Berufe und Diagnosen
+> Beispiel: „Sommer, ca. 60 Jahre, Kapitän, hat einen Hund, Gicht": Auf dem Kreuzfahrtschiff (60) steht der Kapitän unter einem Sonnenschirm (Sommer), sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht).
+! Merke: Ein Bild pro Person, an einem festen Ort für die Altersgruppe.
+? Falle: Zu lange an einem perfekten Bild feilen; ein schnelles, grobes Bild für jeden ist besser als fünf gute und zehn fehlende.
+F Womit verankerst du die Altersgruppe? | Mit einem festen Ort oder Symbol, an dem das Merkbild spielt.
+F Wie viel Zeit hast du etwa pro Patient? | Rund 20 Sekunden.
+F Warum sollen die Bilder übertrieben sein? | Ungewöhnliche, bewegte Bilder werden besser behalten als gewöhnliche.
+
+#FL3
+Z Du kannst die Fragen der Reproduktionsphase zügig beantworten und Lücken durch Ausschluss schließen.
+Z Du kannst einen Trainingsplan für diese Aufgabengruppe aufstellen.
+E In der Abfrage hast du rund 20 Sekunden pro Frage. Das reicht, wenn das Bild sofort kommt, und es reicht auch für einen klugen Ausschluss, wenn es nicht kommt. Wie gut die Bilder halten, ist fast nur eine Frage der Übung.
+= In der Abfrage
+- Das gegebene Merkmal als Einstieg nehmen und das Bild abrufen
+- Kommt nichts: Optionen ansehen; oft löst eine Option die Erinnerung aus
+- Ausschließen: Optionen streichen, die sicher zu anderen Personen gehören
+- Altersfragen über den Ort des Bildes lösen
+- Keine Frage offen lassen und nicht hängen bleiben; unsichere Fragen markieren und am Ende noch einmal ansehen
+= Die Wartezeit überstehen
+- Zwischen Einprägen und Abfrage liegt das Textverständnis; währenddessen nicht an die Liste denken, die Bilder halten von selbst
+- Direkt vor der Abfrage kurz die fünf Orte im Kopf durchgehen
+= Training
+- Zwei- bis dreimal pro Woche einen Durchgang mit Uhr: 6 Minuten einprägen, dann mindestens 30 Minuten etwas anderes tun, dann abfragen
+- Fehler auswerten: Fehlte das Bild, oder war es mit einem ähnlichen verwechselt?
+- Den Bilderkatalog erweitern, bis für die häufigsten Berufe und Diagnosen feste Bilder vorhanden sind
+- Erfahrungswert aus dem bisherigen TMS: Mit regelmäßigem Training sind sehr hohe Trefferquoten erreichbar
+T Abruf | das Hervorholen gelernter Inhalte aus dem Gedächtnis
+T Hinweisreiz | Angabe, die eine Erinnerung auslöst
+T Verteiltes Üben | Lernen in mehreren kurzen Einheiten statt in einer langen
+> Beispiel: Frage: „Welchen Beruf hat die Person mit der Diagnose Gicht?" Das Bild mit dem geschwollenen Zeh spielt auf dem Schiff, dort stand der Kapitän.
+! Merke: Erst das Bild abrufen, dann die Optionen lesen.
+? Falle: Im Training direkt nach dem Einprägen abfragen; das überschätzt die Leistung, weil die Wartezeit fehlt.
+F Was tust du, wenn zu einer Frage kein Bild kommt? | Die Optionen ansehen und alle streichen, die sicher zu anderen Personen gehören.
+F Wie lange sollte im Training zwischen Einprägen und Abfrage liegen? | Mindestens 30 Minuten, besser 50 wie im Test.
+F Wie löst du Fragen nach dem Alter? | Über den Ort, an dem das Merkbild spielt.

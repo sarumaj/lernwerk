@@ -1,0 +1,386 @@
+@T1 Wie die Niere Harn bildet
+Jede Niere enthält etwa eine Million Funktionseinheiten, die Nephrone. Ein Nephron beginnt mit dem Nierenkörperchen: einem Knäuel feiner Blutgefäße, dem Glomerulus, das von einer Kapsel umgeben ist. An die Kapsel schließt sich ein Kanälchen an, der Tubulus. Er gliedert sich in einen ersten Abschnitt, die Henle-Schleife und einen letzten Abschnitt. Mehrere Tubuli münden gemeinsam in ein Sammelrohr.
+Der Blutdruck presst Flüssigkeit aus dem Glomerulus in die Kapsel. Der Filter hält Blutzellen und große Eiweiße zurück. Wasser, Salze, Glucose und Harnstoff treten ungehindert über. Auf diese Weise entstehen am Tag etwa 180 Liter Primärharn.
+Im ersten Abschnitt des Tubulus werden rund zwei Drittel des Wassers und der Salze ins Blut zurückgeholt, beim Gesunden außerdem die gesamte Glucose. Die Transporter für Glucose haben jedoch eine begrenzte Kapazität. Übersteigt der Blutzucker etwa 10 mmol/l, schaffen sie die filtrierte Menge nicht mehr, und Glucose erscheint im Harn.
+Die Henle-Schleife baut im Nierenmark eine hohe Salzkonzentration auf. Das Sammelrohr zieht durch dieses Mark. Baut das Hormon ADH Wasserkanäle in seine Wand ein, strömt Wasser dem Konzentrationsgefälle folgend aus dem Sammelrohr in das Mark und von dort ins Blut. Am Ende bleiben etwa 1,5 Liter Endharn pro Tag. Das Hormon Aldosteron steigert im letzten Abschnitt des Tubulus die Rückgewinnung von Natrium; im Austausch wird Kalium ausgeschieden.
+Als Maß für die Filterleistung dient das Kreatinin, ein Abbauprodukt des Muskelstoffwechsels. Es wird frei filtriert und kaum zurückgeholt. Sinkt die Filterleistung, steigt seine Konzentration im Blut, allerdings erst deutlich, wenn mehr als die Hälfte der Filterleistung verloren ist. Menschen mit großer Muskelmasse haben auch bei gesunder Niere höhere Kreatininwerte.
+
+#TV1
+P T1
+Q In welcher Reihenfolge durchläuft die filtrierte Flüssigkeit nach dem Text die Abschnitte?
+A Glomerulus, Sammelrohr, Henle-Schleife, Tubulus, Kapsel
+B Kapsel, Glomerulus, Henle-Schleife, erster Tubulusabschnitt, Sammelrohr
+C* Glomerulus, Kapsel, erster Tubulusabschnitt, Henle-Schleife, letzter Tubulusabschnitt, Sammelrohr
+D Glomerulus, Kapsel, Henle-Schleife, erster Tubulusabschnitt, letzter Tubulusabschnitt, Sammelrohr
+E Glomerulus, Kapsel, erster Tubulusabschnitt, Sammelrohr, Henle-Schleife, letzter Tubulusabschnitt
+L Absatz 1: Aus dem Glomerulus gelangt die Flüssigkeit in die Kapsel, dann in den Tubulus mit erstem Abschnitt, Henle-Schleife und letztem Abschnitt; die Tubuli münden in das Sammelrohr.
+a Das Sammelrohr steht am Ende, die Kapsel direkt nach dem Glomerulus.
+b Die Flüssigkeit wird aus dem Glomerulus in die Kapsel gepresst, nicht umgekehrt.
+d Der erste Tubulusabschnitt liegt vor der Henle-Schleife.
+e Das Sammelrohr nimmt die Tubuli auf und liegt deshalb hinter dem letzten Abschnitt.
+
+#TV2
+P T1
+Q Welche Aussage trifft nach dem Text zu?
+A Der Primärharn enthält rote Blutkörperchen.
+B Von 180 Litern Primärharn werden etwa zwei Drittel ausgeschieden.
+C Aldosteron baut Wasserkanäle in das Sammelrohr ein.
+D* Der Primärharn eines Gesunden enthält Glucose.
+E Die Henle-Schleife filtert das Blut.
+L Absatz 2: Glucose tritt ungehindert in den Primärharn über. Absatz 3: Sie wird erst danach im ersten Tubulusabschnitt zurückgeholt.
+a Der Filter hält Blutzellen zurück.
+b Zwei Drittel werden im ersten Abschnitt zurückgeholt; ausgeschieden werden nur etwa 1,5 Liter.
+c Die Wasserkanäle baut ADH ein; Aldosteron steigert die Rückgewinnung von Natrium.
+e Gefiltert wird im Nierenkörperchen; die Henle-Schleife baut die Salzkonzentration im Mark auf.
+
+#TV3
+P T1
+Q Bei einer Person beträgt der Blutzucker 15 mmol/l. Was ist nach dem Text zu erwarten?
+A Der Filter des Glomerulus lässt keine Glucose mehr durch.
+B* Im Harn ist Glucose nachweisbar, weil die Transporter im ersten Tubulusabschnitt überlastet sind.
+C Die gesamte filtrierte Glucose wird im Sammelrohr zurückgeholt.
+D Im Harn ist keine Glucose nachweisbar, weil ADH ihre Ausscheidung verhindert.
+E Die Niere bildet keinen Primärharn mehr.
+L Absatz 3: Die Glucosetransporter haben eine begrenzte Kapazität; oberhalb von etwa 10 mmol/l erscheint Glucose im Harn.
+a Glucose tritt nach dem Text ungehindert durch den Filter.
+c Glucose wird im ersten Tubulusabschnitt zurückgeholt; eine Rückgewinnung im Sammelrohr nennt der Text nicht.
+d ADH betrifft die Rückgewinnung von Wasser.
+e Die Filtration hängt vom Blutdruck ab, nicht vom Blutzucker.
+
+#TV2
+P T1
+Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
+A Aldosteron fördert die Ausscheidung von Kalium.
+B ADH wirkt am Sammelrohr.
+C Große Eiweiße gelangen beim Gesunden nicht in den Primärharn.
+D Ohne die hohe Salzkonzentration im Nierenmark könnte dem Sammelrohr kein Wasser entzogen werden.
+E* Kreatinin wird im ersten Tubulusabschnitt vollständig ins Blut zurückgeholt.
+L Absatz 5: Kreatinin wird frei filtriert und kaum zurückgeholt. Die Aussage widerspricht dem Text.
+a Absatz 4: Im Austausch gegen Natrium wird Kalium ausgeschieden.
+b Absatz 4: ADH baut Wasserkanäle in die Wand des Sammelrohrs ein.
+c Absatz 2: Der Filter hält große Eiweiße zurück.
+d Absatz 4: Das Wasser folgt dem Konzentrationsgefälle zum salzreichen Mark.
+
+#TV3
+P T1
+Q Welche Aussage zum Kreatinin lässt sich aus dem Text ableiten?
+A* Ein Verlust von einem Drittel der Filterleistung kann bei unauffälligem Kreatininwert vorliegen.
+B Ein unauffälliger Kreatininwert schließt jede Einschränkung der Filterleistung aus.
+C Kreatinin wird in der Niere gebildet.
+D Bei großer Muskelmasse ist der Kreatininwert bei gesunder Niere erniedrigt.
+E Der Kreatininwert steigt deutlich an, sobald die Filterleistung geringfügig sinkt.
+L Absatz 5: Die Konzentration steigt erst deutlich, wenn mehr als die Hälfte der Filterleistung verloren ist. Ein Verlust von einem Drittel kann also unbemerkt bleiben.
+b Bis zur Hälfte der Filterleistung kann verloren sein, ohne dass der Wert deutlich steigt.
+c Kreatinin stammt aus dem Muskelstoffwechsel.
+d Bei großer Muskelmasse sind die Werte höher.
+e Der deutliche Anstieg kommt erst nach Verlust von mehr als der Hälfte.
+
+@T2 Das Herz des Ausdauersportlers
+Die Blutmenge, die das Herz pro Minute auswirft, heißt Herzzeitvolumen. Sie ist das Produkt aus Schlagvolumen und Herzfrequenz. In Ruhe sind es etwa 5 Liter pro Minute, zum Beispiel 70 Milliliter bei 70 Schlägen. Bei höchster Belastung erreichen Untrainierte rund 20 Liter pro Minute, hochtrainierte Ausdauersportler mehr als 35.
+Die maximale Herzfrequenz hängt vor allem vom Lebensalter ab und lässt sich durch Training kaum steigern. Der Unterschied entsteht durch das Schlagvolumen. Jahrelanges Ausdauertraining vergrößert die Herzkammern; ihre Wand wird dabei im gleichen Maß dicker. Man spricht vom Sportherz. Sein Schlagvolumen liegt schon in Ruhe bei 100 Millilitern und mehr.
+Weil der Körper in Ruhe unverändert etwa 5 Liter pro Minute benötigt, schlägt ein solches Herz langsamer. Ruhefrequenzen von 50 pro Minute sind bei Ausdauersportlern üblich, bei Hochtrainierten kommen Werte unter 40 vor. Vermittelt wird die Verlangsamung unter anderem durch einen stärkeren Einfluss des Vagusnervs auf das Herz.
+Vom Sportherz zu unterscheiden ist die krankhafte Vergrößerung, etwa bei langjährigem Bluthochdruck. Hier verdickt sich die Wand, ohne dass der Innenraum wächst; die Füllung der Kammer wird behindert. Ein Sportherz bildet sich nach dem Ende des Trainings innerhalb von Monaten bis Jahren weitgehend zurück. Eine krankhafte Vergrößerung geht von selbst nicht zurück.
+Reines Krafttraining belastet das Herz anders. Es führt kurzzeitig zu sehr hohem Blutdruck und allenfalls zu einer geringen Verdickung der Wand, nicht aber zu einem größeren Innenraum. Die Sauerstoffaufnahme des Körpers hängt außer vom Herzzeitvolumen davon ab, wie viel Sauerstoff die Muskeln dem Blut entnehmen. Auch diese Ausschöpfung steigt durch Ausdauertraining, weil die Muskeln mehr Kapillaren und mehr Mitochondrien bilden.
+
+#TV1
+P T2
+Q Worauf beruht nach dem Text vor allem das höhere maximale Herzzeitvolumen von Ausdauertrainierten?
+A auf einer höheren maximalen Herzfrequenz
+B auf einer dickeren Wand bei unverändertem Innenraum
+C auf dem niedrigeren Ruhepuls
+D* auf dem größeren Schlagvolumen
+E auf einem höheren Blutdruck
+L Absatz 2: Die maximale Herzfrequenz lässt sich kaum steigern; der Unterschied entsteht durch das Schlagvolumen.
+a Die maximale Herzfrequenz hängt vor allem vom Alter ab und ist kaum trainierbar.
+b Das beschreibt die krankhafte Vergrößerung; beim Sportherz wächst der Innenraum.
+c Der niedrige Ruhepuls ist eine Folge des großen Schlagvolumens, nicht die Ursache des hohen Maximalwerts.
+e Hoher Blutdruck wird im Text als Ursache der krankhaften Vergrößerung genannt.
+
+#TV3
+P T2
+Q Ein Ausdauersportler hat in Ruhe ein Schlagvolumen von 125 Millilitern. Welche Ruhefrequenz ergibt sich nach dem Text bei einem Herzzeitvolumen von 5 Litern pro Minute?
+A 30 pro Minute
+B 50 pro Minute
+C* 40 pro Minute
+D 63 pro Minute
+E 70 pro Minute
+L Herzfrequenz = Herzzeitvolumen : Schlagvolumen = 5000 ml/min : 125 ml = 40 pro Minute.
+K 5000/125 ~ 40
+a 30 pro Minute ergäben nur 3,75 Liter pro Minute.
+b 50 pro Minute gehören zu einem Schlagvolumen von 100 Millilitern.
+d 63 ergibt sich, wenn man 125 durch 2 teilt, statt 5000 durch 125 zu teilen.
+e 70 pro Minute gehören zum Schlagvolumen von 70 Millilitern des Untrainierten.
+
+#TV2
+P T2
+Q Welche Aussage über die krankhafte Herzvergrößerung trifft nach dem Text zu?
+A Sie bildet sich nach Senkung des Blutdrucks innerhalb von Monaten von selbst zurück.
+B* Die Wand ist verdickt, ohne dass der Innenraum der Kammer wächst.
+C Sie entsteht durch jahrelanges Ausdauertraining.
+D Die Füllung der Kammer ist erleichtert.
+E Wand und Innenraum nehmen im gleichen Maß zu.
+L Absatz 4: Die Wand verdickt sich, ohne dass der Innenraum wächst.
+a Nach dem Text geht eine krankhafte Vergrößerung von selbst nicht zurück.
+c Ausdauertraining führt zum Sportherz; als Ursache der krankhaften Form nennt der Text Bluthochdruck.
+d Die Füllung wird behindert.
+e Das gleichmäßige Wachstum kennzeichnet das Sportherz.
+
+#TV3
+P T2
+Q Ein Ausdauersportler erreicht bei höchster Belastung ein Herzzeitvolumen von 36 Litern pro Minute bei einer Herzfrequenz von 180 pro Minute. Wie groß ist sein Schlagvolumen dabei?
+A 100 Milliliter
+B 150 Milliliter
+C 250 Milliliter
+D 360 Milliliter
+E* 200 Milliliter
+L Schlagvolumen = Herzzeitvolumen : Herzfrequenz = 36 000 ml/min : 180/min = 200 ml.
+K 36000/180 ~ 200
+a 100 Milliliter ergäben bei 180 Schlägen nur 18 Liter pro Minute.
+b 150 Milliliter ergäben 27 Liter pro Minute.
+c 250 Milliliter ergäben 45 Liter pro Minute.
+d 360 ergibt sich, wenn nur das Komma verschoben wird.
+
+#TV2
+P T2
+Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
+A* Krafttraining vergrößert den Innenraum der Herzkammern stärker als Ausdauertraining.
+B In Ruhe unterscheidet sich das Herzzeitvolumen von Trainierten und Untrainierten kaum.
+C Ausdauertraining verbessert auch die Sauerstoffausschöpfung in den Muskeln.
+D Ein Sportherz bildet sich nach dem Ende des Trainings weitgehend zurück.
+E Der Vagusnerv ist an der niedrigen Ruhefrequenz von Ausdauersportlern beteiligt.
+L Absatz 5: Krafttraining führt nicht zu einem größeren Innenraum. Die Aussage widerspricht dem Text.
+b Absatz 3: Der Körper benötigt in Ruhe unverändert etwa 5 Liter pro Minute.
+c Absatz 5: Die Muskeln bilden mehr Kapillaren und Mitochondrien; die Ausschöpfung steigt.
+d Absatz 4: Rückbildung innerhalb von Monaten bis Jahren.
+e Absatz 3: Die Verlangsamung wird unter anderem durch den Vagusnerv vermittelt.
+
+@T3 Angeborene und erworbene Abwehr
+Dringt ein Erreger in den Körper ein, trifft er zuerst auf die angeborene Abwehr. Fresszellen wie Makrophagen und neutrophile Granulozyten erkennen Merkmale, die vielen Erregern gemeinsam sind. Sie reagieren innerhalb von Minuten bis Stunden. Ein Gedächtnis bilden sie nicht: Beim zweiten Kontakt läuft die Reaktion so ab wie beim ersten.
+Die erworbene Abwehr besteht aus Lymphozyten. Jeder Lymphozyt trägt einen Rezeptor, der zu genau einem Antigen passt. Bis sich die wenigen passenden Zellen ausreichend vermehrt haben, vergehen beim ersten Kontakt mehrere Tage. Dafür bleiben Gedächtniszellen zurück.
+Die Verbindung zwischen beiden Systemen stellen die dendritischen Zellen her. Sie nehmen Erreger auf, zerlegen sie und zeigen Bruchstücke davon auf ihrer Oberfläche, gebunden an MHC-II-Moleküle. Dann wandern sie in den nächsten Lymphknoten. Dort aktivieren sie diejenigen T-Helferzellen, deren Rezeptor zu dem gezeigten Bruchstück passt.
+Aktivierte T-Helferzellen geben Botenstoffe ab. Sie regen B-Zellen an, sich zu vermehren und zu Plasmazellen zu werden, die Antikörper abgeben. Außerdem unterstützen sie die T-Killerzellen. Diese erkennen von Viren befallene Körperzellen daran, dass auf deren MHC-I-Molekülen Bruchstücke des Virus erscheinen. MHC-I tragen fast alle Körperzellen. Die T-Killerzelle tötet die befallene Zelle ab.
+Antikörper binden an Erreger, die sich außerhalb von Zellen befinden. Sie markieren sie für Fresszellen und machen Gifte unwirksam. Viren, die bereits in Zellen eingedrungen sind, erreichen sie nicht. Das HI-Virus befällt und zerstört T-Helferzellen.
+
+#TV1
+P T3
+Q Wie unterscheidet sich nach dem Text die erworbene von der angeborenen Abwehr?
+A Sie reagiert schneller und erkennt Merkmale, die vielen Erregern gemeinsam sind.
+B Sie besteht aus Fresszellen und bildet kein Gedächtnis.
+C Sie reagiert beim zweiten Kontakt genauso wie beim ersten.
+D Sie wirkt nur gegen Viren, die angeborene Abwehr nur gegen Bakterien.
+E* Sie braucht beim ersten Kontakt Tage, richtet sich aber gezielt gegen ein Antigen und hinterlässt Gedächtniszellen.
+L Absatz 2: Jeder Lymphozyt passt zu genau einem Antigen; die Vermehrung dauert Tage; Gedächtniszellen bleiben zurück.
+a Das beschreibt die angeborene Abwehr.
+b Fresszellen gehören zur angeborenen Abwehr; die erworbene besteht aus Lymphozyten und bildet ein Gedächtnis.
+c Das gilt für die angeborene Abwehr.
+d Eine solche Aufteilung nennt der Text nicht.
+
+#TV2
+P T3
+Q Welche Zellen töten nach dem Text von Viren befallene Körperzellen ab?
+A Plasmazellen
+B T-Helferzellen
+C* T-Killerzellen
+D dendritische Zellen
+E B-Zellen
+L Absatz 4: Die T-Killerzelle erkennt befallene Zellen an Virusbruchstücken auf MHC-I und tötet sie ab.
+a Plasmazellen geben Antikörper ab.
+b T-Helferzellen geben Botenstoffe ab und unterstützen andere Zellen.
+d Dendritische Zellen zeigen Bruchstücke und aktivieren T-Helferzellen.
+e B-Zellen vermehren sich und werden zu Plasmazellen.
+
+#TV3
+P T3
+Q Das HI-Virus zerstört T-Helferzellen. Welche Folge lässt sich aus dem Text ableiten?
+A Nur die angeborene Abwehr ist beeinträchtigt.
+B Die Bildung von Antikörpern ist unverändert, die T-Killerzellen fallen aus.
+C Dendritische Zellen können keine Erreger mehr aufnehmen.
+D* Sowohl die Bildung von Antikörpern als auch die Tätigkeit der T-Killerzellen ist beeinträchtigt.
+E Fresszellen reagieren nicht mehr auf Erreger.
+L Absatz 4: T-Helferzellen regen B-Zellen zur Antikörperbildung an und unterstützen die T-Killerzellen. Fehlen sie, leiden beide Wege.
+a T-Helferzellen gehören zur erworbenen Abwehr.
+b Auch die B-Zellen sind auf die Botenstoffe der T-Helferzellen angewiesen.
+c Die Aufnahme von Erregern durch dendritische Zellen hängt nach dem Text nicht von T-Helferzellen ab.
+e Fresszellen gehören zur angeborenen Abwehr und erkennen Erreger selbst.
+
+#TV3
+P T3
+Q Manche Viren bewirken, dass die befallene Zelle keine MHC-I-Moleküle mehr an ihrer Oberfläche trägt. Welche Folge lässt sich aus dem Text ableiten?
+A Antikörper können in die Zelle eindringen.
+B* T-Killerzellen können die befallene Zelle nicht mehr an Virusbruchstücken erkennen.
+C Dendritische Zellen zeigen keine Bruchstücke mehr auf MHC-II.
+D Die Zelle wird von T-Killerzellen schneller abgetötet.
+E B-Zellen werden nicht mehr zu Plasmazellen.
+L Absatz 4: T-Killerzellen erkennen befallene Zellen an Virusbruchstücken auf MHC-I. Ohne MHC-I fehlt dieses Erkennungszeichen.
+a Antikörper erreichen Viren in Zellen nach dem Text nicht; daran ändert das Fehlen von MHC-I nichts.
+c MHC-II auf dendritischen Zellen ist davon nicht betroffen.
+d Ohne Erkennungszeichen wird die Zelle gerade nicht erkannt.
+e Die Umwandlung der B-Zellen hängt von den T-Helferzellen ab.
+
+#TV2
+P T3
+Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
+A Fresszellen reagieren innerhalb von Stunden.
+B Plasmazellen gehen aus B-Zellen hervor.
+C* Dendritische Zellen geben Antikörper ab.
+D Antikörper können Gifte unwirksam machen.
+E T-Helferzellen werden im Lymphknoten aktiviert.
+L Antikörper werden nach Absatz 4 von Plasmazellen abgegeben. Dendritische Zellen zeigen Bruchstücke von Erregern.
+a Absatz 1: Reaktion innerhalb von Minuten bis Stunden.
+b Absatz 4: B-Zellen werden zu Plasmazellen.
+d Absatz 5: Antikörper machen Gifte unwirksam.
+e Absatz 3: Die dendritischen Zellen aktivieren die T-Helferzellen im Lymphknoten.
+
+@T4 Zwei Formen des Diabetes
+Das Hormon Insulin wird in den B-Zellen der Bauchspeicheldrüse gebildet. Es lässt Muskel- und Fettzellen Glucose aus dem Blut aufnehmen und regt die Leber an, Glucose als Glykogen zu speichern. Außerdem hemmt es den Abbau von Fett.
+Beim Diabetes Typ 1 zerstört das eigene Immunsystem die B-Zellen. Insulin fehlt dann vollständig. Die Krankheit beginnt meist in Kindheit oder Jugend und entwickelt sich innerhalb von Wochen. Die Betroffenen müssen lebenslang Insulin spritzen. Ohne Insulin baut der Körper ungebremst Fett ab. Aus den Fettsäuren bildet die Leber Ketonkörper. Das sind Säuren; häufen sie sich an, übersäuert das Blut. Dieser Zustand heißt Ketoazidose und ist lebensgefährlich.
+Beim Diabetes Typ 2 sprechen die Körperzellen schlechter auf Insulin an. Man nennt das Insulinresistenz. Übergewicht und Bewegungsmangel fördern sie. Die B-Zellen gleichen die schwächere Wirkung zunächst aus, indem sie mehr Insulin bilden. Nach Jahren erschöpfen sie sich, und der Blutzucker steigt. Typ 2 macht mehr als 90 Prozent aller Fälle aus, beginnt meist im Erwachsenenalter und entwickelt sich schleichend.
+Körperliche Aktivität senkt den Blutzucker auf zwei Wegen. Arbeitende Muskeln nehmen Glucose auch unabhängig von Insulin auf. Zusätzlich ist nach einer Trainingseinheit die Empfindlichkeit der Zellen für Insulin für ein bis zwei Tage erhöht. Auch eine Gewichtsabnahme verbessert sie.
+Zur Verlaufskontrolle dient der HbA1c-Wert. Glucose bindet dauerhaft an Hämoglobin; der Anteil des so veränderten Hämoglobins spiegelt den mittleren Blutzucker der letzten acht bis zwölf Wochen wider. Ein einzelner Blutzuckerwert ist dagegen eine Momentaufnahme. Ist im Verhältnis zu Nahrung und Bewegung zu viel Insulin im Körper, fällt der Blutzucker zu tief. Zeichen einer solchen Unterzuckerung sind Zittern, Schwitzen und schließlich Bewusstlosigkeit.
+
+#TV1
+P T4
+Q Worin liegt nach dem Text der grundlegende Unterschied zwischen beiden Formen?
+A* Bei Typ 1 fehlt Insulin, bei Typ 2 wirkt es schlechter.
+B Bei Typ 1 wirkt Insulin schlechter, bei Typ 2 fehlt es von Beginn an.
+C Typ 1 betrifft die Leber, Typ 2 die Bauchspeicheldrüse.
+D Typ 1 entsteht durch Übergewicht, Typ 2 durch das Immunsystem.
+E Bei beiden Formen zerstört das Immunsystem die B-Zellen, nur unterschiedlich schnell.
+L Absatz 2: Bei Typ 1 sind die B-Zellen zerstört, Insulin fehlt. Absatz 3: Bei Typ 2 sprechen die Zellen schlechter auf Insulin an.
+b Die Zuordnung ist vertauscht.
+c Eine solche Zuordnung zu Organen nennt der Text nicht.
+d Die Ursachen sind vertauscht.
+e Eine Zerstörung der B-Zellen durch das Immunsystem beschreibt der Text nur für Typ 1.
+
+#TV2
+P T4
+Q Wie verhält sich nach dem Text die Insulinbildung in den ersten Jahren eines Diabetes Typ 2?
+A Sie ist erloschen.
+B Sie ist von Beginn an vermindert.
+C Sie ist unverändert.
+D* Sie ist erhöht.
+E Sie schwankt je nach Tageszeit.
+L Absatz 3: Die B-Zellen gleichen die schwächere Wirkung zunächst aus, indem sie mehr Insulin bilden.
+a Das vollständige Fehlen beschreibt der Text für Typ 1.
+b Vermindert ist sie erst, wenn sich die B-Zellen nach Jahren erschöpfen.
+c Die B-Zellen bilden zunächst mehr, nicht gleich viel.
+e Über Tagesschwankungen sagt der Text nichts.
+
+#TV3
+P T4
+Q Eine Person mit Diabetes Typ 1 spritzt ihre gewohnte Insulindosis und läuft anschließend ungewohnt lange, ohne zusätzlich zu essen. Welche Gefahr lässt sich aus dem Text ableiten?
+A eine Ketoazidose, weil die Muskeln Fett abbauen
+B ein stark erhöhter Blutzucker, weil Bewegung die Insulinwirkung aufhebt
+C eine Insulinresistenz durch die ungewohnte Belastung
+D keine, weil Bewegung den Blutzucker nicht beeinflusst
+E* eine Unterzuckerung, weil die arbeitenden Muskeln zusätzlich Glucose aufnehmen
+L Absatz 4: Arbeitende Muskeln nehmen Glucose auch unabhängig von Insulin auf. Absatz 5: Ist im Verhältnis zu Nahrung und Bewegung zu viel Insulin vorhanden, fällt der Blutzucker zu tief.
+a Eine Ketoazidose entsteht nach dem Text bei fehlendem Insulin; hier wurde Insulin gespritzt.
+b Bewegung senkt nach dem Text den Blutzucker.
+c Training erhöht die Empfindlichkeit für Insulin.
+d Der Text nennt zwei Wege, auf denen Bewegung den Blutzucker senkt.
+
+#TV3
+P T4
+Q Bei einer Person ist der morgendliche Blutzucker am Untersuchungstag unauffällig, der HbA1c-Wert aber deutlich erhöht. Welche Aussage lässt sich aus dem Text ableiten?
+A Der HbA1c-Wert muss falsch gemessen sein.
+B* Der Blutzucker war in den vergangenen Wochen im Mittel erhöht.
+C Die Person hat am Vortag zu viel Zucker gegessen.
+D Der Blutzucker wird in den kommenden Wochen ansteigen.
+E Die Person hat einen Diabetes Typ 1.
+L Absatz 5: Der HbA1c-Wert spiegelt den mittleren Blutzucker der letzten acht bis zwölf Wochen; ein Einzelwert ist eine Momentaufnahme.
+a Beide Werte messen Verschiedenes und können deshalb voneinander abweichen.
+c Der HbA1c-Wert bildet Wochen ab, nicht den Vortag.
+d Der Wert beschreibt die Vergangenheit; eine Vorhersage erlaubt der Text nicht.
+e Der HbA1c-Wert unterscheidet die beiden Formen nach dem Text nicht.
+
+#TV2
+P T4
+Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
+A Ketonkörper entstehen in der Leber aus Fettsäuren.
+B Insulin hemmt den Abbau von Fett.
+C Die erhöhte Insulinempfindlichkeit nach einer Trainingseinheit hält ein bis zwei Tage an.
+D* Eine Ketoazidose tritt bei Typ 2 häufiger auf als bei Typ 1.
+E Mehr als 90 Prozent der Menschen mit Diabetes haben Typ 2.
+L Die Ketoazidose wird im Text als Folge des vollständigen Insulinmangels bei Typ 1 beschrieben. Zu ihrer Häufigkeit bei Typ 2 sagt der Text nichts.
+a Absatz 2: Aus den Fettsäuren bildet die Leber Ketonkörper.
+b Absatz 1: Insulin hemmt den Abbau von Fett.
+c Absatz 4: Die Empfindlichkeit ist für ein bis zwei Tage erhöht.
+e Absatz 3: Typ 2 macht mehr als 90 Prozent der Fälle aus.
+
+@T5 Schnelle Leitung in Nervenfasern
+Nervenzellen leiten Signale über ihren langen Fortsatz, das Axon. Ein Signal besteht aus Aktionspotenzialen. Ein Aktionspotenzial entsteht, wenn sich in der Membran spannungsgesteuerte Natriumkanäle öffnen.
+In marklosen Fasern ist das Axon auf ganzer Länge mit Natriumkanälen besetzt. Die Erregung wandert Stück für Stück weiter. Das geschieht mit etwa einem Meter pro Sekunde; je dicker die Faser, desto schneller.
+Markhaltige Fasern sind von einer Myelinscheide umgeben. Sie wird von Hüllzellen gebildet: in den Nerven des Körpers von Schwann-Zellen, in Gehirn und Rückenmark von Oligodendrozyten. Die Myelinscheide isoliert das Axon. Sie ist in Abständen von etwa einem Millimeter unterbrochen; diese Stellen heißen Schnürringe. Natriumkanäle sitzen fast nur dort. Die Erregung springt von Schnürring zu Schnürring. So werden Geschwindigkeiten bis 100 Meter pro Sekunde erreicht. Zugleich spart die Zelle Energie, weil nur an den Schnürringen Ionen zurückgepumpt werden müssen.
+Bei der Multiplen Sklerose greift das Immunsystem die Myelinscheiden in Gehirn und Rückenmark an. In den betroffenen Fasern wird die Leitung langsamer oder bricht ab. Je nach Ort der Schädigung treten Sehstörungen, Taubheitsgefühle oder Lähmungen auf. Die Krankheit verläuft häufig in Schüben. Myelin kann teilweise neu gebildet werden; deshalb bilden sich die Beschwerden nach einem Schub oft zurück. Wärme verschlechtert die Leitung in geschädigten Fasern vorübergehend.
+Örtliche Betäubungsmittel blockieren die Natriumkanäle. Dünne Fasern, die Schmerz leiten, werden dabei früher blockiert als dicke Fasern, die Muskeln ansteuern. Nach jedem Aktionspotenzial sind die Natriumkanäle für kurze Zeit nicht erregbar. Diese Refraktärzeit sorgt dafür, dass die Erregung nur in eine Richtung läuft, und begrenzt die Zahl der Aktionspotenziale pro Sekunde.
+
+#TV1
+P T5
+Q Warum leiten markhaltige Fasern nach dem Text schneller als marklose?
+A Weil ihr Axon auf ganzer Länge dicht mit Natriumkanälen besetzt ist.
+B Weil sie keine Refraktärzeit haben.
+C* Weil die Erregung von Schnürring zu Schnürring springt.
+D Weil sie mehr Energie für das Zurückpumpen von Ionen aufwenden.
+E Weil sie immer dicker sind als marklose Fasern.
+L Absatz 3: Die Myelinscheide isoliert das Axon; die Erregung springt von Schnürring zu Schnürring.
+a Das gilt für marklose Fasern; in markhaltigen sitzen die Kanäle fast nur an den Schnürringen.
+b Die Refraktärzeit beschreibt der Text für die Natriumkanäle allgemein.
+d Markhaltige Fasern sparen nach dem Text Energie.
+e Über den Durchmesser markhaltiger Fasern im Vergleich sagt der Text nichts.
+
+#TV2
+P T5
+Q Welche Zellen bilden nach dem Text die Myelinscheiden in Gehirn und Rückenmark?
+A Schwann-Zellen
+B Nervenzellen selbst
+C Zellen des Immunsystems
+D* Oligodendrozyten
+E Die Schnürringe
+L Absatz 3: In Gehirn und Rückenmark wird die Myelinscheide von Oligodendrozyten gebildet.
+a Schwann-Zellen bilden das Myelin in den Nerven des Körpers.
+b Nach dem Text bilden Hüllzellen die Myelinscheide, nicht die Nervenzelle.
+c Das Immunsystem greift bei der Multiplen Sklerose das Myelin an.
+e Schnürringe sind die Unterbrechungen der Myelinscheide, keine Zellen.
+
+#TV3
+P T5
+Q Welche Fasern sind nach dem Text bei der Multiplen Sklerose betroffen?
+A marklose Fasern in den Nerven des Körpers
+B* markhaltige Fasern, deren Myelin von Oligodendrozyten stammt
+C markhaltige Fasern, deren Myelin von Schwann-Zellen stammt
+D alle Nervenfasern des Körpers gleichermaßen
+E ausschließlich Fasern, die Schmerz leiten
+L Absatz 4: Angegriffen werden die Myelinscheiden in Gehirn und Rückenmark. Absatz 3: Dort stammt das Myelin von Oligodendrozyten.
+a Marklose Fasern haben kein Myelin; die Krankheit betrifft Gehirn und Rückenmark.
+c Schwann-Zellen bilden das Myelin der Nerven des Körpers, die nach dem Text nicht angegriffen werden.
+d Betroffen sind die Myelinscheiden in Gehirn und Rückenmark.
+e Der Text nennt Sehstörungen, Taubheitsgefühle und Lähmungen, also verschiedene Fasern.
+
+#TV3
+P T5
+Q Eine Person mit Multipler Sklerose bemerkt nach einem heißen Bad für einige Stunden stärkere Beschwerden. Welche Aussage lässt sich aus dem Text ableiten?
+A Das heiße Bad hat einen neuen Schub ausgelöst.
+B Wärme zerstört die Myelinscheiden.
+C Die Beschwerden werden dauerhaft bestehen bleiben.
+D Wärme beschleunigt die Leitung in geschädigten Fasern.
+E* Die Verschlechterung lässt sich durch die Wärme erklären und muss keine neue Schädigung bedeuten.
+L Absatz 4: Wärme verschlechtert die Leitung in geschädigten Fasern vorübergehend.
+a Der Text beschreibt eine vorübergehende Verschlechterung der Leitung, keinen neuen Angriff auf das Myelin.
+b Angegriffen wird das Myelin vom Immunsystem; Wärme verschlechtert nur die Leitung.
+c Der Text nennt die Wirkung der Wärme vorübergehend.
+d Wärme verschlechtert die Leitung.
+
+#TV2
+P T5
+Q Welche Aussage lässt sich aus dem Text NICHT ableiten?
+A In markhaltigen Fasern sitzen die Natriumkanäle fast nur an den Schnürringen.
+B* Örtliche Betäubungsmittel blockieren zuerst die dicken Fasern, die Muskeln ansteuern.
+C Die sprunghafte Leitung spart Energie.
+D Die Refraktärzeit verhindert, dass die Erregung zurückläuft.
+E In marklosen Fasern nimmt die Leitungsgeschwindigkeit mit dem Durchmesser zu.
+L Absatz 5: Dünne Fasern, die Schmerz leiten, werden früher blockiert als dicke. Die Aussage kehrt die Reihenfolge um.
+a Absatz 3: Natriumkanäle sitzen fast nur an den Schnürringen.
+c Absatz 3: Nur an den Schnürringen müssen Ionen zurückgepumpt werden.
+d Absatz 5: Die Refraktärzeit sorgt dafür, dass die Erregung nur in eine Richtung läuft.
+e Absatz 2: Je dicker die Faser, desto schneller.

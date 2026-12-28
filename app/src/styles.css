@@ -1,4 +1,4 @@
-/* Lernwerk: kräftige Farben, dicke Konturen, harte Schatten. Kursfarbe = --course, Fachfarbe = --f. */
+/* Lernwerk: strong colours, thick outlines, hard shadows. Course colour = --course, subject colour = --f. */
 :root {
   --bg: #f4f1ff; --dots: #ddd6ff; --card: #ffffff; --ink: #1c1642; --muted: #5f5a86; --edge: #1c1642; --soft: #ece8ff;
   --course: #6c3bff; --sun: #ffd43b; --ok: #0f9d58; --ok-soft: #d8f7e6; --no: #e03131; --no-soft: #ffe1e1; --warn: #b96a00; --warn-soft: #fff0c2;
@@ -204,3 +204,4 @@ table.data { border-collapse: collapse; background: #fff; color: #111; font-size
 table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text-align: right; } table.data th { background: #ececf1; } table.data td:first-child, table.data th:first-child { text-align: left; }
 .facts-table { width: 100%; border-collapse: collapse; font-size: 1rem; } .facts-table td { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); padding: 7px 8px; }
 .facts-table tr.gap td { border-bottom: 0; height: 12px; padding: 0; } .facts-table td:first-child { font-weight: 800; }
+.facts-table td:nth-child(2) { white-space: nowrap; }

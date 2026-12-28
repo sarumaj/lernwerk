@@ -1,0 +1,354 @@
+#DT1
+G {"t":"line","x":[6,8,10,12,14],"s":{"untrainiert":[120,140,160,178,190],"trainiert":[100,115,130,146,162]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Herzfrequenz (1/min)","y":[80,200]}
+Q Das Diagramm zeigt die Herzfrequenz zweier Personen auf dem Laufband. Welche Aussage lässt sich ableiten?
+A Die trainierte Person erreicht bei 14 km/h eine Herzfrequenz von 190 pro Minute.
+B Der Abstand zwischen beiden Kurven wird mit jeder Stufe kleiner.
+C* Bei 12 km/h liegt die Herzfrequenz der trainierten Person um 32 Schläge pro Minute unter der der untrainierten.
+D Die trainierte Person hat die höhere maximale Herzfrequenz.
+E Bei 8 km/h hat die trainierte Person eine Herzfrequenz von 140 pro Minute.
+L Bei 12 km/h: 178 − 146 = 32 Schläge pro Minute.
+K 178-146 ~ 32
+a 190 pro Minute gehört bei 14 km/h zur untrainierten Person; die trainierte liegt bei 162.
+b Die Abstände betragen 20, 25, 30, 32 und 28; sie wachsen zunächst.
+d Die maximale Herzfrequenz wurde nicht gemessen; das Diagramm endet bei 14 km/h.
+e 140 pro Minute ist der Wert der untrainierten Person; die trainierte liegt bei 115.
+
+#DT1
+G {"t":"table","h":["Getränk","Zucker (g je 100 ml)","Portion (ml)"],"r":[["Apfelsaft",10,200],["Limonade",11,330],["Sportgetränk",6,500],["Milch",5,250],["Eistee",7,500]]}
+Q Welche Portion enthält am meisten Zucker?
+A Apfelsaft
+B* Limonade
+C Sportgetränk
+D Milch
+E Eistee
+L Zucker je Portion = Gehalt × Portion : 100. Apfelsaft 20 g, Limonade 36,3 g, Sportgetränk 30 g, Milch 12,5 g, Eistee 35 g.
+K 11*330/100 ~ 36.3
+a 10 g je 100 ml mal 200 ml ergibt nur 20 g.
+c 6 g je 100 ml mal 500 ml ergibt 30 g, weniger als bei der Limonade.
+d 5 g je 100 ml mal 250 ml ergibt 12,5 g, der kleinste Wert.
+e 7 g je 100 ml mal 500 ml ergibt 35 g, knapp weniger als 36,3 g.
+
+#DT1
+G {"t":"bar","x":["Gruppe A","Gruppe B"],"s":{"vor dem Training":[72,70],"nach 12 Wochen":[66,68]},"xl":"","yl":"Ruhepuls (1/min)","y":[60,75]}
+Q Um wie viel Prozent ist der Ruhepuls in Gruppe A gesunken?
+A um etwa 6 %
+B um etwa 12 %
+C um etwa 50 %
+D* um etwa 8 %
+E um etwa 66 %
+L Der Ruhepuls sank von 72 auf 66, also um 6 Schläge. 6 : 72 ≈ 0,083, das sind etwa 8 %.
+K 6/72 ~ 0.0833
+a 6 ist die Abnahme in Schlägen pro Minute, nicht in Prozent.
+b 12 ist die Höhe der linken Säule über dem Achsenbeginn bei 60, kein Prozentwert.
+c Die Säule ist nur halb so hoch, weil die Achse bei 60 beginnt; die Werte selbst sind 72 und 66.
+e 66 ist der Ruhepuls nach dem Training.
+
+#DT1
+G {"t":"table","h":["Person","Körpermasse (kg)","Fettanteil (%)"],"r":[["A",80,12],["B",100,10],["C",70,15]]}
+Q Welche Person hat die größte Fettmasse?
+A Person A
+B Person B
+C A und C haben gleich viel
+D Das lässt sich aus den Angaben nicht bestimmen
+E* Person C
+L Fettmasse = Körpermasse × Anteil. A: 9,6 kg, B: 10,0 kg, C: 10,5 kg.
+K 70*0.15 ~ 10.5
+a A hat 80 · 0,12 = 9,6 kg, den kleinsten Wert.
+b B hat 100 · 0,10 = 10,0 kg, weniger als C.
+c A hat 9,6 kg, C 10,5 kg.
+d Masse und Anteil sind gegeben; daraus folgt die Fettmasse.
+
+#DT2
+G {"t":"line","x":[8,10,12,14,16],"s":{"Laktat":[1.0,1.2,1.8,3.4,7.0]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)"}
+Q In welchem Abschnitt steigt die Laktatkonzentration am stärksten?
+A zwischen 8 und 10 km/h
+B zwischen 10 und 12 km/h
+C zwischen 12 und 14 km/h
+D* zwischen 14 und 16 km/h
+E in allen Abschnitten gleich stark
+L Anstiege je Abschnitt: 0,2 · 0,6 · 1,6 · 3,6 mmol/l. Am größten ist der letzte.
+K 7.0-3.4 ~ 3.6
+a Hier steigt der Wert nur um 0,2 mmol/l.
+b Hier steigt der Wert um 0,6 mmol/l.
+c Hier steigt der Wert um 1,6 mmol/l, weniger als im letzten Abschnitt.
+e Die Kurve wird immer steiler; die Anstiege sind verschieden.
+
+#DT2
+G {"t":"line","x":[0,1,2,3,4,6,8],"s":{"Wirkstoff":[0,6,9,8,6,3,1.5]},"xl":"Zeit nach der Einnahme (h)","yl":"Konzentration im Blut (mg/l)"}
+Q Das Diagramm zeigt die Konzentration eines Wirkstoffs im Blut nach Einnahme einer Tablette. Welche Aussage lässt sich ableiten?
+A Der höchste gemessene Wert tritt nach 3 Stunden auf.
+B Nach 8 Stunden ist der Wirkstoff vollständig ausgeschieden.
+C In der ersten Stunde steigt die Konzentration um 9 mg/l.
+D Nach 10 Stunden beträgt die Konzentration 0 mg/l.
+E* Zwischen der 4. und der 8. Stunde halbiert sich die Konzentration alle 2 Stunden.
+L 4 h: 6 mg/l, 6 h: 3 mg/l, 8 h: 1,5 mg/l. In je 2 Stunden halbiert sich der Wert.
+a Der höchste gemessene Wert (9 mg/l) liegt bei 2 Stunden.
+b Nach 8 Stunden werden noch 1,5 mg/l gemessen.
+c In der ersten Stunde steigt der Wert von 0 auf 6 mg/l.
+d Nach 8 Stunden wurde nicht mehr gemessen; setzt sich die Halbierung fort, wären es etwa 0,75 mg/l.
+
+#DT2
+G {"t":"line","x":[30,40,50,60,70,80,90],"s":{"Fett":[70,65,58,50,38,25,12],"Kohlenhydrate":[30,35,42,50,62,75,88]},"xl":"Belastungsintensität (% der maximalen Sauerstoffaufnahme)","yl":"Anteil am Energieumsatz (%)","y":[0,100]}
+Q Bei 80 % der maximalen Sauerstoffaufnahme beträgt der gesamte Energieumsatz 60 kJ pro Minute. Wie viel davon stammt aus Fett?
+A* 15 kJ pro Minute
+B 12 kJ pro Minute
+C 25 kJ pro Minute
+D 38 kJ pro Minute
+E 45 kJ pro Minute
+L Bei 80 % liegt der Fettanteil bei 25 %. 25 % von 60 kJ/min sind 15 kJ/min.
+K 0.25*60 ~ 15
+b 12 ist der Fettanteil in Prozent bei 90 % Intensität.
+c 25 ist der Anteil in Prozent, nicht die Energie in kJ.
+d 38 ist der Fettanteil in Prozent bei 70 % Intensität.
+e 45 kJ/min ist der Anteil der Kohlenhydrate (75 % von 60).
+
+#DT2
+G {"t":"line","x":[10,20,30,40,60,80,100],"s":{"Sauerstoffsättigung":[13,35,57,75,90,95,97]},"xl":"Sauerstoffpartialdruck (mmHg)","yl":"Sättigung des Hämoglobins (%)","y":[0,100]}
+Q Um wie viele Prozentpunkte sinkt die Sättigung, wenn der Partialdruck (1) von 100 auf 60 mmHg und (2) von 40 auf 20 mmHg fällt?
+A (1) um 40, (2) um 7
+B* (1) um 7, (2) um 40
+C (1) um 7, (2) um 20
+D (1) um 10, (2) um 40
+E (1) um 37, (2) um 22
+L (1) 97 − 90 = 7 Prozentpunkte. (2) 75 − 35 = 40 Prozentpunkte. Im flachen oberen Teil der Kurve ändert sich die Sättigung kaum, im steilen Teil stark.
+a Die Werte sind vertauscht: Der große Abfall liegt im steilen unteren Teil.
+c Von 40 auf 20 mmHg fällt die Sättigung von 75 auf 35 %, also um 40, nicht um 20.
+d Von 100 auf 60 mmHg fällt die Sättigung von 97 auf 90 %, also um 7.
+e 37 und 22 ergeben sich, wenn man bei den falschen Druckwerten abliest.
+
+#DT2
+G {"t":"bar","x":["1.","2.","3.","4.","5.","6."],"s":{"Infusionsrate":[100,100,150,150,150,50]},"xl":"Stunde","yl":"Infusionsrate (ml/h)"}
+Q Das Diagramm zeigt die Infusionsrate in jeder der sechs Stunden. Welches Volumen wurde insgesamt infundiert?
+A 300 ml
+B 600 ml
+C 900 ml
+D* 700 ml
+E 150 ml
+L Jede Säule steht für eine Stunde: 100 + 100 + 150 + 150 + 150 + 50 = 700 ml.
+K 100+100+150+150+150+50 ~ 700
+a 300 ml ergibt sich, wenn jede der drei verschiedenen Raten nur einmal gezählt wird.
+b 600 ml lässt die letzte Stunde und eine der ersten weg oder rechnet 6 · 100.
+c 900 ml rechnet mit 150 ml/h über alle sechs Stunden.
+e 150 ml/h ist die höchste Rate, kein Gesamtvolumen.
+
+#DT2
+G {"t":"line","x":[0,30,60,90,120],"s":{"ohne Diabetes":[5.0,7.5,6.5,5.5,5.0],"mit Diabetes":[7.0,11.0,13.0,12.0,10.5]},"xl":"Zeit nach dem Trinken der Zuckerlösung (min)","yl":"Blutzucker (mmol/l)"}
+Q Das Diagramm zeigt den mittleren Blutzucker zweier Gruppen nach dem Trinken einer Zuckerlösung. Welche Aussage lässt sich ableiten?
+A Die Gruppe ohne Diabetes erreicht ihren höchsten Wert nach 60 Minuten.
+B Die höchsten Werte beider Gruppen unterscheiden sich um 3,5 mmol/l.
+C* In der Gruppe mit Diabetes liegt der Wert nach 120 Minuten um 50 % über dem Ausgangswert.
+D In der Gruppe ohne Diabetes ist der Ausgangswert nach 90 Minuten wieder erreicht.
+E In den ersten 30 Minuten steigt der Wert in der Gruppe mit Diabetes langsamer als in der anderen Gruppe.
+L Mit Diabetes: Ausgangswert 7,0, nach 120 Minuten 10,5 mmol/l. 10,5 : 7,0 = 1,5, also 50 % mehr.
+K 10.5/7.0 ~ 1.5
+a Der höchste Wert dieser Gruppe (7,5) liegt bei 30 Minuten.
+b Die höchsten Werte sind 13,0 und 7,5; der Unterschied beträgt 5,5 mmol/l.
+d Nach 90 Minuten sind es 5,5, der Ausgangswert 5,0 wird erst nach 120 Minuten erreicht.
+e Mit Diabetes steigt der Wert um 4,0, ohne um 2,5 mmol/l.
+
+#DT3
+G {"t":"table","h":["Sportart","Aktive","Verletzungen pro Jahr"],"r":[["Fußball",400,120],["Handball",150,60],["Turnen",200,30],["Schwimmen",250,10],["Volleyball",100,25]]}
+Q Die Tabelle zeigt für einen Sportverein die Zahl der Aktiven und der Verletzungen. In welcher Sportart ist die Zahl der Verletzungen je Aktivem am höchsten?
+A Fußball
+B Turnen
+C Schwimmen
+D Volleyball
+E* Handball
+L Verletzungen je Aktivem: Fußball 0,30 · Handball 0,40 · Turnen 0,15 · Schwimmen 0,04 · Volleyball 0,25.
+K 60/150 ~ 0.4
+a Fußball hat die meisten Verletzungen, aber auch die meisten Aktiven: 120 : 400 = 0,30.
+b Turnen: 30 : 200 = 0,15.
+c Schwimmen: 10 : 250 = 0,04, der niedrigste Wert.
+d Volleyball: 25 : 100 = 0,25.
+
+#DT3
+G {"t":"table","h":["Person","Hämoglobin (g/dl)","Ferritin (µg/l)"],"r":[["1",11.5,30],["2",13.2,10],["3",11.8,12],["4",12.0,14],["5",10.9,15]]}
+Q Ein Eisenmangel mit Blutarmut wird hier angenommen, wenn das Hämoglobin unter 12 g/dl und zugleich das Ferritin unter 15 µg/l liegt. Auf welche Person trifft das zu?
+A Person 1
+B Person 2
+C* Person 3
+D Person 4
+E Person 5
+L Beide Bedingungen müssen erfüllt sein. Nur Person 3 hat Hämoglobin unter 12 (11,8) und Ferritin unter 15 (12).
+a Das Hämoglobin ist erniedrigt, das Ferritin liegt mit 30 aber über der Grenze.
+b Das Ferritin ist erniedrigt, das Hämoglobin liegt mit 13,2 aber über der Grenze.
+d Das Hämoglobin beträgt genau 12,0 und liegt damit nicht unter 12.
+e Das Ferritin beträgt genau 15 und liegt damit nicht unter 15.
+
+#DT3
+G {"t":"table","h":["","Husten","kein Husten","Summe"],"r":[["Raucher",60,140,200],["Nichtraucher",80,720,800],["Summe",140,860,1000]]}
+Q Welcher Anteil der Personen mit Husten raucht?
+A* etwa 43 %
+B 6 %
+C 30 %
+D 60 %
+E 75 %
+L Bezugsgröße sind die 140 Personen mit Husten. Davon rauchen 60: 60 : 140 ≈ 0,43.
+K 60/140 ~ 0.4286
+b 6 % ist der Anteil der hustenden Raucher an allen 1000 Befragten.
+c 30 % ist der Anteil der Raucher, die husten (60 von 200); gefragt ist die umgekehrte Richtung.
+d 60 ist die Anzahl der hustenden Raucher, kein Anteil.
+e 75 % ist das Verhältnis der hustenden Raucher zu den hustenden Nichtrauchern (60 : 80).
+
+#DT3
+G {"t":"table","h":["Woche","Sportler X (h)","Sportler Y (h)","Sportler Z (h)"],"r":[["1",8,6,12],["2",10,14,12],["3",12,9,5],["4",10,11,7]]}
+Q Die Tabelle zeigt den Trainingsumfang dreier Sportler in vier Wochen. Welche Aussage trifft zu?
+A Z hat den höchsten Mittelwert.
+B* X und Y haben denselben Mittelwert, die Werte von Y schwanken aber stärker.
+C X hat in jeder Woche mehr trainiert als Z.
+D Y hat insgesamt mehr trainiert als X.
+E Der Median von Z beträgt 12 Stunden.
+L Summen: X 40, Y 40, Z 36 Stunden; Mittelwerte 10, 10 und 9. Die Werte von Y reichen von 6 bis 14, die von X nur von 8 bis 12.
+K (6+14+9+11)/4 ~ 10
+a Z hat mit 9 Stunden den niedrigsten Mittelwert.
+c In Woche 1 und 2 hat Z mehr trainiert als X.
+d Beide kommen auf 40 Stunden.
+e Geordnet 5, 7, 12, 12: Der Median liegt zwischen 7 und 12, also bei 9,5.
+
+#DT4
+G {"t":"table","h":["Zeit (h)","Bakterien je ml"],"r":[["0","1 000"],["2","10 000"],["4","100 000"],["6","1 000 000"]]}
+Q Die Bakterienzahl wächst gleichmäßig exponentiell. Wie groß ist die Verdopplungszeit ungefähr? (lg 2 ≈ 0,3)
+A 12 Minuten
+B 60 Minuten
+C 120 Minuten
+D 200 Minuten
+E* 36 Minuten
+L In 2 Stunden wächst die Zahl auf das Zehnfache. Zehnfach entspricht lg 10 : lg 2 ≈ 3,3 Verdopplungen. 120 min : 3,3 ≈ 36 min.
+K 120/(1/0.3) ~ 36
+a 12 Minuten wären 10 Verdopplungen in 2 Stunden, also etwa das 1000-Fache.
+b Bei 60 Minuten gäbe es in 2 Stunden nur 2 Verdopplungen, also das Vierfache.
+c 120 Minuten ist die Zeit für eine Verzehnfachung, nicht für eine Verdopplung.
+d 200 Minuten ist länger als die Zeit für die Verzehnfachung.
+
+#DT4
+G {"t":"table","h":["Gruppe","Teilnehmer","Herzinfarkte in 5 Jahren"],"r":[["Medikament","2 000",40],["Scheinmedikament","2 000",60]]}
+Q Um wie viel Prozent senkt das Medikament in dieser Studie das Risiko für einen Herzinfarkt im Vergleich zum Scheinmedikament (relative Risikosenkung)?
+A um 1 %
+B um 20 %
+C um 50 %
+D* um etwa 33 %
+E um etwa 67 %
+L Risiko mit Medikament 40 : 2000 = 2 %, mit Scheinmedikament 3 %. Senkung 1 Prozentpunkt, bezogen auf 3 %: 1 : 3 ≈ 33 %.
+K (0.03-0.02)/0.03 ~ 0.3333
+a 1 ist die absolute Differenz in Prozentpunkten, nicht die relative Senkung.
+b 20 ist die Differenz der Fallzahlen (60 − 40), kein Prozentwert.
+c 50 % ergibt sich, wenn man die Differenz auf das Risiko unter dem Medikament bezieht (1 : 2).
+e 67 % ist das verbleibende Risiko im Verhältnis (2 : 3), nicht die Senkung.
+
+#DT4
+G {"t":"table","h":["Gruppe","Teilnehmer","Herzinfarkte in 5 Jahren"],"r":[["Medikament","2 000",40],["Scheinmedikament","2 000",60]]}
+Q Wie viele Personen müssen nach diesen Daten fünf Jahre lang das Medikament einnehmen, damit rechnerisch ein Herzinfarkt verhindert wird?
+A 20
+B 33
+C* 100
+D 50
+E 2 000
+L Absolute Risikodifferenz: 3 % − 2 % = 1 % = 0,01. Kehrwert: 1 : 0,01 = 100 Personen.
+K 1/(60/2000-40/2000) ~ 100
+a 20 ist die Zahl der verhinderten Infarkte unter 2000 Behandelten.
+b 33 ist die relative Risikosenkung in Prozent.
+d 50 ergäbe sich bei einer Risikodifferenz von 2 Prozentpunkten.
+e 2000 ist die Gruppengröße; unter 2000 Behandelten werden 20 Infarkte verhindert.
+
+#DT4
+G {"t":"table","h":["Altersgruppe","Einwohner","Neuerkrankungen pro Jahr"],"r":[["20 bis 39 Jahre","500 000",50],["40 bis 59 Jahre","400 000",120],["60 bis 79 Jahre","250 000",200],["ab 80 Jahre","50 000",90]]}
+Q In welcher Altersgruppe ist die Zahl der Neuerkrankungen je 100 000 Einwohner am höchsten?
+A 20 bis 39 Jahre
+B* ab 80 Jahre
+C 40 bis 59 Jahre
+D 60 bis 79 Jahre
+E in allen Gruppen gleich
+L Je 100 000 Einwohner: 10 · 30 · 80 · 180. Am höchsten ist der Wert ab 80 Jahren.
+K 90/50000*100000 ~ 180
+a 50 : 500 000 ergibt 10 je 100 000, den niedrigsten Wert.
+c 120 : 400 000 ergibt 30 je 100 000.
+d Diese Gruppe hat die meisten Fälle, bezogen auf die Einwohner aber nur 80 je 100 000.
+e Die Werte reichen von 10 bis 180 je 100 000.
+
+#DT4
+G {"t":"line","x":[2015,2017,2019,2021,2023],"s":{"Mitglieder":[100,110,125,120,150]},"xl":"Jahr","yl":"Mitgliederzahl (2015 = 100)","y":[90,160]}
+Q Das Diagramm zeigt die Mitgliederzahl eines Vereins als Index. Um wie viel Prozent ist die Mitgliederzahl von 2019 bis 2023 gestiegen?
+A um 25 %
+B um 30 %
+C um 50 %
+D um 120 %
+E* um 20 %
+L Der Index steigt von 125 auf 150, also um 25 Punkte. Bezogen auf 125: 25 : 125 = 20 %.
+K 25/125 ~ 0.2
+a 25 ist der Anstieg in Indexpunkten; bezogen auf den Wert von 2019 sind es 20 %.
+b 30 Punkte liegen zwischen 2021 und 2023.
+c 50 % ist der Anstieg gegenüber 2015.
+d 120 ist der Indexwert von 2021.
+
+#DT4
+G {"t":"bar","x":["Hallensport","Freiluftsport","kein Sport"],"s":{"Sommer":[60,90,70],"Winter":[40,50,35]},"xl":"","yl":"Vitamin-D-Spiegel (nmol/l)"}
+Q In welcher Gruppe ist der Vitamin-D-Spiegel vom Sommer zum Winter prozentual am stärksten gefallen?
+A Hallensport
+B Freiluftsport
+C in allen Gruppen gleich stark
+D* kein Sport
+E Hallensport und Freiluftsport gleich stark
+L Abfall bezogen auf den Sommerwert: Hallensport 20 : 60 = 33 %, Freiluftsport 40 : 90 = 44 %, kein Sport 35 : 70 = 50 %.
+K 35/70 ~ 0.5
+a Hier fällt der Wert um ein Drittel, das ist der kleinste Rückgang.
+b Hier ist der Abfall in nmol/l am größten (40), prozentual aber nur 44 %.
+c Die Rückgänge betragen 33 %, 44 % und 50 %.
+e 33 % und 44 % sind verschieden.
+
+#DT5
+G {"t":"table","h":["Stadtteil","Sportvereine je 10 000 Einwohner","Anteil Übergewichtiger (%)"],"r":[["A",2,30],["B",4,26],["C",6,22],["D",8,18],["E",10,15]]}
+Q Welche Aussage lässt sich aus der Tabelle ableiten?
+A Die Gründung weiterer Sportvereine senkt den Anteil Übergewichtiger.
+B Wer Mitglied in einem Sportverein ist, ist seltener übergewichtig.
+C Bei 14 Vereinen je 10 000 Einwohner läge der Anteil unter 10 %.
+D In allen Städten haben Stadtteile mit vielen Vereinen weniger Übergewichtige.
+E* In den fünf Stadtteilen geht eine höhere Vereinsdichte mit einem geringeren Anteil Übergewichtiger einher.
+L Die Tabelle zeigt einen Zusammenhang in den fünf untersuchten Stadtteilen: Je mehr Vereine, desto kleiner der Anteil. Mehr sagen die Daten nicht.
+a Das wäre eine Ursache; gezeigt ist nur ein Zusammenhang. Andere Einflüsse wie Einkommen oder Alter könnten beides erklären.
+b Die Tabelle enthält Werte für Stadtteile, nicht für einzelne Personen.
+c 14 Vereine liegen außerhalb des untersuchten Bereichs.
+d Untersucht wurden nur fünf Stadtteile einer Stadt.
+
+#DT5
+G {"t":"bar","x":["4 h Schlaf","6 h Schlaf","8 h Schlaf"],"s":{"ohne Koffein":[320,280,250],"mit Koffein":[290,265,245]},"xl":"","yl":"mittlere Reaktionszeit (ms)","y":[200,340]}
+Q Das Diagramm zeigt mittlere Reaktionszeiten nach unterschiedlich langem Schlaf. Welche Aussage lässt sich ableiten?
+A Koffein gleicht den Effekt von nur 4 Stunden Schlaf vollständig aus.
+B* Der Unterschied zwischen den Messungen mit und ohne Koffein ist nach 4 Stunden Schlaf am größten.
+C Mit Koffein ist die Reaktionszeit nach 6 Stunden Schlaf kürzer als ohne Koffein nach 8 Stunden.
+D Mehr als 8 Stunden Schlaf verkürzen die Reaktionszeit weiter.
+E Koffein verkürzt die Reaktionszeit bei jeder einzelnen Person.
+L Unterschiede: 30 ms nach 4 Stunden, 15 ms nach 6 Stunden, 5 ms nach 8 Stunden.
+a Mit Koffein nach 4 Stunden Schlaf sind es 290 ms, nach 8 Stunden ohne Koffein 250 ms.
+c 265 ms ist länger als 250 ms.
+d Mehr als 8 Stunden Schlaf wurden nicht untersucht.
+e Gezeigt sind Mittelwerte; für einzelne Personen kann es anders sein.
+
+#DT5
+G {"t":"table","h":["Jahr","Radfahrende (Tausend)","Kopfverletzungen"],"r":[["2018",100,240],["2019",105,250],["2020 (Helmpflicht eingeführt)",80,180],["2021",78,170]]}
+Q In einer Stadt wurde 2020 eine Helmpflicht eingeführt. Welche Aussage lässt sich aus der Tabelle ableiten?
+A Die Helmpflicht hat die Zahl der Kopfverletzungen um 28 % gesenkt, weil Helme den Kopf schützen.
+B Nach 2019 nahm die Zahl der Radfahrenden zu.
+C 2021 gab es je 1000 Radfahrende mehr Kopfverletzungen als 2018.
+D* Die Zahl der Kopfverletzungen je 1000 Radfahrende sank von 2019 auf 2020 um weniger als 10 %.
+E Ohne Helmpflicht wäre die Zahl der Kopfverletzungen 2020 auf 260 gestiegen.
+L Je 1000 Radfahrende: 2019 250 : 105 ≈ 2,38; 2020 180 : 80 = 2,25. Das ist ein Rückgang um etwa 5,5 %. Der größte Teil des Rückgangs der Fallzahl geht darauf zurück, dass weniger Menschen Rad fuhren.
+K (250/105-180/80)/(250/105) ~ 0.055
+a Die Fallzahl sank zwar um 28 %, zugleich fuhren aber deutlich weniger Menschen Rad; eine Ursache lässt sich so nicht belegen.
+b Die Zahl sank von 105 000 auf 80 000.
+c 2018 waren es 2,40, 2021 etwa 2,18 je 1000.
+e Was ohne Helmpflicht geschehen wäre, zeigen die Daten nicht.
+
+#DT5
+G {"t":"table","h":["","Test positiv","Test negativ","Summe"],"r":[["krank",45,5,50],["gesund",95,855,950],["Summe",140,860,"1 000"]]}
+Q Die Tabelle zeigt die Ergebnisse eines Schnelltests bei 1000 Personen. Welche Aussage trifft zu?
+A Der Test erkennt 95 % der Kranken.
+B Der Test stuft 95 % der Gesunden als gesund ein.
+C* Etwa ein Drittel der positiv Getesteten ist tatsächlich krank.
+D 10 % der getesteten Personen sind krank.
+E Ein negatives Ergebnis schließt die Krankheit sicher aus.
+L Von 140 positiv Getesteten sind 45 krank: 45 : 140 ≈ 32 %.
+K 45/140 ~ 0.3214
+a Erkannt werden 45 von 50 Kranken, das sind 90 %.
+b Als gesund eingestuft werden 855 von 950 Gesunden, das sind 90 %.
+d Krank sind 50 von 1000 Personen, also 5 %.
+e 5 Kranke haben ein negatives Ergebnis.

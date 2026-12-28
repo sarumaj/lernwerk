@@ -1,0 +1,152 @@
+#DT1
+Z Du kannst an einem Diagramm in fester Reihenfolge Titel, Achsen, Einheiten, Skala und Legende erfassen.
+Z Du kannst lineare und logarithmische Achsen unterscheiden und Werte richtig ablesen.
+E In der Aufgabengruppe „Diagramme und Tabellen" bekommst du eine Grafik oder Tabelle und sollst entscheiden, welche Aussage sich daraus ableiten lässt. Fachwissen brauchst du kaum. Fast alle Fehler entstehen, weil Achsen, Einheiten oder die Legende übersehen werden. Deshalb gibt es eine feste Lesereihenfolge.
+= Die Lesereihenfolge
+- 1. Was wird gezeigt? Titel und Bildunterschrift lesen
+- 2. Achsen: Welche Größe steht waagerecht (x), welche senkrecht (y)?
+- 3. Einheiten: Prozent oder absolute Zahl? Pro Tag, pro Jahr, pro 100 000?
+- 4. Skala: Wo beginnt die Achse, wie groß ist ein Teilstrich?
+- 5. Legende: Welche Linie oder Säule steht für welche Gruppe?
+- Erst danach die Frage lesen und die Optionen einzeln prüfen
+= Skalen
+- Lineare Achse: gleiche Abstände bedeuten gleiche Differenzen
+- Logarithmische Achse: gleiche Abstände bedeuten gleiche Faktoren (1, 10, 100, 1000); eine Gerade bedeutet dort exponentielles Wachstum
+- Abgeschnittene Achse: Beginnt die y-Achse nicht bei null, wirken kleine Unterschiede groß
+- Zwei y-Achsen: Jede Kurve gehört zu einer Achse; die Zuordnung steht in der Legende
+B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläufe, Säulendiagramm für Vergleiche, Streudiagramm für Zusammenhänge.
+= Diagrammtypen
+- Liniendiagramm: Verlauf über die Zeit oder über eine Dosis
+- Säulen- oder Balkendiagramm: Vergleich von Gruppen
+- Gestapelte Säulen: Die Teile ergeben zusammen das Ganze; abzulesen ist die Höhe des Abschnitts, nicht seine Oberkante
+- Streudiagramm: Jeder Punkt ist eine Messung; zeigt Zusammenhänge zwischen zwei Größen
+T Abszisse | waagerechte Achse (x-Achse)
+T Ordinate | senkrechte Achse (y-Achse)
+T Legende | Erklärung der Linien, Farben und Symbole
+T Logarithmische Skala | Achse, auf der jeder Schritt eine Vervielfachung bedeutet
+> Beispiel: Ein Wert steigt von 50 auf 55. Auf einer Achse von 0 bis 100 ist das kaum zu sehen, auf einer Achse von 48 bis 56 wirkt es wie eine Verdreifachung der Säulenhöhe.
+! Merke: Erst Achsen, Einheiten und Legende, dann die Frage.
+? Falle: Prozentwerte und absolute Zahlen verwechseln: Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Gruppe größer ist.
+F Was bedeutet eine Gerade in einem Diagramm mit logarithmischer y-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.
+F Worauf musst du achten, wenn die y-Achse bei 80 statt bei 0 beginnt? | Die Unterschiede zwischen den Säulen wirken größer, als sie sind; man muss die Werte ablesen statt die Höhen vergleichen.
+F Wie liest man in einer gestapelten Säule den Wert des oberen Abschnitts ab? | Oberkante minus Unterkante des Abschnitts.
+
+#DT2
+Z Du kannst Steigung, Maximum, Plateau und Schnittpunkt einer Kurve bestimmen und deuten.
+Z Du kannst Änderungsraten aus zwei abgelesenen Punkten berechnen.
+E Kurven erzählen einen Verlauf: Etwas steigt, erreicht einen Höchstwert, fällt ab. Viele Aufgaben fragen nicht nach einem einzelnen Wert, sondern nach diesem Verlauf: Wann ist der Anstieg am steilsten? Wo kreuzen sich zwei Kurven? Ab wann ändert sich nichts mehr?
+= Die Form einer Kurve
+- Steigung: Änderung von y geteilt durch Änderung von x; steil bedeutet schnelle Änderung
+- Maximum und Minimum: höchster und tiefster Punkt; dort ist die Steigung null
+- Plateau: Die Kurve verläuft waagerecht, die Größe ändert sich nicht mehr (Sättigung)
+- Schnittpunkt zweier Kurven: Beide Größen sind dort gleich groß
+- Wendepunkt: Der Anstieg ist dort am steilsten und flacht danach ab (S-Kurve)
+= Rechnen mit abgelesenen Werten
+- Änderungsrate = (y₂ − y₁) : (x₂ − x₁), Einheit beachten (z. B. mmol/l pro Minute)
+- Prozentuale Änderung = (neu − alt) : alt
+- Fläche unter einer Kurve: Rate über die Zeit ergibt eine Menge (z. B. l/min über Minuten ergibt Liter)
+- Zwischen zwei Messpunkten ist der Verlauf nicht gemessen; Aussagen über Zwischenwerte sind nur Näherungen
+= Typische Kurven in der Medizin
+- Sättigungskurve: steigt erst steil, dann flach (Enzymkinetik, Sauerstoffbindung)
+- Dosis-Wirkungs-Kurve: S-förmig; die Dosis mit halbmaximaler Wirkung kennzeichnet die Wirkstärke
+- Abklingkurve: exponentieller Abfall mit konstanter Halbwertszeit
+- Laktatkurve: bleibt bei steigender Belastung zunächst flach und steigt dann steil an
+T Steigung | Maß dafür, wie stark sich y ändert, wenn x um eine Einheit wächst
+T Plateau | Bereich, in dem die Kurve waagerecht verläuft
+T Sättigung | Zustand, in dem eine weitere Erhöhung der Eingangsgröße nichts mehr bewirkt
+T Extrapolation | Verlängerung einer Kurve über den gemessenen Bereich hinaus
+> Beispiel: Der Laktatwert steigt zwischen 12 und 14 km/h von 2 auf 4 mmol/l. Die Änderungsrate beträgt 1 mmol/l pro km/h. Zwischen 8 und 10 km/h steigt er nur von 1,2 auf 1,4: 0,1 mmol/l pro km/h.
+! Merke: Fragen nach „am schnellsten" meinen die größte Steigung, nicht den höchsten Wert.
+? Falle: Über den gemessenen Bereich hinaus lässt sich nichts ableiten, auch wenn die Kurve klar in eine Richtung zeigt.
+F Wo steigt eine Größe am schnellsten? | Dort, wo die Kurve am steilsten ist.
+F Eine Kurve steigt in 4 Minuten von 60 auf 100. Wie groß ist die mittlere Änderungsrate? | 10 pro Minute.
+F Was bedeutet der Schnittpunkt der Kurven zweier Gruppen? | Bei diesem x-Wert haben beide Gruppen denselben y-Wert.
+
+#DT3
+Z Du kannst eine Tabelle über Kopfzeile, Vorspalte und Fußnoten erschließen.
+Z Du kannst Zeilen und Spalten gezielt vergleichen, ohne die ganze Tabelle durchzurechnen.
+E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur die Zellen zu lesen, die eine Aussage betrifft. Wer jede Option der Reihe nach an der Tabelle prüft, ist schneller als jemand, der erst die ganze Tabelle verstehen will.
+= Aufbau erfassen
+- Kopfzeile: Was steht in den Spalten, in welcher Einheit?
+- Vorspalte: Welche Gruppen oder Zeitpunkte stehen in den Zeilen?
+- Summenzeilen und Summenspalten erkennen; Fußnoten und Sternchen lesen
+- Prüfen, ob die Werte absolute Zahlen, Prozent oder Mittelwerte sind
+= Gezielt vergleichen
+- Pro Aussage nur die nötigen Zellen aufsuchen und mit dem Finger oder Stift markieren
+- Zeilenweise vergleichen: eine Gruppe über mehrere Bedingungen
+- Spaltenweise vergleichen: mehrere Gruppen unter einer Bedingung
+- Bei „höchste" und „niedrigste" alle Werte der Zeile oder Spalte ansehen, nicht nur die ersten
+= Rechnen mit Tabellenwerten
+- Differenzen und Verhältnisse überschlagen; meist genügt die Größenordnung
+- Prozentangaben beziehen sich auf die Zeilen- oder die Spaltensumme: vorher klären, auf welche
+- Mittelwerte verschieden großer Gruppen nicht einfach mitteln; über die Summen rechnen
+T Kopfzeile | oberste Zeile mit den Spaltenüberschriften
+T Vorspalte | erste Spalte mit den Zeilenbezeichnungen
+T Randsumme | Summe einer Zeile oder Spalte
+T Bezugsgröße | Wert, auf den sich ein Prozentsatz bezieht
+> Beispiel: In einer Tabelle haben 30 von 120 Frauen und 40 von 200 Männern einen Befund. Absolut sind es mehr Männer, anteilig aber mehr Frauen (25 % gegen 20 %).
+! Merke: Optionen einzeln an der Tabelle prüfen und nur die nötigen Zellen lesen.
+? Falle: Zeilenprozente und Spaltenprozente verwechseln: „30 % der Erkrankten sind Raucher" ist etwas anderes als „30 % der Raucher sind erkrankt".
+F Was liest du in einer Tabelle zuerst? | Kopfzeile, Vorspalte, Einheiten und Fußnoten.
+F 45 von 150 Personen einer Gruppe sind betroffen. Welcher Anteil ist das? | 30 %.
+F Warum darf man zwei Gruppenmittelwerte nicht einfach mitteln? | Weil die Gruppen verschieden groß sein können; man muss mit der Gruppengröße gewichten.
+
+#DT4
+Z Du kannst aus Daten Anteile, Raten und Verhältnisse berechnen.
+Z Du kannst absolutes und relatives Risiko unterscheiden.
+E Die meisten Rechenfragen zu Diagrammen und Tabellen laufen auf dasselbe hinaus: Eine Zahl wird auf eine andere bezogen. Entscheidend ist, die richtige Bezugsgröße zu wählen. In der Medizin betrifft das vor allem Häufigkeiten und Risiken.
+= Anteile und Raten
+- Anteil = Teil : Ganzes; in Prozent mal 100
+- Rate = Ereignisse pro Personenzahl und Zeit, z. B. Fälle pro 100 000 Einwohner pro Jahr
+- Inzidenz: neue Fälle in einem Zeitraum; Prävalenz: alle Fälle zu einem Zeitpunkt
+- Vergleichbar sind nur Werte mit derselben Bezugsgröße
+= Risiken vergleichen
+- Absolutes Risiko: Anteil der Betroffenen in einer Gruppe
+- Absolute Risikodifferenz: Risiko der einen minus Risiko der anderen Gruppe (in Prozentpunkten)
+- Relatives Risiko: Risiko der einen geteilt durch Risiko der anderen Gruppe
+- Relative Risikosenkung: Differenz geteilt durch das Ausgangsrisiko
+- Zahl der nötigen Behandlungen = 1 : absolute Risikodifferenz
+= Veränderungen
+- Zunahme in Prozent = (neu − alt) : alt; in Prozentpunkten = neu − alt
+- Index: Ein Ausgangswert wird gleich 100 gesetzt, alle anderen Werte werden darauf bezogen
+- Verdopplung entspricht +100 %, Halbierung −50 %
+T Inzidenz | Zahl der Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung
+T Prävalenz | Anteil der Erkrankten zu einem Zeitpunkt
+T Relatives Risiko | Verhältnis zweier Risiken
+T Prozentpunkt | Differenz zweier Prozentwerte
+> Beispiel: Ohne Behandlung erkranken 4 von 100, mit Behandlung 2 von 100. Relative Risikosenkung 50 %, absolute Risikodifferenz 2 Prozentpunkte, 50 Personen müssen behandelt werden, damit eine davon profitiert.
+! Merke: Bei jedem Prozentwert fragen: Prozent wovon?
+? Falle: Eine große relative Senkung kann ein sehr kleiner absoluter Unterschied sein, wenn das Ausgangsrisiko klein ist.
+F In einer Stadt mit 200 000 Einwohnern gibt es 50 neue Fälle im Jahr. Wie groß ist die Inzidenz pro 100 000? | 25 pro 100 000 pro Jahr.
+F Ein Anteil steigt von 10 % auf 15 %. Wie groß ist die Zunahme? | 5 Prozentpunkte oder 50 %.
+F Risiko 6 % gegen 2 %. Wie groß ist das relative Risiko? | 3.
+
+#DT5
+Z Du kannst entscheiden, ob eine Aussage aus den Daten folgt, ihnen widerspricht oder nicht ableitbar ist.
+Z Du kannst Zusammenhang und Ursache unterscheiden.
+E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?" Gemeint ist: allein aus der Grafik oder Tabelle, ohne eigenes Wissen. Viele falsche Optionen klingen fachlich richtig, stehen aber nicht in den Daten. Andere gehen einen Schritt zu weit.
+= Drei Sorten von Aussagen
+- Ableitbar: Die Aussage lässt sich an den gezeigten Werten direkt belegen
+- Widerlegt: Die gezeigten Werte sagen das Gegenteil
+- Nicht ableitbar: Die Daten sagen dazu nichts, auch wenn die Aussage in Wirklichkeit stimmen mag
+- Richtig ist nur, was ableitbar ist
+= Wo Aussagen zu weit gehen
+- Ursache statt Zusammenhang: Zwei Größen verlaufen parallel, daraus folgt keine Verursachung
+- Verallgemeinerung: Die Daten zeigen eine Gruppe, die Aussage spricht von allen
+- Extrapolation: Die Aussage betrifft Werte außerhalb des gemessenen Bereichs
+- Einzelperson statt Gruppe: Mittelwerte sagen nichts über jede einzelne Person
+- Absolute Wörter wie „immer", „nie", „alle", „ausschließlich" sind selten durch Daten gedeckt
+= Arbeitsweise
+- Jede Option einzeln prüfen und als ableitbar, widerlegt oder nicht ableitbar markieren
+- Bei Rechenoptionen überschlagen; genau rechnen nur, wenn zwei Optionen nah beieinanderliegen
+- Bleibt keine Option übrig, die Lesereihenfolge wiederholen: Meist wurde eine Einheit oder die Legende übersehen
+T Korrelation | zwei Größen ändern sich gemeinsam
+T Kausalität | eine Größe verursacht die Änderung der anderen
+T Störgröße | dritte Größe, die beide betrachteten Größen beeinflusst
+T Streuung | Maß dafür, wie weit die Einzelwerte um den Mittelwert liegen
+> Beispiel: Eine Grafik zeigt, dass Menschen mit mehr Sport seltener Bluthochdruck haben. Ableitbar ist der Zusammenhang. Nicht ableitbar ist, dass Sport den Blutdruck senkt: Es könnten auch gesündere Menschen häufiger Sport treiben.
+! Merke: Gefragt ist, was die Daten zeigen, nicht, was stimmt.
+? Falle: Eine fachlich richtige Aussage ankreuzen, die in der Grafik gar nicht gezeigt wird.
+F Zwei Kurven steigen gemeinsam. Darf man schließen, dass die eine Größe die andere verursacht? | Nein, gezeigt ist nur ein Zusammenhang.
+F Eine Messreihe reicht von 20 bis 60 Jahren. Lässt sich eine Aussage über 80-Jährige ableiten? | Nein, das wäre eine Extrapolation.
+F Der Mittelwert einer Gruppe steigt. Gilt das für jede Person der Gruppe? | Nein, einzelne Werte können gleich bleiben oder fallen.

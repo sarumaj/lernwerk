@@ -1,0 +1,117 @@
+#MN1
+Z Du kannst den Aufbau einer Aufgabe zum medizinisch-naturwissenschaftlichen Grundverständnis beschreiben.
+Z Du kannst jede Antwortoption als „steht im Text", „widerspricht dem Text" oder „steht nicht im Text" einordnen.
+E Diese Aufgabengruppe gibt dir einen kurzen Text über einen Vorgang im Körper, den du nicht kennen musst. Danach sollst du entscheiden, welche Aussage sich aus dem Text ableiten lässt. Geprüft wird nicht dein Wissen, sondern ob du einen unbekannten Sachverhalt genau liest und richtig schließt. Vorwissen kann sogar stören, wenn der Text etwas vereinfacht darstellt.
+= So sind die Aufgaben gebaut
+- Ein Text von etwa 80 bis 150 Wörtern beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
+- Darauf folgt eine Frage wie „Welche Aussage lässt sich aus dem Text ableiten?"
+- Fünf Antwortoptionen, genau eine ist richtig
+- Zeit: 50 Minuten für 20 Aufgaben, also 2,5 Minuten pro Aufgabe
+= Die drei Sorten von Aussagen
+- Belegt: Die Aussage steht so im Text oder folgt zwingend aus zwei Textstellen
+- Widerlegt: Der Text sagt das Gegenteil
+- Offen: Der Text sagt dazu nichts; solche Aussagen sind nie richtig, auch wenn sie fachlich stimmen
+= Arbeitsweise
+- Text einmal vollständig lesen und dabei die Akteure markieren (Organe, Stoffe, Zellen)
+- Beziehungen notieren: A fördert B (A → + B), A hemmt B (A → − B)
+- Jede Option am Text prüfen; die Stelle suchen, die sie belegt oder widerlegt
+- Fachbegriffe nicht übersetzen wollen: Es genügt, sie als Namen zu behandeln
+T Ableiten | aus den Angaben des Textes zwingend folgern
+T Prämisse | Aussage des Textes, auf die sich ein Schluss stützt
+T Distraktor | falsche Antwortoption, die plausibel klingt
+> Beispiel: Text: „Renin spaltet Angiotensinogen zu Angiotensin I. ACE wandelt Angiotensin I in Angiotensin II um, das die Gefäße verengt." Ableitbar: Ein ACE-Hemmer senkt die Menge an Angiotensin II. Nicht ableitbar: Renin verengt die Gefäße direkt.
+! Merke: Richtig ist nur, was der Text hergibt.
+? Falle: Eine Aussage ankreuzen, die du aus der Schule kennst, die der Text aber nicht enthält.
+F Welche Sorte von Aussage ist nie die richtige Antwort, auch wenn sie fachlich stimmt? | Eine Aussage, zu der der Text nichts sagt.
+F Wie viel Zeit hast du pro Aufgabe? | 2,5 Minuten.
+F Wie gehst du mit unbekannten Fachbegriffen um? | Als Namen behandeln und nur das verwenden, was der Text über sie sagt.
+
+#MN2
+Z Du kannst aus einem Text Wirkungsketten mit fördernden und hemmenden Schritten herauslesen.
+Z Du kannst in einem Regelkreis vorhersagen, wie sich eine Störung auswirkt.
+E Fast jeder Text dieser Aufgabengruppe beschreibt eine Kette: Ein Auslöser wirkt auf einen Stoff, dieser auf ein Organ, das Organ auf eine Messgröße. Wer die Kette mit Pfeilen aufschreibt, kann jede Frage beantworten. Besonders häufig sind Regelkreise, in denen das Ergebnis auf den Auslöser zurückwirkt.
+= Wirkungsketten notieren
+- Jeden Schritt als Pfeil schreiben und mit + (fördert) oder − (hemmt) kennzeichnen
+- Zwei hemmende Schritte hintereinander ergeben eine Förderung: Die Hemmung eines Hemmers wirkt wie ein Antrieb
+- Gesamtwirkung einer Kette: Vorzeichen multiplizieren (+ · − = −, − · − = +)
+- Auf Formulierungen achten: „steigert", „aktiviert", „setzt frei" sind +; „senkt", „blockiert", „unterdrückt" sind −
+= Regelkreise
+- Negative Rückkopplung: Das Ergebnis hemmt seinen eigenen Auslöser; die Größe bleibt stabil
+- Positive Rückkopplung: Das Ergebnis verstärkt seinen Auslöser; die Größe schaukelt sich auf
+- Fällt die Rückkopplung aus, läuft der Auslöser ungebremst weiter
+- Hormonachsen folgen meist dem Muster: Steuerzentrum → Drüse → Hormon → Hemmung des Steuerzentrums
+= Störungen durchspielen
+- Frage: Was passiert, wenn ein Glied der Kette fehlt, blockiert oder im Überschuss vorhanden ist?
+- Vorgehen: die Störung in der Skizze eintragen und Schritt für Schritt die Folgen ableiten
+- Stoffe vor der Blockade stauen sich an, Stoffe dahinter fehlen
+T Rückkopplung | Rückwirkung des Ergebnisses auf den Vorgang, der es erzeugt
+T Regelkreis | System, das eine Größe durch Rückkopplung konstant hält
+T Sollwert | Wert, auf den ein Regelkreis die Größe einstellt
+T Antagonist | Gegenspieler; Stoff mit entgegengesetzter Wirkung
+> Beispiel: Die Schilddrüse bildet ihr Hormon nur auf ein Signal der Hirnanhangsdrüse (TSH). Das Schilddrüsenhormon hemmt die TSH-Ausschüttung. Fehlt Jod und damit das Hormon, entfällt die Hemmung: TSH steigt.
+! Merke: Kette als Pfeile aufschreiben, Vorzeichen multiplizieren.
+? Falle: Bei doppelter Verneinung das Vorzeichen falsch bestimmen („hemmt den Abbau" bedeutet: Die Menge steigt).
+F Stoff A hemmt Stoff B, Stoff B hemmt Vorgang C. Wie wirkt mehr A auf C? | C wird gefördert.
+F Was geschieht in einem Regelkreis mit negativer Rückkopplung, wenn die Rückkopplung ausfällt? | Der Auslöser wird nicht mehr gebremst, die Größe steigt ungebremst an.
+F Ein Enzym wandelt X in Y um und wird blockiert. Was passiert mit X und Y? | X staut sich an, Y fehlt.
+
+#MN3
+Z Du kannst Wenn-dann-Aussagen richtig umkehren und falsche Umkehrschlüsse erkennen.
+Z Du kannst notwendige und hinreichende Bedingungen unterscheiden.
+E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B" wird „Wenn B, dann A". Das klingt ähnlich, ist aber ein anderer Satz. Ein paar Regeln der Logik genügen, um solche Umkehrungen sicher zu prüfen.
+= Wenn-dann-Aussagen
+- „Wenn A, dann B" erlaubt genau einen weiteren Schluss: „Wenn nicht B, dann nicht A"
+- Nicht erlaubt: „Wenn B, dann A" (Umkehrschluss) und „Wenn nicht A, dann nicht B"
+- Beispiel: Wenn es regnet, ist die Straße nass. Ist die Straße trocken, regnet es nicht. Eine nasse Straße beweist aber keinen Regen
+= Notwendig und hinreichend
+- Notwendig: Ohne A kein B („nur wenn", „setzt voraus", „erfordert")
+- Hinreichend: A allein genügt für B („immer wenn", „führt zu")
+- Notwendig heißt nicht hinreichend: Sauerstoff ist nötig für Feuer, reicht aber allein nicht
+= Mengenangaben
+- „Alle" und „kein" sind streng; ein einziges Gegenbeispiel widerlegt sie
+- „Einige", „manche", „kann" behaupten wenig und sind oft ableitbar
+- „Die meisten" heißt mehr als die Hälfte, nicht alle
+- Aus „alle A sind B" folgt nicht „alle B sind A"
+= Ausfälle
+- Fällt eine notwendige Bedingung aus, bleibt die Folge aus
+- Fällt eine von mehreren hinreichenden Ursachen aus, kann die Folge trotzdem eintreten
+T Umkehrschluss | unzulässiger Schluss von der Folge auf die Bedingung
+T Kontraposition | zulässige Umformung: aus „wenn A, dann B" wird „wenn nicht B, dann nicht A"
+T Notwendige Bedingung | Bedingung, ohne die die Folge nicht eintritt
+T Hinreichende Bedingung | Bedingung, die allein für die Folge genügt
+> Beispiel: Text: „Die Blutgerinnung setzt Calcium voraus." Ableitbar: Ohne Calcium gerinnt das Blut nicht. Nicht ableitbar: Viel Calcium lässt das Blut gerinnen.
+! Merke: Aus „wenn A, dann B" folgt nur „wenn nicht B, dann nicht A".
+? Falle: Den Umkehrschluss für richtig halten, weil er in der Wirklichkeit oft stimmt.
+F Text: „Wenn das Enzym fehlt, entsteht der Farbstoff nicht." Folgt daraus, dass der Farbstoff entsteht, wenn das Enzym vorhanden ist? | Nein, das Enzym ist notwendig, aber vielleicht nicht hinreichend.
+F Welcher Schluss folgt aus „Alle Zellen vom Typ X tragen den Marker M"? | Eine Zelle ohne M ist nicht vom Typ X.
+F Was genügt, um eine Aussage mit „alle" zu widerlegen? | Ein einziges Gegenbeispiel.
+
+#MN4
+Z Du kannst die häufigsten Bauarten falscher Antwortoptionen erkennen.
+Z Du kannst eine Aufgabe in einer festen Abfolge in 2,5 Minuten bearbeiten.
+E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern gebaut. Wer die Muster kennt, erkennt Distraktoren schneller und gewinnt Zeit für die Aufgaben, bei denen wirklich nachgedacht werden muss.
+= Die Bauarten der Distraktoren
+- Vertauschte Richtung: Ursache und Wirkung oder Ort und Ziel sind getauscht
+- Vertauschte Zuordnung: Eine Eigenschaft von Stoff A wird Stoff B zugeschrieben
+- Übertreibung: Aus „kann" wird „immer", aus „häufig" wird „ausschließlich"
+- Umkehrschluss: Die Bedingung wird aus der Folge geschlossen
+- Fremdwissen: fachlich richtig, steht aber nicht im Text
+- Zahlendreher: erhöht statt erniedrigt, vor statt nach, mehr statt weniger
+= Zeitplan pro Aufgabe
+- 60 Sekunden: Text lesen, Skizze mit Pfeilen
+- 75 Sekunden: Optionen prüfen, belegte Stelle im Text suchen
+- 15 Sekunden: Antwort übertragen
+- Nach 3 Minuten ohne Lösung: beste Vermutung ankreuzen, Aufgabe markieren, weiter
+= Wenn zwei Optionen übrig bleiben
+- Wort für Wort mit dem Text vergleichen; meist steckt der Fehler in einem einzelnen Wort
+- Die Option mit der vorsichtigeren Formulierung ist öfter richtig
+- Kein Kreuz offen lassen: Für falsche Antworten gibt es keinen Abzug
+T Übergeneralisierung | Aussage, die mehr behauptet, als der Text hergibt
+T Zuordnungsfehler | Eigenschaft wird dem falschen Akteur zugeschrieben
+T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt
+> Beispiel: Text: „Insulin senkt den Blutzucker, indem es die Aufnahme von Glucose in Muskel- und Fettzellen fördert." Distraktor mit vertauschter Richtung: „Die Aufnahme von Glucose in Muskelzellen fördert die Ausschüttung von Insulin."
+! Merke: Die meisten falschen Optionen scheitern an einem einzigen Wort.
+? Falle: Zu lange an einer Aufgabe hängen und dafür am Ende leichte Aufgaben nicht mehr erreichen.
+F Woran erkennst du eine Übertreibung? | An absoluten Wörtern wie „immer", „nur", „alle", die im Text nicht stehen.
+F Was tust du nach 3 Minuten ohne Lösung? | Die beste Vermutung ankreuzen, markieren und weitergehen.
+F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten nicht bestraft werden; ein geratenes Kreuz kann nur nützen.
