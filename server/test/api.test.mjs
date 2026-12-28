@@ -1,0 +1,157 @@
+// The API end to end over HTTP: header and OIDC sign-in, revisions and conflicts, the profile check,
+// limits, the admin routes. Run with `npm test` in server/ (node:test).
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import http from 'node:http'
+import { mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
+import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose'
+import { createApi } from '../server.mjs'
+import { headerAuth, oidcAuth, personKey } from '../auth.mjs'
+import { storage } from '../storage.mjs'
+import { empty } from '../../app/src/progress.js'
+
+const quiet = { error() {} }
+
+async function serve(t, auth, extra = {}) {
+  const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-'))
+  const api = createApi({ auth, store: storage(dir), courses: ['tmsnat'], log: quiet, ...extra })
+  const server = http.createServer(async (req, res) => { if (!(await api(req, res))) res.writeHead(404).end() })
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+  t.after(async () => { server.close(); await rm(dir, { recursive: true, force: true }) })
+  const base = `http://127.0.0.1:${server.address().port}`
+  const call = async (method, p, { headers = {}, body } = {}) => {
+    const r = await fetch(base + p, { method, headers: { ...headers, ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) }, body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body) })
+    const text = await r.text()
+    return { status: r.status, body: text ? JSON.parse(text) : null }
+  }
+  return { call, dir }
+}
+
+const doc = (n) => ({ ...empty(), cards: { 'BZ1-1': { box: 2, due: 20000, seen: n, right: 1, log: [{ t: 20000, ok: true, conf: 'sure', ms: 900 }] } }, updated: n })
+const asUser = (user, extra = {}) => ({ 'Remote-User': user, 'Remote-Name': user, ...extra })
+
+test('header mode: revisions, conflicts, the profile check and deletion', async (t) => {
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }))
+  assert.equal((await call('GET', '/api/me')).status, 401)
+  const me = (await call('GET', '/api/me', { headers: asUser('anna') })).body
+  assert.equal(me.name, 'anna'); assert.equal(me.admin, false); assert.match(me.id, /^[0-9a-f]{32}$/)
+  const h = asUser('anna', { 'X-Lernwerk-Profile': me.id })
+  assert.equal((await call('GET', '/api/progress/tmsnat', { headers: h })).status, 404)
+  assert.deepEqual((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 0, state: doc(1) } })).body, { rev: 1 })
+  // A device still based on revision 0 gets the current copy back instead of overwriting it.
+  const stale = await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 0, state: doc(2) } })
+  assert.equal(stale.status, 409); assert.equal(stale.body.error, 'conflict'); assert.equal(stale.body.rev, 1); assert.equal(stale.body.state.updated, 1)
+  assert.deepEqual((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 1, state: doc(2) } })).body, { rev: 2 })
+  const got = await call('GET', '/api/progress/tmsnat', { headers: h })
+  assert.equal(got.body.rev, 2); assert.equal(got.body.state.v, 3)
+  // Another account signed in in the same browser: the old tab's copy is refused.
+  assert.deepEqual((await call('PUT', '/api/progress/tmsnat', { headers: asUser('ben', { 'X-Lernwerk-Profile': me.id }), body: { rev: 2, state: doc(3) } })).body, { error: 'user changed' })
+  assert.equal((await call('GET', '/api/progress/tmsnat', { headers: asUser('anna') })).status, 400)
+  assert.equal((await call('GET', '/api/progress/other', { headers: h })).status, 404)
+  assert.equal((await call('GET', '/api/progress/..', { headers: h })).status, 404)
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 2, state: { v: 3, cards: null } } })).status, 400)
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 2, state: { ...doc(3), cards: { x: { box: 9 } } } } })).status, 400)
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: h, body: 'x'.repeat(1_100_000) })).status, 413)
+  assert.equal((await call('DELETE', '/api/progress/tmsnat', { headers: h })).status, 200)
+  assert.equal((await call('GET', '/api/progress/tmsnat', { headers: h })).body.deleted, true)
+})
+
+test('header mode: only the trusted proxy may set the user header', async (t) => {
+  assert.throws(() => headerAuth({}), /TRUSTED_PROXY/)
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '10.0.0.0/8, fd00::/8' }))
+  assert.equal((await call('GET', '/api/me', { headers: asUser('anna') })).status, 403)
+})
+
+test('header mode: a UTF-8 name and custom header names', async (t) => {
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.0/8', AUTH_HEADER_USER: 'X-User', AUTH_HEADER_NAME: 'X-Name' }))
+  const me = await call('GET', '/api/me', { headers: { 'X-User': 'zoe', 'X-Name': Buffer.from('Zoë', 'utf8').toString('latin1') } })
+  assert.equal(me.body.name, 'Zoë')
+})
+
+test('admin: list, read and delete; others get 403', async (t) => {
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }))
+  const learner = (await call('GET', '/api/me', { headers: asUser('lea') })).body
+  await call('PUT', '/api/progress/tmsnat', { headers: asUser('lea', { 'X-Lernwerk-Profile': learner.id }), body: { rev: 0, state: doc(4) } })
+  assert.equal((await call('GET', '/api/admin/people', { headers: asUser('lea', { 'X-Lernwerk-Profile': learner.id }) })).status, 403)
+  const owner = asUser('owner', { 'Remote-Groups': 'family, admins' })
+  const me = (await call('GET', '/api/me', { headers: owner })).body
+  assert.equal(me.admin, true)
+  assert.equal((await call('GET', '/api/admin/people', { headers: owner })).status, 400)          // no profile named
+  const admin = { ...owner, 'X-Lernwerk-Profile': me.id }
+  const people = (await call('GET', '/api/admin/people', { headers: admin })).body
+  assert.equal(people.length, 1); assert.equal(people[0].name, 'lea'); assert.equal(people[0].key, undefined)
+  assert.equal(people[0].courses[0].course, 'tmsnat')
+  const read = await call('GET', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin })
+  assert.equal(read.body.state.updated, 4)
+  assert.equal((await call('PUT', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin, body: { rev: 1, state: doc(5) } })).status, 404)
+  assert.equal((await call('DELETE', `/api/admin/people/${learner.id}`, { headers: admin })).status, 200)
+  assert.deepEqual((await call('GET', '/api/admin/people', { headers: admin })).body, [])
+  assert.equal((await call('GET', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin })).status, 404)
+})
+
+test('deleting leaves a marker, so a device that synced before does not upload its copy again', async (t) => {
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1' }))
+  const me = (await call('GET', '/api/me', { headers: asUser('anna') })).body
+  const h = asUser('anna', { 'X-Lernwerk-Profile': me.id })
+  await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 0, state: doc(1) } })
+  // A tab still open for another person must not delete anything.
+  assert.deepEqual((await call('DELETE', '/api/me', { headers: asUser('ben', { 'X-Lernwerk-Profile': me.id }) })).body, { error: 'user changed' })
+  assert.equal((await call('DELETE', '/api/me', { headers: h })).status, 200)
+  assert.deepEqual((await call('GET', '/api/progress/tmsnat', { headers: h })).body, { rev: 2, state: null, deleted: true })
+  // A device that last synced revision 1 is refused (409), a new copy on the marker's revision is fine.
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 1, state: doc(2) } })).status, 409)
+  assert.deepEqual((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 2, state: doc(3) } })).body, { rev: 3 })
+  // A reset marker far in the future is refused.
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: h, body: { rev: 3, state: { ...doc(4), epoch: Date.now() + 1e10 } } })).status, 400)
+})
+
+test('a damaged progress file is an error, not "nothing stored"', async (t) => {
+  const { call, dir } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1' }))
+  const me = (await call('GET', '/api/me', { headers: asUser('anna') })).body
+  await mkdir(path.join(dir, personKey('header', 'anna')), { recursive: true })
+  await writeFile(path.join(dir, personKey('header', 'anna'), 'tmsnat.json'), '{broken')
+  assert.equal((await call('GET', '/api/progress/tmsnat', { headers: asUser('anna', { 'X-Lernwerk-Profile': me.id }) })).status, 500)
+})
+
+test('no accounts configured: the API answers 404, /healthz still works', async (t) => {
+  const { call } = await serve(t, null)
+  assert.equal((await call('GET', '/api/me')).status, 404)
+  assert.deepEqual((await call('GET', '/healthz')).body, { ok: true, auth: 'none', ready: true })
+})
+
+test('oidc mode: issuer, audience, client and signature are checked; no opaque tokens', async (t) => {
+  const issuer = 'https://id.example.org'
+  const { publicKey, privateKey } = await generateKeyPair('RS256')
+  const jwk = { ...(await exportJWK(publicKey)), kid: 'k1', alg: 'RS256' }
+  const discovery = async () => new Response(JSON.stringify({ issuer, jwks_uri: `${issuer}/jwks` }))
+  assert.throws(() => oidcAuth({ OIDC_ISSUER: issuer }), /OIDC_AUDIENCE/)
+  assert.throws(() => oidcAuth({ OIDC_ISSUER: 'http://id.example.org', OIDC_AUDIENCE: 'x' }), /https/)
+  const auth = oidcAuth({ OIDC_ISSUER: issuer, OIDC_AUDIENCE: 'lernwerk', OIDC_CLIENT_ID: 'lernwerk', ADMIN_GROUP: 'admins' }, { fetchImpl: discovery, log: quiet })
+  assert.equal(await auth.ready(), true)
+  auth.useKeys(createLocalJWKSet({ keys: [jwk] }))
+  const { call } = await serve(t, auth)
+  const token = (claims, opts = {}) => new SignJWT(JSON.parse(JSON.stringify({ sub: 'u1', name: 'Anna', azp: 'lernwerk', ...claims }))).setProtectedHeader({ alg: 'RS256', kid: 'k1' })
+    .setIssuer(opts.iss || issuer).setAudience(opts.aud || 'lernwerk').setExpirationTime(opts.exp || '5m').sign(opts.key || privateKey)
+  const bearer = async (claims, opts) => ({ Authorization: `Bearer ${await token(claims, opts)}` })
+  const ok = await call('GET', '/api/me', { headers: await bearer({ groups: ['admins'] }) })
+  assert.equal(ok.status, 200); assert.equal(ok.body.name, 'Anna'); assert.equal(ok.body.admin, true)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({}, { aud: 'other-app' }) })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({}, { iss: 'https://evil.example.org' }) })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({ azp: 'other-client' }) })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({ azp: undefined, client_id: 'lernwerk' }) })).status, 200)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({ azp: undefined }) })).status, 401)   // no client named
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({}, { exp: '-1m' }) })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: await bearer({}, { key: (await generateKeyPair('RS256')).privateKey }) })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { Authorization: 'Bearer opaque-token' } })).status, 401)
+})
+
+test('oidc mode: discovery naming another issuer is refused, and the API answers 503 until ready', async (t) => {
+  const errors = []
+  const auth = oidcAuth({ OIDC_ISSUER: 'https://id.example.org', OIDC_AUDIENCE: 'x' }, { fetchImpl: async () => new Response(JSON.stringify({ issuer: 'https://other.example.org', jwks_uri: 'https://other.example.org/jwks' })), log: { error: (m) => errors.push(m) } })
+  assert.equal(await auth.ready(), false)
+  assert.match(errors[0], /issuer/)
+  const { call } = await serve(t, auth)
+  assert.equal((await call('GET', '/api/me', { headers: { Authorization: 'Bearer x.y.z' } })).status, 503)
+})

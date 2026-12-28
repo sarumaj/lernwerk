@@ -1,0 +1,122 @@
+// Accounts in header mode, as behind a forward-auth proxy: each browser context sends the proxy's
+// headers itself. Progress follows a person across devices, another account in the same browser
+// is refused, the admin sees learners read-only, and the page runs under the server's CSP.
+import { test, expect } from '@playwright/test'
+import { acceptDialogs, course } from './helpers.js'
+
+// The server's data directory outlives a run: every test uses fresh names.
+const unique = (name) => `${name}-${Date.now()}-${Math.floor(Math.random() * 1e6)}`
+const as = (user, groups = '') => ({ extraHTTPHeaders: { 'Remote-User': user, 'Remote-Name': user, 'Remote-Groups': groups } })
+
+async function device(browser, user, groups) {
+  const context = await browser.newContext(as(user, groups))
+  const page = await context.newPage()
+  acceptDialogs(page)
+  const violations = []
+  page.on('console', (m) => { if (/Content Security Policy/i.test(m.text())) violations.push(m.text()) })
+  await page.goto('/')
+  await page.getByRole('button', { name: new RegExp(course.title) }).click()
+  await expect(page.locator('.tabsbar')).toBeVisible()
+  return { context, page, violations }
+}
+
+/** Answers n questions of one subject in a practice session and ends it. */
+async function practise(page, n) {
+  await page.locator('.subjects .subject').filter({ hasText: 'Mathematik' }).click()
+  for (let i = 0; i < n; i++) {
+    await page.locator('.opts .opt').first().click()
+    await page.getByRole('button', { name: 'Sure', exact: true }).click()
+    await expect(page.locator('.verdict')).toBeVisible()
+    await page.getByRole('button', { name: /^(Next|End session)$/ }).click()
+  }
+  await page.getByRole('button', { name: 'Quit' }).click()
+}
+
+/** Number of questions answered in the copy stored on the server, as the context's person. */
+async function stored(context) {
+  const me = await (await context.request.get('/api/me')).json()
+  const r = await context.request.get(`/api/progress/${course.id}`, { headers: { 'X-Lernwerk-Profile': me.id } })
+  return r.status() === 404 ? 0 : Object.keys((await r.json()).state.cards).length
+}
+
+/** Waits until the server holds at least n answered questions of this person (sync is debounced). */
+const uploaded = (context, n) => expect.poll(() => stored(context), { timeout: 20_000 }).toBeGreaterThanOrEqual(n)
+
+const worked = (page) => page.locator('.kpis > div:first-child > b')
+
+const progressTab = (page) => page.locator('.tabsbar').getByRole('button', { name: 'Progress' }).click()
+const todayTab = (page) => page.locator('.tabsbar').getByRole('button', { name: 'Today' }).click()
+const count = async (page) => Number(await worked(page).textContent())
+
+test('progress follows a person to a second device and both devices merge', async ({ browser }) => {
+  const anna = unique('anna')
+  const a = await device(browser, anna)
+  await expect(a.page.locator('.profile-name')).toHaveText(anna)
+  await practise(a.page, 3)
+  await uploaded(a.context, 3)
+  const b = await device(browser, anna)
+  await progressTab(b.page)
+  await expect(worked(b.page)).toHaveText('3')
+  await todayTab(b.page)
+  await practise(b.page, 2)
+  await progressTab(b.page)
+  const afterB = await count(b.page)
+  await uploaded(b.context, afterB)
+  // Device A answers more on top of its old copy; its sync pulls B's answers and merges them in.
+  // Practice may draw questions already answered, so the counts are not plain sums: wait until A
+  // shows what the server holds, and that includes everything B uploaded.
+  await practise(a.page, 2)
+  await progressTab(a.page)
+  await expect.poll(async () => {
+    const n = await count(a.page)
+    return n >= afterB && n === (await stored(a.context))
+  }, { timeout: 20_000 }).toBe(true)
+  const n = await count(a.page)
+  await a.page.reload()
+  await progressTab(a.page)
+  await expect(worked(a.page)).toHaveText(String(n))
+  await b.page.reload()
+  await progressTab(b.page)
+  await expect(worked(b.page)).toHaveText(String(n))
+  expect([...a.violations, ...b.violations]).toEqual([])
+  await a.context.close(); await b.context.close()
+})
+
+test('a tab loaded for one person does not save into another person\'s account', async ({ browser }) => {
+  const a = await device(browser, unique('anna'))
+  await a.context.setExtraHTTPHeaders(as(unique('ben')).extraHTTPHeaders)   // the proxy's session changed
+  await practise(a.page, 1)
+  await expect(a.page.getByText('Someone else is signed in now')).toBeVisible({ timeout: 10_000 })
+  await a.context.close()
+})
+
+test('the admin sees a learner\'s progress read-only; learners do not see the admin view', async ({ browser }) => {
+  const lea = unique('lea')
+  const l = await device(browser, lea)
+  await expect(l.page.locator('.tabsbar').getByRole('button', { name: 'Learners' })).toHaveCount(0)
+  await practise(l.page, 2)
+  await uploaded(l.context, 2)
+  const o = await device(browser, unique('owner'), 'family,admins')
+  await o.page.locator('.tabsbar').getByRole('button', { name: 'Learners' }).click()
+  const row = o.page.locator('.learners li').filter({ hasText: lea })
+  await row.getByRole('button', { name: 'View progress' }).click()
+  await expect(o.page.getByRole('heading', { name: `Progress of ${lea} (read only)` })).toBeVisible()
+  await expect(worked(o.page)).toHaveText('2')
+  await expect(o.page.getByRole('button', { name: 'Repeat these questions' })).toHaveCount(0)
+  await l.context.close(); await o.context.close()
+})
+
+test('the privacy note and deleting one\'s data', async ({ browser }) => {
+  const d = await device(browser, unique('dora'))
+  await practise(d.page, 1)
+  await uploaded(d.context, 1)
+  await d.page.locator('.tabsbar').getByRole('button', { name: 'More' }).click()
+  await expect(d.page.getByRole('heading', { name: 'Privacy' })).toBeVisible()
+  await expect(d.page.getByText(/stored on this app’s server under your account/)).toBeVisible()
+  await d.page.getByRole('button', { name: 'Delete my data' }).click()       // confirm and alert are accepted; the page reloads
+  await d.page.waitForEvent('load')
+  await expect(d.page.locator('.tabsbar')).toBeVisible()                    // the open course is remembered
+  await d.page.locator('.tabsbar').getByRole('button', { name: 'Progress' }).click()
+  await expect(worked(d.page)).toHaveText('0')
+  await d.context.close()
+})

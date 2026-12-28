@@ -1,0 +1,160 @@
+// Lernwerk's server: the built app (dist/app, with config.json from the environment and a
+// Content-Security-Policy) and the API for progress per person and course, kept in step across
+// devices by revisions. One process, one origin.
+//
+//   AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat node server/server.mjs
+//
+// Environment: AUTH_MODE (header | oidc | none), COURSES (course ids, comma-separated), PORT (8080),
+// DATA_DIR (data/ next to this file), APP_DIR (dist/app of the repository); for header mode
+// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, TRUSTED_PROXY, LOGOUT_URL; for OIDC
+// OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
+// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (members may read everyone's progress and delete
+// data); CORS_ORIGIN only if the app is served from another origin (not recommended).
+//
+//   GET    /api/me                              the signed-in person { id, name, admin }
+//   DELETE /api/me                              delete all of one's data
+//   GET    /api/progress/<course>               { rev, state } (404: nothing stored)
+//   PUT    /api/progress/<course>  { rev, state }  stores if rev is current, else 409 with the current copy
+//   DELETE /api/progress/<course>
+//   GET    /api/admin/people                    everyone with stored data (admin)
+//   GET    /api/admin/people/<id>/progress/<course>   read only (admin)
+//   DELETE /api/admin/people/<id>               delete a person's data (admin)
+//   GET    /healthz
+// Progress requests carry X-Lernwerk-Profile, the id the client loaded its copy for; a different
+// signed-in person (another account in the same browser) gets 409 "user changed".
+import http from 'node:http'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { AuthError, fromEnv } from './auth.mjs'
+import { storage } from './storage.mjs'
+import { staticApp } from './static.mjs'
+import { normalize } from '../app/src/progress.js'
+
+const MAX_BYTES = 1_000_000
+const COURSE = /^[a-z0-9][a-z0-9-]{0,39}$/
+
+/** Requests per minute and key (person, or address before authentication). */
+function limiter(perMinute) {
+  let window = 0, counts = new Map()
+  return (key) => {
+    const now = Math.floor(Date.now() / 60_000)
+    if (now !== window) { window = now; counts = new Map() }
+    const n = (counts.get(key) || 0) + 1
+    counts.set(key, n)
+    return n <= perMinute
+  }
+}
+
+/** Builds the request handler for /api/* and /healthz; returns false for other paths (served elsewhere). */
+export function createApi({ auth, store, courses, corsOrigin = '', log = console }) {
+  const perPerson = limiter(600), perAddress = limiter(120)
+  return async function api(req, res) {
+    const url = new URL(req.url, 'http://x')
+    const send = (code, body) => {
+      const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }
+      if (corsOrigin) Object.assign(headers, { 'Access-Control-Allow-Origin': corsOrigin, 'Access-Control-Allow-Headers': 'Authorization, Content-Type, X-Lernwerk-Profile', 'Access-Control-Allow-Methods': 'GET, PUT, DELETE', Vary: 'Origin' })
+      res.writeHead(code, headers)
+      res.end(body === undefined ? '' : JSON.stringify(body))
+      return true
+    }
+    if (url.pathname === '/healthz') return send(200, { ok: true, auth: auth ? auth.mode : 'none', ready: auth ? await auth.ready() : true })
+    if (!url.pathname.startsWith('/api/')) return false
+    try {
+      if (req.method === 'OPTIONS' && corsOrigin) return send(204)
+      if (!auth) return send(404, { error: 'no accounts configured' })
+      let person
+      try { person = await auth.person(req) } catch (err) {
+        if (!(err instanceof AuthError)) throw err
+        if (!perAddress(req.socket.remoteAddress)) return send(429, { error: 'too many requests' })
+        return send(err.status, { error: err.message })
+      }
+      if (!perPerson(person.key)) return send(429, { error: 'too many requests' })
+      const parts = url.pathname.split('/').slice(2)      // after /api/
+      const at = (method, ...pattern) => req.method === method && parts.length === pattern.length && pattern.every((p, i) => p === '*' || p === parts[i])
+      const courseOk = (c) => COURSE.test(c) && courses.includes(c)
+
+      if (at('GET', 'me')) return send(200, { id: person.id, name: person.name, admin: person.admin })
+      // Everything else acts for the person the page was loaded for; a tab left open while the
+      // proxy's session changed to someone else must not read, write or delete their data.
+      const claimed = req.headers['x-lernwerk-profile']
+      if (!claimed) return send(400, { error: 'X-Lernwerk-Profile missing' })
+      if (claimed !== person.id) return send(409, { error: 'user changed' })
+      if (at('DELETE', 'me')) { await store.removePerson(person.key); return send(200, { ok: true }) }
+
+      if (parts[0] === 'progress' && parts.length === 2) {
+        if (!courseOk(parts[1])) return send(404, { error: 'unknown course' })
+        if (req.method === 'GET') {
+          const doc = await store.get(person.key, parts[1])
+          if (doc && doc.state === null) return send(200, { rev: doc.rev, state: null, deleted: true })
+          return doc ? send(200, { rev: doc.rev, state: doc.state }) : send(404, { error: 'no progress stored' })
+        }
+        if (req.method === 'PUT') {
+          const body = await readBody(req)
+          if (body === 'too large') return send(413, { error: 'too large' })
+          const state = normalize(body?.state)
+          if (!Number.isInteger(body?.rev) || !state) return send(400, { error: 'not a progress document' })
+          // A reset marker from the future would beat every later reset; allow a day of clock skew.
+          if (state.epoch > Date.now() + 864e5) return send(400, { error: 'epoch in the future' })
+          const result = await store.put(person.key, parts[1], body.rev, state, person)
+          if (result.conflict) return send(409, { error: 'conflict', rev: result.conflict.rev, state: result.conflict.state })
+          return send(200, { rev: result.rev })
+        }
+        if (req.method === 'DELETE') { await store.remove(person.key, parts[1]); return send(200, { ok: true }) }
+        return send(405, { error: 'method not allowed' })
+      }
+
+      if (parts[0] === 'admin') {
+        if (!person.admin) return send(403, { error: 'admins only' })
+        const people = await store.people()
+        if (at('GET', 'admin', 'people')) return send(200, people.map(({ key, ...p }) => p))
+        const who = people.find((p) => p.id === parts[2])
+        if (!who) return send(404, { error: 'unknown person' })
+        if (at('DELETE', 'admin', 'people', '*')) { await store.removePerson(who.key); return send(200, { ok: true }) }
+        if (at('GET', 'admin', 'people', '*', 'progress', '*')) {
+          if (!courseOk(parts[4])) return send(404, { error: 'unknown course' })
+          const doc = await store.get(who.key, parts[4])
+          return doc?.state ? send(200, { rev: doc.rev, state: doc.state }) : send(404, { error: 'no progress stored' })
+        }
+      }
+      return send(404, { error: 'unknown path' })
+    } catch (err) {
+      log.error('request failed:', err)
+      return res.headersSent ? true : send(500, { error: 'internal error' })
+    }
+  }
+}
+
+/** The JSON body (bytes collected and decoded once), 'too large', or null if it is not JSON. */
+async function readBody(req) {
+  const chunks = []
+  let size = 0
+  for await (const chunk of req) {
+    size += chunk.length
+    // Past the limit the rest is read and dropped, so the client gets the 413 instead of a reset;
+    // a body that keeps coming is cut off.
+    if (size > 8 * MAX_BYTES) { req.destroy(); break }
+    if (size <= MAX_BYTES) chunks.push(chunk)
+  }
+  if (size > MAX_BYTES) return 'too large'
+  try { return JSON.parse(Buffer.concat(chunks).toString('utf8')) } catch { return null }
+}
+
+/** Settings from the environment; throws on a configuration that cannot work. */
+export function configFromEnv(env) {
+  const auth = fromEnv(env)
+  const courses = (env.COURSES || '').split(',').map((s) => s.trim()).filter(Boolean)
+  if (auth && !courses.length) throw new Error('COURSES is required (the course ids progress may be stored for)')
+  for (const c of courses) if (!COURSE.test(c)) throw new Error(`COURSES: not a course id: ${c}`)
+  if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
+  const here = path.dirname(fileURLToPath(import.meta.url))
+  return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir: env.APP_DIR || path.join(here, '../dist/app'),
+    port: Number(env.PORT || 8080), corsOrigin: env.CORS_ORIGIN || '' }
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const cfg = configFromEnv(process.env)
+  const api = createApi({ auth: cfg.auth, store: storage(cfg.dataDir), courses: cfg.courses, corsOrigin: cfg.corsOrigin })
+  const app = staticApp({ dir: cfg.appDir, mode: cfg.auth?.mode, env: process.env })
+  http.createServer(async (req, res) => { if (!(await api(req, res))) await app(req, res) })
+    .listen(cfg.port, () => console.log(`Lernwerk API on port ${cfg.port}, auth ${cfg.auth ? cfg.auth.mode : 'none'}, courses ${cfg.courses.join(', ') || '-'}`))
+}

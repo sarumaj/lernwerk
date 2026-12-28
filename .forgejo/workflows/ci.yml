@@ -64,9 +64,9 @@ jobs:
         working-directory: app
         run: npx vite build
 
-      - name: Check the sync server
+      - name: Server tests
         working-directory: server
-        run: node --check sync-server.mjs
+        run: node --test
 
   # Browser tests (e2e/) against the built app, in Playwright's image (headless Chromium; the same
   # image and digest as the Makefile's e2e target). The image has Node but no Python, which the
@@ -88,6 +88,7 @@ jobs:
       - name: Browser tests
         working-directory: e2e
         run: |
+          (cd ../server && npm ci --ignore-scripts --no-fund)
           npm ci --ignore-scripts --no-fund
           npx playwright test
 

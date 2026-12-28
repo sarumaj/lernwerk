@@ -1,7 +1,13 @@
-import { accessToken, syncUrl } from './auth.js'
+import { api } from './auth.js'
+import { empty, merge, normalize, same } from './progress.js'
 
-// Progress per profile and course in localStorage; optionally mirrored to a sync server (see server/).
+export { empty, merge } from './progress.js'
+
+// Progress per profile and course in localStorage, optionally kept in step with the sync server.
+// Profiles: 'guest', or 'u:<id>' with the id the server gives the signed-in person (/api/me), so two
+// people on one device never share a key.
 const key = (profile, course) => `lernwerk:${profile}:${course}`
+const meta = (profile, course) => `lernwerk:${profile}:${course}:sync`
 
 /** Local day counter (days since 1970 in the device's time zone). */
 export const today = () => {
@@ -9,48 +15,77 @@ export const today = () => {
   return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5)
 }
 
-export const empty = () => ({ v: 2, cards: {}, days: {}, goal: 20, exams: [], read: {}, mascot: true, updated: 0 })
+const get = (k) => { try { return localStorage.getItem(k) } catch { return null } }
+const set = (k, v) => { try { localStorage.setItem(k, v); return true } catch { return false } }
 
-const OLD_CONFIDENCE = { sicher: 'sure', unsicher: 'unsure', geraten: 'guess' }
-
-/** Accepts a stored state of any known version and returns the current shape, or null. Version 1 used German field values. */
-export function migrate(s) {
-  if (!s || typeof s.cards !== 'object') return null
-  if (s.v === 2) return { ...empty(), ...s }
-  if (s.v !== 1) return null
-  const cards = Object.fromEntries(Object.entries(s.cards).map(([id, c]) => [id, { ...c, log: (c.log || []).map((l) => ({ ...l, conf: OLD_CONFIDENCE[l.conf] || null })) }]))
-  const exams = (s.exams || []).map((x) => ({ t: x.t, name: x.name, target: x.soll, correct: x.richtig, total: x.gesamt, secs: x.sek, per: x.per }))
-  return { ...empty(), cards, days: s.days || {}, goal: s.goal || 20, exams, read: s.read || {}, mascot: s.mito !== false, updated: s.updated || 0 }
+/** The stored document, or null. A document that does not validate is kept aside under `…:damaged`, not overwritten. */
+function read(k) {
+  const raw = get(k)
+  if (raw === null) return null
+  try { const s = normalize(JSON.parse(raw)); if (s) return s } catch { /* not JSON */ }
+  set(`${k}:damaged`, raw)
+  return null
 }
 
-const read = (k) => {
-  try { return migrate(JSON.parse(localStorage.getItem(k))) } catch { return null /* broken or blocked storage */ }
+/** Loads the progress of a profile; a new profile starts empty (taking over the guest copy is asked for in the app). */
+export const load = (profile, course) => read(key(profile, course)) || (profile === 'guest' && read(key('gast', course))) || empty()
+
+/** Guest progress on this device that a profile without own progress could take over, or null. */
+export function guestCopy(profile, course) {
+  if (profile === 'guest' || get(key(profile, course)) !== null) return null
+  const s = read(key('guest', course)) || read(key('gast', course))
+  return s && Object.keys(s.cards).length ? s : null
 }
 
-/** Loads the progress; a signed-in profile without its own progress takes over the guest progress once. */
-export const load = (profile, course) =>
-  read(key(profile, course)) || (profile !== 'guest' && (read(key('guest', course)) || read(key('gast', course)))) || read(key('gast', course)) || empty()
+/** Saves locally; false when the browser refused (quota, private mode). */
+export const save = (profile, course, s) => set(key(profile, course), JSON.stringify(s))
 
-export const save = (profile, course, s) => {
-  try { localStorage.setItem(key(profile, course), JSON.stringify(s)) } catch { /* private mode: memory only */ }
-}
+/** Sync bookkeeping per profile and course: the server revision the local copy is based on, and whether it has unsent changes. */
+export const syncMeta = (profile, course) => { try { return { rev: 0, dirty: false, ...JSON.parse(get(meta(profile, course))) } } catch { return { rev: 0, dirty: false } } }
+const setMeta = (profile, course, m) => set(meta(profile, course), JSON.stringify(m))
+export const markDirty = (profile, course) => setMeta(profile, course, { ...syncMeta(profile, course), dirty: true })
 
-/** Fetches the progress from the sync server; null without a server, without sign-in or when unreachable. */
-export async function pull(course) {
-  const base = syncUrl(), token = await accessToken()
-  if (!base || !token) return null
+/**
+ * Brings the local copy and the server's in step: pull, merge, push the result based on the
+ * server's revision; on 409 (someone else wrote in between) merge again and retry.
+ * Returns { state, status } with status 'off' (no server), 'synced', 'offline', 'error',
+ * 'user-changed' (the server now signs in someone else than the profile this page was loaded for)
+ * or 'deleted' (the data was deleted after this copy was last synced: drop it, do not upload it).
+ */
+export async function sync(profile, course, local) {
+  const client = api()
+  if (!client || profile === 'guest') return { state: local, status: 'off' }
+  let state = local
   try {
-    const r = await fetch(`${base}/progress/${course}`, { headers: { Authorization: `Bearer ${token}` } })
-    return r.ok ? migrate(await r.json()) : null
-  } catch { return null }
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const r = await client(`progress/${course}`, { profile })
+      if (r.status === 409) return { state, status: 'user-changed' }
+      if (!r.ok && r.status !== 404) return { state, status: 'error' }
+      const remote = r.ok ? await r.json() : { rev: 0, state: null }
+      // Deleted after this copy last synced (an older revision than the marker's): drop it.
+      const base = syncMeta(profile, course).rev
+      if (remote.deleted && base > 0 && base < remote.rev) return { state, status: 'deleted' }
+      const theirs = remote.state ? normalize(remote.state) : null
+      if (remote.state && !theirs) return { state, status: 'error' }      // never overwrite a copy we cannot read
+      if (theirs) state = merge(state, theirs)
+      if (same(state, theirs || empty())) { setMeta(profile, course, { rev: remote.rev, dirty: false }); return { state, status: 'synced' } }
+      const put = await client(`progress/${course}`, { profile, method: 'PUT', body: { rev: remote.rev, state } })
+      if (put.ok) { setMeta(profile, course, { rev: (await put.json()).rev, dirty: false }); return { state, status: 'synced' } }
+      const why = (await put.json().catch(() => ({}))).error
+      if (put.status !== 409) return { state, status: 'error' }
+      if (why === 'user changed') return { state, status: 'user-changed' }
+      // 'conflict': another device wrote in between; pull, merge and try again.
+    }
+    return { state, status: 'error' }
+  } catch { return { state, status: 'offline' } }
 }
 
-export async function push(course, s) {
-  const base = syncUrl(), token = await accessToken()
-  if (!base || !token) return
+/** Removes the local copies of a profile (one course, or all), with their sync bookkeeping. */
+export function forget(profile, course = '') {
   try {
-    await fetch(`${base}/progress/${course}`, { method: 'PUT', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify(s) })
-  } catch { /* offline: the local copy stays authoritative */ }
+    const keys = Object.keys(localStorage).filter((k) => k.startsWith(`lernwerk:${profile}:${course}`))
+    keys.forEach((k) => localStorage.removeItem(k))
+  } catch { /* storage unavailable: nothing stored either */ }
 }
 
 // Leitner system: days until the next repetition for boxes 1–5.

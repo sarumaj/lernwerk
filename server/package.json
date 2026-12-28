@@ -1,1 +1,1 @@
-{ "name": "lernwerk-sync", "private": true, "license": "AGPL-3.0-or-later", "type": "module", "engines": { "node": ">=24" }, "scripts": { "start": "node sync-server.mjs" }, "dependencies": { "jose": "^5.9.6" } }
+{"name": "lernwerk-server", "private": true, "license": "AGPL-3.0-or-later", "type": "module", "engines": {"node": ">=24"}, "scripts": {"start": "node server.mjs", "test": "node --test"}, "dependencies": {"jose": "^5.9.6"}}

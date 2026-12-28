@@ -1,7 +1,8 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react'
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COURSES, K, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
-import { initAuth, login, logout } from './auth.js'
-import { load, save, pull, push, empty, migrate, grade, today, streak, shuffle, INTERVALS } from './store.js'
+import { api, initAuth, login, logout } from './auth.js'
+import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
+import { envelope, normalize, same, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
 import Mascot, { say } from './Mascot.jsx'
 import { Learn, Lesson } from './Learn.jsx'
@@ -79,8 +80,8 @@ export default function Root() {
   useEffect(() => { initAuth().then(setAuth) }, [])
   useEffect(() => onLangChange(setLanguage), [])
   if (!auth) return <div className="shell"><p className="muted center">{t('loading')}</p></div>
-  const profile = auth.user ? `oidc:${auth.user.profile.sub}` : 'guest'
-  const name = auth.user ? (auth.user.profile.name || auth.user.profile.preferred_username || auth.user.profile.email || t('profile')) : null
+  const profile = auth.user ? `u:${auth.user.id}` : 'guest'
+  const name = auth.user ? auth.user.name || t('profile') : null
   const course = COURSES.find((c) => c.id === courseId)
   const choose = (id) => { try { id ? localStorage.setItem('lernwerk:course', id) : localStorage.removeItem('lernwerk:course') } catch { /* private mode */ } setCourseId(id) }
   if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} />
@@ -99,7 +100,8 @@ function Profile({ name, auth }) {
       <LangSwitch />
       <span className="avatar">{shown.slice(0, 1).toUpperCase()}</span>
       <span className="profile-name">{shown}</span>
-      {auth.enabled && (auth.user ? <button className="mini" onClick={logout}>{t('signOut')}</button> : <button className="mini" onClick={login}>{t('signIn')}</button>)}
+      {auth.mode === 'oidc' && (auth.user ? <button className="mini" onClick={logout}>{t('signOut')}</button> : <button className="mini" onClick={login}>{t('signIn')}</button>)}
+      {auth.mode === 'header' && auth.user && auth.cfg.logoutUrl && <button className="mini" onClick={logout}>{t('signOut')}</button>}
     </span>
   )
 }
@@ -111,7 +113,8 @@ function CourseList({ profile, name, auth, choose }) {
       <main>
         <section className="card">
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
-          <p className="muted">{t('courses.intro')}{!auth.enabled && t('courses.guest')}</p>
+          <p className="muted">{t('courses.intro')}{!auth.user && t('courses.guest')}</p>
+          {auth.error && <p className="note warn">{t('auth.error', { msg: auth.error })}</p>}
         </section>
         <div className="course-grid">
           {COURSES.map((c) => {
@@ -133,22 +136,62 @@ function CourseList({ profile, name, auth, choose }) {
   )
 }
 
-const NAV = [['start', '🏠', 'nav.today'], ['learn', '📖', 'nav.learn'], ['progress', '📈', 'nav.progress'], ['sources', '🔗', 'nav.sources'], ['settings', '⚙️', 'nav.more']]
+/** A random id; crypto.randomUUID needs a secure context, which the offline file (file://) may not be. */
+const randomId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('')
+
+const NAV = [['start', '🏠', 'nav.today'], ['learn', '📖', 'nav.learn'], ['progress', '📈', 'nav.progress'], ['sources', '🔗', 'nav.sources'], ['settings', '⚙️', 'nav.more'], ['admin', '👥', 'nav.admin']]
+const SYNC_TEXT = { synced: 'sync.synced', offline: 'sync.offline', error: 'sync.error', unsaved: 'sync.unsaved', 'user-changed': 'sync.userChanged', deleted: 'sync.deleted' }
+const SYNC_ICON = { synced: '✓', offline: '⏸', error: '!', unsaved: '!', 'user-changed': '!', deleted: '!' }
 const RUN_VIEWS = ['session', 'exam', 'recall', 'blitz', 'testday', 'facts']
 
 function CourseApp({ profile, name, auth, leave }) {
-  const [state, setState] = useState(() => load(profile, K.course.id))
+  // The course id is fixed for this component (it is rebuilt on every switch); K follows the open course.
+  const course = useRef(K.course.id).current
+  const [state, setState] = useState(() => load(profile, course))
   const [view, setView] = useState({ name: 'start' })
-  const first = useRef(true), timer = useRef(null)
-  // On opening: take over a newer copy from the sync server (if configured and signed in).
-  useEffect(() => { pull(K.course.id).then((remote) => remote && remote.updated > state.updated && setState(remote)) }, [])
+  const [status, setStatus] = useState('off')        // off | synced | offline | error | unsaved | user-changed | deleted
+  const latest = useRef(state), first = useRef(true), timer = useRef(null), stopped = useRef(false)
+  // Pull, merge and push (store.sync); answers given while it runs are merged in, not dropped.
+  const runSync = useCallback(async () => {
+    if (stopped.current) return
+    const r = await sync(profile, course, latest.current)
+    if (r.status === 'user-changed') { stopped.current = true; setStatus(r.status); return }
+    if (r.status === 'deleted') { stopped.current = true; forget(profile, course); setStatus(r.status); return }
+    setStatus((old) => (old === 'unsaved' ? old : r.status))
+    if (r.status === 'synced' && !same(r.state, latest.current)) setState((s) => merge(s, r.state))
+  }, [profile, course])
+  useEffect(() => {
+    // Guest progress on this device is offered only after the account's own copy has been fetched,
+    // and joins it at the account's epoch: a reset made as a guest must not wipe the account.
+    const takeOver = guestCopy(profile, course)
+    runSync().then(() => {
+      if (takeOver && !stopped.current && window.confirm(t('sync.takeGuest'))) setState((s) => merge(s, { ...takeOver, epoch: s.epoch }))
+    })
+    const visible = () => document.visibilityState === 'visible' && runSync()
+    // Another tab of the same profile saved: take its answers over instead of overwriting them later.
+    // It deleted the data: stop here, so this tab does not store its copy again.
+    const other = (e) => {
+      if (e.key !== `lernwerk:${profile}:${course}`) return
+      if (e.newValue === null) { stopped.current = true; setStatus('deleted'); return }
+      try { const theirs = normalize(JSON.parse(e.newValue)); if (theirs) setState((s) => (same(merge(s, theirs), s) ? s : merge(s, theirs))) } catch { /* ignore */ }
+    }
+    document.addEventListener('visibilitychange', visible)
+    window.addEventListener('online', runSync)
+    window.addEventListener('storage', other)
+    return () => {
+      document.removeEventListener('visibilitychange', visible); window.removeEventListener('online', runSync)
+      window.removeEventListener('storage', other)
+    }
+  }, [])
   useEffect(() => {
     if (first.current) { first.current = false; return }
-    const s = { ...state, updated: Date.now() }, course = K.course.id
-    save(profile, course, s)
+    if (stopped.current) return
+    const s = { ...state, updated: Date.now() }
+    latest.current = s
+    if (!save(profile, course, s)) setStatus('unsaved')
+    markDirty(profile, course)
     clearTimeout(timer.current)
-    // The course id is taken now: K follows the open course, and the timer may fire after a switch.
-    timer.current = setTimeout(() => push(course, s), 1500)
+    timer.current = setTimeout(runSync, 1500)
   }, [state])
   const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
   const inRun = RUN_VIEWS.includes(view.name)
@@ -159,11 +202,15 @@ function CourseApp({ profile, name, auth, leave }) {
         <button className="brand" onClick={leave} title={t('courses.back')}>Lern<span>werk</span></button>
         <button className="course-switch" onClick={leave}>{K.course.icon} {K.course.title} <i>▾</i></button>
         <span className="spacer" />
+        {status !== 'off' && <span className={`sync-state ${status}`} role="status" title={t(SYNC_TEXT[status])} aria-label={t(SYNC_TEXT[status])}>{SYNC_ICON[status]}</span>}
         <Profile name={name} auth={auth} />
       </header>
+      {['unsaved', 'user-changed', 'error', 'deleted'].includes(status) && (
+        <p className="note warn sync-note">{t(SYNC_TEXT[status])} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}</p>
+      )}
       {!inRun && (
         <nav className="tabsbar">
-          {NAV.map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => go(id)}><span>{icon}</span>{t(label)}</button>)}
+          {NAV.filter(([id]) => id !== 'admin' || auth.user?.admin).map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => go(id)}><span>{icon}</span>{t(label)}</button>)}
         </nav>
       )}
       <main>
@@ -179,7 +226,8 @@ function CourseApp({ profile, name, auth, leave }) {
         {view.name === 'testday' && <TestDay setState={setState} go={go} />}
         {view.name === 'progress' && <Progress state={state} go={go} />}
         {view.name === 'sources' && <Sources />}
-        {view.name === 'settings' && <Settings state={state} setState={setState} />}
+        {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} />}
+        {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} />}
       </main>
       <footer>{K.course.note}</footer>
       <Mascot active={state.mascot && !['testday', 'facts', 'exam'].includes(view.name)} />
@@ -405,7 +453,7 @@ function Exam({ setState, qs, exam, go, onFinish }) {
       const group = qs.filter((q) => subjectOf(q) === s)
       return [s, [group.filter(isRight).length, group.length]]
     }))
-    const r = { t: today(), name: exam.name, target: Math.round((exam.minutes * 60) / exam.count), correct: qs.filter(isRight).length, total: qs.length,
+    const r = { id: randomId(), t: today(), name: exam.name, target: Math.round((exam.minutes * 60) / exam.count), correct: qs.filter(isRight).length, total: qs.length,
       secs: TOTAL - Math.max(0, Math.round((endsAt.current - Date.now()) / 1000)), per }
     setState((s) => {
       let next = { ...s, exams: [...s.exams, r].slice(-20) }
@@ -503,8 +551,22 @@ function Result({ r, go }) {
   )
 }
 
-function Progress({ state, go }) {
+/** Topics with the lowest share of correct answers in the stored answer logs (at least two answers). */
+function weakTopics(state) {
+  const per = {}
+  for (const q of K.QUESTIONS) for (const entry of state.cards[q.id]?.log || []) {
+    const p = (per[q.cat] ||= { ok: 0, n: 0 })
+    p.n++; if (entry.ok) p.ok++
+  }
+  return Object.entries(per).filter(([, p]) => p.n >= 2 && p.ok / p.n < 0.75)
+    .sort(([, a], [, b]) => a.ok / a.n - b.ok / b.n || b.n - a.n).slice(0, 8)
+    .map(([k, p]) => ({ k, share: Math.round((p.ok / p.n) * 100), n: p.n }))
+}
+
+/** Progress of a state; readOnly for the admin's view of someone else's progress (no practice buttons). */
+function Progress({ state, go, readOnly }) {
   const s = useMemo(() => stats(state), [state])
+  const weak = useMemo(() => weakTopics(state), [state])
   const boxes = [0, 1, 2, 3, 4, 5].map((b) => K.QUESTIONS.filter((q) => (state.cards[q.id]?.box || 0) === b).length)
   const asked = new Set(K.QUESTIONS.map((q) => q.cat))
   const sections = [...new Set(K.PATH.filter((k) => asked.has(k)).map((k) => `${K.CAT[k].subject}|${K.CAT[k].section}`))]
@@ -532,7 +594,14 @@ function Progress({ state, go }) {
           <h2>{t('prog.trap')}</h2>
           <p className="muted">{t('prog.trap.sub')}</p>
           <ul>{s.traps.map((q) => <li key={q.id}>{subjectOf(q)} · {K.CAT[q.cat].topic}</li>)}</ul>
-          <button onClick={() => go('session', { qs: shuffle(s.traps), title: t('prog.trap.title') })}>{t('prog.trap.repeat')}</button>
+          {!readOnly && <button onClick={() => go('session', { qs: shuffle(s.traps), title: t('prog.trap.title') })}>{t('prog.trap.repeat')}</button>}
+        </section>
+      )}
+      {weak.length > 0 && (
+        <section className="card">
+          <h2>{t('prog.weak')}</h2>
+          <p className="muted">{t('prog.weak.sub')}</p>
+          {weak.map((w) => <div key={w.k} className="topic"><span>{subjectOf({ cat: w.k })} · {K.CAT[w.k].topic}</span><span className="pill">{t('prog.weak.v', { p: w.share, n: w.n })}</span></div>)}
         </section>
       )}
       <section className="card">
@@ -576,23 +645,37 @@ function Sources() {
   )
 }
 
-function Settings({ state, setState }) {
+/** Downloads JSON as a file. */
+function download(name, data) {
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }))
+  a.download = name
+  a.click()
+  URL.revokeObjectURL(a.href)
+}
+
+function Settings({ state, setState, profile }) {
   const [msg, setMsg] = useState('')
   const file = useRef(null)
-  const exportBackup = () => {
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }))
-    a.download = `${K.course.id}-progress.json`
-    a.click()
-    URL.revokeObjectURL(a.href)
-  }
+  const signedIn = profile !== 'guest'
   const importBackup = async (e) => {
     try {
-      const loaded = migrate(JSON.parse(await e.target.files[0].text()))
-      if (!loaded) throw new Error('unknown format')
-      setState(loaded); setMsg(t('set.loaded'))
+      const r = unwrap(JSON.parse(await e.target.files[0].text()), K.course.id)
+      if (r.error === 'course') setMsg(t('set.backup.wrongCourse', { c: r.course }))
+      else if (r.error) setMsg(t('set.invalid'))
+      // A backup replaces the progress, also on the server: a new epoch makes it win every merge.
+      else if (window.confirm(t('set.import.confirm'))) { setState({ ...r.state, epoch: Date.now() }); setMsg(t('set.loaded')) }
     } catch { setMsg(t('set.invalid')) }
     e.target.value = ''
+  }
+  const deleteServer = async () => {
+    if (!window.confirm(t('set.server.confirm'))) return
+    const r = await api()('me', { method: 'DELETE', profile }).catch(() => null)
+    if (!r?.ok) return setMsg(t('sync.error'))
+    // Also here: a local copy would otherwise be uploaded again at the next sync.
+    forget(profile)
+    window.alert(t('set.server.deleted'))
+    window.location.reload()
   }
   return (
     <section className="card">
@@ -603,23 +686,81 @@ function Settings({ state, setState }) {
       </div>
       <h3>{t('set.goal')}</h3>
       <div className="row">
-        {[10, 20, 30, 40].map((n) => <button key={n} className={state.goal === n ? 'on' : ''} onClick={() => setState({ ...state, goal: n })}>{t('set.goal.n', { n })}</button>)}
+        {[10, 20, 30, 40].map((n) => <button key={n} className={state.goal === n ? 'on' : ''} onClick={() => setState({ ...state, goal: n, settingsAt: Date.now() })}>{t('set.goal.n', { n })}</button>)}
       </div>
       <h3>{t('set.mascot')}</h3>
       <div className="row">
-        <button className={state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: true })}>{t('set.mascot.on')}</button>
-        <button className={!state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: false })}>{t('set.mascot.off')}</button>
+        <button className={state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: true, settingsAt: Date.now() })}>{t('set.mascot.on')}</button>
+        <button className={!state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: false, settingsAt: Date.now() })}>{t('set.mascot.off')}</button>
       </div>
       <h3>{t('set.backup')}</h3>
       <p className="muted">{t('set.backup.sub')}</p>
       <div className="row">
-        <button onClick={exportBackup}>{t('set.export')}</button>
+        <button onClick={() => download(`${K.course.id}-progress.json`, envelope(K.course.id, state))}>{t('set.export')}</button>
         <button onClick={() => file.current.click()}>{t('set.import')}</button>
         <input ref={file} type="file" accept="application/json" hidden onChange={importBackup} />
       </div>
-      {msg && <p className="note">{msg}</p>}
+      {msg && <p className="note" role="status">{msg}</p>}
+      {signedIn && (<>
+        <h3>{t('set.server')}</h3>
+        <p className="muted">{t('set.server.sub')}</p>
+        <button className="danger" onClick={deleteServer}>{t('set.server.delete')}</button>
+      </>)}
       <h3>{t('set.reset')}</h3>
-      <button className="danger" onClick={() => window.confirm(t('set.reset.confirm')) && setState(empty())}>{t('set.reset.btn')}</button>
+      <button className="danger" onClick={() => window.confirm(t('set.reset.confirm')) && setState({ ...empty(), goal: state.goal, mascot: state.mascot, epoch: Date.now() })}>{t('set.reset.btn')}</button>
+      <h3>{t('privacy.title')}</h3>
+      <p className="muted small">{t('privacy.local')}</p>
+      {signedIn && <p className="muted small">{t('privacy.server')}</p>}
+      <p className="muted small">{t('privacy.delete')}</p>
+    </section>
+  )
+}
+
+/** Admin: everyone with stored progress in this course, each viewable read-only, downloadable and deletable. */
+function Learners({ profile }) {
+  const [people, setPeople] = useState(null)
+  const [viewing, setViewing] = useState(null)        // { person, state }
+  const [error, setError] = useState('')
+  const call = async (path, options) => {
+    const r = await api()(path, { ...options, profile })
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    return r.json()
+  }
+  const refresh = () => call('admin/people').then(setPeople).catch((e) => setError(e.message))
+  useEffect(() => { refresh() }, [])
+  const progressOf = async (person) => normalize((await call(`admin/people/${person.id}/progress/${K.course.id}`)).state)
+  const act = (fn) => fn().catch((e) => setError(e.message))
+  if (viewing) return (
+    <>
+      <section className="card">
+        <div className="row tight"><button className="link" onClick={() => setViewing(null)}>{t('admin.back')}</button></div>
+        <h1>{t('admin.viewing', { n: viewing.person.name || viewing.person.id })}</h1>
+      </section>
+      <Progress state={viewing.state} go={() => {}} readOnly />
+    </>
+  )
+  const here = (people || []).filter((p) => p.courses.some((c) => c.course === K.course.id))
+  return (
+    <section className="card">
+      <h1>{t('admin.title')}</h1>
+      <p className="muted">{t('admin.sub')}</p>
+      {error && <p className="note warn">{t('admin.failed', { msg: error })}</p>}
+      {people && !here.length && <p className="muted">{t('admin.none')}</p>}
+      <ul className="learners">
+        {here.map((p) => {
+          const c = p.courses.find((x) => x.course === K.course.id)
+          return (
+            <li key={p.id}>
+              <strong>{p.name || p.id}</strong> <span className="muted small">{c.updated ? t('admin.updated', { d: new Date(c.updated).toLocaleString(getLang()) }) : ''}</span>
+              <div className="row">
+                <button className="primary" onClick={() => act(async () => setViewing({ person: p, state: await progressOf(p) }))}>{t('admin.open')}</button>
+                <button onClick={() => act(async () => download(`${K.course.id}-progress-${(p.name || p.id).replace(/[^\w.-]+/g, '_')}.json`, envelope(K.course.id, await progressOf(p))))}>{t('admin.backup')}</button>
+                <button className="danger" onClick={() => window.confirm(t('admin.delete.confirm', { n: p.name || p.id })) && act(async () => { await call(`admin/people/${p.id}`, { method: 'DELETE' }); refresh() })}>{t('admin.delete')}</button>
+              </div>
+            </li>
+          )
+        })}
+      </ul>
     </section>
   )
 }
