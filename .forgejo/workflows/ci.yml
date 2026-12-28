@@ -44,10 +44,10 @@ jobs:
       # also catches a lock file that npm would write differently (a field missing, a stale entry).
       - name: Lock files in sync
         run: |
-          for dir in app server; do
+          for dir in app server e2e; do
             (cd "$dir" && npm install --package-lock-only --ignore-scripts --no-audit --no-fund)
           done
-          git diff --exit-code -- app/package-lock.json server/package-lock.json
+          git diff --exit-code -- app/package-lock.json server/package-lock.json e2e/package-lock.json
 
       - name: Install
         run: |
@@ -67,6 +67,29 @@ jobs:
       - name: Check the sync server
         working-directory: server
         run: node --check sync-server.mjs
+
+  # Browser tests (e2e/) against the built app, in Playwright's image (headless Chromium; the same
+  # image and digest as the Makefile's e2e target). The image has Node but no Python, which the
+  # content build needs.
+  e2e:
+    runs-on: docker
+    container: mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        run: *checkout
+
+      - name: Build the app
+        run: |
+          apt-get update -qq && apt-get install -y -qq --no-install-recommends python3 >/dev/null
+          python3 -I scripts/build_content.py
+          cd app && npm ci --ignore-scripts --no-fund && npx vite build
+
+      - name: Browser tests
+        working-directory: e2e
+        run: |
+          npm ci --ignore-scripts --no-fund
+          npx playwright test
 
   markdown:
     runs-on: docker

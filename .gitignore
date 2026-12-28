@@ -4,3 +4,4 @@ server/data/
 app/public/figures/
 dist/
 __pycache__/
+e2e/test-results/
