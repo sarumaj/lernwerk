@@ -1,0 +1,17 @@
+# The release bot (on the Forgejo instance) tags the releases due from the Conventional Commits
+# since the last tag and CHANGELOG.md's "## Unreleased" section; cz works locally too. The version
+# is the tag's (scm): nothing in the repository carries it.
+[tool.commitizen]
+name = "cz_conventional_commits"
+tag_format = "v$version"
+version_provider = "scm"
+# Below 1.0.0 a breaking change raises the minor version, not the major.
+major_version_zero = true
+# Keep a Changelog's headings, as the other repositories' changelogs have them.
+change_type_order = ["BREAKING CHANGE", "Added", "Changed", "Fixed"]
+
+[tool.commitizen.change_type_map]
+feat = "Added"
+fix = "Fixed"
+refactor = "Changed"
+perf = "Changed"
