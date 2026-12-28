@@ -96,6 +96,7 @@ content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questi
 scripts/build_content.py  validates content, writes app/src/data.json
 scripts/assign_ids.py     gives new questions a stable id
 tests/                    unit tests (unittest)
+e2e/                      browser tests (Playwright) of the built app
 scripts/build_pdf.py      question booklets, script, study sheets (Chromium via Playwright)
 scripts/figures_tmsnat.py draws the course's own SVG figures
 scripts/fetch_figures.py  fetches figures from Wikimedia Commons with credits
@@ -110,6 +111,7 @@ dist/                     build output, not committed: dist/app (app, sheets/, f
 make            # content -> app -> PDFs (PDFs must come after the app build, which empties dist/app)
 make content    # validate content only; run this after every content edit
 make test       # unit tests (tests/)
+make e2e        # browser tests (e2e/) in a container, after building the app
 python3 scripts/assign_ids.py            # give new questions their id
 python3 scripts/figures_tmsnat.py        # regenerate own SVG figures
 python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figures/external.tsv
@@ -192,19 +194,26 @@ still points at the same questions.
 ## Testing
 
 CI (`.forgejo/workflows/ci.yml`) validates the content, checks the lock files, audits the shipped
-dependencies, builds the app, runs the unit tests (`tests/`, Python's `unittest`) and lints the
-Markdown. There are no browser tests yet. Every change so far was also verified by:
+dependencies, builds the app, runs the unit tests (`tests/`, Python's `unittest`) and the browser
+tests (`e2e/`), and lints the Markdown.
+
+The browser tests (`e2e/tests/*.spec.js`, Playwright with headless Chromium) run against the built
+`dist/app`, served by `e2e/serve.mjs` in guest mode: both languages (also on a phone viewport), a
+lesson, a practice session with its stored progress, free recall and the blitz, every exam format of
+`course.json` (read from the course, not hard-coded), an exam that runs out of time, the
+fact-learning drill and a complete test day. Timed phases are skipped with `page.clock`. `make e2e`
+builds the app and runs them in Playwright's image (pinned by digest, the same release as
+`@playwright/test`); the server and the browser share the container, so no port is published. On a
+machine with rootless Docker, `DOCKER_HOST` must point to its socket. Add a test for every new view
+or flow; take screenshots for a pull request with `page.screenshot` in a scratch spec, and note that
+an installed clock freezes CSS transitions, so such screenshots can show half-applied styles.
+
+Every change is also checked by:
 
 1. `make content` (validation output must show full catalogue coverage and no errors);
-2. `make`, then serving `dist/app` from a local static server;
-3. ad-hoc Playwright scripts against Chromium that click through: both languages, a lesson, a
-   practice session, each exam format, the fact-learning drill, and a complete test day.
-   Playwright's `page.clock` was used to skip the six-minute memorising phase. Note that an installed
-   clock freezes CSS transitions, so screenshots taken that way can show half-applied styles;
-4. rendering PDF pages to images and looking at them.
+2. rendering PDF pages to images and looking at them, when the PDFs change.
 
-The first proposal: turn step 3 into a committed Playwright test suite (run in CI), next to unit
-tests for `store.js`, `facts.js` and the sync server (see the technical review).
+Next proposals: unit tests for `store.js`, `facts.js` and the sync server (see the technical review).
 
 Not tested at all: sign-in against a real identity provider, actual video playback.
 

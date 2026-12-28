@@ -19,6 +19,28 @@
         "npx --yes (?<depName>@?[a-z0-9][a-z0-9./-]*)@(?<currentValue>\\d+\\.\\d+\\.\\d+)"
       ],
       "datasourceTemplate": "npm"
+    },
+    {
+      "description": "The Playwright image of the Makefile's e2e target (PLAYWRIGHT_IMAGE ?= image:tag@digest)",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^Makefile$/"
+      ],
+      "matchStrings": [
+        "PLAYWRIGHT_IMAGE \\?= (?<depName>[^:\\s]+):(?<currentValue>[^@\\s]+)@(?<currentDigest>sha256:[a-f0-9]{64})"
+      ],
+      "datasourceTemplate": "docker"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Playwright moves as one: the npm test runner (e2e/), its container image (Makefile, CI) and the Python package of the PDF build (requirements.txt) must be the same release",
+      "matchPackageNames": [
+        "@playwright/test",
+        "mcr.microsoft.com/playwright",
+        "playwright"
+      ],
+      "groupName": "Playwright"
     }
   ]
 }

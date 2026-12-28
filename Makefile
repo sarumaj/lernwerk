@@ -9,4 +9,11 @@ pdf: app
 	python3 scripts/build_pdf.py tmsnat
 test:
 	python3 -m unittest discover -s tests
-.PHONY: all content app pdf test
+# Browser tests (e2e/) of the built app, in Playwright's image: headless Chromium, the app served
+# inside the same container. Needs Docker (rootless is fine); Renovate keeps the image in step with
+# e2e/package.json.
+PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
+e2e: app
+	docker run --rm --ipc=host -v "$(CURDIR)":/w -w /w/e2e $(PLAYWRIGHT_IMAGE) \
+		sh -c 'npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
+.PHONY: all content app pdf test e2e

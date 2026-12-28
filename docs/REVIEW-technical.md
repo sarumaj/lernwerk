@@ -190,12 +190,13 @@ follows the UI language while the content is German. Generated charts have no te
 headers, focus to the new view's `h1`, `lang={course.lang}` on the content container, `role="img"`
 with a description on charts, `aria-hidden` on decorative emoji.
 
-**M7. No unit or browser tests.** *Proposal, first:* the Playwright suite AGENTS.md asks for
-(both languages, a lesson, a session, every exam format, the fact drill, a test day with
-`page.clock`), run in CI against the built app. Then Vitest for `store.js` (`grade`, `migrate`,
-`streak`, the merge of H1), `facts.js`, the session and exam builders; `node:test` for the sync
-server against a mock provider (the check used for this review: discovery, UserInfo,
-401/404/200/500, damaged file, large UTF-8 body); ESLint with `react-hooks`, `ruff` for `scripts/`.
+**M7. (partly fixed) No unit or browser tests.** *Fixed:* the Playwright suite (`e2e/`, `make e2e`,
+a CI job). *Proposal, first:* the Playwright suite AGENTS.md asks for (both languages, a lesson, a
+session, every exam format, the fact drill, a test day with `page.clock`), run in CI against the
+built app. Then Vitest for `store.js` (`grade`, `migrate`, `streak`, the merge of H1), `facts.js`,
+the session and exam builders; `node:test` for the sync server against a mock provider (the check
+used for this review: discovery, UserInfo, 401/404/200/500, damaged file, large UTF-8 body); ESLint
+with `react-hooks`, `ruff` for `scripts/`.
 
 **M8. The build accepts configurations that crash at run time.** *(2nd review)*
 `scripts/build_content.py:256-268`, `app/src/App.jsx:385,661-664,679-683`. A `testDay` step
