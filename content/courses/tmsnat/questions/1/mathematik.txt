@@ -228,3 +228,21 @@ a 15 ist die Zahl der Auswahlen von 4 aus 6 ohne Reihenfolge; die Startplätze w
 b 24 = 4! zählt nur die Reihenfolgen einer festen Vierergruppe.
 c 720 = 6! verteilt alle sechs Läufer, auch auf nicht vorhandene Plätze 5 und 6.
 d 1296 = 6⁴ ließe denselben Läufer mehrfach laufen (mit Zurücklegen).
+
+#M4
+I M4-da6ca0
+Y source:ai-checked
+X 20 Mitglieder eines Sportvereins geben an, wie viele Trainingseinheiten sie pro Woche absolvieren.
+G {"t":"bar","x":["0","1","2","3","4","5"],"s":{"Anzahl Personen":[2,3,6,5,3,1]},"xl":"Trainingseinheiten pro Woche","yl":"Anzahl Personen","y":[0,7]}
+Q Wie groß ist das arithmetische Mittel der Trainingseinheiten pro Woche?
+A 2
+B* 2,35
+C 2,5
+D 2,61
+E 3,33
+L Summe aller Einheiten: 0 · 2 + 1 · 3 + 2 · 6 + 3 · 5 + 4 · 3 + 5 · 1 = 0 + 3 + 12 + 15 + 12 + 5 = 47; Mittel 47 / 20 = 2,35.
+K (0*2+1*3+2*6+3*5+4*3+5*1)/20 ~ 2.35
+a 2 ist Modalwert und Median (10. und 11. Wert), nicht das arithmetische Mittel.
+c 2,5 ist die Mitte der Skala von 0 bis 5; die Personen verteilen sich aber nicht symmetrisch.
+d 2,61 ≈ 47/18: Die zwei Personen ohne Training wurden nicht mitgezählt; sie gehören aber zu den 20 Befragten.
+e 3,33 ≈ 20/6 ist der Mittelwert der Balkenhöhen (Personen je Kategorie), nicht der Trainingseinheiten.

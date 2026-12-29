@@ -750,3 +750,57 @@ b Sammellinsen korrigieren Weitsichtigkeit; das kurzsichtige Auge bricht schon z
 c Hier wurde die Brennweite in Metern als Brechkraft genommen; D ist ihr Kehrwert.
 d Hier wurde der Zahlenwert der Brennweite in Zentimetern direkt als Brechkraft übernommen; richtig ist der Kehrwert der Brennweite in Metern.
 e Sammellinse und Brennweite statt Brechkraft: zwei Fehler zugleich.
+
+#PM1
+I PM1-69b8ef
+Y source:ai-checked
+X Eine Radfahrerin fährt an einer Ampel los und hält an der nächsten Ampel wieder an. Das Diagramm zeigt ihre Geschwindigkeit.
+G {"t":"line","x":[0,2,4,6,8,10,12,14],"s":{"Geschwindigkeit":[0,4,8,8,8,8,4,0]},"xl":"Zeit (s)","yl":"Geschwindigkeit (m/s)","y":[0,10]}
+Q Wie weit liegen die beiden Ampeln auseinander?
+A 48 m
+B 56 m
+C* 80 m
+D 96 m
+E 112 m
+L Die Strecke ist die Fläche unter der v-t-Kurve: Anfahren ½ · 4 s · 8 m/s = 16 m, konstante Fahrt 6 s · 8 m/s = 48 m, Bremsen ½ · 4 s · 8 m/s = 16 m; zusammen 80 m.
+K 0.5*4*8+6*8+0.5*4*8 ~ 80
+a 48 m ist nur die Strecke der konstanten Fahrt; Anfahren und Bremsen fehlen.
+b 56 m = 4 m/s · 14 s: Hier wurde der Mittelwert aus Start- und Höchstgeschwindigkeit für die ganze Fahrt genommen; die Radfahrerin fährt aber 6 s lang mit 8 m/s.
+d 96 m: Beim Anfahren oder Bremsen wurde das Dreieck als Rechteck gerechnet (Faktor ½ vergessen).
+e 112 m = 8 m/s · 14 s nimmt die Höchstgeschwindigkeit für die gesamte Fahrzeit an.
+
+#PW2
+I PW2-2a5ae6
+Y source:ai-checked
+X Zwei Proben aus verschiedenen Stoffen, je 0,5 kg, werden mit je 500 W Heizleistung erwärmt; Wärmeverluste und Gefäße werden vernachlässigt.
+G {"t":"line","x":[0,1,2,3,4],"s":{"Probe A":[20,35,50,65,80],"Probe B":[20,80,140,200,260]},"xl":"Zeit (min)","yl":"Temperatur (°C)","y":[0,280]}
+Q Welche spezifische Wärmekapazität hat der Stoff von Probe B?
+A* 1000 J/(kg · K)
+B 250 J/(kg · K)
+C 500 J/(kg · K)
+D 4000 J/(kg · K)
+E 16,7 J/(kg · K)
+L Probe B erwärmt sich um 60 K pro Minute (von 20 auf 260 °C in 4 min). In einer Minute nimmt sie Q = P · t = 500 W · 60 s = 30 000 J auf. c = Q/(m · ΔT) = 30 000 J / (0,5 kg · 60 K) = 1000 J/(kg · K).
+K 500*60/(0.5*60) ~ 1000
+b 250 J/(kg · K): Hier wurde mit der Masse multipliziert statt durch sie geteilt (30 000 · 0,5 / 60).
+c 500 J/(kg · K): Die Masse von 0,5 kg wurde vergessen (30 000 / 60).
+d 4000 J/(kg · K) gehört zu Probe A (15 K pro Minute); die Kurven wurden verwechselt.
+e 16,7 J/(kg · K): Die Zeit wurde in Minuten statt in Sekunden eingesetzt (500 · 1 / (0,5 · 60)).
+
+#PL3
+I PL3-18b6c7
+Y source:ai-checked
+X Für zwei Bauteile wurde die Stromstärke bei verschiedenen Spannungen gemessen.
+G {"t":"line","x":[0,2,4,6,8,10,12],"s":{"Bauteil 1":[0,20,40,60,80,100,120],"Bauteil 2":[0,50,80,100,114,125,134]},"xl":"Spannung U (V)","yl":"Stromstärke I (mA)","y":[0,140]}
+Q Wie groß ist der Widerstand R = U/I von Bauteil 2 bei 4 V, und wie ändert er sich mit steigender Spannung?
+A 50 Ω; er nimmt ab.
+B 80 Ω; er nimmt zu.
+C 0,05 Ω; er nimmt zu.
+D 100 Ω; er bleibt gleich.
+E* 50 Ω; er nimmt zu.
+L R = U/I = 4 V / 0,08 A = 50 Ω. Bei 12 V ist R = 12 V / 0,134 A ≈ 90 Ω: Die Kennlinie wird flacher, der Strom wächst langsamer als die Spannung, der Widerstand steigt (typisch für einen Draht, der sich erwärmt).
+K 4/0.08 ~ 50
+a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bedeutet steigenden Widerstand; hier wurde die Steigung als Widerstand statt als Leitwert gedeutet.
+b 80 Ω ergibt ΔU/ΔI zwischen 2 und 6 V (4 V / 50 mA), eine Näherung des differentiellen Widerstands bei 4 V; gefragt ist R = U/I mit den Werten des Messpunkts selbst.
+c Hier wurden die Milliampere nicht in Ampere umgerechnet: 4/80 = 0,05.
+d 100 Ω ist der konstante Widerstand von Bauteil 1 (Gerade durch den Ursprung); Bauteil 2 verhält sich nicht ohmsch.

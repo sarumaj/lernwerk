@@ -1,12 +1,13 @@
 #BZ1
 I BZ1-1
+Y source:ai-checked
 Q Welche Aussage über Bakterien trifft zu?
-A* Sie besitzen 70S-Ribosomen, aber keine membranumhüllten Organellen.
+A* Sie besitzen 70S-Ribosomen, aber keinen membranumhüllten Zellkern.
 B Sie gewinnen ATP in kleinen Mitochondrien.
-C Ihre DNA liegt, an Histone gebunden, in einem Zellkern vor.
+C Ihre DNA liegt, an Histone gebunden, in einem von einer Doppelmembran umgebenen Zellkern vor.
 D Ihre Zellwand besteht aus Cellulose.
 E Sie vermehren sich durch Mitose.
-L Prokaryonten haben keinen Zellkern und keine membranumhüllten Organellen. Ihre Ribosomen sind vom 70S-Typ (Eukaryonten-Zytosol: 80S), was u. a. die selektive Wirkung vieler Antibiotika erklärt.
+L Prokaryonten haben keinen membranumhüllten Zellkern und in der Regel keine membranumhüllten Organellen. Ihre Ribosomen sind vom 70S-Typ (Eukaryonten-Zytosol: 80S), was u. a. die selektive Wirkung vieler Antibiotika erklärt.
 b Mitochondrien fehlen; die Atmungskette sitzt in der Zellmembran.
 c Bakterien haben keinen Zellkern; ihr meist ringförmiges Chromosom liegt frei im Zytoplasma (Nukleoid).
 d Die bakterielle Zellwand besteht aus Murein (Peptidoglykan); Cellulose ist typisch für Pflanzen.
@@ -71,10 +72,11 @@ e 92 Chromosomen gibt es nur kurz in der Anaphase der Mitose (und in polyploiden
 
 #BZ6
 I BZ6-1
+Y source:ai-checked
 Q Welche Blutgruppen-Antikörper des AB0-Systems finden sich im Plasma einer Person mit Blutgruppe AB?
 A* Weder Anti-A noch Anti-B
 B Nur Anti-B
-C Anti-A und Anti-B
+C Sowohl Anti-A als auch Anti-B
 D Nur Anti-A
 E Anti-0
 L Im Plasma liegen Antikörper gegen diejenigen Antigene vor, die den eigenen Erythrozyten fehlen. Blutgruppe AB trägt A und B, also fehlen beide Antikörper.
@@ -99,12 +101,13 @@ e Ein Viruspartikel enthält entweder DNA oder RNA als Genom.
 
 #BS1
 I BS1-1
+Y source:ai-checked
 Q Ein Handballtorwart fixiert einen nahen Ball. Was geschieht bei dieser Nahakkommodation im Auge?
 A Der Ziliarmuskel erschlafft, die Linse flacht ab.
 B Der Augapfel wird durch die äußeren Augenmuskeln verlängert.
 C Der Ziliarmuskel kontrahiert, die Zonulafasern werden gespannt, die Linse flacht ab.
 D Die Hornhaut ändert ihre Krümmung.
-E* Der Ziliarmuskel kontrahiert, die Zonulafasern entspannen sich, die Linse wölbt sich stärker.
+E* Der Ziliarmuskel kontrahiert, der Zonulazug lässt nach, die Linse wird runder.
 L Kontrahiert der ringförmige Ziliarmuskel, lässt der Zug der Zonulafasern nach. Die elastische Linse rundet sich ab, ihre Brechkraft steigt, nahe Objekte werden scharf abgebildet.
 a Das beschreibt die Fernakkommodation.
 b Die Länge des Augapfels ändert sich bei der Akkommodation nicht.
@@ -155,8 +158,9 @@ d Hormone sind Signalstoffe, sie katalysieren selbst keine Reaktion.
 
 #BS5
 I BS5-1
+Y source:ai-checked
 Q Wodurch entsteht der Aufstrich (Depolarisation) eines Aktionspotenzials am Axon?
-A* Durch Na⁺-Einstrom über spannungsgesteuerte Na⁺-Kanäle
+A* Durch Na⁺-Einstrom über spannungsgesteuerte Kanäle
 B Durch K⁺-Ausstrom über spannungsgesteuerte K⁺-Kanäle
 C Durch Cl⁻-Einstrom
 D Durch die Na⁺/K⁺-ATPase
@@ -169,8 +173,9 @@ e K⁺ strömt entlang seines Gradienten aus, nicht ein.
 
 #BS5
 I BS5-2
+Y source:ai-checked
 Q Warum leiten myelinisierte Nervenfasern Aktionspotenziale schneller als gleich dicke marklose Fasern?
-A* Aktionspotenziale entstehen nur an den Ranvier-Schnürringen und springen von Ring zu Ring.
+A* Bei der Weiterleitung werden Aktionspotenziale nur an den Schnürringen erneuert.
 B Die Myelinscheide senkt den Widerstand der Membran.
 C Myelin enthält besonders viele Na⁺-Kanäle.
 D Myelin erhöht das Ruhemembranpotenzial.
@@ -183,17 +188,18 @@ e Chemisch übertragen wird an Synapsen, nicht entlang des Axons.
 
 #BM1
 I BM1-1
+Y source:ai-checked
 Q Wie verändert ein kompetitiver Hemmstoff die Kenngrößen eines Enzyms nach Michaelis-Menten?
 A Km sinkt, Vmax bleibt gleich.
 B Km bleibt gleich, Vmax sinkt.
 C Km und Vmax sinken.
-D Km steigt, Vmax steigt.
+D Km steigt, Vmax steigt ebenfalls.
 E* Km steigt, Vmax bleibt gleich.
 L Der kompetitive Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Mit sehr viel Substrat lässt er sich verdrängen (Vmax unverändert), aber für halbmaximale Geschwindigkeit wird mehr Substrat gebraucht (Km steigt).
 a Ein sinkendes Km hieße höhere scheinbare Affinität; das Gegenteil ist der Fall.
 b Das beschreibt die nichtkompetitive Hemmung.
 c Das beschreibt die unkompetitive Hemmung.
-d Ein Hemmstoff erhöht Vmax nie.
+d Hier wurden Km und Vmax als gekoppelt angenommen; der kompetitive Hemmstoff lässt Vmax unverändert, weil ein Substratüberschuss ihn verdrängt.
 
 #BM2
 I BM2-1
@@ -695,3 +701,56 @@ a 3 zählt nur die Gene, nicht die Kombinationen ihrer Allele.
 b Hier wurden die Möglichkeiten addiert (2 + 2 + 2) statt multipliziert.
 d 9 = 3² verwechselt die Anzahl der Gene mit der Basis; richtig sind 2 Allele hoch 3 Gene.
 e 27 = 3³ ist die Zahl der Genotypen in der F2 einer AaBbCc-Kreuzung (je Gen AA, Aa, aa), nicht der Keimzellen.
+
+#BM1
+I BM1-e86be6
+Y source:ai-checked
+X Ein Enzym wird bei verschiedenen Substratkonzentrationen getestet, einmal ohne und einmal mit einem Hemmstoff. Bei sehr hoher Substratkonzentration (200 mmol/l) erreichen beide Ansätze nahezu dieselbe Maximalgeschwindigkeit von 100 µmol/min.
+G {"t":"line","x":[0,1,2,4,6,10,20],"s":{"ohne Hemmstoff":[0,33,50,67,75,83,91],"mit Hemmstoff":[0,14,25,40,50,63,77]},"xl":"Substratkonzentration (mmol/l)","yl":"Umsatzgeschwindigkeit (µmol/min)","y":[0,100]}
+Q Welche Deutung passt zu den Messwerten?
+A* Kompetitive Hemmung; die Michaelis-Konstante steigt von 2 auf 6 mmol/l.
+B Nichtkompetitive Hemmung; die Maximalgeschwindigkeit sinkt auf 77 µmol/min.
+C Kompetitive Hemmung; die Michaelis-Konstante sinkt von 6 auf 2 mmol/l.
+D Nichtkompetitive Hemmung; die Michaelis-Konstante bleibt bei 2 mmol/l.
+E Irreversible Hemmung; ein Teil der Enzymmoleküle ist dauerhaft blockiert.
+L Die Michaelis-Konstante ist die Substratkonzentration bei halbmaximaler Geschwindigkeit (50 µmol/min). Ohne Hemmstoff wird sie bei 2 mmol/l erreicht, mit Hemmstoff erst bei 6 mmol/l. Weil die Maximalgeschwindigkeit bei sehr hoher Substratkonzentration gleich bleibt, verdrängt viel Substrat den Hemmstoff: Das spricht für eine kompetitive Hemmung, bei der Substrat und Hemmstoff um die Bindung am Enzym konkurrieren; die (scheinbare) Michaelis-Konstante steigt.
+b 77 µmol/min ist nur der Wert bei 20 mmol/l; laut Text erreicht auch der gehemmte Ansatz bei hoher Substratkonzentration die volle Maximalgeschwindigkeit, was gegen eine nichtkompetitive Hemmung spricht.
+c Richtung vertauscht: Mit Hemmstoff wird die halbmaximale Geschwindigkeit erst bei der höheren Konzentration erreicht, die Michaelis-Konstante steigt also.
+d Eine nichtkompetitive Hemmung senkt die Maximalgeschwindigkeit bei gleicher Michaelis-Konstante; hier ist es umgekehrt.
+e Eine irreversible Hemmung legt Enzymmoleküle dauerhaft still und senkt damit die Maximalgeschwindigkeit; die bleibt hier aber gleich.
+
+#BZ1
+I BZ1-ffbe6c
+Y source:ai-checked
+X Eine Bakterienkultur wird in frisches Nährmedium geimpft; die Tabelle zeigt die Zellzahl im Verlauf.
+G {"t":"table","h":["Zeit (h)",0,1,2,3,4,5,6,7],"r":[["Zellzahl (10⁶ je ml)",5,5,10,20,40,80,95,96]]}
+Q Wie viele Zellen je ml wären nach 7 h zu erwarten, wenn die Kultur ab 5 h mit derselben Generationszeit weitergewachsen wäre wie zwischen 2 und 5 h?
+A 96 · 10⁶
+B 160 · 10⁶
+C 240 · 10⁶
+D* 320 · 10⁶
+E 640 · 10⁶
+L Zwischen 2 und 5 h verdoppelt sich die Zellzahl jede Stunde (10 → 20 → 40 → 80 · 10⁶): Generationszeit 1 h, exponentielle Phase. Zwei weitere Stunden wären zwei weitere Verdopplungen: 80 · 10⁶ · 2² = 320 · 10⁶ je ml. Gemessen werden nur 96 · 10⁶: Die Messwerte deuten auf den Übergang in die stationäre Phase hin, etwa weil Nährstoffe knapp werden.
+K 80*2**2 ~ 320
+a 96 · 10⁶ ist der gemessene Wert; gefragt ist der Wert bei ungebremstem exponentiellem Wachstum.
+b Hier wurde nur eine Verdopplung gerechnet; bei einer Generationszeit von 1 h verdoppelt sich die Zahl in zwei Stunden zweimal.
+c Hier wurden pro Stunde 80 · 10⁶ Zellen addiert statt die jeweils aktuelle Zahl zu verdoppeln: lineares statt exponentielles Wachstum.
+e 640 · 10⁶ = 80 · 10⁶ · 2³ wären drei Verdopplungen; zwischen 5 und 7 h liegen nur zwei Generationszeiten.
+
+#BG2
+I BG2-d7f34d
+Y source:ai-checked
+X In vier Populationen einer Tierart wurden je 100 Tiere auf ein Gen mit den Allelen A und a untersucht. Die Tabelle gibt die Anzahl der Tiere je Genotyp an.
+G {"t":"table","h":["Population","AA","Aa","aa"],"r":[["1",40,40,20],["2",36,48,16],["3",50,20,30],["4",30,40,30]]}
+Q In welcher Population stimmen die beobachteten Genotyphäufigkeiten genau mit den nach Hardy-Weinberg erwarteten überein?
+A Population 1
+B* Population 2
+C Population 3
+D Population 4
+E in keiner der vier Populationen
+L Im Gleichgewicht gilt AA : Aa : aa = p² : 2pq : q². Population 2: p = (2 · 36 + 48)/200 = 0,6, q = 0,4; erwartet werden 36 : 48 : 16, genau die beobachteten Zahlen. Populationen 1 und 3 haben ebenfalls p = 0,6, aber zu wenige Heterozygote (40 bzw. 20 statt 48). Population 4 hat p = 0,5; erwartet wären 25 : 50 : 25, beobachtet sind 30 : 40 : 30.
+K (2*36+48)/200 ~ 0.6
+a Population 1 hat dieselbe Allelfrequenz p = 0,6, aber 40 statt 48 Heterozygote; gleiche Allelfrequenzen allein bedeuten noch kein Gleichgewicht.
+c Population 3 hat zwar p = 0,6, aber mit 20 statt 48 viel zu wenige Heterozygote, wie man es etwa bei Inzucht erwartet.
+d Die symmetrische Verteilung täuscht: Bei p = 0,5 erwartet man 25 : 50 : 25, nicht 30 : 40 : 30.
+e Wer für das Gleichgewicht gleiche Allelhäufigkeiten (p = q) voraussetzt, übersieht Population 2: Auch mit p = 0,6 und q = 0,4 passen 36 : 48 : 16 genau zu p² : 2pq : q².
