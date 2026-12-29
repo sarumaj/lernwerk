@@ -56,7 +56,8 @@ function inlineFavicon() {
  * THIRD-PARTY-NOTICES.txt next to index.html and as a comment at the end of index.html, so the
  * single file keeps them when it is copied on its own. The packages are those of the module graph
  * plus KaTeX and highlight.js, whose style sheet and fonts reach the bundle through markup.css,
- * and Vite, whose helper for loading the OIDC client on demand is part of the bundle.
+ * Vite, whose helper for loading the OIDC client on demand is part of the bundle, and Rolldown,
+ * Vite's bundler, whose runtime helpers (CommonJS interop for React) are too.
  * KaTeX's fonts are under the SIL OFL 1.1 (their copyright is in the fonts' metadata), not under
  * KaTeX's MIT licence; the OFL's text is taken from Nunito's package, which ships it.
  */
@@ -73,7 +74,7 @@ function thirdPartyNotices() {
     enforce: 'post',
     generateBundle(_, bundle) {
       // Keyed by the package's directory: two versions of one package keep both notices.
-      const dirs = new Set([path.join(markup, 'katex'), path.join(markup, 'highlight.js'), path.resolve(import.meta.dirname, 'node_modules/vite')])
+      const dirs = new Set([path.join(markup, 'katex'), path.join(markup, 'highlight.js'), path.resolve(import.meta.dirname, 'node_modules/vite'), path.resolve(import.meta.dirname, 'node_modules/rolldown')])
       for (const id of this.getModuleIds()) {
         const m = /^(.*\/node_modules\/(?:@[^/]+\/)?[^/]+)\//.exec(id.replace(/^\0/, '').replace(/\\/g, '/'))
         if (m) dirs.add(m[1])
