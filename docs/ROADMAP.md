@@ -20,7 +20,7 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 
 | Rank | What                                                                                                                                                                                              | Group, items per day          | Targets                                                |
 |------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------|
-| 1    | Pools of MedNat and Text to four test days: +26 MedNat, +35 Text (80 each; Text 16 passages of five questions); Diagramme is done                                                                 | MedNat 20, Text 20            | MN-POOL, TV-POOL                                       |
+| 1    | Pool of Text to four test days: +35 Text (80; 16 passages of five questions); MedNat and Diagramme are done                                                                                       | Text 20                       | TV-POOL                                                |
 | 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
 | 5    | Realistic stimuli: reading passages of about one page, 600–900 words (T6–T9 done, T1–T5 still 218–263); the MedNat introductions of 100–250 words are done                                        | Text                          | TV-LAENGE                                              |
 | 6    | Diagramme chart types: stacked bars, relative units, logarithmic axis, scatter plot, phase diagram, multi-panel figures; each a new `G` type in `build_content.py`, then at least five items each | DT 20                         | DT-GESTAPELT, DT-LOG, DT-STREU, DT-SONDER, DT-MEHRFACH |
@@ -29,7 +29,7 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 | 9    | NaWi sub-parts without enough questions: Keimzellen, Gene und Vererbung, Wasserhärte, combinatorics, concave lenses, balancing redox equations; at least three items each                         | NaWi                          | NW-BZ5-KEIM, NW-BG1-GENE, NW-CS7-HAERTE, …             |
 | 10   | NaWi item forms: ten items with a graph, a physics sketch or a structural formula                                                                                                                 | NaWi                          | NW-GRAFIK                                              |
 | 11   | Background lessons for a learner without school biology: immune defence, heart and circulation, kidney, muscle, synapse; marked as background, without exam keys and without questions            | MedNat, Text (their passages) | new `extra` rows when the lessons exist                |
-| 12   | The answer-length cue: the correct option is the longest in 15 of 36 Biologie items (chance explains 11) and 17 of 54 MedNat (16); rebalance while editing them, the ceilings in cues.tsv to 0    | NaWi, MedNat                  | cues.tsv                                               |
+| 12   | The answer-length cue: the correct option is the longest in 15 of 36 Biologie items (chance explains 11); rebalance while editing them, its ceiling in cues.tsv to 0 (MedNat is at 0)             | NaWi                          | cues.tsv                                               |
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
@@ -44,7 +44,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 | Group                       | Items per day | Pool now | Four days | To add |
 |-----------------------------|---------------|----------|-----------|--------|
 | Naturwissenschaften         | 40            | 140      | 160       | 20     |
-| MedNat                      | 20            | 54       | 80        | 26     |
+| MedNat                      | 20            | 80       | 80        | 0      |
 | Quantitative Probleme       | 20            | 66       | 80        | 14     |
 | Textverständnis             | 20            | 45       | 80        | 35     |
 | Diagramme und Tabellen      | 20            | 80       | 80        | 0      |

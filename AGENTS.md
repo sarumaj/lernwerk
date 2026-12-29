@@ -319,10 +319,10 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
 - **Content review** (2026-12-28): its 14 high-severity items (a wrong fact or calculation in
   lesson lines, distractor explanations and one reading rule) and 12 of its 13 medium ones are
   fixed; no answer key was wrong. Open: the answer-length cue in Biologie (15 of 36, chance
-  explains 11) and MedNat (17 of 54, 16), held there by the ceilings in `cues.tsv`; rebalance when
-  editing them; about 50 low items, and the topic gaps (immunology, organ physiology, muscle,
-  nuclear physics, magnetism, fluid flow, ideal gas law, reaction mechanisms, sugar
-  stereochemistry). Scoring, admission and repeat rules follow the Heidelberg
+  explains 11), held there by its ceiling in `cues.tsv` (MedNat is within chance since its pool
+  grew); rebalance when editing those items; about 50 low items, and the topic gaps (immunology,
+  organ physiology, muscle, nuclear physics, magnetism, fluid flow, ideal gas law, reaction
+  mechanisms, sugar stereochemistry). Scoring, admission and repeat rules follow the Heidelberg
   *Satzung zur Durchführung des TMSnat* (03.02.2026); what is still unpublished (text split, the
   number of patients in fact learning: 20 planned, 15 in the old TMS) is hedged in the lessons.
 - **Technical review** (`docs/REVIEW-technical.md`): its findings on sync and sign-in (C2, H1–H5,

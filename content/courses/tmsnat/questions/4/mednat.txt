@@ -927,3 +927,462 @@ a III ist ableitbar. Wer III streicht, übersieht, dass ein Monat länger ist al
 b II ist ableitbar. Wer II streicht, verbindet die größere Plasmamenge nicht mit der Herzfrequenz.
 c I ist ableitbar. Wer I streicht, achtet nur darauf, dass insgesamt mehr Schweiß gebildet wird; die Frage stellt die gleiche Schweißmenge.
 e I ist ableitbar. Wer I streicht, achtet nur darauf, dass insgesamt mehr Schweiß gebildet wird; die Frage stellt die gleiche Schweißmenge. II ist ableitbar. Wer II streicht, verbindet die größere Plasmamenge nicht mit der Herzfrequenz. III ist ableitbar. Wer III streicht, übersieht, dass ein Monat länger ist als die genannten zwei bis drei Wochen.
+
+#MN1
+I MN1-dc362b
+Y format:i-iii source:ai-checked
+X Ein Blutgerinnsel besteht aus einem Netz von Fibrinfäden, in dem Blutzellen hängen. Damit ein Gefäß nach der Heilung einer Verletzung wieder frei wird, löst der Körper das Gerinnsel wieder auf. Das übernimmt das Enzym Plasmin, das Fibrin in kleine Bruchstücke zerlegt. Plasmin entsteht aus seiner unwirksamen Vorstufe Plasminogen. Die Umwandlung bewirkt vor allem der Gewebe-Plasminogenaktivator (t-PA), den die Zellen der Gefäßwand abgeben. t-PA und Plasminogen binden beide an Fibrin; deshalb entsteht Plasmin vor allem dort, wo ein Gerinnsel liegt, und kaum frei im Blut. Plasmin, das doch frei ins Blut gelangt, wird rasch von einem Hemmstoff, dem Antiplasmin, abgefangen. Bei körperlicher Belastung gibt die Gefäßwand mehr t-PA ab. Bei einem frischen Schlaganfall durch ein Gerinnsel kann t-PA als Medikament gegeben werden. Es löst das Gerinnsel auf, kann aber an anderen Stellen auch Gerinnsel auflösen, die eine Wunde verschließen, und so Blutungen auslösen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Plasminogen selbst zerlegt kein Fibrin.
+S Bei körperlicher Belastung kann die Fähigkeit des Körpers zunehmen, Gerinnsel aufzulösen.
+S Als Medikament gegebenes t-PA kann auch andere Gerinnsel auflösen als das, gegen das es gegeben wird.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Plasminogen ist laut Text die unwirksame Vorstufe; Fibrin zerlegt erst das daraus entstehende Plasmin. II ist ableitbar: Die Gefäßwand gibt laut Text bei Belastung mehr t-PA ab, und t-PA wandelt Plasminogen in das auflösende Plasmin um. III ist ableitbar: Laut Text kann das Medikament an anderen Stellen auch Gerinnsel auflösen, die eine Wunde verschließen. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, verfolgt die Kette von der Belastung über t-PA bis zum Plasmin nicht. III ist ableitbar. Wer III streicht, nimmt an, die Bindung an Fibrin mache das Medikament ortsgenau; Fibrin enthält aber jedes Gerinnsel.
+b III ist ableitbar. Wer III streicht, nimmt an, die Bindung an Fibrin mache das Medikament ortsgenau; Fibrin enthält aber jedes Gerinnsel.
+c II ist ableitbar. Wer II streicht, verfolgt die Kette von der Belastung über t-PA bis zum Plasmin nicht.
+d I ist ableitbar. Wer I streicht, verwechselt die Vorstufe mit dem wirksamen Enzym.
+
+#MN1
+I MN1-f2352b
+Y format:i-iii source:ai-checked
+X Bei Kälte verengt der Körper zuerst die Blutgefäße der Haut, sodass weniger warmes Blut an die Oberfläche gelangt. Reicht das nicht, erzeugt er zusätzlich Wärme. Ein Weg ist das Kältezittern: Die Skelettmuskeln ziehen sich rasch und unwillkürlich zusammen, ohne dabei nennenswerte äußere Arbeit zu verrichten; die dabei umgesetzte Energie wird fast vollständig zu Wärme. Ein zweiter Weg läuft über das braune Fettgewebe, ohne dass sich ein Muskel bewegt. Seine Zellen enthalten besonders viele Mitochondrien mit dem Eiweiß UCP1. UCP1 lässt die Energie, die beim Abbau von Fett frei wird, direkt als Wärme entweichen, statt damit ATP zu bilden. Gesteuert wird das braune Fett über Nerven des Sympathikus. Neugeborene besitzen viel braunes Fett und können noch kaum zittern. Bei Erwachsenen ist nur wenig braunes Fett vorhanden; es kann aber bei wiederholtem Aufenthalt in der Kälte zunehmen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Neugeborenes erzeugt bei Kälte zusätzliche Wärme vor allem ohne Muskelzittern.
+S Im braunen Fett wird beim Abbau von Fett besonders viel ATP gebildet.
+S Auch ein Erwachsener kann bei Kälte über braunes Fett Wärme bilden, ohne zu zittern.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Neugeborene besitzen laut Text viel braunes Fett, das ohne Muskelbewegung Wärme bildet, und können noch kaum zittern. II ist nicht ableitbar: UCP1 lässt die Energie laut Text als Wärme entweichen, statt damit ATP zu bilden. III ist ableitbar: Erwachsene besitzen laut Text wenig, aber doch etwas braunes Fett, und dieses bildet Wärme, ohne dass sich ein Muskel bewegt. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, macht aus „nur wenig“ braunem Fett ein „gar keines“.
+b I ist ableitbar. Wer I streicht, hält das Zittern für den einzigen Weg, zusätzlich Wärme zu bilden.
+d I ist ableitbar. Wer I streicht, hält das Zittern für den einzigen Weg, zusätzlich Wärme zu bilden. II ist nicht ableitbar. Wer II mitzählt, schließt aus den vielen Mitochondrien auf viel ATP und übersieht, was UCP1 bewirkt.
+e II ist nicht ableitbar. Wer II mitzählt, schließt aus den vielen Mitochondrien auf viel ATP und übersieht, was UCP1 bewirkt.
+
+#MN1
+I MN1-bc8a61
+Y format:i-iii source:ai-checked
+X Das Gehirn deckt seinen Energiebedarf normalerweise fast nur mit Glucose. Fettsäuren tragen normalerweise nur wenig dazu bei, weil sie kaum aus dem Blut ins Gehirn gelangen. Fastet ein Mensch, ist der Glykogenvorrat seiner Leber nach etwa einem Tag weitgehend aufgebraucht. Danach baut der Körper verstärkt Fett ab. Die Leber bildet aus Fettsäuren sogenannte Ketonkörper und gibt sie ins Blut ab; anders als Fettsäuren gelangen Ketonkörper ins Gehirn. Nach mehreren Wochen des Fastens kann das Gehirn bis zu zwei Drittel seines Bedarfs mit Ketonkörpern decken. Den Rest liefert Glucose, die die Leber aus Bausteinen von Eiweißen neu bildet. Weil das Gehirn nun weniger Glucose braucht, muss dafür weniger Muskeleiweiß abgebaut werden. Die Leber selbst kann Ketonkörper nicht als Brennstoff verwerten. Auch bei sehr langen Ausdauerbelastungen, bei denen kaum Kohlenhydrate zugeführt werden, steigt der Ketonkörperspiegel im Blut an.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach mehreren Wochen des Fastens braucht das Gehirn keine Glucose mehr.
+S Die Umstellung des Gehirns auf Ketonkörper schont beim längeren Fasten die Muskulatur.
+S Die Leber gibt Ketonkörper ins Blut ab, die sie selbst nicht als Brennstoff nutzen kann.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Laut Text kann das Gehirn dann höchstens zwei Drittel seines Bedarfs mit Ketonkörpern decken; den Rest liefert weiterhin Glucose. II ist ableitbar: Weil das Gehirn weniger Glucose braucht, muss laut Text weniger Muskeleiweiß für die Neubildung von Glucose abgebaut werden. III ist ableitbar: Laut Text bildet die Leber Ketonkörper und gibt sie ab, kann sie selbst aber nicht verwerten. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, macht aus „bis zu zwei Drittel“ den ganzen Bedarf. II ist ableitbar. Wer II streicht, verbindet den geringeren Bedarf an Glucose nicht mit dem Abbau von Muskeleiweiß. III ist ableitbar. Wer III streicht, verwechselt den Ort der Bildung mit dem Ort des Verbrauchs.
+b III ist ableitbar. Wer III streicht, verwechselt den Ort der Bildung mit dem Ort des Verbrauchs.
+c II ist ableitbar. Wer II streicht, verbindet den geringeren Bedarf an Glucose nicht mit dem Abbau von Muskeleiweiß.
+e I ist nicht ableitbar. Wer I mitzählt, macht aus „bis zu zwei Drittel“ den ganzen Bedarf.
+
+#MN1
+I MN1-0343ab
+Y source:ai-checked
+X Die Netzhaut enthält zwei Arten von Lichtsinneszellen. Zapfen arbeiten bei Tageslicht, unterscheiden Farben und sind in der Netzhautmitte, der Stelle des schärfsten Sehens, dicht gepackt. Stäbchen sind viel lichtempfindlicher, unterscheiden aber keine Farben; in der Netzhautmitte fehlen sie ganz, außerhalb der Mitte nimmt ihre Dichte zunächst stark zu. In den Stäbchen fängt der Farbstoff Rhodopsin das Licht ein. Dabei zerfällt er und muss neu gebildet werden, wofür Vitamin A nötig ist. In hellem Licht ist der größte Teil des Rhodopsins zerfallen, und die Stäbchen tragen kaum zum Sehen bei. Kommt man aus der Sonne in einen dunklen Raum, dauert es etwa 20 bis 30 Minuten, bis genug Rhodopsin nachgebildet ist und die Stäbchen ihre volle Empfindlichkeit erreichen. Schwaches rotes Licht lässt Rhodopsin kaum zerfallen, wird aber von einem Teil der Zapfen noch wahrgenommen.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A In der Netzhautmitte ist die Lichtempfindlichkeit bei Nacht am höchsten.
+B* Schwaches rotes Licht erhält die Dunkelanpassung besser als helles weißes Licht.
+C Bei Vitamin-A-Mangel kann ein Mensch bei Tageslicht keine Farben mehr unterscheiden.
+D Nach dem Betreten eines dunklen Raums nimmt die Zahl der Stäbchen in der Netzhaut zu.
+E Stäbchen unterscheiden keine Farben, weil sie weniger Rhodopsin enthalten als die Zapfen.
+L Die Anpassung an die Dunkelheit beruht auf nachgebildetem Rhodopsin in den Stäbchen. Helles Licht lässt es zerfallen, schwaches rotes Licht kaum; zugleich kann man bei rotem Licht mit den Zapfen noch etwas sehen.
+a In der Netzhautmitte fehlen die lichtempfindlichen Stäbchen ganz. Wer A wählt, überträgt das schärfste Sehen am Tag auf das Sehen bei Nacht.
+c Vitamin A wird laut Text für das Rhodopsin der Stäbchen gebraucht, und Stäbchen unterscheiden keine Farben. Über Vitamin A in den Zapfen sagt der Text nichts; die Option ordnet die Wirkung den falschen Zellen zu.
+d Nachgebildet wird laut Text der Farbstoff Rhodopsin, nicht die Zellen. Wer D wählt, verwechselt mehr Farbstoff mit mehr Zellen.
+e Der Text nennt keinen Grund dafür, dass Stäbchen keine Farben unterscheiden, und sagt nichts über Rhodopsin in Zapfen. Die Begründung ist hinzuerfunden.
+
+#MN1
+I MN1-da50b2
+Y source:ai-checked
+X Eine Schweißdrüse besteht aus einem aufgeknäuelten Endstück tief in der Haut und einem Ausführungsgang, der zur Hautoberfläche führt. Das Endstück bildet eine Vorstufe des Schweißes, die fast so viel Kochsalz enthält wie das Blutplasma. Auf dem Weg durch den Ausführungsgang holen dessen Zellen einen Teil des Natriums und des Chlorids zurück ins Blut; Wasser kann die Wand des Gangs dagegen kaum durchdringen. Wie viel Salz zurückgeholt wird, hängt von der Zeit ab, die der Schweiß im Gang verbringt. Bei starkem Schwitzen fließt er schnell hindurch, und der Schweiß auf der Haut ist salziger als bei leichtem Schwitzen. Bei der Erbkrankheit Mukoviszidose funktioniert ein Kanal für Chlorid in den Zellen des Ausführungsgangs nicht. Dann bleibt das Salz auch bei leichtem Schwitzen großenteils im Schweiß. Mit einem Schweißtest, bei dem der Salzgehalt nach einer leichten Anregung der Drüsen gemessen wird, lässt sich die Krankheit erkennen.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A Der Ausführungsgang holt neben dem Salz auch einen großen Teil des Wassers zurück.
+B Bei starkem Schwitzen holt der Gang einen größeren Anteil des Salzes zurück als bei leichtem.
+C Ein sehr salziger Schweiß bei starkem Schwitzen beweist eine Mukoviszidose.
+D* Bei Gesunden ist die Vorstufe aus dem Endstück salziger als der fertige Schweiß.
+E Bei Mukoviszidose bildet das Endstück eine salzärmere Vorstufe als bei Gesunden.
+L Das Endstück bildet eine Vorstufe mit fast so viel Kochsalz wie das Plasma. Im Gang wird Salz zurückgeholt, Wasser aber kaum; der fertige Schweiß enthält deshalb weniger Salz als die Vorstufe.
+a Laut Text kann Wasser die Wand des Gangs kaum durchdringen. Wer A wählt, überträgt die Rückholung des Salzes auf das Wasser.
+b Bei starkem Schwitzen fließt der Schweiß schnell durch den Gang, es bleibt weniger Zeit zum Zurückholen; der Schweiß auf der Haut ist laut Text salziger, der zurückgeholte Anteil also kleiner. Die Richtung ist vertauscht.
+c Auch bei Gesunden ist der Schweiß bei starkem Schwitzen salziger. Wer C wählt, schließt von der Folge auf eine bestimmte Ursache; der Test wird deshalb nach leichter Anregung gemacht.
+e Laut Text liegt der Fehler im Ausführungsgang; über das Endstück sagt der Text bei Mukoviszidose nichts. Die Option ordnet den Fehler dem falschen Teil der Drüse zu.
+
+#MN2
+I MN2-4198cc
+Y format:i-iii source:ai-checked
+X Der Hypothalamus gibt in Schüben das Hormon GnRH ab. GnRH regt die Hirnanhangsdrüse an, die Hormone LH und FSH auszuschütten. LH bringt bestimmte Zellen des Hodens dazu, Testosteron zu bilden. FSH fördert die Bildung von Spermien; dafür braucht der Hoden zusätzlich eine hohe Konzentration an Testosteron, die nur das im Hoden selbst gebildete Hormon erreicht. Testosteron im Blut hemmt die Abgabe von GnRH und LH. Die Spermienbildung meldet sich außerdem über das Hormon Inhibin zurück, das gezielt die Ausschüttung von FSH hemmt. Führt sich ein Kraftsportler über Wochen künstliche, testosteronähnliche Stoffe (Anabolika) zu, wirken diese im Blut wie Testosteron, erreichen im Hoden aber nicht die dort nötige hohe Konzentration. Bleibt LH lange unterdrückt, bilden sich die testosteronbildenden Zellen des Hodens zurück. Nach dem Absetzen der Anabolika dauert es oft Monate, bis Hypothalamus und Hirnanhangsdrüse wieder normal arbeiten und der Hoden wieder genug eigenes Testosteron bildet.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Während der Einnahme von Anabolika steigt die LH-Ausschüttung, weil der Körper für den Muskelaufbau mehr Testosteron braucht.
+S Während der Einnahme von Anabolika kann die Spermienbildung abnehmen, obwohl im Blut eine starke testosteronähnliche Wirkung besteht.
+S Kurz nach dem Absetzen der Anabolika kann die körpereigene Testosteronbildung noch niedriger sein als vor der Einnahme.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Testosteronähnliche Stoffe wirken laut Text im Blut wie Testosteron, und Testosteron hemmt die Abgabe von GnRH und LH; LH sinkt also. II ist ableitbar: Unter der Hemmung von LH bildet der Hoden weniger eigenes Testosteron, und die Anabolika erreichen im Hoden laut Text nicht die hohe Konzentration, die die Spermienbildung braucht. III ist ableitbar: Die testosteronbildenden Zellen haben sich bei lang unterdrücktem LH zurückgebildet, und laut Text dauert es oft Monate, bis der Hoden wieder genug eigenes Testosteron bildet. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, nimmt an, der Regelkreis springe sofort zurück, sobald die Hemmung wegfällt.
+b II ist ableitbar. Wer II streicht, schließt vom hohen Spiegel im Blut auf den Hoden und übersieht, dass der Text beide Orte unterscheidet.
+d I ist nicht ableitbar. Wer I mitzählt, dreht die negative Rückkopplung um und denkt an einen höheren Bedarf statt an die Hemmung.
+e II ist ableitbar. Wer II streicht, schließt vom hohen Spiegel im Blut auf den Hoden und übersieht, dass der Text beide Orte unterscheidet. III ist ableitbar. Wer III streicht, nimmt an, der Regelkreis springe sofort zurück, sobald die Hemmung wegfällt.
+
+#MN2
+I MN2-5375c7
+Y format:i-iii source:ai-checked
+X Die Belegzellen der Magenschleimhaut geben Salzsäure in den Magen ab. Angeregt werden sie unter anderem vom Hormon Gastrin. Gastrin bilden Zellen im unteren Teil des Magens, sobald Eiweißbausteine aus der Nahrung bei ihnen ankommen oder die Magenwand gedehnt wird; es gelangt über das Blut zu den Belegzellen. Wird der Mageninhalt sehr sauer, geben benachbarte Zellen den Botenstoff Somatostatin ab, der die Bildung von Gastrin hemmt. Die Säure bremst so ihre eigene Bildung. Die Nahrung selbst puffert einen Teil der Säure ab; deshalb sinkt der pH-Wert im Magen während des Essens weniger stark als im leeren Magen. Ein Medikament aus der Gruppe der Protonenpumpenhemmer blockiert in den Belegzellen das Enzym, das die Säure in den Magen pumpt. Unter diesem Medikament wird der Mageninhalt weniger sauer, und der Gastrinspiegel im Blut steigt an. Setzt man das Medikament nach längerer Einnahme plötzlich ab, kann für einige Tage mehr Säure gebildet werden als vor der Behandlung.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein hoher Gastrinspiegel im Blut zeigt nicht in jedem Fall, dass der Magen viel Säure bildet.
+S Dehnt eine große Mahlzeit die Magenwand, kann das die Bildung von Gastrin anregen.
+S Bei gleichem Ausgangswert kann der pH-Wert im leeren Magen stärker sinken als während einer Mahlzeit.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Unter einem Protonenpumpenhemmer ist Gastrin laut Text erhöht, während der Mageninhalt weniger sauer wird. II ist ableitbar: Laut Text bilden die Zellen Gastrin, sobald die Magenwand gedehnt wird. III ist ableitbar: Die Nahrung puffert laut Text einen Teil der Säure; während des Essens sinkt der pH-Wert weniger stark als im leeren Magen. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, übersieht die Pufferwirkung der Nahrung oder verwechselt beim pH-Wert die Richtung: Ein stärkeres Sinken bedeutet mehr freie Säure.
+b II ist ableitbar. Wer II streicht, übersieht den zweiten Auslöser, den der Text neben den Eiweißbausteinen nennt.
+c I ist ableitbar. Wer I streicht, schließt vom Spiegel des Hormons auf seine Wirkung, ohne zu prüfen, ob das Zielorgan noch reagieren kann.
+e I ist ableitbar. Wer I streicht, schließt vom Spiegel des Hormons auf seine Wirkung, ohne zu prüfen, ob das Zielorgan noch reagieren kann. II ist ableitbar. Wer II streicht, übersieht den zweiten Auslöser, den der Text neben den Eiweißbausteinen nennt. III ist ableitbar. Wer III streicht, übersieht die Pufferwirkung der Nahrung oder verwechselt beim pH-Wert die Richtung: Ein stärkeres Sinken bedeutet mehr freie Säure.
+
+#MN2
+I MN2-25ffdf
+Y format:i-iii source:ai-checked
+X Cholesterin gelangt auf zwei Wegen in die Leberzellen. Sie stellen es selbst her, wobei das Enzym HMG-CoA-Reduktase einen entscheidenden Schritt übernimmt, oder sie nehmen cholesterinreiche LDL-Teilchen aus dem Blut auf. Dafür tragen sie an ihrer Oberfläche LDL-Rezeptoren, an die die Teilchen binden. Die Leberzelle misst laufend ihren eigenen Cholesteringehalt. Steigt er, drosselt sie die HMG-CoA-Reduktase und baut weniger LDL-Rezeptoren ein; sinkt er, geschieht das Gegenteil. Medikamente aus der Gruppe der Statine hemmen die HMG-CoA-Reduktase. Die Zelle stellt dann weniger Cholesterin her, ihr Gehalt sinkt, und sie baut mehr LDL-Rezeptoren ein. Dadurch nimmt sie mehr LDL aus dem Blut auf, und der LDL-Spiegel im Blut sinkt. Bei einer seltenen erblichen Störung fehlen funktionsfähige LDL-Rezeptoren ganz. Das LDL bleibt dann im Blut, und sein Spiegel ist von Geburt an stark erhöht.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei funktionsfähigen LDL-Rezeptoren baut die Leberzelle unter einem Statin mehr davon ein als ohne das Medikament.
+S Bei Menschen ganz ohne funktionsfähige LDL-Rezeptoren senkt ein Statin den LDL-Spiegel im Blut ebenso stark wie bei anderen Menschen.
+S Steigt der Cholesteringehalt der Leberzelle, nimmt sie mehr LDL aus dem Blut auf.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Das Statin senkt laut Text die eigene Herstellung, der Cholesteringehalt der Zelle sinkt, und dann baut sie mehr LDL-Rezeptoren ein. II ist nicht ableitbar: Das Statin senkt den Spiegel laut Text über den Einbau zusätzlicher LDL-Rezeptoren; bei dieser Störung gibt es keine funktionsfähigen. III ist nicht ableitbar: Steigt der Gehalt, baut die Zelle laut Text weniger LDL-Rezeptoren ein und nimmt also weniger LDL auf. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, bleibt bei der Hemmung des Enzyms stehen und verfolgt die Kette nicht bis zu den Rezeptoren. II ist nicht ableitbar. Wer II mitzählt, übersieht, dass die Wirkung über genau das Glied läuft, das bei dieser Störung fehlt.
+c II ist nicht ableitbar. Wer II mitzählt, übersieht, dass die Wirkung über genau das Glied läuft, das bei dieser Störung fehlt.
+d III ist nicht ableitbar. Wer III mitzählt, dreht die Richtung der negativen Rückkopplung um.
+e I ist ableitbar. Wer I streicht, bleibt bei der Hemmung des Enzyms stehen und verfolgt die Kette nicht bis zu den Rezeptoren.
+
+#MN2
+I MN2-d492f6
+Y format:i-iii source:ai-checked
+X Die innerste Zellschicht der Blutgefäße, das Endothel, bildet den Botenstoff Stickstoffmonoxid (NO), wenn das strömende Blut an ihrer Oberfläche reibt; je stärker diese Reibung, die Schubspannung, ist, desto mehr NO entsteht. NO wandert in die glatte Muskulatur der Gefäßwand und aktiviert dort ein Enzym, das den Botenstoff cGMP bildet. cGMP lässt die Muskelzellen erschlaffen, und das Gefäß weitet sich. Ein anderes Enzym, die Phosphodiesterase Typ 5, baut cGMP laufend wieder ab. Bei körperlicher Arbeit fließt mehr Blut durch die großen Arterien, die die Beine versorgen; sie weiten sich, sodass noch mehr Blut hindurchfließen kann. Bei manchen Erkrankungen ist das Endothel geschädigt und bildet wenig NO. Nitrat-Medikamente werden im Körper zu NO umgesetzt, auch wenn das Endothel geschädigt ist. Medikamente, die die Phosphodiesterase Typ 5 hemmen, wirken dagegen nur dort, wo bereits cGMP gebildet wird.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Hemmstoff der Phosphodiesterase lässt cGMP in der Gefäßmuskulatur länger wirken.
+S Bei geschädigtem Endothel kann ein Nitrat-Medikament ein Gefäß trotzdem weiten.
+S Ein Hemmstoff der Phosphodiesterase weitet ein Gefäß auch dann, wenn dort kein cGMP gebildet wird.
+A nur I
+B* nur I und II
+C nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Die Phosphodiesterase Typ 5 baut cGMP laut Text ab; wird sie gehemmt, bleibt cGMP länger erhalten und hält die Muskelzellen länger erschlafft. II ist ableitbar: Nitrate werden laut Text auch bei geschädigtem Endothel zu NO umgesetzt, und NO führt über cGMP zur Erschlaffung der Gefäßmuskulatur. III ist nicht ableitbar: Laut Text wirken diese Medikamente nur dort, wo bereits cGMP gebildet wird. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, nimmt an, jede Wirkung von NO setze ein gesundes Endothel voraus.
+c II ist ableitbar. Wer II streicht, nimmt an, jede Wirkung von NO setze ein gesundes Endothel voraus. III ist nicht ableitbar. Wer III mitzählt, übersieht die Bedingung, die der Text für diese Medikamente ausdrücklich nennt.
+d I ist ableitbar. Wer I streicht, bestimmt bei „hemmt den Abbau“ das Vorzeichen falsch. III ist nicht ableitbar. Wer III mitzählt, übersieht die Bedingung, die der Text für diese Medikamente ausdrücklich nennt.
+e III ist nicht ableitbar. Wer III mitzählt, übersieht die Bedingung, die der Text für diese Medikamente ausdrücklich nennt.
+
+#MN2
+I MN2-3332a3
+Y source:ai-checked
+X Gegen Ende der Schwangerschaft drückt der Kopf des Kindes auf den Gebärmutterhals. Dehnungsfühler im Gebärmutterhals melden das über Nerven an den Hypothalamus. Daraufhin gibt die Hirnanhangsdrüse das Hormon Oxytocin ins Blut ab. Oxytocin lässt die Muskulatur der Gebärmutter sich zusammenziehen. Die Wehen drücken das Kind stärker gegen den Gebärmutterhals, der dadurch noch weiter gedehnt wird, und noch mehr Oxytocin wird ausgeschüttet. Dieser Kreislauf endet erst, wenn das Kind geboren ist und der Druck auf den Gebärmutterhals wegfällt. Wie stark die Gebärmutter auf Oxytocin anspricht, hängt von der Zahl ihrer Oxytocin-Rezeptoren ab; sie steigt in den letzten Wochen der Schwangerschaft stark an. Auch beim Stillen wird Oxytocin ausgeschüttet, wenn das Kind an der Brustwarze saugt; es lässt Milch aus den Drüsen in die Milchgänge fließen. Deshalb können beim Stillen in den ersten Tagen nach der Geburt Krämpfe der Gebärmutter auftreten.
+Q Welche Aussage über die Steuerung der Wehen lässt sich aus dem Text ableiten?
+A* Blockierte Oxytocin-Rezeptoren würden auch die weitere Oxytocinausschüttung bremsen.
+B Oxytocin hemmt die Dehnungsfühler im Gebärmutterhals, sobald die Wehen kräftig genug sind.
+C Ein hoher Oxytocinspiegel senkt die Zahl der Oxytocin-Rezeptoren in der Gebärmutter.
+D Beim Stillen wird Oxytocin ausgeschüttet, weil sich die Gebärmutter zusammenzieht.
+E Die Wehen enden, sobald der Oxytocinspiegel einen festen Sollwert erreicht hat.
+L Wehen dehnen den Gebärmutterhals, die Dehnung steigert die Ausschüttung von Oxytocin, und Oxytocin verstärkt die Wehen: eine positive Rückkopplung. Kann Oxytocin an der Gebärmutter nicht wirken, werden die Wehen schwächer, der Gebärmutterhals wird weniger gedehnt, und damit sinkt auch der Reiz für die weitere Ausschüttung.
+b Der Text beschreibt keine Hemmung; die Dehnung steigert die Ausschüttung immer weiter. Wer B wählt, erwartet aus Gewohnheit eine negative Rückkopplung.
+c Über eine Wirkung von Oxytocin auf seine Rezeptoren sagt der Text nichts; er nennt nur, dass ihre Zahl gegen Ende der Schwangerschaft steigt. Die Aussage ist hinzuerfunden.
+d Ursache und Wirkung sind vertauscht: Das Saugen löst die Ausschüttung aus, die Krämpfe der Gebärmutter sind ihre Folge.
+e Laut Text endet der Kreislauf mit der Geburt, wenn der Druck wegfällt. Ein Sollwert gehört zu einer negativen Rückkopplung und kommt hier nicht vor.
+
+#MN2
+I MN2-5e88ca
+Y source:ai-checked
+X Jede Niere enthält etwa eine Million Nephrone. In jedem Nephron wird im Nierenkörperchen Blutplasma gefiltert; der Vorharn fließt anschließend durch ein Kanälchen, das in seinem Verlauf wieder dicht am eigenen Nierenkörperchen vorbeiführt. An dieser Stelle messen spezialisierte Zellen, die Macula densa, wie viel Kochsalz im vorbeifließenden Harn noch enthalten ist. Wird viel gefiltert, fließt der Harn schnell, und es kommt viel Kochsalz bei der Macula densa an. Sie gibt dann einen Botenstoff ab, der das zuführende Blutgefäß des Nierenkörperchens verengt. Dadurch sinkt der Druck im Nierenkörperchen, und es wird weniger gefiltert. Kommt wenig Kochsalz an, weitet sich das zuführende Gefäß, und die Filtration nimmt zu. Ein höherer Blutdruck im Körper steigert zunächst den Druck im Nierenkörperchen und damit die Filtration. Die beschriebene Regelung arbeitet in jedem Nephron für sich und hält die Filtration ungefähr konstant, auch wenn der Blutdruck etwa bei körperlicher Belastung schwankt.
+Q Ein Medikament blockiert den Botenstoff der Macula densa in allen Nephronen. Was ist nach dem Text zu erwarten, wenn dann der Blutdruck im Körper ansteigt?
+A Die Macula densa misst weniger Kochsalz im Harn als vor dem Anstieg.
+B Das zuführende Gefäß verengt sich stärker als ohne das Medikament.
+C Die Filtration bleibt konstant, weil die übrigen Nephrone ausgleichen.
+D* Die Filtration steigt stärker an als ohne das Medikament.
+E Der Harn fließt langsamer durch das Kanälchen als vor dem Anstieg.
+L Der höhere Blutdruck steigert die Filtration, und mehr Kochsalz kommt an der Macula densa an. Normalerweise verengt ihr Botenstoff dann das zuführende Gefäß und bremst die Filtration. Ist er blockiert, fehlt diese Bremse der negativen Rückkopplung.
+a Mehr Filtration lässt den Harn schneller fließen, sodass mehr Kochsalz ankommt. Wer A wählt, dreht die Richtung um; das Medikament blockiert den Botenstoff, nicht die Messung.
+b Die Verengung ist die Wirkung des blockierten Botenstoffs und fällt deshalb aus. Wer B wählt, verwechselt die Blockade des Botenstoffs mit einer Verstärkung seiner gefäßverengenden Wirkung.
+c Laut Text arbeitet die Regelung in jedem Nephron für sich, und das Medikament wirkt in allen. Ein Ausgleich durch andere Nephrone steht nicht im Text.
+e Mehr Filtration lässt den Harn laut Text schneller fließen, nicht langsamer: ein Fehler in der Richtung.
+
+#MN2
+I MN2-f3b458
+Y source:ai-checked
+X Die Hirnanhangsdrüse gibt das Wachstumshormon in Schüben ab, besonders ausgeprägt im Tiefschlaf und nach intensiver körperlicher Belastung. Angeregt wird sie vom Hypothalamus über das Hormon GHRH, gehemmt über das Hormon Somatostatin. Das Wachstumshormon wirkt nur zum Teil selbst: Es regt vor allem die Leber an, den Wachstumsfaktor IGF-1 zu bilden. Dazu bindet es an Rezeptoren auf den Leberzellen. IGF-1 lässt bei Kindern die Wachstumsfugen der Knochen arbeiten und fördert bei allen Menschen den Aufbau von Muskeleiweiß. IGF-1 im Blut hemmt die Ausschüttung von Wachstumshormon, zum einen direkt an der Hirnanhangsdrüse, zum anderen, indem es die Abgabe von Somatostatin steigert. Das Wachstumshormon selbst hebt den Blutzucker und fördert den Abbau von Fett. Bei einer seltenen erblichen Störung funktionieren die Rezeptoren für Wachstumshormon auf den Leberzellen nicht; die Leber bildet dann kaum IGF-1, und die Kinder bleiben klein.
+Q Was ist nach dem Text bei Menschen mit dieser erblichen Störung der Rezeptoren zu erwarten?
+A Wachstumshormon und IGF-1 sind beide erniedrigt.
+B* Wachstumshormon ist erhöht, IGF-1 ist erniedrigt.
+C Wachstumshormon ist normal, Somatostatin ist erhöht.
+D Wachstumshormon ist erniedrigt, IGF-1 ist erhöht.
+E Wachstumshormon und IGF-1 sind beide erhöht.
+L Ohne funktionierenden Rezeptor bildet die Leber kaum IGF-1. Damit fehlt die Hemmung an der Hirnanhangsdrüse, und auch das hemmende Somatostatin wird weniger angeregt: Die Ausschüttung von Wachstumshormon steigt.
+a IGF-1 hemmt die Ausschüttung von Wachstumshormon; fehlt IGF-1, steigt sie. Wer A wählt, nimmt an, beide Hormone bewegten sich immer gemeinsam.
+c IGF-1 steigert die Abgabe von Somatostatin; bei wenig IGF-1 ist eher weniger Somatostatin zu erwarten, und das Wachstumshormon bleibt nicht normal. Die Richtung ist vertauscht.
+d Ohne Rezeptor kann die Leber kaum IGF-1 bilden. Beide Richtungen sind vertauscht.
+e Bei defekten Rezeptoren bildet die Leber laut Text trotz erhöhter Ausschüttung von Wachstumshormon kaum IGF-1. Wer E wählt, übersieht den defekten Rezeptor und schließt von viel Hormon auf viel IGF-1.
+
+#MN2
+I MN2-920ed7
+Y source:ai-checked
+X In den meisten Organen weiten sich die Blutgefäße, wenn das Gewebe zu wenig Sauerstoff bekommt; so fließt mehr Blut dorthin. In der Lunge ist es umgekehrt: Sinkt der Sauerstoffgehalt in einem Bereich der Lungenbläschen, verengen sich die kleinen Arterien, die diesen Bereich versorgen. Maßgeblich ist dabei vor allem der Sauerstoffpartialdruck in der Luft der Bläschen, weniger der Sauerstoff im Blut. Das Blut wird so in Bereiche umgeleitet, die gut belüftet sind, und kann dort mehr Sauerstoff aufnehmen. Ist nur ein kleiner Teil der Lunge schlecht belüftet, etwa durch Schleim in einem Bronchus, verbessert das den Sauerstoffgehalt des Blutes, das die Lunge verlässt. Sinkt der Sauerstoffgehalt jedoch in allen Bläschen zugleich, etwa in großer Höhe, verengen sich die Lungenarterien überall. Das rechte Herz, das das Blut durch die Lunge pumpt, muss dann gegen einen höheren Widerstand arbeiten, und der Druck in den Lungenarterien steigt.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A In großer Höhe weiten sich die Lungenarterien, damit mehr Blut Sauerstoff aufnehmen kann.
+B Allein der Sauerstoffmangel im Blut der Lungenarterien löst deren Verengung aus.
+C Schleim in einem Bronchus verengt die Arterien der ganzen Lunge gleichmäßig.
+D Die Gefäße arbeitender Beinmuskeln verengen sich bei Sauerstoffmangel wie die der Lunge.
+E* Bei einem Bergsteiger in großer Höhe steigt der Druck in den Lungenarterien.
+L In großer Höhe sinkt der Sauerstoff in allen Bläschen zugleich. Dann verengen sich laut Text die Lungenarterien überall, das rechte Herz pumpt gegen einen höheren Widerstand, und der Druck in den Lungenarterien steigt.
+a Die Richtung ist vertauscht: In der Lunge verengen sich die Arterien bei Sauerstoffmangel; die Weitung gilt für die meisten anderen Organe.
+b Maßgeblich ist laut Text vor allem der Sauerstoff in der Luft der Bläschen, weniger der im Blut; „allein“ widerspricht dem Text. Wer B wählt, verwechselt den Ort der Messung.
+c Bei einem verschlossenen Bronchus verengen sich nur die Arterien des schlecht belüfteten Bereichs; überall geschieht das nur, wenn alle Bläschen betroffen sind. Die Option verallgemeinert.
+d Der Text nennt die Lunge als Ausnahme; für die meisten Organe gilt das Gegenteil. Wer D wählt, überträgt die Ausnahme auf ein anderes Organ.
+
+#MN3
+I MN3-1f987f
+Y format:i-iii source:ai-checked
+X Schall versetzt das Trommelfell in Schwingung. Drei kleine Gehörknöchelchen im Mittelohr übertragen die Schwingung auf das ovale Fenster, eine Membran am Eingang der flüssigkeitsgefüllten Hörschnecke. In der Schnecke läuft eine Welle über eine Membran, auf der die Haarsinneszellen sitzen. Hohe Töne bringen die Membran nahe dem Eingang am stärksten zum Schwingen, tiefe Töne nahe der Spitze der Schnecke. Werden die feinen Härchen einer Sinneszelle in eine bestimmte Richtung abgebogen, öffnen sich Kanäle, Kalium strömt ein, und die Zelle gibt einen Botenstoff an den Hörnerv ab. Zerstörte Haarsinneszellen wachsen beim Menschen nicht nach. Lang andauernder, sehr lauter Lärm schädigt vor allem die Sinneszellen nahe dem Eingang der Schnecke. Schwingungen können auch über den Schädelknochen direkt auf die Flüssigkeit der Schnecke übertragen werden; bei dieser Knochenleitung werden Trommelfell und Gehörknöchelchen umgangen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach Jahren an einem sehr lauten Arbeitsplatz hört ein Mensch vor allem tiefe Töne schlechter.
+S Ist das Trommelfell durchlöchert, kann ein Mensch auch über die Knochenleitung nichts mehr hören.
+S Die Knochenleitung kann die Funktion zerstörter Haarsinneszellen nahe dem Eingang der Schnecke nicht ersetzen.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Lärm schädigt laut Text vor allem die Sinneszellen nahe dem Eingang, und dort werden die hohen Töne verarbeitet. II ist nicht ableitbar: Die Knochenleitung umgeht laut Text Trommelfell und Gehörknöchelchen. III ist ableitbar: Auch die Knochenleitung endet in der Schnecke, wo erst die Haarsinneszellen ein Signal an den Hörnerv geben; zerstörte Zellen wachsen laut Text nicht nach. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, vertauscht die Zuordnung von Ort und Tonhöhe. III ist ableitbar. Wer III streicht, nimmt an, die Knochenleitung umgehe jede Störung, nicht nur Trommelfell und Gehörknöchelchen.
+c I ist nicht ableitbar. Wer I mitzählt, vertauscht die Zuordnung von Ort und Tonhöhe.
+d II ist nicht ableitbar. Wer II mitzählt, hält einen von zwei Wegen der Schallübertragung für notwendig.
+e III ist ableitbar. Wer III streicht, nimmt an, die Knochenleitung umgehe jede Störung, nicht nur Trommelfell und Gehörknöchelchen.
+
+#MN3
+I MN3-aacff5
+Y format:i-iii source:ai-checked
+X Vitamin B12 wird für die Bildung roter Blutkörperchen und für die Funktion der Nerven gebraucht. Der Körper kann es nicht selbst herstellen; es kommt fast nur in tierischen Lebensmitteln vor. Im Magen bilden die Belegzellen einen Stoff namens Intrinsic Factor, der sich an das Vitamin bindet. Gebunden an Intrinsic Factor wird Vitamin B12 im letzten Abschnitt des Dünndarms aufgenommen. Ohne Intrinsic Factor wird nur ein kleiner Anteil aufgenommen, der erst bei sehr hohen Dosen, wie in hoch dosierten Tabletten, ausreichen kann. Die Leber speichert Vitamin B12 in großer Menge; der Vorrat reicht für mehrere Jahre. Erst wenn er aufgebraucht ist, treten Blutarmut und Störungen der Nerven auf. Wird der Magen vollständig entfernt, fehlt Intrinsic Factor. Bei einer Spritze in den Muskel gelangt das Vitamin dagegen aus dem Muskel unter Umgehung des Darms ins Blut.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach einer vollständigen Entfernung des Magens zeigen sich die Folgen des B12-Mangels möglicherweise erst nach Jahren.
+S Wer nach einer vollständigen Entfernung des Magens mehr tierische Lebensmittel isst, kann einen B12-Mangel damit sicher verhindern.
+S Für die Wirkung einer B12-Spritze in den Muskel ist Intrinsic Factor nicht nötig.
+A nur I
+B nur II
+C nur III
+D* nur I und III
+E I, II und III
+L I ist ableitbar: Der Vorrat der Leber reicht laut Text für mehrere Jahre, und erst wenn er aufgebraucht ist, treten die Störungen auf. II ist nicht ableitbar: Ohne Intrinsic Factor wird laut Text nur ein kleiner Anteil aufgenommen, der erst bei sehr hohen Dosen wie in hoch dosierten Tabletten ausreichen kann; dass Lebensmittel solche Mengen liefern, sagt der Text nicht. III ist ableitbar: Intrinsic Factor wird laut Text für die Aufnahme im Dünndarm gebraucht; bei der Spritze gelangt das Vitamin aus dem Muskel unter Umgehung des Darms ins Blut. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, überträgt die Bedingung der Aufnahme im Darm auf jeden Weg ins Blut.
+b I ist ableitbar. Wer I streicht, übersieht den Speicher in der Leber und setzt fehlende Aufnahme mit sofortigem Mangel gleich. II ist nicht ableitbar. Wer II mitzählt, setzt ein größeres Angebot mit einer größeren Aufnahme gleich und übersieht die fehlende Bedingung. III ist ableitbar. Wer III streicht, überträgt die Bedingung der Aufnahme im Darm auf jeden Weg ins Blut.
+c I ist ableitbar. Wer I streicht, übersieht den Speicher in der Leber und setzt fehlende Aufnahme mit sofortigem Mangel gleich.
+e II ist nicht ableitbar. Wer II mitzählt, setzt ein größeres Angebot mit einer größeren Aufnahme gleich und übersieht die fehlende Bedingung.
+
+#MN3
+I MN3-bb8c08
+Y format:i-iii source:ai-checked
+X In der Niere werden täglich große Mengen Blutplasma gefiltert. Der entstehende Vorharn enthält Glucose in annähernd derselben Konzentration wie das Blutplasma. Im ersten Abschnitt der Nierenkanälchen holen Transportproteine, die SGLT, die Glucose zusammen mit Natrium zurück ins Blut. Ihre Zahl ist begrenzt: Bis zu einem Blutzucker von etwa 180 mg/dl schaffen sie die gesamte Glucose, darüber bleibt ein Teil im Harn. Glucose im Harn hält Wasser zurück; es wird mehr Harn ausgeschieden. Bei ausgeprägter Glucoseausscheidung kann der Wasserverlust starken Durst auslösen. Bei einem schlecht eingestellten Diabetes liegt der Blutzucker oft über dieser Schwelle. In der Schwangerschaft kann die Schwelle niedriger liegen, sodass schon bei normalem Blutzucker Glucose im Harn erscheint. Neuere Medikamente gegen Diabetes hemmen die SGLT gezielt; dadurch verliert der Körper Glucose über den Harn, und der Blutzucker sinkt.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Wer Glucose im Harn hat, hat einen Blutzucker über 180 mg/dl.
+S Ein Medikament, das die SGLT hemmt, verringert die Menge des ausgeschiedenen Harns.
+S Bei einem Menschen mit normalem Blutzucker enthält der Vorharn keine Glucose.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: In der Schwangerschaft kann laut Text schon bei normalem Blutzucker Glucose im Harn erscheinen. II ist nicht ableitbar: Unter dem Hemmer bleibt mehr Glucose im Harn, und Glucose im Harn hält laut Text Wasser zurück; die Harnmenge steigt eher. III ist nicht ableitbar: Der Vorharn enthält laut Text Glucose in annähernd derselben Konzentration wie das Blutplasma; zurückgeholt wird sie erst in den Kanälchen. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, schließt von der Folge auf die Bedingung (Umkehrschluss).
+b II ist nicht ableitbar. Wer II mitzählt, dreht die Richtung der Wirkung um.
+c III ist nicht ableitbar. Wer III mitzählt, verwechselt den Vorharn mit dem fertigen Harn.
+d I ist nicht ableitbar. Wer I mitzählt, schließt von der Folge auf die Bedingung (Umkehrschluss). II ist nicht ableitbar. Wer II mitzählt, dreht die Richtung der Wirkung um.
+
+#MN3
+I MN3-233791
+Y format:i-iii source:ai-checked
+X Bei einer Allergie vom Soforttyp bildet das Immunsystem Antikörper vom Typ IgE gegen einen eigentlich harmlosen Stoff, etwa Birkenpollen. Diese Antikörper setzen sich auf Mastzellen in Haut und Schleimhäuten fest. Beim ersten Kontakt mit dem Stoff treten deshalb noch keine Beschwerden auf. Trifft der Stoff später erneut auf die Mastzellen und verbindet dabei zwei benachbarte IgE-Antikörper, schütten die Zellen innerhalb von Minuten Histamin aus. Histamin bindet an Rezeptoren an Blutgefäßen und Nervenenden: Die Gefäße werden weiter und durchlässiger, die Schleimhaut schwillt an, und es juckt. Antihistaminika besetzen diese Rezeptoren, ohne sie zu aktivieren; die Ausschüttung von Histamin verhindern sie nicht. Der hier beschriebene Mastzellstabilisator verhindert dagegen die Ausschüttung. Er wird vorbeugend eingesetzt, wirkt erst, wenn er schon einige Tage vor dem Kontakt regelmäßig eingenommen wird, und lindert bestehende Beschwerden nicht unmittelbar. Bei einer Hyposensibilisierung wird der Stoff über Jahre in steigender Dosis gegeben; danach reagiert das Immunsystem oft schwächer auf ihn.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Wer zum ersten Mal Birkenpollen einatmet und dabei keine Beschwerden hat, ist sicher nicht gegen sie allergisch.
+S Nimmt ein Allergiker ein Antihistaminikum, schütten seine Mastzellen nach dem Kontakt mit Pollen trotzdem Histamin aus.
+S Wird der beschriebene Mastzellstabilisator erst nach Beginn der Beschwerden eingenommen, lindert er den Juckreiz innerhalb von Minuten.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Beim ersten Kontakt treten laut Text auch bei einer Allergie noch keine Beschwerden auf. II ist ableitbar: Antihistaminika verhindern laut Text die Ausschüttung nicht; sie besetzen nur die Rezeptoren. III ist nicht ableitbar: Laut Text wirkt er erst nach einigen Tagen regelmäßiger Einnahme vor dem Kontakt und lindert bestehende Beschwerden nicht unmittelbar. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, schließt aus dem Fehlen der Beschwerden auf das Fehlen der Allergie. II ist ableitbar. Wer II streicht, verwechselt das Blockieren der Wirkung mit dem Verhindern der Ausschüttung.
+c I ist nicht ableitbar. Wer I mitzählt, schließt aus dem Fehlen der Beschwerden auf das Fehlen der Allergie.
+d III ist nicht ableitbar. Wer III mitzählt, übersieht die zeitliche Bedingung, die der Text für die Wirkung nennt.
+e II ist ableitbar. Wer II streicht, verwechselt das Blockieren der Wirkung mit dem Verhindern der Ausschüttung.
+
+#MN3
+I MN3-d8e284
+Y source:ai-checked
+X Fällt Licht in ein Auge, melden Sinneszellen der Netzhaut das über den Sehnerv dieses Auges an zwei Kerngebiete im Mittelhirn, eines auf jeder Seite. Jedes der beiden Kerngebiete erhält dabei Signale von beiden Augen. Es gibt seine Befehle über den Augenmuskelnerv seiner Seite an den Ringmuskel der Iris desselben Auges weiter. Zieht sich der Ringmuskel zusammen, wird die Pupille eng. Deshalb verengen sich beim Gesunden auch dann beide Pupillen gleich stark, wenn Licht nur in ein Auge fällt. Die Weitstellung der Pupille im Dunkeln oder bei Aufregung übernimmt ein anderer Muskel der Iris, der vom Sympathikus gesteuert wird. Prüft ein Arzt den Reflex, leuchtet er nacheinander mit einer Lampe in jedes Auge und beobachtet dabei jedes Mal beide Pupillen. So kann er unterscheiden, ob eine Störung auf dem Weg der Meldung zum Mittelhirn oder auf dem Weg des Befehls zum Ringmuskel liegt.
+Q Bei einem Patienten ist der Sehnerv des linken Auges vollständig durchtrennt; alle anderen Strukturen sind intakt. Was ist nach dem Text zu erwarten?
+A Leuchtet der Arzt ins linke Auge, verengt sich nur die rechte Pupille.
+B Leuchtet der Arzt ins rechte Auge, verengt sich nur die rechte Pupille.
+C* Leuchtet der Arzt ins rechte Auge, verengen sich beide Pupillen.
+D Leuchtet der Arzt ins linke Auge, verengen sich beide Pupillen.
+E Im Dunkeln kann sich die linke Pupille nicht mehr weiten.
+L Licht im rechten Auge wird über den intakten rechten Sehnerv an beide Kerngebiete gemeldet. Beide Augenmuskelnerven sind intakt, also verengen sich beide Pupillen.
+a Ist der linke Sehnerv durchtrennt, erreicht keine Meldung vom linken Auge das Mittelhirn, und keine Pupille reagiert. Wer A wählt, verwechselt den Sehnerv (Meldung) mit dem Augenmuskelnerv (Befehl).
+b Jedes Kerngebiet erhält Signale von beiden Augen, und der linke Augenmuskelnerv ist intakt; also reagiert auch die linke Pupille. Wer B wählt, hält die durchtrennte Bahn für die Befehlsbahn.
+d Ohne linken Sehnerv kommt die Meldung aus dem linken Auge nicht an. Wer D wählt, übersieht, dass der Sehnerv eine notwendige Bedingung des Reflexes ist.
+e Die Weitstellung läuft laut Text über einen anderen Muskel und den Sympathikus, die beide intakt sind. Wer E wählt, überträgt den Ausfall auf einen Weg, den er nicht betrifft.
+
+#MN3
+I MN3-c414b2
+Y source:ai-checked
+X Milchzucker (Laktose) ist ein Zweifachzucker. Der Dünndarm kann ihn nur aufnehmen, nachdem das Enzym Laktase ihn in Glucose und Galactose gespalten hat. Laktase sitzt an der Oberfläche der Dünndarmzellen. Bei vielen Menschen nimmt ihre Bildung nach dem Kleinkindalter stark ab. Ungespaltene Laktose gelangt dann in den Dickdarm, wo Bakterien sie vergären. Dabei entstehen Gase und Säuren, die Blähungen und Bauchschmerzen verursachen; außerdem hält die Laktose Wasser im Darm zurück, was zu Durchfall führen kann. Je mehr ungespaltene Laktose auf einmal den Dickdarm erreicht, desto stärker können die Beschwerden ausfallen. In Hartkäse ist kaum noch Laktose enthalten, weil Bakterien sie bei der Reifung abgebaut haben. Laktase kann auch als Tablette zu einer Mahlzeit eingenommen werden. Bei einem Atemtest wird eine Lösung mit Laktose getrunken; steigt danach der Gehalt an Wasserstoff in der Ausatemluft, haben Darmbakterien Laktose vergoren.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A* Bei Laktasemangel sind kleine Milchportionen eher verträglich als große.
+B Eine Laktase-Tablette wirkt, weil sie die Bakterien im Dickdarm abtötet.
+C Wer nach dem Essen von Hartkäse keine Beschwerden hat, bildet genug Laktase.
+D Fehlt Laktase, gelangt die Glucose aus der Milch ungespalten in den Dickdarm.
+E Bei fehlender Laktase steigt der Blutzucker nach Milch stärker an als bei Gesunden.
+L Laut Text können die Beschwerden umso stärker ausfallen, je mehr ungespaltene Laktose auf einmal den Dickdarm erreicht. Kleine Milchportionen enthalten wenig Laktose.
+b Die Tablette liefert das fehlende Enzym; von einem Abtöten der Bakterien sagt der Text nichts.
+c Hartkäse enthält kaum Laktose; er macht deshalb auch bei Laktasemangel kaum Beschwerden. Wer C wählt, schließt aus dem Fehlen der Folge auf das Fehlen der Ursache.
+d Glucose entsteht erst durch die Spaltung. In den Dickdarm gelangt die ungespaltene Laktose; Glucose und Laktose sind verwechselt.
+e Ohne Spaltung wird weniger Glucose aufgenommen; zu erwarten ist eher ein geringerer Anstieg. Die Richtung ist vertauscht.
+
+#MN3
+I MN3-6f1c74
+Y source:ai-checked
+X Im Innenohr liegen drei flüssigkeitsgefüllte Bogengänge, die Drehungen des Kopfes melden. In jedem Bogengang ragt eine gallertige Kappe mit Sinneshärchen in die Flüssigkeit. Beginnt der Kopf sich zu drehen, bleibt die Flüssigkeit wegen ihrer Trägheit zunächst zurück und biegt die Kappe; die Sinneszellen melden eine Drehung. Dreht sich der Kopf längere Zeit gleichmäßig weiter, bewegt sich die Flüssigkeit schließlich mit, die Kappe richtet sich wieder auf, und es wird keine Drehung mehr gemeldet, obwohl sie andauert. Stoppt die Drehung plötzlich, strömt die Flüssigkeit noch eine Weile weiter und biegt die Kappe in die Gegenrichtung: Es entsteht das Gefühl, sich in die andere Richtung zu drehen. Auch die Augen geben Auskunft über Bewegungen. Widersprechen sich die Meldungen von Augen und Innenohr, etwa beim Lesen im fahrenden Auto, kann Übelkeit entstehen. Eiskunstläufer üben deshalb, Pirouetten mit einem fest auf einen Punkt gerichteten Blick zu beenden.
+Q Ein Drehstuhl wird so lange gleichmäßig gedreht, bis die Bogengänge keine Drehung mehr melden; dann wird er abrupt angehalten. Welche Meldungen sind unmittelbar danach bei geöffneten Augen und ruhender Umgebung zu erwarten?
+A Die Bogengänge melden eine Drehung in der ursprünglichen Richtung.
+B Augen und Bogengänge melden übereinstimmend Stillstand.
+C Die Bogengänge melden nichts, weil sich ihre Flüssigkeit schon mitbewegt hat.
+D Die Augen melden eine Drehung, die Bogengänge Stillstand.
+E* Die Augen melden Stillstand, die Bogengänge vorübergehend eine Drehung.
+L Kopf und Umgebung ruhen; die Augen sehen keine Bewegung. In den Bogengängen strömt die Flüssigkeit nach dem Anhalten weiter und biegt die Kappe in die Gegenrichtung: Sie melden vorübergehend eine Drehung. Die Meldungen widersprechen sich.
+a Die Kappe wird nach dem Anhalten in die Gegenrichtung gebogen; gemeldet wird eine Drehung in die andere Richtung. Die Richtung ist vertauscht.
+b Wer B wählt, schließt aus der Ruhe des Kopfes auf die Ruhe der Flüssigkeit; laut Text strömt sie nach dem Anhalten noch weiter.
+c Die Flüssigkeit bewegt sich während der gleichmäßigen Drehung mit; gerade deshalb strömt sie nach dem abrupten Halt weiter. Wer C wählt, überträgt den Zustand während der Drehung auf die Zeit danach.
+d Die Zuordnung ist vertauscht: Bei ruhender Umgebung sehen die Augen keine Bewegung, die Bogengänge melden eine Drehung.
+
+#MN4
+I MN4-0281c4
+Y format:i-iii source:ai-checked
+X Bei jedem Atemzug füllt die eingeatmete Luft zuerst Mund, Rachen, Luftröhre und Bronchien. In diesen Atemwegen findet kein Gasaustausch statt; man nennt sie deshalb Totraum. Beim Erwachsenen fasst er etwa 150 ml. Am Ende des Ausatmens ist der Totraum mit verbrauchter Luft gefüllt, die beim nächsten Einatmen als Erstes wieder in die Lungenbläschen gelangt. Für den Gasaustausch zählt daher nur der Teil eines Atemzugs, der über das Volumen des Totraums hinausgeht. Ein Schnorchel verlängert den Totraum um sein eigenes Volumen. Wer flach atmet, verliert einen größeren Anteil jedes Atemzugs an den Totraum als jemand, der tief atmet. Steigt der CO₂-Gehalt des Blutes, weil zu wenig frische Luft die Lungenbläschen erreicht, steigert das Atemzentrum die Atmung.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Atmet ein Erwachsener 10-mal pro Minute je 500 ml oder 20-mal pro Minute je 250 ml, erreicht in beiden Fällen gleich viel frische Luft die Lungenbläschen.
+S Mit einem längeren Schnorchel gleichen Innendurchmessers gelangt bei gleich tiefen Atemzügen mehr frische Luft in die Lungenbläschen.
+S Am Ende des Ausatmens ist der Totraum mit frischer Luft aus der Umgebung gefüllt.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Nach Abzug von 150 ml Totraum je Atemzug sind es 10 · 350 ml = 3500 ml gegenüber 20 · 100 ml = 2000 ml pro Minute. II ist nicht ableitbar: Ein Schnorchel vergrößert laut Text den Totraum; der für den Gasaustausch nutzbare Teil jedes Atemzugs wird kleiner. III ist nicht ableitbar: Laut Text ist der Totraum am Ende des Ausatmens mit verbrauchter Luft gefüllt, die beim nächsten Einatmen als Erstes in die Bläschen gelangt. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, rechnet mit der gesamten Atemluft und vergisst, den Totraum bei jedem Atemzug abzuziehen.
+b II ist nicht ableitbar. Wer II mitzählt, dreht die Wirkung um und hält den Schnorchel für eine Hilfe beim Luftholen.
+c III ist nicht ableitbar. Wer III mitzählt, übersieht, dass die zuletzt ausgeatmete Luft in den Atemwegen stehen bleibt.
+d II ist nicht ableitbar. Wer II mitzählt, dreht die Wirkung um und hält den Schnorchel für eine Hilfe beim Luftholen. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass die zuletzt ausgeatmete Luft in den Atemwegen stehen bleibt.
+
+#MN4
+I MN4-06d45d
+Y format:i-iii source:ai-checked
+X Die meisten Bakterien sind von einer festen Zellwand umgeben, die sie vor dem Platzen schützt, denn in ihrem Inneren herrscht ein hoher Druck. Ein wichtiger Baustein dieser Wand ist Murein. Wächst ein Bakterium und teilt es sich, muss es laufend neues Murein in seine Wand einbauen. Penicillin hemmt das Enzym, das die Mureinbausteine miteinander verknüpft. Die Wand bekommt Schwachstellen, und wachsende Bakterien platzen. Bakterien, die gerade nicht wachsen, werden von Penicillin kaum geschädigt. Menschliche Zellen haben weder eine Zellwand noch Murein; auch Viren haben keine Zellwand. Manche Bakterien bilden ein Enzym, die Penicillinase, das Penicillin zerstört, bevor es wirken kann. Andere Antibiotika, etwa die Tetracycline, halten das Wachstum der Bakterien an, indem sie deren Eiweißbildung blockieren.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Penicillin greift an einer Struktur an, die menschlichen Zellen fehlt.
+S Gegen eine Grippe, die durch Viren ausgelöst wird, wirkt Penicillin, solange sich die Viren schnell vermehren.
+S Penicillin zusammen mit einem Tetracyclin tötet Bakterien schneller ab als Penicillin allein.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Penicillin hemmt laut Text den Einbau von Murein in die Zellwand, und menschliche Zellen haben weder Zellwand noch Murein. II ist nicht ableitbar: Viren haben laut Text keine Zellwand; der Angriffspunkt des Penicillins fehlt ihnen. III ist nicht ableitbar: Tetracycline halten laut Text das Wachstum an, und Bakterien, die nicht wachsen, schädigt Penicillin kaum; die Kombination dürfte seine Wirkung eher abschwächen. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, übersieht, dass der Text das Fehlen von Zellwand und Murein beim Menschen ausdrücklich nennt. II ist nicht ableitbar. Wer II mitzählt, überträgt „wirkt auf Wachsende“ auf jeden Erreger, der sich vermehrt.
+c II ist nicht ableitbar. Wer II mitzählt, überträgt „wirkt auf Wachsende“ auf jeden Erreger, der sich vermehrt.
+d III ist nicht ableitbar. Wer III mitzählt, nimmt an, zwei wirksame Mittel verstärkten sich immer.
+e I ist ableitbar. Wer I streicht, übersieht, dass der Text das Fehlen von Zellwand und Murein beim Menschen ausdrücklich nennt.
+
+#MN4
+I MN4-c5fff5
+Y format:i-iii source:ai-checked
+X In den feinsten Blutgefäßen, den Kapillaren, drückt der Blutdruck Flüssigkeit durch die Gefäßwand ins Gewebe. Die Eiweiße des Blutes, vor allem Albumin, können die Wand kaum passieren; sie halten Wasser im Gefäß zurück und wirken so dem Austritt der Flüssigkeit entgegen. Die Flüssigkeit, die dennoch ins Gewebe gelangt, wird überwiegend über die Lymphgefäße zurückgeführt. Sammelt sich mehr Flüssigkeit im Gewebe, als abfließt, entsteht eine Schwellung, ein Ödem. Das geschieht, wenn der Druck in den Kapillaren steigt, wenn der Eiweißgehalt des Blutes sinkt, wenn die Gefäßwand durchlässiger wird oder wenn der Abfluss der Lymphe gestört ist. Langes ruhiges Stehen erhöht den Druck in den Kapillaren der Beine. Arbeitende Beinmuskeln pressen dagegen Blut und Lymphe in Richtung Herz und wirken so einer Schwellung entgegen. Albumin wird in der Leber gebildet.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei einer Lebererkrankung, die die Bildung von Albumin stark vermindert, können Ödeme entstehen, ohne dass der Druck in den Kapillaren steigt.
+S Ein geschwollener Knöchel nach langem Stehen beweist nicht, dass das Blut zu wenig Eiweiß enthält.
+S Wer lange steht und dabei die Beinmuskeln immer wieder anspannt, bekommt eher ein Ödem als jemand, der ruhig steht.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Weniger Albumin bedeutet weniger Eiweiß im Blut, und das nennt der Text als eigene Ursache für ein Ödem. II ist ableitbar: Langes Stehen erhöht laut Text den Druck in den Kapillaren der Beine, eine andere der genannten Ursachen. III ist nicht ableitbar: Arbeitende Beinmuskeln pressen laut Text Blut und Lymphe herzwärts und wirken einer Schwellung entgegen. Ableitbar sind also I und II.
+b II ist ableitbar. Wer II streicht, schließt von der Schwellung auf eine bestimmte Ursache (Umkehrschluss). III ist nicht ableitbar. Wer III mitzählt, dreht die Wirkung der Muskelarbeit um.
+c I ist ableitbar. Wer I streicht, hält den Druck in den Kapillaren für die einzige Ursache eines Ödems. III ist nicht ableitbar. Wer III mitzählt, dreht die Wirkung der Muskelarbeit um.
+d III ist nicht ableitbar. Wer III mitzählt, dreht die Wirkung der Muskelarbeit um.
+e I ist ableitbar. Wer I streicht, hält den Druck in den Kapillaren für die einzige Ursache eines Ödems. II ist ableitbar. Wer II streicht, schließt von der Schwellung auf eine bestimmte Ursache (Umkehrschluss).
+
+#MN4
+I MN4-f1042a
+Y source:ai-checked
+X Hämoglobin in den roten Blutkörperchen transportiert den Sauerstoff im Blut. Kohlenmonoxid (CO), ein farb- und geruchloses Gas aus unvollständiger Verbrennung, bindet an dieselbe Stelle des Hämoglobins wie Sauerstoff, und zwar etwa 200-mal fester. Schon wenig CO in der Atemluft besetzt daher einen großen Teil des Hämoglobins, das dann keinen Sauerstoff mehr tragen kann. Die Menge an Sauerstoff, die physikalisch im Blutplasma gelöst ist, ändert sich dadurch nicht; sie ist aber viel zu klein, um den Bedarf der Gewebe zu decken. Das Atemzentrum reagiert vor allem auf den Partialdruck des gelösten Sauerstoffs und auf CO₂; weil der gelöste Sauerstoff unverändert bleibt, löst der verminderte Transport durch Hämoglobin allein keinen starken Atemreiz aus. Ein gewöhnliches Messgerät am Finger, das Pulsoximeter, bestimmt die Farbe des Blutes. Mit CO beladenes Hämoglobin ist hellrot wie mit Sauerstoff beladenes und wird von diesem Gerät nicht unterschieden. Atmet der Betroffene reinen Sauerstoff, wird CO schneller vom Hämoglobin verdrängt.
+Q Ein Mann wird aus einer geschlossenen Garage mit laufendem Motor geborgen. Welche Aussage lässt sich aus dem Text ableiten?
+A Weil sein Atemzentrum den Sauerstoffmangel bemerkt, atmet er schnell und tief.
+B Ein normaler Wert des Pulsoximeters zeigt, dass seine Gewebe genug Sauerstoff erhalten.
+C* Obwohl im Plasma normal viel Sauerstoff gelöst ist, kann er Sauerstoffmangel haben.
+D Das CO bleibt dauerhaft gebunden, auch wenn er reinen Sauerstoff einatmet.
+E Sein Blut ist auffällig bläulich, weil das Hämoglobin keinen Sauerstoff trägt.
+L CO besetzt einen großen Teil des Hämoglobins, das dann keinen Sauerstoff mehr tragen kann. Der gelöste Sauerstoff bleibt unverändert, reicht laut Text aber bei Weitem nicht für den Bedarf.
+a Laut Text löst der verminderte Transport durch Hämoglobin allein keinen starken Atemreiz aus, weil der gelöste Sauerstoff unverändert bleibt. Wer A wählt, verwechselt den Sauerstoffgehalt des Blutes mit dem für diesen Atemreiz maßgeblichen Partialdruck des gelösten Sauerstoffs.
+b Das Gerät unterscheidet mit CO beladenes Hämoglobin nicht von mit Sauerstoff beladenem. Wer B wählt, hält einen normalen Messwert für einen Beweis.
+d Laut Text wird CO durch reinen Sauerstoff schneller verdrängt. „Dauerhaft“ widerspricht dem Text.
+e Mit CO beladenes Hämoglobin ist laut Text hellrot. Wer E wählt, überträgt das Bild eines gewöhnlichen Sauerstoffmangels.
+
+#MN4
+I MN4-1b3f80
+Y source:ai-checked
+X Wie viel eines Gases sich in einer Flüssigkeit löst, hängt vom Druck dieses Gases ab: Je höher der Druck, desto mehr Gas löst sich. An der Wasseroberfläche herrscht ein Luftdruck von etwa 1 bar; beim Tauchen kommt mit jeweils 10 Metern Tiefe etwa 1 bar Wasserdruck hinzu. Ein Taucher mit Pressluftflasche atmet Luft unter dem Druck, der in seiner Tiefe herrscht. Dadurch löst sich mehr Stickstoff in Blut und Gewebe. Bei gleichbleibender Tiefe nimmt die gelöste Menge mit der Zeit zu, bis das Gewebe gesättigt ist. Der Körper verbraucht Stickstoff nicht; er wird nur über die Lunge wieder abgeatmet. Steigt der Taucher langsam auf, gelangt der überschüssige Stickstoff nach und nach ins Blut und über die Lunge nach außen. Steigt er zu schnell auf, bilden sich wie beim Öffnen einer Sprudelflasche Bläschen im Gewebe und im Blut, die Schmerzen und Lähmungen verursachen können. Ein Flug kurz nach dem Tauchen senkt den Umgebungsdruck zusätzlich.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A Bei gleicher Tiefe löst sich bei einem kurzen Tauchgang mehr Stickstoff als bei einem langen.
+B* Ein Flug direkt nach einem tiefen Tauchgang kann die Bildung von Bläschen fördern.
+C Das Gewebe verbraucht den gelösten Stickstoff während des Tauchgangs.
+D In 20 Metern Tiefe ist der Druck etwa doppelt so hoch wie an der Oberfläche.
+E Langsames Auftauchen verhindert, dass sich überhaupt Stickstoff im Gewebe löst.
+L Bläschen entstehen, wenn der Umgebungsdruck sinkt, solange noch viel Stickstoff gelöst ist. Ein Flug senkt den Umgebungsdruck laut Text zusätzlich und wirkt damit wie ein weiterer rascher Aufstieg.
+a Bei gleicher Tiefe nimmt die gelöste Menge laut Text mit der Zeit zu, bis zur Sättigung; ein kurzer Tauchgang lässt also nicht mehr Stickstoff in Lösung gehen als ein langer. Die Richtung ist vertauscht.
+c Laut Text verbraucht der Körper Stickstoff nicht, er wird nur abgeatmet. Die Option widerspricht dem Text.
+d In 20 Metern kommen 2 bar Wasserdruck zum Luftdruck von 1 bar hinzu, zusammen etwa 3 bar, also das Dreifache. Wer D wählt, vergisst den Luftdruck an der Oberfläche.
+e Der Stickstoff löst sich in der Tiefe; langsames Auftauchen lässt ihn nur nach und nach wieder abatmen. Wer E wählt, verwechselt den Zeitpunkt des Lösens mit dem des Abgebens.
+K (20 / 10 + 1) / 1 ~ 3
+
+#MN4
+I MN4-ad7028
+Y source:ai-checked
+X Nervenfasern leiten Signale, indem sich in ihrer Membran nacheinander Natriumkanäle öffnen. Örtliche Betäubungsmittel, die Lokalanästhetika, verschließen diese Kanäle von innen; dazu müssen sie erst durch die Membran in die Faser gelangen. Dünne Fasern werden meist schneller und schon von geringeren Mengen blockiert als dicke. Am dünnsten sind die Fasern für Schmerz und Temperatur, dicker die für Berührung und Druck, am dicksten die Fasern, die die Skelettmuskeln steuern. Schmerzfasern werden deshalb typischerweise früher blockiert als Fasern für Druck. Bei einer Betäubung fallen die Empfindungen nacheinander aus, und beim Abklingen kehren sie in umgekehrter Reihenfolge zurück. In entzündetem Gewebe ist die Umgebung saurer; dort liegt ein größerer Teil des Betäubungsmittels in einer elektrisch geladenen Form vor, die kaum durch die Membran gelangt. Zahnärzte setzen dem Mittel oft einen Stoff zu, der die Blutgefäße verengt; so wird das Mittel langsamer mit dem Blut abtransportiert und wirkt länger.
+Q Ein Zahnarzt spritzt einem Patienten ein Lokalanästhetikum. Welche Aussage lässt sich aus dem Text ableiten?
+A* Druck kann der Patient noch spüren, wenn der Schmerz schon ausgeschaltet ist.
+B Der Patient kann die betroffenen Muskeln nicht mehr bewegen, bevor der Schmerz nachlässt.
+C In einem entzündeten Zahn wirkt das Mittel besser, weil es dort geladen vorliegt.
+D Ein gefäßverengender Zusatz verkürzt die Wirkung, weil weniger Mittel zum Nerv gelangt.
+E Das Mittel blockiert alle Fasern gleichzeitig, weil es überall dieselben Kanäle verschließt.
+L Schmerzfasern werden laut Text typischerweise früher blockiert als die Fasern für Druck. Der Schmerz kann deshalb schon ausgeschaltet sein, während Druck noch gespürt wird.
+b Die Fasern der Skelettmuskeln sind am dicksten und werden zuletzt blockiert. Die Reihenfolge ist vertauscht.
+c Die geladene Form gelangt laut Text kaum durch die Membran, muss aber hinein, um zu wirken. In entzündetem Gewebe wirkt das Mittel also eher schlechter: Die Richtung ist vertauscht.
+d Laut Text wird das Mittel durch den Zusatz langsamer abtransportiert und wirkt länger. Die Wirkung ist ins Gegenteil verkehrt.
+e Die Kanäle sind zwar dieselben, dünne Fasern werden laut Text aber schneller blockiert als dicke. Wer E wählt, verallgemeinert den Mechanismus und übersieht die genannte Reihenfolge.
