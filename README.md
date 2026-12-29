@@ -100,7 +100,7 @@ bundle's own inline script (hashes from the build, `dist/app/csp.json`).
 ```sh
 cd server && npm ci && cd ..
 AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(openssl rand -hex 32)" \
-  COURSES=tmsnat ADMIN_GROUP=admins node server/server.mjs
+  ADMIN_GROUP=admins node server/server.mjs
 ```
 
 `AUTH_MODE` selects how people sign in:
@@ -125,10 +125,12 @@ AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(openssl rand -hex 3
   URI. Opaque tokens are not accepted.
 - **`none`** (default): guest mode; the API is off.
 
-Further variables: `COURSES` (course ids progress may be stored for, required with accounts),
-`DATA_DIR` (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (members of this
-group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
-a person's data; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
+Further variables: `COURSES` (optional: the course ids progress may be stored for, comma-separated;
+by default every course the app was built with, from the build's `courses.json`; an id the build
+does not have is an error), `DATA_DIR` (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080),
+`ADMIN_GROUP` (members of this group see the "Learners" view: everyone's progress read-only, as a
+backup download, and can delete a person's data; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC
+mode).
 
 A forward-auth proxy only needs to protect the app's host, pass the user's name and groups in the
 headers above and add the secret header (for example a headers middleware on the same route); the

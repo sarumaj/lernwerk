@@ -7,7 +7,7 @@ import { mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose'
-import { createApi } from '../server.mjs'
+import { builtCourses, configFromEnv, createApi } from '../server.mjs'
 import { fromEnv, headerAuth as headerAuthOf, oidcAuth, personKey } from '../auth.mjs'
 import { storage } from '../storage.mjs'
 import { empty } from '../../app/src/progress.js'
@@ -195,4 +195,21 @@ test('oidc mode: discovery naming another issuer is refused, and the API answers
   assert.match(errors[0], /issuer/)
   const { call } = await serve(t, auth)
   assert.equal((await call('GET', '/api/me', { headers: { Authorization: 'Bearer x.y.z' } })).status, 503)
+})
+
+test('courses: those of the build by default, COURSES narrows them down', async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-app-'))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  const env = { AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: SECRET, APP_DIR: dir }
+  assert.throws(() => configFromEnv(env), /no courses\.json/)
+  assert.deepEqual(configFromEnv({ ...env, COURSES: 'tmsnat' }).courses, ['tmsnat'])   // a build without courses.json
+  await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: ['tmsnat', 'abitur'] }))
+  assert.deepEqual(builtCourses(dir), ['tmsnat', 'abitur'])
+  assert.deepEqual(configFromEnv(env).courses, ['tmsnat', 'abitur'])
+  assert.deepEqual(configFromEnv({ ...env, COURSES: ' abitur ' }).courses, ['abitur'])
+  assert.throws(() => configFromEnv({ ...env, COURSES: 'tmsnat,other' }), /not a course of this build: other/)
+  assert.throws(() => configFromEnv({ ...env, COURSES: '../x' }), /not a course id/)
+  assert.deepEqual(configFromEnv({ APP_DIR: dir }).courses, [])                          // guest mode needs none
+  await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: ['../x'] }))
+  assert.throws(() => configFromEnv(env), /not a list of course ids/)
 })

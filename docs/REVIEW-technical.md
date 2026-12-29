@@ -365,7 +365,7 @@ Proposed files (not added yet):
   `none`), `AUTH_HEADER_USER`, `AUTH_HEADER_NAME`, `AUTH_HEADER_GROUPS`, `ADMIN_GROUP`,
   `TRUSTED_PROXY`, `AUTH_PROXY_SECRET` (or `AUTH_PROXY_SECRET_FILE`), `AUTH_PROXY_SECRET_HEADER`;
   for OIDC `OIDC_ISSUER`, `OIDC_CLIENT_ID`, `OIDC_AUDIENCE`, `OIDC_SCOPE`; `COURSES` (allowed
-  ids). Unset: guest mode, as today.
+  ids; optional, default the courses of the build). Unset: guest mode, as today.
 - **`compose.yaml`** for a local run (guest mode, a named volume) and **`docker-compose.yaml`** for
   the platform: `image: ${LERNWERK_IMAGE:?}`, `env_file: [.env]`, the data directory as a bind
   mount from a variable, `read_only: true`, `cap_drop: [ALL]`,
