@@ -2,17 +2,17 @@
 Z Du kannst die Merkmale einer Bakterienzelle nennen und in einer Abbildung zuordnen.
 Z Du kannst Prokaryonten, eukaryontische Zellen und Viren an ihren Merkmalen unterscheiden.
 Z Du kannst begründen, warum Antibiotika Bakterien treffen, menschliche Zellen und Viren aber nicht.
-E Lebewesen bestehen aus Zellen, und es gibt zwei Bauarten: die einfache Zelle ohne Zellkern (Prokaryont) und die komplexe Zelle mit Zellkern (Eukaryont). Bakterien gehören zur ersten Gruppe, alle Zellen des Menschen zur zweiten. Diese Unterschiede sind medizinisch entscheidend, denn jedes Antibiotikum zielt auf etwas, das nur die Bakterienzelle hat. Im TMS geht es fast immer um diesen Vergleich: Welche Struktur hat wer, und was folgt daraus für eine Behandlung?
+E Lebewesen bestehen aus Zellen, und es gibt zwei Bauarten: die einfache Zelle ohne Zellkern (Prokaryont) und die komplexe Zelle mit Zellkern (Eukaryont). Bakterien gehören zur ersten Gruppe, alle Zellen des Menschen zur zweiten. Diese Unterschiede sind medizinisch entscheidend, denn Antibiotika zielen auf Strukturen und Stoffwechselschritte, die menschlichen Zellen fehlen oder bei ihnen anders gebaut sind. Im TMS geht es fast immer um diesen Vergleich: Welche Struktur hat wer, und was folgt daraus für eine Behandlung?
 = Was ist ein Prokaryont?
 - Prokaryonten sind Einzeller ohne Zellkern: Bakterien und Archaeen. Krankheitserreger finden sich nur unter den Bakterien
 - Sie sind klein, etwa 1 bis 5 µm, also rund zehnmal kleiner als eine typische menschliche Zelle (etwa 10 bis 30 µm)
 - Sie vermehren sich ungeschlechtlich durch Zweiteilung: Das Chromosom wird kopiert, die Zelle schnürt sich in der Mitte durch. Unter guten Bedingungen teilen sich manche Arten alle 20 Minuten, deshalb wächst eine Kultur exponentiell
-- Gene tauschen sie trotzdem aus, und zwar zwischen Nachbarzellen (Konjugation, Transformation, Transduktion; eigene Lektion)
+- Gene tauschen sie trotzdem aus, auch zwischen verschiedenen Zellen derselben Generation: durch direkten Zellkontakt, durch Aufnahme freier DNA oder über Phagen (Konjugation, Transformation, Transduktion; eigene Lektion)
 = Aufbau der Bakterienzelle
-- Erbgut: ein ringförmiges Chromosom, das ohne Kernhülle frei im Zytoplasma liegt (Nukleoid)
+- Erbgut: meist ein ringförmiges Chromosom, das ohne Kernhülle frei im Zytoplasma liegt (Nukleoid)
 - Plasmide: kleine zusätzliche DNA-Ringe, die sich unabhängig vom Chromosom vermehren. Sie tragen oft Resistenzgene und können an andere Bakterien weitergegeben werden
 - Ribosomen vom Typ 70S stellen die Proteine her; die Ribosomen im Zytosol menschlicher Zellen sind größer (80S)
-- Keine membranumhüllten Organellen: keine Mitochondrien, kein endoplasmatisches Retikulum, kein Golgi-Apparat. Die Atmungskette sitzt bei aeroben Bakterien in der Zellmembran
+- In der Regel keine membranumhüllten Organellen: keine Mitochondrien, kein endoplasmatisches Retikulum, kein Golgi-Apparat. Die Atmungskette sitzt bei aeroben Bakterien in der Zellmembran
 - Zellmembran und darüber eine Zellwand aus Murein (Peptidoglykan), die der Zelle Form gibt und sie vor dem Platzen im hypotonen Milieu schützt
 - Manche Bakterien tragen zusätzlich eine Schleimkapsel (Schutz vor Fresszellen), Geißeln zur Fortbewegung und Pili zum Anheften an Wirtszellen
 B bakterium.svg | Aufbau einer Bakterienzelle. Das Erbgut liegt ohne Kernhülle im Zytoplasma.
@@ -49,9 +49,9 @@ T Generationszeit | Zeit, in der sich die Zahl der Zellen einer Kultur verdoppel
 +
 + **Beispiel 3: Wirkt das Mittel?** Ein Wirkstoff verhindert den Aufbau von Murein. Gegen welche der drei Erkrankungen hilft er: eine bakterielle Lungenentzündung, eine Grippe, eine Pilzinfektion der Haut?
 + 1. Murein kommt nur in der Zellwand von Bakterien vor.
-+ 2. Lungenentzündung durch Bakterien: Die neu gebildete Wand bleibt lückenhaft, die Bakterien platzen. Das Mittel wirkt.
++ 2. Lungenentzündung durch Bakterien mit Mureinwand: Die neu gebildete Wand bleibt lückenhaft, die Bakterien platzen. Das Mittel wirkt (ausgenommen sind Bakterien ohne Zellwand wie Mykoplasmen und resistente Stämme).
 + 3. Grippe: ein Virus ohne Zellwand. Das Mittel wirkt nicht.
-+ 4. Pilze sind Eukaryonten; ihre Zellwand besteht nicht aus Murein, sondern vor allem aus Chitin. Das Mittel wirkt nicht.
++ 4. Pilze sind Eukaryonten; ihre Zellwand enthält Glucane und Chitin, aber kein Murein. Das Mittel wirkt nicht.
 ! Merke: kein Kern, keine Organellen, ringförmige DNA, 70S-Ribosomen, Mureinwand.
 ? - Antibiotika wirken auf bakterielle Strukturen, nicht auf Viren.
 + - Bakterien haben keine membranumhüllten Organellen, aber sehr wohl Ribosomen: Ribosomen haben keine Membran.
@@ -70,7 +70,7 @@ E Menschliche Zellen sind Eukaryonten: Sie besitzen einen Zellkern und viele abg
 = Zellkern
 - Enthält fast die gesamte DNA der Zelle, umgeben von einer doppelten Kernhülle. Kernporen lassen mRNA und Ribosomenuntereinheiten hinaus und Proteine hinein
 - Im Nucleolus (Kernkörperchen) wird die ribosomale RNA gebildet und mit Proteinen zu Ribosomenuntereinheiten zusammengesetzt
-- Ohne Kern kann eine Zelle keine neuen Proteine mehr bilden: Reife rote Blutkörperchen haben weder Kern noch Mitochondrien und leben nur etwa 120 Tage
+- Ohne Kern kann eine Zelle keine neue mRNA mehr bilden: Reife rote Blutkörperchen haben weder Kern noch Mitochondrien noch Ribosomen, können sich nicht erneuern und leben nur etwa 120 Tage
 = Herstellung und Versand von Proteinen
 - Ribosomen (80S) bauen Proteine. Freie Ribosomen im Zytosol stellen Proteine für die Zelle selbst her, Ribosomen am rauen ER Proteine für den Export, für die Membran und für die Lysosomen
 - Raues endoplasmatisches Retikulum (ER): ein Membransystem, mit Ribosomen besetzt. Das Protein wird schon während seiner Herstellung in das ER hineingefädelt und dort gefaltet
@@ -84,7 +84,7 @@ B tierzelle.svg | Tierzelle im Schnitt. Die Abbildung ist vereinfacht und nicht 
 - Glattes ER: ohne Ribosomen; Lipid- und Steroidsynthese, Entgiftung (besonders in der Leber) und Calciumspeicher; im Muskel heißt es sarkoplasmatisches Retikulum und gibt bei jeder Erregung Ca²⁺ frei
 = Gerüst und Teilung
 - Zytoskelett: Proteinfasern für Form, Transport und Bewegung. Auf ihm werden Vesikel wie auf Schienen befördert
-- Zentriolen: organisieren den Spindelapparat bei der Zellteilung
+- Zentrosom mit zwei Zentriolen: organisiert die Mikrotubuli des Spindelapparats bei der Zellteilung
 = Membran oder nicht?
 - Doppelmembran: Zellkern und Mitochondrien (bei Pflanzen auch Chloroplasten)
 - Einfache Membran: ER, Golgi-Apparat, Lysosomen, Peroxisomen, Vesikel
@@ -120,7 +120,7 @@ T Nucleolus | Kernkörperchen, Bildungsort der Ribosomenuntereinheiten
 ! Merke: Weg eines Exportproteins: raues ER → Golgi → Vesikel → Zellmembran; eine Doppelmembran haben Kern und Mitochondrien.
 ? - Ribosomen und Zytoskelett haben keine Membran und zählen nicht zu den membranumhüllten Organellen.
 + - Das raue ER heißt „rau“ wegen der Ribosomen; Lipide und Entgiftung gehören zum glatten ER.
-+ - Proteine für die Zelle selbst entstehen an freien Ribosomen und laufen nicht durch den Golgi-Apparat.
++ - Proteine für das Zytosol entstehen an freien Ribosomen und laufen nicht durch den Golgi-Apparat; Membranproteine und Enzyme der Lysosomen dagegen schon, obwohl auch sie in der Zelle bleiben.
 F Welches Organell sortiert und verpackt Proteine? | Der Golgi-Apparat.
 F Wodurch unterscheiden sich raues und glattes ER? | Das raue ER trägt Ribosomen und stellt Proteine her, das glatte ER bildet Lipide, entgiftet und speichert Calcium.
 F Wo entsteht der größte Teil des ATP? | In den Mitochondrien.
@@ -147,12 +147,12 @@ B membran.svg | Transportwege durch die Membran. Nur primär aktiver Transport w
 - Osmose: Wasser diffundiert durch eine selektiv permeable Membran zur Seite mit der höheren Konzentration gelöster Teilchen. Viele Zellen beschleunigen das mit Wasserkanälen (Aquaporinen), besonders die Zellen der Niere
 = Aktiver Transport: gegen das Gefälle, mit Energie
 - Primär aktiv: Das Transportprotein spaltet selbst ATP. Das wichtigste Beispiel ist die Na⁺/K⁺-ATPase: pro ATP 3 Na⁺ nach außen und 2 K⁺ nach innen. Sie hält die Ionengradienten aufrecht, die Nerven und Muskeln zum Arbeiten brauchen, und verbraucht dafür einen beträchtlichen Teil des Energieumsatzes in Ruhe
-- Sekundär aktiv: Ein Carrier koppelt den Transport eines Stoffes gegen sein Gefälle an den Einstrom von Na⁺ mit dessen Gefälle. Der Na⁺-Glucose-Symporter in Dünndarm und Niere nimmt so Glucose auf, ohne selbst ATP zu spalten; die Energie stammt aus dem Na⁺-Gefälle, das die Pumpe aufgebaut hat
+- Sekundär aktiv: Ein Carrier koppelt den Transport eines Stoffes gegen sein Gefälle an den Strom eines anderen Teilchens mit dessen Gefälle, beim Menschen meist an den Einstrom von Na⁺. Der Na⁺-Glucose-Symporter in Dünndarm und Niere nimmt so Glucose auf, ohne selbst ATP zu spalten; die Energie stammt aus dem Na⁺-Gefälle, das die Pumpe aufgebaut hat
 - Symport: beide Teilchen in dieselbe Richtung (Na⁺ und Glucose); Antiport: in entgegengesetzte Richtungen (der Na⁺/Ca²⁺-Austauscher des Herzmuskels bringt Na⁺ hinein und Ca²⁺ hinaus)
 - Große Teilchen reisen in Vesikeln: Endozytose nimmt auf (Fresszellen verschlingen Bakterien), Exozytose gibt ab (Transmitter an der Synapse, Exportproteine aus dem Golgi-Apparat); auch das kostet Energie
 = Osmose an Zellen
-- Isoton (gleiche Teilchenkonzentration, z. B. 0,9 % NaCl, die „physiologische Kochsalzlösung“): Ein- und Ausstrom von Wasser halten sich die Waage, die Zelle bleibt unverändert. Deshalb sind Infusionen isoton
-- Hypoton (außen weniger gelöste Teilchen): Wasser strömt ein, die Zelle schwillt; rote Blutkörperchen platzen (Hämolyse)
+- Isoton (gleiche Konzentration der Teilchen, die die Membran nicht passieren, z. B. 0,9 % NaCl, die „physiologische Kochsalzlösung“): Ein- und Ausstrom von Wasser halten sich die Waage, die Zelle bleibt unverändert. Deshalb sind die meisten Infusionen isoton
+- Hypoton (außen weniger gelöste Teilchen): Wasser strömt ein, die Zelle schwillt; rote Blutkörperchen platzen bei starker Hypotonie (Hämolyse)
 - Hyperton (außen mehr gelöste Teilchen): Wasser strömt aus, die Zelle schrumpft; rote Blutkörperchen werden stechapfelförmig
 - Es zählt die Zahl der gelösten Teilchen, nicht ihre Masse: NaCl zerfällt in Na⁺ und Cl⁻ und wirkt deshalb pro Mol etwa doppelt so stark wie Glucose
 - Ein Stoff, der selbst frei durch die Membran gelangt, verteilt sich auf beide Seiten und hält auf Dauer kein Wasser zurück; osmotisch wirksam sind nur Teilchen, die die Membran nicht passieren
@@ -175,7 +175,7 @@ T Symport / Antiport | gekoppelter Transport zweier Teilchen in dieselbe bzw. in
 + 1. Bezugspunkt festlegen: 0,9 % NaCl ist isoton. In Röhrchen 2 bleiben die Zellen unverändert.
 + 2. Röhrchen 1: außen keine gelösten Teilchen, also hypoton. Wasser strömt ein, die Zellen schwellen und platzen (Hämolyse).
 + 3. Röhrchen 3: außen mehr als dreimal so viele Teilchen wie isoton, also hyperton. Wasser strömt aus, die Zellen schrumpfen.
-+ 4. Kontrolle: Wasser wandert immer dorthin, wo mehr gelöste Teilchen sind.
++ 4. Kontrolle: Wasser wandert dorthin, wo mehr gelöste Teilchen sind, die die Membran nicht passieren können.
 +
 + **Beispiel 3: Die Pumpe wird gehemmt.** Ein Stoff blockiert die Na⁺/K⁺-ATPase vollständig. Was folgt daraus?
 + 1. Es wird kein Na⁺ mehr hinaus- und kein K⁺ mehr hineingepumpt.
@@ -183,7 +183,7 @@ T Symport / Antiport | gekoppelter Transport zweier Teilchen in dieselbe bzw. in
 + 3. Mit dem Na⁺-Gefälle verliert auch der sekundär aktive Transport seinen Antrieb: Die Glucoseaufnahme im Darm geht zurück, obwohl der Symporter selbst gar nicht gehemmt ist.
 + 4. Das zusätzliche Na⁺ in der Zelle zieht Wasser nach: Die Zelle schwillt auf Dauer an.
 + 5. Am Herzen nutzt man eine teilweise Hemmung gezielt: Herzglykoside wie Digitalis erhöhen so das Na⁺ in der Zelle, der Na⁺/Ca²⁺-Austauscher schafft weniger Ca²⁺ hinaus, und der Herzmuskel zieht sich kräftiger zusammen.
-! Merke: Ohne Protein nur klein und unpolar; mit dem Gefälle passiv, gegen das Gefälle aktiv; hypoton außen → Zelle schwillt, hyperton außen → Zelle schrumpft.
+! Merke: Ohne Protein vor allem klein und unpolar oder fettlöslich; mit dem Gefälle passiv, gegen das Gefälle aktiv; hypoton außen → Zelle schwillt, hyperton außen → Zelle schrumpft.
 ? - Erleichterte Diffusion nutzt Proteine, bleibt aber passiv: kein ATP, nur mit dem Gefälle.
 + - Sekundär aktiver Transport spaltet am Transporter kein ATP, hängt aber indirekt von der ATP-verbrauchenden Na⁺/K⁺-Pumpe ab.
 + - „Hypoton“ und „hyperton“ beschreiben die Lösung außen im Vergleich zur Zelle, nicht die Zelle selbst. Wasser strömt zu den gelösten Teilchen hin, nicht von ihnen weg.
@@ -215,7 +215,7 @@ B mitose.svg | Die vier Phasen der Mitose, vereinfacht mit vier Chromosomen.
 - DNA-Menge: Hat die Zelle in G1 die Menge m, so hat sie nach der S-Phase, in G2 und während der Mitose bis zur Trennung 2m; jede Tochterzelle hat wieder m
 - Chromatiden beim Menschen: 46 in G1, 92 nach der S-Phase; in der Anaphase liegen kurzzeitig 92 getrennte Chromatiden, also 92 Chromosomen, in einer Zelle
 = Medizinische Bedeutung
-- Viele Krebsmedikamente greifen in die Teilung ein: Spindelgifte (wie Colchicin oder Taxane) verhindern den Aufbau oder Abbau der Spindel, die Zellen bleiben vor der Anaphase stehen
+- Viele Krebsmedikamente greifen in die Teilung ein: Spindelgifte wie Taxane oder Vinca-Alkaloide stören den Aufbau oder Abbau der Spindel, die Zellen bleiben vor der Anaphase stehen. Colchicin wirkt ebenso und wird im Labor genutzt
 - Betroffen sind alle sich schnell teilenden Gewebe, deshalb die typischen Nebenwirkungen an Haarwurzeln, Darmschleimhaut und Knochenmark
 = Zusammenhänge und was der TMS fragt
 - Die Verdopplung der DNA in der S-Phase ist die Replikation (Lektion Molekulargenetik); sie verläuft semikonservativ
@@ -246,7 +246,7 @@ T Zytokinese | Teilung des Zellleibs nach der Kernteilung
 ! Merke: P-M-A-T; verdoppelt wird in der S-Phase, getrennt wird in der Anaphase.
 ? - Die DNA wird in der S-Phase der Interphase verdoppelt, nicht in der Mitose.
 + - Nach der S-Phase hat die Zelle doppelt so viel DNA, aber immer noch 46 Chromosomen: Gezählt werden die Zentromere, nicht die Chromatiden.
-+ - Die Tochterzellen der Mitose sind diploid und genetisch gleich; haploide Zellen entstehen nur in der Meiose.
++ - Die Mitose erhält den Chromosomensatz: Aus einer diploiden Körperzelle entstehen zwei diploide, genetisch gleiche Zellen; halbiert wird der Satz nur in der Meiose.
 F In welcher Phase wird die DNA verdoppelt? | In der S-Phase der Interphase.
 F Was geschieht in der Metaphase? | Die Chromosomen liegen in der Äquatorialebene, die Spindelfasern setzen an den Zentromeren an.
 F Wie viele Chromosomen hat eine menschliche Tochterzelle nach der Mitose? | 46.
@@ -274,11 +274,11 @@ B meiose.svg | Meiose am Beispiel eines Chromosomenpaars.
 - Zufällige Verteilung der mütterlichen und väterlichen Chromosomen in der Meiose I: Bei 23 Paaren gibt es 2²³, also rund 8 Millionen Kombinationen, schon ohne Crossing-over
 - Bei der Befruchtung kommt die zufällige Kombination von Ei- und Samenzelle hinzu
 = Keimzellbildung
-- Mann (Spermatogenese): ab der Pubertät laufend; aus einer primären Spermatozyte (2n) entstehen zwei sekundäre Spermatozyten (n, Chromosomen aus zwei Chromatiden) und daraus vier Spermatiden, die zu Spermien reifen
+- Mann (Spermatogenese): ab der Pubertät laufend; aus einem primären Spermatozyten (2n) entstehen zwei sekundäre Spermatozyten (n, Chromosomen aus zwei Chromatiden) und daraus vier Spermatiden, die zu Spermien reifen
 - Frau (Oogenese): Die Meiose beginnt schon vor der Geburt und ruht in der Prophase I, oft über Jahrzehnte; die Meiose I endet erst kurz vor dem Eisprung
 - Die Teilungen der Oogenese sind ungleich: Fast das ganze Zytoplasma bleibt in der Eizelle, denn sie muss den frühen Embryo versorgen; die kleinen Polkörperchen gehen zugrunde
 - Meiose I: sekundäre Oozyte (n, Chromosomen aus zwei Chromatiden) und erstes Polkörperchen. Die sekundäre Oozyte hält in der Metaphase II an; die Meiose II wird erst nach dem Eindringen eines Spermiums beendet: Eizelle und zweites Polkörperchen
-- Bilanz: Eine primäre Oozyte ergibt eine Eizelle und bis zu drei Polkörperchen, eine primäre Spermatozyte vier Spermien
+- Bilanz: Eine primäre Oozyte ergibt eine Eizelle und bis zu drei Polkörperchen, ein primärer Spermatozyt vier Spermien
 = Fehlverteilung (Non-Disjunction)
 - Trennen sich zwei Homologe in der Meiose I oder zwei Chromatiden in der Meiose II nicht, erhält eine Keimzelle ein Chromosom zu viel (n + 1), eine andere eines zu wenig (n − 1)
 - Befruchtung einer Keimzelle mit n + 1 ergibt eine Trisomie mit 47 Chromosomen, etwa Trisomie 21 (Down-Syndrom)
@@ -298,8 +298,8 @@ T Non-Disjunction | Nichttrennung von Chromosomen oder Chromatiden bei der Teilu
 + 3. Meiose II trennt die Chromatiden: jede Zelle 2 Chromosomen, 2 Chromatiden.
 + 4. Übertragen auf den Menschen: 46/92 → 23/46 → 23/23.
 +
-+ **Beispiel 2: Wie viele Keimzellen?** Aus 30 primären Spermatozyten und 30 primären Oozyten laufen beide Reifeteilungen vollständig ab. Wie viele Spermatiden und Eizellen entstehen zusammen (ohne Polkörperchen)?
-+ 1. Jede primäre Spermatozyte ergibt vier Spermatiden: 30 · 4 = 120.
++ **Beispiel 2: Wie viele Keimzellen?** Bei 30 primären Spermatozyten und 30 primären Oozyten laufen beide Reifeteilungen vollständig ab. Wie viele Spermatiden und Eizellen entstehen zusammen (ohne Polkörperchen)?
++ 1. Jeder primäre Spermatozyt ergibt vier Spermatiden: 30 · 4 = 120.
 + 2. Jede primäre Oozyte ergibt nur eine Eizelle, der Rest sind Polkörperchen: 30.
 + 3. Zusammen 150 Keimzellen.
 +
@@ -331,12 +331,12 @@ E Vor jeder Bluttransfusion wird die Blutgruppe bestimmt. Passt sie nicht, binde
 B blutgruppen.svg | Antigene und Antikörper der vier Blutgruppen.
 = Transfusion von Erythrozyten
 - Entscheidend: Der Empfänger darf keine Antikörper gegen die Antigene der gespendeten Zellen haben. Die Antikörper im Spenderblut spielen kaum eine Rolle, weil in Erythrozytenkonzentraten wenig Plasma enthalten ist und es im Empfänger stark verdünnt wird
-- Blutgruppe 0 Rh-negativ: Universalspender für Erythrozyten im AB0- und Rhesus-System (weder Antigen A noch B noch D); im Notfall, wenn keine Zeit für die Bestimmung bleibt
+- Blutgruppe 0 Rh-negativ: Universalspender für Erythrozyten, wenn man nur das AB0-System und das Antigen D betrachtet (weder A noch B noch D); im Notfall, wenn keine Zeit für die Bestimmung bleibt
 - Blutgruppe AB Rh-positiv: Universalempfänger für Erythrozyten (keine AB0-Antikörper, und das Antigen D ist selbst vorhanden)
 - In der Praxis wird trotzdem möglichst blutgruppengleich übertragen und vorher eine Kreuzprobe gemacht
 = Plasma: die Regel umgekehrt
 - Im Plasma stecken die Antikörper des Spenders, aber keine Erythrozyten
-- Deshalb darf das Plasma keine Antikörper gegen die Zellen des Empfängers enthalten: AB-Plasma (ohne Antikörper) passt für alle, 0-Plasma (Anti-A und Anti-B) nur für Empfänger mit 0
+- Deshalb darf das Plasma keine Antikörper gegen die Zellen des Empfängers enthalten: AB-Plasma (ohne Anti-A und Anti-B) passt für alle, 0-Plasma (Anti-A und Anti-B) nur für Empfänger mit 0
 = Rhesusfaktor
 - Rh-positiv: Antigen D vorhanden (in Deutschland etwa 85 %); Rh-negativ: nicht vorhanden
 - Anders als im AB0-System entstehen Antikörper gegen D erst nach Kontakt mit Rh-positivem Blut, etwa durch eine Transfusion oder eine Geburt
@@ -345,7 +345,7 @@ B blutgruppen.svg | Antigene und Antikörper der vier Blutgruppen.
 - Die AB0-Antikörper sind überwiegend vom Typ IgM, zu groß für die Plazenta; deshalb verläuft eine AB0-Unverträglichkeit in der Schwangerschaft meist mild
 = Zusammenhänge und was der TMS fragt
 - Die Vererbung der Blutgruppen (drei Allele, A und B kodominant) ist eine eigene Lektion
-- Antikörper und Antigene gehören zur Immunabwehr; die Antigene sitzen als Zuckerketten auf der Membran
+- Antikörper und Antigene gehören zur Immunabwehr; die AB0-Antigene sind Zuckerketten auf der Membran, das Antigen D ist ein Membranprotein
 - Typische Aufgaben: passende Spender auswählen, Erythrozyten- und Plasmaspende auseinanderhalten, Testergebnisse deuten, den Rhesus-Fall in der zweiten Schwangerschaft beurteilen
 T Antigen | Oberflächenmerkmal, gegen das Antikörper gebildet werden können
 T Antikörper | Abwehrprotein im Plasma, das an ein bestimmtes Antigen bindet
@@ -367,12 +367,12 @@ T Anti-D-Prophylaxe | Gabe von Anti-D an Rh-negative Mütter, damit sie keine ei
 +
 + **Beispiel 3: Zwei Schwangerschaften.** Eine Rh-negative Frau, die nie Kontakt mit Rh-positivem Blut hatte, bekommt nacheinander zwei Rh-positive Kinder; eine Prophylaxe erhält sie nicht. Welches Kind ist gefährdet?
 + 1. Vor der ersten Schwangerschaft hat sie kein Anti-D, denn diese Antikörper entstehen erst nach Kontakt.
-+ 2. Das erste Kind ist deshalb meist nicht gefährdet. Bei seiner Geburt gelangt kindliches Blut in ihren Kreislauf, und sie bildet Anti-D.
++ 2. Das erste Kind ist deshalb meist nicht gefährdet. Bei seiner Geburt kann kindliches Blut in ihren Kreislauf gelangen, und sie bildet dann Anti-D.
 + 3. In der zweiten Schwangerschaft gelangen diese IgG-Antikörper über die Plazenta und zerstören die Rh-positiven Erythrozyten des Kindes.
 + 4. Ergebnis: Das zweite Kind ist gefährdet. Die Anti-D-Prophylaxe beim ersten Kind hätte das verhindert.
-! Merke: Für Erythrozyten zählen die Antikörper des Empfängers; Blutgruppe 0 hat keine Antigene, aber beide Antikörper.
+! Merke: Für Erythrozyten zählen die Antikörper des Empfängers; Blutgruppe 0 trägt weder Antigen A noch B, hat aber Anti-A und Anti-B.
 ? - Für Plasmaspenden gilt die Regel umgekehrt: AB-Plasma passt für alle, 0-Plasma nur für 0.
-+ - Anti-D ist nicht von Geburt an da wie Anti-A und Anti-B, sondern entsteht erst nach Kontakt mit Rh-positivem Blut.
++ - Anti-A und Anti-B entstehen im ersten Lebensjahr ohne Transfusion; Anti-D entsteht erst nach Kontakt mit Rh-positivem Blut.
 + - „Universalspender“ heißt 0 Rh-negativ; 0 Rh-positiv ist für Rh-negative Empfänger nicht sicher.
 F Welche Antikörper hat Blutgruppe B? | Anti-A.
 F Warum ist 0 Universalspender für Erythrozyten? | Die Zellen tragen weder Antigen A noch B (bei Rh-negativ auch kein D).
@@ -395,7 +395,7 @@ B virus.svg | Aufbau eines behüllten Virus und die fünf Schritte der Vermehrun
 = Vermehrung
 - Anheften: Ein Oberflächenprotein des Virus bindet an einen passenden Rezeptor der Wirtszelle. Nur Zellen mit diesem Rezeptor werden befallen; das erklärt, warum ein Virus bestimmte Gewebe oder Arten befällt
 - Eindringen und Freisetzen des Erbguts, etwa durch Verschmelzen der Hülle mit der Zellmembran
-- Die Wirtszelle vervielfältigt das Erbgut und baut an ihren Ribosomen Virusproteine
+- Das Virusgenom wird mit viralen oder zellulären Enzymen vervielfältigt, und die Wirtszelle baut an ihren Ribosomen Virusproteine
 - Zusammenbau neuer Viruspartikel
 - Freisetzung durch Zerstörung der Zelle oder, bei behüllten Viren, durch Abschnüren (Knospung)
 = Besondere Gruppen
@@ -422,7 +422,7 @@ T Virostatikum | Medikament, das die Vermehrung von Viren hemmt
 + 3. Ergebnis: ein behülltes RNA-Virus. Antibiotika greifen Zellwand oder 70S-Ribosomen an, beides hat es nicht: Sie helfen nicht.
 +
 + **Beispiel 2: Wo greift das Medikament an?** Ordne zu: (a) ein Stoff, der die reverse Transkriptase hemmt; (b) ein Stoff, der das Anheften an CD4-Zellen verhindert; (c) ein Antibiotikum gegen 70S-Ribosomen. Gegen welchen Erreger helfen sie?
-+ 1. Eine reverse Transkriptase haben nur Retroviren: (a) hilft gegen HIV, nicht gegen Grippeviren.
++ 1. HIV braucht als Retrovirus eine reverse Transkriptase, Grippeviren nicht: (a) hilft gegen HIV, nicht gegen Grippe.
 + 2. Das Anheften an CD4 ist der erste Schritt von HIV: (b) verhindert das Eindringen in T-Helferzellen.
 + 3. 70S-Ribosomen haben Bakterien, keine Viren: (c) hilft nur gegen eine bakterielle Zusatzinfektion.
 +
@@ -494,7 +494,7 @@ T Rhodopsin | lichtempfindlicher Sehfarbstoff der Stäbchen
 F Welche Struktur bricht das Licht am stärksten? | Die Hornhaut.
 F Was macht der Ziliarmuskel beim Nahsehen? | Er spannt sich an, die Zonulafasern erschlaffen, die Linse wölbt sich.
 F Welche Linse korrigiert Kurzsichtigkeit? | Eine Zerstreuungslinse (Minusglas).
-F Warum sieht man in der Dämmerung keine Farben? | Bei wenig Licht arbeiten nur die Stäbchen, und die unterscheiden keine Farben; die Zapfen brauchen mehr Licht.
+F Warum sieht man bei sehr wenig Licht keine Farben? | Dann arbeiten fast nur noch die Stäbchen, und die unterscheiden keine Farben; die Zapfen brauchen mehr Licht.
 F Wie groß ist die Brechkraft einer Linse mit 25 cm Brennweite? | 4 dpt, denn D = 1/f = 1/(0,25 m).
 
 #BS2
@@ -517,7 +517,7 @@ B ohr.svg | Aufbau des Ohrs, schematisch.
 = Tonhöhe und Lautstärke
 - Hohe Töne erregen den Anfang (die Basis) der Schnecke, tiefe Töne die Spitze. Jede Stelle der Basilarmembran schwingt bei „ihrer“ Frequenz am stärksten (Ortsprinzip)
 - Hörbereich: etwa 20 Hz bis 20 kHz; im Alter gehen zuerst die hohen Töne verloren
-- Lautstärke wird in Dezibel angegeben, einer logarithmischen Skala: +10 dB bedeuten die 10-fache Schallintensität, +20 dB die 100-fache
+- Der Schallpegel wird in Dezibel angegeben, einer logarithmischen Skala: +10 dB bedeuten die 10-fache Schallintensität, +20 dB die 100-fache
 - Ein lauterer Ton lässt mehr Haarzellen stärker schwingen; der Hörnerv meldet das mit höherer Frequenz der Aktionspotenziale und mehr beteiligten Fasern
 = Störungen
 - Schallleitungsstörung: Der Schall kommt nicht richtig zum Innenohr, etwa bei Ohrenschmalzpfropf, Mittelohrentzündung oder versteiften Knöchelchen
@@ -530,7 +530,7 @@ T Corti-Organ | Sinnesorgan in der Schnecke mit den Haarzellen
 T Haarzelle | Sinneszelle, die mechanische Auslenkung in ein elektrisches Signal wandelt
 T Wanderwelle | Welle, die entlang der Basilarmembran läuft
 T ovales Fenster | Öffnung zum Innenohr, an der der Steigbügel ansetzt
-T Dezibel (dB) | logarithmisches Maß der Lautstärke; +10 dB = 10-fache Intensität
+T Dezibel (dB) | logarithmisches Maß des Schallpegels; +10 dB = 10-fache Intensität
 > **Beispiel 1: Wo wird ein tiefer Ton gehört?** Ein Bass spielt einen Ton von 60 Hz. Welche Stelle der Schnecke wird am stärksten erregt?
 + 1. Die Schnecke ist nach Tonhöhen geordnet: hoch an der Basis, tief an der Spitze.
 + 2. 60 Hz ist ein tiefer Ton, nahe der unteren Hörgrenze.
@@ -542,7 +542,7 @@ T Dezibel (dB) | logarithmisches Maß der Lautstärke; +10 dB = 10-fache Intensi
 + 3. Der höhere Druck außen drückt das Trommelfell nach innen: Es schmerzt, und das Hören ist gedämpft.
 + 4. Normalerweise gleicht man durch Schlucken oder vorsichtiges Pressen gegen die zugehaltene Nase aus; mit verschlossener Ohrtrompete gelingt das nicht.
 +
-+ **Beispiel 3: Wie viel lauter?** Ein Gespräch hat 60 dB, ein Presslufthammer in der Nähe 100 dB. Wievielmal größer ist die Schallintensität?
++ **Beispiel 3: Wie viel lauter?** Ein Gespräch hat 60 dB, ein Presslufthammer in der Nähe 100 dB. Wie viel Mal größer ist die Schallintensität?
 + 1. Unterschied: 100 dB − 60 dB = 40 dB.
 + 2. Je 10 dB verzehnfacht sich die Intensität: 40 dB sind viermal 10 dB.
 + 3. Ergebnis: 10 · 10 · 10 · 10 = 10 000-fache Intensität.
@@ -583,7 +583,7 @@ B ohr.svg | Die Bogengänge liegen im Innenohr oberhalb der Schnecke.
 - Widersprechen sich die Meldungen, entstehen Schwindel und Übelkeit (Reisekrankheit)
 = Zusammenhänge und was der TMS fragt
 - Ohr: gleiche Sinneszellen (Haarzellen) und gleiche Flüssigkeit (Endolymphe) wie in der Schnecke, aber ein anderer Reiz
-- Physik: Trägheit. Ein Körper bleibt in seinem Bewegungszustand, bis eine Kraft ihn ändert; deshalb meldet das Organ nur Änderungen der Geschwindigkeit
+- Physik: Trägheit. Ein Körper bleibt in seinem Bewegungszustand, bis eine Kraft ihn ändert; deshalb melden die Organe Änderungen der Geschwindigkeit; die Makulaorgane zusätzlich die Lage zur Schwerkraft
 - Typische Aufgaben: Drehung oder Linearbewegung, waagerecht oder senkrecht zuordnen; erklären, warum nach einer gleichförmigen Drehung das Signal verschwindet; Reisekrankheit begründen
 T Endolymphe | Flüssigkeit im häutigen Labyrinth: in Bogengängen, Makulaorganen und in der Schnecke nur im mittleren Gang (Scala media)
 T Cupula | Gallertkappe im Bogengang, die bei Drehung ausgelenkt wird
@@ -612,7 +612,7 @@ F Was messen die Bogengänge? | Drehbeschleunigungen.
 F Welche Organe melden die Lage zur Schwerkraft? | Die Makulaorgane Utriculus und Sacculus.
 F Warum dreht sich nach einer Pirouette scheinbar alles weiter? | Beim Abstoppen strömt die Endolymphe träge in der alten Drehrichtung weiter und lenkt die Cupula nun in die Gegenrichtung aus; das fühlt sich wie eine Drehung in die Gegenrichtung an.
 F Warum stehen die drei Bogengänge senkrecht zueinander? | So deckt jeder eine Raumebene ab, und jede Drehung des Kopfes lässt sich erfassen.
-F Warum spürt man in einem gleichmäßig fahrenden Zug mit geschlossenen Augen keine Bewegung? | Ohne Beschleunigung bleiben die Otolithen in Ruhe, die Haarzellen werden nicht verbogen.
+F Warum spürt man in einem gleichmäßig fahrenden Zug mit geschlossenen Augen keine Bewegung? | Ohne Beschleunigung entsteht kein zusätzlicher Reiz: Die Otolithen melden weiter nur die Schwerkraft, und die Bogengänge melden keine Drehung.
 
 #BS4
 Z Du kannst die zwei Wirkwege von Hormonen unterscheiden.
@@ -641,7 +641,7 @@ B regelkreis.svg | Hormoneller Regelkreis Hypothalamus → Hypophyse → Hormond
 - Glukagon (aus den A-Zellen) und Adrenalin heben ihn: Die Leber baut Glykogen ab und gibt Glucose ins Blut, wichtig bei langer Belastung
 - Insulin und Glukagon sind Gegenspieler (Antagonisten); das Verhältnis beider bestimmt, ob gespeichert oder freigesetzt wird
 = Zusammenhänge und was der TMS fragt
-- Membranen: Ob ein Hormon die Membran passiert, folgt aus seiner Fettlöslichkeit
+- Membranen: Ob ein Hormon die Membran passiert, hängt vor allem von seiner Fettlöslichkeit ab (Schilddrüsenhormone nutzen zusätzlich Transportproteine)
 - Stoffwechsel: Die Signalkette über cAMP schaltet Enzyme durch Phosphorylierung an oder ab, etwa den Glykogenabbau
 - Typische Aufgaben: einem Hormon Rezeptorort und Wirkgeschwindigkeit zuordnen; vorhersagen, wie sich steuernde Hormone ändern, wenn das Endhormon fehlt oder von außen zugeführt wird
 T Rezeptor | Protein, das ein Hormon erkennt und das Signal weitergibt
@@ -652,15 +652,15 @@ T Antagonisten | Hormone mit entgegengesetzter Wirkung, etwa Insulin und Glukago
 + 1. Adrenalin ist ein Catecholamin, wasserlöslich: Membranrezeptor, Wirkung in Sekunden.
 + 2. Insulin ist ein Peptidhormon, wasserlöslich: Membranrezeptor (selbst eine Tyrosinkinase).
 + 3. Cortisol ist ein Steroid, fettlöslich: Rezeptor im Zellinneren, verändert die Genexpression, Wirkung nach Stunden.
-+ 4. Thyroxin gelangt in die Zelle und bindet einen Rezeptor im Kern: wie die Steroide, langsam und lang anhaltend.
++ 4. Schilddrüsenhormone gelangen über Transportproteine in die Zelle; vor allem T₃ bindet einen Rezeptor im Kern: wie die Steroide, langsam und lang anhaltend.
 +
 + **Beispiel 2: Jodmangel.** In der Nahrung fehlt Jod, das die Schilddrüse für ihre Hormone braucht. Wie verändern sich die Spiegel, und warum wächst die Schilddrüse?
 + 1. Ohne Jod bildet die Schilddrüse zu wenig Schilddrüsenhormon.
 + 2. Damit fehlt die Hemmung auf Hypothalamus und Hypophyse: TRH und TSH steigen.
 + 3. TSH regt die Schilddrüse zum Wachsen an; ohne Jod kann sie trotzdem nicht genug Hormon bilden. Es entsteht ein Kropf (Struma).
-+ 4. Kontrolle: Fehlt das Endhormon, steigen die steuernden Hormone; das ist die negative Rückkopplung in Gegenrichtung.
++ 4. Kontrolle: Fehlt das Endhormon, weil die Drüse selbst ausfällt, steigen die steuernden Hormone; das ist die negative Rückkopplung in Gegenrichtung.
 +
-+ **Beispiel 3: Cortison über Monate.** Ein Patient nimmt lange hoch dosiertes Cortisol als Medikament. Warum darf er es nicht plötzlich absetzen?
++ **Beispiel 3: Cortisol über Monate.** Ein Patient nimmt lange hoch dosiertes Cortisol als Medikament. Warum darf er es nicht plötzlich absetzen?
 + 1. Das zugeführte Cortisol hemmt Hypothalamus und Hypophyse genauso wie eigenes: CRH und ACTH sinken.
 + 2. Ohne ACTH-Reiz bildet die Nebennierenrinde wenig eigenes Cortisol und bildet sich zurück.
 + 3. Wird das Medikament plötzlich abgesetzt, fehlt Cortisol, bis die Achse wieder anläuft; deshalb wird die Dosis langsam verringert.
@@ -671,7 +671,7 @@ T Antagonisten | Hormone mit entgegengesetzter Wirkung, etwa Insulin und Glukago
 + 3. Der Blutzucker sinkt zurück in den Normbereich; dadurch geht auch die Insulinausschüttung wieder zurück: wieder eine negative Rückkopplung.
 ! Merke: wasserlöslich = Membranrezeptor, schnell; fettlöslich = Rezeptor in der Zelle, langsam; das Endhormon hemmt die Hormone, die es auslösen.
 ? - Hormone wirken nur auf Zellen mit passendem Rezeptor, obwohl sie überall hinkommen.
-+ - Fehlt das Endhormon, steigen die steuernden Hormone der Hypophyse, sie sinken nicht; zugeführtes Endhormon senkt sie.
++ - Fällt die Hormondrüse selbst aus, steigen die steuernden Hormone der Hypophyse, sie sinken nicht; zugeführtes Endhormon senkt sie.
 + - Insulin senkt den Blutzucker, Glukagon hebt ihn; beide kommen aus der Bauchspeicheldrüse, aber aus verschiedenen Zellen.
 F Wo sitzt der Rezeptor für Adrenalin? | In der Zellmembran.
 F Warum wirken Steroidhormone langsam? | Sie verändern die Genexpression; es müssen erst neue Proteine gebildet werden.
@@ -687,7 +687,7 @@ E Nervenzellen übertragen Informationen als elektrische Signale. Grundlage sind
 = Ruhepotenzial
 - Innen viel K⁺ (etwa 150 mmol/l), außen viel Na⁺ (etwa 145 mmol/l); aufrechterhalten durch die Na⁺/K⁺-ATPase
 - In Ruhe ist die Membran vor allem für K⁺ durchlässig; K⁺ strömt aus und lässt innen negative Ladung zurück
-- Der Ausstrom stoppt, wenn die entstandene Spannung K⁺ genauso stark zurückzieht, wie das Konzentrationsgefälle es hinaustreibt. Weil die Membran auch etwas Na⁺ durchlässt, liegt das Ruhepotenzial etwas weniger negativ als das Gleichgewicht für K⁺ allein (etwa −90 mV)
+- Wäre die Membran nur für K⁺ durchlässig, käme der Ausstrom zum Stillstand, sobald die Spannung K⁺ genauso stark zurückzieht, wie das Konzentrationsgefälle es hinaustreibt. Weil die Membran auch etwas Na⁺ durchlässt, liegt das Ruhepotenzial etwas weniger negativ als das Gleichgewicht für K⁺ allein (etwa −90 mV)
 - Ergebnis: etwa −70 mV, innen negativ
 - Daraus folgt: Ändert sich die K⁺-Konzentration außen, ändert sich das Ruhepotenzial; mehr K⁺ außen macht es weniger negativ
 = Aktionspotenzial
@@ -704,7 +704,7 @@ B aktionspotenzial.svg | Verlauf eines Aktionspotenzials.
 - Myelinscheide isoliert; das Signal springt von Schnürring zu Schnürring (saltatorisch) und ist viel schneller: marklose Fasern leiten etwa 1 m/s, dicke myelinisierte bis etwa 100 m/s
 - Dicke Fasern leiten schneller als dünne, weil das Innere weniger Widerstand bietet
 - An der Synapse: Das Aktionspotenzial öffnet spannungsgesteuerte Ca²⁺-Kanäle, Ca²⁺ strömt ein, Vesikel verschmelzen mit der Membran (Exozytose), der Transmitter wird in den Spalt ausgeschüttet und bindet an Rezeptoren der nächsten Zelle
-- Danach wird der Transmitter rasch entfernt, damit das Signal endet: Acetylcholin spaltet das Enzym Acetylcholinesterase
+- Danach wird der Transmitter rasch entfernt, damit das Signal endet: das Enzym Acetylcholinesterase spaltet Acetylcholin
 - Motorische Endplatte: Transmitter Acetylcholin löst die Muskelkontraktion aus
 B neuron.svg | Aufbau einer Nervenzelle mit Dendriten, Zellkörper, Axon und Myelinscheide.
 = Zusammenhänge und was der TMS fragt
@@ -712,7 +712,7 @@ B neuron.svg | Aufbau einer Nervenzelle mit Dendriten, Zellkörper, Axon und Mye
 - Sinnesorgane: Haarzellen, Stäbchen und Zapfen erzeugen Signale, die als Aktionspotenziale weiterlaufen
 - Typische Aufgaben: Phasen und Ionenströme zuordnen; Folgen veränderter Ionenkonzentrationen; Wirkung von Kanalblockern und Synapsengiften; Codierung der Reizstärke
 T Depolarisation | das Membranpotenzial wird weniger negativ bzw. positiv
-T Refraktärzeit | Zeitspanne, in der die Zelle nicht erneut erregbar ist
+T Refraktärzeit | Zeitspanne nach einem Aktionspotenzial: absolut gar nicht erregbar, relativ nur durch einen stärkeren Reiz
 T saltatorisch | sprunghaft von Schnürring zu Schnürring
 T Schwelle | Membranpotenzial, ab dem ein Aktionspotenzial ausgelöst wird (etwa −55 mV)
 T Transmitter | Botenstoff, der an der Synapse ausgeschüttet wird (z. B. Acetylcholin)
@@ -735,8 +735,8 @@ T Transmitter | Botenstoff, der an der Synapse ausgeschüttet wird (z. B. Acetyl
 +
 + **Beispiel 4: Ein Hemmstoff der Acetylcholinesterase.** Was geschieht an der motorischen Endplatte?
 + 1. Das Enzym spaltet Acetylcholin im Spalt nicht mehr.
-+ 2. Acetylcholin bleibt lange an den Rezeptoren der Muskelzelle gebunden.
-+ 3. Die Muskelzelle wird immer wieder erregt: Es kommt zu Muskelzucken und Krämpfen.
++ 2. Acetylcholin bleibt länger im synaptischen Spalt und aktiviert die Rezeptoren der Muskelzelle immer wieder.
++ 3. Die Muskelzelle wird wiederholt erregt: Es kommt zu Muskelzucken und Krämpfen; bei anhaltender Dauererregung schließlich zur Lähmung.
 ! Merke: Na⁺ rein = Aufstrich, K⁺ raus = Abstrich; die Reizstärke steckt in der Frequenz, nicht in der Höhe.
 ? - Die Na⁺/K⁺-Pumpe erzeugt nicht das einzelne Aktionspotenzial, sie hält nur die Gradienten aufrecht.
 + - Ein stärkerer Reiz macht das Aktionspotenzial nicht höher, sondern häufiger.
@@ -759,7 +759,7 @@ E Fast jede Reaktion im Körper läuft nur mit einem Enzym schnell genug ab. Enz
 - Viele Enzyme brauchen Helfer: Coenzyme wie NAD⁺ oder Metallionen
 = Kenngrößen
 - Vmax: Höchstgeschwindigkeit, wenn alle Enzymmoleküle besetzt sind (Sättigung). Mehr Substrat hilft dann nicht mehr, nur mehr Enzym
-- Km: Substratkonzentration bei halber Vmax; kleines Km bedeutet hohe Affinität
+- Km: Substratkonzentration bei halber Vmax; ein kleines Km heißt, schon wenig Substrat genügt, und spricht für eine hohe Affinität
 - Michaelis-Menten: v = Vmax · [S] / (Km + [S]). Bei [S] = Km ist v = Vmax/2; bei sehr viel Substrat nähert sich v der Vmax, erreicht sie aber nie ganz
 B enzymkinetik.svg | Reaktionsgeschwindigkeit in Abhängigkeit von der Substratkonzentration, ohne und mit Hemmstoff.
 = Einflüsse
@@ -802,7 +802,7 @@ T Coenzym | kleines Hilfsmolekül, das ein Enzym für seine Reaktion braucht (z.
 ! Merke: kompetitiv: Km steigt, Vmax bleibt, mit viel Substrat überwindbar; nichtkompetitiv: Vmax sinkt, Km bleibt.
 ? - Enzyme verschieben kein Gleichgewicht, sie beschleunigen nur seine Einstellung.
 + - Ein großes Km bedeutet geringe Affinität, nicht hohe; es wird viel Substrat für die halbe Höchstgeschwindigkeit gebraucht.
-+ - Hitze denaturiert ein Enzym dauerhaft, Kälte macht es nur langsamer.
++ - Starke Hitze denaturiert ein Enzym meist dauerhaft, Abkühlen macht es in der Regel nur langsamer.
 F Was bedeutet ein kleiner Km-Wert? | Hohe Affinität: Schon wenig Substrat reicht für die halbe Höchstgeschwindigkeit.
 F Wie ändert ein kompetitiver Hemmstoff Km und Vmax? | Km steigt, Vmax bleibt gleich.
 F Warum arbeitet ein Enzym bei zu hoher Temperatur nicht mehr? | Es denaturiert, die Form des aktiven Zentrums geht verloren.
@@ -831,7 +831,7 @@ B endprodukthemmung.svg | Endprodukthemmung: Das Endprodukt D hemmt das erste En
 - Warum AMP ein so guter Signalgeber ist: Wird ATP verbraucht, entsteht ADP, und aus zwei ADP bildet die Zelle ein ATP und ein AMP. Sinkt ATP nur wenig, steigt AMP prozentual stark an
 - Bei Belastung fällt die Hemmung weg, die Glykolyse läuft um ein Vielfaches schneller
 = Zusammenhänge und was der TMS fragt
-- Enzyme: Allosterische Hemmung ist nicht kompetitiv, weil der Regler nicht im aktiven Zentrum sitzt
+- Enzyme: Ein allosterischer Hemmstoff konkurriert nicht mit dem Substrat um das aktive Zentrum, weil er woanders bindet
 - Hormone: Der Regelkreis Hypothalamus → Hypophyse → Drüse folgt demselben Prinzip der negativen Rückkopplung wie die Endprodukthemmung
 - Typische Aufgaben: vorhersagen, wie sich Zwischenprodukte und Endprodukt ändern, wenn eine Stufe blockiert ist; ein Regulationsprinzip benennen; schnell oder langsam zuordnen
 T Allosterie | Regelung über eine Bindungsstelle außerhalb des aktiven Zentrums
@@ -852,10 +852,10 @@ T Endprodukthemmung | das Endprodukt eines Wegs hemmt ein frühes Enzym dieses W
 + 4. Ist der Lauf vorbei und ATP wieder aufgefüllt, bremst ATP das Enzym erneut: negative Rückkopplung.
 +
 + **Beispiel 3: Schnell oder langsam?** Ordne zu: (a) Adrenalin setzt beim Erschrecken in Sekunden Glucose aus der Leber frei; (b) nach Wochen Ausdauertraining hat der Muskel mehr Mitochondrien.
-+ 1. (a) In Sekunden können keine neuen Proteine entstehen. Über cAMP werden vorhandene Enzyme des Glykogenabbaus phosphoryliert und damit angeschaltet: schnelle Regelung.
++ 1. (a) Die schnelle Wirkung braucht keine neuen Enzyme: Über cAMP werden vorhandene Enzyme des Glykogenabbaus phosphoryliert und damit angeschaltet: schnelle Regelung.
 + 2. (b) Mehr Mitochondrien und mehr Enzyme brauchen neue Proteine: langsame Regelung über die Genexpression.
 ! Merke: Die Zelle produziert nur, was gerade fehlt: Das Endprodukt bremst den Anfang seines eigenen Wegs.
-? - Allosterische Hemmung ist nicht kompetitiv, da der Regler nicht im aktiven Zentrum sitzt.
+? - Ein allosterischer Regler sitzt nicht im aktiven Zentrum; viel Substrat verdrängt ihn deshalb nicht wie einen kompetitiven Hemmstoff.
 + - Endprodukthemmung wirkt auf ein frühes Enzym des Wegs, nicht auf das letzte.
 + - Phosphorylierung schaltet Enzyme nicht immer an: Je nach Enzym wird es dadurch aktiviert oder gehemmt.
 F Was ist Endprodukthemmung? | Das Endprodukt eines Stoffwechselwegs hemmt ein frühes Enzym dieses Wegs.
@@ -871,7 +871,7 @@ Z Du kannst einer Sportart das vorherrschende Energiesystem zuordnen und das beg
 E Jede Muskelkontraktion verbraucht ATP, ebenso jede Ionenpumpe und jede Synthese. Der Vorrat in der Zelle reicht nur für wenige Sekunden, deshalb muss ATP ständig nachgebildet werden: Ein Mensch setzt am Tag etwa so viel ATP um, wie er wiegt. Welcher Weg die Nachlieferung übernimmt, hängt von Dauer und Intensität der Belastung ab, und genau das unterscheidet Sprint, Mittelstrecke und Marathon. Im TMS werden Aufbau und Rolle von ATP gefragt, die Ausbeute der Wege und ihre Zuordnung zu Belastungen.
 = ATP
 - Aufbau: Adenin, Ribose und drei Phosphatgruppen
-- Spaltung ATP → ADP + Phosphat setzt etwa 30 kJ/mol frei
+- Spaltung ATP → ADP + Phosphat setzt unter Standardbedingungen etwa 30 kJ/mol frei, in der Zelle sogar mehr
 - Die drei Phosphatgruppen sind negativ geladen und stoßen sich ab; nach der Abspaltung ist das System stabiler. Deshalb wird bei der Spaltung Energie frei
 - Diese Energie treibt Muskelarbeit (Myosinköpfe), Ionenpumpen (Na⁺/K⁺-ATPase) und Synthesen an, meist indem ATP eine Phosphatgruppe auf ein anderes Molekül überträgt
 - ATP ist ein Überträger, kein Speicher: Es wird in Sekunden verbraucht und wieder aufgebaut. Gespeichert wird Energie in Glykogen und Fett
@@ -905,7 +905,7 @@ T Kreatinkinase | Enzym, das Phosphat von Kreatinphosphat auf ADP überträgt
 + 3. Deshalb speichert die Zelle Energie kompakt in Glykogen und Fett und bildet ATP bei Bedarf daraus nach.
 +
 + **Beispiel 3: Kreatin als Nahrungsergänzung.** Ein Sprinter und eine Marathonläuferin nehmen Kreatin, das den Kreatinphosphatspeicher etwas vergrößert. Wem nützt es eher?
-+ 1. Kreatinphosphat liefert ATP nur in den ersten Sekunden einer maximalen Belastung.
++ 1. Kreatinphosphat liefert ATP vor allem in den ersten Sekunden einer maximalen Belastung.
 + 2. Der Sprinter profitiert bei kurzen, wiederholten Sprints, weil mehr Phosphat für die ersten Sekunden bereitsteht.
 + 3. Im Marathon liefert der aerobe Abbau fast alles ATP; ein größerer Kreatinphosphatspeicher ändert daran kaum etwas.
 ! Merke: Sprint = Kreatinphosphat, 400 m = Glykolyse und Laktat, Marathon = aerob; ATP ist Überträger, kein Speicher.
@@ -944,7 +944,7 @@ E Beim Abbau von Nährstoffen werden Elektronen frei. Sie gehen nicht direkt auf
 - Die Leber kann aus Lactat wieder Glucose aufbauen und an den Muskel zurückgeben (Cori-Zyklus)
 = Zusammenhänge und was der TMS fragt
 - Glykolyse, Citratzyklus und Atmungskette sind über NAD⁺ und NADH verbunden: Ohne Atmungskette fehlt NAD⁺, und auch der Citratzyklus kommt zum Stehen, obwohl er selbst keinen Sauerstoff verbraucht
-- Im Sport ist der Lactatwert im Blut ein Maß dafür, wie stark die Glykolyse die Atmungskette überholt
+- Im Sport zeigt der Lactatwert im Blut das Zusammenspiel von Bildung und Verwertung: Er steigt deutlich, wenn die Glykolyse mehr Pyruvat liefert, als die Mitochondrien aufnehmen
 - Typische Aufgaben: in einer Gleichung erkennen, welcher Stoff oxidiert wird; den Zweck der Lactatbildung angeben; vorhersagen, was ohne Sauerstoff mit NAD⁺ geschieht
 T Reduktion | Aufnahme von Elektronen
 T Oxidation | Abgabe von Elektronen
@@ -999,7 +999,7 @@ B zellatmung.svg | Die Glykolyse im Zusammenhang der Zellatmung.
 = Wer auf die Glykolyse angewiesen ist
 - Reife rote Blutkörperchen haben keine Mitochondrien: Sie gewinnen ihr ATP ausschließlich über die Glykolyse mit Lactat als Endprodukt
 - Schnelle (weiße) Muskelfasern haben wenige Mitochondrien und arbeiten bei Sprints vor allem glykolytisch
-- Das Gehirn braucht Glucose; es baut sie aber vollständig mit Sauerstoff ab
+- Das Gehirn braucht Glucose; es gewinnt seine Energie aber ganz überwiegend aus dem Abbau mit Sauerstoff
 = Zusammenhänge und was der TMS fragt
 - Die 2 NADH der Glykolyse liefern ihre Elektronen unter aeroben Bedingungen an die Atmungskette (siehe die Lektionen zu NAD⁺ und zur Atmungskette)
 - Im Sport bestimmt die Glykolyse die Leistung zwischen etwa 10 und 60 Sekunden maximaler Belastung
@@ -1044,7 +1044,7 @@ E Im Citratzyklus wird der Kohlenstoff der Nährstoffe vollständig zu CO₂ abg
 - Am Ende steht wieder Oxalacetat, das das nächste Acetyl-CoA aufnimmt. Oxalacetat wird also nicht verbraucht, sondern wie ein Träger immer wieder verwendet
 B zellatmung.svg | Der Citratzyklus liegt zwischen Glykolyse und Atmungskette.
 = Bilanz pro Acetyl-CoA
-- 2 CO₂: die beiden C-Atome der Acetylgruppe verlassen den Zyklus (rechnerisch; welche Atome genau, ist für die Bilanz gleich)
+- 2 CO₂: Pro Acetylrest werden netto zwei C-Atome als CO₂ abgegeben (die gerade eingetretenen Atome selbst verlassen den Zyklus erst in späteren Umläufen; für die Bilanz ist das gleich)
 - 3 NADH und 1 FADH₂
 - 1 GTP (entspricht 1 ATP), gebildet durch Substratkettenphosphorylierung
 - Pro Glucose entstehen 2 Acetyl-CoA, der Zyklus läuft also zweimal: 4 CO₂, 6 NADH, 2 FADH₂, 2 GTP
@@ -1113,7 +1113,7 @@ B zellatmung.svg | Die Atmungskette verwertet NADH und FADH₂ aus Glykolyse und
 = Störungen
 - Entkoppler machen die innere Membran für H⁺ durchlässig: Die Protonen fließen an der ATP-Synthase vorbei zurück. Der Sauerstoffverbrauch steigt, die ATP-Bildung sinkt, die Energie wird als Wärme frei. Der Körper nutzt das gezielt: Thermogenin im braunen Fettgewebe von Säuglingen erzeugt so Wärme
 - Cyanid blockiert Komplex IV: Die Kette steht, der Sauerstoffverbrauch der Zellen bricht ein, die oxidative Phosphorylierung fällt aus; die Glykolyse liefert weiter geringe Mengen ATP
-- Hemmstoffe der ATP-Synthase (wie Oligomycin) stoppen die ATP-Bildung; weil der Gradient sich dann nicht mehr abbaut, kommt auch der Elektronentransport zum Stehen
+- Hemmstoffe der ATP-Synthase (wie Oligomycin) stoppen die ATP-Bildung; weil der Gradient sich dann kaum noch abbaut, kommt auch der Elektronentransport fast zum Stehen
 = Zusammenhänge und was der TMS fragt
 - Die Atmungskette regeneriert NAD⁺ und FAD für Glykolyse und Citratzyklus; ohne Sauerstoff stehen deshalb alle drei aeroben Schritte
 - Der eingeatmete Sauerstoff wird zu Wasser, das ausgeatmete CO₂ stammt aus dem Citratzyklus und dem Umbau von Pyruvat
@@ -1135,7 +1135,7 @@ T Entkoppler | Stoff, der den Protonengradienten an der ATP-Synthase vorbei abba
 + 3. Ein Entkoppler baut nur einen vorhandenen Gradienten ab; er kann den Elektronenfluss nicht wieder in Gang setzen. Beide senken die ATP-Bildung, aber nur der Entkoppler erhöht den O₂-Verbrauch.
 +
 + **Beispiel 3: Markierter Sauerstoff.** Eine Person atmet ¹⁸O₂ ein. Wo taucht die Markierung zuerst auf?
-+ 1. O₂ wird nur an einer Stelle verwendet: als Endakzeptor an Komplex IV.
++ 1. In der Atmungskette wird O₂ nur an einer Stelle verwendet: als Endakzeptor an Komplex IV.
 + 2. Dort nimmt es Elektronen und H⁺ auf und wird zu Wasser.
 + 3. Ergebnis: zuerst im Wasser, nicht im CO₂ (das CO₂ stammt aus dem Kohlenstoff der Nährstoffe).
 ! Merke: Elektronen fließen zum Sauerstoff, Protonen werden in den Intermembranraum gepumpt und treiben auf dem Rückweg in die Matrix die ATP-Synthase.
@@ -1168,7 +1168,7 @@ B kreuzungsschema.svg | Kreuzungsschema für zwei heterozygote Eltern.
 - Bei mehreren unabhängigen Genen rechnet man jedes Gen für sich und multipliziert die Wahrscheinlichkeiten; das ist schneller als ein Schema mit 16 Feldern
 - Ein Individuum mit n heterozygoten, ungekoppelten Genen bildet 2ⁿ verschiedene Keimzellen
 = Rückkreuzung und intermediärer Erbgang
-- Rückkreuzung (Testkreuzung): Kreuzung mit dem homozygot rezessiven Partner (aa). Weil aa nur a weitergibt, zeigen die Nachkommen direkt, welche Allele der getestete Partner weitergibt: nur Nachkommen mit dominantem Merkmal: AA; etwa 1 : 1: Aa
+- Testkreuzung (eine Form der Rückkreuzung): Kreuzung mit dem homozygot rezessiven Partner (aa). Weil aa nur a weitergibt, zeigen die Nachkommen direkt, welche Allele der getestete Partner weitergibt: viele Nachkommen, alle mit dominantem Merkmal: spricht für AA; etwa 1 : 1: Aa; schon ein einziger rezessiver Nachkomme beweist Aa
 - Intermediär: Der Mischerbige zeigt eine Zwischenform (rot × weiß → rosa); in der F2 sind Genotyp- und Phänotypverhältnis gleich, 1 : 2 : 1
 - Kodominant: Beide Allele prägen sich nebeneinander aus, wie bei der Blutgruppe AB
 = Zusammenhänge und was der TMS fragt
@@ -1179,7 +1179,7 @@ T Genotyp | Kombination der Allele
 T Phänotyp | sichtbares Merkmal
 T F1, F2 | erste und zweite Tochtergeneration einer Kreuzung
 T kodominant | beide Allele prägen sich aus (z. B. Blutgruppe AB)
-T Rückkreuzung | Kreuzung mit dem homozygot rezessiven Partner, um einen Genotyp zu prüfen
+T Testkreuzung | Kreuzung mit dem homozygot rezessiven Partner, um einen Genotyp zu prüfen
 > **Beispiel 1: Aa × Aa im Schema.** Zwei mischerbige Eltern: Welche Anteile haben die Kinder?
 + 1. Keimzellen jedes Elternteils: A oder a, je 1/2.
 + 2. Schema zeichnen:
@@ -1236,7 +1236,7 @@ E Das Hardy-Weinberg-Gesetz verbindet die Häufigkeit von Allelen mit der Häufi
 = Voraussetzungen
 - Große Population und zufällige Paarung
 - Keine Selektion, keine Mutation, keine Zu- oder Abwanderung
-- In echten Populationen gilt das nur ungefähr; für seltene Erkrankungen ist die Schätzung trotzdem brauchbar. Abweichungen zeigen, dass ein Evolutionsfaktor wirkt (siehe die Lektion zur Darwinschen Theorie)
+- In echten Populationen gilt das nur ungefähr; für seltene Erkrankungen ist die Schätzung trotzdem brauchbar. Deutliche Abweichungen weisen auf Zufall in kleinen Stichproben oder auf einen wirkenden Evolutionsfaktor hin (siehe die Lektion zur Darwinschen Theorie)
 = Zusammenhänge und was der TMS fragt
 - Das Gesetz überträgt die Mendelschen Wahrscheinlichkeiten von einer Familie auf eine ganze Bevölkerung
 - Typische Aufgaben: Trägerhäufigkeit aus der Krankheitshäufigkeit; Heterozygotenanteil aus dem Anteil homozygot Rezessiver; prüfen, ob eine Tabelle im Gleichgewicht ist
@@ -1259,7 +1259,7 @@ T Genpool | Gesamtheit aller Allele einer Population
 + **Beispiel 3: Gleichgewicht prüfen.** Unter 100 Menschen sind 49 AA, 42 Aa und 9 aa. Gleichgewicht?
 + 1. Allele: 200. A-Allele: 2 · 49 + 42 = 140, also p = 0,7 und q = 0,3.
 + 2. Erwartet: p² = 0,49, 2pq = 0,42, q² = 0,09, also 49 : 42 : 9.
-+ 3. Beobachtet und erwartet stimmen überein: Die Population ist im Gleichgewicht. Hätten wir 60 AA, 20 Aa und 20 aa, wäre p ebenfalls 0,7, aber mit zu wenigen Heterozygoten: kein Gleichgewicht.
++ 3. Beobachtet und erwartet stimmen überein: Die Zahlen passen zum Hardy-Weinberg-Gleichgewicht. Hätten wir 60 AA, 20 Aa und 20 aa, wäre p ebenfalls 0,7, aber mit zu wenigen Heterozygoten: kein Gleichgewicht.
 ! Merke: krank 1 : 10 000 → q = 1/100 → Träger etwa 2q = 1 : 50.
 ? - Erst die Wurzel ziehen, nicht die Krankheitshäufigkeit verdoppeln.
 + - Die Näherung 2pq ≈ 2q gilt nur für seltene Allele; bei häufigen Allelen 2pq vollständig ausrechnen.
@@ -1285,19 +1285,19 @@ B stammbaum.svg | Beispiel für einen autosomal-rezessiven Erbgang.
 - Rezessiv: überspringt Generationen; gesunde Eltern können ein krankes Kind haben, denn beide können Träger (Aa) sein; bei zwei Trägern Risiko 1/4. Verwandtenehen erhöhen das Risiko, weil beide Partner dasselbe seltene Allel geerbt haben können
 = X-chromosomale Erbgänge
 - Rezessiv: fast nur Männer betroffen, weil sie nur ein X haben und ein einziges krankes Allel genügt; Mütter sind gesunde Überträgerinnen; Söhne einer Überträgerin erkranken mit 1/2, Töchter sind mit 1/2 selbst Überträgerin
-- Keine Vererbung vom Vater auf den Sohn (der Sohn bekommt das Y-Chromosom). Ein betroffener Vater gibt sein X aber an alle Töchter weiter: Sie sind alle Überträgerinnen
-- Dominant: Ein betroffener Vater hat nur betroffene Töchter und keine betroffenen Söhne; eine gesunde Tochter eines betroffenen Vaters schließt diesen Erbgang aus
+- Keine Vererbung vom Vater auf den Sohn (der Sohn bekommt das Y-Chromosom). Ein betroffener Vater gibt sein X aber an alle Töchter weiter: Ist die Mutter frei von dem Allel, sind sie alle Überträgerinnen
+- Dominant: Alle Töchter eines betroffenen Vaters sind betroffen, seine Söhne sind gesund, wenn die Mutter gesund ist; eine gesunde Tochter eines betroffenen Vaters schließt diesen Erbgang aus
 - Beispiele für X-chromosomal-rezessiv: Rot-Grün-Sehschwäche, Hämophilie A, Muskeldystrophie Duchenne
 B stammbaum-x.svg | X-chromosomal-rezessiver Erbgang über drei Generationen: Eine gesunde Überträgerin und ein gesunder Mann haben einen betroffenen Sohn und eine Tochter, die Überträgerin ist; diese Tochter hat mit einem gesunden Mann wieder einen betroffenen Sohn.
 = Vorgehen im Test
-- Erst dominant oder rezessiv entscheiden: Gesunde Eltern mit krankem Kind → rezessiv; kranke Eltern mit gesundem Kind → dominant
+- Erst dominant oder rezessiv entscheiden (im Testmodell: ein Gen, volle Ausprägung, keine Neumutation): Gesunde Eltern mit krankem Kind → rezessiv; kranke Eltern mit gesundem Kind → dominant
 - Dann autosomal oder X-chromosomal: Sind fast nur Männer betroffen, und erkranken Söhne gesunder Mütter? Gibt es eine Übertragung vom Vater auf den Sohn (dann nicht X-chromosomal)?
 - Für Risiken jeden Elternteil einzeln betrachten: Mit welcher Wahrscheinlichkeit ist er Träger, und mit welcher gibt er das Allel weiter? Dann alle Faktoren multiplizieren
 - Bei gesunden Personen aus einer Trägerfamilie gilt: Was man sieht (gesund), schließt Fälle aus. Ein gesundes Kind zweier Träger ist mit 2/3 Träger, nicht mit 1/2
 = Zusammenhänge und was der TMS fragt
 - Die Wahrscheinlichkeiten stammen aus den Mendelschen Regeln und der Verteilung der Geschlechtschromosomen in der Meiose
 - Typische Aufgaben: einen Erbgang ausschließen; das Risiko für ein Enkelkind berechnen; das Risiko für „einen kranken Sohn“ (Geschlecht und Krankheit zusammen) bestimmen
-T autosomal | auf einem der 22 Nicht-Geschlechtschromosomen
+T autosomal | auf einem der 22 Autosomenpaare, also nicht auf X oder Y
 T Konduktorin | gesunde Überträgerin eines X-chromosomal-rezessiven Merkmals
 T Penetranz | Anteil der Träger eines Genotyps, die das Merkmal tatsächlich zeigen
 > **Beispiel 1: Erbgang bestimmen.** Zwei gesunde Eltern haben eine kranke Tochter und einen gesunden Sohn. Welcher Erbgang?
@@ -1305,7 +1305,7 @@ T Penetranz | Anteil der Träger eines Genotyps, die das Merkmal tatsächlich ze
 + 2. Wäre es X-chromosomal-rezessiv, müsste die kranke Tochter von beiden Eltern ein krankes X haben; der Vater mit seinem einzigen X wäre dann selbst krank. Er ist gesund.
 + 3. Ergebnis: autosomal-rezessiv, beide Eltern sind Träger (Aa).
 +
-+ **Beispiel 2: Die Familie der Abbildung.** Die Tochter der ersten Generation ist sicher Überträgerin, denn sie hat einen betroffenen Sohn. Wie groß ist das Risiko, dass ihr nächstes Kind ein betroffener Sohn ist?
++ **Beispiel 2: Die Familie der Abbildung.** Die Tochter in Generation II ist sicher Überträgerin, denn sie hat einen betroffenen Sohn. Wie groß ist das Risiko, dass ihr nächstes Kind ein betroffener Sohn ist?
 + 1. Sie gibt das kranke X mit 1/2 weiter.
 + 2. Ein Sohn entsteht mit 1/2 (der Vater gibt sein Y).
 + 3. Beides zusammen: 1/2 · 1/2 = 1/4. Ist schon bekannt, dass das Kind ein Sohn wird, beträgt das Risiko 1/2.
@@ -1322,7 +1322,7 @@ T Penetranz | Anteil der Träger eines Genotyps, die das Merkmal tatsächlich ze
 F Woran erkennt man einen rezessiven Erbgang? | Gesunde Eltern haben ein betroffenes Kind.
 F Warum gibt es bei X-chromosomalen Erbgängen keine Vater-Sohn-Übertragung? | Der Sohn erhält vom Vater das Y-Chromosom.
 F Wie groß ist das Risiko für ein krankes Kind zweier Träger? | 1/4.
-F Welche Töchter hat ein Mann mit einer X-chromosomal-rezessiven Krankheit und eine gesunde Frau ohne das Allel? | Nur Überträgerinnen; alle Töchter erhalten sein X, erkranken aber nicht.
+F Welche Töchter haben ein Mann mit einer X-chromosomal-rezessiven Krankheit und eine gesunde Frau ohne das Allel? | Nur Überträgerinnen; alle Töchter erhalten sein X, erkranken aber nicht.
 F Welcher Befund schließt einen X-chromosomal-dominanten Erbgang aus? | Ein betroffener Vater mit einer gesunden Tochter (oder mit einem betroffenen Sohn, wenn die Mutter gesund ist).
 
 #BG4
@@ -1396,7 +1396,7 @@ E Die DNA ist der Bauplan der Zelle. Ihr Aufbau erklärt gleich drei Dinge: wie 
 - Weil jeder Strang ein freies 5'-Ende (mit Phosphat) und ein freies 3'-Ende (mit OH-Gruppe) hat, besitzt er eine Richtung. Sequenzen schreibt man deshalb immer mit Angabe der Enden, etwa 5'-ATG-3'
 = Doppelhelix und Basenpaarung
 - Zwei Stränge sind über Wasserstoffbrücken zwischen den Basen verbunden und zu einer rechtsgängigen Schraube gewunden
-- Es paaren immer A mit T (2 Wasserstoffbrücken) und G mit C (3 Wasserstoffbrücken). Der Grund ist räumlich: Nur ein Purin mit einem Pyrimidin passt genau zwischen die beiden Rückgrate, und nur diese Paare bilden passende Brücken
+- Es paaren sich immer A mit T (2 Wasserstoffbrücken) und G mit C (3 Wasserstoffbrücken). Der Grund ist räumlich: Nur ein Purin mit einem Pyrimidin passt genau zwischen die beiden Rückgrate, und nur diese Paare bilden passende Brücken
 - Die Stränge laufen gegenläufig (antiparallel): Liegt einer von 5' nach 3', so liegt der andere von 3' nach 5'. Schreibt man den Gegenstrang darunter, steht unter dem 5'-Ende ein 3'-Ende
 - Die Paarung macht die Stränge komplementär: Kennt man einen, kennt man den anderen. Darauf beruhen Replikation, Transkription und die PCR
 - Viele G-C-Paare machen den Doppelstrang stabiler, weil sie eine Brücke mehr haben: Er trennt sich erst bei höherer Temperatur in Einzelstränge
@@ -1404,7 +1404,7 @@ B dna.svg | Basenpaarung in der DNA, als entdrillte Leiter gezeichnet.
 = Chargaff-Regel
 - In doppelsträngiger DNA gilt: Anteil A = Anteil T und Anteil G = Anteil C, weil jedes A ein T gegenüber hat und jedes G ein C
 - Daraus folgt: A + G = T + C = 50 % (Purine und Pyrimidine sind gleich häufig)
-- Für einzelsträngige DNA und für RNA gilt die Regel nicht, denn dort gibt es keinen Partnerstrang
+- Für einzelsträngige DNA und die meist einzelsträngige RNA gilt die Regel nicht, denn dort gibt es keinen Partnerstrang
 = DNA und RNA im Vergleich
 - Zucker: Desoxyribose in der DNA, Ribose (mit einer OH-Gruppe mehr) in der RNA
 - Basen: Die RNA enthält Uracil (U) statt Thymin; U paart wie T mit A
@@ -1414,7 +1414,7 @@ B dna.svg | Basenpaarung in der DNA, als entdrillte Leiter gezeichnet.
 - Gen: DNA-Abschnitt mit der Information für ein Produkt, meist ein Protein. Bei Eukaryonten besteht ein Gen aus Exons (bleiben in der reifen mRNA) und Introns (werden beim Spleißen entfernt)
 - Genom: das gesamte Erbgut einer Zelle. Beim Menschen etwa 3 Milliarden Basenpaare pro einfachem (haploidem) Chromosomensatz aus 23 Chromosomen, in einer Körperzelle mit 46 Chromosomen also etwa 6 Milliarden
 - Nur ein kleiner Teil (etwa 1 bis 2 %) des menschlichen Genoms codiert Proteine; der Rest umfasst Introns, Steuerbereiche und Wiederholungen
-- Die DNA ist um Proteine, die Histone, gewickelt und so verpackt. Ein Chromosom ist ein solches langes, verpacktes DNA-Molekül
+- Die DNA ist um Proteine, die Histone, gewickelt und so verpackt. Jede Chromatide enthält ein solches langes, verpacktes DNA-Molekül; ein Chromosom besteht vor der Replikation aus einer, danach aus zwei Chromatiden
 = Zusammenhänge und was der TMS fragt
 - Replikation und PCR nutzen die Komplementarität, um DNA zu kopieren; die Transkription nutzt sie, um eine mRNA abzuschreiben
 - Mutationen sind Änderungen der Basenfolge (Lektion Mutationen)
@@ -1457,7 +1457,7 @@ F Was bedeutet antiparallel? | Die beiden Stränge laufen gegenläufig: einer vo
 Z Du kannst den Ablauf der DNA-Replikation mit den beteiligten Enzymen beschreiben.
 Z Du kannst begründen, warum der Folgestrang in Stücken entsteht, und vorhersagen, was der Ausfall eines Enzyms bewirkt.
 Z Du kannst das Ergebnis des Meselson-Stahl-Versuchs für jede Generation angeben.
-E Vor jeder Zellteilung muss die DNA vollständig verdoppelt werden, beim Menschen rund 6 Milliarden Basenpaare in wenigen Stunden der S-Phase. Dabei dient jeder alte Strang als Vorlage für einen neuen. Die Enzyme arbeiten nach festen Regeln, und aus diesen Regeln folgen die typischen Prüfungsfragen: Warum braucht die Polymerase einen Primer? Warum entstehen Okazaki-Fragmente? Was passiert, wenn ein Enzym ausfällt? Und wie sieht die DNA im Meselson-Stahl-Versuch nach einer, zwei oder drei Generationen aus?
+E Vor jeder Mitose und vor der Meiose I muss die DNA vollständig verdoppelt werden, beim Menschen rund 6 Milliarden Basenpaare in wenigen Stunden der S-Phase. Dabei dient jeder alte Strang als Vorlage für einen neuen. Die Enzyme arbeiten nach festen Regeln, und aus diesen Regeln folgen die typischen Prüfungsfragen: Warum braucht die Polymerase einen Primer? Warum entstehen Okazaki-Fragmente? Was passiert, wenn ein Enzym ausfällt? Und wie sieht die DNA im Meselson-Stahl-Versuch nach einer, zwei oder drei Generationen aus?
 = Prinzip: semikonservativ
 - Die beiden Stränge werden getrennt, und an jeden alten Strang wird ein neuer, komplementärer Strang gebaut
 - Jede Tochter-Doppelhelix besteht deshalb aus einem alten und einem neuen Strang (semikonservativ, „halb bewahrend“)
@@ -1546,7 +1546,7 @@ T horizontaler Gentransfer | Weitergabe von Genen zwischen Zellen derselben Gene
 + 2. Durch den Filter könnten Phagen gelangen, trotzdem wird nichts übertragen: Transduktion scheidet aus.
 + 3. Nötig ist also direkter Zellkontakt: Konjugation.
 +
-+ **Beispiel 2: Wie viele Zellen tragen danach das Plasmid?** 100 Spenderzellen mit Resistenzplasmid treffen auf 100 plasmidfreie Zellen; jede Spenderzelle konjugiert genau einmal mit einer Empfängerzelle.
++ **Beispiel 2: Wie viele Zellen tragen danach das Plasmid?** 100 Spenderzellen mit Resistenzplasmid treffen auf 100 plasmidfreie Zellen; jede Spenderzelle überträgt ihr Plasmid genau einmal, und zwar jeweils auf eine andere Empfängerzelle.
 + 1. Konjugation überträgt eine Kopie, die Spenderzelle behält ihr Plasmid.
 + 2. Danach tragen alle 100 Spender und die 100 Empfänger das Plasmid: 200 Zellen.
 + 3. Die Zellzahl bleibt 200, es ist keine neue Zelle entstanden.
@@ -1565,7 +1565,7 @@ Z Du kannst die Länge einer reifen mRNA aus Exons und Introns berechnen.
 E Die DNA verlässt den Zellkern nicht. Für jedes Protein wird deshalb eine Arbeitskopie hergestellt, die mRNA (messenger RNA, Boten-RNA), und erst sie wird an den Ribosomen übersetzt. Diesen Abschreibvorgang nennt man Transkription; zusammen mit der Translation bildet er die Proteinbiosynthese. Im TMS ist die Transkription vor allem eine Übung im genauen Lesen: Welcher Strang ist die Matrize, in welche Richtung wird gelesen, und was bleibt nach dem Spleißen übrig?
 = Ablauf
 - Ort: bei Eukaryonten im Zellkern
-- Die RNA-Polymerase bindet an den Promotor, eine Startsequenz vor dem Gen. Sie entwindet die DNA dort selbst, eine Helikase braucht sie nicht, und auch keinen Primer
+- Die RNA-Polymerase bindet an den Promotor, eine Startsequenz vor dem Gen. Zusammen mit Transkriptionsfaktoren öffnet sie dort die DNA; eine eigene Helikase wie bei der Replikation und einen Primer braucht sie nicht
 - Nur einer der beiden Stränge wird abgelesen, der Matrizenstrang. Der andere heißt codierender Strang (auch Sinnstrang), weil seine Sequenz der mRNA entspricht
 - Die RNA-Polymerase liest die Matrize von 3' nach 5' und baut die mRNA von 5' nach 3', genau wie die DNA-Polymerase immer an das 3'-Ende anbaut
 - Paarung von der Matrize zur mRNA: A → U, T → A, G → C, C → G
@@ -1602,7 +1602,7 @@ T Exon / Intron | Abschnitt, der in der reifen mRNA bleibt bzw. herausgeschnitte
 + **Beispiel 3: Länge der reifen mRNA.** Ein Gen hat drei Exons mit 150, 210 und 240 Nukleotiden und zwei Introns mit 800 und 1200 Nukleotiden. Wie lang ist die reife mRNA ohne Kappe und Poly-A-Schwanz?
 + 1. Beim Spleißen fallen die Introns weg, die Exons bleiben.
 + 2. 150 + 210 + 240 = 600 Nukleotide. Die Introns (2000 Nukleotide) sind für die Rechnung nur Ablenkung.
-! Merke: Die mRNA gleicht dem codierenden Strang, nur mit U statt T; zur Matrize ist sie komplementär und antiparallel.
+! Merke: Die unreife mRNA gleicht dem codierenden Strang, nur mit U statt T (in der reifen fehlen die Introns); zur Matrize ist sie komplementär und antiparallel.
 ? - Auf die Richtung achten: Matrize 3'-TAC-5' ergibt mRNA 5'-AUG-3', nicht 3'-AUG-5'.
 + - Matrizenstrang und codierenden Strang verwechseln: Nur zur Matrize wird komplementär gepaart.
 + - Introns werden entfernt, Exons bleiben; nicht umgekehrt.
@@ -1620,7 +1620,7 @@ E Bei der Translation wird die Basenfolge der mRNA in eine Kette von Aminosäure
 = Der genetische Code
 - Drei Basen der mRNA (ein Codon, ein Triplett) stehen für eine Aminosäure. Warum drei? Mit vier Basen ergeben zwei Basen nur 4² = 16 Kombinationen, zu wenig für 20 Aminosäuren; drei Basen ergeben 4³ = 64
 - 64 Codons für 20 Aminosäuren: Viele Aminosäuren haben mehrere Codons (der Code ist degeneriert, besser: redundant). Meist unterscheiden sie sich in der dritten Base, deshalb bleibt mancher Basenaustausch ohne Folgen
-- Der Code ist eindeutig (jedes Codon steht für genau eine Aminosäure), kommafrei (die Codons folgen lückenlos) und fast universell (bei allen Lebewesen gleich; darauf beruht die Herstellung menschlicher Proteine in Bakterien)
+- Der Code ist eindeutig (jedes der 61 Sinncodons steht für genau eine Aminosäure, drei weitere sind Stoppsignale), kommafrei (die Codons folgen lückenlos) und fast universell (bei fast allen Lebewesen gleich, mit kleinen Ausnahmen etwa in Mitochondrien; darauf beruht die Herstellung menschlicher Proteine in Bakterien)
 - Startcodon AUG (Methionin); Stoppcodons UAA, UAG und UGA, sie codieren keine Aminosäure
 - Das Startcodon legt das Leseraster fest: Ab AUG wird in Dreiergruppen gelesen
 = Die Beteiligten
@@ -1652,7 +1652,7 @@ T Peptidbindung | Bindung zwischen zwei Aminosäuren im Protein
 + 2. Ab AUG in Dreiergruppen lesen: AUG | UUU | GGC | UAA.
 + 3. Übersetzen: Met – Phe – Gly, dann Stopp. Das Peptid hat 3 Aminosäuren.
 +
-+ **Beispiel 2: Das Anticodon.** Welches Anticodon hat die tRNA, die das Codon 5'-UUU-3' erkennt?
++ **Beispiel 2: Das Anticodon.** Welches Anticodon ist genau komplementär zum Codon 5'-UUU-3'?
 + 1. Das Anticodon paart komplementär und antiparallel.
 + 2. Gegenüber U steht A: 3'-AAA-5', von 5' nach 3' geschrieben 5'-AAA-3' (hier gleich, weil alle Basen gleich sind).
 + 3. Bei 5'-GGC-3' wäre es 3'-CCG-5', also 5'-GCC-3' – hier zeigt sich, warum die Richtung zählt.
@@ -1667,7 +1667,7 @@ T Peptidbindung | Bindung zwischen zwei Aminosäuren im Protein
 + - Codon (mRNA) und Anticodon (tRNA) verwechseln; die Codetabelle gilt für die Codons.
 F Wie heißt das Startcodon? | AUG (Methionin).
 F Was erkennt das Anticodon? | Das passende Codon der mRNA.
-F Wie viele Aminosäuren codieren 300 Nukleotide? | 100.
+F Wie viele Aminosäuren codieren 300 Nukleotide eines übersetzten Abschnitts ohne Stoppcodon? | 100.
 F Warum reichen zwei Basen pro Codon nicht aus? | Sie ergeben nur 4² = 16 Kombinationen für 20 Aminosäuren.
 F In welche Richtung wandert das Ribosom auf der mRNA? | Von 5' nach 3'.
 
@@ -1679,19 +1679,19 @@ E Mutationen sind dauerhafte Veränderungen der DNA. Die meisten bleiben ohne Fo
 = Genmutationen: kleine Änderungen in einem Gen
 - Punktmutation (Basenaustausch): Eine Base wird gegen eine andere getauscht. Die Folge hängt davon ab, was aus dem Codon wird
 - Stille Mutation: Das neue Codon steht für dieselbe Aminosäure, weil der Code redundant ist (oft bei einem Austausch der dritten Base). Das Protein bleibt gleich
-- Missense-Mutation: Eine andere Aminosäure wird eingebaut. Die Folge reicht von harmlos bis schwer. Beispiel Sichelzellanämie: Im Gen für eine Kette des Hämoglobins wird aus dem Codon GAG (Glutaminsäure) GUG (Valin); das Hämoglobin verklumpt bei Sauerstoffmangel, die Erythrozyten werden sichelförmig
+- Missense-Mutation: Eine andere Aminosäure wird eingebaut. Die Folge reicht von harmlos bis schwer. Beispiel Sichelzellanämie: Im Gen für die β-Kette des Hämoglobins wird im codierenden Strang aus GAG ein GTG, in der mRNA also aus dem Codon GAG (Glutaminsäure) GUG (Valin); das Hämoglobin verklumpt bei Sauerstoffmangel, die Erythrozyten werden sichelförmig
 - Nonsense-Mutation: Aus einem Codon für eine Aminosäure wird ein Stoppcodon. Das Protein bricht vorzeitig ab und ist meist funktionslos
-- Rasterverschiebung (Frameshift): Werden Basen eingefügt (Insertion) oder entfernt (Deletion) und ist ihre Zahl nicht durch 3 teilbar, verschiebt sich ab dort das Leseraster. Alle folgenden Codons ändern sich, oft entsteht bald ein Stoppcodon
+- Rasterverschiebung (Frameshift): Werden Basen eingefügt (Insertion) oder entfernt (Deletion) und ist ihre Zahl nicht durch 3 teilbar, verschiebt sich ab dort das Leseraster. Die folgenden Basen werden anders gruppiert, fast alle folgenden Codons ändern sich, oft entsteht bald ein Stoppcodon
 - Wird genau ein Triplett (3 Basen) eingefügt oder entfernt, bleibt das Raster erhalten: Es fehlt oder kommt nur eine Aminosäure hinzu
 = Chromosomen- und Genommutationen
 - Chromosomenmutation: Die Struktur eines Chromosoms ändert sich: Verlust (Deletion), Verdopplung (Duplikation), Umkehr (Inversion) oder Verlagerung auf ein anderes Chromosom (Translokation). Sie ist oft im Mikroskop sichtbar
 - Genommutation: Die Chromosomenzahl ändert sich, meist durch eine Fehlverteilung in der Meiose (die Chromosomen trennen sich nicht, Non-Disjunction). Beispiele: Trisomie 21 (Down-Syndrom, 47 Chromosomen), Monosomie X (Turner-Syndrom, 45 Chromosomen)
 = Ursachen
-- Spontane Fehler bei der Replikation, die die Korrekturlese und die Reparatur übersehen
+- Spontane Fehler bei der Replikation, die beim Korrekturlesen und bei der Reparatur unentdeckt bleiben
 - Mutagene: energiereiche Strahlung (UV-Licht, Röntgen- und radioaktive Strahlung) und chemische Stoffe (etwa im Tabakrauch)
 - Fällt die DNA-Reparatur aus, steigt die Mutationsrate (Lektion DNA-Replikation und -Reparatur)
 = Weitergabe
-- Keimbahnmutationen (in Ei- oder Samenzellen oder ihren Vorläufern) werden an Kinder vererbt und stecken dann in jeder Körperzelle des Kindes
+- Keimbahnmutationen (in Ei- oder Samenzellen oder ihren Vorläufern) können an Kinder vererbt werden und stecken dann in jeder Körperzelle des Kindes
 - Somatische Mutationen (in Körperzellen) werden nur an die Tochterzellen dieser Zelle weitergegeben, nicht an Kinder. Häufen sie sich in Genen der Wachstumskontrolle, kann Krebs entstehen
 = Zusammenhänge und was der TMS fragt
 - Um eine Mutation zu beurteilen, brauchst du die Transkription (welches Codon entsteht?) und den genetischen Code (welche Aminosäure?)
@@ -1716,8 +1716,8 @@ T somatisch | Körperzellen betreffend, nicht die Keimzellen
 + 2. Sie wird an die Tochterzellen dieser Zelle weitergegeben, daraus kann der Tumor wachsen.
 + 3. Die Keimzellen tragen die Mutation nicht: Sie wird nicht an Kinder vererbt.
 ! Merke: Rasterverschiebung (Zahl nicht durch 3 teilbar) ist meist schwerer als ein Basenaustausch; vererbt werden nur Keimbahnmutationen.
-? - Eine Deletion von 3 Basen entfernt nur eine Aminosäure, ohne Rasterverschiebung.
-+ - Nicht jeder Basenaustausch ändert das Protein: Stille Mutationen bleiben wegen des redundanten Codes ohne Folge.
+? - Eine Deletion von 3 Basen verschiebt das Leseraster nicht; fällt genau ein Codon weg, fehlt nur eine Aminosäure.
++ - Nicht jeder Basenaustausch ändert das Protein: Stille Mutationen lassen wegen des redundanten Codes die Aminosäure gleich und bleiben meist ohne Folge.
 + - Eine Mutation in einer Körperzelle kann Krebs auslösen, wird aber nicht an Kinder vererbt.
 F Was ist eine stille Mutation? | Ein Basenaustausch, der die Aminosäure nicht verändert.
 F Wann verschiebt sich das Leseraster? | Wenn die Zahl der eingefügten oder verlorenen Basen nicht durch 3 teilbar ist.
@@ -1760,7 +1760,7 @@ T exponentiell | Wachstum durch wiederholte Verdopplung, 2ⁿ
 > **Beispiel 1: Kopien nach 20 Zyklen.** Eine Probe enthält 10 Kopien. Wie viele liegen nach 20 idealen Zyklen vor?
 + 1. Formel: 10 · 2²⁰.
 + 2. 2²⁰ = 2¹⁰ · 2¹⁰ ≈ 10³ · 10³ = 10⁶.
-+ 3. Ergebnis: 10 · 10⁶ = 10⁷ Kopien.
++ 3. Ergebnis: etwa 10 · 10⁶ = 10⁷ Kopien (genau 10 · 2²⁰ = 10 485 760).
 +
 + **Beispiel 2: Wie viele Zyklen?** 1000 Kopien eines Erregergens liegen vor, für den Nachweis braucht man mindestens 10⁹.
 + 1. Nötiger Faktor: 10⁹ : 10³ = 10⁶.
@@ -1787,7 +1787,7 @@ Z Du kannst begründen, warum cDNA keine Introns enthält und wozu man sie brauc
 E Normalerweise fließt die genetische Information von der DNA über die RNA zum Protein. Die reverse Transkriptase kehrt den ersten Schritt um: Sie schreibt RNA in DNA um. Die Gentechnik nutzt das, um aus einer reifen mRNA eine intronfreie Kopie des Gens herzustellen, die cDNA. Bakterien besitzen kein Spleißsystem und können Gene mit Introns nicht in das richtige Protein übersetzen; mit cDNA geht das. Im TMS wird gefragt, was cDNA enthält, warum man sie braucht und wozu die RT-PCR dient.
 = Reverse Transkriptase
 - Ein Enzym aus Retroviren wie HIV: Es schreibt die Virus-RNA in DNA um, die dann ins Erbgut der Wirtszelle eingebaut wird
-- Es ist eine DNA-Polymerase, die RNA als Vorlage nutzt; wie jede Polymerase braucht sie einen Primer und baut von 5' nach 3'
+- Es ist eine DNA-Polymerase, die RNA als Vorlage nutzt; wie die DNA-Polymerasen der Replikation braucht sie einen Primer und baut von 5' nach 3'
 - Weil menschliche Zellen dieses Enzym für ihre eigenen Gene nicht brauchen, ist es ein gutes Ziel für Medikamente: Hemmstoffe der reversen Transkriptase sind ein Baustein der HIV-Therapie
 = Herstellung von cDNA
 - Ausgangsstoff ist die reife, gespleißte mRNA, zum Beispiel aus Zellen der Bauchspeicheldrüse für das Insulin-Gen
@@ -1797,21 +1797,21 @@ E Normalerweise fließt die genetische Information von der DNA über die RNA zum
 = Anwendungen
 - Herstellung menschlicher Proteine in Bakterien oder Hefen, zum Beispiel Insulin für Menschen mit Diabetes
 - RT-PCR: Nachweis von RNA, etwa des Erbguts von RNA-Viren im Rachenabstrich. Die Taq-Polymerase kopiert nur DNA; deshalb wird die RNA zuerst in cDNA umgeschrieben und diese dann vervielfältigt
-- Messen, welche Gene in einem Gewebe gerade abgelesen werden: Nur aktive Gene liefern mRNA und damit cDNA
+- Messen, welche Gene in einem Gewebe gerade abgelesen werden: Die cDNA zeigt, welche mRNA zum Zeitpunkt der Probe vorhanden war, also welche Gene gerade abgelesen wurden
 = Zusammenhänge und was der TMS fragt
 - Spleißen und Exons kennst du aus der Lektion Transkription, Retroviren aus der Lektion Viren, die PCR aus der Lektion Polymerasekettenreaktion
 - Typische Aufgaben: Unterschied zwischen cDNA und genomischer DNA; Zweck des RT-Schritts; Angriffspunkt von HIV-Medikamenten
 T cDNA | komplementäre DNA, hergestellt aus mRNA
 T Retrovirus | RNA-Virus, das sein Erbgut in DNA umschreibt (z. B. HIV)
-T Exon / Intron | codierender bzw. nicht codierender, herausgespleißter Abschnitt eines Gens
+T Exon / Intron | Abschnitt eines Gens, der in der reifen mRNA bleibt, bzw. der herausgespleißt wird
 T RT-PCR | PCR mit vorgeschaltetem Umschreiben von RNA in cDNA
-> **Beispiel 1: Wie lang ist die cDNA?** Ein Gen besteht aus 4 Exons mit zusammen 1200 Basenpaaren und 3 Introns mit zusammen 9000 Basenpaaren. Wie lang ist der codierende Teil der cDNA?
+> **Beispiel 1: Wie lang ist die cDNA?** Ein Gen besteht aus 4 Exons mit zusammen 1200 Basenpaaren und 3 Introns mit zusammen 9000 Basenpaaren. Wie lang ist die cDNA (vereinfacht, ohne Poly-A-Schwanz)?
 + 1. Die cDNA wird von der reifen mRNA abgeschrieben, in der nur die Exons stecken.
 + 2. Die Introns zählen nicht: 1200 Basenpaare. Die genomische Fassung wäre mit 10 200 Basenpaaren mehr als achtmal so lang.
 +
 + **Beispiel 2: Warum geht das genomische Gen in Bakterien nicht?** Man schleust das menschliche Insulin-Gen samt Introns in ein Bakterium.
 + 1. Das Bakterium schreibt das Gen ab, kann aber die Introns nicht herausspleißen.
-+ 2. Die Introns werden mitübersetzt; das Leseraster gerät durcheinander, oft entsteht bald ein Stoppcodon.
++ 2. Die Introns bleiben in der Bakterien-mRNA; im übersetzten Bereich bringen sie falsche Aminosäuren, Rasterverschiebungen oder vorzeitige Stoppcodons.
 + 3. Ergebnis: kein funktionsfähiges Insulin. Mit cDNA dagegen entspricht die Sequenz der reifen mRNA.
 +
 + **Beispiel 3: Der RT-Schritt.** Ein Labor will ein RNA-Virus nachweisen. Warum genügt die PCR allein nicht?
@@ -1841,7 +1841,7 @@ E Bei der Klonierung wird ein Gen in ein Plasmid eingebaut, in Bakterien eingesc
 - Mischen: Die klebrigen Enden lagern sich über Basenpaarung zusammen, die Ligase verbindet sie. Es entsteht ein rekombinantes Plasmid
 - Plasmid in Bakterien einschleusen (Transformation, Lektion Konjugation); das gelingt nur bei einem kleinen Teil der Zellen
 - Selektion: Auf einem Nährboden mit Antibiotikum wachsen nur Zellen, die das Plasmid mit dem Resistenzgen aufgenommen haben
-- Jede überlebende Zelle teilt sich zu einer Kolonie aus identischen Zellen, einem Klon; daher der Name. Mit einem Promotor vor dem Gen bilden die Bakterien das gewünschte Protein
+- Jede überlebende Zelle teilt sich zu einer Kolonie aus identischen Zellen, einem Klon; daher der Name. Mit passenden Start-Signalen für Transkription und Translation vor dem Gen bilden die Bakterien das gewünschte Protein
 B klonierung.svg | Klonierung: Gen und Plasmid werden mit demselben Restriktionsenzym geschnitten, die klebrigen Enden von der Ligase verbunden, das Plasmid in Bakterien eingeschleust; auf Antibiotika-Nährboden wachsen nur Zellen mit Plasmid.
 = Gelelektrophorese
 - Sie trennt DNA-Stücke nach ihrer Größe. Die Probe wird in eine Tasche eines Gels gegeben und eine Spannung angelegt
@@ -1854,7 +1854,7 @@ B klonierung.svg | Klonierung: Gen und Plasmid werden mit demselben Restriktions
 T Vektor | Träger-DNA, die ein fremdes Gen in eine Zelle bringt
 T Erkennungssequenz | Basenfolge, an der ein Restriktionsenzym schneidet
 T klebrige Enden | überstehende Einzelstrangenden nach einem versetzten Schnitt
-T Selektionsmarker | Gen (meist Antibiotikaresistenz), mit dem sich erfolgreiche Zellen auslesen lassen
+T Selektionsmarker | Gen (meist Antibiotikaresistenz), mit dem sich Zellen mit Plasmid auslesen lassen; ob das Plasmid auch das gewünschte Gen trägt, muss man zusätzlich prüfen
 T Klon | Gruppe genetisch identischer Zellen aus einer Ausgangszelle
 > **Beispiel 1: Fragmente aus einem Ring.** Ein ringförmiges Plasmid aus 6000 bp wird mit einem Enzym geschnitten, das bei Position 1000 und 2500 schneidet. Welche Stücke entstehen?
 + 1. Zwei Schnitte zerlegen einen Ring in zwei Stücke (bei einem linearen Stück wären es drei).
@@ -1895,7 +1895,7 @@ E Die Evolutionstheorie erklärt, wie Arten entstehen und sich an ihre Umwelt an
 - Körperliche Stärke und langes Leben zählen nur, soweit sie zu mehr fortpflanzungsfähigen Nachkommen führen
 = Weitere Evolutionsfaktoren
 - Gendrift: zufällige Änderungen der Allelhäufigkeiten, unabhängig davon, ob ein Allel nützt. Sie wirkt umso stärker, je kleiner die Population ist; in einer kleinen Inselpopulation kann ein Allel so rein zufällig verschwinden
-- Isolation: Werden Gruppen dauerhaft getrennt (etwa durch ein Gebirge oder Meer), tauschen sie keine Gene mehr aus. Mutation, Selektion und Drift verändern sie unabhängig, bis sie sich nicht mehr miteinander fortpflanzen können: Eine neue Art ist entstanden
+- Isolation: Werden Gruppen dauerhaft getrennt (etwa durch ein Gebirge oder Meer), tauschen sie keine Gene mehr aus. Mutation, Selektion und Drift verändern sie unabhängig, und können sich so weit auseinanderentwickeln, dass sie sich nicht mehr miteinander fortpflanzen können: Dann ist eine neue Art entstanden
 - Zum Vergleich mit der Genetik: Hardy-Weinberg beschreibt eine Population, in der keiner dieser Faktoren wirkt; die Allelhäufigkeiten bleiben dann gleich (Lektion Hardy-Weinberg-Gesetz)
 = Lamarck zum Vergleich
 - Jean-Baptiste de Lamarck nahm an, dass Organe durch Gebrauch wachsen, durch Nichtgebrauch verkümmern und dass solche im Leben erworbenen Eigenschaften vererbt werden (die Giraffe streckt den Hals und vererbt den längeren Hals)
@@ -1919,7 +1919,7 @@ T Isolation | Trennung von Populationen, die den Genaustausch unterbindet
 + **Beispiel 2: Wer hat die höhere Fitness?** Hirsch A lebt zwölf Jahre und zeugt vier Junge, von denen eines selbst Nachwuchs bekommt. Hirsch B lebt acht Jahre und zeugt drei Junge, die alle Nachwuchs bekommen.
 + 1. Fitness zählt die Nachkommen, die sich selbst fortpflanzen.
 + 2. A: 1, B: 3.
-+ 3. Ergebnis: B hat die höhere Fitness, obwohl er schwächer ist und kürzer lebt.
++ 3. Ergebnis: B hat die höhere Fitness, obwohl er kürzer lebt und weniger Junge zeugt.
 +
 + **Beispiel 3: Drift oder Selektion?** Auf einer kleinen Insel mit 30 Eidechsen verschwindet ein Allel für eine Schuppenfarbe, das keinen erkennbaren Nachteil hatte.
 + 1. Ohne Nachteil gibt es keinen Grund für eine Selektion gegen das Allel.
@@ -1940,7 +1940,7 @@ Z Du kannst die Endosymbiontentheorie erklären und ihre Belege nennen.
 Z Du kannst aus der Theorie ableiten, wie mitochondriale DNA vererbt wird.
 E Mitochondrien waren einmal eigenständige Bakterien. Die Endosymbiontentheorie beschreibt, wie sie vor rund zwei Milliarden Jahren zu einem Teil der eukaryontischen Zelle wurden, und erklärt damit gleich mehrere merkwürdige Eigenschaften dieser Organellen: eigene DNA, eigene Ribosomen und zwei Membranen. Im TMS wird gefragt, welche Befunde die Theorie stützen und welche Folgen sie hat, etwa für die mütterliche Vererbung der mitochondrialen DNA.
 = Die Theorie
-- Eine frühe Zelle nahm ein aerobes Bakterium durch Einstülpung ihrer Membran auf, ohne es zu verdauen
+- Eine frühe Zelle nahm ein aerobes Bakterium auf, ohne es zu verdauen (wie genau, ist nicht abschließend geklärt)
 - Beide profitierten: Das Bakterium bekam Schutz und Nährstoffe, die Wirtszelle die viel ergiebigere Energiegewinnung mit Sauerstoff (Zellatmung statt nur Glykolyse)
 - Aus dem Bakterium wurde das Mitochondrium. Chloroplasten entstanden später ebenso, als eine Zelle, die schon Mitochondrien besaß, ein photosynthetisch aktives Cyanobakterium aufnahm
 = Belege
