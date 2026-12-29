@@ -9,6 +9,19 @@
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="manifest" href="./manifest.webmanifest" crossorigin="use-credentials">
+<!-- The loading indicator: shown at once, before the bundle (several MB, moved behind it by the
+     build), replaced when the app mounts; the app's own (Spinner in App.jsx) has the same markup. -->
+<style>
+.boot { display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 30vh; font: 700 1rem/1.4 ui-rounded, "Segoe UI", system-ui, sans-serif; color: #5f5a86; }
+.boot-ring { width: 56px; height: 56px; border-radius: 50%; border: 6px solid #6c3bff; border-top-color: #ffd43b; box-shadow: 0 0 0 3px #1c1642, inset 0 0 0 3px #1c1642; animation: boot-spin .9s linear infinite; }
+@keyframes boot-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .boot-ring { animation: none; border-top-color: #6c3bff; border-right-color: #ffd43b; } }
+@media (prefers-color-scheme: dark) { html { background: #120e2b; } .boot { color: #b0a9dd; } .boot-ring { box-shadow: 0 0 0 3px #05030f, inset 0 0 0 3px #05030f; } }
+.boot-noscript { max-width: 32em; margin: 30vh auto 0; padding: 0 16px; text-align: center; font: 600 1rem/1.5 system-ui, sans-serif; }
+</style>
+<noscript><style>.boot { display: none; }</style></noscript>
 </head>
-<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+<body><div id="root"><div class="boot" role="status" aria-live="polite"><span class="boot-ring" aria-hidden="true"></span><span>Wird geladen … · Loading …</span></div></div>
+<noscript><p class="boot-noscript">Lernwerk braucht JavaScript: bitte im Browser einschalten. · Lernwerk needs JavaScript: please turn it on in your browser.</p></noscript>
+<script type="module" src="/src/main.jsx"></script></body>
 </html>

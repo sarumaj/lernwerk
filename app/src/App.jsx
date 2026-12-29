@@ -64,7 +64,7 @@ export default function Root() {
   const [courseId, setCourseId] = useState(() => { try { return localStorage.getItem('lernwerk:course') || localStorage.getItem('lernwerk:kurs') } catch { return null } })
   useEffect(() => { initAuth().then(setAuth) }, [])
   useEffect(() => onLangChange(setLanguage), [])
-  if (!auth) return <div className="shell"><p className="muted center">{t('loading')}</p></div>
+  if (!auth) return <Spinner />
   const profile = auth.user ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
   // The public courses of the bundle, and the protected ones this person may see (from the API).
@@ -74,6 +74,11 @@ export default function Root() {
   if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
   setCourse(course)
   return <CourseApp key={`${profile}:${course.id}`} profile={profile} name={name} auth={auth} leave={() => choose(null)} />
+}
+
+/** The loading indicator, the same markup as index.html's before the app mounts (no jump). */
+export function Spinner() {
+  return <div className="boot" role="status" aria-live="polite"><span className="boot-ring" aria-hidden="true" /><span>{t('loading')}</span></div>
 }
 
 function LangSwitch() {
@@ -794,6 +799,7 @@ function Learners({ profile }) {
       <h1>{t('admin.title')}</h1>
       <p className="muted">{t('admin.sub')}</p>
       {error && <p className="note warn">{t('admin.failed', { msg: error })}</p>}
+      {!people && !error && <Spinner />}
       {people && !here.length && <p className="muted">{t('admin.none')}</p>}
       <ul className="learners">
         {here.map((p) => {

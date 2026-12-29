@@ -96,6 +96,31 @@ function thirdPartyNotices() {
   }
 }
 
+/**
+ * Moves the inlined bundle (its module script and style sheets, several MB) from the head to the
+ * end of the body, behind the loading indicator (index.html), so the browser paints that while the
+ * rest of the file still arrives. A module script runs after parsing wherever it stands; the CSP
+ * hashes are of the scripts' text, which stays the same.
+ */
+function bundleAfterIndicator() {
+  return {
+    name: 'lernwerk-bundle-after-indicator',
+    enforce: 'post',
+    generateBundle(_, bundle) {
+      const html = bundle['index.html']
+      if (!html) return
+      let source = String(html.source)
+      const [head] = source.split('</head>')
+      const big = [...head.matchAll(/<script type="module"[^>]*>[\s\S]*?<\/script>|<style\b[^>]*>[\s\S]*?<\/style>/g)].map((m) => m[0])
+        .filter((tag) => !tag.includes('.boot {'))          // the indicator's own style stays first
+      if (!big.some((tag) => tag.startsWith('<script'))) throw new Error('index.html: no inlined module script in the head to move')
+      for (const tag of big) source = source.replace(tag, '')
+      source = source.replace(/<\/body>/, `${big.join('\n')}</body>`)
+      html.source = source
+    },
+  }
+}
+
 // One HTML file as the result: runs by double-click (file://) and on any static host. No module
 // preload polyfill: the single file preloads nothing.
-export default defineConfig({ plugins: [react(), viteSingleFile(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
+export default defineConfig({ plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
