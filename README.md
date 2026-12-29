@@ -27,7 +27,7 @@ git lfs install && git clone "$REPOSITORY_URL" lernwerk && cd lernwerk  # figure
 docker compose up --build                                        # http://localhost:8080, guest mode
 ```
 
-Or build without Docker (Node 24, Python 3; see "Architecture"): `make`, then open
+Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then open
 `dist/app/index.html`. `make offline` gives one HTML file that works from a USB stick.
 
 ## What the TMSnat course contains
@@ -98,7 +98,7 @@ make content    # validate; also writes the counts above into this README
 make ratchet    # raise the coverage floors to today's question counts
 ```
 
-Requirements for building: Node 24 (`.nvmrc`) for the app and the markup (`make content` installs
+Requirements for building: Node 26 (`.nvmrc`) for the app and the markup (`make content` installs
 `scripts/markup/` once with `npm ci`); Python 3 with the packages of
 `requirements.txt` and Playwright's Chromium (`python3 -m playwright install chromium`, or
 `CHROME_PATH` pointing to a Chrome) for the PDFs.
@@ -126,7 +126,7 @@ are listed in its `figures/external.tsv`; all others are own drawings.
 ## Accounts and sync (optional)
 
 Without configuration the app runs in guest mode: progress stays in the browser. With the server
-(`server/server.mjs`, Node 24), the app and its API come from one origin, and progress is stored per
+(`server/server.mjs`, Node 26), the app and its API come from one origin, and progress is stored per
 person and course and kept in step across devices. The server serves the built app (`dist/app`),
 writes `config.json` from its environment, and sends a Content-Security-Policy that allows only the
 bundle's own inline script (hashes from the build, `dist/app/csp.json`).
