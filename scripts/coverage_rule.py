@@ -26,7 +26,7 @@ Fails on: a malformed row, a duplicate id, a key pattern that matches no catalog
 a lesson, a catalog key that no target names, an unknown source, an official (O) target whose
 source is not official or has no URL, and a count that differs from its floor. Below the floor means
 questions were lost; above it means the floor must rise (`make ratchet`), so floors only go up.
-Warns while an exam's question pool is smaller than four test days (4 x its count).
+Also fails when an exam's question pool is smaller than four test days (4 x its count).
 
 `python3 scripts/build_content.py --ratchet` (make ratchet) raises every floor to today's count,
 only when the content has no other error. `python3 scripts/coverage_rule.py --compare OLD NEW`
@@ -132,11 +132,11 @@ def count(target, course, questions, passages):
 
 
 def check(course_dir, course, catalog, lessons, questions, passages, errors, raise_floors=False):
-    """Applies the coverage rule to a built course. Returns (targets with counts, pool rows, warnings);
-    targets is None when the course has no targets.tsv. raise_floors raises the floors in
+    """Applies the coverage rule to a built course. Returns (targets with counts, pool rows); targets
+    is None when the course has no targets.tsv. raise_floors raises the floors in
     targets.tsv to today's counts, provided errors holds nothing and no count is below its floor."""
     path = course_dir/'targets.tsv'
-    if not path.exists(): return None, [], []
+    if not path.exists(): return None, []
     sources = read_sources(course_dir/'sources.tsv', errors)
     for sid, s in sources.items():
         if s['conf'] not in ('O', 'S'): errors.append(f'source {sid}: conf must be O or S')
@@ -148,6 +148,13 @@ def check(course_dir, course, catalog, lessons, questions, passages, errors, rai
         for key in t['keys']:
             if key not in lessons: errors.append(f'target {t["id"]}: {key} has no lesson')
         t['count'] = count(t, course, questions, passages)
+    pools = []
+    for exam in course['exams']:
+        if exam.get('kind') == 'facts': continue
+        size = sum(1 for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects'])
+        pools.append(dict(name=exam['name'], count=exam['count'], pool=size))
+        if size < POOL_DAYS * exam['count']:
+            errors.append(f'exam {exam["name"]}: pool {size} is under {POOL_DAYS} test days ({POOL_DAYS * exam["count"]})')
     if raise_floors and not errors and all(t['count'] >= t['floor'] for t in targets):
         raised = ratchet(path, {t['id']: t['count'] for t in targets})
         print(f'floors raised: {", ".join(raised) or "none"}')
@@ -155,14 +162,7 @@ def check(course_dir, course, catalog, lessons, questions, passages, errors, rai
     for t in targets:
         if t['count'] < t['floor']: errors.append(f'target {t["id"]}: {t["count"]} questions, below its floor {t["floor"]}')
         elif t['count'] > t['floor']: errors.append(f'target {t["id"]}: {t["count"]} questions, raise its floor from {t["floor"]} (make ratchet)')
-    pools, warnings = [], []
-    for exam in course['exams']:
-        if exam.get('kind') == 'facts': continue
-        size = sum(1 for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects'])
-        pools.append(dict(name=exam['name'], count=exam['count'], pool=size))
-        if size < POOL_DAYS * exam['count']:
-            warnings.append(f'exam {exam["name"]}: pool {size} is under {POOL_DAYS} test days ({POOL_DAYS * exam["count"]})')
-    return targets, pools, warnings
+    return targets, pools
 
 
 def table(header, rows):
@@ -177,7 +177,7 @@ def status(t):
     return 'OK' if t['count'] >= t['min'] else 'GAP' if t['count'] == 0 else 'THIN'
 
 
-def report(course, targets, pools, warnings):
+def report(course, targets, pools):
     """The coverage report of one course in Markdown (dist/coverage.md)."""
     gaps = sum(max(0, t['min'] - t['count']) for t in targets)
     by_status = {s: sum(status(t) == s for t in targets) for s in ('OK', 'THIN', 'GAP')}
@@ -186,7 +186,6 @@ def report(course, targets, pools, warnings):
            f'question.', f'Sum of the gaps: {gaps} (one question can close the gap of several targets).', '']
     out += ['### Question pools', '', table(['Exam', 'Items', 'Pool', f'{POOL_DAYS} days', 'Test days'],
             [[p['name'], p['count'], p['pool'], POOL_DAYS * p['count'], f'{p["pool"] / p["count"]:.1f}'] for p in pools]), '']
-    if warnings: out += [f'{len(warnings)} of {len(pools)} pools are under {POOL_DAYS} test days.', '']
     out += ['### Targets', '', 'Q = questions today, Floor = the ratchet, Min = the aim, Gap = Min − Q.', '',
             table(['Target', 'Group', 'Topic', 'Keys', 'Form', 'Q', 'Floor', 'Min', 'Gap', 'Status', 'Conf', 'Source'],
                   [[t['id'], t['group'], t['topic'], t['patterns'], t['form'] or '–', t['count'], t['floor'], t['min'],

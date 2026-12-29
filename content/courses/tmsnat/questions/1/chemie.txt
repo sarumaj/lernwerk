@@ -1142,16 +1142,16 @@ I CA5-990e52
 Y source:ai-checked
 Q Ein Radiopharmakon hat bei der Lieferung eine Aktivität von 800 MBq, 32 Stunden später noch 50 MBq. Wie groß ist seine Halbwertszeit?
 A 2 h
-B 16 h
-C 6,4 h
+B 6,4 h
+C* 8 h
 D 10,7 h
-E* 8 h
+E 16 h
 L 800 → 400 → 200 → 100 → 50 MBq: Die Aktivität hat sich viermal halbiert (800 : 50 = 16 = 2⁴). Halbwertszeit = 32 h : 4 = 8 h.
 K 32/4 ~ 8
 a Der Faktor 16 wurde als Zahl der Halbwertszeiten genommen (32 h : 16 = 2 h).
-b Mit 16 h lägen in 32 h nur zwei Halbierungen; übrig wären 200 MBq.
-c Gezählt wurden die fünf Werte der Reihe 800, 400, 200, 100, 50 statt der vier Halbierungsschritte (32 h : 5).
+b Gezählt wurden die fünf Werte der Reihe 800, 400, 200, 100, 50 statt der vier Halbierungsschritte (32 h : 5).
 d Mit drei Halbierungen wären noch 100 MBq übrig, nicht 50 MBq.
+e Mit 16 h lägen in 32 h nur zwei Halbierungen; übrig wären 200 MBq.
 
 #CB1
 I CB1-2e12f6

@@ -610,16 +610,15 @@ def build(course_dir, raise_floors=False):
         if exam.get('kind') != 'facts' and len(pool) < exam['count']: errors.append(f'exam {exam["name"]}: only {len(pool)} of {exam["count"]} questions')
     if course.get('facts'): errors += check_facts(course['facts'])
     errors += check_format_shares(course, catalog, questions)
-    targets, pools, warnings = coverage.check(course_dir, course, catalog, lessons, questions, passages, errors, raise_floors)
+    targets, pools = coverage.check(course_dir, course, catalog, lessons, questions, passages, errors, raise_floors)
     cues = cue_rule.check(course_dir, [s['name'] for s in course['subjects']], catalog, questions, errors, raise_floors)
     longest = {r['subject']: f'{r["k"]}/{r["n"]}' for r in cues}
     print(f'correct option the longest: {longest}')
     report = None
     if targets is not None:
         gaps = sum(max(0, t['min'] - t['count']) for t in targets)
-        print(f'coverage: {len(targets)} targets, {sum(t["count"] >= t["min"] for t in targets)} at their minimum, sum of the gaps {gaps}'
-              + ''.join(f'\nwarning: {w}' for w in warnings))
-        report = coverage.report(course, targets, pools, warnings) + '\n' + cue_rule.report(cues, coverage.table)
+        print(f'coverage: {len(targets)} targets, {sum(t["count"] >= t["min"] for t in targets)} at their minimum, sum of the gaps {gaps}')
+        report = coverage.report(course, targets, pools) + '\n' + cue_rule.report(cues, coverage.table)
     summary = course_summary.markdown(course, catalog, questions, lessons)
     for q in questions:
         q.pop('labels', None); q.pop('chart', None)
