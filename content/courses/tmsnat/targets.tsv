@@ -128,9 +128,9 @@ QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	5	10
 FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P1	S. 1	O	FL1,FL2	1	1	setting:facts.minutes=6
 FL-FAELLE	4	Fakten lernen, 20 Fälle	P1	S. 1	O	FL1	1	1	setting:facts.cases=20
 FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P1	S. 1	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen
-TV-POOL	5	Textverständnis, 20 Aufgaben	P1	S. 1	O	TV*	25	80	
-TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	0	80	words:600-900
-TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	0	20	format:i-iii
+TV-POOL	5	Textverständnis, 20 Aufgaben	P1	S. 1	O	TV*	45	80	
+TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	20	80	words:600-900
+TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	20	20	format:i-iii
 TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	5	5	
 DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P1	S. 1	O	DT*	24	80	
 DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	0	10	format:i-iii
