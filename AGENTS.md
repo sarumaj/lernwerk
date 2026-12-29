@@ -104,6 +104,7 @@ scripts/fetch_figures.py  fetches figures from Wikimedia Commons with credits
 server/                   app server: static app, config.json, CSP, API (auth modes, sync, admin)
 app/src/progress.js       progress document: version, migration, validation, merge (app and server)
 docs/REVIEW-technical.md  technical review with ranked findings and proposals
+docs/ROADMAP.md           what comes next: ranked content growth, pools, watcher, Abitur course
 dist/                     build output, not committed: dist/app (app, sheets/, figures/), dist/pdf
 ```
 
@@ -236,6 +237,8 @@ Not tested at all: sign-in against a real identity provider or proxy (header mod
 headers set by the test, OIDC with locally signed tokens), actual video playback.
 
 ## Known gaps and open work
+
+The plan for closing them, in order, is `docs/ROADMAP.md`.
 
 - **Content review** (2026-12-28): its 14 high-severity items (a wrong fact or calculation in
   lesson lines, distractor explanations and one reading rule) and 12 of its 13 medium ones are
