@@ -409,3 +409,422 @@ a Absatz 3: Natriumkanäle sitzen fast nur an den Schnürringen.
 c Absatz 3: Nur an den Schnürringen müssen Ionen zurückgepumpt werden.
 d Absatz 5: Die Refraktärzeit sorgt dafür, dass die Erregung nur in eine Richtung läuft.
 e Absatz 2: Je dicker die Faser, desto schneller.
+
+@T6 Wie ein Knochenbruch heilt
+Bricht ein Knochen, reißen auch Blutgefäße, die ihn durchziehen, und oft auch die Knochenhaut, die ihn außen umhüllt. Aus den verletzten Gefäßen tritt Blut aus und sammelt sich zwischen den Bruchenden; es bildet sich ein Bluterguss, das Frakturhämatom. In den ersten Stunden und Tagen entsteht in diesem Bereich eine Entzündung. Abwehrzellen wandern ein, räumen abgestorbenes Gewebe und Knochenbruchstücke ab und setzen Botenstoffe frei. Diese Botenstoffe locken Vorläuferzellen an, die aus der Knochenhaut, dem Knochenmark und der Umgebung stammen und sich zu Knorpel- oder Knochenzellen entwickeln können. Die Entzündung ist also kein Nebeneffekt, den man möglichst unterdrücken sollte, sondern der Startschuss der Heilung.
+In der zweiten Phase wird das Hämatom nach und nach durch ein lockeres Bindegewebe ersetzt, in das neue Blutgefäße einsprossen. Ob sich die Vorläuferzellen anschließend zu Knorpel- oder zu Knochenzellen entwickeln, hängt vor allem von zwei Bedingungen ab: von der Sauerstoffversorgung und von der Bewegung zwischen den Bruchenden. Wo viele Gefäße das Gewebe gut mit Sauerstoff versorgen und die Bruchenden ruhig liegen, bilden sich direkt Knochenzellen. Wo die Versorgung schlechter ist und die Bruchenden sich ein wenig gegeneinander bewegen, entsteht zunächst Knorpel. So bildet sich innerhalb von etwa zwei bis drei Wochen ein weicher Kallus, eine Manschette aus Knorpel und Bindegewebe, die die Bruchenden umgreift. Er hält die Enden zusammen, ist aber noch nicht belastbar; auf dem Röntgenbild ist er kaum zu sehen, weil er noch kein Mineral enthält.
+In der dritten Phase lagern Knochenzellen im weichen Kallus Calciumphosphat ein. Der Knorpel wird dabei abgebaut und durch einen ungeordneten Geflechtknochen ersetzt. Es entsteht der harte Kallus, der auf dem Röntgenbild als Verdickung um den Bruch sichtbar wird. Bei einem Unterarmbruch eines Erwachsenen ist dieser Zustand meist nach sechs bis zwölf Wochen erreicht; bei Kindern geht es schneller, bei älteren Menschen langsamer. Der Knochen ist jetzt wieder im Alltag belastbar, aber noch nicht so fest wie vor dem Bruch.
+Die vierte Phase, der Umbau, dauert Monate bis Jahre. Osteoklasten bauen den ungeordneten Geflechtknochen ab, Osteoblasten ersetzen ihn durch Lamellenknochen, dessen Fasern in Richtung der Kräfte ausgerichtet sind, die im Alltag auf den Knochen wirken. Die Verdickung des Kallus wird dabei allmählich kleiner. Bei Kindern kann der Umbau sogar eine leichte Fehlstellung der Bruchenden ausgleichen; beim Erwachsenen gelingt das kaum.
+Ärztinnen und Ärzte unterscheiden von diesem Weg die direkte Knochenheilung. Werden die Bruchenden operativ, zum Beispiel mit einer Platte und Schrauben, genau aneinandergefügt und völlig ruhiggestellt, wachsen Knochenzellen ohne Umweg über einen Knorpelkallus von einem Bruchende zum anderen. Ein sichtbarer Kallus bildet sich dann kaum. Diese Art der Heilung ist nicht schneller als die indirekte, setzt aber eine sehr genaue Stellung und völlige Ruhe der Bruchenden voraus.
+Die Heilung kann gestört werden. Bewegen sich die Bruchenden zu stark gegeneinander, reißen die einsprossenden Gefäße immer wieder ein, und es bleibt bei Bindegewebe oder Knorpel; der Bruch wächst nicht fest zusammen. Ist der Bruch dagegen völlig unbeweglich, aber die Bruchenden stehen mit einem Spalt auseinander, fehlt der Reiz für die Kallusbildung, und der Spalt kann sich ebenfalls schlecht schließen. Eine geringe, kontrollierte Bewegung, wie sie bei einer gut sitzenden Schiene entsteht, fördert die Bildung des Kallus. Rauchen verengt die Gefäße und verschlechtert die Sauerstoffversorgung; bei Rauchern heilen Brüche im Mittel langsamer. Auch Medikamente, die die Entzündung stark hemmen, stehen im Verdacht, die frühe Phase der Heilung zu verzögern, wenn sie über lange Zeit in hoher Dosis eingenommen werden.
+Für Sportlerinnen und Sportler ist vor allem die Zeit nach dem harten Kallus wichtig. Der Knochen hält dann den Belastungen des Alltags stand, aber noch nicht in jedem Fall den Stößen und Drehkräften eines Wettkampfs. Wann eine volle Belastung wieder möglich ist, hängt vom Knochen, von der Art des Bruchs und von der Behandlung ab und wird anhand von Untersuchung und Röntgenbild entschieden.
+
+#TV2
+I TV2-d1afe1
+Y format:i-iii source:ai-checked
+P T6
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Auf einem Röntgenbild zwei Wochen nach einem Unterarmbruch eines Erwachsenen ist oft noch kein Kallus zu erkennen.
+S Der harte Kallus besteht aus Lamellenknochen, dessen Fasern in Richtung der Kräfte ausgerichtet sind.
+S Bei der direkten Knochenheilung bildet sich kaum ein sichtbarer Kallus.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Der weiche Kallus bildet sich in etwa zwei bis drei Wochen und ist auf dem Röntgenbild kaum zu sehen, weil er noch kein Mineral enthält; als Verdickung sichtbar wird erst der harte Kallus nach sechs bis zwölf Wochen. II ist nicht ableitbar: Laut Text besteht der harte Kallus aus ungeordnetem Geflechtknochen; Lamellenknochen entsteht erst beim Umbau in der vierten Phase. III ist ableitbar: Der Text sagt das ausdrücklich für Brüche, die genau aneinandergefügt und völlig ruhiggestellt sind. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, überträgt den gewöhnlichen Verlauf mit Kallus auf die direkte Heilung.
+b I ist ableitbar. Wer I streicht, setzt „ein Kallus ist da“ mit „auf dem Röntgenbild sichtbar“ gleich.
+d I ist ableitbar. Wer I streicht, setzt „ein Kallus ist da“ mit „auf dem Röntgenbild sichtbar“ gleich. II ist nicht ableitbar. Wer II mitzählt, verwechselt die dritte mit der vierten Phase.
+e II ist nicht ableitbar. Wer II mitzählt, verwechselt die dritte mit der vierten Phase.
+
+#TV3
+I TV3-050a8e
+Y format:i-iii source:ai-checked
+P T6
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Entzündungshemmende Medikamente beschleunigen die Heilung eines Bruchs, weil sie die Entzündung der ersten Tage dämpfen.
+S Ob sich im Bruchspalt zunächst Knorpel bildet, hängt unter anderem davon ab, wie gut das Gewebe mit Sauerstoff versorgt wird.
+S Bei Kindern ist die direkte Knochenheilung die Regel.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Der Text nennt die Entzündung den Startschuss der Heilung und Medikamente, die sie stark hemmen, als mögliche Ursache einer Verzögerung. II ist ableitbar: Laut Text entsteht bei schlechterer Versorgung und etwas Bewegung zunächst Knorpel, bei guter Versorgung und ruhigen Bruchenden direkt Knochen. III ist nicht ableitbar: Der Text sagt über Kinder nur, dass die Heilung schneller geht und der Umbau eine leichte Fehlstellung ausgleichen kann; über die direkte Heilung bei Kindern sagt er nichts. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, hält Entzündung grundsätzlich für schädlich; der Text sagt das Gegenteil. II ist ableitbar. Wer II streicht, übersieht die erste der beiden Bedingungen, die der Text nennt.
+c I ist nicht ableitbar. Wer I mitzählt, hält Entzündung grundsätzlich für schädlich; der Text sagt das Gegenteil.
+d III ist nicht ableitbar. Wer III mitzählt, verbindet zwei Aussagen über Kinder und über die direkte Heilung, die der Text nicht verbindet.
+e II ist ableitbar. Wer II streicht, übersieht die erste der beiden Bedingungen, die der Text nennt.
+
+#TV3
+I TV3-86737b
+Y format:i-iii source:ai-checked
+P T6
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine völlig starre Fixierung kann die Heilung verschlechtern, wenn zwischen den Bruchenden ein Spalt bleibt.
+S Zu starke Bewegung zwischen den Bruchenden kann dazu führen, dass der Bruch nicht knöchern zusammenwächst.
+S Eine Schiene schadet der Heilung, weil sie die Bruchenden nicht völlig ruhigstellt.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: Der Text sagt, dass dann der Reiz für die Kallusbildung fehlt und sich der Spalt schlecht schließen kann. II ist ableitbar: Laut Text reißen die einsprossenden Gefäße dann immer wieder ein, und es bleibt bei Bindegewebe oder Knorpel. III ist nicht ableitbar: Laut Text fördert die geringe, kontrollierte Bewegung bei einer gut sitzenden Schiene die Kallusbildung. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht, dass der Text auch ein Zuviel an Bewegung als Störung beschreibt.
+b I ist ableitbar. Wer I streicht, hält völlige Ruhe immer für das Beste; der Text nennt eine Ausnahme.
+c I ist ableitbar. Wer I streicht, hält völlige Ruhe immer für das Beste; der Text nennt eine Ausnahme. II ist ableitbar. Wer II streicht, übersieht, dass der Text auch ein Zuviel an Bewegung als Störung beschreibt. III ist nicht ableitbar. Wer III mitzählt, setzt jede Bewegung mit der schädlichen, zu starken Bewegung gleich.
+e III ist nicht ableitbar. Wer III mitzählt, setzt jede Bewegung mit der schädlichen, zu starken Bewegung gleich.
+
+#TV2
+I TV2-e89fb8
+Y format:i-iii source:ai-checked
+P T6
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der weiche Kallus ist nach zwei bis drei Wochen voll belastbar.
+S Die direkte Knochenheilung verläuft schneller als die indirekte.
+S Beim Umbau werden die Knochenfasern in zufälliger Richtung neu angeordnet.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Laut Text hält er die Enden zusammen, ist aber noch nicht belastbar. II ist nicht ableitbar: Der Text sagt ausdrücklich, dass sie nicht schneller ist. III ist nicht ableitbar: Laut Text richtet der Umbau die Fasern des Lamellenknochens in Richtung der Kräfte aus, die im Alltag wirken. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, setzt das Zusammenhalten der Bruchenden mit voller Belastbarkeit gleich.
+b II ist nicht ableitbar. Wer II mitzählt, schließt von der aufwendigeren Behandlung auf eine schnellere Heilung.
+c III ist nicht ableitbar. Wer III mitzählt, überträgt das „ungeordnet“ des Geflechtknochens auf den Lamellenknochen.
+d I ist nicht ableitbar. Wer I mitzählt, setzt das Zusammenhalten der Bruchenden mit voller Belastbarkeit gleich. II ist nicht ableitbar. Wer II mitzählt, schließt von der aufwendigeren Behandlung auf eine schnellere Heilung.
+
+#TV3
+I TV3-7270b8
+Y format:i-iii source:ai-checked
+P T6
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ist ein Knochen im Alltag wieder belastbar, kann er für einen Wettkampf noch zu schwach sein.
+S Bei Rauchern ist im Mittel eine längere Heilungsdauer eines Bruchs zu erwarten als bei Nichtrauchern.
+S Eine leichte Fehlstellung nach dem Bruch eines Kindes kann sich beim Umbau ausgleichen.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Laut Text hält der Knochen nach dem harten Kallus den Belastungen des Alltags stand, aber noch nicht in jedem Fall den Stößen und Drehkräften eines Wettkampfs. II ist ableitbar: Der Text nennt eine im Mittel langsamere Heilung bei Rauchern und erklärt sie mit der schlechteren Sauerstoffversorgung. III ist ableitbar: Laut Text kann der Umbau bei Kindern eine leichte Fehlstellung ausgleichen. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, überträgt die Aussage über Erwachsene („gelingt das kaum“) auf Kinder.
+b II ist ableitbar. Wer II streicht, denkt an einzelne Raucher, bei denen es anders sein mag; die Aussage spricht vom Mittel.
+c I ist ableitbar. Wer I streicht, setzt Alltagsbelastung und Wettkampfbelastung gleich.
+e I ist ableitbar. Wer I streicht, setzt Alltagsbelastung und Wettkampfbelastung gleich. II ist ableitbar. Wer II streicht, denkt an einzelne Raucher, bei denen es anders sein mag; die Aussage spricht vom Mittel. III ist ableitbar. Wer III streicht, überträgt die Aussage über Erwachsene („gelingt das kaum“) auf Kinder.
+
+@T7 Der Weg des Sauerstoffs in den Muskel
+Ein Muskel, der arbeitet, braucht Sauerstoff. In Ruhe nimmt ein Erwachsener etwa 0,25 Liter Sauerstoff pro Minute auf; bei einer harten Ausdauerbelastung kann es mehr als das Zehnfache sein. Auf dem Weg von der Außenluft bis in die Mitochondrien der Muskelzelle muss der Sauerstoff mehrere Stationen durchlaufen, und an jeder Station kann der Nachschub begrenzt werden.
+Die erste Station ist die Atmung. Mit jedem Atemzug gelangt Luft über Luftröhre und Bronchien in die Lungenbläschen. Die Menge Luft, die pro Minute ein- und ausgeatmet wird, das Atemminutenvolumen, ist das Produkt aus der Tiefe und der Zahl der Atemzüge. Ein Teil jedes Atemzugs füllt nur die Atemwege und erreicht die Lungenbläschen nicht; dieser Teil ist bei jedem Atemzug etwa gleich groß. Flaches, schnelles Atmen bringt deshalb bei gleichem Atemminutenvolumen weniger frische Luft in die Lungenbläschen als tiefes, langsames Atmen. Beim Gesunden ist die Atmung selten der begrenzende Schritt: Auch bei maximaler Belastung könnte er meist noch mehr Luft bewegen.
+Die zweite Station ist der Übertritt aus den Lungenbläschen ins Blut. Sauerstoff wandert durch die dünne Wand der Bläschen und der Haargefäße, und zwar umso schneller, je größer der Unterschied im Sauerstoffdruck zwischen Luft und Blut ist. In großer Höhe ist der Luftdruck und damit auch der Sauerstoffdruck der Luft geringer. Das Blut wird dann in der Lunge weniger vollständig mit Sauerstoff beladen. Bei Spitzensportlern mit sehr großer Herzleistung kann schon auf Meereshöhe die Zeit knapp werden, die das Blut in den Haargefäßen der Lunge verbringt; das Blut fließt dann so schnell hindurch, dass es nicht ganz gesättigt wird.
+Die dritte Station ist der Transport im Blut. Fast der gesamte Sauerstoff ist an das Hämoglobin der roten Blutkörperchen gebunden; nur ein sehr kleiner Teil ist im Blutplasma gelöst. Wie viel Sauerstoff ein Liter Blut tragen kann, hängt deshalb vor allem von seiner Hämoglobinkonzentration ab. Wie viel Sauerstoff pro Minute zu den Organen gelangt, ergibt sich aus diesem Gehalt und dem Herzzeitvolumen, also der Blutmenge, die das Herz pro Minute auswirft. Das Herzzeitvolumen ist das Produkt aus Herzfrequenz und Schlagvolumen. Bei Belastung steigen beide; das Schlagvolumen erreicht aber schon bei mittlerer Belastung fast seinen Höchstwert, während die Frequenz bis zur Erschöpfung weiter zunimmt. Beim gesunden, trainierten Menschen gilt das Herzzeitvolumen als der wichtigste begrenzende Schritt der maximalen Sauerstoffaufnahme.
+Die vierte Station ist die Verteilung. Das Blut wird bei Belastung umgeleitet: Die Gefäße der arbeitenden Muskeln weiten sich, die von Darm und Nieren werden enger. In Ruhe erhalten die Skelettmuskeln etwa ein Fünftel des Herzzeitvolumens, bei maximaler Belastung bis zu vier Fünftel.
+Die fünfte Station ist die Abgabe an die Muskelzelle. Im Muskel ist der Sauerstoffdruck niedrig, sodass das Hämoglobin Sauerstoff abgibt. Je dichter die Haargefäße einen Muskel durchziehen, desto kürzer ist der Weg, den der Sauerstoff bis zur nächsten Zelle zurücklegen muss, und desto länger verweilt das Blut im Muskel. Ausdauertraining vermehrt die Haargefäße im Muskel. In der Muskelzelle übernimmt der Farbstoff Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter. Ausdauertraining vermehrt auch die Mitochondrien. Wie viel Sauerstoff der Muskel jedem Liter Blut entzieht, lässt sich am Unterschied zwischen dem Sauerstoffgehalt des Blutes, das in den Muskel hineinfließt, und dem des Blutes, das ihn verlässt, ablesen.
+Die maximale Sauerstoffaufnahme, kurz VO₂max, ist die größte Menge Sauerstoff, die ein Mensch pro Minute aufnehmen und verwerten kann. Sie ist das Produkt aus dem maximalen Herzzeitvolumen und dem größten Unterschied im Sauerstoffgehalt zwischen dem Blut der Arterien und dem der Venen. Sie wird meist auf das Körpergewicht bezogen und in Millilitern pro Minute und Kilogramm angegeben. Untrainierte junge Männer erreichen etwa 45, sehr gut trainierte Ausdauersportler über 80 Milliliter pro Minute und Kilogramm. Ein Teil der Unterschiede zwischen Menschen ist angeboren; durch Training lässt sich die VO₂max meist um 10 bis 25 Prozent steigern.
+
+#TV2
+I TV2-0d5e52
+Y format:i-iii source:ai-checked
+P T7
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Beim Gesunden begrenzt in der Regel die Atmung die maximale Sauerstoffaufnahme.
+S Der größte Teil des Sauerstoffs im Blut ist im Plasma gelöst.
+S Bei maximaler Belastung erhalten die Skelettmuskeln einen größeren Anteil des Herzzeitvolumens als in Ruhe.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text ist die Atmung beim Gesunden selten der begrenzende Schritt; als wichtigster gilt beim Trainierten das Herzzeitvolumen. II ist nicht ableitbar: Laut Text ist fast der gesamte Sauerstoff an Hämoglobin gebunden. III ist ableitbar: Laut Text steigt ihr Anteil von etwa einem Fünftel auf bis zu vier Fünftel. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, hält die erste Station für die entscheidende, weil die starke Atmung bei Belastung auffällt. III ist ableitbar. Wer III streicht, überliest die Zahlen der vierten Station.
+c I ist nicht ableitbar. Wer I mitzählt, hält die erste Station für die entscheidende, weil die starke Atmung bei Belastung auffällt.
+d II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Transportformen.
+e III ist ableitbar. Wer III streicht, überliest die Zahlen der vierten Station.
+
+#TV3
+I TV3-68f9d3
+Y format:i-iii source:ai-checked
+P T7
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Wer bei gleichem Atemminutenvolumen flacher und schneller atmet, bringt weniger frische Luft in die Lungenbläschen.
+S Bei hoher Belastung steigt das Herzzeitvolumen vor allem, weil das Schlagvolumen weiter zunimmt.
+S In großer Höhe wird das Blut in der Lunge weniger vollständig mit Sauerstoff beladen, auch wenn die Hämoglobinkonzentration unverändert ist.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Der Text sagt das ausdrücklich und begründet es mit dem Teil jedes Atemzugs, der nur die Atemwege füllt. II ist nicht ableitbar: Laut Text erreicht das Schlagvolumen schon bei mittlerer Belastung fast seinen Höchstwert; darüber nimmt vor allem die Frequenz zu. III ist ableitbar: Der Sauerstoffdruck der Luft ist laut Text in großer Höhe geringer, und das Blut wird dann weniger vollständig beladen. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, sucht die Ursache im Blut; der Text nennt den geringeren Sauerstoffdruck der Luft.
+b I ist ableitbar. Wer I streicht, hält das Atemminutenvolumen allein für entscheidend.
+d I ist ableitbar. Wer I streicht, hält das Atemminutenvolumen allein für entscheidend. II ist nicht ableitbar. Wer II mitzählt, übersieht, dass die beiden Größen in unterschiedlichen Bereichen der Belastung zunehmen.
+e II ist nicht ableitbar. Wer II mitzählt, übersieht, dass die beiden Größen in unterschiedlichen Bereichen der Belastung zunehmen.
+
+#TV3
+I TV3-bbc6a1
+Y format:i-iii source:ai-checked
+P T7
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Ausdauersportler mit 70 kg Körpergewicht und einer VO₂max von 80 Millilitern pro Minute und Kilogramm nimmt bei maximaler Belastung etwa 5,6 Liter Sauerstoff pro Minute auf.
+S Bei harter Ausdauerbelastung kann ein Mensch mehr als zehnmal so viel Sauerstoff aufnehmen wie in Ruhe.
+S Durch Training lässt sich die VO₂max eines Untrainierten in der Regel verdoppeln.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: Die VO₂max ist laut Text auf das Körpergewicht bezogen: 80 ml/(min · kg) · 70 kg = 5 600 ml/min = 5,6 l/min. II ist ableitbar: Der Text nennt in Ruhe etwa 0,25 Liter pro Minute und bei harter Ausdauerbelastung mehr als das Zehnfache. III ist nicht ableitbar: Laut Text steigert Training sie meist um 10 bis 25 Prozent. Ableitbar sind also I und II.
+K 80 * 70 / 1000 ~ 5.6
+a II ist ableitbar. Wer II streicht, überliest die Angabe im ersten Absatz.
+b I ist ableitbar. Wer I streicht, rechnet nicht auf das ganze Körpergewicht hoch oder verwechselt Milliliter und Liter.
+d II ist ableitbar. Wer II streicht, überliest die Angabe im ersten Absatz. III ist nicht ableitbar. Wer III mitzählt, schließt vom Unterschied zwischen Untrainierten (etwa 45) und Spitzensportlern (über 80) auf die Wirkung des Trainings; ein Teil dieses Unterschieds ist laut Text angeboren.
+e III ist nicht ableitbar. Wer III mitzählt, schließt vom Unterschied zwischen Untrainierten (etwa 45) und Spitzensportlern (über 80) auf die Wirkung des Trainings; ein Teil dieses Unterschieds ist laut Text angeboren.
+
+#TV2
+I TV2-c4fbaf
+Y format:i-iii source:ai-checked
+P T7
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ausdauertraining vermehrt die Haargefäße im Muskel und verkürzt dadurch die Zeit, die das Blut im Muskel verweilt.
+S Wie viel Sauerstoff ein Muskel jedem Liter Blut entzieht, lässt sich am Unterschied im Sauerstoffgehalt zwischen zu- und abfließendem Blut ablesen.
+S Myoglobin transportiert den Sauerstoff im Blut von der Lunge zum Muskel.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text verlängert eine dichtere Versorgung mit Haargefäßen die Verweildauer des Blutes. II ist ableitbar: Das steht so am Ende der fünften Station. III ist nicht ableitbar: Laut Text übernimmt Myoglobin den Sauerstoff erst in der Muskelzelle; im Blut trägt ihn das Hämoglobin. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, prüft nur die erste Hälfte der Aussage; die zweite verdreht die Richtung. II ist ableitbar. Wer II streicht, übersieht den letzten Satz dieser Station.
+c I ist nicht ableitbar. Wer I mitzählt, prüft nur die erste Hälfte der Aussage; die zweite verdreht die Richtung.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt Myoglobin und Hämoglobin.
+e II ist ableitbar. Wer II streicht, übersieht den letzten Satz dieser Station.
+
+#TV3
+I TV3-e9f343
+Y format:i-iii source:ai-checked
+P T7
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Sinkt die Hämoglobinkonzentration bei gleichem Herzzeitvolumen und sonst gleichen Bedingungen, gelangt weniger Sauerstoff pro Minute zu den Organen.
+S Bei Spitzensportlern kann das Blut die Lunge schon auf Meereshöhe nicht ganz gesättigt verlassen.
+S Eine hohe VO₂max kann auf einem großen maximalen Herzzeitvolumen, auf einem großen Unterschied im Sauerstoffgehalt zwischen Arterien und Venen oder auf beidem beruhen.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Laut Text ergibt sich die Sauerstoffmenge pro Minute aus dem Sauerstoffgehalt des Blutes, der vor allem von der Hämoglobinkonzentration abhängt, und dem Herzzeitvolumen. II ist ableitbar: Der Text nennt das für Spitzensportler mit sehr großer Herzleistung, weil das Blut die Haargefäße der Lunge dann sehr schnell durchfließt. III ist ableitbar: Die VO₂max ist laut Text das Produkt dieser beiden Größen; ein großes Produkt kann von jedem der beiden Faktoren herrühren. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe. III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die VO₂max als Produkt zweier Größen beschreibt.
+b III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die VO₂max als Produkt zweier Größen beschreibt.
+c II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe.
+d I ist ableitbar. Wer I streicht, übersieht, dass beide Faktoren die Menge bestimmen.
+
+@T8 Wie Schmerz entsteht und gehemmt wird
+Schmerz ist ein Warnsignal. Er entsteht nicht im verletzten Gewebe selbst, sondern im Gehirn, das Meldungen aus dem Körper auswertet. Die Meldungen stammen von freien Nervenendigungen, den Nozizeptoren, die in Haut, Muskeln, Gelenken und vielen inneren Organen liegen. Nozizeptoren reagieren auf starke Reize, die Gewebe schädigen oder zu schädigen drohen: auf starken Druck, auf Hitze über etwa 45 °C, auf Kälte und auf Stoffe, die bei einer Verletzung oder Entzündung frei werden. Das Gehirn selbst besitzt keine Nozizeptoren; Eingriffe am Gehirngewebe schmerzen deshalb nicht, wohl aber Eingriffe an seinen Hirnhäuten.
+Von den Nozizeptoren führen zwei Arten von Nervenfasern zum Rückenmark. Die A-Delta-Fasern sind dünn von einer Myelinscheide umhüllt und leiten mit etwa 5 bis 30 Metern pro Sekunde. Sie vermitteln den ersten, hellen und gut zu ortenden Schmerz, etwa wenn man sich in den Finger schneidet. Die C-Fasern besitzen keine Myelinscheide und leiten nur mit etwa 0,5 bis 2 Metern pro Sekunde. Sie vermitteln den zweiten, dumpfen und schlecht zu ortenden Schmerz, der einige Augenblicke später einsetzt und länger anhält. Je weiter die Verletzung vom Rückenmark entfernt ist, desto deutlicher lassen sich die beiden Schmerzen zeitlich unterscheiden.
+Im Hinterhorn des Rückenmarks geben die Fasern ihre Meldung an eine zweite Nervenzelle weiter. Deren Fortsatz kreuzt auf die andere Seite des Rückenmarks und zieht dort zum Thalamus im Gehirn. Im Thalamus wird die Meldung auf weitere Nervenzellen umgeschaltet, deren Fortsätze in verschiedene Bereiche der Großhirnrinde ziehen. Ein Bereich bestimmt, wo der Schmerz sitzt und wie stark er ist; andere Bereiche verleihen ihm seine unangenehme Färbung und verbinden ihn mit Gefühlen und Erinnerungen.
+Die Weiterleitung im Rückenmark ist kein fester Draht, sondern lässt sich verstärken und abschwächen. Abgeschwächt wird sie zum Beispiel, wenn zugleich dicke Nervenfasern erregt werden, die Berührung und Druck melden. Diese Fasern hemmen über kleine Zwischenzellen im Hinterhorn die Weiterleitung der Schmerzmeldung. Das erklärt, warum Reiben einer gestoßenen Stelle den Schmerz lindern kann. Außerdem ziehen Bahnen vom Hirnstamm abwärts zum Hinterhorn und hemmen dort die Weiterleitung. Sie werden unter anderem in Gefahr und unter großer Anspannung aktiv. Ihre Botenstoffe sind zum Teil körpereigene Opioide, die Endorphine. Diese absteigende Hemmung erklärt, warum Sportlerinnen und Sportler eine Verletzung im Wettkampf manchmal erst nach dem Spiel bemerken.
+Verstärkt wird die Weiterleitung bei einer Entzündung. Verletzte Zellen und Abwehrzellen setzen Stoffe frei, darunter die Prostaglandine. Diese senken die Reizschwelle der Nozizeptoren, sodass schon schwache Reize, etwa eine leichte Berührung oder die normale Bewegung eines Gelenks, Schmerz auslösen. Medikamente wie Ibuprofen hemmen ein Enzym, das für die Bildung der Prostaglandine nötig ist; sie lindern deshalb vor allem Schmerzen, an denen eine Entzündung beteiligt ist. Opioide wie Morphin wirken anders: Sie binden an dieselben Rezeptoren wie die Endorphine und hemmen die Weiterleitung im Rückenmark und im Gehirn; sie können deshalb auch Schmerzen lindern, an denen keine Entzündung beteiligt ist.
+Schmerzen aus inneren Organen werden oft an einer ganz anderen Stelle gespürt, nämlich an einem bestimmten Bereich der Haut. Der Grund: Fasern aus dem Organ und Fasern aus diesem Hautbereich enden im Rückenmark an denselben Nervenzellen. Das Gehirn ordnet die Meldung dann dem Ort zu, von dem es sonst die meisten Meldungen erhält, der Haut. So kann sich ein Herzinfarkt als Schmerz im linken Arm äußern. Man nennt das übertragenen Schmerz.
+Hält ein starker Schmerz lange an, können sich die Nervenzellen im Rückenmark verändern. Sie reagieren dann stärker auf jede Meldung und manchmal auch auf Meldungen der Berührungsfasern. Schmerz kann so bestehen bleiben, obwohl die ursprüngliche Verletzung längst verheilt ist. Man spricht dann von chronischem Schmerz; er gilt als eigene Erkrankung und wird anders behandelt als ein frischer Schmerz.
+Eine seltene angeborene Störung zeigt, wie wichtig das Warnsignal ist. Menschen, deren Nozizeptoren keine Meldungen erzeugen können, spüren keinen Schmerz. Sie verletzen sich häufig, ohne es zu merken, beißen sich als Kinder auf Zunge und Lippen und bemerken Knochenbrüche oder entzündete Gelenke nicht. Berührung, Druck und Temperatur nehmen viele von ihnen dagegen normal wahr, weil diese Empfindungen über andere Fasern gemeldet werden.
+
+#TV2
+I TV2-9e5102
+Y format:i-iii source:ai-checked
+P T8
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Schnitt in die Fingerkuppe wird zuerst als heller, gut zu ortender Schmerz und erst danach als dumpfer Schmerz empfunden.
+S Die C-Fasern leiten schneller als die A-Delta-Fasern, weil sie keine Myelinscheide besitzen.
+S Ein Eingriff an den Hirnhäuten verursacht keinen Schmerz, weil das Gehirn keine Nozizeptoren besitzt.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Der helle Schmerz wird laut Text über die schnelleren A-Delta-Fasern gemeldet, der dumpfe über die langsameren C-Fasern und setzt einige Augenblicke später ein. II ist nicht ableitbar: Laut Text leiten die C-Fasern ohne Myelinscheide mit 0,5 bis 2 Metern pro Sekunde deutlich langsamer als die A-Delta-Fasern mit 5 bis 30 Metern pro Sekunde. III ist nicht ableitbar: Laut Text schmerzen Eingriffe am Gehirngewebe nicht, Eingriffe an den Hirnhäuten aber sehr wohl. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, übersieht die zeitliche Reihenfolge, die aus den Leitungsgeschwindigkeiten folgt. II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Fasertypen oder die Wirkung der Myelinscheide.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Fasertypen oder die Wirkung der Myelinscheide.
+d III ist nicht ableitbar. Wer III mitzählt, überträgt die Aussage über das Gehirngewebe auf die Hirnhäute.
+e I ist ableitbar. Wer I streicht, übersieht die zeitliche Reihenfolge, die aus den Leitungsgeschwindigkeiten folgt.
+
+#TV3
+I TV3-c1e911
+Y format:i-iii source:ai-checked
+P T8
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ibuprofen wirkt, indem es an dieselben Rezeptoren bindet wie die Endorphine.
+S Bei einem entzündeten Gelenk kann schon eine normale Bewegung Schmerz auslösen.
+S Ibuprofen lindert einen Schmerz mit Entzündung eher als einen Schmerz ohne Entzündung.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Laut Text hemmt Ibuprofen ein Enzym, das für die Bildung der Prostaglandine nötig ist; an die Rezeptoren der Endorphine binden die Opioide. II ist ableitbar: Prostaglandine senken laut Text bei einer Entzündung die Reizschwelle der Nozizeptoren, sodass auch die normale Bewegung eines Gelenks schmerzt. III ist ableitbar: Laut Text lindert es vor allem Schmerzen, an denen eine Entzündung beteiligt ist, weil es die Bildung der Prostaglandine hemmt. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die beiden Gruppen von Schmerzmitteln. II ist ableitbar. Wer II streicht, hält Schmerz nur bei starken Reizen für möglich und übersieht die gesenkte Reizschwelle. III ist ableitbar. Wer III streicht, hält ein Schmerzmittel bei jedem Schmerz für gleich wirksam.
+b III ist ableitbar. Wer III streicht, hält ein Schmerzmittel bei jedem Schmerz für gleich wirksam.
+c II ist ableitbar. Wer II streicht, hält Schmerz nur bei starken Reizen für möglich und übersieht die gesenkte Reizschwelle.
+e I ist nicht ableitbar. Wer I mitzählt, verwechselt die beiden Gruppen von Schmerzmitteln.
+
+#TV3
+I TV3-e83bf5
+Y format:i-iii source:ai-checked
+P T8
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der Schmerz im linken Arm bei einem Herzinfarkt entsteht, weil Nozizeptoren im Arm gereizt werden.
+S Dass eine Spielerin eine Verletzung erst nach dem Spiel bemerkt, kann an absteigenden Bahnen liegen, die die Weiterleitung im Rückenmark hemmen.
+S Bei chronischem Schmerz kann schon eine Berührung Schmerz auslösen.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text stammen die Meldungen aus dem Herzen; das Gehirn ordnet sie nur der Haut zu, weil die Fasern im Rückenmark an denselben Nervenzellen enden. II ist ableitbar: Der Text nennt die absteigende Hemmung unter großer Anspannung als Erklärung dafür, dass Verletzungen im Wettkampf manchmal erst nach dem Spiel bemerkt werden. III ist ableitbar: Laut Text reagieren die veränderten Nervenzellen im Rückenmark dann manchmal auch auf Meldungen der Berührungsfasern. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, übersieht den Hinweis auf die Berührungsfasern im Abschnitt über chronischen Schmerz.
+b II ist ableitbar. Wer II streicht, sucht die Ursache am Ort der Verletzung statt im Rückenmark.
+d I ist nicht ableitbar. Wer I mitzählt, verlegt die Ursache an den Ort, an dem der Schmerz gespürt wird.
+e II ist ableitbar. Wer II streicht, sucht die Ursache am Ort der Verletzung statt im Rückenmark. III ist ableitbar. Wer III streicht, übersieht den Hinweis auf die Berührungsfasern im Abschnitt über chronischen Schmerz.
+
+#TV2
+I TV2-624d37
+Y format:i-iii source:ai-checked
+P T8
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Mensch, der angeboren keinen Schmerz spürt, kann auch Temperaturen nicht wahrnehmen.
+S Die Fortsätze der zweiten Nervenzelle ziehen auf derselben Seite des Rückenmarks zum Gehirn.
+S Chronischer Schmerz zeigt an, dass die ursprüngliche Verletzung noch nicht verheilt ist.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Laut Text nehmen viele von ihnen Temperatur normal wahr, weil sie über andere Fasern gemeldet wird. II ist nicht ableitbar: Laut Text kreuzen sie auf die andere Seite des Rückenmarks. III ist nicht ableitbar: Laut Text kann Schmerz bestehen bleiben, obwohl die Verletzung längst verheilt ist. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, setzt die Schmerzfasern mit allen Fasern der Haut gleich.
+b II ist nicht ableitbar. Wer II mitzählt, überliest das Kreuzen im Absatz über das Hinterhorn.
+c III ist nicht ableitbar. Wer III mitzählt, hält Schmerz immer für ein Zeichen fortbestehender Schädigung.
+d II ist nicht ableitbar. Wer II mitzählt, überliest das Kreuzen im Absatz über das Hinterhorn. III ist nicht ableitbar. Wer III mitzählt, hält Schmerz immer für ein Zeichen fortbestehender Schädigung.
+
+#TV3
+I TV3-28ad2e
+Y format:i-iii source:ai-checked
+P T8
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Reiben einer gestoßenen Stelle lindert den Schmerz, weil dabei Endorphine aus dem Hirnstamm ausgeschüttet werden.
+S Je näher eine Verletzung am Rückenmark liegt, desto deutlicher lassen sich der erste und der zweite Schmerz zeitlich unterscheiden.
+S Morphin kann auch einen Schmerz lindern, an dem keine Entzündung beteiligt ist.
+A* nur III
+B nur I und II
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text wirkt das Reiben über dicke Berührungsfasern, die über Zwischenzellen im Hinterhorn hemmen; Endorphine nennt der Text bei der absteigenden Hemmung. II ist nicht ableitbar: Laut Text ist es umgekehrt: Je weiter die Verletzung vom Rückenmark entfernt ist, desto deutlicher lassen sich die beiden trennen. III ist ableitbar: Laut Text hemmt Morphin die Weiterleitung im Rückenmark und im Gehirn und kann deshalb auch Schmerzen ohne Entzündung lindern. Ableitbar ist also nur III.
+b I ist nicht ableitbar. Wer I mitzählt, vermischt die beiden Hemmwege des Textes. II ist nicht ableitbar. Wer II mitzählt, verdreht die Richtung des Zusammenhangs. III ist ableitbar. Wer III streicht, überträgt die Einschränkung, die für Ibuprofen gilt, auf die Opioide.
+c I ist nicht ableitbar. Wer I mitzählt, vermischt die beiden Hemmwege des Textes.
+d II ist nicht ableitbar. Wer II mitzählt, verdreht die Richtung des Zusammenhangs.
+e III ist ableitbar. Wer III streicht, überträgt die Einschränkung, die für Ibuprofen gilt, auf die Opioide.
+
+@T9 Was im Muskel nach dem Krafttraining geschieht
+Krafttraining setzt einen Reiz, auf den der Muskel mit Anpassung antwortet. Die Anpassung geschieht nicht während des Trainings, sondern in den Stunden und Tagen danach. Während des Trainings wird der Muskel zunächst schwächer: Seine Energievorräte nehmen ab, Stoffwechselprodukte sammeln sich an, und bei ungewohnten Übungen werden feine Strukturen in den Muskelfasern beschädigt.
+Ein Muskel besteht aus langen Muskelfasern, von denen jede viele Zellkerne enthält. In jeder Faser liegen Bündel von Eiweißfäden, die sich bei der Kontraktion ineinanderschieben. Die Kraft eines Muskels hängt vor allem von seinem Querschnitt ab, also davon, wie viele dieser Eiweißfäden nebeneinanderliegen, und davon, wie gut das Nervensystem die Fasern gleichzeitig ansteuert.
+In den ersten Wochen eines Krafttrainings nimmt die Kraft deutlich zu, obwohl der Muskel kaum dicker wird. Diese frühe Zunahme geht vor allem auf das Nervensystem zurück: Es lernt, mehr Fasern zugleich zu aktivieren, die Fasern im richtigen Takt anzusteuern und die Gegenspieler weniger mitarbeiten zu lassen. Erst nach etwa sechs bis acht Wochen trägt das Dickenwachstum der Fasern einen wachsenden Anteil zur Kraftzunahme bei.
+Das Dickenwachstum entsteht dadurch, dass die Faser mehr Eiweiß aufbaut, als sie abbaut. Eiweiß wird im Muskel ständig auf- und abgebaut. Nach einem Krafttraining ist der Aufbau für etwa ein bis zwei Tage gesteigert. Damit die Bilanz positiv wird, braucht der Muskel Bausteine, die Aminosäuren, die mit eiweißhaltiger Nahrung aufgenommen werden. Ohne ausreichende Zufuhr kann der Abbau den gesteigerten Aufbau aufwiegen, und der Muskel wächst nicht. Ein Signalweg in der Faser, an dem das Enzym mTOR beteiligt ist, verknüpft dabei die mechanische Belastung und das Angebot an Aminosäuren mit dem Aufbau.
+Jeder Zellkern einer Muskelfaser kann nur einen begrenzten Bereich der Faser mit Eiweiß versorgen. Wird eine Faser stark dicker, braucht sie zusätzliche Zellkerne. Diese liefern die Satellitenzellen, Stammzellen, die zwischen der Faser und ihrer äußeren Hülle liegen. Nach Belastung oder Verletzung teilen sie sich; ein Teil der Tochterzellen verschmilzt mit der Faser und gibt ihr seinen Zellkern, ein anderer Teil bleibt als Satellitenzelle zurück. Bei einer Verletzung reparieren Satellitenzellen auch beschädigte Fasern. Mit zunehmendem Alter nimmt die Zahl der Satellitenzellen ab.
+Der Muskelkater, der ein bis zwei Tage nach einer ungewohnten Belastung einsetzt und nach etwa drei bis fünf Tagen abklingt, entsteht vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen oder beim langsamen Absenken einer Hantel. Er geht auf feine Schäden in den Muskelfasern und die darauf folgende Entzündung zurück. Lange galt das Laktat als Ursache; es ist jedoch schon eine Stunde nach der Belastung weitgehend aus dem Muskel verschwunden und kann den Kater, der erst Tage später seinen Höhepunkt hat, nicht erklären. Wird dieselbe Übung nach einigen Tagen wiederholt, ist der Muskelkater meist deutlich schwächer; der Muskel hat sich bereits an diese Belastung gewöhnt.
+Wie stark ein Muskel auf dasselbe Training anspricht, unterscheidet sich zwischen Menschen erheblich. Manche gewinnen in zwölf Wochen kaum Muskelmasse, andere ein Vielfaches davon. Ein Teil dieser Unterschiede ist angeboren; ein anderer hängt davon ab, wie gut jemand schläft, sich ernährt und zwischen den Einheiten erholt. Auch das Alter spielt eine Rolle, unter anderem, weil die Zahl der Satellitenzellen mit den Jahren abnimmt.
+Wie oft ein Muskel trainiert werden sollte, hängt mit diesen Abläufen zusammen. Kommt der nächste starke Reiz, bevor sich der Muskel erholt hat, kann die Leistung über Wochen sinken. Kommt er sehr viel später, ist der gesteigerte Aufbau längst abgeklungen, und die Wirkung der einzelnen Einheiten summiert sich kaum. Viele Trainingspläne sehen deshalb für dieselbe Muskelgruppe zwei bis drei Einheiten pro Woche vor. Hört man mit dem Training ganz auf, geht die Kraft langsamer verloren, als sie aufgebaut wurde; die zusätzlichen Zellkerne bleiben nach heutigem Wissen zum Teil über lange Zeit erhalten.
+
+#TV2
+I TV2-bfb5a1
+Y format:i-iii source:ai-checked
+P T9
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach vier Wochen Krafttraining kann ein Anfänger deutlich kräftiger sein, ohne dass seine Muskeln merklich dicker geworden sind.
+S Während des Trainings wächst der Muskel am stärksten.
+S Satellitenzellen liegen im Inneren der Muskelfaser zwischen den Eiweißfäden.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laut Text nimmt die Kraft in den ersten Wochen vor allem durch das Nervensystem zu, während der Muskel kaum dicker wird. II ist nicht ableitbar: Laut Text wird der Muskel während des Trainings zunächst schwächer; die Anpassung geschieht in den Stunden und Tagen danach. III ist nicht ableitbar: Laut Text liegen sie zwischen der Faser und ihrer äußeren Hülle. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, setzt Kraftzunahme mit Muskelwachstum gleich. II ist nicht ableitbar. Wer II mitzählt, verlegt die Anpassung in die Belastung selbst.
+c II ist nicht ableitbar. Wer II mitzählt, verlegt die Anpassung in die Belastung selbst.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt die Lage der Satellitenzellen mit der der Eiweißfäden.
+e I ist ableitbar. Wer I streicht, setzt Kraftzunahme mit Muskelwachstum gleich.
+
+#TV3
+I TV3-289ef4
+Y format:i-iii source:ai-checked
+P T9
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Muskelkater entsteht vor allem, weil sich Laktat im Muskel ansammelt.
+S Wer zum ersten Mal lange bergab läuft, kann zwei Tage später Muskelkater haben.
+S Wer eine Woche nach einem ersten langen Bergablauf dieselbe Strecke mit vergleichbarem Tempo wieder läuft, hat danach meist schwächeren Muskelkater als beim ersten Mal.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Der Text weist das zurück: Laktat ist eine Stunde nach der Belastung weitgehend verschwunden, der Kater erreicht erst Tage später seinen Höhepunkt. II ist ableitbar: Laut Text entsteht Muskelkater vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen, und setzt ein bis zwei Tage nach einer ungewohnten Belastung ein. III ist ableitbar: Laut Text ist der Kater bei einer Wiederholung nach einigen Tagen meist deutlich schwächer, weil sich der Muskel an die Belastung gewöhnt hat. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, folgt der alten Erklärung, die der Text ausdrücklich zurückweist. II ist ableitbar. Wer II streicht, hält Bergablaufen für zu leicht, um Muskelkater auszulösen; der Text nennt es als Beispiel. III ist ableitbar. Wer III streicht, übersieht den Gewöhnungseffekt am Ende des Absatzes über den Muskelkater.
+b III ist ableitbar. Wer III streicht, übersieht den Gewöhnungseffekt am Ende des Absatzes über den Muskelkater.
+c II ist ableitbar. Wer II streicht, hält Bergablaufen für zu leicht, um Muskelkater auszulösen; der Text nennt es als Beispiel.
+e I ist nicht ableitbar. Wer I mitzählt, folgt der alten Erklärung, die der Text ausdrücklich zurückweist.
+
+#TV3
+I TV3-98caca
+Y format:i-iii source:ai-checked
+P T9
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ohne ausreichend Eiweiß in der Nahrung kann ein Krafttraining ohne Muskelwachstum bleiben.
+S Wird eine Muskelfaser stark dicker, nimmt die Zahl ihrer Zellkerne zu.
+S Satellitenzellen verbrauchen sich bei jeder Teilung vollständig, sodass nach einigen Trainingsjahren keine mehr vorhanden sind.
+A nur I
+B* nur I und II
+C nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Laut Text kann der Abbau dann den gesteigerten Aufbau aufwiegen, und der Muskel wächst nicht. II ist ableitbar: Laut Text braucht eine stark wachsende Faser zusätzliche Zellkerne, die von Satellitenzellen stammen. III ist nicht ableitbar: Laut Text bleibt nach der Teilung ein Teil der Tochterzellen als Satellitenzelle zurück; der Text nennt nur eine Abnahme mit dem Alter. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht, dass jeder Zellkern nur einen begrenzten Bereich der Faser versorgen kann.
+c II ist ableitbar. Wer II streicht, übersieht, dass jeder Zellkern nur einen begrenzten Bereich der Faser versorgen kann. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass sich der Vorrat bei der Teilung zum Teil erneuert.
+d I ist ableitbar. Wer I streicht, hält den Trainingsreiz allein für ausreichend. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass sich der Vorrat bei der Teilung zum Teil erneuert.
+e III ist nicht ableitbar. Wer III mitzählt, übersieht, dass sich der Vorrat bei der Teilung zum Teil erneuert.
+
+#TV3
+I TV3-a1cdc4
+Y format:i-iii source:ai-checked
+P T9
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Trainiert jemand dieselbe Muskelgruppe nur alle drei Wochen, summiert sich die Wirkung der einzelnen Einheiten kaum.
+S Wer mit dem Krafttraining aufhört, verliert seine Kraft schneller, als er sie aufgebaut hat.
+S Zwei Menschen, die zwölf Wochen lang dasselbe Training machen, können sehr unterschiedlich viel Muskelmasse gewinnen.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Laut Text ist der gesteigerte Aufbau nach ein bis zwei Tagen abgeklungen, und kommt der nächste Reiz sehr viel später, summiert sich die Wirkung kaum. II ist nicht ableitbar: Laut Text geht die Kraft langsamer verloren, als sie aufgebaut wurde. III ist ableitbar: Laut Text unterscheiden sich Menschen darin erheblich; manche gewinnen in zwölf Wochen kaum Muskelmasse, andere ein Vielfaches davon. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, nimmt an, dasselbe Training führe bei allen zum selben Ergebnis.
+b I ist ableitbar. Wer I streicht, verbindet die Dauer des gesteigerten Aufbaus nicht mit dem Abstand der Einheiten.
+d I ist ableitbar. Wer I streicht, verbindet die Dauer des gesteigerten Aufbaus nicht mit dem Abstand der Einheiten. II ist nicht ableitbar. Wer II mitzählt, verdreht den Vergleich am Ende des Textes.
+e II ist nicht ableitbar. Wer II mitzählt, verdreht den Vergleich am Ende des Textes.
+
+#TV2
+I TV2-fa177f
+Y format:i-iii source:ai-checked
+P T9
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Die Kraft eines Muskels hängt allein davon ab, wie dick er ist.
+S Das Enzym mTOR ist ein Baustein, aus dem neues Muskeleiweiß aufgebaut wird.
+S Kommt ein neuer starker Reiz immer wieder, bevor sich der Muskel erholt hat, kann die Leistung über Wochen sinken statt steigen.
+A* nur III
+B nur I und II
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text hängt sie auch davon ab, wie gut das Nervensystem die Fasern gleichzeitig ansteuert. II ist nicht ableitbar: Laut Text ist mTOR an einem Signalweg beteiligt, der Belastung und Aminosäureangebot mit dem Aufbau verknüpft; die Bausteine sind die Aminosäuren. III ist ableitbar: Der Text sagt, dass die Leistung dann über Wochen sinken kann. Ableitbar ist also nur III.
+b I ist nicht ableitbar. Wer I mitzählt, übersieht den zweiten Faktor im zweiten Absatz. II ist nicht ableitbar. Wer II mitzählt, verwechselt das Signal mit dem Baustein. III ist ableitbar. Wer III streicht, hält mehr Training immer für besser.
+c I ist nicht ableitbar. Wer I mitzählt, übersieht den zweiten Faktor im zweiten Absatz.
+d II ist nicht ableitbar. Wer II mitzählt, verwechselt das Signal mit dem Baustein.
+e III ist ableitbar. Wer III streicht, hält mehr Training immer für besser.
