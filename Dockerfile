@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 # Lernwerk: the built app (one HTML file, study sheets, figures) served by the app server
 # (server/), which also stores progress under /data. Build: docker build -t lernwerk .
 # The figures are Git LFS objects: check out with LFS (git lfs pull) before building.
