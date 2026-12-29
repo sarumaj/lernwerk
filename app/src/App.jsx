@@ -621,7 +621,8 @@ function Sources() {
             <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a>
             <span className={`pill ${source.cost === 'free' ? 'ok' : 'mid'}`}>{t(`src.${source.cost}`)}</span>
             <p>{source.text}</p>
-            <p className="muted small">{source.by} · {t('src.for', { f: source.for })}</p>
+            {source.links?.length > 0 && <p className="small">{source.links.map((link) => <a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label}</a>)}</p>}
+            <p className="muted small">{source.by} · {t('src.for', { f: source.for })}{source.checked && ` · ${t('src.checked', { d: source.checked })}`}</p>
           </li>
         ))}
       </ul>

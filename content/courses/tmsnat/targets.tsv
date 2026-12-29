@@ -1,140 +1,141 @@
 # Targets of the TMSnat course: the coverage rule of scripts/coverage_rule.py (its docstring
-# describes the columns). Rows come from the coverage audit: NaWi follows the HAM-Nat catalogue
-# bullet by bullet, the other groups the official structure (P1) and the brochure's task types (P2).
+# describes the columns). Rows come from the coverage audit: NaWi follows the official NaWi
+# catalogue (P6, the HAM-Nat catalogue of July 2024 unchanged) bullet by bullet, the other groups
+# the official structure (P7) and the brochure's task types (P2).
 # min is the aim; floor is today's count and only rises (make ratchet).
 id	group	topic	source	page	conf	keys	floor	min	form
-NW-M1	1	Potenzrechnung, Logarithmus	P5	S. 1	O	M1	4	4	
-NW-M2	1	Prozentrechnung	P5	S. 1	O	M2	4	4	
-NW-M3	1	Flächen- und Volumenberechnungen	P5	S. 1	O	M3	3	3	
-NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P5	S. 1	O	M4	6	4	
-NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P5	S. 1	O	PE1	3	3	
-NW-PE2	1	Winkelmaße (Grad und Radiant)	P5	S. 1	O	PE2	3	3	
-NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P5	S. 1	O	PE3	4	4	
-NW-PM1	1	Geschwindigkeit, Beschleunigung, Impuls	P5	S. 1	O	PM1	4	4	
-NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P5	S. 1	O	PM2	3	3	
-NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P5	S. 1	O	PM3	4	4	
-NW-PM4	1	(hydrostatischer) Druck, Dichte	P5	S. 1	O	PM4	3	3	
-NW-PM5	1	Hebel, Feder, Flaschenzug	P5	S. 1	O	PM5	3	3	
-NW-PW1	1	Temperatur	P5	S. 1	O	PW1	3	3	
-NW-PW2	1	Wärme, Wärmekapazität	P5	S. 1	O	PW2	3	3	
-NW-PW3	1	Hauptsätze der Wärmelehre	P5	S. 1	O	PW3	3	3	
-NW-PW4	1	allgemeine Gasgleichung	P5	S. 1	O	PW4	3	3	
-NW-PO1	1	Brechung, Reflexion	P5	S. 1	O	PO1	3	3	
-NW-PO2	1	Strahlengang an konvexen und konkaven Linsen	P5	S. 1	O	PO2	4	3	
-NW-PO3	1	Linsengleichung	P5	S. 1	O	PO3	3	3	
-NW-PO4	1	Schwingungen, Frequenz	P5	S. 1	O	PO4	3	3	
-NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P5	S. 1	O	PO5	3	3	
-NW-PO6	1	Interferenz	P5	S. 1	O	PO6	3	3	
-NW-PO7	1	Akustik, Dämpfung (dB)	P5	S. 1	O	PO7	3	3	
-NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P5	S. 1	O	PL1	3	3	
-NW-PL2	1	Coulombsches Gesetz	P5	S. 1	O	PL2	3	3	
-NW-PL3	1	Stromstärke, Spannung, Widerstand, Ohmsches Gesetz	P5	S. 1	O	PL3	4	4	
-NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P5	S. 1	O	PL4	4	4	
-NW-PL5	1	elektrische Leistung, Arbeit, Energie	P5	S. 1	O	PL5	3	3	
-NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P5	S. 1	O	PL6	3	3	
-NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P5	S. 1	O	CA1	3	3	
-NW-CA2	1	Atommasse, Isotope	P5	S. 1	O	CA2	3	3	
-NW-CA3	1	Elektronegativität	P5	S. 1	O	CA3	3	3	
-NW-CA4	1	Periodensystem der Elemente	P5	S. 1	O	CA4	3	3	
-NW-CA5	1	Radioaktivität	P5	S. 1	O	CA5	4	4	
-NW-CB1	1	Ionische Bindung	P5	S. 1	O	CB1	3	3	
-NW-CB2	1	kovalente Bindung	P5	S. 1	O	CB2	3	3	
-NW-CB3	1	Wasserstoffbrückenbindung	P5	S. 1	O	CB3	3	3	
-NW-CB4	1	van der Waals Bindungen	P5	S. 1	O	CB4	3	3	
-NW-CZ1	1	Phasen und -übergänge	P5	S. 2	O	CZ1	3	3	
-NW-CZ2	1	Stoffe, Gemische, Lösungen	P5	S. 2	O	CZ2	3	3	
-NW-CZ3	1	hydrophil/hydrophob, Löslichkeit	P5	S. 2	O	CZ3	3	3	
-NW-CR1	1	Formelschreibweise; Stöchiometrie	P5	S. 2	O	CR1	6	4	
-NW-CR2	1	Exotherm/endotherm und exergon/endergon	P5	S. 2	O	CR2	3	3	
-NW-CR3	1	Massenwirkungsgesetz und Gleichgewichte	P5	S. 2	O	CR3	3	3	
-NW-CR4	1	Aktivierungsenergie, Katalysator	P5	S. 2	O	CR4	3	3	
-NW-CR5	1	Reaktionsgeschwindigkeit	P5	S. 2	O	CR5	3	3	
-NW-CC1	1	Stoffmenge, molare Masse	P5	S. 2	O	CC1	4	4	
-NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P5	S. 2	O	CC2	4	4	
-NW-CC3	1	Verdünnungen	P5	S. 2	O	CC3	4	4	
-NW-CO1	1	Redoxreaktionen	P5	S. 2	O	CO1	3	3	
-NW-CO2	1	Oxidationszahlen	P5	S. 2	O	CO2	3	3	
-NW-CO3	1	Galvanisches Element	P5	S. 2	O	CO3	3	3	
-NW-CO4	1	Spannungsreihe	P5	S. 2	O	CO4	3	3	
-NW-CG1	1	Kohlenstoff; funktionelle Gruppen	P5	S. 2	O	CG1	3	3	
-NW-CG2	1	Alkane, Alkene, Alkine	P5	S. 2	O	CG2	3	3	
-NW-CG3	1	Alkohole, Aldehyde, Ketone	P5	S. 2	O	CG3	3	3	
-NW-CG4	1	Carbonsäuren, Ester	P5	S. 2	O	CG4	3	3	
-NW-CG5	1	Aromaten (Benzol)	P5	S. 2	O	CG5	3	3	
-NW-CG6	1	Kohlenhydrate	P5	S. 2	O	CG6	3	3	
-NW-CG7	1	Proteine	P5	S. 2	O	CG7	3	3	
-NW-CG8	1	Fette	P5	S. 2	O	CG8	3	3	
-NW-CG9	1	Isomerie	P5	S. 2	O	CG9	3	3	
-NW-CS1	1	pH-Wert	P5	S. 2	O	CS1	4	4	
-NW-CS2	1	Henderson-Hasselbalch-Gleichung; Puffer	P5	S. 2	O	CS2	4	4	
-NW-CS3	1	Säuren/Basen nach Brönsted	P5	S. 2	O	CS3	3	3	
-NW-CS4	1	Autoprotolyse/Ionenprodukt des Wassers	P5	S. 2	O	CS4	3	3	
-NW-CS5	1	Säurestärke	P5	S. 2	O	CS5	3	3	
-NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P5	S. 2	O	CS6	3	3	
-NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P5	S. 2	O	CS7	4	3	
-NW-BZ1	1	Prokaryonten	P5	S. 2	O	BZ1	3	3	
-NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P5	S. 2	O	BZ2	4	4	
-NW-BZ3	1	Membranen	P5	S. 2	O	BZ3	4	4	
-NW-BZ4	1	Zellteilung, Mitose	P5	S. 2	O	BZ4	4	4	
-NW-BZ5	1	Meiose	P5	S. 2	O	BZ5	4	4	
-NW-BZ6	1	Blutgruppen	P5	S. 2	O	BZ6	3	3	
-NW-BZ7	1	Viren	P5	S. 2	O	BZ7	3	3	
-NW-BS1	1	Auge	P5	S. 2	O	BS1	3	3	
-NW-BS2	1	Ohr	P5	S. 2	O	BS2	3	3	
-NW-BS3	1	Gleichgewichtsorgan	P5	S. 2	O	BS3	3	3	
-NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P5	S. 2	O	BS4	3	3	
-NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P5	S. 2	O	BS5	4	4	
-NW-BM1	1	enzymatische Reaktionen	P5	S. 2	O	BM1	4	4	
-NW-BM2	1	Regulationsprinzipien	P5	S. 2	O	BM2	3	3	
-NW-BM3	1	Energieübertragung durch ATP	P5	S. 2	O	BM3	3	3	
-NW-BM4	1	Elektronenübertragung durch NAD+	P5	S. 2	O	BM4	3	3	
-NW-BM5	1	Glykolyse	P5	S. 2	O	BM5	3	3	
-NW-BM6	1	Citratzyklus	P5	S. 2	O	BM6	3	3	
-NW-BM7	1	Atmungskette	P5	S. 2	O	BM7	3	3	
-NW-BG1	1	Mendelsche Regeln	P5	S. 2	O	BG1	4	4	
-NW-BG2	1	Hardy-Weinberg-Gesetz	P5	S. 2	O	BG2	3	3	
-NW-BG3	1	Erbgänge, Stammbäume	P5	S. 2	O	BG3	4	4	
-NW-BG4	1	Vererbung der Blutgruppen	P5	S. 2	O	BG4	3	3	
-NW-BN1	1	Aufbau von DNA, Genen und Genom	P5	S. 2	O	BN1	3	3	
-NW-BN2	1	DNA-Replikation und -reparatur	P5	S. 2	O	BN2	3	3	
-NW-BN3	1	Konjugation	P5	S. 2	O	BN3	3	3	
-NW-BN4	1	Proteinbiosynthese: Transkription, Translation	P5	S. 2	O	BN4,BN5	4	4	
-NW-BN6	1	Mutationen	P5	S. 2	O	BN6	3	3	
-NW-BT1	1	Polymerasekettenreaktion	P5	S. 2	O	BT1	3	3	
-NW-BT2	1	Reverse Transkriptase, cDNA	P5	S. 2	O	BT2	3	3	
-NW-BT3	1	Klonierung	P5	S. 2	O	BT3	3	3	
-NW-BV1	1	Darwinsche Theorie	P5	S. 2	O	BV1	3	3	
-NW-BV2	1	Endosymbiontentheorie	P5	S. 2	O	BV2	3	3	
-NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P5	S. 1	O	M4	3	3	tag:kombinatorik
-NW-PO2-KONKAV	1	Strahlengang an konkaven Linsen	P5	S. 1	O	PO2	3	3	tag:konkav
-NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P5	S. 2	O	CR1	3	3	tag:redoxgleichung
-NW-CG5-MESO	1	Mesomerie	P5	S. 2	O	CG5	3	3	tag:mesomerie
-NW-CS7-HAERTE	1	Wasserhärte	P5	S. 2	O	CS7	3	3	tag:wasserhaerte
-NW-BZ5-KEIM	1	Keimzellen	P5	S. 2	O	BZ5	3	3	tag:keimzellen
-NW-BG1-GENE	1	Gene und Vererbung	P5	S. 2	O	BG1	3	3	tag:vererbung
+NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1	4	4	
+NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	4	4	
+NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	3	3	
+NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4	6	4	
+NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P6	S. 1	O	PE1	3	3	
+NW-PE2	1	Winkelmaße (Grad und Radiant)	P6	S. 1	O	PE2	3	3	
+NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P6	S. 1	O	PE3	4	4	
+NW-PM1	1	Geschwindigkeit, Beschleunigung, Impuls	P6	S. 1	O	PM1	4	4	
+NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P6	S. 1	O	PM2	3	3	
+NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P6	S. 1	O	PM3	4	4	
+NW-PM4	1	(hydrostatischer) Druck, Dichte	P6	S. 1	O	PM4	3	3	
+NW-PM5	1	Hebel, Feder, Flaschenzug	P6	S. 1	O	PM5	3	3	
+NW-PW1	1	Temperatur	P6	S. 1	O	PW1	3	3	
+NW-PW2	1	Wärme, Wärmekapazität	P6	S. 1	O	PW2	3	3	
+NW-PW3	1	Hauptsätze der Wärmelehre	P6	S. 1	O	PW3	3	3	
+NW-PW4	1	allgemeine Gasgleichung	P6	S. 1	O	PW4	3	3	
+NW-PO1	1	Brechung, Reflexion	P6	S. 1	O	PO1	3	3	
+NW-PO2	1	Strahlengang an konvexen und konkaven Linsen	P6	S. 1	O	PO2	4	3	
+NW-PO3	1	Linsengleichung	P6	S. 1	O	PO3	3	3	
+NW-PO4	1	Schwingungen, Frequenz	P6	S. 1	O	PO4	3	3	
+NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P6	S. 1	O	PO5	3	3	
+NW-PO6	1	Interferenz	P6	S. 1	O	PO6	3	3	
+NW-PO7	1	Akustik, Dämpfung (dB)	P6	S. 1	O	PO7	3	3	
+NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P6	S. 1	O	PL1	3	3	
+NW-PL2	1	Coulombsches Gesetz	P6	S. 1	O	PL2	3	3	
+NW-PL3	1	Stromstärke, Spannung, Widerstand, Ohmsches Gesetz	P6	S. 1	O	PL3	4	4	
+NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P6	S. 1	O	PL4	4	4	
+NW-PL5	1	elektrische Leistung, Arbeit, Energie	P6	S. 1	O	PL5	3	3	
+NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P6	S. 1	O	PL6	3	3	
+NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P6	S. 2	O	CA1	3	3	
+NW-CA2	1	Atommasse, Isotope	P6	S. 2	O	CA2	3	3	
+NW-CA3	1	Elektronegativität	P6	S. 2	O	CA3	3	3	
+NW-CA4	1	Periodensystem der Elemente	P6	S. 2	O	CA4	3	3	
+NW-CA5	1	Radioaktivität	P6	S. 2	O	CA5	4	4	
+NW-CB1	1	Ionische Bindung	P6	S. 2	O	CB1	3	3	
+NW-CB2	1	kovalente Bindung	P6	S. 2	O	CB2	3	3	
+NW-CB3	1	Wasserstoffbrückenbindung	P6	S. 2	O	CB3	3	3	
+NW-CB4	1	van der Waals Bindungen	P6	S. 2	O	CB4	3	3	
+NW-CZ1	1	Phasen und -übergänge	P6	S. 2	O	CZ1	3	3	
+NW-CZ2	1	Stoffe, Gemische, Lösungen	P6	S. 2	O	CZ2	3	3	
+NW-CZ3	1	hydrophil/hydrophob, Löslichkeit	P6	S. 2	O	CZ3	3	3	
+NW-CR1	1	Formelschreibweise; Stöchiometrie	P6	S. 2	O	CR1	6	4	
+NW-CR2	1	Exotherm/endotherm und exergon/endergon	P6	S. 2	O	CR2	3	3	
+NW-CR3	1	Massenwirkungsgesetz und Gleichgewichte	P6	S. 2	O	CR3	3	3	
+NW-CR4	1	Aktivierungsenergie, Katalysator	P6	S. 2	O	CR4	3	3	
+NW-CR5	1	Reaktionsgeschwindigkeit	P6	S. 2	O	CR5	3	3	
+NW-CC1	1	Stoffmenge, molare Masse	P6	S. 2	O	CC1	4	4	
+NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P6	S. 2	O	CC2	4	4	
+NW-CC3	1	Verdünnungen	P6	S. 2	O	CC3	4	4	
+NW-CO1	1	Redoxreaktionen	P6	S. 2	O	CO1	3	3	
+NW-CO2	1	Oxidationszahlen	P6	S. 2	O	CO2	3	3	
+NW-CO3	1	Galvanisches Element	P6	S. 2	O	CO3	3	3	
+NW-CO4	1	Spannungsreihe	P6	S. 2	O	CO4	3	3	
+NW-CG1	1	Kohlenstoff; funktionelle Gruppen	P6	S. 2	O	CG1	3	3	
+NW-CG2	1	Alkane, Alkene, Alkine	P6	S. 2	O	CG2	3	3	
+NW-CG3	1	Alkohole, Aldehyde, Ketone	P6	S. 2	O	CG3	3	3	
+NW-CG4	1	Carbonsäuren, Ester	P6	S. 2	O	CG4	3	3	
+NW-CG5	1	Aromaten (Benzol)	P6	S. 2	O	CG5	3	3	
+NW-CG6	1	Kohlenhydrate	P6	S. 2	O	CG6	3	3	
+NW-CG7	1	Proteine	P6	S. 2	O	CG7	3	3	
+NW-CG8	1	Fette	P6	S. 2	O	CG8	3	3	
+NW-CG9	1	Isomerie	P6	S. 2	O	CG9	3	3	
+NW-CS1	1	pH-Wert	P6	S. 2	O	CS1	4	4	
+NW-CS2	1	Henderson-Hasselbalch-Gleichung; Puffer	P6	S. 2	O	CS2	4	4	
+NW-CS3	1	Säuren/Basen nach Brönsted	P6	S. 2	O	CS3	3	3	
+NW-CS4	1	Autoprotolyse/Ionenprodukt des Wassers	P6	S. 2	O	CS4	3	3	
+NW-CS5	1	Säurestärke	P6	S. 2	O	CS5	3	3	
+NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P6	S. 2	O	CS6	3	3	
+NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P6	S. 2	O	CS7	4	3	
+NW-BZ1	1	Prokaryonten	P6	S. 3	O	BZ1	3	3	
+NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P6	S. 3	O	BZ2	4	4	
+NW-BZ3	1	Membranen	P6	S. 3	O	BZ3	4	4	
+NW-BZ4	1	Zellteilung, Mitose	P6	S. 3	O	BZ4	4	4	
+NW-BZ5	1	Meiose	P6	S. 3	O	BZ5	4	4	
+NW-BZ6	1	Blutgruppen	P6	S. 3	O	BZ6	3	3	
+NW-BZ7	1	Viren	P6	S. 3	O	BZ7	3	3	
+NW-BS1	1	Auge	P6	S. 3	O	BS1	3	3	
+NW-BS2	1	Ohr	P6	S. 3	O	BS2	3	3	
+NW-BS3	1	Gleichgewichtsorgan	P6	S. 3	O	BS3	3	3	
+NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P6	S. 3	O	BS4	3	3	
+NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P6	S. 3	O	BS5	4	4	
+NW-BM1	1	enzymatische Reaktionen	P6	S. 3	O	BM1	4	4	
+NW-BM2	1	Regulationsprinzipien	P6	S. 3	O	BM2	3	3	
+NW-BM3	1	Energieübertragung durch ATP	P6	S. 3	O	BM3	3	3	
+NW-BM4	1	Elektronenübertragung durch NAD+	P6	S. 3	O	BM4	3	3	
+NW-BM5	1	Glykolyse	P6	S. 3	O	BM5	3	3	
+NW-BM6	1	Citratzyklus	P6	S. 3	O	BM6	3	3	
+NW-BM7	1	Atmungskette	P6	S. 3	O	BM7	3	3	
+NW-BG1	1	Mendelsche Regeln	P6	S. 3	O	BG1	4	4	
+NW-BG2	1	Hardy-Weinberg-Gesetz	P6	S. 3	O	BG2	3	3	
+NW-BG3	1	Erbgänge, Stammbäume	P6	S. 3	O	BG3	4	4	
+NW-BG4	1	Vererbung der Blutgruppen	P6	S. 3	O	BG4	3	3	
+NW-BN1	1	Aufbau von DNA, Genen und Genom	P6	S. 3	O	BN1	3	3	
+NW-BN2	1	DNA-Replikation und -reparatur	P6	S. 3	O	BN2	3	3	
+NW-BN3	1	Konjugation	P6	S. 3	O	BN3	3	3	
+NW-BN4	1	Proteinbiosynthese: Transkription, Translation	P6	S. 3	O	BN4,BN5	4	4	
+NW-BN6	1	Mutationen	P6	S. 3	O	BN6	3	3	
+NW-BT1	1	Polymerasekettenreaktion	P6	S. 3	O	BT1	3	3	
+NW-BT2	1	Reverse Transkriptase, cDNA	P6	S. 3	O	BT2	3	3	
+NW-BT3	1	Klonierung	P6	S. 3	O	BT3	3	3	
+NW-BV1	1	Darwinsche Theorie	P6	S. 3	O	BV1	3	3	
+NW-BV2	1	Endosymbiontentheorie	P6	S. 3	O	BV2	3	3	
+NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P6	S. 1	O	M4	3	3	tag:kombinatorik
+NW-PO2-KONKAV	1	Strahlengang an konkaven Linsen	P6	S. 1	O	PO2	3	3	tag:konkav
+NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P6	S. 2	O	CR1	3	3	tag:redoxgleichung
+NW-CG5-MESO	1	Mesomerie	P6	S. 2	O	CG5	3	3	tag:mesomerie
+NW-CS7-HAERTE	1	Wasserhärte	P6	S. 2	O	CS7	3	3	tag:wasserhaerte
+NW-BZ5-KEIM	1	Keimzellen	P6	S. 3	O	BZ5	3	3	tag:keimzellen
+NW-BG1-GENE	1	Gene und Vererbung	P6	S. 3	O	BG1	3	3	tag:vererbung
 NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	12	10	chart:any
-MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P1	S. 1	O	MN*	95	80	
+MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P7	-	O	MN*	95	80	
 MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	53	30	format:i-iii
 MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beispielaufgaben)	P2	S. 7–11	A	MN*	1	1	setting:exams.1.formatShare.i-iii=0.6
 MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	29	20	
 MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3	15	15	tag:leitungsbahnen
 MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	71	20	words:100-250
-QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P1	S. 1	O	QF*	85	80	
+QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P7	-	O	QF*	85	80	
 QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	15	15	
 QF-EINHEIT	3	Einheiten und Dimensionen, Einheitengleichung	P2	S. 41–42	O	QF2	15	15	
 QF-FORMEL	3	Formeln aufstellen und umformen	P2	S. 41	O	QF3	30	30	
 QF-SYMBOL	3	Formeln mit symbolischen Antwortoptionen	P2	S. 41	O	QF3	19	15	format:symbolisch
 QF-AUFTEIL	3	Aufteilungen, günstigster und ungünstigster Fall	P2	S. 39	O	QF4,QF6	15	15	
 QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	10	10	
-FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P1	S. 1	O	FL1,FL2	1	1	setting:facts.minutes=6
-FL-FAELLE	4	Fakten lernen, 20 Fälle	P1	S. 1	O	FL1	1	1	setting:facts.cases=20
-FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P1	S. 1	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen
-TV-POOL	5	Textverständnis, 20 Aufgaben	P1	S. 1	O	TV*	80	80	
+FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P7	-	O	FL1,FL2	1	1	setting:facts.minutes=6
+FL-FAELLE	4	Fakten lernen, 15 Fälle	P7	-	O	FL1	1	1	setting:facts.cases=15
+FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P7	-	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen
+TV-POOL	5	Textverständnis, 20 Aufgaben	P7	-	O	TV*	80	80	
 TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	80	80	words:600-900
 TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	41	20	format:i-iii
 TV-MIX	5	Simulation: höchstens 80 % Aussagen I–III (Broschüre: 5 von 6 Beispielaufgaben)	P2	S. 22–23	A	TV*	1	1	setting:exams.3.formatShare.i-iii=0.8
 TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	12	5	
-DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P1	S. 1	O	DT*	108	80	
+DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P7	-	O	DT*	108	80	
 DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	16	10	format:i-iii
 DT-MIX	7	Simulation: höchstens 20 % Aussagen I–III (Broschüre: keine von 8 Beispielaufgaben)	P2	S. 26–33	A	DT*	1	1	setting:exams.5.formatShare.i-iii=0.2
 DT-TABELLE	7	Tabellen	P2	S. 50	O	DT*	31	13	chart:table
@@ -148,18 +149,20 @@ DT-MEHRFACH	7	Mehrteilige Abbildung	-	-	A	DT*	5	5	chart:multi
 DT-GEGENBSP	7	Ein Gegenbeispiel widerlegt die Aussage	P2	S. 50	O	DT5	22	4	
 DT-ACHSEN	7	Achsen, Skalen, Einheiten	P2	S. 50–52	O	DT1	23	4	
 DT-ANTEILE	7	Anteile und Raten, Prozent und Prozentpunkte	S2	-	S	DT4	24	8	
-AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P1	S. 1	O	AP*	64	64	
+AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P7	-	O	AP*	64	64	
 AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2,AP4,AP5	53	0	
 AP-BEWEGUNG	8	Bewegung, Arbeit, Zeit	S1	-	S	AP3	11	10	
 AP-ZINS	8	Zinsrechnung	S2	-	S	AP*	6	5	tag:zinsen
 AP-GEOM	8	Geometrie in Textaufgaben	S2	-	S	AP*	6	5	tag:geometrie
 AP-WAHRSCH	8	Wahrscheinlichkeit und Kombinatorik in Textaufgaben	S1	-	S	AP*	6	5	tag:wahrscheinlichkeit
-ST-ZEIT	-	Zeiten der Aufgabengruppen, Pause	P1	S. 1	O	ST1	0	0	
+ST-ZEIT	-	Zeiten der Aufgabengruppen, Pause	P7	-	O	ST1	0	0	
 ST-WERTUNG	-	Ein Punkt je richtige Antwort, kein Abzug, Testwert und Prozentrang	P3	§ 10–12	O	ST2	0	0	
 ST-LERNPLAN	-	Lernplan bis November 2027	-	-	A	ST3	0	0	
 ST-TESTTAG	-	Ablauf und Regeln am Testtag	P4T	-	O	ST4	0	0	
 ST-REGELN	-	Testregeln: nur die aufgerufene Gruppe, nicht blättern	P4R	-	O	ST1,ST4	0	0	
 ST-FRISTEN	-	Anmeldung, Fristen, Gebühr	P4F	-	O	ST4	0	0	
+ST-ERGEBNIS	-	Equating, Standardwert und Prozentrang, Gültigkeit 26 Monate	P4E	-	O	ST4	0	0	
+ST-BOGEN	-	Antwortbogen, Notizen im Testheft, Bearbeitungstechnik	P4H	-	O	ST1,ST2	0	0	
 HG-IMMUN	-	Hintergrund: Immunabwehr (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG1	0	0	
 HG-HERZ	-	Hintergrund: Herz und Kreislauf (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG2	0	0	
 HG-NIERE	-	Hintergrund: Niere (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG3	0	0	

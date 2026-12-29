@@ -74,20 +74,137 @@
   "note": "Eigene Übungsaufgaben und Lektionen · keine offiziellen Testaufgaben",
   "sources": [
     {
-      "title": "Geplante Zusammensetzung des TMSnat",
-      "by": "TMS-Koordinationsstelle (tms-info.org)",
-      "url": "https://www.tms-info.org/wp-content/uploads/geplante-TMSnat-Aufgaben.pdf",
+      "title": "TMSnat: Inhalt und Aufgabengruppen",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/vorbereitung/inhalt",
       "cost": "free",
       "for": "Struktur",
-      "text": "Offizielle Tabelle aller Aufgabengruppen mit Aufgabenzahl und Zeit."
+      "text": "Die offizielle Tabelle der sieben Aufgabengruppen mit Aufgabenzahl und Zeit und eine Beschreibung jeder Gruppe, auch der 15 Patientenbeschreibungen bei „Fakten lernen“.",
+      "checked": "2026-12-29"
     },
     {
-      "title": "Beispielaufgaben zur Vorbereitung (ITB-Broschüre)",
+      "title": "Lernplattform 1 zum TMSnat",
+      "by": "Auswahlgruppe Auswahlverfahren, UKE (für tmsnat.org)",
+      "url": "https://vorbereitung.tmsnat.org/",
+      "cost": "account",
+      "for": "NaWi, Arithmetik",
+      "text": "Die offizielle Plattform für die Naturwissenschaften: Lernmodule mit Videos, echte Prüfungsfragen vergangener Durchläufe (sie können in künftigen Tests wieder vorkommen) und Beispielaufgaben zum Arithmetischen Problemlösen. Braucht ein eigenes kostenloses Konto, getrennt vom Anmeldekonto.",
+      "primary": true,
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Lernplattform 2 zum TMSnat",
+      "by": "ITB Consulting (für tmsnat.org)",
+      "url": "https://iona-portal.com/xapp/tmsnat/anonym",
+      "cost": "free",
+      "for": "MedNat, Quanti, Text, Diagramme, Fakten",
+      "text": "Offizielle Beispielaufgaben der fünf Gruppen aus dem bisherigen TMS im Browser, ohne Konto. Diese veröffentlichten Aufgaben kommen in künftigen Tests nicht vor.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Themenkatalog „Naturwissenschaftliche Kenntnisse“ (PDF)",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/docs/Themenkatalog-NAT.pdf",
+      "cost": "free",
+      "for": "NaWi",
+      "text": "Stand Dezember 2026, drei Seiten: Mathematik und Physik S. 1, Chemie S. 2, Biologie S. 3. Inhaltlich gleich dem HAM-Nat-Katalog von Juli 2024, nach dem die Themen dieses Kurses gegliedert sind.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Training: Vorbereitung je Aufgabengruppe",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/vorbereitung/training",
+      "cost": "free",
+      "for": "Lernplan",
+      "text": "Die offiziellen Empfehlungen für Wissen, Schlussfolgern und Merkfähigkeit, die Links zu beiden Lernplattformen und die TMS-Originalversionen I–III (Buchhandel, kostenpflichtig; Zeiten und Aufgabenzahlen weichen ab).",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Hinweise und Techniken",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/vorbereitung/bearbeitung",
+      "cost": "free",
+      "for": "Strategie",
+      "text": "Antwortbogen (nur Bleistift, nur der Bogen zählt), Notizen im Testheft, Reihenfolge leicht vor schwer, Zeiteinteilung. Dazu ein Muster-Antwortbogen als PDF.",
+      "links": [
+        {
+          "label": "Muster-Antwortbogen (PDF)",
+          "url": "https://service.tmsnat.org/docs/muster-antwortbogen.pdf"
+        }
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Am Testtag",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/vorbereitung/am-testtag",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Einlass 8:30 bis 10:00 Uhr, die verbindliche Liste der erlaubten und verbotenen Gegenstände, Mittagspause und Ende gegen 17 Uhr. Vor dem Test die aktuelle Fassung prüfen.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Testregeln",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/vorbereitung/regeln",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Was im Testraum gilt, welche Verstöße einfach oder schwer sind und was daraus folgt; Notizen zu „Fakten lernen“ nur in der Reproduktionsphase.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Ergebnis und Bewerbung",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/ueber/ergebnis",
+      "cost": "free",
+      "for": "Wertung",
+      "text": "Punkte je Gruppe, Summe, Equating zwischen den Terminen, Standardwert (Mittelwert 100, Standardabweichung 10) und Prozentrang; ein Ergebnis gilt 26 Monate.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Termine und Fristen",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/anmeldung/termine",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Anmeldefristen (Ausschlussfristen), Testtage und Ergebnistermine für Mai und November 2027.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Satzung zur Durchführung des TMSnat",
+      "by": "Universität Heidelberg (heiTEST)",
+      "url": "https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf",
+      "cost": "free",
+      "for": "Organisation, Wertung",
+      "text": "Satzung vom 03.02.2026 (Lesefassung 21.05.2026): Zulassung und Ausweis § 5, Wiederholung § 6, Täuschung § 8, Wertung § 10 (ein Punkt je richtige Antwort, Rasch-Modell), Testwert und Prozentrang §§ 11–12.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Beispielaufgaben zur Vorbereitung (ITB-Broschüre, bisheriger TMS)",
       "by": "ITB Consulting / tms-info.org",
       "url": "https://www.tms-info.org/wp-content/uploads/informationsbroschuere_tms.pdf",
       "cost": "free",
       "for": "MedNat, Quanti, Text, Diagramme, Fakten",
-      "text": "Originalnahe Aufgaben zu den aus dem TMS übernommenen Gruppen."
+      "text": "Originalaufgaben mit Bearbeitungshinweisen und Erläuterungen. Aufgaben: MedNat S. 7–11, Quanti S. 14–17, Fakten lernen S. 19–20 und 25, Text S. 21–23, Diagramme S. 26–33; Erläuterungen: MedNat S. 34–36, Quanti S. 39–43, Fakten S. 45–47, Text S. 47–49, Diagramme S. 50–52; Lösungen S. 53. Die übrigen Seiten gehören zu Gruppen, die im TMSnat entfallen.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Geplante Zusammensetzung des TMSnat (PDF)",
+      "by": "tms-info.org",
+      "url": "https://www.tms-info.org/wp-content/uploads/geplante-TMSnat-Aufgaben.pdf",
+      "cost": "free",
+      "for": "Struktur",
+      "text": "Der Planungsstand vom 26.06.2026, eine Seite; heute gilt die Seite „Inhalt und Aufgabengruppen“.",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "Themenkatalog HAM-Nat, Juli 2024 (archivierte Kopie)",
+      "by": "Auswahltestzentrale, über web.archive.org",
+      "url": "https://web.archive.org/web/20260217112914/https://www.auswahltestzentrale.de/medicine2026F/dokuments/Themenkatalog_HAM_Nat_2024_Herbst_20240612.pdf",
+      "cost": "free",
+      "for": "NaWi",
+      "text": "Archiviert, beim Herausgeber nicht mehr abrufbar. Die Grundlage der Themen dieses Kurses; der offizielle TMSnat-Katalog übernimmt ihn ohne den Teil „Logisches Denken“.",
+      "checked": "2026-12-29"
     },
     {
       "title": "viaMINT: HAM-Nat-Altfragen und Lernmodule",
@@ -95,16 +212,8 @@
       "url": "https://viamint.haw-hamburg.de",
       "cost": "account",
       "for": "NaWi, Mathematik",
-      "text": "Echte Altfragen unter „Auswahltests“; kostenloses Konto nötig.",
-      "primary": true
-    },
-    {
-      "title": "Auswahltestzentrale (HAM-Nat)",
-      "by": "Auswahltestzentrale",
-      "url": "https://www.auswahltestzentrale.de",
-      "cost": "free",
-      "for": "NaWi-Stoffabgrenzung",
-      "text": "Veröffentlichte den HAM-Nat-Themenkatalog (Stand Juli 2024), die Grundlage der Themenabdeckung in diesem Kurs; der Katalog ist dort nicht mehr abrufbar."
+      "text": "Altfragen des HAM-Nat unter „Auswahltests“; kostenloses Konto nötig. Bis 4. Januar 2027 wegen Wartung nicht erreichbar.",
+      "checked": "2026-12-29"
     },
     {
       "title": "TMSnat-Übungstest (online)",
@@ -112,47 +221,60 @@
       "url": "https://www.profiling-institut.de/medizinertest/",
       "cost": "free",
       "for": "alle Gruppen",
-      "text": "Übungsrunden und komplette Simulation im Browser, ohne Anmeldung."
+      "text": "Inoffizielle Übungsrunden und eine Simulation im Browser, ohne Anmeldung; dazu kurze Aufgabensets je Gruppe als PDF, eher Einstiegsniveau. Nur zum Kalibrieren, nicht offiziell.",
+      "links": [
+        {
+          "label": "Naturwissenschaften",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-1-naturwissenschaften.pdf"
+        },
+        {
+          "label": "MedNat",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-2-medizinisch-naturwissenschaftliches-grundverstaendnis.pdf"
+        },
+        {
+          "label": "Quanti",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-3-quantitative-und-formale-probleme.pdf"
+        },
+        {
+          "label": "Fakten lernen",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-4-6-fakten-lernen.pdf"
+        },
+        {
+          "label": "Textverständnis",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-5-textverstaendnis.pdf"
+        },
+        {
+          "label": "Diagramme",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-7-diagramme-und-tabellen.pdf"
+        },
+        {
+          "label": "Arithmetik",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-8-arithmetisches-problemloesen.pdf"
+        },
+        {
+          "label": "Probetest auf Papier",
+          "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-probetest-papier.pdf"
+        }
+      ],
+      "checked": "2026-12-29"
     },
     {
-      "title": "Übungsaufgaben Naturwissenschaften (PDF)",
-      "by": "Profiling Institut",
-      "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-uebungsaufgaben-1-naturwissenschaften.pdf",
+      "title": "Der TMS-Testtag (interaktiver Rundgang)",
+      "by": "heiTEST",
+      "url": "https://www.heitest.org/tms-tutorial-der-testtag/",
       "cost": "free",
-      "for": "NaWi",
-      "text": "Kurzes Aufgabenset zum Drucken, eher Einstiegsniveau."
+      "for": "Testtag",
+      "text": "Ein Rundgang durch einen Testtag des bisherigen TMS: Einlass, Testraum, Antwortbogen. Was beim TMSnat gilt, steht unter „Am Testtag“.",
+      "checked": "2026-12-29"
     },
     {
-      "title": "TMSnat-Probetest auf Papier (PDF)",
-      "by": "Profiling Institut",
-      "url": "https://www.profiling-institut.de/wp-content/uploads/tmsnat/tmsnat-probetest-papier.pdf",
+      "title": "Gratis-Lernpläne (14 bis 20 Wochen)",
+      "by": "HOWTOMED",
+      "url": "https://howtomed.de/blogs/tmsnat/lernplan",
       "cost": "free",
-      "for": "alle Gruppen",
-      "text": "Kompakter Probetest zum Ausdrucken."
-    },
-    {
-      "title": "Satzung zur Durchführung des TMSnat",
-      "by": "Universität Heidelberg (heiTEST)",
-      "url": "https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf",
-      "cost": "free",
-      "for": "Organisation",
-      "text": "Satzung vom 03.02.2026 (Lesefassung 21.05.2026): Zulassung, Ausweis, Täuschung, Wiederholung, Wertung (ein Punkt je richtige Antwort, Rasch-Modell, Testwert und Prozentrang)."
-    },
-    {
-      "title": "Wichtiges am Testtag",
-      "by": "TMS-Koordinationsstelle (tms-info.org)",
-      "url": "https://www.tms-info.org/wichtiges-am-testtag/",
-      "cost": "free",
-      "for": "Organisation",
-      "text": "Verbindliche Liste der erlaubten und verbotenen Gegenstände; vor dem Test die aktuelle Fassung prüfen."
-    },
-    {
-      "title": "Fristen und Termine",
-      "by": "TMS-Koordinationsstelle (tms-info.org)",
-      "url": "https://www.tms-info.org/fristen-und-termine/",
-      "cost": "free",
-      "for": "Organisation",
-      "text": "Anmeldezeitraum und Testtermine."
+      "for": "Lernplan",
+      "text": "Lernpläne und ein PDF zur Nachbereitung von einem kommerziellen Anbieter; nur die kostenlosen Teile. Freiwillig: Die Testorganisation empfiehlt ihre eigenen Materialien.",
+      "checked": "2026-12-29"
     }
   ],
   "exams": [
@@ -231,7 +353,7 @@
     "1": {
       "title": "Naturwissenschaftliche Kenntnisse",
       "pace": "Im Test stehen für 40 Aufgaben 60 Minuten zur Verfügung, also 90 Sekunden pro Aufgabe. Bearbeite die Aufgaben in Blöcken von 40 mit Stoppuhr.",
-      "basis": "Die Aufgaben folgen dem HAM-Nat-Themenkatalog (Stand Juli 2024), der die Grundlage des naturwissenschaftlichen Teils bildet; jedes Katalogthema ist mit mindestens einer Aufgabe vertreten."
+      "basis": "Die Aufgaben folgen dem offiziellen Themenkatalog „Naturwissenschaftliche Kenntnisse“ (Stand Dezember 2026, inhaltlich gleich dem HAM-Nat-Katalog von Juli 2024); jedes Katalogthema ist mit mindestens einer Aufgabe vertreten."
     },
     "2": {
       "title": "Quantitative und formale Probleme, Arithmetisches Problemlösen",
@@ -282,7 +404,7 @@
     "topic": "FL1",
     "subject": "Fakten lernen",
     "minutes": 6,
-    "cases": 20,
+    "cases": 15,
     "caseOptions": [15, 20],
     "female": "in",
     "genders": { "f": "die Frau der Altersgruppe", "m": "der Mann der Altersgruppe" },

@@ -3,10 +3,10 @@ Z Du kannst den Ablauf der Aufgabengruppe „Fakten lernen" mit Einprägephase u
 Z Du kannst angeben, welche Merkmale der Patientenliste abgefragt werden.
 E „Fakten lernen" prüft das Gedächtnis für Einzelheiten, die keinen inneren Zusammenhang haben. Du bekommst eine Liste erfundener Patienten und hast wenige Minuten, sie dir einzuprägen. Erst nach einer anderen Aufgabengruppe wirst du dazu befragt. Ohne Technik behält man davon wenig, mit Technik ist es eine der am besten trainierbaren Gruppen.
 = Der Ablauf
-- Einprägephase: 6 Minuten. Die Planung nennt für den TMSnat 20 Aufgaben („Geplante Zusammensetzung des TMSnat“, Stand 26.06.2026); im bisherigen TMS waren es 15 Patienten. Ob 20 Patienten zu lernen sind, ist noch nicht bestätigt: Die App übt deshalb mit 20 und bietet 15 als leichtere Stufe
+- Einprägephase: 6 Minuten für 15 Patientenbeschreibungen, wie im bisherigen TMS (tmsnat.org, „Inhalt“, Stand Dezember 2026). Die App übt mit 15 und bietet 20 als schwerere Stufe
 - Dazwischen liegt eine andere Aufgabengruppe (Textverständnis, 50 Minuten)
 - Reproduktionsphase: 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage
-- Keine Notizen zur Patientenliste, weder beim Einprägen noch bei der Abfrage (ITB-Broschüre, S. 19; tms-info.org „Testregeln“ erlaubt Notizen nur in der Reproduktionsphase, was dem widerspricht: auf Notizen nicht verlassen)
+- Notizen zur Patientenliste sind erst in der Reproduktionsphase erlaubt: Beim Einprägen und während des Textverständnisses sind sie verboten, und wer in der Abfrage aus solchen Notizen abschreibt, begeht einen schweren Verstoß (tmsnat.org, „Testregeln“). In 7 Minuten für 20 Fragen hilft eine Notiz ohnehin kaum
 = Die Liste
 - Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose; das Geschlecht steckt in der Berufsbezeichnung (Lehrerin, Lehrer) und wird mit abgefragt
 - Die Patienten stehen in Altersgruppen (im Beispiel der Broschüre etwa 20, 25, 35, 45 und 50 Jahre), bei 15 Patienten zu je 3, bei 20 zu je 4 Personen
@@ -20,7 +20,7 @@ T Einprägephase | Zeit, in der die Liste gelernt wird
 T Reproduktionsphase | Zeit, in der die Fragen zur Liste beantwortet werden
 T Interferenz | gegenseitige Störung ähnlicher Gedächtnisinhalte
 > Beispiel: „Bergmann, ca. 25 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch." Mögliche Frage: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?"
-! Merke: Fünf Merkmale pro Person, bis zu 20 Personen, 6 Minuten: Das geht nur mit Technik.
+! Merke: Fünf Merkmale pro Person, 15 Personen, 6 Minuten: Das geht nur mit Technik.
 ? Falle: Die Liste nur wiederholt durchlesen; reines Lesen hält nicht über 50 Minuten.
 F Wie lang ist die Einprägephase? | 6 Minuten.
 F Was liegt zwischen Einprägen und Abfrage? | Eine andere Aufgabengruppe von 50 Minuten.

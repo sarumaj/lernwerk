@@ -10,15 +10,17 @@ E Der TMSnat ist auch ein Test der Zeiteinteilung. In keiner Aufgabengruppe reic
 - Fakten lernen: 6 Minuten einprägen, später 20 Fragen in 7 Minuten → 21 Sekunden
 - Diagramme und Tabellen: 20 in 50 Minuten → 2,5 Minuten
 - Arithmetisches Problemlösen: 16 in 25 Minuten → etwa 94 Sekunden
-B zeitplan.svg | Ablauf des Testtags nach dem veröffentlichten Planungsstand: sieben Aufgabengruppen, 156 Aufgaben, 298 Minuten reine Testzeit, eine Stunde Pause.
+B zeitplan.svg | Ablauf des Testtags nach der offiziellen Übersicht (tmsnat.org, „Inhalt“): sieben Aufgabengruppen, 156 Aufgaben, 298 Minuten reine Testzeit, eine Stunde Pause.
 = Die Abbruchregel
 - Jede richtige Antwort bringt einen Punkt, die leichte wie die schwere; falsche Antworten kosten nichts (Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026, § 10 Abs. 1)
+- Der Test ist so gebaut, dass im Mittel nur etwa die Hälfte der Aufgaben gelöst wird (tmsnat.org, „Hinweise und Techniken“): Wer nicht alles schafft, liegt im Plan
+- Innerhalb einer Gruppe kommen im Allgemeinen die leichteren Aufgaben zuerst; Schwierigkeit empfindet aber jeder anders, also nach einer harten Aufgabe nicht aufgeben
 - Nach dem Anderthalbfachen des Richtwerts ohne Lösungsweg: beste Vermutung ankreuzen, markieren, weiter
 - Zwei Durchgänge: erst alle Aufgaben, die sofort gehen; dann die markierten
 - Die letzten zwei Minuten einer Gruppe gehören dem Antwortbogen: alles übertragen, keine Lücken
 = Zwischenzeiten
 - Vor Beginn Zwischenziele festlegen, z. B. bei 40 Aufgaben in 60 Minuten: nach 20 Minuten bei Aufgabe 14, nach 40 Minuten bei Aufgabe 28
-- Armbanduhren sind verboten, einfache Wecker und Stoppuhren ohne Rechnerfunktion (nicht tickend, nicht blinkend) erlaubt, und im Testraum hängt keine Uhr (tms-info.org, „Wichtiges am Testtag“, Stand 2026). Deshalb mit einer einfachen Stoppuhr üben und die Zwischenziele an ihr ablesen
+- Armbanduhren sind verboten, einfache Wecker und Stoppuhren ohne Rechnerfunktion (nicht tickend, nicht blinkend) erlaubt, und im Testraum hängt keine Uhr (tmsnat.org, „Am Testtag“, Stand Dezember 2026). Deshalb mit einer einfachen Stoppuhr üben und die Zwischenziele an ihr ablesen
 T Richtwert | durchschnittlich verfügbare Zeit pro Aufgabe
 T Zwischenziel | Aufgabennummer, die zu einer bestimmten Uhrzeit erreicht sein soll
 T Abbruchregel | vorab festgelegte Grenze, nach der eine Aufgabe verlassen wird
@@ -44,10 +46,12 @@ E Für die Punkte jeder Aufgabengruppe zählt nur die Zahl der richtigen Antwort
 - Zwei Optionen, die dasselbe bedeuten, sind beide falsch
 - Bei Text- und MedNat-Aufgaben: vor dem Lesen die Fragen überfliegen, beim Lesen die Beziehungswörter (fördert, hemmt, erhöht, nur) unterstreichen und jede Option an ihrer Textstelle prüfen
 = Der Antwortbogen
-- Gewertet wird der Antwortbogen, nicht das Testheft (im bisherigen TMS ausdrücklich so; im TMSnat gibt es laut Satzung ebenfalls getrennte Antwortbögen für Vormittag und Nachmittag)
+- Gewertet wird nur der Antwortbogen, Eintragungen im Testheft zählen nicht; übertragen wird innerhalb der Zeit der jeweiligen Gruppe (tmsnat.org, „Hinweise und Techniken“). Nach dem Ende des Vormittags- und des Nachmittagsteils darf auf dem Bogen nichts mehr markiert oder radiert werden
+- Zwei Kreuze bei einer Aufgabe gelten als falsch
+- Notizen und Skizzen im Testheft sind in der gerade aufgerufenen Gruppe erlaubt, nur nicht beim Einprägen für „Fakten lernen“
 - Am sichersten: nach jeder Aufgabe oder jeder Doppelseite übertragen, nicht erst am Ende
 - Beim Überspringen einer Aufgabe die Zeile im Bogen ebenfalls überspringen und die Nummer prüfen
-- Sauber markieren und Korrekturen eindeutig machen, weil der Bogen maschinell gelesen wird
+- Nur mit Bleistift (HB, B oder 2B) kräftig markieren und Korrekturen ohne Rückstände ausradieren, weil der Bogen maschinell gelesen wird
 T Ratewahrscheinlichkeit | Chance, ohne Wissen richtig zu liegen
 T Ausschlussverfahren | falsche Optionen streichen, um die Chance zu erhöhen
 T Verrutschen | Übertragungsfehler, bei dem alle folgenden Antworten in der falschen Zeile stehen
@@ -75,7 +79,7 @@ E Der Test lässt sich trainieren, aber nicht in zwei Wochen. Ein Plan mit drei 
 - Nach jeder Simulation die Fehler in drei Gruppen teilen: Wissen fehlte, falsch gelesen, Zeit fehlte
 - Wissen fehlte: Lektion wiederholen; falsch gelesen: langsamer lesen, markieren; Zeit fehlte: Abbruchregel üben
 - Der Fehlerstapel in der App legt falsch beantwortete Aufgaben automatisch wieder vor
-- Zusätzlich die offiziellen Beispielaufgaben und echte Altfragen bearbeiten (siehe Quellen)
+- Zusätzlich die offiziellen Lernplattformen nutzen (siehe Quellen): Lernplattform 1 mit echten NaWi-Prüfungsfragen vergangener Durchläufe, Lernplattform 2 mit Beispielaufgaben der übrigen Gruppen; dazu die TMS-Originalversionen (Bücher, kostenpflichtig), eine als Einstieg, eine zum Schluss
 T Verteiltes Lernen | Lernstoff über viele kurze Einheiten mit Wiederholung verteilen
 T Abrufübung | sich selbst abfragen statt erneut lesen
 T Simulation | Probedurchlauf unter den Bedingungen des Tests
@@ -89,32 +93,34 @@ F Was ist wirksamer: täglich eine Stunde oder einmal pro Woche sieben Stunden? 
 #ST4
 Z Du kannst den Ablauf des Testtags mit Reihenfolge der Aufgabengruppen und Pause beschreiben.
 Z Du kannst die Tage vor dem Test und den Testtag selbst sinnvoll planen.
-E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die Simulation in der App bildet ihn nach. Was organisatorisch gilt, etwa erlaubte Gegenstände, steht verbindlich nur in den Teilnahmeinformationen der Testorganisation. Die Regeln zu Zulassung, Täuschung und Wertung stehen in der Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026; die übrigen Punkte beruhen auf dem Planungsstand und auf den Regeln des bisherigen TMS.
+E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die Simulation in der App bildet ihn nach. Was organisatorisch gilt, etwa erlaubte Gegenstände, steht verbindlich nur in den Teilnahmeinformationen der Testorganisation. Die Regeln zu Zulassung, Täuschung und Wertung stehen in der Satzung der Universität Heidelberg zur Durchführung des TMSnat vom 03.02.2026; Termine, Testregeln und Ablauf auf tmsnat.org (Stand Dezember 2026).
 = Der Ablauf
 - Vormittag: Naturwissenschaftliche Kenntnisse (60 min), Medizinisch-naturwissenschaftliches Grundverständnis (50 min), Quantitative und formale Probleme (50 min)
 - Pause: 60 Minuten
 - Nachmittag: Fakten lernen einprägen (6 min), Textverständnis (50 min), Fakten lernen abfragen (7 min), Diagramme und Tabellen (50 min), Arithmetisches Problemlösen (25 min)
 - Zusammen 156 Aufgaben in 298 Minuten reiner Testzeit; mit Einlass, Erklärungen und Pause dauert der Tag deutlich länger
-- Erster Termin laut Planung: 8. und 9. Mai 2027; der Termin im November 2027 ist noch nicht veröffentlicht. Anmeldung voraussichtlich ab Februar 2027 über ein eigenes Benutzerkonto; die Anmeldefristen sind Ausschlussfristen (§ 4). Teilnahmegebühr 100 Euro, fristgerecht zu zahlen
-- Der Test darf beliebig oft wiederholt werden, jedes Mal mit neuer Anmeldung (§ 6 Abs. 2); wie lange ein Ergebnis gilt, regelt jede Hochschule selbst
+- Einlass 8:30 bis 10:00 Uhr, danach kein Zutritt mehr; Mittagspause etwa 13 bis 14 Uhr, Ende gegen 17 Uhr (tmsnat.org, „Am Testtag“)
+- Termine 2027 (tmsnat.org, „Termine und Fristen“): Mai: Anmeldung 2. 2. bis 2. 3., Test 8. oder 9. 5., Ergebnis 30. 6.; November: Anmeldung 3. 8. bis 31. 8., Test 6. oder 7. 11., Ergebnis 20. 12. Angemeldet wird über ein eigenes Benutzerkonto mit Wahl von Ort und Tag; die Fristen sind Ausschlussfristen (§ 4). Teilnahmegebühr 100 Euro, mit der Anmeldung zu zahlen
+- Der Test darf beliebig oft wiederholt werden, jedes Mal mit neuer Anmeldung (§ 6 Abs. 2). Ein Ergebnis gilt 26 Monate nach seiner Bereitstellung, für höchstens vier Bewerbungstermine; wie stark es zählt, legt jede Hochschule fest (tmsnat.org, „Ergebnis und Bewerbung“)
 = Die Woche davor
 - Keine neuen Themen mehr; nur wiederholen und eine letzte Simulation spätestens vier Tage vorher
-- Anfahrt und Dauer prüfen, Einladung und Ausweis bereitlegen: zugelassen wird nur mit amtlichem Lichtbildausweis (Personalausweis, Reisepass oder Führerschein), und wer nach dem Ende der Registrierung kommt, kann nicht mehr teilnehmen (§ 5 Abs. 1)
+- Anfahrt und Dauer prüfen, den Sektor im Benutzerkonto nachsehen, den Ausweis bereitlegen: zugelassen wird nur mit amtlichem Lichtbildausweis (Personalausweis, Reisepass oder Führerschein), und wer nach dem Ende der Registrierung kommt, kann nicht mehr teilnehmen (§ 5 Abs. 1)
 - Schlafrhythmus an die Startzeit anpassen
 - Am Vortag nicht lernen
 = Am Testtag
-- Mitzubringen (tms-info.org, „Wichtiges am Testtag“, Stand 2026): Einladung, gültiger amtlicher Lichtbildausweis, zwei Bleistifte (HB, B oder 2B) und ein Radiergummi, denn auf dem Antwortbogen wird nur mit Bleistift markiert. Erlaubt sind einfache Wecker oder Stoppuhren ohne Rechnerfunktion; Armbanduhren aller Art, Handys und Taschenrechner sind verboten. Für den TMSnat die aktuelle Liste prüfen
+- Mitzubringen (tmsnat.org, „Am Testtag“, Stand Dezember 2026): amtlicher Lichtbildausweis im Original (kein digitaler Ausweis), zwei Bleistifte (HB, B oder 2B) und ein Radiergummi, denn auf dem Antwortbogen wird nur mit Bleistift markiert. Erlaubt sind Stifte zum Markieren im Testheft, Spitzer, Verpflegung, Medikamente und einfache Wecker oder Stoppuhren ohne Rechenfunktion, alles in durchsichtigen Beuteln; Armbanduhren aller Art, Handys, Taschenrechner, Lineal und Gehörschutz sind verboten. Kurz vor dem Test die aktuelle Liste prüfen
 - Essen und Trinken für die Pause mitnehmen: leicht verdaulich, nichts Unbekanntes
 - In der Pause nicht über die Aufgaben sprechen; essen, trinken, kurz an die frische Luft
 - Nur an der aufgerufenen Aufgabengruppe arbeiten: Wer eine Gruppe außerhalb ihrer Zeit bearbeitet, täuscht im Sinne der Satzung und kann mit 0 Punkten gewertet werden (§ 8 Abs. 2)
 - Nach einer schwachen Aufgabengruppe abhaken und in der nächsten neu ansetzen: Die Ergebnisse aller Gruppen gehen, nach ihrer Aufgabenzahl gewichtet, in den Gesamtwert ein (§ 10 Abs. 1); eine schwache Gruppe lässt sich also ausgleichen
 T Teilnahmeinformationen | verbindliche Regeln der Testorganisation zu Ablauf und erlaubten Gegenständen
-T Testwert | normierter Wert mit Mittelwert 100 und Standardabweichung 10, bezogen auf die TMSnat-Norm; die Punkte jeder Aufgabengruppe werden dafür mit einem Rasch-Modell ausgewertet (§ 10)
-T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Testwert, dazu die Hälfte derer mit gleichem Testwert, in Prozent; der Testbericht nennt Testwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12)
-T Rohpunkte | Zahl der richtig gelösten Aufgaben
+T Standardwert | das berichtete Ergebnis (in der Satzung „Testwert“): Die Punkte aller Gruppen werden addiert, per Equating zwischen den Terminen vergleichbar gemacht und auf Mittelwert 100 und Standardabweichung 10 umgerechnet (tmsnat.org, „Ergebnis und Bewerbung“; die Satzung nennt dafür ein Rasch-Modell, § 10). Selbst ausrechnen lässt er sich nicht, auch nicht aus einer Simulation
+T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Standardwert, dazu die Hälfte derer mit gleichem Testwert, in Prozent; der Testbericht nennt Testwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12)
+T Rohpunkte | Zahl der richtig gelösten Aufgaben; sie stehen nicht im Testbericht
 > Beispiel: Fakten lernen rahmt das Textverständnis ein: Die Patientenliste wird direkt nach der Pause gelernt und erst nach dem Textverständnis abgefragt. In der Simulation der App läuft es genauso.
 ! Merke: Der Ablauf ist bekannt. Übe ihn mindestens dreimal vollständig.
 ? Falle: Die organisatorischen Regeln aus einem Forum übernehmen statt aus den aktuellen Teilnahmeinformationen.
 F Welche Aufgabengruppe liegt zwischen Einprägen und Abfrage der Fakten? | Das Textverständnis.
 F Wie lang ist die Pause? | 60 Minuten.
-F Wo stehen die verbindlichen Regeln zu erlaubten Gegenständen? | In den Teilnahmeinformationen der Testorganisation auf tms-info.org.
+F Wo stehen die verbindlichen Regeln zu erlaubten Gegenständen? | Auf tmsnat.org unter „Am Testtag“, den Teilnahmeinformationen der Testorganisation.
+F Wie lange gilt ein TMSnat-Ergebnis? | 26 Monate nach seiner Bereitstellung.

@@ -5,7 +5,8 @@
 <!-- cspell:words Auswertung Beispielaufgaben Durchführungssatzung Einheitengleichung -->
 <!-- cspell:words Ergebnis Formeln Fristen Geplante Keimzellen Naturwissenschaften Termine -->
 <!-- cspell:words Testregeln Themenkatalog Universität Vererbung Wasserhärte Wichtiges -->
-<!-- cspell:words Zusammensetzung -->
+<!-- cspell:words Zusammensetzung Aktuelles Bewerbung Hinweise Inhalt Kenntnisse Lernplattform -->
+<!-- cspell:words Naturwissenschaftliche Regeln Techniken -->
 
 What is planned for Lernwerk, in order. It builds on the coverage rule (`targets.tsv`, from PR #9).
 The TMSnat items come from the coverage audit of December 2026 (an audit of the course against the
@@ -32,41 +33,47 @@ that.
 
 ## TMSnat: sources to link
 
-The course's `sources` in `course.json`, from the audit. Linked, never copied (`AGENTS.md`, rule 7).
+The course's `sources` in `course.json`. Linked, never copied (`AGENTS.md`, rule 7). Each source
+records the date its link was last checked (`checked`, shown in the app); every link answered on
+that date.
 
-| Source                                                                                | For                                     | To do                                             |
-|---------------------------------------------------------------------------------------|-----------------------------------------|---------------------------------------------------|
-| Geplante Zusammensetzung des TMSnat (tms-info.org)                                    | structure                               | linked                                            |
-| ITB Beispielaufgaben (brochure; items pp. 7–11, 14–17, 19–33, explanations pp. 34–52) | MedNat, Quanti, Fakten, Text, Diagramme | add page hints                                    |
-| Durchführungssatzung TMSnat (Universität Heidelberg)                                  | scoring, rules                          | linked with the official test rules               |
-| tms-info.org: Wichtiges am Testtag, Testregeln, Fristen, Ergebnis und Auswertung      | organisation                            | add Testregeln, Ergebnis und Auswertung           |
-| HAM-Nat Themenkatalog July 2024 (archived copy)                                       | NaWi                                    | add, marked as archived                           |
-| viaMINT HAM-Nat Altfragen (free account)                                              | NaWi, Arithmetik                        | linked; note when it is back online               |
-| Profiling Institut free TMSnat test, PDFs per group                                   | all groups (calibration, unofficial)    | add MedNat, Quanti, Fakten, Arithmetik PDFs       |
-| heiTEST "Tutorial der Testtag"                                                        | test day                                | add                                               |
-| HOWTOMED free area (study plans of 14–20 weeks, review sheet)                         | study plan                              | optional (commercial provider)                    |
-| ITB TMS-Originalversionen (paid books)                                                | MedNat, Quanti, Text, DT, Fakten        | study-plan steps: one as baseline, one at the end |
+| Source                                                                                      | For                                     | Status (all links checked 2026-12-29)             |
+|---------------------------------------------------------------------------------------------|-----------------------------------------|---------------------------------------------------|
+| tmsnat.org: Inhalt, Training, Hinweise und Techniken, Am Testtag, Regeln, Ergebnis, Termine | structure, rules, scoring, dates        | linked (official site, live since December 2026)  |
+| tmsnat.org Lernplattform 1 (free account) and Lernplattform 2 (no account)                  | all groups (official practice)          | linked; Lernplattform 1 is the primary source     |
+| Themenkatalog "Naturwissenschaftliche Kenntnisse" (December 2026)                           | NaWi                                    | linked with page hints; `targets.tsv` source P6   |
+| ITB Beispielaufgaben (brochure of the old TMS)                                              | MedNat, Quanti, Fakten, Text, Diagramme | linked with page hints per group                  |
+| Durchführungssatzung TMSnat (Universität Heidelberg)                                        | scoring, rules                          | linked with paragraph hints                       |
+| Geplante Zusammensetzung des TMSnat (tms-info.org, 26.06.2026)                              | structure (history)                     | linked, marked as superseded                      |
+| HAM-Nat Themenkatalog July 2024 (archived copy)                                             | NaWi (history)                          | linked, marked as archived                        |
+| viaMINT HAM-Nat Altfragen (free account)                                                    | NaWi, Mathematik                        | linked; offline until 04.01.2027 (noted)          |
+| Profiling Institut free TMSnat test and PDFs per group                                      | all groups (calibration, unofficial)    | linked: online test, seven group PDFs, paper test |
+| heiTEST "Der TMS-Testtag" (interactive tour)                                                | test day                                | linked, marked as the old TMS                     |
+| HOWTOMED free study plans (14–20 weeks)                                                     | study plan                              | linked, marked as commercial and optional         |
+| ITB TMS-Originalversionen I–III (paid books)                                                | MedNat, Quanti, Text, DT, Fakten        | named in ST3 and the Training source              |
+| med-freak.com                                                                               | –                                       | not linked: books only, no free TMSnat set        |
 
 The learner works through the free practice sets himself; the course only calibrates level and
 format from them. Scans of bought or copyrighted material are not used.
 
-## TMSnat: watching tms-info.org
+## TMSnat: watching tmsnat.org
 
-A scheduled agent (monthly, more often around registration) checks the official pages and opens
-an issue when something changed; an agent updates the course from that issue and the owner reviews
-it. What it checks:
+The official site moved from tms-info.org to tmsnat.org (service.tmsnat.org) in December 2026;
+tms-info.org now only points there. A scheduled agent (monthly, more often around registration)
+checks the official pages and opens an issue when something changed; an agent updates the course
+from that issue and the owner reviews it. What it checks:
 
-| Watch                                           | Signal                                                         | Course impact                     |
-|-------------------------------------------------|----------------------------------------------------------------|-----------------------------------|
-| Planned composition PDF: hash and "Stand" date  | a change in groups, item counts, times (Fakten lernen 15/20)   | course.json exams, testDay, facts |
-| tms-info.org news and new uploads               | "TMSnat" in a title; a new PDF (brochure, sample items)        | formats, sources, targets.tsv     |
-| The TMSnat registration site (not live yet)     | goes live; registration window; test places; rules             | ST4, sources                      |
-| Fristen und Termine                             | the November 2027 dates and registration window                | ST4, a reminder for the learner   |
-| Wichtiges am Testtag, Testregeln                | allowed items, timers, the notes rule for Fakten lernen        | ST1, ST4, FL1                     |
-| Ergebnis und Auswertung                         | a TMSnat text replacing the TMS one (items not scored, report) | ST2, ST4                          |
-| Heidelberg Durchführungssatzung and fee statute | a new version or amendment                                     | ST2, ST4                          |
-| Auswahltestzentrale: Themenkatalog              | a TMSnat catalogue or a new HAM-Nat version                    | catalog.tsv, targets.tsv          |
-| viaMINT                                         | relaunch, TMSnat material                                      | sources                           |
+| Watch                                                       | Signal                                                              | Course impact                     |
+|-------------------------------------------------------------|---------------------------------------------------------------------|-----------------------------------|
+| tmsnat.org "Aktuelles" (start page)                         | a new post: dates, places, material, changes                        | sources, ST4                      |
+| tmsnat.org "Inhalt"                                         | groups, item counts, times, the number of patients in Fakten lernen | course.json exams, testDay, facts |
+| tmsnat.org "Termine und Fristen"                            | registration windows and test days after 2027                       | ST4, a reminder for the learner   |
+| tmsnat.org "Am Testtag", "Regeln", "Hinweise und Techniken" | allowed items, timers, notes, answer-sheet rules                    | ST1, ST2, ST4, FL1                |
+| tmsnat.org "Ergebnis und Bewerbung"                         | scoring (equating, standard score), validity                        | ST2, ST4                          |
+| Themenkatalog-NAT.pdf: hash and "Stand" date                | a new catalogue version                                             | catalog.tsv, targets.tsv          |
+| tmsnat.org Lernplattform 1 and 2                            | new practice sets, new groups covered                               | sources, ST3                      |
+| Heidelberg Durchführungssatzung and fee statute             | a new version or amendment                                          | ST2, ST4                          |
+| viaMINT                                                     | back online (04.01.2027), TMSnat material                           | sources                           |
 
 The watcher lives outside this repository (it is part of the hosting); this file only says what it
 must look at.

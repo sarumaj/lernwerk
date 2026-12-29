@@ -121,7 +121,7 @@ F Zwei Busse fahren alle 12 und alle 18 Minuten. Nach wie vielen Minuten fahren 
 #AP5
 Z Du kannst mit Brüchen, Dezimalzahlen und Prozenten schnell im Kopf rechnen.
 Z Du kannst Ergebnisse überschlagen und so falsche Optionen ausschließen.
-E Der ganze Test läuft ohne Taschenrechner. Schnelles, sicheres Kopfrechnen spart in jeder Aufgabengruppe Zeit. Es beruht weniger auf Begabung als auf ein paar Tricks und auswendig gelernten Werten.
+E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegenständen (tmsnat.org, „Am Testtag“). Schnelles, sicheres Kopfrechnen spart in jeder Aufgabengruppe Zeit. Es beruht weniger auf Begabung als auf ein paar Tricks und auswendig gelernten Werten.
 = Geschicktes Umformen
 - Dezimalzahlen als Brüche sehen: 0,25 = 1/4 · 0,125 = 1/8 · 0,2 = 1/5 · 0,75 = 3/4
 - × 5 = × 10 : 2 · × 25 = × 100 : 4 · : 0,5 = × 2
