@@ -973,3 +973,55 @@ a Wasserstoffbrücken bilden sich zwischen verschiedenen Peptidgruppen (etwa in 
 b Ein sp³-N wäre pyramidal, nicht eben; gerade die Delokalisierung macht den N planar.
 d Grenzformeln sind keine Stoffe im Gleichgewicht; es wandert kein Atom, nur Elektronen sind verteilt.
 e Das ist nur eine der beiden Grenzformeln; real liegt die Bindung zwischen Einfach- und Doppelbindung.
+
+#CA4
+I CA4-055b9e
+Y source:ai-checked
+X Die Tabelle zeigt die ersten fünf Ionisierungsenergien eines Hauptgruppenelements X der dritten Periode.
+G {"t":"table","h":["Ionisierung","1.","2.","3.","4.","5."],"r":[["Energie (kJ/mol)",580,1820,2750,11600,14800]]}
+Q Welche Formel hat das Oxid von X am wahrscheinlichsten?
+A XO
+B X₂O
+C* X₂O₃
+D XO₂
+E X₂O₅
+L Der große Sprung liegt zwischen der 3. (2750 kJ/mol) und der 4. Ionisierungsenergie (11600 kJ/mol): Die ersten drei Elektronen sind Valenzelektronen, das vierte käme aus der abgeschlossenen inneren Schale. X steht also in der 3. Hauptgruppe und bildet X³⁺-Ionen. Mit O²⁻ verlangt die Ladungsbilanz 2 · (+3) = 3 · 2, also X₂O₃.
+a XO gälte für ein Element mit dem Sprung nach der 2. Ionisierung (2. Hauptgruppe, X²⁺).
+b X₂O gälte für ein Element mit dem Sprung schon nach der 1. Ionisierung (1. Hauptgruppe, X⁺).
+d XO₂ entspräche vier Valenzelektronen; der Sprung liegt aber schon nach dem dritten Elektron.
+e X₂O₅ zählt die fünf Werte der Tabelle als Valenzelektronen; entscheidend ist die Lage des Sprungs, nicht die Zahl der angegebenen Werte.
+
+#CZ1
+I CZ1-01e8ec
+Y source:ai-checked
+X Eine anfangs feste Probe eines Reinstoffs wird von 0 °C an bei konstantem Druck mit konstanter Heizleistung erwärmt, bis sie gasförmig ist; Wärmeverluste werden vernachlässigt.
+G {"t":"line","x":[0,2,4,6,8,10,12,14,16,18,20,22,24],"s":{"Temperatur":[0,20,20,34,48,62,76,90,90,90,90,90,110]},"xl":"Zeit (min)","yl":"Temperatur (°C)","y":[0,120]}
+Q Welche Aussage folgt aus der Kurve?
+A Die Schmelztemperatur des Stoffes liegt bei 90 °C.
+B Während der beiden Plateaus nimmt die Probe keine Energie auf.
+C Die Flüssigkeit hat eine kleinere Wärmekapazität als der Feststoff.
+D* Das Verdampfen braucht viermal so viel Energie wie das Schmelzen.
+E Zwischen 4 und 14 min liegt der Stoff vollständig als Gas vor.
+L Bei konstanter Heizleistung ist die zugeführte Energie proportional zur Zeit. Das Schmelzplateau (20 °C) dauert 2 min (2–4 min), das Siedeplateau (90 °C) 8 min (14–22 min): Zum Verdampfen wird viermal so viel Energie gebraucht wie zum Schmelzen.
+K 8/2 ~ 4
+a 90 °C ist die Siedetemperatur (oberes Plateau); geschmolzen wird beim ersten Plateau, bei 20 °C.
+b Die Heizung liefert auch auf den Plateaus Energie; sie geht in den Phasenübergang (Schmelz- bzw. Verdampfungswärme), nicht in eine Temperaturerhöhung.
+c Umgekehrt: Die Flüssigkeit erwärmt sich langsamer (7 K/min) als der Feststoff (10 K/min), braucht also je Kelvin mehr Energie; ihre Wärmekapazität ist größer.
+e Zwischen 4 und 14 min ist der Stoff flüssig; gasförmig ist er erst nach dem Siedeplateau, ab 22 min.
+
+#CS2
+I CS2-7e3b6a
+Y source:ai-checked
+X 20 ml einer einprotonigen schwachen Säure (c = 0,1 mol/l) werden mit Natronlauge (c = 0,1 mol/l) titriert.
+G {"t":"line","x":[0,2,5,10,15,18,20,22,25,30],"s":{"pH":[2.9,3.85,4.3,4.8,5.3,5.75,8.7,11.7,12.05,12.3]},"xl":"zugegebene Natronlauge (ml)","yl":"pH-Wert","y":[0,14]}
+Q Welchen pKs-Wert hat die Säure ungefähr?
+A 2,9
+B 5,3
+C 7,0
+D 8,7
+E* 4,8
+L Weil Säure und Lauge gleich konzentriert sind, liegt der Äquivalenzpunkt bei 20 ml (steilster Anstieg); dort ist die Säure vollständig neutralisiert. Nach der Henderson-Hasselbalch-Gleichung pH = pKs + lg(c(A⁻)/c(HA)) gilt bei halber Neutralisation (10 ml), wo c(A⁻) = c(HA) ist: pH = pKs. Abgelesen: pH 4,8 bei 10 ml.
+a 2,9 ist der Anfangs-pH der Säurelösung vor jeder Laugenzugabe, nicht der pKs-Wert.
+b 5,3 ist der pH bei 15 ml, der Hälfte der dargestellten Gesamtzugabe (30 ml) statt der Hälfte des Äquivalenzvolumens (20 ml).
+c pH 7 hätte (bei 25 °C) der Äquivalenzpunkt einer starken Säure; gesucht ist aber der pH am Halbäquivalenzpunkt der schwachen Säure.
+d 8,7 ist der pH am Äquivalenzpunkt; er liegt über 7, weil die korrespondierende Base A⁻ schwach basisch reagiert.
