@@ -35,10 +35,10 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 | Group                       | Items per day | Pool now | Four days | To add |
 |-----------------------------|---------------|----------|-----------|--------|
 | Naturwissenschaften         | 40            | 189      | 160       | 0      |
-| MedNat                      | 20            | 80       | 80        | 0      |
+| MedNat                      | 20            | 95       | 80        | 0      |
 | Quantitative Probleme       | 20            | 80       | 80        | 0      |
 | Textverständnis             | 20            | 80       | 80        | 0      |
-| Diagramme und Tabellen      | 20            | 80       | 80        | 0      |
+| Diagramme und Tabellen      | 20            | 108      | 80        | 0      |
 | Arithmetisches Problemlösen | 16            | 64       | 64        | 0      |
 
 NaWi reaches four days long before its depth target (rank 3), which asks for about 330 items.
