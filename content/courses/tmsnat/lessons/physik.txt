@@ -34,11 +34,11 @@ E Winkel lassen sich in Grad oder im Bogenmaß angeben. Das Bogenmaß misst den 
 - Das Bogenmaß ist das Verhältnis von Bogenlänge zu Radius und hat deshalb keine eigentliche Einheit („rad" dient der Kennzeichnung)
 = Wichtige Werte
 - Wichtige Werte: 30° = π/6 · 45° = π/4 · 60° = π/3 · 90° = π/2
-- Bogenlänge: s = r · φ (φ in rad)
 - Im rechtwinkligen Dreieck: sin = Gegenkathete/Hypotenuse, cos = Ankathete/Hypotenuse, tan = Gegenkathete/Ankathete
 - sin 0° = 0 · cos 0° = 1 · sin 60° ≈ 0,87 · tan 45° = 1
-= Bogenlänge
 - sin 30° = 0,5 · cos 60° = 0,5 · sin 90° = 1 · sin 45° ≈ 0,71
+= Bogenlänge
+- Bogenlänge: s = r · φ (φ in rad)
 - Kleine Winkel: sin φ ≈ φ (im Bogenmaß), bis etwa 10° gut brauchbar
 T Bogenmaß | Winkel als Bogenlänge geteilt durch den Radius, in Radiant
 T Radiant | Winkel, bei dem der Bogen so lang ist wie der Radius
@@ -137,7 +137,7 @@ Z Du kannst den Energieerhaltungssatz auf Fall- und Hubaufgaben anwenden.
 E Kraft, Arbeit, Energie und Leistung hängen eng zusammen und werden im Alltag oft verwechselt. In der Sportmedizin sind es Messgrößen: Die Leistung in Watt auf dem Ergometer ist die wichtigste Kenngröße der Ausdauerdiagnostik.
 = Kraft
 - Newton: F = m·a; Gewichtskraft F = m·g
-- Die drei Newtonschen Gesetze: Trägheit, F = m·a, Kraft und Gegenkraft sind gleich groß und entgegengesetzt
+- Die drei Newtonschen Gesetze: Trägheit, F = m·a, Kraft und Gegenkraft sind gleich groß, entgegengesetzt und greifen an verschiedenen Körpern an
 - Reibungskraft F = µ·F(Normal), wirkt der Bewegung entgegen
 = Arbeit und Energie
 - Arbeit W = F·s (Kraft in Wegrichtung), Einheit Joule
@@ -147,7 +147,7 @@ E Kraft, Arbeit, Energie und Leistung hängen eng zusammen und werden im Alltag 
 = Leistung
 - Leistung P = W/t = F·v, Einheit Watt
 - Wirkungsgrad η = Nutzen / Aufwand
-- Auf dem Fahrradergometer leisten Untrainierte kurzzeitig etwa 3 W pro kg Körpermasse, Radprofis über 6 W/kg
+- Als Dauerleistung über eine Stunde schaffen Untrainierte auf dem Fahrradergometer etwa 2 bis 3 W pro kg Körpermasse, Radprofis 5 bis 6 W/kg; im Sprint sind für Sekunden über 10 W/kg möglich
 T Kraft | Ursache einer Beschleunigung oder Verformung, Einheit Newton
 T Arbeit | Kraft mal Weg in Kraftrichtung, Einheit Joule
 T Leistung | Arbeit pro Zeit, Einheit Watt
@@ -245,7 +245,7 @@ F Ein Körper erwärmt sich von 15 °C auf 25 °C. Wie groß ist die Differenz i
 #PW2
 Z Du kannst mit Q = m·c·ΔT Wärmemengen und Mischtemperaturen berechnen.
 Z Du kannst die Wege der Wärmeabgabe des Körpers nennen.
-E Wer Sport treibt, produziert Wärme, und zwar etwa viermal so viel wie mechanische Leistung. Diese Wärme muss der Körper loswerden. Dabei hilft die hohe Wärmekapazität des Wassers, aus dem der Körper überwiegend besteht.
+E Wer Sport treibt, produziert Wärme: Bei einem Wirkungsgrad der Muskeln von 20 bis 25 % entsteht etwa drei- bis viermal so viel Wärme, wie mechanische Arbeit verrichtet wird. Diese Wärme muss der Körper loswerden. Dabei hilft die hohe Wärmekapazität des Wassers, aus dem der Körper überwiegend besteht.
 = Wärmemenge
 - Wärmemenge Q = m·c·ΔT; c = spezifische Wärmekapazität
 - Wasser: c = 4,2 kJ/(kg·K), sehr hoch
@@ -274,8 +274,8 @@ E Die Hauptsätze der Wärmelehre sind Grundregeln für jede Energieumwandlung. 
 = Die Hauptsätze
 - 0. Hauptsatz: Körper im Kontakt gleichen ihre Temperatur an
 - 1. Hauptsatz (Energieerhaltung): ΔU = Q + W; zugeführte Wärme und Arbeit positiv
-- 2. Hauptsatz: Wärme fließt von selbst nur von warm nach kalt; Entropie nimmt in abgeschlossenen Systemen zu; kein Wirkungsgrad von 100 %
-- Aus dem 1. Hauptsatz folgt: Ein Perpetuum mobile gibt es nicht
+- 2. Hauptsatz: Wärme fließt von selbst nur von warm nach kalt; in abgeschlossenen Systemen nimmt die Entropie nicht ab (bei freiwilligen, irreversiblen Vorgängen nimmt sie zu); keine periodisch arbeitende Wärmekraftmaschine hat einen Wirkungsgrad von 100 %
+- Aus dem 1. Hauptsatz folgt: Ein Perpetuum mobile 1. Art, das Energie aus nichts erzeugt, gibt es nicht; der 2. Hauptsatz schließt auch eines 2. Art aus, das im Kreisprozess Wärme aus einem einzigen Wärmespeicher vollständig in Arbeit umwandelt
 = Wirkungsgrad
 - Wirkungsgrad η = abgegebene Nutzarbeit / zugeführte Energie
 - Muskel: η etwa 20 bis 25 %, der Rest wird Wärme
@@ -583,7 +583,7 @@ E Strom ist fließende Ladung. Die Spannung treibt ihn an, der Widerstand bremst
 - Technische Stromrichtung: von Plus nach Minus; Elektronen fließen umgekehrt
 - Leitwert G = 1/R in Siemens
 - Bei Metallen steigt der Widerstand mit der Temperatur
-- Trockene Haut hat einen hohen Widerstand (bis 100 kΩ), nasse Haut einen viel kleineren; gefährlich sind Ströme ab etwa 50 mA durch den Körper
+- Trockene Haut hat einen hohen Widerstand (bis 100 kΩ), nasse Haut einen viel kleineren. Grobe Richtwerte für Wechselstrom (50 Hz) durch den Körper: ab etwa 1 mA spürbar, ab etwa 10 mA kann Loslassen unmöglich werden, ab etwa 50 mA durch den Brustkorb droht Kammerflimmern
 T Stromstärke | Ladung pro Zeit, Einheit Ampere
 T Widerstand | Verhältnis von Spannung zu Stromstärke, Einheit Ohm
 T Spezifischer Widerstand ρ | Materialgröße, die den Widerstand eines Leiters bestimmt
