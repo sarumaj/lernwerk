@@ -1235,3 +1235,83 @@ b Hier wurde Abgabe − Zufuhr gerechnet; die Vorzeichen sind vertauscht.
 c Die Untergrenze stimmt; für die Obergrenze wurden aber die kleinsten Werte beider Seiten kombiniert (2,3 − 2,0) statt größte Zufuhr und kleinste Abgabe.
 d Hier wurden jeweils die kleinsten (2,3 − 2,0) und die größten Werte (2,7 − 2,7) beider Seiten kombiniert statt der Extremfälle.
 e Hier wurde die Trinkmenge in beiden Fällen mit dem Höchstwert von 1,2 l angesetzt.
+
+#QF1
+I QF1-b3f2cd
+Y source:ai-checked
+Q Die Dosisleistung einer Strahlenquelle ist umgekehrt proportional zum Quadrat des Abstands; die Dosis ist Dosisleistung × Aufenthaltsdauer. Nach einer nuklearmedizinischen Untersuchung wird der Patient vereinfachend als punktförmige Quelle betrachtet; in 1 m Abstand beträgt die Dosisleistung während der ganzen Zeit 40 µSv/h. Eine Pflegekraft hält sich 45 Minuten lang in 2 m Abstand auf. Welche Dosis erhält sie?
+A* 7,5 µSv
+B 15 µSv
+C 30 µSv
+D 60 µSv
+E 120 µSv
+L Doppelter Abstand: Dosisleistung 40 : 2² = 10 µSv/h. Aufenthalt 45 min = 0,75 h. Dosis: 10 µSv/h · 0,75 h = 7,5 µSv.
+K 40/2**2*0.75 ~ 7.5
+b 15 µSv = 20 · 0,75: Die Dosisleistung wurde nur halbiert (umgekehrt proportional zum Abstand statt zu seinem Quadrat).
+c 30 µSv = 40 · 0,75: Der größere Abstand wurde nicht berücksichtigt.
+d 60 µSv = 40 · 2 · 0,75: Die Dosisleistung wurde proportional zum Abstand gerechnet, als nähme sie mit der Entfernung zu.
+e 120 µSv = 40 · 4 · 0,75: Die Dosisleistung wurde mit dem Faktor 2² multipliziert statt durch ihn geteilt.
+
+#QF1
+I QF1-6b8086
+Y source:ai-checked
+Q Das Luftvolumen, das eine Pressluftflasche bei 1 bar abgeben kann, ist ihr Rauminhalt mal Fülldruck in bar. Der Luftverbrauch aus der Flasche ist proportional zum Umgebungsdruck. An der Oberfläche (1 bar) verbraucht eine Taucherin 20 l Luft pro Minute; in 20 m Tiefe beträgt der Umgebungsdruck 3 bar. Ihre 12-l-Flasche ist auf 200 bar gefüllt, 50 bar sollen als Reserve übrig bleiben. Wie lange kann sie in 20 m Tiefe bleiben? (Ab- und Aufstieg vernachlässigt)
+A 10 min
+B* 30 min
+C 40 min
+D 90 min
+E 120 min
+L Nutzbar (bei 1 bar): 12 l · (200 − 50) = 1800 l. Verbrauch in 20 m Tiefe: 20 l/min · 3 = 60 l/min. Zeit: 1800 l : 60 l/min = 30 min.
+K 12*(200-50)/(20*3) ~ 30
+a 10 min = 12 · 50 : 60: Mit der Reserve von 50 bar statt mit dem nutzbaren Druck von 150 bar gerechnet.
+c 40 min = 12 · 200 : 60: Die Reserve wurde nicht abgezogen.
+d 90 min = 1800 : 20: Der höhere Verbrauch in der Tiefe wurde nicht berücksichtigt.
+e 120 min = 12 · 200 : 20: Weder die Reserve noch der höhere Verbrauch in der Tiefe wurden berücksichtigt.
+
+#QF1
+I QF1-16a1b5
+Y source:ai-checked
+Q Zur Messung der Nervenleitgeschwindigkeit wird ein motorischer Nerv an zwei Stellen gereizt und jeweils die Zeit bis zur Muskelantwort gemessen. Die beiden Reizorte liegen entlang des Nervs 24 cm auseinander. Reiz am Handgelenk: 3,5 ms; Reiz am Ellenbogen: 7,5 ms. Die Zeit für die Übertragung vom Nerv auf den Muskel ist bei beiden Reizen gleich. Wie groß ist die Leitgeschwindigkeit zwischen den beiden Reizorten?
+A 6 m/s
+B 22 m/s
+C 32 m/s
+D* 60 m/s
+E 69 m/s
+L Die Strecke von 24 cm = 240 mm braucht 7,5 − 3,5 = 4 ms zusätzlich; die gleiche Übertragungszeit fällt in der Differenz heraus. 240 mm : 4 ms = 60 mm/ms = 60 m/s.
+K 240/(7.5-3.5) ~ 60
+a 6 m/s = 24 mm : 4 ms: Die 24 cm wurden fälschlich als 24 mm statt 240 mm umgerechnet.
+b 22 m/s ≈ 240 : 11: Die beiden Zeiten wurden addiert statt subtrahiert.
+c 32 m/s = 240 : 7,5: Die ganze Zeit am Ellenbogen wurde verwendet; sie enthält aber auch die Leitungszeit ab dem Handgelenk und die Übertragungszeit.
+e 69 m/s ≈ 240 : 3,5: Die Strecke wurde durch die Zeit am Handgelenk geteilt, die zu einem anderen Abschnitt gehört.
+
+#QF4
+I QF4-7ca175
+Y source:ai-checked
+Q Nach einem Trainingslager liegen 24 Blutproben von drei Sportlerinnen in einer Kühlbox: 10 von Anna, 8 von Berit und 6 von Clara. Durch Kondenswasser sind alle Etiketten unleserlich; welche Probe zu wem gehört, zeigt erst eine Analyse. Die Proben werden in zufälliger Reihenfolge nacheinander analysiert. Wie viele Proben müssen analysiert werden, damit sich auch im ungünstigsten Fall unter den analysierten Proben mindestens eine von jeder Sportlerin befindet?
+A 3
+B 11
+C 15
+D 18
+E* 19
+L Im ungünstigsten Fall kommen zuerst alle Proben der beiden größten Gruppen: 10 von Anna und 8 von Berit, zusammen 18. Die 19. analysierte Probe stammt dann zwangsläufig von Clara.
+K 10+8+1 ~ 19
+a 3 Analysen genügen nur im günstigsten Fall, wenn die ersten drei Proben von drei verschiedenen Sportlerinnen stammen.
+b 11 = 10 + 1: Nur die größte Gruppe wurde als ungünstigster Fall angesetzt; so ist erst sicher, dass zwei Sportlerinnen vertreten sind.
+c 15 = 8 + 6 + 1: Der ungünstigste Fall wurde aus den beiden kleinsten Gruppen gebildet statt aus den beiden größten.
+d 18 = 10 + 8: Der ungünstigste Fall ist richtig erkannt, aber die eine zusätzliche Probe fehlt; unter 18 analysierten Proben kann noch keine von Clara sein.
+
+#QF5
+I QF5-a2d6d4
+Y source:ai-checked
+Q Ein Patient nimmt jeden Morgen um 8 Uhr 100 mg eines Wirkstoffs ein, der sofort vollständig aufgenommen wird. Die Halbwertszeit im Körper beträgt 24 Stunden. Vor der ersten Einnahme war kein Wirkstoff im Körper. Wie viel Wirkstoff ist unmittelbar nach der vierten Einnahme im Körper?
+A 93,75 mg
+B 175 mg
+C* 187,5 mg
+D 200 mg
+E 400 mg
+L Nach jeweils 24 Stunden halbiert sich die noch vorhandene Menge jeder einzelnen Gabe. Nach der vierten Einnahme: vierte Gabe 100 mg, dritte 50 mg, zweite 25 mg, erste 12,5 mg. Summe: 187,5 mg.
+K 100*(1+0.5+0.25+0.125) ~ 187.5
+a 93,75 mg = 187,5 : 2: Nach der vierten Einnahme wurde noch eine weitere Halbwertszeit eingerechnet; das ist die Menge kurz vor der fünften Einnahme.
+b 175 mg = 100 + 50 + 25: Nur drei Gaben wurden gezählt; der Rest der ersten Gabe (12,5 mg) fehlt.
+d 200 mg ist der Grenzwert nach sehr vielen Gaben (100 + 50 + 25 + …), nicht der Wert nach vier Gaben.
+e 400 mg = 4 · 100: Der Abbau zwischen den Gaben wurde nicht berücksichtigt.
