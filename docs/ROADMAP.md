@@ -16,11 +16,8 @@ done, its targets reach their minimum in the report and the item leaves this fil
 
 ## TMSnat: content growth, ranked
 
-Ranked by exam weight (items per test day) times how far the pool is from four unseen test days.
-
-| Rank | What                                                                                                                                                     | Group, items per day | Targets                   |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|---------------------------|
-| 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones); the open count is the sum of the NW-* gaps in `dist/coverage.md` | NaWi 40              | NW-* (one row per bullet) |
+Every ranked item of the audit is done: all targets of `targets.tsv` are at their minimum
+(`dist/coverage.md`, sum of the gaps 0). New growth gets a row here first, with its targets.
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
@@ -31,8 +28,7 @@ checked independently). After adding items, `make ratchet` raises the floors.
 A simulation should not repeat questions before the fourth run. The build warns while a pool is
 smaller than four times its exam's item count; `dist/coverage.md` (section "Question pools") shows
 each pool against that, and every pool has reached it. Once a pool is grown, the warning for that
-group becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`). NaWi reaches
-four days long before its depth target (rank 3).
+group becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`).
 
 ## TMSnat: sources to link
 
