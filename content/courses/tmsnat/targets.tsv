@@ -7,31 +7,31 @@ NW-M1	1	Potenzrechnung, Logarithmus	P5	S. 1	O	M1	4	4
 NW-M2	1	Prozentrechnung	P5	S. 1	O	M2	3	4	
 NW-M3	1	Flächen- und Volumenberechnungen	P5	S. 1	O	M3	3	3	
 NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P5	S. 1	O	M4	6	4	
-NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P5	S. 1	O	PE1	1	3	
-NW-PE2	1	Winkelmaße (Grad und Radiant)	P5	S. 1	O	PE2	1	3	
-NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P5	S. 1	O	PE3	2	4	
+NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P5	S. 1	O	PE1	3	3	
+NW-PE2	1	Winkelmaße (Grad und Radiant)	P5	S. 1	O	PE2	3	3	
+NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P5	S. 1	O	PE3	4	4	
 NW-PM1	1	Geschwindigkeit, Beschleunigung, Impuls	P5	S. 1	O	PM1	4	4	
-NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P5	S. 1	O	PM2	2	3	
-NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P5	S. 1	O	PM3	3	4	
-NW-PM4	1	(hydrostatischer) Druck, Dichte	P5	S. 1	O	PM4	2	3	
+NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P5	S. 1	O	PM2	3	3	
+NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P5	S. 1	O	PM3	4	4	
+NW-PM4	1	(hydrostatischer) Druck, Dichte	P5	S. 1	O	PM4	3	3	
 NW-PM5	1	Hebel, Feder, Flaschenzug	P5	S. 1	O	PM5	3	3	
-NW-PW1	1	Temperatur	P5	S. 1	O	PW1	1	3	
+NW-PW1	1	Temperatur	P5	S. 1	O	PW1	3	3	
 NW-PW2	1	Wärme, Wärmekapazität	P5	S. 1	O	PW2	3	3	
-NW-PW3	1	Hauptsätze der Wärmelehre	P5	S. 1	O	PW3	2	3	
-NW-PW4	1	allgemeine Gasgleichung	P5	S. 1	O	PW4	2	3	
-NW-PO1	1	Brechung, Reflexion	P5	S. 1	O	PO1	2	3	
+NW-PW3	1	Hauptsätze der Wärmelehre	P5	S. 1	O	PW3	3	3	
+NW-PW4	1	allgemeine Gasgleichung	P5	S. 1	O	PW4	3	3	
+NW-PO1	1	Brechung, Reflexion	P5	S. 1	O	PO1	3	3	
 NW-PO2	1	Strahlengang an konvexen und konkaven Linsen	P5	S. 1	O	PO2	4	3	
-NW-PO3	1	Linsengleichung	P5	S. 1	O	PO3	2	3	
-NW-PO4	1	Schwingungen, Frequenz	P5	S. 1	O	PO4	2	3	
-NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P5	S. 1	O	PO5	1	3	
-NW-PO6	1	Interferenz	P5	S. 1	O	PO6	1	3	
-NW-PO7	1	Akustik, Dämpfung (dB)	P5	S. 1	O	PO7	2	3	
-NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P5	S. 1	O	PL1	2	3	
-NW-PL2	1	Coulombsches Gesetz	P5	S. 1	O	PL2	2	3	
+NW-PO3	1	Linsengleichung	P5	S. 1	O	PO3	3	3	
+NW-PO4	1	Schwingungen, Frequenz	P5	S. 1	O	PO4	3	3	
+NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P5	S. 1	O	PO5	3	3	
+NW-PO6	1	Interferenz	P5	S. 1	O	PO6	3	3	
+NW-PO7	1	Akustik, Dämpfung (dB)	P5	S. 1	O	PO7	3	3	
+NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P5	S. 1	O	PL1	3	3	
+NW-PL2	1	Coulombsches Gesetz	P5	S. 1	O	PL2	3	3	
 NW-PL3	1	Stromstärke, Spannung, Widerstand, Ohmsches Gesetz	P5	S. 1	O	PL3	4	4	
-NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P5	S. 1	O	PL4	3	4	
-NW-PL5	1	elektrische Leistung, Arbeit, Energie	P5	S. 1	O	PL5	1	3	
-NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P5	S. 1	O	PL6	1	3	
+NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P5	S. 1	O	PL4	4	4	
+NW-PL5	1	elektrische Leistung, Arbeit, Energie	P5	S. 1	O	PL5	3	3	
+NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P5	S. 1	O	PL6	3	3	
 NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P5	S. 1	O	CA1	1	3	
 NW-CA2	1	Atommasse, Isotope	P5	S. 1	O	CA2	1	3	
 NW-CA3	1	Elektronegativität	P5	S. 1	O	CA3	2	3	

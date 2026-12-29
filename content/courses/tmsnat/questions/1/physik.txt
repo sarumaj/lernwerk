@@ -804,3 +804,455 @@ a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bed
 b 80 Ω ergibt ΔU/ΔI zwischen 2 und 6 V (4 V / 50 mA), eine Näherung des differentiellen Widerstands bei 4 V; gefragt ist R = U/I mit den Werten des Messpunkts selbst.
 c Hier wurden die Milliampere nicht in Ampere umgerechnet: 4/80 = 0,05.
 d 100 Ω ist der konstante Widerstand von Bauteil 1 (Gerade durch den Ursprung); Bauteil 2 verhält sich nicht ohmsch.
+
+#PE1
+I PE1-7022c4
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über das internationale Einheitensystem (SI) treffen zu?
+S Das Mol ist die SI-Basiseinheit der Stoffmenge.
+S Die SI-Basiseinheit der Masse ist das Gramm; das Kilogramm ist daraus abgeleitet.
+S Das Volt lässt sich vollständig durch Basiseinheiten ausdrücken: 1 V = 1 kg·m²/(A·s³).
+A nur I
+B nur III
+C nur I und II
+D* nur I und III
+E I, II und III
+L I trifft zu: Das Mol gehört zu den sieben Basiseinheiten (m, kg, s, A, K, mol, cd). II ist falsch: Basiseinheit der Masse ist das Kilogramm, die einzige Basiseinheit mit einem Präfix im Namen. III trifft zu: 1 V = 1 J/C = 1 kg·m²·s⁻² : (1 A·s) = 1 kg·m²/(A·s³). Zutreffend sind also I und III.
+a III trifft ebenfalls zu: Jede abgeleitete Einheit, auch das Volt, lässt sich als Produkt von Basiseinheiten schreiben.
+b I trifft ebenfalls zu: Das Mol ist eine Basiseinheit und wird nicht aus anderen Einheiten abgeleitet.
+c II ist falsch: Das Präfix „Kilo“ täuscht, die Basiseinheit ist trotzdem das Kilogramm. Außerdem fehlt die zutreffende Aussage III.
+e II ist falsch: Wer II mitzählt, hält wegen des Präfixes das Gramm für die Basiseinheit; es ist aber das Kilogramm.
+
+#PE1
+I PE1-59c8e5
+Y source:ai-checked
+Q Der Strömungswiderstand eines Blutgefäßes ist definiert als R = Δp / Q (Druckdifferenz durch Volumenstrom, Q in m³/s). Welche Einheit hat R, ausgedrückt in SI-Basiseinheiten?
+A kg·m⁻²·s⁻¹
+B kg·m²·s⁻³
+C kg·m⁻⁴·s⁻³
+D kg·m⁻¹·s⁻²
+E* kg·m⁻⁴·s⁻¹
+L 1 Pa = 1 N/m² = 1 kg·m⁻¹·s⁻². Durch m³·s⁻¹ teilen heißt mit m⁻³·s multiplizieren: kg·m⁻¹·s⁻² · m⁻³·s = kg·m⁻⁴·s⁻¹.
+a Hier wurde für den Druck das Newton (kg·m·s⁻²) eingesetzt; die Division durch die Fläche fehlt.
+b Das ist die Einheit des Produkts Δp · Q, also der Leistung (Watt), nicht des Quotienten.
+c Hier wurde beim Teilen durch s⁻¹ der Exponent falsch behandelt: s⁻² : s⁻¹ = s⁻¹, nicht s⁻³.
+d Das ist das Pascal; die Division durch den Volumenstrom fehlt.
+
+#PE2
+I PE2-1f17f9
+Y source:ai-checked
+Q Der Unterarm eines Speerwerfers dreht sich im Ellenbogengelenk um 90°. Die Hand ist 40 cm vom Gelenk entfernt. Welchen Weg legt sie dabei auf dem Kreisbogen zurück? (π ≈ 3,14)
+A 31 cm
+B* 63 cm
+C 126 cm
+D 251 cm
+E 36 m
+L Im Bogenmaß sind 90° = π/2 rad. Bogenlänge s = r·φ = 40 cm × π/2 ≈ 40 cm × 1,57 ≈ 63 cm.
+K 40*3.14/2 ~ 62.8
+a 31 cm entsprechen π/4, also einem Winkel von 45°.
+c π·r ≈ 126 cm ist der Bogen für 180° (Halbkreis), nicht für 90°.
+d 2π·r ≈ 251 cm ist der ganze Kreisumfang.
+e Hier wurde der Winkel in Grad eingesetzt (40 cm × 90 = 3600 cm); s = r·φ gilt nur im Bogenmaß.
+
+#PE2
+I PE2-56fc1f
+Y source:ai-checked
+Q Ein Sprunggelenk wird bei einer Mobilisationsübung um 0,5 rad gebeugt. Welchem Winkel in Grad entspricht das ungefähr?
+A* 29°
+B 57°
+C 90°
+D 115°
+E 180°
+L Grad = rad · 180°/π. 1 rad ≈ 57°, also 0,5 rad ≈ 0,5 × 57° ≈ 29°.
+K 0.5*180/3.1416 ~ 28.6
+b 57° entsprechen 1 rad, nicht 0,5 rad.
+c Hier wurde 0,5 rad mit 0,5π rad verwechselt; π/2 sind 90°.
+d Hier wurde durch 0,5 geteilt, statt mit 0,5 zu multiplizieren (180° : π : 0,5 ≈ 115°).
+e Hier wurde 1 rad mit 360° gleichgesetzt; 360° sind 2π rad.
+
+#PE3
+I PE3-f2ad2b
+Y source:ai-checked
+Q Im Blutbild eines Ausdauersportlers ist ein Hämoglobinwert von 15 g/dl angegeben. Wie groß ist dieser Wert in mg/ml?
+A 0,15 mg/ml
+B 15 mg/ml
+C* 150 mg/ml
+D 1500 mg/ml
+E 15 000 mg/ml
+L 15 g = 15 000 mg und 1 dl = 100 ml. 15 g/dl = 15 000 mg : 100 ml = 150 mg/ml (gleichbedeutend mit 150 g/l).
+K 15*1000/100 ~ 150
+a Hier wurde durch 100 geteilt, ohne Gramm in Milligramm umzurechnen.
+b Hier wurde der Deziliter wie ein Liter behandelt: Erst 15 g/l wären 15 mg/ml.
+d Hier wurde 1 dl = 10 ml angenommen; ein Deziliter sind 100 ml.
+e Hier wurde nur Gramm in Milligramm umgerechnet, der Deziliter im Nenner aber wie ein Milliliter behandelt.
+
+#PE3
+I PE3-e62b0d
+Y source:ai-checked
+Q Eine motorische Nervenfaser leitet Aktionspotenziale mit 50 m/s. Wie lange braucht ein Aktionspotenzial für eine Strecke von 2 mm?
+A 4 µs
+B* 40 µs
+C 0,4 ms
+D 4 ms
+E 40 ms
+L t = s : v = 2 · 10⁻³ m : (5 · 10¹ m/s) = 0,4 · 10⁻⁴ s = 4 · 10⁻⁵ s = 40 µs.
+K 2e-3/50*1e6 ~ 40
+a Beim Teilen der Zehnerpotenzen wurde eine Zehnerpotenz zu viel abgezogen: 10⁻³ : 10¹ = 10⁻⁴, nicht 10⁻⁵.
+c Hier wurden 2 mm als 2 cm (0,02 m) eingesetzt.
+d Hier wurden 2 mm als 2 dm (0,2 m) eingesetzt.
+e Hier wurde das Präfix Milli vergessen und mit 2 m gerechnet.
+
+#PM2
+I PM2-a815db
+Y source:ai-checked
+Q Eine Turnerin hält den gestreckten Arm 30° über der Waagerechten. An der Hand hängt eine Hantel mit 20 N Gewichtskraft, 60 cm vom Schultergelenk entfernt. Wie groß ist das Drehmoment der Hantel um das Schultergelenk? (cos 30° ≈ 0,87; Gewicht des Arms vernachlässigt)
+A 1200 N·m
+B 33 N·m
+C 12 N·m
+D* 10,4 N·m
+E 6,0 N·m
+L Drehmoment = Kraft × senkrechter Hebelarm. Die Gewichtskraft wirkt senkrecht nach unten; ihr Hebelarm ist der waagerechte Abstand zwischen Gelenk und Hantel: 0,6 m × cos 30° ≈ 0,52 m. M = 20 N × 0,52 m ≈ 10,4 N·m.
+K 20*0.6*0.87 ~ 10.4
+a Hier wurden die 60 cm nicht in Meter umgerechnet und der Winkel nicht berücksichtigt (20 × 60).
+b Hier wurde die Kraft durch die Armlänge geteilt (20 : 0,6 ≈ 33); für das Drehmoment wird sie mit dem senkrechten Hebelarm multipliziert.
+c 12 N·m gälten nur bei waagerecht gehaltenem Arm; bei angehobenem Arm ist der senkrechte Hebelarm kürzer.
+e Hier wurde sin 30° = 0,5 statt cos 30° verwendet; das wäre der Hebelarm bei einem Arm 60° über der Waagerechten.
+
+#PM3
+I PM3-56d930
+Y source:ai-checked
+Q Ein Radfahrer bringt bei 10 m/s eine Leistung von 200 W allein gegen den Luftwiderstand auf. Die Luftwiderstandskraft wächst mit dem Quadrat der Geschwindigkeit. Welche Leistung braucht er dafür bei 15 m/s?
+A 45 W
+B 300 W
+C 450 W
+D* 675 W
+E 1013 W
+L Bei 10 m/s: F = P : v = 200 W : 10 m/s = 20 N. Bei 15 m/s: F = 20 N × 1,5² = 45 N. P = F·v = 45 N × 15 m/s = 675 W. Die Leistung wächst also mit der dritten Potenz der Geschwindigkeit (200 W × 1,5³).
+K 200*1.5**3 ~ 675
+a 45 N ist die Luftwiderstandskraft bei 15 m/s, keine Leistung.
+b Hier wurde die Leistung proportional zur Geschwindigkeit angenommen (200 W × 1,5).
+c Hier wurde nur die quadratisch wachsende Kraft berücksichtigt; in P = F·v steckt die Geschwindigkeit ein weiteres Mal.
+e Hier wurde mit der vierten Potenz gerechnet (200 W × 1,5⁴).
+
+#PM4
+I PM4-8955c7
+Y source:ai-checked
+Q Eine Infusionslösung (Dichte 1000 kg/m³) aus einer zur Luft hin offenen Flasche soll in eine Vene einlaufen, in der ein Überdruck von 15 mmHg herrscht. Wie hoch muss der Flüssigkeitsspiegel über der Einstichstelle stehen, damit der Druck der Flüssigkeitssäule den Venendruck gerade ausgleicht? (1 mmHg ≈ 133 Pa, g = 10 m/s²)
+A 2 m
+B* 20 cm
+C 15 cm
+D 1,5 cm
+E 0,2 cm
+L Der hydrostatische Druck der Flüssigkeitssäule muss den Venendruck ausgleichen (erst darüber läuft die Lösung ein): p = 15 × 133 Pa ≈ 2000 Pa. h = p : (ρ·g) = 2000 Pa : (1000 kg/m³ × 10 m/s²) = 0,2 m = 20 cm.
+K 15*133/(1000*10) ~ 0.2
+a Hier wurde g vergessen (2000 : 1000).
+c Hier wurde die Zahl der mmHg direkt als Zentimeter Wassersäule gelesen; die Lösung ist viel leichter als Quecksilber, ihre Säule muss höher sein.
+d Hier wurde mit der Dichte von Quecksilber (13 600 kg/m³) statt mit der der Lösung gerechnet: Das sind die 15 mm der Quecksilbersäule.
+e Hier wurden 0,2 m fälschlich als 0,2 cm angegeben.
+
+#PW1
+I PW1-9c0873
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über die Temperatur treffen zu?
+S Zwei Körper im thermischen Gleichgewicht haben dieselbe Temperatur, auch wenn sich ihre Massen und Wärmekapazitäten unterscheiden.
+S Wird ein Gas von 20 °C auf 40 °C erwärmt, verdoppelt sich die mittlere Bewegungsenergie seiner Teilchen.
+S Eine Erwärmung um 10 °C entspricht einer Erwärmung um 283 K.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E I, II und III
+L I trifft zu: Im thermischen Gleichgewicht fließt keine Wärme mehr, die Temperaturen sind gleich; Masse und Wärmekapazität bestimmen nur, wie viel Wärme bis dahin übergeht. II ist falsch: Die mittlere Bewegungsenergie ist proportional zur absoluten Temperatur; von 293 K auf 313 K steigt sie nur um rund 7 %. III ist falsch: Temperaturdifferenzen sind in K und °C gleich groß, 10 °C Unterschied sind 10 K. Zutreffend ist also nur I.
+b II ist falsch: Verdoppelt hat sich nur die Celsius-Zahl, nicht die Kelvin-Temperatur. Außerdem fehlt die zutreffende Aussage I.
+c II ist falsch: Wer II mitzählt, rechnet mit Celsius-Werten, als hätte die Skala einen absoluten Nullpunkt.
+d III ist falsch: Bei Temperaturdifferenzen wird 273 nicht addiert.
+e II und III sind falsch: Celsius-Werte wurden wie Kelvin-Werte behandelt, und bei einer Differenz wurde 273 addiert.
+
+#PW1
+I PW1-91181c
+Y source:ai-checked
+Q Bei Fieber steigt die Körperkerntemperatur eines Patienten von 37 °C auf 40 °C. Um wie viel Prozent steigt dabei die absolute Temperatur (in Kelvin) ungefähr?
+A 0,1 %
+B* 1 %
+C 3 %
+D 8 %
+E 108 %
+L 37 °C ≈ 310 K, 40 °C ≈ 313 K. Der Anstieg um 3 K bezogen auf 310 K ergibt 3 : 310 ≈ 0,01 = 1 %.
+K 3/310*100 ~ 0.97
+a Hier ging eine Zehnerpotenz verloren (3 : 3100).
+c Hier wurde die Differenz von 3 K direkt als Prozentwert gelesen.
+d Hier wurde auf die Celsius-Temperatur bezogen (3 : 37 ≈ 8 %); die Celsius-Skala hat ihren Nullpunkt nicht am absoluten Nullpunkt.
+e 108 % ist das Verhältnis 40 : 37, also der neue Celsius-Wert in Prozent des alten, nicht der Anstieg der absoluten Temperatur.
+
+#PW3
+I PW3-ebcd16
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen sind mit den Hauptsätzen der Wärmelehre vereinbar?
+S Ein Kühlschrank befördert Wärme aus seinem kalten Innenraum in die wärmere Küche, indem er dafür elektrische Arbeit aufwendet.
+S Ein Automotor kann die bei der Verbrennung frei werdende Wärme nicht vollständig in mechanische Arbeit umwandeln; ein Teil wird an die kältere Umgebung abgegeben.
+S Eine große Badewanne mit 30 °C warmem Wasser gibt Wärme an eine eingetauchte Tasse Tee von 70 °C ab, weil sie mehr innere Energie enthält als der Tee.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist vereinbar: Der 2. Hauptsatz verbietet nur, dass Wärme von selbst von kalt nach warm fließt; mit zugeführter Arbeit ist das möglich (Kühlschrank, Wärmepumpe). II ist vereinbar: Nach dem 2. Hauptsatz kann eine Wärmekraftmaschine Wärme nie vollständig in Arbeit umwandeln; ein Teil muss als Wärme an ein kälteres Reservoir abfließen. III ist nicht vereinbar: Die Richtung des Wärmeflusses bestimmt die Temperatur, nicht die Menge an innerer Energie; Wärme fließt vom Tee ins kühlere Wasser. Vereinbar sind also I und II.
+b III ist nicht vereinbar: Wer III mitzählt, verwechselt innere Energie mit Temperatur. Außerdem fehlt die vereinbare Aussage II: Ein Wirkungsgrad von 100 % ist für eine Wärmekraftmaschine unmöglich.
+c III ist nicht vereinbar, und I fehlt: Wärme kann von kalt nach warm befördert werden, wenn Arbeit aufgewendet wird.
+d III ist nicht vereinbar: Wer III mitzählt, verwechselt innere Energie mit Temperatur.
+e I und II sind vereinbar: Der 2. Hauptsatz verbietet nur den Wärmefluss von kalt nach warm ohne Arbeit, und dass eine Wärmekraftmaschine Abwärme abgibt, fordert er gerade.
+
+#PW4
+I PW4-c13bdb
+Y source:ai-checked
+Q Auf einem Hochgebirgsgipfel beträgt der Luftdruck 500 hPa, etwa die Hälfte des Werts auf Meereshöhe (1000 hPa). Der Volumenanteil des Sauerstoffs in trockener Luft ist in beiden Höhen 21 %. Wie groß ist der Sauerstoffpartialdruck auf dem Gipfel?
+A 10,5 hPa
+B* 105 hPa
+C 210 hPa
+D 395 hPa
+E 500 hPa
+L Partialdruck = Volumenanteil × Gesamtdruck = 0,21 × 500 hPa = 105 hPa. Das ist die Hälfte des Werts auf Meereshöhe (210 hPa); entsprechend sinkt unter sonst gleichen Bedingungen auch der Sauerstoffpartialdruck in den Lungenbläschen.
+K 0.21*500 ~ 105
+a Hier wurde mit 0,021 statt 0,21 gerechnet (Kommafehler beim Prozentwert).
+c 210 hPa ist der Sauerstoffpartialdruck auf Meereshöhe; der niedrigere Gesamtdruck wurde nicht berücksichtigt.
+d 395 hPa ist die Summe der Partialdrücke der übrigen Gase (500 − 105).
+e 500 hPa ist der Gesamtdruck aller Gase zusammen.
+
+#PO1
+I PO1-cddf6e
+Y source:ai-checked
+Q Ein Lichtstrahl fällt aus Luft (n = 1,0) unter einem Einfallswinkel von 45° auf eine Kunststoffscheibe mit der Brechzahl n = 1,41. Wie groß ist der Brechungswinkel? (sin 45° ≈ 0,71)
+A* 30°
+B 32°
+C 45°
+D 60°
+E 90°
+L Brechungsgesetz: n₁·sin α = n₂·sin β, also sin β = 1,0 × 0,71 : 1,41 ≈ 0,5 und β = 30°. Der Strahl wird zum Lot hin gebrochen.
+K 0.71/1.41 ~ 0.5
+b Hier wurde der Winkel selbst statt seines Sinus durch die Brechzahl geteilt (45° : 1,41 ≈ 32°).
+c Ohne Richtungsänderung läuft nur ein senkrecht einfallender Strahl weiter.
+d Hier wurde cos β = 0,5 gesetzt; sin 60° ≈ 0,87, nicht 0,5.
+e Hier wurden die Brechzahlen vertauscht (sin β = 0,71 × 1,41 ≈ 1); beim Übergang ins optisch dichtere Medium wird der Strahl aber zum Lot hin gebrochen.
+
+#PO3
+I PO3-4e13c3
+Y source:ai-checked
+Q Ein Gegenstand steht 15 cm vor einer Sammellinse. Auf einem Schirm 30 cm hinter der Linse entsteht ein scharfes Bild. Welche Brennweite hat die Linse, und wie groß ist das Bild im Vergleich zum Gegenstand?
+A f = 10 cm; Bild halb so groß
+B f = 30 cm; Bild doppelt so groß
+C f = 45 cm; Bild doppelt so groß
+D f = 15 cm; Bild doppelt so groß
+E* f = 10 cm; Bild doppelt so groß
+L Linsengleichung: 1/f = 1/g + 1/b = 1/(15 cm) + 1/(30 cm) = 3/(30 cm) = 1/(10 cm), also f = 10 cm. Abbildungsmaßstab b/g = 30 cm : 15 cm = 2: Das reelle, umgekehrte Bild ist doppelt so groß wie der Gegenstand.
+K 1/(1/15+1/30) ~ 10
+a Die Brennweite stimmt, der Maßstab wurde aber als g/b statt b/g berechnet.
+b Hier wurden die Kehrwerte subtrahiert statt addiert (1/15 − 1/30 = 1/30).
+c Hier wurden g und b selbst addiert statt ihrer Kehrwerte.
+d Hier wurde die Gegenstandsweite als Brennweite genommen; bei g = f verlaufen die Strahlen hinter der Linse parallel, auf einem Schirm entstünde kein scharfes Bild.
+
+#PO4
+I PO4-eb8824
+Y source:ai-checked
+Q Ein Läufer macht 150 Schritte pro Minute; sein Körperschwerpunkt hebt und senkt sich bei jedem Schritt genau einmal. Wie groß sind Frequenz und Periodendauer dieser Schwingung?
+A 0,4 Hz und 2,5 s
+B 1,25 Hz und 0,8 s
+C 25 Hz und 0,04 s
+D 150 Hz und 0,0067 s
+E* 2,5 Hz und 0,4 s
+L f = 150 Schwingungen : 60 s = 2,5 Hz. T = 1/f = 1 : 2,5 Hz = 0,4 s.
+K 150/60 ~ 2.5
+a Frequenz und Periodendauer wurden vertauscht.
+b Hier wurde ein Doppelschritt als eine Schwingung gezählt; laut Aufgabe schwingt der Schwerpunkt bei jedem einzelnen Schritt einmal.
+c Hier wurde durch 6 statt durch 60 geteilt.
+d Hier wurde nicht von Minuten in Sekunden umgerechnet.
+
+#PO5
+I PO5-85472d
+Y source:ai-checked
+Q Ein Ton der Frequenz 500 Hz geht aus Luft (Schallgeschwindigkeit 340 m/s) in Wasser (1500 m/s) über. Wie groß ist seine Wellenlänge im Wasser?
+A 0,15 m
+B 0,33 m
+C 0,68 m
+D* 3,0 m
+E 4,4 m
+L Beim Wechsel des Mediums bleibt die Frequenz gleich, Geschwindigkeit und Wellenlänge ändern sich. λ = c : f = 1500 m/s : 500 Hz = 3,0 m (in Luft waren es 0,68 m).
+K 1500/500 ~ 3
+a Hier wurde das Verhältnis der Geschwindigkeiten falsch herum angewendet (0,68 m × 340 : 1500); im schnelleren Medium wird die Welle länger.
+b Hier wurde f : c statt c : f gerechnet (500 : 1500).
+c 0,68 m ist die Wellenlänge in Luft; beim Übergang ändert sich die Wellenlänge, nicht die Frequenz.
+e 4,4 ist nur das Verhältnis der Schallgeschwindigkeiten (1500 : 340), keine Wellenlänge.
+
+#PO5
+I PO5-be6853
+Y source:ai-checked
+Q In Medizin und Physiotherapie werden Röntgenstrahlung, UV-Licht, sichtbares Licht, Infrarot und Mikrowellen genutzt. Welche Reihe ordnet diese elektromagnetischen Strahlungen nach steigender Wellenlänge?
+A Mikrowellen, Infrarot, sichtbares Licht, UV, Röntgen
+B Röntgen, UV, Infrarot, sichtbares Licht, Mikrowellen
+C UV, Röntgen, sichtbares Licht, Infrarot, Mikrowellen
+D Röntgen, sichtbares Licht, UV, Infrarot, Mikrowellen
+E* Röntgen, UV, sichtbares Licht, Infrarot, Mikrowellen
+L Nach steigender Frequenz lautet die Reihe Mikrowellen, Infrarot, sichtbares Licht, UV, Röntgen. Weil im Vakuum für alle diese Strahlungen c = λ·f mit derselben Lichtgeschwindigkeit c gilt, kehrt sich die Reihenfolge für die Wellenlänge um: Röntgen hat die kürzeste Wellenlänge (energiereichste Photonen), Mikrowellen die längste.
+a Das ist die Reihenfolge nach steigender Frequenz; Wellenlänge und Frequenz verhalten sich umgekehrt.
+b Infrarot ist langwelliger als sichtbares Licht (über 750 nm), nicht kurzwelliger.
+c Röntgenstrahlung ist kurzwelliger als UV und steht deshalb ganz am Anfang.
+d UV ist kurzwelliger als sichtbares Licht (unter 400 nm) und steht deshalb davor.
+
+#PO6
+I PO6-0a496d
+Y source:ai-checked
+Q Ein Lichtmikroskop arbeitet mit blaugrünem Licht (λ = 500 nm) und einem Ölimmersionsobjektiv der numerischen Apertur NA = 1,25. Welchen kleinsten Abstand d feiner Strukturen kann es nach der Abbe-Formel noch auflösen? (d = λ / (2 · NA))
+A* 200 nm
+B 250 nm
+C 400 nm
+D 625 nm
+E 1250 nm
+L d = 500 nm : (2 × 1,25) = 500 nm : 2,5 = 200 nm. Die Beugung begrenzt die Auflösung auf weniger als die halbe Wellenlänge, feinere Strukturen verschwimmen.
+K 500/(2*1.25) ~ 200
+b Hier wurde die numerische Apertur weggelassen (λ : 2).
+c Hier fehlt der Faktor 2 im Nenner (500 nm : 1,25).
+d Hier wurde mit der Apertur multipliziert statt durch sie geteilt, und der Faktor 2 fehlt (500 nm × 1,25).
+e Hier wurde mit dem ganzen Nenner multipliziert statt durch ihn geteilt (500 nm × 2 × 1,25).
+
+#PO6
+I PO6-9f0db5
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über Interferenz und stehende Wellen treffen zu?
+S Ein Kopfhörer mit aktiver Geräuschunterdrückung löscht einen gleichmäßigen Brummton aus, indem er einen gleich lauten Gegenton derselben Frequenz erzeugt, der gegenüber dem Brummton um eine ganze Wellenlänge verschoben ist.
+S Das Licht zweier gewöhnlicher Glühlampen erzeugt auf einer Wand ein ortsfestes Muster aus hellen und dunklen Interferenzstreifen.
+S In einer stehenden Welle liegen zwei benachbarte Knoten eine halbe Wellenlänge auseinander.
+A* nur III
+B nur I und II
+C nur I und III
+D nur II und III
+E I, II und III
+L I ist falsch: Eine Verschiebung um eine ganze Wellenlänge legt Berg auf Berg, das verstärkt; zur Auslöschung muss der Gegenton um eine halbe Wellenlänge (Phasenverschiebung 180°) verschoben sein. II ist falsch: Glühlampen senden kein kohärentes Licht, ohne feste Phasenbeziehung entsteht kein stabiles Muster. III trifft zu: Die Knoten einer stehenden Welle liegen im Abstand λ/2. Zutreffend ist also nur III.
+b I und II sind falsch: Eine ganze Wellenlänge Verschiebung verstärkt, und Glühlampenlicht ist nicht kohärent. Außerdem fehlt die zutreffende Aussage III.
+c I ist falsch: Wer I mitzählt, verwechselt die Bedingung für Verstärkung (ganze Wellenlänge) mit der für Auslöschung (halbe Wellenlänge).
+d II ist falsch: Wer II mitzählt, übersieht, dass ein stabiles Interferenzmuster kohärente Wellen voraussetzt.
+e I und II sind falsch: Gangunterschied einer ganzen Wellenlänge bedeutet Verstärkung, und Glühlampenlicht ist nicht kohärent.
+
+#PO7
+I PO7-754d5e
+Y source:ai-checked
+Q Bei einem Sportfest im Freien misst eine Trainerin in 2 m Abstand von einem Lautsprecher einen Schallpegel von 86 dB. Sie entfernt sich auf 8 m. Welcher Pegel ist dort zu erwarten? (gleichmäßige Abstrahlung nach allen Seiten, keine Reflexionen)
+A 50 dB
+B 70 dB
+C* 74 dB
+D 80 dB
+E 83 dB
+L Der Abstand vervierfacht sich, die Intensität sinkt also auf 1/4² = 1/16. Jede Halbierung der Intensität bedeutet etwa −3 dB, 1/16 sind vier Halbierungen: 86 dB − 12 dB = 74 dB. (Gleichwertig: Jede Verdopplung des Abstands kostet 6 dB, hier zwei Verdopplungen.)
+K 86-4*3 ~ 74
+a Hier wurden 6 dB pro zusätzlichem Meter abgezogen (6 m × 6 dB = 36 dB).
+b Hier wurde der Faktor 16 direkt als 16 dB abgezogen; Dezibel sind ein logarithmisches Maß.
+d Hier wurde nur eine Verdopplung des Abstands berücksichtigt (−6 dB); von 2 m auf 8 m verdoppelt er sich zweimal.
+e Hier wurden nur 3 dB abgezogen, als ob sich die Intensität bloß halbierte.
+
+#PL1
+I PL1-6536d1
+Y source:ai-checked
+Q Ein Plattenkondensator bleibt an eine Batterie mit fester Spannung angeschlossen. Der Abstand der Platten wird halbiert. Wie ändern sich seine Kapazität C und die gespeicherte Ladung Q?
+A C verdoppelt sich, Q bleibt gleich.
+B C halbiert sich, Q halbiert sich.
+C C vervierfacht sich, Q vervierfacht sich.
+D C bleibt gleich, Q verdoppelt sich.
+E* C verdoppelt sich, Q verdoppelt sich.
+L Die Kapazität eines Plattenkondensators ist umgekehrt proportional zum Plattenabstand (C = ε·A/d): Halber Abstand bedeutet doppelte Kapazität. Weil die Spannung fest bleibt, verdoppelt sich mit Q = C·U auch die Ladung.
+a Q bliebe nur gleich, wenn der Kondensator von der Batterie getrennt wäre; hier bleibt U fest, also wächst Q mit C.
+b Die Kapazität sinkt mit wachsendem Abstand; ein kleinerer Abstand erhöht sie also.
+c Der Abstand geht linear in den Nenner ein, nicht quadratisch wie beim Coulombschen Gesetz.
+d Die Kapazität hängt von der Geometrie ab und ändert sich mit dem Plattenabstand.
+
+#PL2
+I PL2-3fa433
+Y source:ai-checked
+Q Zwei kleine Kugeln (Punktladungen) tragen je +1 µC und sind 3 cm voneinander entfernt. Mit welcher Kraft stoßen sie sich ab? (k = 9 · 10⁹ N·m²/C²)
+A 10⁻⁵ N
+B 10⁻³ N
+C 0,3 N
+D* 10 N
+E 10⁷ N
+L F = k·Q₁·Q₂/r² = 9 · 10⁹ N·m²/C² × 10⁻⁶ C × 10⁻⁶ C : (3 · 10⁻² m)² = 9 · 10⁻³ N·m² : (9 · 10⁻⁴ m²) = 10 N.
+K 9e9*1e-6*1e-6/0.03**2 ~ 10
+a Hier wurde µC mit nC (10⁻⁹ C) verwechselt.
+b Hier wurde der Abstand in Zentimetern statt in Metern eingesetzt (r² = 9).
+c Hier wurde der Abstand nicht quadriert (9 · 10⁻³ : 0,03).
+e Hier wurde µC wie mC (10⁻³ C) behandelt.
+
+#PL4
+I PL4-6a1a19
+Y source:ai-checked
+Q An einer Mehrfachsteckdose (konstante Netzspannung) laufen ein Laufband und ein Bildschirm. Zusätzlich wird ein Ventilator angeschlossen und eingeschaltet. Was gilt für die Ströme? (Alle Geräte als feste ohmsche Widerstände betrachtet, Widerstand der Zuleitung vernachlässigt)
+A Der Gesamtstrom bleibt gleich und verteilt sich auf drei Geräte.
+B Der Gesamtstrom sinkt, weil der Gesamtwiderstand steigt.
+C Der Gesamtstrom steigt, der Strom durchs Laufband sinkt.
+D Der Gesamtstrom sinkt, der Strom durchs Laufband bleibt gleich.
+E* Der Gesamtstrom steigt, der Strom durchs Laufband bleibt gleich.
+L Die Geräte sind parallel geschaltet, jedes liegt an der vollen Netzspannung; der Strom durch jedes Gerät, I = U/R, ändert sich also nicht. Ein zusätzlicher Zweig senkt den Gesamtwiderstand, und nach der Knotenregel ist der Gesamtstrom die Summe der Zweigströme: Er steigt um den Strom des Ventilators.
+a Das gälte für eine Quelle mit festem Strom; an fester Spannung kommt der Strom des neuen Zweigs hinzu.
+b Parallel geschaltete Widerstände verringern den Gesamtwiderstand; er steigt nur bei Reihenschaltung.
+c Jeder Zweig liegt an derselben Spannung, sein Strom hängt nur von seinem eigenen Widerstand ab.
+d Der Gesamtstrom ist die Summe der Zweigströme und wächst mit jedem zusätzlichen Gerät.
+
+#PL5
+I PL5-6b9fe3
+Y source:ai-checked
+Q Ein Wärmekissen für die Physiotherapie nimmt an 230 V eine Leistung von 46 W auf. Welche Leistung nimmt es an 115 V auf, wenn sich sein Widerstand nicht ändert?
+A 5,75 W
+B* 11,5 W
+C 23 W
+D 46 W
+E 92 W
+L P = U²/R. Bei gleichem Widerstand und halber Spannung sinkt die Leistung auf (½)² = ¼: 46 W : 4 = 11,5 W. Anschaulich: Mit der Spannung halbiert sich auch der Strom, und P = U·I.
+K 46/4 ~ 11.5
+a Hier wurde durch 8 geteilt, als ginge die Spannung mit der dritten Potenz ein.
+c Hier wurde die Leistung proportional zur Spannung angenommen; mit der Spannung halbiert sich aber auch der Strom.
+d Die Leistung hängt von der Spannung ab; konstant ist nur der Widerstand.
+e Hier wurde die Leistung umgekehrt proportional zur Spannung angenommen; bei festem Widerstand sinkt der Strom mit der Spannung.
+
+#PL5
+I PL5-36616b
+Y source:ai-checked
+Q Im Vereinsheim erhitzt ein Wasserkocher mit 2 kW elektrischer Leistung 1 kg Wasser von 20 °C auf 100 °C. Wie lange dauert das ohne Wärmeverluste? (spezifische Wärmekapazität von Wasser 4,2 kJ/(kg·K))
+A 0,17 s
+B 40 s
+C* 168 s
+D 210 s
+E 336 s
+L Benötigte Wärme: Q = m·c·ΔT = 1 kg × 4,2 kJ/(kg·K) × 80 K = 336 kJ. Elektrische Arbeit W = P·t, also t = 336 kJ : 2 kW = 168 s, knapp 3 Minuten.
+K 1*4.2*80/2 ~ 168
+a Hier wurden Kilojoule durch Watt geteilt (336 : 2000); das Präfix Kilo muss in Zähler und Nenner gleich behandelt werden.
+b Hier fehlt die spezifische Wärmekapazität (80 : 2).
+d Hier wurde mit der Endtemperatur 100 °C statt mit der Temperaturdifferenz von 80 K gerechnet.
+e 336 kJ ist die benötigte Wärme; hier wurde sie nicht durch 2 kW, sondern durch 1 kW geteilt.
+
+#PL6
+I PL6-933e1f
+Y source:ai-checked
+Q Das Ladegerät einer Sportuhr enthält einen idealen Transformator mit 2300 Windungen auf der Primär- und 60 Windungen auf der Sekundärseite; er wird an 230 V betrieben. Auf der Sekundärseite fließen 1,15 A. Welcher Strom fließt auf der Primärseite?
+A 3 mA
+B* 30 mA
+C 300 mA
+D 1,15 A
+E 44 A
+L Beim idealen Transformator verhalten sich die Stromstärken umgekehrt wie die Windungszahlen: I₁ = I₂ · N₂/N₁ = 1,15 A × 60 : 2300 = 0,03 A = 30 mA. Probe über die Leistung: U₂ = 230 V × 60 : 2300 = 6 V, und 6 V × 1,15 A = 6,9 W = 230 V × 0,03 A.
+K 1.15*60/2300*1000 ~ 30
+a Hier wurde die Sekundärleistung (6,9 W) durch die Windungszahl statt durch die Primärspannung geteilt (6,9 : 2300).
+c Hier wurden Windungszahl und Spannung vermischt (1,15 A × 60 : 230).
+d Der Strom ist nicht auf beiden Seiten gleich; gleich ist beim idealen Transformator die Leistung.
+e Hier wurde das Windungsverhältnis falsch herum angewendet (1,15 A × 2300 : 60); wo die Spannung kleiner ist, ist der Strom größer.
+
+#PL6
+I PL6-de67a9
+Y source:ai-checked
+Q Ein Reizstromgerät für die Physiotherapie liefert eine sinusförmige Wechselspannung mit der Periodendauer 2,5 ms und dem Scheitelwert 14,1 V. Wie groß sind Frequenz und Effektivwert? (√2 ≈ 1,41)
+A* 400 Hz; 10 V
+B 400 Hz; 20 V
+C 40 Hz; 10 V
+D 0,4 Hz; 10 V
+E 400 Hz; 7,1 V
+L f = 1/T = 1 : 0,0025 s = 400 Hz. U_eff = Û : √2 = 14,1 V : 1,41 = 10 V.
+K 1/0.0025 ~ 400
+b Hier wurde mit √2 multipliziert statt geteilt; der Effektivwert ist kleiner als der Scheitelwert.
+c Hier wurden Millisekunden mit 10⁻² s statt 10⁻³ s umgerechnet.
+d Hier wurde der Kehrwert von 2,5 gebildet, ohne die Millisekunden umzurechnen.
+e Hier wurde der Scheitelwert halbiert statt durch √2 geteilt.
