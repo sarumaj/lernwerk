@@ -14,7 +14,7 @@ is written in the language of the course (TMSnat: German, because the test is he
 
 | Part                                                 | Lessons | Questions            |
 |------------------------------------------------------|---------|----------------------|
-| Biologie, Chemie, Physik, Mathematik                 | 103     | 280                  |
+| Biologie, Chemie, Physik, Mathematik                 | 103     | 305                  |
 | Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 95                   |
 | Quantitative und formale Probleme                    | 6       | 85                   |
 | Textverständnis                                      | 3       | 80 (16 texts)        |
@@ -27,7 +27,7 @@ is written in the language of the course (TMSnat: German, because the test is he
 - 138 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
   self-test; 59 figures (6 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also
   a PDF study sheet (Lernzettel).
-- 712 questions, each with a worked solution and a note on every wrong option. 379 carry an
+- 737 questions, each with a worked solution and a note on every wrong option. 388 carry an
   arithmetic check that the build evaluates.
 - All 7 task groups can be simulated with their real size and time, and the whole test day runs in
   the order of the test (156 questions, 298 minutes, 1 break).

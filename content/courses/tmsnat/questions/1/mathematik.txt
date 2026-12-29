@@ -246,3 +246,19 @@ a 2 ist Modalwert und Median (10. und 11. Wert), nicht das arithmetische Mittel.
 c 2,5 ist die Mitte der Skala von 0 bis 5; die Personen verteilen sich aber nicht symmetrisch.
 d 2,61 ≈ 47/18: Die zwei Personen ohne Training wurden nicht mitgezählt; sie gehören aber zu den 20 Befragten.
 e 3,33 ≈ 20/6 ist der Mittelwert der Balkenhöhen (Personen je Kategorie), nicht der Trainingseinheiten.
+
+#M2
+I M2-f64c28
+Y source:ai-checked
+Q Nach einem Trainingsblock ist die maximale Sauerstoffaufnahme einer Läuferin um 12 % gestiegen und beträgt jetzt 56 ml/(kg · min). Wie hoch war sie vorher (in ml/(kg · min), gerundet)?
+A 6,0
+B 44,0
+C 49,3
+D* 50,0
+E 62,7
+L Der neue Wert ist das 1,12-Fache des alten: alter Wert = 56 : 1,12 = 50,0.
+K 56/1.12 ~ 50
+a 6,0 ist die Zunahme (12 % von 50), nicht der Ausgangswert.
+b Hier wurden 12 Einheiten statt 12 % abgezogen.
+c 49,3 ≈ 56 · 0,88: Hier wurden 12 % vom neuen Wert abgezogen; die 12 % beziehen sich aber auf den alten Wert.
+e 62,7 ≈ 56 · 1,12: Hier wurde multipliziert statt geteilt, also nochmals 12 % aufgeschlagen.

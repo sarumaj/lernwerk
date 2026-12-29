@@ -1260,3 +1260,382 @@ a Hier sind beide Angaben umgekehrt: Gepumpt wird aus der Matrix hinaus, gebilde
 b Der Ort stimmt, aber aus der Matrix hinaus pumpen die Komplexe der Atmungskette; durch die ATP-Synthase fließen die H⁺ mit dem Gefälle zurück in die Matrix.
 c Die Richtung stimmt, aber in der Matrix ist die H⁺-Konzentration niedrig, weil von dort gepumpt wird.
 e Der Gradient besteht an der inneren Membran zwischen Intermembranraum und Matrix; die ATP-Synthase sitzt in der inneren, nicht in der äußeren Membran.
+
+#BG2
+I BG2-f926e7
+Y source:ai-checked
+Q Angenommen, in einer Population haben 16 % der Menschen für das Gen des Muskelproteins α-Actinin-3 (Allele R und X) den Genotyp XX. Wie groß ist im Hardy-Weinberg-Gleichgewicht der Anteil der Heterozygoten (RX)?
+A 24 %
+B 36 %
+C* 48 %
+D 60 %
+E 84 %
+L XX ist q² = 0,16, also q = 0,4 und p = 1 − 0,4 = 0,6. Heterozygote: 2pq = 2 · 0,6 · 0,4 = 0,48 = 48 %.
+K 2*0.6*0.4 ~ 0.48
+a 24 % ist pq; der Faktor 2 fehlt, der die beiden Wege (R von der Mutter oder vom Vater) zählt.
+b 36 % ist p², der Anteil der homozygoten RR.
+d 60 % ist die Allelfrequenz p, keine Genotyphäufigkeit.
+e 84 % ist 1 − q², der Anteil aller Menschen mit mindestens einem R-Allel (RR und RX zusammen).
+
+#BG3
+I BG3-3a832b
+Y source:ai-checked
+X Ein Vater ist an einer seltenen Erbkrankheit erkrankt, die Mutter ist gesund. Von ihren vier Kindern sind ein Sohn und eine Tochter erkrankt, ein Sohn und eine Tochter sind gesund. Es gelten die klassischen Erbgänge mit vollständiger Penetranz und ohne Neumutationen.
+Q Welcher der folgenden Erbgänge ist mit diesem Stammbaum sicher nicht vereinbar?
+A autosomal-dominant
+B autosomal-rezessiv
+C X-chromosomal-rezessiv
+D* X-chromosomal-dominant
+E Jeder der vier Erbgänge ist möglich.
+L Ein Vater gibt sein einziges X-Chromosom an jede Tochter weiter. Wäre die Krankheit X-chromosomal-dominant, müssten alle Töchter des erkrankten Vaters erkranken; hier ist eine Tochter gesund. Die übrigen Erbgänge sind möglich, wenn auch zum Teil nur mit einer gesunden Anlageträgerin als Mutter.
+a Vereinbar: Ist der Vater heterozygot (Aa), erkrankt jedes Kind unabhängig vom Geschlecht mit der Wahrscheinlichkeit 1/2.
+b Vereinbar, wenn die gesunde Mutter Anlageträgerin (Aa) ist und der Vater aa; selten heißt unwahrscheinlich, nicht ausgeschlossen.
+c Vereinbar, wenn die Mutter Konduktorin ist: Der kranke Sohn hat ihr mutiertes X, die kranke Tochter je ein mutiertes X von Vater und Mutter. Dass der Sohn das Y vom Vater hat, schließt dies nicht aus.
+e Der X-chromosomal-dominante Erbgang ist ausgeschlossen, weil die gesunde Tochter das X des kranken Vaters erhalten hat.
+
+#BG3
+I BG3-3dab28
+Y source:ai-checked
+X Die Tabelle beschreibt eine Familie mit einer autosomal-rezessiven Stoffwechselkrankheit. Person 5 stammt aus einer anderen Familie und ist laut Gentest Anlageträger.
+G {"t":"table","h":["Person","Generation","Geschlecht","Eltern","Befund"],"r":[["1","I","männlich","–","gesund"],["2","I","weiblich","–","gesund"],["3","II","männlich","1 und 2","erkrankt"],["4","II","weiblich","1 und 2","gesund"],["5","II","männlich","–","gesund, Anlageträger"]]}
+Q Person 4 und Person 5 erwarten ein Kind. Wie groß ist die Wahrscheinlichkeit, dass es erkrankt?
+A 1/3
+B 1/4
+C* 1/6
+D 1/8
+E 1/9
+L Da Person 3 erkrankt ist (aa), sind die gesunden Eltern 1 und 2 beide Anlageträger (Aa). Ihre gesunde Tochter 4 ist daher mit 2/3 Anlageträgerin (aa ist ausgeschlossen, weil sie gesund ist; von AA, Aa, Aa sind zwei Fälle Aa). Das Kind erkrankt nur, wenn Person 4 Trägerin ist und beide Eltern das Allel a weitergeben: 2/3 · 1/2 · 1/2 = 1/6.
+K 2/3*1/2*1/2 ~ 1/6
+a 1/3 = 2/3 · 1/2: Hier fehlt einer der beiden Faktoren 1/2; auch Person 4 gibt a nur mit 1/2 weiter.
+b 1/4 gilt nur, wenn Person 4 sicher Trägerin wäre; ihr Trägerstatus ist aber nur wahrscheinlich (2/3).
+d 1/8 = 1/2 · 1/4: Hier wurde für Person 4 die Trägerwahrscheinlichkeit 1/2 angesetzt; dass sie gesund ist, schließt aa aus und erhöht sie auf 2/3.
+e 1/9 = 2/3 · 2/3 · 1/4: Hier wurde auch Person 5 nur mit 2/3 als Träger gerechnet, obwohl der Gentest es sicher zeigt.
+
+#BG4
+I BG4-937341
+Y source:ai-checked
+Q Ein Kind hat Blutgruppe B, seine Mutter Blutgruppe A. Welche Blutgruppen kommen für den leiblichen Vater infrage?
+A nur B
+B* B oder AB
+C A, B oder AB
+D B oder 0
+E jede der vier Blutgruppen
+L Die Mutter (AA oder A0) kann dem Kind nur A oder 0 vererben. Das Kind mit Blutgruppe B hat daher den Genotyp B0: Das 0 stammt von der Mutter (sie ist A0), das B vom Vater. Der Vater braucht also ein B-Allel und hat Blutgruppe B (BB oder B0) oder AB.
+a Auch ein Vater mit AB kann das B-Allel weitergeben.
+c Ein Vater mit Blutgruppe A (AA oder A0) besitzt kein B-Allel.
+d Ein Vater mit Blutgruppe 0 (00) besitzt kein B-Allel; das 0-Allel des Kindes stammt von der Mutter.
+e Ein B-Allel des Kindes muss vom Vater kommen; Väter mit A oder 0 sind ausgeschlossen.
+
+#BG4
+I BG4-35fbb5
+Y source:ai-checked
+Q Eine Frau mit Blutgruppe A, Rh-positiv, und ein Mann mit Blutgruppe B, Rh-positiv, haben ein erstes Kind mit Blutgruppe 0, Rh-negativ. Mit welcher Wahrscheinlichkeit hat ihr nächstes Kind ebenfalls Blutgruppe 0 und ist Rh-negativ?
+A 1/2
+B 1/4
+C 3/16
+D 1/8
+E* 1/16
+L Das erste Kind (00, dd) zeigt: Die Mutter ist A0 Dd, der Vater B0 Dd. Blutgruppe 0: 1/2 · 1/2 = 1/4. Rh-negativ (dd): 1/2 · 1/2 = 1/4. Beide Gene werden unabhängig vererbt: 1/4 · 1/4 = 1/16.
+K 0.25*0.25 ~ 0.0625
+a Hier wurden die beiden Wahrscheinlichkeiten addiert statt multipliziert.
+b 1/4 gilt nur für eines der beiden Merkmale; beide müssen gleichzeitig zutreffen.
+c 3/16 = 1/4 · 3/4 ist die Wahrscheinlichkeit für Blutgruppe 0 und Rh-positiv; gefragt ist Rh-negativ (1/4).
+d 1/8 = 1/2 · 1/4: Für eines der Merkmale wurde nur berücksichtigt, dass ein Elternteil das rezessive Allel (mit 1/2) weitergibt; beide müssen es tun.
+
+#BN1
+I BN1-c51d02
+Y source:ai-checked
+Q Der einfache (haploide) Chromosomensatz des Menschen umfasst etwa 3 · 10⁹ Basenpaare. Wie viele Nukleotide enthält die DNA im Zellkern einer Körperzelle mit 46 Chromosomen vor der Replikation ungefähr?
+A 3 · 10⁹
+B 6 · 10⁹
+C* 1,2 · 10¹⁰
+D 2,4 · 10¹⁰
+E 1,38 · 10¹¹
+L Eine Körperzelle ist diploid: 2 · 3 · 10⁹ = 6 · 10⁹ Basenpaare. Jedes Basenpaar besteht aus zwei Nukleotiden: 2 · 6 · 10⁹ = 1,2 · 10¹⁰ Nukleotide.
+K 2*2*3e9 ~ 1.2e10
+a 3 · 10⁹ sind die Basenpaare des einfachen Satzes; der doppelte Satz und die zwei Nukleotide je Paar fehlen.
+b 6 · 10⁹ ist die Zahl der Basenpaare; ein Basenpaar besteht aber aus zwei Nukleotiden.
+d Hier wurde ein Faktor 2 zu viel angesetzt, als wäre die DNA schon repliziert; gefragt ist die Zelle vor der Replikation.
+e Hier wurde der einfache Satz mit 46 multipliziert; die 3 · 10⁹ Basenpaare verteilen sich aber auf alle 23 Chromosomen des Satzes.
+
+#BN1
+I BN1-d2c93e
+Y source:ai-checked
+Q Fünf DNA-Doppelstränge gleicher Länge werden unter identischen Bedingungen langsam erhitzt; ihr Basengehalt ist unten angegeben. Welcher trennt sich aufgrund seiner Basenzusammensetzung voraussichtlich erst bei der höchsten Temperatur in Einzelstränge?
+A 30 % Guanin
+B* 10 % Thymin
+C 35 % Cytosin
+D 20 % Adenin
+E 40 % Guanin + Cytosin
+L G-C-Paare sind über drei, A-T-Paare über zwei Wasserstoffbrücken verbunden; je höher der G-C-Anteil, desto stabiler der Doppelstrang. Mit der Chargaff-Regel: 10 % T → 10 % A → 80 % G + C. Die anderen: A 60 %, C 70 %, D 60 %, E 40 % G + C.
+K 100-2*10 ~ 80
+a 30 % Guanin bedeutet 30 % Cytosin, zusammen 60 % G + C, weniger als bei B.
+c Der höchste Einzelwert täuscht: 35 % Cytosin ergeben 70 % G + C, bei B sind es 80 %.
+d 20 % Adenin bedeutet 20 % Thymin, also 60 % G + C.
+e Mit 40 % G + C ist dieser Strang sogar der am wenigsten stabile.
+
+#BN2
+I BN2-3b149a
+Y source:ai-checked
+Q Bei einer Form der seltenen Erbkrankheit Xeroderma pigmentosum ist ein Reparatursystem defekt, das UV-geschädigte DNA-Abschnitte herausschneidet und ersetzt. Welche Folge ist bei Betroffenen am ehesten zu erwarten?
+A Die Zellen können ihre DNA nicht mehr verdoppeln.
+B Die Polymerase baut nur noch von 3' nach 5'.
+C Die Okazaki-Fragmente werden nicht mehr verknüpft.
+D Die Replikation verläuft nun konservativ.
+E* In belichteter Haut häufen sich Mutationen.
+L Reparaturenzyme schneiden beschädigte Stellen heraus, etwa nach UV-Strahlung, und die Lücke wird neu aufgefüllt. Fällt dieses System aus, bleiben die Schäden bestehen und können bei der Replikation zu bleibenden Mutationen führen, vor allem in sonnenbelichteter Haut; Hautkrebs wird deutlich wahrscheinlicher.
+a Der Reparaturdefekt verhindert die Replikation nicht; Helikase, Primase, Polymerase und Ligase arbeiten weiter.
+b Die Polymerase baut immer von 5' nach 3'; ein Reparaturdefekt ändert daran nichts.
+c Das Verknüpfen der Okazaki-Fragmente leistet die Ligase, die hier nicht betroffen ist.
+d Die Replikation bleibt semikonservativ; das hängt nicht von der Reparatur ab.
+
+#BN3
+I BN3-bddf73
+Y source:ai-checked
+X Ein Spenderstamm trägt ein Plasmid mit einem Resistenzgen, ein Empfängerstamm nicht. Versuch 1: Beide Stämme werden gemischt; dem Medium wird ein Enzym zugesetzt, das freie DNA abbaut. Danach finden sich resistente Empfängerzellen. Versuch 2: Beide Stämme wachsen in zwei Kammern, getrennt durch einen Filter, der Nährlösung, freie DNA und Viren passieren lässt, aber keine Bakterien. Es entstehen keine resistenten Empfängerzellen.
+Q Welcher Weg des Gentransfers erklärt diese Befunde am besten?
+A* Konjugation
+B Transformation
+C Transduktion
+D Zweiteilung des Spenders
+E Spontanmutation im Empfänger
+L Versuch 1 spricht gegen die Transformation, weil freie DNA abgebaut wird. Versuch 2 zeigt, dass ohne direkten Zellkontakt nichts übertragen wird, obwohl Viren den Filter passieren könnten; das spricht gegen die Transduktion. Am besten erklärt die Befunde daher die kontaktabhängige Konjugation über eine Plasmabrücke zwischen den Zellen.
+b Transformation ist die Aufnahme freier DNA; in Versuch 1 wird freie DNA abgebaut, trotzdem findet der Transfer statt.
+c Transduktion erfolgt durch Phagen; diese könnten den Filter in Versuch 2 passieren, dort findet aber kein Transfer statt.
+d Zweiteilung ist Vermehrung; sie bringt das Plasmid nicht in Zellen des Empfängerstamms.
+e Spontanmutationen erklären nicht, warum resistente Empfänger gerade bei direktem Zellkontakt auftreten und in Versuch 2 ausbleiben.
+
+#BN3
+I BN3-d532df
+Y format:i-iii source:ai-checked
+Q In einer Klinik tragen Darmbakterien einer Art ein Plasmid mit einem Resistenzgen gegen ein Antibiotikum. Welche der folgenden Aussagen über die Weitergabe dieses Plasmids durch Konjugation treffen zu?
+S Durch die Konjugation nimmt die Zahl der Bakterienzellen zu.
+S Das Resistenzgen kann dabei auch auf Bakterien einer anderen Art übergehen.
+S Für die Übertragung müssen Spender- und Empfängerzelle direkten Kontakt haben.
+A nur II
+B nur III
+C nur I und II
+D* nur II und III
+E keine der drei
+L I trifft nicht zu: Bei der Konjugation wird nur DNA zwischen zwei vorhandenen Zellen übertragen; die Zellzahl bleibt gleich, es ist keine Fortpflanzung. II trifft zu: Plasmide mit Resistenzgenen wandern beim horizontalen Gentransfer auch zwischen verschiedenen Arten. III trifft zu: Die Konjugation erfordert direkten Zellkontakt; ein Sexpilus stellt ihn her, die DNA gelangt über eine Plasmabrücke in die Empfängerzelle. Es treffen also II und III zu.
+a III trifft zu. Wer III streicht, verwechselt die Konjugation mit der Transformation (freie DNA) oder der Transduktion (Phage).
+b II trifft zu. Wer II streicht, hält Gentransfer nur innerhalb einer Art für möglich.
+c I trifft nicht zu. Wer I mitzählt, verwechselt die Konjugation mit der Zweiteilung, also mit Fortpflanzung. III trifft zu. Wer III streicht, übersieht die Plasmabrücke zwischen den Zellen.
+e II und III treffen zu. Wer beide streicht, hält Gentransfer nur innerhalb einer Art und ohne Zellkontakt für möglich.
+
+#BN4
+I BN4-5a128f
+Y source:ai-checked
+Q Ein eukaryontisches Gen besteht aus drei Exons (150, 210 und 240 Nukleotide) und zwei Introns (800 und 1200 Nukleotide); alle drei Exons bleiben beim Spleißen erhalten. Wie viele Nukleotide umfasst die reife mRNA ohne Kappe und Poly-A-Schwanz?
+A 200
+B* 600
+C 1200
+D 2000
+E 2600
+L Beim Spleißen werden die Introns herausgeschnitten und die Exons verbunden: 150 + 210 + 240 = 600 Nukleotide.
+K 150+210+240 ~ 600
+a 200 = 600 : 3: Hier wurde durch drei geteilt, als wäre die Zahl der Basentripletts gefragt.
+c Hier wurde doppelt gezählt, als wäre die mRNA doppelsträngig; sie ist ein Einzelstrang.
+d 2000 ist die Länge der Introns, die gerade entfernt werden.
+e 2600 ist die Länge der unreifen Vorläufer-mRNA vor dem Spleißen.
+
+#BN4
+I BN4-d11a73
+Y source:ai-checked
+Q Der codierende Strang (nicht der Matrizenstrang) eines Genabschnitts lautet 5'-ATG GCA TTC-3'. Welche mRNA wird von diesem Abschnitt gebildet?
+A 5'-UAC CGU AAG-3'
+B 3'-UAC CGU AAG-5'
+C* 5'-AUG GCA UUC-3'
+D 5'-ATG GCA TTC-3'
+E 3'-AUG GCA UUC-5'
+L Die RNA-Polymerase liest den Matrizenstrang (3'-TAC CGT AAG-5') und baut die mRNA komplementär von 5' nach 3'. Die mRNA gleicht deshalb dem codierenden Strang, nur mit U statt T: 5'-AUG GCA UUC-3'.
+a Hier wurde der codierende Strang selbst als Matrize genommen und ohne Richtungswechsel umgeschrieben.
+b Das ist der Matrizenstrang mit U statt T; die mRNA ist aber zur Matrize komplementär.
+d Die Basenfolge stimmt, aber RNA enthält Uracil statt Thymin.
+e Die Basenfolge stimmt, die Polarität ist jedoch vertauscht.
+
+#BN6
+I BN6-809a8d
+Y source:ai-checked
+X Ausschnitt aus dem genetischen Code (mRNA-Codons): UGG → Tryptophan; UGU und UGC → Cystein; UGA → Stopp.
+Q Im Gen eines Muskelproteins verändert eine Punktmutation ein Triplett des Matrizenstrangs von 3'-ACC-5' zu 3'-ACT-5'. Um welche Mutation handelt es sich, und welche Folge hat sie?
+A Stille Mutation, das Protein bleibt unverändert.
+B Missense-Mutation, Cystein statt Tryptophan.
+C Rasterverschiebung ab dieser Stelle.
+D Genommutation mit veränderter Chromosomenzahl.
+E* Nonsense-Mutation, das Protein endet vorzeitig.
+L Die mRNA ist komplementär zur Matrize: 3'-ACC-5' ergibt 5'-UGG-3' (Tryptophan), 3'-ACT-5' ergibt 5'-UGA-3'. UGA ist ein Stoppcodon. Statt Tryptophan wird die Translation an dieser Stelle beendet; das Protein ist verkürzt. Das ist eine Nonsense-Mutation.
+a Eine stille Mutation ändert die Aminosäure nicht; hier entsteht aber ein Stoppcodon.
+b Cystein wäre bei UGU oder UGC eingebaut worden, nicht bei UGA.
+c Ein Basenaustausch ändert die Zahl der Nukleotide nicht; das Leseraster bleibt erhalten.
+d Eine Genommutation betrifft ganze Chromosomen, nicht ein einzelnes Codon.
+
+#BN6
+I BN6-637afd
+Y source:ai-checked
+Q Bei einer Langstreckenläuferin, die jahrelang ohne Sonnenschutz trainiert hat, entsteht durch UV-Strahlung in einer Pigmentzelle der Haut der Austausch einer einzelnen DNA-Base, der zur Entstehung eines Melanoms beiträgt. Welche Aussage trifft zu?
+A* Die Mutation wird nicht an ihre Kinder vererbt.
+B Ihre Kinder erben die Mutation mit 50 % Risiko.
+C Es handelt sich um eine Genommutation.
+D Die Mutation liegt nun in allen ihren Körperzellen vor.
+E Die Mutation betrifft nur ihre Eizellen.
+L Die Mutation ist in einer Körperzelle (somatisch) entstanden. Nur Mutationen in Keimzellen werden vererbt; Mutationen in Körperzellen können aber Krebs auslösen. Die Mutation kann an Tochterzellen der betroffenen Pigmentzelle weitergegeben werden, nicht aber an die Kinder der Läuferin.
+b Eine Weitergabe an Kinder setzt eine Mutation in den Keimzellen voraus; die Hautzelle gehört nicht dazu.
+c Ein einzelner Basenaustausch ist eine Punktmutation; eine Genommutation verändert die Chromosomenzahl.
+d Die Mutation entstand in einer einzigen Zelle und wird nur an deren Tochterzellen weitergegeben.
+e Die Mutation entstand in der Haut, nicht in den Keimzellen; UV-Licht erreicht die Eizellen nicht.
+
+#BT1
+I BT1-0a080a
+Y source:ai-checked
+Q In einem Praktikum wird für die PCR statt der Taq-Polymerase eine DNA-Polymerase aus menschlichen Zellen verwendet, die Temperaturen über etwa 50 °C nicht übersteht. Sie wird einmal zu Beginn zugegeben; das Programm startet mit der Denaturierung bei 95 °C. Was ist zu erwarten?
+A Die Vervielfältigung läuft normal, nur langsamer.
+B* Es entsteht praktisch kein PCR-Produkt.
+C Die Primer lagern sich nicht mehr an die DNA an.
+D Die Stränge trennen sich bei 95 °C nicht mehr.
+E Im ersten Zyklus wird die DNA noch verdoppelt, danach nicht mehr.
+L Schon die erste Denaturierung bei 95 °C zerstört das Enzym, bevor es einen Strang verlängern konnte. Ohne aktive Polymerase wird in keinem Zyklus etwas verdoppelt. Deshalb braucht man eine hitzestabile Polymerase wie die Taq.
+a Das Enzym ist nach dem ersten Erhitzen zerstört, nicht nur verlangsamt.
+c Die Anlagerung der Primer hängt von Temperatur und Basenpaarung ab, nicht von der Polymerase.
+d Die Strangtrennung bewirkt die Hitze allein, ohne Enzym.
+e Schon die erste Denaturierung zerstört die Polymerase, also vor der ersten Verlängerungsphase; auch der erste Zyklus verdoppelt nichts.
+
+#BT1
+I BT1-3eac22
+Y source:ai-checked
+Q Eine Probe enthält 1000 Kopien eines Erregergens. Für den Nachweis werden mindestens 10⁹ Kopien benötigt. Wie viele ideale PCR-Zyklen sind dafür mindestens nötig?
+A 6
+B 9
+C 10
+D* 20
+E 30
+L Benötigt wird der Faktor 10⁹ : 10³ = 10⁶. Jeder Zyklus verdoppelt: 2²⁰ ≈ 1,05 · 10⁶, 2¹⁹ ≈ 5,2 · 10⁵ reicht nicht. Also 20 Zyklen.
+K 1000*2**20 ~ 1.05e9
+a 6 ist der Exponent des nötigen Faktors 10⁶; ein Zyklus verdoppelt aber nur, er verzehnfacht nicht.
+b 9 ist der Exponent der Zielmenge 10⁹; weder die Startmenge noch die Verdopplung wurden berücksichtigt.
+c Nach 10 Zyklen (2¹⁰ ≈ 10³) liegen erst etwa 10⁶ Kopien vor.
+e 2³⁰ ≈ 10⁹ wäre der Faktor ab einer einzigen Kopie; die 1000 Ausgangskopien wurden vergessen.
+
+#BT2
+I BT2-5b1dfb
+Y source:ai-checked
+Q Zum Nachweis eines RNA-Virus im Rachenabstrich eines Fußballspielers wird eine RT-PCR durchgeführt. Warum geht der PCR ein Schritt mit reverser Transkriptase voraus?
+A Weil sie die Introns aus dem Virusgenom entfernt.
+B Weil sie die Doppelstränge vor jedem Zyklus trennt.
+C Weil sie die Virus-RNA selbst exponentiell vermehrt.
+D Weil sie die Virus-RNA in Protein übersetzt.
+E* Weil sie die Virus-RNA in DNA umschreibt.
+L Die Taq-Polymerase der PCR kopiert nur DNA. Die reverse Transkriptase schreibt die Virus-RNA zuerst in cDNA um; diese wird anschließend durch die PCR vervielfältigt.
+a Introns werden beim Spleißen der Vorläufer-mRNA entfernt; die reverse Transkriptase schreibt nur RNA in DNA um.
+b Die Strangtrennung bewirkt in der PCR die Hitze (etwa 95 °C), kein Enzym.
+c Die exponentielle Vermehrung leistet erst die PCR; die reverse Transkriptase schreibt nur um.
+d Proteine entstehen bei der Translation an Ribosomen; die reverse Transkriptase bildet DNA.
+
+#BT2
+I BT2-69b84e
+Y source:ai-checked
+Q Medikamente gegen HIV hemmen unter anderem die reverse Transkriptase. Welcher Schritt der Virusvermehrung wird dadurch direkt blockiert?
+A Das Ablesen viraler DNA zu mRNA
+B Das Übersetzen viraler mRNA in Proteine
+C* Das Umschreiben viraler RNA in DNA
+D Das Kopieren integrierter Virus-DNA bei der Zellteilung
+E Das Spleißen der viralen Vorläufer-mRNA
+L HIV ist ein Retrovirus: Sein Erbgut ist RNA, die die reverse Transkriptase in DNA umschreibt, bevor sie ins Erbgut der Wirtszelle gelangt. Wird das Enzym gehemmt, entsteht keine virale DNA.
+a Das Ablesen von DNA zu RNA ist die Transkription durch die RNA-Polymerase.
+b Die Translation erfolgt an den Ribosomen der Wirtszelle, nicht durch die reverse Transkriptase.
+d Integrierte Virus-DNA wird mit dem Wirtsgenom von zellulären DNA-Polymerasen kopiert, nicht von der reversen Transkriptase.
+e Das Spleißen entfernt Introns aus mRNA; es ist kein Schritt der reversen Transkriptase.
+
+#BT3
+I BT3-ef1c81
+Y source:ai-checked
+Q Ein ringförmiges Plasmid aus 6000 bp wird mit einem Restriktionsenzym geschnitten, das genau zwei Erkennungsstellen hat: bei Position 1000 und bei Position 2500. Welche Fragmente erscheinen danach im Gel?
+A 1000, 1500 und 3500 bp
+B* 1500 und 4500 bp
+C 1000 und 2500 bp
+D 2500 und 3500 bp
+E nur ein Fragment von 6000 bp
+L Zwei Schnitte zerlegen einen Ring in zwei Stücke: zwischen den Schnittstellen 2500 − 1000 = 1500 bp, der Rest 6000 − 1500 = 4500 bp. Im Gel wandert das 1500-bp-Fragment weiter.
+K 6000-(2500-1000) ~ 4500
+a Drei Fragmente entstünden bei einer linearen DNA; beim Ring hängen Anfang und Ende zusammen.
+c 1000 und 2500 sind die Positionen der Schnittstellen, keine Fragmentlängen.
+d Hier wurde nur bei Position 2500 geschnitten und das Plasmid wie eine Linie geteilt.
+e Ein einziges Fragment von 6000 bp entstünde bei nur einem Schnitt, der den Ring öffnet.
+
+#BT3
+I BT3-c2fef6
+Y source:ai-checked
+Q Warum schneidet man bei der Klonierung das gewünschte Gen und das Plasmid mit demselben Restriktionsenzym, das versetzt schneidet?
+A Damit das Plasmid seine Antibiotikaresistenz verliert.
+B Damit die Ligase nicht mehr benötigt wird.
+C Damit das Gen in Bakterien keine Introns mehr hat.
+D Damit beide DNA-Stücke gleich lang werden.
+E* Damit die Enden komplementär zueinander passen.
+L Dasselbe Restriktionsenzym erzeugt an Gen und Plasmid gleiche überstehende („klebrige“) Enden, die sich über Basenpaarung zusammenlagern. Die Ligase verknüpft sie anschließend dauerhaft.
+a Das Resistenzgen soll erhalten bleiben; es dient später der Selektion.
+b Die Enden lagern sich nur über Wasserstoffbrücken an; erst die Ligase verbindet sie fest.
+c Introns entfernt kein Restriktionsenzym; dafür nimmt man cDNA.
+d Die Längen der Stücke hängen von den Schnittstellen ab und müssen nicht übereinstimmen.
+
+#BV1
+I BV1-ba3656
+Y source:ai-checked
+Q Ein kräftiger Hirsch lebt zwölf Jahre und zeugt vier Junge, von denen nur eines später selbst Nachwuchs bekommt. Ein schwächerer Hirsch derselben Population lebt acht Jahre und zeugt drei Junge, die alle später selbst Nachwuchs bekommen. Welcher hat die höhere Fitness im Sinne der Evolutionstheorie?
+A* Der schwächere, da sich mehr seiner Jungen selbst fortpflanzen.
+B Der kräftigere, weil Fitness die körperliche Leistungsfähigkeit misst.
+C Der kräftigere, weil er mehr Junge gezeugt hat und länger lebt.
+D Beide gleich, weil beide erfolgreich Junge gezeugt haben.
+E Keiner, weil sich Fitness nur für ganze Populationen bestimmen lässt.
+L Fitness bezeichnet in der Evolutionstheorie den Fortpflanzungserfolg eines Individuums, also wie viele seiner Gene in die nächste Generation gelangen. Entscheidend ist, wie viele Nachkommen selbst zur Fortpflanzung kommen: drei beim schwächeren, nur einer beim kräftigeren Hirsch.
+b Hier wurde Fitness im Sinne des Sports verstanden; in der Evolutionstheorie zählt nur der Fortpflanzungserfolg.
+c Gezeugte Junge zählen nur, wenn sie selbst zur Fortpflanzung kommen; ein langes Leben allein bringt keine Fitness.
+d Es kommt nicht nur darauf an, ob Junge gezeugt werden, sondern wie viele davon sich selbst fortpflanzen können: drei gegen einen.
+e Fitness ist eine Eigenschaft einzelner Individuen; erst deren Unterschiede machen Selektion möglich.
+
+#BV1
+I BV1-aafbc5
+Y format:i-iii source:ai-checked
+Q Auf einer kleinen Insel lebt eine isolierte Population von nur 30 Eidechsen. Welche der folgenden Aussagen über die Gendrift in dieser Population treffen zu?
+S Unter sonst gleichen Bedingungen wirkt die Gendrift hier stärker als in einer Population von 30 000 Tieren.
+S Die Gendrift begünstigt gezielt das Allel, das die Tiere besser angepasst macht.
+S Durch Gendrift kann ein Allel in dieser Population ganz verloren gehen.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I trifft zu: Gendrift sind zufällige Schwankungen der Allelhäufigkeiten; sie wirkt umso stärker, je kleiner die Population ist. II trifft nicht zu: Gendrift ist zufällig und unabhängig davon, ob ein Allel vorteilhaft ist; die Bevorzugung besser angepasster Varianten ist ein Merkmal der Selektion. III trifft zu: Schwankt die Häufigkeit eines Allels zufällig weiter nach unten, kann es auf null fallen, besonders in kleinen Populationen. Es treffen also I und III zu.
+a III trifft zu. Wer III streicht, unterschätzt, dass zufällige Schwankungen bis zum völligen Verlust eines Allels gehen können.
+b I trifft zu. Wer I streicht, übersieht, dass Zufallseffekte in kleinen Populationen viel stärker ins Gewicht fallen.
+d I trifft zu, II nicht. Wer I streicht und II mitzählt, verwechselt die zufällige Gendrift mit der gerichteten Selektion.
+e II trifft nicht zu. Wer II mitzählt, verwechselt die zufällige Gendrift mit der gerichteten Selektion.
+
+#BV2
+I BV2-c7760c
+Y source:ai-checked
+Q Chloroplasten besitzen eigene ringförmige DNA und bakterienähnliche 70S-Ribosomen, sind von einer Doppelmembran umgeben und vermehren sich durch Teilung. Welche Erklärung ihrer Herkunft passt am besten zu diesen Merkmalen?
+A Sie entstanden aus Mitochondrien, die sich an Licht anpassten.
+B Sie entstanden durch Einstülpung der Zellmembran der Wirtszelle.
+C Sie wurden von Viren in die Zelle eingeschleust.
+D* Sie gehen auf aufgenommene Cyanobakterien zurück.
+E Sie bilden sich bei Bedarf neu aus dem Zellkern.
+L Nach der Endosymbiontentheorie nahm eine Zelle, die schon Mitochondrien besaß, ein photosynthetisch aktives Cyanobakterium auf, ohne es zu verdauen. Diese bakterienähnlichen Merkmale (eigene DNA, 70S-Ribosomen, Doppelmembran, Teilung) erklärt die Endosymbiontentheorie durch die Abstammung von Bakterien.
+a Mitochondrien und Chloroplasten gehen auf zwei verschiedene aufgenommene Bakterien zurück.
+b Eine Einstülpung der Membran erklärt weder die eigene DNA noch die 70S-Ribosomen der Chloroplasten.
+c Eine virale Herkunft erklärt die bakterienähnlichen 70S-Ribosomen und die Doppelmembran der Chloroplasten nicht.
+e Chloroplasten gehen aus vorhandenen Plastiden hervor, etwa durch Teilung; aus dem Zellkern entstehen sie nicht.
+
+#BV2
+I BV2-266884
+Y source:ai-checked
+Q Ein Radrennfahrer hat eine Muskelerkrankung, die auf einer Mutation seiner mitochondrialen DNA beruht; seine Frau trägt diese Mutation nicht. Welche Kinder erben diese Mutation nach dem vereinfachten Modell der mitochondrialen Vererbung?
+A Alle Kinder, Söhne wie Töchter
+B Nur die Söhne
+C Nur die Töchter
+D Etwa die Hälfte der Kinder
+E* Keines der Kinder
+L Mitochondrien gehen bei der Befruchtung fast nur aus der Eizelle auf das Kind über; mitochondriale DNA wird mütterlich vererbt. Die Mutation des Vaters gelangt daher an keines der Kinder (in Wirklichkeit allenfalls in seltenen Ausnahmen).
+a Alle Kinder erben die mitochondriale DNA der Mutter, nicht die des Vaters.
+b Hier wurde eine Y-chromosomale Vererbung angenommen; mitochondriale DNA liegt nicht auf dem Y.
+c Hier wurde ein X-chromosomal-dominanter Erbgang angenommen; mitochondriale DNA liegt nicht auf dem X.
+d 1/2 gilt für ein Allel im Zellkern, das ein heterozygoter Elternteil weitergibt; Mitochondrien stammen aber aus der Eizelle.
