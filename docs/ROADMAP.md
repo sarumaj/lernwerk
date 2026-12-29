@@ -20,7 +20,7 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 
 | Rank | What                                                                                                                                                                                              | Group, items per day          | Targets                                                |
 |------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------|
-| 1    | Pools of MedNat, Text and Diagramme to four test days: +26 MedNat, +35 Text, +46 Diagramme (80 each; Text 16 passages of five questions)                                                          | MedNat 20, Text 20, DT 20     | MN-POOL, TV-POOL, DT-POOL                              |
+| 1    | Pools of MedNat and Text to four test days: +26 MedNat, +35 Text (80 each; Text 16 passages of five questions); Diagramme is done                                                                 | MedNat 20, Text 20            | MN-POOL, TV-POOL                                       |
 | 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
 | 5    | Realistic stimuli: reading passages of about one page, 600–900 words (T6–T9 done, T1–T5 still 218–263); the MedNat introductions of 100–250 words are done                                        | Text                          | TV-LAENGE                                              |
 | 6    | Diagramme chart types: stacked bars, relative units, logarithmic axis, scatter plot, phase diagram, multi-panel figures; each a new `G` type in `build_content.py`, then at least five items each | DT 20                         | DT-GESTAPELT, DT-LOG, DT-STREU, DT-SONDER, DT-MEHRFACH |
@@ -47,7 +47,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 | MedNat                      | 20            | 54       | 80        | 26     |
 | Quantitative Probleme       | 20            | 66       | 80        | 14     |
 | Textverständnis             | 20            | 45       | 80        | 35     |
-| Diagramme und Tabellen      | 20            | 34       | 80        | 46     |
+| Diagramme und Tabellen      | 20            | 80       | 80        | 0      |
 | Arithmetisches Problemlösen | 16            | 30       | 64        | 34     |
 
 NaWi reaches four days long before its depth target (rank 3), which asks for about 330 items.
