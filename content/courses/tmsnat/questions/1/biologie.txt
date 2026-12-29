@@ -1,12 +1,13 @@
 #BZ1
 I BZ1-1
+Y source:ai-checked
 Q Welche Aussage über Bakterien trifft zu?
-A* Sie besitzen 70S-Ribosomen, aber keine membranumhüllten Organellen.
+A* Sie besitzen 70S-Ribosomen, aber keinen membranumhüllten Zellkern.
 B Sie gewinnen ATP in kleinen Mitochondrien.
-C Ihre DNA liegt, an Histone gebunden, in einem Zellkern vor.
+C Ihre DNA liegt, an Histone gebunden, in einem von einer Doppelmembran umgebenen Zellkern vor.
 D Ihre Zellwand besteht aus Cellulose.
 E Sie vermehren sich durch Mitose.
-L Prokaryonten haben keinen Zellkern und keine membranumhüllten Organellen. Ihre Ribosomen sind vom 70S-Typ (Eukaryonten-Zytosol: 80S), was u. a. die selektive Wirkung vieler Antibiotika erklärt.
+L Prokaryonten haben keinen membranumhüllten Zellkern und in der Regel keine membranumhüllten Organellen. Ihre Ribosomen sind vom 70S-Typ (Eukaryonten-Zytosol: 80S), was u. a. die selektive Wirkung vieler Antibiotika erklärt.
 b Mitochondrien fehlen; die Atmungskette sitzt in der Zellmembran.
 c Bakterien haben keinen Zellkern; ihr meist ringförmiges Chromosom liegt frei im Zytoplasma (Nukleoid).
 d Die bakterielle Zellwand besteht aus Murein (Peptidoglykan); Cellulose ist typisch für Pflanzen.
@@ -71,10 +72,11 @@ e 92 Chromosomen gibt es nur kurz in der Anaphase der Mitose (und in polyploiden
 
 #BZ6
 I BZ6-1
+Y source:ai-checked
 Q Welche Blutgruppen-Antikörper des AB0-Systems finden sich im Plasma einer Person mit Blutgruppe AB?
 A* Weder Anti-A noch Anti-B
 B Nur Anti-B
-C Anti-A und Anti-B
+C Sowohl Anti-A als auch Anti-B
 D Nur Anti-A
 E Anti-0
 L Im Plasma liegen Antikörper gegen diejenigen Antigene vor, die den eigenen Erythrozyten fehlen. Blutgruppe AB trägt A und B, also fehlen beide Antikörper.
@@ -99,12 +101,13 @@ e Ein Viruspartikel enthält entweder DNA oder RNA als Genom.
 
 #BS1
 I BS1-1
+Y source:ai-checked
 Q Ein Handballtorwart fixiert einen nahen Ball. Was geschieht bei dieser Nahakkommodation im Auge?
 A Der Ziliarmuskel erschlafft, die Linse flacht ab.
 B Der Augapfel wird durch die äußeren Augenmuskeln verlängert.
 C Der Ziliarmuskel kontrahiert, die Zonulafasern werden gespannt, die Linse flacht ab.
 D Die Hornhaut ändert ihre Krümmung.
-E* Der Ziliarmuskel kontrahiert, die Zonulafasern entspannen sich, die Linse wölbt sich stärker.
+E* Der Ziliarmuskel kontrahiert, der Zonulazug lässt nach, die Linse wird runder.
 L Kontrahiert der ringförmige Ziliarmuskel, lässt der Zug der Zonulafasern nach. Die elastische Linse rundet sich ab, ihre Brechkraft steigt, nahe Objekte werden scharf abgebildet.
 a Das beschreibt die Fernakkommodation.
 b Die Länge des Augapfels ändert sich bei der Akkommodation nicht.
@@ -155,8 +158,9 @@ d Hormone sind Signalstoffe, sie katalysieren selbst keine Reaktion.
 
 #BS5
 I BS5-1
+Y source:ai-checked
 Q Wodurch entsteht der Aufstrich (Depolarisation) eines Aktionspotenzials am Axon?
-A* Durch Na⁺-Einstrom über spannungsgesteuerte Na⁺-Kanäle
+A* Durch Na⁺-Einstrom über spannungsgesteuerte Kanäle
 B Durch K⁺-Ausstrom über spannungsgesteuerte K⁺-Kanäle
 C Durch Cl⁻-Einstrom
 D Durch die Na⁺/K⁺-ATPase
@@ -169,8 +173,9 @@ e K⁺ strömt entlang seines Gradienten aus, nicht ein.
 
 #BS5
 I BS5-2
+Y source:ai-checked
 Q Warum leiten myelinisierte Nervenfasern Aktionspotenziale schneller als gleich dicke marklose Fasern?
-A* Aktionspotenziale entstehen nur an den Ranvier-Schnürringen und springen von Ring zu Ring.
+A* Bei der Weiterleitung werden Aktionspotenziale nur an den Schnürringen erneuert.
 B Die Myelinscheide senkt den Widerstand der Membran.
 C Myelin enthält besonders viele Na⁺-Kanäle.
 D Myelin erhöht das Ruhemembranpotenzial.
@@ -183,17 +188,18 @@ e Chemisch übertragen wird an Synapsen, nicht entlang des Axons.
 
 #BM1
 I BM1-1
+Y source:ai-checked
 Q Wie verändert ein kompetitiver Hemmstoff die Kenngrößen eines Enzyms nach Michaelis-Menten?
 A Km sinkt, Vmax bleibt gleich.
 B Km bleibt gleich, Vmax sinkt.
 C Km und Vmax sinken.
-D Km steigt, Vmax steigt.
+D Km steigt, Vmax steigt ebenfalls.
 E* Km steigt, Vmax bleibt gleich.
 L Der kompetitive Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Mit sehr viel Substrat lässt er sich verdrängen (Vmax unverändert), aber für halbmaximale Geschwindigkeit wird mehr Substrat gebraucht (Km steigt).
 a Ein sinkendes Km hieße höhere scheinbare Affinität; das Gegenteil ist der Fall.
 b Das beschreibt die nichtkompetitive Hemmung.
 c Das beschreibt die unkompetitive Hemmung.
-d Ein Hemmstoff erhöht Vmax nie.
+d Hier wurden Km und Vmax als gekoppelt angenommen; der kompetitive Hemmstoff lässt Vmax unverändert, weil ein Substratüberschuss ihn verdrängt.
 
 #BM2
 I BM2-1
