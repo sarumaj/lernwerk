@@ -338,10 +338,9 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
 - Source list: TMS Buddies and Anki decks are not researched and not listed.
 - External figures: five so far (animal cell, bacterium, ear, neuron, mitochondrion). The eye is still
   an own drawing; membrane, mitosis, meiosis and DNA are candidates for replacement.
-- Question pools: MedNat, Textverständnis and Diagramme hold four test days (80 each); NaWi (140
-  of 160), Quantitative Probleme (66 of 80) and Arithmetisches Problemlösen (30 of 64) are still
-  short (`docs/ROADMAP.md`, pool table), so their simulations repeat after a few runs. Reading
-  comprehension has 16 passages for four slots.
+- Question pools: every group holds four test days (`docs/ROADMAP.md`, pool table): NaWi 189 of
+  160, MedNat 95 of 80, Quantitative Probleme 80, Textverständnis 80, Diagramme 108 of 80 and
+  Arithmetisches Problemlösen 64. Reading comprehension has 16 passages for four slots.
 - Organisational facts about the test (date, registration, fee, permitted items) come from the
   published planning status and secondary sources and may change. The lesson ST4 and the sources point
   to tms-info.org as the binding reference. An agent watches it on a schedule and opens an issue on

@@ -1386,3 +1386,270 @@ b Die Fasern der Skelettmuskeln sind am dicksten und werden zuletzt blockiert. D
 c Die geladene Form gelangt laut Text kaum durch die Membran, muss aber hinein, um zu wirken. In entzündetem Gewebe wirkt das Mittel also eher schlechter: Die Richtung ist vertauscht.
 d Laut Text wird das Mittel durch den Zusatz langsamer abtransportiert und wirkt länger. Die Wirkung ist ins Gegenteil verkehrt.
 e Die Kanäle sind zwar dieselben, dünne Fasern werden laut Text aber schneller blockiert als dicke. Wer E wählt, verallgemeinert den Mechanismus und übersieht die genannte Reihenfolge.
+
+#MN3
+I MN3-28ba3d
+Y tag:leitungsbahnen source:ai-checked
+X Die Netzhaut jedes Auges hat eine nasenseitige (nasale) und eine schläfenseitige (temporale) Hälfte. Weil die Linse das Bild seitenverkehrt abbildet, sieht die nasale Netzhauthälfte die äußere Hälfte des Gesichtsfelds, die temporale Hälfte die innere. Beim Blick geradeaus sehen so die nasale Hälfte des linken Auges und die temporale Hälfte des rechten Auges gemeinsam die linke Hälfte der Umwelt. Die Fasern jedes Auges laufen zunächst im Sehnerv dieses Auges. In der Sehnervenkreuzung wechseln die Fasern der nasalen Netzhauthälften auf die Gegenseite, die Fasern der temporalen Hälften bleiben auf ihrer Seite. Die kreuzenden Fasern verlaufen in der Mitte der Kreuzung. Hinter der Kreuzung führt deshalb der rechte Sehtrakt die Fasern der rechten Netzhauthälften beider Augen, also alles, was beide Augen von der linken Hälfte der Umwelt sehen; für den linken Sehtrakt gilt das Entsprechende. Jeder Sehtrakt endet an einer Umschaltstelle, von der Fasern zur Sehrinde derselben Hirnhälfte ziehen. Ausfälle werden für jedes Auge einzeln geprüft.
+Q Bei einer Patientin fehlt auf beiden Augen die rechte Hälfte des Gesichtsfelds; alles andere ist normal. Wo kann nach dem Text eine einzelne Schädigung liegen, die diesen Befund erklärt?
+A im rechten Sehtrakt hinter der Kreuzung
+B* im linken Sehtrakt hinter der Kreuzung
+C in der Mitte der Sehnervenkreuzung
+D im Sehnerv des rechten Auges
+E in der Sehrinde der rechten Hirnhälfte
+L Die rechte Hälfte der Umwelt sehen die linken Netzhauthälften beider Augen: die nasale Hälfte des rechten und die temporale des linken Auges. Hinter der Kreuzung liegen genau diese Fasern zusammen im linken Sehtrakt. Eine Schädigung dort nimmt auf beiden Augen die rechte Gesichtsfeldhälfte weg.
+a Der rechte Sehtrakt führt laut Text, was beide Augen von der linken Hälfte der Umwelt sehen. Wer A wählt, sucht die Läsion auf der Seite des Ausfalls und vergisst die seitenverkehrte Abbildung.
+c In der Mitte der Kreuzung verlaufen nur die kreuzenden Fasern der nasalen Hälften; ihr Ausfall nimmt auf beiden Augen die äußere Hälfte, also links und rechts verschiedene Seiten. Wer C wählt, schließt aus „beide Augen betroffen“ auf die Kreuzung.
+d Der Sehnerv des rechten Auges führt nur dessen Fasern; das linke Auge sähe normal. Wer D wählt, übersieht, dass beide Augen betroffen sind.
+e Die rechte Sehrinde erhält über die Umschaltstelle die Meldungen aus dem rechten Sehtrakt und damit die linke Hälfte der Umwelt. Wer E wählt, verwechselt die Seite wie bei A.
+
+#MN2
+I MN2-79e7ef
+Y tag:leitungsbahnen source:ai-checked
+X Das Herz wird von zwei Herzkranzarterien versorgt, die direkt oberhalb der Aortenklappe aus der Hauptschlagader abgehen. Die linke Herzkranzarterie teilt sich kurz nach ihrem Ursprung in zwei Äste. Der vordere Ast zieht an der Vorderseite des Herzens zur Herzspitze und versorgt die Vorderwand der linken Kammer und den vorderen Teil der Scheidewand zwischen den Kammern. Der umlaufende Ast zieht in einer Furche nach links um das Herz herum und versorgt die Seitenwand der linken Kammer. Die rechte Herzkranzarterie versorgt im häufigsten Fall die rechte Kammer, die Hinterwand des Herzens und den Sinusknoten, den Taktgeber des Herzschlags. Zwischen den Gebieten der Arterien gibt es nur feine Verbindungen; einen plötzlichen Verschluss können sie nicht ausgleichen. Bleibt die Durchblutung länger unterbrochen, stirbt der Herzmuskel im betroffenen Gebiet ab (Herzinfarkt). Hinter einem Verschluss fällt der gesamte weitere Verlauf des Gefäßes mit allen seinen Ästen aus; Äste, die vor dem Verschluss abgehen, bleiben durchblutet.
+Q Bei einem Patienten mit dem häufigsten Versorgungsmuster verschließt ein Gerinnsel plötzlich die linke Herzkranzarterie an ihrem Ursprung, noch vor ihrer Teilung. Welche Folge ist nach dem Text zu erwarten?
+A Nur die Vorderwand ist bedroht; die Seitenwand versorgt der umlaufende Ast.
+B Die Hinterwand stirbt ab, weil der umlaufende Ast das Herz umrundet.
+C Zuerst fällt der Sinusknoten aus, weil er den ganzen Herzschlag steuert.
+D* Vorderwand und Seitenwand der linken Kammer sind vom Infarkt bedroht.
+E Über die feinen Verbindungen erhält das Gebiet genug Blut von rechts.
+L Der Verschluss liegt vor der Teilung. Damit fällt der gesamte weitere Verlauf aus, also beide Äste: der vordere Ast (Vorderwand, vorderer Teil der Scheidewand) und der umlaufende Ast (Seitenwand der linken Kammer).
+a Der umlaufende Ast geht laut Text erst hinter dem Ursprung ab und liegt damit hinter dem Verschluss. Wer A wählt, übersieht, dass der Verschluss vor der Teilung sitzt.
+b Die Hinterwand versorgt laut Text im häufigsten Fall die rechte Herzkranzarterie, die offen ist. Wer B wählt, schließt aus dem Verlauf „um das Herz herum“ auf ein Gebiet, das der Text dem Ast nicht zuordnet.
+c Den Sinusknoten versorgt im häufigsten Fall die rechte Herzkranzarterie. Wer C wählt, verwechselt die Bedeutung eines Gebiets mit seiner Versorgung.
+e Laut Text können die feinen Verbindungen einen plötzlichen Verschluss nicht ausgleichen. Wer E wählt, überschätzt die Umgehungen.
+
+#MN3
+I MN3-a8e61c
+Y tag:leitungsbahnen source:ai-checked
+X Der Speichennerv (Nervus radialis) zieht von der Achsel an der Rückseite des Oberarms nach unten. Noch in der Achselgegend gibt er Äste an den Muskel ab, der den Ellenbogen streckt. Danach windet er sich in einer Rinne eng um den Oberarmknochen herum. Dort liegt er dem Knochen direkt an und kann bei einem Bruch oder durch Druck geschädigt werden, etwa wenn jemand lange mit dem Arm über einer Stuhllehne schläft. Unterhalb der Rinne, noch oberhalb des Ellenbogens, gehen Äste zu einem Teil der Muskeln ab, die das Handgelenk strecken. In Höhe des Ellenbogens teilt sich der Nerv in einen tiefen Ast, der die übrigen Strecker von Handgelenk und Fingern versorgt, und einen oberflächlichen Ast, der nur Gefühl vermittelt, und zwar aus der Haut auf dem Handrücken zwischen Daumen und Zeigefinger. Ist ein Nerv an einer Stelle unterbrochen, fallen alle Muskeln und Hautgebiete aus, deren Äste unterhalb dieser Stelle abgehen; was oberhalb abzweigt, arbeitet weiter.
+Q Ein Mann kann nach dem Aufwachen das Handgelenk und die Finger in den Grundgelenken nicht mehr strecken, und der Handrücken zwischen Daumen und Zeigefinger ist taub. Den Ellenbogen streckt er mit normaler Kraft. Wo liegt die Schädigung nach dem Text am ehesten?
+A in der Achsel, noch oberhalb der Äste zum Ellenbogenstrecker
+B im tiefen Ast, ein Stück unterhalb des Ellenbogens
+C* in der Rinne am Oberarmknochen
+D im oberflächlichen Ast am Unterarm
+E am Handgelenk, kurz vor dem Eintritt in die Hand
+L Der Ellenbogenstrecker arbeitet, also liegt die Läsion unterhalb seiner Äste in der Achselgegend. Alle Strecker von Handgelenk und Fingern und die Haut des oberflächlichen Astes fallen aus, auch die Handgelenkstrecker mit Ästen oberhalb des Ellenbogens. Die Läsion liegt also oberhalb dieser Äste, in der Rinne am Oberarmknochen, wo der Text auch Druckschäden nennt.
+a Eine Läsion in der Achsel träfe auch die Äste zum Ellenbogenstrecker, der hier normal arbeitet. Wer A wählt, prüft nur die ausgefallenen und nicht die erhaltenen Äste.
+b Der tiefe Ast vermittelt kein Gefühl; der taube Handrücken und die Handgelenkstrecker oberhalb des Ellenbogens wären nicht betroffen. Wer B wählt, erklärt nur einen Teil der Befunde.
+d Der oberflächliche Ast versorgt nur die Haut; die Streckmuskeln wären intakt. Wer D wählt, beachtet nur das Gefühl und nicht die Lähmung.
+e Am Handgelenk sind laut Text alle Muskeläste schon abgegangen; keine Lähmung der Strecker wäre zu erwarten. Wer E wählt, sucht die Läsion dort, wo das Symptom spürbar ist.
+
+#MN3
+I MN3-a4fd60
+Y tag:leitungsbahnen source:ai-checked
+X Die Muskeln der Mimik werden auf jeder Seite vom Gesichtsnerv dieser Seite gesteuert. Der Nerv verlässt den Hirnstamm, verläuft im Schädel durch einen engen Knochenkanal und tritt hinter dem Ohr aus dem Schädel aus. Erst im Gesicht vor dem Ohr verzweigt er sich fächerförmig zu Stirn, Augenlid, Wange und Mund. Die Nervenzellen, aus denen der Gesichtsnerv entspringt, liegen im Hirnstamm. Sie erhalten ihre Befehle über eine Bahn aus der Bewegungsrinde des Großhirns. Dabei gibt es eine Besonderheit: Die Zellen für die Stirnmuskeln erhalten Befehle aus beiden Hirnhälften, die Zellen für Wange und Mund fast ausschließlich aus der gegenüberliegenden Hirnhälfte. Ist der Gesichtsnerv selbst geschädigt, bevor er sich verzweigt, fällt die gesamte Mimik seiner Seite aus, die Stirn eingeschlossen. Ist dagegen auf einer Seite die Bahn von der Hirnrinde zum Hirnstamm unterbrochen, erhalten die Zellen für die Stirn weiterhin Befehle aus der anderen Hirnhälfte.
+Q Bei einem Patienten sind auf der rechten Seite Wange und Mundwinkel gelähmt; die Stirn runzelt er auf beiden Seiten normal. Die Ursache liegt sicher im Schädel, nicht im Gesicht. Wo liegt sie nach dem Text?
+A im rechten Gesichtsnerv, in seinem Kanal im Schädel
+B im linken Gesichtsnerv, in seinem Kanal im Schädel
+C in der Bahn von der rechten Hirnrinde zum Hirnstamm
+D in den Bahnen aus beiden Hirnhälften zum Hirnstamm
+E* in der Bahn von der linken Hirnrinde zum Hirnstamm
+L Die Stirn ist erhalten, also bekommt sie noch Befehle: Das spricht gegen eine Schädigung des Gesichtsnervs vor seiner Verzweigung, und im Schädel laufen die Fasern für Stirn, Wange und Mund noch gemeinsam im selben Nervenstamm. Wange und Mund erhalten Befehle fast ausschließlich aus der gegenüberliegenden Hirnhälfte; rechts gelähmt heißt daher: Bahn aus der linken Hirnrinde unterbrochen.
+a Ein Schaden des rechten Gesichtsnervs im Schädel, also vor der Verzweigung, legte die gesamte rechte Mimik einschließlich der Stirn lahm. Wer A wählt, übersieht die erhaltene Stirn.
+b Der linke Gesichtsnerv steuert die linke Gesichtshälfte; zudem fiele dort auch die Stirn aus. Wer B wählt, überträgt die Kreuzung der Bahnen auf den Nerv selbst.
+c Die rechte Hirnrinde steuert Wange und Mund der linken Seite. Wer C wählt, vergisst, dass diese Befehle fast nur von der Gegenseite kommen.
+d Fielen die Bahnen beider Hirnhälften aus, wären Wange und Mund auf beiden Seiten und die Stirn ebenfalls betroffen. Wer D wählt, erklärt einen einseitigen Befund mit einer beidseitigen Ursache.
+
+#MN2
+I MN2-33e9c7
+Y tag:leitungsbahnen source:ai-checked
+X Die Hand wird über zwei Arterien des Unterarms mit Blut versorgt: die Speichenarterie an der Daumenseite, deren Puls man am Handgelenk tastet, und die Ellenarterie an der Kleinfingerseite. In der Hohlhand sind beide über Gefäßbögen verbunden; aus diesen Bögen gehen die Arterien zu den Fingern ab. Ist eine der beiden Unterarmarterien verschlossen, kann die andere über die Bögen die ganze Hand versorgen, sofern die Verbindung bei diesem Menschen weit genug ist. Das prüft ein einfacher Test: Der Arzt drückt beide Arterien am Handgelenk ab, und der Patient ballt mehrmals die Faust, bis die Hand blass ist. Dann gibt der Arzt nur eine Arterie frei und drückt die andere weiter ab. Rötet sich die ganze Hand innerhalb weniger Sekunden, spricht das dafür, dass die freigegebene Arterie allein die Hand versorgen kann; bleibt ein Teil lange blass, spricht es dagegen. Vor manchen Operationen wird eine Kanüle in die Speichenarterie gelegt, um den Blutdruck fortlaufend zu messen; dabei kann sich diese Arterie verschließen.
+Q Bei einer Patientin wird die Ellenarterie freigegeben, die Speichenarterie bleibt abgedrückt. Die Daumenseite der Hand bleibt danach lange blass. Was folgt aus dem Text?
+A* Ein Verschluss ihrer Speichenarterie könnte die Daumenseite der Hand gefährden.
+B Ihre Speichenarterie ist bereits verschlossen und kann deshalb gefahrlos punktiert werden.
+C Ihre Ellenarterie versorgt die ganze Hand allein und ausreichend mit Blut.
+D Der Test misst ihre Speichenarterie; über die Ellenarterie sagt er nichts.
+E Ihre Gefäßbögen gleichen einen Verschluss der Speichenarterie ausreichend aus.
+L Freigegeben war nur die Ellenarterie. Dass die Daumenseite blass bleibt, spricht dafür, dass die Ellenarterie über die Bögen nicht die ganze Hand versorgt. Fiele die Speichenarterie aus, etwa durch die Kanüle, wäre die Daumenseite unterversorgt.
+b Die Speichenarterie war im Test nur abgedrückt; über ihren eigenen Zustand sagt dieser Testschritt nichts. Wer B wählt, verwechselt die abgedrückte mit der geprüften Arterie.
+c Für eine ausreichende Versorgung spräche eine rasche Rötung der ganzen Hand; hier bleibt die Daumenseite blass. Die Option dreht den Befund um.
+d Geprüft wird die freigegebene Arterie, hier also die Ellenarterie. Wer D wählt, vertauscht die Rollen der beiden Arterien im Test.
+e Glichen die Bögen den Ausfall der Speichenarterie aus, müsste sich bei abgedrückter Speichenarterie die ganze Hand rasch röten. Wer E wählt, leitet aus dem Befund das Gegenteil ab.
+
+#MN3
+I MN3-79f5a7
+Y tag:leitungsbahnen source:ai-checked
+X Das Rückenmark gibt in jeder Höhe ein Paar Nerven ab; jede Höhe heißt Segment und ist nach ihrem Abschnitt benannt: C für Hals, T für Brust, L für Lende, S für Kreuzbein. Von oben nach unten folgen C1 bis C8, T1 bis T12, L1 bis L5 und S1 bis S5. Wird das Rückenmark vollständig quer durchtrennt, fallen alle Muskeln und Hautgebiete aus, deren Nerven unterhalb der Verletzung austreten; was oberhalb austritt, bleibt erhalten. Der wichtigste Atemmuskel, das Zwerchfell, wird vom Zwerchfellnerv gesteuert, dessen Fasern aus den Halssegmenten C3 bis C5 stammen. Die Zwischenrippenmuskeln, die beim Atmen helfen, werden aus den Brustsegmenten T1 bis T11 versorgt. Die Nerven für die Muskeln von Schulter und Oberarm stammen vor allem aus C5 und C6, die für Handgelenk und Finger aus C6 bis T1, die für die Beine aus den Lenden- und Kreuzbeinsegmenten. Fällt das Zwerchfell aus, kann ein Mensch nicht mehr selbstständig ausreichend atmen.
+Q Bei einem Badeunfall wird das Rückenmark einer jungen Frau zwischen den Segmenten C6 und C7 vollständig durchtrennt. Was ist nach dem Text zu erwarten?
+A Ihr Zwerchfell ist gelähmt, sie muss dauerhaft beatmet werden.
+B Ihre Beine sind gelähmt, die Zwischenrippenmuskeln arbeiten aber.
+C* Ihr Zwerchfell arbeitet weiter, ihre Beine sind dagegen gelähmt.
+D Schulter und Oberarm sind gelähmt, die Finger bewegt sie normal.
+E Arme und Hände sind voll beweglich, gelähmt sind Rumpf und Beine.
+L Die Segmente C3 bis C5 liegen oberhalb der Verletzung, der Zwerchfellnerv bleibt also erhalten. Die Beine werden aus Lenden- und Kreuzbeinsegmenten versorgt, die weit unterhalb liegen; sie sind gelähmt.
+a C3 bis C5 liegen oberhalb von C6/C7 und bleiben erhalten. Wer A wählt, hält jede Verletzung im Halsbereich für eine, die das Zwerchfell lähmt.
+b Die Zwischenrippenmuskeln stammen aus T1 bis T11, unterhalb der Verletzung; sie fallen aus. Wer B wählt, ordnet sie fälschlich oberhalb ein.
+d Die Muskeln von Schulter und Oberarm (vor allem C5, C6) werden von oberhalb versorgt und bleiben weitgehend erhalten; die Finger hängen auch an C7 bis T1 und sind betroffen. Die Option vertauscht oben und unten.
+e Handgelenk und Finger werden auch aus C7 bis T1 versorgt, die unterhalb der Verletzung liegen. Wer E wählt, setzt „Halsbereich“ mit „Arme erhalten“ gleich und übersieht die Segmente.
+
+#MN3
+I MN3-da4618
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Jedes Auge bildet die Umwelt auf seiner Netzhaut ab, und zwar seitenverkehrt: Was im Gesichtsfeld außen liegt, trifft auf die innere Hälfte der Netzhaut, und umgekehrt. Die Netzhauthälfte zur Nase hin, die nasale Hälfte, sieht also die äußere, schläfenwärts gelegene Hälfte des Gesichtsfelds; die Hälfte zur Schläfe hin, die temporale Hälfte, sieht die innere, nasenwärts gelegene Hälfte. Die Fasern jeder Netzhaut ziehen im Sehnerv ihres Auges nach hinten. Hinter den Augen treffen sich beide Sehnerven in der Sehnervenkreuzung, dem Chiasma. Dort wechseln nur die Fasern aus den nasalen Netzhauthälften auf die Gegenseite; die Fasern aus den temporalen Hälften bleiben auf ihrer Seite. Hinter der Kreuzung zieht auf jeder Seite ein Sehtrakt weiter; an einer Umschaltstelle übernehmen neue Nervenzellen die Meldungen und leiten sie zur Sehrinde derselben Hirnhälfte. Direkt unter der Kreuzung liegt die Hirnanhangsdrüse. Ein Tumor dieser Drüse kann von unten gegen die Mitte der Kreuzung drücken, wo die kreuzenden Fasern verlaufen, und diese schädigen.
+Q Ein Tumor der Hirnanhangsdrüse unterbricht sämtliche kreuzenden Fasern in der Mitte der Sehnervenkreuzung und lässt alle übrigen Fasern unversehrt. Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Mit dem rechten Auge sieht der Patient die äußere, rechte Hälfte des Gesichtsfelds nicht mehr.
+S Der Patient ist auf einem Auge vollständig blind.
+S Die Sehrinde der linken Hirnhälfte erhält keine Meldungen mehr aus dem linken Auge.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Die kreuzenden Fasern stammen aus den nasalen Netzhauthälften, und die nasale Hälfte des rechten Auges sieht dessen äußere, rechte Gesichtsfeldhälfte. II ist nicht ableitbar: Jedes Auge behält seine ungekreuzten temporalen Fasern und damit die innere Gesichtsfeldhälfte; erst eine vollständige Durchtrennung des Sehnervs eines Auges würde sämtliche Fasern dieses Auges unterbrechen. III ist nicht ableitbar: Die Fasern der temporalen Hälfte des linken Auges kreuzen nicht; ihre Meldungen erreichen über die Umschaltstelle weiterhin die linke Sehrinde. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, verwechselt Netzhauthälfte und Gesichtsfeldhälfte und sucht den Ausfall im inneren Gesichtsfeld. II ist nicht ableitbar. Wer II mitzählt, verwechselt die Kreuzung mit dem Sehnerv eines Auges.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt die Kreuzung mit dem Sehnerv eines Auges.
+d III ist nicht ableitbar. Wer III mitzählt, vergisst, dass ein Teil der Fasern jedes Auges ungekreuzt bleibt und von der Läsion nicht betroffen ist.
+e I ist ableitbar. Wer I streicht, verwechselt Netzhauthälfte und Gesichtsfeldhälfte und sucht den Ausfall im inneren Gesichtsfeld.
+
+#MN2
+I MN2-875044
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Die Sehrinde jeder Hirnhälfte liegt im Hinterkopf und verarbeitet die gegenüberliegende Hälfte des Gesichtsfelds beider Augen: Die rechte Sehrinde erhält alles, was beide Augen links vom Blickpunkt sehen, die linke alles rechts davon. Den größten Teil der Sehrinde versorgt auf jeder Seite die hintere Hirnarterie dieser Seite. Ihren hintersten Zipfel, in dem die Mitte des Gesichtsfelds nahe am Blickpunkt verarbeitet wird, erreicht bei vielen Menschen zusätzlich Blut aus Ästen der mittleren Hirnarterie; bei ihnen reicht diese zusätzliche Versorgung allein aus, um den Zipfel am Leben zu halten. Der übrige, größte Teil der Sehrinde verarbeitet den Rest der gegenüberliegenden Gesichtsfeldhälfte und ist allein auf die hintere Hirnarterie angewiesen. Die mittlere Hirnarterie versorgt vor allem die Seitenfläche ihrer Hirnhälfte, darunter die Gebiete, die die Bewegungen von Gesicht und Arm der Gegenseite steuern. Wird eine Hirnarterie verschlossen, stirbt das Gewebe in ihrem Versorgungsgebiet innerhalb kurzer Zeit ab, sofern es nicht ausreichend Blut aus einer anderen Arterie erhält.
+Q Ein Patient gehört zu den Menschen mit zusätzlicher Versorgung durch die mittlere Hirnarterie. Ein Gerinnsel verschließt plötzlich und dauerhaft seine rechte hintere Hirnarterie; beide mittleren Hirnarterien bleiben offen. Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Auf beiden Augen fällt ein großer Teil der linken Gesichtsfeldhälfte aus.
+S Der linke Arm des Patienten ist gelähmt.
+S Der Teil der linken Gesichtsfeldhälfte nahe am Blickpunkt bleibt erhalten.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Die rechte Sehrinde, größtenteils von der rechten hinteren Hirnarterie versorgt, verarbeitet die linke Hälfte des Gesichtsfelds beider Augen. II ist nicht ableitbar: Die Gebiete für die Armbewegung versorgt laut Text die mittlere Hirnarterie, und die bleibt offen. III ist ableitbar: Der hinterste Zipfel der rechten Sehrinde erhält bei diesem Patienten aus der offenen mittleren Hirnarterie genug Blut, um am Leben zu bleiben. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, übersieht die zusätzliche Versorgung über eine zweite Arterie.
+b I ist ableitbar. Wer I streicht, erwartet den Ausfall auf der Seite des Verschlusses, also rechts.
+d I ist ableitbar. Wer I streicht, erwartet den Ausfall auf der Seite des Verschlusses, also rechts. II ist nicht ableitbar. Wer II mitzählt, hält jeden Verschluss einer Hirnarterie für eine Ursache von Lähmungen.
+e II ist nicht ableitbar. Wer II mitzählt, hält jeden Verschluss einer Hirnarterie für eine Ursache von Lähmungen.
+
+#MN2
+I MN2-64aba4
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Das Gehirn erhält sein Blut über vier große Arterien: vorn die linke und die rechte innere Halsschlagader, hinten die beiden Wirbelarterien, die sich zur Basilararterie vereinen. An der Hirnbasis sind diese Zuflüsse durch Verbindungsarterien zu einem Ring zusammengeschlossen, dem Willis-Ring. Aus dem Ring gehen die Hirnarterien ab, von denen jede ein bestimmtes Gebiet des Gehirns versorgt. Ist ein Zufluss vor dem Ring verschlossen, kann Blut aus den anderen Zuflüssen über den Ring in die Hirnarterien dieses Zuflusses gelangen. Das gelingt umso besser, je weiter die Verbindungsarterien sind. Bei manchen Menschen ist eine Verbindungsarterie sehr dünn oder fehlt ganz. Verengt sich ein Zufluss langsam über Jahre, weiten sich die Verbindungen allmählich, und kleine zusätzliche Umgehungen entstehen; bei einem plötzlichen Verschluss fehlt diese Zeit. Einen Verschluss hinter dem Ring, also in einer Hirnarterie selbst, kann der Ring nicht überbrücken, denn sein Blut bleibt vor der Verschlussstelle. Zwischen den Gebieten benachbarter Hirnarterien gibt es nur feine Verbindungen, die einen plötzlichen Verschluss meist nicht ausgleichen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der langsame, über Jahre fortschreitende Verschluss einer inneren Halsschlagader kann ohne Ausfälle bleiben.
+S Fehlt einem Menschen eine Verbindungsarterie, kann ihm ein plötzlicher Verschluss eines Zuflusses eher schaden als jemandem mit weiter Verbindung.
+S Wird eine Hirnarterie hinter dem Ring plötzlich verschlossen, gleicht der Ring den Verschluss aus.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: Bei langsamer Verengung weiten sich laut Text die Verbindungen, und Blut aus den anderen Zuflüssen erreicht über den Ring die Hirnarterien dieses Zuflusses. II ist ableitbar: Der Ausgleich über den Ring gelingt laut Text umso besser, je weiter die Verbindungsarterien sind; eine fehlende Verbindung leitet kein Blut um. III ist nicht ableitbar: Laut Text kann der Ring einen Verschluss hinter sich nicht überbrücken, weil sein Blut vor der Verschlussstelle bleibt. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht, dass die Weite der Verbindungen über den Ausgleich entscheidet.
+b I ist ableitbar. Wer I streicht, hält jeden Verschluss eines Zuflusses für einen sicheren Schlaganfall.
+c I ist ableitbar. Wer I streicht, hält jeden Verschluss eines Zuflusses für einen sicheren Schlaganfall. II ist ableitbar. Wer II streicht, übersieht, dass die Weite der Verbindungen über den Ausgleich entscheidet. III ist nicht ableitbar. Wer III mitzählt, beachtet nicht, ob der Verschluss vor oder hinter dem Ring liegt.
+e III ist nicht ableitbar. Wer III mitzählt, beachtet nicht, ob der Verschluss vor oder hinter dem Ring liegt.
+
+#MN3
+I MN3-8c8859
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Im Rückenmark verlaufen Bahnen in beide Richtungen. Die Bahn für Bewegungsbefehle kommt aus der Großhirnrinde und kreuzt im untersten Teil des Hirnstamms auf die Gegenseite; im Rückenmark läuft sie auf der Seite der Muskeln, die sie steuert, und gibt die Befehle in der Höhe ab, in der deren Nerven austreten. Die Fasern für feine Berührung (aus der Haut) und für die Stellung der Gelenke (aus Muskeln und Gelenken) treten ins Rückenmark ein, steigen auf derselben Seite bis in den Hirnstamm auf und kreuzen erst dort. Die Fasern für Schmerz und Temperatur werden dagegen gleich nach ihrem Eintritt umgeschaltet, kreuzen innerhalb von ein bis zwei Segmenten auf die Gegenseite und steigen dort zum Gehirn auf. Wird das Rückenmark in einer bestimmten Höhe auf einer Seite durchtrennt, sind an dieser Stelle alle Bahnen dieser Hälfte unterbrochen. Betroffen sind die Körperteile unterhalb der Verletzung, deren Bahn durch die verletzte Hälfte zieht. Die Nerven der Beine treten weit unterhalb der mittleren Brustwirbelsäule ein und aus.
+Q Bei einem Unfall wird die linke Hälfte des Rückenmarks in Höhe der mittleren Brustwirbelsäule durchtrennt; die rechte Hälfte bleibt unverletzt. Welche der folgenden Aussagen über die Beine lassen sich aus dem Text ableiten?
+S Das linke Bein ist gelähmt.
+S Am rechten Bein ist das Schmerzempfinden gestört.
+S Am linken Bein ist die feine Berührungsempfindung gestört.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Die Bewegungsbahn hat schon im Hirnstamm gekreuzt und läuft im Rückenmark auf der Seite der Muskeln, für das linke Bein also links. II ist ableitbar: Die Schmerzfasern des rechten Beins kreuzen kurz nach ihrem Eintritt auf die linke Seite und steigen dort durch die verletzte Hälfte auf. III ist ableitbar: Die Berührungsfasern des linken Beins steigen auf derselben, also der linken Seite auf und kreuzen erst im Hirnstamm. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, übersieht die frühe Kreuzung der Schmerzfasern. III ist ableitbar. Wer III streicht, behandelt Berührung wie Schmerz und erwartet den Ausfall auf der Gegenseite.
+b III ist ableitbar. Wer III streicht, behandelt Berührung wie Schmerz und erwartet den Ausfall auf der Gegenseite.
+c II ist ableitbar. Wer II streicht, übersieht die frühe Kreuzung der Schmerzfasern.
+d I ist ableitbar. Wer I streicht, wendet die Kreuzung im Hirnstamm ein zweites Mal an und erwartet die Lähmung rechts.
+
+#MN3
+I MN3-bee0cc
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Fast jeder Rückenmarksnerv versorgt mit seinen Gefühlsfasern einen Hautstreifen, sein Dermatom. Am Rumpf liegen die Dermatome wie Gürtel übereinander, an Armen und Beinen ziehen sie als Längsstreifen. Benannt sind sie nach der Höhe, in der ihr Nerv das Rückenmark verlässt: C für Hals, T für Brust, L für Lende, S für Kreuzbein, dazu eine Nummer von oben nach unten. Das Dermatom T4 liegt etwa in Höhe der Brustwarzen, T10 in Höhe des Nabels. Am Fuß versorgt L5 den Fußrücken bis zur großen Zehe, S1 den äußeren Fußrand mit der kleinen Zehe. Benachbarte Dermatome überlappen sich; fällt ein einzelner Nerv aus, wird sein Hautstreifen deshalb meist nur schwächer empfunden, nicht völlig taub. Ein Bandscheibenvorfall drückt oft auf einen einzelnen Nerv. Bei der Gürtelrose werden ruhende Viren meist in einem einzelnen Nervenknoten neben dem Rückenmark wieder aktiv und lösen Schmerz und Bläschen im Dermatom dieses Nervs aus, fast immer auf nur einer Körperseite.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Drückt ein Bandscheibenvorfall nur auf die Nervenwurzel L5, ist die große Zehe völlig gefühllos.
+S Ein gürtelförmiger Bläschenausschlag auf einer Seite in Höhe des Nabels passt zu einer Gürtelrose im Nervenknoten von T10.
+S Eine Taubheit der Haut von den Brustwarzen abwärts bis zu den Füßen lässt sich durch den Ausfall eines einzelnen Nervs erklären.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Benachbarte Dermatome überlappen sich; bei Ausfall eines einzelnen Nervs wird der Streifen laut Text meist nur schwächer empfunden, nicht völlig taub. II ist ableitbar: Die Gürtelrose betrifft laut Text das Dermatom eines Nervenknotens auf einer Seite, und T10 liegt in Höhe des Nabels. III ist nicht ableitbar: Ein einzelner Nerv versorgt nur einen Hautstreifen und hinterlässt laut Text meist nicht einmal dort völlige Taubheit; viele Streifen untereinander betreffen viele Nerven. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, übersieht die Überlappung benachbarter Dermatome. II ist ableitbar. Wer II streicht, übersieht die Zuordnung der Nabelhöhe zum Dermatom T10 oder hält den Ausschlag für eine Erkrankung der Haut selbst.
+c I ist nicht ableitbar. Wer I mitzählt, übersieht die Überlappung benachbarter Dermatome.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt den Ausfall eines Nervs mit dem vieler Nerven.
+e II ist ableitbar. Wer II streicht, übersieht die Zuordnung der Nabelhöhe zum Dermatom T10 oder hält den Ausschlag für eine Erkrankung der Haut selbst.
+
+#MN3
+I MN3-03295f
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Bewegungsbefehle für die Skelettmuskeln entstehen in der Bewegungsrinde, einem Streifen der Großhirnrinde. Die Fasern ihrer Nervenzellen ziehen durch das Gehirn nach unten. Im untersten Abschnitt des Hirnstamms kreuzt der größte Teil von ihnen auf die Gegenseite; so steuert die linke Hirnhälfte die Muskeln der rechten Körperhälfte. Danach laufen die Fasern im Rückenmark nach unten, auf der Seite der Muskeln, die sie steuern. In der Höhe, in der die Nerven zu diesen Muskeln austreten, übergeben sie ihre Befehle an eine zweite Nervenzelle. Deren Faser zieht im Nerv bis zum Muskel. Ist die erste Nervenzelle auf ihrem Weg geschädigt, wird der gelähmte Muskel nach einiger Zeit steif, und seine Reflexe sind gesteigert, weil eine dämpfende Wirkung von oben fehlt. Ist die zweite Nervenzelle oder ihre Faser im Nerv geschädigt, bleibt der Muskel schlaff, und seine Reflexe fehlen. Die Nerven für die Arme treten überwiegend im Halsbereich aus dem Rückenmark aus, die für die Beine im Lenden- und Kreuzbeinbereich.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine Blutung, die die Bewegungsrinde der linken Hirnhälfte zerstört, lähmt vor allem Muskeln der linken Körperhälfte.
+S Eine Unterbrechung der Bahn in der linken Rückenmarkshälfte im Halsbereich lähmt vor allem Muskeln der rechten Körperhälfte.
+S Ist der Nerv zum rechten Wadenmuskel durchtrennt, ist dieser Muskel schlaff und sein Reflex fehlt.
+A nur I
+B nur II
+C* nur III
+D nur I und III
+E nur II und III
+L I ist nicht ableitbar: Die Fasern kreuzen im Hirnstamm; die linke Hirnhälfte steuert die rechte Körperhälfte. II ist nicht ableitbar: Im Rückenmark haben die Fasern schon gekreuzt und laufen auf der Seite ihrer Muskeln; links im Rückenmark liegen die Fasern für die linke Körperhälfte. III ist ableitbar: Im Nerv verläuft die Faser der zweiten Nervenzelle; ihr Ausfall macht den Muskel laut Text schlaff und lässt die Reflexe fehlen. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, vergisst die Kreuzung im Hirnstamm. III ist ableitbar. Wer III streicht, verwechselt die erste mit der zweiten Nervenzelle.
+b II ist nicht ableitbar. Wer II mitzählt, wendet die Kreuzung ein zweites Mal an, obwohl sie oberhalb des Rückenmarks liegt. III ist ableitbar. Wer III streicht, verwechselt die erste mit der zweiten Nervenzelle.
+d I ist nicht ableitbar. Wer I mitzählt, vergisst die Kreuzung im Hirnstamm.
+e II ist nicht ableitbar. Wer II mitzählt, wendet die Kreuzung ein zweites Mal an, obwohl sie oberhalb des Rückenmarks liegt.
+
+#MN2
+I MN2-3b13d9
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Jede Niere erhält ihr Blut aus einer Nierenarterie, die direkt aus der Hauptschlagader abgeht. In der Niere teilt sich die Nierenarterie in mehrere Segmentarterien, von denen jede einen eigenen Abschnitt des Organs versorgt. Die Segmentarterien sind Endarterien: Zwischen ihnen gibt es keine Verbindungen, über die ein Abschnitt Blut aus einer Nachbararterie erhalten könnte. Verstopft ein mit dem Blut angeschwemmtes Gerinnsel eine Segmentarterie, stirbt der von ihr versorgte Abschnitt ab. Er hat die Form eines Keils, dessen Spitze zur Nierenmitte zeigt, weil sich die Arterie von dort zur Oberfläche hin verzweigt. Die übrigen Abschnitte der Niere arbeiten weiter. Die Nieren filtern das Blut und bilden den Harn; eine einzige gesunde Niere reicht dafür aus. Die dünne Kapsel, die die Niere außen umhüllt, erhält zusätzlich Blut aus kleinen Gefäßen der Umgebung; es erreicht höchstens eine dünne äußere Gewebeschicht, nicht die tieferen Abschnitte der Niere.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Gerinnsel in einer Segmentarterie kann über die benachbarten Segmentarterien umgangen werden, sodass kein Gewebe abstirbt.
+S Nach dem Verschluss einer einzelnen Segmentarterie kann dieselbe Niere weiterhin Harn bilden.
+S Fällt eine Niere durch einen Verschluss ihrer Nierenarterie ganz aus, kann die Harnbildung trotzdem ausreichen.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* nur II und III
+L I ist nicht ableitbar: Segmentarterien sind laut Text Endarterien ohne Verbindungen zu ihren Nachbarn; der versorgte Abschnitt stirbt ab. II ist ableitbar: Jede Segmentarterie versorgt laut Text nur ihren eigenen Abschnitt; die übrigen Abschnitte arbeiten weiter und filtern das Blut. III ist ableitbar: Laut Text reicht eine einzige gesunde Niere für die Harnbildung; die andere Niere hat ihre eigene Nierenarterie. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, nimmt Umgehungen an, wo der Text sie ausdrücklich ausschließt. II ist ableitbar. Wer II streicht, hält den Verschluss eines Astes für den Ausfall des ganzen Organs. III ist ableitbar. Wer III streicht, schließt vom Ausfall eines Organs auf den Ausfall seiner Aufgabe.
+b III ist ableitbar. Wer III streicht, schließt vom Ausfall eines Organs auf den Ausfall seiner Aufgabe.
+c II ist ableitbar. Wer II streicht, hält den Verschluss eines Astes für den Ausfall des ganzen Organs.
+d I ist nicht ableitbar. Wer I mitzählt, nimmt Umgehungen an, wo der Text sie ausdrücklich ausschließt. III ist ableitbar. Wer III streicht, schließt vom Ausfall eines Organs auf den Ausfall seiner Aufgabe.
+
+#MN2
+I MN2-887e10
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Das Blut aus Magen, Darm und Milz fließt nicht direkt zum Herzen, sondern zuerst über die Pfortader in die Leber. Erst von dort gelangt es über die Lebervenen in die untere Hohlvene und weiter zum Herzen. Ist der Durchfluss durch die Leber behindert, etwa weil das Lebergewebe vernarbt ist, staut sich das Blut vor der Leber: Der Druck steigt in der Pfortader und in allen Venen, die in sie münden. Die Milz, deren Blut über die Pfortader abfließt, schwillt an. An einigen Stellen gibt es dünne Verbindungen zwischen Zuflüssen der Pfortader und Venen, die direkt zu den Hohlvenen führen, etwa in der Wand der unteren Speiseröhre. Bei hohem Druck in der Pfortader fließt Blut über diese Umgehungen an der Leber vorbei; die dünnen Venen dort erweitern sich stark und können reißen. Stoffe, die die Leber sonst aus dem Blut des Darms entfernt, gelangen über die Umgehungen ungefiltert in den übrigen Körper.
+Q Bei einer Patientin ist das Lebergewebe stark vernarbt, sodass Blut nur noch schwer durch die Leber fließt. Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der Druck in ihren Lebervenen hinter der Leber steigt stark an.
+S Würde man die Umgehungen verschließen, flösse das Blut des Darms leichter durch die vernarbte Leber.
+S Die Venen der Speiseröhre erweitern sich, weil der Druck in den Hohlvenen steigt.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Laut Text staut sich das Blut vor der Leber, in der Pfortader und ihren Zuflüssen; die Lebervenen liegen in Flussrichtung hinter dem Hindernis. II ist nicht ableitbar: Das Hindernis ist laut Text das vernarbte Lebergewebe; ein Verschluss der Umgehungen beseitigt die Vernarbung nicht, und dass das Blut dann leichter durch die Leber flösse, sagt der Text nicht. III ist nicht ableitbar: Ursache ist laut Text der hohe Druck in der Pfortader, von dem Blut über die Umgehungen zu den Hohlvenen abfließt. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die Seite vor dem Hindernis mit der Seite dahinter.
+b II ist nicht ableitbar. Wer II mitzählt, verwechselt die Entlastung des gestauten Zuflusses mit einem besseren Durchfluss durch die Leber.
+c III ist nicht ableitbar. Wer III mitzählt, vertauscht Ausgangs- und Zielseite der Umgehung.
+d I ist nicht ableitbar. Wer I mitzählt, verwechselt die Seite vor dem Hindernis mit der Seite dahinter. II ist nicht ableitbar. Wer II mitzählt, verwechselt die Entlastung des gestauten Zuflusses mit einem besseren Durchfluss durch die Leber.
+
+#MN3
+I MN3-803d20
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Der Ellennerv (Nervus ulnaris) zieht an der Innenseite des Oberarms nach unten und läuft am Ellenbogen in einer Rinne hinter dem inneren Knochenvorsprung, dem „Musikantenknochen“; dort liegt er dicht unter der Haut und kann durch Druck geschädigt werden. Am Unterarm gibt er Äste an zwei Muskeln ab: Der eine beugt das Handgelenk, der andere unter anderem die Endgelenke von Ring- und Kleinfinger. Etwa eine Handbreit oberhalb des Handgelenks zweigt ein Hautast ab, der den Handrücken an der Kleinfingerseite mit Gefühl versorgt. Der Hauptstamm zieht weiter über das Handgelenk in die Hand. Dort versorgt er die Haut der Handfläche am Kleinfinger und an der angrenzenden Hälfte des Ringfingers sowie die meisten kleinen Handmuskeln, die die Finger spreizen und wieder zusammenführen. Ist ein Nerv an einer Stelle unterbrochen, kommt nichts mehr in den Ästen an, die unterhalb dieser Stelle abgehen; Äste oberhalb arbeiten weiter.
+Q Gehe jeweils von einer vollständigen Durchtrennung des Ellennervs an einer einzigen Stelle aus. Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Wird der Ellennerv am Handgelenk durchtrennt, bleibt das Gefühl auf dem Handrücken an der Kleinfingerseite erhalten.
+S Wird der Ellennerv in der Rinne am Ellenbogen durchtrennt, ist auch das Spreizen der Finger geschwächt.
+S Ist das Spreizen der Finger geschwächt, das Gefühl auf dem Handrücken aber normal, muss die Durchtrennung am Ellenbogen liegen.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: Der Hautast für den Handrücken zweigt laut Text eine Handbreit oberhalb des Handgelenks ab, also oberhalb der Läsion. II ist ableitbar: Die kleinen Handmuskeln für das Spreizen versorgt der Hauptstamm in der Hand, weit unterhalb des Ellenbogens. III ist nicht ableitbar: Ein normaler Handrücken zeigt, dass der Hautast arbeitet; die Läsion liegt also unterhalb seines Abgangs, nicht am Ellenbogen. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, meint, eine Läsion wirke nur in ihrer Nähe.
+b I ist ableitbar. Wer I streicht, übersieht, dass dieser Hautast schon vor dem Handgelenk abgeht.
+c I ist ableitbar. Wer I streicht, übersieht, dass dieser Hautast schon vor dem Handgelenk abgeht. II ist ableitbar. Wer II streicht, meint, eine Läsion wirke nur in ihrer Nähe. III ist nicht ableitbar. Wer III mitzählt, setzt die Läsion an die bekannteste Druckstelle, statt die erhaltenen Äste zu prüfen.
+e III ist nicht ableitbar. Wer III mitzählt, setzt die Läsion an die bekannteste Druckstelle, statt die erhaltenen Äste zu prüfen.
