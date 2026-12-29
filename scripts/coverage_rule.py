@@ -32,7 +32,7 @@ Warns while an exam's question pool is smaller than four test days (4 x its coun
 only when the content has no other error. `python3 scripts/coverage_rule.py --compare OLD NEW`
 fails if NEW lowers a floor or drops a target of OLD (CI compares a pull request with its base).
 """
-import fnmatch, json, os, re, sys
+import fnmatch, json, os, re, sys, textwrap
 
 COLUMNS = ['id', 'group', 'topic', 'source', 'page', 'conf', 'keys', 'floor', 'min', 'form']
 LABEL = re.compile(r'^(format|tag|source):[a-z0-9-]+$')
@@ -193,7 +193,7 @@ def report(course, targets, pools, warnings):
                     max(0, t['min'] - t['count']), status(t), t['conf'], f'{t["source"]} {t["page"]}'.replace(' -', '')]
                    for t in targets]), '']
     assumed = [t['id'] for t in targets if t['conf'] == 'A']
-    if assumed: out += ['### Own assumptions (conf A)', '', ', '.join(assumed), '']
+    if assumed: out += ['### Own assumptions (conf A)', '', textwrap.fill(', '.join(assumed), 100, break_on_hyphens=False), '']
     return '\n'.join(out)
 
 
