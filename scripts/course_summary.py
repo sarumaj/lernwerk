@@ -65,7 +65,10 @@ def splice(text, course_id, block):
 
 def update(path, blocks, check):
     """Writes the blocks ({course id: markdown}) into README.md, or with check only compares.
-    Returns an error message, or None."""
+    Returns an error message, or None. Without README.md (the image's build copies only scripts/
+    and content/) there is nothing to write; --check still needs it."""
+    if not path.exists():
+        return 'README.md is missing' if check else None
     text = path.read_text(encoding='utf8')
     try:
         new = text

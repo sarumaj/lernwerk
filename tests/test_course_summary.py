@@ -70,5 +70,15 @@ class Readme(unittest.TestCase):
         self.assertIn('has no "<!-- counts:c -->"', course_summary.update(path, {'c': 'new'}, check=True))
 
 
+    def test_without_a_readme_the_build_writes_nothing(self):
+        # The image's build copies only scripts/ and content/: no README.md to update there.
+        path = pathlib.Path(tempfile.mkdtemp())/'README.md'
+        self.assertIsNone(course_summary.update(path, {'c': 'new'}, check=False))
+        self.assertFalse(path.exists())
+
+    def test_check_needs_the_readme(self):
+        path = pathlib.Path(tempfile.mkdtemp())/'README.md'
+        self.assertEqual(course_summary.update(path, {'c': 'new'}, check=True), 'README.md is missing')
+
 if __name__ == '__main__':
     unittest.main()
