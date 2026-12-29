@@ -21,7 +21,6 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 | Rank | What                                                                                                                                                                                              | Group, items per day          | Targets                                                |
 |------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------|
 | 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
-| 7    | MedNat pathways: a lesson section on supply areas of nerves and vessels (and the visual pathway), then 15 items                                                                                   | MedNat 20                     | MN-BAHNEN                                              |
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
