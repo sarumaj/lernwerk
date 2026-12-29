@@ -283,6 +283,10 @@ so); the data volume belongs in the host's backup.
 
 ## Two courses: TMSnat and Abitur Hessen 2027
 
+> **Dropped.** The owner took the Abitur course off the roadmap (December 2026). This section is
+> kept for reference; its items are not planned. The TMSnat-only items in it (M-C2, M-C3, M-C6) can
+> still be done on their own merit.
+
 The owner's scope: the app holds these two courses cleanly; no general course system. The Abitur
 course covers the learner's subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport
 (GK and LK; the theory part), Ethik (GK), for the 2027 *Abiturerlass*.

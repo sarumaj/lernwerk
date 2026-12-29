@@ -6,20 +6,17 @@ made so far, the conventions that hold the project together, and what is still o
 ## What this project is
 
 **Lernwerk** is a static, client-side study app plus printable material (repository `lernwerk`).
-It has one course and a second one planned:
+It has one course:
 
 1. **TMSnat**, the German admission test for medical studies (human medicine). The test is first
    held on 8/9 May 2027; the course is planned towards the November 2027 sitting, with May 2028 as
    a second chance. It assumes a basic science level (GK/Mittelstufe, biology possibly not taken
    at school), so lessons come before questions, and goes deeper in chemistry and physics; content
    is clearly structured.
-2. **Abitur Hessen 2027** (Landesabitur, per the Hessian *Abiturerlass* and *Kerncurriculum*), for
-   these subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport (GK and LK), Ethik
-   (GK). Not yet built.
 
-These two courses are the scope. Lernwerk is not a general course system: the app must hold both
-courses cleanly (content per course, progress per course and person), but generalising beyond them
-does not pay off, because the Abitur course ages out after 2027.
+This course is the scope; a second course (an Abitur course was planned) is not. Lernwerk is not a
+general course system: content and progress stay per course and person, as they are, but nothing is
+generalised beyond the TMSnat.
 
 Users: learners and admins; an admin sees everyone's progress read-only, downloads it as a backup
 and can delete a person's data. Sign-in comes from a single sign-on in front of the app; progress
@@ -29,7 +26,7 @@ is stored per person.
 
 1. **Language.** Source code is English: identifiers, comments, file and folder names, README. The
    user interface is bilingual (English and German). Course content is in the course's language;
-   both courses are German because the test and the Abitur are in German.
+   the TMSnat course is German because the test is in German.
 2. **Client-side only.** The app must stay light on the server: a static bundle, all computing in the
    browser. The only server component is the optional app server (`server/`): it serves the
    bundle and stores progress as JSON; it computes nothing for the learner.
@@ -120,7 +117,7 @@ scripts/build_icons.py    renders app/icons/*.svg into app/public/ (libvips), wr
 server/                   app server: static app, config.json, CSP, API (auth modes, sync, admin)
 app/src/progress.js       progress document: version, migration, validation, merge (app and server)
 docs/REVIEW-technical.md  technical review with ranked findings and proposals
-docs/ROADMAP.md           what comes next: ranked content growth, pools, watcher, Abitur course
+docs/ROADMAP.md           what comes next: ranked content growth, pools, watcher
 Dockerfile                content -> app -> PDFs -> app server (non-root, /data); compose.yaml (local run),
                           docker-compose.yaml (app platform: image by digest, settings from the environment)
 dist/                     build output, not committed: dist/app (app, sheets/, figures/), dist/pdf
@@ -346,7 +343,7 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   what is still unpublished (the split of the texts in Textverständnis) is hedged in the lessons.
 - **Technical review** (`docs/REVIEW-technical.md`): its findings on sync and sign-in (C2, H1–H5,
   H7, M1, M3, M4, M10) are fixed; open are H6 in part (storage errors are shown, not yet told apart
-  from damaged data in the UI), H8, M5, M6, M8, M9 and the proposals for the Abitur course.
+  from damaged data in the UI), H8, M5, M6, M8 and M9; its proposals for an Abitur course are dropped.
 - The level of the questions has not been compared against real past papers (viaMINT needs an
   account).
 - Videos: the topics in `videos.tsv` have a video (existence and embeddability checked through
@@ -367,7 +364,6 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   link was last checked (`checked`). An agent watches the site on a schedule and opens an issue on
   changes; the course is updated from that issue and reviewed by the owner.
 - No standard score is shown for simulations, because no norm values exist for TMSnat yet.
-- The Abitur course does not exist yet; what the app needs for it is in the technical review.
 
 ## Working agreements
 
