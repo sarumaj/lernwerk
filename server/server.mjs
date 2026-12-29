@@ -2,14 +2,16 @@
 // Content-Security-Policy) and the API for progress per person and course, kept in step across
 // devices by revisions. One process, one origin.
 //
-//   AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat node server/server.mjs
+//   AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET=… node server/server.mjs
 //
-// Environment: AUTH_MODE (header | oidc | none), COURSES (course ids, comma-separated), PORT (8080),
+// Environment: AUTH_MODE (header | oidc | none), COURSES (optional: some of the built courses' ids,
+// comma-separated; default all of courses.json), PORT (8080),
 // DATA_DIR (data/ next to this file), APP_DIR (dist/app of the repository); for header mode
-// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, TRUSTED_PROXY, LOGOUT_URL; for OIDC
+// TRUSTED_PROXY, AUTH_PROXY_SECRET (or AUTH_PROXY_SECRET_FILE), AUTH_PROXY_SECRET_HEADER,
+// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL; for OIDC
 // OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
-// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (members may read everyone's progress and delete
-// data); CORS_ORIGIN only if the app is served from another origin (not recommended).
+// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (`admins`; members may read everyone's progress and
+// delete data); CORS_ORIGIN only if the app is served from another origin (not recommended).
 //
 //   GET    /api/me                              the signed-in person { id, name, admin }
 //   DELETE /api/me                              delete all of one's data
@@ -22,6 +24,7 @@
 //   GET    /healthz
 // Progress requests carry X-Lernwerk-Profile, the id the client loaded its copy for; a different
 // signed-in person (another account in the same browser) gets 409 "user changed".
+import { readFileSync } from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -49,6 +52,7 @@ function limiter(perMinute) {
 export function createApi({ auth, store, courses, corsOrigin = '', log = console }) {
   const perPerson = limiter(600), perAddress = limiter(120)
   return async function api(req, res) {
+    auth?.scrub?.(req)
     const url = new URL(req.url, 'http://x')
     const send = (code, body) => {
       const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }
@@ -139,15 +143,34 @@ async function readBody(req) {
   try { return JSON.parse(Buffer.concat(chunks).toString('utf8')) } catch { return null }
 }
 
-/** Settings from the environment; throws on a configuration that cannot work. */
-export function configFromEnv(env) {
+/** The ids of the courses the app was built with (courses.json of the build), or null without one. */
+export function builtCourses(appDir, readFile = readFileSync) {
+  let text
+  try { text = readFile(path.join(appDir, 'courses.json'), 'utf8') } catch (err) { if (err.code === 'ENOENT') return null; throw err }
+  const { courses } = JSON.parse(text)
+  if (!Array.isArray(courses) || !courses.length || !courses.every((c) => typeof c === 'string' && COURSE.test(c))) throw new Error('courses.json: not a list of course ids')
+  return courses
+}
+
+/**
+ * Settings from the environment; throws on a configuration that cannot work. Progress may be stored
+ * for the courses of the build; COURSES (optional) narrows them down to some of them.
+ */
+export function configFromEnv(env, { readFile } = {}) {
   const auth = fromEnv(env)
-  const courses = (env.COURSES || '').split(',').map((s) => s.trim()).filter(Boolean)
-  if (auth && !courses.length) throw new Error('COURSES is required (the course ids progress may be stored for)')
-  for (const c of courses) if (!COURSE.test(c)) throw new Error(`COURSES: not a course id: ${c}`)
-  if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
   const here = path.dirname(fileURLToPath(import.meta.url))
-  return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir: env.APP_DIR || path.join(here, '../dist/app'),
+  const appDir = env.APP_DIR || path.join(here, '../dist/app')
+  const listed = (env.COURSES || '').split(',').map((s) => s.trim()).filter(Boolean)
+  if (env.COURSES && !listed.length) throw new Error('COURSES names no course')
+  const built = auth ? builtCourses(appDir, readFile) : null
+  if (auth && !built && !listed.length) throw new Error(`no courses.json in ${appDir} (build the app) and no COURSES`)
+  for (const c of listed) {
+    if (!COURSE.test(c)) throw new Error(`COURSES: not a course id: ${c}`)
+    if (built && !built.includes(c)) throw new Error(`COURSES: not a course of this build: ${c} (built: ${built.join(', ')})`)
+  }
+  const courses = listed.length ? listed : built || []
+  if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
+  return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir,
     port: Number(env.PORT || 8080), corsOrigin: env.CORS_ORIGIN || '' }
 }
 

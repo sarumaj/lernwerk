@@ -24,6 +24,20 @@ function cspHashes() {
 }
 
 /**
+ * Writes courses.json next to index.html: the ids of the courses the bundle was built with. The app
+ * server stores progress for these (COURSES may narrow them down).
+ */
+function courseIds() {
+  return {
+    name: 'lernwerk-course-ids',
+    writeBundle(options) {
+      const { courses } = JSON.parse(readFileSync(path.resolve(import.meta.dirname, 'src/data.json'), 'utf8'))
+      writeFileSync(path.join(options.dir, 'courses.json'), JSON.stringify({ courses: courses.map((c) => c.id) }) + '\n')
+    },
+  }
+}
+
+/**
  * Puts the SVG favicon into index.html as a data: URL, so the single file shows its icon when opened
  * on its own (file://); the other icons (favicon.ico, the PNGs of the manifest) come from public/.
  */
@@ -38,4 +52,4 @@ function inlineFavicon() {
 }
 
 // One HTML file as the result: runs by double-click (file://) and on any static host.
-export default defineConfig({ plugins: [react(), viteSingleFile(), cspHashes(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true } })
+export default defineConfig({ plugins: [react(), viteSingleFile(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true } })

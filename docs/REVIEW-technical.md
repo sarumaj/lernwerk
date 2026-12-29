@@ -96,11 +96,13 @@ and writes its own user's progress, not someone else's.
 app and the API are served from one origin behind it, and the server takes the user from a trusted
 header (`AUTH_HEADER_USER`, e.g. `Remote-User`; optional `AUTH_HEADER_GROUPS` and `ADMIN_GROUP`
 for the admin), accepted only from the proxy (`TRUSTED_PROXY` addresses, or listening on a
-private network only, documented as required). No tokens in the browser, no CORS. *Fix for the
-OIDC mode, kept as an option:* require `OIDC_AUDIENCE`, check `azp`; for opaque tokens, the
-provider's introspection with the server as a confidential client (check `active`, `client_id`,
-`exp`); no fallback from a failed JWT; check discovery's `issuer` equals the configured one and
-require HTTPS; negative and outage-aware caching. `AUTH_MODE=header|oidc|none` selects one.
+private network only, documented as required) and only with the proxy's shared secret
+(`AUTH_PROXY_SECRET`), so a second route around the sign-on cannot sign anyone in. No tokens in
+the browser, no CORS. *Fix for the OIDC mode, kept as an option:* require `OIDC_AUDIENCE`, check
+`azp`; for opaque tokens, the provider's introspection with the server as a confidential client
+(check `active`, `client_id`, `exp`); no fallback from a failed JWT; check discovery's `issuer`
+equals the configured one and require HTTPS; negative and outage-aware caching.
+`AUTH_MODE=header|oidc|none` selects one.
 
 **H3. (fixed) No limits on the sync server.** `server/sync-server.mjs:19-20,29-39,56-61`. Each request
 with a new random opaque token makes one UserInfo request to the provider (the cache only keeps
@@ -361,8 +363,9 @@ Proposed files (not added yet):
        no CORS is needed. `VOLUME /data`, `EXPOSE 8080`, a `HEALTHCHECK` on `/healthz`.
 - **Environment** (README): `PORT` (8080), `DATA_DIR` (`/data`), `AUTH_MODE` (`header`, `oidc`,
   `none`), `AUTH_HEADER_USER`, `AUTH_HEADER_NAME`, `AUTH_HEADER_GROUPS`, `ADMIN_GROUP`,
-  `TRUSTED_PROXY`; for OIDC `OIDC_ISSUER`, `OIDC_CLIENT_ID`, `OIDC_AUDIENCE`, `OIDC_SCOPE`;
-  `COURSES` (allowed ids). Unset: guest mode, as today.
+  `TRUSTED_PROXY`, `AUTH_PROXY_SECRET` (or `AUTH_PROXY_SECRET_FILE`), `AUTH_PROXY_SECRET_HEADER`;
+  for OIDC `OIDC_ISSUER`, `OIDC_CLIENT_ID`, `OIDC_AUDIENCE`, `OIDC_SCOPE`; `COURSES` (allowed
+  ids; optional, default the courses of the build). Unset: guest mode, as today.
 - **`compose.yaml`** for a local run (guest mode, a named volume) and **`docker-compose.yaml`** for
   the platform: `image: ${LERNWERK_IMAGE:?}`, `env_file: [.env]`, the data directory as a bind
   mount from a variable, `read_only: true`, `cap_drop: [ALL]`,

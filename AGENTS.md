@@ -233,7 +233,10 @@ still points at the same questions.
   `lernwerk:gast:<course>` is still read. Guest progress is taken over into a profile only after
   asking.
 - Sign-in (`auth.js`, `server/auth.mjs`): `header` mode is the main path; keep the browser free of
-  tokens there. Every progress request names its profile (`X-Lernwerk-Profile`); keep that check.
+  tokens there. Header mode trusts the user headers only from `TRUSTED_PROXY` and only with the
+  proxy's shared secret (`AUTH_PROXY_SECRET`, compared in constant time, taken off the request
+  first); keep both checks, never fall back to the headers alone. Every progress request names its
+  profile (`X-Lernwerk-Profile`); keep that check.
 - The single-file bundle is intentional. Study sheets and external figures live next to it in
   `dist/app/sheets` and `dist/app/figures`; the app refers to them with relative paths.
 - Own figures: add a block to `figures_tmsnat.py` using the existing helpers (`svg`, `txt`, `lab`,
@@ -255,8 +258,9 @@ The browser tests (`e2e/tests/*.spec.js`, Playwright with headless Chromium) run
 languages (also on a phone viewport), a lesson, a practice session with its stored progress, free
 recall and the blitz, every exam format of `course.json` (read from the course, not hard-coded), an
 exam that runs out of time, the fact-learning drill and a complete test day. A second server in
-header mode runs `accounts.spec.js`, where each test sets the proxy's headers itself: sync across
-two devices, a tab of another person, the admin view, deleting one's data and no CSP violations.
+header mode runs `accounts.spec.js`, where each test sets the proxy's headers (with its shared
+secret) itself: sync across two devices, a tab of another person, the admin view, deleting one's
+data, no CSP violations, and user headers without the secret signing nobody in.
 Timed phases are skipped with `page.clock`. `make e2e` builds the app and runs them in Playwright's
 image (pinned by digest, the same release as `@playwright/test`); the server and the browser share
 the container, so no port is published. On a machine with rootless Docker, `DOCKER_HOST` must point

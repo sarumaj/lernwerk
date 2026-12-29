@@ -99,15 +99,22 @@ bundle's own inline script (hashes from the build, `dist/app/csp.json`).
 
 ```sh
 cd server && npm ci && cd ..
-AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat ADMIN_GROUP=admins node server/server.mjs
+# The proxy at 10.0.0.5 sends the same secret in X-Auth-Proxy-Secret.
+AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(cat proxy-secret)" node server/server.mjs
 ```
 
 `AUTH_MODE` selects how people sign in:
 
 - **`header`** (recommended): an authenticating reverse proxy in front of the app (forward auth)
   signs the person in and passes the user in a header. The browser holds no token. The server
-  trusts the headers only from `TRUSTED_PROXY` (addresses or CIDR ranges, required), so the app
-  must not be reachable around the proxy. Header names: `AUTH_HEADER_USER` (`Remote-User`),
+  trusts the headers only from `TRUSTED_PROXY` (addresses or CIDR ranges, required) and only
+  together with a shared secret the proxy adds to every request: `AUTH_PROXY_SECRET` (at least 32
+  characters, required; or `AUTH_PROXY_SECRET_FILE`, a file whose first line is the secret) in the
+  header `AUTH_PROXY_SECRET_HEADER` (`X-Auth-Proxy-Secret`). Without it the server does not start;
+  a request without the matching secret is not signed in, whatever user headers it carries. So a
+  route that reaches the app without passing the authenticating proxy (another proxy in the trusted
+  range, a misconfigured route) cannot sign anyone in. The server takes the secret header off each
+  request before handling it. Header names: `AUTH_HEADER_USER` (`Remote-User`),
   `AUTH_HEADER_NAME` (`Remote-Name`), `AUTH_HEADER_GROUPS` (`Remote-Groups`, comma-separated);
   `LOGOUT_URL` shows a sign-out button.
 - **`oidc`**: the app signs in itself with OpenID Connect (authorization code with PKCE, public
@@ -118,15 +125,22 @@ AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat ADMIN_GROUP=admins node s
   URI. Opaque tokens are not accepted.
 - **`none`** (default): guest mode; the API is off.
 
-Further variables: `COURSES` (course ids progress may be stored for, required with accounts),
-`DATA_DIR` (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (members of this
+Further variables: `COURSES` (optional: the course ids progress may be stored for, comma-separated;
+by default every course the app was built with, from the build's `courses.json`; an id the build
+does not have is an error; a build without `courses.json` needs `COURSES`), `DATA_DIR`
+(`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (`admins`; members of this
 group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
-a person's data; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
+a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
+Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the `OIDC_*` settings and
+`PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted; everything else has a
+default the app knows itself.
 
-A forward-auth proxy only needs to protect the app's host and pass the user's name and groups in
-the headers above; the identity provider's own documentation has the snippet for its proxy
-integration. For OIDC, register a public client with PKCE (S256), the redirect URI `PUBLIC_URL`,
-the scopes `openid profile` and an access-token audience.
+A forward-auth proxy only needs to protect the app's host, pass the user's name and groups in the
+headers above and add the secret header (for example a headers middleware on the same route); the
+identity provider's own documentation has the snippet for its proxy integration. The proxy must
+remove any user headers the browser sent (forward-auth integrations do). For OIDC, register a
+public client with PKCE (S256), the redirect URI `PUBLIC_URL`, the scopes `openid profile` and an
+access-token audience.
 
 How sync works: every document has a revision on the server. A device pulls, merges its own
 answers into the server's copy (per question the copy with more answers, per day the higher
@@ -155,8 +169,10 @@ docker compose up --build        # compose.yaml: guest mode on http://localhost:
 (`LERNWERK_IMAGE=<registry>/<owner>/lernwerk@sha256:…`), the root file system is read-only, all
 capabilities are dropped, and every setting comes from the environment (the variables above,
 default `AUTH_MODE=header`). Behind any authenticating reverse proxy with forward auth, set
-`TRUSTED_PROXY` to the proxy's addresses and let the proxy pass `Remote-User`, `Remote-Name` and
-`Remote-Groups`; make sure the container is reachable only through the proxy. OIDC is the
+`TRUSTED_PROXY` to the proxy's addresses and `AUTH_PROXY_SECRET` to a random secret
+(`openssl rand -hex 32`), let the proxy pass `Remote-User`, `Remote-Name` and `Remote-Groups` and
+add the secret as `X-Auth-Proxy-Secret` on its signed-in route only; make sure the container is
+reachable only through the proxy. OIDC is the
 alternative when no such proxy exists (`AUTH_MODE=oidc` with `OIDC_ISSUER`, `OIDC_CLIENT_ID`,
 `OIDC_AUDIENCE`, `PUBLIC_URL`). A bind mount for `/data` (`LERNWERK_DATA_DIR`) must be writable for
 UID 1000; it holds everyone's progress and belongs in the backup.
