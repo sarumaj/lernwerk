@@ -119,13 +119,13 @@ MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beisp
 MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	23	20	
 MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3	0	15	tag:leitungsbahnen
 MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	56	20	words:100-250
-QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P1	S. 1	O	QF*	66	80	
-QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	6	15	
+QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P1	S. 1	O	QF*	80	80	
+QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	12	15	
 QF-EINHEIT	3	Einheiten und Dimensionen, Einheitengleichung	P2	S. 41–42	O	QF2	15	15	
 QF-FORMEL	3	Formeln aufstellen und umformen	P2	S. 41	O	QF3	30	30	
 QF-SYMBOL	3	Formeln mit symbolischen Antwortoptionen	P2	S. 41	O	QF3	19	15	format:symbolisch
-QF-AUFTEIL	3	Aufteilungen, günstigster und ungünstigster Fall	P2	S. 39	O	QF4,QF6	10	15	
-QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	5	10	
+QF-AUFTEIL	3	Aufteilungen, günstigster und ungünstigster Fall	P2	S. 39	O	QF4,QF6	14	15	
+QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	9	10	
 FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P1	S. 1	O	FL1,FL2	1	1	setting:facts.minutes=6
 FL-FAELLE	4	Fakten lernen, 20 Fälle	P1	S. 1	O	FL1	1	1	setting:facts.cases=20
 FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P1	S. 1	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen

@@ -1011,3 +1011,227 @@ a 37,5 % folgt aus 44 : 32 ohne Wurzel, also aus einfacher statt wurzelförmiger
 b 1 − 32 : 44 ≈ 27 %: ohne Wurzel und auf die falsche Größe bezogen.
 c 12 ist die Differenz der molaren Massen in g/mol, kein Prozentwert.
 e 1 − √(32 : 44) ≈ 15 %: CO₂ ist dann um 15 % langsamer als O₂; gefragt ist, um wie viel O₂ schneller ist, bezogen auf CO₂.
+
+#QF1
+I QF1-f13797
+Y source:ai-checked
+Q Ein Radfahrer verliert bei gleichbleibender Schweißrate in 40 Minuten 0,8 l Schweiß. Seine Ausfahrt dauert 2,5 Stunden. Er will 75 % des Schweißverlusts durch Trinken ersetzen und trinkt dazu in regelmäßigen Abständen. Wie viel muss er alle 15 Minuten trinken?
+A 150 ml
+B* 225 ml
+C 300 ml
+D 600 ml
+E 2250 ml
+L Schweißrate: 0,8 l : 40 min = 20 ml/min. In 15 Minuten gehen 300 ml verloren, davon sollen 75 % ersetzt werden: 0,75 · 300 ml = 225 ml. Die Dauer der Ausfahrt spielt für die Menge pro 15 Minuten keine Rolle.
+K 800/40*15*0.75 ~ 225
+a 150 ml sind 75 % des Verlusts in 10 Minuten (200 ml), nicht in 15 Minuten.
+c 300 ml ist der gesamte Verlust in 15 Minuten; die 75 % wurden nicht angewandt.
+d 600 ml sind 75 % von 0,8 l, also der Ersatz für 40 Minuten.
+e 2250 ml ist die Trinkmenge für die gesamte Ausfahrt (150 min · 20 ml/min · 0,75), nicht pro 15 Minuten.
+
+#QF1
+I QF1-9293f4
+Y source:ai-checked
+Q Das Herzzeitvolumen ist das Produkt aus Schlagvolumen und Herzfrequenz. Vor einem Ausdauertraining hat eine Läuferin in Ruhe ein Schlagvolumen von 80 ml bei einer Herzfrequenz von 70 Schlägen pro Minute. Nach mehreren Monaten regelmäßigen Ausdauertrainings ist ihr Ruhe-Herzzeitvolumen unverändert, das Schlagvolumen aber auf 100 ml gestiegen. Wie hoch ist ihre Ruheherzfrequenz jetzt?
+A 50/min
+B* 56/min
+C 70/min
+D 80/min
+E 88/min
+L Herzzeitvolumen vorher: 80 ml · 70/min = 5600 ml/min. Es bleibt gleich, also sind Schlagvolumen und Frequenz antiproportional: 5600 ml/min : 100 ml = 56/min.
+K 80*70/100 ~ 56
+a 50/min ergibt sich mit dem typischen Ruhewert von 5 l/min statt mit den 5,6 l/min, die aus den Angaben folgen.
+c 70/min wäre richtig, wenn das Herzzeitvolumen mit dem Schlagvolumen gestiegen wäre; es bleibt aber gleich.
+d 80 ist das alte Schlagvolumen in ml, keine Herzfrequenz.
+e 88/min (gerundet aus 70 · 100 : 80 = 87,5) entsteht bei proportionaler Rechnung: Bei konstantem Herzzeitvolumen muss die Frequenz mit zunehmendem Schlagvolumen aber sinken.
+
+#QF1
+I QF1-fd957d
+Y source:ai-checked
+Q In einem Labor färben 3 gleich schnelle Färbeautomaten, die unabhängig voneinander arbeiten, in 4 Stunden zusammen 360 Blutausstriche. Wie viele Ausstriche färben 5 solcher Automaten in 6 Stunden?
+A 216
+B 324
+C 540
+D 600
+E* 900
+L Ein Automat färbt 360 : 3 : 4 = 30 Ausstriche pro Stunde. 5 Automaten in 6 Stunden: 5 · 6 · 30 = 900. Beide Größen wirken proportional.
+K 360/3/4*5*6 ~ 900
+a 216 = 360 · 3 : 5: Die Zahl der Automaten wurde antiproportional behandelt und die Zeit vergessen.
+b 324 = 360 · 3/5 · 6/4: Die Zeit ist richtig berücksichtigt, die Automatenzahl aber antiproportional statt proportional.
+c 540 = 360 · 6 : 4 berücksichtigt nur die längere Zeit, nicht die zusätzlichen Automaten.
+d 600 = 360 · 5 : 3 berücksichtigt nur die zusätzlichen Automaten, nicht die längere Zeit.
+
+#QF1
+I QF1-fc2c3d
+Y source:ai-checked
+Q Auf einer Röntgenaufnahme wird ein Organ vergrößert abgebildet. Der Vergrößerungsfaktor ist der Abstand Röhre–Detektor geteilt durch den Abstand Röhre–Organ. Bei einer Aufnahme beträgt der Abstand Röhre–Detektor 180 cm, der Abstand Röhre–Herz 150 cm. Auf dem Bild ist das Herz 15,6 cm breit. Wie breit ist es tatsächlich?
+A 2,6 cm
+B 12,5 cm
+C* 13,0 cm
+D 15,6 cm
+E 18,7 cm
+L Vergrößerungsfaktor: 180 : 150 = 1,2. Tatsächliche Breite = Bildbreite : Vergrößerungsfaktor = 15,6 cm : 1,2 = 13,0 cm.
+K 15.6*150/180 ~ 13
+a 2,6 cm ist der Unterschied zwischen Bild- und tatsächlicher Breite, nicht die Breite selbst.
+b 12,5 cm entsteht, wenn 20 % von der Bildbreite abgezogen werden. Das Bild ist aber das 1,2-Fache; geteilt durch 1,2 ergibt sich nur eine Verkleinerung um ein Sechstel.
+d 15,6 cm ist die Breite auf dem Bild; die Vergrößerung wurde nicht herausgerechnet.
+e 18,7 cm (15,6 · 1,2 ≈ 18,7) entsteht, wenn mit dem Vergrößerungsfaktor multipliziert statt durch ihn geteilt wird.
+
+#QF1
+I QF1-057b7a
+Y source:ai-checked
+Q Eine Infusion läuft mit 60 ml/h über 5 Stunden. Künftig wird die Lösung doppelt so konzentriert angesetzt, und dieselbe Wirkstoffmenge soll in 3 Stunden einlaufen. Welche Infusionsrate ist einzustellen?
+A* 50 ml/h
+B 60 ml/h
+C 100 ml/h
+D 120 ml/h
+E 200 ml/h
+L Bisheriges Volumen: 60 ml/h · 5 h = 300 ml. Bei doppelter Konzentration genügt für dieselbe Wirkstoffmenge die Hälfte, also 150 ml. In 3 Stunden: 150 ml : 3 h = 50 ml/h.
+K 60*5/2/3 ~ 50
+b 60 ml/h ist die bisherige Rate; die Halbierung des Volumens und die kürzere Laufzeit heben sich nicht auf (Faktor 1/2 · 5/3 = 5/6).
+c 100 ml/h = 300 ml : 3 h: Die doppelte Konzentration wurde nicht berücksichtigt.
+d 120 ml/h = 60 ml/h · 2: Die doppelte Konzentration wurde fälschlich als doppelte Rate gedeutet, die Laufzeit vergessen.
+e 200 ml/h = 300 ml · 2 : 3 h: Das Volumen wurde verdoppelt statt halbiert.
+
+#QF1
+I QF1-90658b
+Y source:ai-checked
+Q Ein Läufer schafft 10 km bei kühlem Wetter in 50 Minuten. An einem heißen Tag ist seine Laufgeschwindigkeit bei gleicher Anstrengung um 20 % geringer. Wie lange braucht er dann für dieselbe Strecke?
+A 12,5 min
+B 40 min
+C 41,7 min
+D 60 min
+E* 62,5 min
+L Bei gleicher Strecke sind Geschwindigkeit und Zeit antiproportional. Die Geschwindigkeit beträgt das 0,8-Fache, für die Zeit ergibt sich also der Faktor 1 : 0,8 = 1,25: 50 min · 1,25 = 62,5 min.
+K 50/0.8 ~ 62.5
+a 12,5 min ist nur die zusätzliche Zeit, nicht die gesamte Laufzeit.
+b 40 min = 50 · 0,8: Die Zeit wurde wie die Geschwindigkeit verringert; langsamer zu laufen dauert aber länger.
+c 41,7 min ≈ 50 min : 1,2: Hier wurde antiproportional gerechnet, aber mit einer um 20 % höheren Geschwindigkeit.
+d 60 min = 50 · 1,2: 20 % weniger Geschwindigkeit bedeuten nicht 20 % mehr Zeit, sondern 25 % mehr.
+
+#QF4
+I QF4-d6a000
+Y source:ai-checked
+Q In einem Trainingslager mit 40 Teilnehmenden erhalten 25 eine Laktatmessung und 22 eine Spiroergometrie. Wie viele Teilnehmende erhalten mindestens und wie viele höchstens beide Untersuchungen?
+A mindestens 0, höchstens 22
+B mindestens 3, höchstens 22
+C* mindestens 7, höchstens 22
+D mindestens 7, höchstens 25
+E mindestens 15, höchstens 25
+L Ungünstigster Fall (kleinste Überschneidung): 25 + 22 = 47 Untersuchungen, aber nur 40 Personen; selbst wenn jede Person mindestens eine Untersuchung erhält, überschneiden sich mindestens 47 − 40 = 7. Günstigster Fall (größte Überschneidung): Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 22 (alle Spiroergometrierten erhalten auch eine Laktatmessung).
+K 25+22-40 ~ 7
+a Eine Überschneidung von 0 ist unmöglich, weil 25 + 22 mehr als 40 ergibt.
+b 3 ist die Differenz der beiden Gruppengrößen, keine Grenze der Überschneidung.
+d Die Untergrenze stimmt, aber mehr als 22 Personen können nicht beide Untersuchungen erhalten, weil nur 22 eine Spiroergometrie bekommen.
+e 15 = 40 − 25 Personen erhalten keine Laktatmessung; diese Zahl ist keine Untergrenze der Überschneidung, und die Obergrenze von 25 übersteigt die kleinere Gruppe.
+
+#QF4
+I QF4-3ce309
+Y source:ai-checked
+Q Ein Sportgetränk soll 6 % Kohlenhydrate (Massenanteil des fertigen Getränks) enthalten. Dazu wird ein Pulver, das zu 90 % aus Kohlenhydraten besteht (Rest: Salze und Aromastoffe), in Wasser gelöst. Wie viel Pulver wird für 750 g fertiges Getränk benötigt?
+A 40,5 g
+B 45 g
+C* 50 g
+D 53,6 g
+E 700 g
+L Kohlenhydrate im fertigen Getränk: 6 % von 750 g = 45 g. Das Pulver enthält nur 90 % Kohlenhydrate: 45 g : 0,9 = 50 g Pulver. Dazu kommen 700 g Wasser.
+K 750*0.06/0.9 ~ 50
+a 40,5 g = 0,9 · 45 g: Hier wurde mit dem Kohlenhydratanteil multipliziert statt durch ihn geteilt.
+b 45 g ist die benötigte Kohlenhydratmenge; das Pulver ist aber nicht reines Kohlenhydrat.
+d 53,6 g ergeben sich, wenn 750 g als Wassermasse angesetzt und die Pulvermasse zur Gesamtmasse hinzugerechnet wird; gegeben ist aber die Masse des fertigen Getränks.
+e 700 g ist die Wassermenge, nicht die Pulvermenge.
+
+#QF5
+I QF5-d84427
+Y source:ai-checked
+Q Ein Trainingsplan steigert den wöchentlichen Laufumfang jede Woche um 10 % gegenüber der Vorwoche. In der ersten Woche läuft eine Sportlerin 20 km. Nach wie vielen Steigerungen läuft sie erstmals mindestens 40 km pro Woche? (1,1⁷ ≈ 1,95)
+A 7
+B* 8
+C 9
+D 10
+E 20
+L Nach n Steigerungen beträgt der Umfang 20 km · 1,1ⁿ. Gesucht ist der Faktor 2: Nach 7 Steigerungen sind es erst etwa 39 km (1,95), nach 8 Steigerungen 1,95 · 1,1 ≈ 2,14, also etwa 43 km. Also nach 8 Steigerungen.
+K 20*1.1**8 ~ 42.87
+a Nach 7 Steigerungen sind es erst etwa 39 km; die 70er-Regel (70 : 10 = 7) ist nur eine Schätzung.
+c 9 ist die Nummer der Woche, in der 40 km erstmals erreicht werden (Startwoche mitgezählt), nicht die Zahl der Steigerungen.
+d 10 ergibt sich bei linearer Rechnung (jede Woche 2 km mehr); die Steigerung bezieht sich aber auf den jeweils höheren Vorwochenwert.
+e 20 = 40 km : 2 km: Hier wurde linear gerechnet und dazu bis 40 km Zuwachs statt bis 40 km Umfang.
+
+#QF5
+I QF5-f28902
+Y source:ai-checked
+Q Das Radionuklid Technetium-99m hat eine Halbwertszeit von 6 Stunden. Für eine Untersuchung um 14 Uhr werden 100 MBq benötigt. Welche Aktivität muss die Dosis haben, wenn sie um 2 Uhr nachts hergestellt wird?
+A 25 MBq
+B 100 MBq
+C 200 MBq
+D 300 MBq
+E* 400 MBq
+L Von 2 Uhr bis 14 Uhr vergehen 12 Stunden, also zwei Halbwertszeiten. Damit um 14 Uhr noch 100 MBq vorhanden sind, braucht es zu Beginn 100 MBq · 2 · 2 = 400 MBq.
+K 100*2**(12/6) ~ 400
+a 25 MBq ist der Wert, auf den 100 MBq in 12 Stunden abklingen; hier wurde in die falsche Richtung gerechnet.
+b 100 MBq lässt den Zerfall bis zur Untersuchung außer Acht.
+c 200 MBq berücksichtigt nur eine Halbwertszeit statt zwei.
+d 300 MBq entsteht, wenn pro Halbwertszeit 100 MBq addiert werden (linear statt exponentiell).
+
+#QF5
+I QF5-dd019c
+Y source:ai-checked
+Q Vereinfachend ist der pH-Wert der negative dekadische Logarithmus der H⁺-Konzentration (in mol/l). Bei einem intensiven Sprint sinkt der pH-Wert in der Muskelzelle von 7,0 auf 6,4. Auf das Wievielfache steigt dabei die H⁺-Konzentration? (lg 2 ≈ 0,3)
+A auf das 0,25-Fache
+B auf das 1,1-Fache
+C auf das 2-Fache
+D* auf das 4-Fache
+E auf das 6-Fache
+L Der pH-Wert sinkt um 0,6. Das entspricht einem Faktor $10^{0{,}6}$ für die H⁺-Konzentration. Mit lg 2 ≈ 0,3 ist 0,6 = 2 · 0,3, also $10^{0{,}6} \approx 2 \cdot 2 = 4$.
+K 10**0.6 ~ 3.98
+a Das 0,25-Fache wäre ein Anstieg des pH-Werts um 0,6; ein sinkender pH-Wert bedeutet mehr H⁺.
+b 1,1 ≈ 7,0 : 6,4 ist das Verhältnis der pH-Werte; der pH-Wert ist aber ein Logarithmus.
+c Das 2-Fache entspräche einer pH-Änderung von nur 0,3.
+e 6 = 0,6 · 10: Die pH-Differenz wurde linear in einen Faktor umgerechnet.
+
+#QF5
+I QF5-37a81e
+Y source:ai-checked
+Q Eine Bakteriensuspension wird in fünf Schritten nacheinander jeweils 1 : 10 verdünnt. Von der letzten Verdünnungsstufe werden 0,1 ml auf eine Nährbodenplatte ausgestrichen; es wachsen 42 Kolonien, jede aus einem einzelnen Bakterium. Wie viele Bakterien pro ml enthielt die unverdünnte Suspension?
+A 4,2 · 10⁻³
+B 2,1 · 10⁴
+C 4,2 · 10⁶
+D* 4,2 · 10⁷
+E 4,2 · 10⁸
+L Die letzte Stufe enthält 42 Bakterien in 0,1 ml, also 420 pro ml. Fünf Verdünnungen 1 : 10 ergeben den Faktor 10⁵. Ausgangssuspension: 420 · 10⁵ = 4,2 · 10⁷ pro ml.
+K 42/0.1*10**5 ~ 4.2e7
+a 4,2 · 10⁻³ = 420 · 10⁻⁵: Die Verdünnung wurde in die falsche Richtung angewandt.
+b 2,1 · 10⁴ = 420 · 50: Die fünf Verdünnungen wurden addiert (5 · 10) statt multipliziert (10⁵).
+c 4,2 · 10⁶ bezieht die 42 Kolonien auf 1 ml statt auf 0,1 ml.
+e 4,2 · 10⁸ entsteht, wenn die unverdünnte Suspension als sechste Stufe mitgezählt wird (10⁶ statt 10⁵).
+
+#QF6
+I QF6-c4d9f9
+Y source:ai-checked
+Q Ein Läufer beginnt einen langen Lauf mit 500 g Glykogen. Ab einem Rest von 50 g muss er deutlich langsamer werden. Er verbraucht 2,5 g Kohlenhydrate pro Minute und nimmt unterwegs 60 g Kohlenhydrate pro Stunde zu sich, die vereinfachend sofort einen Teil des Verbrauchs decken; der übrige Bedarf stammt im Modell vollständig aus dem Glykogen. Nach welcher Zeit muss er langsamer werden?
+A 2,1 h
+B 3,0 h
+C* 5,0 h
+D 5,6 h
+E 7,5 h
+L Verbrauch: 2,5 g/min · 60 = 150 g/h. Netto aus dem Glykogen: 150 − 60 = 90 g/h. Nutzbar sind 500 − 50 = 450 g. 450 g : 90 g/h = 5,0 h.
+K (500-50)/(2.5*60-60) ~ 5
+a 2,1 h ≈ 450 : 210: Die Zufuhr wurde zum Verbrauch addiert statt abgezogen.
+b 3,0 h = 450 : 150: Die Zufuhr unterwegs wurde nicht berücksichtigt.
+d 5,6 h ≈ 500 : 90: Der Rest von 50 g wurde nicht abgezogen.
+e 7,5 h = 450 : 60: Hier wurde durch die Zufuhr statt durch den Nettoverbrauch geteilt.
+
+#QF6
+I QF6-7e826f
+Y source:ai-checked
+Q Flüssigkeitsbilanz eines Patienten nach einer Operation für einen Tag. Zufuhr: Infusion 1,5 l, Trinken 0,8 bis 1,2 l. Abgabe: Urin 1,3 bis 1,7 l, Haut und Lunge 0,7 bis 1,0 l. Zwischen welchen Grenzen kann die Bilanz (Zufuhr − Abgabe) dieses Tages liegen?
+A* −0,4 l bis +0,7 l
+B −0,7 l bis +0,4 l
+C −0,4 l bis +0,3 l
+D 0 bis +0,3 l
+E 0 bis +0,7 l
+L Kleinste Bilanz: kleinste Zufuhr (1,5 + 0,8 = 2,3 l) und größte Abgabe (1,7 + 1,0 = 2,7 l): −0,4 l. Größte Bilanz: größte Zufuhr (2,7 l) und kleinste Abgabe (1,3 + 0,7 = 2,0 l): +0,7 l.
+K (1.5+1.2)-(1.3+0.7) ~ 0.7
+b Hier wurde Abgabe − Zufuhr gerechnet; die Vorzeichen sind vertauscht.
+c Die Untergrenze stimmt; für die Obergrenze wurden aber die kleinsten Werte beider Seiten kombiniert (2,3 − 2,0) statt größte Zufuhr und kleinste Abgabe.
+d Hier wurden jeweils die kleinsten (2,3 − 2,0) und die größten Werte (2,7 − 2,7) beider Seiten kombiniert statt der Extremfälle.
+e Hier wurde die Trinkmenge in beiden Fällen mit dem Höchstwert von 1,2 l angesetzt.
