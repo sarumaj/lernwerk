@@ -72,25 +72,25 @@ NW-CS4	1	Autoprotolyse/Ionenprodukt des Wassers	P5	S. 2	O	CS4	1	3
 NW-CS5	1	Säurestärke	P5	S. 2	O	CS5	1	3	
 NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P5	S. 2	O	CS6	2	3	
 NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P5	S. 2	O	CS7	4	3	
-NW-BZ1	1	Prokaryonten	P5	S. 2	O	BZ1	2	3	
-NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P5	S. 2	O	BZ2	2	4	
-NW-BZ3	1	Membranen	P5	S. 2	O	BZ3	2	4	
-NW-BZ4	1	Zellteilung, Mitose	P5	S. 2	O	BZ4	2	4	
+NW-BZ1	1	Prokaryonten	P5	S. 2	O	BZ1	3	3	
+NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P5	S. 2	O	BZ2	4	4	
+NW-BZ3	1	Membranen	P5	S. 2	O	BZ3	4	4	
+NW-BZ4	1	Zellteilung, Mitose	P5	S. 2	O	BZ4	4	4	
 NW-BZ5	1	Meiose	P5	S. 2	O	BZ5	4	4	
-NW-BZ6	1	Blutgruppen	P5	S. 2	O	BZ6	1	3	
-NW-BZ7	1	Viren	P5	S. 2	O	BZ7	1	3	
-NW-BS1	1	Auge	P5	S. 2	O	BS1	1	3	
-NW-BS2	1	Ohr	P5	S. 2	O	BS2	1	3	
-NW-BS3	1	Gleichgewichtsorgan	P5	S. 2	O	BS3	1	3	
-NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P5	S. 2	O	BS4	1	3	
-NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P5	S. 2	O	BS5	2	4	
+NW-BZ6	1	Blutgruppen	P5	S. 2	O	BZ6	3	3	
+NW-BZ7	1	Viren	P5	S. 2	O	BZ7	3	3	
+NW-BS1	1	Auge	P5	S. 2	O	BS1	3	3	
+NW-BS2	1	Ohr	P5	S. 2	O	BS2	3	3	
+NW-BS3	1	Gleichgewichtsorgan	P5	S. 2	O	BS3	3	3	
+NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P5	S. 2	O	BS4	3	3	
+NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P5	S. 2	O	BS5	4	4	
 NW-BM1	1	enzymatische Reaktionen	P5	S. 2	O	BM1	4	4	
-NW-BM2	1	Regulationsprinzipien	P5	S. 2	O	BM2	1	3	
-NW-BM3	1	Energieübertragung durch ATP	P5	S. 2	O	BM3	1	3	
-NW-BM4	1	Elektronenübertragung durch NAD+	P5	S. 2	O	BM4	1	3	
-NW-BM5	1	Glykolyse	P5	S. 2	O	BM5	1	3	
-NW-BM6	1	Citratzyklus	P5	S. 2	O	BM6	1	3	
-NW-BM7	1	Atmungskette	P5	S. 2	O	BM7	1	3	
+NW-BM2	1	Regulationsprinzipien	P5	S. 2	O	BM2	3	3	
+NW-BM3	1	Energieübertragung durch ATP	P5	S. 2	O	BM3	3	3	
+NW-BM4	1	Elektronenübertragung durch NAD+	P5	S. 2	O	BM4	3	3	
+NW-BM5	1	Glykolyse	P5	S. 2	O	BM5	3	3	
+NW-BM6	1	Citratzyklus	P5	S. 2	O	BM6	3	3	
+NW-BM7	1	Atmungskette	P5	S. 2	O	BM7	3	3	
 NW-BG1	1	Mendelsche Regeln	P5	S. 2	O	BG1	4	4	
 NW-BG2	1	Hardy-Weinberg-Gesetz	P5	S. 2	O	BG2	2	3	
 NW-BG3	1	Erbgänge, Stammbäume	P5	S. 2	O	BG3	2	4	
