@@ -44,7 +44,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 |-----------------------------|---------------|----------|-----------|--------|
 | Naturwissenschaften         | 40            | 140      | 160       | 20     |
 | MedNat                      | 20            | 80       | 80        | 0      |
-| Quantitative Probleme       | 20            | 66       | 80        | 14     |
+| Quantitative Probleme       | 20            | 80       | 80        | 0      |
 | Textverständnis             | 20            | 80       | 80        | 0      |
 | Diagramme und Tabellen      | 20            | 80       | 80        | 0      |
 | Arithmetisches Problemlösen | 16            | 30       | 64        | 34     |
