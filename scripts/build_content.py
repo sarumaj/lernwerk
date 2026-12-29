@@ -50,7 +50,7 @@ An exam's formatShare in course.json ({"i-iii": 0.6}) caps the questions of an a
 label reaches the app as its `format` field.
 With --inline-figures (make offline) external figures become data: URLs inside data.json.
 """
-import ast, base64, collections, html, json, operator, pathlib, re, shutil, subprocess, sys, xml.etree.ElementTree
+import ast, base64, collections, html, json, math, operator, pathlib, re, shutil, subprocess, sys, xml.etree.ElementTree
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I leaves the script's folder out
 import coverage_rule as coverage  # noqa: E402
@@ -70,7 +70,9 @@ LETTERS = 'ABCDE'
 QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
 SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
 SERIES_DASH = ['', '7 4', '2 4', '10 3 2 3']
-GRAPHICS = ('table', 'line', 'bar')  # the G types render_graphic draws
+GRAPHICS = ('table', 'line', 'bar', 'stackedbar', 'log', 'scatter', 'phase', 'multi')  # the G types render_graphic draws
+# Stacked segments alternate dark and light so neighbours stay apart in black and white too.
+STACK_FILLS = ['#1c4e9c', '#a9c1ea', '#c2410c', '#f8c9a8']
 
 
 OPERATORS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
@@ -105,61 +107,184 @@ def nice_ticks(lo, hi):
 
 
 def fmt(v):
-    """Number in German notation (decimal comma), without a trailing ,0."""
-    return (f'{v:g}' if isinstance(v, float) and not v.is_integer() else str(int(v)) if isinstance(v, (int, float)) else str(v)).replace('.', ',')
+    """Number in German notation (decimal comma, minus sign −), without a trailing ,0; text stays as it is."""
+    if not isinstance(v, (int, float)): return str(v)
+    return (f'{v:g}' if isinstance(v, float) and not v.is_integer() else str(int(v))).replace('.', ',').replace('-', '−')
 
 
 def render_graphic(spec):
-    """Turns a G line into markup: {"t":"table","h":[..],"r":[[..]]} becomes an HTML table,
-    {"t":"line"|"bar","x":[..],"s":{name:[..]},"xl":..,"yl":..,"y":[min,max]} an SVG chart.
-    Series differ in colour, dash pattern and marker so the chart also works in black and white."""
-    e = html.escape
-    if spec['t'] == 'table':
+    """Turns a G line into markup. Every chart takes "xl"/"yl" (axis labels) and "ti" (a title):
+        {"t":"table","h":[..],"r":[[..]],"cap":..}      an HTML table
+        {"t":"line"|"bar","x":[..],"s":{name:[..]},"y":[min,max]}
+                                                        lines over the x values (numeric x are spaced
+                                                        to scale; None leaves a gap), grouped bars
+        {"t":"stackedbar","x":[..],"s":{name:[..]},"rel":true}
+                                                        stacked bars, the first series at the bottom;
+                                                        "rel" shows each column as shares of 100 %
+        {"t":"log","x":[..],"s":{name:[..]},"y":[min,max]}
+                                                        lines on a logarithmic y axis (decades)
+        {"t":"scatter","s":{name:[[x,y],..]},"xr":[min,max],"y":[min,max],"ref":[..]}
+                                                        points; "ref" lines [x0,y0,x1,y1,label]
+        {"t":"phase","c":{name:[[x,y],..]},"r":[[x,y,text]],"pt":[[x,y,text]],"xr":..,"y":..,"ref":..}
+                                                        curves without markers (phase boundaries),
+                                                        region names and labelled points; the
+                                                        question explains how to read it
+        {"t":"multi","p":[spec,..]}                     two to four panels side by side, each with
+                                                        its "ti" (charts) or "cap" (tables)
+    Series differ in colour, dash pattern and marker so the chart also works in black and white.
+    A malformed spec raises ValueError."""
+    t = spec['t']
+    if t == 'table':
+        e = html.escape
         head = ''.join(f'<th>{e(str(h))}</th>' for h in spec['h'])
         rows = ''.join('<tr>' + ''.join(f'<td>{e(fmt(c))}</td>' for c in r) + '</tr>' for r in spec['r'])
         cap = f'<caption>{e(spec["cap"])}</caption>' if spec.get('cap') else ''
         return f'<table class="data">{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>'
-    W, H, L, R, T, B = 560, 320, 62, 16, 34 if spec.get('s') and len(spec['s']) > 1 else 16, 50
-    xs, series = spec['x'], spec['s']
-    values = [v for vals in series.values() for v in vals if v is not None]
-    lo, hi = spec.get('y', [min(0, min(values)), max(values)])
-    ticks = nice_ticks(lo, hi); lo, hi = ticks[0], ticks[-1]
-    py = lambda v: T + (H - T - B) * (1 - (v - lo) / (hi - lo))
-    numeric = spec['t'] == 'line' and all(isinstance(x, (int, float)) for x in xs)
+    if t == 'multi':
+        panels = spec['p']
+        if not 2 <= len(panels) <= 4: raise ValueError('multi needs two to four panels')
+        for panel in panels:
+            if panel.get('t') not in GRAPHICS or panel['t'] == 'multi': raise ValueError(f'panel type {panel.get("t")!r}')
+            if not panel.get('cap' if panel['t'] == 'table' else 'ti'): raise ValueError('every panel needs a title ("ti", or "cap" for a table)')
+        return '<div class="multi">' + ''.join(f'<div class="panel">{render_graphic(p)}</div>' for p in panels) + '</div>'
+    return render_chart(spec)
+
+
+def legend_rows(names, x0, x1):
+    """(x, row) of each legend entry, wrapping onto a new row when the next one would not fit."""
+    places, x, row = [], x0, 0
+    for name in names:
+        width = 44 + 7.2 * len(name)
+        if x > x0 and x + width - 12 > x1: x, row = x0, row + 1
+        places.append((x, row))
+        x += width
+    return places
+
+
+def log_ticks(lo, hi):
+    """Decades covering lo..hi (both > 0) and the 2…9 multiples between them."""
+    k0, k1 = math.floor(math.log10(lo) + 1e-9), math.ceil(math.log10(hi) - 1e-9)
+    major = [10.0 ** k for k in range(k0, k1 + 1)]
+    minor = [m * 10.0 ** k for k in range(k0, k1) for m in range(2, 10)]
+    return major, minor
+
+
+def log_label(v):
+    """A decade as a number (0,01 … 100 000), else as a power of ten."""
+    k = round(math.log10(v))
+    if -3 <= k <= 5: return fmt(round(v, 3) if k < 0 else int(round(v)))
+    return '10<tspan dy="-6" font-size="9">' + str(k).replace('-', '−') + '</tspan>'
+
+
+def render_chart(spec):
+    """The SVG of every G type but table and multi (see render_graphic)."""
+    e = html.escape
+    t = spec['t']
+    W, H, L, R, B = 560, 320, 62, 16, 50
+    if t in ('scatter', 'phase'):
+        series = spec['s'] if t == 'scatter' else spec['c']
+        for name, pts in series.items():
+            if not pts or any(not isinstance(p, list) or len(p) != 2 for p in pts): raise ValueError(f'series {name!r}: points must be [x, y]')
+        xs = [p[0] for pts in series.values() for p in pts] + [r[0] for r in spec.get('r', []) + spec.get('pt', [])]
+        ys = [p[1] for pts in series.values() for p in pts] + [r[1] for r in spec.get('r', []) + spec.get('pt', [])]
+        x_lo, x_hi = spec.get('xr', [min(xs), max(xs)])
+        xticks = nice_ticks(x_lo, x_hi); x_lo, x_hi = xticks[0], xticks[-1]
+    else:
+        xs, series = spec['x'], spec['s']
+        for name, vals in series.items():
+            if len(vals) != len(xs): raise ValueError(f'series {name!r} has {len(vals)} values for {len(xs)} x values')
+        if t == 'stackedbar' and spec.get('rel'):
+            totals = [sum(col) for col in zip(*series.values())]
+            series = {n: [100 * v / tot for v, tot in zip(vals, totals)] for n, vals in series.items()}
+        ys = [v for vals in series.values() for v in vals if v is not None]
+        if t == 'stackedbar':
+            if any(v is None or v < 0 for v in ys): raise ValueError('stacked values must be numbers ≥ 0')
+            ys = [sum(col) for col in zip(*series.values())] + [0]
+    numeric = t in ('scatter', 'phase') or (t in ('line', 'log') and all(isinstance(x, (int, float)) for x in xs))
+    if t == 'log':
+        if any(v <= 0 for v in ys): raise ValueError('a logarithmic axis needs values > 0')
+        lo, hi = spec.get('y', [min(ys), max(ys)])
+        major, minor = log_ticks(lo, hi)
+        lo, hi = major[0], major[-1]
+        rel = lambda v: (math.log10(v) - math.log10(lo)) / (math.log10(hi) - math.log10(lo))
+    else:
+        lo, hi = spec.get('y', [0, 100] if t == 'stackedbar' and spec.get('rel') else [min(0, min(ys)), max(ys)])
+        major, minor = nice_ticks(lo, hi), []
+        lo, hi = major[0], major[-1]
+        rel = lambda v: (v - lo) / (hi - lo)
+    legend = [] if t == 'phase' else list(series) if len(series) > 1 or t == 'stackedbar' else []
+    places = legend_rows(legend, L, W - R)
+    title_h = 22 if spec.get('ti') else 0
+    T = 16 + title_h + (18 * (places[-1][1] + 1) + 8 if places else 0)
+    H += T - 16
+    py = lambda v: T + (H - T - B) * (1 - rel(v))
+    if numeric and t not in ('scatter', 'phase'):
+        x_lo, x_hi = min(xs), max(xs)
     if numeric:
-        x0, x1 = min(xs), max(xs)
-        px = lambda i: L + (W - L - R) * (xs[i] - x0) / ((x1 - x0) or 1)
+        px = lambda x: L + (W - L - R) * (x - x_lo) / ((x_hi - x_lo) or 1)
     else:
         slot = (W - L - R) / len(xs)
         px = lambda i: L + slot * (i + 0.5)
     o = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" class="chart" font-family="sans-serif" font-size="12">',
          f'<rect width="{W}" height="{H}" fill="#fff"/>']
-    for t in ticks:
-        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(t):.1f}" y2="{py(t):.1f}" stroke="#d4d4d8"/><text x="{L - 7}" y="{py(t) + 4:.1f}" text-anchor="end" fill="#222">{fmt(t)}</text>')
-    for i, x in enumerate(xs):
-        o.append(f'<text x="{px(i):.1f}" y="{H - B + 17}" text-anchor="middle" fill="#222">{e(fmt(x))}</text>')
-        if numeric: o.append(f'<line x1="{px(i):.1f}" x2="{px(i):.1f}" y1="{H - B}" y2="{H - B + 4}" stroke="#222"/>')
+    if spec.get('ti'): o.append(f'<text x="{L}" y="18" fill="#222" font-weight="bold" font-size="13">{e(spec["ti"])}</text>')
+    for v in minor:
+        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(v):.1f}" y2="{py(v):.1f}" stroke="#ececf1"/>')
+    for v in major:
+        label = log_label(v) if t == 'log' else fmt(v)
+        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(v):.1f}" y2="{py(v):.1f}" stroke="#d4d4d8"/><text x="{L - 7}" y="{py(v) + 4:.1f}" text-anchor="end" fill="#222">{label}</text>')
+    x_labels = [(x, px(x)) for x in xticks] if t in ('scatter', 'phase') else [(x, px(x if numeric else i)) for i, x in enumerate(xs)]
+    for x, at in x_labels:
+        o.append(f'<text x="{at:.1f}" y="{H - B + 17}" text-anchor="middle" fill="#222">{e(fmt(x))}</text>')
+        if numeric: o.append(f'<line x1="{at:.1f}" x2="{at:.1f}" y1="{H - B}" y2="{H - B + 4}" stroke="#222"/>')
     o.append(f'<path d="M{L} {T}V{H - B}H{W - R}" fill="none" stroke="#222" stroke-width="1.5"/>')
     o.append(f'<text x="{(L + W - R) / 2}" y="{H - 10}" text-anchor="middle" fill="#222" font-weight="bold">{e(spec.get("xl", ""))}</text>')
     o.append(f'<text transform="translate(15 {(T + H - B) / 2}) rotate(-90)" text-anchor="middle" fill="#222" font-weight="bold">{e(spec.get("yl", ""))}</text>')
-    legend_x = L
+
+    def marker(n, x, y, color):
+        fill = '#fff' if n % 2 else color
+        if n < 2: return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{fill}" stroke="{color}" stroke-width="2"/>'
+        return f'<rect x="{x - 4:.1f}" y="{y - 4:.1f}" width="8" height="8" fill="{fill}" stroke="{color}" stroke-width="2"/>'
+
+    base = [0.0] * len(xs) if t == 'stackedbar' else None
     for n, (name, vals) in enumerate(series.items()):
         color = SERIES_COLORS[n % 4]
-        if spec['t'] == 'bar':
+        if t == 'bar':
             width = slot * 0.72 / len(series)
             for i, v in enumerate(vals):
                 x = px(i) - slot * 0.36 + n * width
                 o.append(f'<rect x="{x:.1f}" y="{py(v):.1f}" width="{width - 2:.1f}" height="{py(lo) - py(v):.1f}" fill="{color}" fill-opacity="{1 - 0.3 * (n % 2)}" stroke="#222"/>')
+        elif t == 'stackedbar':
+            color = STACK_FILLS[n % 4]
+            for i, v in enumerate(vals):
+                y0, y1 = py(base[i]), py(base[i] + v)
+                o.append(f'<rect x="{px(i) - slot * 0.28:.1f}" y="{y1:.1f}" width="{slot * 0.56:.1f}" height="{y0 - y1:.1f}" fill="{color}" stroke="#222"/>')
+                base[i] += v
+        elif t == 'scatter':
+            for x, y in vals: o.append(marker(n, px(x), py(y), color))
+        elif t == 'phase':
+            o.append(f'<polyline points="{" ".join(f"{px(x):.1f},{py(y):.1f}" for x, y in vals)}" fill="none" stroke="#222" stroke-width="2.4"/>')
         else:
-            pts = [(px(i), py(v)) for i, v in enumerate(vals) if v is not None]
+            pts = [(px(xs[i] if numeric else i), py(v)) for i, v in enumerate(vals) if v is not None]
             o.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{color}" stroke-width="2.4" stroke-dasharray="{SERIES_DASH[n % 4]}"/>')
-            for x, y in pts:
-                o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{"#fff" if n % 2 else color}" stroke="{color}" stroke-width="2"/>' if n < 2 else
-                         f'<rect x="{x - 4:.1f}" y="{y - 4:.1f}" width="8" height="8" fill="{"#fff" if n % 2 else color}" stroke="{color}" stroke-width="2"/>')
-        if len(series) > 1:
-            o.append(f'<line x1="{legend_x}" x2="{legend_x + 26}" y1="14" y2="14" stroke="{color}" stroke-width="{8 if spec["t"] == "bar" else 2.4}" stroke-dasharray="{"" if spec["t"] == "bar" else SERIES_DASH[n % 4]}"/>'
-                     f'<text x="{legend_x + 32}" y="18" fill="#222">{e(name)}</text>')
-            legend_x += 44 + 7.2 * len(name)
+            for x, y in pts: o.append(marker(n, x, y, color))
+    for x0, y0, x1, y1, *label in spec.get('ref', []):
+        o.append(f'<line x1="{px(x0):.1f}" y1="{py(y0):.1f}" x2="{px(x1):.1f}" y2="{py(y1):.1f}" stroke="#52525b" stroke-width="1.6" stroke-dasharray="6 4"/>')
+        if label: o.append(f'<text x="{px(x1) - 4:.1f}" y="{py(y1) - 6:.1f}" text-anchor="end" fill="#52525b">{e(label[0])}</text>')
+    for x, y, text in spec.get('r', []):
+        o.append(f'<text x="{px(x):.1f}" y="{py(y):.1f}" text-anchor="middle" fill="#222" font-style="italic" font-size="13">{e(text)}</text>')
+    for x, y, text in spec.get('pt', []):
+        o.append(f'<circle cx="{px(x):.1f}" cy="{py(y):.1f}" r="4" fill="#222"/><text x="{px(x) + 7:.1f}" y="{py(y) - 7:.1f}" fill="#222">{e(text)}</text>')
+    for n, ((x, row), name) in enumerate(zip(places, legend)):
+        y = 16 + title_h + 18 * row
+        if t == 'stackedbar':
+            swatch = f'<rect x="{x}" y="{y - 6}" width="26" height="12" fill="{STACK_FILLS[n % 4]}" stroke="#222"/>'
+        elif t == 'scatter':
+            swatch = marker(n, x + 13, y, SERIES_COLORS[n % 4])
+        else:
+            swatch = (f'<line x1="{x}" x2="{x + 26}" y1="{y}" y2="{y}" stroke="{SERIES_COLORS[n % 4]}" stroke-width="{8 if t == "bar" else 2.4}" '
+                      f'stroke-dasharray="{"" if t == "bar" else SERIES_DASH[n % 4]}"/>')
+        o.append(f'{swatch}<text x="{x + 32}" y="{y + 4}" fill="#222">{e(name)}</text>')
     return ''.join(o) + '</svg>'
 
 

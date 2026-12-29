@@ -202,6 +202,7 @@ table.testday-table { width: 100%; border-collapse: collapse; margin: 10px 0; } 
 .claims { list-style: none; padding: 0; margin: -4px 0 14px; } .claims li { display: flex; gap: .7em; margin: 0 0 .45em; line-height: 1.5; }
 .claims b { flex: 0 0 2.2em; font-weight: 800; }
 .qfig { margin: 10px 0 14px; overflow-x: auto; } .qfig svg.chart { width: 100%; max-width: 620px; height: auto; border: 2px solid var(--ink); border-radius: 12px; display: block; }
+.qfig .multi { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; max-width: 1000px; } .qfig .multi svg.chart { max-width: none; }
 table.data { border-collapse: collapse; background: #fff; color: #111; font-size: .95rem; } table.data caption { text-align: left; font-weight: 700; padding-bottom: 6px; color: var(--ink); }
 table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text-align: right; } table.data th { background: #ececf1; } table.data td:first-child, table.data th:first-child { text-align: left; }
 .facts-table { width: 100%; border-collapse: collapse; font-size: 1rem; } .facts-table td { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); padding: 7px 8px; }
