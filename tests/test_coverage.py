@@ -11,8 +11,11 @@ HEADER = 'id\tgroup\ttopic\tsource\tpage\tconf\tkeys\tfloor\tmin\tform'
 SOURCES = 'id\tconf\turl\ttitle\nP1\tO\thttps://example.org/p1.pdf\tOfficial\nS1\tS\thttps://example.org/s1\tSecondary\nX1\tS\t-\tNo URL'
 CATALOG = {'BZ1': {'subject': 'Biologie'}, 'BZ2': {'subject': 'Biologie'}, 'MN1': {'subject': 'MedNat'}}
 LESSONS = {'BZ1': {}, 'BZ2': {}, 'MN1': {}}
-COURSE = {'exams': [{'name': 'Bio', 'subjects': ['Biologie'], 'count': 1}, {'name': 'Fakten', 'subjects': [], 'count': 20, 'kind': 'facts'}],
-          'facts': {'minutes': 6, 'shuffle': False}, 'testDay': [{'exam': 'Bio'}, {'memorize': 'Fakten'}]}
+FACTS = {'name': 'Fakten', 'subjects': [], 'count': 20, 'kind': 'facts'}
+COURSE = {'exams': [FACTS], 'facts': {'minutes': 6, 'shuffle': False}, 'testDay': [{'exam': 'Bio'}, {'memorize': 'Fakten'}]}
+# The Bio exam's pool (BZ1, BZ2: 2 questions) is under four test days.
+SMALL_POOL = dict(COURSE, exams=[{'name': 'Bio', 'subjects': ['Biologie'], 'count': 1}, FACTS])
+POOL_ERROR = 'exam Bio: pool 2 is under 4 test days (4)'
 
 
 def row(tid='T1', keys='BZ*,MN1', floor=3, minimum=3, form='', conf='O', source='P1', group='1'):
@@ -26,7 +29,7 @@ PASSAGES = {'T1': {'title': 'Text', 'text': ['a b c', 'd e']}}
 
 
 class CoverageRule(unittest.TestCase):
-    def run_rule(self, *rows, raise_floors=False, lessons=LESSONS, questions=QUESTIONS):
+    def run_rule(self, *rows, raise_floors=False, lessons=LESSONS, questions=QUESTIONS, course=COURSE):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         folder = pathlib.Path(tmp.name)
@@ -34,18 +37,18 @@ class CoverageRule(unittest.TestCase):
         (folder/'sources.tsv').write_text(SOURCES + '\n', encoding='utf8')
         errors = []
         with contextlib.redirect_stdout(io.StringIO()):
-            targets, pools, warnings = coverage_rule.check(folder, COURSE, CATALOG, lessons, questions, PASSAGES, errors, raise_floors)
-        return targets, pools, warnings, errors, folder
+            targets, pools = coverage_rule.check(folder, course, CATALOG, lessons, questions, PASSAGES, errors, raise_floors)
+        return targets, pools, errors, folder
 
     def test_a_complete_table_passes(self):
-        targets, _, _, errors, _ = self.run_rule(row())
+        targets, _, errors, _ = self.run_rule(row())
         self.assertEqual(errors, [])
         self.assertEqual(targets[0]['keys'], ['BZ1', 'BZ2', 'MN1'])
         self.assertEqual(targets[0]['count'], 3)
 
     def test_a_course_without_targets_is_not_checked(self):
         with tempfile.TemporaryDirectory() as tmp:
-            self.assertEqual(coverage_rule.check(pathlib.Path(tmp), COURSE, CATALOG, LESSONS, QUESTIONS, PASSAGES, []), (None, [], []))
+            self.assertEqual(coverage_rule.check(pathlib.Path(tmp), COURSE, CATALOG, LESSONS, QUESTIONS, PASSAGES, []), (None, []))
 
     def test_a_key_no_target_names_fails(self):
         *_, errors, _ = self.run_rule(row(keys='BZ*', floor=2))
@@ -68,7 +71,7 @@ class CoverageRule(unittest.TestCase):
         self.assertTrue(any('raise its floor from 2' in e for e in errors), errors)
 
     def test_the_ratchet_raises_floors(self):
-        _, _, _, errors, folder = self.run_rule(row(floor=1), row('T2', keys='BZ1', floor=1, form='tag:keimzellen'), raise_floors=True)
+        _, _, errors, folder = self.run_rule(row(floor=1), row('T2', keys='BZ1', floor=1, form='tag:keimzellen'), raise_floors=True)
         text = (folder/'targets.tsv').read_text(encoding='utf8')
         self.assertEqual(errors, [])
         self.assertEqual(text, '# comment\n' + HEADER + '\n' + row(floor=3) + '\n' + row('T2', keys='BZ1', floor=1, form='tag:keimzellen') + '\n')
@@ -93,7 +96,7 @@ class CoverageRule(unittest.TestCase):
                 row('S3', keys='BZ1', floor=1, form='setting:testDay.1.memorize=Fakten'), row('S4', keys='BZ1', floor=0, form='setting:testDay.7.exam=Bio'),
                 row('S5', keys='BZ1', floor=0, form='setting:facts.missing=None'), row('S6', keys='BZ1', floor=1, form='setting:facts.shuffle=false'),
                 row('S7', keys='BZ1', floor=0, form='setting:facts.minutes=6.5')]
-        targets, _, _, errors, _ = self.run_rule(*rows)
+        targets, _, errors, _ = self.run_rule(*rows)
         self.assertEqual(errors, [])
         self.assertEqual({t['id']: t['count'] for t in targets},
                          dict(T1=3, L=1, F=0, C=1, B=1, N=0, W=2, W5=1, WR=1, S=1, S2=0, S3=1, S4=0, S5=0, S6=1, S7=0))
@@ -139,15 +142,19 @@ class CoverageRule(unittest.TestCase):
         self.assertIn('target T2: floor and min must be whole numbers', errors)
         self.assertIn("target T3: group '9' is not 1-8 or -", errors)
 
-    def test_a_pool_under_four_test_days_warns_but_passes(self):
-        _, pools, warnings, errors, _ = self.run_rule(row())
-        self.assertEqual(errors, [])
+    def test_a_pool_under_four_test_days_fails(self):
+        _, pools, errors, _ = self.run_rule(row(), course=SMALL_POOL)
         self.assertEqual(pools, [dict(name='Bio', count=1, pool=2)])
-        self.assertEqual(warnings, ['exam Bio: pool 2 is under 4 test days (4)'])
+        self.assertEqual(errors, [POOL_ERROR])
+
+    def test_the_ratchet_writes_nothing_while_a_pool_is_too_small(self):
+        _, _, errors, folder = self.run_rule(row(floor=1), raise_floors=True, course=SMALL_POOL)
+        self.assertIn(POOL_ERROR, errors)
+        self.assertIn(row(floor=1), (folder/'targets.tsv').read_text(encoding='utf8'))
 
     def test_the_report_shows_the_gap_per_target(self):
-        targets, pools, warnings, _, _ = self.run_rule(row(minimum=5), row('T2', keys='BZ1', floor=1, minimum=1))
-        text = coverage_rule.report({'title': 'Kurs'}, targets, pools, warnings)
+        targets, pools, _, _ = self.run_rule(row(minimum=5), row('T2', keys='BZ1', floor=1, minimum=1))
+        text = coverage_rule.report({'title': 'Kurs'}, targets, pools)
         self.assertIn('2 targets: 1 OK, 1 thin, 0 without a question.\nSum of the gaps: 2 (one question can close the gap of several targets).', text)
         line = next(l for l in text.splitlines() if l.startswith('| T1 '))
         self.assertEqual([c.strip() for c in line.split('|')[6:11]], ['3', '3', '5', '2', 'THIN'])

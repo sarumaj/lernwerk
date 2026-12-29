@@ -480,7 +480,7 @@ B interferenz.svg | Konstruktive Interferenz bei gleicher Phase, destruktive Int
 = Beugung und stehende Wellen
 - Beugung: Wellen dringen hinter Hindernissen in den Schattenraum
 - Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2
-- Beugung begrenzt die Auflösung: Zwei Punkte lassen sich nur trennen, wenn ihr Abstand mindestens d = λ / (2 · NA) beträgt (Abbe; NA ist die numerische Apertur des Objektivs, höchstens etwa 1,4, die Grenze liegt also bei gut einem Drittel der Wellenlänge)
+- Beugung begrenzt die Auflösung: Nach Abbe bildet ein Mikroskop feine, regelmäßige Strukturen (etwa die Linien eines Gitters) nur getrennt ab, wenn ihr Abstand mindestens d = λ / (2 · NA) beträgt (NA ist die numerische Apertur des Objektivs, höchstens etwa 1,4; die Grenze liegt also bei gut einem Drittel der Wellenlänge). Zwei einzelne leuchtende Punkte brauchen etwas mehr Abstand (Rayleigh: 0,61 · λ / NA)
 - Aktive Geräuschunterdrückung in Kopfhörern nutzt destruktive Interferenz
 T Gangunterschied | Wegdifferenz zweier Wellen bis zum Beobachtungspunkt
 T Kohärenz | feste Phasenbeziehung zwischen Wellen
@@ -491,7 +491,7 @@ T Stehende Welle | Welle mit ortsfesten Knoten und Bäuchen
 ? Falle: Interferenz ändert weder Frequenz noch Wellenlänge.
 F Zwei Wellen treffen sich mit einem Gangunterschied von 2λ. Was geschieht? | Sie verstärken sich.
 F Welchen Abstand haben benachbarte Knoten einer stehenden Welle? | Eine halbe Wellenlänge.
-F Warum kann ein Lichtmikroskop keine Viren von 100 nm abbilden? | Die Wellenlänge des sichtbaren Lichts (400 bis 750 nm) ist zu groß; die Beugung begrenzt die Auflösung auf etwa 200 nm.
+F Warum kann ein herkömmliches Lichtmikroskop die Feinstruktur eines 100 nm großen Virus nicht auflösen? | Die Wellenlänge des sichtbaren Lichts (400 bis 750 nm) ist zu groß; die Beugung begrenzt die Auflösung auf etwa 200 nm.
 
 #PO7
 Z Du kannst Schallpegel in Dezibel in Intensitätsverhältnisse umrechnen und umgekehrt.

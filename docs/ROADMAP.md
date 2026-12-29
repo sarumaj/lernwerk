@@ -25,10 +25,10 @@ checked independently). After adding items, `make ratchet` raises the floors.
 
 ## TMSnat: question pools to four test days
 
-A simulation should not repeat questions before the fourth run. The build warns while a pool is
-smaller than four times its exam's item count; `dist/coverage.md` (section "Question pools") shows
-each pool against that, and every pool has reached it. Once a pool is grown, the warning for that
-group becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`).
+A simulation should not repeat questions before the fourth run. Every pool has reached four times
+its exam's item count, and the build now fails when one falls below it (`POOL_DAYS` in
+`scripts/coverage_rule.py`); `dist/coverage.md` (section "Question pools") shows each pool against
+that.
 
 ## TMSnat: sources to link
 
