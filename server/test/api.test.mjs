@@ -13,7 +13,7 @@ import { fromEnv, headerAuth as headerAuthOf, oidcAuth, personKey } from '../aut
 import { storage } from '../storage.mjs'
 import { empty } from '../../app/src/progress.js'
 
-const quiet = { error() {} }
+const quiet = { error() {}, info() {} }
 
 async function serve(t, auth, extra = {}) {
   const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-'))
@@ -156,10 +156,43 @@ test('admin: list, read and delete; others get 403', async (t) => {
   assert.equal(people[0].courses[0].course, 'tmsnat')
   const read = await call('GET', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin })
   assert.equal(read.body.state.updated, 4)
-  assert.equal((await call('PUT', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin, body: { rev: 1, state: doc(5) } })).status, 404)
+  assert.equal((await call('PUT', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin, body: { rev: 1, state: doc(5) } })).status, 400)
   assert.equal((await call('DELETE', `/api/admin/people/${learner.id}`, { headers: admin })).status, 200)
   assert.deepEqual((await call('GET', '/api/admin/people', { headers: admin })).body, [])
   assert.equal((await call('GET', `/api/admin/people/${learner.id}/progress/tmsnat`, { headers: admin })).status, 404)
+})
+
+test('admin restore: merge or replace, only at the previewed revision, with an audit line', async (t) => {
+  const lines = []
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }), { log: { error() {}, info: (m) => lines.push(m) } })
+  const learner = (await call('GET', '/api/me', { headers: asUser('lea') })).body
+  const lea = asUser('lea', { 'X-Lernwerk-Profile': learner.id })
+  // Lea reset her progress after the backup was made (a higher epoch), then answered once more.
+  await call('PUT', '/api/progress/tmsnat', { headers: lea, body: { rev: 0, state: { ...doc(4), epoch: 5000 } } })
+  const owner = asUser('owner', { 'Remote-Groups': 'admins' })
+  const me = (await call('GET', '/api/me', { headers: owner })).body
+  const admin = { ...owner, 'X-Lernwerk-Profile': me.id }
+  const url = `/api/admin/people/${learner.id}/progress/tmsnat`
+  const backup = { ...doc(2), cards: { 'BZ1-2': { box: 1, due: 1, seen: 1, right: 0, log: [{ t: 10, ok: false, conf: 'guess', ms: 500 }] } } }
+  // Learners cannot restore, and a request that is not a restore is refused.
+  assert.equal((await call('PUT', url, { headers: lea, body: { mode: 'merge', base: 1, state: backup } })).status, 403)
+  assert.equal((await call('PUT', url, { headers: admin, body: { mode: 'overwrite', base: 1, state: backup } })).status, 400)
+  assert.equal((await call('PUT', url, { headers: admin, body: { mode: 'merge', base: 1, state: { cards: 1 } } })).status, 400)
+  // Merge: the backup's answers join the stored copy, at its epoch (the reset does not swallow them).
+  assert.deepEqual((await call('PUT', url, { headers: admin, body: { mode: 'merge', base: 1, state: backup } })).body, { rev: 2 })
+  let stored = (await call('GET', url, { headers: admin })).body
+  assert.deepEqual(Object.keys(stored.state.cards).sort(), ['BZ1-1', 'BZ1-2']); assert.equal(stored.state.epoch, 5000)
+  // The preview's revision is stale: refused, nothing newer dropped.
+  assert.deepEqual((await call('PUT', url, { headers: admin, body: { mode: 'replace', base: 1, state: backup } })).body, { error: 'changed', rev: 2 })
+  // Replace: the backup alone, with a new epoch that wins on every device.
+  assert.deepEqual((await call('PUT', url, { headers: admin, body: { mode: 'replace', base: 2, state: backup } })).body, { rev: 3 })
+  stored = (await call('GET', url, { headers: admin })).body
+  assert.deepEqual(Object.keys(stored.state.cards), ['BZ1-2']); assert.ok(stored.state.epoch > 5000)
+  assert.equal(lines.length, 2)
+  assert.match(lines[0], new RegExp(`^restore: admin ${me.id} merged into the progress of ${learner.id} in tmsnat \\(revision 1 -> 2\\)$`))
+  assert.match(lines[1], /replaced .* \(revision 2 -> 3\)$/)
+  // A person the server does not know.
+  assert.equal((await call('PUT', `/api/admin/people/${'0'.repeat(32)}/progress/tmsnat`, { headers: admin, body: { mode: 'merge', base: 0, state: backup } })).status, 404)
 })
 
 test('deleting leaves a marker, so a device that synced before does not upload its copy again', async (t) => {

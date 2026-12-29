@@ -3,7 +3,8 @@
 // is refused, the admin sees learners read-only, the page runs under the server's CSP, and headers
 // that did not come with the proxy's secret sign nobody in.
 import { test, expect } from '@playwright/test'
-import { acceptDialogs, course, PROXY_SECRET } from './helpers.js'
+import { readPeople } from '../../app/src/progress.js'
+import { acceptDialogs, course, PROXY_SECRET, saved } from './helpers.js'
 
 // The server's data directory outlives a run: every test uses fresh names.
 const unique = (name) => `${name}-${Date.now()}-${Math.floor(Math.random() * 1e6)}`
@@ -110,6 +111,50 @@ test('the admin sees a learner\'s progress read-only; learners do not see the ad
   await expect(o.page.getByRole('heading', { name: `Progress of ${lea} (read only)` })).toBeVisible()
   await expect(worked(o.page)).toHaveText('2')
   await expect(o.page.getByRole('button', { name: 'Repeat these questions' })).toHaveCount(0)
+  await l.context.close(); await o.context.close()
+})
+
+test('the admin restores a backup: merged by default, replaced when chosen, from the real files', async ({ browser }) => {
+  const lea = unique('lea')
+  const l = await device(browser, lea)
+  await practise(l.page, 2)
+  await uploaded(l.context, 2)
+  const o = await device(browser, unique('owner'), 'admins')
+  await o.page.locator('.tabsbar').getByRole('button', { name: 'Learners' }).click()
+  const row = o.page.locator('.learners li').filter({ hasText: lea })
+  const one = await saved(o.page, () => row.getByRole('button', { name: 'Download backup' }).click())
+  // Everyone's backup holds her too, validated as the restore reads it.
+  const all = readPeople(JSON.parse(await saved(o.page, () => o.page.getByRole('button', { name: 'Download everyone’s backup' }).click())))
+  const me = await (await l.context.request.get('/api/me')).json()
+  expect(Object.keys(all.people.find((p) => p.id === me.id).courses[course.id].cards)).toHaveLength(2)
+  // She goes on learning after the backup.
+  await todayTab(l.page)
+  await practise(l.page, 2)
+  await uploaded(l.context, 4)
+  const restore = async (mode) => {
+    await o.page.getByLabel('Choose backup file').setInputFiles({ name: 'backup.json', mimeType: 'application/json', buffer: Buffer.from(one) })
+    const plan = o.page.locator('.restore-plan tbody tr')
+    await expect(plan).toHaveCount(1)
+    await expect(plan).toContainText(lea)
+    await expect(plan.locator('td').nth(2)).toHaveText('2')
+    await expect(plan.locator('td').nth(3)).toContainText('changed after the backup')
+    await expect(plan.locator('select')).toHaveValue('merge')
+    if (mode !== 'merge') await plan.locator('select').selectOption(mode)
+    const run = o.page.getByRole('button', { name: 'Restore 1' })
+    await expect(run).toBeDisabled()
+    await o.page.locator('.restore-confirm input').fill('RESTORE')
+    await run.click()
+    await expect(plan).toContainText('restored')
+  }
+  // Merge: nothing newer on the server is lost.
+  await restore('merge')
+  expect(await stored(l.context)).toBe(4)
+  // Replace: the backup alone, on every device too.
+  await restore('replace')
+  expect(await stored(l.context)).toBe(2)
+  await l.page.reload()
+  await progressTab(l.page)
+  await expect.poll(() => count(l.page), { timeout: 20_000 }).toBe(2)
   await l.context.close(); await o.context.close()
 })
 

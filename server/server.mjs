@@ -28,6 +28,9 @@
 //   DELETE /api/progress/<course>
 //   GET    /api/admin/people                    everyone with stored data (admin)
 //   GET    /api/admin/people/<id>/progress/<course>   read only (admin)
+//   PUT    /api/admin/people/<id>/progress/<course>  { mode, base, state }  restore from a backup (admin):
+//          mode merge (taken into the stored copy) or replace (a new epoch: wins on every device);
+//          base is the revision the admin's preview saw, else 409 "changed" (nothing newer is dropped)
 //   DELETE /api/admin/people/<id>               delete a person's data (admin)
 //   GET    /healthz
 // Progress requests carry X-Lernwerk-Profile, the id the client loaded its copy for; a different
@@ -40,7 +43,7 @@ import { AuthError, fromEnv } from './auth.mjs'
 import { loadPacks, mayRead, packKey, served, summary } from './packs.mjs'
 import { storage } from './storage.mjs'
 import { staticApp } from './static.mjs'
-import { normalize } from '../app/src/progress.js'
+import { normalize, takeIn } from '../app/src/progress.js'
 
 const MAX_BYTES = 1_000_000
 const COURSE = /^[a-z0-9][a-z0-9-]{0,39}$/
@@ -148,7 +151,26 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
         if (at('GET', 'admin', 'people', '*', 'progress', '*')) {
           if (!courseOk(parts[4])) return send(404, { error: 'unknown course' })
           const doc = await store.get(who.key, parts[4])
-          return doc?.state ? send(200, { rev: doc.rev, state: doc.state }) : send(404, { error: 'no progress stored' })
+          return doc?.state ? send(200, { rev: doc.rev, state: doc.state }) : send(404, { error: 'no progress stored', rev: doc?.rev || 0 })
+        }
+        if (at('PUT', 'admin', 'people', '*', 'progress', '*')) {
+          const course = parts[4]
+          if (!courseOk(course)) return send(404, { error: 'unknown course' })
+          const body = await readBody(req)
+          if (body === 'too large') return send(413, { error: 'too large' })
+          const state = normalize(body?.state)
+          if (!['merge', 'replace'].includes(body?.mode) || !Number.isInteger(body?.base) || !state) return send(400, { error: 'not a restore' })
+          const doc = await store.get(who.key, course)
+          const rev = doc?.rev || 0
+          // Written since the admin's preview: refused, so nothing newer is dropped unseen.
+          if (body.base !== rev) return send(409, { error: 'changed', rev })
+          const now = Date.now()
+          const next = body.mode === 'replace' ? { ...state, epoch: now, updated: now }
+            : doc?.state ? { ...takeIn(doc.state, state), updated: now } : state
+          const result = await store.put(who.key, course, rev, next)
+          if (result.conflict) return send(409, { error: 'changed', rev: result.conflict.rev })
+          log.info(`restore: admin ${person.id} ${body.mode === 'replace' ? 'replaced' : 'merged into'} the progress of ${who.id} in ${course} (revision ${rev} -> ${result.rev})`)
+          return send(200, { rev: result.rev })
         }
       }
       return send(404, { error: 'unknown path' })

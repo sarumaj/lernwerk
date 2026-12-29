@@ -10,6 +10,8 @@ Unreleased section.
 
 - Protected courses: a course's `visibility` (`public`, `signed-in`, `{"groups": […]}`); only public courses reach the bundle, protected ones are age-encrypted packs (`content/packs/`, `scripts/packs.mjs`) that the server decrypts at runtime and serves through the API (`/api/courses`) to whom may see them, with their study sheets and a per-person offline copy (`/api/offline`, named and dated). CI checks without a key that no protected plaintext reaches `dist/` or the image (`scripts/check_packs.py`). Design: `docs/DESIGN-protected-courses.md`.
 - A loading indicator (violet and yellow, `role=status`, static under reduced motion) shows at once while the bundle loads: the build moves the inlined script and styles behind it; without JavaScript a note says so instead. The app shows the same indicator while it signs in and loads the learners.
+- Admins restore from a backup (one person's or everyone's, new download): preview, merge or replace per person and course, typed confirmation, refused when the stored copy changed meanwhile, logged. Learners and guests load their own backup by merging it.
+
 - Header mode can make the sign-in optional (`AUTH_OPTIONAL=true`): the proxy protects `/api/` alone, visitors learn as guests without sending anything, and *Sign in* leads through the proxy and back.
 - **mascot**: Mito has many more lines (EN/DE), greetings by time of day, a welcome back, day-streak
   and personal-best milestones, answer streaks of 5 and 10, comfort after three misses, subject tips

@@ -1,7 +1,7 @@
 // The progress document (app/src/progress.js, shared by app and server) and the proxy address check.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { empty, envelope, merge, migrate, normalize, same, unwrap } from '../../app/src/progress.js'
+import { empty, envelope, merge, migrate, normalize, peopleBackup, readPeople, same, takeIn, unwrap } from '../../app/src/progress.js'
 import { isTrusted, parseTrusted } from '../auth.mjs'
 
 const card = (seen, t) => ({ box: 1, due: t, seen, right: 0, log: [{ t, ok: false, conf: 'unsure', ms: 1000 }] })
@@ -77,4 +77,23 @@ test('trusted proxy ranges: IPv4, IPv6 and IPv4-mapped addresses', () => {
   assert.throws(() => parseTrusted('10.0.0.0/33'), /prefix/)
   assert.throws(() => parseTrusted('10.0.0.1/'), /not an address/)              // not "/0"
   assert.throws(() => parseTrusted('10.0.0.0/8/1'), /not an address/)
+})
+
+test('takeIn joins a backup at the current epoch; readPeople validates an admin backup', () => {
+  const now = { ...empty(), epoch: 9, cards: { a: { box: 1, due: 1, seen: 1, right: 1, log: [] } } }
+  const old = { ...empty(), epoch: 2, cards: { b: { box: 2, due: 1, seen: 2, right: 2, log: [] } } }
+  assert.deepEqual(Object.keys(merge(now, old).cards), ['a'])                     // the merge alone: the reset wins
+  const joined = takeIn(now, old)
+  assert.deepEqual(Object.keys(joined.cards).sort(), ['a', 'b']); assert.equal(joined.epoch, 9)
+  const id = 'a'.repeat(32)
+  const all = readPeople(peopleBackup([{ id, name: 'Lea', courses: { tmsnat: old } }], 1234))
+  assert.equal(all.created, 1234); assert.equal(all.people[0].name, 'Lea'); assert.equal(all.people[0].courses.tmsnat.cards.b.seen, 2)
+  const one = readPeople(envelope('tmsnat', old, { person: { id, name: 'Lea' } }))
+  assert.deepEqual(one.people.map((p) => [p.id, Object.keys(p.courses)]), [[id, ['tmsnat']]])
+  assert.ok(one.created > 0)
+  assert.deepEqual(readPeople(envelope('tmsnat', old)), { error: 'person' })
+  assert.deepEqual(readPeople({ app: 'lernwerk', kind: 'people', people: [{ id: 'x', courses: {} }] }), { error: 'format' })
+  assert.deepEqual(readPeople(peopleBackup([{ id, courses: { tmsnat: { cards: 1 } } }])), { error: 'format' })
+  assert.deepEqual(readPeople(peopleBackup([{ id, courses: { '../x': old } }])), { error: 'format' })
+  assert.deepEqual(readPeople([]), { error: 'format' })
 })
