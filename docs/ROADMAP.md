@@ -58,7 +58,7 @@ that date.
 | ITB TMS-Originalversionen I–III (paid books)                                                | MedNat, Quanti, Text, DT, Fakten        | named in ST3 and the Training source              |
 | med-freak.com                                                                               | –                                       | not linked: books only, no free TMSnat set        |
 
-The learner works through the free practice sets himself; the course only calibrates level and
+Learners work through the free practice sets themselves; the course only calibrates level and
 format from them. Scans of bought or copyrighted material are not used.
 
 ## TMSnat: watching tmsnat.org
@@ -85,7 +85,7 @@ must look at.
 
 ## Abitur Hessen 2027
 
-The second course: the Landesabitur Hessen 2027 for the learner's subjects only, Mathematik (LK),
+The second course: the Landesabitur Hessen 2027 for the target learner's subjects only, Mathematik (LK),
 Informatik (LK), Deutsch (GK), Sport (GK and LK, the theory part) and Ethik (GK). Its catalogue
 comes from the Hessian *Kerncurriculum* (KCGO) and the topics the 2027 *Abiturerlass* sets for each
 subject; to be confirmed with the owner before writing content: which subjects are written, oral or

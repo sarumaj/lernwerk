@@ -6,23 +6,23 @@ made so far, the conventions that hold the project together, and what is still o
 ## What this project is
 
 **Lernwerk** is a static, client-side study app plus printable material (repository `lernwerk`).
-It has two courses, both for one learner:
+It has two courses, written for one learner profile:
 
 1. **TMSnat**, the German admission test for medical studies (human medicine). The test is first
-   held on 8/9 May 2027; the learner sits it in **November 2027**, after his Abitur, with May 2028
-   as a second chance. He is aiming at sports medicine, did not have biology at school (his science
-   level is basic: GK/Mittelstufe, so lessons come before questions), asked for more depth in
-   chemistry and physics, and learns best from clearly structured content.
+   held on 8/9 May 2027; the course targets the November 2027 sitting, after the Abitur, with May
+   2028 as a second chance. The learner profile: no biology at school and a basic science level
+   (GK/Mittelstufe), so lessons come before questions; more depth in chemistry and physics;
+   clearly structured content; an interest in sport.
 2. **Abitur Hessen 2027** (Landesabitur, per the Hessian *Abiturerlass* and *Kerncurriculum*), for
-   his subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport (GK and LK), Ethik (GK).
-   Not yet built.
+   these subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport (GK and LK), Ethik
+   (GK). Not yet built.
 
 These two courses are the scope. Lernwerk is not a general course system: the app must hold both
 courses cleanly (content per course, progress per course and person), but generalising beyond them
 does not pay off, because the Abitur course ages out after 2027.
 
-Users for now: the learner and the owner (as admin). Sign-in comes from a single sign-on in front
-of the app; progress is stored per person.
+Users: learners and an admin, who sees their progress read-only. Sign-in comes from a single
+sign-on in front of the app; progress is stored per person.
 
 ## Requirements that were set and must keep holding
 
@@ -63,7 +63,9 @@ of the app; progress is stored per person.
 
 ## Owner rules for the repository
 
-- **Licence:** AGPL-3.0-or-later, holder Dawid Ciepiela (`LICENSE`). The repository is private.
+- **Licence:** AGPL-3.0-or-later, holder Dawid Ciepiela (`LICENSE`). The repository is
+  public: nothing personal (names of learners, their progress, screenshots of real accounts) and
+  nothing of the hosting environment goes into files, commits or pull requests.
 - **Commits:** Conventional Commits (`type(scope): …`), configured by `.cz.toml` (commitizen). The
   release bot tags releases and writes `CHANGELOG.md` from the commits; keep its `## Unreleased`
   section for hand-written notes.
@@ -343,7 +345,7 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   account).
 - Videos: the topics in `videos.tsv` have a video (existence and embeddability checked through
   YouTube's oEmbed endpoint, playback not). All other topics show a YouTube search link. The
-  channels the learner named (Khan Academy DE, Elise hat Zeit, physik-mathe einfach) were not
+  channels suggested at the start (Khan Academy DE, Elise hat Zeit, physik-mathe einfach) were not
   researched systematically.
 - Source list: TMS Buddies and Anki decks are not researched and not listed.
 - External figures: those in `figures/external.tsv`. The eye is still an own drawing; membrane,

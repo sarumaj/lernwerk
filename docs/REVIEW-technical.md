@@ -270,10 +270,10 @@ What is stored, per person and course:
 | Browser `localStorage` | `lernwerk:lang`, `lernwerk:course`; in OIDC mode the OIDC user: access token, ID token, profile claims (name, e-mail)     |
 | Sync server (file)     | the progress document under the profile's `sub`; any extra fields a client sends (H5)                                     |
 
-This is learning behaviour of an identifiable person, so personal data. The learner's age is not
-recorded here: if he is under 16 and the service counts as an online service offered to him,
-Art. 8 GDPR (16 in Germany) asks for a parent's consent; within the family it is likely the
-household exception. Not a legal opinion; for the owner to decide.
+This is learning behaviour of an identifiable person, so personal data. The app does not record
+a learner's age: a learner under 16, to whom the service counts as an online service offered,
+needs a parent's consent under Art. 8 GDPR (16 in Germany); a service run within a household may
+fall under the household exception. Not a legal opinion; for whoever runs the app to decide.
 
 Proposals: a short privacy note in the app (what is stored where, how to delete it); in OIDC mode
 the scope `openid profile` (the server needs no e-mail); `DELETE /progress/<course>` and "delete
