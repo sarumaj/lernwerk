@@ -167,7 +167,10 @@
         "Medizinisch-naturwissenschaftliches Grundverständnis"
       ],
       "count": 20,
-      "minutes": 50
+      "minutes": 50,
+      "formatShare": {
+        "i-iii": 0.6
+      }
     },
     {
       "name": "Quantitative und formale Probleme",
@@ -184,7 +187,10 @@
       ],
       "count": 20,
       "minutes": 50,
-      "kind": "grouped"
+      "kind": "grouped",
+      "formatShare": {
+        "i-iii": 0.8
+      }
     },
     {
       "name": "Fakten lernen",
@@ -201,7 +207,10 @@
         "Diagramme und Tabellen"
       ],
       "count": 20,
-      "minutes": 50
+      "minutes": 50,
+      "formatShare": {
+        "i-iii": 0.2
+      }
     },
     {
       "name": "Arithmetisches Problemlösen",

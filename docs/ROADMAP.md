@@ -31,7 +31,7 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 | 9    | NaWi sub-parts without enough questions: Keimzellen, Gene und Vererbung, Wasserhärte, combinatorics, concave lenses, balancing redox equations; at least three items each                         | NaWi                          | NW-BZ5-KEIM, NW-BG1-GENE, NW-CS7-HAERTE, …             |
 | 10   | NaWi item forms: ten items with a graph, a physics sketch or a structural formula                                                                                                                 | NaWi                          | NW-GRAFIK                                              |
 | 11   | Background lessons for a learner without school biology: immune defence, heart and circulation, kidney, muscle, synapse; marked as background, without exam keys and without questions            | MedNat, Text (their passages) | new `extra` rows when the lessons exist                |
-| 12   | The answer-length cue: the longest option is the correct one in 72 % of the biology and 56 % of the chemistry items; rebalance while editing them                                                 | NaWi                          | –                                                      |
+| 12   | The answer-length cue: the correct option is the longest in 15 of 36 Biologie items (chance explains 11) and 17 of 54 MedNat (16); rebalance while editing them, the ceilings in cues.tsv to 0    | NaWi, MedNat                  | cues.tsv                                               |
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and

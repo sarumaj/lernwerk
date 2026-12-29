@@ -9,6 +9,7 @@ import { Learn, Lesson } from './Learn.jsx'
 import { Recall, Blitz } from './Practice.jsx'
 import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
+import { drawExam } from './exam.js'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -31,25 +32,8 @@ function buildSession(state, subject, size) {
   return interleave([...due, ...fresh, ...later].slice(0, size))
 }
 
-/**
- * Draws the questions for one exam format from course.json.
- * Default: subjects in proportion to the pool, shuffled. kind "grouped": whole reading passages in
- * random order, their questions kept together and in file order.
- */
-function buildExam(exam) {
-  const pool = K.QUESTIONS.filter((q) => exam.subjects.includes(subjectOf(q)))
-  const n = Math.min(exam.count, pool.length)
-  if (exam.kind === 'grouped') {
-    const ids = shuffle([...new Set(pool.map((q) => q.passage))])
-    return ids.flatMap((id) => pool.filter((q) => q.passage === id)).slice(0, n)
-  }
-  const picked = exam.subjects.flatMap((s) => {
-    const group = shuffle(pool.filter((q) => subjectOf(q) === s))
-    return group.slice(0, Math.round((group.length / pool.length) * n))
-  })
-  const rest = shuffle(pool.filter((q) => !picked.includes(q)))
-  return shuffle([...picked, ...rest].slice(0, n))
-}
+/** Draws the questions for one exam format of the active course (rules in exam.js). */
+const buildExam = (exam) => drawExam(exam, K.QUESTIONS.filter((q) => exam.subjects.includes(subjectOf(q))), subjectOf, shuffle)
 
 function stats(state) {
   const now = today()

@@ -36,7 +36,7 @@ import fnmatch, json, os, re, sys
 
 COLUMNS = ['id', 'group', 'topic', 'source', 'page', 'conf', 'keys', 'floor', 'min', 'form']
 LABEL = re.compile(r'^(format|tag|source):[a-z0-9-]+$')
-FORM = re.compile(r'^((format|tag):[a-z0-9-]+|chart:[a-z]+|words:[0-9]+(-[0-9]+)?|setting:[A-Za-z0-9_.]+=.+)$')
+FORM = re.compile(r'^((format|tag):[a-z0-9-]+|chart:[a-z]+|words:[0-9]+(-[0-9]+)?|setting:[A-Za-z0-9_.-]+=.+)$')
 GROUPS = {str(n) for n in range(1, 9)} | {'-'}
 POOL_DAYS = 4
 
