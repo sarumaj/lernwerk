@@ -1,5 +1,6 @@
-// The app's icons: the links in the page, the web manifest and the files they name. CI checks out
-// Git LFS pointers instead of the PNGs, so the PNGs are checked by status and type, not by content.
+// The app's icons (the links in the page, the web manifest and the files they name) and its
+// third-party notices. CI checks out Git LFS pointers instead of the PNGs, so the PNGs are checked
+// by status and type, not by content.
 import { test, expect } from '@playwright/test'
 
 test('the page links its icons and the manifest, and every icon is served', async ({ page, request }) => {
@@ -21,4 +22,13 @@ test('the page links its icons and the manifest, and every icon is served', asyn
     expect(response.status(), file).toBe(200)
     expect(response.headers()['content-type'], file).toBe(type)
   }
+})
+
+test('the third-party notices are served and also end the page itself', async ({ request }) => {
+  const notices = await request.get('/THIRD-PARTY-NOTICES.txt')
+  expect(notices.status()).toBe(200)
+  expect(notices.headers()['content-type']).toBe('text/plain; charset=utf-8')
+  const text = await notices.text()
+  for (const name of ['react', 'oidc-client-ts', 'katex', '@fontsource-variable/nunito']) expect(text).toContain(`\n${name} `)
+  expect(await (await request.get('/')).text()).toContain('Lernwerk includes the following third-party software and fonts.')
 })

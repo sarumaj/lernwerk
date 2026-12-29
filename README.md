@@ -23,7 +23,7 @@ is written in the language of the course (TMSnat: German, because the test is he
 ## Quick start
 
 ```sh
-git lfs install && git clone <this repository> && cd lernwerk   # figures and icons are Git LFS objects
+git lfs install && git clone "$REPOSITORY_URL" lernwerk && cd lernwerk  # figures, icons: Git LFS
 docker compose up --build                                        # http://localhost:8080, guest mode
 ```
 
@@ -259,15 +259,18 @@ The built app and the server include:
 
 | Component                                  | Licence      | Where                                       |
 |--------------------------------------------|--------------|---------------------------------------------|
-| React, React DOM                           | MIT          | app                                         |
-| oidc-client-ts                             | Apache-2.0   | app (OIDC mode only)                        |
+| React, React DOM, scheduler                | MIT          | app                                         |
+| oidc-client-ts                             | Apache-2.0   | app (used in OIDC mode)                     |
+| jwt-decode                                 | MIT          | app (used by oidc-client-ts)                |
 | Nunito (via `@fontsource-variable/nunito`) | OFL-1.1      | app (font, inlined)                         |
 | KaTeX (style sheet and fonts), mhchem      | MIT          | build-time rendering; CSS and fonts inlined |
 | highlight.js                               | BSD-3-Clause | build-time code highlighting                |
 | markdown-it                                | MIT          | build-time Markdown                         |
 | jose                                       | MIT          | server (OIDC tokens)                        |
 
-Their licence texts come with the packages (`npm ci` in `app/`, `server/`, `scripts/markup/`).
+The build collects the licence texts of everything in the bundle into
+`dist/app/THIRD-PARTY-NOTICES.txt` and appends them to `index.html` as a comment, so the single
+file keeps them; the server's dependency comes with its package (`server/node_modules`).
 
 ## Contributing and security
 

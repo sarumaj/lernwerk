@@ -6,13 +6,13 @@ made so far, the conventions that hold the project together, and what is still o
 ## What this project is
 
 **Lernwerk** is a static, client-side study app plus printable material (repository `lernwerk`).
-It has two courses, written for one learner profile:
+It has one course and a second one planned:
 
 1. **TMSnat**, the German admission test for medical studies (human medicine). The test is first
-   held on 8/9 May 2027; the course targets the November 2027 sitting, after the Abitur, with May
-   2028 as a second chance. The learner profile: no biology at school and a basic science level
-   (GK/Mittelstufe), so lessons come before questions; more depth in chemistry and physics;
-   clearly structured content; an interest in sport.
+   held on 8/9 May 2027; the course is planned towards the November 2027 sitting, with May 2028 as
+   a second chance. It assumes a basic science level (GK/Mittelstufe, biology possibly not taken
+   at school), so lessons come before questions, and goes deeper in chemistry and physics; content
+   is clearly structured.
 2. **Abitur Hessen 2027** (Landesabitur, per the Hessian *Abiturerlass* and *Kerncurriculum*), for
    these subjects only: Mathematik (LK), Informatik (LK), Deutsch (GK), Sport (GK and LK), Ethik
    (GK). Not yet built.
@@ -21,8 +21,9 @@ These two courses are the scope. Lernwerk is not a general course system: the ap
 courses cleanly (content per course, progress per course and person), but generalising beyond them
 does not pay off, because the Abitur course ages out after 2027.
 
-Users: learners and an admin, who sees their progress read-only. Sign-in comes from a single
-sign-on in front of the app; progress is stored per person.
+Users: learners and admins; an admin sees everyone's progress read-only, downloads it as a backup
+and can delete a person's data. Sign-in comes from a single sign-on in front of the app; progress
+is stored per person.
 
 ## Requirements that were set and must keep holding
 
@@ -278,6 +279,11 @@ still points at the same questions.
   proxy's shared secret (`AUTH_PROXY_SECRET`, compared in constant time, taken off the request
   first); keep both checks, never fall back to the headers alone. Every progress request names its
   profile (`X-Lernwerk-Profile`); keep that check.
+- Third-party notices: the app build writes the licence texts of every package in the bundle (from
+  the module graph, plus KaTeX and highlight.js for `markup.css`) to
+  `dist/app/THIRD-PARTY-NOTICES.txt` and into `index.html` as a comment (`app/vite.config.js`); the
+  build fails when a package has no licence file. A new external figure needs its credit
+  (`credits.json`: author, licence, licence URL, source page), shown in the app and the PDFs.
 - The single-file bundle is intentional. Study sheets and external figures live next to it in
   `dist/app/sheets` and `dist/app/figures`; the app refers to them with relative paths.
 - Own figures: add a block to `figures_tmsnat.py` using the existing helpers (`svg`, `txt`, `lab`,
