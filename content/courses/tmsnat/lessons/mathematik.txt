@@ -1,108 +1,253 @@
 #M1
 Z Du kannst die Potenzgesetze anwenden und mit Zehnerpotenzen im Kopf rechnen.
 Z Du kannst Logarithmen zur Basis 10 bestimmen und mit lg 2 und lg 3 abschätzen.
-E Sehr große und sehr kleine Zahlen schreibt man als Zehnerpotenzen. Der Logarithmus ist die Umkehrung: Er fragt nach der Hochzahl. pH-Wert, Dezibel und Halbwertszeiten sind ohne diese beiden Werkzeuge nicht zu rechnen, und im Test gibt es keinen Taschenrechner.
+Z Du kannst einfache Exponentialgleichungen mit dem Logarithmus lösen und Wurzeln aus Zehnerpotenzen ziehen.
+E Sehr große und sehr kleine Zahlen schreibt man als Zehnerpotenzen. Der Logarithmus ist die Umkehrung: Er fragt nach der Hochzahl. pH-Wert, Dezibel und Halbwertszeiten sind ohne diese beiden Werkzeuge nicht zu rechnen, und im Test gibt es keinen Taschenrechner. Wer die Potenzgesetze sicher beherrscht und eine Handvoll Logarithmen auswendig kennt, rechnet solche Aufgaben in Sekunden: Die Zahlen werden für sich, die Hochzahlen für sich behandelt, und am Ende wird nur noch zusammengesetzt.
 = Potenzen
 - Potenzgesetze: $a^m \cdot a^n = a^{m+n}$ · $\dfrac{a^m}{a^n} = a^{m-n}$ · $(a^m)^n = a^{m \cdot n}$ · $a^{-n} = \dfrac{1}{a^n}$ · $a^0 = 1$
-- Wurzel als Potenz: $\sqrt{a} = a^{1/2}$
-- Zehnerpotenzen: Zahlen und Exponenten getrennt rechnen
-- Wichtige Zweierpotenzen: 2⁵ = 32, 2⁸ = 256, 2¹⁰ = 1024 ≈ 10³
+- Der Grund ist einfaches Abzählen: $10^2 \cdot 10^3$ heißt (10 · 10) · (10 · 10 · 10), also fünf Faktoren 10. Beim Teilen kürzen sich Faktoren weg, deshalb wird subtrahiert; und $a^0 = 1$ folgt aus $a^n : a^n = 1$
+- Wurzel als Potenz: $\sqrt{a} = a^{1/2}$. Aus einer Zehnerpotenz mit gerader Hochzahl zieht man die Wurzel, indem man die Hochzahl halbiert: $\sqrt{10^{6}} = 10^{3}$; bei ungerader Hochzahl erst umschreiben: $10^{-5} = 10 \cdot 10^{-6}$, also $\sqrt{10^{-5}} \approx 3{,}2 \cdot 10^{-3}$
+- Zehnerpotenzen: Zahlen und Exponenten getrennt rechnen. Am Ende die Vorzahl in den Bereich 1 bis 10 bringen: 24 · 10⁻³ = 2,4 · 10⁻²; wandert das Komma eine Stelle nach links, steigt die Hochzahl um eins
+- Plus und Minus gehen nur bei gleicher Hochzahl direkt: 3 · 10⁴ + 5 · 10³ = 30 · 10³ + 5 · 10³ = 35 · 10³ = 3,5 · 10⁴
+- Wichtige Zweierpotenzen: 2⁵ = 32, 2⁸ = 256, 2¹⁰ = 1024 ≈ 10³. Daraus folgt 2²⁰ ≈ 10⁶ und 2³⁰ ≈ 10⁹: Zehn Verdopplungen sind ungefähr ein Faktor 1000, das braucht man bei Bakterienwachstum und Halbwertszeiten
 = Logarithmus
-- Logarithmus: lg x ist die Hochzahl zur Basis 10: lg 1000 = 3, lg 0,01 = −2
-- Rechenregeln: lg (a·b) = lg a + lg b · lg (a/b) = lg a − lg b · lg aⁿ = n·lg a
+- Logarithmus: lg x ist die Hochzahl zur Basis 10: lg 1000 = 3, lg 0,01 = −2. Der Logarithmus einer Zahl zwischen 0 und 1 ist negativ, der von 1 ist null; von null und negativen Zahlen gibt es keinen
+- Rechenregeln: lg (a·b) = lg a + lg b · lg (a/b) = lg a − lg b · lg aⁿ = n·lg a. Sie sind die Potenzgesetze, nur von der Seite der Hochzahlen gelesen: Beim Multiplizieren addieren sich die Hochzahlen
 - Stützwerte: lg 2 ≈ 0,3 · lg 3 ≈ 0,48 · lg 5 ≈ 0,7
+- Alle anderen folgen daraus: lg 4 = 2 · lg 2 ≈ 0,6; lg 8 ≈ 0,9; lg 5 = lg (10/2) = 1 − 0,3 = 0,7; lg 6 ≈ 0,78; lg 9 ≈ 0,95; lg 7 liegt dazwischen, etwa 0,85
+- Zahl in wissenschaftlicher Schreibweise: lg (a · 10ⁿ) = lg a + n. Beispiel: lg 3000 = lg 3 + 3 ≈ 3,48; lg 0,02 = lg 2 − 2 ≈ −1,7
 B funktionen.svg | Exponentialfunktion und Logarithmus sind Umkehrungen voneinander: Die eine wächst immer schneller, der andere immer langsamer.
 - Natürlicher Logarithmus ln: Basis e ≈ 2,72; ln x ≈ 2,3 · lg x; ln 2 ≈ 0,69
-- Aus 10ˣ = a folgt x = lg a
+- Aus 10ˣ = a folgt x = lg a. Eine Gleichung mit einer anderen Basis löst man, indem man auf beiden Seiten den Logarithmus nimmt: 2ˣ = 1000 → x · lg 2 = 3 → x = 3 : 0,3 = 10
+= Zusammenhänge und was der TMS fragt
+- Chemie: pH = −lg [H⁺]; ein pH-Schritt ist ein Faktor 10 in der H⁺-Konzentration, und lg 2 = 0,3 erklärt, warum [H⁺] = 2 · 10⁻⁵ mol/l den pH 4,7 ergibt
+- Physik: Dezibel sind zehnmal der Logarithmus eines Intensitätsverhältnisses; +10 dB heißt zehnfache Intensität
+- Biologie und Medizin: Wachstum und Abbau verlaufen exponentiell; die Zahl der Verdopplungen oder Halbierungen ist ein Logarithmus zur Basis 2
+- Typische Aufgaben: einen Bruch aus Zehnerpotenzen auswerten, eine Summe oder Differenz von Logarithmen bestimmen, lg einer „krummen“ Zahl aus lg 2 und lg 3 zusammensetzen, eine Exponentialgleichung lösen
 T Potenz | Kurzschreibweise für wiederholtes Multiplizieren: aⁿ
 T Basis | die Zahl, die potenziert wird
 T Exponent | die Hochzahl
 T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten
-> Beispiel: (2·10⁻³ · 6·10⁵) : (4·10⁻²) = 3 · 10⁴.
-! Merke: Mit lg 2 und lg 3 lassen sich fast alle Werte abschätzen (lg 6 = 0,3 + 0,48).
-? Falle: lg (a + b) ist nicht lg a + lg b.
+T Wissenschaftliche Schreibweise | Zahl als Vorzahl zwischen 1 und 10 mal einer Zehnerpotenz, z. B. 4,2 · 10⁻³
+> **Beispiel 1: Ein Bruch aus Zehnerpotenzen.** Berechne $\dfrac{3 \cdot 10^{4} \cdot 8 \cdot 10^{-7}}{6 \cdot 10^{-5}}$.
++ 1. Vorzahlen für sich: 3 · 8 : 6 = 24 : 6 = 4.
++ 2. Hochzahlen für sich: Zähler 4 + (−7) = −3; durch den Nenner: −3 − (−5) = +2.
++ 3. Ergebnis: 4 · 10² = 400.
++ 4. Probe durch Überschlag: 3 · 10⁴ · 8 · 10⁻⁷ = 24 · 10⁻³ = 0,024; 0,024 : 0,00006 = 400.
++
++ **Beispiel 2: Logarithmus einer krummen Zahl.** Schätze lg 0,006 und lg 1200.
++ 1. 0,006 = 6 · 10⁻³. lg 6 = lg 2 + lg 3 ≈ 0,3 + 0,48 = 0,78.
++ 2. lg 0,006 ≈ 0,78 − 3 = −2,22.
++ 3. 1200 = 12 · 10² = 4 · 3 · 10². lg 1200 ≈ 0,6 + 0,48 + 2 = 3,08.
++ 4. Plausibel: 1200 liegt knapp über 1000, der Logarithmus knapp über 3.
++
++ **Beispiel 3: Vom pH zur Konzentration und zurück.** Eine Lösung hat [H⁺] = 4 · 10⁻⁶ mol/l. Welcher pH? Welche [H⁺] hat eine Lösung mit pH 8,3?
++ 1. pH = −lg (4 · 10⁻⁶) = −(lg 4 − 6) = 6 − 0,6 = 5,4.
++ 2. pH 8,3 bedeutet lg [H⁺] = −8,3 = 0,7 − 9.
++ 3. $10^{0{,}7} \approx 5$ (weil lg 5 ≈ 0,7), also [H⁺] ≈ 5 · 10⁻⁹ mol/l.
++
++ **Beispiel 4: Exponentialgleichungen.** Löse 10ˣ = 20 und 2ˣ = 10⁶.
++ 1. 10ˣ = 20 → x = lg 20 = lg 2 + 1 ≈ 1,3.
++ 2. 2ˣ = 10⁶: Logarithmus auf beiden Seiten: x · lg 2 = 6.
++ 3. x = 6 : 0,3 = 20. Kontrolle mit 2¹⁰ ≈ 10³: 2²⁰ ≈ 10⁶.
+! Merke: Mit lg 2 und lg 3 lassen sich fast alle Werte abschätzen (lg 6 = 0,3 + 0,48). Vorzahlen und Hochzahlen immer getrennt rechnen.
+? - lg (a + b) ist nicht lg a + lg b; die Regel gilt nur für das Produkt.
++ - Beim Teilen durch eine negative Hochzahl das Vorzeichen falsch behandeln: 10³ : 10⁻² = 10⁵, nicht 10¹.
++ - (10²)³ mit 10² · 10³ verwechseln: Potenz einer Potenz heißt multiplizieren (10⁶), nicht addieren (10⁵).
 F Was ergibt 10⁻³ · 10⁵? | 10² = 100.
 F Wie groß ist lg 0,001? | −3.
 F Schätze lg 200. | lg 2 + lg 100 = 0,3 + 2 = 2,3.
+F Wie viele Verdopplungen braucht es ungefähr für einen Faktor 1000? | Etwa zehn, denn 2¹⁰ = 1024 ≈ 10³.
+F Wie groß ist $\sqrt{9 \cdot 10^{-8}}$? | 3 · 10⁻⁴.
 
 #M2
 Z Du kannst Prozentwert, Grundwert und Prozentsatz berechnen und Änderungen als Faktor schreiben.
 Z Du kannst proportionale und antiproportionale Zuordnungen mit dem Dreisatz lösen.
-E Prozentrechnung und Dreisatz stecken in fast jeder Rechenaufgabe des Tests, von der Dosierung bis zur Statistik. Der sicherste Weg ist immer derselbe: Prozentangaben in Faktoren umwandeln und bei jedem Prozent fragen, worauf es sich bezieht.
+Z Du kannst von einem Wert nach einer Änderung auf den Ausgangswert zurückrechnen und Prozent von Prozentpunkten unterscheiden.
+E Prozentrechnung und Dreisatz stecken in fast jeder Rechenaufgabe des Tests, von der Dosierung bis zur Statistik. Der sicherste Weg ist immer derselbe: Prozentangaben in Faktoren umwandeln und bei jedem Prozent fragen, worauf es sich bezieht. „Prozent“ heißt nichts anderes als „Hundertstel“: 7 % sind 7/100 = 0,07. Wer so denkt, braucht keine eigenen Formeln für Zuwachs, Abnahme oder Rückrechnung, sondern multipliziert und teilt nur.
 = Prozent
 - Prozentwert = Grundwert × Prozentsatz/100
-- Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen multiplizieren
+- Zum Kopfrechnen helfen Brüche: 50 % = ½, 25 % = ¼, 20 % = ⅕, 12,5 % = ⅛, 10 % = 1/10, 33⅓ % = ⅓. Und Prozent ist vertauschbar: 8 % von 50 = 50 % von 8 = 4
+- Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen multiplizieren. Der Grund: Jede neue Änderung bezieht sich auf den schon geänderten Wert, nicht auf den Anfang. Dreimal +10 % ergibt 1,1³ = 1,331, also +33,1 % und nicht +30 %
 - Prozent und Prozentpunkte unterscheiden (von 20 % auf 25 % = +5 Punkte = +25 %)
-- Rückrechnen: Grundwert = Prozentwert : Faktor (nach +25 % sind es 150 → vorher 120)
+- Rückrechnen: Grundwert = Prozentwert : Faktor (nach +25 % sind es 150 → vorher 120). Falsch wäre, vom neuen Wert 25 % abzuziehen (150 − 37,5 = 112,5), denn die 25 % beziehen sich auf den alten Wert
 - Promille: 1 ‰ = 0,1 % = 1/1000
 = Dreisatz
 - Dreisatz: erst auf 1 rechnen, dann auf die gesuchte Menge
 - Proportional: Quotient konstant; antiproportional: Produkt konstant
 - Antiproportional: erst das Produkt bilden (Personen × Zeit), dann teilen
+- Vor dem Rechnen eine Satzprobe: „Je mehr …, desto mehr …“ heißt proportional, „je mehr …, desto weniger …“ heißt antiproportional. Mehr Pumpen füllen ein Becken schneller: antiproportional
+- Der Dreisatz geht auch in einem Schritt mit einem Faktor: 4 Tabletten wiegen 2 g, 10 Tabletten sind das 2,5-Fache, also 5 g
+= Zusammenhänge und was der TMS fragt
+- Medizin: Dosierungen, Infusionsraten, Laborwerte vor und nach einer Behandlung, Körperzusammensetzung (Fett- und Wasseranteil)
+- Statistik: Häufigkeiten und Anteile in Studien, Prozentpunkte bei Raten
+- Quantitative und formale Probleme bauen fast immer auf Prozent und Dreisatz auf; dort kommen nur mehr Schritte hinzu
+- Typische Aufgaben: zwei Änderungen nacheinander, den Ausgangswert aus dem neuen Wert bestimmen, einen Anteil nach Änderung des Ganzen neu berechnen, Arbeitszeit bei mehr oder weniger Personen
 T Grundwert | das Ganze, auf das sich der Prozentsatz bezieht
 T Prozentwert | der Anteil am Grundwert in der Einheit des Grundwerts
 T Prozentpunkt | Differenz zweier Prozentsätze
 T Proportional | zwei Größen wachsen im gleichen Verhältnis
-> Beispiel: +25 %, danach −20 %: 1,25 · 0,8 = 1,0 → unverändert.
-! Merke: Immer fragen: Prozent wovon?
-? Falle: Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), neu berechnen.
+T Antiproportional | wird die eine Größe k-mal so groß, wird die andere k-mal so klein; das Produkt bleibt gleich
+T Änderungsfaktor | Zahl, mit der man multipliziert, um den neuen Wert zu erhalten: 1 + p/100 bei Zunahme, 1 − p/100 bei Abnahme
+> **Beispiel 1: Auf den Ausgangswert zurück.** Nach einer Blutung ist der Hämoglobinwert um 15 % gesunken und liegt bei 11,9 g/dl. Wie hoch war er vorher?
++ 1. Faktor der Änderung: 1 − 0,15 = 0,85.
++ 2. Neu = Alt · 0,85, also Alt = 11,9 : 0,85.
++ 3. 11,9 : 0,85 = 1190 : 85 = 14 g/dl.
++ 4. Probe: 15 % von 14 sind 2,1; 14 − 2,1 = 11,9.
++
++ **Beispiel 2: Prozent oder Prozentpunkte?** Der Anteil der Raucher in einer Gruppe sinkt von 25 % auf 20 %. Um wie viel ist er gesunken?
++ 1. Differenz der Prozentsätze: 25 − 20 = 5 Prozentpunkte.
++ 2. Relativ zum Ausgangswert: 5 : 25 = 0,2, also um 20 %.
++ 3. Beide Angaben sind richtig, sie messen Verschiedenes; die Frage entscheidet, welche gemeint ist.
++
++ **Beispiel 3: Der Grundwert ändert sich mit.** Ein Läufer wiegt 70 kg, davon sind 60 % Wasser. Er verliert beim Lauf 2 kg Schweiß (nur Wasser). Wie hoch ist sein Wasseranteil danach?
++ 1. Wasser vorher: 60 % von 70 kg = 42 kg.
++ 2. Wasser nachher: 40 kg; Körpermasse nachher: 68 kg.
++ 3. Anteil: 40 : 68 ≈ 0,588, also etwa 58,8 %.
++ 4. Falsch wäre 60 % − 2 % = 58 %: Die 2 kg sind keine 2 Prozentpunkte, und das Ganze ist auch kleiner geworden.
++
++ **Beispiel 4: Mehr Pumpen, weniger Zeit.** 5 gleiche Pumpen leeren einen Tank in 12 h. Wie lange brauchen 4 Pumpen?
++ 1. Satzprobe: weniger Pumpen, mehr Zeit, also antiproportional.
++ 2. Produkt bilden: 5 · 12 = 60 Pumpenstunden.
++ 3. Durch die neue Zahl teilen: 60 : 4 = 15 h.
+! Merke: Immer fragen: Prozent wovon? Prozentänderungen werden als Faktoren multipliziert, nie einfach addiert.
+? - Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), den Anteil neu berechnen.
++ - Beim Rückrechnen den Prozentsatz vom neuen Wert abziehen, statt durch den Faktor zu teilen.
++ - Prozentpunkte und Prozent verwechseln, oder +20 % und −20 % für „unverändert“ halten.
 F Wie viel sind 15 % von 80? | 12.
 F Ein Wert steigt um 20 % und fällt dann um 20 %. Wo liegt er? | Bei 96 % des Ausgangswerts (1,2 · 0,8).
 F 4 Pumpen füllen ein Becken in 6 h. Wie lange brauchen 3 Pumpen? | 8 h.
+F Nach einer Erhöhung um 50 % kostet etwas 90 €. Was kostete es vorher? | 90 : 1,5 = 60 €.
+F Wie viel sind 0,5 ‰ in Prozent? | 0,05 %.
 
 #M3
 Z Du kannst Flächen und Volumen der Grundkörper berechnen.
 Z Du kannst angeben, wie sich Fläche und Volumen ändern, wenn man einen Körper vergrößert.
-E Flächen und Volumen braucht man für Dosierungen, Durchflüsse und Gefäßquerschnitte. Noch wichtiger ist das Skalieren: Warum kühlen kleine Kinder schneller aus als Erwachsene? Weil die Oberfläche langsamer wächst als das Volumen.
+Z Du kannst Flächen- und Volumeneinheiten umrechnen und den Satz des Pythagoras anwenden.
+E Flächen und Volumen braucht man für Dosierungen, Durchflüsse und Gefäßquerschnitte. Noch wichtiger ist das Skalieren: Warum kühlen kleine Kinder schneller aus als Erwachsene? Weil die Oberfläche langsamer wächst als das Volumen. Im Test werden selten neue Formeln verlangt; meist geht es darum, die Grundformeln sicher einzusetzen und vorherzusagen, um welchen Faktor sich eine Größe ändert, wenn sich eine Länge ändert.
 = Flächen
 - Rechteck A = a·b · Dreieck A = ½·g·h · Kreis A = π·r², Umfang U = 2π·r
+- Das Dreieck ist ein halbes Rechteck mit derselben Grundseite und Höhe, daher das ½. Beim Kreis steht der Radius im Quadrat, weil eine Fläche immer das Produkt zweier Längen ist
 - Trapez A = ½·(a + c)·h · Satz des Pythagoras im rechtwinkligen Dreieck: a² + b² = c²
+- Dabei ist c die Hypotenuse, die längste Seite gegenüber dem rechten Winkel. Merkenswerte ganzzahlige Dreiecke: 3–4–5, 6–8–10, 5–12–13
 = Volumen
 - Quader V = a·b·c · Zylinder V = π·r²·h · Kugel V = 4/3·π·r³, Oberfläche O = 4π·r²
+- Jedes Prisma und jeder Zylinder folgt demselben Muster: Grundfläche mal Höhe. Wer das weiß, braucht für den Zylinder keine eigene Formel
 B geometrie.svg | Grundkörper mit ihren Formeln. Bei doppelter Kantenlänge wächst die Oberfläche auf das Vierfache, das Volumen auf das Achtfache.
+= Einheiten
+- 1 cm³ = 1 ml; 1 dm³ = 1 l
+- 1 m³ = 1000 l; 1 l = 1000 cm³
+- Flächeneinheiten rechnen mit dem Quadrat, Volumeneinheiten mit der dritten Potenz des Längenfaktors: 1 m = 100 cm, also 1 m² = 10⁴ cm² und 1 m³ = 10⁶ cm³
 = Skalieren
 - Skalierung um Faktor k: Längen × k, Flächen × k², Volumen × k³
-- Oberfläche/Volumen sinkt mit der Größe
-- 1 cm³ = 1 ml; 1 dm³ = 1 l
+- Oberfläche/Volumen sinkt mit der Größe. Für die Kugel gilt O/V = 3/r: Bei doppeltem Radius halbiert sich das Verhältnis
+- Bei gleicher Dichte ist die Masse proportional zum Volumen, wächst also mit k³; Wärmeabgabe und Stoffaustausch laufen über die Oberfläche, wachsen also nur mit k². Darum haben kleine Lebewesen und Zellen relativ viel Austauschfläche, und große Zellen teilen sich, bevor ihr Verhältnis zu klein wird
 - Gefäßquerschnitt: doppelter Durchmesser bedeutet vierfache Fläche
 - π ≈ 3,14; zum Überschlagen genügt 3
+= Zusammenhänge und was der TMS fragt
+- Physik: Strömungsgeschwindigkeit = Volumenstrom : Querschnittsfläche; Druck = Kraft : Fläche
+- Biologie: Oberfläche-Volumen-Verhältnis von Zellen, Lungenbläschen und Darmzotten; Medizin: Dosierung nach Körperoberfläche bei Kindern
+- Typische Aufgaben: Volumen eines Gefäßes oder einer Spritze, Wirkung einer Radius- oder Durchmesseränderung, Masse eines größeren Körpers bei gleichen Proportionen
 T Radius | Abstand vom Mittelpunkt zum Rand; halber Durchmesser
 T Mantelfläche | gekrümmte Seitenfläche eines Zylinders: 2π·r·h
 T Oberfläche-Volumen-Verhältnis | Oberfläche geteilt durch Volumen; bei kleinen Körpern groß
-> Beispiel: Spritze r = 1 cm, h = 5 cm: V = π·1·5 ≈ 15,7 ml.
-! Merke: doppelter Radius → 4-fache Fläche, 8-faches Volumen.
-? Falle: Durchmesser und Radius nicht verwechseln.
+T Hypotenuse | längste Seite im rechtwinkligen Dreieck, gegenüber dem rechten Winkel
+T Skalierungsfaktor | Faktor, um den alle Längen eines Körpers vergrößert oder verkleinert werden
+> **Beispiel 1: Spritze.** Eine Spritze hat innen den Radius r = 1 cm und eine Füllhöhe von h = 5 cm. Welches Volumen fasst sie?
++ 1. Grundfläche: π · r² = π · 1 cm² ≈ 3,14 cm².
++ 2. Volumen: 3,14 cm² · 5 cm ≈ 15,7 cm³.
++ 3. Einheit: 1 cm³ = 1 ml, also etwa 15,7 ml.
++
++ **Beispiel 2: Wie schnell fließt das Blut in der Aorta?** Das Herz fördert 6 l/min, die Aorta hat einen Durchmesser von 2 cm.
++ 1. Radius 1 cm, Querschnitt π · 1 cm² ≈ 3,14 cm².
++ 2. Volumenstrom: 6 l/min = 6000 cm³ : 60 s = 100 cm³/s.
++ 3. Geschwindigkeit = Volumenstrom : Fläche = 100 : 3,14 ≈ 32 cm/s.
++ 4. Einheitenprobe: (cm³/s) : cm² = cm/s.
++
++ **Beispiel 3: Kind und Erwachsener.** Ein Kind sei vereinfacht ein auf die Hälfte verkleinerter Erwachsener (alle Längen × ½). Wie ändern sich Oberfläche, Masse und Oberfläche pro kg?
++ 1. Oberfläche: × (½)² = ¼.
++ 2. Masse (bei gleicher Dichte wie das Volumen): × (½)³ = ⅛.
++ 3. Oberfläche pro kg: ¼ : ⅛ = 2, also doppelt so viel.
++ 4. Folge: Das Kind gibt pro kg doppelt so viel Wärme ab und kühlt schneller aus.
++
++ **Beispiel 4: Pythagoras.** Ein Patient geht 6 m geradeaus und dann rechtwinklig 8 m weiter. Wie weit ist er in Luftlinie vom Start entfernt?
++ 1. Die beiden Wege sind die Katheten, die Luftlinie ist die Hypotenuse.
++ 2. c² = 6² + 8² = 36 + 64 = 100.
++ 3. c = 10 m (das Dreieck 3–4–5, verdoppelt).
+! Merke: doppelter Radius → 4-fache Fläche, 8-faches Volumen. Flächen mit k², Volumen mit k³.
+? - Durchmesser und Radius nicht verwechseln: Steht der Durchmesser da, erst halbieren, dann quadrieren.
++ - Flächen- und Volumeneinheiten wie Längen umrechnen: 1 m² sind 10 000 cm², nicht 100 cm².
++ - Bei einer Vergrößerung aller Längen um 10 % die Masse auch nur um 10 % erhöhen; richtig ist 1,1³ ≈ 1,33, also etwa +33 %.
 F Welche Fläche hat ein Kreis mit Radius 2 cm? | 4π ≈ 12,6 cm².
 F Wie ändert sich das Volumen einer Kugel bei dreifachem Radius? | Es wird 27-mal so groß.
 F Welches Volumen hat ein Zylinder mit r = 2 cm und h = 10 cm? | 40π ≈ 126 cm³ = 126 ml.
+F Wie viele Liter fasst ein Würfel mit 1 m Kantenlänge? | 1000 l.
+F Wie lang ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Katheten 5 und 12? | 13, denn 25 + 144 = 169.
 
 #M4
 Z Du kannst einfache Wahrscheinlichkeiten und Anzahlen von Möglichkeiten berechnen.
 Z Du kannst Mittelwert, Median und die Kenngrößen eines diagnostischen Tests bestimmen.
-E Medizin arbeitet mit Wahrscheinlichkeiten: Wie sicher ist ein Testergebnis, wie stark streuen Messwerte? Die Grundregeln sind wenige. Schwierig wird es nur, wenn man sie verwechselt.
+Z Du kannst mehrstufige Zufallsversuche mit einem Baumdiagramm lösen und entscheiden, ob die Reihenfolge zählt.
+E Medizin arbeitet mit Wahrscheinlichkeiten: Wie sicher ist ein Testergebnis, wie stark streuen Messwerte? Die Grundregeln sind wenige. Schwierig wird es nur, wenn man sie verwechselt. Bei jeder Aufgabe helfen drei Fragen: Geht es um „und“ oder um „oder“? Zählt die Reihenfolge? Ist das Gegenereignis einfacher zu berechnen?
 = Wahrscheinlichkeit
 - Wahrscheinlichkeit = günstige / mögliche Fälle
+- Das gilt nur, wenn alle Fälle gleich wahrscheinlich sind (fairer Würfel, zufälliges Ziehen). Bei zwei Würfeln sind die 36 geordneten Paare gleich wahrscheinlich, die Augensummen aber nicht: Die 7 kommt sechsmal vor, die 12 nur einmal
 - „Und" bei unabhängigen Ereignissen: multiplizieren; „oder" bei sich ausschließenden: addieren
+- Schließen sich zwei Ereignisse nicht aus, zählt man sonst die Überschneidung doppelt: P(A oder B) = P(A) + P(B) − P(A und B)
 - Gegenereignis: P(mindestens einmal) = 1 − P(keinmal)
 - Wahrscheinlichkeiten liegen zwischen 0 und 1; alle Möglichkeiten zusammen ergeben 1
 - Baumdiagramm: entlang eines Pfades multiplizieren, mehrere Pfade addieren
+B baumdiagramm.svg | Baumdiagramm für zwei Kinder heterozygoter Eltern: Entlang eines Pfades wird multipliziert, die vier Endwahrscheinlichkeiten ergeben zusammen 1.
 = Kombinatorik
 - Kombinatorik: n! Reihenfolgen; Auswahl von k aus n ohne Reihenfolge: n! / (k!·(n−k)!)
 - Mit Reihenfolge: n·(n−1)·…; mit Zurücklegen: nᵏ
+- Warum durch k! geteilt wird: Mit Reihenfolge gezählt kommt jede Gruppe aus k Personen k!-mal vor, einmal für jede Anordnung derselben Personen. Im Kopf rechnet man die Auswahl als Bruch und kürzt vorher: 2 aus 8 = (8 · 7) : (2 · 1) = 28
+- Entscheidungshilfe: Ändert ein Vertauschen der Gewählten das Ergebnis (Startplätze, Ämter, Codes)? Dann zählt die Reihenfolge. Sind alle Gewählten gleichberechtigt (Gruppe, Team, Stichprobe)? Dann nicht
+- Mehrere unabhängige Auswahlen werden multipliziert: 3 Vorspeisen und 4 Hauptgerichte ergeben 12 Menüs
 = Statistik
 - Mittelwert: Summe / Anzahl; Median: mittlerer Wert der geordneten Reihe; Modus: häufigster Wert
+- Bei einer geraden Zahl von Werten ist der Median der Mittelwert der beiden mittleren. Aus einer Häufigkeitstabelle bildet man den Mittelwert mit Gewichten: Summe von (Wert × Anzahl) durch die Gesamtzahl
 - Standardabweichung: Maß für die Streuung um den Mittelwert
 - Testgüte: Sensitivität = Anteil erkannter Kranker; Spezifität = Anteil erkannter Gesunder
 - Normalverteilung: etwa 68 % der Werte liegen innerhalb einer, etwa 95 % innerhalb zweier Standardabweichungen um den Mittelwert
 - Korrelation bedeutet nicht Ursache
+= Zusammenhänge und was der TMS fragt
+- Biologie: Erbgänge sind Wahrscheinlichkeitsrechnung; Aa × Aa ergibt ¼ aa, und zwei Kinder sind unabhängige Ereignisse
+- Medizin: Sensitivität, Spezifität und Vorhersagewert (mehr dazu in der Lektion Mischen, Verdünnen, Anteile); Referenzbereiche von Laborwerten beruhen oft auf den mittleren 95 %
+- Diagramme und Tabellen: Mittelwert und Median aus einer Grafik ablesen
+- Typische Aufgaben: „mindestens einmal“, Auswahl mit und ohne Reihenfolge, Teams aus zwei Gruppen, Mittelwert gegen Median bei Ausreißern
 T Gegenereignis | alle Fälle, in denen das Ereignis nicht eintritt
 T Fakultät n! | Produkt aller ganzen Zahlen von 1 bis n
 T Median | Wert, der die geordnete Reihe in zwei gleich große Hälften teilt
 T Sensitivität | Anteil der Kranken, die der Test als krank erkennt
 T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt
-> Beispiel: 3 aus 10: (10·9·8) : (3·2·1) = 120.
-! Merke: Ausreißer ziehen den Mittelwert, kaum den Median.
-? Falle: „Mindestens eine" immer über das Gegenereignis rechnen.
+T Unabhängige Ereignisse | das Eintreten des einen ändert die Wahrscheinlichkeit des anderen nicht
+> **Beispiel 1: Zwei Kinder, ein Baumdiagramm.** Beide Eltern sind Aa für eine rezessive Krankheit. Wie wahrscheinlich sind beide Kinder gesund, und wie wahrscheinlich ist mindestens eines krank?
++ 1. Pro Kind: P(aa, krank) = ¼, P(gesund) = ¾. Die Kinder sind unabhängig.
++ 2. Beide gesund (ein Pfad): ¾ · ¾ = 9/16.
++ 3. Mindestens eines krank über das Gegenereignis: 1 − 9/16 = 7/16.
++ 4. Probe über die Pfade: ¼ · ¾ + ¾ · ¼ + ¼ · ¼ = 3/16 + 3/16 + 1/16 = 7/16.
++
++ **Beispiel 2: Zählt die Reihenfolge?** Aus 8 Studierenden werden 2 für ein Praktikum ausgelost. Wie viele Möglichkeiten gibt es? Und wenn einer Leiter, der andere Vertreter wird?
++ 1. Ohne Reihenfolge (zwei gleiche Plätze): (8 · 7) : (2 · 1) = 28.
++ 2. Mit Reihenfolge (zwei verschiedene Ämter): 8 · 7 = 56.
++ 3. Kontrolle: Jedes Paar kommt mit Ämtern zweimal vor (A leitet oder B leitet), 28 · 2 = 56.
++
++ **Beispiel 3: Mittelwert und Median.** Fünf Patienten liegen 2, 3, 4, 4 und 17 Tage im Krankenhaus.
++ 1. Mittelwert: (2 + 3 + 4 + 4 + 17) : 5 = 30 : 5 = 6 Tage.
++ 2. Median: Die Reihe ist schon geordnet, der mittlere (3.) Wert ist 4 Tage. Modus: 4 Tage.
++ 3. Der Ausreißer 17 hebt den Mittelwert über vier der fünf Werte; den Median lässt er unberührt.
++
++ **Beispiel 4: Sensitivität und Spezifität aus Zahlen.** Ein Test wird an 200 Kranken und 800 Gesunden geprüft. 180 Kranke sind positiv, 760 Gesunde negativ.
++ 1. Sensitivität = erkannte Kranke : alle Kranken = 180 : 200 = 90 %.
++ 2. Spezifität = als gesund erkannte Gesunde : alle Gesunden = 760 : 800 = 95 %.
++ 3. Falsch positiv sind 800 − 760 = 40 Gesunde; unter allen 220 Positiven sind also 180 wirklich krank.
+! Merke: Ausreißer ziehen den Mittelwert, kaum den Median. „Und“ multiplizieren, „oder“ addieren, „mindestens einmal“ über das Gegenereignis.
+? - „Mindestens eine“ immer über das Gegenereignis rechnen; einfaches Addieren (⅙ + ⅙) zählt den Fall „beide“ doppelt.
++ - Mit Reihenfolge rechnen, obwohl eine Gruppe gleichberechtigter Personen gesucht ist, oder umgekehrt.
++ - Sensitivität und Spezifität vertauschen: Die Sensitivität bezieht sich nur auf die Kranken, die Spezifität nur auf die Gesunden.
 F Wie wahrscheinlich ist es, mit zwei Würfeln zweimal eine Sechs zu werfen? | 1/6 · 1/6 = 1/36.
 F Wie groß ist der Median von 3, 9, 4, 20, 5? | 5.
 F Wie wahrscheinlich ist bei zwei Münzwürfen mindestens einmal Kopf? | 1 − 1/4 = 3/4.
+F Wie viele Reihenfolgen gibt es für 4 Personen in einer Schlange? | 4! = 24.
+F Ein Laborwert ist normalverteilt mit Mittelwert 100 und Standardabweichung 10. In welchem Bereich liegen etwa 95 % der Werte? | Zwischen 80 und 120 (± 2 Standardabweichungen).
