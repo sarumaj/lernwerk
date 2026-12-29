@@ -433,6 +433,7 @@ e Abgespalten wird Wasser, nicht Wasserstoff.
 
 #CG5
 I CG5-1
+Y tag:mesomerie
 Q Welche Aussage über Benzol (C₆H₆) trifft zu?
 A Im Ring wechseln sich kurze Doppel- und lange Einfachbindungen ab.
 B Jedes C-Atom trägt zwei H-Atome.

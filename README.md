@@ -49,7 +49,8 @@ opens in a new tab instead, because YouTube refuses playback there.
   in the browser.
 - `content/courses/<id>/` course content as text files (format documented in
   `scripts/build_content.py`).
-- `scripts/build_content.py` validates the content and writes `app/src/data.json`.
+- `scripts/build_content.py` validates the content and writes `app/src/data.json`; with
+  `scripts/coverage_rule.py` it checks a course's `targets.tsv` and reports in `dist/coverage.md`.
 - `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless
   Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
@@ -61,6 +62,7 @@ opens in a new tab instead, because YouTube refuses playback there.
 ```sh
 make            # content -> app -> PDFs
 make content    # validate only
+make ratchet    # raise the coverage floors to today's question counts
 ```
 
 Requirements for building: Node 24 (`.nvmrc`) for the app; Python 3 with the packages of
@@ -72,6 +74,11 @@ Requirements for building: Node 24 (`.nvmrc`) for the app; Python 3 with the pac
 Create `content/courses/<id>/` with `course.json` (title, subjects, exam formats, test-day order),
 `catalog.tsv` (key, subject, section, topic), `lessons/*.txt`, `questions/<module>/*.txt` and
 `videos.tsv`. Run `make`. The course appears on the start page.
+
+Optionally add `targets.tsv` and `sources.tsv`: the official targets of the course (source, page,
+confidence, catalog keys, the questions each should have). The build then fails on a catalog key
+that no target names and on a target that lost questions, and `dist/coverage.md` shows the gap per
+target (columns in `scripts/coverage_rule.py`).
 
 ### Figures and credits
 

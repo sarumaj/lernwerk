@@ -1,0 +1,12 @@
+# Sources of targets.tsv (scripts/coverage_rule.py): id, conf (O official, S secondary), url, title.
+id	conf	url	title
+P1	O	https://www.tms-info.org/wp-content/uploads/geplante-TMSnat-Aufgaben.pdf	Geplante Zusammensetzung des TMSnat, Stand 26.06.2026
+P2	O	https://www.tms-info.org/wp-content/uploads/informationsbroschuere_tms.pdf	TMS Beispielaufgaben / Informationsbroschüre, ITB 2025
+P3	O	https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf	Satzung der Universität Heidelberg zur Durchführung des TMSnat, 03.02.2026
+P4T	O	https://www.tms-info.org/wichtiges-am-testtag/	Wichtiges am Testtag
+P4R	O	https://www.tms-info.org/testregeln/	Testregeln
+P4F	O	https://www.tms-info.org/fristen-und-termine/	Fristen und Termine
+P5	O	https://web.archive.org/web/20260217112914/https://www.auswahltestzentrale.de/medicine2026F/dokuments/Themenkatalog_HAM_Nat_2024_Herbst_20240612.pdf	Themenkatalog HAM-Nat, Stand Juli 2024 (archived copy)
+S1	S	https://www.e-fellows.net/wissen-mediziner-life-scientists/tmsnat	e-fellows: TMSnat
+S2	S	https://www.profiling-institut.de/medizinertest/	Profiling Institut: TMSnat-Übungstest
+S5	S	https://www.howtomed.de/blogs/tmsnat/naturwissenschaftliche-kenntnisse	HOWTOMED: Naturwissenschaftliche Kenntnisse
