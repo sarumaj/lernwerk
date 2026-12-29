@@ -507,3 +507,379 @@ b 4 ist um den Faktor 10 zu klein.
 c 20 ist das Herzzeitvolumen in l/min.
 d 60 ergibt sich bei 50 kg Körpermasse.
 e 267 entsteht, wenn 20 000 ml durch 75 geteilt werden, ohne die Sauerstoffabgabe zu berücksichtigen.
+
+#QF3
+I QF3-d23d16
+Y format:symbolisch source:ai-checked
+Q Ein Medikament wird nach Körpermasse dosiert: Am Tag erhält ein Patient $d$ Milligramm je Kilogramm seiner Körpermasse $m$, verteilt auf $n$ gleich große Einzelgaben. Die Tageshöchstmenge von $H$ Milligramm wird bei diesem Patienten nicht erreicht. Nach welcher Formel ergibt sich die Einzelgabe $E$ in Milligramm?
+A $E = \dfrac{d}{m \cdot n}$
+B $E = d \cdot m \cdot n$
+C* $E = \dfrac{d \cdot m}{n}$
+D $E = \dfrac{H}{n}$
+E $E = \dfrac{n \cdot m}{d}$
+L Tagesmenge: $d \cdot m$ Milligramm. Sie wird auf $n$ Gaben verteilt, also $E = \dfrac{d \cdot m}{n}$. Probe mit Zahlen: 2 mg/kg, 70 kg, 2 Gaben ergeben 140 mg am Tag und 70 mg je Gabe.
+K 2*70/2 ~ 70
+a Hier wurde durch die Körpermasse geteilt, obwohl die Tagesmenge bei fester Dosis je Kilogramm proportional zur Körpermasse wächst.
+b Die Tagesmenge wurde mit der Zahl der Gaben multipliziert statt durch sie geteilt; bei mehr als einer Gabe wäre jede Einzelgabe dann größer als die ganze Tagesmenge.
+d Die Höchstmenge gilt nur als Obergrenze; laut Text wird sie bei diesem Patienten nicht erreicht.
+e Hier sind $d$ und $n$ vertauscht: Mehr Milligramm je Kilogramm müssen eine größere Einzelgabe ergeben, mehr Gaben am Tag eine kleinere.
+
+#QF3
+I QF3-afbcd8
+Y format:symbolisch source:ai-checked
+Q Die Sauerstoffaufnahme $\dot{V}$ des Körpers ist das Produkt aus dem Herzzeitvolumen und der Differenz zwischen dem Sauerstoffgehalt des arteriellen Blutes $c_a$ und dem des venösen Blutes $c_v$. Das Herzzeitvolumen ist das Produkt aus dem Schlagvolumen $V_S$ und der Herzfrequenz $f$. Nach welcher Formel lässt sich das Schlagvolumen berechnen?
+A* $V_S = \dfrac{\dot{V}}{f \cdot (c_a - c_v)}$
+B $V_S = \dfrac{\dot{V} \cdot f}{c_a - c_v}$
+C $V_S = \dfrac{\dot{V}}{f} \cdot (c_a - c_v)$
+D $V_S = \dfrac{f \cdot (c_a - c_v)}{\dot{V}}$
+E $V_S = \dfrac{\dot{V}}{f \cdot (c_v - c_a)}$
+L Aus dem Text: $\dot{V} = V_S \cdot f \cdot (c_a - c_v)$. Teilt man beide Seiten durch $f \cdot (c_a - c_v)$, steht $V_S$ allein.
+b Hier wurde die Herzfrequenz in den Zähler gesetzt; sie steht aber wie die Gehaltsdifferenz als Faktor neben $V_S$ und muss deshalb in den Nenner.
+c Die Gehaltsdifferenz wurde als Faktor stehen gelassen, statt auch durch sie zu teilen; beim Umstellen kommt jeder Faktor neben $V_S$ auf der anderen Seite in den Nenner.
+d Die Formel ist auf den Kopf gestellt: Sie ergibt den Kehrwert des Schlagvolumens.
+e Die Differenz ist falsch herum gebildet; da venöses Blut weniger Sauerstoff enthält, würde das Schlagvolumen negativ.
+
+#QF3
+I QF3-200fa2
+Y format:symbolisch source:ai-checked
+G {"t":"table","h":["Konzentration c (mmol/l)","1","4","9","16","25"],"r":[["Zeit t (s)",6,3,2,1.5,1.2]]}
+K 6/(25**0.5) ~ 1.2
+Q In einem Laborversuch wurde gemessen, wie lange es dauert, bis eine Reaktion sichtbar wird, je nach der Konzentration eines Stoffes. Welche Beziehung zwischen $t$ und $c$ gilt für diese Werte?
+A $t \sim \dfrac{1}{c}$
+B $t \sim \dfrac{1}{c^2}$
+C* $t \sim \dfrac{1}{\sqrt{c}}$
+D $t \sim \sqrt{c}$
+E $t \sim c^2$
+L Das Produkt $t \cdot \sqrt{c}$ ist immer 6: $6 \cdot 1 = 3 \cdot 2 = 2 \cdot 3 = 1{,}5 \cdot 4 = 1{,}2 \cdot 5 = 6$. Also ist $t = \dfrac{6}{\sqrt{c}}$, das heißt $t \sim \dfrac{1}{\sqrt{c}}$.
+a Bei $t \sim 1/c$ müsste $t$ bei vierfacher Konzentration auf ein Viertel sinken (1,5 s), es sinkt aber nur auf die Hälfte (3 s).
+b Bei $t \sim 1/c^2$ müsste $t$ bei vierfacher Konzentration auf ein Sechzehntel sinken; der Abfall ist viel zu stark.
+d Bei $t \sim \sqrt{c}$ müsste $t$ mit der Konzentration steigen; es sinkt.
+e Bei $t \sim c^2$ müsste $t$ mit der Konzentration stark steigen; es sinkt.
+
+#QF3
+I QF3-9d08ea
+Y format:symbolisch source:ai-checked
+Q Der Body-Mass-Index $B$ ist die Körpermasse $m$ geteilt durch das Quadrat der Körpergröße $h$. Welche Körpergröße hat eine Person mit der Masse $m$ und dem Index $B$?
+A $h = \dfrac{m}{B^2}$
+B* $h = \sqrt{\dfrac{m}{B}}$
+C $h = \sqrt{m \cdot B}$
+D $h = \dfrac{\sqrt{m}}{B}$
+E $h = \left(\dfrac{B}{m}\right)^2$
+L $B = \dfrac{m}{h^2}$, also $h^2 = \dfrac{m}{B}$ und $h = \sqrt{\dfrac{m}{B}}$. Probe: 72 kg und $B = 22{,}5\ \mathrm{kg/m^2}$ ergeben $h^2 = 3{,}2\ \mathrm{m^2}$ und $h \approx 1{,}79$ m.
+K (72/22.5)**0.5 ~ 1.789
+a Hier wurde das Quadrat vom $h$ auf das $B$ verschoben, statt am Ende die Wurzel zu ziehen.
+c Masse und Index wurden multipliziert; aus $h^2 = m/B$ folgt aber ein Quotient.
+d Die Wurzel wurde nur aus dem Zähler gezogen; $B$ muss mit unter die Wurzel.
+e Der Bruch steht auf dem Kopf, und statt der Wurzel wurde quadriert.
+
+#QF3
+I QF3-bb6b16
+Y format:symbolisch source:ai-checked
+Q Man mischt das Volumen $V_1$ einer Lösung der Konzentration $c_1$ mit dem Volumen $V_2$ einer Lösung desselben Stoffes der Konzentration $c_2$. Die Volumina addieren sich. Welche Konzentration $c$ hat die Mischung?
+A $c = \dfrac{c_1 + c_2}{2}$
+B $c = \dfrac{c_1 V_1 + c_2 V_2}{V_1 \cdot V_2}$
+C $c = \dfrac{c_1 V_2 + c_2 V_1}{V_1 + V_2}$
+D* $c = \dfrac{c_1 V_1 + c_2 V_2}{V_1 + V_2}$
+E $c = \dfrac{V_1 + V_2}{c_1 V_1 + c_2 V_2}$
+L Gelöster Stoff in der Mischung: $c_1 V_1 + c_2 V_2$; Gesamtvolumen: $V_1 + V_2$. Konzentration = Menge des gelösten Stoffes : Volumen. Probe: 1 l mit 10 g/l und 3 l mit 2 g/l ergeben 16 g in 4 l, also 4 g/l.
+K (10*1+2*3)/(1+3) ~ 4
+a Der einfache Mittelwert gilt bei verschiedenen Konzentrationen nur für gleiche Volumina; die Probe ergäbe 6 g/l statt 4 g/l.
+b Im Nenner muss das Gesamtvolumen stehen, also die Summe; das Produkt der Volumina hat nicht einmal die Einheit eines Volumens.
+c Die Volumina sind vertauscht: Jede Konzentration muss mit ihrem eigenen Volumen gewichtet werden.
+e Der Bruch steht auf dem Kopf; das ergäbe ein Volumen je Menge gelösten Stoffes.
+
+#QF3
+I QF3-068e66
+Y format:symbolisch source:ai-checked
+Q Zu einem Volumen $V$ einer Lösung der Konzentration $c$ gibt man Wasser, bis die Konzentration auf $c'$ gesunken ist; die Volumina addieren sich. Wie viel Wasser $W$ muss man zugeben?
+A $W = V \cdot \dfrac{c}{c'}$
+B $W = V \cdot \dfrac{c'}{c}$
+C $W = V \cdot (c - c')$
+D $W = V \cdot \left(1 - \dfrac{c'}{c}\right)$
+E* $W = V \cdot \left(\dfrac{c}{c'} - 1\right)$
+L Die Stoffmenge bleibt gleich: $c \cdot V = c' \cdot (V + W)$. Also $V + W = V \cdot \dfrac{c}{c'}$ und $W = V \cdot \left(\dfrac{c}{c'} - 1\right)$. Probe: 100 ml einer Lösung mit 5 mmol/l auf 2 mmol/l verdünnen: $W = 100 \cdot (2{,}5 - 1) = 150$ ml.
+K 100*(5/2-1) ~ 150
+a Das ist das Volumen der fertigen Lösung, nicht die Menge des zugegebenen Wassers; das Ausgangsvolumen muss noch abgezogen werden.
+b Der Bruch steht falsch herum: Da $c' < c$, ergäbe er weniger Wasser als Ausgangslösung, egal wie stark verdünnt werden soll.
+c Hier wurden Konzentrationen subtrahiert und mit einem Volumen multipliziert; das ergibt eine Stoffmenge, kein Volumen.
+d $1 - c'/c$ ist der Anteil des zugegebenen Wassers am Volumen der fertigen Lösung; er wurde mit dem Ausgangsvolumen statt mit dem Endvolumen multipliziert. Die Probe ergäbe 60 ml statt 150 ml.
+
+#QF3
+I QF3-d187a0
+Y format:symbolisch source:ai-checked
+Q Ein ruhiggestellter Muskel verliert in jeder Woche 4 % der Masse, die er zu Beginn dieser Woche hat. Welche Masse $M$ hat er nach $n$ Wochen, wenn er anfangs die Masse $M_0$ hatte?
+A* $M = M_0 \cdot 0{,}96^{\,n}$
+B $M = M_0 \cdot (1 - 0{,}04 \cdot n)$
+C $M = M_0 \cdot 0{,}04^{\,n}$
+D $M = M_0 \cdot 0{,}96 \cdot n$
+E $M = M_0 - 0{,}96^{\,n}$
+L Jede Woche bleiben 96 % der Masse vom Wochenbeginn übrig: Faktor 0,96 je Woche, nach $n$ Wochen $0{,}96^{\,n}$. Probe: nach 2 Wochen $0{,}96^2 = 0{,}9216$, also 92,16 % statt 92 %.
+K 0.96**2 ~ 0.9216
+b Das wäre ein Verlust von 4 % der Anfangsmasse in jeder Woche (linear); laut Text bezieht sich der Verlust auf die Masse zu Beginn der jeweiligen Woche.
+c Hier wurde mit dem verlorenen Anteil potenziert statt mit dem verbleibenden; schon nach einer Woche blieben nur 4 % übrig.
+d Mit $n$ zu multiplizieren statt zu potenzieren ergäbe nach 2 Wochen fast die doppelte Masse.
+e Hier wurde ein Faktor von der Masse abgezogen; die Formel hat nicht einmal überall dieselbe Einheit.
+
+#QF3
+I QF3-37f866
+Y format:symbolisch source:ai-checked
+Q Der Strömungswiderstand eines Blutgefäßes ist proportional zu seiner Länge $l$ und umgekehrt proportional zur vierten Potenz seines Radius $r$. Ein Gefäß hat die Länge $l_1$ und den Radius $r_1$. Welche Länge $l_2$ muss ein Gefäß mit dem Radius $r_2$ haben, damit es denselben Widerstand hat?
+A $l_2 = l_1 \cdot \left(\dfrac{r_1}{r_2}\right)^4$
+B* $l_2 = l_1 \cdot \left(\dfrac{r_2}{r_1}\right)^4$
+C $l_2 = l_1 \cdot \dfrac{r_2}{r_1}$
+D $l_2 = l_1 \cdot \sqrt[4]{\dfrac{r_2}{r_1}}$
+E $l_2 = l_1 + (r_2 - r_1)^4$
+L Gleicher Widerstand: $\dfrac{l_1}{r_1^4} = \dfrac{l_2}{r_2^4}$, also $l_2 = l_1 \cdot \dfrac{r_2^4}{r_1^4}$. Probe: Ein doppelt so weites Gefäß darf 16-mal so lang sein.
+K 2**4 ~ 16
+a Der Bruch ist vertauscht: Ein Gefäß mit größerem Radius hat bei gleicher Länge einen kleineren Widerstand und darf deshalb länger sein, nicht kürzer.
+c Hier wurde die vierte Potenz weggelassen, als wäre der Widerstand nur umgekehrt proportional zum Radius.
+d Die vierte Wurzel ist die Umkehrung der vierten Potenz; gebraucht wird die Potenz selbst.
+e Eine Länge und die vierte Potenz einer Länge kann man nicht addieren; Proportionalität verlangt Faktoren, keine Summen.
+
+#QF3
+I QF3-ace014
+Y format:symbolisch source:ai-checked
+Q Eine Läuferin läuft eine Strecke mit der Geschwindigkeit $v_1$ hin und dieselbe Strecke mit der Geschwindigkeit $v_2$ zurück. Wie groß ist ihr mittleres Tempo $\bar{v}$ (Gesamtstrecke durch Gesamtzeit) für Hin- und Rückweg?
+A $\bar{v} = \dfrac{v_1 + v_2}{2}$
+B $\bar{v} = \dfrac{v_1 \cdot v_2}{v_1 + v_2}$
+C $\bar{v} = \dfrac{v_1 + v_2}{2 \cdot v_1 \cdot v_2}$
+D* $\bar{v} = \dfrac{2 \cdot v_1 \cdot v_2}{v_1 + v_2}$
+E $\bar{v} = \sqrt{v_1 \cdot v_2}$
+L Mit der einfachen Strecke $s$: Gesamtzeit $\dfrac{s}{v_1} + \dfrac{s}{v_2} = s \cdot \dfrac{v_1 + v_2}{v_1 v_2}$, Gesamtstrecke $2s$. Durchschnitt = Strecke : Zeit $= \dfrac{2 v_1 v_2}{v_1 + v_2}$. Probe: hin 10 km/h, zurück 15 km/h ergibt 12 km/h, nicht 12,5 km/h.
+K 2*10*15/(10+15) ~ 12
+a Der Mittelwert der Geschwindigkeiten gälte für gleich lange Zeiten; hier sind die Strecken gleich, und auf der langsamen Strecke verbringt sie mehr Zeit.
+b Hier fehlt der Faktor 2 für die doppelte Strecke; die Probe ergäbe 6 km/h, weniger als die kleinere der beiden Geschwindigkeiten.
+c Das ist der Kehrwert der Durchschnittsgeschwindigkeit: Zeit je Strecke statt Strecke je Zeit.
+e Das geometrische Mittel (Probe: etwa 12,2 km/h) berücksichtigt nicht, dass sie auf dem langsamen Weg länger unterwegs ist.
+
+#QF3
+I QF3-b15877
+Y format:symbolisch source:ai-checked
+Q Beim Laufen steigt der Energieumsatz $P$ (in kcal pro Minute) linear mit der Geschwindigkeit $v$ (in km/h): $P = a + b \cdot v$. Wie viel Energie $e$ (in kcal) verbraucht ein Läufer für einen Kilometer?
+A $e = \dfrac{a + b \cdot v}{v}$
+B $e = \dfrac{a + b \cdot v}{60 \cdot v}$
+C $e = 60 \cdot (a + b \cdot v) \cdot v$
+D $e = \dfrac{v}{60 \cdot (a + b \cdot v)}$
+E* $e = \dfrac{60 \cdot (a + b \cdot v)}{v}$
+L Für einen Kilometer braucht er $\dfrac{1}{v}$ Stunden, also $\dfrac{60}{v}$ Minuten. Energie = Umsatz je Minute · Minuten $= (a + b v) \cdot \dfrac{60}{v}$. Probe: $P = 12$ kcal/min bei 10 km/h ergibt 6 min je km und 72 kcal.
+K 60*12/10 ~ 72
+a Hier fehlt die Umrechnung von Stunden in Minuten: $1/v$ ist die Zeit für einen Kilometer in Stunden, der Umsatz gilt aber je Minute.
+b Hier wurde durch 60 geteilt statt mit 60 multipliziert; eine Stunde hat 60 Minuten, die Zeit in Minuten ist also größer als die in Stunden.
+c Mit $v$ zu multiplizieren hieße, der Läufer bräuchte für einen Kilometer umso länger, je schneller er läuft.
+d Der Bruch steht auf dem Kopf; er ergibt Kilometer je kcal statt kcal je Kilometer.
+
+#QF3
+I QF3-2b1cec
+Y format:symbolisch source:ai-checked
+Q Die renale Clearance $C$ eines Stoffes ist das Plasmavolumen, das die Nieren pro Zeit von diesem Stoff befreien: $C = \dfrac{U \cdot \dot{V}}{P}$. Dabei ist $U$ die Konzentration des Stoffes im Urin, $\dot{V}$ das Harnzeitvolumen und $P$ die Konzentration im Plasma. Nach welcher Formel ergibt sich die Konzentration im Urin?
+A* $U = \dfrac{C \cdot P}{\dot{V}}$
+B $U = \dfrac{C \cdot \dot{V}}{P}$
+C $U = \dfrac{P \cdot \dot{V}}{C}$
+D $U = C \cdot P \cdot \dot{V}$
+E $U = \dfrac{C}{P \cdot \dot{V}}$
+L Beide Seiten mit $P$ multiplizieren: $C \cdot P = U \cdot \dot{V}$; dann durch $\dot{V}$ teilen: $U = \dfrac{C \cdot P}{\dot{V}}$.
+b $P$ und $\dot{V}$ sind vertauscht: $P$ stand im Nenner und muss deshalb auf der anderen Seite in den Zähler.
+c Hier wurde $C$ in den Nenner gesetzt; $C$ steht aber allein auf der anderen Seite und bleibt im Zähler.
+d $\dot{V}$ stand im Zähler neben $U$ und muss deshalb geteilt werden, nicht multipliziert.
+e Hier wurde durch $P$ geteilt statt mit $P$ multipliziert: $P$ stand im Nenner und gehört auf der anderen Seite in den Zähler.
+
+#QF3
+I QF3-382d12
+Y format:symbolisch source:ai-checked
+Q Ein Infusionsbeutel läuft über Pumpe 1 allein in der Zeit $t_1$ leer, über Pumpe 2 allein in der Zeit $t_2$. Jede Pumpe fördert gleichmäßig und unabhängig von der anderen. Wie lange dauert es, wenn beide Pumpen gleichzeitig aus demselben Beutel fördern?
+A $t = \dfrac{t_1 + t_2}{2}$
+B $t = t_1 + t_2$
+C* $t = \dfrac{t_1 \cdot t_2}{t_1 + t_2}$
+D $t = \dfrac{t_1 + t_2}{t_1 \cdot t_2}$
+E $t = \sqrt{t_1 \cdot t_2}$
+L Pumpe 1 schafft je Zeiteinheit $\dfrac{1}{t_1}$ des Beutels, Pumpe 2 $\dfrac{1}{t_2}$; zusammen $\dfrac{1}{t_1} + \dfrac{1}{t_2} = \dfrac{t_1 + t_2}{t_1 t_2}$. Die Zeit ist der Kehrwert. Probe: zwei Pumpen mit je 2 h brauchen zusammen 1 h.
+K 2*2/(2+2) ~ 1
+a Hier wurden die Zeiten gemittelt; addieren muss man aber die Förderraten, und zusammen sind zwei Pumpen schneller als jede einzelne.
+b Die Summe gälte, wenn die Pumpen nacheinander je einen ganzen Beutel leeren würden.
+d Das sind die Raten beider Pumpen zusammen (Beutel je Zeit), noch nicht die Zeit; der Kehrwert fehlt.
+e Das geometrische Mittel liegt immer zwischen $t_1$ und $t_2$; zusammen müssen die Pumpen aber schneller sein als die schnellere allein.
+
+#QF3
+I QF3-523da2
+Y format:symbolisch source:ai-checked
+Q Ein Trainingsumfang $U$ wird in einer Woche um $p$ % erhöht und in der nächsten Woche um $p$ % gesenkt, jeweils bezogen auf den Umfang der Vorwoche. Welcher Umfang ergibt sich am Ende?
+A $U$
+B $U \cdot \left(1 - \dfrac{2p}{100}\right)$
+C $U \cdot \left(1 - \dfrac{p}{100}\right)^2$
+D* $U \cdot \left(1 - \dfrac{p^2}{10\,000}\right)$
+E $U \cdot \left(1 + \dfrac{p}{100}\right)^2$
+L Faktoren multiplizieren: $\left(1 + \dfrac{p}{100}\right) \cdot \left(1 - \dfrac{p}{100}\right) = 1 - \dfrac{p^2}{100^2} = 1 - \dfrac{p^2}{10\,000}$. Probe: +20 % und −20 % ergeben $1{,}2 \cdot 0{,}8 = 0{,}96$, also 4 % weniger.
+K 1.2*0.8 ~ 0.96
+a Die Senkung bezieht sich auf den schon erhöhten Umfang; sie nimmt mehr weg, als vorher dazukam.
+b Hier wurden beide Änderungen als Senkung um $p$ % des ursprünglichen Umfangs gerechnet.
+c Zweimal gesenkt statt einmal erhöht und einmal gesenkt.
+e Zweimal erhöht statt einmal erhöht und einmal gesenkt.
+
+#QF3
+I QF3-b66c36
+Y format:symbolisch source:ai-checked
+Q Bei der Diffusion in einer Richtung gilt für die typische Verschiebung eines Teilchens nach der Zeit $t$: $x = \sqrt{2 \cdot D \cdot t}$; $D$ ist der Diffusionskoeffizient. Nach welcher Zeit erreicht die typische Verschiebung den Wert $x$?
+A $t = \dfrac{\sqrt{x}}{2 D}$
+B* $t = \dfrac{x^2}{2 D}$
+C $t = \dfrac{x^2}{\sqrt{2 D}}$
+D $t = \dfrac{2 D}{x^2}$
+E $t = \dfrac{2 x^2}{D}$
+L Quadrieren: $x^2 = 2 D t$; durch $2D$ teilen: $t = \dfrac{x^2}{2D}$. Die Zeit wächst also mit dem Quadrat der Verschiebung: Die doppelte typische Verschiebung dauert viermal so lange.
+K 2**2 ~ 4
+a Statt zu quadrieren wurde noch einmal die Wurzel gezogen.
+c Beim Quadrieren wurde die Wurzel über $2D$ beibehalten; aus $\sqrt{2Dt}$ wird aber $2Dt$, die Wurzel verschwindet ganz.
+d Der Bruch steht auf dem Kopf; dann würde eine größere Verschiebung weniger Zeit brauchen.
+e Die 2 wurde in den Zähler gesetzt, statt durch sie zu teilen.
+
+#QF3
+I QF3-a8d90b
+Y format:symbolisch source:ai-checked
+Q Bei gleicher Temperatur ist das Produkt aus Druck und Volumen einer Gasmenge konstant. An der Wasseroberfläche (Druck $p_0$) enthält die Lunge eines Tauchers, der die Luft anhält, das Volumen $V_0$. Unter Wasser steigt der Druck je 10 m Tiefe um $p_0$. Welches Volumen $V$ hat die Luft in der Tiefe $h$ (in Metern)?
+A $V = V_0 \cdot \left(1 + \dfrac{h}{10}\right)$
+B $V = \dfrac{V_0}{1 + 10 h}$
+C $V = V_0 \cdot \dfrac{h}{10}$
+D $V = \dfrac{10 \cdot V_0}{h}$
+E* $V = \dfrac{10 \cdot V_0}{10 + h}$
+L Druck in der Tiefe $h$: $p = p_0 \cdot \left(1 + \dfrac{h}{10}\right)$. Aus $p_0 V_0 = p V$ folgt $V = \dfrac{V_0}{1 + h/10} = \dfrac{10 V_0}{10 + h}$. Probe: In 30 m Tiefe herrscht der vierfache Druck; 6 l werden zu 1,5 l.
+K 10*6/(10+30) ~ 1.5
+a Das Volumen wächst hier mit dem Druck; bei konstantem Produkt muss es aber sinken.
+b Die Zunahme des Drucks wurde falsch angesetzt: 1 m Tiefe brächte schon den elffachen Druck.
+c Hier fehlt der Oberflächendruck, und das Volumen wächst mit der Tiefe, statt zu sinken: An der Oberfläche ($h = 0$) wäre es null.
+d Auch hier fehlt der Oberflächendruck; nahe der Oberfläche würde das berechnete Volumen unbegrenzt groß.
+
+#QF2
+I QF2-95eef3
+Y format:symbolisch source:ai-checked
+Q Eine Leistung $P$ (Einheit Watt, $1\ \mathrm{W} = 1\ \mathrm{kg \cdot m^2/s^3}$) soll aus der Masse $m$ (in kg), einer Geschwindigkeit $v$ (in m/s) und einer Zeit $t$ (in s) berechnet werden. Bei welcher Formel ergibt sich für $P$ die Einheit Watt?
+A $P = m \cdot v \cdot t$
+B* $P = \dfrac{m \cdot v^2}{t}$
+C $P = \dfrac{m \cdot v}{t}$
+D $P = m \cdot v^2 \cdot t$
+E $P = \dfrac{m \cdot v^2}{t^2}$
+L Einheitengleichung: $\dfrac{\mathrm{kg} \cdot (\mathrm{m/s})^2}{\mathrm{s}} = \dfrac{\mathrm{kg \cdot m^2}}{\mathrm{s^3}}$, genau die Einheit Watt. Inhaltlich: Energie ($m v^2$ bis auf einen Zahlenfaktor) je Zeit.
+a kg · m/s · s = kg · m: Die Sekunden kürzen sich weg, es bleibt keine Leistung.
+c kg · m/s²: Das ist die Einheit einer Kraft (Newton), nicht einer Leistung.
+d kg · m²/s: Mit $t$ multipliziert statt geteilt; die Einheit ist die eines Drehimpulses, nicht einer Leistung.
+e kg · m²/s⁴: Hier wurde einmal zu oft durch die Zeit geteilt.
+
+#QF2
+I QF2-986937
+Y source:ai-checked
+Q Der Strömungswiderstand $R$ eines Gefäßes (Einheit Pa · s/m³) hängt von seiner Länge $l$ (in m) und seinem Radius $r$ (in m) ab: $R = k \cdot \dfrac{l}{r^4}$. Welche Einheit hat die Konstante $k$?
+A* Pa · s
+B Pa · s/m⁸
+C Pa · s · m
+D Pa/s
+E Pa · s/m²
+L Nach $k$ umstellen: $k = \dfrac{R \cdot r^4}{l}$. Einheiten einsetzen: Pa · s/m³ · m⁴ : m = Pa · s. (Die Konstante enthält die Zähigkeit des Blutes, deren Einheit tatsächlich Pa · s ist.)
+b Hier wurde $r^4$ im Nenner gelassen statt beim Umstellen auf die andere Seite in den Zähler gebracht.
+c Beim Umstellen wurde die Division durch die Länge vergessen: Pa · s/m³ · m⁴ = Pa · s · m.
+d Die Sekunde wurde in den Nenner gesetzt; in der Einheit von $R$ steht sie im Zähler, und die Längen kürzen sich ganz.
+e Hier wurde mit $r^2$ statt mit $r^4$ gerechnet: m⁻³ · m² : m ergibt m⁻²; richtig ist m⁻³ · m⁴ : m = m⁰.
+
+#QF2
+I QF2-abdf3c
+Y source:ai-checked
+Q Der Luftwiderstand $F$ eines Radfahrers (in N) wächst mit dem Quadrat seiner Geschwindigkeit $v$ (in m/s): $F = k \cdot v^2$. Welche Einheit hat $k$? ($1\ \mathrm{N} = 1\ \mathrm{kg \cdot m/s^2}$)
+A kg · m
+B kg/s
+C* kg/m
+D kg
+E kg/m²
+L $k = \dfrac{F}{v^2}$. Einheiten: (kg · m/s²) : (m²/s²) = kg/m. Die Sekunden kürzen sich, von den Metern bleibt einer im Nenner.
+a Beim Kürzen wurde der verbleibende Meter in den Zähler statt in den Nenner gesetzt: m : m² ergibt 1/m.
+b Das wäre die Einheit bei $F = k \cdot v$ (linear), nicht bei $v^2$.
+d Hier wurde übersehen, dass im Nenner m² steht und im Zähler nur m.
+e Hier wurde der Meter im Newton übersehen: kg/s² : (m²/s²) = kg/m².
+
+#QF2
+I QF2-4ac6cc
+Y format:symbolisch source:ai-checked
+Q Gegeben sind eine Länge $L$ (in m), eine Beschleunigung $g$ (in m/s²) und eine Geschwindigkeit $v$ (in m/s). Welcher Ausdruck hat die Einheit einer Zeit?
+A $\sqrt{\dfrac{g}{L}}$
+B $\dfrac{L}{g}$
+C $\dfrac{L \cdot g}{v}$
+D* $\sqrt{\dfrac{L}{g}}$
+E $\dfrac{v^2}{g}$
+L $\dfrac{L}{g}$ hat die Einheit $\mathrm{m} : \mathrm{m/s^2} = \mathrm{s^2}$; die Wurzel daraus ist s.
+a $\sqrt{g/L}$ hat die Einheit $\sqrt{1/\mathrm{s^2}} = 1/\mathrm{s}$, das ist eine Frequenz, der Kehrwert einer Zeit.
+b m : (m/s²) = s², eine Zeit zum Quadrat: Die Wurzel fehlt.
+c m · m/s² : (m/s) = m/s, eine Geschwindigkeit.
+e (m²/s²) : (m/s²) = m, eine Länge.
+
+#QF2
+I QF2-45e546
+Y source:ai-checked
+Q Ein Erwachsener hat einen Grundumsatz von 2000 kcal am Tag. Welcher mittleren Leistung entspricht das ungefähr? ($1\ \mathrm{kcal} \approx 4{,}2\ \mathrm{kJ}$, $1\ \mathrm{W} = 1\ \mathrm{J/s}$)
+A 0,1 W
+B 23 W
+C* 97 W
+D 350 W
+E 5 833 W
+L 2000 kcal ≈ 2000 · 4,2 kJ = 8400 kJ = 8 400 000 J. Ein Tag hat 86 400 s. 8 400 000 J : 86 400 s ≈ 97 W.
+K 2000*4200/86400 ~ 97.2
+a Hier wurden die Kilojoule nicht in Joule umgerechnet (8400 : 86 400 ≈ 0,1).
+b Hier fehlt der Faktor 4,2: Kalorien wurden wie Joule behandelt (2 000 000 : 86 400 ≈ 23).
+d Hier wurde durch 24 Stunden statt durch Sekunden geteilt und das Ergebnis in kJ je Stunde als Watt gelesen (8400 : 24 = 350).
+e Hier wurde durch die Minuten eines Tages (1440) statt durch die Sekunden geteilt.
+
+#QF2
+I QF2-317b65
+Y source:ai-checked
+Q Ein Patient mit 80 kg Körpermasse soll ein Medikament mit 0,1 µg je Kilogramm und Minute erhalten. Die Spritzenpumpe enthält 5 mg des Wirkstoffs in 50 ml Lösung. Wie viele Milliliter pro Stunde muss die Pumpe fördern?
+A 0,48 ml/h
+B* 4,8 ml/h
+C 8 ml/h
+D 48 ml/h
+E 480 ml/h
+L Dosis: 0,1 µg/(kg · min) · 80 kg = 8 µg/min = 480 µg/h. Konzentration: 5 mg : 50 ml = 0,1 mg/ml = 100 µg/ml. Rate: 480 µg/h : 100 µg/ml = 4,8 ml/h.
+K 0.1*80*60/100 ~ 4.8
+a Hier wurde die Konzentration um den Faktor 10 zu hoch angesetzt (1000 µg/ml statt 100 µg/ml).
+c 8 ist die Dosis in µg pro Minute, noch nicht in ml pro Stunde umgerechnet.
+d Hier wurde die Konzentration um den Faktor 10 zu niedrig angesetzt (10 µg/ml), etwa weil 5 mg als 0,5 mg gelesen wurden.
+e 480 ist die Dosis in µg pro Stunde; die Umrechnung in ml über die Konzentration fehlt.
+
+#QF2
+I QF2-a8ac8b
+Y source:ai-checked
+Q Welche Einheit hat das Produkt aus einem Druck (in Pa) und einem Volumenstrom (in m³/s)? ($1\ \mathrm{Pa} = 1\ \mathrm{N/m^2}$, $1\ \mathrm{J} = 1\ \mathrm{N \cdot m}$)
+A* W
+B J
+C N/s
+D Pa/s
+E N · m²/s
+L Pa · m³/s = N/m² · m³/s = N · m/s = J/s = W. Druck mal Volumenstrom ist eine Leistung; so lässt sich etwa die Pumpleistung des Herzens abschätzen (mittlerer Druck mal Herzzeitvolumen).
+b Joule ist die Einheit von Druck mal Volumen; der Volumenstrom enthält zusätzlich „je Sekunde“, aus J wird J/s.
+c Hier wurde nur m² gekürzt und der dritte Meter übersehen: N/m² · m³/s ergibt N · m/s, nicht N/s.
+d Hier wurde das Volumen übersehen und nur die Sekunde aus dem Volumenstrom berücksichtigt.
+e Hier wurde Pa als N/m statt N/m² gelesen: N/m · m³/s = N · m²/s.
+
+#QF2
+I QF2-0a0c11
+Y format:symbolisch source:ai-checked
+Q Gegeben sind eine Kraft $F$ (in N), eine Geschwindigkeit $v$ (in m/s), eine Masse $m$ (in kg) und eine Zeit $t$ (in s). Welcher Ausdruck hat die Einheit Watt? ($1\ \mathrm{W} = 1\ \mathrm{kg \cdot m^2/s^3}$, $1\ \mathrm{N} = 1\ \mathrm{kg \cdot m/s^2}$)
+A $\dfrac{F}{v}$
+B $m \cdot v$
+C $\dfrac{F \cdot t}{m}$
+D $\dfrac{F}{t}$
+E* $F \cdot v$
+L $F \cdot v$: kg · m/s² · m/s = kg · m²/s³ = W. Bei gleichgerichteter Kraft und Geschwindigkeit ist die Leistung $P = F \cdot v$.
+a N : (m/s) = N · s/m = kg/s, keine Leistung.
+b kg · m/s ist die Einheit eines Impulses.
+c N · s : kg = kg · m/s² · s : kg = m/s, eine Geschwindigkeit.
+d N/s = kg · m/s³, eine Kraftänderung je Zeit.
+
+#QF2
+I QF2-6cc056
+Y source:ai-checked
+Q Die Konzentration eines Medikaments im Blut nimmt nach $c(t) = c_0 \cdot e^{-k \cdot t}$ ab; die Zeit $t$ wird in Stunden gemessen, die Konzentrationen in mg/l. Welche Einheit hat $k$?
+A h
+B mg/(l · h)
+C l/(mg · h)
+D* 1/h
+E keine, $k$ ist eine reine Zahl
+L Der Exponent einer e-Funktion muss eine reine Zahl sein. Damit $k \cdot t$ keine Einheit hat, muss $k$ die Einheit 1/h haben. Die Konzentrationen tragen ihre Einheit beide selbst ($c$ und $c_0$ in mg/l), $k$ bekommt davon nichts.
+a Dann hätte $k \cdot t$ die Einheit h², der Exponent wäre keine reine Zahl.
+b Das wäre die Einheit einer Abnahme um einen festen Betrag je Stunde (linear); im Exponenten hat eine Konzentration nichts zu suchen.
+c Diese Einheit hat die Konstante einer Reaktion zweiter Ordnung; im Exponenten wäre $k \cdot t$ dann nicht einheitenlos.
+e Eine reine Zahl wäre $k$ nur, wenn auch $t$ keine Einheit hätte; $t$ wird aber in Stunden gemessen.
