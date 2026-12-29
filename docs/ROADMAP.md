@@ -20,6 +20,11 @@ done, its targets reach their minimum in the report and the item leaves this fil
 Every ranked item of the audit is done: all targets of `targets.tsv` are at their minimum
 (`dist/coverage.md`, sum of the gaps 0). New growth gets a row here first, with its targets.
 
+Scope questions settled against the official NaWi catalogue (December 2026, `sources.tsv` P6):
+sugar stereochemistry (D/L, Fischer projection, epimers) is in scope under "Kohlenhydrate" and
+"Isomerie" and is covered (CG9, target NW-CG9-ZUCKER); magnetism and reaction mechanisms are out
+of scope, because the catalogue has no bullet for them (pp. 1–2).
+
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
 checked independently). After adding items, `make ratchet` raises the floors.

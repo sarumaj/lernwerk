@@ -78,7 +78,8 @@ Z Du kannst die Trends von Atomradius, Elektronegativität und Metallcharakter a
 E Das Periodensystem ordnet alle Elemente so, dass ähnliche untereinanderstehen. Wer Zeile und Spalte eines Elements kennt, weiß schon viel über sein Verhalten. Im Test wird fast nur mit den Hauptgruppen gearbeitet.
 = Aufbau
 - Ordnung nach steigender Protonenzahl
-- Perioden (Zeilen) = Zahl der besetzten Schalen; Hauptgruppen (Spalten) = Zahl der Valenzelektronen
+- Perioden (Zeilen) = Zahl der besetzten Schalen; Hauptgruppen (Spalten) = Zahl der Valenzelektronen; Ausnahme Helium: 8. Hauptgruppe, aber nur 2 Valenzelektronen
+- Nach IUPAC heißen die Spalten Gruppen 1 bis 18: die 1. und 2. Hauptgruppe sind die Gruppen 1 und 2, die 3. bis 8. Hauptgruppe die Gruppen 13 bis 18 (6. Hauptgruppe = Gruppe 16, 7. = Gruppe 17)
 B periodensystem.svg | Hauptgruppen des Periodensystems bis zur 4. Periode mit den wichtigsten Trends.
 = Die wichtigen Gruppen
 - 1. Gruppe Alkalimetalle (+1), 2. Erdalkalimetalle (+2), 7. Halogene (−1), 8. Edelgase
@@ -106,9 +107,9 @@ E Manche Atomkerne sind instabil und wandeln sich von selbst um. Dabei senden si
 = Zerfallsarten
 - Instabile Kerne zerfallen unter Aussendung von Strahlung
 - α-Zerfall: Heliumkern (2 p, 2 n) → Massenzahl −4, Ordnungszahl −2
-- β⁻-Zerfall: Neutron → Proton + Elektron → Massenzahl gleich, Ordnungszahl +1
+- β⁻-Zerfall: Neutron → Proton + Elektron + Antineutrino → Massenzahl gleich, Ordnungszahl +1
 - γ-Strahlung: energiereiche elektromagnetische Welle, Kern bleibt gleich
-- β⁺-Zerfall: Proton → Neutron + Positron → Massenzahl gleich, Ordnungszahl −1 (Grundlage der PET)
+- β⁺-Zerfall: Proton → Neutron + Positron + Neutrino → Massenzahl gleich, Ordnungszahl −1 (Grundlage der PET)
 = Abschirmung und Wirkung
 - Durchdringung: α (Papier) < β (Aluminium) < γ (Blei)
 - α-Strahler sind von außen harmlos, aber gefährlich, wenn sie in den Körper gelangen
@@ -176,7 +177,7 @@ T Freies Elektronenpaar | Elektronenpaar, das an keiner Bindung beteiligt ist
 ! Merke: Kohlenstoff ist immer vierbindig.
 ? Falle: CO₂ hat polare Bindungen, ist aber wegen des linearen Baus kein Dipol.
 F Wie viele Bindungen geht Kohlenstoff ein? | Vier.
-F Warum ist das Wassermolekül gewinkelt? | Die zwei freien Elektronenpaare am Sauerstoff brauchen Platz und drücken die Bindungen zusammen.
+F Warum ist das Wassermolekül gewinkelt? | Am Sauerstoff ordnen sich vier Elektronenpaare (zwei bindende, zwei freie) etwa tetraedrisch an; sichtbar sind nur die zwei Bindungen, also gewinkelt. Die freien Paare brauchen mehr Platz und drücken den Winkel auf 104,5°.
 F Ist CH₄ ein Dipol? | Nein, es ist symmetrisch tetraedrisch gebaut und die Bindungen sind kaum polar.
 
 #CB3
@@ -212,7 +213,7 @@ E Auch völlig unpolare Teilchen wie Edelgase oder Alkane ziehen sich an, sonst 
 = Folgen
 - Folge: Siedepunkte der Alkane steigen mit der Kettenlänge; verzweigte Isomere sieden tiefer
 - Reihenfolge der Stärke: Ionenbindung > Wasserstoffbrücke > Dipol-Dipol > Van-der-Waals
-- Lipidmembranen und die Faltung von Proteinen werden durch solche Kräfte zwischen unpolaren Resten stabilisiert (hydrophober Effekt)
+- Solche Kräfte zwischen unpolaren Resten tragen zum Zusammenhalt von Lipidmembranen und gefalteten Proteinen bei; entscheidend ist aber der hydrophobe Effekt: Lagern sich unpolare Bereiche zusammen, werden geordnete Wassermoleküle frei, die Entropie steigt
 T Van-der-Waals-Kräfte | Anziehung durch kurzzeitige, zufällige Ladungsverschiebungen in der Elektronenhülle
 T Dipol-Dipol-Kraft | Anziehung zwischen dauerhaften Dipolen
 > Beispiel: Siedepunkte: Methan −162 °C, Butan −0,5 °C, Octan 126 °C. Mit der Kettenlänge wächst die Kontaktfläche.
@@ -225,7 +226,7 @@ F Was wird beim Sieden von Wasser getrennt? | Die Wassermoleküle voneinander, n
 #CZ1
 Z Du kannst die sechs Phasenübergänge benennen und angeben, ob sie Energie brauchen oder freisetzen.
 Z Du kannst eine Erwärmungskurve lesen und die Plateaus erklären.
-E Derselbe Stoff kann fest, flüssig oder gasförmig sein. Der Unterschied liegt in der Bewegung und im Abstand der Teilchen. Für den Körper ist vor allem das Verdunsten von Schweiß wichtig: Es ist die wirksamste Art, Wärme abzugeben.
+E Derselbe Stoff kann fest, flüssig oder gasförmig sein. Der Unterschied liegt in der Bewegung und im Abstand der Teilchen. Für den Körper ist vor allem das Verdunsten von Schweiß wichtig: Beim Sport und in der Hitze ist es die wirksamste Art, Wärme abzugeben; in Ruhe bei Raumtemperatur gibt der Körper den größten Teil durch Strahlung ab.
 = Zustände und Übergänge
 - Aggregatzustände: fest, flüssig, gasförmig
 - Schmelzen/Erstarren, Verdampfen/Kondensieren, Sublimieren/Resublimieren
@@ -472,6 +473,7 @@ E Im Körper zählt nicht, wie viel von einem Stoff vorhanden ist, sondern wie v
 - Osmolarität: Konzentration aller gelösten Teilchen; Salze zählen mit der Zahl ihrer Ionen
 - Blutplasma: etwa 300 mosmol/l; isoton = gleiche Osmolarität
 - Hyperton: höhere Osmolarität als das Zellinnere, die Zelle schrumpft; hypoton: niedrigere, die Zelle schwillt
+- 5 % Glucose ist im Beutel etwa isoton, wirkt im Körper aber hypoton: Die Glucose wird verstoffwechselt, zurück bleibt freies Wasser
 - Osmotischer Druck: Er wächst mit der Teilchenkonzentration, unabhängig von der Art der Teilchen
 T Molarität | Stoffmengenkonzentration in mol/l, Kurzzeichen M
 T Osmolarität | Stoffmenge aller osmotisch wirksamen Teilchen pro Liter Lösung
@@ -502,7 +504,7 @@ T Verdünnungsfaktor | Verhältnis von Endvolumen zu Ausgangsvolumen
 T Aliquot | abgemessener Teil einer Lösung
 > Beispiel: 50 ml mit 2 mol/l auf 0,25 mol/l: V₂ = 400 ml, also 350 ml Wasser zugeben.
 ! Merke: Endvolumen und Zugabe unterscheiden.
-? Falle: „1 : 10 verdünnen" heißt 1 Teil auf 10 Teile Endvolumen, also 9 Teile Wasser.
+? Falle: „1 : 10 verdünnen“ heißt 1 Teil auf 10 Teile Endvolumen, also 9 Teile Wasser; eindeutig ist die Schreibweise 1 + 9.
 F 10 ml einer Lösung mit 5 mol/l werden auf 100 ml aufgefüllt. Wie groß ist die neue Konzentration? | 0,5 mol/l.
 F Wie viel Wasser gibt man zu 20 ml, um 1 : 5 zu verdünnen? | 80 ml, das Endvolumen beträgt 100 ml.
 F Eine Probe wird zweimal nacheinander 1 : 100 verdünnt. Wie groß ist die Gesamtverdünnung? | 1 : 10 000.
@@ -596,7 +598,7 @@ E Metalle geben ihre Elektronen unterschiedlich gern ab. Die Spannungsreihe ordn
 = Vorhersagen
 - Das unedlere Metall gibt Elektronen an Ionen des edleren ab
 - Zellspannung U = E°(Kathode) − E°(Anode)
-- Unedle Metalle lösen sich in Säure unter H₂-Bildung, edle nicht
+- Unedle Metalle lösen sich in nichtoxidierenden Säuren (etwa Salzsäure) unter H₂-Bildung, edle nicht; oxidierende Säuren wie Salpetersäure lösen auch Kupfer
 - Eine Reaktion läuft freiwillig ab, wenn die berechnete Spannung positiv ist
 - Korrosionsschutz: Zink auf Eisen (Verzinken) opfert sich als unedleres Metall
 T Standardpotenzial E° | Spannung einer Halbzelle gegen die Standard-Wasserstoffelektrode
@@ -738,7 +740,7 @@ T Grenzformel | eine der gedachten Strukturformeln, zwischen denen der wahre Zus
 ? Falle: Grenzformeln sind keine Isomere, die sich ineinander umwandeln.
 F Wie viele π-Elektronen sind im Benzolring delokalisiert? | Sechs.
 F Warum sind im Benzol alle sechs C–C-Bindungen gleich lang? | Die Elektronen sind gleichmäßig über den Ring verteilt; es gibt keine festen Einfach- und Doppelbindungen.
-F Welche Aminosäuren tragen einen aromatischen Ring? | Phenylalanin, Tyrosin und Tryptophan.
+F Welche Aminosäuren tragen einen aromatischen Ring? | Phenylalanin, Tyrosin und Tryptophan; auch der Imidazolring des Histidins ist aromatisch.
 
 #CG6
 Z Du kannst Mono-, Di- und Polysaccharide mit Beispielen und Bausteinen nennen.
@@ -770,7 +772,7 @@ F Welches Organ hält mit seinem Glykogen den Blutzucker konstant? | Die Leber; 
 #CG7
 Z Du kannst den Aufbau einer Aminosäure und die Bildung der Peptidbindung beschreiben.
 Z Du kannst die vier Strukturebenen eines Proteins und ihre stabilisierenden Kräfte nennen.
-E Proteine erledigen fast alle Aufgaben in der Zelle: Sie sind Enzyme, Transporter, Antikörper und Muskelfasern. Alle bestehen aus denselben 20 Aminosäuren. Die Reihenfolge der Bausteine legt die Faltung fest, und die Faltung legt die Aufgabe fest.
+E Proteine erledigen fast alle Aufgaben in der Zelle: Sie sind Enzyme, Transporter und Antikörper, und als Muskelproteine bewegen sie die Muskeln. Alle bestehen aus denselben 20 kanonischen Aminosäuren (dazu kommen selten Selenocystein und Pyrrolysin). Die Reihenfolge der Bausteine legt die Faltung fest, und die Faltung legt die Aufgabe fest.
 = Aminosäuren
 - Aminosäure: zentrales C mit –NH₂, –COOH, H und Rest R; 20 proteinogene, alle außer Glycin chiral (L-Form)
 - Der Rest R entscheidet: unpolar (Alanin, Leucin), polar (Serin), sauer (Aspartat, Glutamat), basisch (Lysin, Arginin)
@@ -829,6 +831,7 @@ F Wie ordnen sich Phospholipide in Wasser an? | Als Doppelschicht: Köpfe zum Wa
 #CG9
 Z Du kannst Konstitutions-, cis-trans-Isomere und Enantiomere unterscheiden.
 Z Du kannst in einer Strukturformel Chiralitätszentren finden.
+Z Du kannst bei Zuckern D und L in der Fischer-Projektion bestimmen und Enantiomere von Epimeren unterscheiden.
 E Zwei Moleküle können aus denselben Atomen bestehen und trotzdem verschiedene Stoffe sein. Für den Körper ist das entscheidend: Enzyme und Rezeptoren erkennen die räumliche Form. Von zwei spiegelbildlichen Molekülen wirkt oft nur eines als Medikament.
 = Gleiche Formel, anderer Aufbau
 - Isomere: gleiche Summenformel, verschiedene Struktur
@@ -840,18 +843,28 @@ E Zwei Moleküle können aus denselben Atomen bestehen und trotzdem verschiedene
 = Chiralität
 - Enantiomere: Bild und Spiegelbild; Voraussetzung ist ein Chiralitätszentrum (C mit vier verschiedenen Resten)
 - Bei n Chiralitätszentren höchstens 2ⁿ Stereoisomere
-B chiral.svg | Enantiomere verhalten sich wie linke und rechte Hand: Bild und Spiegelbild lassen sich nicht zur Deckung bringen.
+B chiral.svg | Milchsäure in der Fischer-Projektion: Die Enantiomere verhalten sich wie linke und rechte Hand, Bild und Spiegelbild lassen sich nicht zur Deckung bringen.
 - Enantiomere drehen die Schwingungsebene von polarisiertem Licht in entgegengesetzte Richtung
 - Natürliche Aminosäuren haben L-Form, natürliche Zucker D-Form
+= Zucker in der Fischer-Projektion
+- Fischer-Projektion: die Kohlenstoffkette senkrecht, das Ende, das der Carbonylgruppe am nächsten liegt, oben (bei Glucose CHO, bei Fructose CH₂OH mit der Ketogruppe an C2); an jedem Kreuzungspunkt sitzt ein C-Atom, waagerechte Bindungen zeigen zum Betrachter, senkrechte von ihm weg
+- D oder L entscheidet das chirale C-Atom, das am weitesten von der Carbonylgruppe entfernt ist (bei Glucose und Fructose C5): OH rechts = D, OH links = L, wie beim Glycerinaldehyd
+- D und L sagen nichts über die Drehrichtung: D-Glucose dreht polarisiertes Licht nach rechts, D-Fructose nach links
+- Eine Aldohexose hat in der offenen Kette vier chirale C-Atome, also 2⁴ = 16 Stereoisomere (8 D- und 8 L-Zucker); beim Ringschluss wird C1 zu einem fünften (α oder β)
+- Bild und Spiegelbild (alle Zentren gespiegelt) sind Enantiomere, etwa D- und L-Glucose; Stereoisomere, die keine Spiegelbilder sind, heißen Diastereomere; unterscheiden sie sich an genau einem Zentrum, heißen sie Epimere (D-Glucose und D-Galactose am C4)
+B fischer.svg | Fischer-Projektionen: Glycerinaldehyd und Glucose in D- und L-Form; gelb das C-Atom, das über D oder L entscheidet.
 T Isomere | Verbindungen mit gleicher Summenformel und unterschiedlichem Bau
 T Chiralitätszentrum | C-Atom mit vier verschiedenen Resten
 T Enantiomere | Stereoisomere, die sich wie Bild und Spiegelbild verhalten
 T Racemat | 1 : 1-Gemisch beider Enantiomere
+T Diastereomere | Stereoisomere, die sich nicht wie Bild und Spiegelbild verhalten
+T Epimere | Diastereomere, die sich an genau einem chiralen C-Atom unterscheiden
 > Beispiel: Milchsäure hat 1 Chiralitätszentrum → 2 Enantiomere (im Muskel entsteht L-Lactat).
 ! Merke: vier verschiedene Reste am C = chiral.
 ? Falle: Enantiomere haben gleiche Schmelz- und Siedepunkte, wirken im Körper aber oft verschieden.
 F Sind Glucose und Fructose Isomere? | Ja, Konstitutionsisomere mit der Summenformel C₆H₁₂O₆.
 F Ist Glycin (H₂N–CH₂–COOH) chiral? | Nein, das zentrale C trägt zwei H-Atome, also nicht vier verschiedene Reste.
+F Woran erkennst du in der Fischer-Projektion einen D-Zucker? | Am chiralen C-Atom, das am weitesten von der Carbonylgruppe entfernt ist, steht die OH-Gruppe rechts.
 F Wie viele Stereoisomere kann ein Molekül mit drei Chiralitätszentren höchstens haben? | 2³ = 8.
 
 #CS1
@@ -987,7 +1000,7 @@ Z Du kannst eine Neutralisation aufstellen und eine Titration auswerten.
 E Ein kleiner Wortschatz an Formeln und Namen gehört zum Handwerkszeug. Er wird im Test nicht erklärt, sondern vorausgesetzt. Dazu kommt die Neutralisation, mit der sich im Labor unbekannte Konzentrationen bestimmen lassen.
 = Formeln und Namen
 - Säuren: HCl Salzsäure, H₂SO₄ Schwefelsäure, HNO₃ Salpetersäure, H₃PO₄ Phosphorsäure, H₂CO₃ Kohlensäure, CH₃COOH Essigsäure
-- Basen: NaOH Natronlauge, KOH Kalilauge, Ca(OH)₂, NH₃ Ammoniak
+- Basen: NaOH Natriumhydroxid (in Wasser gelöst: Natronlauge), KOH Kaliumhydroxid (in Wasser gelöst: Kalilauge), Ca(OH)₂, NH₃ Ammoniak
 - Salznamen: Chlorid (Cl⁻), Sulfat (SO₄²⁻), Nitrat (NO₃⁻), Phosphat (PO₄³⁻), Carbonat (CO₃²⁻), Hydrogencarbonat (HCO₃⁻), Acetat, Lactat
 = Neutralisation und Titration
 - Neutralisation: Säure + Base → Salz + Wasser; H⁺ + OH⁻ → H₂O

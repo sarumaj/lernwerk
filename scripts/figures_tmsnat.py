@@ -459,7 +459,7 @@ save('galvanisch', 720, 410, b)
 
 # 29 Functional groups
 groups = [('–OH', 'Hydroxy', 'Alkohol', 'Ethanol'), ('–CHO', 'Aldehyd', 'Aldehyd', 'Ethanal'), ('&gt;C=O', 'Keto', 'Keton', 'Aceton'), ('–COOH', 'Carboxy', 'Carbonsäure', 'Essigsäure'),
-          ('–COO–', 'Ester', 'Ester', 'Fette'), ('–NH₂', 'Amino', 'Amin', 'Aminosäuren'), ('–CO–NH–', 'Amid', 'Amid', 'Peptidbindung'), ('–SH', 'Thiol', 'Thiol', 'Cystein')]
+          ('–COO–R', 'Ester', 'Ester', 'Fette'), ('–NH₂', 'Amino', 'Amin', 'Aminosäuren'), ('–CO–NH–', 'Amid', 'Amid', 'Peptidbindung'), ('–SH', 'Thiol', 'Thiol', 'Cystein')]
 b = [txt(x, 34, h, 'start', 14, True) for x, h in ((40, 'Gruppe'), (190, 'Name'), (340, 'Stoffklasse'), (500, 'Beispiel'))] + [line(30, 46, 650, 46, INK, 2)]
 for k, (g, n, cl, ex) in enumerate(groups):
     y = 78 + k * 38
@@ -493,15 +493,30 @@ b += [txt(200, 40, 'Triglycerid (Speicherfett)', size=15, bold=True), txt(330, 7
       txt(640, 40, 'Phospholipid (Membran)', size=15, bold=True), txt(575, 309, 'polare Kopfgruppe mit Phosphat', 'start', 13), txt(600, 264, 'zwei unpolare Fettsäuren', 'start', 13)]
 save('fett', 820, 345, b)
 
-# 32 Chirality
-def tetra(cx, mirror=1):
-    g = [ring(cx, 160, 20, INK, 2.5, '#dee2e6'), txt(cx, 166, 'C', size=16, bold=True)]
-    for (dx, dy, label, col) in ((0, -78, 'COOH', '#ffc9c9'), (-70 * mirror, 46, 'CH₃', '#fff3bf'), (72 * mirror, 30, 'OH', '#a5d8ff'), (12 * mirror, 86, 'H', '#fff')):
-        g.insert(0, line(cx, 160, cx + dx, 160 + dy, INK, 4)); g += [ring(cx + dx, 160 + dy, 25, INK, 2.5, col), txt(cx + dx, 165 + dy, label, size=13, bold=True)]
+# 32 Chirality, in the Fischer projection (horizontal bonds point to the viewer, vertical ones away)
+def fischer(cx, top, y0, rows, bottom, step=62, mark=None):
+    """A Fischer projection: top group, chiral centres at y0, y0 + step, ... with (left, right) groups,
+    bottom group; mark = index of a centre to highlight (the one that decides D/L). The vertical
+    chain runs through every crossing, where the carbon atom sits."""
+    yl = y0 + step * (len(rows) - 1)
+    g = [rect(cx - 64, y0 + step * mark - 18, 128, 36, '#fff3bf', '#f08c00', 2, 10)] if mark is not None else []
+    g += [line(cx, y0 - 38, cx, yl + 34, INK, 2.5), txt(cx, y0 - 44, top, size=15, bold=True), txt(cx, yl + 52, bottom, size=15, bold=True)]
+    for k, (left, right) in enumerate(rows):
+        y = y0 + step * k
+        g += [line(cx - 42, y, cx + 42, y, INK, 2.5), txt(cx - 50, y + 5, left, 'end', 15, True), txt(cx + 50, y + 5, right, 'start', 15, True)]
     return ''.join(g)
-b = [tetra(190), tetra(530, -1), line(360, 40, 360, 290, INK, 2.5, '8 6'), txt(360, 28, 'Spiegelebene', size=13), txt(190, 305, 'L-Milchsäure', size=15, bold=True), txt(530, 305, 'D-Milchsäure', size=15, bold=True),
-     txt(360, 340, 'Vier verschiedene Reste am zentralen C: Bild und Spiegelbild sind nicht deckungsgleich.', size=13)]
-save('chiral', 720, 360, b)
+b = [fischer(190, 'COOH', 150, [('HO', 'H')], 'CH₃'), fischer(530, 'COOH', 150, [('H', 'OH')], 'CH₃'), line(360, 40, 360, 250, INK, 2.5, '8 6'),
+     txt(360, 28, 'Spiegelebene', size=13), txt(190, 260, 'L-Milchsäure', size=15, bold=True), txt(530, 260, 'D-Milchsäure', size=15, bold=True),
+     txt(360, 300, 'Fischer-Projektion: Am Kreuzungspunkt sitzt das C-Atom; waagerechte Bindungen zeigen zum Betrachter,', size=13),
+     txt(360, 320, 'senkrechte vom Betrachter weg. Bild und Spiegelbild lassen sich nicht zur Deckung bringen.', size=13)]
+save('chiral', 720, 340, b)
+g = [('H', 'OH'), ('HO', 'H'), ('H', 'OH'), ('H', 'OH')]
+b = [fischer(110, 'CHO', 150, [('H', 'OH')], 'CH₂OH', mark=0), fischer(290, 'CHO', 150, [('HO', 'H')], 'CH₂OH', mark=0),
+     fischer(520, 'CHO', 110, g, 'CH₂OH', 52, mark=3), fischer(730, 'CHO', 110, [({'OH': 'HO'}.get(r, r), {'HO': 'OH'}.get(l, l)) for l, r in g], 'CH₂OH', 52, mark=3),
+     txt(110, 250, 'D-Glycerinaldehyd', size=14, bold=True), txt(290, 250, 'L-Glycerinaldehyd', size=14, bold=True),
+     txt(520, 360, 'D-Glucose', size=14, bold=True), txt(730, 360, 'L-Glucose', size=14, bold=True), line(625, 60, 625, 340, INK, 2, '8 6'),
+     txt(420, 398, 'Gelb: das chirale C-Atom, das am weitesten von der Aldehydgruppe entfernt ist. OH rechts = D, OH links = L.', size=13)]
+save('fischer', 840, 420, b)
 
 # 33 pH scale
 cols = ['#e03131', '#f03e3e', '#fd7e14', '#fab005', '#ffd43b', '#d8f5a2', '#b2f2bb', '#69db7c', '#38d9a9', '#3bc9db', '#4dabf7', '#748ffc', '#7950f2', '#7048e8', '#5f3dc4']

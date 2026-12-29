@@ -252,7 +252,7 @@ C Er wird bei der Reaktion verbraucht.
 D Er beschleunigt nur die Hinreaktion.
 E* Er senkt die Aktivierungsenergie und beschleunigt Hin- und Rückreaktion.
 L Ein Katalysator eröffnet einen Reaktionsweg mit niedrigerer Aktivierungsenergie. Das Gleichgewicht stellt sich schneller ein, seine Lage und ΔG bleiben gleich. Enzyme sind Biokatalysatoren.
-a Die Gleichgewichtskonstante hängt nur von ΔG (und der Temperatur) ab.
+a Die Gleichgewichtskonstante hängt nur von ΔG° (und der Temperatur) ab, und die ändert ein Katalysator nicht.
 b Die Energie von Edukten und Produkten wird nicht verändert.
 c Er liegt nach der Reaktion unverändert vor.
 d Der Übergangszustand ist für beide Richtungen derselbe.
@@ -284,7 +284,7 @@ L M = 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol. m = n × M = 0,25 
 K 0.25*(6*12+12+6*16) ~ 45
 b 36 g entspricht 0,2 mol.
 c 18 g entspricht 0,1 mol.
-d 72 g ist der Massenanteil des Kohlenstoffs in 1 mol Glucose.
+d 72 g ist die Masse des Kohlenstoffs in 1 mol Glucose.
 e 90 g entspricht 0,5 mol.
 
 #CC2
@@ -502,6 +502,98 @@ c cis-trans-Isomerie setzt eine Doppelbindung oder einen Ring mit gleicher Verkn
 d Isotope sind Atome eines Elements mit verschiedener Neutronenzahl.
 e Grenzformeln beschreiben ein und dasselbe Molekül.
 
+#CG9
+I CG9-d5e13a
+Y source:ai-checked tag:zucker
+Q In der Fischer-Projektion eines Monosaccharids steht die OH-Gruppe an dem chiralen C-Atom, das am weitesten von der Carbonylgruppe entfernt ist, links. Was folgt daraus?
+A Der Zucker dreht polarisiertes Licht nach links.
+B Der Zucker ist eine Ketose.
+C* Der Zucker gehört zur L-Reihe.
+D Der Zucker liegt als β-Anomer vor.
+E Der Zucker ist ein Racemat.
+L Die Zuordnung zur D- oder L-Reihe richtet sich nach diesem C-Atom: OH rechts = D, OH links = L, wie beim Glycerinaldehyd. Über die Drehrichtung, die Art der Carbonylgruppe oder die Ringform sagt das nichts.
+a D und L bezeichnen die räumliche Anordnung, nicht die Drehrichtung; die muss gemessen werden.
+b Ob Aldose oder Ketose, entscheidet die Carbonylgruppe (Aldehyd am C1 oder Keton am C2), nicht die Lage einer OH-Gruppe.
+d α und β beschreiben die Konfiguration am anomeren C-Atom der Ringform (bei Glucose C1, bei Fructose C2), nicht die offene Kette der Fischer-Projektion.
+e Ein Racemat ist ein 1 : 1-Gemisch beider Enantiomere; eine einzelne Fischer-Projektion zeigt nur eine der beiden Formen.
+
+#CG9
+I CG9-a3034d
+Y source:ai-checked tag:zucker
+Q Eine Aldohexose wie Glucose hat in der offenkettigen Form vier chirale C-Atome. Wie viele Stereoisomere gibt es höchstens zu dieser Konstitution?
+A 2
+B 4
+C 8
+D* 16
+E 32
+L Jedes chirale C-Atom kann zwei Konfigurationen haben: 2⁴ = 16 Stereoisomere, 8 D- und 8 L-Zucker, darunter Glucose, Galactose und Mannose.
+K 2**4 ~ 16
+a Nur die D- und die L-Form zu zählen, lässt die drei übrigen chiralen C-Atome außer Acht.
+b 4 ist die Zahl der chiralen C-Atome, nicht die Zahl der Isomere.
+c Hier wurde mit 2³ gerechnet, als hätte der Zucker nur drei chirale C-Atome wie eine Ketohexose.
+e Hier wurde mit 2⁵ gerechnet; C1 (Aldehydgruppe) und C6 (CH₂OH) sind in der offenen Kette nicht chiral.
+
+#CG9
+I CG9-86182a
+Y source:ai-checked tag:zucker
+Q D-Glucose und L-Glucose unterscheiden sich an allen vier chiralen C-Atomen der offenkettigen Form. In welchem Verhältnis stehen sie zueinander?
+A Konstitutionsisomere
+B Epimere
+C Anomere
+D* Enantiomere
+E cis-trans-Isomere
+L Sind alle chiralen Zentren gespiegelt, verhalten sich die Moleküle wie Bild und Spiegelbild: Enantiomere. In der Natur kommt fast nur D-Glucose vor.
+a Die Atome sind gleich verknüpft; nur die räumliche Anordnung unterscheidet sich.
+b Epimere unterscheiden sich an genau einem chiralen C-Atom, nicht an allen.
+c Anomere unterscheiden sich nur am C1 der Ringform (α oder β).
+e cis-trans-Isomerie gibt es an Doppelbindungen und Ringen; sie beschreibt nicht die Spiegelung aller Zentren einer Kette.
+
+#CG9
+I CG9-247a4b
+Y source:ai-checked tag:zucker
+Q D-Glucose und D-Galactose unterscheiden sich nur in der Stellung der OH-Gruppe am C4. Wie bezeichnet man dieses Verhältnis?
+A* Sie sind Epimere.
+B Sie sind Enantiomere.
+C Sie sind Anomere.
+D Sie sind Konstitutionsisomere.
+E Sie sind identisch, weil beide D-Zucker sind.
+L Stereoisomere, die keine Spiegelbilder sind, heißen Diastereomere; unterscheiden sie sich an genau einem chiralen C-Atom, heißen sie Epimere. Glucose und Galactose sind C4-Epimere. Beide gehören zur D-Reihe, weil die OH-Gruppe am C5 rechts steht.
+b Spiegelbilder müssten sich an allen chiralen C-Atomen unterscheiden, nicht nur am C4.
+c Anomere unterscheiden sich am C1 der Ringform.
+d Die Atome sind gleich verknüpft; nur eine OH-Gruppe zeigt in die andere Richtung.
+e D sagt nur etwas über das C5 aus; am C4 unterscheiden sie sich, es sind also zwei verschiedene Stoffe.
+
+#CG9
+I CG9-de0652
+Y source:ai-checked tag:zucker
+Q D-Fructose dreht die Schwingungsebene von polarisiertem Licht nach links. Welche Aussage trifft zu?
+A Fructose müsste deshalb L-Fructose heißen.
+B Alle D-Zucker drehen polarisiertes Licht nach rechts.
+C* D und L beschreiben nicht die Drehrichtung.
+D Die Drehrichtung lässt sich aus der Fischer-Projektion ablesen.
+E Die Linksdrehung zeigt, dass Fructose eine Aldose ist.
+L D und L geben an, ob die OH-Gruppe am chiralen C-Atom, das am weitesten von der Carbonylgruppe entfernt ist, rechts oder links steht. Die Drehrichtung wird gemessen und folgt daraus nicht: D-Glucose dreht nach rechts, D-Fructose nach links.
+a Der Name richtet sich nach der Konfiguration am C5, und die ist bei natürlicher Fructose D.
+b D-Fructose selbst ist ein Gegenbeispiel.
+d Die Drehrichtung lässt sich nicht aus der Projektion ablesen; sie wird gemessen.
+e Fructose ist eine Ketose; die Drehrichtung sagt nichts über die Carbonylgruppe.
+
+#CG9
+I CG9-dd1c77
+Y source:ai-checked tag:zucker
+Q Glucose liegt in Lösung fast nur als Sechsring vor: Die Aldehydgruppe am C1 reagiert mit der OH-Gruppe am C5. Wie viele chirale C-Atome hat dieser Ring?
+A 2
+B 3
+C 4
+D* 5
+E 6
+L Beim Ringschluss wird C1 zu einem neuen chiralen Zentrum: Es trägt jetzt den Ring-Sauerstoff, eine OH-Gruppe, ein H-Atom und C2. Zusammen mit C2 bis C5 sind es fünf. Am neuen Zentrum C1 sind zwei Konfigurationen möglich: α- und β-Glucose.
+K 4+1 ~ 5
+a Hier wurden nur C1 und C5 gezählt, die am Ringschluss beteiligt sind; C2 bis C4 bleiben aber chiral.
+b 3 chirale C-Atome hat eine Ketohexose wie Fructose in der offenen Kette, nicht der Glucosering.
+c 4 hat die offene Kette; beim Ringschluss kommt C1 hinzu.
+e Der Sechsring besteht aus fünf C-Atomen und einem O-Atom; C6 liegt außerhalb des Rings, trägt zwei H-Atome (CH₂OH) und ist nicht chiral.
+
 #CS1
 I CS1-1
 Q Welchen pH-Wert hat Natronlauge der Konzentration 0,01 mol/l bei 25 °C?
@@ -555,7 +647,7 @@ B NH₄⁺
 C CH₄
 D Cl⁻
 E Na⁺
-L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen (→ H₂CO₃). Darauf beruht seine Pufferwirkung im Blut.
+L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen (→ H₂CO₃). Im Blut puffert es vor allem als Base: Es nimmt Protonen auf, die entstehende Kohlensäure zerfällt in CO₂ und Wasser.
 b Ammonium kann nur ein Proton abgeben.
 c Methan gibt in Wasser weder Protonen ab noch nimmt es welche auf.
 d Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
@@ -689,7 +781,7 @@ D 0,30 mol/l
 E 0,60 mol/l
 L n(NaOH) = 0,2 mol/l × 0,030 l = 6 mmol. H₂SO₄ gibt zwei Protonen ab: n(H₂SO₄) = 6 mmol : 2 = 3 mmol. c = 3 mmol : 20 ml = 0,15 mol/l.
 K 0.2*30/2/20 ~ 0.15
-b Hier wurden die Volumina vertauscht (20 : 30).
+b Hier wurden die Volumina vertauscht (0,2 × 20 : 30) und die zwei Protonen der Schwefelsäure vergessen.
 c Hier wurde zweimal durch 2 geteilt.
 d 0,30 mol/l gälte für eine einprotonige Säure.
 e Hier wurde mit 2 multipliziert statt geteilt.
