@@ -1498,3 +1498,483 @@ a Gerechnet wurde 250 : 40; die Zielkonzentration von 5 % fehlt.
 b 12,5 g ist die benötigte Masse an Glucose; sie wurde mit dem Volumen der Stammlösung gleichgesetzt.
 d 218,75 ml ist die Differenz zwischen Endvolumen und Stammlösung, also etwa das Wasser zum Auffüllen; gefragt ist die Stammlösung selbst.
 e Das Verhältnis wurde umgekehrt (40 · 250 : 5); mehr Stammlösung als Endvolumen ist unmöglich.
+
+#CO1
+I CO1-ef3151
+Y source:ai-checked
+Q Bei intensiver Belastung setzt die Lactatdehydrogenase im Muskel um: Pyruvat + NADH + H⁺ → Lactat + NAD⁺. Dabei wird die Ketogruppe des Pyruvats zur Hydroxygruppe des Lactats. Welche Aussage trifft zu?
+A Pyruvat wird oxidiert, NADH ist das Oxidationsmittel.
+B Pyruvat wird reduziert, NAD⁺ ist das Reduktionsmittel.
+C* Pyruvat wird reduziert, NADH ist das Reduktionsmittel.
+D Pyruvat wird oxidiert, NAD⁺ ist das Oxidationsmittel.
+E Keine Redoxreaktion, nur eine Übertragung von H⁺.
+L Pyruvat nimmt zwei Elektronen (zusammen mit zwei Protonen) auf: Das C-Atom der Ketogruppe geht von der Oxidationszahl +2 (zwei Bindungen zu O, zwei zu C) auf 0 (eine Bindung zu O, eine zu H). Pyruvat wird also reduziert. NADH gibt die Elektronen ab, wird selbst zu NAD⁺ oxidiert und ist damit das Reduktionsmittel.
+a Aufnahme von Wasserstoff (H⁺ + e⁻) bedeutet Reduktion; hier wurde die Richtung vertauscht. NADH gibt Elektronen ab und kann deshalb kein Oxidationsmittel sein.
+b Die Reduktion stimmt, aber NAD⁺ ist das Produkt, die oxidierte Form; das Reduktionsmittel ist das Teilchen, das die Elektronen abgibt, also NADH.
+d Pyruvat nimmt hier Elektronen auf und wird nicht oxidiert. NAD⁺ ist nur in der Rückreaktion (Lactat → Pyruvat) das Oxidationsmittel.
+e Mit dem Wasserstoff wandern Elektronen, und die Oxidationszahl des Carbonyl-C sinkt von +2 auf 0: Es ist eine Redoxreaktion, keine reine Protonenübertragung.
+
+#CO2
+I CO2-f0238b
+Y source:ai-checked
+Q In der Leber wird Ethanol (CH₃–CH₂OH) über Ethanal (CH₃–CHO) zu Essigsäure (CH₃–COOH) oxidiert. Um wie viele Einheiten steigt dabei insgesamt die Oxidationszahl des C-Atoms, das die funktionelle Gruppe trägt?
+A 1
+B 2
+C 3
+D* 4
+E 6
+L Regel für organische Moleküle: Jede Bindung des C-Atoms zu O zählt +1, zu H −1, zu C 0. Ethanol (–CH₂OH): 2 · (−1) + 1 = −1. Ethanal (–CHO): −1 + 2 = +1. Essigsäure (–COOH): 3 · (+1) = +3. Die Oxidationszahl steigt von −1 auf +3, also um 4 Einheiten.
+K 3-(-1) ~ 4
+a Gezählt wurde nur das eine zusätzliche O-Atom. Dass zwei C–H-Bindungen wegfallen und die C=O-Doppelbindung doppelt zählt, fehlt.
+b 2 ist nur der erste Schritt, Ethanol → Ethanal (−1 → +1); die Oxidation zur Säure fehlt.
+c Das C-Atom in Ethanol wurde mit 0 angesetzt, als glichen sich die Bindungen zu O und H aus; richtig ist 2 · (−1) + 1 = −1.
+e Ausgangswert −3 ist die Oxidationszahl des CH₃-Kohlenstoffs; dieses C-Atom ändert sich bei der Reaktion nicht.
+
+#CO2
+I CO2-0c3a10
+Y source:ai-checked
+Q In Leberzellen zerlegt das Enzym Katalase Wasserstoffperoxid: 2 H₂O₂ → 2 H₂O + O₂. Welche Aussage über die Oxidationszahlen trifft zu?
+A* Sauerstoff wird oxidiert (−1 → 0) und reduziert (−1 → −2).
+B Sauerstoff wird nur oxidiert, und zwar von −2 auf 0.
+C Wasserstoff wird reduziert (+1 → 0), Sauerstoff oxidiert.
+D Keine Redoxreaktion: Alle Oxidationszahlen bleiben unverändert.
+E Sauerstoff wird nur reduziert, und zwar von −1 auf −2.
+L Im Peroxid H₂O₂ hat Sauerstoff die Oxidationszahl −1, im Wasser −2, im elementaren O₂ 0. Von den vier O-Atomen werden zwei zu O₂ oxidiert und zwei zu H₂O reduziert: eine Disproportionierung. Wasserstoff bleibt durchgehend bei +1.
+b In H₂O₂ hat O nicht −2: Die Peroxidregel (−1) wurde übersehen. Außerdem fehlt die gleichzeitige Reduktion zu Wasser.
+c Wasserstoff hat in H₂O₂ und in H₂O die Oxidationszahl +1; es entsteht kein H₂.
+d Aus gebundenem Sauerstoff entsteht elementares O₂ mit der Oxidationszahl 0; schon daran zeigt sich eine Änderung.
+e Nur die Hälfte gesehen: Das O₂ (Oxidationszahl 0) entsteht durch Oxidation von −1 auf 0.
+
+#CO3
+I CO3-536be3
+Y source:ai-checked
+Q Im Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) enthält die Salzbrücke Kaliumnitratlösung (K⁺, NO₃⁻). Was geschieht in der Salzbrücke, solange Strom fließt?
+A NO₃⁻ wandert zur Kupfer-, K⁺ zur Zink-Halbzelle.
+B* NO₃⁻ wandert zur Zink-, K⁺ zur Kupfer-Halbzelle.
+C Beide Ionensorten wandern zur Zink-Halbzelle.
+D Elektronen wandern durch die Brücke zum Kupfer.
+E Nichts; sie trennt nur die beiden Lösungen.
+L In der Zink-Halbzelle (Anode) entstehen Zn²⁺-Ionen, dort bildet sich ein Überschuss positiver Ladung; die Anionen NO₃⁻ wandern dorthin. In der Kupfer-Halbzelle (Kathode) werden Cu²⁺-Ionen verbraucht, deren Gegenionen bleiben zurück; die Kationen K⁺ gleichen dort aus. Elektronen fließen nur im Draht.
+a Richtung vertauscht: Anionen wandern zur Anode, an der positive Ionen entstehen, nicht zur Kathode.
+c Kationen wandern nicht in die Halbzelle, die ohnehin positive Ladung gewinnt; das würde den Ladungsüberschuss vergrößern.
+d Elektronen fließen im Draht von Zink zu Kupfer; in Lösung und Salzbrücke tragen nur Ionen den Strom.
+e Ohne Ionenwanderung staute sich in den Halbzellen sofort Ladung auf, und der Strom käme zum Erliegen: Die Brücke schließt den Stromkreis.
+
+#CO3
+I CO3-9316d9
+Y source:ai-checked
+Q Ein Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) liefert Strom, bis 0,2 mol Elektronen durch den Draht geflossen sind. Wie ändert sich die Masse der Kupferelektrode? (M(Cu) = 63,5 g/mol, M(Zn) = 65,4 g/mol)
+A −12,7 g
+B −6,35 g
+C* +6,35 g
+D +6,54 g
+E +12,7 g
+L An der Kathode gilt Cu²⁺ + 2 e⁻ → Cu. 0,2 mol Elektronen scheiden 0,1 mol Kupfer ab: 0,1 mol · 63,5 g/mol = 6,35 g. Die Kupferelektrode wird um 6,35 g schwerer; die Zinkelektrode verliert 6,54 g.
+K 0.2/2*63.5 ~ 6.35
+a Zwei Fehler: Die Kupferelektrode wurde als Anode behandelt, und es wurde mit einem Elektron je Kupferatom gerechnet.
+b Richtung vertauscht: Kupfer ist die Kathode, an ihr scheidet sich Kupfer ab. Leichter wird die Zinkelektrode.
+d 6,54 g ist die Masse des gelösten Zinks (0,1 mol · 65,4 g/mol); gefragt war die Kupferelektrode.
+e Mit einem Elektron je Kupferatom gerechnet; für Cu²⁺ werden zwei Elektronen gebraucht.
+
+#CO4
+I CO4-b394e3
+Y source:ai-checked
+Q Standardpotenziale: Zn²⁺/Zn −0,76 V, Fe²⁺/Fe −0,44 V, 2 H⁺/H₂ 0 V, Cu²⁺/Cu +0,34 V, Ag⁺/Ag +0,80 V. Welche Reaktion läuft unter Standardbedingungen freiwillig ab?
+A $\ce{Cu + Zn^2+ -> Cu^2+ + Zn}$
+B $\ce{2 Ag + Cu^2+ -> 2 Ag+ + Cu}$
+C $\ce{Cu + 2 H+ -> Cu^2+ + H2}$
+D $\ce{Cu + Fe^2+ -> Cu^2+ + Fe}$
+E* $\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$
+L Das unedlere Metall gibt Elektronen an die Ionen des edleren ab. Eisen (−0,44 V) ist unedler als Kupfer (+0,34 V): U = 0,34 V − (−0,44 V) = 0,78 V > 0. Ein Eisennagel in Kupfersulfatlösung überzieht sich deshalb mit Kupfer.
+K 0.34-(-0.44) ~ 0.78
+a Kupfer ist edler als Zink und kann Zn²⁺ nicht reduzieren; die Spannung wäre −1,10 V.
+b Silber ist edler als Kupfer; freiwillig läuft die Umkehrung ab: Kupfer reduziert Ag⁺.
+c Kupfer steht in der Spannungsreihe über Wasserstoff; es löst sich nicht unter H₂-Bildung in Säure.
+d Das ist die Umkehrung der freiwilligen Reaktion; ihre Spannung wäre −0,78 V.
+
+#CO4
+I CO4-9b5218
+Y source:ai-checked
+Q Je ein verzinktes und ein verzinntes Eisenblech werden bis aufs Eisen zerkratzt und liegen in feuchter Luft. Standardpotenziale: Zn²⁺/Zn −0,76 V, Fe²⁺/Fe −0,44 V, Sn²⁺/Sn −0,14 V. Was ist an der Kratzstelle zu erwarten?
+A Zink löst sich am verzinkten, Zinn am verzinnten Blech.
+B* Zink löst sich am verzinkten, Eisen am verzinnten Blech.
+C Eisen löst sich am verzinkten, Zinn am verzinnten Blech.
+D Eisen löst sich an beiden Blechen gleich schnell.
+E An beiden Blechen bleibt das Eisen vollständig geschützt.
+L An der Kratzstelle bilden Eisen und Überzug mit dem Wasserfilm ein galvanisches Element; das unedlere Metall wird oxidiert. Zink (−0,76 V) ist unedler als Eisen: Es opfert sich, das Eisen bleibt geschützt. Zinn (−0,14 V) ist edler als Eisen: Nun ist das Eisen die Anode; der Kontakt mit Zinn kann seine Korrosion sogar beschleunigen.
+a Zinn ist edler als Eisen und wird nicht bevorzugt oxidiert; als Opferanode taugt nur das unedlere Metall.
+c Die Rollen sind an beiden Blechen vertauscht: Am verzinkten ist Zink die Anode, am verzinnten das Eisen.
+d Am verzinkten Blech schützt Zink das Eisen; die unterschiedlichen Potenziale der Überzüge wurden nicht beachtet.
+e Ein edlerer Überzug wie Zinn schützt nur, solange er dicht ist; an der Kratzstelle korrodiert das Eisen.
+
+#CG1
+I CG1-aa4c79
+Y source:ai-checked
+Q Der Schmerzwirkstoff Paracetamol hat die Struktur HO–C₆H₄–NH–CO–CH₃. Welche funktionellen Gruppen trägt er neben dem Benzolring?
+A* Hydroxy- und Amidgruppe
+B Hydroxy- und Aminogruppe
+C Carboxy- und Aminogruppe
+D Ester- und Aminogruppe
+E Ether- und Amidgruppe
+L HO– am Ring ist eine Hydroxygruppe (am Benzolring eine phenolische OH-Gruppe). In –NH–CO– ist der Stickstoff direkt an eine Carbonylgruppe gebunden: eine Amidgruppe.
+b Auch eine sekundäre Aminogruppe enthält –NH–, hier ist das N aber direkt an das Carbonyl-C gebunden: Das ist eine Amidgruppe. Wer nur auf das N achtet, übersieht das.
+c Eine Carboxygruppe –COOH trägt C=O und OH am selben C-Atom; hier sitzen OH (am Ring) und C=O an verschiedenen Stellen.
+d Ein Ester ist –CO–O–; hier hängt das C=O an N, nicht an O. Eine Aminogruppe gibt es ebenfalls nicht.
+e Das O-Atom der Hydroxygruppe trägt ein H; ein Ether wäre –O– zwischen zwei C-Atomen.
+
+#CG1
+I CG1-d2c6ac
+Y source:ai-checked
+Q Welches der folgenden Moleküle enthält keine Carbonylgruppe (C=O)?
+A Ethanal
+B Essigsäureethylester
+C Harnstoff
+D Aceton
+E* Diethylether
+L Diethylether (C₂H₅–O–C₂H₅) trägt ein O-Atom zwischen zwei C-Atomen, ohne Doppelbindung zum Sauerstoff. Ethanal (CH₃–CHO) ist ein Aldehyd, Essigsäureethylester (CH₃–COO–C₂H₅) ein Ester, Harnstoff (H₂N–CO–NH₂) ein Diamid der Kohlensäure und Aceton (CH₃–CO–CH₃) ein Keton: Alle vier enthalten eine Carbonylgruppe.
+a Ethanal ist ein Aldehyd: Die Carbonylgruppe sitzt am Kettenende und trägt ein H-Atom.
+b Im Ester –COO– wurde nur das Brücken-O gesehen wie beim Ether; das C=O daneben wurde übersehen.
+c Die beiden –NH₂-Gruppen des Harnstoffs sind an dasselbe Carbonyl-C gebunden. Wer nur auf die Stickstoffatome achtet, übersieht die C=O-Gruppe.
+d Aceton ist ein Keton und damit gerade durch die Carbonylgruppe in der Kette gekennzeichnet.
+
+#CG2
+I CG2-f1e9e4
+Y source:ai-checked
+Q Fünf farblose Flüssigkeiten werden jeweils bei Raumtemperatur im Dunkeln mit wenig Bromwasser geschüttelt. Bei welcher Probe verschwindet die Bromfarbe sofort vollständig?
+A Hexan (C₆H₁₄)
+B Cyclohexan (C₆H₁₂)
+C* Hex-1-en (C₆H₁₂)
+D Benzol (C₆H₆)
+E Ethanol (C₂H₅OH)
+L Bromwasser wird durch Addition von Brom an eine C=C-Doppelbindung entfärbt. Nur Hex-1-en ist ein Alken. Hexan und Cyclohexan reagieren unter diesen Bedingungen nicht merklich mit Brom (eine Substitution braucht Licht oder Wärme); das Brom löst sich höchstens in ihnen und färbt sie braun. Benzol addiert nicht, Ethanol hat keine Mehrfachbindung.
+a Hexan ist gesättigt; im Dunkeln reagiert es nicht merklich mit Brom, eine Substitution bräuchte Licht oder Wärme.
+b Cyclohexan hat dieselbe Summenformel wie Hex-1-en (CₙH₂ₙ), ist aber gesättigt: Wer aus der Formel auf eine Doppelbindung schließt, übersieht den Ring.
+d Benzol wird mit drei Doppelbindungen gezeichnet, seine π-Elektronen sind aber delokalisiert; eine Addition würde das stabile aromatische System zerstören.
+e Ethanol ist gesättigt; die OH-Gruppe addiert kein Brom.
+
+#CG2
+I CG2-5dc929
+Y source:ai-checked
+Q Ein Campingkocher verbrennt Propan (C₃H₈) vollständig zu Kohlenstoffdioxid und Wasser. Wie viel mol O₂ werden je mol Propan verbraucht?
+A 3
+B 4
+C* 5
+D 7
+E 10
+L $\ce{C3H8 + 5 O2 -> 3 CO2 + 4 H2O}$. Bilanz am Sauerstoff: 3 · 2 + 4 · 1 = 10 O-Atome, also 5 O₂-Moleküle.
+K (3*2+4*1)/2 ~ 5
+a 3 O₂ reichen nur, um die drei C-Atome zu CO₂ zu verbrennen; der Sauerstoff für das Wasser fehlt.
+b 4 ist die Zahl der Wassermoleküle, nicht der O₂-Moleküle.
+d 7 ist die Zahl der Produktmoleküle (3 CO₂ + 4 H₂O).
+e 10 ist die Zahl der O-Atome; jedes O₂-Molekül bringt zwei davon mit.
+
+#CG3
+I CG3-f038a2
+Y source:ai-checked
+Q Bei welchem Alkohol lässt sich das C-Atom, das die OH-Gruppe trägt, nicht ohne Spaltung einer C–C-Bindung zum Carbonyl-C oxidieren?
+A Butan-1-ol
+B Butan-2-ol
+C 2-Methylpropan-1-ol
+D Propan-2-ol
+E* 2-Methylpropan-2-ol
+L Bei 2-Methylpropan-2-ol trägt das C-Atom mit der OH-Gruppe drei C-Nachbarn und kein H-Atom: ein tertiärer Alkohol. Ohne H an diesem C-Atom kann keine C=O-Gruppe entstehen, ohne das Kohlenstoffgerüst zu spalten.
+a Butan-1-ol ist primär und wird zu Butanal, dann zu Butansäure oxidiert.
+b Butan-2-ol ist sekundär und wird zum Keton Butanon oxidiert.
+c Trotz Verzweigung primär: Das C-Atom mit der OH-Gruppe hat nur einen C-Nachbarn; es entsteht 2-Methylpropanal. Wer auf die Verzweigung statt auf das C mit OH schaut, ordnet falsch ein.
+d Propan-2-ol ist sekundär und wird zu Propanon (Aceton) oxidiert.
+
+#CG3
+I CG3-a5e00b
+Y source:ai-checked
+Q Welcher der folgenden Stoffe ergibt eine positive Fehling-Probe (ziegelroter Niederschlag)?
+A Propanon
+B* Propanal
+C Propan-1-ol
+D Butan-2-ol
+E Propansäure
+L Die Fehling-Probe weist reduzierende Stoffe nach. Propanal wird in der alkalischen Lösung zu Propanoat oxidiert, Cu²⁺ wird dabei zu ziegelrotem Kupfer(I)-oxid reduziert.
+a Propanon ist ein Keton; einfache Ketone wirken nicht reduzierend. Hier wurden Aldehyd und Keton verwechselt, weil beide eine Carbonylgruppe tragen.
+c Propan-1-ol reduziert Fehling-Lösung unter den üblichen Prüfbedingungen nicht; hier wurde der Alkohol mit seinem Oxidationsprodukt Propanal verwechselt.
+d Dass ein sekundärer Alkohol oxidierbar ist, genügt nicht: Butan-2-ol reduziert Fehling-Lösung nicht und würde bei Oxidation ohnehin ein Keton bilden, keinen Aldehyd.
+e Propansäure ist schon das Endglied der Oxidationsreihe; sie liegt in der alkalischen Lösung als Propanoat vor und reduziert Fehling-Lösung nicht.
+
+#CG4
+I CG4-cf1d43
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über Carbonsäuren und ihre Derivate treffen zu?
+S Milchsäure (pKs 3,9) liegt im Blut (pH 7,4) überwiegend als Lactat-Anion vor.
+S Bei der Veresterung von Essigsäure mit Ethanol wird Wasserstoff (H₂) abgespalten.
+S Die Peptidbindung in Proteinen ist eine Amidbindung aus Carboxy- und Aminogruppe.
+A nur I
+B nur III
+C nur I und II
+D* nur I und III
+E I, II und III
+L I trifft zu: Der pH des Blutes liegt 3,5 Einheiten über dem pKs; die Säure hat ihr Proton fast vollständig abgegeben. II trifft nicht zu: Die Veresterung ist eine Kondensation, abgespalten wird Wasser (die OH-Gruppe der Säure und das H der Alkoholgruppe). III trifft zu: –CO–NH– entsteht unter Wasserabspaltung aus –COOH und –NH₂. Zutreffend sind also I und III.
+a III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart; chemisch ist sie ein Amid.
+b I trifft zu. Wer I verwirft, vergisst, dass bei pH > pKs die Base (Lactat) überwiegt.
+c II trifft nicht zu. Wer II zählt, verwechselt Wasserabspaltung mit Wasserstoffabspaltung. III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart.
+e II trifft nicht zu. Wer II zählt, verwechselt die Kondensation (Abspaltung von H₂O) mit einer Abspaltung von H₂.
+
+#CG4
+I CG4-bb93ec
+Y source:ai-checked
+Q Acetylsalicylsäure hat die Struktur CH₃–CO–O–C₆H₄–COOH. Welche Stoffe entstehen bei der vollständigen Hydrolyse ihrer Estergruppe (beide Produkte in protonierter Form angegeben)?
+A* Salicylsäure und Essigsäure
+B Salicylsäure und Ethanol
+C Phenol und Essigsäure
+D Benzoesäure und Essigsäure
+E Salicylalkohol und Essigsäure
+L Die Hydrolyse kehrt die Veresterung um: Ester + Wasser → Säure + Alkohol. Die Alkoholkomponente ist hier die phenolische OH-Gruppe am Ring; sie wird zurückgebildet, es entsteht Salicylsäure (HO–C₆H₄–COOH). Aus der Acetylgruppe (CH₃–CO–) entsteht Essigsäure.
+b „Acetyl“ wurde mit „Ethyl“ verwechselt: Die Acetylgruppe CH₃–CO– wird zu Essigsäure, nicht zu Ethanol.
+c Die Carboxygruppe der Salicylsäure wird bei der Hydrolyse nicht abgespalten; Phenol entstünde erst durch eine zusätzliche Decarboxylierung.
+d Der Benzoesäure fehlt die phenolische OH-Gruppe am Ring; diese wird bei der Esterhydrolyse aber zurückgebildet, nicht entfernt.
+e Die Carboxygruppe der Salicylsäure bleibt erhalten; Salicylalkohol (–CH₂OH statt –COOH) setzte eine Reduktion voraus.
+
+#CG6
+I CG6-67eff8
+Y source:ai-checked
+Q Bei Lactoseintoleranz ist die Aktivität des Enzyms Lactase im Dünndarm vermindert. Welche Bausteine würde die Lactase sonst aus dem Milchzucker freisetzen?
+A Glucose und Glucose
+B Glucose und Fructose
+C Galactose und Fructose
+D* Galactose und Glucose
+E Ribose und Glucose
+L Lactose ist ein Disaccharid aus Galactose und Glucose (β-1,4-glykosidisch verknüpft). Lactase spaltet die Bindung hydrolytisch; die beiden Monosaccharide werden aufgenommen. Ungespalten gelangt die Lactose in den Dickdarm, wo Bakterien sie vergären.
+a Zwei Glucose-Bausteine finden sich etwa in Maltose; in der Lactose ist einer der Bausteine Galactose.
+b Glucose und Fructose bilden Saccharose (Haushaltszucker).
+c Galactose stimmt, aber Fructose ist kein Baustein der Lactose; der Partner ist Glucose.
+e Ribose ist eine Pentose der RNA und kein Baustein der Nahrungs-Disaccharide.
+
+#CG6
+I CG6-29412c
+Y source:ai-checked
+Q Welcher der folgenden Zucker ergibt in reiner Lösung eine negative Fehling-Probe?
+A Traubenzucker (Glucose)
+B Fruchtzucker (Fructose)
+C Malzzucker (Maltose)
+D Milchzucker (Lactose)
+E* Rohrzucker (Saccharose)
+L Positiv reagieren Zucker mit einer freien Aldehydgruppe in der offenen Form oder solche, die sich im Alkalischen in eine Aldose umlagern. In Saccharose sind Glucose und Fructose über die beiden C-Atome verknüpft, die sonst die Carbonylgruppe bilden; keiner der Ringe kann sich öffnen. Saccharose ist deshalb nicht reduzierend.
+a Glucose ist eine Aldose und trägt in der offenen Form eine Aldehydgruppe.
+b Fructose ist zwar eine Ketose, lagert sich im Alkalischen aber über ein Endiol in eine Aldose um; hier wurde „Keton = nicht reduzierend“ auf den Zucker übertragen.
+c In Maltose kann sich der zweite Glucose-Baustein öffnen und eine Aldehydgruppe bilden; Maltose ist reduzierend.
+d In Lactose kann sich der Glucose-Baustein öffnen; Lactose ist reduzierend.
+
+#CG7
+I CG7-28076a
+Y source:ai-checked
+Q Zehn Aminosäuren mit zusammen 1200 g/mol (Summe der molaren Massen der freien Aminosäuren) werden zu einem linearen Peptid verknüpft. Welche molare Masse hat das Peptid? (M(H₂O) = 18 g/mol)
+A 1020 g/mol
+B* 1038 g/mol
+C 1182 g/mol
+D 1200 g/mol
+E 1218 g/mol
+L Zehn Aminosäuren in einer unverzweigten Kette sind durch neun Peptidbindungen verknüpft; jede entsteht unter Abspaltung eines Wassermoleküls. M = 1200 g/mol − 9 · 18 g/mol = 1038 g/mol.
+K 1200-9*18 ~ 1038
+a Zehn Wassermoleküle abgezogen: Die Zahl der Bindungen wurde mit der Zahl der Bausteine gleichgesetzt (das gälte für ein ringförmiges Peptid).
+c Nur ein Wassermolekül abgezogen, als gäbe es nur eine Peptidbindung.
+d Die Kondensation verändert die Masse: Bei jeder Peptidbindung geht ein Wassermolekül verloren.
+e Zwei Fehler: Nur ein Wassermolekül wurde berücksichtigt, und seine Masse wurde addiert statt abgezogen (Kondensation und Hydrolyse verwechselt).
+
+#CG7
+I CG7-d3c2b5
+Y source:ai-checked
+Q In welcher Form liegt die Aminosäure Glycin in wässriger Lösung bei pH 7 überwiegend vor?
+A H₂N–CH₂–COOH
+B* H₃N⁺–CH₂–COO⁻
+C H₃N⁺–CH₂–COOH
+D H₂N–CH₂–COO⁻
+E H₃N⁺–CH₂–COO⁻ und H₂N–CH₂–COO⁻ zu gleichen Teilen
+L Bei pH 7 ist die Carboxygruppe (pKs ≈ 2) deprotoniert und die Aminogruppe (pKs von –NH₃⁺ ≈ 9,6) protoniert. Glycin liegt als Zwitterion vor, mit –COO⁻ und –NH₃⁺ im selben Molekül.
+a Die ungeladene Form ist in Wasser viel ungünstiger als das Zwitterion. Eine Gesamtladung von null bedeutet nicht, dass beide Gruppen ungeladen sind.
+c Diese Form überwiegt nur im stark Sauren (pH unter etwa 2), wo auch die Carboxygruppe protoniert ist.
+d Diese Form überwiegt nur im stark Basischen (pH über etwa 10), wo auch die Aminogruppe ihr Proton abgegeben hat.
+e Gleiche Anteile dieser beiden Formen liegen erst bei pH ≈ 9,6 vor, dem pKs der –NH₃⁺-Gruppe; hier wurde dieser pKs mit dem Neutralpunkt verwechselt.
+
+#CG8
+I CG8-c747b7
+Y source:ai-checked
+Q Welche der folgenden Fettsäuren hat den niedrigsten Schmelzpunkt?
+A* Linolensäure (18:3)
+B Ölsäure (18:1)
+C Stearinsäure (18:0)
+D Linolsäure (18:2)
+E Palmitinsäure (16:0)
+L Jede cis-Doppelbindung knickt die Kette und verhindert dichtes Packen: Bei den genannten C18-Fettsäuren sinkt der Schmelzpunkt mit der Zahl der cis-Doppelbindungen. Linolensäure (die essenzielle α-Linolensäure, Omega-3) hat mit drei Doppelbindungen den niedrigsten.
+b Ölsäure hat nur eine Doppelbindung und schmilzt deshalb höher als Linol- und Linolensäure.
+c Stearinsäure ist gesättigt und gestreckt; sie hat unter den C18-Säuren den höchsten Schmelzpunkt.
+d Linolsäure schmilzt mit zwei Doppelbindungen tiefer als Ölsäure, aber höher als Linolensäure mit drei.
+e Die kürzere Kette senkt den Schmelzpunkt nur wenig; Palmitinsäure ist gesättigt und bei Raumtemperatur fest. Die Kettenlänge wurde überschätzt.
+
+#CG8
+I CG8-44a674
+Y source:ai-checked
+Q Bei einem Ultramarathon verbraucht ein Läufer 12 000 kJ, davon stammen 60 % aus der Oxidation von Fett. Wie viel Fett wird dabei etwa abgebaut? (Energiegehalt: Fett 39 kJ/g, Kohlenhydrate 17 kJ/g)
+A 18 g
+B 123 g
+C* 185 g
+D 308 g
+E 424 g
+L Energie aus Fett: 0,6 · 12 000 kJ = 7200 kJ. Masse: 7200 kJ : 39 kJ/g ≈ 185 g.
+K 0.6*12000/39 ~ 185
+a 60 % wurde als 0,06 eingesetzt: 720 kJ : 39 kJ/g ≈ 18 g.
+b Gerechnet wurde mit 40 %, dem Anteil der übrigen Energieträger (4800 kJ : 39 kJ/g).
+d Der Anteil von 60 % fehlt: Die gesamte Energie wurde dem Fett zugeschrieben (12 000 kJ : 39 kJ/g).
+e Mit dem Energiegehalt der Kohlenhydrate gerechnet (7200 kJ : 17 kJ/g); Fett liefert mehr als doppelt so viel Energie pro Gramm.
+
+#CG9
+I CG9-6243ed
+Y source:ai-checked
+Q Welches der folgenden Moleküle besitzt ein Chiralitätszentrum?
+A Glycin (H₂N–CH₂–COOH)
+B Propan-2-ol (CH₃–CHOH–CH₃)
+C Glycerin (HOCH₂–CHOH–CH₂OH)
+D Aceton (CH₃–CO–CH₃)
+E* Alanin (CH₃–CH(NH₂)–COOH)
+L Am zentralen C-Atom von Alanin sitzen vier verschiedene Reste: H, CH₃, NH₂ und COOH. Es ist ein Chiralitätszentrum; in Proteinen kommt L-Alanin vor.
+a Das zentrale C von Glycin trägt zwei H-Atome, also nicht vier verschiedene Reste.
+b Das C-Atom mit der OH-Gruppe trägt zwei gleiche CH₃-Reste.
+c Das mittlere C trägt zwei gleiche CH₂OH-Gruppen. Dass sie in der Strukturformel links und rechts stehen, macht sie nicht zu verschiedenen Resten.
+d Das Carbonyl-C hat wegen der Doppelbindung nur drei Bindungspartner, darunter zwei gleiche CH₃-Gruppen.
+
+#CS1
+I CS1-61b394
+Y source:ai-checked
+Q Für einen Versuch werden 10 ml Salzsäure mit pH 1 mit Wasser auf 1 l aufgefüllt. Welchen pH-Wert hat die verdünnte Lösung?
+A 1
+B 2
+C* 3
+D 4
+E 7
+L 10 ml auf 1000 ml ist eine Verdünnung 1 : 100. Die H⁺-Konzentration sinkt von 10⁻¹ auf 10⁻³ mol/l, der pH steigt auf 3. In diesem Konzentrationsbereich erhöht jede zehnfache Verdünnung einer starken Säure den pH um 1.
+K 0.1*10/1000 ~ 0.001
+a Angenommen wurde, der pH einer starken Säure ändere sich beim Verdünnen nicht; die Stoffmenge H⁺ bleibt zwar gleich, ihre Konzentration sinkt aber.
+b Die Verdünnung wurde nur als Faktor 10 gewertet; 10 ml auf 1 l sind aber Faktor 100.
+d Gerechnet wurde mit Faktor 1000 (1 l = 1000 ml); die 10 ml Ausgangsvolumen wurden übersehen.
+e Verdünnen nähert die Lösung pH 7 an, erreicht ihn aber nicht: Bei 10⁻³ mol/l H⁺ ist sie noch deutlich sauer.
+
+#CS2
+I CS2-721d43
+Y source:ai-checked
+Q Vereinfachtes Rechenbeispiel: Nach erschöpfender Muskelarbeit beträgt bei einem Sportler das Plasma-Hydrogencarbonat 12 mmol/l, der pCO₂ 40 mmHg. Welchen pH hat das Plasma? (pH = 6,1 + lg ([HCO₃⁻] / (0,03 · pCO₂)), [HCO₃⁻] in mmol/l, pCO₂ in mmHg)
+A 5,1
+B 5,6
+C 6,1
+D* 7,1
+E 7,4
+L Gelöstes CO₂: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, lg 10 = 1. pH = 6,1 + 1 = 7,1: eine deutliche Azidose (Blut-pH unter 7,35).
+K 12/(0.03*40) ~ 10
+a Der Bruch wurde umgekehrt: lg (1,2 : 12) = −1.
+b Der Faktor 0,03 fehlt: 6,1 + lg (12 : 40) ≈ 6,1 − 0,5 = 5,6.
+c Nur der pK-Wert wurde übernommen; der Logarithmus des Verhältnisses fehlt.
+e 7,4 ist der Normalwert bei 24 : 1,2 = 20 : 1; die Abnahme des Hydrogencarbonats wurde nicht berücksichtigt.
+
+#CS3
+I CS3-60ad42
+Y source:ai-checked
+Q Für die Reaktion von Milchsäure (HLac) mit Hydrogencarbonat gilt vereinfacht: $\ce{HLac + HCO3- <=> Lac- + H2CO3}$. Welche zwei Teilchen bilden ein konjugiertes Säure-Base-Paar?
+A HLac und HCO₃⁻
+B* H₂CO₃ und HCO₃⁻
+C HLac und H₂CO₃
+D Lac⁻ und HCO₃⁻
+E H₂CO₃ und CO₃²⁻
+L Ein konjugiertes Paar unterscheidet sich um genau ein H⁺. HCO₃⁻ nimmt das Proton auf (Base) und wird zu H₂CO₃ (konjugierte Säure). Das zweite Paar der Reaktion ist HLac/Lac⁻.
+a Beide sind Edukte: die Säure des einen und die Base des anderen Paares.
+c Beide sind Säuren (Protonendonatoren), aber aus verschiedenen Paaren.
+d Beide sind Basen (Protonenakzeptoren), aber aus verschiedenen Paaren.
+e H₂CO₃ und CO₃²⁻ unterscheiden sich um zwei H⁺, und CO₃²⁻ kommt in der Reaktion nicht vor.
+
+#CS3
+I CS3-36f191
+Y source:ai-checked
+Q Dihydrogenphosphat (H₂PO₄⁻) trägt in Zellen zur Pufferung bei. Welche Aussage trifft zu?
+A* Seine konjugierte Base ist HPO₄²⁻.
+B Seine konjugierte Base ist H₃PO₄.
+C Seine konjugierte Base ist PO₄³⁻.
+D Es kann nur als Säure reagieren, nicht als Base.
+E Seine konjugierte Säure ist HPO₄²⁻.
+L Gibt H₂PO₄⁻ ein H⁺ ab, entsteht HPO₄²⁻ (konjugierte Base); nimmt es eines auf, entsteht H₃PO₄ (konjugierte Säure). H₂PO₄⁻ ist also ein Ampholyt.
+b H₃PO₄ entsteht durch Aufnahme eines H⁺; es ist die konjugierte Säure. Die Richtung wurde vertauscht.
+c PO₄³⁻ entsteht erst nach Abgabe von zwei H⁺; ein konjugiertes Paar unterscheidet sich um genau eines.
+d H₂PO₄⁻ kann auch ein H⁺ aufnehmen (zu H₃PO₄); es ist wie HCO₃⁻ ein Ampholyt.
+e Säure und Base vertauscht: HPO₄²⁻ hat ein H⁺ weniger und ist daher die Base.
+
+#CS4
+I CS4-7716f2
+Y source:ai-checked
+Q Bei 37 °C beträgt das Ionenprodukt des Wassers etwa 2,5 · 10⁻¹⁴ mol²/l² (pKw ≈ 13,6). Welche Aussage trifft auf reines Wasser bei 37 °C zu?
+A pH 7,0; das Wasser ist neutral.
+B pH 6,8; das Wasser ist schwach sauer.
+C pH 7,2; das Wasser ist schwach basisch.
+D* pH 6,8; das Wasser ist neutral.
+E pH 13,6; das Wasser ist neutral.
+L In reinem Wasser entstehen H⁺ und OH⁻ immer paarweise, also gilt [H⁺] = [OH⁻] und pH = pOH = ½ · pKw ≈ 6,8. Neutral bedeutet gleiche Konzentrationen, nicht pH 7; pH 7 ist nur bei 25 °C der Neutralpunkt.
+K 13.6/2 ~ 6.8
+a pH 7 gilt nur bei 25 °C (Kw = 10⁻¹⁴ mol²/l²); bei 37 °C ist das Ionenprodukt größer.
+b Der pH stimmt, aber sauer heißt [H⁺] > [OH⁻]; in reinem Wasser sind beide gleich. Hier wurde „pH unter 7 = sauer“ angewendet.
+c Die Autoprotolyse nimmt mit der Temperatur zu, [H⁺] steigt; der pH sinkt also, statt zu steigen.
+e Der pKw wurde direkt als pH übernommen. Bei gleichen Konzentrationen von H⁺ und OH⁻ gilt pH = pKw : 2.
+
+#CS4
+I CS4-5b345e
+Y source:ai-checked
+Q In einer wässrigen Lösung ist bei 25 °C die OH⁻-Konzentration 100-mal so groß wie die H⁺-Konzentration. Welchen pH-Wert hat die Lösung?
+A 2
+B 6
+C 7
+D* 8
+E 16
+L [H⁺] · [OH⁻] = 10⁻¹⁴ mol²/l² und [OH⁻] = 100 · [H⁺]. Also 100 · [H⁺]² = 10⁻¹⁴, [H⁺]² = 10⁻¹⁶, [H⁺] = 10⁻⁸ mol/l: pH 8 (und pOH 6).
+K 10**-8*(100*10**-8) ~ 10**-14
+a 2 = lg 100: Das Verhältnis wurde direkt als pH-Wert genommen.
+b 6 ist der pOH; mehr OH⁻ als H⁺ bedeutet eine basische Lösung, pH über 7.
+c Bei pH 7 sind beide Konzentrationen gleich, nicht im Verhältnis 100 : 1.
+e Die Wurzel wurde vergessen: 16 ist der negative Exponent von [H⁺]², nicht von [H⁺].
+
+#CS5
+I CS5-a9ecab
+Y source:ai-checked
+Q Acetylsalicylsäure (pKs ≈ 3,5) gelangt in den Magen (pH 1,5). In welchem Verhältnis liegen dort ungeladene Säure und Anion vor (Säure : Anion)?
+A 1 : 100
+B 1 : 2
+C 1 : 1
+D 2 : 1
+E* 100 : 1
+L Der pH liegt 2 Einheiten unter dem pKs, also überwiegt die Säure: lg ([A⁻] : [HA]) = 1,5 − 3,5 = −2, [A⁻] : [HA] = 1 : 100. Säure : Anion = 100 : 1. Die ungeladene Form durchquert Membranen leicht.
+K 10**(3.5-1.5) ~ 100
+a Das Verhältnis wurde umgekehrt: Bei pH < pKs überwiegt die Säure, nicht das Anion.
+b Zwei Fehler: Die Differenz von 2 Einheiten wurde als Faktor 2 gelesen, und das Verhältnis wurde umgekehrt.
+c 1 : 1 gilt nur bei pH = pKs.
+d Die Differenz von 2 pH-Einheiten wurde als Faktor 2 gelesen; sie bedeutet den Faktor 10² = 100.
+
+#CS5
+I CS5-281cd6
+Y source:ai-checked
+Q Gegeben sind pKs-Werte in Wasser bei 25 °C: HCl ≈ −6, Milchsäure 3,9, Essigsäure 4,75, CO₂/H₂CO₃ (scheinbarer erster pKs) 6,4, NH₄⁺ 9,25. Welche der folgenden Basen ist am stärksten?
+A Cl⁻
+B Lactat
+C Acetat
+D HCO₃⁻
+E* NH₃
+L Je schwächer eine Säure, desto stärker ihre konjugierte Base (pKs + pKb = 14). NH₄⁺ ist mit pKs 9,25 die schwächste der Säuren, NH₃ (pKb = 14 − 9,25 = 4,75) deshalb die stärkste Base.
+K 14-9.25 ~ 4.75
+a HCl ist die stärkste Säure, Cl⁻ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
+b Lactat hat pKb = 14 − 3,9 = 10,1 und ist eine schwache Base; hier wurde die mittlere Stärke der Milchsäure auf ihre Base übertragen.
+c Acetat hat pKb = 14 − 4,75 = 9,25: Hier wurde der pKs von NH₄⁺ (9,25) mit dem pKb von Acetat verwechselt; Acetat ist schwächer als NH₃.
+d Für das angegebene CO₂/H₂CO₃-System ergibt sich ein scheinbarer pKb von 14 − 6,4 = 7,6; HCO₃⁻ ist stärker als Acetat, aber schwächer basisch als NH₃.
+
+#CS6
+I CS6-a67e10
+Y source:ai-checked
+Q Der Mineralanteil der Knochen besteht vereinfacht aus Calciumphosphat. Welche Verhältnisformel hat das neutrale Salz aus Ca²⁺- und Phosphat-Ionen?
+A* Ca₃(PO₄)₂
+B CaPO₄
+C Ca₂(PO₄)₃
+D Ca₃PO₄
+E Ca(PO₄)₂
+L Phosphat ist PO₄³⁻, die Phosphorsäure ohne alle drei H⁺. Ladungsausgleich: 3 · (+2) = +6 und 2 · (−3) = −6, also Ca₃(PO₄)₂.
+b Die Ladungen wurden als gleich groß behandelt (+2 und −2); Phosphat trägt aber −3.
+c Die Indizes wurden vertauscht: 2 · (+2) + 3 · (−3) = −5, nicht 0.
+d Die Ladung ist nicht ausgeglichen (+6 − 3 = +3): Die Klammer mit dem Index 2 fehlt.
+e 1 · (+2) + 2 · (−3) = −4: Der Index wurde nur beim Anion gesetzt, statt die Ladungen auszugleichen.
