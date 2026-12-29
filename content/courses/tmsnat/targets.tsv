@@ -113,11 +113,11 @@ NW-CS7-HAERTE	1	Wasserhärte	P5	S. 2	O	CS7	0	3	tag:wasserhaerte
 NW-BZ5-KEIM	1	Keimzellen	P5	S. 2	O	BZ5	0	3	tag:keimzellen
 NW-BG1-GENE	1	Gene und Vererbung	P5	S. 2	O	BG1	0	3	tag:vererbung
 NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	0	10	chart:any
-MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P1	S. 1	O	MN*	24	80	
-MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	0	30	format:i-iii
-MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	7	20	
+MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P1	S. 1	O	MN*	54	80	
+MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	30	30	format:i-iii
+MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	15	20	
 MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3	0	15	tag:leitungsbahnen
-MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	0	20	words:100-250
+MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	30	20	words:100-250
 QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P1	S. 1	O	QF*	34	80	
 QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	6	15	
 QF-EINHEIT	3	Einheiten und Dimensionen, Einheitengleichung	P2	S. 41–42	O	QF2	6	15	
@@ -133,6 +133,7 @@ TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	0	80	w
 TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	0	20	format:i-iii
 TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	5	5	
 DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P1	S. 1	O	DT*	24	80	
+DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	0	10	format:i-iii
 DT-TABELLE	7	Tabellen	P2	S. 50	O	DT*	13	13	chart:table
 DT-SAEULE	7	Säulendiagramme, absolute und relative Einheiten	P2	S. 51	O	DT*	4	15	chart:bar
 DT-GESTAPELT	7	Gestapelte Säulen	P2	S. 51	O	DT*	0	8	chart:stackedbar

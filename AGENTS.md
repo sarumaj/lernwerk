@@ -49,7 +49,9 @@ of the app; progress is stored per person.
    be planned into the course at the right time, as links and study plan steps.
 8. **AI-assisted content is checked and marked.** New questions may be written with AI help; each
    one is checked independently (answer, explanation, source, difficulty) before it goes in, and is
-   marked as such in the data.
+   marked as such in the data: the label `Y source:ai-checked`. The check is a separate
+   read-only review by another model (key, ambiguity, a second defensible option, level,
+   typography) whose findings are fixed before the pull request; the pull request names it.
 9. **Look and feel.** Friendly and colourful, deliberately not the cream/teal look of earlier drafts:
    violet and yellow, thick outlines, hard offset shadows, the mascot "Mito" (a mitochondrion). Must
    work on phones. The mascot stays hidden during exams and the test day.
@@ -149,11 +151,15 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   `B file | caption`, `T term | definition`, `>` example, `!` key point, `?` pitfall,
   `F question | answer`.
 - Questions (`questions/<module>/*.txt`): `#KEY`, `I` id, optional `X` stimulus paragraph, `P`
-  passage id, `Y` labels (`format:i-iii`, `tag:mesomerie`; counted by `targets.tsv`), `G`
-  chart/table spec (JSON), `Q`, options `A`–`E` with `*` on the correct one, `L`
-  solution, `K expr ~ value` arithmetic check (plain arithmetic only: numbers, `+ - * / **`,
-  parentheses), `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading
-  passage.
+  passage id, `Y` labels (`format:i-iii`, `tag:mesomerie`, counted by `targets.tsv`;
+  `source:ai-checked`, the provenance), `G` chart/table spec (JSON), `Q`, `S` statements of the
+  "Aussagen I–III" format, options `A`–`E` with `*` on the correct one, `L` solution,
+  `K expr ~ value` arithmetic check (plain arithmetic only: numbers, `+ - * / **`, parentheses),
+  `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading passage.
+- "Aussagen I–III" (`Y format:i-iii`): exactly three `S` lines, shown as I, II, III below the
+  question, and five options taken in order from `I_III_OPTIONS` in `build_content.py` („nur I“ …
+  „I, II und III“, „keine der drei“); the build rejects anything else. Each distractor's
+  explanation names the statements it gets wrong and the typical mistake behind them.
 - `course.json`: subjects (with `generated: true` for subjects without stored questions), exam
   formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts`
   (word lists; `cases` and `caseOptions` for the number of patients, `female` the suffix that marks

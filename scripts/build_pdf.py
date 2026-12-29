@@ -43,7 +43,7 @@ figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg, figure img { widt
 table.data { margin: 1mm 0 2mm; } table.data th { background: #eee; } table.data td, table.data th { text-align: right; } table.data td:first-child, table.data th:first-child { text-align: left; } table.data caption { text-align: left; font-weight: 700; font-size: 9pt; padding-bottom: 1mm; }
 svg.chart { width: 105mm; height: auto; display: block; margin: 1mm 0 2mm; }
 .passage { border: .6pt solid #666; padding: 2.5mm 4mm; margin: 0 0 5mm; font-size: 10pt; } .passage h4 { margin: 0 0 1.5mm; font-size: 11pt; } .passage p { margin: 0 0 1.6mm; }
-.stem p { margin: 0 0 1.2mm; } .q.wide { break-inside: auto; }
+.stem p { margin: 0 0 1.2mm; } .claims { margin: 0 0 1.5mm; padding: 0; list-style: none; } .claims li { margin: 0 0 .8mm 5mm; padding-left: 7mm; text-indent: -7mm; } .claims b { display: inline-block; width: 7mm; } .q.wide { break-inside: auto; }
 '''
 
 from playwright.sync_api import sync_playwright
@@ -93,6 +93,7 @@ def question_html(n, q):
     stem = '<div class="stem">' + ''.join(f'<p>{e(p)}</p>' for p in q['stem']) + '</div>' if q.get('stem') else ''
     wide = ' wide' if q.get('stem') or q.get('fig') else ''
     return (f'<div class="q{wide}">{stem}{q.get("fig", "")}<p><span class="n">{n}.</span> {e(q["q"])}</p>'
+            + ('<ol class="claims">' + ''.join(f'<li><b>{r}</b>{e(c)}</li>' for r, c in zip(('I', 'II', 'III'), q['claims'])) + '</ol>' if q.get('claims') else '')
             + ''.join(f'<div class="o"><b>{LETTERS[i]}</b>{e(o)}</div>' for i, o in enumerate(q['opts'])) + '</div>')
 
 

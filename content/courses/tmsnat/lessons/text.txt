@@ -45,6 +45,11 @@ E Die Fragen übernehmen den Text fast nie wörtlich. Sie sagen dasselbe mit and
 - Zuordnung: Welcher Stoff, welches Organ hat welche Eigenschaft?
 - Reihenfolge: Welcher Schritt kommt vor welchem?
 - Negativfrage: „Welche Aussage trifft nicht zu?" Hier sind vier Optionen belegt und eine nicht
+= Aussagen I–III zum Text
+- Drei nummerierte Aussagen, die Optionen nennen Kombinationen („nur II“, „nur I und III“, „I, II und III“, „keine der drei“); Vorgehen wie in der Lektion zum Aufbau der MedNat-Aufgaben
+- Zu jeder Aussage die Textstelle suchen; eine Aussage ohne Textstelle ist nicht ableitbar, auch wenn sie stimmt
+- Mit der Aussage beginnen, deren Stelle du am schnellsten findest, und dann Optionen streichen
+- Aussagen, die zwei Textstellen verbinden, sind hier häufig: Beide Stellen müssen die Verbindung tragen
 T Paraphrase | Wiedergabe mit anderen Worten bei gleichem Inhalt
 T Negativfrage | Frage nach der einen falschen Aussage unter vier richtigen
 T Bezugsgröße | das, worauf sich eine Zahl oder ein Anteil bezieht
@@ -53,6 +58,7 @@ T Bezugsgröße | das, worauf sich eine Zahl oder ein Anteil bezieht
 ? Falle: Bei Negativfragen die erste richtige Aussage ankreuzen, weil man das „nicht" in der Frage überlesen hat.
 F Was tust du, bevor du eine Option ankreuzt? | Die Textstelle suchen, die sie belegt.
 F Wie viele Optionen sind bei einer Negativfrage durch den Text belegt? | Vier; gesucht ist die eine, die nicht zutrifft.
+F Bei einer Aufgabe mit Aussagen I–III findest du für Aussage I keine Textstelle. Was folgt daraus? | I ist nicht ableitbar; alle Optionen mit I fallen weg.
 F Woran erkennst du eine veränderte Umformulierung? | Richtung, Akteur, Menge oder Reihenfolge stimmen nicht mehr mit dem Text überein.
 
 #TV3
