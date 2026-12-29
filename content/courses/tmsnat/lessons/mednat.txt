@@ -67,6 +67,7 @@ F Ein Enzym wandelt X in Y um und wird blockiert. Was passiert mit X und Y? | X 
 #MN3
 Z Du kannst Wenn-dann-Aussagen richtig umkehren und falsche Umkehrschlüsse erkennen.
 Z Du kannst notwendige und hinreichende Bedingungen unterscheiden.
+Z Du kannst aus einer beschriebenen Nerven- oder Gefäßbahn ableiten, was hinter einer Läsion ausfällt und wo eine Läsion liegen kann.
 E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B" wird „Wenn B, dann A". Das klingt ähnlich, ist aber ein anderer Satz. Ein paar Regeln der Logik genügen, um solche Umkehrungen sicher zu prüfen.
 = Wenn-dann-Aussagen
 - „Wenn A, dann B" erlaubt genau einen weiteren Schluss: „Wenn nicht B, dann nicht A"
@@ -84,16 +85,51 @@ E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B
 = Ausfälle
 - Fällt eine notwendige Bedingung aus, bleibt die Folge aus
 - Fällt eine von mehreren hinreichenden Ursachen aus, kann die Folge trotzdem eintreten
+= Leitungsbahnen: Was fällt hinter einer Läsion aus?
+- Nerven und Arterien sind Leitungen. Jede versorgt ein bestimmtes Gebiet, ihr Versorgungsgebiet: ein Nerv bestimmte Muskeln und Hautstellen, eine Arterie ein Stück Gewebe
+- Eine Läsion ist eine Schädigung an einer bestimmten Stelle der Leitung. Ausfallen kann nur, was seinen Weg durch diese Stelle nimmt
+- Die Regeln unten gelten für eine einzige vollständige Unterbrechung ohne Ersatzweg. Bei einer Teilschädigung können einzelne Funktionen erhalten bleiben
+- „Vor“ und „hinter“ beim Nerv: Wir verfolgen ihn vom Rückenmark zum Körper. Befehle an die Muskeln laufen in diese Richtung, Gefühlsmeldungen aus der Haut in die umgekehrte
+- Bei einem Nerv fällt alles aus, was er jenseits der Läsion versorgt: Muskeln dahinter erhalten keine Befehle mehr, Meldungen aus der Haut dahinter kommen nicht mehr an. Äste, die vor der Läsion abzweigen, arbeiten weiter
+- Bei einer Arterie fehlt das Blut in Flussrichtung hinter dem Verschluss; vor dem Verschluss abgehende Äste bleiben durchblutet. Bei einer Vene staut sich das Blut vor dem Hindernis, also auf der Seite, von der es kommt
+- Rückwärts schließen: Welche Äste fallen aus, welche arbeiten noch? Die Läsion liegt hinter dem letzten intakten und vor dem ersten ausgefallenen Abzweig
+- Beispiel Nerv: Der Speichennerv (Nervus radialis) gibt hoch am Oberarm einen Ast zum Strecker des Ellenbogens ab und zieht dann zu den Streckern von Hand und Fingern. Kann jemand das Handgelenk nicht mehr strecken, den Ellenbogen aber normal, liegt die Läsion hinter den Ästen zum Ellenbogenstrecker und vor den Ästen zu den Handgelenkstreckern
+- Dermatome: Fast jeder Rückenmarksnerv versorgt einen Hautstreifen, sein Dermatom; am Rumpf liegen sie wie Gürtel übereinander (das Dermatom des zehnten Brustnervs, T10, liegt etwa in Höhe des Nabels). Benachbarte Dermatome überlappen sich: Fällt ein einzelner Nerv aus, wird sein Streifen meist nur schwächer empfunden. Ist das ganze Rückenmark in einer Höhe durchtrennt, fallen alle Streifen darunter aus
+= Kreuzungen: Sehbahn und Bewegungsbahn
+- Viele Bahnen wechseln unterwegs die Seite. Verfolge die Bahn vom betroffenen Körperteil bis zur Läsion: Liegt keine Kreuzung dazwischen, ist dieselbe Seite betroffen; liegt eine Kreuzung dazwischen, die Gegenseite. Bei der Sehbahn kreuzt nur ein Teil der Fasern
+- Das Auge bildet seitenverkehrt ab: Die nasale (nasenseitige) Hälfte der Netzhaut sieht die äußere Hälfte des Gesichtsfelds, die temporale (schläfenseitige) Hälfte die innere
+- Sehnerv: Er führt alle Fasern eines Auges. Läsion hier: Dieses Auge erblindet, das andere sieht normal
+- Sehnervenkreuzung (Chiasma): Nur die Fasern der nasalen Netzhauthälften kreuzen zur Gegenseite, und zwar in der Mitte der Kreuzung. Läsion in der Mitte: Auf beiden Augen fällt die äußere Gesichtsfeldhälfte aus („Scheuklappenblick“)
+- Sehtrakt, Sehstrahlung und Sehrinde: Hinter der Kreuzung führt jeder Sehtrakt die Fasern beider Augen für die gegenüberliegende Hälfte der Umwelt. Nach einer Umschaltstelle ziehen neue Fasern als Sehstrahlung zur Sehrinde im Hinterkopf. Läsion rechts hinter der Kreuzung: Auf beiden Augen fehlt die linke Gesichtsfeldhälfte
+- Bewegungsbahn: Die Befehle für die Skelettmuskeln kommen aus der Großhirnrinde und kreuzen größtenteils im untersten Teil des Hirnstamms. Unterbricht ein Schlaganfall die Bahn in der linken Hirnhälfte, ist deshalb die rechte Körperseite gelähmt. Im Rückenmark ist die Kreuzung schon vorbei: Eine Unterbrechung in der linken Rückenmarkshälfte lähmt Muskeln der linken Seite unterhalb der Verletzung
+= Umgehungskreisläufe
+- Eine Kollaterale ist eine Verbindung, über die Blut einen Verschluss umgehen und das Gebiet von einer anderen Arterie aus erreichen kann. Ob sie ausreicht, hängt von ihrer Weite ab
+- Endarterien haben keine ausreichenden Verbindungen zu ihren Nachbarn. Wird eine Endarterie plötzlich verschlossen, stirbt ihr Gebiet ab (Infarkt). Die Herzkranzarterien verhalten sich bei plötzlichem Verschluss praktisch so
+- Der Willis-Ring an der Hirnbasis verbindet die vier großen Zuflüsse des Gehirns (zwei Halsschlagadern, zwei Wirbelarterien). Ein Verschluss vor dem Ring kann über den Ring ausgeglichen werden. Einen Verschluss in einer Hirnarterie hinter dem Ring kann der Ring nicht überbrücken; dort gibt es nur feinere Verbindungen, die oft nicht ausreichen
+- Zeit zählt: Verengt sich ein Gefäß langsam über Jahre, können sich Kollateralen erweitern. Bei einem plötzlichen Verschluss fehlt diese Zeit
+- Vorgehen in der Aufgabe: Bahn als Skizze zeichnen, Kreuzungen und Abzweige eintragen, die Läsion markieren und für jeden Abschnitt prüfen, ob sein Weg durch die Läsion führt und ob es eine Umgehung gibt
+T Versorgungsgebiet | Gebiet, das ein bestimmter Nerv oder eine bestimmte Arterie versorgt
+T Läsion | Schädigung oder Unterbrechung an einer bestimmten Stelle
+T Dermatom | Hautstreifen, den ein einzelner Rückenmarksnerv mit Gefühl versorgt
+T Gesichtsfeld | Bereich, den ein Auge beim Blick geradeaus sieht
+T Sehnervenkreuzung (Chiasma) | Stelle hinter den Augen, an der die Fasern der nasalen Netzhauthälften die Seite wechseln
+T Kollaterale | Umgehungsverbindung, über die Blut ein Gebiet trotz Verschluss erreichen kann; nicht immer ausreichend
+T Endarterie | Arterie ohne ausreichende Verbindung zu Nachbararterien; bleibt sie verschlossen, stirbt ihr Gebiet ab (Infarkt)
 T Umkehrschluss | unzulässiger Schluss von der Folge auf die Bedingung
 T Kontraposition | zulässige Umformung: aus „wenn A, dann B" wird „wenn nicht B, dann nicht A"
 T Notwendige Bedingung | Bedingung, ohne die die Folge nicht eintritt
 T Hinreichende Bedingung | Bedingung, die allein für die Folge genügt
 > Beispiel: Text: „Die Blutgerinnung setzt Calcium voraus." Ableitbar: Ohne Calcium gerinnt das Blut nicht. Nicht ableitbar: Viel Calcium lässt das Blut gerinnen.
-! Merke: Aus „wenn A, dann B" folgt nur „wenn nicht B, dann nicht A".
-? Falle: Den Umkehrschluss für richtig halten, weil er in der Wirklichkeit oft stimmt.
+! Merke: Aus „wenn A, dann B“ folgt nur „wenn nicht B, dann nicht A“. Bei Leitungsbahnen prüfen: Führt der Weg durch die Läsion, und gleicht eine Umgehung den Ausfall aus?
+? Falle: Den Umkehrschluss für richtig halten, weil er in der Wirklichkeit oft stimmt. Bei der Sehbahn Netzhauthälfte und Gesichtsfeldhälfte verwechseln (die nasale Netzhaut sieht das äußere Gesichtsfeld) oder eine Kreuzung vergessen oder doppelt zählen.
 F Text: „Wenn das Enzym fehlt, entsteht der Farbstoff nicht." Folgt daraus, dass der Farbstoff entsteht, wenn das Enzym vorhanden ist? | Nein, das Enzym ist notwendig, aber vielleicht nicht hinreichend.
 F Welcher Schluss folgt aus „Alle Zellen vom Typ X tragen den Marker M"? | Eine Zelle ohne M ist nicht vom Typ X.
 F Was genügt, um eine Aussage mit „alle" zu widerlegen? | Ein einziges Gegenbeispiel.
+F Ein Nerv ist an genau einer Stelle vollständig unterbrochen. Er gibt nacheinander die Äste 1, 2 und 3 ab. Ast 1 arbeitet, Ast 2 und 3 fallen aus. Wo liegt die Läsion? | Zwischen dem Abgang von Ast 1 und dem von Ast 2.
+F Ein Tumor unterbricht die kreuzenden Fasern in der Mitte der Sehnervenkreuzung. Was fällt aus? | Auf beiden Augen die äußere Gesichtsfeldhälfte, weil die kreuzenden Fasern aus den nasalen Netzhauthälften stammen.
+F Auf beiden Augen fehlt die linke Gesichtsfeldhälfte. Auf welcher Seite liegt die Läsion? | Rechts, hinter der Sehnervenkreuzung (Sehtrakt, Sehstrahlung oder Sehrinde).
+F Die Bewegungsbahn in der linken Hälfte des Rückenmarks ist unterbrochen. Welche Körperseite ist unterhalb der Verletzung gelähmt? | Die linke, weil die Bewegungsbahn schon im Hirnstamm gekreuzt hat.
+F Warum führt ein plötzlicher Verschluss eher zum Infarkt als eine langsame Verengung? | Bei langsamer Verengung bleibt Zeit, Kollateralen zu erweitern.
 
 #MN4
 Z Du kannst die häufigsten Bauarten falscher Antwortoptionen erkennen.
