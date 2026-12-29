@@ -323,16 +323,19 @@ headers set by the test, OIDC with locally signed tokens), actual video playback
 The plan for closing them, in order, is `docs/ROADMAP.md`.
 
 - **Content review** (2026-12-28): its 14 high-severity items (a wrong fact or calculation in
-  lesson lines, distractor explanations and one reading rule) and 12 of its 13 medium ones are
-  fixed; no answer key was wrong. The answer-length cue is now within chance in every subject
-  (`dist/coverage.md`). Open: about 50 low items. Of the topic gaps it named, immunology, organ
-  physiology and muscle are background lessons (HG1–HG5), nuclear physics is CA5, fluid flow PM4,
-  the ideal gas law PW4, and reaction types (substitution, addition) are named in CG2 and CG5,
-  without mechanisms. Magnetism, reaction mechanisms and sugar stereochemistry beyond α/β (D/L,
-  Fischer projection) have no lesson; the catalogue has no bullet for them. Scoring, admission and
-  repeat rules follow the Heidelberg *Satzung zur Durchführung des TMSnat* (03.02.2026); what is
-  still unpublished (text split, the number of patients in fact learning: 20 planned, 15 in the old
-  TMS) is hedged in the lessons.
+  lesson lines, distractor explanations and one reading rule), 12 of its 13 medium ones and its
+  low items (grouped by subject, December 2026) are fixed; no answer key was wrong. The
+  answer-length cue is within chance in every subject (`dist/coverage.md`). Of the topic gaps it
+  named, immunology, organ physiology and muscle are background lessons (HG1–HG5), nuclear physics
+  is CA5, fluid flow PM4, the ideal gas law PW4, reaction types (substitution, addition) are named
+  in CG2 and CG5, and sugar stereochemistry (D/L in the Fischer projection, enantiomers, epimers)
+  is part of CG9 with the target NW-CG9-ZUCKER. Settled as out of scope, because the official NaWi
+  catalogue (December 2026, `sources.tsv` P6) has no bullet for them: magnetism (its "Elektrizität"
+  lists charge, field, capacity, Coulomb, current, circuits, power and alternating current, p. 1)
+  and reaction mechanisms (its "Chemische Reaktionen" and "Organische Moleküle" list no
+  mechanisms, p. 2). A new catalogue version reopens the question. Scoring, admission and repeat
+  rules follow the Heidelberg *Satzung zur Durchführung des TMSnat* (03.02.2026) and tmsnat.org;
+  what is still unpublished (the split of the texts in Textverständnis) is hedged in the lessons.
 - **Technical review** (`docs/REVIEW-technical.md`): its findings on sync and sign-in (C2, H1–H5,
   H7, M1, M3, M4, M10) are fixed; open are H6 in part (storage errors are shown, not yet told apart
   from damaged data in the UI), H8, M5, M6, M8, M9 and the proposals for the Abitur course.

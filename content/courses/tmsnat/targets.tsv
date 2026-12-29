@@ -65,7 +65,8 @@ NW-CG5	1	Aromaten (Benzol)	P6	S. 2	O	CG5	3	3
 NW-CG6	1	Kohlenhydrate	P6	S. 2	O	CG6	3	3	
 NW-CG7	1	Proteine	P6	S. 2	O	CG7	3	3	
 NW-CG8	1	Fette	P6	S. 2	O	CG8	3	3	
-NW-CG9	1	Isomerie	P6	S. 2	O	CG9	3	3	
+NW-CG9	1	Isomerie	P6	S. 2	O	CG9	9	3	
+NW-CG9-ZUCKER	1	Isomerie bei Kohlenhydraten: D/L in der Fischer-Projektion, Enantiomere, Epimere	P6	S. 2	O	CG9	6	6	tag:zucker
 NW-CS1	1	pH-Wert	P6	S. 2	O	CS1	4	4	
 NW-CS2	1	Henderson-Hasselbalch-Gleichung; Puffer	P6	S. 2	O	CS2	4	4	
 NW-CS3	1	Säuren/Basen nach Brönsted	P6	S. 2	O	CS3	3	3	
