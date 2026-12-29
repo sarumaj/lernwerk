@@ -68,6 +68,13 @@ The folder contains the app (one HTML file), the study sheets (`sheets/`) and th
 (`figures/`). Progress is stored in the browser (localStorage), per profile and course; it can be
 exported and imported as a file under "More".
 
+Mito, the mascot (a mitochondrion), reacts to answers, streaks and milestones, greets once a day
+and gives a short tip for the subject on screen when tapped; it can be dragged to the other bottom
+corner, dozes off when the page is idle and stays away during exam simulations, the fact-learning
+drill and the test day. Under "More" it can be hidden, and how much it talks is set there (quietly:
+only taps and milestones; normally; a lot). Its animations follow the system's reduced-motion
+setting.
+
 Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video
 opens in a new tab instead, because YouTube refuses playback there.
 

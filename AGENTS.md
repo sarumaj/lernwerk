@@ -53,6 +53,11 @@ is stored per person.
 9. **Look and feel.** Friendly and colourful, deliberately not the cream/teal look of earlier drafts:
    violet and yellow, thick outlines, hard offset shadows, the mascot "Mito" (a mitochondrion). Must
    work on phones. The mascot stays hidden during exams and the test day.
+   Mito never nags: taps and milestones always get a line, reactions to answers only above the
+   "quietly" talk level, spontaneous lines (greetings, a lesson opened, waking up) at most one per
+   gap of the talk level and never while a question is open or the learner types (`mito.js`). Its
+   lines are short, friendly, and any science in them must be correct; no medical advice. Motion
+   follows `prefers-reduced-motion`; the bubble is `role="status"` and never takes the focus.
 10. **Sign-in is generic and configurable.** Either a trusted header set by an authenticating reverse
     proxy (forward auth) or OpenID Connect (authorization code + PKCE, public client). Guest mode
     must keep working without any configuration.
@@ -88,7 +93,9 @@ app/                      React 19 + Vite, bundled into one HTML file (vite-plug
   src/Learn.jsx           lesson list and lesson view
   src/Practice.jsx        free recall, true/false blitz
   src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
-  src/Mascot.jsx          the mascot and the say() event channel
+  src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
+  src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
+                          and greeting events (tested in server/test/mito.test.mjs)
   src/course.js           the active course (K) and helpers
   src/store.js            progress state, migration, Leitner grading, sync client
   src/facts.js            generator for fact-learning patients and questions
@@ -184,11 +191,12 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   items (MedNat 5 of 8, Text 5 of 6, Diagramme 0 of 8: 0.6, 0.8, and 0.2 as our own allowance),
   recorded as the targets `MN-MIX`, `TV-MIX`, `DT-MIX` (conf A: eight sample items are a small basis).
 - `course.json`: subjects (with `generated: true` for subjects without stored questions, and
-  `background: true` for background reading beyond the exam: lessons only, no questions), exam
-  formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts`
-  (word lists; `cases` and `caseOptions` for the number of patients, `female` the suffix that marks
-  a female occupation, `genders`, `repeatedDiagnoses`; the build checks the lists fill every case
-  count), sources, module texts for the booklets.
+  `background: true` for background reading beyond the exam: lessons only, no questions; `tips`,
+  short lines in the course's language that the mascot offers when tapped in that subject: they must
+  be true, like any content), exam formats (`kind`: default, `grouped` for reading passages,
+  `facts`), `testDay` order, `facts` (word lists; `cases` and `caseOptions` for the number of
+  patients, `female` the suffix that marks a female occupation, `genders`, `repeatedDiagnoses`; the
+  build checks the lists fill every case count), sources, module texts for the booklets.
 
 The build fails on: a missing, malformed or duplicate id, not exactly five distinct options, not
 exactly one correct option, a missing distractor explanation, a second line of a field that holds
@@ -269,7 +277,9 @@ still points at the same questions.
 - localStorage keys: `lernwerk:<profile>:<course>` (profile `guest` or `u:<id>`, the id from
   `/api/me`), `…:sync` (server revision, unsent changes), `…:damaged` (a stored copy that did not
   validate, kept aside), `lernwerk:course`, `lernwerk:lang`, `lernwerk:signin` (header mode: this
-  browser signed in before). The old guest key `lernwerk:gast:<course>` is still read. Guest
+  browser signed in before). The old guest key `lernwerk:gast:<course>` is still read.
+  `lernwerk:mito` holds the mascot's settings on this device (talk level, corner, day of the last
+  greeting, time of the last spontaneous line); it is not part of the synced progress. Guest
   progress is taken over into a profile only after asking.
 - Sign-in (`auth.js`, `server/auth.mjs`): `header` mode is the main path; keep the browser free of
   tokens there. Header mode trusts the user headers only from `TRUSTED_PROXY` and only with the
@@ -303,14 +313,15 @@ The browser tests (`e2e/tests/*.spec.js`, Playwright with headless Chromium) run
 `dist/app`, served by the real server (`server/server.mjs`, with its CSP) in guest mode: both
 languages (also on a phone viewport), a lesson, a practice session with its stored progress, free
 recall and the blitz, every exam format of `course.json` (read from the course, not hard-coded), an
-exam that runs out of time, the fact-learning drill and a complete test day. A second server in
-header mode runs `accounts.spec.js`, where each test sets the proxy's headers (with its shared
-secret) itself: sync across two devices, a tab of another person, the admin view, deleting one's
-data, no CSP violations, and user headers without the secret signing nobody in. A third server in
-header mode with `AUTH_OPTIONAL=true` (project `public`) runs the guest tests again and
-`public.spec.js`, which plays a proxy that protects `/api/` alone: a visitor sends nothing and gets
-no cookie or console error, the sign-in through `/api/login` takes the guest's progress along, and
-a session that ended leaves a guest.
+exam that runs out of time, the fact-learning drill, a complete test day and the mascot
+(`mito.spec.js`: greetings, tips, taps, the talk setting, dragging, sleep, confetti, reduced motion;
+`Math.random` pinned). A second server in header mode runs `accounts.spec.js`, where each test
+sets the proxy's headers (with its shared secret) itself: sync across two devices, a tab of another
+person, the admin view, deleting one's data, no CSP violations, and user headers without the secret
+signing nobody in. A third server in header mode with `AUTH_OPTIONAL=true` (project `public`) runs
+the guest tests again and `public.spec.js`, which plays a proxy that protects `/api/` alone: a
+visitor sends nothing and gets no cookie or console error, the sign-in through `/api/login` takes
+the guest's progress along, and a session that ended leaves a guest.
 Timed phases are skipped with `page.clock`. `make e2e` builds the app and runs them in Playwright's
 image (pinned by digest, the same release as `@playwright/test`); the server and the browser share
 the container, so no port is published. On a machine with rootless Docker, `DOCKER_HOST` must point

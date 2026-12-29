@@ -9,6 +9,10 @@ Unreleased section.
 ## Unreleased
 
 - Header mode can make the sign-in optional (`AUTH_OPTIONAL=true`): the proxy protects `/api/` alone, visitors learn as guests without sending anything, and *Sign in* leads through the proxy and back.
+- **mascot**: Mito has many more lines (EN/DE), greetings by time of day, a welcome back, day-streak
+  and personal-best milestones, answer streaks of 5 and 10, comfort after three misses, subject tips
+  on a tap (from `course.json`), a wink, a spin, sleep when idle, confetti, a draggable corner and a
+  talk setting (quietly, normally, a lot) with a rate limit for spontaneous lines
 
 ## 0.1.0 - 2026-12-29
 

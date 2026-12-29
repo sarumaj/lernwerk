@@ -10,64 +10,131 @@
     {
       "name": "Biologie",
       "icon": "🧬",
-      "color": "#12a15f"
+      "color": "#12a15f",
+      "tips": [
+        "DNA-Basenpaare: A–T mit zwei, G–C mit drei Wasserstoffbrücken.",
+        "Mitose erhält den Chromosomensatz, Meiose halbiert ihn und mischt das Erbgut neu.",
+        "Enzyme senken die Aktivierungsenergie. Die Lage des Gleichgewichts verschieben sie nicht.",
+        "Osmose: Wasser strömt durch eine semipermeable Membran zur Seite mit mehr gelösten Teilchen, die nicht hindurchkommen.",
+        "Stammbaum: Zeigt ein Kind ein Merkmal, das beide Eltern nicht zeigen, spricht das für einen rezessiven Erbgang.",
+        "mRNA wird von 5′ nach 3′ gelesen, auch in der Codesonne: von innen nach außen."
+      ]
     },
     {
       "name": "Chemie",
       "icon": "⚗️",
-      "color": "#f2600c"
+      "color": "#f2600c",
+      "tips": [
+        "Ein Mol sind etwa 6,022 · 10²³ Teilchen.",
+        "Oxidation ist Elektronenabgabe, Reduktion Elektronenaufnahme. Beides passiert immer zusammen.",
+        "In verdünnten Lösungen gilt: zehnmal so viele Oxoniumionen pro Liter, eine pH-Einheit weniger.",
+        "Der Neutralpunkt pH 7 gilt für 25 °C. Bei 37 °C liegt er etwas darunter.",
+        "In einer Reaktionsgleichung müssen Atome und Ladungen auf beiden Seiten stimmen.",
+        "Gleiches löst sich in Gleichem: polar in polar, unpolar in unpolar."
+      ]
     },
     {
       "name": "Physik",
       "icon": "⚡",
-      "color": "#1f7ae0"
+      "color": "#1f7ae0",
+      "tips": [
+        "g ≈ 9,81 m/s². Zum Überschlagen reichen oft 10 m/s².",
+        "Reihenschaltung: Widerstände addieren sich. Parallelschaltung: Die Kehrwerte addieren sich.",
+        "Druck ist Kraft pro Fläche: 1 Pa = 1 N/m², 1 bar = 10⁵ Pa.",
+        "Ohne Luftwiderstand erfahren alle Körper dieselbe Fallbeschleunigung, egal wie schwer sie sind.",
+        "Energie geht nicht verloren, sie wird nur umgewandelt, zum Beispiel in Wärme.",
+        "Einheitenprobe: Passt die Einheit am Ende nicht, prüf Formel, eingesetzte Werte und Umrechnungen."
+      ]
     },
     {
       "name": "Mathematik",
       "icon": "📐",
-      "color": "#d6339a"
+      "color": "#d6339a",
+      "tips": [
+        "Erst 10 % mehr, dann 10 % weniger ergibt nicht 100 %, sondern 99 %.",
+        "Beim Multiplizieren von Potenzen gleicher Basis werden die Exponenten addiert: 10³ · 10⁴ = 10⁷.",
+        "lg 1000 = 3, weil 10³ = 1000.",
+        "Dreisatz bei Proportionalität: erst auf eins, dann auf die gesuchte Menge.",
+        "Erst überschlagen, dann rechnen. So fallen Kommafehler sofort auf."
+      ]
     },
     {
       "name": "Quantitative und formale Probleme",
       "icon": "🧮",
-      "color": "#5c940d"
+      "color": "#5c940d",
+      "tips": [
+        "Gegeben, gesucht, Formel: Schreib die Größen kurz mit Einheit auf.",
+        "Proportional oder antiproportional? Die Frage klärt viele Textaufgaben in Sekunden.",
+        "Oft reicht ein Überschlag, um die meisten Antwortoptionen auszuschließen."
+      ]
     },
     {
       "name": "Arithmetisches Problemlösen",
       "icon": "🔢",
-      "color": "#862e9c"
+      "color": "#862e9c",
+      "tips": [
+        "Ohne Taschenrechner: Zehnerpotenzen ausklammern und mit glatten Zahlen rechnen.",
+        "Erst kürzen, dann multiplizieren. Das spart Rechenschritte.",
+        "25 % sind ein Viertel, 12,5 % ein Achtel, 20 % ein Fünftel."
+      ]
     },
     {
       "name": "Diagramme und Tabellen",
       "icon": "📊",
-      "color": "#e67700"
+      "color": "#e67700",
+      "tips": [
+        "Erst Achsen, Einheiten und Legende lesen, dann die Aussagen.",
+        "Logarithmische Achse: Gleiche Abstände bedeuten gleiche Faktoren, nicht gleiche Differenzen.",
+        "Prozentwerte und absolute Zahlen lassen sich nicht direkt vergleichen.",
+        "Eine Aussage stimmt nur, wenn die Daten sie belegen. Plausibel klingen reicht nicht."
+      ]
     },
     {
       "name": "Medizinisch-naturwissenschaftliches Grundverständnis",
       "icon": "🩻",
-      "color": "#0b7285"
+      "color": "#0b7285",
+      "tips": [
+        "Der Text entscheidet: Es zählt, was dasteht oder sich daraus ableiten lässt.",
+        "Eine kleine Skizze hilft bei Regelkreisen und Signalwegen.",
+        "Markier die Fachbegriffe im Text und notier kurz, wie sie zusammenhängen."
+      ]
     },
     {
       "name": "Textverständnis",
       "icon": "📚",
-      "color": "#a61e4d"
+      "color": "#a61e4d",
+      "tips": [
+        "Wörter wie „alle“, „nur“ und „nie“ machen aus einer richtigen Aussage oft eine falsche.",
+        "Ein Stichwort pro Absatz am Rand hilft, Stellen schnell wiederzufinden."
+      ]
     },
     {
       "name": "Hintergrundwissen",
       "icon": "🫀",
       "color": "#c92a2a",
+      "tips": [
+        "Hintergrundwissen wird nicht abgefragt, macht die Testtexte aber leichter verständlich."
+      ],
       "background": true
     },
     {
       "name": "Fakten lernen",
       "icon": "🗂️",
       "color": "#364fc7",
+      "tips": [
+        "Verknüpf Name, Beruf und Diagnose zu einem Bild oder einer kleinen Geschichte. Das hilft, die Angaben zusammenzuhalten.",
+        "Gedächtnispalast: Stell dir jeden Patienten an einer festen Station auf einem Weg vor, den du gut kennst."
+      ],
       "generated": true
     },
     {
       "name": "Strategie und Testtag",
       "icon": "🧭",
       "color": "#495057",
+      "tips": [
+        "Spiel den Testtag einmal komplett durch, mit allen Pausen. Dann kennst du deine Durststrecken.",
+        "Plane Schlaf, Essen und Anreise für den Testtag so sorgfältig wie das Lernen."
+      ],
       "generated": true
     }
   ],

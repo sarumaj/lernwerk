@@ -43,6 +43,8 @@ A formula KaTeX cannot parse fails the build with its file and line.
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question;
 a subject marked "background" (reading beyond the exam) must have none.
+A subject's optional "tips" are short lines the mascot offers when tapped in that subject: a list of
+non-empty strings.
 A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
 to dist/coverage.md. So does the answer-length cue (scripts/cue_rule.py, ceilings in cues.tsv): per
 subject, the correct option may be the longest no more often than chance explains. `--ratchet` raises
@@ -593,6 +595,10 @@ def build(course_dir, raise_floors=False):
     questions, passages = read_questions(course_dir, catalog, errors)
     asked = collections.Counter(q['cat'] for q in questions)
     background = {n for n, s in subjects.items() if s.get('background')}
+    for name, subject in subjects.items():
+        tips = subject.get('tips', [])
+        if not isinstance(tips, list) or not all(isinstance(x, str) and x.strip() for x in tips):
+            errors.append(f'subject {name!r}: tips must be a list of non-empty strings')
     errors += [f'{q["id"]}: {catalog[q["cat"]]["subject"]} is background reading without questions' for q in questions if catalog.get(q['cat'], {}).get('subject') in background]
     uncovered = [k for k, e in catalog.items() if not asked[k] and not (subjects.get(e['subject'], {}).get('generated') or e['subject'] in background)]
     position = collections.Counter(LETTERS[q['a']] for q in questions if q['a'] is not None)

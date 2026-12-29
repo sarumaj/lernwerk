@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { say } from './Mascot.jsx'
+import { say, setSubject } from './Mascot.jsx'
 import { K, subjectStyle } from './course.js'
 import { t, unit } from './i18n.js'
 import { Rich } from './Question.jsx'
@@ -50,8 +50,11 @@ export function Lesson({ k, state, setState, go }) {
   const qs = QUESTIONS.filter((q) => q.cat === k)
   const isFacts = K.FACTS && K.FACTS.subject === entry.subject
   const minutes = Math.max(2, Math.round((JSON.stringify(lesson).replace(/<svg.*?<\/svg>/g, '').replace(/<[^>]*>/g, '').split(' ').length) / 130))
-  useEffect(() => { say('learn', 'think') }, [k])
-  const markRead = () => setState((s) => ({ ...s, read: { ...s.read, [k]: true } }))
+  useEffect(() => { say('learn', 'think'); setSubject(entry.subject); return () => setSubject(null) }, [k])
+  const markRead = () => {
+    if (!state.read[k]) say('read', 'happy')
+    setState((s) => ({ ...s, read: { ...s.read, [k]: true } }))
+  }
   return (
     <section className="card lesson" style={subjectStyle(entry.subject)}>
       <div className="row tight noprint">
@@ -100,6 +103,7 @@ export function Learn({ subject, state, go }) {
   const { CAT, QUESTIONS, ICON } = K
   const subjects = K.SUBJECTS.filter((s) => K.PATH.some((k) => CAT[k].subject === s))
   const [current, setCurrent] = useState(subject || subjects[0])
+  useEffect(() => { setSubject(current); return () => setSubject(null) }, [current])
   const keys = K.PATH.filter((k) => CAT[k].subject === current)
   const sections = [...new Set(keys.map((k) => CAT[k].section))]
   const read = keys.filter((k) => state.read[k]).length
