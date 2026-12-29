@@ -142,7 +142,7 @@ python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figu
 make icons      # render the icons after changing app/icons/*.svg (needs libvips: vips)
 ```
 
-Building needs Node 24 (`.nvmrc`; also for `scripts/markup/`, installed by `make content`) and
+Building needs Node 26 (`.nvmrc`; also for `scripts/markup/`, installed by `make content`) and
 Python 3 with `requirements.txt` (Playwright). The PDFs use
 Playwright's Chromium (`python3 -m playwright install chromium`) or the browser `CHROME_PATH`
 names. Everything in `dist/` must come out of `make`; nothing in it is committed.
