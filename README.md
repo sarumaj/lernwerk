@@ -263,9 +263,10 @@ The built app and the server include:
 | oidc-client-ts                             | Apache-2.0   | app (used in OIDC mode)                     |
 | jwt-decode                                 | MIT          | app (used by oidc-client-ts)                |
 | Nunito (via `@fontsource-variable/nunito`) | OFL-1.1      | app (font, inlined)                         |
-| KaTeX (style sheet and fonts), mhchem      | MIT          | build-time rendering; CSS and fonts inlined |
+| KaTeX (style sheet), mhchem; KaTeX fonts   | MIT; OFL-1.1 | build-time rendering; CSS and fonts inlined |
 | highlight.js                               | BSD-3-Clause | build-time code highlighting                |
 | markdown-it                                | MIT          | build-time Markdown                         |
+| Vite (helper for loading code on demand)   | MIT          | app                                         |
 | jose                                       | MIT          | server (OIDC tokens)                        |
 
 The build collects the licence texts of everything in the bundle into

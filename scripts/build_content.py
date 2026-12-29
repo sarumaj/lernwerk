@@ -503,6 +503,8 @@ def read_lessons(course_dir, course_id, catalog, errors):
                     name, caption, after = parts[0], parts[1] if len(parts) > 1 else '', len(lesson['sections']) - 1
                     c = credits.get(name)
                     external, own = course_dir/'figures/external'/(c['file'] if c else name), course_dir/'figures'/name
+                    if c and not all(re.match(r'https?://', url) for url in (c['page'], c.get('license_url') or 'https://')):
+                        errors.append(f'lesson {key}: figure {name}: source page and licence URL must be http(s) links')
                     if c and external.exists():
                         target = ROOT/'app/public/figures'/course_id
                         target.mkdir(parents=True, exist_ok=True)

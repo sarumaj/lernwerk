@@ -55,27 +55,39 @@ function inlineFavicon() {
  * The licences of the third-party code and fonts the bundle carries: written as
  * THIRD-PARTY-NOTICES.txt next to index.html and as a comment at the end of index.html, so the
  * single file keeps them when it is copied on its own. The packages are those of the module graph
- * plus KaTeX and highlight.js, whose style sheet and fonts reach the bundle through markup.css.
+ * plus KaTeX and highlight.js, whose style sheet and fonts reach the bundle through markup.css,
+ * and Vite, whose helper for loading the OIDC client on demand is part of the bundle.
+ * KaTeX's fonts are under the SIL OFL 1.1 (their copyright is in the fonts' metadata), not under
+ * KaTeX's MIT licence; the OFL's text is taken from Nunito's package, which ships it.
  */
 function thirdPartyNotices() {
   const markup = path.resolve(import.meta.dirname, '../scripts/markup/node_modules')
+  const read = (dir, file) => readFileSync(path.join(dir, file), 'utf8')
+  const licence = (dir) => {
+    const file = readdirSync(dir).find((f) => /^(licen[cs]e|copying)(\.(md|txt))?$/i.test(f))
+    if (!file) throw new Error(`no licence file in ${dir}`)
+    return read(dir, file).trim()
+  }
   return {
     name: 'lernwerk-third-party-notices',
     enforce: 'post',
     generateBundle(_, bundle) {
-      const roots = new Map()
+      // Keyed by the package's directory: two versions of one package keep both notices.
+      const dirs = new Set([path.join(markup, 'katex'), path.join(markup, 'highlight.js'), path.resolve(import.meta.dirname, 'node_modules/vite')])
       for (const id of this.getModuleIds()) {
-        const m = /^(.*\/node_modules\/((?:@[^/]+\/)?[^/]+))\//.exec(id.replace(/^\0/, '').replace(/\\/g, '/'))
-        if (m) roots.set(m[2], m[1])
+        const m = /^(.*\/node_modules\/(?:@[^/]+\/)?[^/]+)\//.exec(id.replace(/^\0/, '').replace(/\\/g, '/'))
+        if (m) dirs.add(m[1])
       }
-      for (const name of ['katex', 'highlight.js']) roots.set(name, path.join(markup, name))
-      const notices = [...roots].sort(([a], [b]) => a.localeCompare(b)).map(([name, dir]) => {
-        const pkg = JSON.parse(readFileSync(path.join(dir, 'package.json'), 'utf8'))
-        const file = readdirSync(dir).find((f) => /^(licen[cs]e|copying)(\.(md|txt))?$/i.test(f))
-        if (!file) throw new Error(`no licence file in ${dir}`)
-        return `${pkg.name} ${pkg.version} (${pkg.license})\n\n${readFileSync(path.join(dir, file), 'utf8').trim()}\n`
+      const notices = [...dirs].map((dir) => {
+        const pkg = JSON.parse(read(dir, 'package.json'))
+        return { name: pkg.name, text: `${pkg.name} ${pkg.version} (${pkg.license})\n\n${licence(dir)}\n` }
       })
-      const text = `Lernwerk includes the following third-party software and fonts.\n\n${notices.join('\n' + '-'.repeat(72) + '\n\n')}`
+      const nunito = path.resolve(import.meta.dirname, 'node_modules/@fontsource-variable/nunito')
+      const ofl = licence(nunito).slice(licence(nunito).indexOf('-----'))
+      if (!ofl.includes('SIL OPEN FONT LICENSE Version 1.1')) throw new Error('no OFL text in Nunito\'s licence file')
+      notices.push({ name: 'katex fonts', text: `KaTeX fonts (OFL-1.1)\n\nCopyright (c) 2009-2010, Design Science, Inc. (<www.mathjax.org>)\nCopyright (c) 2014-2018 Khan Academy (<www.khanacademy.org>),\nwith Reserved Font Names KaTeX_*.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\n\n${ofl}\n` })
+      notices.sort((a, b) => a.name.localeCompare(b.name))
+      const text = `Lernwerk includes the following third-party software and fonts.\n\n${notices.map((n) => n.text).join('\n' + '-'.repeat(72) + '\n\n')}`
       this.emitFile({ type: 'asset', fileName: 'THIRD-PARTY-NOTICES.txt', source: text })
       const html = bundle['index.html']
       if (html) html.source = String(html.source).replace(/<\/html>\s*$/, `<!--\n${text.replaceAll('--', '- -')}-->\n</html>\n`)
@@ -83,5 +95,6 @@ function thirdPartyNotices() {
   }
 }
 
-// One HTML file as the result: runs by double-click (file://) and on any static host.
-export default defineConfig({ plugins: [react(), viteSingleFile(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true } })
+// One HTML file as the result: runs by double-click (file://) and on any static host. No module
+// preload polyfill: the single file preloads nothing.
+export default defineConfig({ plugins: [react(), viteSingleFile(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
