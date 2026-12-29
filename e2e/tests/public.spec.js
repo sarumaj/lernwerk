@@ -90,6 +90,14 @@ test('signing in goes through the proxy, comes back signed in and takes the gues
   // A later visit finds the session without another sign-in.
   await page.reload()
   await expect(page.locator('.profile-name')).toHaveText(user)
+  // The session ends at the proxy: the answers stay on this device, and the app offers a sign-in.
+  seen.session = false
+  await page.locator('.tabsbar').getByRole('button', { name: 'Today' }).click()
+  await practise(page, 1)
+  await expect(page.locator('.sync-note')).toContainText('Your sign-in has ended', { timeout: 20_000 })
+  await page.locator('.sync-note').getByRole('button', { name: 'Sign in' }).click()
+  await expect(page.locator('.sync-note')).toHaveCount(0)
+  await expect(page.locator('.profile-name')).toHaveText(user)
   await context.close()
 })
 

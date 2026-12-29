@@ -18,7 +18,8 @@ let me = null
 // causes no request the proxy would refuse.
 const HINT = 'lernwerk:signin'
 const hint = (on) => { try { on ? localStorage.setItem(HINT, '1') : localStorage.removeItem(HINT) } catch { /* private mode */ } }
-const hinted = () => { try { return localStorage.getItem(HINT) === '1' } catch { return false } }
+// Without storage the hint cannot be kept: ask every time rather than never.
+const hinted = () => { try { return localStorage.getItem(HINT) === '1' } catch { return true } }
 const optional = () => cfg.auth === 'header' && cfg.optional === true
 
 /** Whether the app offers a sign-in to a guest: OIDC, or the proxy's when it is optional. */
@@ -45,7 +46,7 @@ export async function initAuth() {
     if (optional() && !hinted()) return { mode, user: null, cfg }
     // A proxy without a session answers 401 (Authelia does so for requests that do not accept
     // HTML), 403 for a person without access, or redirects to its sign-in page: all of them guest.
-    const r = await request('me', { redirect: optional() ? 'manual' : 'follow' })
+    const r = await request('me')
     if (optional() && (r.status === 401 || r.status === 403 || r.type === 'opaqueredirect')) { hint(false); return { mode, user: null, cfg } }
     if (r.status === 401) return { mode, user: null, cfg }
     if (!r.ok) throw new Error(`HTTP ${r.status}`)
@@ -89,7 +90,7 @@ async function initOidc() {
 }
 
 /** Calls the API (path relative to cfg.api); JSON body, the token in OIDC mode, the expected profile as a header. */
-async function request(path, { method = 'GET', body, profile, redirect = 'follow' } = {}) {
+async function request(path, { method = 'GET', body, profile } = {}) {
   const headers = { Accept: 'application/json' }
   if (body !== undefined) headers['Content-Type'] = 'application/json'
   if (profile) headers['X-Lernwerk-Profile'] = profile.replace(/^u:/, '')
@@ -99,6 +100,8 @@ async function request(path, { method = 'GET', body, profile, redirect = 'follow
     headers.Authorization = `Bearer ${user.access_token}`
   }
   const base = (cfg.api || './api').replace(/\/$/, '')
+  // A public app's proxy may send a request without a session to its sign-in page: never follow.
+  const redirect = optional() ? 'manual' : 'follow'
   return fetch(`${base}/${path}`, { method, headers, body: body === undefined ? undefined : JSON.stringify(body), credentials: 'same-origin', redirect })
 }
 

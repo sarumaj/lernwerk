@@ -124,8 +124,8 @@ function CourseList({ profile, name, auth, choose }) {
 const randomId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('')
 
 const NAV = [['start', '🏠', 'nav.today'], ['learn', '📖', 'nav.learn'], ['progress', '📈', 'nav.progress'], ['sources', '🔗', 'nav.sources'], ['settings', '⚙️', 'nav.more'], ['admin', '👥', 'nav.admin']]
-const SYNC_TEXT = { synced: 'sync.synced', offline: 'sync.offline', error: 'sync.error', unsaved: 'sync.unsaved', 'user-changed': 'sync.userChanged', deleted: 'sync.deleted' }
-const SYNC_ICON = { synced: '✓', offline: '⏸', error: '!', unsaved: '!', 'user-changed': '!', deleted: '!' }
+const SYNC_TEXT = { synced: 'sync.synced', offline: 'sync.offline', error: 'sync.error', unsaved: 'sync.unsaved', 'user-changed': 'sync.userChanged', deleted: 'sync.deleted', expired: 'sync.expired' }
+const SYNC_ICON = { synced: '✓', offline: '⏸', error: '!', unsaved: '!', 'user-changed': '!', deleted: '!', expired: '!' }
 const RUN_VIEWS = ['session', 'exam', 'recall', 'blitz', 'testday', 'facts']
 
 function CourseApp({ profile, name, auth, leave }) {
@@ -133,13 +133,13 @@ function CourseApp({ profile, name, auth, leave }) {
   const course = useRef(K.course.id).current
   const [state, setState] = useState(() => load(profile, course))
   const [view, setView] = useState({ name: 'start' })
-  const [status, setStatus] = useState('off')        // off | synced | offline | error | unsaved | user-changed | deleted
+  const [status, setStatus] = useState('off')        // off | synced | offline | error | unsaved | user-changed | deleted | expired
   const latest = useRef(state), first = useRef(true), timer = useRef(null), stopped = useRef(false)
   // Pull, merge and push (store.sync); answers given while it runs are merged in, not dropped.
   const runSync = useCallback(async () => {
     if (stopped.current) return
     const r = await sync(profile, course, latest.current)
-    if (r.status === 'user-changed') { stopped.current = true; setStatus(r.status); return }
+    if (r.status === 'user-changed' || r.status === 'expired') { stopped.current = true; setStatus(r.status); return }
     if (r.status === 'deleted') { stopped.current = true; forget(profile, course); setStatus(r.status); return }
     setStatus((old) => (old === 'unsaved' ? old : r.status))
     if (r.status === 'synced' && !same(r.state, latest.current)) setState((s) => merge(s, r.state))
@@ -189,8 +189,8 @@ function CourseApp({ profile, name, auth, leave }) {
         {status !== 'off' && <span className={`sync-state ${status}`} role="status" title={t(SYNC_TEXT[status])} aria-label={t(SYNC_TEXT[status])}>{SYNC_ICON[status]}</span>}
         <Profile name={name} auth={auth} />
       </header>
-      {['unsaved', 'user-changed', 'error', 'deleted'].includes(status) && (
-        <p className="note warn sync-note">{t(SYNC_TEXT[status])} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}</p>
+      {['unsaved', 'user-changed', 'error', 'deleted', 'expired'].includes(status) && (
+        <p className="note warn sync-note">{t(SYNC_TEXT[status])} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}{status === 'expired' && <button className="mini" onClick={login}>{t('signIn')}</button>}</p>
       )}
       {!inRun && (
         <nav className="tabsbar">

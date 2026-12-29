@@ -49,9 +49,13 @@ export const markDirty = (profile, course) => setMeta(profile, course, { ...sync
  * Brings the local copy and the server's in step: pull, merge, push the result based on the
  * server's revision; on 409 (someone else wrote in between) merge again and retry.
  * Returns { state, status } with status 'off' (no server), 'synced', 'offline', 'error',
- * 'user-changed' (the server now signs in someone else than the profile this page was loaded for)
+ * 'user-changed' (the server now signs in someone else than the profile this page was loaded for),
+ * 'expired' (the proxy's session ended: kept on this device until the person signs in again)
  * or 'deleted' (the data was deleted after this copy was last synced: drop it, do not upload it).
  */
+// The proxy's answer without a session: 401, 403, or (redirects not followed) its sign-in page.
+const expired = (r) => r.status === 401 || r.status === 403 || r.type === 'opaqueredirect'
+
 export async function sync(profile, course, local) {
   const client = api()
   if (!client || profile === 'guest') return { state: local, status: 'off' }
@@ -60,6 +64,7 @@ export async function sync(profile, course, local) {
     for (let attempt = 0; attempt < 3; attempt++) {
       const r = await client(`progress/${course}`, { profile })
       if (r.status === 409) return { state, status: 'user-changed' }
+      if (expired(r)) return { state, status: 'expired' }
       if (!r.ok && r.status !== 404) return { state, status: 'error' }
       const remote = r.ok ? await r.json() : { rev: 0, state: null }
       // Deleted after this copy last synced (an older revision than the marker's): drop it.
@@ -71,6 +76,7 @@ export async function sync(profile, course, local) {
       if (same(state, theirs || empty())) { setMeta(profile, course, { rev: remote.rev, dirty: false }); return { state, status: 'synced' } }
       const put = await client(`progress/${course}`, { profile, method: 'PUT', body: { rev: remote.rev, state } })
       if (put.ok) { setMeta(profile, course, { rev: (await put.json()).rev, dirty: false }); return { state, status: 'synced' } }
+      if (expired(put)) return { state, status: 'expired' }
       const why = (await put.json().catch(() => ({}))).error
       if (put.status !== 409) return { state, status: 'error' }
       if (why === 'user changed') return { state, status: 'user-changed' }
