@@ -1,0 +1,263 @@
+#HG1
+Z Du kannst die äußeren Barrieren, die angeborene und die erworbene Abwehr unterscheiden und zeitlich ordnen.
+Z Du kannst die Aufgaben von Fresszellen, T-Zellen, B-Zellen und Plasmazellen beschreiben.
+Z Du kannst erklären, wie Antikörper wirken und warum eine Impfung schützt.
+Z Du kannst die Zeichen einer Entzündung aus den Vorgängen im Gewebe ableiten.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Wer das Immunsystem in Grundzügen kennt, liest solche Texte aber schneller, weil Begriffe wie Antigen, Plasmazelle oder Gedächtniszelle schon einen Platz haben. Das Immunsystem arbeitet in Stufen: Erst halten Barrieren Erreger draußen, dann reagiert eine schnelle, allgemeine Abwehr, zuletzt eine langsame, sehr genaue.
+= Barrieren: die erste Linie
+- Haut: dichte, verhornte Zellschicht, leicht saurer Säureschutzmantel
+- Schleimhäute: Schleim hält Erreger fest, Flimmerhärchen in den Atemwegen befördern ihn nach außen
+- Chemische Schutzstoffe: Magensäure, das Enzym Lysozym in Tränen und Speichel
+- Normale Bakterienflora auf Haut und im Darm besetzt den Platz, den Krankheitserreger bräuchten
+= Angeborene Abwehr: schnell, aber unspezifisch
+- Wirkt innerhalb von Minuten bis Stunden und erkennt Merkmale, die viele Erreger gemeinsam haben, etwa Bestandteile der Bakterienwand
+- Fresszellen (Phagozyten) nehmen Erreger auf und verdauen sie: Makrophagen sitzen schon im Gewebe, schlagen Alarm und locken neutrophile Granulozyten aus dem Blut an, die in großer Zahl einwandern
+- Natürliche Killerzellen töten virusinfizierte Zellen und Tumorzellen
+- Das Komplementsystem, eine Gruppe von Plasmaproteinen, markiert Bakterien und kann Löcher in ihre Membran schlagen
+= Entzündung
+- Gewebeschaden oder Erreger: Mastzellen setzen unter anderem Histamin frei, Makrophagen weitere entzündungsfördernde Botenstoffe
+- Die Gefäße erweitern sich und werden durchlässiger; Plasma und Abwehrzellen gelangen ins Gewebe
+- Daraus folgen die fünf Entzündungszeichen: Rötung und Wärme (mehr Durchblutung), Schwellung (Flüssigkeit im Gewebe), Schmerz (Botenstoffe reizen Nervenenden), eingeschränkte Funktion
+- Fieber ist eine Reaktion des ganzen Körpers: Botenstoffe verstellen den Sollwert der Temperatur im Gehirn
+= Erworbene Abwehr: langsam, aber spezifisch
+- Lymphozyten (B- und T-Zellen) tragen viele gleiche Rezeptoren; jede Zelle erkennt damit nur ein bestimmtes Antigen. Passt ein Antigen und kommen die nötigen Startsignale dazu, vermehrt sich genau diese Zelle (klonale Selektion)
+- Dendritische Zellen nehmen Erreger auf, wandern in den Lymphknoten und präsentieren dort Bruchstücke den T-Zellen
+- T-Helferzellen koordinieren die Abwehr und aktivieren B-Zellen und Fresszellen; zytotoxische T-Zellen töten infizierte Körperzellen
+- B-Zellen werden zu Plasmazellen, die große Mengen Antikörper ins Blut abgeben
+- Bis diese Antwort beim ersten Kontakt voll steht, vergehen etwa ein bis zwei Wochen
+= Antikörper
+- Y-förmige Proteine (Immunglobuline) mit zwei gleichen Bindungsstellen für ein Antigen
+- Neutralisieren: Sie besetzen die Stellen, mit denen ein Virus oder Gift an Zellen bindet
+- Verklumpen: Sie vernetzen Erreger miteinander (wie bei den Blutgruppen, siehe Lektion „Blutgruppen“)
+- Markieren: Fresszellen und Komplement erkennen mit Antikörpern beladene Erreger besser (Opsonierung)
+- Beim ersten Kontakt entsteht zuerst IgM, später IgG; IgG gelangt über die Plazenta zum Ungeborenen
+= Gedächtnis und Impfung
+- Nach einer Infektion bleiben Gedächtniszellen übrig; beim zweiten Kontakt kommt die Antwort schneller und stärker
+- Aktive Impfung: Ein harmloses Antigen (abgetötete Erreger, Bruchstücke oder eine Bauanleitung als mRNA) erzeugt eigene Gedächtniszellen; Schutz nach einigen Tagen bis Wochen, hält oft Jahre
+- Passive Impfung: fertige Antikörper werden gespritzt; Schutz sofort, aber nur für Wochen bis wenige Monate und ohne Gedächtnis
+- Viren selbst und wie sie sich vermehren: siehe Lektion „Viren“
+T Antigen | Merkmal, meist ein Molekülteil, das die erworbene Abwehr erkennt
+T Phagozytose | Aufnahme und Verdauung von Partikeln durch eine Fresszelle
+T Plasmazelle | aus einer B-Zelle entstandene Zelle, die Antikörper bildet
+T Gedächtniszelle | langlebiger Lymphozyt, der bei erneutem Kontakt rasch reagiert
+T Komplementsystem | Plasmaproteine, die Erreger markieren und zerstören
+T Opsonierung | Markieren eines Erregers, damit Fresszellen ihn leichter aufnehmen
+> Beispiel: Ein Fußballer schürft sich das Knie auf einem verschmutzten Platz tief auf; ob er je gegen Tetanus geimpft wurde, weiß er nicht. Er bekommt beides zugleich: Antikörper gegen das Tetanusgift (passiv, sofortiger Schutz) und eine Impfung (aktiv, damit sein Körper eigene Antikörper und Gedächtniszellen bildet). Ist jemand vollständig geimpft, reicht je nach Abstand eine Auffrischung allein.
+! Merke: Angeboren = schnell und allgemein; erworben = genau, beim ersten Kontakt langsam und mit Gedächtnis.
+? Falle: Antikörper töten Erreger meist nicht selbst; sie blockieren und markieren, die Arbeit erledigen Fresszellen und Komplement.
+F Welche Abwehr reagiert beim ersten Kontakt mit einem Erreger zuerst? | Die angeborene Abwehr (Fresszellen, Komplement), innerhalb von Minuten bis Stunden; die Barrieren rechnet man oft schon zu ihr.
+F Welche Zellen bilden Antikörper? | Plasmazellen, die aus aktivierten B-Zellen entstehen.
+F Warum ist ein Gewebe bei einer Entzündung geschwollen? | Die Gefäße werden durchlässiger, Flüssigkeit tritt ins Gewebe aus.
+F Worin unterscheidet sich die passive von der aktiven Impfung? | Passiv: fertige Antikörper, sofortiger, kurzer Schutz ohne Gedächtnis. Aktiv: der Körper bildet selbst Antikörper und Gedächtniszellen.
+F Warum verläuft eine zweite Infektion mit demselben Erreger oft unbemerkt? | Gedächtniszellen starten die spezifische Antwort schneller und stärker, bevor Beschwerden entstehen.
+
+#HG2
+Z Du kannst den Weg des Blutes durch die vier Herzräume und die beiden Kreisläufe beschreiben.
+Z Du kannst die Phasen des Herzzyklus mit dem Zustand der Klappen verbinden.
+Z Du kannst das Erregungsleitungssystem vom Sinusknoten bis zu den Purkinje-Fasern ordnen.
+Z Du kannst erklären, wovon der Blutdruck abhängt und wie sich das Herz an Ausdauertraining anpasst.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat verlangt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen. Herz und Kreislauf kommen in solchen Texten aber oft vor, und wer den Grundaufbau kennt, ordnet Angaben zu Klappen, Druck und Frequenz schneller ein. Das Herz besteht aus zwei Pumpen nebeneinander, die gleichzeitig schlagen und dasselbe Volumen pro Minute fördern.
+= Aufbau: vier Räume, vier Klappen
+- Rechte und linke Herzhälfte, jede mit Vorhof und Kammer; eine Scheidewand trennt die Hälften
+- Segelklappen zwischen Vorhof und Kammer: rechts die Trikuspidalklappe, links die Mitralklappe
+- Taschenklappen am Ausgang der Kammern: Pulmonalklappe (zur Lunge) und Aortenklappe (zum Körper)
+- Klappen öffnen und schließen passiv durch den Druckunterschied; so fließt das Blut nur in eine Richtung
+- Die linke Kammer hat die dickste Wand, weil sie gegen den hohen Druck im Körperkreislauf pumpt
+= Zwei Kreisläufe hintereinander
+- Lungenkreislauf: rechte Kammer → Lungenarterie (sauerstoffarm) → Lungenkapillaren → Lungenvenen (sauerstoffreich) → linker Vorhof
+- Körperkreislauf: linke Kammer → Aorta → Arterien → Arteriolen → Kapillaren → Venen → rechter Vorhof
+- Der Stoffaustausch findet vor allem in den Kapillaren statt: dünne Wand, langsamer Fluss, riesige Gesamtfläche
+- Die Venen der Beine haben Klappen; die arbeitenden Muskeln drücken das Blut herzwärts (Muskelpumpe)
+= Herzzyklus
+- Systole (Kammern ziehen sich zusammen): zuerst sind alle Klappen zu und der Druck steigt (Anspannungsphase), dann öffnen die Taschenklappen und das Blut wird ausgeworfen (Austreibungsphase)
+- Diastole (Kammern erschlaffen): zuerst sind wieder alle Klappen zu (Entspannungsphase), dann öffnen die Segelklappen und die Kammern füllen sich (Füllungsphase); die Vorhöfe pressen am Ende noch etwas Blut nach
+- Erster Herzton: Schluss der Segelklappen zu Beginn der Systole; zweiter Herzton: Schluss der Taschenklappen an ihrem Ende
+- Bei schnellem Puls verkürzt sich vor allem die Diastole, also die Zeit zum Füllen
+= Erregungsbildung und Erregungsleitung
+- Der Sinusknoten im rechten Vorhof gibt den Takt vor (in Ruhe etwa 60 bis 80 pro Minute), ohne Befehl vom Gehirn
+- Die Erregung läuft über die Vorhöfe zum AV-Knoten, der sie kurz verzögert, damit die Kammern fertig gefüllt werden
+- Weiter über His-Bündel und Tawara-Schenkel zu den Purkinje-Fasern, die die Kammermuskulatur von der Spitze her erregen
+- Das unwillkürliche (vegetative) Nervensystem stellt nach: Der Sympathikus beschleunigt den Takt und verstärkt die Kraft, der Parasympathikus verlangsamt ihn über den Vagusnerv
+- Das Elektrokardiogramm (EKG) zeichnet diese Erregung von der Haut aus auf: Die P-Welle zeigt die Vorhöfe, der QRS-Komplex die Kammern, die T-Welle die Rückbildung der Kammererregung
+= Blutdruck
+- Angabe als systolisch/diastolisch, etwa 120/80 mmHg: höchster und niedrigster Druck in den großen Arterien während eines Herzschlags
+- Herzzeitvolumen = Schlagvolumen × Herzfrequenz, in Ruhe etwa 70 ml × 70/min ≈ 5 l/min (siehe Lektion „Raten und Bilanzen“)
+- Mittlerer Blutdruck ≈ Herzzeitvolumen × Gefäßwiderstand; den größten Widerstand bilden die Arteriolen, die sich verengen oder weiten können
+- Schnelle Regelung: Druckfühler (Barorezeptoren) in Aortenbogen und Halsschlagader melden ans Gehirn, das Herz und Gefäße nachstellt; langfristig regelt die Niere über das Blutvolumen (siehe Lektion „Niere“)
+= Anpassung an Belastung und Training
+- Bei maximaler Belastung steigt das Herzzeitvolumen von etwa 5 auf 20 bis 25 l/min, bei Ausdauersportlern auf über 30 l/min; Blut wird zu den Muskeln umverteilt
+- Der systolische Druck steigt bei Ausdauerbelastung an, der diastolische bleibt etwa gleich
+- Ausdauertraining vergrößert die Herzkammern und das Schlagvolumen („Sportherz“); der Ruhepuls sinkt
+- Die maximale Herzfrequenz ändert sich durch Training kaum, sie hängt vor allem vom Alter ab
+- In den Muskeln entstehen mehr Kapillaren, der Sauerstoff wird besser ausgeschöpft
+T Systole | Phase, in der sich die Kammern zusammenziehen und Blut auswerfen
+T Diastole | Phase, in der die Kammern erschlaffen und sich füllen
+T Schlagvolumen | Blutmenge, die eine Kammer pro Herzschlag auswirft
+T Herzzeitvolumen | Blutmenge, die eine Kammer pro Minute auswirft
+T Sinusknoten | Schrittmacher des Herzens im rechten Vorhof
+T AV-Knoten | Verbindung zwischen Vorhöfen und Kammern, verzögert die Erregung
+T Barorezeptor | Fühler in der Gefäßwand, der den Blutdruck misst
+> Beispiel: Ein Triathlet hat in Ruhe einen Puls von 45/min und ein Schlagvolumen von 110 ml. Sein Herzzeitvolumen ist mit etwa 5 l/min genauso groß wie bei einem Untrainierten mit 70 ml × 70/min; er schafft es nur mit weniger Schlägen.
+! Merke: Arterien führen vom Herzen weg, Venen zum Herzen hin, egal wie viel Sauerstoff das Blut trägt.
+? Falle: Die Herzklappen werden nicht von Muskeln bewegt; sie öffnen und schließen allein durch den Druckunterschied auf ihren beiden Seiten.
+F Welches Gefäß führt sauerstoffarmes Blut vom Herzen weg? | Die Lungenarterie.
+F In welchen beiden Phasen des Herzzyklus sind alle vier Klappen geschlossen? | In der Anspannungsphase und in der Entspannungsphase.
+F Warum verzögert der AV-Knoten die Erregung? | Damit sich die Kammern füllen können, bevor sie sich zusammenziehen.
+F Wie groß ist das Herzzeitvolumen bei 80 ml Schlagvolumen und 60 Schlägen pro Minute? | 4,8 l/min.
+F Welche Gefäße bestimmen den Widerstand im Körperkreislauf am stärksten? | Die Arteriolen.
+F Was ändert Ausdauertraining am Herzen? | Größere Kammern und mehr Schlagvolumen, dadurch ein niedrigerer Ruhepuls; die maximale Frequenz bleibt etwa gleich.
+
+#HG3
+Z Du kannst den Aufbau eines Nephrons beschreiben und den Weg vom Blut zum Harn verfolgen.
+Z Du kannst Filtration, Rückresorption und Sekretion unterscheiden.
+Z Du kannst erklären, wie ADH und das Renin-Angiotensin-Aldosteron-System Wasser und Salz zurückhalten.
+Z Du kannst die Rolle der Niere für den Säure-Basen-Haushalt und die Ausscheidung von Medikamenten beschreiben.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Die Niere ist dort aber ein häufiges Thema, weil an ihr Regelkreise und Hormonwirkungen gut zu zeigen sind. Ihr Prinzip ist einfach: erst viel filtern, dann fast alles zurückholen und nur abgeben, was weg soll.
+= Aufbau
+- Zwei Nieren mit je etwa einer Million Nephronen; sie erhalten rund ein Fünftel des Herzzeitvolumens
+- Ein Nephron beginnt mit dem Nierenkörperchen: einem Knäuel aus Kapillaren (Glomerulus) in einer Kapsel (Bowman-Kapsel)
+- Daran schließt ein Nierenkanälchen (Tubulus) an: proximaler Tubulus (nah am Körperchen), Henle-Schleife, distaler Tubulus (fern davon); mehrere Nephrone münden in ein gemeinsames Sammelrohr
+- Der fertige Harn fließt über Nierenbecken und Harnleiter in die Blase
+= Filtration
+- Der Blutdruck presst Plasma durch den Filter des Glomerulus in die Kapsel
+- Wasser, Ionen, Glucose, Aminosäuren und Harnstoff gelangen hindurch; Blutzellen und die meisten Proteine bleiben im Blut
+- Glomeruläre Filtrationsrate (GFR) etwa 120 ml/min, das sind etwa 180 l Primärharn am Tag
+- Ausgeschieden werden nur etwa 1,5 l Harn am Tag: Rund 99 % des Wassers werden zurückgeholt
+= Rückresorption und Sekretion
+- Im proximalen Tubulus werden etwa zwei Drittel von Wasser und Na⁺ und normalerweise die ganze Glucose und alle Aminosäuren zurückgeholt (Na⁺-Glucose-Symporter, siehe Lektion „Membranen“)
+- Die Transporter haben eine Höchstleistung: Liegt der Blutzucker über etwa 10 mmol/l (180 mg/dl), erscheint Glucose im Harn, wie bei unbehandeltem Diabetes
+- Sekretion ist der Gegenweg: Tubuluszellen geben Stoffe aus dem Blut aktiv in den Harn ab, etwa H⁺, K⁺ und viele Medikamente
+= Harn konzentrieren
+- Die Henle-Schleife baut im Nierenmark eine hohe Salzkonzentration auf: Ihr dicker aufsteigender Teil pumpt NaCl aktiv hinaus, lässt aber kein Wasser durch
+- Das Sammelrohr zieht durch dieses salzige Mark; ob Wasser hinausströmt, entscheidet ADH
+- Viel ADH: Die Zellen des Sammelrohrs bauen Wasserkanäle (Aquaporine) in ihre Membran ein, Wasser strömt ins Mark; es entsteht wenig, konzentrierter Harn
+- Wenig ADH: viel, verdünnter Harn; Alkohol hemmt die ADH-Ausschüttung und treibt deshalb die Harnmenge hoch
+= Hormone: ADH, RAAS und EPO
+- ADH kommt aus dem Hypothalamus und wird von der Hypophyse freigesetzt, wenn das Blut zu konzentriert ist oder Volumen fehlt; es hält Wasser zurück
+- RAAS: Bei niedrigem Blutdruck gibt die Niere Renin ab → aus Angiotensinogen wird Angiotensin I → das Enzym ACE macht daraus Angiotensin II
+- Angiotensin II verengt die Gefäße und lässt die Nebennierenrinde Aldosteron abgeben; Aldosteron holt Na⁺ zurück (Wasser folgt) und lässt K⁺ ausscheiden
+- ACE-Hemmer gegen Bluthochdruck blockieren das Enzym ACE, sodass weniger Angiotensin II entsteht
+- Bei Sauerstoffmangel bildet die Niere Erythropoetin (EPO), das die Bildung roter Blutkörperchen anregt; deshalb ist EPO als Dopingmittel bekannt
+= Säure-Basen-Haushalt und Medikamente
+- Die Niere scheidet H⁺ aus und gewinnt Hydrogencarbonat (HCO₃⁻) zurück oder bildet es neu; sie regelt langsam (Tage), die Lunge über CO₂ schnell (siehe Lektion „Henderson-Hasselbalch, Puffer“)
+- Viele wasserlösliche Medikamente verlassen den Körper über die Niere; lässt die Nierenfunktion nach (Alter, Krankheit, Flüssigkeitsmangel), reichern sie sich im Blut an; dann braucht es eine kleinere Dosis oder längere Abstände
+- Die Clearance gibt an, wie viel Plasma pro Minute rechnerisch ganz von einem Stoff befreit wird (siehe Lektion „Raten und Bilanzen“); Kreatinin im Blut dient als einfacher Hinweis auf die GFR
+T Nephron | Funktionseinheit der Niere aus Nierenkörperchen und Tubulus
+T Glomerulus | Kapillarknäuel, in dem das Blut gefiltert wird
+T Primärharn | Filtrat im Nierenkörperchen, etwa 180 l am Tag
+T GFR | Plasmavolumen, das pro Minute in allen Glomeruli filtriert wird
+T Rückresorption | Rückholen von Stoffen aus dem Tubulus ins Blut
+T Sekretion | Abgabe von Stoffen aus dem Blut in den Tubulus, meist durch aktiven Transport
+T ADH | antidiuretisches Hormon, hält über Wasserkanäle im Sammelrohr Wasser zurück
+T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von Na⁺
+> Beispiel: Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß. ADH und RAAS halten Wasser und Salz zurück, sie scheidet nur wenig dunklen Harn aus. Nimmt sie dazu Ibuprofen gegen Schmerzen, kann die Durchblutung der Niere zusätzlich sinken; bei Flüssigkeitsmangel erhöht das das Risiko eines akuten Nierenschadens.
+! Merke: Die Niere filtert sehr viel und holt fast alles zurück; was im Harn landet, entscheiden Rückresorption und Sekretion.
+? Falle: ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt Na⁺, und das Wasser folgt.
+F Wie viel Primärharn entsteht am Tag und wie viel Harn wird ausgeschieden? | Etwa 180 l Primärharn, etwa 1,5 l Harn.
+F Warum erscheint bei sehr hohem Blutzucker Glucose im Harn? | Die Transporter im proximalen Tubulus sind ausgelastet und holen nicht mehr alles zurück.
+F Wie wirkt ADH im Sammelrohr? | Es lässt die Zellen Wasserkanäle einbauen, Wasser strömt ins salzige Mark, der Harn wird konzentrierter.
+F Was bewirkt ein ACE-Hemmer? | Weniger Angiotensin II: Die Gefäße verengen sich weniger und es wird weniger Aldosteron gebildet; der Blutdruck sinkt.
+F Warum muss man bei schwacher Nierenfunktion manche Medikamente niedriger dosieren? | Sie werden langsamer ausgeschieden, ihr Spiegel im Blut steigt sonst an.
+
+#HG4
+Z Du kannst den Aufbau eines Skelettmuskels vom ganzen Muskel bis zum Sarkomer beschreiben.
+Z Du kannst die Kontraktion mit dem Gleitfilamentmodell und dem Querbrückenzyklus erklären.
+Z Du kannst die elektromechanische Kopplung von der Endplatte bis zur Freisetzung von Ca²⁺ ordnen.
+Z Du kannst Fasertypen unterscheiden und Trainingseffekte auf den Muskel begründen.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Muskelthemen tauchen dort aber oft auf, und für die Sportmedizin ist der Muskel ohnehin zentral. Das Grundprinzip: Viele kleine Motoren (Myosinköpfe) ziehen an Fäden (Aktin), eingeschaltet durch Ca²⁺ und angetrieben durch ATP.
+= Vom Muskel zum Sarkomer
+- Muskel → Faserbündel → Muskelfaser → Myofibrillen → Sarkomere
+- Eine Muskelfaser ist eine einzige Zelle mit vielen Zellkernen; sie kann mehrere Zentimeter lang sein
+- Myofibrillen bestehen aus hintereinander liegenden Sarkomeren, den kleinsten Einheiten, die sich verkürzen
+- Ein Sarkomer reicht von einer Z-Scheibe zur nächsten: Dünne Aktinfilamente sind an den Z-Scheiben verankert, dicke Myosinfilamente liegen in der Mitte dazwischen
+- Die regelmäßige Anordnung erzeugt die Querstreifung von Skelett- und Herzmuskel; glatte Muskulatur (Darm, Gefäße) ist anders gebaut
+= Gleitfilamente und Querbrückenzyklus
+- Myosinköpfe binden an Aktin (Querbrücke) und kippen: Das Aktin wird zur Mitte des Sarkomers gezogen (Kraftschlag)
+- Ein neues ATP löst den Kopf vom Aktin; die Spaltung des ATP spannt ihn wieder für den nächsten Schlag
+- Die Filamente selbst werden nicht kürzer; sie schieben sich weiter übereinander, die Z-Scheiben rücken zusammen
+- Ohne ATP bleiben die Köpfe am Aktin hängen: Deshalb erstarrt der Muskel nach dem Tod (Totenstarre)
+= Elektromechanische Kopplung
+- Eine Nervenzelle, die Muskelfasern ansteuert (Motoneuron), setzt an ihrer Kontaktstelle mit der Faser (motorische Endplatte) den Botenstoff Acetylcholin frei (siehe Lektion „Synapse“)
+- Auf der Muskelfaser entsteht ein Aktionspotenzial (siehe Lektion „Nerven, Aktionspotenzial“), das über Einstülpungen der Membran (T-Tubuli) ins Innere läuft
+- Das sarkoplasmatische Retikulum, ein Ca²⁺-Speicher der Zelle, gibt daraufhin Ca²⁺ frei
+- Ca²⁺ bindet an Troponin; dadurch verschiebt sich Tropomyosin und gibt die Bindungsstellen am Aktin frei: Die Querbrücken können arbeiten
+- Zum Erschlaffen pumpt das Retikulum Ca²⁺ unter ATP-Verbrauch zurück
+- Die Kraft wird abgestuft über die Zahl der aktivierten motorischen Einheiten und die Frequenz der Impulse
+= Energie und Fasertypen
+- Die Wege der ATP-Nachlieferung (Kreatinphosphat, anaerobe Glykolyse, aerober Abbau) stehen in der Lektion „Energieübertragung durch ATP“
+- Typ-I-Fasern (langsam, „rot“): viele Mitochondrien und viel Myoglobin (ein Sauerstoff bindendes Protein, das sie rot färbt), arbeiten aerob, ermüden kaum
+- Typ-II-Fasern (schnell, „weiß“): kontrahieren schneller und kräftiger, nutzen stärker die Glykolyse und ermüden rascher; Typ IIa arbeitet dabei noch recht ausdauernd, Typ IIx ist der schnellste und ermüdet am raschesten
+- Die meisten Muskeln enthalten beide Typen; das Verhältnis ist weitgehend angeboren: Marathonläufer haben oft viele Typ-I-, Sprinter viele Typ-II-Fasern
+= Trainingseffekte
+- Krafttraining wirkt in den ersten Wochen vor allem über das Nervensystem: Es werden mehr motorische Einheiten gleichzeitig aktiviert
+- Danach werden die Fasern dicker, weil sie mehr Myofibrillen bilden (Hypertrophie)
+- Ausdauertraining vermehrt Mitochondrien, Kapillaren und die Enzyme des aeroben Stoffwechsels; die Fasern ermüden später
+- Muskelkater geht nach heutigem Wissen auf winzige Schäden in den Fasern und die folgende Entzündung zurück, besonders nach ungewohnter bremsender (exzentrischer) Arbeit, nicht auf Laktat
+T Muskelfaser | eine Muskelzelle, lang und mit vielen Kernen
+T Sarkomer | kleinste verkürzbare Einheit zwischen zwei Z-Scheiben
+T Querbrücke | Bindung eines Myosinkopfs an Aktin
+T Sarkoplasmatisches Retikulum | Membransystem der Muskelfaser, das Ca²⁺ speichert und freigibt
+T Troponin und Tropomyosin | Proteine am Aktin: Tropomyosin deckt die Bindungsstellen für Myosin ab, bis Ca²⁺ an Troponin bindet und es verschiebt
+T Motorische Einheit | ein Motoneuron mit allen Muskelfasern, die es versorgt
+> Beispiel: Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Beim Bergablaufen bremsen die Muskeln die Bewegung ab (exzentrische Arbeit); dabei entstehen feine Schäden an den Sarkomeren, die anschließende Entzündung macht die Schmerzfühler empfindlicher. Laktat ist zu diesem Zeitpunkt längst abgebaut.
+! Merke: Ca²⁺ schaltet die Kontraktion ein; ATP löst die Querbrücke und liefert die Energie, um das Ca²⁺ zurückzupumpen.
+? Falle: Bei der Kontraktion werden Aktin und Myosin nicht kürzer; sie gleiten aneinander vorbei.
+F Wo ist das Aktin im Sarkomer verankert? | An den Z-Scheiben.
+F Wozu braucht der Querbrückenzyklus ATP? | Um den Myosinkopf vom Aktin zu lösen und ihn für den nächsten Kraftschlag zu spannen.
+F Was macht Ca²⁺ im Muskel? | Es bindet an Troponin; Tropomyosin gibt die Bindungsstellen am Aktin frei.
+F Welcher Fasertyp ermüdet langsam und warum? | Typ I: viele Mitochondrien und viel Myoglobin, aerober Stoffwechsel.
+F Warum wird man in den ersten Wochen Krafttraining stärker, ohne dass der Muskel dicker wird? | Das Nervensystem aktiviert mehr motorische Einheiten gleichzeitig und besser abgestimmt.
+
+#HG5
+Z Du kannst den Ablauf an einer chemischen Synapse Schritt für Schritt beschreiben.
+Z Du kannst wichtige Transmitter nennen und erregende von hemmenden Synapsen unterscheiden.
+Z Du kannst erklären, wie räumliche und zeitliche Summation über ein Aktionspotenzial entscheiden.
+Z Du kannst vorhersagen, wie ein Gift oder Medikament wirkt, wenn du weißt, an welchem Schritt es angreift.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Synapsen sind dort aber ein beliebtes Thema, weil sich an ihnen gut prüfen lässt, ob man eine Wirkungskette richtig liest. Die Lektion „Nerven, Aktionspotenzial“ erklärt, wie das Signal am Axon entsteht; hier geht es darum, wie es auf die nächste Zelle überspringt.
+= Aufbau einer chemischen Synapse
+- Präsynapse: Endknöpfchen des Axons mit Bläschen (Vesikeln) voller Transmitter
+- Synaptischer Spalt: etwa 20 bis 40 nm breit, das elektrische Signal kann ihn nicht überspringen
+- Postsynapse: Membran der nächsten Nerven- oder Muskelzelle mit Rezeptoren für den Transmitter
+- Elektrische Synapsen (direkte Verbindungen zwischen Zellen) gibt es auch, etwa im Herzmuskel; sie sind die Ausnahme
+= Ablauf Schritt für Schritt
+- Ein Aktionspotenzial erreicht das Endknöpfchen
+- Spannungsgesteuerte Ca²⁺-Kanäle öffnen sich, Ca²⁺ strömt ein
+- Die Vesikel verschmelzen mit der Membran und geben den Transmitter in den Spalt ab (Exozytose)
+- Der Transmitter diffundiert durch den Spalt und bindet an Rezeptoren; dadurch öffnen sich Ionenkanäle in der Postsynapse, direkt oder über Zwischenschritte in der Zelle
+- Das Signal wird beendet: Ein Enzym spaltet den Transmitter (Acetylcholinesterase spaltet Acetylcholin), oder Transporter nehmen ihn wieder in die Präsynapse oder in benachbarte Stützzellen auf (Wiederaufnahme)
+- Weil nur die Präsynapse Transmitter abgibt, läuft das Signal nur in eine Richtung; bis die Antwort der Postsynapse beginnt, vergeht etwa eine halbe bis eine Millisekunde
+= Wichtige Transmitter
+- Acetylcholin: motorische Endplatte (Muskel, siehe Lektion „Muskel“) und Parasympathikus
+- Glutamat: wichtigster erregender Transmitter im Gehirn
+- GABA (im Gehirn) und Glycin (im Rückenmark): wichtigste hemmende Transmitter
+- Noradrenalin: Sympathikus; Dopamin: Antrieb und Bewegungssteuerung; Serotonin: Stimmung und Schlaf
+= Erregend und hemmend
+- Erregend: Kationen, vor allem Na⁺, strömen ein, das Zellinnere wird weniger negativ (Depolarisation); ein Aktionspotenzial wird wahrscheinlicher (EPSP)
+- Hemmend: Cl⁻ strömt ein oder K⁺ aus, das Zellinnere wird negativer (Hyperpolarisation) oder bleibt nahe dem Ruhepotenzial; ein Aktionspotenzial wird unwahrscheinlicher (IPSP)
+- Ob ein Transmitter erregt oder hemmt, hängt vom Rezeptor ab: Acetylcholin erregt den Skelettmuskel, verlangsamt aber das Herz
+= Verrechnung: Summation
+- Postsynaptische Potenziale sind abgestuft, nicht alles oder nichts, und werden auf dem Weg schwächer
+- Am Axonhügel der Nervenzelle werden alle EPSP und IPSP zusammengezählt; nur wenn die Schwelle erreicht wird, entsteht ein Aktionspotenzial
+- Räumliche Summation: mehrere Synapsen sind gleichzeitig aktiv
+- Zeitliche Summation: eine Synapse feuert so schnell hintereinander, dass sich die Potenziale überlagern
+= Gifte und Medikamente an der Synapse
+- Botulinumtoxin verhindert die Ausschüttung von Acetylcholin: schlaffe Lähmung; in winzigen Dosen gegen Muskelkrämpfe und Falten eingesetzt
+- Curare und verwandte Muskelrelaxanzien blockieren den Acetylcholinrezeptor der Endplatte; in der Narkose erschlaffen so die Muskeln
+- Nervenkampfstoffe und manche Insektizide hemmen die Acetylcholinesterase; Acetylcholin häuft sich an: erst Krämpfe, dann Lähmung. Gezielte Arzneistoffe dieser Art (etwa Pyridostigmin) verbessern dagegen bei der Muskelschwäche Myasthenia gravis die Übertragung
+- Tetanustoxin verhindert die Ausschüttung der hemmenden Transmitter GABA und Glycin im Rückenmark: Die Muskeln verkrampfen
+- Antidepressiva vom Typ SSRI hemmen die Wiederaufnahme von Serotonin; Kokain die von Dopamin, Noradrenalin und Serotonin; Benzodiazepine verstärken die Wirkung von GABA
+T Synaptischer Spalt | schmaler Raum zwischen Prä- und Postsynapse
+T Neurotransmitter | Botenstoff, der an der Synapse ausgeschüttet wird
+T Exozytose | Verschmelzen von Vesikeln mit der Membran und Abgabe ihres Inhalts
+T EPSP | erregendes postsynaptisches Potenzial, eine Depolarisation
+T IPSP | hemmendes postsynaptisches Potenzial, meist eine Hyperpolarisation
+T Summation | Zusammenzählen mehrerer postsynaptischer Potenziale am Axonhügel
+T Wiederaufnahme | Rücktransport des Transmitters in die Präsynapse oder in Stützzellen
+> Beispiel: Für eine Operation bekommt ein Patient ein Muskelrelaxans, das die Acetylcholinrezeptoren der Endplatte blockiert. Auch das Zwerchfell erschlafft, er muss beatmet werden. Am Ende kann man einen Acetylcholinesterase-Hemmer geben: Mehr Acetylcholin bleibt im Spalt und verdrängt das Relaxans von den Rezeptoren.
+! Merke: Ca²⁺ rein → Transmitter raus → Rezeptor → Kanal; ob erregt oder gehemmt wird, entscheidet der Rezeptor.
+? Falle: Ein einzelnes EPSP löst meist kein Aktionspotenzial aus; erst die Summe am Axonhügel entscheidet.
+F Was löst die Ausschüttung des Transmitters aus? | Der Einstrom von Ca²⁺ in das Endknöpfchen.
+F Wie wird die Wirkung von Acetylcholin beendet? | Die Acetylcholinesterase spaltet es im Spalt.
+F Welche Ionenbewegung erzeugt ein IPSP? | Einstrom von Cl⁻ oder Ausstrom von K⁺.
+F Was ist der Unterschied zwischen räumlicher und zeitlicher Summation? | Räumlich: mehrere Synapsen zugleich; zeitlich: eine Synapse rasch hintereinander.
+F Warum führt Botulinumtoxin zu einer schlaffen, Tetanustoxin zu einer verkrampften Muskulatur? | Botulinumtoxin blockiert die Ausschüttung von Acetylcholin an der Endplatte; Tetanustoxin verhindert im Rückenmark die Ausschüttung der hemmenden Transmitter GABA und Glycin, sodass die Motoneurone ungebremst feuern.
