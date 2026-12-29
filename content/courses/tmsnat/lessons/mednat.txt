@@ -159,4 +159,4 @@ T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt
 ? Falle: Zu lange an einer Aufgabe hängen und dafür am Ende leichte Aufgaben nicht mehr erreichen.
 F Woran erkennst du eine Übertreibung? | An absoluten Wörtern wie „immer", „nur", „alle", die im Text nicht stehen.
 F Was tust du nach 3 Minuten ohne Lösung? | Die beste Vermutung ankreuzen, markieren und weitergehen.
-F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten im bisherigen TMS nicht bestraft wurden; gilt das auch im TMSnat, kann ein geratenes Kreuz nur nützen.
+F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten nichts kosten: Jede richtige bringt einen Punkt, abgezogen wird nichts (Satzung zum TMSnat, § 10).

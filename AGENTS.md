@@ -148,8 +148,9 @@ names. Everything in `dist/` must come out of `make`; nothing in it is committed
 
 The authoritative description is the docstring of `scripts/build_content.py`. In short:
 
-- `catalog.tsv`: key, subject, section, topic. Keys M1–M4, `P*`, `C*`, `B*` follow the HAM-Nat
-  topic catalogue (July 2024), which is the basis of the science part. `QF*`, `AP*`, `DT*`, `MN*`,
+- `catalog.tsv`: key, subject, section, topic. Keys M1–M4, `P*`, `C*`, `B*` follow the official
+  TMSnat NaWi catalogue (December 2026), which is the HAM-Nat catalogue of July 2024 without
+  its logical-reasoning part. `QF*`, `AP*`, `DT*`, `MN*`,
   `TV*`, `FL*`, `ST*` are this project's own breakdown, because no official catalogue exists for
   those groups.
 - Lessons (`lessons/*.txt`): `#KEY`, `Z` goal, `E` introduction, `=` section, `-` bullet,
@@ -199,10 +200,11 @@ is not valid XML.
 ### Coverage rule
 
 `targets.tsv` lists every target of the course from its sources: for the TMSnat each bullet of the
-HAM-Nat catalogue (July 2024), the groups of the official structure and the task types of the ITB
-brochure, and the test rules; each with source (`sources.tsv`), page, confidence (O official, S
-secondary, A own assumption), catalogue keys, a floor, a minimum and an optional form filter
-(`format:`/`tag:` labels, `chart:<type>`, `words:<n>-<m>` stimulus length, `setting:` a course.json
+official NaWi catalogue (December 2026, the HAM-Nat catalogue of July 2024 unchanged), the groups of
+the official structure and the task types of the ITB brochure, and the test rules; each with source
+(`sources.tsv`), page, confidence (O official, S secondary, A own assumption), catalogue keys, a
+floor, a minimum and an optional form filter (`format:`/`tag:` labels, `chart:<type>`,
+`words:<n>-<m>` stimulus length, `setting:` a course.json
 value). The columns are described in `scripts/coverage_rule.py`. The build fails on a catalogue key
 that no target names, a key pattern without a catalogue key or lesson, an official target without an
 official source with a URL, and a count that differs from its floor: fewer means questions were
@@ -347,11 +349,12 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   `dist/coverage.md` (section "Question pools") shows each pool against that, README.md the counts
   per part. Do not write counts into
   this file: they go stale.
-- Organisational facts about the test (date, registration, fee, permitted items) come from the
-  published planning status and secondary sources and may change. The lesson ST4 and the sources point
-  to tms-info.org as the binding reference. An agent watches it on a schedule and opens an issue on
-  changes (official practice items, scoring and rules are expected in early 2027); the course is
-  updated from that issue and reviewed by the owner.
+- Organisational facts about the test (dates, registration, fee, permitted items, rules, scoring)
+  come from the official site tmsnat.org (service.tmsnat.org, live since December 2026; tms-info.org
+  now only points there) and the Heidelberg statute, and may change. The lesson ST4 and the sources
+  point to tmsnat.org as the binding reference; each source in `course.json` records the date its
+  link was last checked (`checked`). An agent watches the site on a schedule and opens an issue on
+  changes; the course is updated from that issue and reviewed by the owner.
 - No standard score is shown for simulations, because no norm values exist for TMSnat yet.
 - The Abitur course does not exist yet; what the app needs for it is in the technical review.
 
