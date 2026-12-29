@@ -1,0 +1,6 @@
+# Answer-length cue (scripts/cue_rule.py): the excess each subject may still have, because its
+# questions were written before the rule. Ceilings only fall (make ratchet); a subject without a
+# row has the ceiling 0.
+subject	ceiling
+Biologie	4
+Medizinisch-naturwissenschaftliches Grundverständnis	1

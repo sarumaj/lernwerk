@@ -31,13 +31,19 @@ Lesson files (lessons/*.txt):
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
-to dist/coverage.md. `--ratchet` raises the rule's floors to today's counts first.
+to dist/coverage.md. So does the answer-length cue (scripts/cue_rule.py, ceilings in cues.tsv): per
+subject, the correct option may be the longest no more often than chance explains. `--ratchet` raises
+the coverage floors and lowers the cue ceilings to today's counts first.
+An exam's formatShare in course.json ({"i-iii": 0.6}) caps the questions of an answer format per draw
+(app/src/exam.js); the build checks that the pool can fill the exam within it. A question's format
+label reaches the app as its `format` field.
 With --inline-figures (make offline) external figures become data: URLs inside data.json.
 """
 import ast, base64, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I leaves the script's folder out
 import coverage_rule as coverage  # noqa: E402
+import cue_rule  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
@@ -176,6 +182,9 @@ def read_questions(course_dir, catalog, errors):
                 elif tag == 'P': q['passage'] = text.strip()
                 elif tag == 'Y':
                     q['labels'] = text.split()
+                    formats = [l[7:] for l in q['labels'] if l.startswith('format:')]
+                    if formats: q['format'] = formats[0]
+                    if len(formats) > 1: errors.append(f'{qid}: more than one format: label')
                     for label in q['labels']:
                         if not coverage.LABEL.match(label): errors.append(f'{qid}: label {label!r} is not format:<x>, tag:<x> or source:<x>')
                 elif tag == 'G':
@@ -282,6 +291,32 @@ def read_lessons(course_dir, course_id, catalog, errors):
     return lessons, videos, planned, credits
 
 
+def check_format_shares(course, catalog, questions):
+    """An exam's formatShare ({"i-iii": 0.6}: at most floor(share x count) questions of that answer
+    format per draw, app/src/exam.js) must name a format the course uses and leave enough other
+    questions (whole passages for a grouped exam) to fill the exam without breaking the cap."""
+    errors = []
+    for exam in course['exams']:
+        shares = exam.get('formatShare')
+        if not shares: continue
+        pool = [q for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects']]
+        n = min(exam['count'], len(pool))
+        for fmt, share in shares.items():
+            if not (isinstance(share, (int, float)) and 0 <= share <= 1): errors.append(f'exam {exam["name"]}: formatShare {fmt} must be 0..1')
+            elif not any(q.get('format') == fmt for q in questions): errors.append(f'exam {exam["name"]}: formatShare names {fmt}, a format no question has')
+        caps = {f: int(s * n + 1e-9) for f, s in shares.items() if isinstance(s, (int, float))}
+        units = list({q.get('passage'): [p for p in pool if p.get('passage') == q.get('passage')] for q in pool}.values()) \
+            if exam.get('kind') == 'grouped' else [[q] for q in pool]
+        used, filled = collections.Counter(), 0
+        for unit in sorted(units, key=lambda u: sum(q.get('format') in caps for q in u)):
+            part = unit[:n - filled]
+            need = collections.Counter(q['format'] for q in part if q.get('format') in caps)
+            if filled < n and all(used[f] + c <= caps[f] for f, c in need.items()):
+                used += need; filled += len(part)
+        if filled < n: errors.append(f'exam {exam["name"]}: its pool fills only {filled} of {n} questions within formatShare')
+    return errors
+
+
 def check_facts(f):
     """The fact-learning word lists must fill every offered case count."""
     errors = []
@@ -330,13 +365,17 @@ def build(course_dir, raise_floors=False):
         pool = [q for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects']]
         if exam.get('kind') != 'facts' and len(pool) < exam['count']: errors.append(f'exam {exam["name"]}: only {len(pool)} of {exam["count"]} questions')
     if course.get('facts'): errors += check_facts(course['facts'])
+    errors += check_format_shares(course, catalog, questions)
     targets, pools, warnings = coverage.check(course_dir, course, catalog, lessons, questions, passages, errors, raise_floors)
+    cues = cue_rule.check(course_dir, [s['name'] for s in course['subjects']], catalog, questions, errors, raise_floors)
+    longest = {r['subject']: f'{r["k"]}/{r["n"]}' for r in cues}
+    print(f'correct option the longest: {longest}')
     report = None
     if targets is not None:
         gaps = sum(max(0, t['min'] - t['count']) for t in targets)
         print(f'coverage: {len(targets)} targets, {sum(t["count"] >= t["min"] for t in targets)} at their minimum, sum of the gaps {gaps}'
               + ''.join(f'\nwarning: {w}' for w in warnings))
-        report = coverage.report(course, targets, pools, warnings)
+        report = coverage.report(course, targets, pools, warnings) + '\n' + cue_rule.report(cues, coverage.table)
     for q in questions:
         q.pop('labels', None); q.pop('chart', None)
     if errors or without_lesson or uncovered:

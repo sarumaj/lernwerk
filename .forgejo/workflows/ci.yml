@@ -42,9 +42,9 @@ jobs:
       - name: Unit tests
         run: python3 -I -m unittest discover -s tests
 
-      # The coverage floors of targets.tsv only rise: compared with the pull request's base, or
+      # The coverage floors of targets.tsv only rise (and the cue ceilings of cues.tsv only fall): compared with the pull request's base, or
       # with the commit before a push. Removing a question on purpose shows up here as a failure.
-      - name: Coverage floors only rise
+      - name: Coverage floors only rise, cue ceilings only fall
         run: |
           base="${{ github.event.pull_request.base.sha || github.event.before }}"
           case "$base" in ""|0000000000000000000000000000000000000000) echo "no base to compare"; exit 0 ;; esac
@@ -54,6 +54,11 @@ jobs:
           for f in content/courses/*/targets.tsv; do
             git show "FETCH_HEAD:$f" > /tmp/base-targets.tsv 2>/dev/null || continue
             python3 -I scripts/coverage_rule.py --compare /tmp/base-targets.tsv "$f" || failed=1
+          done
+          # The answer-length cue's ceilings (cues.tsv) only fall.
+          for f in content/courses/*/cues.tsv; do
+            git show "FETCH_HEAD:$f" > /tmp/base-cues.tsv 2>/dev/null || continue
+            python3 -I scripts/cue_rule.py --compare /tmp/base-cues.tsv "$f" || failed=1
           done
           exit "$failed"
 
