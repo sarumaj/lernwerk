@@ -34,6 +34,10 @@ class Limit(unittest.TestCase):
     def test_large_subjects_do_not_overflow(self):
         self.assertTrue(300 < cue_rule.limit(1500) < 330)
 
+    def test_markup_counts_as_read(self):
+        self.assertEqual(cue_rule.visible_length(r'$\frac{m}{V}$'), 2)
+        self.assertEqual(cue_rule.visible_length('**fett** und `x`'), 8)
+
     def test_a_tie_for_the_longest_option_is_no_cue(self):
         self.assertFalse(cue_rule.longest_correct(dict(a=0, opts=['abc', 'abc', 'a', 'b', 'c'])))
         self.assertTrue(cue_rule.longest_correct(dict(a=1, opts=['ab', 'abc', 'a', 'b', 'c'])))

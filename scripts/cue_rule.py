@@ -3,7 +3,8 @@
 often than chance allows.
 
 A test-wise guesser picks the longest option. Per subject of the course, the rule counts the
-questions whose correct option is strictly longer (in characters of the source text) than each of
+questions whose correct option is strictly longer (in visible characters: the source without LaTeX
+commands, braces, Markdown marks and spaces) than each of
 the other four. Under chance that happens for at most one question in five, so the count is
 compared with LIMIT(n): the largest count that chance (binomial, p = 1/5) still reaches with a
 probability of at least 5 %. What a subject has above that is its excess.
@@ -19,7 +20,7 @@ raises a ceiling or adds one (CI compares a pull request with its base, when the
 cues.tsv), so ceilings only fall.
 The report (dist/coverage.md) shows every subject.
 """
-import math, os, sys
+import math, os, re, sys
 
 P_CHANCE = 1 / 5
 ALPHA = 0.05
@@ -36,9 +37,18 @@ def limit(n):
     return n
 
 
+MARKUP = re.compile(r'\\[A-Za-z]+|[${}^_*`\\]|\s+')
+
+
+def visible_length(text):
+    """Length of an option as read: LaTeX commands, braces, $, Markdown marks and spaces left out, so
+    $\\frac{m}{V}$ counts its two letters, not its source."""
+    return len(MARKUP.sub('', text))
+
+
 def longest_correct(q):
-    """True if the correct option is strictly longer than every other option."""
-    lengths = [len(o.strip()) for o in q['opts']]
+    """True if the correct option is strictly longer (visible_length) than every other option."""
+    lengths = [visible_length(o) for o in q['opts']]
     return q['a'] is not None and all(lengths[q['a']] > l for i, l in enumerate(lengths) if i != q['a'])
 
 
