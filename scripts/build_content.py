@@ -27,6 +27,8 @@ Question files (questions/<module>/*.txt), blocks separated by a blank line:
 Lesson files (lessons/*.txt):
     #KEY, Z goal, E introduction, = section title, - bullet, B file | caption, T term | definition,
     > example, ! key point, ? pitfall, F self-test question | answer
+    (Z, -, B, T and F repeat; E, >, ! and ? hold one text each, like a question's Q, L, K, P, Y and
+    a..e: a second such line in a block fails the build with its file and line.)
 
 Markup in every text field of questions, passages and lessons (rendered at build time by
 scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
@@ -317,6 +319,7 @@ def read_questions(course_dir, catalog, errors):
             given = [line[2:].strip() for line in lines[1:] if line.startswith('I ')]
             qid = given[0] if given else None
             if len(given) > 1: errors.append(f'{qid}: more than one id line')
+            errors += repeated_fields(src[0], start, block, QUESTION_SINGLE)
             if qid is None:
                 errors.append(f'{path.relative_to(course_dir).as_posix()}: question {key} without id (run scripts/assign_ids.py)')
                 qid = f'{key}-?'
@@ -437,6 +440,22 @@ def blocks(path):
             start, block = None, []
 
 
+# The tags of fields that hold one text: a second line with the same tag would replace the first.
+QUESTION_SINGLE, LESSON_SINGLE = ('Y', 'P', 'Q', 'L', 'K', *'abcde'), ('E', '>', '!', '?')
+
+
+def repeated_fields(path, start, block, single):
+    """file:line of every line in a block that repeats a single-valued tag (continuation lines,
+    "+ ", belong to the field above and are skipped)."""
+    seen, errors = set(), []
+    for n, line in enumerate(block.split('\n')):
+        tag = line.partition(' ')[0]
+        if tag in single:
+            if tag in seen: errors.append(f'{path}:{start + n}: a second {tag!r} line in this block (only one is kept; merge them)')
+            seen.add(tag)
+    return errors
+
+
 def check_i_iii(q):
     """A format:i-iii question has three statements and five options from I_III_OPTIONS in their order;
     statements belong to that format only."""
@@ -466,6 +485,7 @@ def read_lessons(course_dir, course_id, catalog, errors):
             lines = CONTINUATION.sub(LINE_BREAK, block).split('\n')
             src = (path.relative_to(course_dir).as_posix(), start, block.split('\n'))
             key = lines[0][1:].strip()
+            errors += repeated_fields(src[0], start, block, LESSON_SINGLE)
             lesson = dict(goals=[], intro='', sections=[], figures=[], terms=[], example='', remember='', pitfall='', quiz=[])
             for line in lines[1:]:
                 tag, _, text = line.partition(' ')

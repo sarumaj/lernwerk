@@ -51,8 +51,7 @@ T Verhältnis | Vergleich zweier Größen durch Division
 T Zinseszins | Zinsen, die im nächsten Jahr selbst mitverzinst werden
 T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
 T Gewichtetes Mittel | Mittelwert, bei dem jeder Wert mit seiner Häufigkeit zählt
-> Beispiel: Erst +10 %, dann −20 %, dann +25 %: 1,1 · 0,8 · 1,25 = 1,1, also insgesamt +10 %.
-> Beispiel: Schnitt 70 nach 4 Tests, 72 nach 5 Tests → 360 − 280 = 80.
+> Beispiel: Erst +10 %, dann −20 %, dann +25 %: 1,1 · 0,8 · 1,25 = 1,1, also insgesamt +10 %. Und ein Schnitt von 70 nach 4 Tests, 72 nach 5 Tests: Der fünfte Test brachte 360 − 280 = 80 Punkte.
 ! Merke: Durchschnitte lassen sich nicht einfach mitteln, Summen schon addieren.
 ? Falle: Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
 F 60 Bonbons werden im Verhältnis 2 : 3 geteilt. Wie viele bekommt der Erste? | 24.
