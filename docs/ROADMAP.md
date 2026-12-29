@@ -25,7 +25,7 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 | 7    | MedNat pathways: a lesson section on supply areas of nerves and vessels (and the visual pathway), then 15 items                                                                                   | MedNat 20                     | MN-BAHNEN                                              |
 | 9    | NaWi sub-parts without enough questions: Keimzellen, Gene und Vererbung, Wasserhärte, combinatorics, concave lenses, balancing redox equations; at least three items each                         | NaWi                          | NW-BZ5-KEIM, NW-BG1-GENE, NW-CS7-HAERTE, …             |
 | 10   | NaWi item forms: ten items with a graph, a physics sketch or a structural formula                                                                                                                 | NaWi                          | NW-GRAFIK                                              |
-| 12   | The answer-length cue: the correct option is the longest in 15 of 36 Biologie items (chance explains 11); rebalance while editing them, its ceiling in cues.tsv to 0 (MedNat is at 0)             | NaWi                          | cues.tsv                                               |
+| 12   | The answer-length cue: the correct option is the longest in 15 of 42 Biologie items (chance explains 13); rebalance while editing them, its ceiling in cues.tsv to 0 (MedNat is at 0)             | NaWi                          | cues.tsv                                               |
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
@@ -39,7 +39,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 
 | Group                       | Items per day | Pool now | Four days | To add |
 |-----------------------------|---------------|----------|-----------|--------|
-| Naturwissenschaften         | 40            | 140      | 160       | 20     |
+| Naturwissenschaften         | 40            | 160      | 160       | 0      |
 | MedNat                      | 20            | 80       | 80        | 0      |
 | Quantitative Probleme       | 20            | 80       | 80        | 0      |
 | Textverständnis             | 20            | 80       | 80        | 0      |
