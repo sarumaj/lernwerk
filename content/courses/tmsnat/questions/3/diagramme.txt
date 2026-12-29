@@ -1373,3 +1373,478 @@ b II ist ableitbar. Wer II verwirft, überträgt das Ergebnis der Teilgruppen au
 c I ist ableitbar. Wer I verwirft, schließt von den Gesamtzahlen auf die Teilgruppen. III ist nicht ableitbar. Wer III zählt, deutet einen Unterschied der Quoten als Wirkung des Kurses.
 d III ist nicht ableitbar. Wer III zählt, deutet einen Unterschied der Quoten als Wirkung des Kurses.
 e I ist ableitbar. Wer I verwirft, schließt von den Gesamtzahlen auf die Teilgruppen. II ist ableitbar. Wer II verwirft, überträgt das Ergebnis der Teilgruppen auf die Gesamtzahl.
+
+#DT1
+I DT1-0d72ba
+Y source:ai-checked
+G {"t":"stackedbar","x":["Fußball","Handball","Basketball","Volleyball"],"s":{"Knie":[30,20,15,10],"Sprunggelenk":[25,30,35,25],"Schulter":[5,15,5,20]},"yl":"Verletzungen pro Saison","ys":5}
+Q Die Abbildung zeigt die in einer Saison gezählten Verletzungen in vier Abteilungen eines Sportvereins, aufgeteilt nach Körperregion. In welcher Abteilung wurden die meisten Sprunggelenkverletzungen gezählt?
+A im Fußball
+B im Handball
+C* im Basketball
+D im Volleyball
+E im Handball und im Basketball gleich viele
+L Die Sprunggelenkverletzungen bilden den mittleren Abschnitt jeder Säule; ihre Zahl ist Oberkante minus Unterkante des Abschnitts. Fußball 55 − 30 = 25, Handball 50 − 20 = 30, Basketball 50 − 15 = 35, Volleyball 35 − 10 = 25.
+K 50-15 ~ 35
+a Beim Fußball liegt die Oberkante des mittleren Abschnitts mit 55 am höchsten; abzulesen ist aber die Höhe des Abschnitts: 55 − 30 = 25.
+b Der Handball hat insgesamt die meisten Verletzungen (65), am Sprunggelenk aber nur 50 − 20 = 30.
+d Der Volleyball hat die meisten Schulterverletzungen; am Sprunggelenk sind es nur 35 − 10 = 25.
+e Beide mittleren Abschnitte enden bei 50, beginnen aber bei 20 und bei 15: 30 gegen 35 Verletzungen.
+
+#DT1
+I DT1-68f73c
+Y source:ai-checked
+G {"t":"stackedbar","x":["40 %","55 %","70 %","85 %"],"s":{"Fett":[120,160,120,40],"Kohlenhydrate":[80,140,280,460]},"xl":"Belastung (% der maximalen Sauerstoffaufnahme)","yl":"Energieumsatz (kcal pro 30 min)","ys":50}
+Q Die Abbildung zeigt, aus welchen Quellen eine Radfahrerin auf vier Belastungsstufen in je 30 Minuten ihre Energie bezog. Auf welcher Stufe stammten die meisten Kilokalorien aus Fett?
+A bei 40 %
+B* bei 55 %
+C bei 70 %
+D bei 85 %
+E bei 40 % und 70 % gleich viele
+L Fett ist der untere Abschnitt jeder Säule: etwa 120, 160, 120 und 40 kcal. Am meisten ist es bei 55 %.
+a Bei 40 % ist der Anteil des Fetts am größten (120 von 200 kcal, also 60 %), die Menge mit 120 kcal aber kleiner als bei 55 % (160 kcal).
+c Bei 70 % ist die ganze Säule höher, der Fettabschnitt aber nur 120 kcal hoch.
+d Bei 85 % ist der gesamte Umsatz am größten; aus Fett stammen aber nur 40 kcal.
+e Bei 40 % und 70 % sind es zwar gleich viele (je 120 kcal), aber weniger als bei 55 %.
+
+#DT1
+I DT1-e84ca6
+Y source:ai-checked
+G {"t":"log","x":[0,1,2,4,8,12],"s":{"Antikörper":[2,20,300,1000,600,400]},"xl":"Zeit nach der Impfung (Wochen)","yl":"Antikörper (Einheiten/ml)","y":[1,10000]}
+Q Die Abbildung zeigt die Antikörperkonzentration eines Probanden nach einer Impfung; die y-Achse ist logarithmisch geteilt. Welchen Wert hatte die Konzentration zwei Wochen nach der Impfung ungefähr?
+A* etwa 300 Einheiten/ml
+B etwa 550 Einheiten/ml
+C etwa 30 Einheiten/ml
+D etwa 3000 Einheiten/ml
+E etwa 1000 Einheiten/ml
+L Zwischen 100 und 1000 steht jede Hilfslinie für ein Vielfaches von 100 (200, 300 … 900); nach oben rücken die Linien zusammen. Der Messpunkt in Woche 2 liegt auf der zweiten Hilfslinie über 100; das entspricht 300 Einheiten/ml.
+b 550 wäre die Mitte zwischen 100 und 1000 auf einer linearen Achse. Auf der logarithmischen Achse liegt in der Mitte der Dekade etwa 316; 550 läge deutlich höher.
+c 30 liegt eine Dekade tiefer, zwischen 10 und 100.
+d 3000 liegt eine Dekade höher, zwischen 1000 und 10 000.
+e 1000 ist der Wert nach vier Wochen, nicht nach zwei.
+
+#DT1
+I DT1-28d005
+Y source:ai-checked
+G {"t":"log","x":[0,1,2,4,7],"s":{"Marathon":[100,1000,800,300,120],"exzentrisches Krafttraining":[100,400,2000,5000,1000]},"xl":"Zeit nach der Belastung (Tage)","yl":"Kreatinkinase (U/l)","y":[100,10000]}
+Q Die Abbildung zeigt die Aktivität des Muskelenzyms Kreatinkinase im Blut zweier Sportler nach einer Belastung (Tag 0: unmittelbar davor); die y-Achse ist logarithmisch geteilt. Um welchen Faktor lag der höchste Wert nach dem Krafttraining über dem Ausgangswert?
+A etwa um den Faktor 5
+B etwa um den Faktor 10
+C etwa um den Faktor 2,5
+D* etwa um den Faktor 50
+E etwa um den Faktor 500
+L Der Ausgangswert liegt bei 100 U/l, der höchste Wert nach dem Krafttraining (nach 4 Tagen) auf der vierten Hilfslinie über 1000, also bei 5000 U/l. 5000 : 100 = 50.
+K 5000/100 ~ 50
+a Faktor 5 ergibt sich, wenn man 5000 eine Dekade zu tief als 500 abliest.
+b Faktor 10 ist der höchste Anstieg nach dem Marathon (100 auf 1000 U/l), nicht nach dem Krafttraining.
+c Faktor 2,5 vergleicht den Höchstwert mit dem Wert nach 2 Tagen (5000 : 2000) statt mit dem Ausgangswert.
+e Faktor 500 ergibt sich, wenn man 5000 eine Dekade zu hoch als 50 000 abliest.
+
+#DT1
+I DT1-6471b1
+Y source:ai-checked
+G {"t":"log","x":[0,2,4,6,8],"s":{"Kultur A":[100,200,400,800,1600],"Kultur B":[10000,14000,20000,28000,40000],"Kultur C":[10,40,160,640,2560]},"xl":"Zeit (Tage)","yl":"Zellen pro ml","y":[10,100000]}
+Q Die Abbildung zeigt die Zellzahl in drei Zellkulturen; die y-Achse ist logarithmisch geteilt. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Kultur C hat von Tag 0 bis Tag 8 die meisten Zellen pro ml hinzugewonnen.
+B Kultur A und Kultur B vervielfachen sich bis Tag 8 um denselben Faktor.
+C Kultur C vervierfacht ihre Zellzahl in jedem Abschnitt von vier Tagen.
+D Kultur A hat an Tag 8 mehr Zellen pro ml als Kultur C.
+E* Kultur B hat von Tag 0 bis Tag 8 die meisten Zellen pro ml hinzugewonnen.
+L Kultur B steigt von 10 000 auf 40 000, gewinnt also 30 000 Zellen pro ml. A und C enden beide unter 3000 Zellen pro ml, gewinnen also weniger als 3000 hinzu.
+K 40000-10000 ~ 30000
+a Die Linie von C ist am steilsten: C wächst um den größten Faktor, endet aber bei nur etwa 2500 Zellen pro ml. Steilheit auf einer logarithmischen Achse zeigt Faktoren, keine Differenzen.
+b A wächst auf das 16-Fache (100 auf 1600), B auf das 4-Fache (10 000 auf 40 000); die Linien sind verschieden steil.
+c C vervierfacht sich alle zwei Tage (10, 40, 160), in vier Tagen also auf das 16-Fache.
+d An Tag 8 liegt C mit etwa 2500 über A mit etwa 1600 Zellen pro ml; die Linie von C kreuzt die von A zwischen Tag 6 und Tag 8.
+
+#DT1
+I DT1-cb5852
+Y source:ai-checked
+G {"t":"scatter","s":{"Person":[[125,138],[130,146],[118,127],[140,152],[135,141],[122,135],[145,155],[128,122],[138,131],[150,144]]},"xr":[110,160],"y":[110,160],"ref":[[110,110,160,160]],"xl":"systolischer Blutdruck zu Hause (mmHg)","yl":"in der Praxis (mmHg)"}
+Q Die Abbildung zeigt für zehn Personen den systolischen Blutdruck, gemessen zu Hause (x-Achse) und in der Praxis (y-Achse). Auf der gestrichelten Linie sind beide Werte gleich. Bei wie vielen Personen lag der Wert in der Praxis höher als zu Hause?
+A bei 3 Personen
+B bei 5 Personen
+C* bei 7 Personen
+D bei 8 Personen
+E bei 10 Personen
+L Ein Punkt oberhalb der gestrichelten Linie hat einen höheren Praxis- als Heimwert. Oberhalb liegen 7 Punkte, unterhalb 3.
+a 3 Punkte liegen unterhalb der Linie: Bei diesen Personen war der Wert zu Hause höher.
+b 5 Personen haben einen Praxiswert über 140 mmHg; gefragt ist aber der Vergleich mit dem eigenen Heimwert, also die Lage zur Diagonale.
+d 8 Personen haben einen Praxiswert über 130 mmHg; wer so zählt, liest die Diagonale wie eine waagerechte Grenze.
+e Bei 3 Personen lag der Praxiswert unter dem Heimwert; ein höherer Praxiswert gilt nicht für alle.
+
+#DT1
+I DT1-fa1d09
+Y source:ai-checked
+X Das Phasendiagramm zeigt, in welchem Zustand ein Stoff Z bei einer bestimmten Kombination aus Temperatur und Druck vorliegt. Jede Fläche steht für einen Zustand; auf den durchgezogenen Grenzlinien liegen zwei Zustände nebeneinander vor, im Punkt T alle drei. Wer bei konstantem Druck erwärmt, bewegt sich auf einer waagerechten Linie nach rechts; jedes Überschreiten einer Grenzlinie ist ein Zustandswechsel.
+G {"t":"phase","c":{"fest/gasförmig":[[-100,1],[-75,2.5],[-50,5]],"flüssig/gasförmig":[[-50,5],[-20,7],[20,10]],"fest/flüssig":[[-50,5],[-45,10]]},"r":[[-80,7,"fest"],[-25,9,"flüssig"],[0,3.8,"gasförmig"]],"pt":[[-50,5,"T"]],"ref":[[-100,3,40,3,"3 bar"]],"xr":[-100,40],"y":[0,10],"xl":"Temperatur (°C)","yl":"Druck (bar)"}
+Q Stoff Z wird bei einem konstanten Druck von 3 bar (gestrichelte Linie) von −100 °C auf 40 °C erwärmt. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Z schmilzt zuerst und verdampft dann bei einer höheren Temperatur.
+B Z bleibt im gesamten gezeigten Bereich fest.
+C Z schmilzt bei etwa −70 °C und bleibt danach flüssig.
+D* Z wird bei etwa −70 °C ohne flüssige Zwischenstufe gasförmig.
+E Z wird bei etwa −70 °C aus dem gasförmigen Zustand fest.
+L Die Linie bei 3 bar verläuft unterhalb von T. Sie kreuzt bei etwa −70 °C nur die Grenze zwischen fest und gasförmig; rechts davon liegt sie in der Fläche gasförmig. Z sublimiert also.
+a Erst schmelzen, dann verdampfen würde Z nur oberhalb von 5 bar, dem Druck im Punkt T. Bei 3 bar trifft die Linie weder die Grenze fest/flüssig noch die Grenze flüssig/gasförmig.
+b Rechts von etwa −70 °C liegt die Linie in der Fläche gasförmig.
+c Die bei −70 °C gekreuzte Grenze trennt fest und gasförmig; die Fläche flüssig erreicht die Linie bei 3 bar nicht.
+e Gasförmig zu fest wäre der Weg beim Abkühlen; beim Erwärmen führt die Linie von der Fläche fest in die Fläche gasförmig.
+
+#DT1
+I DT1-9f447b
+Y source:ai-checked
+X Das Phasendiagramm zeigt, in welchem Zustand ein Stoff W bei einer bestimmten Kombination aus Temperatur und Druck vorliegt. Jede Fläche steht für einen Zustand; auf den durchgezogenen Grenzlinien liegen zwei Zustände nebeneinander vor, im Punkt T alle drei. Wer bei konstanter Temperatur den Druck erhöht, bewegt sich auf einer senkrechten Linie nach oben; jedes Überschreiten einer Grenzlinie ist ein Zustandswechsel.
+G {"t":"phase","c":{"fest/gasförmig":[[-30,0.5],[-20,1],[-10,2]],"flüssig/gasförmig":[[-10,2],[0,4],[10,7],[20,10]],"fest/flüssig":[[-10,2],[-20,10]]},"r":[[-25,5,"fest"],[2,8,"flüssig"],[8,2,"gasförmig"]],"pt":[[-10,2,"T"]],"ref":[[-15,0,-15,10,"−15 °C"]],"xr":[-30,20],"y":[0,10],"xl":"Temperatur (°C)","yl":"Druck (bar)"}
+Q Stoff W wird bei konstant −15 °C (gestrichelte Linie) von 1 bar auf 10 bar zusammengedrückt. In welcher Reihenfolge durchläuft er die Zustände?
+A* gasförmig, dann fest, dann flüssig
+B gasförmig, dann flüssig, dann fest
+C gasförmig, dann nur noch fest
+D gasförmig, dann nur noch flüssig
+E fest, dann gasförmig, dann flüssig
+L Bei −15 °C und 1 bar liegt W in der Fläche gasförmig. Bei etwa 1,5 bar kreuzt die Linie die Grenze fest/gasförmig, bei etwa 6 bar die nach links geneigte Grenze fest/flüssig; darüber ist W flüssig.
+b Diese Reihenfolge setzt voraus, dass die Linie zuerst die Grenze flüssig/gasförmig kreuzt. Bei −15 °C trifft sie zuerst die Grenze fest/gasförmig; die Fläche flüssig liegt wegen der nach links geneigten Grenze fest/flüssig erst oberhalb von etwa 6 bar.
+c Bei etwa 6 bar kreuzt die Linie noch die Grenze fest/flüssig; oberhalb davon ist W flüssig.
+d Die Grenze flüssig/gasförmig beginnt erst im Punkt T bei −10 °C; bei −15 °C liegt zwischen gasförmig und flüssig die Fläche fest.
+e Bei 1 bar und −15 °C liegt W unterhalb der Grenze fest/gasförmig, also in der Fläche gasförmig, nicht fest.
+
+#DT1
+I DT1-167b88
+Y source:ai-checked
+G {"t":"multi","p":[{"t":"line","ti":"Trainingsgruppe","x":[0,4,8,12],"s":{"VO₂max":[42,44,46,48]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,50]},{"t":"line","ti":"Kontrollgruppe","x":[0,4,8,12],"s":{"VO₂max":[41,41.5,42.5,43.5]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,44]}]}
+Q Die Abbildung zeigt die mittlere maximale Sauerstoffaufnahme (VO₂max) einer Trainings- und einer Kontrollgruppe über zwölf Wochen. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Beide Gruppen nahmen etwa gleich viel zu, denn beide Kurven sind gleich steil.
+B In Woche 0 lag die Kontrollgruppe um 3 ml/(kg·min) unter der Trainingsgruppe.
+C Die Trainingsgruppe steigerte ihre VO₂max in den zwölf Wochen um mehr als 20 %.
+D Von Woche 8 bis 12 stieg der Wert der Kontrollgruppe stärker als der der Trainingsgruppe.
+E* Die Trainingsgruppe legte mehr als doppelt so viel zu wie die Kontrollgruppe.
+L Die beiden Teilabbildungen haben verschiedene y-Achsen. Trainingsgruppe: 42 auf 48, also plus 6 ml/(kg·min); Kontrollgruppe: 41 auf 43,5, also plus 2,5. 6 : 2,5 = 2,4.
+K 6/2.5 ~ 2.4
+a Die Kurven wirken gleich steil, weil die rechte Achse nur 4, die linke 10 Einheiten umfasst; die Zunahmen sind 6 und 2,5.
+b In Woche 0 liegen die Gruppen bei 42 und 41, also nur 1 ml/(kg·min) auseinander.
+c 6 von 42 sind etwa 14 %, nicht mehr als 20 %.
+d Von Woche 8 bis 12 stieg die Kontrollgruppe um 1 (42,5 auf 43,5), die Trainingsgruppe um 2 (46 auf 48).
+
+#DT2
+I DT2-193676
+Y source:ai-checked
+G {"t":"log","x":[0,2,4,6,8],"s":{"ohne Wirkstoff":[1000,10000,100000,1000000,1000000],"mit Wirkstoff":[1000,2000,4000,8000,16000]},"xl":"Zeit (h)","yl":"Keime pro ml","y":[100,10000000]}
+Q Die Abbildung zeigt die Keimzahl zweier Bakterienkulturen, eine davon mit einem wachstumshemmenden Wirkstoff; die y-Achse ist logarithmisch geteilt. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Ohne Wirkstoff kommen von 2 bis 4 h ebenso viele Keime hinzu wie von 0 bis 2 h.
+B Mit Wirkstoff bleibt die Keimzahl über die gesamten acht Stunden nahezu gleich.
+C Ohne Wirkstoff wächst die Keimzahl in den ersten sechs Stunden linear mit der Zeit.
+D* Ohne Wirkstoff verzehnfacht sich die Keimzahl bis 6 h alle zwei Stunden.
+E Nach acht Stunden hat die Kultur ohne Wirkstoff zehnmal so viele Keime wie die Kultur mit Wirkstoff.
+L Ohne Wirkstoff steigt die Keimzahl von 1000 über 10 000 und 100 000 auf 1 000 000: in jedem Abschnitt von zwei Stunden um eine Dekade, also auf das Zehnfache.
+a Von 0 bis 2 h kommen 9000 Keime hinzu, von 2 bis 4 h 90 000. Gleiche Abstände auf der logarithmischen Achse bedeuten gleiche Faktoren, keine gleichen Differenzen.
+b Mit Wirkstoff verdoppelt sich die Keimzahl alle zwei Stunden (1000 auf 16 000); die Linie ist nur flacher.
+c Eine Gerade auf einer logarithmischen Achse bedeutet Wachstum um denselben Faktor pro Zeit, also exponentielles, kein lineares Wachstum.
+e Nach acht Stunden stehen 1 000 000 gegen etwa 16 000 Keime pro ml, ungefähr 60 : 1.
+
+#DT2
+I DT2-9eed61
+Y source:ai-checked
+G {"t":"log","x":[0,4,8,12,16,20,24],"s":{"Wirkstoff A":[80,40,20,10,5,2.5,1.25],"Wirkstoff B":[40,28.3,20,14.1,10,7.1,5]},"xl":"Zeit nach dem Konzentrationsgipfel (h)","yl":"Konzentration im Blut (mg/l)","y":[1,100]}
+Q Die Abbildung zeigt die Konzentrationen zweier Wirkstoffe im Blut nach einer einmaligen Einnahme, gemessen ab dem Zeitpunkt der höchsten Konzentration; die y-Achse ist logarithmisch geteilt. Die Halbwertszeit ist die Zeit, in der die Konzentration auf die Hälfte fällt. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Wirkstoff A nimmt in jedem Abschnitt von vier Stunden um gleich viele mg/l ab.
+B Erst nach 16 Stunden liegt die Konzentration von A unter der von B.
+C* Die Halbwertszeit von B ist doppelt so lang wie die von A.
+D Nach 24 Stunden ist von A noch mehr im Blut als von B.
+E Wirkstoff A ist zwölf Stunden nach dem Gipfel nicht mehr wirksam.
+L A halbiert sich alle 4 h (80, 40, 20, 10 mg/l), B alle 8 h (40, 20, 10, 5 mg/l bei 0, 8, 16 und 24 h). 8 h ist doppelt so lang wie 4 h.
+K 8/4 ~ 2
+a A fällt um 40, dann 20, dann 10 mg/l: jeweils um denselben Faktor, nicht um denselben Betrag. Eine Gerade auf der logarithmischen Achse bedeutet gleiche Faktoren.
+b Die Linien kreuzen sich bei 8 h (beide 20 mg/l); danach liegt A schon unter B.
+d Nach 24 h hat A gut 1 mg/l, B 5 mg/l.
+e Ab welcher Konzentration ein Wirkstoff wirkt, zeigt die Abbildung nicht.
+
+#DT2
+I DT2-3e9230
+Y source:ai-checked
+G {"t":"scatter","s":{"Person":[[1,72],[2,73],[3,68],[4,68],[5,66],[6,62],[7,62],[8,58],[9,58],[10,56]]},"ref":[[0,75,10,55]],"xr":[0,10],"y":[50,80],"xl":"Training (Stunden pro Woche)","yl":"Ruhepuls (1/min)"}
+Q Die Abbildung zeigt für zehn Personen den wöchentlichen Trainingsumfang und den Ruhepuls; die gestrichelte Gerade gibt den mittleren Zusammenhang wieder. Wie ändert sich der Ruhepuls entlang der Geraden je zusätzlicher Trainingsstunde pro Woche?
+A Er sinkt um etwa 20 Schläge pro Minute.
+B Er sinkt um etwa 0,5 Schläge pro Minute.
+C Er steigt um etwa 2 Schläge pro Minute.
+D Er sinkt um etwa 4 Schläge pro Minute.
+E* Er sinkt um etwa 2 Schläge pro Minute.
+L Die Gerade fällt von 75 bei 0 Stunden auf 55 bei 10 Stunden: (55 − 75) : 10 = −2 Schläge pro Minute je Stunde. Die Gerade beschreibt einen Zusammenhang in der Gruppe, keine Wirkung bei einer einzelnen Person.
+K (75-55)/10 ~ 2
+a 20 Schläge ist die Abnahme über den ganzen Bereich von 10 Stunden, nicht je Stunde.
+b 0,5 ist der Kehrwert: 10 Stunden geteilt durch 20 Schläge.
+c Die Gerade fällt nach rechts; der Ruhepuls sinkt also mit mehr Training.
+d Von einem Teilstrich der x-Achse zum nächsten sind es zwei Stunden; über diesen Abstand sinkt der Ruhepuls um vier Schläge pro Minute.
+
+#DT2
+I DT2-04dfb9
+Y source:ai-checked
+X Die Abbildung zeigt Sauerstoffbindungskurven des Blutes einer Läuferin: wie viel Prozent der Sauerstoff-Bindungsstellen des Hämoglobins (Sättigung) bei einem bestimmten Sauerstoffpartialdruck besetzt sind. Kurve N gilt für Blut in Ruhe, Kurve S für Blut nach einer intensiven Belastung; bei 100 mmHg beträgt die Sättigung unter N 98 %, unter S 96 %. Das Blut belädt sich in der Lunge bei etwa 100 mmHg und gibt im Gewebe Sauerstoff ab; die Abgabe entspricht der Abnahme der Sättigung zwischen den beiden Partialdrücken.
+G {"t":"phase","c":{"N":[[0,0],[5,4],[10,12],[15,25],[20,40],[25,54],[30,65],[35,74],[40,80],[45,85],[50,88],[60,92],[70,94.5],[80,96],[90,97.2],[100,98]],"S":[[0,0],[5,2],[10,6],[15,14],[20,25],[25,35],[30,45],[35,53],[40,60],[45,67],[50,72],[60,81],[70,87],[80,91],[90,94],[100,96]]},"r":[[16,62,"N"],[52,58,"S"]],"xr":[0,100],"y":[0,100],"ys":10,"xl":"Sauerstoffpartialdruck (mmHg)","yl":"Sättigung (%)"}
+Q Im arbeitenden Muskel beträgt der Sauerstoffpartialdruck 40 mmHg. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Bei 40 mmHg ist die Sättigung unter S etwa halb so groß wie unter N.
+B* Von der Lunge zum Muskel sinkt die Sättigung unter S etwa doppelt so stark wie unter N.
+C Bei jedem Partialdruck über null ist die Sättigung unter Kurve S höher als unter Kurve N.
+D Unter S gibt das Blut zwischen Lunge und Muskel 60 % seines Sauerstoffs ab.
+E Kurve S ist durch die Milchsäure aus der arbeitenden Muskulatur verschoben.
+L Unter N fällt die Sättigung von 98 % (100 mmHg) auf 80 % (40 mmHg), also um 18 Prozentpunkte; unter S von 96 % auf 60 %, also um 36 Prozentpunkte. 36 : 18 = 2.
+K (96-60)/(98-80) ~ 2
+a Bei 40 mmHg sind es 60 % unter S und 80 % unter N; 60 ist drei Viertel von 80, nicht die Hälfte.
+c Kurve S verläuft überall unter Kurve N: Bei gleichem Partialdruck ist die Sättigung unter S niedriger.
+d 60 % ist die Sättigung, die unter S im Muskel noch bleibt. Die Sättigung sinkt um 96 − 60 = 36 Prozentpunkte; das sind 36 : 96 ≈ 38 % des gebundenen Sauerstoffs.
+e Was die Kurve verschiebt, zeigt die Abbildung nicht; die Ursache ist zusätzliches Wissen, das hier nicht gefragt ist.
+
+#DT2
+I DT2-08c0b4
+Y source:ai-checked
+G {"t":"multi","p":[{"t":"line","ti":"Laktat","x":[8,10,12,14,16],"s":{"vor der Saison":[1.2,1.8,4,7,10],"nach der Saison":[1,1.2,2,4,7]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)","y":[0,10]},{"t":"line","ti":"Herzfrequenz","x":[8,10,12,14,16],"s":{"vor der Saison":[130,145,160,175,188],"nach der Saison":[125,140,155,170,180]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Herzfrequenz (1/min)","y":[120,190]}]}
+Q Die Abbildung zeigt Laktat und Herzfrequenz einer Läuferin in einem Stufentest vor und nach einer Saison. Welche Herzfrequenz hatte sie nach der Saison bei der Geschwindigkeit, bei der ihr Laktat 4 mmol/l erreichte?
+A 155 pro Minute
+B 160 pro Minute
+C 175 pro Minute
+D 180 pro Minute
+E* 170 pro Minute
+L In der Abbildung „Laktat“ erreicht die Kurve nach der Saison 4 mmol/l bei 14 km/h. In der Abbildung „Herzfrequenz“ gehört zu 14 km/h nach der Saison eine Frequenz von 170 pro Minute.
+a 155 pro Minute gehört nach der Saison zu 12 km/h; 12 km/h ist die Geschwindigkeit für 4 mmol/l vor der Saison.
+b 160 pro Minute ist der Wert vor der Saison bei 12 km/h; es wurde durchgehend die Kurve vor der Saison verwendet.
+c 175 pro Minute gehört zu 14 km/h, aber zur Kurve vor der Saison.
+d 180 pro Minute gehört zu 16 km/h; dort hat die Läuferin nach der Saison schon 7 mmol/l.
+
+#DT4
+I DT4-4b70f3
+Y source:ai-checked
+G {"t":"stackedbar","rel":true,"x":["Läuferin A","Läuferin B","Läuferin C"],"s":{"Zone 1 (locker)":[7,3,4],"Zone 2 (mittel)":[2,1,2],"Zone 3 (hart)":[1,1,2]},"yl":"Anteil an der Trainingszeit (%)","ys":5}
+Q Die Abbildung zeigt, wie sich die wöchentliche Trainingszeit dreier Läuferinnen auf drei Intensitätszonen verteilt. A trainiert 10 Stunden pro Woche, B 5 Stunden und C 8 Stunden. Welche Aussage lässt sich ableiten?
+A* A und B trainieren pro Woche gleich lange in Zone 3.
+B B trainiert pro Woche doppelt so lange in Zone 3 wie A.
+C B trainiert pro Woche länger in Zone 1 als C.
+D C trainiert pro Woche kürzer in Zone 2 als A.
+E A trainiert in Zone 1 mehr als doppelt so lange wie C.
+L Stunden = Anteil × Wochenstunden. A: 70 %, 20 %, 10 % von 10 h = 7, 2 und 1 h. B: 60 %, 20 %, 20 % von 5 h = 3, 1 und 1 h. C: 50 %, 25 %, 25 % von 8 h = 4, 2 und 2 h. In Zone 3 trainieren A und B je 1 h.
+K 0.2*5 ~ 1
+b B hat in Zone 3 den doppelten Anteil (20 % gegen 10 %), trainiert aber insgesamt nur halb so lange: je 1 h.
+c B hat in Zone 1 den größeren Anteil (60 % gegen 50 %), trainiert dort aber nur 3 h, C 4 h.
+d C trainiert in Zone 2 25 % von 8 h = 2 h, A 20 % von 10 h = 2 h: gleich lange.
+e A trainiert in Zone 1 7 h, C 4 h; das ist weniger als das Doppelte.
+
+#DT4
+I DT4-8ed728
+Y source:ai-checked
+G {"t":"stackedbar","rel":true,"x":["2021","2022","2023","2024"],"s":{"voll belastbar":[40,45,45,50],"teilweise belastbar":[35,35,40,35],"nicht belastbar":[25,20,15,15]},"yl":"Anteil der Behandelten (%)","ys":10}
+Q Die Abbildung zeigt, wie belastbar die Patientinnen und Patienten einer Reha-Klinik sechs Monate nach einer Kreuzbandoperation waren. Um wie viel Prozent ist der Anteil der voll Belastbaren von 2021 bis 2024 gestiegen?
+A um 10 %
+B um 40 %
+C um 20 %
+D um 125 %
+E* um 25 %
+L Der Anteil stieg von 40 % auf 50 %, also um 10 Prozentpunkte. Bezogen auf den Ausgangswert: 10 : 40 = 0,25, also um 25 %.
+K (50-40)/40 ~ 0.25
+a 10 ist die Zunahme in Prozentpunkten, nicht in Prozent.
+b 40 % ist die Abnahme des Anteils der nicht Belastbaren (25 auf 15 %), nicht die Zunahme der voll Belastbaren.
+c 10 : 50 bezieht die Zunahme auf den neuen statt auf den alten Wert.
+d 50 : 40 = 1,25 ist das Verhältnis der Anteile; die Zunahme ist 1,25 − 1 = 25 %.
+
+#DT4
+I DT4-7df985
+Y source:ai-checked
+G {"t":"stackedbar","rel":true,"x":["nach Ruhetag","nach Wettkampf","nach Krafttraining"],"s":{"Tiefschlaf":[20,25,20],"REM-Schlaf":[20,20,25],"Leichtschlaf":[60,55,55]},"yl":"Anteil an der Schlafdauer (%)","ys":5}
+Q Die Abbildung zeigt die Anteile der Schlafphasen eines Sportlers in drei Nächten. Er schlief nach dem Ruhetag 8 Stunden, nach dem Wettkampf 6 Stunden und nach dem Krafttraining 7 Stunden. In welcher Nacht hatte er die meisten Minuten Tiefschlaf?
+A* nach dem Ruhetag
+B nach dem Wettkampf
+C nach dem Krafttraining
+D nach Ruhetag und Krafttraining gleich viele
+E Das lässt sich aus den Angaben nicht bestimmen.
+L Tiefschlaf in Minuten = Anteil × Schlafdauer: 20 % von 480 min = 96 min, 25 % von 360 min = 90 min, 20 % von 420 min = 84 min.
+K 0.2*480 ~ 96
+b Nach dem Wettkampf ist der Anteil am größten (25 %), die Nacht aber am kürzesten: 90 min.
+c Nach dem Krafttraining ist der REM-Anteil am größten; Tiefschlaf sind es nur 84 min.
+d Der Anteil ist gleich (je 20 %), die Schlafdauer nicht: 96 gegen 84 min.
+e Mit den Schlafdauern aus der Frage lassen sich die Minuten aus den Anteilen berechnen.
+
+#DT4
+I DT4-b54720
+Y source:ai-checked
+G {"t":"stackedbar","x":["Ruhetag","Trainingstag","Hitzetag"],"s":{"Urin":[1500,1300,1000],"Schweiß":[300,1200,2500],"Atmung und unmerkliche Verdunstung":[600,700,700]},"yl":"Flüssigkeitsabgabe (ml pro Tag)","ys":500}
+Q Die Abbildung zeigt, auf welchen Wegen ein Radfahrer an drei Tagen Flüssigkeit abgab. Welcher Anteil der gesamten dargestellten Flüssigkeitsabgabe entfiel am Hitzetag ungefähr auf den Schweiß?
+A etwa 83 %
+B* etwa 60 %
+C etwa 71 %
+D etwa 38 %
+E etwa 40 %
+L Der Schweiß reicht am Hitzetag von 1000 bis 3500 ml, beträgt also 2500 ml. Die ganze Säule ist 4200 ml hoch. 2500 : 4200 ≈ 0,6.
+K 2500/4200 ~ 0.595
+a 3500 : 4200 ≈ 83 % nimmt die Oberkante des Schweißabschnitts statt seiner Höhe.
+c 2500 : 3500 ≈ 71 % bezieht den Schweiß nur auf Urin und Schweiß und lässt Atmung und unmerkliche Verdunstung weg.
+d 1200 : 3200 ≈ 38 % ist der Anteil am Trainingstag.
+e 1700 : 4200 ≈ 40 % ist der Anteil von Urin, Atmung und unmerklicher Verdunstung zusammen.
+
+#DT4
+I DT4-f2cd93
+Y source:ai-checked
+X Die Abbildung zeigt eine Druck-Volumen-Schleife der linken Herzkammer während eines Herzschlags unter Belastung. Die Schleife wird gegen den Uhrzeigersinn durchlaufen: Von 4 nach 1 füllt sich die Kammer, von 1 nach 2 steigt der Druck bei geschlossenen Klappen, von 2 nach 3 wird Blut ausgeworfen, von 3 nach 4 erschlafft die Kammer. Das Schlagvolumen ist das Volumen in 1 minus das Volumen in 3; die Auswurffraktion ist das Schlagvolumen geteilt durch das Volumen in 1.
+G {"t":"phase","c":{"Schleife":[[40,8],[140,14],[140,90],[130,130],[100,145],[60,135],[40,110],[40,8]]},"pt":[[140,14,"1"],[140,90,"2"],[40,110,"3"],[40,8,"4"]],"xr":[0,160],"y":[0,160],"xl":"Volumen der Kammer (ml)","yl":"Druck in der Kammer (mmHg)"}
+Q Wie groß ist die Auswurffraktion ungefähr?
+A etwa 29 %
+B etwa 250 %
+C* etwa 71 %
+D etwa 140 %
+E etwa 100 %
+L Volumen in 1: 140 ml, in 3: 40 ml. Schlagvolumen 140 − 40 = 100 ml. Auswurffraktion 100 : 140 ≈ 0,71.
+K (140-40)/140 ~ 0.714
+a 40 : 140 ≈ 29 % ist der Anteil, der nach dem Auswurf in der Kammer bleibt.
+b 100 : 40 = 2,5 teilt das Schlagvolumen durch das Volumen in 3 statt durch das in 1.
+d 140 : 100 = 1,4 ist der Kehrwert der Auswurffraktion.
+e 100 ist das Schlagvolumen in ml, kein Anteil.
+
+#DT4
+I DT4-3057f7
+Y source:ai-checked
+G {"t":"multi","p":[{"t":"bar","ti":"Teilnehmende je Altersgruppe","x":["30–39","40–49","50–59","60–69"],"s":{"Teilnehmende":[200,400,300,100]},"xl":"Alter (Jahre)","yl":"Anzahl"},{"t":"line","ti":"Anteil mit Bluthochdruck","x":["30–39","40–49","50–59","60–69"],"s":{"Bluthochdruck":[10,20,40,60]},"xl":"Alter (Jahre)","yl":"Anteil (%)","y":[0,80]}]}
+Q Die Abbildung zeigt die Teilnehmenden eines Gesundheitschecks bei einem Volkslauf nach Altersgruppe und den Anteil mit Bluthochdruck in jeder Gruppe. In welcher Altersgruppe war die Zahl der Teilnehmenden mit Bluthochdruck am größten?
+A 30–39 Jahre
+B 40–49 Jahre
+C 60–69 Jahre
+D* 50–59 Jahre
+E Das lässt sich nicht bestimmen.
+L Anzahl mit Bluthochdruck = Teilnehmende × Anteil: 200 · 10 % = 20, 400 · 20 % = 80, 300 · 40 % = 120, 100 · 60 % = 60. Am meisten sind es bei 50–59 Jahren.
+K 300*0.4 ~ 120
+a In der jüngsten Gruppe sind es nur 200 · 10 % = 20 Personen.
+b Die Gruppe 40–49 hat die meisten Teilnehmenden, aber nur 400 · 20 % = 80 mit Bluthochdruck.
+c Die Gruppe 60–69 hat den größten Anteil (60 %), aber nur 100 Teilnehmende: 60 Personen.
+e Anzahl und Anteil stehen beide in der Abbildung; ihr Produkt ist die gesuchte Zahl.
+
+#DT4
+I DT4-6f0902
+Y source:ai-checked
+G {"t":"multi","p":[{"t":"stackedbar","rel":true,"ti":"Anteile an der Energie","x":["Kost A","Kost B"],"s":{"Kohlenhydrate":[50,60],"Fett":[30,25],"Eiweiß":[20,15]},"yl":"Anteil (%)","ys":5},{"t":"bar","ti":"Energie pro Tag","x":["Kost A","Kost B"],"s":{"Energie":[2000,3000]},"yl":"kcal pro Tag"}]}
+Q Die Abbildung zeigt zwei Kostpläne: die Anteile der Nährstoffe an der Energie und die Energie pro Tag. 1 g Eiweiß liefert etwa 4 kcal. Wie viel Eiweiß enthält Kost B pro Tag ungefähr?
+A etwa 75 g
+B etwa 100 g
+C etwa 150 g
+D etwa 450 g
+E* etwa 113 g
+L Eiweiß ist bei Kost B der obere Abschnitt von 85 bis 100 %, also 15 %. 15 % von 3000 kcal = 450 kcal; 450 : 4 ≈ 113 g.
+K 0.15*3000/4 ~ 112.5
+a 75 g sind 15 % von 2000 kcal geteilt durch 4: Die Energie von Kost A wurde verwendet.
+b 100 g sind 20 % von 2000 kcal geteilt durch 4: das Eiweiß von Kost A.
+c 150 g sind 20 % von 3000 kcal geteilt durch 4: der Eiweißanteil von Kost A mit der Energie von Kost B.
+d 450 sind die Kilokalorien aus Eiweiß; die Umrechnung in Gramm fehlt.
+
+#DT5
+I DT5-88a875
+Y source:ai-checked
+G {"t":"stackedbar","x":["Woche 1","Woche 2","Woche 3","Woche 4"],"s":{"Ausdauer":[6,7,8,5],"Kraft":[2,2,3,3],"Technik":[4,3,3,2]},"yl":"Trainingsumfang (Stunden)","ys":1}
+Q Die Abbildung zeigt den Trainingsumfang einer Ruderin in den vier Wochen einer Wettkampfvorbereitung, aufgeteilt nach Trainingsart. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Der Gesamtumfang nimmt von Woche zu Woche zu.
+B Der Anteil des Krafttrainings ist in Woche 3 und Woche 4 gleich groß.
+C Der Technikumfang halbiert sich von Woche 1 bis Woche 3.
+D* In Woche 3 entfällt mehr als die Hälfte des Umfangs auf Ausdauer.
+E In Woche 2 trainiert sie weniger Kraft als in Woche 1.
+L In Woche 3 sind es 8 von 14 Stunden Ausdauer, also gut 57 %.
+K 8/14 ~ 0.571
+a Woche 1 und Woche 2 haben je 12 Stunden, Woche 4 nur 10.
+b In beiden Wochen sind es 3 Stunden Kraft, aber von 14 und von 10 Stunden: etwa 21 % gegen 30 %. Gleiche Abschnitte bedeuten nicht gleiche Anteile.
+c Der Technikumfang sinkt von 4 auf 3 Stunden; erst in Woche 4 ist er mit 2 Stunden halbiert.
+e Der Kraftabschnitt reicht in Woche 1 von 6 bis 8, in Woche 2 von 7 bis 9: je 2 Stunden. Er liegt nur höher.
+
+#DT5
+I DT5-64c6d4
+Y source:ai-checked
+G {"t":"stackedbar","rel":true,"x":["Laufen","Radfahren","Skifahren"],"s":{"leicht":[70,60,45],"mittel":[25,30,35],"schwer":[5,10,20]},"yl":"Anteil an den Verletzungen (%)","ys":5}
+Q Die Abbildung zeigt, wie sich die in einer Sportambulanz behandelten Verletzungen dreier Sportarten auf drei Schweregrade verteilen. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Beim Skifahren werden doppelt so viele schwere Verletzungen behandelt wie beim Radfahren.
+B* Der Anteil schwerer Verletzungen ist beim Skifahren doppelt so groß wie beim Radfahren.
+C In jeder der drei Sportarten ist mehr als die Hälfte der Verletzungen leicht.
+D Laufen ist von den drei Sportarten diejenige mit dem geringsten Verletzungsrisiko.
+E Der Anteil mittelschwerer Verletzungen ist beim Laufen am größten.
+L Schwere Verletzungen: Skifahren 20 % (80 bis 100), Radfahren 10 % (90 bis 100). 20 ist doppelt so viel wie 10.
+K 20/10 ~ 2
+a Die Abbildung zeigt nur Anteile. Wie viele Verletzungen je Sportart behandelt wurden, steht nicht darin.
+c Beim Skifahren sind nur 45 % der Verletzungen leicht.
+d Ein Risiko bräuchte die Zahl der Verletzungen bezogen auf die Zahl der Sportler oder die Sportzeit; die Abbildung zeigt nur die Verteilung der Schweregrade.
+e Mittelschwer sind beim Laufen 25 %, beim Radfahren 30 % und beim Skifahren 35 %.
+
+#DT5
+I DT5-c102b0
+Y source:ai-checked
+G {"t":"scatter","s":{"Person":[[20,198],[24,195],[28,186],[31,192],[35,184],[38,180],[42,183],[45,174],[48,172],[52,170],[55,163],[58,166],[60,158]]},"xr":[15,65],"y":[150,200],"xl":"Alter (Jahre)","yl":"maximale Herzfrequenz (1/min)"}
+Q Die Abbildung zeigt für 13 Personen das Alter und die in einem Belastungstest gemessene maximale Herzfrequenz. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Eine 80-jährige Person hat eine maximale Herzfrequenz von etwa 140 pro Minute.
+B Jede Person hatte eine höhere maximale Herzfrequenz als alle älteren Personen.
+C Die maximale Herzfrequenz sinkt mit dem Alter, weil das Herz an Kraft verliert.
+D* Von 20 bis 60 Jahren hatten Ältere meist eine niedrigere maximale Herzfrequenz.
+E Die maximale Herzfrequenz sinkt je Lebensjahr um etwa 4 Schläge pro Minute.
+L Die Punkte fallen von links oben nach rechts unten: Von 20 bis 60 Jahren gehören zu höherem Alter meist niedrigere Höchstwerte.
+a 80 Jahre liegen außerhalb der Messwerte (20 bis 60 Jahre); eine Verlängerung des Trends ist nicht ableitbar.
+b Die Person mit etwa 31 Jahren liegt höher (gut 190 pro Minute) als die mit etwa 28 Jahren (unter 190); auch bei 55 und 58 Jahren steigt der Wert wieder.
+c Eine Ursache zeigt die Abbildung nicht, nur einen Zusammenhang.
+e Von 20 bis 60 Jahren fällt der Wert von etwa 198 auf 158, also um 40 in 40 Jahren: etwa 1 Schlag pro Jahr. 4 ergibt sich, wenn man durch 10 statt durch 40 teilt.
+
+#DT5
+I DT5-cf9221
+Y source:ai-checked
+G {"t":"scatter","s":{"Fußball":[[172,48],[175,52],[178,46],[180,50],[183,47],[185,49]],"Volleyball":[[188,58],[190,62],[193,57],[195,61],[198,59],[201,63]]},"xr":[170,205],"y":[40,70],"xl":"Körpergröße (cm)","yl":"Sprunghöhe (cm)"}
+Q Die Abbildung zeigt Körpergröße und Sprunghöhe im Hocksprung für die Spieler einer Fußball- und einer Volleyballmannschaft. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Größere Menschen springen höher, weil sie längere Beine haben.
+B* Jeder Volleyballspieler sprang höher als jeder Fußballspieler.
+C Unter den Fußballspielern sprang der größte Spieler am höchsten.
+D In beiden Mannschaften steigt die Sprunghöhe mit jedem Zentimeter.
+E Ein 210 cm großer Volleyballspieler springt mehr als 63 cm hoch.
+L Der niedrigste Volleyballwert ist 57 cm, der höchste Fußballwert 52 cm.
+a Die Abbildung zeigt einen Zusammenhang, keine Ursache; die Beinlänge kommt darin nicht vor.
+c Am höchsten sprang der Fußballspieler mit 175 cm (52 cm); der größte (185 cm) nur etwa 49 cm.
+d Innerhalb jeder Mannschaft gehen die Werte auf und ab: Mit 178 cm sprang ein Fußballspieler 46 cm, mit 175 cm 52 cm.
+e 210 cm liegen außerhalb der Messwerte (bis 201 cm); eine Verlängerung ist nicht ableitbar.
+
+#DT5
+I DT5-feabf4
+Y source:ai-checked
+X Die Abbildung ist ein vereinfachtes, für diese Aufgabe erfundenes Schema, mit dem ein Laufveranstalter die Wärmebelastung einschätzt. Jede Kombination aus Lufttemperatur und relativer Luftfeuchtigkeit ist ein Punkt im Diagramm. Die beiden Linien teilen das Diagramm in drei Bereiche: geringes, erhöhtes und hohes Risiko. Die Punkte P bis T sind fünf Wetterlagen.
+G {"t":"phase","c":{"gering/erhöht":[[25,100],[30,60],[35,20],[40,0]],"erhöht/hoch":[[30,100],[35,60],[40,20]]},"r":[[23.5,45,"gering"],[33,50,"erhöht"],[38.5,75,"hoch"]],"pt":[[30,40,"P"],[35,40,"Q"],[35,80,"R"],[25,80,"S"],[39,40,"T"]],"xr":[20,40],"y":[0,100],"xl":"Lufttemperatur (°C)","yl":"relative Luftfeuchtigkeit (%)"}
+Q Welche Aussage lässt sich aus der Abbildung ableiten?
+A P und S liegen in verschiedenen Risikobereichen.
+B Bei 40 % Luftfeuchtigkeit ist das Risiko schon ab 30 °C hoch.
+C* Bei der Temperatur von Q und 80 % Luftfeuchtigkeit ist das Risiko hoch.
+D T liegt im Bereich mit erhöhtem Risiko.
+E Bei 20 % Luftfeuchtigkeit ist das Risiko bei jeder gezeigten Temperatur gering.
+L Q liegt bei 35 °C und 40 % im Bereich „erhöht“. Bei 35 °C und 80 % (Punkt R) liegt man über der Linie erhöht/hoch, die bei 35 °C durch 60 % geht: Das Risiko ist hoch.
+a P und S liegen beide unter der Linie gering/erhöht, also beide im Bereich „gering“.
+b Bei 40 % Luftfeuchtigkeit liegt 30 °C noch im Bereich „gering“ (Punkt P); hoch ist das Risiko erst ab etwa 37,5 °C.
+d T liegt über der Linie erhöht/hoch, also im Bereich „hoch“.
+e Bei 20 % Luftfeuchtigkeit kreuzt man bei 35 °C die Linie gering/erhöht; bei 38 °C und 20 % ist das Risiko zum Beispiel erhöht.
+
+#DT5
+I DT5-4b9d74
+Y format:i-iii source:ai-checked
+G {"t":"scatter","s":{"Person":[[38,58],[41,54],[44,55],[46,50],[48,51],[49,48],[52,44],[54,47],[56,42],[58,41],[60,39]]},"xr":[35,65],"y":[35,60],"xl":"maximale Sauerstoffaufnahme (ml/(kg·min))","yl":"Zeit über 10 km (min)"}
+Q Die Abbildung zeigt für elf Freizeitläuferinnen und -läufer die maximale Sauerstoffaufnahme und die Zeit über 10 km. Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Personen mit höherer maximaler Sauerstoffaufnahme liefen tendenziell kürzere Zeiten.
+S Eine Steigerung der maximalen Sauerstoffaufnahme verkürzt die Laufzeit über 10 km.
+S Alle Personen mit einer maximalen Sauerstoffaufnahme über 50 ml/(kg·min) liefen schneller als 45 Minuten.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Die Punkte fallen von links oben nach rechts unten: Zu höheren Werten auf der x-Achse gehören überwiegend kürzere Zeiten. II ist nicht ableitbar: Die Abbildung zeigt nur einen Zusammenhang zwischen zwei gemessenen Größen verschiedener Personen; was eine Steigerung bei einer Person bewirkt, zeigt sie nicht. III ist nicht ableitbar: Die Person mit etwa 54 ml/(kg·min) brauchte etwa 47 Minuten, also mehr als 45. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I verwirft, lässt sich von einzelnen Punkten außerhalb des Trends täuschen. II ist nicht ableitbar. Wer II zählt, liest aus einem Zusammenhang eine Ursache.
+c II ist nicht ableitbar. Wer II zählt, liest aus einem Zusammenhang eine Ursache.
+d III ist nicht ableitbar. Wer III zählt, überträgt den Trend auf jeden Einzelfall und übersieht den Punkt über 45 Minuten.
+e I ist ableitbar. Wer I verwirft, lässt sich von einzelnen Punkten außerhalb des Trends täuschen.
+
+#DT5
+I DT5-23895a
+Y format:i-iii source:ai-checked
+G {"t":"multi","p":[{"t":"line","ti":"Körpermasse","x":[0,1,2,3,4],"s":{"Läufer 1":[70,69.4,68.8,68.2,67.6],"Läufer 2":[70,70.2,70.4,70.6,70.8]},"xl":"Zeit (h)","yl":"Körpermasse (kg)","y":[67,71]},{"t":"line","ti":"Natrium im Blut","x":[0,1,2,3,4],"s":{"Läufer 1":[140,141,142,142,143],"Läufer 2":[140,138,136,134,132]},"xl":"Zeit (h)","yl":"Natrium (mmol/l)","y":[130,145]}]}
+Q Die Abbildung zeigt Körpermasse und Natriumkonzentration im Blut zweier Läufer während eines vierstündigen Ultralaufs. Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Läufer 1 verlor in den ersten zwei Stunden an Körpermasse, Läufer 2 nicht.
+S Bei Läufer 2 sank die Natriumkonzentration, während seine Körpermasse stieg.
+S Die Natriumkonzentration von Läufer 2 sank, weil er mehr trank, als er durch Schweiß verlor.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: In der Abbildung „Körpermasse“ fällt Läufer 1 in den ersten zwei Stunden von 70 auf knapp 69 kg, Läufer 2 steigt leicht über 70 kg. II ist ableitbar: Seine Natriumkonzentration fällt von 140 auf 132 mmol/l, seine Masse steigt von 70 auf knapp 71 kg. III ist nicht ableitbar: Getrunkene und ausgeschwitzte Mengen zeigt die Abbildung nicht; sie zeigt nur zwei gleichzeitige Verläufe. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II verwirft, ordnet die Kurven der Läufer in den beiden Teilabbildungen verschieden zu.
+b I ist ableitbar. Wer I verwirft, liest die Kurven der Abbildung „Natrium im Blut“ statt der Massekurven ab.
+d II ist ableitbar. Wer II verwirft, ordnet die Kurven der Läufer in den beiden Teilabbildungen verschieden zu. III ist nicht ableitbar. Wer III zählt, ergänzt eine fachlich naheliegende Erklärung, die nicht in der Abbildung steht.
+e III ist nicht ableitbar. Wer III zählt, ergänzt eine fachlich naheliegende Erklärung, die nicht in der Abbildung steht.
