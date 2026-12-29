@@ -1,0 +1,2 @@
+# The recipients (age public keys) every pack is encrypted to, one per line: the owner and the
+# app server (docs/DESIGN-protected-courses.md). None yet: add both before the first pack.

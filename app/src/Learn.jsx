@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { say, setSubject } from './Mascot.jsx'
+import { api } from './auth.js'
 import { K, subjectStyle } from './course.js'
 import { t, unit } from './i18n.js'
 import { Rich } from './Question.jsx'
@@ -24,8 +25,27 @@ function Video({ video, topic }) {
   )
 }
 
-/** Path of the PDF version (study sheet) of a lesson or a collection of lessons. */
-const pdf = (id) => `./sheets/${K.course.id}/${id}.pdf`
+/**
+ * The download of a study sheet (the PDF of a lesson or a collection of lessons). A public course's
+ * sheets lie next to the app; a protected course's come from the API (its course lists the files
+ * it has: files), with the sign-in, and are missing from an offline copy.
+ */
+function Sheet({ id, name, className = 'btn', label = t('learn.sheet') }) {
+  const file = `sheets/${K.course.id}/${id}.pdf`
+  if (!K.course.files) return <a className={className} href={`./${file}`} download={name}>{label}</a>
+  if (!K.course.files.includes(file) || !api()) return null
+  const open = async (e) => {
+    e.preventDefault()
+    const r = await api()(`courses/${encodeURIComponent(K.course.id)}/files/${file}`).catch(() => null)
+    if (!r?.ok) return
+    const a = document.createElement('a')
+    a.href = URL.createObjectURL(await r.blob())
+    a.download = name
+    a.click()
+    URL.revokeObjectURL(a.href)
+  }
+  return <a className={className} href="#" onClick={open}>{label}</a>
+}
 
 function Quiz({ items }) {
   const [open, setOpen] = useState({})
@@ -61,7 +81,7 @@ export function Lesson({ k, state, setState, go }) {
         <button className="link" onClick={() => go('learn', { subject: entry.subject })}>← {entry.subject}</button>
         <span className="spacer" />
         {state.read[k] && <span className="pill ok">{t('lesson.read')}</span>}
-        <a className="btn" href={pdf(k)} download={`Lernzettel ${entry.topic}.pdf`}>{t('learn.sheet')}</a>
+        <Sheet id={k} name={`Lernzettel ${entry.topic}.pdf`} />
       </div>
       <p className="eyebrow">{ICON[entry.subject]} {entry.section} · {t('lesson.eyebrow', { i: inSubject.indexOf(k) + 1, n: inSubject.length, m: minutes })}</p>
       <h1>{entry.topic}</h1>
@@ -120,13 +140,13 @@ export function Learn({ subject, state, go }) {
         <div className="track big"><i style={{ width: `${(read / keys.length) * 100}%` }} /></div>
         <div className="row">
           <span className="muted small">{t('learn.read', { n: read, total: keys.length })}</span><span className="spacer" />
-          <a className="btn" href={pdf(sheet(current, 'f').id)} download={`Lernzettel ${current}.pdf`}>{t('learn.all', { s: current })}</a>
+          {sheet(current, 'f') && <Sheet id={sheet(current, 'f').id} name={`Lernzettel ${current}.pdf`} label={t('learn.all', { s: current })} />}
         </div>
       </section>
       {sections.map((section) => (
         <section key={section} className="card" style={subjectStyle(current)}>
           <div className="row tight"><h2>{section}</h2><span className="spacer" />
-            {sheet(section, 's') && <a className="btn mini" href={pdf(sheet(section, 's').id)} download={`Lernzettel ${section.replace('/', '-')}.pdf`}>{t('learn.sheet')}</a>}
+            {sheet(section, 's') && <Sheet id={sheet(section, 's').id} name={`Lernzettel ${section.replace('/', '-')}.pdf`} className="btn mini" />}
           </div>
           <div className="lesson-list">
             {keys.filter((k) => CAT[k].section === section).map((k) => {

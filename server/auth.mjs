@@ -6,8 +6,8 @@
 //   oidc    a JWT access token of the OpenID provider (Bearer); issuer, audience and signature
 //           are checked. Opaque tokens are not accepted (no UserInfo fallback).
 //   none    no accounts: the API answers 404 and the app runs in guest mode.
-// A person is { key, id, name, admin }: key is what their data is stored under, id the public
-// part of it that the app uses as its profile.
+// A person is { key, id, name, admin, groups }: key is what their data is stored under, id the public
+// part of it that the app uses as its profile; groups decide which protected courses they see.
 import { createHash, timingSafeEqual } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { isIP } from 'node:net'
@@ -114,7 +114,8 @@ export function headerAuth(env, { readFile } = {}) {
       if (typeof user !== 'string' || !user || user.length > 256) throw new AuthError(401, 'not signed in')
       const key = personKey('header', user)
       const name = typeof req.headers[nameHeader] === 'string' ? Buffer.from(req.headers[nameHeader], 'latin1').toString('utf8') : user
-      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: split(req.headers[groupsHeader]).includes(admin) }
+      const groups = split(req.headers[groupsHeader]).slice(0, 100)
+      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: groups.includes(admin), groups }
     },
   }
 }
@@ -169,7 +170,7 @@ export function oidcAuth(env, { fetchImpl = fetch, log = console } = {}) {
       const key = personKey(`oidc\n${payload.iss}`, payload.sub)
       const groups = Array.isArray(payload[groupsClaim]) ? payload[groupsClaim] : split(payload[groupsClaim])
       const name = [payload.name, payload.preferred_username].find((x) => typeof x === 'string') || payload.sub
-      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: groups.includes(admin) }
+      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: groups.includes(admin), groups: groups.filter((g) => typeof g === 'string').slice(0, 100) }
     },
   }
 }

@@ -51,13 +51,31 @@ export async function initAuth() {
     if (r.status === 401) return { mode, user: null, cfg }
     if (!r.ok) throw new Error(`HTTP ${r.status}`)
     me = await r.json()
+    const courses = await protectedCourses()
     // Remembered in header mode always, so a person signed in now stays so if the proxy later
     // makes the sign-in optional.
     if (mode === 'header') hint(true)
-    return { mode, user: me, cfg }
+    return { mode, user: me, cfg, courses }
   } catch (e) {
     console.warn('sign-in failed:', e)
     return { mode, user: null, cfg, error: e.message }
+  }
+}
+
+/** The protected courses this person may see, built, from the API (none when it cannot say). */
+async function protectedCourses() {
+  try {
+    const r = await request('courses')
+    if (!r.ok) return []
+    const out = []
+    for (const { id } of await r.json()) {
+      const c = await request(`courses/${encodeURIComponent(id)}`)
+      if (c.ok) out.push(await c.json())
+    }
+    return out
+  } catch (e) {
+    console.warn('protected courses not loaded:', e)
+    return []
   }
 }
 

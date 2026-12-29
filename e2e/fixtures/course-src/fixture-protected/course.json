@@ -1,0 +1,22 @@
+{
+  "id": "fixture-protected",
+  "lang": "de",
+  "title": "Geschützter Testkurs",
+  "subtitle": "Nur für die Tests",
+  "description": "Ein kleiner Kurs, den nur die Gruppe testers sieht: für die Tests der geschützten Kurse.",
+  "icon": "🔒",
+  "color": "#0f9d58",
+  "visibility": {"groups": ["testers"]},
+  "subjects": [
+    {"name": "Logik", "icon": "🧩", "color": "#1f7ae0"}
+  ],
+  "note": "Testkurs · nur für die Browsertests",
+  "sources": [
+    {"title": "Testquelle", "by": "Lernwerk", "url": "https://example.org/", "cost": "free", "for": "Tests", "text": "Eine Quelle, damit der Kurs eine hat.", "primary": true}
+  ],
+  "exams": [
+    {"name": "Logik", "subjects": ["Logik"], "count": 2, "minutes": 2}
+  ],
+  "modules": {"1": {"title": "Logik", "pace": "Zwei Aufgaben in zwei Minuten.", "basis": "Eigene Testaufgaben."}},
+  "testDay": []
+}

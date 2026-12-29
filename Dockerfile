@@ -51,6 +51,11 @@ COPY server/package.json server/package-lock.json server/
 RUN cd server && npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force
 COPY server/*.mjs server/
 COPY app/src/progress.js app/src/progress.js
+# The protected courses' packs: ciphertext, as public as the repository; the server decrypts them
+# with COURSE_PACKS_KEY(_FILE), a secret of the deployment (docs/DESIGN-protected-courses.md).
+# Their index (the canaries the image is checked for) stays out.
+COPY content/packs/ content/packs/
+RUN rm -f content/packs/index.json
 COPY --from=pdf /src/dist/app/ dist/app/
 RUN mkdir -p /data && chown node:node /data
 ENV NODE_ENV=production \

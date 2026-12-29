@@ -1,0 +1,12 @@
+#L1
+Z Du erkennst, wann ein Schluss gültig ist.
+E Ein Schluss ist gültig, wenn die Folgerung wahr sein muss, sobald alle Voraussetzungen wahr sind. Kanarienwort des Testkurses: Zitronenfalter.
+= Gültige Schlüsse
+- Aus „Alle A sind B“ und „x ist A“ folgt „x ist B“
+- Aus „Alle A sind B“ und „x ist B“ folgt nichts über A
+- Die Umkehrung einer Allaussage ist ein eigener, neuer Satz
+T Prämisse | eine Voraussetzung des Schlusses
+> Beispiel: Alle Katzen sind Säugetiere, Mimi ist eine Katze, also ist Mimi ein Säugetier.
+! Merke: Ein gültiger Schluss kann von falschen Voraussetzungen ausgehen.
+? Falle: Die Umkehrung „Alle B sind A“ folgt nicht.
+F Alle Rosen sind Pflanzen. Folgt daraus, dass alle Pflanzen Rosen sind? | Nein.

@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { COURSES, K, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
+import { COURSES, K, OFFLINE, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
 import { api, canSignIn, initAuth, login, logout } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import { envelope, normalize, same, unwrap } from './progress.js'
@@ -67,9 +67,11 @@ export default function Root() {
   if (!auth) return <div className="shell"><p className="muted center">{t('loading')}</p></div>
   const profile = auth.user ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
-  const course = COURSES.find((c) => c.id === courseId)
+  // The public courses of the bundle, and the protected ones this person may see (from the API).
+  const courses = [...COURSES, ...(auth.courses || []).filter((c) => !COURSES.some((p) => p.id === c.id))]
+  const course = courses.find((c) => c.id === courseId)
   const choose = (id) => { try { id ? localStorage.setItem('lernwerk:course', id) : localStorage.removeItem('lernwerk:course') } catch { /* private mode */ } setCourseId(id) }
-  if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} />
+  if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
   setCourse(course)
   return <CourseApp key={`${profile}:${course.id}`} profile={profile} name={name} auth={auth} leave={() => choose(null)} />
 }
@@ -91,7 +93,7 @@ function Profile({ name, auth }) {
   )
 }
 
-function CourseList({ profile, name, auth, choose }) {
+function CourseList({ profile, name, auth, choose, courses }) {
   return (
     <div className="shell">
       <header className="top"><span className="brand">Lern<span>werk</span></span><span className="spacer" /><Profile name={name} auth={auth} /></header>
@@ -100,9 +102,10 @@ function CourseList({ profile, name, auth, choose }) {
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
           <p className="muted">{t('courses.intro')}{!auth.user && t('courses.guest')}</p>
           {auth.error && <p className="note warn">{t('auth.error', { msg: auth.error })}</p>}
+          {OFFLINE && <p className="note">{t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}</p>}
         </section>
         <div className="course-grid">
-          {COURSES.map((c) => {
+          {courses.map((c) => {
             const s = load(profile, c.id), seen = c.questions.filter((q) => s.cards[q.id]).length
             return (
               <button key={c.id} className="course" style={{ '--f': c.color }} onClick={() => choose(c.id)}>
@@ -234,7 +237,7 @@ function CourseApp({ profile, name, auth, leave }) {
         {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} />}
         {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} />}
       </main>
-      <footer>{K.course.note}</footer>
+      <footer>{K.course.note}{OFFLINE && ` · ${t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}`}</footer>
       <Mascot active={state.mascot && !['testday', 'facts', 'exam'].includes(view.name)} />
     </div>
   )
@@ -683,6 +686,16 @@ function Settings({ state, setState, profile }) {
     } catch { setMsg(t('set.invalid')) }
     e.target.value = ''
   }
+  // The server's offline file for this person: the app with the protected courses they may see.
+  const offlineCopy = async () => {
+    const r = await api()('offline', { profile }).catch(() => null)
+    if (!r?.ok) return setMsg(t('sync.error'))
+    const a = document.createElement('a')
+    a.href = URL.createObjectURL(await r.blob())
+    a.download = `lernwerk-offline-${new Date().toISOString().slice(0, 10)}.html`
+    a.click()
+    URL.revokeObjectURL(a.href)
+  }
   const deleteServer = async () => {
     if (!window.confirm(t('set.server.confirm'))) return
     const r = await api()('me', { method: 'DELETE', profile }).catch(() => null)
@@ -731,6 +744,11 @@ function Settings({ state, setState, profile }) {
         <h3>{t('set.signIn')}</h3>
         <p className="muted">{t('set.signIn.sub')}</p>
         <button onClick={login}>{t('signIn')}</button>
+      </>)}
+      {signedIn && (<>
+        <h3>{t('set.offline')}</h3>
+        <p className="muted">{t('set.offline.sub')}</p>
+        <button onClick={offlineCopy}>{t('set.offline.btn')}</button>
       </>)}
       {signedIn && (<>
         <h3>{t('set.server')}</h3>

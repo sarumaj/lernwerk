@@ -1,6 +1,14 @@
 import data from './data.json'
 
-export const COURSES = data.courses
+// An offline file the server made for one person (GET /api/offline) carries the protected courses
+// they may see as data, with their name and the date (shown in the app). The bundle itself holds
+// the public courses alone.
+const extra = (() => {
+  try { return JSON.parse(globalThis.document?.getElementById('lernwerk-extra')?.textContent || 'null') } catch { return null }
+})()
+export const OFFLINE = extra ? { name: String(extra.exportedFor || ''), at: String(extra.exportedAt || '') } : null
+
+export const COURSES = [...data.courses, ...(Array.isArray(extra?.courses) ? extra.courses : [])]
 
 /**
  * The course that is currently open. Only one course is active at a time and the course view is
