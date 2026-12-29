@@ -129,11 +129,11 @@ QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	5	10
 FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P1	S. 1	O	FL1,FL2	1	1	setting:facts.minutes=6
 FL-FAELLE	4	Fakten lernen, 20 Fälle	P1	S. 1	O	FL1	1	1	setting:facts.cases=20
 FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P1	S. 1	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen
-TV-POOL	5	Textverständnis, 20 Aufgaben	P1	S. 1	O	TV*	45	80	
-TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	20	80	words:600-900
-TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	20	20	format:i-iii
+TV-POOL	5	Textverständnis, 20 Aufgaben	P1	S. 1	O	TV*	80	80	
+TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	55	80	words:600-900
+TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	41	20	format:i-iii
 TV-MIX	5	Simulation: höchstens 80 % Aussagen I–III (Broschüre: 5 von 6 Beispielaufgaben)	P2	S. 22–23	A	TV*	1	1	setting:exams.3.formatShare.i-iii=0.8
-TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	5	5	
+TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	12	5	
 DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P1	S. 1	O	DT*	80	80	
 DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	14	10	format:i-iii
 DT-MIX	7	Simulation: höchstens 20 % Aussagen I–III (Broschüre: keine von 8 Beispielaufgaben)	P2	S. 26–33	A	DT*	1	1	setting:exams.5.formatShare.i-iii=0.2
