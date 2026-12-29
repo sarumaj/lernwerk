@@ -786,7 +786,7 @@ function Memorize({ patients, minutes, onDone, allowSkip }) {
         <tbody>
           {patients.map((p, n) => (
             <React.Fragment key={p.name}>
-              {n > 0 && n % 3 === 0 && <tr className="gap"><td colSpan="5" /></tr>}
+              {n > 0 && p.age !== patients[n - 1].age && <tr className="gap"><td colSpan="5" /></tr>}
               <tr><td>{p.name}</td><td>{p.age}</td><td>{p.job}</td><td>{p.trait}</td><td>{p.diagnosis}</td></tr>
             </React.Fragment>
           ))}
@@ -801,7 +801,8 @@ function Memorize({ patients, minutes, onDone, allowSkip }) {
 function FactsDrill({ setState, go }) {
   const exam = K.EXAMS.find((e) => e.kind === 'facts')
   const [phase, setPhase] = useState('intro')             // intro | memorize | recall
-  const patients = useMemo(() => generatePatients(K.FACTS), [])
+  const [cases, setCases] = useState(K.FACTS.cases)
+  const patients = useMemo(() => generatePatients(K.FACTS, cases), [cases])
   const qs = useMemo(() => factQuestions(K.FACTS, patients, exam.count), [patients])
   if (phase === 'memorize') return <Memorize patients={patients} minutes={K.FACTS.minutes} allowSkip onDone={() => { setPhase('recall'); window.scrollTo(0, 0) }} />
   if (phase === 'recall') return <><p className="muted small">{t('facts.gap')}</p><Exam setState={setState} qs={qs} exam={exam} go={go} /></>
@@ -810,6 +811,11 @@ function FactsDrill({ setState, go }) {
       <div className="row tight"><button className="link" onClick={() => go('start')}>{t('back')}</button></div>
       <h1>{t('facts.title')}</h1>
       <p>{t('facts.intro', { n: patients.length, m: K.FACTS.minutes, q: exam.count, r: exam.minutes })}</p>
+      {K.FACTS.caseOptions?.length > 1 && (
+        <div className="row">
+          {K.FACTS.caseOptions.map((n) => <button key={n} className={cases === n ? 'on' : ''} onClick={() => setCases(n)}>{t('facts.cases', { n })}</button>)}
+        </div>
+      )}
       <div className="row"><button className="primary" onClick={() => setPhase('memorize')}>{t('facts.start')}</button></div>
     </section>
   )

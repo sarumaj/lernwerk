@@ -240,6 +240,23 @@ def read_lessons(course_dir, course_id, catalog, errors):
     return lessons, videos, planned, credits
 
 
+def check_facts(f):
+    """The fact-learning word lists must fill every offered case count."""
+    errors = []
+    groups = len(f['ages'])
+    for cases in sorted(set(f.get('caseOptions', []) + [f['cases']])):
+        per = cases // groups
+        if cases % groups: errors.append(f'facts: {cases} cases do not split into {groups} age groups')
+        if any(len(s) < per for s in f['nameSets']) or any(len(s) < per for s in f['jobSets']):
+            errors.append(f'facts: {cases} cases need {per} names and jobs per set')
+        if len(f['diagnoses']) < cases or len(f['traits']) < cases:
+            errors.append(f'facts: {cases} cases need {cases} diagnoses and traits')
+    if f['cases'] not in f.get('caseOptions', [f['cases']]): errors.append('facts: cases is not one of caseOptions')
+    if f.get('female') and not any(j.endswith(f['female']) for s in f['jobSets'] for j in s):
+        errors.append('facts: no job has the female suffix')
+    return errors
+
+
 def build(course_dir):
     course = json.loads((course_dir/'course.json').read_text(encoding='utf8'))
     print(f"== course {course['id']} ==")
@@ -270,6 +287,7 @@ def build(course_dir):
     for exam in course['exams']:
         pool = [q for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects']]
         if exam.get('kind') != 'facts' and len(pool) < exam['count']: errors.append(f'exam {exam["name"]}: only {len(pool)} of {exam["count"]} questions')
+    if course.get('facts'): errors += check_facts(course['facts'])
     if errors or without_lesson or uncovered:
         print('\n'.join(errors))
         return None

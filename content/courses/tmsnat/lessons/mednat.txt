@@ -105,7 +105,7 @@ E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern 
 = Wenn zwei Optionen übrig bleiben
 - Wort für Wort mit dem Text vergleichen; meist steckt der Fehler in einem einzelnen Wort
 - Die Beziehungswörter beider Optionen unterstreichen (fördert, hemmt, erhöht, nur) und mit der Pfeilskizze vergleichen: Richtig ist die Option, deren Pfeile der Text trägt
-- Kein Kreuz offen lassen: Im bisherigen TMS gab es für falsche Antworten keinen Abzug (die Wertung des TMSnat ist noch nicht veröffentlicht)
+- Kein Kreuz offen lassen: Falsche Antworten kosten keine Punkte (Satzung zum TMSnat, § 10 Abs. 1)
 T Übergeneralisierung | Aussage, die mehr behauptet, als der Text hergibt
 T Zuordnungsfehler | Eigenschaft wird dem falschen Akteur zugeschrieben
 T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt

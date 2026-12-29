@@ -39,6 +39,9 @@ test('the fact-learning drill shows the patients, then asks about them', async (
   const exam = course.exams.find((e) => e.kind === 'facts')
   await openCourse(page)
   await page.getByRole('button', { name: /Fact learning/ }).first().click()
+  // The planned count by default, the old TMS's 15 as the easier choice.
+  await expect(page.getByRole('button', { name: `${course.facts.cases} patients` })).toHaveClass(/on/)
+  await page.getByRole('button', { name: '15 patients' }).click()
   await page.getByRole('button', { name: 'Start memorising' }).click()
   await expect(page.locator('.facts-table tr:not(.gap)')).toHaveCount(15)
   await page.getByRole('button', { name: 'I am done, start the questions' }).click()

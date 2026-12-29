@@ -140,8 +140,10 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   parentheses), `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading
   passage.
 - `course.json`: subjects (with `generated: true` for subjects without stored questions), exam
-  formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts` word
-  lists, sources, module texts for the booklets.
+  formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts`
+  (word lists; `cases` and `caseOptions` for the number of patients, `female` the suffix that marks
+  a female occupation, `genders`, `repeatedDiagnoses`; the build checks the lists fill every case
+  count), sources, module texts for the booklets.
 
 The build fails on: a missing, malformed or duplicate id, not exactly five distinct options, not
 exactly one correct option, a missing distractor explanation, a failed `K` check (tolerance 1 %), an
@@ -241,8 +243,9 @@ headers set by the test, OIDC with locally signed tokens), actual video playback
   one in 72 % of the biology and 56 % of the chemistry items; rebalance when editing them), about
   50 low items, the topic gaps (immunology, organ physiology, muscle, nuclear physics, magnetism,
   fluid flow, ideal gas law, reaction mechanisms, sugar stereochemistry) and the missing
-  "Aussagen I–III" answer format. Test rules that are not published for the TMSnat yet (scoring,
-  text split) are stated as old-TMS rules; update them when tms-info.org publishes the TMSnat ones.
+  "Aussagen I–III" answer format. Scoring, admission and repeat rules follow the Heidelberg
+  *Satzung zur Durchführung des TMSnat* (03.02.2026); what is still unpublished (text split, the
+  number of patients in fact learning: 20 planned, 15 in the old TMS) is hedged in the lessons.
 - **Technical review** (`docs/REVIEW-technical.md`): its findings on sync and sign-in (C2, H1–H5,
   H7, M1, M3, M4, M10) are fixed; open are H6 in part (storage errors are shown, not yet told apart
   from damaged data in the UI), H8, M5, M6, M8, M9 and the proposals for the Abitur course.
