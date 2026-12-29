@@ -848,3 +848,128 @@ a 0,75 mol ist die Stoffmenge; sie wurde nicht durch das Gesamtvolumen von 0,5 l
 c Hier wurde der einfache Mittelwert (3 + 0,5) : 2 gebildet; die Volumina sind aber verschieden.
 d Die Volumina wurden vertauscht: (0,3 · 3 + 0,2 · 0,5) : 0,5 = 2,0.
 e Hier wurde nur durch das Volumen der zweiten Lösung geteilt: 0,75 : 0,3 = 2,5.
+
+#CS7
+I CS7-b7c7f6
+Y tag:wasserhaerte source:ai-checked
+Q Beim Erhitzen von hartem Leitungswasser setzt sich im Wasserkocher Kalk (Calciumcarbonat) ab. Welche Gleichung beschreibt seine Bildung?
+A $\ce{CaCO3 -> CaO + CO2}$
+B $\ce{Ca^2+ + SO4^2- -> CaSO4}$
+C $\ce{CaCO3 + H2O + CO2 -> Ca(HCO3)2}$
+D* $\ce{Ca(HCO3)2 -> CaCO3 + H2O + CO2}$
+E $\ce{Ca(HCO3)2 -> Ca(OH)2 + 2 CO2}$
+L Die temporäre Härte (Carbonathärte) beruht auf gelöstem Calciumhydrogencarbonat. Beim Erhitzen entweicht CO₂, das Gleichgewicht verschiebt sich, und schwer lösliches Calciumcarbonat (Kalk) fällt aus.
+a Das ist das Kalkbrennen; es braucht Temperaturen um 900 °C, nicht kochendes Wasser.
+b Hier entsteht Calciumsulfat, nicht Calciumcarbonat; Sulfat gehört zur bleibenden Härte.
+c Das ist die Rückreaktion: So löst CO₂-haltiges Wasser Kalk im Gestein, so entsteht die Härte erst.
+e Die Gleichung ist formal ausgeglichen, nennt aber das falsche Produkt: Aus Hydrogencarbonat entsteht beim Erhitzen Carbonat, kein Hydroxid.
+
+#CS7
+I CS7-aab702
+Y tag:wasserhaerte source:ai-checked
+Q Ein Mineralwasser enthält 80 mg/l Ca²⁺ und 24,3 mg/l Mg²⁺ (Atommassen: Ca 40 u, Mg 24,3 u). Wie groß ist seine Gesamthärte, angegeben als Stoffmengenkonzentration der Erdalkali-Ionen?
+A 1,5 mmol/l
+B 2,0 mmol/l
+C* 3,0 mmol/l
+D 6,0 mmol/l
+E 104 mmol/l
+L Die Gesamthärte ist die Summe der Stoffmengenkonzentrationen von Ca²⁺ und Mg²⁺. In einem Liter: n(Ca²⁺) = 80 mg : 40 mg/mmol = 2,0 mmol, n(Mg²⁺) = 24,3 mg : 24,3 mg/mmol = 1,0 mmol. Zusammen 3,0 mmol/l.
+K 80/40+24.3/24.3 ~ 3
+a Hier wurde durch die Ladung 2 geteilt; die Härte zählt die Ionen selbst, nicht ihre halbe Stoffmenge.
+b Das ist nur der Calciumanteil; auch Mg²⁺ trägt zur Härte bei.
+d Hier wurde mit der Ladung 2 multipliziert (Stoffmenge der Ladungen statt der Ionen).
+e Hier wurden die Massen addiert, ohne durch die Atommassen zu teilen.
+
+#CS7
+I CS7-a85e50
+Y tag:wasserhaerte source:ai-checked
+Q Ein Brunnenwasser hat eine Gesamthärte von 3,0 mmol/l. Nach längerem Kochen und Abfiltrieren des Niederschlags beträgt sie noch 1,0 mmol/l (vereinfachend: Das verdampfte Wasser wird ersetzt, und es fällt genau die gesamte Carbonathärte aus). Welche Aussage folgt aus diesen Angaben?
+A Die bleibende Härte des Wassers betrug 2,0 mmol/l.
+B* Die Carbonathärte des Wassers betrug 2,0 mmol/l.
+C Beim Kochen fiel vor allem Calciumsulfat aus.
+D Das Wasser enthielt 2,0 mmol/l Hydrogencarbonat.
+E Nach dem Kochen enthält es keine Ca²⁺-Ionen mehr.
+L Was beim Kochen ausfällt, ist die Carbonathärte: 3,0 − 1,0 = 2,0 mmol/l Erdalkali-Ionen. Die verbleibenden 1,0 mmol/l sind die bleibende Härte (Ca²⁺ und Mg²⁺ mit Sulfat oder Chlorid).
+K 3.0-1.0 ~ 2.0
+a Vertauscht: Die bleibende Härte ist der Rest nach dem Kochen, 1,0 mmol/l.
+c Calciumsulfat gehört zur bleibenden Härte und bleibt im angenommenen Modell gelöst; aus fällt Calciumcarbonat.
+d Zu jedem Ca²⁺ (oder Mg²⁺) der Carbonathärte gehören zwei Hydrogencarbonat-Ionen: 2 · 2,0 = 4,0 mmol/l.
+e Die Resthärte von 1,0 mmol/l besteht aus Ca²⁺ und/oder Mg²⁺; dass kein Ca²⁺ mehr gelöst ist, folgt aus den Angaben nicht.
+
+#CR1
+I CR1-5e072d
+Y tag:redoxgleichung source:ai-checked
+Q Permanganat oxidiert in saurer Lösung Eisen(II)-Ionen: $\ce{MnO4-} + x\,\ce{Fe^2+} + y\,\ce{H+} \rightarrow \ce{Mn^2+} + x\,\ce{Fe^3+} + 4\,\ce{H2O}$. Welche Werte haben x und y?
+A x = 1, y = 8
+B x = 5, y = 4
+C x = 7, y = 8
+D* x = 5, y = 8
+E x = 5, y = 16
+L Mn wird von +VII auf +II reduziert und nimmt 5 Elektronen auf; jedes Fe²⁺ gibt 1 Elektron ab, also x = 5. Die 4 O-Atome des Permanganats landen in 4 H₂O, die 8 H-Atome brauchen: y = 8. Probe Ladung: links −1 + 10 + 8 = +17, rechts +2 + 15 = +17.
+K -1+5*2+8 ~ 2+5*3
+a Hier wurde die Elektronenbilanz ausgelassen; die Ladung ginge nicht auf (links +9, rechts +5).
+b Hier wurde für jedes H₂O nur ein H⁺ angesetzt; 4 H₂O enthalten aber 8 H-Atome.
+c Die Oxidationszahl +VII wurde als Zahl der aufgenommenen Elektronen genommen; es zählt die Änderung von +VII auf +II, also 5.
+e Die H-Atome wurden doppelt gezählt; 4 H₂O enthalten 8 H, nicht 16.
+
+#CR1
+I CR1-5fa3a4
+Y tag:redoxgleichung source:ai-checked
+Q Kupfer löst sich in konzentrierter Salpetersäure; dabei entstehen Cu²⁺-Ionen und Stickstoffdioxid (NO₂). Wie viele NO₂-Moleküle entstehen pro umgesetztem Cu-Atom?
+A 2/3
+B 1
+C* 2
+D 4
+E 2/5
+L Cu gibt 2 Elektronen ab (0 → +II). Stickstoff wird von +V (in HNO₃) auf +IV (in NO₂) reduziert und nimmt je 1 Elektron auf. Für 2 Elektronen braucht es 2 NO₂: $\ce{Cu + 4 H+ + 2 NO3- -> Cu^2+ + 2 NO2 + 2 H2O}$.
+K 2/1 ~ 2
+a 2/3 gälte für die Bildung von NO (N von +V auf +II, 3 Elektronen), wie bei verdünnter Säure; gefragt ist NO₂.
+b Hier wurde 1 : 1 angenommen, ohne die Elektronen zu zählen; Cu gibt aber 2 Elektronen ab.
+d 4 ist der Koeffizient der Salpetersäure (bzw. der H⁺) in der Gesamtgleichung, nicht der von NO₂.
+e Hier wurde die Oxidationszahl +V als Zahl der aufgenommenen Elektronen genommen (2 : 5); jedes N-Atom nimmt aber nur 1 Elektron auf (+V → +IV).
+
+#CR1
+I CR1-a2b1ef
+Y tag:redoxgleichung source:ai-checked
+Q In alkalischer Lösung wird Permanganat zu Braunstein (MnO₂) reduziert. Welche Teilgleichung ist für alkalische Lösung richtig ausgeglichen?
+A $\ce{MnO4- + 4 H+ + 3 e- -> MnO2 + 2 H2O}$
+B $\ce{MnO4- + 2 H2O + 5 e- -> MnO2 + 4 OH-}$
+C $\ce{MnO4- + H2O + 3 e- -> MnO2 + 2 OH-}$
+D $\ce{MnO4- + 2 H2O -> MnO2 + 4 OH- + 3 e-}$
+E* $\ce{MnO4- + 2 H2O + 3 e- -> MnO2 + 4 OH-}$
+L Mn geht von +VII auf +IV und nimmt 3 Elektronen auf (links). In alkalischer Lösung gleicht man die Ladung mit OH⁻ aus: links −1 − 3 = −4, also rechts 4 OH⁻. Wasserstoff und Sauerstoff mit H₂O: links 2 H₂O. Probe: O 4 + 2 = 2 + 4, H 4 = 4.
+K -1-3 ~ -4
+a Atome und Ladung stimmen, aber das ist die Form für saure Lösung; in alkalischer Lösung liegen kaum H⁺ vor, ausgeglichen wird mit OH⁻.
+b 5 Elektronen gehören zur Reduktion bis Mn²⁺ (+VII → +II); bis MnO₂ sind es 3. Die Ladung stimmt nicht (−6 links, −4 rechts).
+c Sauerstoff und Ladung gehen nicht auf: links 5 O und −4, rechts 4 O und −2.
+d Die Elektronen stehen auf der falschen Seite; das wäre eine Oxidation, die Ladung stimmt nicht (−1 links, −7 rechts).
+
+#CG5
+I CG5-ae69dc
+Y tag:mesomerie source:ai-checked
+Q Welches Formelpaar stellt zwei mesomere Grenzformeln desselben Teilchens dar?
+A Ethanol und Dimethylether (beide C₂H₆O)
+B cis- und trans-But-2-en (gleiche Verknüpfung)
+C Keto- und Enolform von Aceton im Gleichgewicht
+D* Carbonat-Ion mit C=O an je einem anderen O-Atom
+E Offenkettige Form und Ringform der Glucose in Wasser
+L Grenzformeln unterscheiden sich nur in der Lage von π-Elektronen und freien Elektronenpaaren; alle Atome bleiben an ihrem Platz. Im Carbonat-Ion kann die Doppelbindung zu jedem der drei O-Atome gezeichnet werden; real sind alle drei C–O-Bindungen gleich, die zwei negativen Ladungen über alle O verteilt.
+a Das sind Konstitutionsisomere: Die Atome sind verschieden verknüpft, es sind zwei Stoffe.
+b Das sind Stereoisomere; sie wandeln sich ohne Bindungsbruch nicht ineinander um, ihre Atome liegen räumlich verschieden.
+c Keto- und Enolform sind Tautomere: Ein H-Atom wandert, beide stehen im Gleichgewicht (⇌), es sind echte, verschiedene Moleküle.
+e Ring- und Kettenform der Glucose sind Isomere, die sich durch Bindungsbildung ineinander umwandeln; dabei wandern Atome.
+
+#CG5
+I CG5-adef3f
+Y tag:mesomerie source:ai-checked
+Q Die C–N-Bindung der Peptidbindung ist kürzer als eine gewöhnliche C–N-Einfachbindung, und die Peptidgruppe ist eben gebaut. Welche Erklärung trifft zu?
+A Zwischen N–H und C=O derselben Peptidgruppe besteht eine Wasserstoffbrücke.
+B Der Stickstoff ist sp³-hybridisiert und zieht den Carbonyl-Kohlenstoff an.
+C* Das freie Elektronenpaar am N ist mit der C=O-Gruppe mesomer delokalisiert.
+D Peptid- und Iminform wandeln sich ständig ineinander um, wie Tautomere.
+E Die C–N-Bindung ist eine echte Doppelbindung und die C=O-Bindung eine Einfachbindung.
+L Eine zweite Grenzformel verschiebt das freie Elektronenpaar des N in eine C=N-Bindung und ein π-Elektronenpaar der C=O-Bindung zum O (O⁻, N⁺). Der wahre Zustand liegt dazwischen: Die C–N-Bindung hat partiellen Doppelbindungscharakter, ist kürzer, kaum drehbar, und die beteiligten Atome liegen in einer Ebene.
+a Wasserstoffbrücken bilden sich zwischen verschiedenen Peptidgruppen (etwa in α-Helix und β-Faltblatt), nicht innerhalb einer; sie erklären die kurze C–N-Bindung nicht.
+b Ein sp³-N wäre pyramidal, nicht eben; gerade die Delokalisierung macht den N planar.
+d Grenzformeln sind keine Stoffe im Gleichgewicht; es wandert kein Atom, nur Elektronen sind verteilt.
+e Das ist nur eine der beiden Grenzformeln; real liegt die Bindung zwischen Einfach- und Doppelbindung.

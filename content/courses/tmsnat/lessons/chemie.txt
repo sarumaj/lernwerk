@@ -310,6 +310,12 @@ E Eine Reaktionsgleichung ist ein Rezept: Sie sagt, welche Teilchen in welchem Z
 - Koeffizienten geben die Stoffmengenverhältnisse an
 - Reihenfolge beim Ausgleichen: erst Metalle, dann Nichtmetalle, Wasserstoff und Sauerstoff zuletzt
 - Auch die Summe der Ladungen muss auf beiden Seiten gleich sein
+= Redoxgleichungen ausgleichen
+- Oxidationszahlen bestimmen: Welches Element gibt Elektronen ab (Oxidation, Zahl steigt), welches nimmt sie auf (Reduktion, Zahl sinkt)?
+- Teilgleichungen aufstellen; abgegebene und aufgenommene Elektronen über das kleinste gemeinsame Vielfache gleich machen
+- In saurer Lösung die Ladungen mit H⁺ ausgleichen, in alkalischer mit OH⁻; danach den Sauerstoff (und Wasserstoff) mit H₂O
+- Probe: Atome jedes Elements und Ladungssumme links und rechts gleich
+> Beispiel: $\ce{MnO4- + 5 Fe^2+ + 8 H+ -> Mn^2+ + 5 Fe^3+ + 4 H2O}$; Mn nimmt 5 e⁻ auf (+VII → +II), jedes Fe gibt 1 e⁻ ab.
 = Rechnen in vier Schritten
 - Rechenweg: Masse → Stoffmenge (n = m/M) → Verhältnis aus der Gleichung → Stoffmenge → Masse oder Volumen
 - Begrenzender Stoff: derjenige, der zuerst verbraucht ist
@@ -716,6 +722,10 @@ E Benzol sieht auf dem Papier aus wie ein Ring mit drei Doppelbindungen, verhäl
 = Mesomerie
 - Mesomerie: Die wahre Struktur liegt zwischen mehreren Grenzformeln und ist stabiler als jede einzelne
 - Mesomerie gibt es auch außerhalb von Ringen: im Carboxylat-Ion und in der Peptidbindung
+- Regeln: Zwischen Grenzformeln verschieben sich nur Elektronen (π-Elektronen, freie Elektronenpaare), nie Atome; Zahl der Elektronen und Gesamtladung bleiben gleich
+- Schreibweise: Doppelpfeil ↔ zwischen Grenzformeln; der Gleichgewichtspfeil ⇌ verbindet echte Stoffe (Isomere, Tautomere)
+- Carboxylat-Ion: beide C–O-Bindungen gleich lang, die negative Ladung auf beide O-Atome verteilt
+- Peptidbindung: Das freie Elektronenpaar des N ist mit der C=O-Gruppe delokalisiert; die C–N-Bindung hat partiellen Doppelbindungscharakter, ist planar und kaum drehbar
 = Reaktionen und Vorkommen
 - Typische Reaktion: elektrophile Substitution, keine Addition
 - Aromaten im Körper: Phenylalanin, Tyrosin, die Basen der DNA
@@ -1012,6 +1022,9 @@ E Auch schwer lösliche Salze lösen sich ein wenig. Wie viel, beschreibt das L�
 = Wasserhärte
 - Wasserhärte: Gehalt an Ca²⁺ und Mg²⁺; temporäre Härte (Hydrogencarbonat) fällt beim Kochen als Kalk CaCO₃ aus
 - Kalk löst sich in Säure unter CO₂-Bildung
+- Beim Kochen: $\ce{Ca(HCO3)2 -> CaCO3 v + H2O + CO2 ^}$; umgekehrt löst CO₂-haltiges Wasser Kalk als Hydrogencarbonat
+- Bleibende (permanente) Härte: Ca²⁺ und Mg²⁺ mit Sulfat oder Chlorid; sie fällt beim Kochen nicht aus
+- Gesamthärte = Carbonathärte + bleibende Härte, angegeben als Stoffmenge Ca²⁺ + Mg²⁺ in mmol/l (1 mmol/l = 5,6 °dH)
 - Knochen und Zähne bestehen aus Calciumphosphat (Hydroxylapatit); Säuren aus Bakterien lösen es (Karies)
 T Löslichkeitsprodukt KL | Gleichgewichtskonstante für das Lösen eines schwer löslichen Salzes
 T Gesättigte Lösung | Lösung im Gleichgewicht mit ungelöstem Feststoff

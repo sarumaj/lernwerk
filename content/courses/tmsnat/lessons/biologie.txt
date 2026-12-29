@@ -136,8 +136,11 @@ B meiose.svg | Meiose am Beispiel eines Chromosomenpaars.
 - Crossing-over in der Prophase I: homologe Chromosomen tauschen Abschnitte aus
 - Zufällige Verteilung der mütterlichen und väterlichen Chromosomen: 2²³ Möglichkeiten
 = Keimzellbildung
-- Mann: aus einer Vorläuferzelle entstehen vier Spermien
-- Frau: eine Eizelle und Polkörperchen, die zugrunde gehen
+- Mann (Spermatogenese): ab der Pubertät laufend; aus einer primären Spermatozyte (2n) entstehen zwei sekundäre Spermatozyten (n, Chromosomen aus zwei Chromatiden) und daraus vier Spermien (n)
+- Frau (Oogenese): Die Meiose beginnt schon vor der Geburt und ruht in der Prophase I; die Meiose I endet erst kurz vor dem Eisprung
+- Die Teilungen der Oogenese sind ungleich: Fast das ganze Zytoplasma bleibt in der Eizelle, die kleinen Polkörperchen gehen zugrunde
+- Meiose I: sekundäre Oozyte (n, Chromosomen aus zwei Chromatiden) und erstes Polkörperchen; Meiose II erst nach dem Eindringen eines Spermiums: Eizelle und zweites Polkörperchen
+- Bilanz: eine primäre Oozyte ergibt eine Eizelle und bis zu drei Polkörperchen
 T homologe Chromosomen | die beiden Chromosomen eines Paars, eines von der Mutter, eines vom Vater
 T haploid (n) | jeder Chromosomentyp ist nur einmal vorhanden
 T Crossing-over | Austausch von Abschnitten zwischen homologen Chromosomen
@@ -542,6 +545,10 @@ B kreuzungsschema.svg | Kreuzungsschema für zwei heterozygote Eltern.
 = Rechnen mit Wahrscheinlichkeiten
 - Jedes Feld im Schema hat die gleiche Wahrscheinlichkeit
 - Bei mehreren unabhängigen Genen die Wahrscheinlichkeiten multiplizieren
+- Ein Individuum mit n heterozygoten, ungekoppelten Genen bildet 2ⁿ verschiedene Keimzellen
+= Rückkreuzung und intermediärer Erbgang
+- Rückkreuzung (Testkreuzung): Kreuzung mit dem homozygot rezessiven Partner (aa); nur Nachkommen mit dominantem Merkmal: AA; etwa 1 : 1: Aa
+- Intermediär: Der Mischerbige zeigt eine Zwischenform (rot × weiß → rosa); in der F2 sind Genotyp- und Phänotypverhältnis gleich, 1 : 2 : 1
 T Genotyp | Kombination der Allele
 T Phänotyp | sichtbares Merkmal
 T kodominant | beide Allele prägen sich aus (z. B. Blutgruppe AB)
