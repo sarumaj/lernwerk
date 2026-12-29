@@ -753,3 +753,98 @@ a 12,5 % ist der verbleibende, nicht der umgesetzte Anteil.
 b Der Abbau verläuft exponentiell, nicht in gleichen Dritteln.
 c Auch zwei Drittel ergeben sich aus keinem exponentiellen Schritt.
 d 75 % sind nach zwei Halbwertszeiten (40 min) umgesetzt.
+
+#CA3
+I CA3-1a2367
+Y source:ai-checked
+Q Elektronegativitäten: F 4,0 · O 3,5 · N 3,0 · Cl 3,0 · C 2,5 · H 2,2 · Mg 1,2. Welche Zuordnung trifft nach der Faustregel für die Differenz ΔEN zu?
+A N–Cl: polare Atombindung, Cl trägt δ−
+B C–O: unpolare Atombindung
+C Mg–O: polare Atombindung, O trägt δ−
+D* N–H: polare Atombindung, N trägt δ−
+E C–Cl: polare Atombindung, C trägt δ−
+L Faustregel: ΔEN unter 0,5 unpolar, 0,5 bis 1,7 polare Atombindung, über 1,7 Ionenbindung. N–H: ΔEN = 3,0 − 2,2 = 0,8, also polar; das elektronegativere N trägt δ−.
+K 3.0-2.2 ~ 0.8
+a N und Cl haben hier dieselbe Elektronegativität (ΔEN = 0); die Bindung ist unpolar.
+b ΔEN = 3,5 − 2,5 = 1,0; die C–O-Bindung ist polar.
+c ΔEN = 3,5 − 1,2 = 2,3 liegt über 1,7; Mg und O bilden eine Ionenbindung (Mg²⁺, O²⁻).
+e ΔEN = 0,5, die Bindung ist polar, aber die Teilladungen sind vertauscht: Das elektronegativere Cl trägt δ−, C trägt δ+.
+
+#CB3
+I CB3-61700a
+Y source:ai-checked
+Q Welche der folgenden Verbindungen kann in reinem Zustand Wasserstoffbrücken im klassischen Sinn (H an N, O oder F gebunden, Akzeptor N, O oder F) zwischen ihren eigenen Molekülen ausbilden?
+A Dimethylether (CH₃–O–CH₃)
+B Fluormethan (CH₃F)
+C Methanal (H₂C=O)
+D* Methylamin (CH₃–NH₂)
+E Schwefelwasserstoff (H₂S)
+L Eine Wasserstoffbrücke braucht ein H-Atom, das direkt an N, O oder F gebunden ist, und ein freies Elektronenpaar an N, O oder F eines Nachbarmoleküls. Nur Methylamin hat beides: die N–H-Gruppen und das freie Elektronenpaar am N.
+a Der Sauerstoff hat freie Elektronenpaare, aber alle H-Atome sitzen an C. Dimethylether kann Wasserstoffbrücken nur annehmen (etwa von Wasser), nicht untereinander bilden.
+b Fluor ist stark elektronegativ, doch die H-Atome sind an C gebunden, nicht an F.
+c Der Carbonyl-Sauerstoff kann eine Brücke annehmen, die H-Atome hängen aber am C; C–H-Gruppen bilden keine Wasserstoffbrücken.
+e Schwefel zählt nicht zu N, O, F und ist kaum elektronegativer als Wasserstoff (EN etwa 2,6). H₂S bildet allenfalls sehr schwache Wasserstoffbrücken, keine klassischen; es siedet deshalb weit unter 0 °C, anders als Wasser.
+
+#CC1
+I CC1-e8a3e8
+Y source:ai-checked
+Q Eine Elektrolyt-Trinklösung für Ausdauersportler enthält 1,15 g Natrium (als Na⁺-Ionen) pro Liter. Welcher Stoffmengenkonzentration an Na⁺ entspricht das? Atommassen: Na = 23 u, Cl = 35,5 u.
+A 5 mmol/l
+B 20 mmol/l
+C 26 mmol/l
+D* 50 mmol/l
+E 500 mmol/l
+L n = m : M = 1,15 g : 23 g/mol = 0,05 mol, also 0,05 mol/l = 50 mmol/l.
+K 1.15/23*1000 ~ 50
+a Kommafehler: 0,05 mol sind 50 mmol, nicht 5 mmol.
+b Hier wurde mit der molaren Masse von NaCl (58,5 g/mol) gerechnet: 1,15 : 58,5 ≈ 0,02 mol. Gegeben ist aber die Masse des Natriums allein.
+c Masse und molare Masse wurden multipliziert statt dividiert (1,15 · 23 ≈ 26).
+e Beim Umrechnen wurde das Komma eine Stelle zu weit verschoben: 0,05 mol entsprechen 50 mmol, nicht 500 mmol.
+
+#CC1
+I CC1-0e5827
+Y source:ai-checked
+Q Wie viel Mol Sauerstoffatome enthalten 37 g Calciumhydroxid, Ca(OH)₂? Atommassen: Ca = 40 u, O = 16 u, H = 1 u.
+A 0,5 mol
+B* 1,0 mol
+C 1,3 mol
+D 2,0 mol
+E 2,3 mol
+L M(Ca(OH)₂) = 40 + 2 · (16 + 1) = 74 g/mol. n = 37 g : 74 g/mol = 0,5 mol. Jede Formeleinheit enthält 2 O-Atome: 2 · 0,5 mol = 1,0 mol.
+K 37/(40+2*17)*2 ~ 1
+a 0,5 mol ist die Stoffmenge an Ca(OH)₂; die zwei O-Atome pro Formeleinheit fehlen.
+c Die Klammer wurde bei der molaren Masse übersehen: M = 40 + 16 + 1 = 57 g/mol, 37 : 57 · 2 ≈ 1,3.
+d Hier wurden O- und H-Atome zusammen gezählt (4 · 0,5 mol) statt nur der O-Atome.
+e Die Masse wurde durch die Atommasse von Sauerstoff geteilt (37 : 16 ≈ 2,3), als bestünde die Verbindung nur aus Sauerstoff.
+
+#CC3
+I CC3-e6e5a9
+Y source:ai-checked
+Q Für die Kalibrierung eines Laktatmessgeräts in der Leistungsdiagnostik wird eine Laktat-Stammlösung mit c = 2 mol/l zweimal nacheinander 1 : 10 und anschließend 1 : 4 verdünnt (jeweils 1 Teil Lösung auf 10 bzw. 4 Teile Endvolumen). Welche Konzentration hat die Endlösung?
+A 0,5 mmol/l
+B* 5 mmol/l
+C 20 mmol/l
+D 50 mmol/l
+E 83 mmol/l
+L Die Faktoren einer Verdünnungsreihe werden multipliziert: 10 · 10 · 4 = 400. c = 2 mol/l : 400 = 0,005 mol/l = 5 mmol/l.
+K 2000/(10*10*4) ~ 5
+a Beim Umrechnen in mmol/l ging ein Faktor 10 verloren: 0,005 mol/l sind 5 mmol/l, nicht 0,5 mmol/l.
+c Der letzte Schritt 1 : 4 wurde vergessen (2 mol/l : 100 = 20 mmol/l).
+d Der Schritt 1 : 10 wurde nur einmal statt zweimal gerechnet (2 mol/l : 40 = 50 mmol/l).
+e Die Faktoren wurden addiert statt multipliziert (2 mol/l : 24 ≈ 83 mmol/l).
+
+#CC3
+I CC3-6f7b56
+Y source:ai-checked
+Q 200 ml einer Kochsalzlösung mit c = 3 mol/l werden mit 300 ml einer Kochsalzlösung mit c = 0,5 mol/l gemischt. Welche Konzentration hat die Mischung (die Volumina addieren sich)?
+A 0,75 mol/l
+B* 1,5 mol/l
+C 1,75 mol/l
+D 2,0 mol/l
+E 2,5 mol/l
+L n = 0,2 l · 3 mol/l + 0,3 l · 0,5 mol/l = 0,6 mol + 0,15 mol = 0,75 mol. c = 0,75 mol : 0,5 l = 1,5 mol/l.
+K (0.2*3+0.3*0.5)/0.5 ~ 1.5
+a 0,75 mol ist die Stoffmenge; sie wurde nicht durch das Gesamtvolumen von 0,5 l geteilt.
+c Hier wurde der einfache Mittelwert (3 + 0,5) : 2 gebildet; die Volumina sind aber verschieden.
+d Die Volumina wurden vertauscht: (0,3 · 3 + 0,2 · 0,5) : 0,5 = 2,0.
+e Hier wurde nur durch das Volumen der zweiten Lösung geteilt: 0,75 : 0,3 = 2,5.

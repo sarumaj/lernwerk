@@ -623,3 +623,83 @@ a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).
 b Hier wurde mit Mikrometern statt Nanometern gerechnet und zusätzlich falsch gekürzt.
 c Hier wurde mit 7 · 10⁻⁷ m gerechnet.
 e Hier wurde die Spannung in Volt statt Millivolt eingesetzt.
+
+#PE3
+I PE3-0fcce7
+Y source:ai-checked
+Q Die Durchmesser von fünf Muskelfaserbündeln sind in verschiedenen Einheiten notiert. Welcher Durchmesser ist der größte?
+A 4,5 · 10⁵ nm
+B 3 · 10² µm
+C 0,05 cm
+D 6 · 10⁸ pm
+E* 7 · 10⁻³ dm
+L Alles in Millimeter: 4,5 · 10⁵ nm = 0,45 mm; 3 · 10² µm = 0,3 mm; 0,05 cm = 0,5 mm; 6 · 10⁸ pm = 6 · 10⁻⁴ m = 0,6 mm; 7 · 10⁻³ dm = 7 · 10⁻⁴ m = 0,7 mm.
+K 7e-3*0.1*1000 ~ 0.7
+a Die große Hochzahl täuscht: 1 nm = 10⁻⁹ m, also 4,5 · 10⁵ nm = 4,5 · 10⁻⁴ m = 0,45 mm.
+b Mikro mit Milli verwechselt (300 mm); richtig sind 3 · 10² µm = 0,3 mm.
+c Wer Zentimeter mit Dezimetern verwechselt, erhält fälschlich 5 mm; tatsächlich sind 0,05 cm = 0,5 mm.
+d Piko ist 10⁻¹²: 6 · 10⁸ pm = 0,6 mm, knapp unter 0,7 mm; wer Piko mit Nano verwechselt, kommt auf 0,6 m.
+
+#PL2
+I PL2-bc1f5c
+Y source:ai-checked
+Q Zwei entgegengesetzt geladene kleine Kugeln (Punktladungen) hängen in Luft 6 cm voneinander entfernt und ziehen sich mit der Kraft F an. Ihr Abstand wird auf 2 cm verkleinert, die Ladungen bleiben gleich. Wie groß ist die Anziehungskraft danach?
+A F/9
+B F/3
+C F
+D 3F
+E* 9F
+L Coulombsches Gesetz: F ~ |Q₁·Q₂|/r². Der Abstand sinkt auf ein Drittel, die Kraft steigt also auf das 3² = 9-Fache.
+K (6/2)**2 ~ 9
+a Der Abstand wurde in den Zähler gesetzt: Ein kleinerer Abstand bedeutet eine größere, nicht kleinere Kraft.
+b Hier wurde der Abstand nur linear und zudem in der falschen Richtung berücksichtigt.
+c Die Kraft hängt nicht nur von den Ladungen ab, sondern auch vom Abstand.
+d Der Abstand geht quadratisch ein, nicht linear.
+
+#PL3
+I PL3-c1c894
+Y source:ai-checked
+Q Ein Kupferdraht wird so gezogen, dass er doppelt so lang wird; sein Volumen bleibt dabei gleich. Wie ändert sich sein Widerstand R (Temperatur konstant)?
+A R/4
+B R/2
+C R
+D 2R
+E* 4R
+L R = ρ·l/A. Bei gleichem Volumen V = l·A halbiert sich die Querschnittsfläche, wenn sich die Länge verdoppelt. R wächst um den Faktor 2 : ½ = 4.
+K 2/0.5 ~ 4
+a Länge und Querschnitt wurden vertauscht (R ~ A/l angenommen); das ergibt den Kehrwert.
+b Hier wurde nur der Querschnitt betrachtet und R fälschlich proportional zu A gesetzt.
+c Länge und Querschnitt heben sich nicht auf: Beide Änderungen erhöhen R, jede um den Faktor 2.
+d Nur die Verlängerung wurde berücksichtigt; bei gleichem Volumen halbiert sich auch der Querschnitt.
+
+#PL3
+I PL3-dc0980
+Y source:ai-checked
+Q Ein Reizstromgerät (EMS) treibt im Training einen Strom von 20 mA durch Haut und Muskel; der Widerstand dieses Wegs beträgt 1,5 kΩ. Welche Spannung liegt an?
+A* 30 V
+B 75 V
+C 300 V
+D 30 kV
+E 75 kV
+L U = R · I = 1500 Ω · 0,02 A = 30 V.
+K 1500*0.02 ~ 30
+b Der Widerstand wurde durch die Stromstärke geteilt und zusätzlich Milli übersehen: 1500 : 20 = 75.
+c Kommafehler: 20 mA = 0,02 A, nicht 0,2 A.
+d Das Präfix Milli wurde vergessen (1500 Ω · 20 A = 30 000 V).
+e Widerstand und Stromstärke wurden dividiert statt multipliziert (U = R : I); 1500 : 0,02 = 75 000 hat zudem gar nicht die Einheit Volt.
+
+#PO4
+I PO4-9e5864
+Y source:ai-checked
+Q An einer Schraubenfeder hängt ein Gewicht und schwingt mit der Frequenz 2 Hz. Es wird durch ein Gewicht mit neunfacher Masse ersetzt, die Feder bleibt dieselbe. Mit welcher Frequenz schwingt das Federpendel nun?
+A 0,22 Hz
+B* 0,67 Hz
+C 1,5 Hz
+D 2 Hz
+E 6 Hz
+L T = 2π·√(m/D): Die neunfache Masse ergibt die dreifache Periodendauer. Die Frequenz f = 1/T sinkt auf ein Drittel: 2 Hz : 3 ≈ 0,67 Hz.
+K 2/3 ~ 0.667
+a Die Wurzel wurde vergessen: 2 Hz : 9 ≈ 0,22 Hz.
+c 1,5 s ist die neue Periodendauer (3 · 0,5 s), keine Frequenz.
+d Die Masse ist nur beim Fadenpendel ohne Einfluss, beim Federpendel nicht.
+e Die Richtung ist vertauscht: Eine größere Masse schwingt langsamer, nicht schneller.

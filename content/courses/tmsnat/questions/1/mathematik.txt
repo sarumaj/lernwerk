@@ -148,3 +148,51 @@ a 30 = 10 × 3; so wird keine Auswahl gezählt.
 c Hier wurde nur durch 3 statt durch 3! = 6 geteilt.
 d 720 zählt jede Gruppe in allen 6 Reihenfolgen.
 e 1000 = 10³ gälte bei Auslosung mit Zurücklegen und Beachtung der Reihenfolge.
+
+#M1
+I M1-89ae87
+Y source:ai-checked
+Q Welchen Wert hat der Term $\dfrac{(10^{4})^{3} \cdot 10^{-5}}{10^{-2}}$?
+A $1$
+B $10^{4}$
+C $10^{5}$
+D $10^{7}$
+E* $10^{9}$
+L $(10^{4})^{3} = 10^{12}$, denn beim Potenzieren werden die Exponenten multipliziert. $10^{12} \cdot 10^{-5} = 10^{7}$. Die Division durch $10^{-2}$ ergibt $10^{7-(-2)} = 10^{9}$.
+K (10**4)**3*10**-5/10**-2 ~ 1e9
+a Die Exponenten wurden beim Potenzieren addiert und das Minuszeichen im Nenner falsch behandelt: 4 + 3 − 5 − 2 = 0, also 1.
+b $(10^{4})^{3}$ wurde als $10^{4+3} = 10^{7}$ gerechnet; beim Potenzieren werden die Exponenten multipliziert.
+c Die Division durch $10^{-2}$ wurde wie eine Division durch $10^{2}$ behandelt: 12 − 5 − 2 = 5.
+d Der Nenner wurde vergessen: $10^{12} \cdot 10^{-5} = 10^{7}$.
+
+#M1
+I M1-d0ecc2
+Y source:ai-checked
+Q Welcher Ausdruck ist gleich lg 50?
+A* 2 − lg 2
+B lg 5 · lg 10
+C lg 40 + lg 10
+D 5 · lg 10
+E (lg 100) : 2
+L 50 = 100 : 2, also lg 50 = lg 100 − lg 2 = 2 − lg 2 ≈ 2 − 0,3 = 1,7.
+K 100/2 ~ 50
+b Die Produktregel lautet lg (5 · 10) = lg 5 + lg 10; das Produkt der Logarithmen ist etwa 0,7.
+c lg (a + b) ist nicht lg a + lg b: lg 40 + lg 10 = lg 400 ≈ 2,6.
+d 5 · lg 10 = lg 10⁵ = 5; 50 ist 5 · 10, nicht 10⁵.
+e Die Quotientenregel lautet lg (100 : 2) = lg 100 − lg 2, nicht lg 100 : 2 (das ergäbe 1).
+
+#M3
+I M3-946c21
+Y source:ai-checked
+Q Ein Ruderer ist bei gleichen Körperproportionen und gleicher mittlerer Dichte in allen Längenmaßen 20 % größer als ein Teamkollege. Um wie viel Prozent ist seine Körpermasse ungefähr größer?
+A um 20 %
+B um 44 %
+C um 60 %
+D* um 73 %
+E um 260 %
+L Die Masse wächst mit dem Volumen, also mit der dritten Potenz der Länge: 1,2³ = 1,44 · 1,2 = 1,728, rund 73 % mehr.
+K (1.2**3-1)*100 ~ 72.8
+a Linear gedacht: Die Masse folgt dem Volumen, also der dritten Potenz der Länge.
+b 44 % gilt für Flächen (1,2² = 1,44), etwa für die Körperoberfläche.
+c Die Näherung 3 · 20 % = 60 % gilt nur für kleine Änderungen; bei 20 % fehlt ein großer Teil.
+e Die Potenz wurde als Produkt gerechnet: 1,2 · 3 = 3,6 statt 1,2³.

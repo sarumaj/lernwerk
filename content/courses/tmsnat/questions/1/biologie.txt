@@ -510,3 +510,95 @@ a Mitochondrien haben Ribosomen vom prokaryontischen 70S-Typ.
 c Mitochondrien entstehen nur durch Teilung vorhandener Mitochondrien.
 d Mitochondrien haben eine Doppelmembran.
 e Die mitochondriale DNA ist ringförmig und histonfrei.
+
+#BZ2
+I BZ2-975526
+Y source:ai-checked
+Q Zellen der Bauchspeicheldrüse erhalten kurz radioaktiv markierte Aminosäuren. Danach wird verfolgt, wo sich die Markierung in einem neu gebildeten Verdauungsenzym nacheinander findet. In welcher Reihenfolge tritt sie auf?
+A Golgi-Apparat → raues ER → sekretorische Vesikel → Exozytose
+B Raues ER → Lysosom → Golgi-Apparat → Exozytose
+C* Raues ER → Golgi-Apparat → sekretorische Vesikel → Exozytose
+D Glattes ER → Golgi-Apparat → sekretorische Vesikel → Exozytose
+E Zellkern → raues ER → Golgi-Apparat → sekretorische Vesikel → Exozytose
+L Exportproteine entstehen an den Ribosomen des rauen ER und gelangen in dessen Innenraum. Transportvesikel bringen sie zum Golgi-Apparat, der sie verändert, sortiert und in sekretorische Vesikel verpackt. Diese verschmelzen mit der Zellmembran und geben das Enzym nach außen ab (Exozytose).
+a Die Reihenfolge ist vertauscht: Der Golgi-Apparat erhält die Proteine erst vom rauen ER.
+b Lysosomen sind Zielort von Abbauenzymen, keine Station auf dem Weg eines Exportproteins nach außen.
+d Das glatte ER trägt keine Ribosomen; es bildet Lipide, keine Exportproteine.
+e Im Zellkern entsteht die mRNA, nicht das Protein; markierte Aminosäuren werden erst an den Ribosomen eingebaut.
+
+#BZ3
+I BZ3-68c2e5
+Y source:ai-checked
+Q In einer Darmzelle wird die Na⁺/K⁺-ATPase durch einen Hemmstoff blockiert. Was ist für die Aufnahme von Glucose über den Na⁺-Glucose-Symporter zu erwarten?
+A Sie bleibt unverändert, weil der Symporter selbst kein ATP spaltet.
+B Sie steigt, weil sich Na⁺ in der Zelle anreichert und Glucose mitzieht.
+C* Sie nimmt ab, weil das Na⁺-Gefälle allmählich zusammenbricht.
+D Sie steigt, weil der Zelle mehr ATP für den Symporter bleibt.
+E Sie endet sofort, weil der Symporter direkt ATP verbraucht.
+L Der Symporter arbeitet sekundär aktiv: Er nutzt das Na⁺-Gefälle (außen viel, innen wenig Na⁺), um Glucose gegen ihr eigenes Gefälle in die Zelle zu bringen. Dieses Na⁺-Gefälle baut die Na⁺/K⁺-ATPase unter ATP-Verbrauch auf. Fällt die Pumpe aus, steigt Na⁺ in der Zelle an, das Gefälle wird kleiner, und die Glucoseaufnahme nimmt ab.
+a Der Symporter spaltet zwar kein ATP, hängt aber vom Na⁺-Gefälle ab, das nur die Pumpe aufrechterhält (sekundär aktiver Transport).
+b Mehr Na⁺ in der Zelle verkleinert das Gefälle; die Triebkraft für den gemeinsamen Einstrom von Na⁺ und Glucose sinkt.
+d Der Symporter verbraucht kein ATP; eingespartes ATP nützt ihm nichts.
+e Der Symporter ist nicht primär aktiv. Die Aufnahme sinkt allmählich mit dem Na⁺-Gefälle, statt sofort zu enden.
+
+#BZ4
+I BZ4-066615
+Y source:ai-checked
+Q Eine menschliche Körperzelle enthält in der G1-Phase die DNA-Menge m. Welche DNA-Menge enthält sie in der Metaphase der Mitose, und welche hat jede Tochterzelle nach der Zytokinese?
+A m bzw. m/2
+B 2m bzw. 2m
+C m bzw. m
+D* 2m bzw. m
+E 4m bzw. 2m
+L In der S-Phase wird die DNA verdoppelt; von da an bis zur Trennung in der Anaphase enthält die Zelle 2m, jedes Chromosom besteht aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder m und gleicht genetisch der Ausgangszelle.
+a Die DNA ist in der Metaphase bereits verdoppelt; eine Halbierung auf m/2 bringt erst die Meiose.
+b Die Mitose verteilt die Schwesterchromatiden auf zwei Tochterkerne, die Zytokinese teilt die Zelle; jede Tochterzelle hat daher wieder m, nicht 2m.
+c Die Verdopplung in der S-Phase wurde übersehen: In der Metaphase besteht jedes Chromosom aus zwei Chromatiden.
+e Die DNA wird pro Zellzyklus nur einmal verdoppelt; 4m setzte eine zweite Replikation ohne Teilung voraus.
+
+#BN2
+I BN2-ad18cd
+Y source:ai-checked
+Q In einer Zelle fällt die DNA-Ligase aus, alle anderen Replikationsenzyme arbeiten normal. Welche Folge zeigt sich bei der Replikation vor allem?
+A Die Helikase kann die Doppelhelix nicht mehr öffnen.
+B Es können keine RNA-Primer mehr gesetzt werden.
+C Die Polymerase verliert ihre Korrekturlesefunktion.
+D* Die Okazaki-Fragmente bleiben unverbunden.
+E Der Leitstrang entsteht in Stücken, der Folgestrang dagegen durchgehend.
+L Die DNA-Polymerase baut nur in Richtung 5' nach 3'. Am Folgestrang entstehen deshalb kurze Stücke (Okazaki-Fragmente), die erst die Ligase zu einem durchgehenden Strang verknüpft. Ohne Ligase bleibt der neue Folgestrang in Fragmenten; der Leitstrang wird weitgehend durchgehend gebildet.
+a Die Doppelhelix öffnet die Helikase, die laut Aufgabe normal arbeitet.
+b Die Primer setzt die Primase; sie ist nicht betroffen.
+c Das Korrekturlesen leistet die Polymerase selbst, nicht die Ligase.
+e Leit- und Folgestrang sind vertauscht: In Stücken entsteht der Folgestrang.
+
+#BM1
+I BM1-715522
+Y source:ai-checked
+Q Ein Enzym folgt der Michaelis-Menten-Gleichung $v = \dfrac{V_{max} \cdot [S]}{K_m + [S]}$ mit $K_m = 2$ mmol/l und $V_{max} = 60$ µmol/min. Bei welcher Substratkonzentration erreicht die Reaktionsgeschwindigkeit 45 µmol/min?
+A 0,67 mmol/l
+B 1,5 mmol/l
+C* 6 mmol/l
+D 8 mmol/l
+E 90 mmol/l
+L Umstellen: v · (Km + [S]) = Vmax · [S], also [S] = v · Km : (Vmax − v) = 45 · 2 : 15 mmol/l = 6 mmol/l. Probe: 60 · 6 : (2 + 6) = 45. Für drei Viertel der Höchstgeschwindigkeit braucht das Enzym das Dreifache seines Km.
+K 45*2/(60-45) ~ 6
+a Der Bruch wurde umgekehrt: Km · (Vmax − v) : v = 2 · 15 : 45 ≈ 0,67.
+b Linear gedacht: 45/60 = 0,75 mal Km ergibt 1,5; die Kurve ist aber keine Gerade.
+d Im Zähler wurde Vmax statt v eingesetzt: 60 · 2 : 15 = 8.
+e Die Division durch (Vmax − v) = 15 wurde vergessen: 45 · 2 = 90.
+
+#BM1
+I BM1-9761df
+Y source:ai-checked
+Q Hexokinase (Km für Glucose etwa 0,1 mmol/l) und die Glucokinase der Leber (Km etwa 8 mmol/l) phosphorylieren beide Glucose; vereinfacht folgen beide der Michaelis-Menten-Kinetik. In den Zellen liege Glucose nüchtern mit etwa 5 mmol/l vor (Annahme). Welche Aussage trifft zu?
+A Die Hexokinase hat die geringere Affinität zu Glucose.
+B* Die Glucokinase arbeitet bei 5 mmol/l unterhalb ihrer halben Vmax.
+C Bei 5 mmol/l arbeiten beide Enzyme nahe ihrer Höchstgeschwindigkeit.
+D Steigt die Glucose auf 10 mmol/l, verdoppelt sich die Aktivität der Hexokinase.
+E Das Enzym mit dem größeren Km setzt bei jeder Glucosekonzentration mehr um.
+L Km ist die Substratkonzentration, bei der ein Enzym mit halber Vmax arbeitet. Für die Glucokinase liegen 5 mmol/l unter ihrem Km von 8 mmol/l; sie arbeitet also unterhalb der halben Vmax (nach Michaelis-Menten bei etwa 5 : 13 ≈ 40 %) und reagiert deutlich auf Schwankungen der Glucose. Die Hexokinase ist bei 5 mmol/l, dem 50-Fachen ihres Km, praktisch gesättigt.
+K 5/(8+5) ~ 0.385
+a Ein kleines Km bedeutet hohe Affinität; die Hexokinase hat die höhere.
+c Nur die Hexokinase ist nahezu gesättigt; für die Glucokinase liegen 5 mmol/l unter dem Km.
+d Linear gedacht, Sättigung übersehen: Die Hexokinase arbeitet schon bei 5 mmol/l mit etwa 98 % ihrer Vmax; mehr Glucose steigert ihre Geschwindigkeit kaum.
+e Km sagt nichts über die Höchstgeschwindigkeit; der Umsatz pro Zeit hängt auch von Vmax und Enzymmenge ab, die hier nicht angegeben sind. Bei 5 mmol/l ist zudem gerade die Hexokinase näher an ihrer Vmax.
