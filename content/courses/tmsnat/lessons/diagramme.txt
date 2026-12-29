@@ -37,7 +37,7 @@ T Abszisse | waagerechte Achse (x-Achse)
 T Ordinate | senkrechte Achse (y-Achse)
 T Legende | Erklärung der Linien, Farben und Symbole
 T Logarithmische Skala | Achse, auf der jeder Schritt eine Vervielfachung bedeutet
-> Beispiel: Ein Wert steigt von 50 auf 55. Auf einer Achse von 0 bis 100 ist das kaum zu sehen, auf einer Achse von 48 bis 56 wirkt es wie eine Verdreifachung der Säulenhöhe.
+> Beispiel: Ein Wert steigt von 50 auf 55. Auf einer Achse von 0 bis 100 ist das kaum zu sehen, auf einer Achse von 48 bis 56 wächst die sichtbare Säule von 2 auf 7 Einheiten, also auf das 3,5-Fache.
 ! Merke: Erst Achsen, Einheiten und Legende, dann die Frage.
 ? Falle: Prozentwerte und absolute Zahlen verwechseln: Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Gruppe größer ist.
 F Was bedeutet eine Gerade in einem Diagramm mit logarithmischer y-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.

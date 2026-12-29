@@ -138,10 +138,10 @@ E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern 
 = Die Bauarten der Distraktoren
 - Vertauschte Richtung: Ursache und Wirkung oder Ort und Ziel sind getauscht
 - Vertauschte Zuordnung: Eine Eigenschaft von Stoff A wird Stoff B zugeschrieben
-- Übertreibung: Aus „kann" wird „immer", aus „häufig" wird „ausschließlich"
+- Übertreibung: Aus „kann“ wird „immer“, aus „häufig“ wird „ausschließlich“
 - Umkehrschluss: Die Bedingung wird aus der Folge geschlossen
 - Fremdwissen: fachlich richtig, steht aber nicht im Text
-- Zahlendreher: erhöht statt erniedrigt, vor statt nach, mehr statt weniger
+- Richtungsfehler: erhöht statt erniedrigt, vor statt nach, mehr statt weniger
 = Zeitplan pro Aufgabe
 - 60 Sekunden: Text lesen, Skizze mit Pfeilen
 - 75 Sekunden: Optionen prüfen, belegte Stelle im Text suchen

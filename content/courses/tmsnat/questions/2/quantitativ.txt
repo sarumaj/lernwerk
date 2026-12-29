@@ -257,16 +257,16 @@ e Die Extinktion ist kein Prozentwert.
 I QF6-1
 Q Ein Medikament wird mit konstanter Rate von 20 mg/h infundiert. Der Körper entfernt es mit einer Clearance von 4 l/h. Im Fließgleichgewicht ist die Zufuhr gleich der Ausscheidung (Clearance × Konzentration). Welche Plasmakonzentration stellt sich ein?
 A 0,2 mg/l
-B 0,8 mg/l
-C 2,5 mg/l
-D 4 mg/l
-E* 5 mg/l
+B 2,5 mg/l
+C 4 mg/l
+D* 5 mg/l
+E 80 mg/l
 L Zufuhr = Clearance × Konzentration, also c = 20 mg/h : 4 l/h = 5 mg/l.
 K 20/4 ~ 5
-a Hier wurde 4 : 20 gerechnet.
-b Hier wurde zusätzlich durch 5 geteilt.
-c Hier wurde mit der doppelten Clearance gerechnet.
-d 4 ist der Zahlenwert der Clearance.
+a Hier wurde 4 : 20 gerechnet, Clearance durch Zufuhr statt umgekehrt.
+b Hier wurde mit der doppelten Clearance gerechnet: 20 : 8 = 2,5.
+c 4 ist der Zahlenwert der Clearance, nicht die Konzentration.
+e Hier wurde multipliziert statt geteilt: 20 × 4 = 80.
 
 #QF6
 I QF6-2
