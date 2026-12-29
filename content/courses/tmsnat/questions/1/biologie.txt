@@ -198,7 +198,7 @@ E* Km steigt, Vmax bleibt gleich.
 L Der kompetitive Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Mit sehr viel Substrat lässt er sich verdrängen (Vmax unverändert), aber für halbmaximale Geschwindigkeit wird mehr Substrat gebraucht (Km steigt).
 a Ein sinkendes Km hieße höhere scheinbare Affinität; das Gegenteil ist der Fall.
 b Das beschreibt die nichtkompetitive Hemmung.
-c Das beschreibt die unkompetitive Hemmung.
+c Km und Vmax sinken beide bei der unkompetitiven Hemmung, bei der der Hemmstoff nur an den Enzym-Substrat-Komplex bindet; ein kompetitiver Hemmstoff lässt Vmax unverändert.
 d Hier wurden Km und Vmax als gekoppelt angenommen; der kompetitive Hemmstoff lässt Vmax unverändert, weil ein Substratüberschuss ihn verdrängt.
 
 #BM2
@@ -507,12 +507,12 @@ e Gerade zu niedrige Dosen und zu kurze Therapien begünstigen die Selektion.
 I BV2-1
 Q Welcher Befund stützt die Endosymbiontentheorie zur Entstehung der Mitochondrien?
 A Mitochondrien besitzen 80S-Ribosomen wie das Zytosol.
-B* Mitochondrien besitzen eine eigene, ringförmige DNA und 70S-Ribosomen.
+B* Mitochondrien besitzen eine eigene, ringförmige DNA und Ribosomen vom bakteriellen Typ.
 C Mitochondrien entstehen bei Bedarf neu aus dem endoplasmatischen Retikulum.
 D Mitochondrien sind von einer einfachen Membran umgeben.
 E Die mitochondriale DNA ist linear und an Histone gebunden.
-L Mitochondrien ähneln Bakterien: ringförmige DNA ohne Histone, 70S-Ribosomen, Vermehrung durch Teilung und eine Doppelmembran. Das spricht für die Abstammung von aufgenommenen aeroben Prokaryonten.
-a Mitochondrien haben Ribosomen vom prokaryontischen 70S-Typ.
+L Mitochondrien ähneln Bakterien: ringförmige DNA ohne Histone, Ribosomen vom bakteriellen Typ (nicht die 80S des Zytosols), Vermehrung durch Teilung und eine Doppelmembran. Das spricht für die Abstammung von aufgenommenen aeroben Prokaryonten.
+a Mitochondrien haben Ribosomen vom bakteriellen Typ, nicht die 80S-Ribosomen des Zytosols.
 c Mitochondrien entstehen nur durch Teilung vorhandener Mitochondrien.
 d Mitochondrien haben eine Doppelmembran.
 e Die mitochondriale DNA ist ringförmig und histonfrei.

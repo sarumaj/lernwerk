@@ -161,12 +161,12 @@ E Vor jeder Bluttransfusion wird die Blutgruppe bestimmt. Passt sie nicht, verkl
 B blutgruppen.svg | Antigene und Antikörper der vier Blutgruppen.
 = Transfusion von Erythrozyten
 - Entscheidend: Der Empfänger darf keine Antikörper gegen die gespendeten Zellen haben
-- Blutgruppe 0: Universalspender (keine Antigene)
+- Blutgruppe 0 Rh-negativ: Universalspender im AB0- und Rhesus-System (weder Antigen A noch B noch D)
 - Blutgruppe AB: Universalempfänger (keine Antikörper)
 = Rhesusfaktor
 - Rh-positiv: Antigen D vorhanden; Rh-negativ: nicht vorhanden
 - Antikörper gegen D entstehen erst nach Kontakt mit Rh-positivem Blut
-- Bedeutung in der Schwangerschaft: Rh-negative Mutter und Rh-positives Kind
+- Bedeutung in der Schwangerschaft: Bei Rh-negativer Mutter und Rh-positivem Kind können mütterliche Anti-D-Antikörper der Klasse IgG über die Plazenta zum Kind gelangen
 T Antigen | Oberflächenmerkmal, gegen das Antikörper gebildet werden können
 T Antikörper | Abwehrprotein im Plasma, das an ein bestimmtes Antigen bindet
 T Agglutination | Verklumpen der Blutkörperchen durch Antikörper
@@ -279,14 +279,14 @@ B ohr.svg | Die Bogengänge liegen im Innenohr oberhalb der Schnecke.
 = Verrechnung im Gehirn
 - Das Gehirn kombiniert die Signale mit den Augen und dem Muskelsinn
 - Widersprechen sich die Meldungen, entstehen Schwindel und Übelkeit (Reisekrankheit)
-T Endolymphe | Flüssigkeit in Bogengängen und Schnecke
+T Endolymphe | Flüssigkeit im häutigen Labyrinth: in Bogengängen, Makulaorganen und in der Schnecke nur im mittleren Gang (Scala media)
 T Cupula | Gallertkappe im Bogengang, die bei Drehung ausgelenkt wird
 T Otolithen | Kristalle auf der Makula, die bei Beschleunigung träge reagieren
 ! Merke: Bogengang = Drehung, Makula = geradlinig und Schwerkraft.
 ? Falle: Gemessen wird Beschleunigung, nicht gleichförmige Geschwindigkeit.
 F Was messen die Bogengänge? | Drehbeschleunigungen.
 F Welche Organe melden die Lage zur Schwerkraft? | Die Makulaorgane Utriculus und Sacculus.
-F Warum dreht sich nach einer Pirouette scheinbar alles weiter? | Die Endolymphe bewegt sich träge nach und lenkt die Cupula weiter aus.
+F Warum dreht sich nach einer Pirouette scheinbar alles weiter? | Beim Abstoppen strömt die Endolymphe träge in der alten Drehrichtung weiter und lenkt die Cupula nun in die Gegenrichtung aus; das fühlt sich wie eine Drehung in die Gegenrichtung an.
 
 #BS4
 Z Du kannst die zwei Wirkwege von Hormonen unterscheiden.
@@ -364,6 +364,7 @@ B enzymkinetik.svg | Reaktionsgeschwindigkeit in Abhängigkeit von der Substratk
 = Hemmung
 - Kompetitiv: Hemmstoff besetzt das aktive Zentrum; Km steigt, Vmax bleibt; mit viel Substrat überwindbar
 - Nichtkompetitiv: Hemmstoff bindet an anderer Stelle; Vmax sinkt, Km bleibt
+- Unkompetitiv (seltener): Hemmstoff bindet nur an den Enzym-Substrat-Komplex; Vmax und Km sinken beide
 T aktives Zentrum | Bindungs- und Reaktionsort des Enzyms
 T Affinität | Stärke der Bindung zwischen Enzym und Substrat
 T Denaturierung | Verlust der räumlichen Struktur und damit der Funktion
@@ -408,7 +409,7 @@ E Jede Muskelkontraktion verbraucht ATP. Der Vorrat reicht nur für wenige Sekun
 - Diese Energie treibt Muskelarbeit, Ionenpumpen und Synthesen an
 = Drei Wege der Nachlieferung
 - Kreatinphosphat: überträgt sein Phosphat direkt auf ADP, sofort verfügbar, reicht für etwa 10 Sekunden
-- Anaerobe Glykolyse: Glucose → Lactat, schnell, 2 ATP pro Glucose, dominiert bis etwa 1 bis 2 Minuten
+- Anaerobe Glykolyse: Glucose → Lactat, schnell, 2 ATP pro Glucose, dominiert bei maximaler Belastung ungefähr zwischen der 10. und der 60. Sekunde; mit zunehmender Dauer überwiegt der aerobe Weg
 - Aerober Abbau: Glucose und Fettsäuren mit Sauerstoff, langsam, aber etwa 30 ATP pro Glucose und fast unbegrenzt
 B energiesysteme.svg | Anteil der drei Systeme an der Energiebereitstellung bei maximaler Belastung.
 = Folgen für das Training
@@ -509,7 +510,7 @@ E Die Atmungskette ist der Schritt, für den wir Sauerstoff brauchen. Hier entst
 - NADH und FADH₂ geben ihre Elektronen an eine Kette von Proteinkomplexen (I bis IV)
 - Am Ende nimmt Sauerstoff die Elektronen auf und wird zu Wasser
 = Protonengradient und ATP-Synthase
-- Die Komplexe pumpen H⁺ aus der Matrix in den Intermembranraum
+- Die Komplexe I, III und IV pumpen H⁺ aus der Matrix in den Intermembranraum; Komplex II (er nimmt die Elektronen von FADH₂ auf) pumpt keine
 - Es entsteht ein Protonengradient, vergleichbar mit einem Stausee
 - H⁺ strömt durch die ATP-Synthase zurück und treibt die ATP-Bildung an (oxidative Phosphorylierung)
 B mitochondrium.svg | Aufbau eines Mitochondriums: äußere und innere Membran, Cristae, Matrix.
@@ -518,7 +519,7 @@ B zellatmung.svg | Die Atmungskette verwertet NADH und FADH₂ aus Glykolyse und
 - Etwa 26 bis 28 ATP aus der Atmungskette, insgesamt etwa 30 bis 32 ATP pro Glucose
 = Störungen
 - Entkoppler machen die Membran für H⁺ durchlässig: Sauerstoffverbrauch steigt, ATP-Bildung sinkt, Wärme entsteht
-- Cyanid blockiert Komplex IV: Die Kette steht, es entsteht kein ATP mehr
+- Cyanid blockiert Komplex IV: Die Kette steht, die oxidative Phosphorylierung fällt aus; die Glykolyse liefert weiter geringe Mengen ATP
 T oxidative Phosphorylierung | ATP-Bildung mit Hilfe des Protonengradienten
 T ATP-Synthase | Enzym, das mit dem Protonenstrom ATP bildet
 T Entkoppler | Stoff, der den Protonengradienten abbaut
@@ -534,7 +535,7 @@ Z Du kannst mit einem Kreuzungsschema Genotyp- und Phänotypverhältnisse bestim
 E Die Mendelschen Regeln beschreiben, wie Merkmale von den Eltern auf die Kinder übergehen. Mit einem Kreuzungsschema lassen sich die Wahrscheinlichkeiten abzählen.
 = Grundbegriffe
 - Gen: Erbanlage für ein Merkmal; Allel: Variante eines Gens
-- Jeder Mensch hat von jedem Gen zwei Allele, eines von jedem Elternteil
+- Jeder Mensch hat von jedem Gen auf den Autosomen zwei Allele, eines von jedem Elternteil; Männer haben von den meisten Genen auf dem X-Chromosom nur eines
 - Homozygot: zwei gleiche Allele (AA, aa); heterozygot: zwei verschiedene (Aa)
 - Dominant (A) setzt sich durch; rezessiv (a) zeigt sich nur bei aa
 = Die drei Regeln
@@ -591,7 +592,7 @@ E Aus einem Familienstammbaum lässt sich oft ablesen, wie eine Krankheit vererb
 - Punkt oder halbe Füllung: gesunder Anlageträger
 B stammbaum.svg | Beispiel für einen autosomal-rezessiven Erbgang.
 = Autosomale Erbgänge
-- Dominant: tritt in jeder Generation auf; jeder Betroffene hat einen betroffenen Elternteil; Risiko für Kinder 1/2
+- Dominant: tritt in jeder Generation auf; jeder Betroffene hat einen betroffenen Elternteil; Risiko je Kind 1/2, wenn ein Elternteil heterozygot betroffen und der andere gesund ist (bei vollständiger Penetranz)
 - Rezessiv: überspringt Generationen; gesunde Eltern können ein krankes Kind haben; bei zwei Trägern Risiko 1/4
 = X-chromosomale Erbgänge
 - Rezessiv: fast nur Männer betroffen; Mütter sind gesunde Überträgerinnen; Söhne einer Überträgerin erkranken mit 1/2
@@ -674,7 +675,8 @@ E Vor jeder Zellteilung muss die DNA verdoppelt werden. Dabei dient jeder alte S
 - Primase setzt kurze RNA-Startstücke (Primer)
 - DNA-Polymerase hängt passende Nukleotide an, immer in Richtung 5' nach 3'
 - Leitstrang: wird durchgehend gebildet
-- Folgestrang: entsteht in Stücken (Okazaki-Fragmente), die die Ligase verbindet
+- Folgestrang: entsteht in Stücken (Okazaki-Fragmente)
+- Die RNA-Primer werden entfernt, die Lücken mit DNA gefüllt und die Stücke durch die Ligase verbunden
 = Fehlerkontrolle
 - Die Polymerase liest Korrektur und ersetzt falsche Basen
 - Reparaturenzyme schneiden beschädigte Stellen heraus, etwa nach UV-Strahlung
@@ -864,7 +866,7 @@ Z Du kannst die Evolutionstheorie nach Darwin in ihren Schritten wiedergeben.
 Z Du kannst Darwins und Lamarcks Erklärung unterscheiden.
 E Die Evolutionstheorie erklärt, wie Arten entstehen und sich an ihre Umwelt anpassen. In der Medizin begegnet sie uns täglich, etwa bei resistenten Bakterien.
 = Darwins Erklärung in vier Schritten
-- Variation: Individuen einer Art unterscheiden sich; Ursache sind zufällige Mutationen und Neukombination
+- Variation: Individuen einer Art unterscheiden sich. Die genetischen Ursachen kannte Darwin noch nicht; heute weiß man, dass zufällige Mutationen und Neukombination die erbliche Variation erzeugen
 - Überproduktion: Es entstehen mehr Nachkommen, als überleben können
 - Selektion: Besser Angepasste überleben häufiger und haben mehr Nachkommen
 - Vererbung: Vorteilhafte Merkmale werden über Generationen häufiger
@@ -895,8 +897,8 @@ E Mitochondrien waren einmal eigenständige Bakterien. Die Endosymbiontentheorie
 - Aus dem Bakterium wurde das Mitochondrium; Chloroplasten entstanden ebenso aus Cyanobakterien
 = Belege
 - Eigene, ringförmige DNA ohne Histone
-- Eigene Ribosomen vom Typ 70S
-- Doppelmembran: innere vom Bakterium, äußere von der Wirtszelle
+- Eigene Ribosomen vom bakteriellen Typ (bei Bakterien 70S, in menschlichen Mitochondrien 55S)
+- Doppelmembran: Die innere geht auf die Zellmembran des aufgenommenen Bakteriums zurück; die Herkunft der äußeren ist nicht abschließend geklärt
 - Vermehrung durch Teilung, unabhängig vom Zellzyklus
 = Folgen
 - Viele Gene sind inzwischen in den Zellkern gewandert
@@ -905,6 +907,6 @@ T Endosymbiose | Zusammenleben, bei dem ein Partner im anderen lebt
 T mitochondriale DNA | eigenes kleines Erbgut der Mitochondrien
 ! Merke: Mitochondrien sehen aus wie Bakterien in der Zelle.
 ? Falle: Mitochondrien können nicht neu aus anderen Organellen entstehen.
-F Welche Ribosomen haben Mitochondrien? | 70S-Ribosomen wie Bakterien.
+F Welche Ribosomen haben Mitochondrien? | Ribosomen vom bakteriellen Typ, nicht die 80S des Zytosols.
 F Über welchen Elternteil wird mitochondriale DNA vererbt? | Über die Mutter.
 F Nenne zwei Belege für die Theorie. | Zum Beispiel ringförmige eigene DNA und die Doppelmembran.
