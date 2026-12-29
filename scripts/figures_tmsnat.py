@@ -539,7 +539,7 @@ for ph in (2, 4, 6, 8, 10, 12): b.append(txt(100, Y(ph) + 5, str(ph), 'end', 12)
 save('puffer', 720, 400, b)
 
 # ---------------------------------------------------------------- Chemistry, added with the depth pass
-# 35 Penetration of alpha, beta and gamma radiation
+# 58 Penetration of alpha, beta and gamma radiation
 b = [rect(30, 70, 90, 230, '#e5dbff'), txt(75, 180, 'Quelle', size=15, bold=True), txt(75, 200, 'radioaktiv', size=12)]
 for x, w, fill, name, sub in ((300, 8, '#fff9db', 'Papier', ''), (450, 22, '#dee2e6', 'Aluminium', 'einige mm'), (600, 46, '#868e96', 'Blei', 'einige cm')):
     b += [rect(x, 60, w, 250, fill), txt(x + w / 2, 334, name, size=14, bold=True)]
@@ -553,7 +553,7 @@ for y, col, name, sub, stop in ((110, RED, 'α', 'Heliumkern', 300), (185, BLU, 
               txt(705, y - 14, 'geschwächt', size=12)]
 save('abschirmung', 800, 370, b)
 
-# 36 Shapes of simple molecules (valence shell electron pair repulsion)
+# 59 Shapes of simple molecules (valence shell electron pair repulsion)
 def atom(x, y, sym, r=22, fill='#ffc9c9'): return ring(x, y, r, INK, 2.5, fill) + txt(x, y + 6, sym, size=16 if r > 18 else 13, bold=True)
 def pair(x, y, dx, dy):
     """Free electron pair: a lobe pointing from (x, y) along (dx, dy), with two dots."""
@@ -590,7 +590,7 @@ b += [atom(cx, cy, 'C'), txt(cx, 262, 'CO₂', size=17, bold=True), txt(cx, 284,
       txt(cx, 324, 'freie Paare am C: 0', size=12), txt(440, 32, 'Elektronenpaare stoßen sich ab; freie Paare (violett) brauchen mehr Platz', size=14)]
 save('molekuelbau', 880, 345, b)
 
-# 37 Kinetics of zero and first order (CR5)
+# 60 Kinetics of zero and first order (CR5)
 X = lambda t: 110 + t * 110; Y = lambda c: 330 - c * 2.6
 b = [axes(110, 330, 590, 50, 'Zeit in Halbwertszeiten der Kurve 1. Ordnung', 'Konzentration in %', 66)]
 for k in range(5): b.append(txt(X(k), 352, str(k), size=13))
@@ -603,7 +603,7 @@ b += [curve([(X(0), Y(100)), (X(4), Y(0))], ORA), dots([(X(k), Y(100 - 25 * k)) 
       txt(350, 150, '1. Ordnung: gleicher Anteil pro Zeit', 'start', 14, True, PUR), txt(350, 172, '(Hälfte des Restes je Halbwertszeit)', 'start', 13)]
 save('kinetik', 720, 390, b)
 
-# 38 Equilibrium A ⇌ B (K = 4) re-established after adding A (CR3)
+# 61 Equilibrium A ⇌ B (K = 4) re-established after adding A (CR3)
 X = lambda t: 100 + t * 5.2; Y = lambda c: 330 - c * 80
 def relax(c0, c1, t0, t1, tau=9): return [(X(t), Y(c1 + (c0 - c1) * math.exp(-(t - t0) / tau))) for t in range(t0, t1 + 1)]
 b = [axes(100, 330, 620, 60, 'Zeit', 'Konzentration in mol/l', 62)]
@@ -616,7 +616,7 @@ b += [curve(relax(2.0, 0.4, 0, 50) + [(X(50), Y(1.4))] + relax(1.4, 0.6, 50, 100
       txt(X(25), Y(2.9), '[B]/[A] = 4', size=13), txt(X(80), Y(2.9), '[B]/[A] = 4', size=13)]
 save('gleichgewicht', 660, 390, b)
 
-# 39 Oxidation numbers of carbon: from methane to carbon dioxide
+# 62 Oxidation numbers of carbon: from methane to carbon dioxide
 b = [txt(450, 34, 'Oxidationszahl des Kohlenstoffs', size=16, bold=True)]
 steps = (('CH₄', 'Methan', '−4'), ('CH₃OH', 'Methanol', '−2'), ('HCHO', 'Methanal', '0'), ('HCOOH', 'Methansäure', '+2'), ('CO₂', 'Kohlenstoffdioxid', '+4'))
 for k, (f, n, oz) in enumerate(steps):
@@ -627,7 +627,7 @@ b += [arrow(80, 222, 820, 222, 3), txt(450, 248, 'Oxidation: mehr Bindungen zu O
       txt(450, 270, 'Reduktion: in Gegenrichtung', size=13)]
 save('oxidationszahlen', 900, 290, b)
 
-# 40 Benzene: two resonance structures and the real state
+# 63 Benzene: two resonance structures and the real state
 def hexagon(cx, cy, r, doubles=(), circle=False):
     p = on_ring(cx, cy, r, 6, -90)
     out = [f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="#f3f0ff" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>']
@@ -647,7 +647,7 @@ b = [hexagon(130, 140, 72, (0, 2, 4)), txt(285, 152, '↔', size=40, bold=True),
      txt(760, 274, '6 π-Elektronen delokalisiert', size=13), txt(760, 294, 'alle C–C-Bindungen 139 pm', size=13)]
 save('benzol', 900, 320, b)
 
-# 41 Protein structure levels
+# 64 Protein structure levels
 b = []
 cols = ['#ff8787', '#74c0fc', '#8ce99a', '#ffd43b', '#b197fc', '#ffa94d']
 # primary: a chain of beads
@@ -681,7 +681,7 @@ b += [txt(710, 100, 'α', size=16, bold=True), txt(780, 100, 'β', size=16, bold
 b += [txt(450, 312, 'Denaturierung zerstört die räumliche Struktur; die Primärstruktur bleibt erhalten.', size=13, bold=True)]
 save('proteinebenen', 880, 336, b)
 
-# 42 Acid or conjugate base: share of each form against the pH (acetic acid, pKs 4,75)
+# 65 Acid or conjugate base: share of each form against the pH (acetic acid, pKs 4,75)
 X = lambda ph: 100 + ph * 52; Y = lambda f: 320 - f * 250
 def share(ph): return 1 / (1 + 10 ** (ph - 4.75))
 b = [axes(100, 320, 620, 50, 'pH-Wert', 'Anteil', 56)]
