@@ -18,6 +18,8 @@ export function setCourse(course) {
     SOURCES: course.sources,
     PRIMARY: course.sources.find((s) => s.primary) || course.sources[0],
     SUBJECTS: course.subjects.map((s) => s.name),
+    // Background reading beyond the exam: lessons only, no questions.
+    BACKGROUND: course.subjects.filter((s) => s.background).map((s) => s.name),
     ICON: Object.fromEntries(course.subjects.map((s) => [s.name, s.icon])),
     COLOR: Object.fromEntries(course.subjects.map((s) => [s.name, s.color])),
     // Learning path: topics in the subject order of course.json, within a subject in catalog order.

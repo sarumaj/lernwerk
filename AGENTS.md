@@ -182,7 +182,8 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   fails when the pool cannot fill the exam within it. The shares follow the ITB brochure's sample
   items (MedNat 5 of 8, Text 5 of 6, Diagramme 0 of 8: 0.6, 0.8, and 0.2 as our own allowance),
   recorded as the targets `MN-MIX`, `TV-MIX`, `DT-MIX` (conf A: eight sample items are a small basis).
-- `course.json`: subjects (with `generated: true` for subjects without stored questions), exam
+- `course.json`: subjects (with `generated: true` for subjects without stored questions, and
+  `background: true` for background reading beyond the exam: lessons only, no questions), exam
   formats (`kind`: default, `grouped` for reading passages, `facts`), `testDay` order, `facts`
   (word lists; `cases` and `caseOptions` for the number of patients, `female` the suffix that marks
   a female occupation, `genders`, `repeatedDiagnoses`; the build checks the lists fill every case
