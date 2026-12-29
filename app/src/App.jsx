@@ -7,7 +7,7 @@ import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
 import Mascot, { say } from './Mascot.jsx'
 import { Learn, Lesson } from './Learn.jsx'
 import { Recall, Blitz } from './Practice.jsx'
-import { LETTERS, QuestionBody, needsMaterial } from './Question.jsx'
+import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
@@ -406,7 +406,7 @@ function Session({ state, setState, qs, title, go }) {
       <div className="opts">
         {q.opts.map((option, n) => {
           const cls = done ? (n === q.a ? 'right' : n === pick ? 'wrong' : 'dim') : n === pick ? 'sel' : ''
-          return <button key={n} className={`opt ${cls}`} disabled={!!done} onClick={() => setPick(n)}><b>{LETTERS[n]}</b><span>{option}</span></button>
+          return <button key={n} className={`opt ${cls}`} disabled={!!done} onClick={() => setPick(n)}><b>{LETTERS[n]}</b><Rich html={option} /></button>
         })}
       </div>
 
@@ -426,10 +426,10 @@ function Session({ state, setState, qs, title, go }) {
             {done.secs > targetSecs(q) && t('fb.slow', { s: Math.round(done.secs), t: Math.round(targetSecs(q)) })}
           </div>
           <h3>{t('fb.solution')}</h3>
-          <p>{q.sol}</p>
+          <Rich as="p" html={q.sol} />
           <h3>{t('fb.why')}</h3>
           <ul className="why">
-            {q.opts.map((_, n) => n !== q.a && <li key={n} className={n === pick ? 'mine' : ''}><b>{LETTERS[n]}</b> {q.why[n]}</li>)}
+            {q.opts.map((_, n) => n !== q.a && <li key={n} className={n === pick ? 'mine' : ''}><b>{LETTERS[n]}</b> <Rich html={q.why[n]} /></li>)}
           </ul>
           <p className="muted small">{t('fb.study')} <a href={K.PRIMARY.url} target="_blank" rel="noreferrer">{K.PRIMARY.title}</a> · {t('fb.topic', { t: entry.topic })}</p>
           <div className="row"><button className="primary" onClick={next}>{i + 1 < queue.length ? t('next') : t('run.end')}</button><span className="muted small">Enter</span></div>
@@ -489,7 +489,7 @@ function Exam({ setState, qs, exam, go, onFinish }) {
       <QuestionBody q={q} />
       <div className="opts">
         {q.opts.map((option, n) => (
-          <button key={n} className={`opt ${answers[q.id] === n ? 'sel' : ''}`} onClick={() => setAnswers({ ...answers, [q.id]: n })}><b>{LETTERS[n]}</b><span>{option}</span></button>
+          <button key={n} className={`opt ${answers[q.id] === n ? 'sel' : ''}`} onClick={() => setAnswers({ ...answers, [q.id]: n })}><b>{LETTERS[n]}</b><Rich html={option} /></button>
         ))}
       </div>
       <div className="row">
@@ -532,14 +532,14 @@ function Result({ r, go }) {
             return (
               <li key={q.id}>
                 <button className="link" onClick={() => setOpen(open === n ? null : n)}>
-                  <span className={`dot ${ok ? 'ok' : given === undefined ? 'skip' : 'no'}`} />{n + 1}. {q.q}
+                  <span className={`dot ${ok ? 'ok' : given === undefined ? 'skip' : 'no'}`} />{n + 1}. <Rich html={q.q} />
                 </button>
                 {open === n && (
                   <div className="feedback">
                     {needsMaterial(q) && <QuestionBody q={q} compact />}
-                    <p><b>{t('res.yours')}</b> {given === undefined ? t('res.none') : `${LETTERS[given]} ${q.opts[given]}`}<br /><b>{t('res.correct')}</b> {LETTERS[q.a]} {q.opts[q.a]}</p>
-                    <p>{q.sol}</p>
-                    {given !== undefined && !ok && q.why[given] && <p className="muted">{q.why[given]}</p>}
+                    <p><b>{t('res.yours')}</b> {given === undefined ? t('res.none') : <>{LETTERS[given]} <Rich html={q.opts[given]} /></>}<br /><b>{t('res.correct')}</b> {LETTERS[q.a]} <Rich html={q.opts[q.a]} /></p>
+                    <Rich as="p" html={q.sol} />
+                    {given !== undefined && !ok && q.why[given] && <Rich as="p" className="muted" html={q.why[given]} />}
                   </div>
                 )}
               </li>

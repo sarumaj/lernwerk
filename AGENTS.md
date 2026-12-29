@@ -102,6 +102,7 @@ app/                      React 18 + Vite, bundled into one HTML file (vite-plug
 content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questions/<module>/, figures/,
                           targets.tsv + sources.tsv (the coverage rule)
 scripts/build_content.py  validates content, writes app/src/data.json and dist/coverage.md
+scripts/markup/           build-time rendering of LaTeX math (KaTeX, mhchem) and Markdown in the content
 scripts/coverage_rule.py  the coverage rule: targets.tsv against catalogue, lessons and questions
 scripts/assign_ids.py     gives new questions a stable id
 tests/                    unit tests (unittest)
@@ -135,7 +136,8 @@ python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figu
 make icons      # render the icons after changing app/icons/*.svg (needs libvips: vips)
 ```
 
-Building needs Node 24 (`.nvmrc`) and Python 3 with `requirements.txt` (Playwright). The PDFs use
+Building needs Node 24 (`.nvmrc`; also for `scripts/markup/`, installed by `make content`) and
+Python 3 with `requirements.txt` (Playwright). The PDFs use
 Playwright's Chromium (`python3 -m playwright install chromium`) or the browser `CHROME_PATH`
 names. Everything in `dist/` must come out of `make`; nothing in it is committed.
 
@@ -156,6 +158,13 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   "Aussagen I–III" format, options `A`–`E` with `*` on the correct one, `L` solution,
   `K expr ~ value` arithmetic check (plain arithmetic only: numbers, `+ - * / **`, parentheses),
   `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading passage.
+- Markup in every text field of questions, passages and lessons: LaTeX math `$…$` / `$$…$$`
+  (KaTeX, mhchem `\ce{}`), Markdown emphasis and code, and, with continuation lines (a line
+  starting with a plus and a space continues the field above), block Markdown: lists, tables,
+  fenced code. It is rendered at build time (`scripts/markup/`); a formula KaTeX cannot parse fails
+  the build with file and line. Raw HTML is escaped; links are checked (no `javascript:`), Markdown
+  images are off (figures go through `B` lines with credits). Code spans and fenced code keep `$`
+  literal. In `T`, `F` and `B` lines the first ` | ` separates the two parts.
 - "Aussagen I–III" (`Y format:i-iii`): exactly three `S` lines, shown as I, II, III below the
   question, and five options taken in order from `I_III_OPTIONS` in `build_content.py` („nur I“ …
   „I, II und III“, „keine der drei“); the build rejects anything else. Each distractor's
@@ -213,6 +222,13 @@ still points at the same questions.
   53–57 per letter).
 - Use sport and exercise-physiology contexts where they fit naturally. Do not lower the level for it.
 - German typography in content: decimal comma, „…“ quotes, real minus sign in formulas.
+- Formulas: plain Unicode (H₂O, Na⁺, 10⁻³, →) for short symbols in running text; LaTeX (`$…$`,
+  `$$…$$`) where Unicode gets awkward: fractions, nested exponents, roots, sums, nuclides
+  (`$\ce{^{226}_{88}Ra}$`) and reaction equations (`$\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$`). In
+  LaTeX the decimal comma is `{,}` (`$6{,}02 \cdot 10^{23}$`), multiplication `\cdot`. A dollar
+  sign in text is `\$`. Options of one question use one style (all LaTeX or all Unicode).
+- Markdown in content only where structure helps (a table or code in a lesson, a list in a
+  solution); a field spans several lines with continuation lines (starting with a plus and a space).
 
 ## Code conventions
 

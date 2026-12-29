@@ -1,5 +1,7 @@
 import { shuffle } from './store.js'
 
+const escape = (text) => String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
+
 /**
  * Fact learning: builds a fresh set of fictitious patients from the word lists in course.json (facts)
  * and the recall questions about them. As in the test, patients come in age groups whose surnames
@@ -64,11 +66,12 @@ export function factQuestions(cfg, patients, count) {
     asked.add(`${g}:${given(cfg, p, g)}:${want}`)
     const others = [...new Set(patients.map((o) => o[want]).filter((v) => v !== p[want]))]
     const opts = shuffle([p[want], ...shuffle(others).slice(0, 4)])
+    // Question fields are HTML (Rich, as rendered by the content build), so the generated text is escaped.
     questions.push({
       id: `facts-${questions.length}`, generated: true, cat: cfg.topic,
-      q: cfg.ask[`${g}-${want}`].replace('{x}', given(cfg, p, g)),
-      opts, a: opts.indexOf(p[want]), why: [],
-      sol: `${p.name}, ${p.age}, ${p.job}, ${p.trait}, ${p.diagnosis}`,
+      q: escape(cfg.ask[`${g}-${want}`].replace('{x}', given(cfg, p, g))),
+      opts: opts.map(escape), a: opts.indexOf(p[want]), why: [],
+      sol: escape(`${p.name}, ${p.age}, ${p.job}, ${p.trait}, ${p.diagnosis}`),
     })
   }
   return shuffle(questions)

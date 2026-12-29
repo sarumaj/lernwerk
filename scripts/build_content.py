@@ -28,13 +28,23 @@ Lesson files (lessons/*.txt):
     #KEY, Z goal, E introduction, = section title, - bullet, B file | caption, T term | definition,
     > example, ! key point, ? pitfall, F self-test question | answer
 
+Markup in every text field of questions, passages and lessons (rendered at build time by
+scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
+    $…$ / $$…$$     LaTeX math, inline / displayed, with KaTeX; \\ce{…} (mhchem) for chemistry; a
+                    decimal comma in math is {,} ($6{,}02 \\cdot 10^{23}$); \\$ is a dollar sign
+    Markdown        **bold**, *italic*, `code`; raw HTML is shown as text, not interpreted
+    + text          a line starting with "+ " continues the field above on a new line, so a field
+                    can hold block Markdown: lists, tables, fenced code (```python … ```, highlighted)
+Plain Unicode (H₂O, 10⁻³, →) stays allowed and is the better choice for short inline symbols.
+A formula KaTeX cannot parse fails the build with its file and line.
+
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
 to dist/coverage.md. `--ratchet` raises the rule's floors to today's counts first.
 With --inline-figures (make offline) external figures become data: URLs inside data.json.
 """
-import ast, base64, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
+import ast, base64, collections, html, json, operator, pathlib, re, shutil, subprocess, sys, xml.etree.ElementTree
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I leaves the script's folder out
 import coverage_rule as coverage  # noqa: E402
@@ -44,6 +54,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 INLINE_FIGURES = '--inline-figures' in sys.argv[1:]
 # The options a format:i-iii question chooses five of, in this order: which statements follow.
 I_III_OPTIONS = ['nur I', 'nur II', 'nur III', 'nur I und II', 'nur I und III', 'nur II und III', 'I, II und III', 'keine der drei']
+# "+ " at the start of a line continues the field above; inside a field the break is kept as this
+# character until the markup is rendered.
+CONTINUATION, LINE_BREAK = re.compile(r'\n\+(?: |(?=\n)|$)'), '\x1f'
+MARKUP = ROOT/'scripts/markup'
 MIME = {'.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml'}
 LETTERS = 'ABCDE'
 QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
@@ -147,11 +161,12 @@ def read_questions(course_dir, catalog, errors):
     questions, passages, ids = [], {}, set()
     for path in sorted(course_dir.glob('questions/*/*.txt'), key=lambda p: (int(p.parent.name), p.name)):
         module = int(path.parent.name)
-        for block in re.split(r'\n\s*\n', path.read_text(encoding='utf8').strip()):
-            lines = block.strip().split('\n')
+        for start, block in blocks(path):
+            lines = CONTINUATION.sub(LINE_BREAK, block).split('\n')
+            src = (path.relative_to(course_dir).as_posix(), start, block.split('\n'))
             if lines[0].startswith('@'):
                 pid, _, title = lines[0][1:].partition(' ')
-                passages[pid] = dict(title=title, text=lines[1:])
+                passages[pid] = dict(title=title, text=lines[1:], _src=src)
                 continue
             key = lines[0][1:].strip()
             given = [line[2:].strip() for line in lines[1:] if line.startswith('I ')]
@@ -163,7 +178,7 @@ def read_questions(course_dir, catalog, errors):
             elif not QUESTION_ID.match(qid): errors.append(f'{qid}: id must look like KEY-x (letters, digits, one hyphen)')
             elif qid in ids: errors.append(f'{qid}: duplicate id')
             ids.add(qid)
-            q = dict(id=qid, module=module, cat=key, opts=[], why=[''] * 5, a=None, q='', sol='')
+            q = dict(id=qid, module=module, cat=key, opts=[], why=[''] * 5, a=None, q='', sol='', _src=src)
             check = None
             for line in lines[1:]:
                 tag, _, text = line.partition(' ')
@@ -213,6 +228,67 @@ def read_questions(course_dir, catalog, errors):
     return questions, passages
 
 
+def render_markup(course_dir, questions, passages, lessons, errors):
+    """Replaces every text field by its HTML (scripts/markup/render.mjs: KaTeX, mhchem, Markdown), in
+    one call to Node for the whole course, and writes the matching style sheet to app/src/markup.css."""
+    fields, src = [], None
+    def add(owner, *keys):
+        for key in keys:
+            if isinstance(owner.get(key) if isinstance(owner, dict) else owner[key], str): fields.append((owner, key, src))
+    for q in questions:
+        src = q.pop('_src', None)
+        add(q, 'q', 'sol')
+        for name in ('stem', 'claims', 'opts', 'why'):
+            for i, text in enumerate(q.get(name, [])):
+                if text: add(q[name], i)
+    for p in passages.values():
+        src = p.pop('_src', None)
+        add(p, 'title'); add(p['text'], *range(len(p['text'])))
+    for lesson in lessons.values():
+        src = lesson.pop('_src', None)
+        add(lesson, 'intro', 'example', 'remember', 'pitfall'); add(lesson['goals'], *range(len(lesson['goals'])))
+        for section in lesson['sections']:
+            add(section, 'title'); add(section['points'], *range(len(section['points'])))
+        for figure in lesson['figures']:
+            figure['alt'] = re.sub(r'[$*`]|\\[a-z]+', '', figure['caption'].replace(LINE_BREAK, ' ')); add(figure, 'caption')
+        for pair in lesson['terms'] + lesson['quiz']: add(pair, 0, 1)
+    if not (MARKUP/'node_modules').exists():
+        errors.append('markup: scripts/markup has no node_modules (run: npm ci --prefix scripts/markup)')
+        return
+    texts = [owner[key].replace(LINE_BREAK, '\n') for owner, key, _ in fields]
+    run = subprocess.run(['node', str(MARKUP/'render.mjs')], input=json.dumps(texts), capture_output=True, text=True, check=False)
+    if run.returncode:
+        errors.append(f'markup: render.mjs failed: {run.stderr.strip()[-500:]}')
+        return
+    for (owner, key, where), text, result in zip(fields, texts, json.loads(run.stdout)):
+        if 'error' in result: errors.append(f'{locate(where, text)}: {result["error"]}')
+        else: owner[key] = result['html']
+    for q in questions:
+        if len(set(q['opts'])) != len(q['opts']): errors.append(f'{q["id"]}: two options look the same once rendered')
+    css = subprocess.run(['node', str(MARKUP/'render.mjs'), '--css'], capture_output=True, text=True, check=True).stdout
+    target = ROOT/'app/src/markup.css'
+    if not target.exists() or target.read_text(encoding='utf8') != css: target.write_text(css, encoding='utf8')
+
+
+def locate(where, text):
+    """file:line of a field, from its block's source (file, first line, lines): the line that holds
+    the field's first line, else the block's first line."""
+    if not where: return 'markup'
+    path, start, lines = where
+    first = text.split('\n')[0].strip()
+    return f'{path}:{next((start + n for n, line in enumerate(lines) if first and first in line), start)}'
+
+
+def blocks(path):
+    """The blank-line separated blocks of a content file, each with the number of its first line."""
+    start, block = None, []
+    for n, line in enumerate(path.read_text(encoding='utf8').splitlines() + [''], 1):
+        if line.strip(): start, block = start or n, block + [line]
+        elif block:
+            yield start, '\n'.join(block).strip()
+            start, block = None, []
+
+
 def check_i_iii(q):
     """A format:i-iii question has three statements and five options from I_III_OPTIONS in their order;
     statements belong to that format only."""
@@ -238,13 +314,14 @@ def read_lessons(course_dir, course_id, catalog, errors):
     credits = json.loads(credits_file.read_text(encoding='utf8')) if credits_file.exists() else {}
     lessons = {}
     for path in sorted((course_dir/'lessons').glob('*.txt')):
-        for block in re.split(r'\n\s*\n', path.read_text(encoding='utf8').strip()):
-            lines = block.strip().split('\n')
+        for start, block in blocks(path):
+            lines = CONTINUATION.sub(LINE_BREAK, block).split('\n')
+            src = (path.relative_to(course_dir).as_posix(), start, block.split('\n'))
             key = lines[0][1:].strip()
             lesson = dict(goals=[], intro='', sections=[], figures=[], terms=[], example='', remember='', pitfall='', quiz=[])
             for line in lines[1:]:
                 tag, _, text = line.partition(' ')
-                parts = [x.strip() for x in text.split(' | ')]
+                parts = [x.strip() for x in text.split(' | ', 1)]  # once: the second part may hold a Markdown table
                 if tag == '=': lesson['sections'].append(dict(title=text, points=[]))
                 elif tag == '-':
                     if not lesson['sections']: lesson['sections'].append(dict(title='Das Wichtigste', points=[]))
@@ -278,6 +355,7 @@ def read_lessons(course_dir, course_id, catalog, errors):
             if key in videos: lesson['video'] = videos[key]
             if key not in catalog or key in lessons: errors.append(f'lesson {key}: unknown or duplicate')
             if sum(len(s['points']) for s in lesson['sections']) < 3 or not lesson['remember'] or not lesson['pitfall']: errors.append(f'lesson {key}: incomplete')
+            lesson['_src'] = src
             lessons[key] = lesson
     return lessons, videos, planned, credits
 
@@ -339,6 +417,7 @@ def build(course_dir, raise_floors=False):
         report = coverage.report(course, targets, pools, warnings)
     for q in questions:
         q.pop('labels', None); q.pop('chart', None)
+    render_markup(course_dir, questions, passages, lessons, errors)
     if errors or without_lesson or uncovered:
         print('\n'.join(errors))
         return None

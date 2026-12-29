@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { say } from './Mascot.jsx'
 import { K, subjectStyle } from './course.js'
 import { t, unit } from './i18n.js'
+import { Rich } from './Question.jsx'
 
 /** YouTube embed that is only loaded after a click; from file:// YouTube refuses playback, so a new tab opens instead. */
 function Video({ video, topic }) {
@@ -32,9 +33,9 @@ function Quiz({ items }) {
     <ol className="quiz">
       {items.map(([question, answer], n) => (
         <li key={n}>
-          <span>{question}</span>
-          {open[n] ? <p className="answer">{answer}</p> : <button className="mini noprint" onClick={() => setOpen({ ...open, [n]: true })}>{t('lesson.reveal')}</button>}
-          <p className="answer printonly">{answer}</p>
+          <Rich className="quiz-q" html={question} />
+          {open[n] ? <Rich as="p" className="answer" html={answer} /> : <button className="mini noprint" onClick={() => setOpen({ ...open, [n]: true })}>{t('lesson.reveal')}</button>}
+          <Rich as="p" className="answer printonly" html={answer} />
         </li>
       ))}
     </ol>
@@ -48,7 +49,7 @@ export function Lesson({ k, state, setState, go }) {
   const inSubject = K.PATH.filter((x) => CAT[x].subject === entry.subject)
   const qs = QUESTIONS.filter((q) => q.cat === k)
   const isFacts = K.FACTS && K.FACTS.subject === entry.subject
-  const minutes = Math.max(2, Math.round((JSON.stringify(lesson).replace(/<svg.*?<\/svg>/g, '').split(' ').length) / 130))
+  const minutes = Math.max(2, Math.round((JSON.stringify(lesson).replace(/<svg.*?<\/svg>/g, '').replace(/<[^>]*>/g, '').split(' ').length) / 130))
   useEffect(() => { say('learn', 'think') }, [k])
   const markRead = () => setState((s) => ({ ...s, read: { ...s.read, [k]: true } }))
   return (
@@ -61,24 +62,24 @@ export function Lesson({ k, state, setState, go }) {
       </div>
       <p className="eyebrow">{ICON[entry.subject]} {entry.section} · {t('lesson.eyebrow', { i: inSubject.indexOf(k) + 1, n: inSubject.length, m: minutes })}</p>
       <h1>{entry.topic}</h1>
-      {lesson.goals.length > 0 && <div className="box goals"><b>{t('lesson.goals')}</b><ul>{lesson.goals.map((g, n) => <li key={n}>{g}</li>)}</ul></div>}
-      {lesson.intro && <p className="intro">{lesson.intro}</p>}
+      {lesson.goals.length > 0 && <div className="box goals"><b>{t('lesson.goals')}</b><ul>{lesson.goals.map((g, n) => <li key={n}><Rich html={g} /></li>)}</ul></div>}
+      {lesson.intro && <Rich as="p" className="intro" html={lesson.intro} />}
       {lesson.sections.map((section, n) => (
         <React.Fragment key={n}>
-          <h2 className="section-title"><i>{n + 1}</i>{section.title}</h2>
-          <ul className="points">{section.points.map((p, m) => <li key={m}>{p}</li>)}</ul>
+          <h2 className="section-title"><i>{n + 1}</i><Rich html={section.title} /></h2>
+          <ul className="points">{section.points.map((p, m) => <li key={m}><Rich html={p} /></li>)}</ul>
           {lesson.figures.filter((f) => f.after === n).map((f, m) => (
             <figure key={m}>
-              {f.src ? <div><img src={f.src} alt={f.caption} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
-              <figcaption>{f.caption} <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}</span></figcaption>
+              {f.src ? <div><img src={f.src} alt={f.alt} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
+              <figcaption><Rich html={f.caption} /> <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}</span></figcaption>
             </figure>
           ))}
         </React.Fragment>
       ))}
-      {lesson.terms.length > 0 && (<><h3>{t('lesson.terms')}</h3><dl className="terms">{lesson.terms.map(([term, text]) => <div key={term}><dt>{term}</dt><dd>{text}</dd></div>)}</dl></>)}
-      {lesson.example && <div className="box example"><b>{t('lesson.example')}</b>{lesson.example}</div>}
-      <div className="box remember"><b>{t('lesson.remember')}</b>{lesson.remember}</div>
-      <div className="box pitfall"><b>{t('lesson.pitfall')}</b>{lesson.pitfall}</div>
+      {lesson.terms.length > 0 && (<><h3>{t('lesson.terms')}</h3><dl className="terms">{lesson.terms.map(([term, text]) => <div key={term}><dt><Rich html={term} /></dt><dd><Rich html={text} /></dd></div>)}</dl></>)}
+      {lesson.example && <div className="box example"><b>{t('lesson.example')}</b><Rich html={lesson.example} /></div>}
+      <div className="box remember"><b>{t('lesson.remember')}</b><Rich html={lesson.remember} /></div>
+      <div className="box pitfall"><b>{t('lesson.pitfall')}</b><Rich html={lesson.pitfall} /></div>
       {lesson.quiz.length > 0 && (<><h3>{t('lesson.quiz')}</h3><p className="muted small noprint">{t('lesson.quiz.sub')}</p><Quiz items={lesson.quiz} /></>)}
       <div className="noprint">
         <h3>{t('lesson.video')}</h3>

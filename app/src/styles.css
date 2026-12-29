@@ -176,7 +176,7 @@ figure svg, figure img { width: 100%; height: auto; display: block; } .credit { 
 .terms { margin: 0 0 14px; display: grid; gap: 6px; } .terms div { display: grid; grid-template-columns: minmax(110px, 30%) 1fr; gap: 12px; padding: 8px 12px; background: var(--soft); border-radius: 12px; }
 .terms dt { font-weight: 800; } .terms dd { margin: 0; }
 @media (max-width: 520px) { .terms div { grid-template-columns: 1fr; gap: 0; } }
-.quiz { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 10px; } .quiz li span { font-weight: 700; margin-right: 10px; }
+.quiz { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 10px; } .quiz li .quiz-q { font-weight: 700; margin-right: 10px; }
 .answer { margin: 4px 0 0; padding: 6px 10px; background: var(--ok-soft); border-radius: 10px; } .printonly { display: none; }
 @media print {
   body { background: #fff; color: #000; } .top, .tabsbar, .mascot, footer, .noprint { display: none !important; } .printonly { display: block; }

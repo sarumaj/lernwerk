@@ -36,8 +36,11 @@ jobs:
 
       # The figures are Git LFS objects, not fetched here: the build copies their pointers, which
       # is enough to validate the content and build the bundle.
+      # The content build renders formulas and Markdown with Node (scripts/markup/).
       - name: Validate the content
-        run: python3 -I scripts/build_content.py
+        run: |
+          npm ci --prefix scripts/markup --ignore-scripts --no-fund
+          python3 -I scripts/build_content.py
 
       - name: Unit tests
         run: python3 -I -m unittest discover -s tests
@@ -61,10 +64,10 @@ jobs:
       # also catches a lock file that npm would write differently (a field missing, a stale entry).
       - name: Lock files in sync
         run: |
-          for dir in app server e2e; do
+          for dir in app server e2e scripts/markup; do
             (cd "$dir" && npm install --package-lock-only --ignore-scripts --no-audit --no-fund)
           done
-          git diff --exit-code -- app/package-lock.json server/package-lock.json e2e/package-lock.json
+          git diff --exit-code -- app/package-lock.json server/package-lock.json e2e/package-lock.json scripts/markup/package-lock.json
 
       - name: Install
         run: |
@@ -76,6 +79,7 @@ jobs:
         run: |
           (cd app && npm audit --omit=dev)
           (cd server && npm audit --omit=dev)
+          (cd scripts/markup && npm audit --omit=dev)
 
       - name: Build the app
         working-directory: app
@@ -99,6 +103,7 @@ jobs:
       - name: Build the app
         run: |
           apt-get update -qq && apt-get install -y -qq --no-install-recommends python3 >/dev/null
+          npm ci --prefix scripts/markup --ignore-scripts --no-fund
           python3 -I scripts/build_content.py
           cd app && npm ci --ignore-scripts --no-fund && npx vite build
 

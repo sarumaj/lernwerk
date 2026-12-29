@@ -51,6 +51,10 @@ opens in a new tab instead, because YouTube refuses playback there.
   `scripts/build_content.py`).
 - `scripts/build_content.py` validates the content and writes `app/src/data.json`; with
   `scripts/coverage_rule.py` it checks a course's `targets.tsv` and reports in `dist/coverage.md`.
+- `scripts/markup/render.mjs` renders the markup of the course text at build time: LaTeX math
+  (`$…$`, `$$…$$`, KaTeX, with `\ce{…}` from mhchem for chemistry) and a Markdown subset (emphasis,
+  lists, tables, highlighted code). The app and the booklets receive finished HTML and MathML plus
+  one style sheet (`app/src/markup.css`, KaTeX's fonts inlined); no KaTeX code runs in the browser.
 - `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless
   Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
@@ -65,7 +69,8 @@ make content    # validate only
 make ratchet    # raise the coverage floors to today's question counts
 ```
 
-Requirements for building: Node 24 (`.nvmrc`) for the app; Python 3 with the packages of
+Requirements for building: Node 24 (`.nvmrc`) for the app and the markup (`make content` installs
+`scripts/markup/` once with `npm ci`); Python 3 with the packages of
 `requirements.txt` and Playwright's Chromium (`python3 -m playwright install chromium`, or
 `CHROME_PATH` pointing to a Chrome) for the PDFs.
 

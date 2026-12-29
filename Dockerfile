@@ -3,9 +3,13 @@
 # (server/), which also stores progress under /data. Build: docker build -t lernwerk .
 # The figures are Git LFS objects: check out with LFS (git lfs pull) before building.
 
-# ---- content: validate the courses, write app/src/data.json and the figures --------------------
-FROM docker.io/library/python:3.14-slim-bookworm@sha256:4d84f2ac464feeb211ba2fdc3e8766446938404b01ab71b16171404119d20b85 AS content
+# ---- content: validate the courses, write app/src/data.json, markup.css and the figures ---------
+# Node's full image brings Python 3 too: the build renders formulas and Markdown with Node
+# (scripts/markup/) and is driven by Python.
+FROM docker.io/library/node:24-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f AS content
 WORKDIR /src
+COPY scripts/markup/package.json scripts/markup/package-lock.json scripts/markup/
+RUN npm ci --prefix scripts/markup --no-audit --no-fund
 COPY scripts/ scripts/
 COPY content/ content/
 RUN mkdir -p app/src app/public && python3 -I scripts/build_content.py
@@ -17,6 +21,7 @@ COPY app/package.json app/package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY app/ ./
 COPY --from=content /src/app/src/data.json src/data.json
+COPY --from=content /src/app/src/markup.css src/markup.css
 COPY --from=content /src/app/public/figures/ public/figures/
 RUN npx vite build
 
@@ -32,6 +37,7 @@ RUN pip3 install --no-cache-dir --break-system-packages -r requirements.txt
 COPY scripts/ scripts/
 COPY content/ content/
 COPY --from=content /src/app/src/data.json app/src/data.json
+COPY --from=content /src/app/src/markup.css app/src/markup.css
 COPY --from=app /src/dist/app/ dist/app/
 RUN python3 -I scripts/build_pdf.py tmsnat
 

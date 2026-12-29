@@ -6,3 +6,4 @@ dist/
 __pycache__/
 e2e/test-results/
 app/public/config.json
+app/src/markup.css

@@ -3,8 +3,8 @@ Z Du kannst die Potenzgesetze anwenden und mit Zehnerpotenzen im Kopf rechnen.
 Z Du kannst Logarithmen zur Basis 10 bestimmen und mit lg 2 und lg 3 abschätzen.
 E Sehr große und sehr kleine Zahlen schreibt man als Zehnerpotenzen. Der Logarithmus ist die Umkehrung: Er fragt nach der Hochzahl. pH-Wert, Dezibel und Halbwertszeiten sind ohne diese beiden Werkzeuge nicht zu rechnen, und im Test gibt es keinen Taschenrechner.
 = Potenzen
-- Potenzgesetze: aᵐ·aⁿ = aᵐ⁺ⁿ · aᵐ/aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐ·ⁿ · a⁻ⁿ = 1/aⁿ · a⁰ = 1
-- Wurzel als Potenz: √a = a hoch ½
+- Potenzgesetze: $a^m \cdot a^n = a^{m+n}$ · $\dfrac{a^m}{a^n} = a^{m-n}$ · $(a^m)^n = a^{m \cdot n}$ · $a^{-n} = \dfrac{1}{a^n}$ · $a^0 = 1$
+- Wurzel als Potenz: $\sqrt{a} = a^{1/2}$
 - Zehnerpotenzen: Zahlen und Exponenten getrennt rechnen
 - Wichtige Zweierpotenzen: 2⁵ = 32, 2⁸ = 256, 2¹⁰ = 1024 ≈ 10³
 = Logarithmus
