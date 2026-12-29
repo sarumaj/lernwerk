@@ -23,16 +23,24 @@ export function drawExam(exam, pool, subjectOf, shuffle) {
   }
   const out = []
   if (exam.kind === 'grouped') {
-    const passages = shuffle([...new Set(pool.map((q) => q.passage))]).map((id) => pool.filter((q) => q.passage === id))
-    const skipped = []
-    for (const qs of passages) {
-      if (out.length >= n) break
-      const part = qs.slice(0, n - out.length)
-      if (fits(part)) take(part, out)
-      else skipped.push(qs)
+    // A passage that mixes formats can make one random order fail where another fits: a few tries.
+    const ids = [...new Set(pool.map((q) => q.passage))]
+    for (let attempt = 0; ; attempt++) {
+      out.length = 0
+      for (const f in used) delete used[f]
+      const passages = shuffle(ids).map((id) => pool.filter((q) => q.passage === id))
+      const skipped = []
+      for (const qs of passages) {
+        if (out.length >= n) break
+        const part = qs.slice(0, n - out.length)
+        if (fits(part)) take(part, out)
+        else skipped.push(qs)
+      }
+      if (out.length >= n || attempt >= 20) {
+        for (const qs of skipped) if (out.length < n) out.push(...qs.slice(0, n - out.length))
+        return out
+      }
     }
-    for (const qs of skipped) if (out.length < n) out.push(...qs.slice(0, n - out.length))
-    return out
   }
   const subjects = [...new Set(exam.subjects)]
   const quota = Object.fromEntries(subjects.map((s) => [s, Math.round((pool.filter((q) => subjectOf(q) === s).length / pool.length) * n)]))

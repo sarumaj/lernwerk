@@ -294,7 +294,9 @@ def read_lessons(course_dir, course_id, catalog, errors):
 def check_format_shares(course, catalog, questions):
     """An exam's formatShare ({"i-iii": 0.6}: at most floor(share x count) questions of that answer
     format per draw, app/src/exam.js) must name a format the course uses and leave enough other
-    questions (whole passages for a grouped exam) to fill the exam without breaking the cap."""
+    questions (whole passages for a grouped exam) to fill the exam without breaking the cap. The
+    check fills greedily, fewest capped questions first: exact for one capped format, cautious for
+    several (it may refuse a pool that some other choice of passages could fill)."""
     errors = []
     for exam in course['exams']:
         shares = exam.get('formatShare')

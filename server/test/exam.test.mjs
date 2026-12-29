@@ -50,3 +50,11 @@ test('a grouped exam skips passages that would pass the cap and keeps passages w
     for (let i = 0; i < 20; i += 5) assert.equal(new Set(qs.slice(i, i + 5).map((q) => q.passage)).size, 1)
   }
 })
+
+test('a grouped exam with mixed passages finds an order that keeps the cap', () => {
+  const mixed = (p, k) => Array.from({ length: 5 }, (_, i) => ({ id: `${p}-${i}`, s: 'A', passage: p, ...(i < k ? { format: 'i-iii' } : {}) }))
+  const pool = [...mixed('P1', 4), ...mixed('P2', 2), ...mixed('P3', 2)]
+  const exam = { subjects: ['A'], count: 10, kind: 'grouped', formatShare: { 'i-iii': 0.5 } }
+  for (let run = 0; run < 100; run++) assert.ok(count(drawExam(exam, pool, subjectOf, shuffle), 'i-iii') <= 5)
+})
+

@@ -121,7 +121,7 @@ def course_positions(course='tmsnat'):
 
 def splice(question_text, blocks):
     """question_text with its format:i-iii + source:ai-checked blocks replaced by blocks, ids kept."""
-    old = question_text.rstrip('\n').split('\n\n')
+    old = re.split(r'\n\s*\n', question_text.strip())
     slots = [i for i, b in enumerate(old) if 'source:ai-checked' in b and 'format:i-iii' in b]
     if len(slots) != len(blocks): raise ValueError(f'{len(slots)} blocks to replace, {len(blocks)} given')
     for i, new in zip(slots, blocks):

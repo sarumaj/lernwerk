@@ -31,6 +31,9 @@ class Limit(unittest.TestCase):
             self.assertGreaterEqual(binomial_tail(n, k), 0.05, n)
             self.assertLess(binomial_tail(n, k + 1), 0.05, n)
 
+    def test_large_subjects_do_not_overflow(self):
+        self.assertTrue(300 < cue_rule.limit(1500) < 330)
+
     def test_a_tie_for_the_longest_option_is_no_cue(self):
         self.assertFalse(cue_rule.longest_correct(dict(a=0, opts=['abc', 'abc', 'a', 'b', 'c'])))
         self.assertTrue(cue_rule.longest_correct(dict(a=1, opts=['ab', 'abc', 'a', 'b', 'c'])))
@@ -39,6 +42,7 @@ class Limit(unittest.TestCase):
 class Ceilings(unittest.TestCase):
     def run_rule(self, questions, cues=None, ratchet=False):
         with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d)/'targets.tsv').write_text('', encoding='utf8')
             if cues is not None: (pathlib.Path(d)/'cues.tsv').write_text('# note\nsubject\tceiling\n' + cues, encoding='utf8')
             errors = []
             rows = cue_rule.check(pathlib.Path(d), ['Biologie', 'Chemie'], CATALOG, questions, errors, ratchet)
@@ -48,13 +52,17 @@ class Ceilings(unittest.TestCase):
     def biology(self, longest):
         return [q('B1', i % 5, i < longest) for i in range(20)]  # limit(20) = 7
 
-    def test_within_chance_passes_without_a_file(self):
-        rows, errors, _ = self.run_rule(self.biology(7))
+    def test_within_chance_passes_with_an_empty_file(self):
+        rows, errors, _ = self.run_rule(self.biology(7), '')
         self.assertEqual(errors, [])
         self.assertEqual(rows[0]['excess'], 0)
 
+    def test_a_course_with_targets_must_keep_the_file(self):
+        _, errors, _ = self.run_rule(self.biology(7))
+        self.assertTrue(any('cues.tsv missing' in e for e in errors), errors)
+
     def test_above_chance_fails_without_a_ceiling(self):
-        _, errors, _ = self.run_rule(self.biology(10))
+        _, errors, _ = self.run_rule(self.biology(10), '')
         self.assertTrue(any('excess 3 is above its ceiling 0' in e for e in errors), errors)
 
     def test_a_ceiling_allows_the_old_excess_but_not_more(self):

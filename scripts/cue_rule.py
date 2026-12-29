@@ -10,7 +10,9 @@ probability of at least 5 %. What a subject has above that is its excess.
 
 cues.tsv (tab-separated; lines starting with # are comments; header `subject ceiling`) holds the
 excess each subject may have, for the subjects that still carry the cue from before the rule. It
-works like the coverage floors, the other way round: a subject without a row has the ceiling 0.
+works like the coverage floors, the other way round: a subject without a row has the ceiling 0. A
+course with a targets.tsv must keep the file (at least its header), so it cannot be dropped and
+brought back with higher ceilings.
 The build fails when a subject's excess is above its ceiling (new questions made the cue worse) and
 when it is below (the ceiling must come down: `make ratchet`). `--compare OLD NEW` fails if NEW
 raises a ceiling or adds one (CI compares a pull request with its base, when the base has a
@@ -29,7 +31,8 @@ def limit(n):
     tail = 1.0  # P(X >= k), starting at k = 0
     for k in range(n + 1):
         if tail < ALPHA: return k - 1
-        tail -= math.comb(n, k) * P_CHANCE ** k * (1 - P_CHANCE) ** (n - k)
+        tail -= math.exp(math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
+                         + k * math.log(P_CHANCE) + (n - k) * math.log(1 - P_CHANCE))  # P(X = k), in logs for large n
     return n
 
 
@@ -60,6 +63,8 @@ def check(course_dir, subjects, catalog, questions, errors, ratchet=False):
     Returns the rows for the report. ratchet lowers the ceilings to today's excess, provided
     errors holds nothing and no subject is above its ceiling."""
     path = course_dir/'cues.tsv'
+    if not path.exists() and (course_dir/'targets.tsv').exists():
+        errors.append(f'{path.name} missing: a course with a targets.tsv keeps one, at least its header line')
     ceilings = read_ceilings(path.read_text(encoding='utf8'), errors) if path.exists() else {}
     rows = []
     for subject in subjects:
