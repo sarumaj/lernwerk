@@ -174,8 +174,9 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   explanation names the statements it gets wrong and the typical mistake behind them.
   `scripts/i_iii.py gen SPEC` writes such questions from a compact spec (three `S+`/`S-` lines with
   statement, reason and typical mistake; its docstring has the format) and picks the options so the
-  letters stay balanced and the key is not the longest option too often; `splice` puts a fixed batch
-  back with its ids. Keep the specs out of the repository: the question files are the source.
+  letters stay balanced and the key is not the longest option too often; `splice` puts fixed
+  questions back: each block names its target by an `I` line, and nothing else in the file changes.
+  Keep the specs out of the repository: the question files are the source.
 - Simulation mix: an exam's `formatShare` (`{"i-iii": 0.6}`) caps the questions of an answer format
   per draw at ⌊share × count⌋ (`app/src/exam.js`, tested in `server/test/exam.test.mjs`); the build
   fails when the pool cannot fill the exam within it. The shares follow the ITB brochure's sample

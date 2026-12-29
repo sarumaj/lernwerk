@@ -59,11 +59,38 @@ class Generate(unittest.TestCase):
 
 
 class Splice(unittest.TestCase):
-    def test_regenerated_blocks_keep_their_ids_and_other_blocks_stay(self):
-        old = '#MN0\nI MN0-1\nQ alt\n\n#MN1\nI MN1-abc123\nY format:i-iii source:ai-checked\nQ alt\n'
-        new = i_iii.splice(old, ['#MN1\nY format:i-iii source:ai-checked\nQ neu'])
-        self.assertEqual(new, '#MN0\nI MN0-1\nQ alt\n\n#MN1\nI MN1-abc123\nY format:i-iii source:ai-checked\nQ neu\n')
-        with self.assertRaises(ValueError): i_iii.splice(old, ['#MN2\nQ neu'])
+    OLD = ('#MN0\nI MN0-1\nQ alt\n\n'
+           '#MN1\nI MN1-a\nY format:i-iii source:ai-checked\nQ alt a\n\n'
+           '#MN1\nI MN1-b\nY format:i-iii source:ai-checked\nQ alt b\n')
+
+    def test_only_the_named_question_changes_and_keeps_its_id(self):
+        new = i_iii.splice(self.OLD, ['#MN1\nY format:i-iii source:ai-checked\nI MN1-b\nQ neu b'])
+        self.assertEqual(new, self.OLD.replace('Q alt b', 'Q neu b'))
+
+    def test_older_ai_checked_questions_stay_untouched(self):
+        new = i_iii.splice(self.OLD, ['#MN1\nI MN1-a\nY format:i-iii source:ai-checked\nQ neu a'])
+        self.assertIn('I MN1-b\nY format:i-iii source:ai-checked\nQ alt b', new)
+        self.assertIn('#MN0\nI MN0-1\nQ alt', new)
+
+    def test_slips_are_refused(self):
+        cases = {
+            'no id': '#MN1\nQ neu',
+            'unknown id': '#MN1\nI MN1-x\nQ neu',
+            'other key': '#MN2\nI MN1-a\nQ neu',
+            'not i-iii': '#MN0\nI MN0-1\nQ neu',
+        }
+        for name, block in cases.items():
+            with self.subTest(name), self.assertRaises(ValueError): i_iii.splice(self.OLD, [block])
+        with self.assertRaises(ValueError):
+            i_iii.splice(self.OLD, ['#MN1\nI MN1-a\nQ x', '#MN1\nI MN1-a\nQ y'])
+
+    def test_gen_passes_the_id_through_for_splice(self):
+        block = i_iii.generate(i_iii.parse('#MN1\nI MN1-b\n' + SPEC.split('\n', 1)[1].split('\n\n')[0]),
+                               collections.Counter({i: 0 for i in range(5)}))[0][0]
+        new = i_iii.splice(self.OLD, [block])
+        self.assertIn('I MN1-a\nY format:i-iii source:ai-checked\nQ alt a', new)
+        self.assertNotIn('Q alt b', new)
+        self.assertEqual(new.count('I MN1-b'), 1)
 
 
 if __name__ == '__main__':

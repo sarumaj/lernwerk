@@ -22,8 +22,9 @@ and avoids making the correct option the longest one more often than chance (scr
 The solution (L) and each distractor's explanation (a–e) are built from the statements' reasons
 and mistakes. The blocks have no I line: run scripts/assign_ids.py after pasting them, or splice.
 
-splice replaces the blocks of QUESTION_FILE that carry both format:i-iii and source:ai-checked,
-in order, with the regenerated ones, keeping their ids (for fixing a batch after a review).
+splice is for fixing a batch after a review: each regenerated block names the question it
+replaces by an I line (put `I <id>` into the spec block; gen passes it through), and only those
+questions of QUESTION_FILE change. Every other block, older ai-checked ones included, stays as it is.
 """
 import collections, itertools, pathlib, re, sys
 
@@ -120,15 +121,32 @@ def course_positions(course='tmsnat'):
 
 
 def splice(question_text, blocks):
-    """question_text with its format:i-iii + source:ai-checked blocks replaced by blocks, ids kept."""
+    """question_text with the questions named by the blocks' I lines replaced by those blocks.
+
+    A block without an I line, an id the file lacks or holds twice, an id given twice, a key that
+    differs from the file's, or a target that is not an I–III question is refused, so a slip
+    cannot overwrite a question nobody meant to touch."""
     old = re.split(r'\n\s*\n', question_text.strip())
-    slots = [i for i, b in enumerate(old) if 'source:ai-checked' in b and 'format:i-iii' in b]
-    if len(slots) != len(blocks): raise ValueError(f'{len(slots)} blocks to replace, {len(blocks)} given')
-    for i, new in zip(slots, blocks):
-        head, new_lines = old[i].split('\n'), new.split('\n')
-        if head[0] != new_lines[0]: raise ValueError(f'key {new_lines[0]} where the file has {head[0]}')
-        qid = [l for l in head if l.startswith('I ')]
-        old[i] = '\n'.join(new_lines[:1] + qid + new_lines[1:])
+    where = collections.defaultdict(list)
+    for i, b in enumerate(old):
+        for l in b.split('\n'):
+            if l.startswith('I '): where[l[2:].strip()].append(i)
+    done = set()
+    for new in blocks:
+        new_lines = new.strip().split('\n')
+        ids = [l[2:].strip() for l in new_lines if l.startswith('I ')]
+        if len(ids) != 1: raise ValueError(f'{new_lines[0]}: a block to splice needs exactly one I line (the id it replaces)')
+        qid = ids[0]
+        if len(where.get(qid, [])) != 1: raise ValueError(f'{qid}: {len(where.get(qid, []))} questions with this id in the file')
+        if qid in done: raise ValueError(f'{qid}: given twice')
+        i = where[qid][0]
+        head = old[i].split('\n')
+        if head[0] != new_lines[0]: raise ValueError(f'{qid}: key {new_lines[0]} where the file has {head[0]}')
+        if not any(l.startswith('Y ') and 'format:i-iii' in l.split() for l in head):
+            raise ValueError(f'{qid}: not an I–III question')
+        rest = [l for l in new_lines[1:] if not l.startswith('I ')]
+        old[i] = '\n'.join([new_lines[0], f'I {qid}'] + rest)
+        done.add(qid)
     return '\n\n'.join(old) + '\n'
 
 
@@ -143,7 +161,7 @@ def main(argv):
         print(f'positions now {dict(zip(LETTERS, (positions[i] for i in range(5))))}; key the longest option in {longest}/{len(items)}', file=sys.stderr)
     elif len(argv) == 3 and argv[0] == 'splice':
         path = pathlib.Path(argv[1])
-        blocks = pathlib.Path(argv[2]).read_text(encoding='utf8').rstrip('\n').split('\n\n')
+        blocks = re.split(r'\n\s*\n', pathlib.Path(argv[2]).read_text(encoding='utf8').strip())
         path.write_text(splice(path.read_text(encoding='utf8'), blocks), encoding='utf8')
         print(f'spliced {len(blocks)} blocks into {path}', file=sys.stderr)
     else:
