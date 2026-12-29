@@ -27,7 +27,7 @@ async function serve(t, auth, extra = {}) {
     const text = await r.text()
     return { status: r.status, body: text ? JSON.parse(text) : null }
   }
-  return { call, dir }
+  return { call, dir, base }
 }
 
 const doc = (n) => ({ ...empty(), cards: { 'BZ1-1': { box: 2, due: 20000, seen: n, right: 1, log: [{ t: 20000, ok: true, conf: 'sure', ms: 900 }] } }, updated: n })
@@ -227,16 +227,34 @@ test('oidc mode: discovery naming another issuer is refused, and the API answers
   assert.equal((await call('GET', '/api/me', { headers: { Authorization: 'Bearer x.y.z' } })).status, 503)
 })
 
+test('header mode: /api/login leads a signed-in person back to the app', async (t) => {
+  const { base } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1' }))
+  const login = (headers) => fetch(`${base}/api/login`, { headers, redirect: 'manual' })
+  const r = await login(asUser('anna'))
+  assert.equal(r.status, 302); assert.equal(r.headers.get('location'), '../'); assert.equal(r.headers.get('cache-control'), 'no-store')
+  // Without the proxy's sign-in (or its secret) it leads nowhere.
+  assert.equal((await login({})).status, 401)
+  assert.equal((await login({ 'Remote-User': 'anna' })).status, 401)
+})
+
+test('AUTH_OPTIONAL: true or false, and with header mode only', () => {
+  const env = { AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: SECRET, COURSES: 'tmsnat' }
+  assert.equal(configFromEnv({ ...env, AUTH_OPTIONAL: 'true' }).auth.mode, 'header')
+  assert.equal(configFromEnv({ ...env, AUTH_OPTIONAL: 'false' }).auth.mode, 'header')
+  assert.throws(() => configFromEnv({ ...env, AUTH_OPTIONAL: 'yes' }), /true or false/)
+  assert.throws(() => configFromEnv({ AUTH_OPTIONAL: 'true' }), /needs AUTH_MODE=header/)
+})
+
 test('courses: those of the build by default, COURSES narrows them down', async (t) => {
   const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-app-'))
   t.after(() => rm(dir, { recursive: true, force: true }))
   const env = { AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: SECRET, APP_DIR: dir }
   assert.throws(() => configFromEnv(env), /no courses\.json/)
   assert.deepEqual(configFromEnv({ ...env, COURSES: 'tmsnat' }).courses, ['tmsnat'])   // a build without courses.json
-  await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: ['tmsnat', 'abitur'] }))
-  assert.deepEqual(builtCourses(dir), ['tmsnat', 'abitur'])
-  assert.deepEqual(configFromEnv(env).courses, ['tmsnat', 'abitur'])
-  assert.deepEqual(configFromEnv({ ...env, COURSES: ' abitur ' }).courses, ['abitur'])
+  await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: ['tmsnat', 'chemie'] }))
+  assert.deepEqual(builtCourses(dir), ['tmsnat', 'chemie'])
+  assert.deepEqual(configFromEnv(env).courses, ['tmsnat', 'chemie'])
+  assert.deepEqual(configFromEnv({ ...env, COURSES: ' chemie ' }).courses, ['chemie'])
   assert.throws(() => configFromEnv({ ...env, COURSES: 'tmsnat,other' }), /not a course of this build: other/)
   assert.throws(() => configFromEnv({ ...env, COURSES: '../x' }), /not a course id/)
   assert.throws(() => configFromEnv({ ...env, COURSES: ' , ' }), /names no course/)

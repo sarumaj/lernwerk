@@ -62,7 +62,7 @@ test('ties fall the same way on every device; settings follow their own timestam
 test('a backup carries its course and is refused for another one', () => {
   const s = { ...empty(), cards: { x: card(1, 1) } }
   assert.ok(unwrap(envelope('tmsnat', s), 'tmsnat').state)
-  assert.deepEqual(unwrap(envelope('abitur', s), 'tmsnat'), { error: 'course', course: 'abitur' })
+  assert.deepEqual(unwrap(envelope('chemie', s), 'tmsnat'), { error: 'course', course: 'chemie' })
   assert.ok(unwrap(s, 'tmsnat').state)                                 // a bare document of an older backup
   assert.deepEqual(unwrap({ app: 'lernwerk', course: 'tmsnat', state: { v: 3 } }, 'tmsnat'), { error: 'format' })
 })

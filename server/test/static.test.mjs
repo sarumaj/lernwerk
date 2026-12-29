@@ -40,6 +40,9 @@ test('config.json comes from the environment', async (t) => {
   assert.deepEqual(appConfig('oidc', { OIDC_ISSUER: 'https://id.example.org', OIDC_CLIENT_ID: 'lw', PUBLIC_URL: 'https://app.example.org/' }).oidc,
     { authority: 'https://id.example.org', clientId: 'lw', redirectUri: 'https://app.example.org/', scope: 'openid profile' })
   assert.deepEqual(appConfig(undefined, {}), { auth: 'none', api: './api' })
+  // An optional sign-in: the proxy protects the API alone.
+  assert.equal(appConfig('header', { AUTH_OPTIONAL: 'true' }).optional, true)
+  assert.equal(appConfig('header', { AUTH_OPTIONAL: 'false' }).optional, undefined)
 })
 
 test('no path leads out of the app directory', async (t) => {
