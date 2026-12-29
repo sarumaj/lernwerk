@@ -1025,3 +1025,476 @@ a 2,9 ist der Anfangs-pH der Säurelösung vor jeder Laugenzugabe, nicht der pKs
 b 5,3 ist der pH bei 15 ml, der Hälfte der dargestellten Gesamtzugabe (30 ml) statt der Hälfte des Äquivalenzvolumens (20 ml).
 c pH 7 hätte (bei 25 °C) der Äquivalenzpunkt einer starken Säure; gesucht ist aber der pH am Halbäquivalenzpunkt der schwachen Säure.
 d 8,7 ist der pH am Äquivalenzpunkt; er liegt über 7, weil die korrespondierende Base A⁻ schwach basisch reagiert.
+
+#CA1
+I CA1-14b3f1
+Y source:ai-checked
+Q Ein Teilchen enthält 17 Protonen, 18 Neutronen und 18 Elektronen. Um welches Teilchen handelt es sich?
+A $\ce{^{35}_{17}Cl}$
+B* $\ce{^{35}_{17}Cl^-}$
+C $\ce{^{36}_{18}Ar}$
+D $\ce{^{35}_{18}Ar^+}$
+E $\ce{^{18}_{17}Cl^-}$
+L Die Protonenzahl 17 legt das Element fest: Chlor. Massenzahl = Protonen + Neutronen = 17 + 18 = 35. Ein Elektron mehr als Protonen ergibt die Ladung 1−: ein Chlorid-Ion, $\ce{^{35}_{17}Cl^-}$.
+K 17+18 ~ 35
+a Das neutrale Chloratom hätte 17 Elektronen; die Ladung aus dem Elektronenüberschuss fehlt.
+c Hier wurde die Elektronenzahl als Ordnungszahl gelesen (18 + 18 = 36). Das Element bestimmen allein die 17 Protonen.
+d Protonen- und Neutronenzahl wurden vertauscht. Außerdem hätte ein Ar⁺-Ion weniger Elektronen als Protonen, nicht mehr.
+e Als Massenzahl wurde die Neutronenzahl eingesetzt; die Massenzahl zählt Protonen und Neutronen zusammen (35).
+
+#CA1
+I CA1-2ab5f6
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über den Aufbau von Atomen und Ionen treffen zu?
+S Ein Na⁺-Ion (Z = 11) und ein Neon-Atom (Z = 10) haben gleich viele Elektronen.
+S Fast die gesamte Masse eines Atoms ist im Kern vereinigt, obwohl der Kern nur einen winzigen Teil des Atomvolumens einnimmt.
+S Die Massenzahl legt fest, um welches Element es sich handelt.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I trifft zu: Na⁺ hat 11 − 1 = 10 Elektronen, Neon als neutrales Atom ebenfalls 10; beide haben die Edelgaskonfiguration 2, 8. II trifft zu: Protonen und Neutronen tragen fast die ganze Masse (ein Elektron wiegt etwa 1/1836 eines Protons), der Kerndurchmesser beträgt aber nur etwa ein Hunderttausendstel des Atomdurchmessers. III trifft nicht zu: Das Element legt allein die Ordnungszahl (Protonenzahl) fest; Atome mit gleicher Massenzahl können verschiedene Elemente sein (¹⁴C und ¹⁴N). Zutreffend sind also I und II.
+b II trifft zu. Wer II verwirft, verwechselt Masse und Raumbedarf: Das Volumen des Atoms bestimmt die Elektronenhülle, die Masse der Kern. III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
+c I trifft zu. Wer I verwirft, hat bei Na⁺ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
+d III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
+e I trifft zu. Wer I verwirft, hat bei Na⁺ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. II trifft zu. Wer II verwirft, verwechselt Masse und Raumbedarf: Das Volumen des Atoms bestimmt die Elektronenhülle, die Masse der Kern.
+
+#CA2
+I CA2-0b5714
+Y source:ai-checked
+Q Für einen Atemtest auf Helicobacter pylori wird im Harnstoff das häufige ¹²C durch das stabile ¹³C ersetzt. Welches der folgenden Paare besteht wie ¹²C und ¹³C aus zwei Isotopen desselben Elements?
+A $\ce{^{14}_{6}C}$ und $\ce{^{14}_{7}N}$
+B $\ce{^{23}_{11}Na}$ und $\ce{^{23}_{11}Na^+}$
+C* $\ce{^{16}_{8}O}$ und $\ce{^{18}_{8}O}$
+D $\ce{O2}$ und $\ce{O3}$
+E $\ce{^{3}_{1}H}$ und $\ce{^{4}_{2}He}$
+L Isotope haben dieselbe Protonenzahl (Ordnungszahl), aber verschiedene Neutronenzahlen. ¹⁶O und ¹⁸O haben je 8 Protonen und 8 bzw. 10 Neutronen, so wie ¹²C und ¹³C je 6 Protonen und 6 bzw. 7 Neutronen haben.
+a Gleiche Massenzahl, aber verschiedene Ordnungszahlen: Das sind zwei verschiedene Elemente.
+b Atom und Ion unterscheiden sich in der Elektronenzahl, nicht in der Neutronenzahl; beide gehören zum selben Nuklid. Isotope und Ionen wurden verwechselt.
+d O₂ und O₃ sind zwei Molekülformen (Modifikationen) desselben Elements; ihre Atome können dasselbe Nuklid sein.
+e Beide Kerne haben 2 Neutronen, aber verschiedene Protonenzahlen. Gleiche Neutronenzahl macht keine Isotope.
+
+#CA2
+I CA2-882cc5
+Y source:ai-checked
+Q Natürliches Bor besteht aus den Isotopen ¹⁰B und ¹¹B; seine mittlere Atommasse beträgt 10,8 u. Wie groß ist der Anteil von ¹⁰B, wenn man mit den Massenzahlen als Isotopenmassen rechnet?
+A 8 %
+B 25 %
+C 50 %
+D* 20 %
+E 80 %
+L Ansatz mit dem Anteil x von ¹⁰B: 10 · x + 11 · (1 − x) = 10,8, also 11 − x = 10,8 und x = 0,2 = 20 %. Probe: 0,2 · 10 u + 0,8 · 11 u = 2 u + 8,8 u = 10,8 u.
+K 11-10.8 ~ 0.2
+a Die Nachkommastelle von 10,8 u wurde als Prozentangabe gelesen.
+b 25 % ist das Mengenverhältnis ¹⁰B : ¹¹B = 1 : 4 (0,25), nicht der Anteil an der Gesamtmenge (1 von 5 = 20 %).
+c Gleiche Anteile ergäben den einfachen Mittelwert 10,5 u, nicht 10,8 u.
+e 80 % ist der Anteil von ¹¹B; die Anteile wurden vertauscht. Die mittlere Masse liegt näher an 11 u, also überwiegt ¹¹B.
+
+#CA3
+I CA3-f722a1
+Y source:ai-checked
+Q Welche Reihe ordnet die Elemente Kalium, Natrium, Chlor und Fluor nach steigender Elektronegativität?
+A F < Cl < Na < K
+B Na < K < Cl < F
+C* K < Na < Cl < F
+D K < Na < F < Cl
+E Na < K < F < Cl
+L Die Elektronegativität steigt im Periodensystem im Allgemeinen nach rechts und innerhalb einer Hauptgruppe nach oben. Die Alkalimetalle links haben die kleinsten Werte, und in der Gruppe sinkt der Wert nach unten: K (0,8) < Na (0,9). Die Halogene rechts haben die größten Werte, Fluor über Chlor: Cl (3,0) < F (4,0).
+a Die Reihe ist vollständig umgekehrt: Metalle ziehen Bindungselektronen schwach an, Halogene stark.
+b Der Gruppentrend wurde bei den Alkalimetallen umgekehrt: Kalium steht unter Natrium und hat die kleinere Elektronegativität.
+d Der Gruppentrend wurde bei den Halogenen umgekehrt: Fluor ist das elektronegativste Element.
+e Der Gruppentrend wurde in beiden Gruppen umgekehrt, als stiege die Elektronegativität nach unten.
+
+#CA4
+I CA4-e03f25
+Y source:ai-checked
+Q Wie ändern sich Atomradius und erste Ionisierungsenergie in der 1. Hauptgruppe von Lithium über Natrium zu Kalium?
+A Der Radius nimmt ab, die Ionisierungsenergie nimmt zu.
+B* Der Radius nimmt zu, die Ionisierungsenergie nimmt ab.
+C Radius und Ionisierungsenergie nehmen beide zu.
+D Radius und Ionisierungsenergie nehmen beide ab.
+E Der Radius bleibt gleich, die Ionisierungsenergie sinkt.
+L Nach unten kommt mit jeder Periode eine Schale hinzu: Der Radius wächst. Das Valenzelektron ist weiter vom Kern entfernt und stärker abgeschirmt, also leichter abzutrennen; die Ionisierungsenergie sinkt. Deshalb reagiert Kalium heftiger mit Wasser als Lithium.
+a Das ist der Trend innerhalb einer Periode von links nach rechts, nicht in einer Gruppe.
+c In der Gruppe überwiegen der größere Kernabstand und die stärkere Abschirmung die wachsende Kernladung; die Ionisierungsenergie sinkt deshalb, statt mit dem Radius zu steigen.
+d Mit jeder Periode kommt eine Schale hinzu; der Radius kann nach unten nicht abnehmen.
+e Gleich bleibt nur die Zahl der Valenzelektronen, nicht die der Schalen; der Radius wächst.
+
+#CA5
+I CA5-558e5e
+Y source:ai-checked
+Q Für die PET wird $\ce{^{18}_{9}F}$ eingesetzt, ein β⁺-Strahler. Welches Nuklid entsteht bei seinem Zerfall?
+A $\ce{^{18}_{10}Ne}$
+B $\ce{^{14}_{7}N}$
+C $\ce{^{17}_{8}O}$
+D* $\ce{^{18}_{8}O}$
+E $\ce{^{18}_{9}F}$
+L Beim β⁺-Zerfall wandelt sich im Kern ein Proton in ein Neutron um, ein Positron und ein Neutrino werden ausgesandt. Die Massenzahl bleibt 18, die Ordnungszahl sinkt um 1 auf 8 (Sauerstoff): $$\ce{^{18}_{9}F -> ^{18}_{8}O + e^+ + \nu_{e}}$$
+K 9-1 ~ 8
+a Das wäre das Produkt eines β⁻-Zerfalls (Ordnungszahl + 1).
+b Das wäre das Produkt eines α-Zerfalls (Massenzahl − 4, Ordnungszahl − 2).
+c Hier wurde angenommen, ein Proton verlasse den Kern; beim β⁺-Zerfall bleibt die Massenzahl gleich, weil das Proton im Kern zum Neutron wird.
+e Unverändert bleibt das Nuklid nur bei reiner γ-Strahlung; β⁺-Zerfall ändert die Ordnungszahl.
+
+#CA5
+I CA5-990e52
+Y source:ai-checked
+Q Ein Radiopharmakon hat bei der Lieferung eine Aktivität von 800 MBq, 32 Stunden später noch 50 MBq. Wie groß ist seine Halbwertszeit?
+A 2 h
+B 16 h
+C 6,4 h
+D 10,7 h
+E* 8 h
+L 800 → 400 → 200 → 100 → 50 MBq: Die Aktivität hat sich viermal halbiert (800 : 50 = 16 = 2⁴). Halbwertszeit = 32 h : 4 = 8 h.
+K 32/4 ~ 8
+a Der Faktor 16 wurde als Zahl der Halbwertszeiten genommen (32 h : 16 = 2 h).
+b Mit 16 h lägen in 32 h nur zwei Halbierungen; übrig wären 200 MBq.
+c Gezählt wurden die fünf Werte der Reihe 800, 400, 200, 100, 50 statt der vier Halbierungsschritte (32 h : 5).
+d Mit drei Halbierungen wären noch 100 MBq übrig, nicht 50 MBq.
+
+#CB1
+I CB1-2e12f6
+Y source:ai-checked
+Q Das Knochenmineral lässt sich vereinfacht als Calciumphosphat aus Ca²⁺- und PO₄³⁻-Ionen beschreiben. Welche Verhältnisformel hat dieses Salz?
+A CaPO₄
+B* Ca₃(PO₄)₂
+C Ca₂(PO₄)₃
+D Ca₃PO₄
+E Ca₃P₂
+L Ladungsausgleich: 3 · (+2) = +6 und 2 · (−3) = −6. Nach der Kreuzregel wird die Ladungszahl 3 des Phosphats zum Index des Calciums und die Ladungszahl 2 des Calciums zum Index des Phosphats; das mehratomige Ion steht in Klammern.
+K 3*2-2*3 ~ 0
+a Bei 1 : 1 bliebe die Ladung +2 − 3 = −1; die Ladungen gleichen sich nicht aus.
+c Die Indizes wurden vertauscht: 2 · (+2) + 3 · (−3) = −5.
+d Klammer und Index 2 am Phosphat fehlen: Drei Ca²⁺ und nur ein PO₄³⁻ ergeben die Gesamtladung +6 − 3 = +3.
+e Das wäre Calciumphosphid aus P³⁻-Ionen; Phosphat ist das mehratomige Ion PO₄³⁻ und bleibt als Einheit erhalten.
+
+#CB1
+I CB1-bdf272
+Y source:ai-checked
+Q Welches der folgenden Salze hat den höchsten Schmelzpunkt?
+A NaCl
+B KBr
+C NaF
+D* MgO
+E CsI
+L Die Gitterenergie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen. In MgO tragen beide Ionen die doppelte Ladung (Mg²⁺, O²⁻), und beide sind klein; die Anziehung ist viel stärker als zwischen einfach geladenen Ionen. MgO schmilzt erst bei etwa 2800 °C, NaCl bei 801 °C.
+a Wer Kochsalz als Muster eines hochschmelzenden Salzes nimmt, übersieht die Ladungen: Na⁺ und Cl⁻ sind nur einfach geladen, die Ionen in MgO doppelt.
+b K⁺ und Br⁻ sind einfach geladen und größer als Na⁺ und Cl⁻; die Gitterenergie ist sogar kleiner als bei NaCl.
+c NaF hat kleine Ionen und schmilzt höher als NaCl, doch die Ionen sind nur einfach geladen. Die Ladung wiegt schwerer als der kleine Abstand.
+e Wer nach der Masse der Ionen urteilt, wählt CsI. Entscheidend sind Ladung und Abstand: Cs⁺ und I⁻ sind große, einfach geladene Ionen.
+
+#CB2
+I CB2-c926cb
+Y source:ai-checked
+Q Wie viele bindende und wie viele freie Elektronenpaare enthält die Lewis-Formel von Methanal (H₂C=O)?
+A 3 bindende, 2 freie
+B 4 bindende, 0 freie
+C* 4 bindende, 2 freie
+D 3 bindende, 3 freie
+E 4 bindende, 3 freie
+L Zwei C–H-Einfachbindungen (2 Paare) und eine C=O-Doppelbindung (2 Paare) ergeben 4 bindende Paare; Kohlenstoff ist damit vierbindig. Der zweibindige Sauerstoff trägt zwei freie Paare. Probe: 4 + 6 + 2 · 1 = 12 Valenzelektronen = 6 Paare.
+K (4+6+2*1)/2 ~ 6
+a Die Doppelbindung wurde nur als ein Elektronenpaar gezählt.
+b Die freien Paare des Sauerstoffs fehlen: Von seinen 6 Valenzelektronen steuert er nur 2 zur Doppelbindung bei, 4 bleiben als zwei freie Paare.
+d Die Doppelbindung wurde als ein Paar gezählt und der Sauerstoff wie bei einer Einfachbindung mit drei freien Paaren ergänzt.
+e Mit einer Doppelbindung und drei freien Paaren hätte der Sauerstoff 10 Elektronen; das Oktett wäre überschritten.
+
+#CB2
+I CB2-822ab7
+Y source:ai-checked
+Q Welche Kombination aus räumlichem Bau und Polarität trifft auf das Ammoniakmolekül (NH₃) zu?
+A Trigonal-planar, kein Dipol
+B Tetraedrisch, kein Dipol
+C Pyramidal, kein Dipol
+D Gewinkelt, Dipol
+E* Pyramidal, Dipol
+L Stickstoff bildet drei Bindungen und trägt ein freies Elektronenpaar. Die vier Elektronenpaare ordnen sich etwa tetraedrisch an; da nur drei zu H-Atomen führen, ist das Molekül pyramidal (Winkel etwa 107°). Die drei polaren N–H-Bindungen heben sich in der Pyramide nicht auf: NH₃ ist ein Dipol.
+a Trigonal-planar wäre das Molekül ohne das freie Paar; es zählt bei der Abstoßung mit.
+b Tetraedrisch sind die Elektronenpaare angeordnet; benannt wird der Bau nach der Lage der Atome. Zudem ist NH₃ ein Dipol.
+c Der Bau stimmt, aber in der Pyramide heben sich die Bindungsdipole nicht auf, anders als im symmetrischen CH₄ oder CO₂.
+d Gewinkelt ist H₂O mit zwei Bindungen und zwei freien Paaren.
+
+#CB3
+I CB3-6a4ac8
+Y source:ai-checked
+Q Erhitzt man eine Lösung doppelsträngiger DNA auf etwa 95 °C, trennen sich die beiden Stränge; die Basenfolge jedes Einzelstrangs bleibt erhalten. Welche Bindungen zwischen den Strängen werden dabei gelöst?
+A Phosphodiesterbindungen
+B Ionenbindungen zwischen den Phosphatgruppen
+C Kovalente Bindungen zwischen den Basen
+D* Wasserstoffbrücken zwischen den Basen
+E N-glykosidische Bindungen
+L Die Basenpaare A–T und G–C werden durch zwei bzw. drei Wasserstoffbrücken zusammengehalten (H an N, Akzeptor ist ein freies Elektronenpaar an N oder O). Als zwischenmolekulare Kräfte sind sie schwach genug, um beim Erhitzen zu brechen; die Atombindungen in den Strängen bleiben erhalten, deshalb ändert sich die Basenfolge nicht.
+a Phosphodiesterbindungen verknüpfen die Nucleotide innerhalb eines Strangs; brächen sie, zerfiele der Strang.
+b Die negativ geladenen Phosphatgruppen der beiden Stränge stoßen sich ab; zwischen ihnen gibt es keine Ionenbindung.
+c Zwischen den gepaarten Basen gibt es keine Atombindungen; sie würden bei 95 °C auch nicht gelöst.
+e Die N-glykosidische Bindung verbindet Base und Zucker innerhalb eines Nucleotids, nicht die beiden Stränge.
+
+#CB4
+I CB4-6ae8ef
+Y source:ai-checked
+Q n-Pentan (CH₃–CH₂–CH₂–CH₂–CH₃) siedet bei 36 °C, sein Isomer 2,2-Dimethylpropan (C(CH₃)₄) schon bei etwa 10 °C. Worauf beruht der Unterschied?
+A Das verzweigte Molekül hat weniger Elektronen.
+B n-Pentan bildet Wasserstoffbrücken aus.
+C Im verzweigten Molekül sind die C–C-Bindungen schwächer.
+D 2,2-Dimethylpropan hat die kleinere molare Masse.
+E* Das kugelige Molekül hat weniger Kontaktfläche.
+L Beide Stoffe haben die Summenformel C₅H₁₂, also gleich viele Elektronen und dieselbe molare Masse. Das gestreckte n-Pentan berührt seine Nachbarn auf großer Fläche, das fast kugelförmige 2,2-Dimethylpropan nur an wenigen Stellen. Die Van-der-Waals-Kräfte sind schwächer, der Siedepunkt liegt tiefer.
+a Isomere haben dieselbe Summenformel und damit gleich viele Elektronen.
+b Alkane haben keine an N, O oder F gebundenen H-Atome.
+c Beim Sieden werden keine Bindungen im Molekül gebrochen, nur Kräfte zwischen den Molekülen überwunden.
+d Gleiche Summenformel bedeutet gleiche molare Masse (72 g/mol).
+
+#CB4
+I CB4-2d9be8
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über Van-der-Waals-Kräfte treffen zu?
+S Zwischen Argonatomen wirken Van-der-Waals-Kräfte; deshalb lässt sich Argon bei tiefer Temperatur verflüssigen.
+S Hexan (C₆H₁₄) siedet höher als Butan (C₄H₁₀).
+S Van-der-Waals-Kräfte sind stärker als Wasserstoffbrücken.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I trifft zu: Auch völlig unpolare Teilchen ziehen sich über kurzzeitige Ladungsverschiebungen in der Elektronenhülle an; ohne diese Anziehung gäbe es kein flüssiges Argon. II trifft zu: Das größere Hexanmolekül hat mehr Elektronen und eine größere Oberfläche; die Van-der-Waals-Kräfte sind stärker, der Siedepunkt liegt höher (etwa 69 °C gegenüber −0,5 °C). III trifft nicht zu: Die Rangfolge ist Ionenbindung > Wasserstoffbrücke > Dipol-Dipol-Kraft > Van-der-Waals-Kraft; einzeln sind Van-der-Waals-Kräfte die schwächsten. Zutreffend sind also I und II.
+b II trifft zu. Wer II verwirft, übersieht, dass die Van-der-Waals-Kräfte mit der Molekülgröße wachsen. III trifft nicht zu. Wer III zählt, verwechselt die Rangfolge: Wasserstoffbrücken sind stärker als Van-der-Waals-Kräfte.
+c I trifft zu. Wer I verwirft, glaubt, unpolare Atome zögen sich überhaupt nicht an. III trifft nicht zu. Wer III zählt, verwechselt die Rangfolge: Wasserstoffbrücken sind stärker als Van-der-Waals-Kräfte.
+d III trifft nicht zu. Wer III zählt, verwechselt die Rangfolge: Wasserstoffbrücken sind stärker als Van-der-Waals-Kräfte.
+e I trifft zu. Wer I verwirft, glaubt, unpolare Atome zögen sich überhaupt nicht an. II trifft zu. Wer II verwirft, übersieht, dass die Van-der-Waals-Kräfte mit der Molekülgröße wachsen.
+
+#CZ1
+I CZ1-de0332
+Y source:ai-checked
+Q Ein Radfahrer muss bei Hitze eine Stunde lang eine Wärmeleistung von 800 W allein durch das Verdunsten von Schweiß abführen. Die Verdampfungswärme von Schweiß auf der Haut beträgt etwa 2400 kJ/kg. Wie viel Schweiß muss dafür verdunsten?
+A 0,12 kg
+B 0,33 kg
+C* 1,2 kg
+D 2,9 kg
+E 0,02 kg
+L Wärme: Q = P · t = 800 W · 3600 s = 2 880 000 J = 2880 kJ. Masse: m = 2880 kJ : 2400 kJ/kg = 1,2 kg.
+K 800*3600/1000/2400 ~ 1.2
+a Kommafehler: 2880 : 2400 = 1,2, nicht 0,12.
+b Die Zeit fehlt: Die Leistung in W wurde direkt durch die Verdampfungswärme geteilt (800 : 2400).
+d Die Energie (2880 kJ) wurde nur in MJ umgerechnet, aber nicht durch die Verdampfungswärme geteilt.
+e Gerechnet wurde mit einer Minute (60 s) statt einer Stunde (3600 s).
+
+#CZ2
+I CZ2-142d75
+Y source:ai-checked
+Q Welche der folgenden Proben ist ein homogenes Gemisch?
+A Vollblut
+B* Isotone Kochsalzlösung
+C Chemisch reines Wasser
+D Nebel
+E Orangensaft mit Fruchtfleisch
+L Eine echte Lösung ist homogen: Na⁺- und Cl⁻-Ionen sind einzeln im Wasser verteilt, die Lösung ist klar und überall gleich zusammengesetzt.
+a Blut ist eine Suspension von Zellen im Plasma und damit heterogen; beim Zentrifugieren setzen sich die Zellen ab.
+c Chemisch reines Wasser ist ein Reinstoff, kein Gemisch.
+d Nebel ist ein Aerosol aus Wassertröpfchen in Luft und damit heterogen.
+e Die Fruchtfleischstücke bilden eine eigene, sichtbare Phase: Das Gemisch ist heterogen.
+
+#CZ2
+I CZ2-e8ace5
+Y source:ai-checked
+Q Welche Zuordnung von Trennverfahren und dem Stoffunterschied, den es nutzt, trifft zu?
+A Filtrieren – Dichte
+B Zentrifugieren – Löslichkeit
+C Extrahieren – Siedepunkt
+D* Destillieren – Siedepunkt
+E Dialyse – elektrische Ladung
+L Beim Destillieren ist der Dampf am Bestandteil mit dem tieferen Siedepunkt angereichert; im Kühler wird er wieder verflüssigt und getrennt aufgefangen.
+a Filtrieren trennt nach der Teilchengröße; Dichteunterschiede nutzt das Zentrifugieren.
+b Zentrifugieren trennt nach der Dichte, etwa Blutzellen vom Plasma.
+c Extrahieren nutzt die unterschiedliche Löslichkeit in zwei Lösemitteln, nicht den Siedepunkt.
+e Die Dialyse trennt nach der Teilchengröße über eine Membran: Kleine Teilchen wie Harnstoff passieren, Proteine nicht.
+
+#CZ3
+I CZ3-6ce529
+Y source:ai-checked
+Q Taucht ein Sporttaucher nach einem langen, tiefen Tauchgang zu schnell auf, können sich im Blut Gasbläschen bilden (Taucherkrankheit). Welche Erklärung trifft zu?
+A Mit sinkendem Druck steigt die Löslichkeit von Stickstoff.
+B* Mit sinkendem Druck sinkt die Löslichkeit von Stickstoff.
+C Beim Auftauchen erwärmt sich das Blut und löst weniger Gas.
+D Stickstoff wird beim Auftauchen im Stoffwechsel neu gebildet.
+E Stickstoff ist polar und löst sich daher besonders gut im Blut.
+L Nach dem Henry-Gesetz ist die gelöste Gasmenge bei gleicher Temperatur proportional zum Partialdruck des Gases. In der Tiefe löst sich deshalb mehr Stickstoff aus der Atemluft in Blut und Gewebe. Fällt der Druck beim Auftauchen zu schnell, ist das Blut übersättigt, und der überschüssige Stickstoff perlt als Bläschen aus.
+a Umgekehrt: Gase lösen sich unter höherem Druck besser, bei sinkendem Druck schlechter.
+c Die Körpertemperatur bleibt beim Auftauchen praktisch gleich; entscheidend ist der Druckabfall.
+d Der Körper bildet keinen Stickstoff; er stammt aus der Atemluft.
+e N₂ ist unpolar und löst sich in Wasser nur wenig; entscheidend ist die Druckabhängigkeit der Löslichkeit.
+
+#CZ3
+I CZ3-4dbd8a
+Y source:ai-checked
+Q Welcher der folgenden Stoffe ist amphiphil und kann in Wasser Mizellen bilden?
+A Glucose (C₆H₁₂O₆)
+B Hexadecan (C₁₆H₃₄)
+C Natriumchlorid (NaCl)
+D Tristearin (Triglycerid der Stearinsäure)
+E* Natriumpalmitat (C₁₅H₃₁COONa)
+L Natriumpalmitat (C₁₅H₃₁COO⁻ Na⁺) ist eine Seife: Der Carboxylatkopf ist geladen und hydrophil, die Kette aus 15 C-Atomen hydrophob. Oberhalb einer Mindestkonzentration lagern sich die Anionen in Wasser zu Mizellen zusammen: Köpfe außen zum Wasser, Ketten innen, wo Fett eingeschlossen werden kann.
+a Glucose ist mit ihren OH-Gruppen durchgehend hydrophil; ihr fehlt ein unpolarer Teil.
+b Hexadecan ist durchgehend unpolar; ihm fehlt ein polarer Kopf.
+c NaCl dissoziiert vollständig in Ionen; es hat keinen unpolaren Teil.
+d In Neutralfetten sind die Carboxygruppen mit Glycerin verestert; ohne geladenen Kopf ist das Molekül insgesamt hydrophob.
+
+#CR2
+I CR2-63557c
+Y source:ai-checked
+Q Für eine Reaktion gilt ΔH = +40 kJ/mol und ΔS = +100 J/(mol·K); beide Werte seien temperaturunabhängig. Unter welcher Bedingung läuft die Reaktion freiwillig ab?
+A Unterhalb von 400 K
+B* Oberhalb von 400 K
+C Oberhalb von 0,4 K
+D Bei keiner Temperatur, da sie endotherm ist
+E Bei jeder Temperatur, da ΔS positiv ist
+L Freiwillig heißt ΔG = ΔH − T·ΔS < 0, also T·ΔS > ΔH. In gleichen Einheiten: T > 40 000 J/mol : 100 J/(mol·K) = 400 K (etwa 127 °C).
+K 40000/100 ~ 400
+a Die Ungleichung wurde falsch herum gelesen: Unterhalb von 400 K überwiegt ΔH, ΔG ist positiv.
+c kJ und J wurden nicht angeglichen (40 : 100 = 0,4).
+d Endotherme Vorgänge können freiwillig sein, wenn T·ΔS größer ist als ΔH (wie beim Kühlbeutel).
+e Bei tiefer Temperatur ist T·ΔS kleiner als ΔH; dann ist ΔG positiv.
+
+#CR2
+I CR2-6b0ca6
+Y source:ai-checked
+Q Eine Synthese A → B in der Muskelzelle hat unter den gegebenen Bedingungen ΔG = +18 kJ/mol. Je Mol B wird genau ein Mol ATP zu ADP und Phosphat gespalten; dafür gelte ΔG = −30 kJ/mol. Welche Aussage über die gekoppelte Reaktion trifft zu?
+A ΔG = +48 kJ/mol, endergon
+B ΔG = +12 kJ/mol, endergon
+C ΔG = −48 kJ/mol, exergon
+D ΔG = −12 kJ/mol, endergon
+E* ΔG = −12 kJ/mol, exergon
+L Bei der Kopplung addieren sich die ΔG-Werte mit Vorzeichen: +18 kJ/mol + (−30 kJ/mol) = −12 kJ/mol. ΔG < 0 heißt exergon: Die gekoppelte Reaktion läuft freiwillig ab.
+K 18-30 ~ -12
+a Die Beträge wurden addiert und das negative Vorzeichen der ATP-Spaltung übersehen.
+b Der Betrag stimmt, das Vorzeichen nicht: 18 − 30 ist negativ.
+c Die Synthese wurde mit −18 statt +18 kJ/mol eingesetzt, als liefere auch sie Energie.
+d Der Wert stimmt, aber ΔG < 0 bedeutet exergon; endergon heißt ΔG > 0.
+
+#CR3
+I CR3-5641d2
+Y source:ai-checked
+Q Welches Massenwirkungsgesetz gilt für die Ammoniaksynthese $\ce{N2 + 3 H2 <=> 2 NH3}$?
+A* $K = \frac{[\ce{NH3}]^2}{[\ce{N2}] \cdot [\ce{H2}]^3}$
+B $K = \frac{[\ce{N2}] \cdot [\ce{H2}]^3}{[\ce{NH3}]^2}$
+C $K = \frac{[\ce{NH3}]}{[\ce{N2}] \cdot [\ce{H2}]}$
+D $K = \frac{2\,[\ce{NH3}]}{[\ce{N2}] \cdot 3\,[\ce{H2}]}$
+E $K = \frac{[\ce{NH3}]^2}{[\ce{N2}] + [\ce{H2}]^3}$
+L Produkte in den Zähler, Edukte in den Nenner; die Koeffizienten werden zu Exponenten, und die Konzentrationen werden multipliziert.
+b Das ist der Kehrwert, also die Konstante der Rückreaktion 2 NH₃ ⇌ N₂ + 3 H₂.
+c Die Koeffizienten fehlen; sie gehen als Exponenten ein.
+d Die Koeffizienten wurden als Faktoren statt als Exponenten eingesetzt.
+e Im Nenner werden die Konzentrationen multipliziert, nicht addiert.
+
+#CR4
+I CR4-75e125
+Y source:ai-checked
+Q In einem Energiediagramm liegen die Edukte bei 50 kJ/mol, der Übergangszustand bei 130 kJ/mol und die Produkte bei 20 kJ/mol. Wie groß ist die Aktivierungsenergie der Rückreaktion?
+A 30 kJ/mol
+B 80 kJ/mol
+C* 110 kJ/mol
+D 130 kJ/mol
+E 50 kJ/mol
+L Die Rückreaktion startet bei den Produkten (20 kJ/mol) und muss über denselben Übergangszustand (130 kJ/mol): Ea(rück) = 130 − 20 = 110 kJ/mol. Zum Vergleich: Ea(hin) = 130 − 50 = 80 kJ/mol, ΔH(hin) = −30 kJ/mol.
+K 130-20 ~ 110
+a 30 kJ/mol ist der Betrag der Reaktionsenthalpie, nicht die Aktivierungsenergie.
+b 80 kJ/mol ist die Aktivierungsenergie der Hinreaktion (130 − 50).
+d 130 kJ/mol ist die Lage des Übergangszustands; die Aktivierungsenergie misst den Abstand vom Ausgangsniveau.
+e Die Reaktionsenthalpie wurde falsch herum verrechnet (80 − 30 statt 80 + 30): Die Produkte liegen tiefer, von dort ist der Berg höher.
+
+#CR4
+I CR4-bd4879
+Y source:ai-checked
+Q Warum läuft eine Reaktion mit gegebener Aktivierungsenergie bei höherer Temperatur schneller ab?
+A Die Aktivierungsenergie sinkt mit der Temperatur.
+B Das Gleichgewicht verschiebt sich zu den Produkten.
+C Die Reaktion wird stärker exotherm.
+D* Mehr Teilchen erreichen die Aktivierungsenergie.
+E Die Teilchen stoßen nur noch richtig ausgerichtet zusammen.
+L Bei höherer Temperatur ist die mittlere Bewegungsenergie der Teilchen größer, und ein größerer Anteil der Zusammenstöße bringt die nötige Mindestenergie mit. Die Aktivierungsenergie selbst bleibt gleich; senken kann sie nur ein Katalysator.
+a Die Höhe des Energiebergs hängt vom Reaktionsweg ab; die Temperatur ändert sie nicht, ein Katalysator schon.
+b Die Lage eines Gleichgewichts sagt nichts über die Geschwindigkeit; Erwärmen begünstigt zudem die endotherme Richtung, nicht allgemein die Produkte.
+c Die Reaktionsenthalpie bestimmt nicht die Geschwindigkeit und wird durch Erwärmen nicht nennenswert verändert.
+e Die Ausrichtung beim Stoß bleibt zufällig; höhere Temperatur erhöht vor allem den Anteil energiereicher Stöße.
+
+#CR5
+I CR5-d78fcb
+Y source:ai-checked
+X Zwei Wirkstoffe X und Y werden zu festen Zeiten im Blutplasma gemessen. Vereinfachtes Modell: Die Konzentrationen sinken allein durch Abbau nach Kinetik 0. oder 1. Ordnung (erfundene Werte).
+G {"t":"table","h":["Zeit (h)","0","1","2","3","4"],"r":[["X (mg/l)",80,60,40,20,0],["Y (mg/l)",80,40,20,10,5]]}
+Q Welche Aussage trifft zu?
+A X wird nach einer Kinetik 1. Ordnung abgebaut.
+B Y wird jede Stunde um dieselbe Menge abgebaut.
+C Die Halbwertszeit von X beträgt konstant 2 h.
+D* Y liegt nach 4 h bei 1/16 des Anfangswerts.
+E Y ist nach 5 h vollständig abgebaut.
+L X sinkt jede Stunde um 20 mg/l: konstante Menge pro Zeit, Kinetik 0. Ordnung. Y halbiert sich jede Stunde: Kinetik 1. Ordnung mit der Halbwertszeit 1 h. Nach 4 h sind (1/2)⁴ = 1/16 übrig: 80 mg/l : 16 = 5 mg/l.
+K 80*0.5**4 ~ 5
+a Die gleiche Abnahme pro Stunde (−20 mg/l) kennzeichnet die Kinetik 0. Ordnung, wie beim Alkoholabbau.
+b Y verliert erst 40, dann 20, 10 und 5 mg/l: Es fällt ein konstanter Anteil weg, nicht dieselbe Menge.
+c Von 80 auf 40 mg/l dauert es 2 h, von 40 auf 20 mg/l nur 1 h: Bei 0. Ordnung wird die Halbwertszeit immer kürzer.
+e Bei 1. Ordnung halbiert sich nur der Rest; nach 5 h wären noch 2,5 mg/l übrig. Die lineare Abnahme gilt für X, nicht für Y.
+
+#CC1
+I CC1-ed522b
+Y source:ai-checked
+Q Wie viele Wassermoleküle enthalten 9 g Wasser? (M(H₂O) = 18 g/mol, Avogadro-Konstante 6,0 · 10²³ pro mol)
+A* 3,0 · 10²³
+B 6,0 · 10²³
+C 9,0 · 10²³
+D 1,2 · 10²⁴
+E 5,4 · 10²⁴
+L n = m : M = 9 g : 18 g/mol = 0,5 mol. N = n · $N_\mathrm{A}$ = 0,5 mol · 6,0 · 10²³ pro mol = 3,0 · 10²³ Moleküle.
+K 9/18*6.0*10**23 ~ 3.0*10**23
+b 6,0 · 10²³ Moleküle enthält 1 mol, also 18 g Wasser.
+c 9,0 · 10²³ ist die Zahl der Atome (3 je Molekül), nicht die der Moleküle.
+d Der Bruch wurde umgekehrt (18 : 9 = 2 mol statt 9 : 18 = 0,5 mol).
+e Die Masse wurde wie eine Stoffmenge behandelt (9 · 6,0 · 10²³); die Division durch die molare Masse fehlt.
+
+#CC2
+I CC2-ed1724
+Y source:ai-checked
+Q Der Nüchtern-Blutzucker einer Sportlerin beträgt 90 mg/dl. Welcher Stoffmengenkonzentration entspricht das? (M(Glucose) = 180 g/mol)
+A 0,5 mmol/l
+B* 5 mmol/l
+C 50 mmol/l
+D 16,2 mmol/l
+E 2 mmol/l
+L 90 mg/dl = 900 mg/l = 0,9 g/l. c = β : M = 0,9 g/l : 180 g/mol = 0,005 mol/l = 5 mmol/l.
+K 90*10/180 ~ 5
+a Deziliter wurden wie Liter behandelt: 90 mg/l : 180 g/mol = 0,5 mmol/l.
+c Für die Umrechnung von dl auf l wurde mit 100 statt mit 10 multipliziert.
+d Masse und molare Masse wurden multipliziert statt dividiert (90 · 180 : 1000).
+e Der Bruch wurde umgekehrt (180 : 90 = 2).
+
+#CC2
+I CC2-39248e
+Y source:ai-checked
+Q Erythrozyten (Osmolarität im Zellinneren etwa 300 mosmol/l) werden in eine NaCl-Lösung mit c = 0,3 mol/l gegeben. NaCl dissoziiert vollständig; Wasser passiert die Membran rasch, die Ionen bleiben kurzfristig osmotisch wirksam. Was ist zu erwarten?
+A Die Lösung ist isoton; die Zellen bleiben unverändert.
+B Die Lösung ist hypoton; die Zellen schwellen an.
+C Die Lösung ist hypoton; die Zellen schrumpfen.
+D Die Lösung ist hyperton; die Zellen schwellen an.
+E* Die Lösung ist hyperton; die Zellen schrumpfen.
+L 0,3 mol/l NaCl liefern 2 · 0,3 = 0,6 osmol/l = 600 mosmol/l, doppelt so viel wie im Zellinneren. Wasser strömt osmotisch aus den Zellen in die Lösung; die Erythrozyten schrumpfen.
+K 2*0.3*1000 ~ 600
+a 300 mmol/l NaCl sind nicht 300 mosmol/l: Die Dissoziation in zwei Ionen wurde vergessen.
+b Hypoton wäre eine Lösung unter 300 mosmol/l; die Lösung hat aber 600 mosmol/l.
+c Die Lösung ist nicht hypoton, und in einer hypotonen Lösung würden die Zellen schwellen, nicht schrumpfen.
+d Hyperton stimmt, aber Wasser strömt zur höheren Teilchenkonzentration, also aus der Zelle heraus.
+
+#CC3
+I CC3-959eb2
+Y source:ai-checked
+Q Für eine Infusion sollen 250 ml Glucoselösung mit 5 % (m/V) aus einer Stammlösung mit 40 % (m/V) und Wasser hergestellt werden. Wie viel Stammlösung wird benötigt?
+A 6,25 ml
+B 12,5 ml
+C* 31,25 ml
+D 218,75 ml
+E 2000 ml
+L c₁·V₁ = c₂·V₂: V₁ = 5 % · 250 ml : 40 % = 31,25 ml. Probe: 31,25 ml enthalten 0,4 g/ml · 31,25 ml = 12,5 g Glucose, in 250 ml sind das 5 g pro 100 ml. Anschließend wird mit Wasser auf ein Gesamtvolumen von 250 ml aufgefüllt.
+K 5*250/40 ~ 31.25
+a Gerechnet wurde 250 : 40; die Zielkonzentration von 5 % fehlt.
+b 12,5 g ist die benötigte Masse an Glucose; sie wurde mit dem Volumen der Stammlösung gleichgesetzt.
+d 218,75 ml ist die Differenz zwischen Endvolumen und Stammlösung, also etwa das Wasser zum Auffüllen; gefragt ist die Stammlösung selbst.
+e Das Verhältnis wurde umgekehrt (40 · 250 : 5); mehr Stammlösung als Endvolumen ist unmöglich.
