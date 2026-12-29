@@ -150,7 +150,7 @@ AUTH_MODE=header TRUSTED_PROXY=192.0.2.10 AUTH_PROXY_SECRET="$(cat proxy-secret)
   range, a misconfigured route) cannot sign anyone in. The server takes the secret header off each
   request before handling it. Header names: `AUTH_HEADER_USER` (`Remote-User`),
   `AUTH_HEADER_NAME` (`Remote-Name`), `AUTH_HEADER_GROUPS` (`Remote-Groups`, comma-separated);
-  `LOGOUT_URL` shows a sign-out button.
+  `LOGOUT_URL` shows a sign-out button. `AUTH_OPTIONAL=true` makes the sign-in optional (below).
 - **`oidc`**: the app signs in itself with OpenID Connect (authorization code with PKCE, public
   client; tokens kept in the tab's `sessionStorage`) and sends the access token to the API. The
   provider must issue JWT access tokens for the audience `OIDC_AUDIENCE`; the server checks
@@ -175,6 +175,18 @@ identity provider's own documentation has the snippet for its proxy integration.
 remove any user headers the browser sent (forward-auth integrations do). For OIDC, register a
 public client with PKCE (S256), the redirect URI `PUBLIC_URL`, the scopes `openid profile` and an
 access-token audience.
+
+**A public app with an optional sign-in** (`AUTH_OPTIONAL=true`, header mode): the proxy lets
+everyone see the app and protects only `/api/`. Visitors learn as guests, their progress in their
+browser alone: the app sends nothing and sets no cookie, and it asks `/api/me` only in a browser
+that signed in before, so a visitor causes no refused request. *Sign in* (in the header and under
+*More*) opens `/api/login`: the proxy signs the person in on the way, and the server sends them
+back to the app, which then finds them at `/api/me` and offers to take the guest's progress along.
+Whatever the proxy answers `/api/me` without a session (401, 403, or a redirect to its sign-in
+page) leaves a guest. So the proxy must protect `/api/` (with its secret header added there) and
+may serve every other path without asking, with the visitor's user headers removed; a
+forward-auth proxy that answers 401 to requests that do not accept HTML (Authelia does) needs
+nothing else. Without `AUTH_OPTIONAL` the proxy protects everything, as before.
 
 How sync works: every document has a revision on the server. A device pulls, merges its own
 answers into the server's copy (per question the copy with more answers, per day the higher

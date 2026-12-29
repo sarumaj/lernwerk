@@ -268,14 +268,16 @@ still points at the same questions.
   a loaded backup sets a new `epoch`, which wins every merge.
 - localStorage keys: `lernwerk:<profile>:<course>` (profile `guest` or `u:<id>`, the id from
   `/api/me`), `…:sync` (server revision, unsent changes), `…:damaged` (a stored copy that did not
-  validate, kept aside), `lernwerk:course`, `lernwerk:lang`. The old guest key
-  `lernwerk:gast:<course>` is still read. Guest progress is taken over into a profile only after
-  asking.
+  validate, kept aside), `lernwerk:course`, `lernwerk:lang`, `lernwerk:signin` (header mode: this
+  browser signed in before). The old guest key `lernwerk:gast:<course>` is still read. Guest
+  progress is taken over into a profile only after asking.
 - Sign-in (`auth.js`, `server/auth.mjs`): `header` mode is the main path; keep the browser free of
   tokens there. Header mode trusts the user headers only from `TRUSTED_PROXY` and only with the
   proxy's shared secret (`AUTH_PROXY_SECRET`, compared in constant time, taken off the request
   first); keep both checks, never fall back to the headers alone. Every progress request names its
-  profile (`X-Lernwerk-Profile`); keep that check.
+  profile (`X-Lernwerk-Profile`); keep that check. With `AUTH_OPTIONAL=true` the proxy protects
+  `/api/` alone; the app asks `/api/me` only while `lernwerk:signin` is set (after a sign-in in
+  this browser), so a visitor sends no request at all.
 - Third-party notices: the app build writes the licence texts of every package in the bundle (from
   the module graph, plus KaTeX and highlight.js for `markup.css`) to
   `dist/app/THIRD-PARTY-NOTICES.txt` and into `index.html` as a comment (`app/vite.config.js`); the
@@ -304,7 +306,11 @@ recall and the blitz, every exam format of `course.json` (read from the course, 
 exam that runs out of time, the fact-learning drill and a complete test day. A second server in
 header mode runs `accounts.spec.js`, where each test sets the proxy's headers (with its shared
 secret) itself: sync across two devices, a tab of another person, the admin view, deleting one's
-data, no CSP violations, and user headers without the secret signing nobody in.
+data, no CSP violations, and user headers without the secret signing nobody in. A third server in
+header mode with `AUTH_OPTIONAL=true` (project `public`) runs the guest tests again and
+`public.spec.js`, which plays a proxy that protects `/api/` alone: a visitor sends nothing and gets
+no cookie or console error, the sign-in through `/api/login` takes the guest's progress along, and
+a session that ended leaves a guest.
 Timed phases are skipped with `page.clock`. `make e2e` builds the app and runs them in Playwright's
 image (pinned by digest, the same release as `@playwright/test`); the server and the browser share
 the container, so no port is published. On a machine with rootless Docker, `DOCKER_HOST` must point

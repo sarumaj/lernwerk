@@ -8,6 +8,8 @@ Unreleased section.
 
 ## Unreleased
 
+- Header mode can make the sign-in optional (`AUTH_OPTIONAL=true`): the proxy protects `/api/` alone, visitors learn as guests without sending anything, and *Sign in* leads through the proxy and back.
+
 ## 0.1.0 - 2026-12-29
 
 ### Added

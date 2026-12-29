@@ -26,6 +26,8 @@ services:
       AUTH_HEADER_GROUPS: ${AUTH_HEADER_GROUPS:-Remote-Groups}
       ADMIN_GROUP: ${ADMIN_GROUP:-admins}
       LOGOUT_URL: ${LOGOUT_URL:-}
+      # true: the proxy protects /api/ alone, everyone else learns as a guest (README).
+      AUTH_OPTIONAL: ${AUTH_OPTIONAL:-false}
       PUBLIC_URL: ${PUBLIC_URL:-}
       OIDC_ISSUER: ${OIDC_ISSUER:-}
       OIDC_CLIENT_ID: ${OIDC_CLIENT_ID:-}
