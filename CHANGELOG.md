@@ -8,6 +8,8 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.1.0 - 2026-12-29
+
 ### Added
 
 - **content**: more quantitative and arithmetic questions, balanced answer positions, figures from Wikimedia Commons
@@ -31,3 +33,7 @@ Unreleased section.
 - **sync**: answer 500 on storage errors and write progress atomically
 - **content**: keep build paths out of the app bundle
 - **content**: evaluate arithmetic checks without eval
+
+### Dependencies
+
+- update dependency vite to v6 [security]
