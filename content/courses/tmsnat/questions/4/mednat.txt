@@ -75,7 +75,7 @@ e Laut Text löst der Impuls nur die Freisetzung von Calcium aus; ATP verbrauche
 
 #MN2
 I MN2-3
-X Die Niere misst den Sauerstoffgehalt ihres Gewebes. Sinkt er, bildet sie mehr Erythropoetin (EPO). EPO regt das Knochenmark an, rote Blutkörperchen zu bilden. Bis neue Zellen im Blut erscheinen, vergehen einige Tage. Mehr rote Blutkörperchen können mehr Sauerstoff transportieren; dadurch steigt der Sauerstoffgehalt im Nierengewebe, und die EPO-Bildung geht zurück. In großer Höhe ist der Sauerstoffgehalt der Luft und damit des Blutes vermindert.
+X Die Niere misst den Sauerstoffgehalt ihres Gewebes. Sinkt er, bildet sie mehr Erythropoetin (EPO). EPO regt das Knochenmark an, rote Blutkörperchen zu bilden. Bis neue Zellen im Blut erscheinen, vergehen einige Tage. Mehr rote Blutkörperchen können mehr Sauerstoff transportieren; dadurch steigt der Sauerstoffgehalt im Nierengewebe, und die EPO-Bildung geht zurück. In großer Höhe ist der Sauerstoffpartialdruck der Luft niedriger; dadurch sinkt zunächst der Sauerstoffgehalt des Blutes.
 Q Eine Sportlerin kehrt nach drei Wochen Höhentraining ins Flachland zurück. Was ist nach dem Text unmittelbar nach der Rückkehr zu erwarten?
 A Die EPO-Bildung ist höher als vor dem Höhenaufenthalt.
 B Die Zahl der roten Blutkörperchen ist niedriger als vor dem Höhenaufenthalt.

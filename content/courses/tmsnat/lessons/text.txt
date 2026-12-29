@@ -81,7 +81,7 @@ E Die schwierigeren Fragen verlangen einen Schluss: Die Antwort steht nicht in e
 T Schlussfolgerung | Aussage, die aus mehreren Angaben zwingend folgt
 T Anwendungsfrage | Frage, die den Mechanismus des Textes auf einen neuen Fall überträgt
 T Hypothese | Vermutung, die noch nicht belegt ist
-> Beispiel: Absatz 1: „Das Hormon wird nur in Gegenwart von Vitamin K aktiviert." Absatz 3: „Der Wirkstoff X blockiert die Wiederverwertung von Vitamin K." Schluss: Unter X sinkt die Menge des aktiven Hormons.
+> Beispiel: Absatz 1: „Die Leber kann den Gerinnungsfaktor nur mit Vitamin K in wirksamer Form bilden.“ Absatz 3: „Der Wirkstoff X verhindert, dass verbrauchtes Vitamin K wieder nutzbar wird.“ Schluss: Unter X bildet die Leber weniger wirksamen Gerinnungsfaktor.
 ! Merke: Ein Schluss ist nur richtig, wenn er aus dem Text zwingend folgt.
 ? Falle: Eine Vermutung des Textes in der Antwort als gesicherte Tatsache akzeptieren.
 F Wie gehst du bei einer Frage vor, deren Antwort in keinem einzelnen Satz steht? | Die beiden beteiligten Textstellen aufsuchen und zu einer Kette verbinden.

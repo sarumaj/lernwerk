@@ -135,13 +135,13 @@ e 18 h ist das Produkt der Zeiten.
 
 #AP3
 I AP3-3
-Q Eine Radfahrerin fährt eine Strecke mit 60 km/h hin und dieselbe Strecke mit 40 km/h zurück. Wie groß ist ihre Durchschnittsgeschwindigkeit für die gesamte Fahrt?
+Q Ein Lieferwagen fährt eine Strecke mit 60 km/h hin und dieselbe Strecke mit 40 km/h zurück. Wie groß ist seine Durchschnittsgeschwindigkeit für die gesamte Fahrt?
 A 45 km/h
 B* 48 km/h
 C 50 km/h
 D 52 km/h
 E 100 km/h
-L Mit einer Strecke von 120 km je Richtung: hin 2 h, zurück 3 h. Gesamt: 240 km in 5 h = 48 km/h. Auf dem langsamen Abschnitt verbringt sie mehr Zeit.
+L Mit einer Strecke von 120 km je Richtung: hin 2 h, zurück 3 h. Gesamt: 240 km in 5 h = 48 km/h. Auf dem langsamen Abschnitt verbringt er mehr Zeit.
 K 2*60*40/(60+40) ~ 48
 a Dieser Wert liegt zu tief; die Rechnung über Strecke und Zeit ergibt 48 km/h.
 c 50 km/h wäre der Mittelwert der Geschwindigkeiten; gemittelt wird aber über die Zeit.
