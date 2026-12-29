@@ -754,3 +754,509 @@ a Population 1 hat dieselbe Allelfrequenz p = 0,6, aber 40 statt 48 Heterozygote
 c Population 3 hat zwar p = 0,6, aber mit 20 statt 48 viel zu wenige Heterozygote, wie man es etwa bei Inzucht erwartet.
 d Die symmetrische Verteilung täuscht: Bei p = 0,5 erwartet man 25 : 50 : 25, nicht 30 : 40 : 30.
 e Wer für das Gleichgewicht gleiche Allelhäufigkeiten (p = q) voraussetzt, übersieht Population 2: Auch mit p = 0,6 und q = 0,4 passen 36 : 48 : 16 genau zu p² : 2pq : q².
+
+#BZ1
+I BZ1-1686ee
+Y source:ai-checked
+Q Bei einer Gram-Färbung erscheint ein Bakterium rot (gram-negativ). Welche Aussage über seine Zellhülle trifft zu?
+A Sie besteht aus einer dicken Mureinschicht ohne äußere Membran.
+B Sie enthält statt Murein vor allem Cellulose, wie bei Pflanzen.
+C* Sie hat eine dünne Mureinschicht und darüber eine äußere Membran.
+D Sie fehlt ganz, weshalb der blauviolette Farbstoff nicht haften kann.
+E Sie besteht aus Chitin und ähnelt damit der Zellwand von Pilzen.
+L Gram-negative Bakterien haben eine dünne Mureinschicht und zusätzlich eine äußere Membran; der blauviolette Farbstoff wird ausgewaschen, die Zellen erscheinen nach der Gegenfärbung rot. Gram-positive Bakterien halten den Farbstoff in ihrer dicken Mureinschicht fest.
+a Eine dicke Mureinschicht ohne äußere Membran ist typisch für gram-positive Bakterien, die blauviolett erscheinen.
+b Cellulose ist der Wandbaustoff der Pflanzen; Bakterien bauen ihre Zellwand aus Murein.
+d Gram-negative Bakterien haben eine Zellwand; sie ist nur dünner und hält den Farbstoff deshalb nicht fest.
+e Chitin kommt in Pilzzellwänden und bei Insekten vor, nicht bei Bakterien.
+
+#BZ2
+I BZ2-ba5c88
+Y source:ai-checked
+Q Welche der folgenden Zellstrukturen ist nicht von einer Membran umgeben?
+A Lysosom
+B Golgi-Apparat
+C Peroxisom
+D Mitochondrium
+E* Ribosom
+L Ribosomen bestehen aus rRNA und Proteinen und haben keine Membran; sie zählen deshalb nicht zu den membranumhüllten Organellen (ebenso wenig das Zytoskelett). Alle anderen genannten Strukturen sind abgegrenzte Reaktionsräume.
+a Lysosomen sind von einer Membran umhüllte Bläschen; sie schließt die Abbauenzyme vom Zytoplasma ab.
+b Der Golgi-Apparat besteht aus gestapelten, membranumhüllten Zisternen.
+c Peroxisomen sind von einer einfachen Membran umgeben.
+d Mitochondrien besitzen sogar zwei Membranen (äußere und innere Membran).
+
+#BZ2
+I BZ2-d54523
+Y source:ai-checked
+Q In einer Skelettmuskelfaser wird bei jeder Erregung Ca²⁺ aus einem Speicher im Zellinneren freigesetzt und löst die Kontraktion aus. Welche Struktur ist dieser Hauptspeicher?
+A Raues endoplasmatisches Retikulum mit Ribosomen
+B* Glattes ER (sarkoplasmatisches Retikulum)
+C Golgi-Apparat
+D Nucleolus im Zellkern
+E Lysosomen der Muskelfaser
+L Das glatte ER bildet Lipide, entgiftet und speichert Calcium. In der Muskelfaser heißt es sarkoplasmatisches Retikulum; es gibt bei Erregung Ca²⁺ ab und nimmt es danach unter ATP-Verbrauch wieder auf.
+a Das raue ER trägt Ribosomen und stellt Proteine für Export und Membran her; Calciumspeicher ist das glatte ER.
+c Der Golgi-Apparat verändert, sortiert und verpackt Proteine; er ist kein Ca²⁺-Speicher für die Kontraktion.
+d Im Nucleolus entstehen die Bausteine der Ribosomen.
+e Lysosomen bauen Makromoleküle und alte Zellbestandteile ab.
+
+#BZ3
+I BZ3-24b0c9
+Y source:ai-checked
+Q Ein Ultraläufer trinkt über Stunden große Mengen reinen Wassers, ohne Salz zu ersetzen; die Teilchenkonzentration seines Blutplasmas sinkt deutlich. Was geschieht vereinfacht mit seinen Körperzellen?
+A Wasser strömt aus den Zellen ins Plasma, die Zellen schrumpfen.
+B Sie bleiben unverändert, weil Wasser die Membran nicht durchdringt.
+C Na⁺ strömt in die Zellen und gleicht den Unterschied ohne Wasserbewegung aus.
+D* Wasser strömt aus dem Plasma in die Zellen, die Zellen schwellen an.
+E Die Na⁺/K⁺-ATPase pumpt verstärkt Wasser in die Zellen hinein.
+L Das Plasma ist nun hypoton gegenüber dem Zellinneren. Bei der Osmose wandert Wasser zur Seite mit der höheren Teilchenkonzentration, also in die Zellen; sie schwellen an. Im Gehirn ist das besonders gefährlich.
+a Die Richtung ist vertauscht: Zellen schrumpfen in hypertoner Umgebung, hier ist das Plasma hypoton.
+b Wasser gelangt durch die Membran (u. a. über Wasserkanäle); gerade darauf beruht die Osmose.
+c Außen ist die Teilchenkonzentration gesunken; ein Na⁺-Einstrom ließe außen noch weniger Teilchen zurück und gliche nichts aus. Ausgeglichen wird über Wasser (Osmose).
+e Die Pumpe transportiert Na⁺ und K⁺, kein Wasser; das Wasser folgt passiv dem osmotischen Gefälle.
+
+#BZ3
+I BZ3-4db0b0
+Y source:ai-checked
+Q Glucose gelangt über einen Carrier (GLUT) entlang ihres Konzentrationsgefälles in eine Muskelzelle; dabei wird weder ATP gespalten noch ein Ion mittransportiert. Um welche Transportform handelt es sich?
+A* Erleichterte Diffusion
+B Einfache Diffusion durch die Lipidschicht
+C Primär aktiver Transport
+D Sekundär aktiver Transport (Symport)
+E Osmose
+L Der Transport folgt dem Gefälle und braucht keine Energie, ist also passiv. Weil Glucose polar ist, braucht sie ein Membranprotein: erleichterte Diffusion über einen Carrier.
+b Ohne Hilfe gelangen vor allem kleine unpolare Teilchen wie O₂ und CO₂ durch die Lipidschicht; die größere, polare Glucose braucht einen Carrier.
+c Primär aktiver Transport spaltet ATP und arbeitet gegen das Gefälle; beides trifft hier nicht zu.
+d Sekundär aktiver Transport koppelt Glucose an Na⁺ (Na⁺-Glucose-Symporter); hier wird kein Ion mittransportiert.
+e Osmose ist die Wanderung von Wasser, nicht von gelösten Teilchen.
+
+#BZ4
+I BZ4-08c466
+Y source:ai-checked
+Q Colchicin verhindert den Aufbau des Spindelapparats. In welchem Stadium häufen sich Zellen, die gerade in Teilung sind, nach der Behandlung vor allem an?
+A In der G1-Phase, vor der DNA-Verdopplung
+B In der S-Phase, während der DNA-Verdopplung
+C* Vor der Anaphase, mit verdichteten Chromosomen
+D In der Anaphase, während der Chromatidentrennung
+E In der Telophase, bei der Bildung der Kernhüllen
+L Die Chromosomen verdichten sich in der Prophase auch ohne Spindel. Ohne Spindelfasern ordnen sie sich aber nicht regulär in der Äquatorialebene an, und die Schwesterchromatiden lassen sich nicht trennen: Die Zellen treten nicht in die Anaphase ein und bleiben mit verdichteten Chromosomen stehen (vereinfacht oft „Metaphase-Arrest“ genannt). Dieser Effekt dient dazu, Chromosomen für Untersuchungen sichtbar zu machen.
+a Die G1-Phase der Interphase braucht keinen Spindelapparat; die Zellen durchlaufen sie normal.
+b Die DNA-Verdopplung in der S-Phase hängt nicht von der Spindel ab.
+d Die Anaphase ist gerade die Phase, in der die Spindel die Chromatiden trennt; ohne Spindel wird sie nicht erreicht.
+e Die Telophase folgt auf die Anaphase und wird ohne Spindel ebenfalls nicht erreicht.
+
+#BZ4
+I BZ4-ef705e
+Y source:ai-checked
+Q In welcher Reihenfolge laufen die folgenden Ereignisse ab, wenn sich eine Hautzelle teilt?
+A Anordnung in der Äquatorialebene → DNA-Verdopplung → Verdichtung → Trennung der Chromatiden
+B Verdichtung → DNA-Verdopplung → Anordnung in der Äquatorialebene → Trennung der Chromatiden
+C DNA-Verdopplung → Trennung der Chromatiden → Verdichtung → Anordnung in der Äquatorialebene
+D DNA-Verdopplung → Anordnung in der Äquatorialebene → Verdichtung → Trennung der Chromatiden
+E* DNA-Verdopplung → Verdichtung → Anordnung in der Äquatorialebene → Trennung der Chromatiden
+L Die DNA wird in der S-Phase der Interphase verdoppelt. In der Prophase verdichten sich die Chromosomen, in der Metaphase liegen sie in der Äquatorialebene, in der Anaphase werden die Schwesterchromatiden getrennt (P-M-A-T).
+a Die Chromosomen können sich erst anordnen, wenn sie verdoppelt und verdichtet sind; die Verdopplung geschieht in der Interphase vor der Mitose.
+b Die DNA wird in der Interphase verdoppelt, also vor der Verdichtung in der Prophase.
+c Getrennt wird erst in der Anaphase, nachdem sich die verdichteten Chromosomen in der Metaphase angeordnet haben.
+d Die Verdichtung (Prophase) geht der Anordnung (Metaphase) voraus.
+
+#BZ6
+I BZ6-fc435a
+Y source:ai-checked
+Q Ein Patient mit Blutgruppe A soll Plasma erhalten, ohne Erythrozyten. Plasma welcher Spender ist im AB0-System verträglich?
+A Nur von Spendern der Gruppe 0
+B* Von Spendern der Gruppen A und AB
+C Von Spendern der Gruppen A und 0
+D Nur von Spendern der Gruppe B
+E Von Spendern aller vier Blutgruppen
+L Im Plasma stecken die Antikörper des Spenders. Sie dürfen die Erythrozyten des Empfängers (Antigen A) nicht angreifen, das Spenderplasma darf also kein Anti-A enthalten. Kein Anti-A haben die Gruppen A (nur Anti-B) und AB (weder Anti-A noch Anti-B). Für Plasma gilt die Regel der Erythrozytenspende umgekehrt.
+a Plasma der Gruppe 0 enthält Anti-A und Anti-B; hier wurde die Regel für Erythrozyten (0 als Universalspender) übertragen.
+c Plasma der Gruppe 0 enthält Anti-A; A und 0 sind die passenden Spender für Erythrozyten, nicht für Plasma.
+d Plasma der Gruppe B enthält Anti-A, das die Erythrozyten des Empfängers verklumpen würde.
+e Plasma der Gruppen 0 und B enthält Anti-A; nur AB-Plasma passt für alle Empfänger.
+
+#BZ6
+I BZ6-26c5bc
+Y format:i-iii source:ai-checked
+Q Eine Rh-negative Frau, die noch nie Kontakt mit Rh-positivem Blut hatte, erwartet ihr erstes Rh-positives Kind. Welche der folgenden Aussagen treffen vereinfacht zu?
+S Schon vor dieser Schwangerschaft enthält ihr Plasma Antikörper gegen das Antigen D.
+S Gelangt bei der Geburt kindliches Blut in ihren Kreislauf, kann sie Antikörper gegen D bilden.
+S Hat sie solche Antikörper gebildet, kann ein weiteres Rh-positives Kind durch sie gefährdet werden.
+A nur II
+B nur III
+C nur I und II
+D* nur II und III
+E keine der drei
+L I trifft nicht zu: Anders als die AB0-Antikörper entstehen Antikörper gegen D erst nach Kontakt mit Rh-positivem Blut. II trifft zu: Bei der Geburt kann kindliches Blut in den mütterlichen Kreislauf gelangen und die Bildung von Anti-D auslösen. III trifft zu: In einer weiteren Schwangerschaft mit einem Rh-positiven Kind können diese Antikörper die kindlichen Erythrozyten angreifen. Es treffen also II und III zu.
+a III trifft zu. Wer III streicht, übersieht, dass die einmal gebildeten Antikörper in der nächsten Schwangerschaft wirken.
+b II trifft zu. Wer II streicht, übersieht, dass der Kontakt bei der Geburt die Antikörperbildung erst auslöst.
+c I trifft nicht zu. Wer I mitzählt, überträgt die AB0-Regel (Antikörper ohne Vorkontakt) auf den Rhesusfaktor. III trifft zu. Wer III streicht, übersieht, dass die einmal gebildeten Antikörper in der nächsten Schwangerschaft wirken.
+e II und III treffen zu. Wer beide streicht, hält den Rhesusfaktor in der Schwangerschaft für bedeutungslos.
+
+#BZ7
+I BZ7-f1a036
+Y source:ai-checked
+Q Ein Virostatikum hemmt gezielt die reverse Transkriptase. Gegen welchen Erreger ist es am ehesten wirksam?
+A* HIV, ein Retrovirus
+B Staphylococcus aureus, ein Bakterium
+C Herpes-simplex-Virus, ein DNA-Virus
+D Candida albicans, ein Hefepilz
+E Ein DNA-Bakteriophage im lytischen Zyklus
+L Die reverse Transkriptase schreibt RNA in DNA um. Retroviren wie HIV brauchen sie, um ihr RNA-Erbgut als DNA ins Wirtsgenom einzubauen; wird sie gehemmt, bricht die Vermehrung ab.
+b Bakterien vermehren ihre DNA selbst und brauchen keine reverse Transkriptase; gegen sie wirken Antibiotika.
+c Ein DNA-Virus wie das Herpes-simplex-Virus vervielfältigt DNA direkt zu DNA, ohne den Umweg über die reverse Transkriptase.
+d Ein Pilz ist eine eukaryontische Zelle mit eigener DNA-Replikation; die reverse Transkriptase ist kein Angriffspunkt.
+e Ein DNA-Phage vervielfältigt sein Erbgut direkt als DNA, ohne reverse Transkription; die neuen Phagen werden durch Platzen der Bakterienzelle frei.
+
+#BZ7
+I BZ7-6316f3
+Y source:ai-checked
+Q Ein bestimmtes Erkältungsvirus befällt beim Menschen fast nur Zellen der Atemwegsschleimhaut, obwohl es mit dem Blut auch andere Gewebe erreichen kann. Was erklärt diese Spezifität am ehesten?
+A Nur Schleimhautzellen besitzen Ribosomen, die das Virus nutzen kann.
+B Das Virus bewegt sich mit Geißeln gezielt zu den Atemwegen hin.
+C Die anderen Zellen schützt eine Zellwand vor dem Eindringen des Virus.
+D* Es heftet sich nur an Zellen, die einen passenden Rezeptor tragen.
+E In anderen Geweben teilt sich das Virus nicht, weil dort Nährstoffe fehlen.
+L Der erste Schritt der Virusvermehrung ist das Anheften an einen passenden Rezeptor der Wirtszelle. Trägt ein Zelltyp diesen Rezeptor nicht, kann das Virus nicht eindringen; das bestimmt, welche Gewebe befallen werden.
+a Ribosomen haben auch die Zellen vieler anderer Gewebe; ihr Vorhandensein erklärt die Spezifität daher nicht.
+b Viren haben keine Geißeln und bewegen sich nicht aktiv; sie werden passiv verteilt.
+c Menschliche Zellen haben keine Zellwand; das Hindernis ist ein fehlender Rezeptor.
+e Viren teilen sich überhaupt nicht und haben keinen eigenen Stoffwechsel; sie werden in der Wirtszelle zusammengebaut.
+
+#BS1
+I BS1-3b7f50
+Y source:ai-checked
+Q Ein Orientierungsläufer erkennt in der Dämmerung einen schwach leuchtenden Reflektor besser, wenn er knapp daneben schaut, als wenn er ihn direkt fixiert. Was erklärt das?
+A Die Zapfen der Fovea sind lichtempfindlicher als die Stäbchen am Rand.
+B* Die lichtempfindlichen Stäbchen liegen vor allem außerhalb der Fovea.
+C Am blinden Fleck liegen besonders viele lichtempfindliche Stäbchen.
+D Die Fovea enthält vor allem Stäbchen, die im Dämmerlicht ermüden.
+E Die Pupille verengt sich bei Dämmerlicht und erhöht so die Lichtausbeute.
+L Farbsehen leisten die Zapfen, die viel Licht brauchen und dicht in der Fovea liegen. Bei schwachem Licht arbeiten vor allem die sehr lichtempfindlichen Stäbchen, die außerhalb der Fovea besonders dicht liegen und keine Farben unterscheiden. Schaut man knapp neben ein Objekt, fällt sein Bild auf diese Stäbchen.
+a Umgekehrt: Die Stäbchen sind die lichtempfindlicheren Sinneszellen; die Zapfen brauchen viel Licht.
+c Am blinden Fleck tritt der Sehnerv aus; dort gibt es keine Sinneszellen.
+d In der Fovea liegen dicht gepackt die Zapfen, nicht die Stäbchen; sie brauchen für ein Signal viel Licht.
+e Bei wenig Licht wird die Pupille weiter, nicht enger; eine engere Pupille ließe weniger Licht ein.
+
+#BS1
+I BS1-eaf9e1
+Y source:ai-checked
+Q Ein kurzsichtiger Schwimmer sieht ohne Brille die Uhr am anderen Beckenende unscharf. Wo entsteht das Bild der Uhr, und welche Linse korrigiert den Fehler?
+A Hinter der Netzhaut; eine Sammellinse
+B Vor der Netzhaut; eine Sammellinse
+C Hinter der Netzhaut; eine Zerstreuungslinse
+D Auf der Netzhaut; eine Sammellinse für die Ferne
+E* Vor der Netzhaut; eine Zerstreuungslinse
+L Beim kurzsichtigen Auge ist die Brechkraft für die Ferne zu groß (bzw. der Augapfel zu lang): Das Bild ferner Objekte entsteht vor der Netzhaut. Eine Zerstreuungslinse (Minusglas) verringert die Brechkraft und verlegt das Bild auf die Netzhaut.
+a Das beschreibt die Weitsichtigkeit, die mit einer Sammellinse korrigiert wird.
+b Der Ort stimmt, aber eine Sammellinse würde die ohnehin zu große Brechkraft noch erhöhen.
+c Ein Bild hinter der Netzhaut (Weitsichtigkeit) würde eine Zerstreuungslinse noch weiter nach hinten verlegen.
+d Läge das Bild auf der Netzhaut, wäre es scharf; dann wäre keine Korrektur nötig.
+
+#BS2
+I BS2-62d817
+Y source:ai-checked
+Q Ein Trainer, der jahrelang in lauten Kursräumen gearbeitet hat, hat vor allem Haarzellen am Anfang (an der Basis) der Schnecke verloren. Welche Störung ist am ehesten zu erwarten?
+A Er hört vor allem tiefe Töne schlechter.
+B Er leidet vor allem unter Drehschwindel.
+C* Er hört vor allem hohe Töne schlechter.
+D Er hört alle Tonhöhen gleich viel schlechter.
+E Der Schall erreicht sein Mittelohr nicht mehr.
+L Die Schnecke ist nach Tonhöhen geordnet: Hohe Töne erregen die Haarzellen am Anfang der Schnecke, tiefe Töne die an der Spitze. Fehlen Haarzellen an der Basis, fallen vor allem die hohen Töne aus.
+a Tiefe Töne werden vor allem an der Spitze der Schnecke verarbeitet, die vom beschriebenen Schaden weniger betroffen ist.
+b Drehschwindel spricht für eine Störung des Gleichgewichtssystems (Bogengänge), nicht für einen Haarzellverlust in der Schnecke.
+d Der Schaden betrifft einen bestimmten Abschnitt der Schnecke; weil jeder Abschnitt zu einer Tonhöhe gehört, sind nicht alle Töne gleich betroffen.
+e Außen- und Mittelohr sind nicht geschädigt; die Haarzellen sitzen im Innenohr.
+
+#BS2
+I BS2-9fc9b6
+Y source:ai-checked
+Q Bei einem Schnupfen ist die Ohrtrompete eines Passagiers zugeschwollen. Beim Landeanflug steigt der Luftdruck in der Kabine. Was ist am ehesten zu erwarten?
+A* Das Trommelfell wird nach innen gewölbt, weil der Druck im Mittelohr nicht ausgeglichen wird.
+B Das Trommelfell wird nach außen gewölbt, weil im Mittelohr nun höherer Druck herrscht.
+C Die Bogengänge melden eine Drehung, weil der Druck die Endolymphe in Bewegung setzt.
+D Nichts, weil der äußere Gehörgang den Druck im Mittelohr direkt mit ausgleicht.
+E Die Haarzellen im Corti-Organ werden durch die eindringende Kabinenluft direkt aus ihrer Lage gedrückt.
+L Die Ohrtrompete verbindet Mittelohr und Rachen und gleicht den Druck aus. Ist sie verschlossen, bleibt im Mittelohr der niedrigere Druck der Reiseflughöhe. Der höhere Außendruck im Gehörgang drückt das Trommelfell nach innen; das schmerzt und dämpft das Hören.
+b Die Richtung ist vertauscht: Der Druck steigt außen, im Mittelohr bleibt er niedriger.
+c Die Bogengänge messen Drehbeschleunigung; eine Druckänderung im Mittelohr ist keine Drehung.
+d Der Gehörgang ist durch das Trommelfell vom Mittelohr getrennt; den Druckausgleich leistet nur die Ohrtrompete.
+e Die Haarzellen liegen im flüssigkeitsgefüllten Innenohr; die Luft erreicht sie nicht.
+
+#BS3
+I BS3-231265
+Y source:ai-checked
+Q Ein Turner sitzt mit geschlossenen Augen auf einem Drehstuhl, der nach dem Anlaufen mit gleichbleibender Geschwindigkeit weiterdreht. Nach etwa einer halben Minute spürt er kaum noch eine Drehung. Warum?
+A Die Otolithen haben sich von der Makula gelöst und reizen sie nicht mehr.
+B Der Gleichgewichtsnerv leitet nach kurzer Zeit keine Signale aus dem Innenohr mehr weiter.
+C Die Makulaorgane übernehmen die Meldung und hemmen die Bogengänge.
+D* Die Endolymphe dreht sich inzwischen mit, die Cupula wird nicht mehr ausgelenkt.
+E Bei gleichbleibender Drehung strömt die Endolymphe immer schneller, bis die Cupula reißt.
+L Die Bogengänge melden Drehbeschleunigung. Beim Anlaufen bleibt die Endolymphe träge zurück und lenkt die Cupula aus. Dreht der Stuhl gleichförmig weiter, bewegt sich die Endolymphe nach einiger Zeit mit dem Kopf mit, die Cupula richtet sich auf, und das Signal klingt ab. Erst beim Abbremsen entsteht wieder eine Auslenkung.
+a Die Otolithen bleiben in ihrer Gallertschicht; außerdem melden die Makulaorgane Linearbeschleunigung, nicht Drehung.
+b Der Gleichgewichtsnerv bleibt aktiv; die zusätzliche Erregung klingt ab, weil die Cupula ohne Beschleunigung in ihre Ruhelage zurückkehrt.
+c Die Makulaorgane melden Linearbeschleunigung und Lage; sie hemmen die Bogengänge nicht.
+e Gemessen wird Beschleunigung, nicht Geschwindigkeit; bei gleichförmiger Drehung kommt die Endolymphe relativ zum Bogengang zur Ruhe.
+
+#BS3
+I BS3-757876
+Y source:ai-checked
+Q Eine Trampolinspringerin wird beim Absprung mit aufrecht gehaltenem Kopf stark senkrecht nach oben beschleunigt. Welche Sinneszellen melden diese Bewegung vor allem, und wodurch werden sie gereizt?
+A Haarzellen des Utriculus, weil die Endolymphe nach unten fließt
+B* Haarzellen des Sacculus, weil die Otolithen träge zurückbleiben
+C Haarzellen der Bogengänge, weil die Cupula durch die Otolithen ausgelenkt wird
+D Haarzellen des Corti-Organs, weil die Basilarmembran mitschwingt
+E Haarzellen des Sacculus, weil die Cupula im Bogengang ausgelenkt wird
+L Linearbeschleunigungen melden die Makulaorgane; senkrechte vor allem der Sacculus. Seine Haarzellen liegen unter einer Gallertschicht mit Otolithen. Diese Kristalle sind schwerer als ihre Umgebung, bleiben bei der Beschleunigung träge zurück und verbiegen die Sinneshärchen.
+a Der Utriculus meldet vor allem waagerechte Beschleunigung, und gereizt werden seine Haarzellen über die Otolithen, nicht über fließende Endolymphe.
+c Die Bogengänge melden Drehbeschleunigung; ihre Cupula trägt keine Otolithen.
+d Das Corti-Organ dient dem Hören, nicht der Lagewahrnehmung.
+e Das Organ stimmt, der Mechanismus nicht: Eine Cupula gibt es nur in den Bogengängen; im Sacculus wirken die Otolithen.
+
+#BS4
+I BS4-f6be4b
+Y format:i-iii source:ai-checked
+Q Ein Bodybuilder führt sich über Monate Testosteron von außen zu. Welche der folgenden Aussagen über den Regelkreis Hypothalamus → Hypophyse → Hoden treffen zu?
+S Der hohe Testosteronspiegel hemmt Hypothalamus und Hypophyse.
+S Die Hypophyse schüttet vermehrt steuernde Hormone aus, um die Hoden anzuregen.
+S Die körpereigene Testosteronbildung in den Hoden nimmt ab.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I trifft zu: Das Endhormon hemmt im Regelkreis Hypothalamus und Hypophyse (negative Rückkopplung), gleich ob es aus dem eigenen Körper stammt oder zugeführt wird. II trifft nicht zu: Gehemmt schüttet die Hypophyse weniger steuernde Hormone aus, nicht mehr. III trifft zu: Ohne Anregung durch die Hypophyse bilden die Hoden weniger eigenes Testosteron. Es treffen also I und III zu.
+a III trifft zu. Wer III streicht, übersieht, dass die Hemmung der Hypophyse bis zur Hormondrüse durchschlägt.
+b I trifft zu. Wer I streicht, übersieht die negative Rückkopplung des Endhormons auf Hypothalamus und Hypophyse.
+d I trifft zu. Wer I streicht, übersieht die negative Rückkopplung des Endhormons auf Hypothalamus und Hypophyse. II trifft nicht zu. Wer II mitzählt, verwechselt negative mit positiver Rückkopplung.
+e II trifft nicht zu. Wer II mitzählt, verwechselt negative mit positiver Rückkopplung.
+
+#BS4
+I BS4-7cf5ff
+Y source:ai-checked
+Q Bei einem langen Radrennen sinkt der Blutzucker; Glukagon wird ausgeschüttet und wirkt auf Leberzellen. Welche Beschreibung seiner Wirkung trifft zu?
+A Es diffundiert in die Leberzelle und steigert im Zellkern die Bildung neuer Enzyme.
+B Es bindet an eine Tyrosinkinase in der Membran und senkt so den Blutzucker.
+C* Es bindet an einen Membranrezeptor; im Zellinneren trägt cAMP das Signal weiter.
+D Es wirkt auf alle Körperzellen gleich stark, weil es mit dem Blut überall hingelangt.
+E Es öffnet einen Ionenkanal und löst in der Leberzelle ein Aktionspotenzial aus.
+L Glukagon ist ein wasserlösliches Peptidhormon. Es passiert die Membran nicht, sondern bindet an einen Rezeptor in der Zellmembran; im Zellinneren trägt der second messenger cAMP das Signal weiter. Die Leberzelle setzt dann Glucose frei, der Blutzucker steigt, und das wirkt innerhalb von Minuten.
+a So wirken fettlösliche Hormone wie Cortisol; ein Peptidhormon gelangt nicht durch die Lipidschicht.
+b Ein Rezeptor mit Tyrosinkinase ist der Insulinrezeptor; Glukagon hebt den Blutzucker, statt ihn zu senken.
+d Hormone erreichen zwar alle Zellen, wirken aber nur auf solche mit passendem Rezeptor.
+e Hier wird die Wirkung eines Neurotransmitters an einem ligandengesteuerten Ionenkanal mit dem Membranrezeptor des Glukagons verwechselt.
+
+#BS5
+I BS5-93dfe5
+Y source:ai-checked
+Q Bei einem schweren Muskelschaden steigt die K⁺-Konzentration außerhalb der Zellen an. Wie verändert sich dadurch das Ruhemembranpotenzial benachbarter Nervenzellen?
+A* Es wird weniger negativ, weil weniger K⁺ ausströmt.
+B Es wird negativer, weil mehr K⁺ in die Zelle gelangt.
+C Es bleibt gleich, weil es nur von der Na⁺/K⁺-Pumpe abhängt.
+D Es wird weniger negativ, weil mehr Na⁺ ausströmt.
+E Es wird negativer, weil das K⁺-Gefälle steiler wird.
+L In Ruhe ist die Membran vor allem für K⁺ durchlässig; K⁺ strömt entlang seines Gefälles aus und lässt innen negative Ladung zurück. Steigt K⁺ außen, wird das Gefälle kleiner, es strömt weniger K⁺ aus, und das Ruhepotenzial wird weniger negativ (die Zelle ist depolarisiert).
+b Positive Ionen, die in die Zelle gelangen, machen das Innere positiver, nicht negativer.
+c Die Pumpe hält die Gradienten langfristig aufrecht; das Ruhepotenzial selbst entsteht durch den K⁺-Ausstrom und hängt vom K⁺-Gefälle ab.
+d Na⁺ ist außen angereichert und würde einströmen, nicht ausströmen; die Änderung beruht hier auf K⁺.
+e Mehr K⁺ außen verkleinert das Gefälle von innen nach außen, statt es zu verstärken.
+
+#BS5
+I BS5-7a3944
+Y source:ai-checked
+Q Ein Dehnungsrezeptor im Oberschenkelmuskel eines Sprinters wird erst schwach, dann doppelt so stark gereizt; beide Reize liegen über der Schwelle. Wie unterscheiden sich die Aktionspotenziale in der zugehörigen Nervenfaser?
+A Sie werden etwa doppelt so hoch.
+B Sie werden höher und folgen dabei seltener aufeinander.
+C Sie werden länger, bei gleicher Frequenz.
+D* Sie folgen häufiger aufeinander, bei gleicher Höhe.
+E Sie laufen langsamer, aber mit mehr Na⁺-Einstrom.
+L Aktionspotenziale folgen dem Alles-oder-nichts-Prinzip: Ist die Schwelle erreicht, haben sie stets die gleiche Höhe. Die Reizstärke wird über die Frequenz codiert; ein stärkerer Reiz löst mehr Aktionspotenziale pro Zeit aus. Die Refraktärzeit begrenzt, wie dicht sie aufeinander folgen können.
+a Die Höhe ist immer gleich (Alles-oder-nichts); die Reizstärke steckt nicht in der Amplitude.
+b Die Höhe bleibt gleich, und ein stärkerer Reiz erhöht die Frequenz, statt sie zu senken.
+c Die Dauer eines Aktionspotenzials ist festgelegt; codiert wird über die Frequenz.
+e Leitungsgeschwindigkeit und Na⁺-Einstrom pro Aktionspotenzial hängen von der Faser ab, nicht von der Reizstärke.
+
+#BM2
+I BM2-03a0e5
+Y source:ai-checked
+Q In einem Stoffwechselweg S → A → B → P hemmt das Endprodukt P allosterisch das erste Enzym E1. Die Konzentration von P sinkt plötzlich, weil die Zelle viel davon verbraucht. Was folgt unmittelbar?
+A E1 wird stärker gehemmt, weil mehr P umgesetzt wird.
+B P bindet nun im aktiven Zentrum von E1 und verdrängt S.
+C Die Zelle bildet zuerst über die Genexpression mehr E1.
+D Das Substrat S hemmt E1, bis P wieder aufgefüllt ist.
+E* Die Hemmung von E1 lässt nach, seine Aktivität steigt.
+L Bei der Endprodukthemmung bremst das Endprodukt ein frühes Enzym des eigenen Wegs (negative Rückkopplung). Sinkt die Konzentration von P, löst sich P von der allosterischen Bindungsstelle, E1 arbeitet schneller, und der Weg liefert P nach, bis die Hemmung wieder greift.
+a Weniger P bedeutet weniger Hemmung; die Hemmung hängt von der vorhandenen Menge P ab, nicht vom Umsatz.
+b Ein allosterischer Regler bindet außerhalb des aktiven Zentrums; er konkurriert nicht mit S.
+c Neues Enzym über die Genexpression ist die langsame Regelung; unmittelbar wirkt die allosterische Hemmung.
+d Von einer Hemmung durch das Substrat ist hier nicht die Rede; geregelt wird über das Endprodukt.
+
+#BM2
+I BM2-3d1ecf
+Y source:ai-checked
+Q Nach acht Wochen Ausdauertraining enthält die Beinmuskulatur einer Läuferin mehr Enzymmoleküle des aeroben Stoffwechsels; ihr Abbau ist unverändert (Annahme). Welches Regulationsprinzip liegt vor allem zugrunde?
+A Allosterische Aktivierung der vorhandenen Enzyme
+B* Vermehrte Enzymbildung über die Genexpression
+C Phosphorylierung der vorhandenen Enzyme durch Kinasen
+D Endprodukthemmung durch ATP
+E Kompetitive Hemmung der Glykolyseenzyme
+L Mehr Enzymmoleküle entstehen nur, wenn die Zelle mehr davon bildet: Die Genexpression wird gesteigert, etwa durch Signale des Trainings. Das ist die langsame Regelung über Tage bis Wochen, im Gegensatz zur schnellen Regelung vorhandener Enzyme.
+a Allosterie ändert in Sekunden die Aktivität vorhandener Enzyme, nicht ihre Anzahl.
+c Phosphorylierung schaltet vorhandene Enzyme an oder ab; neue Enzymmoleküle entstehen dadurch nicht.
+d Endprodukthemmung bremst einen Weg kurzfristig; sie vermehrt keine Enzyme.
+e Eine Hemmung senkt die Aktivität und erklärt keine größere Enzymmenge.
+
+#BM3
+I BM3-d053b2
+Y source:ai-checked
+Q Die anaerobe Glykolyse liefert etwa 2 ATP pro Glucose, der vollständige aerobe Abbau etwa 30 ATP. Wievielmal so viel Glucose verbraucht ein Muskel anaerob wie aerob, um dieselbe Menge ATP zu bilden?
+A 2-mal
+B 14-mal
+C* 15-mal
+D 28-mal
+E 60-mal
+L Für dieselbe ATP-Menge braucht man anaerob 1/2 Glucose pro ATP, aerob 1/30 Glucose pro ATP. Das Verhältnis ist (1/2) : (1/30) = 30 : 2 = 15. Deshalb leeren sich die Glykogenspeicher bei intensiver, überwiegend anaerober Belastung so schnell.
+K 30/2 ~ 15
+a 2 ist nur die ATP-Ausbeute der anaeroben Glykolyse, kein Verhältnis.
+b 14 = (30 − 2) : 2: Hier wurde nur der Mehrertrag des aeroben Abbaus durch die anaerobe Ausbeute geteilt; gefragt ist das Verhältnis der gesamten Ausbeuten.
+d 28 = 30 − 2 ist der Unterschied der Ausbeuten, nicht ihr Verhältnis.
+e 60 = 30 · 2: Die Ausbeuten wurden multipliziert statt dividiert.
+
+#BM3
+I BM3-8ece56
+Y source:ai-checked
+Q Welche Aussage über ATP trifft zu?
+A* Es enthält Ribose; die Abspaltung eines Phosphats setzt Energie frei.
+B Es enthält Desoxyribose; die Abspaltung eines Phosphats verbraucht Energie.
+C Es ist der Langzeitspeicher, der einen Marathon allein mit Energie versorgt.
+D Es enthält vier Phosphatgruppen, von denen bei Muskelarbeit zwei frei werden.
+E Es wird im Muskel vor allem in den Lysosomen gebildet und gespeichert.
+L ATP besteht aus Adenin, Ribose und drei Phosphatgruppen. Die Spaltung ATP → ADP + Phosphat setzt unter Standardbedingungen etwa 30 kJ/mol frei und treibt Muskelarbeit, Ionenpumpen und Synthesen an. ATP ist ein Überträger: Der Vorrat reicht nur Sekunden und wird ständig nachgebildet.
+b Desoxyribose ist der Zucker der DNA; außerdem wird bei der Spaltung Energie frei, nicht verbraucht.
+c ATP ist ein kurzfristiger Überträger, kein Langzeitspeicher; der Vorrat reicht nur wenige Sekunden. Für lange Belastung liefern Glykogen und Fett die Energie zur Nachbildung.
+d ATP hat drei Phosphatgruppen (Tri-); bei der Arbeit wird meist eine abgespalten.
+e Den größten Teil des ATP bilden die Mitochondrien; Lysosomen bauen Makromoleküle ab. Gespeichert wird ATP ohnehin nicht, der Vorrat reicht nur Sekunden.
+
+#BM4
+I BM4-e71413
+Y source:ai-checked
+Q Lactat aus der Beinmuskulatur eines Ruderers wird im Herzmuskel wieder zu Pyruvat umgesetzt und dann weiter abgebaut. Was geschieht bei diesem Schritt mit NAD⁺?
+A NAD⁺ gibt Elektronen an Lactat ab und wird zu NADH.
+B NAD⁺ wird verbraucht und dabei zu ATP umgebaut.
+C NADH gibt Elektronen an Pyruvat ab und wird zu NAD⁺.
+D* NAD⁺ nimmt Elektronen von Lactat auf und wird zu NADH.
+E NAD⁺ bleibt unverändert, weil nur ein Phosphat übertragen wird.
+L Die Lactatbildung im arbeitenden Muskel lautet Pyruvat + NADH + H⁺ → Lactat + NAD⁺. Im Herzmuskel läuft der Schritt umgekehrt: Lactat wird oxidiert (gibt Elektronen ab), NAD⁺ wird zu NADH reduziert. Das NADH gibt seine Elektronen anschließend an die Atmungskette ab.
+a Die Endform stimmt, aber die Richtung nicht: Wer zu NADH wird, nimmt Elektronen auf (Reduktion), statt sie abzugeben.
+b NAD⁺ ist ein Elektronenträger, kein Vorläufer von ATP; es wird reduziert, nicht umgebaut.
+c Das ist die Reaktion im arbeitenden Muskel (Pyruvat → Lactat); hier läuft sie umgekehrt.
+e Übertragen werden Elektronen (eine Redoxreaktion), keine Phosphatgruppe; NAD⁺ wird dabei reduziert.
+
+#BM4
+I BM4-431a0d
+Y format:i-iii source:ai-checked
+Q Welche der folgenden Aussagen über NAD⁺ und NADH treffen zu?
+S Wird ein Nährstoff durch ein NAD⁺-abhängiges Enzym oxidiert, nimmt NAD⁺ Elektronen auf und wird zu NADH reduziert.
+S Unter aeroben Bedingungen gibt NADH aus Glykolyse und Citratzyklus seine Elektronen an die Atmungskette ab.
+S Bei der Reduktion von Pyruvat zu Lactat im Muskel entsteht zusätzlich NADH.
+A nur I
+B* nur I und II
+C nur I und III
+D I, II und III
+E keine der drei
+L I trifft zu: Die Oxidation des Nährstoffs ist gekoppelt an die Reduktion von NAD⁺ zu NADH. II trifft zu: Unter aeroben Bedingungen gibt NADH seine Elektronen an die Atmungskette ab und wird wieder zu NAD⁺. III trifft nicht zu: Bei der Lactatbildung wird NADH verbraucht und NAD⁺ zurückgewonnen. Es treffen also I und II zu.
+a II trifft zu. Wer II streicht, übersieht, wohin NADH seine Elektronen unter aeroben Bedingungen abgibt.
+c II trifft zu. Wer II streicht, übersieht, wohin NADH seine Elektronen unter aeroben Bedingungen abgibt. III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert NAD⁺.
+d III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert NAD⁺.
+e I und II treffen zu. Wer beide streicht, verwechselt reduzierte und oxidierte Form und übersieht die Abgabe an die Atmungskette.
+
+#BM5
+I BM5-632d51
+Y source:ai-checked
+Q Reife rote Blutkörperchen des Menschen besitzen keine Mitochondrien. Wie gewinnen sie ihr ATP?
+A Über den Citratzyklus im Zytosol
+B Über die Atmungskette in der Zellmembran
+C Über die β-Oxidation von Fettsäuren
+D Über Glykolyse mit Ethanol als Endprodukt
+E* Über Glykolyse mit Lactat als Endprodukt
+L Citratzyklus und Atmungskette laufen in den Mitochondrien; ohne sie bleibt nur die Glykolyse, die im Zytosol keinen Sauerstoff braucht. Damit sie weiterläuft, muss NAD⁺ regeneriert werden: Pyruvat wird wie im arbeitenden Muskel zu Lactat reduziert. So entstehen 2 ATP pro Glucose.
+a Der Citratzyklus läuft in der Mitochondrienmatrix, nicht im Zytosol.
+b Bei Bakterien sitzt die Atmungskette in der Zellmembran; bei Eukaryonten liegt sie in der inneren Mitochondrienmembran.
+c Die β-Oxidation liefert Acetyl-CoA für den Citratzyklus; ohne Mitochondrien (Citratzyklus und Atmungskette) gewinnt die Zelle daraus kein ATP.
+d Ethanol und CO₂ bilden Hefen; menschliche Zellen reduzieren Pyruvat zu Lactat.
+
+#BM5
+I BM5-36a2f6
+Y source:ai-checked
+Q Unter aeroben Bedingungen werden die beiden Pyruvatmoleküle aus einem Glucosemolekül zu Acetyl-CoA umgebaut. Wie viel CO₂ wird dabei insgesamt frei, und wo?
+A* 2 CO₂ in den Mitochondrien
+B 2 CO₂ im Zytosol
+C 4 CO₂ in den Mitochondrien
+D 6 CO₂ in den Mitochondrien
+E Kein CO₂, es entsteht erst in der Atmungskette
+L Pyruvat (3 C) wird ins Mitochondrium transportiert und dort zu Acetyl-CoA (Acetylgruppe mit 2 C) umgebaut; dabei werden je ein CO₂ (3 C − 2 C = 1 C) und ein NADH frei. Für zwei Pyruvat: 2 CO₂.
+K 2*(3-2) ~ 2
+b Die Zahl stimmt, aber nur die Glykolyse läuft im Zytosol; der Umbau zu Acetyl-CoA findet nach dem Transport in der Mitochondrienmatrix statt.
+c 4 CO₂ entstehen anschließend im Citratzyklus (2 pro Acetyl-CoA), nicht beim Umbau zu Acetyl-CoA.
+d 6 CO₂ ist die Gesamtmenge beim vollständigen Abbau einer Glucose (6 C), einschließlich des Citratzyklus.
+e In der Atmungskette entsteht kein CO₂, sondern Wasser; CO₂ wird schon beim Umbau zu Acetyl-CoA frei.
+
+#BM6
+I BM6-abbede
+Y source:ai-checked
+Q Ein Ultraläufer deckt nach einigen Stunden einen großen Teil seines Energiebedarfs aus Fettsäuren. In welcher Form gelangt deren Kohlenstoff in den Citratzyklus?
+A Als Pyruvat aus der Glykolyse im Zytosol
+B Als Lactat aus dem Blut
+C* Als Acetyl-CoA aus der β-Oxidation
+D Als Glucose aus der Leber
+E Als CO₂ aus der Atmungskette
+L Fettsäuren werden in den Mitochondrien durch die β-Oxidation in Acetyl-CoA zerlegt. Dessen Acetylgruppe (2 C) verbindet sich mit Oxalacetat zu Citrat. So ist der Citratzyklus die Drehscheibe für den Abbau von Kohlenhydraten, Fetten und vielen Aminosäuren.
+a Pyruvat entsteht beim Abbau von Glucose, nicht von Fettsäuren.
+b Lactat stammt aus der anaeroben Glykolyse; aus Fettsäuren entsteht es nicht.
+d Glucose ist der Ausgangsstoff der Glykolyse; der Kohlenstoff der Fettsäuren wird nicht über Glucose, sondern direkt als Acetyl-CoA eingeschleust.
+e CO₂ verlässt den Citratzyklus als Endprodukt, es gelangt nicht hinein; in der Atmungskette entsteht zudem Wasser, kein CO₂.
+
+#BM6
+I BM6-390b21
+Y source:ai-checked
+Q Der Citratzyklus verbraucht selbst keinen Sauerstoff. Warum kommt er bei anhaltendem, vollständigem Sauerstoffmangel trotzdem zum Erliegen?
+A Sauerstoff ist der Ausgangsstoff, aus dem Oxalacetat entsteht.
+B Ohne Sauerstoff wird Acetyl-CoA sofort zu Lactat umgesetzt.
+C Sauerstoff wird für die Abspaltung von CO₂ aus dem Citrat gebraucht.
+D Bei Sauerstoffmangel wird der Zyklus vom Zytosol aus allosterisch gehemmt.
+E* Die Atmungskette oxidiert NADH nicht mehr, es fehlt NAD⁺.
+L Der Citratzyklus überträgt Elektronen auf NAD⁺ und FAD. Wieder frei werden diese Träger nur, wenn die Atmungskette die Elektronen an Sauerstoff abgibt. Fehlt Sauerstoff, staut sich NADH, NAD⁺ wird knapp, und der Zyklus steht still.
+a Oxalacetat wird im Zyklus selbst zurückgebildet; Sauerstoff ist kein Baustein dafür.
+b Zu Lactat wird Pyruvat reduziert, nicht Acetyl-CoA.
+c CO₂ wird aus den Zwischenprodukten des Zyklus abgespalten; molekularer Sauerstoff wird dafür nicht verbraucht.
+d Der Zyklus läuft in der Mitochondrienmatrix; er steht bei Sauerstoffmangel still, weil NAD⁺ fehlt, nicht wegen eines Reglers aus dem Zytosol.
+
+#BM7
+I BM7-77a8c0
+Y source:ai-checked
+Q Eine Versuchsperson atmet Luft ein, deren Sauerstoff mit dem Isotop ¹⁸O markiert ist. In welchem Produkt der Zellatmung findet sich die Markierung zuerst?
+A Im ausgeatmeten CO₂
+B* Im Wasser
+C Im ATP
+D Im Acetyl-CoA
+E Im Pyruvat
+L Sauerstoff ist der Endakzeptor der Atmungskette: Er nimmt die Elektronen auf und wird mit H⁺ zu Wasser. Das CO₂ stammt aus dem Kohlenstoff der Nährstoffe im Citratzyklus und beim Umbau von Pyruvat.
+a Der eingeatmete Sauerstoff wird in der Atmungskette zuerst zu Wasser reduziert; die Sauerstoffatome des CO₂ stammen aus den Nährstoffen und aus Wasser, nicht direkt aus dem eingeatmeten O₂.
+c Die Phosphatgruppen des ATP stammen aus Phosphat, nicht aus eingeatmetem Sauerstoff.
+d Acetyl-CoA entsteht aus Pyruvat oder Fettsäuren; Sauerstoff aus der Luft wird dafür nicht eingebaut.
+e Pyruvat entsteht in der Glykolyse, die ohne Sauerstoff abläuft.
+
+#BM7
+I BM7-736edf
+Y source:ai-checked
+Q Wo ist die H⁺-Konzentration in einem arbeitenden Mitochondrium am höchsten, und in welche Richtung fließen H⁺ durch die ATP-Synthase?
+A In der Matrix; aus der Matrix in den Intermembranraum
+B Im Intermembranraum; aus der Matrix in den Intermembranraum
+C In der Matrix; aus dem Intermembranraum in die Matrix
+D* Im Intermembranraum; aus dem Intermembranraum in die Matrix
+E Im Zytosol; aus dem Zytosol durch die äußere Membran in die Matrix
+L Die Komplexe der Atmungskette pumpen H⁺ aus der Matrix in den Intermembranraum; dort ist die Konzentration deshalb am höchsten. Entlang dieses Gradienten strömen die H⁺ durch die ATP-Synthase in der inneren Membran zurück in die Matrix und treiben die ATP-Bildung an.
+a Hier sind beide Angaben umgekehrt: Gepumpt wird aus der Matrix hinaus, gebildet wird ATP beim Rückstrom.
+b Der Ort stimmt, aber aus der Matrix hinaus pumpen die Komplexe der Atmungskette; durch die ATP-Synthase fließen die H⁺ mit dem Gefälle zurück in die Matrix.
+c Die Richtung stimmt, aber in der Matrix ist die H⁺-Konzentration niedrig, weil von dort gepumpt wird.
+e Der Gradient besteht an der inneren Membran zwischen Intermembranraum und Matrix; die ATP-Synthase sitzt in der inneren, nicht in der äußeren Membran.
