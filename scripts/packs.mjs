@@ -57,7 +57,9 @@ async function pack() {
     const canary = index.courses?.find((c) => c.id === id)?.canary || randomBytes(16).toString('hex')
     const files = {}
     const sheets = path.join(from, 'sheets')
-    try { for (const f of readdirSync(sheets).filter((f) => f.endsWith('.pdf'))) files[`sheets/${id}/${f}`] = readFileSync(path.join(sheets, f)).toString('base64') } catch { /* no sheets */ }
+    let names = []
+    try { names = readdirSync(sheets).filter((f) => f.endsWith('.pdf')) } catch (err) { if (err.code !== 'ENOENT') throw err }
+    for (const f of names) files[`sheets/${id}/${f}`] = readFileSync(path.join(sheets, f)).toString('base64')
     const source = folder(from)
     for (const name of Object.keys(source)) if (name.startsWith('sheets/')) delete source[name]
     const content = checkPack({ lernwerkPack: 1, id, visibility: course.visibility, canary, course: { ...course, canary }, source, files }, id)

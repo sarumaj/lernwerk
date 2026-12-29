@@ -65,11 +65,12 @@ export async function initAuth() {
 /** The protected courses this person may see, built, from the API (none when it cannot say). */
 async function protectedCourses() {
   try {
-    const r = await request('courses')
+    const profile = me.id
+    const r = await request('courses', { profile })
     if (!r.ok) return []
     const out = []
     for (const { id } of await r.json()) {
-      const c = await request(`courses/${encodeURIComponent(id)}`)
+      const c = await request(`courses/${encodeURIComponent(id)}`, { profile })
       if (c.ok) out.push(await c.json())
     }
     return out

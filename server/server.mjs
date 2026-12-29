@@ -63,9 +63,9 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
   return async function api(req, res) {
     auth?.scrub?.(req)
     const url = new URL(req.url, 'http://x')
+    const cors = corsOrigin ? { 'Access-Control-Allow-Origin': corsOrigin, 'Access-Control-Allow-Headers': 'Authorization, Content-Type, X-Lernwerk-Profile', 'Access-Control-Allow-Methods': 'GET, PUT, DELETE', Vary: 'Origin' } : {}
     const send = (code, body) => {
-      const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }
-      if (corsOrigin) Object.assign(headers, { 'Access-Control-Allow-Origin': corsOrigin, 'Access-Control-Allow-Headers': 'Authorization, Content-Type, X-Lernwerk-Profile', 'Access-Control-Allow-Methods': 'GET, PUT, DELETE', Vary: 'Origin' })
+      const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...cors }
       res.writeHead(code, headers)
       res.end(body === undefined ? '' : JSON.stringify(body))
       return true
@@ -90,6 +90,14 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
       const visible = [...packs.values()].filter((p) => mayRead(p.visibility, person))
 
       if (at('GET', 'me')) return send(200, { id: person.id, name: person.name, admin: person.admin })
+      // The app's sign-in link: the proxy signs the person in on the way here (an API path, which it
+      // always protects), then they go back to the app, which now finds them at /api/me.
+      if (at('GET', 'login')) { res.writeHead(302, { Location: '../', 'Cache-Control': 'no-store' }).end(); return true }
+      // Everything else acts for the person the page was loaded for; a tab left open while the
+      // proxy's session changed to someone else must not read, write or delete their data.
+      const claimed = req.headers['x-lernwerk-profile']
+      if (!claimed) return send(400, { error: 'X-Lernwerk-Profile missing' })
+      if (claimed !== person.id) return send(409, { error: 'user changed' })
       // A protected course is answered only to whom may see it; to everyone else it does not exist.
       if (parts[0] === 'courses' && req.method === 'GET') {
         const pack = parts[1] && packs.get(parts[1])
@@ -99,21 +107,13 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
         const name = parts.slice(3).join('/')
         if (parts[2] === 'files' && Object.hasOwn(pack.files, name)) {
           const body = Buffer.from(pack.files[name], 'base64')
-          res.writeHead(200, { 'Content-Type': 'application/pdf', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff' })
+          res.writeHead(200, { 'Content-Type': 'application/pdf', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff', ...cors })
           res.end(body)
           return true
         }
         return send(404, { error: 'unknown file' })
       }
-      if (at('GET', 'offline')) return offline(res, appDir, person, visible, log)
-      // The app's sign-in link: the proxy signs the person in on the way here (an API path, which it
-      // always protects), then they go back to the app, which now finds them at /api/me.
-      if (at('GET', 'login')) { res.writeHead(302, { Location: '../', 'Cache-Control': 'no-store' }).end(); return true }
-      // Everything else acts for the person the page was loaded for; a tab left open while the
-      // proxy's session changed to someone else must not read, write or delete their data.
-      const claimed = req.headers['x-lernwerk-profile']
-      if (!claimed) return send(400, { error: 'X-Lernwerk-Profile missing' })
-      if (claimed !== person.id) return send(409, { error: 'user changed' })
+      if (at('GET', 'offline')) return offline(res, appDir, person, visible, log, cors)
       if (at('DELETE', 'me')) { await store.removePerson(person.key); return send(200, { ok: true }) }
 
       if (parts[0] === 'progress' && parts.length === 2) {
@@ -164,7 +164,7 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
  * they may see added as data, which the app reads at start (course.js), and a line naming them and
  * the date, in the file and shown in the app. Nothing in it they could not open in the app anyway.
  */
-async function offline(res, appDir, person, visible, log) {
+async function offline(res, appDir, person, visible, log, cors) {
   let html
   try { html = readFileSync(path.join(appDir, 'index.html'), 'utf8') } catch { res.writeHead(404).end(); return true }
   const at = new Date().toISOString()
@@ -174,11 +174,12 @@ async function offline(res, appDir, person, visible, log) {
   const data = JSON.stringify(extra).replace(/</g, '\\u003c')
   const who = person.name.replace(/[^\p{L}\p{N} ._@']+/gu, ' ').trim()
   const mark = `<!-- Lernwerk offline copy for ${who} (${person.id}), ${at} -->\n`
-  // Right after <head>: before the inlined bundle, whose text is never searched (and after the
-  // doctype, which a comment before it would turn into quirks mode).
-  const body = Buffer.from(html.replace('<head>', `<head>\n${mark}<script type="application/json" id="lernwerk-extra">${data}</script>`))
+  // Right after the charset (which must stay in the first 1024 bytes of a file opened locally),
+  // before the inlined bundle; a function, so the text goes in literally ($ in it is no pattern).
+  const at1 = /<meta charset="utf-8">\n?/i.test(html) ? /<meta charset="utf-8">\n?/i : /<head>\n?/i
+  const body = Buffer.from(html.replace(at1, (m) => `${m.trimEnd()}\n${mark}<script type="application/json" id="lernwerk-extra">${data}</script>\n`))
   log.info(`offline: ${person.id} downloaded the offline file with ${visible.length} protected course(s)`)
-  res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff',
+  res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff', ...cors,
     'Content-Disposition': `attachment; filename="lernwerk-offline-${at.slice(0, 10)}.html"` })
   res.end(body)
   return true

@@ -682,14 +682,16 @@ if __name__ == '__main__':
     if '--pack' in sys.argv[1:]:
         at = sys.argv.index('--pack')
         sys.exit(pack(pathlib.Path(sys.argv[at + 1]), sys.argv[at + 2]))
-    results = [build(d, '--ratchet' in sys.argv[1:]) for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
-    if None in results: sys.exit(1)
-    # Only public courses reach the bundle: a protected one is a pack (content/packs/).
-    hidden = [c['id'] for c, _, _ in results if c['visibility'] != 'public']
+    dirs = [d for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
+    # Only public courses reach the bundle: a protected one is a pack (content/packs/). Checked
+    # before anything is built, so none of its figures is copied into the app.
+    hidden = [d.name for d in dirs if json.loads((d/'course.json').read_text(encoding='utf8')).get('visibility') != 'public']
     if hidden:
         print(f'not public: {", ".join(hidden)}. content/courses/ holds public courses only; a protected course is '
               'written in private/courses/<id>/ and packed (node scripts/packs.mjs pack <id>, docs/DESIGN-protected-courses.md)')
         sys.exit(1)
+    results = [build(d, '--ratchet' in sys.argv[1:]) for d in dirs]
+    if None in results: sys.exit(1)
     courses, reports = [c for c, _, _ in results], [r for _, r, _ in results if r]
     stale = course_summary.update(ROOT/'README.md', {c['id']: s for c, _, s in results}, '--check' in sys.argv[1:])
     if stale: sys.exit(stale)

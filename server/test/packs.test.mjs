@@ -80,17 +80,28 @@ async function serve(t) {
 
 test('the API: a protected course only for whom may see it, to everyone else it does not exist', async (t) => {
   const { get, call, logged } = await serve(t)
-  const tester = as('tess', 'testers'), outsider = as('olaf', 'others'), admin = as('ada', 'admins')
+  let tester = as('tess', 'testers'), outsider = as('olaf', 'others')
+  const admin = as('ada', 'admins')
   assert.equal((await get('/api/courses')).status, 401)
-  assert.deepEqual(await (await get('/api/courses', outsider)).json(), [])
-  const list = await (await get('/api/courses', tester)).json()
-  assert.deepEqual(list.map((c) => c.id), [ID]); assert.equal(list[0].questions, undefined)
-  assert.deepEqual((await (await get('/api/courses', admin)).json()).map((c) => c.id), [ID])
+  // Every answer is for the person the tab was loaded for, as the progress is.
+  const ids = {}
+  for (const [n, h] of Object.entries({ tester, outsider, admin })) ids[n] = (await (await get('/api/me', h)).json()).id
+  const tester0 = tester
+  tester = { ...tester0, 'X-Lernwerk-Profile': ids.tester }
+  outsider = { ...outsider, 'X-Lernwerk-Profile': ids.outsider }
+  for (const p of ['/api/courses', `/api/courses/${ID}`, `/api/courses/${ID}/files/sheets/${ID}/f1.pdf`, '/api/offline']) {
+    assert.equal((await get(p, tester0)).status, 400, p)
+    assert.equal((await get(p, { ...tester0, 'X-Lernwerk-Profile': ids.outsider })).status, 409, p)
+  }
   for (const p of [`/api/courses/${ID}`, `/api/courses/${ID}/files/sheets/${ID}/f1.pdf`]) {
     assert.equal((await get(p)).status, 401, p)
     const r = await get(p, outsider)
     assert.equal(r.status, 404, p); assert.doesNotMatch(await r.text(), /Logik|Kanarienwort/)
   }
+  assert.deepEqual(await (await get('/api/courses', outsider)).json(), [])
+  const list = await (await get('/api/courses', tester)).json()
+  assert.deepEqual(list.map((c) => c.id), [ID]); assert.equal(list[0].questions, undefined)
+  assert.deepEqual((await (await get('/api/courses', { ...admin, 'X-Lernwerk-Profile': ids.admin })).json()).map((c) => c.id), [ID])
   const course = await (await get(`/api/courses/${ID}`, tester)).json()
   assert.equal(course.id, ID); assert.equal(course.questions.length, 2); assert.deepEqual(course.files, [`sheets/${ID}/f1.pdf`])
   assert.equal(course.source, undefined)
@@ -101,23 +112,26 @@ test('the API: a protected course only for whom may see it, to everyone else it 
     assert.ok([400, 404].includes((await get(p, tester)).status), p)
   }
   // Progress: stored for whom may see the course, refused for everyone else.
-  const me = async (h) => (await (await get('/api/me', h)).json()).id
   const state = empty()
-  const put = async (h) => (await call('PUT', `/api/progress/${ID}`, { ...h, 'X-Lernwerk-Profile': await me(h) }, { rev: 0, state })).status
+  const put = async (h) => (await call('PUT', `/api/progress/${ID}`, h, { rev: 0, state })).status
   assert.equal(await put(tester), 200)
   assert.equal(await put(outsider), 404)
   // The offline file: the app with the courses this person may see, named for them and the day.
   const offline = await get('/api/offline', tester)
   assert.equal(offline.status, 200); assert.match(offline.headers.get('content-disposition'), /attachment; filename="lernwerk-offline-\d{4}-\d\d-\d\d\.html"/)
   const html = await offline.text()
-  assert.match(html, /^<!doctype html>\n<html><head>\n<!-- Lernwerk offline copy for tess \([0-9a-f]{32}\), \d{4}-/)
+  assert.match(html, /^<!doctype html>\n<html><head><meta charset="utf-8">\n<!-- Lernwerk offline copy for tess \([0-9a-f]{32}\), \d{4}-/)
   const extra = JSON.parse(html.match(/<script type="application\/json" id="lernwerk-extra">(.*?)<\/script>/s)[1])
   assert.equal(extra.exportedFor, 'tess'); assert.deepEqual(extra.courses.map((c) => [c.id, c.files]), [[ID, []]])
   assert.match(logged.join('\n'), /offline: [0-9a-f]{32} downloaded the offline file with 1 protected course/)
   const theirs = await (await get('/api/offline', outsider)).text()
   assert.doesNotMatch(theirs, /fixture-protected|Kanarienwort/)
   // A name cannot end the comment, nor the data its element.
-  const odd = await (await get('/api/offline', as('x--->y</script><b>', 'testers'))).text()
-  assert.doesNotMatch(odd.split('\n')[2], /-->.*-->|<b>/)
+  const oddUser = as("x--->y</script><b>$&$'", 'testers')
+  const odd = await (await get('/api/offline', { ...oddUser, 'X-Lernwerk-Profile': (await (await get('/api/me', oddUser)).json()).id })).text()
+  assert.doesNotMatch(odd.split('\n')[1], /-->.*-->|<b>/)
   assert.equal(odd.match(/<\/script>/g).length, 1)
+  // Inserted literally: $& and $' are no replacement patterns.
+  assert.equal(JSON.parse(odd.match(/id="lernwerk-extra">(.*?)<\/script>/s)[1]).exportedFor, "x--->y</script><b>$&$'")
+  assert.ok(odd.indexOf('<meta charset="utf-8">') < 1024)
 })

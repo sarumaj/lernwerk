@@ -47,7 +47,8 @@ def check_repo(root=ROOT, tracked=None):
             errors.append(f'{course.relative_to(root)}: visibility {json.dumps(visibility)}: content/courses/ holds public courses only, '
                           'a protected course is a pack (node scripts/packs.mjs pack <id>)')
     if tracked is None:
-        tracked = subprocess.run(['git', '-C', str(root), 'ls-files'], capture_output=True, text=True, check=True).stdout.splitlines()
+        out = subprocess.run(['git', '-C', str(root), 'ls-files', '-z'], capture_output=True, check=True).stdout
+        tracked = [f.decode('utf8', 'surrogateescape') for f in out.split(b'\0') if f]
     errors += [f'{f}: tracked, but private/ holds plaintext of protected courses and is never committed' for f in tracked if f.startswith('private/')]
     packs_dir = root/'content/packs'
     listed = index(packs_dir/'index.json')

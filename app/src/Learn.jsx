@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { say, setSubject } from './Mascot.jsx'
-import { api } from './auth.js'
+import { api, currentUser } from './auth.js'
 import { K, subjectStyle } from './course.js'
 import { t, unit } from './i18n.js'
 import { Rich } from './Question.jsx'
@@ -36,7 +36,7 @@ function Sheet({ id, name, className = 'btn', label = t('learn.sheet') }) {
   if (!K.course.files.includes(file) || !api()) return null
   const open = async (e) => {
     e.preventDefault()
-    const r = await api()(`courses/${encodeURIComponent(K.course.id)}/files/${file}`).catch(() => null)
+    const r = await api()(`courses/${encodeURIComponent(K.course.id)}/files/${file}`, { profile: currentUser().id }).catch(() => null)
     if (!r?.ok) return
     const a = document.createElement('a')
     a.href = URL.createObjectURL(await r.blob())
