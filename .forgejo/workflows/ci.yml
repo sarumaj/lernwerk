@@ -25,7 +25,7 @@ jobs:
   build:
     runs-on: docker
     # Node 24 (.nvmrc) with Python 3 for the content build.
-    container: docker.io/library/node:24-bookworm
+    container: docker.io/library/node:24-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
     timeout-minutes: 20
     steps:
       - name: Check out
@@ -123,7 +123,7 @@ jobs:
 
   markdown:
     runs-on: docker
-    container: docker.io/library/node:24-bookworm
+    container: docker.io/library/node:24-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
     timeout-minutes: 10
     steps:
       - name: Check out
@@ -228,7 +228,7 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/v') && vars.APPS_URL != ''
     runs-on: docker
     timeout-minutes: 20
-    container: docker.io/library/alpine:3.24
+    container: docker.io/library/alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
     steps:
       - name: Deploy
         env:
