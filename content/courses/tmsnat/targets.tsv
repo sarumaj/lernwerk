@@ -160,8 +160,8 @@ ST-WERTUNG	-	Ein Punkt je richtige Antwort, kein Abzug, Testwert und Prozentrang
 ST-LERNPLAN	-	Lernplan bis November 2027	-	-	A	ST3	0	0	
 ST-TESTTAG	-	Ablauf und Regeln am Testtag	P4T	-	O	ST4	0	0	
 ST-REGELN	-	Testregeln: nur die aufgerufene Gruppe, nicht blättern	P4R	-	O	ST1,ST4	0	0	
-ST-FRISTEN	-	Anmeldung, Fristen, Gebühr	P4F	-	O	ST4	0	0	
-ST-ERGEBNIS	-	Equating, Standardwert und Prozentrang, Gültigkeit 26 Monate	P4E	-	O	ST4	0	0	
+ST-FRISTEN	-	Anmeldung und Fristen	P4F	-	O	ST4	0	0	
+ST-ERGEBNIS	-	Equating, Standardwert und Prozentrang, Nutzung für vier Bewerbungstermine	P4E	-	O	ST4	0	0	
 ST-BOGEN	-	Antwortbogen, Notizen im Testheft, Bearbeitungstechnik	P4H	-	O	ST1,ST2	0	0	
 HG-IMMUN	-	Hintergrund: Immunabwehr (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG1	0	0	
 HG-HERZ	-	Hintergrund: Herz und Kreislauf (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG2	0	0	
