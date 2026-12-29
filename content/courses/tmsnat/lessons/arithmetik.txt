@@ -36,14 +36,28 @@ E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehler
 - Neuer Wert = neue Summe − alte Summe
 - Gewichteter Durchschnitt: jede Gruppe mit ihrer Größe gewichten
 - Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt, sonst fällt er
+= Prozente und Zinsen
+- Prozentänderung als Faktor: +20 % = · 1,2; −20 % = · 0,8; mehrere Änderungen nacheinander multiplizieren, nicht addieren
+- Rückwärts rechnen: Preis mit 19 % Steuer : 1,19 = Nettopreis; ein Rabatt von 20 % wird durch · 0,8 rückgängig gemacht, nicht durch + 20 %
+- Einfache Zinsen: Zinsen = Kapital · Zinssatz · Zeit in Jahren; für Monate · Monate/12
+- Zinseszins: Kapital · (1 + p)ⁿ; die Zinsen werden mitverzinst, darum wächst der Betrag schneller als bei einfachen Zinsen
+= Maßstab und ähnliche Figuren
+- Maßstab 1 : n: Längen mal n; Flächen mal n², Volumen mal n³
+- Ähnliche Dreiecke (z. B. Schatten zur selben Zeit): entsprechende Seiten stehen im gleichen Verhältnis, Höhe : Schatten bleibt gleich
+= Erwartete Anzahlen
+- Mit absoluten Zahlen rechnen: eine bequeme Gesamtzahl annehmen (z. B. 1 000 Personen) und Anteile in Anzahlen umsetzen
+- Anteil der Kranken unter den positiv Getesteten = richtig Positive : alle Positiven; bei seltener Krankheit klein, auch wenn der Test gut ist
 T Verhältnis | Vergleich zweier Größen durch Division
+T Zinseszins | Zinsen, die im nächsten Jahr selbst mitverzinst werden
 T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
 T Gewichtetes Mittel | Mittelwert, bei dem jeder Wert mit seiner Häufigkeit zählt
+> Beispiel: Erst +10 %, dann −20 %, dann +25 %: 1,1 · 0,8 · 1,25 = 1,1, also insgesamt +10 %.
 > Beispiel: Schnitt 70 nach 4 Tests, 72 nach 5 Tests → 360 − 280 = 80.
 ! Merke: Durchschnitte lassen sich nicht einfach mitteln, Summen schon addieren.
 ? Falle: Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
 F 60 Bonbons werden im Verhältnis 2 : 3 geteilt. Wie viele bekommt der Erste? | 24.
 F Der Durchschnitt von fünf Zahlen ist 8. Wie groß ist ihre Summe? | 40.
+F 1 000 € werden zwei Jahre mit 5 % Zinseszins angelegt. Wie hoch ist das Guthaben? | 1 000 € · 1,05² = 1 102,50 €.
 F Zehn Personen wiegen im Schnitt 70 kg, zwanzig im Schnitt 76 kg. Wie groß ist der Gesamtdurchschnitt? | (700 + 1520) : 30 = 74 kg.
 
 #AP3
@@ -85,8 +99,16 @@ E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. 
 - Primzahlen bis 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
 = Ziffernaufgaben
 - Zweistellige Zahl: 10a + b; Ziffern vertauschen ändert die Zahl um 9 · (b − a)
+= Abzählen und Wahrscheinlichkeit
+- Zählprinzip: Möglichkeiten der einzelnen Schritte multiplizieren (5 · 9 · 8); bei „ohne Wiederholung“ sinkt die Zahl von Schritt zu Schritt
+- Mit Reihenfolge (verschiedene Ämter): n · (n − 1); ohne Reihenfolge (gleichberechtigte Paare) noch durch 2 teilen
+- Laplace-Wahrscheinlichkeit: günstige : mögliche Ergebnisse, nur wenn alle Ergebnisse gleich wahrscheinlich sind (zwei Würfel: 36 Paare, nicht 11 Augensummen)
+- Nacheinander (und): Wahrscheinlichkeiten multiplizieren; ohne Zurücklegen ändert sich der zweite Bruch (4/10 · 3/9)
+- „Mindestens einer“: über das Gegenereignis, 1 − P(keiner)
+- Zaun und Abstände: geschlossener Zaun so viele Pfosten wie Abstände, offene Strecke einen Pfosten mehr
 T Arithmetische Folge | Folge mit gleicher Differenz zwischen den Gliedern
 T Geometrische Folge | Folge mit gleichem Quotienten zwischen den Gliedern
+T Gegenereignis | alle Ergebnisse, bei denen das Ereignis nicht eintritt; P(A) = 1 − P(nicht A)
 T ggT | größter gemeinsamer Teiler
 T kgV | kleinstes gemeinsames Vielfaches
 > Beispiel: 2, 6, 12, 20, 30 → Differenzen 4, 6, 8, 10 → nächste 12 → 42.
@@ -94,6 +116,7 @@ T kgV | kleinstes gemeinsames Vielfaches
 ? Falle: Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber selten das kleinste.
 F Wie geht die Folge 3, 6, 12, 24 weiter? | 48 (jeweils mal 2).
 F Ist 738 durch 9 teilbar? | Ja, die Quersumme 18 ist durch 9 teilbar.
+F Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln einen Pasch zu werfen? | 6/36 = 1/6.
 F Zwei Busse fahren alle 12 und alle 18 Minuten. Nach wie vielen Minuten fahren sie wieder gleichzeitig? | Nach 36 Minuten.
 
 #AP5
@@ -113,12 +136,18 @@ E Der ganze Test läuft ohne Taschenrechner. Schnelles, sicheres Kopfrechnen spa
 - Prozent tauschen: 16 % von 25 = 25 % von 16 = 4
 - Überschlag reicht oft: Die Optionen liegen meist weit auseinander
 - Zähler und Nenner in dieselbe Richtung runden, damit sich die Fehler aufheben
+= Geometrie im Kopf
+- Pythagoras: a² + b² = c²; die Zahlen sind meist Vielfache von 3 : 4 : 5 oder 5 : 12 : 13
+- Rechteck: Fläche a · b, Umfang 2 · (a + b); Quader: Volumen a · b · c
+- Einheiten: 1 m² = 10 000 cm²; 1 m³ = 1 000 l; 1 dm³ = 1 l
+- Zinsfaktoren kennen: 1,1² = 1,21; 1,05² = 1,1025; 1,08² = 1,1664; 1,1³ = 1,331
 T Überschlag | Rechnung mit gerundeten Zahlen zur Kontrolle der Größenordnung
 T Kürzen | Zähler und Nenner durch dieselbe Zahl teilen
 T Hauptnenner | gemeinsamer Nenner mehrerer Brüche
 > Beispiel: 0,48 × 0,25 : 0,06 = 0,12 : 0,06 = 2.
 ! Merke: Erst vereinfachen, dann rechnen.
 ? Falle: Kommafehler: Am Ende mit gerundeten Zahlen gegenprüfen.
+F Ein rechtwinkliges Dreieck hat die Katheten 9 cm und 12 cm. Wie lang ist die Hypotenuse? | 15 cm (3 : 4 : 5, mal 3).
 F Was ist 25 % von 48? | 12.
 F Was ergibt 3/4 + 5/6? | 9/12 + 10/12 = 19/12.
 F Schätze 198 · 51. | Etwa 200 · 50 = 10 000 (genau 10 098).

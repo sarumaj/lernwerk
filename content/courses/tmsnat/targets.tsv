@@ -148,12 +148,12 @@ DT-MEHRFACH	7	Mehrteilige Abbildung	-	-	A	DT*	0	5	chart:multi
 DT-GEGENBSP	7	Ein Gegenbeispiel widerlegt die Aussage	P2	S. 50	O	DT5	15	4	
 DT-ACHSEN	7	Achsen, Skalen, Einheiten	P2	S. 50–52	O	DT1	14	4	
 DT-ANTEILE	7	Anteile und Raten, Prozent und Prozentpunkte	S2	-	S	DT4	17	8	
-AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P1	S. 1	O	AP*	30	64	
-AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2,AP4,AP5	23	0	
-AP-BEWEGUNG	8	Bewegung, Arbeit, Zeit	S1	-	S	AP3	7	10	
-AP-ZINS	8	Zinsrechnung	S2	-	S	AP*	0	5	tag:zinsen
-AP-GEOM	8	Geometrie in Textaufgaben	S2	-	S	AP*	0	5	tag:geometrie
-AP-WAHRSCH	8	Wahrscheinlichkeit und Kombinatorik in Textaufgaben	S1	-	S	AP*	0	5	tag:wahrscheinlichkeit
+AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P1	S. 1	O	AP*	64	64	
+AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2,AP4,AP5	53	0	
+AP-BEWEGUNG	8	Bewegung, Arbeit, Zeit	S1	-	S	AP3	11	10	
+AP-ZINS	8	Zinsrechnung	S2	-	S	AP*	6	5	tag:zinsen
+AP-GEOM	8	Geometrie in Textaufgaben	S2	-	S	AP*	6	5	tag:geometrie
+AP-WAHRSCH	8	Wahrscheinlichkeit und Kombinatorik in Textaufgaben	S1	-	S	AP*	6	5	tag:wahrscheinlichkeit
 ST-ZEIT	-	Zeiten der Aufgabengruppen, Pause	P1	S. 1	O	ST1	0	0	
 ST-WERTUNG	-	Ein Punkt je richtige Antwort, kein Abzug, Testwert und Prozentrang	P3	§ 10–12	O	ST2	0	0	
 ST-LERNPLAN	-	Lernplan bis November 2027	-	-	A	ST3	0	0	

@@ -23,7 +23,6 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 | 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
 | 6    | Diagramme chart types: stacked bars, relative units, logarithmic axis, scatter plot, phase diagram, multi-panel figures; each a new `G` type in `build_content.py`, then at least five items each | DT 20                         | DT-GESTAPELT, DT-LOG, DT-STREU, DT-SONDER, DT-MEHRFACH |
 | 7    | MedNat pathways: a lesson section on supply areas of nerves and vessels (and the visual pathway), then 15 items                                                                                   | MedNat 20                     | MN-BAHNEN                                              |
-| 8    | Arithmetik: the pool to 64 and the HAM-Nat word-problem types: interest, geometry, probability and combinatorics                                                                                  | Arithmetik 16                 | AP-POOL, AP-ZINS, AP-GEOM, AP-WAHRSCH                  |
 | 9    | NaWi sub-parts without enough questions: Keimzellen, Gene und Vererbung, Wasserhärte, combinatorics, concave lenses, balancing redox equations; at least three items each                         | NaWi                          | NW-BZ5-KEIM, NW-BG1-GENE, NW-CS7-HAERTE, …             |
 | 10   | NaWi item forms: ten items with a graph, a physics sketch or a structural formula                                                                                                                 | NaWi                          | NW-GRAFIK                                              |
 | 11   | Background lessons for a learner without school biology: immune defence, heart and circulation, kidney, muscle, synapse; marked as background, without exam keys and without questions            | MedNat, Text (their passages) | new `extra` rows when the lessons exist                |
@@ -46,7 +45,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 | Quantitative Probleme       | 20            | 80       | 80        | 0      |
 | Textverständnis             | 20            | 80       | 80        | 0      |
 | Diagramme und Tabellen      | 20            | 80       | 80        | 0      |
-| Arithmetisches Problemlösen | 16            | 30       | 64        | 34     |
+| Arithmetisches Problemlösen | 16            | 64       | 64        | 0      |
 
 NaWi reaches four days long before its depth target (rank 3), which asks for about 330 items.
 
