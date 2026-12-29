@@ -1,6 +1,7 @@
-import React, { useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { grade, touch, shuffle } from './store.js'
-import { say } from './Mascot.jsx'
+import { say, setBusy, setSubject } from './Mascot.jsx'
+import { answerEvent } from './mito.js'
 import { K, subjectStyle } from './course.js'
 import { LETTERS, Rich } from './Question.jsx'
 import { t } from './i18n.js'
@@ -10,6 +11,9 @@ export function Recall({ qs, setState, go }) {
   const { CAT, ICON } = K
   const [i, setI] = useState(0), [revealed, setRevealed] = useState(false), [text, setText] = useState(''), [tally, setTally] = useState([0, 0, 0])
   const q = qs[i]
+  // Typing an answer counts as busy; the subject on screen picks Mito's tips; the end gets a line.
+  useEffect(() => { setBusy(!!q && !revealed); setSubject(q ? CAT[q.cat].subject : null); if (!q) say('roundOver', 'party') }, [q, revealed])
+  useEffect(() => () => { setBusy(false); setSubject(null) }, [])
   if (!q) return (
     <section className="card"><h1>{t('recall.done')}</h1>
       <p className="big">{t('recall.score', { a: tally[0], b: tally[1], c: tally[2] })}</p>
@@ -57,7 +61,9 @@ export function Blitz({ qs, setState, go }) {
     return { q, shown, isTrue }
   }), [qs])
   const [i, setI] = useState(0), [result, setResult] = useState(null), [correct, setCorrect] = useState(0), [run, setRun] = useState(0)
-  const item = items[i]
+  const item = items[i], misses = useRef(0)
+  useEffect(() => { setBusy(!!item && result === null); setSubject(item ? CAT[item.q.cat].subject : null); if (!item) say('roundOver', 'party') }, [item, result])
+  useEffect(() => () => { setBusy(false); setSubject(null) }, [])
   if (!item) return (
     <section className="card"><h1>{t('blitz.done')}</h1><p className="big">{t('blitz.score', { c: correct, n: items.length })}</p>
       <div className="row"><button className="primary" onClick={() => go('blitz', { qs, round: Date.now() })}>{t('blitz.again')}</button><button onClick={() => go('start')}>{t('overview')}</button></div></section>
@@ -67,7 +73,9 @@ export function Blitz({ qs, setState, go }) {
     const ok = saidTrue === item.isTrue
     setResult(ok); setCorrect(correct + (ok ? 1 : 0)); setRun(ok ? run + 1 : 0)
     setState((s) => (ok ? touch(s) : grade(s, item.q.id, false, null, 0)))
-    if (ok && (run + 1) % 3 === 0) say('streak', 'party'); else say(ok ? 'right' : 'wrong', ok ? 'happy' : 'oops')
+    misses.current = ok ? 0 : misses.current + 1
+    const r = answerEvent({ ok, conf: null, run: ok ? run + 1 : 0, misses: misses.current })
+    say(r.event, r.mood, { n: run + 1 })
   }
   return (
     <section className="card run blitz" style={subjectStyle(entry.subject)}>

@@ -4,7 +4,8 @@ import { api, canSignIn, initAuth, login, logout } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import { envelope, normalize, same, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
-import Mascot, { say } from './Mascot.jsx'
+import Mascot, { say, setBusy, setSubject, getPrefs, setPrefs, onPrefs } from './Mascot.jsx'
+import { TALK, DAY_MILESTONES, answerEvent, greetingEvent, isPersonalBest } from './mito.js'
 import { Learn, Lesson } from './Learn.jsx'
 import { Recall, Blitz } from './Practice.jsx'
 import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
@@ -177,6 +178,26 @@ function CourseApp({ profile, name, auth, leave }) {
     clearTimeout(timer.current)
     timer.current = setTimeout(runSync, 1500)
   }, [state])
+  // Mito greets once a day when the course opens (after the first sync has had a moment, so a new
+  // device knows the learner's history); the day counts as greeted only once the line was shown.
+  useEffect(() => {
+    const id = setTimeout(() => {
+      const event = greetingEvent({ hour: new Date().getHours(), today: today(), seen: getPrefs().seen, days: latest.current.days })
+      if (event && say(event, event === 'night' ? 'think' : 'happy')) setPrefs({ seen: today() })
+    }, 1200)
+    return () => clearTimeout(id)
+  }, [])
+  // Milestones are celebrated when an answer here crosses them, not when the course opens on one:
+  // the daily goal, a day streak, and a new record of answers in a day.
+  const before = useRef({ days: streak(state), day: today(), done: state.days[today()] || 0 })
+  useEffect(() => {
+    const now = today(), done = state.days[now] || 0, days = streak(state), was = before.current
+    const answered = now === was.day && done > was.done
+    if (answered && was.done < state.goal && done >= state.goal) say('goal', 'party')
+    else if (answered && days > was.days && DAY_MILESTONES.includes(days)) say('dayStreak', 'party', { n: days })
+    else if (answered && isPersonalBest(state.days, now)) say('best', 'party', { n: done })
+    before.current = { days, day: now, done }
+  }, [state])
   const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
   const inRun = RUN_VIEWS.includes(view.name)
   const tab = view.name === 'lesson' ? 'learn' : view.name
@@ -234,8 +255,6 @@ function Ring({ value, max, label }) {
 function Start({ state, go, name }) {
   const s = useMemo(() => stats(state), [state])
   const left = Math.max(0, state.goal - s.doneToday)
-  const goalCelebrated = useRef(left === 0)
-  useEffect(() => { if (left === 0 && !goalCelebrated.current) { goalCelebrated.current = true; say('goal', 'party') } }, [left])
   const start = (subject) => go('session', { qs: buildSession(state, subject, subject ? 10 : Math.max(5, left || state.goal)), title: subject || t('session.daily') })
   const wrong = K.QUESTIONS.filter((q) => state.cards[q.id]?.box === 1)
   const nextLesson = K.PATH.find((k) => !state.read[k])
@@ -318,8 +337,11 @@ function Session({ state, setState, qs, title, go }) {
   const [done, setDone] = useState(null)          // { ok, conf, secs }
   const [secs, setSecs] = useState(0)
   const [log, setLog] = useState([])
-  const startedAt = useRef(Date.now()), warnedSlow = useRef(false), celebrated = useRef(false)
+  const startedAt = useRef(Date.now()), warnedSlow = useRef(false), celebrated = useRef(false), runs = useRef({ right: 0, wrong: 0 })
   const q = queue[i]
+  // While a question is open, Mito keeps spontaneous lines to itself; a tap brings tips for its subject.
+  useEffect(() => { setBusy(!!q && !done); setSubject(q ? subjectOf(q) : null) }, [q, done])
+  useEffect(() => () => { setBusy(false); setSubject(null) }, [])
 
   useEffect(() => {
     if (done || !q) return
@@ -335,7 +357,11 @@ function Session({ state, setState, qs, title, go }) {
     const ok = pick === q.a, used = (Date.now() - startedAt.current) / 1000
     setState((s) => grade(s, q.id, ok, conf, Math.round(used * 1000)))
     setDone({ ok, conf, secs: used })
-    say(ok ? 'right' : conf === 'sure' ? 'sureWrong' : 'wrong', ok ? 'happy' : 'oops')
+    const subject = subjectOf(q)
+    const firstInSubject = !K.QUESTIONS.some((x) => state.cards[x.id] && subjectOf(x) === subject)
+    runs.current = ok ? { right: runs.current.right + 1, wrong: 0 } : { right: 0, wrong: runs.current.wrong + 1 }
+    const r = answerEvent({ ok, conf, secs: used, target: targetSecs(q), run: runs.current.right, misses: runs.current.wrong, firstInSubject })
+    say(r.event, r.mood, { n: runs.current.right, s: subject })
     setLog((l) => [...l, { q, ok, conf }])
     // A wrongly answered question returns exactly once at the end of the session.
     if (!ok && queue.filter((x) => x.id === q.id).length < 2) setQueue((old) => [...old, q])
@@ -344,7 +370,8 @@ function Session({ state, setState, qs, title, go }) {
 
   useEffect(() => {
     const onKey = (e) => {
-      if (!q) return
+      // Keys meant for a focused button elsewhere (Mito, the header) are not answers.
+      if (!q || e.target.closest?.('.mascot, header')) return
       const key = e.key.toUpperCase(), n = LETTERS.indexOf(key) >= 0 ? LETTERS.indexOf(key) : '12345'.indexOf(key)
       if (!done && n >= 0) setPick(n)
       if (done && e.key === 'Enter') next()
@@ -641,6 +668,9 @@ function download(name, data) {
 
 function Settings({ state, setState, profile }) {
   const [msg, setMsg] = useState('')
+  const [mito, setMito] = useState(getPrefs())
+  useEffect(() => onPrefs(setMito), [])
+  const mitoPrefs = (patch) => setPrefs(patch)
   const file = useRef(null)
   const signedIn = profile !== 'guest'
   const importBackup = async (e) => {
@@ -678,6 +708,17 @@ function Settings({ state, setState, profile }) {
         <button className={state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: true, settingsAt: Date.now() })}>{t('set.mascot.on')}</button>
         <button className={!state.mascot ? 'on' : ''} onClick={() => setState({ ...state, mascot: false, settingsAt: Date.now() })}>{t('set.mascot.off')}</button>
       </div>
+      {state.mascot && (<>
+        <h3>{t('set.talk')}</h3>
+        <div className="row">
+          {TALK.map((level) => <button key={level} className={mito.talk === level ? 'on' : ''} onClick={() => mitoPrefs({ talk: level })}>{t(`set.talk.${level}`)}</button>)}
+        </div>
+        <p className="muted small">{t('set.talk.sub')}</p>
+        <h3>{t('set.side')}</h3>
+        <div className="row">
+          {['left', 'right'].map((side) => <button key={side} className={mito.side === side ? 'on' : ''} onClick={() => mitoPrefs({ side })}>{t(`set.side.${side}`)}</button>)}
+        </div>
+      </>)}
       <h3>{t('set.backup')}</h3>
       <p className="muted">{t('set.backup.sub')}</p>
       <div className="row">
