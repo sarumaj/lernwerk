@@ -9,24 +9,30 @@ is written in the language of the course (TMSnat: German, because the test is he
 
 ## What the TMSnat course contains
 
+<!-- Written by `make content` (scripts/course_summary.py); CI fails when it is out of date. -->
+<!-- counts:tmsnat -->
+
 | Part                                                 | Lessons | Questions            |
 |------------------------------------------------------|---------|----------------------|
-| Biologie, Chemie, Physik, Mathematik                 | 103     | 140                  |
-| Quantitative und formale Probleme                    | 6       | 34                   |
-| Arithmetisches Problemlösen                          | 5       | 30                   |
-| Diagramme und Tabellen                               | 5       | 24                   |
-| Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 24                   |
-| Textverständnis                                      | 3       | 25 (5 texts)         |
+| Biologie, Chemie, Physik, Mathematik                 | 103     | 189                  |
+| Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 95                   |
+| Quantitative und formale Probleme                    | 6       | 80                   |
+| Textverständnis                                      | 3       | 80 (16 texts)        |
 | Fakten lernen                                        | 3       | generated in the app |
+| Diagramme und Tabellen                               | 5       | 108                  |
+| Arithmetisches Problemlösen                          | 5       | 64                   |
+| Hintergrundwissen                                    | 5       | none                 |
 | Strategie und Testtag                                | 4       | none                 |
 
-- 133 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
-  self-test; 59 figures (5 of them from Wikimedia Commons); 23 embedded videos. Every lesson is
-  also a PDF study sheet (Lernzettel).
-- 277 questions, each with a worked solution and a note on every wrong option. 169 carry an
+- 138 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
+  self-test; 59 figures (6 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also
+  a PDF study sheet (Lernzettel).
+- 616 questions, each with a worked solution and a note on every wrong option. 337 carry an
   arithmetic check that the build evaluates.
-- All seven task groups can be simulated with their real size and time, and the whole test day
-  runs in the order of the test (156 questions, 298 minutes, one break).
+- All 7 task groups can be simulated with their real size and time, and the whole test day runs in
+  the order of the test (156 questions, 298 minutes, 1 break).
+
+<!-- /counts:tmsnat -->
 
 All questions and texts are written for this project. They are not official test items. The data in
 the charts and tables is invented for practice.
@@ -65,7 +71,7 @@ opens in a new tab instead, because YouTube refuses playback there.
 
 ```sh
 make            # content -> app -> PDFs
-make content    # validate only
+make content    # validate; also writes the counts above into this README
 make ratchet    # raise the coverage floors to today's question counts
 ```
 
@@ -91,8 +97,8 @@ A lesson refers to a figure by name (`B name.svg | caption`). If `figures/extern
 with a file title on Wikimedia Commons, `python3 scripts/fetch_figures.py <id>` stores a rendering under
 `figures/external/` and records author, licence and source page in `credits.json`. The build then uses
 it instead of the course's own drawing and prints the credit below the figure, in the app and in the
-PDFs. Only public-domain, CC0, CC BY and CC BY-SA files are accepted. Five figures of the TMSnat course
-come from Commons (animal cell, bacterium, ear, neuron, mitochondrion); all others are own drawings.
+PDFs. Only public-domain, CC0, CC BY and CC BY-SA files are accepted. The TMSnat course's Commons figures
+are listed in its `figures/external.tsv`; all others are own drawings.
 
 ## Accounts and sync (optional)
 

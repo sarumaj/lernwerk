@@ -36,11 +36,12 @@ jobs:
 
       # The figures are Git LFS objects, not fetched here: the build copies their pointers, which
       # is enough to validate the content and build the bundle.
-      # The content build renders formulas and Markdown with Node (scripts/markup/).
+      # The content build renders formulas and Markdown with Node (scripts/markup/). --check:
+      # README.md's course counts must be what the build writes (make content updates them).
       - name: Validate the content
         run: |
           npm ci --prefix scripts/markup --ignore-scripts --no-fund
-          python3 -I scripts/build_content.py
+          python3 -I scripts/build_content.py --check
 
       - name: Unit tests
         run: python3 -I -m unittest discover -s tests

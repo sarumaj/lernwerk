@@ -204,7 +204,8 @@ secondary, A own assumption), catalogue keys, a floor, a minimum and an optional
 value). The columns are described in `scripts/coverage_rule.py`. The build fails on a catalogue key
 that no target names, a key pattern without a catalogue key or lesson, an official target without an
 official source with a URL, and a count that differs from its floor: fewer means questions were
-lost, more means `make ratchet` must raise the floor (commit the raised floors with the questions).
+lost, more means `make ratchet` must raise the floor (commit the raised floors with the questions,
+together with README.md's counts, which the build rewrites).
 CI also compares `targets.tsv` with the pull request's base and fails on a lowered floor or a
 dropped target, so the floors only go up; removing a wrong question needs the owner's OK in its pull
 request. It warns while an exam's pool is under four test days (4 × its count). `dist/coverage.md`
@@ -232,8 +233,7 @@ still points at the same questions.
   is an assumption; only the total of 20 questions is published.
 - Data in charts and tables is invented. Keep it plausible and say nothing that reads like a study
   result.
-- Keep the position of the correct option balanced (the build prints the distribution; currently
-  53–57 per letter).
+- Keep the position of the correct option balanced (the build prints the distribution per letter).
 - Do not let the correct option be the longest one. Per subject, the build counts the questions
   whose correct option is strictly longer than the others and fails when that count exceeds what
   chance explains (binomial, p = 1/5, 5 %) by more than the subject's ceiling in `cues.tsv`
@@ -320,9 +320,8 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
 
 - **Content review** (2026-12-28): its 14 high-severity items (a wrong fact or calculation in
   lesson lines, distractor explanations and one reading rule) and 12 of its 13 medium ones are
-  fixed; no answer key was wrong. Open: the answer-length cue in Biologie (15 of 36, chance
-  explains 11), held there by its ceiling in `cues.tsv` (MedNat is within chance since its pool
-  grew); rebalance when editing those items; about 50 low items, and the topic gaps (immunology,
+  fixed; no answer key was wrong. The answer-length cue is now within chance in every subject
+  (`dist/coverage.md`). Open: about 50 low items, and the topic gaps (immunology,
   organ physiology, muscle, nuclear physics, magnetism, fluid flow, ideal gas law, reaction
   mechanisms, sugar stereochemistry). Scoring, admission and repeat rules follow the Heidelberg
   *Satzung zur Durchführung des TMSnat* (03.02.2026); what is still unpublished (text split, the
@@ -332,15 +331,16 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   from damaged data in the UI), H8, M5, M6, M8, M9 and the proposals for the Abitur course.
 - The level of the questions has not been compared against real past papers (viaMINT needs an
   account).
-- Videos: 23 topics have a video (existence and embeddability checked through YouTube's oEmbed
-  endpoint, playback not). All other topics show a YouTube search link. The channels the learner
-  named (Khan Academy DE, Elise hat Zeit, physik-mathe einfach) were not researched systematically.
+- Videos: the topics in `videos.tsv` have a video (existence and embeddability checked through
+  YouTube's oEmbed endpoint, playback not). All other topics show a YouTube search link. The
+  channels the learner named (Khan Academy DE, Elise hat Zeit, physik-mathe einfach) were not
+  researched systematically.
 - Source list: TMS Buddies and Anki decks are not researched and not listed.
-- External figures: five so far (animal cell, bacterium, ear, neuron, mitochondrion). The eye is still
-  an own drawing; membrane, mitosis, meiosis and DNA are candidates for replacement.
-- Question pools: every group holds four test days (`docs/ROADMAP.md`, pool table): NaWi 189 of
-  160, MedNat 95 of 80, Quantitative Probleme 80, Textverständnis 80, Diagramme 108 of 80 and
-  Arithmetisches Problemlösen 64. Reading comprehension has 16 passages for four slots.
+- External figures: those in `figures/external.tsv`. The eye is still an own drawing; membrane,
+  mitosis, meiosis and DNA are candidates for replacement.
+- Question pools: every group should hold four test days; `dist/coverage.md` (section "Question
+  pools") shows each pool against that, README.md the counts per part. Do not write counts into
+  this file: they go stale.
 - Organisational facts about the test (date, registration, fee, permitted items) come from the
   published planning status and secondary sources and may change. The lesson ST4 and the sources point
   to tms-info.org as the binding reference. An agent watches it on a schedule and opens an issue on

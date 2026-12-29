@@ -1,5 +1,6 @@
 # Rebuild everything: validate the content, build the app, render the PDFs.
 all: content app pdf
+# Validate the content and write app/src/data.json, dist/coverage.md and README.md's course counts.
 content: scripts/markup/node_modules
 	python3 scripts/build_content.py
 # The build-time renderer of formulas and Markdown (KaTeX, markdown-it), installed once.
