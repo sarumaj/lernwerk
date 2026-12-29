@@ -13,9 +13,9 @@ E Jede physikalische Größe besteht aus Zahl und Einheit. Wer die Einheiten beh
 - Elektrisch: Coulomb C = A·s · Volt V = J/C · Ohm Ω = V/A · Farad F = C/V · Hertz Hz = 1/s
 - Jede abgeleitete Einheit lässt sich als Produkt von Basiseinheiten schreiben: 1 V = 1 kg·m²/(A·s³)
 - Man findet die Zerlegung immer über eine Definitionsgleichung: Newton aus F = m·a, Joule aus W = F·s, Watt aus P = W/t, Pascal aus p = F/A. Wer die Gleichung kennt, braucht die Einheit nicht auswendig zu lernen
-- Zahlen wie Wirkungsgrad, Reibungszahl oder ein Winkel im Bogenmaß sind Verhältnisse gleicher Größen und haben deshalb keine Einheit
+- Zahlen wie Wirkungsgrad, Reibungszahl oder ein Winkel im Bogenmaß sind Verhältnisse gleicher Größen und haben deshalb die Einheit 1 (man schreibt keine)
 = Rechnen mit Einheiten
-- Einheitenprobe: Stimmen die Einheiten des Ergebnisses, stimmt meist auch die Formel. Umgekehrt beweist eine falsche Einheit sicher einen Fehler; eine richtige Einheit schließt aber einen falschen Zahlenfaktor (etwa ein vergessenes ½) nicht aus
+- Einheitenprobe: Stimmen die Einheiten nicht, ist die Formel sicher falsch; stimmen sie, ist das eine nötige, aber keine hinreichende Bedingung. Umgekehrt beweist eine falsche Einheit sicher einen Fehler; eine richtige Einheit schließt aber einen falschen Zahlenfaktor (etwa ein vergessenes ½) nicht aus
 - Umrechnungen: 1 bar = 10⁵ Pa · 1 l = 1 dm³ = 10⁻³ m³ · 1 kWh = 3,6 · 10⁶ J · 1 m/s = 3,6 km/h
 - Vorgehen: Größen mit Einheit einsetzen, Einheiten wie Zahlen kürzen, erst dann die Zahlen rechnen
 - Addieren und vergleichen darf man nur Größen derselben Einheit: erst 500 g in 0,5 kg umrechnen, dann zu 2 kg addieren
@@ -69,7 +69,7 @@ E Winkel lassen sich in Grad oder im Bogenmaß angeben. Das Bogenmaß misst den 
 - Vollwinkel: 360° = 2π rad; 180° = π rad
 - Der Grund: Der Umfang eines Kreises ist 2π·r. Ein voller Umlauf legt also einen Bogen von 2π Radien zurück, und genau das ist der Vollwinkel im Bogenmaß
 - Umrechnung: rad = Grad · π/180; Grad = rad · 180/π
-- Das Bogenmaß ist das Verhältnis von Bogenlänge zu Radius und hat deshalb keine eigentliche Einheit („rad“ dient der Kennzeichnung)
+- Das Bogenmaß ist das Verhältnis von Bogenlänge zu Radius und hat deshalb die Einheit 1; „rad“ ist ihr besonderer Name und dient der Kennzeichnung
 - Ohne Taschenrechner: 1 rad ≈ 57°, 0,1 rad ≈ 5,7°, 1° ≈ 0,017 rad
 = Wichtige Werte
 - Wichtige Werte: 30° = π/6 · 45° = π/4 · 60° = π/3 · 90° = π/2
@@ -85,7 +85,7 @@ E Winkel lassen sich in Grad oder im Bogenmaß angeben. Das Bogenmaß misst den 
 - Kleine Winkel: sin φ ≈ φ (im Bogenmaß), bis etwa 10° gut brauchbar. Bei kleinen Winkeln sind Bogen und Gegenkathete fast gleich lang
 - Dieselbe Idee steckt in der Winkelgeschwindigkeit ω = φ/t und in ω = 2π·f: Eine Umdrehung pro Sekunde sind 2π rad/s
 = Zusammenhänge und was der TMS fragt
-- Biomechanik: Gelenkwinkel (Knie, Ellenbogen) werden in Grad gemessen, Rechnungen mit Bogenlänge, Winkelgeschwindigkeit und Drehmoment brauchen das Bogenmaß und den Kosinus (Lektion Rotation und Drehmoment)
+- Biomechanik: Gelenkwinkel (Knie, Ellenbogen) werden in Grad gemessen, Bogenlänge (s = r·φ) und Winkelgeschwindigkeit brauchen das Bogenmaß; beim Drehmoment entscheidet die Geometrie über Sinus oder Kosinus, dort darf der Winkel in Grad stehen (Lektion Rotation und Drehmoment)
 - Schwingungen und Wechselstrom: Sinusfunktionen mit ω = 2π·f (Lektionen Schwingungen und Wechselstrom)
 - Typische Aufgaben: Grad in Bogenmaß umrechnen und umgekehrt; eine Bogenlänge berechnen; mit cos oder sin einen senkrechten Abstand bestimmen
 T Bogenmaß | Winkel als Bogenlänge geteilt durch den Radius, in Radiant
@@ -146,7 +146,7 @@ E In der Medizin reichen die Größenordnungen von Nanometern (Membran) bis zu L
 - 1 m³ = 1000 l, weil 1 m = 10 dm und (10 dm)³ = 1000 dm³
 = Zusammenhänge und was der TMS fragt
 - Chemie: Konzentrationen und Verdünnungen (mmol/l, mg/dl) brauchen dieselben Umrechnungen (Lektionen Konzentration und Verdünnungen)
-- Biologie: Zellen (µm), Viren und Membranen (nm), Ionenkonzentrationen (mmol/l) liegen viele Zehnerpotenzen auseinander
+- Biologie: Zellen (µm) und Viren oder Membranen (nm) liegen mehrere Zehnerpotenzen auseinander; Ionenkonzentrationen gibt man meist in mmol/l an
 - Typische Aufgaben: Werte in verschiedenen Präfixen vergleichen; einen Laborwert in andere Einheiten umrechnen; Zeiten oder Strecken aus sehr kleinen oder großen Zahlen berechnen
 T Präfix | Vorsatz vor einer Einheit, der für eine Zehnerpotenz steht
 T Größenordnung | Zehnerpotenz, in deren Bereich ein Wert liegt
@@ -188,7 +188,7 @@ E Bewegung ist das erste Thema der Mechanik und der Kern jeder Sportanalyse: Wie
 = Gleichförmige Bewegung
 - Gleichförmig: v = s/t
 - Im Weg-Zeit-Diagramm eine Gerade; ihre Steigung ist die Geschwindigkeit
-- Die Durchschnittsgeschwindigkeit ist immer Gesamtweg durch Gesamtzeit, nicht der Mittelwert der einzelnen Geschwindigkeiten
+- Die Durchschnittsgeschwindigkeit (das mittlere Tempo) ist Gesamtweg durch Gesamtzeit, nicht der Mittelwert der einzelnen Geschwindigkeiten
 - Geschwindigkeit hat eine Richtung (sie ist ein Vektor). Wer im Kreis läuft und am Start ankommt, hat eine Strecke zurückgelegt, aber keine Ortsveränderung
 = Beschleunigte Bewegung
 - Gleichmäßig beschleunigt aus der Ruhe: v = a·t und s = ½·a·t²; ohne Zeit: v² = 2·a·s
@@ -196,14 +196,14 @@ E Bewegung ist das erste Thema der Mechanik und der Kern jeder Sportanalyse: Wie
 - Freier Fall: a = g ≈ 10 m/s²
 - Waagerechter Wurf: horizontal gleichförmig, vertikal freier Fall, beide unabhängig
 B bewegung.svg | Diagramme der gleichmäßig beschleunigten Bewegung: Der Weg wächst quadratisch, die Geschwindigkeit linear.
-- Beschleunigung a = Δv/Δt in m/s²; negatives a bedeutet Bremsen
-- Die Fläche unter der Kurve im Geschwindigkeit-Zeit-Diagramm ist der Weg
+- Beschleunigung a = Δv/Δt in m/s²; gebremst wird, wenn a der Geschwindigkeit entgegengerichtet ist (bei Bewegung in positiver Richtung: negatives a)
+- Die Fläche unter der Kurve im Geschwindigkeit-Zeit-Diagramm ist der Weg (solange die Bewegung nur in eine Richtung geht)
 - Die Steigung im Geschwindigkeit-Zeit-Diagramm ist die Beschleunigung. Eine waagerechte Linie bedeutet konstante Geschwindigkeit, nicht Stillstand
 - Fallzeit und Fallgeschwindigkeit hängen (ohne Luftwiderstand) nicht von der Masse ab. Der Grund: Eine doppelte Masse erfährt zwar die doppelte Gewichtskraft, ist aber auch doppelt so träge
 - Bremsen ist dieselbe Rechnung rückwärts: Der Bremsweg ist s = v²/(2·a). Doppelte Geschwindigkeit bedeutet vierfachen Bremsweg
 = Impuls
-- Impuls p = m·v; Kraftstoß F·Δt = Δp
-- Impulserhaltung bei Stößen: Gesamtimpuls bleibt gleich
+- Impuls p = m·v; Kraftstoß F·Δt = Δp (F ist die mittlere Kraft während Δt)
+- Impulserhaltung bei Stößen: Der Gesamtimpuls bleibt gleich, solange keine nennenswerten äußeren Kräfte wirken
 - Der Grund ist das dritte Newtonsche Gesetz: Beide Stoßpartner üben aufeinander gleich große, entgegengesetzte Kräfte gleich lange aus. Was der eine an Impuls gewinnt, verliert der andere
 - Bleiben die Körper aneinander hängen (unelastischer Stoß), bleibt der Impuls erhalten, die Bewegungsenergie aber nicht: Ein Teil geht in Verformung und Wärme
 - Längere Stoßzeit bedeutet kleinere Kraft: Deshalb federt man beim Landen in die Knie
@@ -215,7 +215,7 @@ T Geschwindigkeit | Weg pro Zeit, Einheit m/s
 T Beschleunigung | Änderung der Geschwindigkeit pro Zeit, Einheit m/s²
 T Impuls | Produkt aus Masse und Geschwindigkeit, Einheit kg·m/s
 T Kraftstoß | Produkt aus Kraft und Einwirkzeit; gleich der Impulsänderung
-T Unelastischer Stoß | Stoß, nach dem die Körper zusammenbleiben; der Impuls bleibt erhalten, ein Teil der Bewegungsenergie nicht
+T Unelastischer Stoß | Stoß, bei dem Bewegungsenergie in Wärme und Verformung übergeht; beim vollständig unelastischen Stoß bleiben die Körper zusammen; der Impuls bleibt erhalten, ein Teil der Bewegungsenergie nicht
 > **Beispiel 1: Anhalteweg.** Ein Auto fährt 72 km/h und bremst mit 5 m/s². Die Reaktionszeit beträgt 1 s. Wie lang ist der Anhalteweg?
 + 1. Umrechnen: 72 km/h : 3,6 = 20 m/s.
 + 2. Reaktionsweg (noch ungebremst): 20 m/s · 1 s = 20 m.
@@ -238,7 +238,7 @@ T Unelastischer Stoß | Stoß, nach dem die Körper zusammenbleiben; der Impuls 
 + 2. Danach bewegen sich 120 kg gemeinsam: v = 240 : 120 = 2 m/s.
 + 3. Energie vorher: ½ · 80 · 3² = 360 J; nachher: ½ · 120 · 2² = 240 J.
 + 4. 120 J gehen in Verformung und Wärme über; der Impuls bleibt erhalten, die Bewegungsenergie nicht.
-! Merke: Der Weg wächst quadratisch mit der Zeit.
+! Merke: Bei konstanter Beschleunigung aus der Ruhe wächst der Weg quadratisch mit der Zeit, die Geschwindigkeit linear.
 ? - Falle: s = v·t gilt nur bei konstanter Geschwindigkeit. Beim Anfahren aus der Ruhe ist der Weg nur halb so groß (s = ½·v·t).
 + - Durchschnittsgeschwindigkeiten mitteln: Wer 2 km mit 10 km/h und 2 km mit 20 km/h läuft, ist im Schnitt 13,3 km/h schnell (4 km in 0,3 h), nicht 15 km/h.
 + - Bei einem unelastischen Stoß die Energie statt des Impulses erhalten: Der Impuls bleibt, ein Teil der Bewegungsenergie geht verloren.
@@ -262,7 +262,7 @@ E Fast jede Bewegung des Körpers ist eine Drehung um ein Gelenk. Deshalb gehör
 - Zentripetalbeschleunigung a = v²/r = ω²·r
 = Kräfte auf der Kreisbahn
 - Zentripetalkraft F = m·v²/r = m·ω²·r, zeigt zum Mittelpunkt
-- Warum eine Kraft nötig ist, obwohl die Geschwindigkeit gleich bleibt: Ihre Richtung ändert sich ständig, und jede Änderung der Geschwindigkeit, auch nur der Richtung, ist eine Beschleunigung
+- Warum eine Kraft nötig ist, obwohl der Betrag der Geschwindigkeit gleich bleibt: Ihre Richtung ändert sich ständig, und jede Änderung der Geschwindigkeit, auch nur der Richtung, ist eine Beschleunigung
 - Die Zentripetalkraft ist keine eigene Kraftart: Sie wird von einer vorhandenen Kraft aufgebracht, zum Beispiel vom Seil beim Hammerwurf, von der Reibung der Reifen in der Kurve oder von der Wand des Zentrifugenröhrchens
 - Lässt die Kraft nach (das Seil reißt), fliegt der Körper tangential geradeaus weiter, nicht nach außen weg
 - Zentrifuge: Die Beschleunigung wächst mit dem Quadrat der Drehzahl; doppelte Drehzahl bedeutet vierfache Wirkung
@@ -310,7 +310,7 @@ T Bahngeschwindigkeit | Geschwindigkeit eines Punktes entlang seiner Kreisbahn, 
 + - Die Zentripetalkraft für eine nach außen gerichtete Kraft halten: Die nötige Kraft zeigt zum Mittelpunkt; der Körper fliegt ohne sie tangential geradeaus.
 + - Beim Drehmoment die Länge des Arms statt des senkrechten Abstands zur Wirkungslinie nehmen. Bei schrägem Arm gehört der Kosinus (oder Sinus) des Winkels dazu.
 F Welche Bahngeschwindigkeit hat ein Punkt in 0,5 m Abstand bei ω = 4 rad/s? | 2 m/s.
-F Welches Drehmoment erzeugen 20 N an einem 30 cm langen Schraubenschlüssel? | 6 N·m.
+F Welches Drehmoment erzeugen 20 N, die am Ende eines 30 cm langen Schraubenschlüssels senkrecht zu ihm angreifen? | 6 N·m.
 F Wie ändert sich die Zentripetalkraft, wenn die Geschwindigkeit verdoppelt wird? | Sie vervierfacht sich.
 F Wie groß ist die Periodendauer bei 120 Umdrehungen pro Minute? | f = 2 Hz, also T = 0,5 s.
 F Welche Richtung nimmt ein Körper, wenn die Zentripetalkraft plötzlich wegfällt? | Er bewegt sich geradlinig in Richtung der Tangente weiter.
@@ -325,7 +325,7 @@ E Kraft, Arbeit, Energie und Leistung hängen eng zusammen und werden im Alltag 
 - Die drei Newtonschen Gesetze: Trägheit, F = m·a, Kraft und Gegenkraft sind gleich groß, entgegengesetzt und greifen an verschiedenen Körpern an
 - Trägheit heißt: Ohne resultierende Kraft bleibt ein Körper in Ruhe oder bewegt sich gleichförmig geradeaus. Eine konstante Geschwindigkeit braucht also keine Kraft, nur die Überwindung von Reibung und Luftwiderstand
 - Kraft und Gegenkraft heben sich nicht auf, weil sie an verschiedenen Körpern angreifen: Der Fuß drückt den Boden nach hinten, der Boden schiebt den Läufer nach vorn
-- Reibungskraft F = µ·F(Normal), wirkt der Bewegung entgegen
+- Gleitreibung F = µ·F(Normal) wirkt dem Gleiten der Flächen gegeneinander entgegen; Haftreibung verhindert das Gleiten und kann so sogar antreiben (der Fuß stößt sich beim Laufen ab)
 - Masse (kg) ist überall gleich, die Gewichtskraft (N) hängt vom Ort ab: Auf dem Mond wiegt ein Astronaut ein Sechstel, seine Masse bleibt
 = Arbeit und Energie
 - Arbeit W = F·s (Kraft in Wegrichtung), Einheit Joule
@@ -335,7 +335,7 @@ E Kraft, Arbeit, Energie und Leistung hängen eng zusammen und werden im Alltag 
 - Beim Fallen wird potenzielle in kinetische Energie umgewandelt: m·g·h = ½·m·v², also v = √(2·g·h)
 - Die Masse kürzt sich dabei heraus: Ohne Luftwiderstand kommen schwere und leichte Körper aus derselben Höhe gleich schnell unten an
 = Leistung
-- Leistung P = W/t = F·v, Einheit Watt
+- Leistung P = W/t (mittlere Leistung) bzw. P = F·v, wenn Kraft und Geschwindigkeit in dieselbe Richtung zeigen; Einheit Watt
 - 1 kWh ist eine Energie, keine Leistung: 1000 W eine Stunde lang, also 3,6 · 10⁶ J
 - Wirkungsgrad η = Nutzen / Aufwand
 - Der menschliche Muskel setzt beim Radfahren nur etwa 20 bis 25 % der umgesetzten Energie in mechanische Arbeit um; der Rest wird Wärme. Deshalb wird einem bei Anstrengung heiß
@@ -397,7 +397,7 @@ E Druck und Dichte bestimmen, wie Flüssigkeiten und Gase sich verhalten. Der Bl
 B druck.svg | Der Druck wächst mit der Tiefe; der Auftrieb entspricht dem Gewicht der verdrängten Flüssigkeit.
 - Der Druck hängt nur von der Tiefe ab, nicht von der Form oder der Wassermenge des Gefäßes
 - Im Stehen ist der Blutdruck in den Füßen um die Blutsäule höher als am Herzen (etwa 100 mmHg mehr)
-- Gase sind zusammendrückbar: Beim Tauchen wird die Luft in der Lunge mit steigendem Druck kleiner (bei gleicher Temperatur gilt p·V = konstant, Lektion Allgemeine Gasgleichung)
+- Gase sind zusammendrückbar: Beim Apnoetauchen (ohne Gerät) wird die Luft in der Lunge mit steigendem Druck kleiner (bei gleicher Temperatur gilt p·V = konstant, Lektion Allgemeine Gasgleichung)
 = Auftrieb
 - Auftrieb = Gewichtskraft der verdrängten Flüssigkeit: F = ρ(Flüssigkeit)·g·V
 - Der Grund: An der Unterseite eines Körpers ist der Wasserdruck größer als an der Oberseite, weil sie tiefer liegt. Der Unterschied drückt den Körper nach oben
@@ -407,7 +407,7 @@ B druck.svg | Der Druck wächst mit der Tiefe; der Auftrieb entspricht dem Gewic
 = Strömung
 - Kontinuität: A₁·v₁ = A₂·v₂; in der Engstelle fließt die Flüssigkeit schneller
 - Der Grund: Eine Flüssigkeit lässt sich kaum zusammendrücken. Was vorn hineinfließt, muss in derselben Zeit hinten hinaus, also ist der Volumenstrom überall gleich
-- Hagen-Poiseuille: Der Strömungswiderstand eines Gefäßes hängt von 1/r⁴ ab; halber Radius bedeutet 16-fachen Widerstand
+- Hagen-Poiseuille (gleichmäßige, laminare Strömung in einem starren Rohr): Der Strömungswiderstand hängt von 1/r⁴ ab; halber Radius bedeutet 16-fachen Widerstand
 - Vollständig lautet das Gesetz $Q = \frac{\pi \cdot r^4 \cdot \Delta p}{8 \cdot \eta \cdot l}$ (η Viskosität, l Länge). Kleine Änderungen des Gefäßradius steuern deshalb die Durchblutung sehr wirksam
 - Im ganzen Kreislauf: Die Aorta hat den kleinsten Gesamtquerschnitt und die schnellste Strömung; die Kapillaren zusammen den größten Querschnitt und die langsamste, was den Stoffaustausch erleichtert
 = Zusammenhänge und was der TMS fragt
@@ -424,7 +424,7 @@ T Strömungswiderstand | Druckdifferenz geteilt durch Volumenstrom, R = Δp/Q
 + 2. Schneeschuh: p = 600 N : 0,1 m² = 6000 Pa = 0,06 bar.
 + 3. Die Fläche ist 1000-mal größer, der Druck 1000-mal kleiner.
 +
-+ **Beispiel 2: Lunge beim Tauchen.** Ein Apnoetaucher atmet an der Oberfläche 6 l Luft ein und taucht auf 30 m. Wie groß ist der Druck dort, und welches Volumen hat die Luft in seiner Lunge? (Luftdruck 1 bar, 1 bar je 10 m Wasser, Temperatur gleich)
++ **Beispiel 2: Lunge beim Tauchen.** Die Lunge eines Apnoetauchers enthält nach dem Einatmen an der Oberfläche 6 l Luft; er taucht auf 30 m. Wie groß ist der Druck dort, und welches Volumen hat die Luft in seiner Lunge? (Luftdruck 1 bar, 1 bar je 10 m Wasser, Temperatur gleich)
 + 1. Wasserdruck: 30 m ergibt 3 bar; Gesamtdruck 3 bar + 1 bar = 4 bar.
 + 2. Bei gleicher Temperatur gilt p·V = konstant: 1 bar · 6 l = 4 bar · V.
 + 3. V = 6 l : 4 = 1,5 l. Beim Auftauchen dehnt sich die Luft wieder auf 6 l aus.
@@ -437,7 +437,7 @@ T Strömungswiderstand | Druckdifferenz geteilt durch Volumenstrom, R = Δp/Q
 + **Beispiel 4: Eine Arterie verengt sich.** Der Innendurchmesser einer Arterie halbiert sich an einer Stelle. Wie ändern sich Strömungsgeschwindigkeit und Widerstand dieses Abschnitts?
 + 1. Halber Durchmesser heißt halber Radius. Die Fläche A = π·r² wird ein Viertel.
 + 2. Kontinuität: Bei gleichem Volumenstrom fließt das Blut in der Engstelle viermal so schnell.
-+ 3. Hagen-Poiseuille: Der Widerstand wächst mit 1/r⁴, also auf das 2⁴ = 16-Fache.
++ 3. Hagen-Poiseuille: Der Widerstand wächst mit 1/r⁴, also im Modell auf das 2⁴ = 16-Fache.
 + 4. Bliebe die Druckdifferenz an diesem Abschnitt gleich, flösse nur noch ein Sechzehntel des Blutes hindurch.
 ! Merke: Blutdruck 120 mmHg ≈ 16 kPa.
 ? - Falle: Den Luftdruck beim Gesamtdruck nicht vergessen.
@@ -453,14 +453,14 @@ F Wo fließt das Blut im Kreislauf am langsamsten, und warum? | In den Kapillare
 Z Du kannst das Hebelgesetz auf ein- und zweiseitige Hebel anwenden.
 Z Du kannst Federkraft, Spannenergie und die Kraft am Flaschenzug berechnen.
 Z Du kannst mit der goldenen Regel der Mechanik Kraft und Weg einer einfachen Maschine verknüpfen.
-E Hebel, Federn und Rollen sind einfache Maschinen: Sie ändern Größe oder Richtung einer Kraft. Der Bewegungsapparat ist voller Hebel. Die Sehnen verhalten sich wie Federn und speichern beim Laufen Energie. Allen einfachen Maschinen ist eines gemeinsam: Sie sparen Kraft, aber keine Arbeit. Was man an Kraft spart, zahlt man mit einem längeren Weg.
+E Hebel, Federn und Rollen sind einfache Maschinen: Sie ändern Größe oder Richtung einer Kraft. Der Bewegungsapparat ist voller Hebel. Die Sehnen verhalten sich wie Federn und speichern beim Laufen Energie. Allen einfachen Maschinen ist eines gemeinsam: Sie ändern Kraft, Weg oder Richtung, sparen aber keine Arbeit. Was man an Kraft spart, zahlt man mit einem längeren Weg; der Unterarm macht es umgekehrt und gewinnt Weg auf Kosten der Kraft.
 = Hebel
 - Hebelgesetz: Kraft × Kraftarm = Last × Lastarm
 - Das ist ein Momentengleichgewicht um die Drehachse: Linksdrehendes und rechtsdrehendes Drehmoment sind gleich groß (Lektion Rotation und Drehmoment)
 - Einseitiger Hebel: beide Kräfte auf derselben Seite der Drehachse (Unterarm mit Bizeps)
 B hebel.svg | Zweiseitiger Hebel (Wippe) und einseitiger Hebel (Unterarm). Der Bizeps setzt nahe am Gelenk an und braucht deshalb eine große Kraft.
 - Zweiseitiger Hebel: Kräfte auf verschiedenen Seiten der Drehachse (Wippe, Schere, Kopf auf der Wirbelsäule)
-- Beim Zehenstand ist der Fuß ein einseitiger Hebel: Drehachse an den Zehengrundgelenken, das Körpergewicht wirkt dazwischen, die Wadenmuskulatur zieht über die Achillessehne an der Ferse
+- Beim Zehenstand ist der Fuß ein einseitiger Hebel: Drehachse an den Zehengrundgelenken, die Last (über das Sprunggelenk vom Unterschenkel übertragen) wirkt dazwischen, die Wadenmuskulatur zieht über die Achillessehne an der Ferse
 - Warum der Körper „ungünstige“ Hebel nutzt: Ein Muskel nahe am Gelenk braucht viel Kraft, verkürzt sich aber nur wenig, während die Hand einen großen Weg schnell zurücklegt. Der Körper tauscht Kraft gegen Geschwindigkeit und Bewegungsumfang
 - Wird der Arm schräg gehalten, zählt der senkrechte Hebelarm, also der waagerechte Abstand zur Last
 = Feder
@@ -489,11 +489,11 @@ T Goldene Regel der Mechanik | Kraft mal Weg bleibt bei einfachen Maschinen glei
 + 2. 25 · 1,6 = 40, also 80 · x = 40.
 + 3. x = 0,5 m. Der Vater ist 3,2-mal so schwer und sitzt 3,2-mal so nah an der Achse.
 +
-+ **Beispiel 2: Einkaufstasche am Unterarm.** Der Unterarm wird waagerecht gehalten. In der Hand hängt eine Tasche mit 50 N, 30 cm vom Ellenbogen. Der Bizeps setzt 4 cm vom Gelenk an. Welche Kraft braucht er, und wie viel mehr, wenn man das Gewicht des Unterarms (15 N, Schwerpunkt bei 15 cm) mitrechnet?
++ **Beispiel 2: Einkaufstasche am Unterarm.** Der Unterarm wird waagerecht gehalten. In der Hand hängt eine Tasche mit 50 N, 30 cm vom Ellenbogen. Der Bizeps zieht senkrecht zum Unterarm und setzt 4 cm vom Gelenk an. Welche Kraft braucht er, und wie viel mehr, wenn man das Gewicht des Unterarms (15 N, Schwerpunkt bei 15 cm) mitrechnet?
 + 1. Nur die Tasche: F · 4 cm = 50 N · 30 cm, F = 1500 : 4 = 375 N.
 + 2. Mit Unterarm: F · 4 cm = 50 N · 30 cm + 15 N · 15 cm = 1500 + 225 = 1725 N·cm.
 + 3. F = 1725 : 4 ≈ 431 N, also gut 55 N mehr.
-+ 4. Der Bizeps muss rund das Achtfache der Tasche aufbringen.
++ 4. Der Bizeps muss das 7,5-Fache (ohne Unterarm) bis rund 8,6-Fache (mit Unterarm) der Gewichtskraft der Tasche aufbringen.
 +
 + **Beispiel 3: Trainingsfeder.** Ein Expander hat die Federkonstante 300 N/m. Welche Kraft und welche Spannenergie gehören zu 10 cm und zu 20 cm Dehnung?
 + 1. In Meter: 10 cm = 0,1 m. F = D·s = 300 N/m · 0,1 m = 30 N.
@@ -520,13 +520,13 @@ Z Du kannst Temperatur und Wärme unterscheiden.
 Z Du kannst begründen, warum in Gasgleichungen und bei Verhältnissen nur die Kelvin-Temperatur zählt.
 E Temperatur beschreibt, wie heftig sich die Teilchen eines Stoffs bewegen. Sie ist nicht dasselbe wie Wärme. Der Körper hält seine Kerntemperatur bei etwa 37 °C; schon wenige Grad Abweichung sind gefährlich, weil Enzyme und Membranen nur in einem engen Bereich richtig arbeiten. Im TMS kommen drei Dinge immer wieder: Celsius in Kelvin umrechnen, Temperaturdifferenzen richtig angeben und erkennen, wann eine Aussage wie „doppelt so warm“ physikalisch überhaupt Sinn ergibt.
 = Was Temperatur ist
-- Temperatur: Maß für die mittlere Bewegungsenergie der Teilchen
+- Temperatur: Maß für die mittlere Bewegungsenergie der Teilchen (streng gilt die Proportionalität für das ideale Gas, siehe unten)
 - Die Teilchen eines Stoffs bewegen sich ungeordnet: In Gasen fliegen sie umher, in Festkörpern schwingen sie um ihre Plätze. Bei einem idealen Gas ist die mittlere Bewegungsenergie eines Teilchens proportional zur Kelvin-Temperatur; doppelte Kelvin-Temperatur heißt doppelte mittlere Bewegungsenergie
 - Wärme ist Energie, die wegen eines Temperaturunterschieds übergeht; Temperatur ist ein Zustand
 - Temperatur hängt nicht von der Stoffmenge ab, die gespeicherte Energie schon: Eine Badewanne mit Wasser von 40 °C enthält viel mehr innere Energie als eine Tasse Tee von 90 °C, obwohl der Tee heißer ist
 = Die Skalen
-- T in Kelvin = Temperatur in °C + 273
-- Absoluter Nullpunkt: 0 K = −273 °C (genauer −273,15 °C). Tiefer geht es nicht, weil die Teilchenbewegung dort ihr Minimum erreicht; deshalb gibt es keine negativen Kelvin-Werte
+- T in Kelvin = Temperatur in °C + 273,15; für Kopfrechnungen genügt + 273
+- Absoluter Nullpunkt: 0 K = −273 °C (genauer −273,15 °C). Tiefer geht es nicht, weil die Teilchenbewegung dort ihr Minimum erreicht; für gewöhnliche Stoffe gibt es deshalb keine negativen Kelvin-Werte
 - Temperaturdifferenzen sind in K und °C gleich groß, weil beide Skalen dieselbe Schrittweite haben und nur um 273 gegeneinander verschoben sind
 - Fixpunkte der Celsius-Skala: Schmelzpunkt (0 °C) und Siedepunkt (100 °C) von Wasser bei Normaldruck
 - Nur die Kelvin-Skala beginnt beim echten Nullpunkt. Deshalb sind nur Kelvin-Werte verhältnisfähig: Verhältnisse, Prozentangaben und „doppelt so …“ beziehen sich immer auf Kelvin
@@ -559,7 +559,7 @@ T Absoluter Nullpunkt | tiefste mögliche Temperatur, 0 K = −273,15 °C
 + 1. Beide waren lange im Raum: thermisches Gleichgewicht, beide haben 20 °C.
 + 2. Die Haut ist wärmer (etwa 33 °C), also fließt Wärme von der Hand in beide Gegenstände.
 + 3. Metall leitet Wärme viel besser als Holz und führt sie schneller von der Hautstelle weg; die Haut kühlt dort stärker ab.
-+ 4. Die Haut misst also den Wärmestrom, nicht die Temperatur des Gegenstands. Die Temperaturen sind gleich.
++ 4. Das Metall kühlt die Haut schneller ab, und diese stärkere Abkühlung der Haut fühlt man als Kälte, nicht die Temperatur des Gegenstands. Die Temperaturen sind gleich.
 ! Merke: In Gasgleichungen und für Verhältnisse immer Kelvin einsetzen; Differenzen sind in K und °C gleich.
 ? - „Doppelt so warm“ oder „um x %“ gilt nur auf der Kelvin-Skala; Celsius-Werte darf man nicht ins Verhältnis setzen.
 + - Temperatur und Wärme verwechseln: Ein großer Körper niedriger Temperatur kann mehr innere Energie enthalten als ein kleiner heißer.
@@ -578,13 +578,13 @@ E Wer Sport treibt, produziert Wärme: Bei einem Wirkungsgrad der Muskeln von 20
 = Wärmemenge
 - Wärmemenge Q = m·c·ΔT; c = spezifische Wärmekapazität
 - Warum hängt Q von der Masse ab? Jedes Teilchen muss die zusätzliche Bewegungsenergie bekommen; doppelt so viel Stoff braucht doppelt so viel Energie für dieselbe Temperaturänderung
-- Wasser: c = 4,2 kJ/(kg·K), sehr hoch. Die Wasserstoffbrücken nehmen einen Teil der Energie auf, bevor die Teilchen schneller werden. Deshalb erwärmen sich Meere und Körper langsam
+- Wasser: c = 4,2 kJ/(kg·K), sehr hoch. Ein Teil der zugeführten Energie geht beim Erwärmen in das Lockern der Wasserstoffbrücken, nicht nur in schnellere Teilchen. Deshalb erwärmen sich Meere und Körper langsam
 - Körpergewebe: c etwa 3,5 kJ/(kg·K)
 - Metalle haben kleine Wärmekapazitäten (Eisen etwa 0,45 kJ/(kg·K)): Dieselbe Energie erwärmt sie fast zehnmal stärker als Wasser
 - Wird ein Stoff mit konstanter Leistung P geheizt, steigt seine Temperatur gleichmäßig: ΔT = P·t / (m·c). Je steiler die Kurve im Temperatur-Zeit-Diagramm, desto kleiner ist m·c
 = Übergänge und Mischen
 - Schmelz- und Verdampfungswärme: Q = m·q, ohne Temperaturänderung
-- Beim Schmelzen und Verdampfen wird die Energie gebraucht, um Bindungen zwischen den Teilchen zu lösen, nicht um sie schneller zu machen. Deshalb bleibt die Temperatur stehen, bis der Übergang abgeschlossen ist (waagerechte Stücke der Heizkurve)
+- Beim Schmelzen und Verdampfen wird die Energie gebraucht, um Bindungen zwischen den Teilchen zu lösen, nicht um sie schneller zu machen. Deshalb bleibt die Temperatur eines Reinstoffs bei gleichem Druck stehen, bis der Übergang abgeschlossen ist (waagerechte Stücke der Heizkurve)
 - Die Werte für Wasser sind groß: Schmelzen etwa 334 kJ/kg, Verdampfen etwa 2260 kJ/kg bei 100 °C und etwa 2400 kJ/kg bei Hauttemperatur
 B heizkurve.svg | Heizkurve des Wassers: Während des Schmelzens und Siedens bleibt die Temperatur trotz Wärmezufuhr konstant.
 - Mischungsregel: abgegebene Wärme = aufgenommene Wärme
@@ -595,7 +595,7 @@ B heizkurve.svg | Heizkurve des Wassers: Während des Schmelzens und Siedens ble
 - Wasser leitet Wärme etwa 25-mal besser als Luft: In kaltem Wasser kühlt der Körper viel schneller aus als in gleich kalter Luft
 - Das Blut ist das Kühlsystem des Körpers: Es trägt die Wärme aus den Muskeln per Konvektion zur Haut; bei Hitze erweitern sich die Hautgefäße, und die Haut wird rot
 - In Ruhe bei Zimmertemperatur gibt der Körper den größten Teil seiner Wärme durch Strahlung ab
-- Verdunstung von Schweiß ist bei hoher Außentemperatur der einzige wirksame Weg; 1 l Schweiß führt etwa 2400 kJ ab. Ist die Luft wärmer als die Haut, nimmt der Körper durch Leitung und Strahlung sogar Wärme auf
+- Verdunstung von Schweiß ist bei hoher Außentemperatur der einzige wirksame Weg; 1 l Schweiß führt etwa 2400 kJ ab. Ist die Luft wärmer als die Haut, nimmt der Körper durch Leitung und Konvektion sogar Wärme auf, durch Strahlung, wenn auch die Umgebungsflächen wärmer sind
 = Zusammenhänge und was der TMS fragt
 - Chemie: Die hohe Wärmekapazität und Verdampfungswärme des Wassers folgen aus den Wasserstoffbrücken; Phasenübergänge in der Lektion zu Phasen
 - Energie: Die Wärme stammt aus dem Stoffwechsel; Wirkungsgrad und Energiebilanz in der Lektion zu den Hauptsätzen
@@ -619,10 +619,10 @@ T Verdampfungswärme | Energie, die 1 kg einer Flüssigkeit ohne Temperaturände
 + **Beispiel 3: Wie viel Schweiß?** Eine Läuferin erzeugt eine Stunde lang 600 W Wärme, die sie nur durch Verdunstung loswird. Wie viel Schweiß muss verdunsten? (2400 kJ/kg)
 + 1. Wärme: Q = P · t = 600 W · 3600 s = 2 160 000 J = 2160 kJ.
 + 2. Schweiß: m = Q / q = 2160 kJ : 2400 kJ/kg = 0,9 kg.
-+ 3. Fast ein Liter pro Stunde, der getrunken werden muss. Tropft der Schweiß ab, statt zu verdunsten, kühlt er nicht.
++ 3. Im Modell müssen fast ein Liter Schweiß pro Stunde verdunsten; entsprechend viel Flüssigkeit muss ersetzt werden. Tropft der Schweiß ab, statt zu verdunsten, kühlt er nicht.
 ! Merke: Q = m·c·ΔT; bei gleichem Stoff ist die Mischtemperatur der massengewichtete Mittelwert; beim Phasenübergang Q = m·q ohne Temperaturänderung.
 ? - Kilokalorien und Kilojoule verwechseln: 1 kcal ≈ 4,2 kJ; Nährwertangaben stehen oft in kcal.
-+ - Bei der Mischung einfach den Mittelwert der Temperaturen nehmen: Er gilt nur bei gleichen Massen des gleichen Stoffs.
++ - Bei der Mischung einfach den Mittelwert der Temperaturen nehmen: Er gilt nur, wenn beide Proben gleich viel Wärme je Kelvin aufnehmen (m₁·c₁ = m₂·c₂), etwa bei gleichen Massen des gleichen Stoffs.
 + - Erwarten, dass die Temperatur beim Sieden weiter steigt: Die zugeführte Wärme geht in die Verdampfung.
 F Wie viel Energie erwärmt 2 kg Wasser um 10 K? | 2 · 4,2 · 10 = 84 kJ.
 F Warum kühlt Schwitzen bei hoher Luftfeuchtigkeit schlecht? | Der Schweiß verdunstet kaum, und nur die Verdunstung entzieht Wärme.
@@ -634,15 +634,15 @@ F Warum bleibt die Temperatur beim Schmelzen von Eis bei 0 °C stehen? | Die zug
 Z Du kannst den ersten und zweiten Hauptsatz in eigenen Worten wiedergeben.
 Z Du kannst mit dem Wirkungsgrad Energieumsätze berechnen.
 Z Du kannst beim ersten Hauptsatz die Vorzeichen von Wärme und Arbeit richtig setzen.
-E Die Hauptsätze der Wärmelehre sind Grundregeln für jede Energieumwandlung. Sie gelten auch für den Menschen: Der Körper ist eine Maschine, die chemische Energie in Arbeit und Wärme umwandelt, und er kann dabei nichts gewinnen oder verlieren. Im TMS wendest du den ersten Hauptsatz mit Vorzeichen an, rechnest mit Wirkungsgraden und prüfst Aussagen darauf, ob sie mit den Hauptsätzen vereinbar sind.
+E Die Hauptsätze der Wärmelehre sind Grundregeln für jede Energieumwandlung. Sie gelten auch für den Menschen: Der Körper ist eine Maschine, die chemische Energie in Arbeit und Wärme umwandelt; Energie entsteht dabei nicht und geht nicht verloren, sie wird nur umgewandelt oder gespeichert. Im TMS wendest du den ersten Hauptsatz mit Vorzeichen an, rechnest mit Wirkungsgraden und prüfst Aussagen darauf, ob sie mit den Hauptsätzen vereinbar sind.
 = Die Hauptsätze
-- 0. Hauptsatz: Körper im Kontakt gleichen ihre Temperatur an
+- 0. Hauptsatz: Sind zwei Körper jeweils mit einem dritten im thermischen Gleichgewicht, dann auch miteinander; deshalb funktioniert ein Thermometer, und Körper im Kontakt gleichen ihre Temperatur an
 - 1. Hauptsatz (Energieerhaltung): ΔU = Q + W; zugeführte Wärme und Arbeit positiv
 - Das Vorzeichen folgt der Sicht des Systems: Was hineingeht, erhöht U und zählt positiv; was hinausgeht, zählt negativ. Ein Gas, das sich ausdehnt und einen Kolben schiebt, gibt Arbeit ab (W < 0); wird es zusammengedrückt, nimmt es Arbeit auf (W > 0)
 - 2. Hauptsatz: Wärme fließt von selbst nur von warm nach kalt; in abgeschlossenen Systemen nimmt die Entropie nicht ab (bei freiwilligen, irreversiblen Vorgängen nimmt sie zu); keine periodisch arbeitende Wärmekraftmaschine hat einen Wirkungsgrad von 100 %
 - Warum ist das so? Es gibt ungleich mehr ungeordnete als geordnete Verteilungen der Energie auf die Teilchen. Von selbst entwickelt sich ein System zu den wahrscheinlicheren, ungeordneten Zuständen
 - „Von selbst“ ist wichtig: Kühlschrank und Wärmepumpe bringen Wärme von kalt nach warm, aber nur mit zugeführter Arbeit; die Rückseite des Kühlschranks wird dabei warm
-- Lebewesen bauen geordnete Strukturen auf und senken ihre eigene Entropie. Das widerspricht dem 2. Hauptsatz nicht, weil sie keine abgeschlossenen Systeme sind: Sie geben Wärme und ungeordnetere Stoffe (CO₂, Wasser) ab, und die Entropie der Umgebung steigt stärker
+- Lebewesen bauen geordnete Strukturen auf, ihre eigene Entropie kann dabei sinken. Das widerspricht dem 2. Hauptsatz nicht, weil sie keine abgeschlossenen Systeme sind: Sie geben Wärme und ungeordnetere Stoffe (CO₂, Wasser) ab, und die Entropie der Umgebung steigt stärker
 - Aus dem 1. Hauptsatz folgt: Ein Perpetuum mobile 1. Art, das Energie aus nichts erzeugt, gibt es nicht; der 2. Hauptsatz schließt auch eines 2. Art aus, das im Kreisprozess Wärme aus einem einzigen Wärmespeicher vollständig in Arbeit umwandelt
 = Wirkungsgrad
 - Wirkungsgrad η = abgegebene Nutzarbeit / zugeführte Energie
@@ -665,11 +665,11 @@ T Wirkungsgrad η | Anteil der zugeführten Energie, der als Nutzarbeit herausko
 > **Beispiel 1: Vorzeichen im 1. Hauptsatz.** Ein Gas wird mit 300 J Arbeit zusammengedrückt und gibt dabei 100 J Wärme an die Umgebung ab. Wie ändert sich seine innere Energie?
 + 1. Die Arbeit wird am Gas verrichtet, geht also hinein: W = +300 J.
 + 2. Die Wärme verlässt das Gas: Q = −100 J.
-+ 3. ΔU = Q + W = −100 J + 300 J = +200 J. Die innere Energie steigt, das Gas wird wärmer.
++ 3. ΔU = Q + W = −100 J + 300 J = +200 J. Die innere Energie steigt; bei einem idealen Gas heißt das: es wird wärmer.
 +
 + **Beispiel 2: Ruderin am Ergometer.** Sie leistet 300 W mechanisch bei η = 20 %. Wie groß sind Umsatz und Wärme, und wie viel Energie setzt sie in einer Stunde um?
 + 1. Umsatz = Nutzleistung : Wirkungsgrad = 300 W : 0,2 = 1500 W.
-+ 2. Wärme = 1500 W − 300 W = 1200 W, viermal so viel wie die Arbeit.
++ 2. Wärmeleistung = 1500 W − 300 W = 1200 W, viermal so groß wie die mechanische Leistung.
 + 3. In einer Stunde: 1500 W · 3600 s = 5 400 000 J = 5400 kJ.
 + 4. In Kilokalorien: 5400 : 4,2 ≈ 1300 kcal, mehr als die Hälfte eines Tagesbedarfs.
 +
@@ -684,7 +684,7 @@ T Wirkungsgrad η | Anteil der zugeführten Energie, der als Nutzarbeit herausko
 F Ein Motor nimmt 1000 J auf und gibt 300 J Arbeit ab. Wie groß ist der Wirkungsgrad? | 30 %.
 F Was besagt der 1. Hauptsatz? | Energie geht nicht verloren und entsteht nicht neu; sie wird nur umgewandelt.
 F Ein Radfahrer leistet 150 W bei 20 % Wirkungsgrad. Wie viel Wärme erzeugt er pro Sekunde? | 750 W Umsatz, davon 600 W Wärme.
-F Warum widerspricht das Wachstum eines Lebewesens nicht dem 2. Hauptsatz? | Es ist kein abgeschlossenes System; es gibt Wärme und ungeordnete Stoffe ab, die Entropie der Umgebung steigt stärker, als seine eigene sinkt.
+F Warum widerspricht das Wachstum eines Lebewesens nicht dem 2. Hauptsatz? | Es ist kein abgeschlossenes System; es gibt Wärme und ungeordnete Stoffe ab, und die Entropie der Umgebung steigt stärker, als seine eigene sinken kann.
 F Wie groß ist der höchste Wirkungsgrad einer Wärmekraftmaschine zwischen 600 K und 300 K? | 1 − 300/600 = 50 %.
 
 #PW4
@@ -694,7 +694,7 @@ Z Du kannst Atmung, Tauchen und Höhenaufenthalt mit den Gasgesetzen erklären.
 E Gase lassen sich zusammendrücken, dehnen sich beim Erwärmen aus und mischen sich vollständig. Ein einziges Gesetz beschreibt das. Atmung, Tauchen und Höhenmedizin sind angewandte Gasgesetze. Im TMS rechnest du fast immer mit Verhältnissen: Was bleibt konstant, was ändert sich, und um welchen Faktor?
 = Die Gasgleichung
 - Ideales Gas: p·V = n·R·T (R = 8,31 J/(mol·K), T in Kelvin)
-- Warum so? Der Druck entsteht durch die Stöße der Teilchen auf die Wand. Mehr Teilchen (n) oder schnellere Teilchen (höheres T) stoßen öfter und heftiger; auf ein kleineres Volumen verteilt treffen sie die Wand häufiger
+- Warum so? Der Druck entsteht durch die Stöße der Teilchen auf die Wand. Mehr Teilchen (n) stoßen öfter, schnellere Teilchen (höheres T) öfter und heftiger; auf ein kleineres Volumen verteilt treffen sie die Wand häufiger
 - Für eine feste Gasmenge: p₁·V₁/T₁ = p₂·V₂/T₂
 - Das ideale Gas ist ein Modell. Luft, O₂ und CO₂ verhalten sich bei Körpertemperatur und normalem Druck sehr nahe daran
 = Sonderfälle
@@ -715,7 +715,7 @@ B gas.svg | Boyle-Mariotte: Bei konstanter Temperatur ist das Produkt aus Druck 
 = Zusammenhänge und was der TMS fragt
 - Temperatur: Immer Kelvin einsetzen (Lektion Temperatur)
 - Biologie: Gasaustausch in Lunge und Gewebe folgt den Partialdruckgefällen; Hämoglobin bindet O₂ je nach Partialdruck
-- Chemie: Druck verschiebt Gleichgewichte mit Gasen zur Seite mit weniger Teilchen (Le Chatelier); Stoffmenge und Molvolumen in der Lektion Stoffmenge
+- Chemie: Zusammendrücken verschiebt Gleichgewichte mit Gasen zur Seite mit weniger Gasteilchen (Le Chatelier); Stoffmenge und Molvolumen in der Lektion Stoffmenge
 - Typische Aufgaben: Volumen oder Druck nach einer Zustandsänderung berechnen, Partialdrücke in der Höhe oder unter Wasser bestimmen, das Einatmen mit Boyle-Mariotte erklären
 T Ideales Gas | Modellgas aus punktförmigen Teilchen ohne Anziehung
 T Isotherm | bei konstanter Temperatur
@@ -736,10 +736,10 @@ T Molvolumen | Volumen eines Mols Gas; bei 0 °C und 1013 hPa 22,4 l für jedes 
 + 1. Gesamtdruck in 20 m: 1 bar Luft + 2 bar Wasser = 3 bar.
 + 2. p(O₂) = 0,21 · 3 bar = 0,63 bar, dreimal so viel wie an Land.
 + 3. p(N₂) = 0,78 · 3 bar ≈ 2,3 bar. Nach Henry löst sich entsprechend mehr Stickstoff im Blut.
-+ 4. Deshalb darf man nicht beliebig tief mit reinem Sauerstoff tauchen: Ein zu hoher O₂-Partialdruck (über etwa 1,6 bar) ist giftig.
++ 4. Deshalb darf man nicht beliebig tief mit reinem Sauerstoff tauchen: Ein zu hoher O₂-Partialdruck ist giftig; Taucher setzen die Grenze bei etwa 1,6 bar.
 +
 + **Beispiel 4: Luft anhalten beim Auftauchen.** Eine Apnoetaucherin füllt an der Oberfläche 6 l Lunge, taucht auf 10 m ab und wieder auf. Ein Gerätetaucher füllt dagegen in 10 m Tiefe 6 l aus der Flasche und taucht mit angehaltener Luft auf. Was geschieht jeweils?
-+ 1. Apnoe: In 10 m (2 bar) wird ihre Luft auf 6 l · 1 bar : 2 bar = 3 l zusammengedrückt; an der Oberfläche sind es wieder 6 l. Nichts passiert.
++ 1. Apnoe: In 10 m (2 bar) wird ihre Luft auf 6 l · 1 bar : 2 bar = 3 l zusammengedrückt; an der Oberfläche sind es wieder 6 l. Die Lunge wird durch die Druckänderung allein nicht überdehnt.
 + 2. Gerätetaucher: 6 l bei 2 bar würden an der Oberfläche (1 bar) auf 12 l anwachsen, mehr als die Lunge fasst.
 + 3. Deshalb gilt beim Gerätetauchen: beim Aufsteigen ausatmen, sonst droht ein Lungenriss.
 ! Merke: Halber Druck = doppeltes Volumen; Partialdruck = Anteil × Gesamtdruck; Temperatur immer in Kelvin.
@@ -761,14 +761,14 @@ E Licht ändert an der Grenze zwischen zwei Stoffen seine Richtung. Darauf beruh
 - Reflexion: Einfallswinkel = Ausfallswinkel (gegen das Lot gemessen)
 - Einfallender Strahl, Lot und reflektierter Strahl liegen in einer Ebene
 - Alle Winkel werden gegen das Lot gemessen, nicht gegen die Oberfläche. Ein Strahl, der flach unter 20° zur Oberfläche einfällt, hat einen Einfallswinkel von 70°
-- An jeder Grenzfläche wird ein Teil des Lichts reflektiert, auch wenn der größte Teil hindurchgeht; deshalb sieht man sich schwach im Fenster
+- An einer Grenzfläche zwischen Stoffen mit verschiedener Brechzahl wird ein Teil des Lichts reflektiert, auch wenn der größte Teil hindurchgeht; deshalb sieht man sich schwach im Fenster
 = Brechung
 - Brechzahl n = c(Vakuum)/c(Medium); Luft 1,0 · Wasser 1,33 · Glas etwa 1,5
 - Brechungsgesetz: n₁·sin α = n₂·sin β
 - Ins optisch dichtere Medium: zum Lot hin; ins dünnere: vom Lot weg
 - Warum knickt der Strahl? Licht wird im dichteren Medium langsamer. Trifft eine Wellenfront schräg auf, wird die Seite, die zuerst eintritt, zuerst gebremst, und die Front schwenkt um, so wie ein Auto, das schräg mit einem Rad in Sand fährt, zu dieser Seite hin einlenkt
 - Frequenz bleibt gleich; Geschwindigkeit und Wellenlänge sinken im dichteren Medium. Die Frequenz gibt die Quelle vor, und an der Grenze kommen so viele Wellenberge an, wie hindurchgehen. Aus c = λ·f folgt dann λ(Medium) = λ(Vakuum)/n
-- Senkrecht einfallendes Licht (α = 0°) wird nicht abgelenkt, wird aber trotzdem langsamer
+- Senkrecht einfallendes Licht (α = 0°) wird nicht abgelenkt, ändert aber trotzdem seine Geschwindigkeit (im dichteren Medium langsamer)
 B brechung.svg | Brechung beim Übergang von Luft in Wasser: Der Strahl wird zum Lot hin gebrochen. Ein Teil des Lichts wird reflektiert.
 = Totalreflexion und Dispersion
 - Totalreflexion beim Übergang ins dünnere Medium ab dem Grenzwinkel: sin α = n₂/n₁ (Lichtleiter, Endoskop)
@@ -779,7 +779,7 @@ B totalreflexion.svg | Licht aus Wasser in Luft: unter dem Grenzwinkel gebrochen
 - Weil die Brechzahl von der Wellenlänge abhängt, zerlegt ein Prisma weißes Licht in Farben; im Regentropfen entsteht so der Regenbogen
 - Im Auge bricht die Hornhaut am stärksten (etwa 43 dpt), weil dort der Sprung der Brechzahl von Luft zu Gewebe am größten ist. Unter Wasser fällt dieser Sprung fast weg; deshalb sieht man dort ohne Taucherbrille unscharf
 = Zusammenhänge und was der TMS fragt
-- Linsen: Sie brechen das Licht an zwei gekrümmten Flächen; daraus folgen Brennpunkt und Bildkonstruktion (Lektionen Strahlengang und Linsengleichung)
+- Linsen: Sie brechen das Licht an ihren Flächen, von denen mindestens eine gekrümmt ist; daraus folgen Brennpunkt und Bildkonstruktion (Lektionen Strahlengang und Linsengleichung)
 - Wellen: Brechung ist eine Welleneigenschaft; c = λ·f gilt für alle Wellen (Lektion Wellenlänge)
 - Medizin: Endoskopie mit Glasfasern, Brechungsfehler des Auges
 - Typische Aufgaben: Richtung der Brechung bestimmen, mit dem Brechungsgesetz einen Winkel berechnen (sin-Werte sind meist gegeben), Grenzwinkel bestimmen, Geschwindigkeit und Wellenlänge im Medium angeben
@@ -793,7 +793,7 @@ T Grenzwinkel | kleinster Einfallswinkel, ab dem Totalreflexion auftritt; sin α
 + 2. sin β = 0,87 : 1,73 ≈ 0,5.
 + 3. β = 30°. Der Strahl wird zum Lot hin gebrochen, wie erwartet beim Übergang ins dichtere Medium.
 +
-+ **Beispiel 2: Licht im Wasser.** Rotes Licht hat in Luft die Wellenlänge 600 nm. Wie groß sind Geschwindigkeit, Wellenlänge und Frequenz in Wasser (n ≈ 4/3)?
++ **Beispiel 2: Licht im Wasser.** Orangefarbenes Licht hat in Luft die Wellenlänge 600 nm. Wie groß sind Geschwindigkeit, Wellenlänge und Frequenz in Wasser (n ≈ 4/3)?
 + 1. Geschwindigkeit: c/n = 3 · 10⁸ m/s · 3/4 = 2,25 · 10⁸ m/s.
 + 2. Wellenlänge: 600 nm · 3/4 = 450 nm.
 + 3. Frequenz: bleibt gleich, f = c/λ = 3 · 10⁸ m/s : (6 · 10⁻⁷ m) = 5 · 10¹⁴ Hz.
@@ -836,7 +836,7 @@ B linse.svg | Bildkonstruktion an der Sammellinse mit Parallelstrahl, Mittelpunk
 - g < f: virtuell, aufrecht, vergrößert (Lupe)
 - Rückt der Gegenstand von weit weg auf f zu, wandert das Bild von f nach außen und wird immer größer
 - Zerstreuungslinse: immer virtuell, aufrecht, verkleinert
-- Im Auge entsteht auf der Netzhaut ein reelles, umgekehrtes, verkleinertes Bild; das Gehirn dreht es um
+- Im Auge entsteht auf der Netzhaut ein reelles, umgekehrtes, verkleinertes Bild; das Gehirn deutet die Signale so, dass wir die Welt aufrecht sehen
 = Zerstreuungslinse
 - Parallelstrahl: verläuft hinter der Linse so, als käme er vom Brennpunkt auf der Seite des einfallenden Lichts
 - Strahl, der auf den Brennpunkt hinter der Linse zielt: verläuft danach parallel zur Achse; Mittelpunktstrahl geradeaus
@@ -852,7 +852,7 @@ B linse.svg | Bildkonstruktion an der Sammellinse mit Parallelstrahl, Mittelpunk
 - Typische Aufgaben: Bildart für eine gegebene Gegenstandsweite angeben, den Verlauf eines Konstruktionsstrahls beschreiben, ein Bild an der Zerstreuungslinse bestimmen, die Brille für einen Fernpunkt berechnen
 T Brennpunkt | Punkt, in dem sich achsenparallele Strahlen hinter der Sammellinse treffen
 T Reelles Bild | Bild, das auf einem Schirm aufgefangen werden kann
-T Virtuelles Bild | Bild, das nur beim Blick durch die Linse sichtbar ist
+T Virtuelles Bild | Bild, aus dem die Strahlen nur scheinbar kommen (Schnitt der rückwärts verlängerten Strahlen); es lässt sich nicht auf einem Schirm auffangen
 T Optische Achse | Gerade durch den Linsenmittelpunkt senkrecht zur Linse
 T Fernpunkt | größte Entfernung, in der ein Auge ohne Hilfe scharf sieht
 > **Beispiel 1: Die Lupe.** Ein Gegenstand steht 5 cm vor einer Lupe mit f = 10 cm. Welches Bild entsteht, und wo?
@@ -893,7 +893,7 @@ E Was sich zeichnen lässt, lässt sich auch rechnen. Die Linsengleichung verkn�
 = Die Gleichung
 - Linsengleichung: 1/f = 1/g + 1/b (f Brennweite, g Gegenstandsweite, b Bildweite)
 - Vorzeichen: f > 0 für Sammellinsen; b > 0 heißt reelles Bild hinter der Linse
-- Abbildungsmaßstab: B/G = b/g
+- Abbildungsmaßstab: B/G = |b|/g (Beträge)
 - Ist b negativ, ist das Bild virtuell
 - Woher kommt der Maßstab? Der Mittelpunktstrahl läuft geradeaus. Er bildet mit Gegenstand und Bild zwei ähnliche Dreiecke; deshalb verhalten sich die Größen wie die Abstände
 - Für das Rechnen: Gemeinsamen Nenner suchen. 1/10 − 1/30 = 3/30 − 1/30 = 2/30 = 1/15
@@ -901,7 +901,7 @@ E Was sich zeichnen lässt, lässt sich auch rechnen. Die Linsengleichung verkn�
 = Brechkraft
 - Brechkraft D = 1/f in Dioptrien (dpt = 1/m), f in Metern
 - Sammellinse: f und D positiv; Zerstreuungslinse: negativ
-- Dünne Linsen hintereinander: Brechkräfte addieren
+- Dünne Linsen, die direkt aneinanderliegen (Brille dicht am Auge, Kontaktlinse): Brechkräfte addieren
 - Deshalb rechnet man beim Auge in Dioptrien: Eine Kontaktlinse von −2 dpt senkt die Brechkraft des Auges einfach um 2 dpt
 = Das Auge
 - Auge: Gesamtbrechkraft etwa 60 dpt; kurzsichtig → Minusglas, weitsichtig → Plusglas
@@ -919,7 +919,7 @@ T Gegenstandsweite g | Abstand vom Gegenstand zur Linse
 T Bildweite b | Abstand vom Bild zur Linse
 T Dioptrie | Einheit der Brechkraft, 1 dpt = 1/m
 T Akkommodation | Einstellung des Auges auf verschiedene Entfernungen
-T Abbildungsmaßstab | Verhältnis von Bildgröße zu Gegenstandsgröße, B/G = b/g
+T Abbildungsmaßstab | Verhältnis von Bildgröße zu Gegenstandsgröße, B/G = |b|/g
 > **Beispiel 1: Bildweite berechnen.** Ein Gegenstand steht 60 cm vor einer Sammellinse mit f = 20 cm. Wo entsteht das Bild, und wie groß ist es?
 + 1. 1/b = 1/f − 1/g = 1/20 − 1/60 = 3/60 − 1/60 = 2/60 = 1/30.
 + 2. b = 30 cm hinter der Linse, positiv: reelles Bild.
@@ -970,14 +970,14 @@ E Schwingungen sind Bewegungen, die sich regelmäßig wiederholen: ein Pendel, e
 - Ohne Reibung ist die Summe konstant: In der Ruhelage ist die ganze Energie kinetisch, die Geschwindigkeit am größten, an den Umkehrpunkten ist sie null
 = Dämpfung und Resonanz
 - Dämpfung: Amplitude nimmt ab; Resonanz: Anregung mit der Eigenfrequenz gibt große Amplituden
-- Bei der Dämpfung geht Energie durch Reibung als Wärme verloren; die Frequenz bleibt dabei fast gleich, nur die Amplitude sinkt. Stoßdämpfer im Auto sollen Schwingungen schnell abklingen lassen
+- Bei der Dämpfung geht Energie durch Reibung als Wärme verloren; bei schwacher Dämpfung bleibt die Frequenz fast gleich, nur die Amplitude sinkt; bei starker Dämpfung kommt gar keine Schwingung mehr zustande. Stoßdämpfer im Auto sollen Schwingungen schnell abklingen lassen
 - Resonanz entsteht, weil jeder Anstoß im richtigen Takt kommt und Energie hinzufügt, wie beim Anschubsen einer Schaukel. Ohne ausreichende Dämpfung kann die Amplitude so groß werden, dass das System Schaden nimmt
 - Im Innenohr wird die Basilarmembran je nach Frequenz an einem anderen Ort am stärksten ausgelenkt; so werden Tonhöhen unterschieden
 - Herzfrequenz 60 pro Minute entspricht 1 Hz
 = Zusammenhänge und was der TMS fragt
 - Wellen: Eine Welle ist eine Schwingung, die sich im Raum ausbreitet; f und T bleiben dieselben Größen (Lektion Wellenlänge)
 - Energie: Umwandlung von Lage- in Bewegungsenergie wie in der Mechanik (Lektion Kraft, Arbeit, Energie)
-- Elektrizität: Wechselstrom ist eine elektrische Schwingung mit 50 Hz
+- Elektrizität: Wechselstrom ist eine elektrische Schwingung, im deutschen Stromnetz mit 50 Hz
 - Typische Aufgaben: f aus T oder aus einer Zählung bestimmen, die Änderung der Schwingungsdauer bei geänderter Länge, Masse oder Federhärte angeben, den Ort der größten Geschwindigkeit nennen
 T Amplitude | größte Auslenkung aus der Ruhelage
 T Frequenz | Zahl der Schwingungen pro Sekunde, Einheit Hertz
@@ -1021,7 +1021,7 @@ E Eine Welle trägt eine Schwingung durch den Raum. Hören, Sehen, Ultraschall u
 = Grundbegriffe
 - Welle: sich ausbreitende Schwingung; transportiert Energie, keine Materie. Jedes Teilchen des Mediums schwingt nur um seinen Platz und stößt das nächste an; weiter wandert allein der Schwingungszustand
 - Grundgleichung: c = λ·f. Der Grund ist einfach: In einer Periodendauer T = 1/f rückt die Welle genau um eine Wellenlänge vor, also c = λ/T = λ·f
-- Die Amplitude (größte Auslenkung) bestimmt die transportierte Energie, nicht die Geschwindigkeit; beim Schall entspricht sie der Lautstärke, die Frequenz der Tonhöhe
+- Die Amplitude (größte Auslenkung) bestimmt die transportierte Energie, nicht die Geschwindigkeit; beim Schall bestimmt sie (bei gleicher Frequenz) die Lautstärke, die Frequenz die Tonhöhe
 B welle.svg | Momentaufnahme einer Welle mit Wellenlänge und Amplitude.
 = Wellenarten
 - Transversal (Auslenkung quer): Licht, Seilwelle; longitudinal (längs): Schall
@@ -1086,7 +1086,7 @@ E Treffen zwei Wellen aufeinander, addieren sich ihre Auslenkungen. Je nach Lage
 - Interferenz: Überlagerung von Wellen. An jedem Ort und zu jeder Zeit addieren sich die Auslenkungen der einzelnen Wellen (Superposition); danach laufen die Wellen unverändert weiter
 - Konstruktiv (Verstärkung): Gangunterschied 0, λ, 2λ … Dann trifft Berg auf Berg und Tal auf Tal; bei gleicher Amplitude verdoppelt sich die Amplitude
 - Destruktiv (Auslöschung): Gangunterschied λ/2, 3λ/2, 5λ/2 … Dann trifft Berg auf Tal; bei gleicher Amplitude heben sich die Wellen vollständig auf
-- Der Rechenweg ist immer derselbe: Gangunterschied durch λ teilen. Eine ganze Zahl bedeutet Verstärkung, eine Zahl mit „,5“ Auslöschung, alles dazwischen eine Teilverstärkung
+- Der Rechenweg ist immer derselbe: Gangunterschied durch λ teilen. Bei gleichphasig ausgesandten Wellen bedeutet eine ganze Zahl Verstärkung, eine Zahl mit „,5“ Auslöschung (vollständig bei gleichen Amplituden), alles dazwischen je nach Lage teilweise Verstärkung oder Abschwächung
 B interferenz.svg | Konstruktive Interferenz bei gleicher Phase, destruktive Interferenz bei einem Gangunterschied von einer halben Wellenlänge.
 = Voraussetzung
 - Voraussetzung für ein stabiles Muster: kohärente Wellen (feste Phasenbeziehung). Nur dann bleiben die Orte der Verstärkung und Auslöschung an ihrem Platz
@@ -1094,12 +1094,12 @@ B interferenz.svg | Konstruktive Interferenz bei gleicher Phase, destruktive Int
 - Zwei Lautsprecher am selben Verstärker sind kohärent, weil sie dasselbe Signal abstrahlen. Deshalb hört man in einem Raum mit zwei Boxen bei einem Dauerton laute und leise Stellen
 = Beugung und stehende Wellen
 - Beugung: Wellen dringen hinter Hindernissen in den Schattenraum. Deutlich wird sie, wenn die Öffnung oder das Hindernis etwa so groß ist wie die Wellenlänge. Deshalb hört man Schall (λ etwa 1 m) um die Ecke, sieht aber Licht (λ unter 1 µm) kaum um sie herum
-- Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2. An den Knoten löschen sich hin- und rücklaufende Welle stets aus, an den Bäuchen schwingt das Medium am stärksten. Zwischen zwei festen Enden der Länge L passen nur Wellen mit L = n · λ/2; so entstehen die Töne einer Saite und einer Orgelpfeife
+- Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2. An den Knoten löschen sich hin- und rücklaufende Welle stets aus, an den Bäuchen schwingt das Medium am stärksten. Zwischen zwei festen Enden der Länge L passen nur Wellen mit L = n · λ/2; so entstehen die Töne einer Saite (eine beidseitig offene Pfeife folgt derselben Regel)
 - Beugung begrenzt die Auflösung: Nach Abbe bildet ein Mikroskop feine, regelmäßige Strukturen (etwa die Linien eines Gitters) nur getrennt ab, wenn ihr Abstand mindestens d = λ / (2 · NA) beträgt (NA ist die numerische Apertur des Objektivs, höchstens etwa 1,4; die Grenze liegt also bei gut einem Drittel der Wellenlänge). Zwei einzelne leuchtende Punkte brauchen etwas mehr Abstand (Rayleigh: 0,61 · λ / NA)
 - Daraus folgen die beiden Wege zu besserer Auflösung: kürzere Wellenlänge (blaues Licht, im Elektronenmikroskop Elektronen mit einer Wellenlänge weit unter 1 nm) und größere Apertur (Ölimmersion)
 - Aktive Geräuschunterdrückung in Kopfhörern nutzt destruktive Interferenz: Ein Mikrofon nimmt das Störgeräusch auf, der Lautsprecher spielt es um eine halbe Wellenlänge verschoben (Phase um 180° gedreht) zurück. Das gelingt bei tiefen, gleichmäßigen Tönen am besten
 = Zusammenhänge und was der TMS fragt
-- Interferenz setzt die Wellenlänge aus c = λ·f voraus (siehe die Lektion zu Wellenlänge und Wellengeschwindigkeit); die Auflösungsgrenze erklärt, warum Viren und Ribosomen nur im Elektronenmikroskop zu sehen sind (siehe die Lektionen zu Zellen und Viren)
+- Interferenz setzt die Wellenlänge aus c = λ·f voraus (siehe die Lektion zu Wellenlänge und Wellengeschwindigkeit); die Auflösungsgrenze erklärt, warum man Ribosomen und den Aufbau der meisten Viren im gewöhnlichen Lichtmikroskop nicht auflösen kann, wohl aber im Elektronenmikroskop (siehe die Lektionen zu Zellen und Viren)
 - Typische Aufgaben: aus einem Gangunterschied auf Verstärkung oder Auslöschung schließen; Abstand der Knoten einer stehenden Welle; kleinster auflösbarer Abstand nach Abbe; Aussagen zu Kohärenz und Gegenschall prüfen
 T Gangunterschied | Wegdifferenz zweier Wellen bis zum Beobachtungspunkt
 T Kohärenz | feste Phasenbeziehung zwischen Wellen
@@ -1135,7 +1135,7 @@ F Wie verbessert man die Auflösung eines Lichtmikroskops? | Mit kürzerer Welle
 Z Du kannst Schallpegel in Dezibel in Intensitätsverhältnisse umrechnen und umgekehrt.
 Z Du kannst angeben, wie sich Pegel beim Addieren von Quellen und mit dem Abstand ändern.
 Z Du kannst eine Dämpfung in Dezibel in einen Intensitätsfaktor übersetzen.
-E Das Ohr verarbeitet Schallintensitäten über zwölf Zehnerpotenzen. Deshalb wird Lautstärke logarithmisch angegeben, in Dezibel: Jede Zehnerpotenz der Intensität wird zu 10 dB, und aus Multiplizieren wird Addieren. Dieselbe Rechnung gilt für die Dämpfung von Ultraschall im Gewebe. Im TMS genügen drei Zahlen: 10 dB für den Faktor 10, 3 dB für den Faktor 2 und 6 dB für den doppelten Abstand.
+E Das Ohr verarbeitet Schallintensitäten über zwölf Zehnerpotenzen. Deshalb gibt man den Schallpegel logarithmisch an, in Dezibel: Jede Zehnerpotenz der Intensität wird zu 10 dB, und aus Multiplizieren wird Addieren. Dieselbe Rechnung gilt für die Dämpfung von Ultraschall im Gewebe. Im TMS genügen drei Zahlen: 10 dB für den Faktor 10, 3 dB für den Faktor 2 und 6 dB für den doppelten Abstand.
 = Intensität und Pegel
 - Schallintensität I: Leistung pro Fläche (W/m²); nimmt mit dem Quadrat des Abstands ab. Der Grund: Eine Quelle, die nach allen Seiten abstrahlt, verteilt ihre Leistung auf eine Kugelfläche 4πr²; beim doppelten Radius ist die Fläche viermal so groß
 - Schallpegel L = 10 · lg (I/I₀) in Dezibel; I₀ = Hörschwelle
@@ -1147,11 +1147,11 @@ B dezibel.svg | Schallpegel von der Hörschwelle bis zur Schmerzgrenze. Jede Stu
 - Dämpfung in dB wird addiert, Intensitätsfaktoren werden multipliziert
 - Rechenweg: Faktor in Zehnerpotenzen zerlegen, je Zehnerpotenz 10 dB, je Verdopplung 3 dB. Beispiel: Faktor 400 = 4 · 100 = 2 · 2 · 100 → 3 + 3 + 20 = 26 dB
 - Rückwärts genauso: −13 dB = −10 dB − 3 dB → Intensität auf 1/10 · 1/2 = 1/20
-- Mehrere gleich laute Quellen: n Quellen geben die n-fache Intensität. Zwei Quellen +3 dB, vier +6 dB, zehn +10 dB
+- Mehrere gleich laute, voneinander unabhängige Quellen (nicht gleichphasig, sonst Interferenz): n Quellen geben die n-fache Intensität. Zwei Quellen +3 dB, vier +6 dB, zehn +10 dB
 = Orientierungswerte
 - Hörschwelle 0 dB, Flüstern etwa 30 dB, Gespräch etwa 60 dB, starker Straßenverkehr etwa 80 dB, Schmerzgrenze etwa 130 dB
-- Dauerbelastung über 85 dB schädigt die Haarzellen im Innenohr; abgestorbene Haarzellen wachsen beim Menschen nicht nach, der Hörverlust bleibt (siehe die Lektion zum Ohr)
-- Tonhöhe entspricht der Frequenz, Lautstärke der Amplitude
+- Lärm von über 85 dB über viele Stunden, Tag für Tag, schädigt die Haarzellen im Innenohr; abgestorbene Haarzellen wachsen beim Menschen nicht nach, der Hörverlust bleibt (siehe die Lektion zum Ohr)
+- Tonhöhe entspricht der Frequenz; die Lautstärke wächst mit der Amplitude, hängt aber auch von der Frequenz ab (das Ohr ist bei 2 bis 4 kHz am empfindlichsten)
 - Ultraschall wird im Gewebe gedämpft, in Weichgewebe grob 0,5 bis 1 dB pro Zentimeter und Megahertz. Die Dämpfung wächst also mit Frequenz und Weg; darum ist die Eindringtiefe hoher Frequenzen kleiner
 = Zusammenhänge und was der TMS fragt
 - Das Abstandsgesetz 1/r² gilt genauso für Licht und für γ-Strahlung (siehe die Lektion zur Radioaktivität) und hat dieselbe Form wie das Coulombsche Gesetz; die Logarithmus-Rechnung entspricht der des pH-Werts (je Zehnerpotenz eine Stufe)
@@ -1165,7 +1165,7 @@ T Dämpfung | Abnahme der Intensität einer Welle auf ihrem Weg, angegeben in dB
 + 2. Je 10 dB ein Faktor 10: 40 dB = 4 · 10 dB → 10⁴.
 + 3. Die Intensität in der Diskothek ist 10 000-mal so groß.
 +
-+ **Beispiel 2: Vier Lautsprecher.** Ein Lautsprecher erzeugt an einem Platz 80 dB. Welcher Pegel entsteht dort, wenn vier gleiche Lautsprecher gleichzeitig laufen?
++ **Beispiel 2: Vier Lautsprecher.** Ein Lautsprecher erzeugt an einem Platz 80 dB. Welcher Pegel entsteht dort, wenn vier gleiche Lautsprecher mit voneinander unabhängigen Signalen gleichzeitig laufen?
 + 1. Vier gleiche Quellen geben die vierfache Intensität (nicht kohärent, die Intensitäten addieren sich).
 + 2. Faktor 4 = 2 · 2 → 3 dB + 3 dB = 6 dB.
 + 3. Pegel: 80 dB + 6 dB = 86 dB, nicht 320 dB.
@@ -1184,7 +1184,7 @@ T Dämpfung | Abnahme der Intensität einer Welle auf ihrem Weg, angegeben in dB
 + - 20 dB mehr bedeutet die 100-fache Intensität, nicht die doppelte: Der Faktor wächst mit der Zehnerpotenz, nicht linear.
 + - Beim doppelten Abstand sinkt die Intensität auf ein Viertel (−6 dB), nicht auf die Hälfte (−3 dB).
 F Um wie viel Dezibel steigt der Pegel, wenn die Intensität auf das 1000-Fache wächst? | Um 30 dB.
-F Ein Lautsprecher erzeugt 70 dB. Welchen Pegel erzeugen zwei gleiche zusammen? | 73 dB.
+F Ein Lautsprecher erzeugt 70 dB. Welchen Pegel erzeugen zwei gleiche, unabhängige zusammen? | 73 dB.
 F Um welchen Faktor unterscheiden sich 40 dB und 80 dB in der Intensität? | Um den Faktor 10 000.
 F Wie ändert sich der Pegel, wenn man den Abstand zu einer Schallquelle verdoppelt? | Er sinkt um etwa 6 dB, weil die Intensität auf ein Viertel fällt.
 F Warum ist die Eindringtiefe eines 10-MHz-Ultraschalls kleiner als die eines 3-MHz-Ultraschalls? | Die Dämpfung in dB wächst mit der Frequenz; bei 10 MHz ist sie pro Zentimeter etwa dreimal so groß.
@@ -1230,10 +1230,10 @@ T Homogenes Feld | Feld, das überall gleich stark ist und in dieselbe Richtung 
 + 2. W = ½ · 20 · 10⁻⁶ F · 10⁶ V² = ½ · 20 J = 10 J.
 + 3. Bei doppelter Spannung wächst U² auf das Vierfache: W = 40 J.
 +
-+ **Beispiel 3: Feld in der Membran.** Während eines Aktionspotenzials ändert sich die Membranspannung um etwa 100 mV. Die Membran sei 5 nm dick. Wie groß ist die Feldstärke bei 100 mV, und welche Kraft wirkt auf ein Na⁺-Ion?
++ **Beispiel 3: Feld in der Membran.** Während eines Aktionspotenzials ändert sich die Membranspannung um etwa 100 mV. Die Membran sei 5 nm dick. Um wie viel ändern sich dabei die Feldstärke in der Membran und die Kraft auf ein Na⁺-Ion?
 + 1. Einheiten: 100 mV = 0,1 V = 10⁻¹ V; 5 nm = 5 · 10⁻⁹ m.
-+ 2. E = U : d = 10⁻¹ V : (5 · 10⁻⁹ m) = 0,2 · 10⁸ V/m = 2 · 10⁷ V/m.
-+ 3. Kraft: F = e · E = 1,6 · 10⁻¹⁹ C · 2 · 10⁷ V/m = 3,2 · 10⁻¹² N.
++ 2. ΔE = ΔU : d = 10⁻¹ V : (5 · 10⁻⁹ m) = 0,2 · 10⁸ V/m = 2 · 10⁷ V/m.
++ 3. Kraft: ΔF = e · ΔE = 1,6 · 10⁻¹⁹ C · 2 · 10⁷ V/m = 3,2 · 10⁻¹² N.
 + 4. Einordnung: Die Feldstärke ist fast siebenmal so groß wie die, bei der in Luft Funken überschlagen.
 +
 + **Beispiel 4: Größere Platten.** Ein Plattenkondensator bleibt an einer festen Spannung. Seine Plattenfläche wird verdreifacht, der Abstand bleibt. Was geschieht mit C, Q und E?
@@ -1256,7 +1256,7 @@ Z Du kannst Anziehung und Abstoßung zuordnen.
 Z Du kannst die Kraft zwischen zwei Punktladungen mit Zehnerpotenzen berechnen.
 E Das Coulombsche Gesetz sagt, wie stark sich zwei Ladungen anziehen oder abstoßen. Es erklärt, warum Ionenbindungen fest sind, warum Wasser Salze lösen kann und warum Atome zusammenhalten. Im Test wird fast immer nach Verhältnissen gefragt, nicht nach Zahlenwerten: Man setzt die Änderungsfaktoren ein und multipliziert. Gelegentlich kommt eine Rechnung mit k = 9 · 10⁹ vor, die mit Zehnerpotenzen im Kopf gelingt.
 = Das Gesetz
-- Kraft zwischen zwei Punktladungen: F = k·Q₁·Q₂/r²
+- Kraft zwischen zwei Punktladungen (Betrag): F = k·|Q₁·Q₂|/r²; die Vorzeichen sagen, ob sie sich anziehen oder abstoßen
 - Proportional zu beiden Ladungen, umgekehrt proportional zum Quadrat des Abstands. Das Quadrat hat denselben Grund wie beim Schall: Die Wirkung einer Ladung verteilt sich auf Kugelflächen, deren Größe mit r² wächst
 - Ungleichnamige Ladungen ziehen sich an, gleichnamige stoßen sich ab. Die Kraft wirkt entlang der Verbindungslinie und auf beide Ladungen gleich stark, in entgegengesetzter Richtung (actio gleich reactio), auch wenn eine Ladung viel größer ist
 - k = 9 · 10⁹ N·m²/C² im Vakuum
@@ -1265,7 +1265,7 @@ E Das Coulombsche Gesetz sagt, wie stark sich zwei Ladungen anziehen oder absto�
 - Doppelter Abstand → ein Viertel der Kraft; doppelte Ladung → doppelte Kraft
 - Rechenweg: Faktor der ersten Ladung mal Faktor der zweiten Ladung, geteilt durch das Quadrat des Abstandsfaktors. Ein halber Abstand ergibt den Faktor 1 : (½)² = 4
 - Gleiche Form wie das Gravitationsgesetz. Die elektrische Kraft ist aber ungeheuer viel stärker: Zwischen Proton und Elektron übertrifft sie die Gravitation um rund 39 Zehnerpotenzen. Dass wir im Alltag kaum elektrische Kräfte spüren, liegt daran, dass sich positive und negative Ladungen fast immer ausgleichen
-- In Wasser ist die Kraft etwa 80-mal schwächer als im Vakuum; deshalb trennen sich Ionen in Wasser leicht. Die Wasserdipole lagern sich mit dem passenden Ende um jedes Ion (Hydrathülle) und schirmen seine Ladung ab (siehe die Lektionen zur Ionenbindung und zu Wasserstoffbrücken)
+- In Wasser ist die Kraft etwa 80-mal schwächer als im Vakuum; das ist ein Grund, warum sich viele Ionen in Wasser leicht trennen. Die Wasserdipole lagern sich mit dem passenden Ende um jedes Ion (Hydrathülle) und schirmen seine Ladung ab (siehe die Lektionen zur Ionenbindung und zu Wasserstoffbrücken)
 - Im Ionengitter dagegen stehen sich die Ionen ohne Wasser dicht gegenüber: Kleine Abstände und hohe Ladungen machen die Anziehung groß, deshalb schmelzen Salze erst bei hohen Temperaturen; MgO (2+ und 2−) schmilzt viel höher als NaCl
 = Zusammenhänge und was der TMS fragt
 - Dasselbe 1/r²-Gesetz gilt für Gravitation, Schallintensität und Strahlung; elektrische Felder und Spannungen (siehe die Lektion zu Ladung, Feld und Kapazität) bauen auf dieser Kraft auf
@@ -1339,19 +1339,19 @@ T Leitwert | Kehrwert des Widerstands, Einheit Siemens
 + **Beispiel 3: Trockene und nasse Haut.** Jemand berührt einen Leiter mit 230 V. Der Widerstand seines Körpers samt Haut beträgt trocken 100 kΩ, mit nassen Händen 2 kΩ. Welche Ströme fließen, und wie gefährlich sind sie?
 + 1. Trocken: I = 230 V : 100 000 Ω = 0,0023 A = 2,3 mA: deutlich spürbar.
 + 2. Nass: I = 230 V : 2000 Ω = 0,115 A = 115 mA.
-+ 3. 115 mA liegen weit über der Grenze von etwa 50 mA, ab der Kammerflimmern droht: lebensgefährlich.
++ 3. 115 mA sind bei einem Stromweg durch den Brustkorb lebensgefährlich (schon um 50 mA droht Kammerflimmern); die Widerstände sind reine Modellwerte, das Risiko hängt auch von Stromweg und Dauer ab.
 + 4. Folgerung: Dieselbe Spannung ist mit nasser Haut um ein Vielfaches gefährlicher, weil der Widerstand kleiner ist.
 +
 + **Beispiel 4: Ladung pro Minute.** Durch eine Lampe fließen 0,5 A. Welche Ladung fließt in einer Minute, und wie viele Elektronen sind das?
 + 1. Q = I · t = 0,5 A · 60 s = 30 C.
 + 2. N = 30 C : (1,6 · 10⁻¹⁹ C) ≈ 19 · 10¹⁹ ≈ 1,9 · 10²⁰ Elektronen.
 ! Merke: U = R·I; R = ρ·l/A; bei kΩ und mA zuerst umrechnen (V geteilt durch kΩ ergibt mA).
-? - kΩ und mA umrechnen, bevor geteilt wird; sonst liegt das Ergebnis um den Faktor 1000 daneben.
+? - Präfixe mischen: Entweder alles in V, Ω und A rechnen oder passende Paare nutzen (V : kΩ = mA, kΩ · mA = V); wer V durch kΩ teilt und das Ergebnis für Ampere hält, liegt um den Faktor 1000 daneben.
 + - Wird ein Draht bei gleichem Volumen länger, wird er auch dünner: Der Widerstand wächst dann mit dem Quadrat des Längenfaktors.
 + - Strom fließt durch ein Bauteil, Spannung liegt an einem Bauteil an; „Spannung fließt“ ist falsch.
 F Welcher Strom fließt bei 12 V durch 4 Ω? | 3 A.
 F Welche Spannung fällt an 200 Ω ab, wenn 50 mA fließen? | 10 V.
-F Wie ändert sich der Widerstand eines Drahts, wenn er doppelt so lang ist? | Er verdoppelt sich.
+F Wie ändert sich der Widerstand eines Drahts, wenn er bei gleichem Querschnitt und Material doppelt so lang ist? | Er verdoppelt sich (zieht man ihn bei gleichem Volumen auf doppelte Länge, vervierfacht er sich).
 F Warum ist ein Stromunfall mit nasser Haut gefährlicher? | Der Widerstand ist viel kleiner, bei gleicher Spannung fließt ein viel größerer Strom.
 F Wie liest man den Widerstand aus einer U-I-Kennlinie ab? | Als Quotient U/I an dem betrachteten Punkt; bei einer Ursprungsgeraden ist er überall gleich.
 
@@ -1377,7 +1377,7 @@ B schaltung.svg | Reihenschaltung: gleicher Strom, Spannungen addieren sich. Par
 - Gemischte Schaltung: von innen nach außen zusammenfassen. Erst jede reine Parallel- oder Reihengruppe durch einen Ersatzwiderstand ersetzen, dann den Gesamtstrom berechnen, dann rückwärts die Teilspannungen und Teilströme
 - Kirchhoff: Knotenregel (Ströme), Maschenregel (Spannungen)
 - Messgeräte: Strommesser in Reihe (kleiner Innenwiderstand), Spannungsmesser parallel (großer Innenwiderstand). So verändern sie den Kreis, den sie messen, möglichst wenig
-- Im Kreislauf liegen die Organe parallel an der Aorta: Ihr Gesamtwiderstand ist kleiner als der jedes Organs, und jedes Organ kann seinen Durchfluss über die eigenen Gefäße regeln, ohne die anderen direkt zu verändern. Körper- und Lungenkreislauf liegen dagegen in Reihe; durch beide fließt dasselbe Herzzeitvolumen
+- Im Kreislauf liegen die meisten Organe parallel an der Aorta (Ausnahme: Darm und Leber hintereinander über die Pfortader): Ihr Gesamtwiderstand ist kleiner als der jedes Organs, und jedes Organ kann seinen Durchfluss über die eigenen Gefäße regeln, ohne die anderen direkt zu verändern. Körper- und Lungenkreislauf liegen dagegen in Reihe; durch beide fließt dasselbe Herzzeitvolumen
 = Zusammenhänge und was der TMS fragt
 - Die Regeln folgen aus dem Ohmschen Gesetz (siehe die vorige Lektion); die Leistung jedes Bauteils lässt sich danach mit P = U·I bestimmen (siehe die folgende Lektion)
 - Typische Aufgaben: Gesamtwiderstand in Reihe, parallel oder gemischt; Teilspannung in einer Reihenschaltung; Strom durch einen Zweig einer gemischten Schaltung; was ein zusätzlicher paralleler Verbraucher bewirkt
@@ -1424,7 +1424,7 @@ Z Du kannst die drei Formen der Leistungsformel passend auswählen.
 Z Du kannst Energie zwischen Joule und Kilowattstunden umrechnen.
 E Elektrische Energie wird in Wärme, Licht oder Bewegung umgewandelt. Wie viel pro Sekunde, sagt die Leistung. Mit denselben Formeln rechnet man die Energie eines Defibrillators oder die Wärmeentwicklung in einem Kabel aus. Im TMS ist der Kern, die passende Form von P = U·I zu wählen: Bleibt die Spannung fest, rechnet man mit U²/R, bleibt der Strom fest, mit R·I².
 = Leistung
-- Elektrische Leistung: P = U·I = R·I² = U²/R (Watt). Die zweite und die dritte Form entstehen, wenn man das Ohmsche Gesetz einsetzt (U = R·I bzw. I = U/R)
+- Elektrische Leistung: P = U·I = R·I² = U²/R (Watt), bei Wechselstrom mit Effektivwerten und für ohmsche Verbraucher. Die zweite und die dritte Form entstehen, wenn man das Ohmsche Gesetz einsetzt (U = R·I bzw. I = U/R)
 - Der Grund für P = U·I: Die Spannung ist Energie pro Ladung, der Strom Ladung pro Zeit; ihr Produkt ist Energie pro Zeit
 - Bei fester Spannung: kleiner Widerstand bedeutet große Leistung (P = U²/R). Deshalb hat ein Wasserkocher am Netz einen kleinen Widerstand, eine Lampe kleiner Leistung einen großen
 - Bei festem Strom: großer Widerstand bedeutet große Leistung (P = R·I²). In einer Reihenschaltung wird deshalb am größeren Widerstand mehr Wärme frei
@@ -1467,7 +1467,7 @@ T Watt | Einheit der Leistung, 1 W = 1 J/s = 1 V · 1 A
 ? - Minuten in Stunden umrechnen, wenn das Ergebnis in kWh gefragt ist (20 min = ⅓ h, nicht 0,2 h).
 + - Die richtige Form wählen: Bei fester Spannung hat der kleinere Widerstand die größere Leistung, bei festem Strom der größere.
 + - Leistung und Energie nicht verwechseln: Watt ist Energie pro Zeit, Kilowattstunde ist Energie.
-F Welche Leistung hat ein Gerät bei 230 V und 0,5 A? | 115 W.
+F Welche Leistung hat ein ohmscher Verbraucher bei 230 V und 0,5 A? | 115 W.
 F Wie viel Energie verbraucht eine 100-W-Lampe in 10 Stunden? | 1 kWh.
 F Wie ändert sich die Leistung eines Widerstands, wenn die Spannung verdoppelt wird? | Sie vervierfacht sich.
 F Wie viele Joule sind 1 kWh? | 3,6 · 10⁶ J (1000 W · 3600 s).
@@ -1479,7 +1479,7 @@ Z Du kannst das Übersetzungsverhältnis eines Transformators anwenden.
 Z Du kannst begründen, warum elektrische Energie mit Hochspannung übertragen wird.
 E Aus der Steckdose kommt Wechselstrom: Die Spannung wechselt 100-mal pro Sekunde die Richtung. Das hat technische Gründe, denn nur Wechselspannung lässt sich einfach transformieren. Auch das EKG zeichnet eine zeitlich wechselnde Spannung auf, allerdings eine sehr kleine (etwa 1 mV). Im TMS wird mit Periodendauer und Frequenz, mit dem Faktor √2 zwischen Scheitel- und Effektivwert und mit dem Windungsverhältnis des Transformators gerechnet.
 = Kenngrößen
-- Wechselstrom ändert periodisch Richtung und Stärke (sinusförmig)
+- Wechselstrom ändert periodisch Richtung und Stärke, im Stromnetz sinusförmig
 - Frequenz im Netz: 50 Hz → Periodendauer 20 ms. In jeder Periode wechselt die Richtung zweimal; daher die 100 Richtungswechsel pro Sekunde
 - Amplitude (Scheitelwert) Û; Effektivwert U_eff = Û/√2
 - Frequenz und Periodendauer sind Kehrwerte: f = 1/T. Eine Periodendauer in Millisekunden ergibt die Frequenz in Kilohertz (T = 1 ms → f = 1 kHz)
@@ -1494,7 +1494,7 @@ B wechselstrom.svg | Verlauf der Netzspannung über eine Periode mit Scheitelwer
 - Idealer Transformator: U₁/U₂ = N₁/N₂ und I₁/I₂ = N₂/N₁; die Leistung bleibt gleich. Mehr Spannung auf einer Seite heißt dort weniger Strom
 - Er funktioniert nur mit Wechselspannung: Nur ein sich ständig änderndes Magnetfeld im Eisenkern erzeugt in der zweiten Spule eine Spannung; eine Gleichspannung gibt nach dem Einschalten nichts weiter
 - Hochspannung für den Transport: Bei hoher Spannung fließt kleiner Strom, die Verluste R·I² sinken. Zehnfache Spannung bedeutet ein Zehntel des Stroms und ein Hundertstel der Verluste
-- Wechselstrom von 50 Hz ist für das Herz besonders gefährlich (Kammerflimmern): Der Wechsel trifft das Herz in jeder Phase seines Erregungszyklus, auch in der empfindlichen Phase der Rückbildung der Erregung
+- Wechselstrom von 50 Hz ist für das Herz besonders gefährlich (Kammerflimmern): Fließt er länger als einen Herzschlag, trifft er das Herz in jeder Phase seines Erregungszyklus, auch in der empfindlichen Phase der Rückbildung der Erregung
 = Zusammenhänge und was der TMS fragt
 - Die Formeln für Leistung und Verluste stammen aus der Lektion zur elektrischen Leistung; Frequenz und Periodendauer werden genauso behandelt wie bei Schwingungen und Wellen (siehe die Lektion zu Schwingungen); die Stromstärken am Körper stehen in der Lektion zu Stromstärke, Spannung und Widerstand
 - Typische Aufgaben: Scheitelwert aus dem Effektivwert und umgekehrt; Frequenz aus der Periodendauer; Ausgangsspannung oder Strom eines Transformators; Leitungsverluste bei verschiedenen Spannungen
@@ -1521,12 +1521,12 @@ T Periodendauer | Zeit für eine vollständige Schwingung, T = 1/f
 + 1. Bei 1000 V: I = P : U = 10 000 W : 1000 V = 10 A; Verlust R·I² = 1 Ω · 100 A² = 100 W, also 1 %.
 + 2. Bei 10 000 V: I = 1 A; Verlust 1 Ω · 1 A² = 1 W, also 0,01 %.
 + 3. Zehnfache Spannung, ein Hundertstel der Verluste: Deshalb setzt man die Spannung für den Transport hoch und vor dem Haus wieder herunter.
-! Merke: Scheitelwert = Effektivwert × 1,41; f = 1/T; am Transformator Spannung wie die Windungszahlen, Strom umgekehrt.
+! Merke: Bei Sinusform ist Scheitelwert = Effektivwert × 1,41; f = 1/T; am Transformator Spannung wie die Windungszahlen, Strom umgekehrt.
 ? - Die „230 V“ der Steckdose sind der Effektivwert, nicht die Amplitude; der Scheitelwert liegt bei etwa 325 V.
 + - Beim Transformator verhalten sich die Ströme umgekehrt wie die Windungszahlen; wer sie wie die Spannungen umrechnet, verletzt die Erhaltung der Leistung.
 + - Ein Transformator setzt keine Gleichspannung um, und er erzeugt keine Energie: Die Leistung bleibt (im Idealfall) gleich.
 F Wie lange dauert eine Periode bei 50 Hz? | 20 ms.
-F Welchen Scheitelwert hat eine Wechselspannung mit 10 V Effektivwert? | Etwa 14 V.
+F Welchen Scheitelwert hat eine sinusförmige Wechselspannung mit 10 V Effektivwert? | Etwa 14 V.
 F Ein Transformator hat 200 Windungen primär und 800 sekundär. Was wird aus 10 V? | 40 V.
 F Warum transportiert man elektrische Energie mit Hochspannung? | Bei gleicher Leistung fließt weniger Strom, und die Verluste R·I² sinken mit dem Quadrat des Stroms.
 F Warum funktioniert ein Transformator nicht mit Gleichspannung? | Er braucht ein sich änderndes Magnetfeld; eine konstante Spannung induziert in der zweiten Spule keine Spannung.
