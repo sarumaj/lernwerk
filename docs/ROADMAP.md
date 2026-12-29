@@ -18,9 +18,9 @@ done, its targets reach their minimum in the report and the item leaves this fil
 
 Ranked by exam weight (items per test day) times how far the pool is from four unseen test days.
 
-| Rank | What                                                                                                                                                                                              | Group, items per day          | Targets                                                |
-|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------|
-| 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
+| Rank | What                                                                                                                                                     | Group, items per day | Targets                   |
+|------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|---------------------------|
+| 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones); the open count is the sum of the NW-* gaps in `dist/coverage.md` | NaWi 40              | NW-* (one row per bullet) |
 
 Every new item follows the content rules of `AGENTS.md` (exam level, one correct option, worked
 solution, an explanation per distractor, `K` checks for calculations, marked when AI-assisted and
@@ -29,19 +29,10 @@ checked independently). After adding items, `make ratchet` raises the floors.
 ## TMSnat: question pools to four test days
 
 A simulation should not repeat questions before the fourth run. The build warns while a pool is
-smaller than four times its exam's item count; once a pool is grown, the warning for that group
-becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`).
-
-| Group                       | Items per day | Pool now | Four days | To add |
-|-----------------------------|---------------|----------|-----------|--------|
-| Naturwissenschaften         | 40            | 189      | 160       | 0      |
-| MedNat                      | 20            | 95       | 80        | 0      |
-| Quantitative Probleme       | 20            | 80       | 80        | 0      |
-| Textverständnis             | 20            | 80       | 80        | 0      |
-| Diagramme und Tabellen      | 20            | 108      | 80        | 0      |
-| Arithmetisches Problemlösen | 16            | 64       | 64        | 0      |
-
-NaWi reaches four days long before its depth target (rank 3), which asks for about 330 items.
+smaller than four times its exam's item count; `dist/coverage.md` (section "Question pools") shows
+each pool against that, and every pool has reached it. Once a pool is grown, the warning for that
+group becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`). NaWi reaches
+four days long before its depth target (rank 3).
 
 ## TMSnat: sources to link
 
