@@ -40,6 +40,11 @@ async function stored(context) {
   return r.status() === 404 ? 0 : Object.keys((await r.json()).state.cards).length
 }
 
+/** Whether the page's copies have changes not sent yet (the sync bookkeeping's dirty flag). */
+const unsent = (page) => page.evaluate(() => Object.keys(localStorage)
+  .filter((k) => k.startsWith('lernwerk:') && k.endsWith(':sync'))
+  .some((k) => { try { return JSON.parse(localStorage.getItem(k)).dirty === true } catch { return false } }))
+
 /** Waits until the server holds at least n answered questions of this person (sync is debounced). */
 const uploaded = (context, n) => expect.poll(() => stored(context), { timeout: 20_000 }).toBeGreaterThanOrEqual(n)
 
@@ -65,12 +70,13 @@ test('progress follows a person to a second device and both devices merge', asyn
   await uploaded(b.context, afterB)
   // Device A answers more on top of its old copy; its sync pulls B's answers and merges them in.
   // Practice may draw questions already answered, so the counts are not plain sums: wait until A
-  // shows what the server holds, and that includes everything B uploaded.
+  // shows what the server holds, has nothing left to send, and includes everything B uploaded.
   await practise(a.page, 2)
   await progressTab(a.page)
   await expect.poll(async () => {
     const n = await count(a.page)
-    return n >= afterB && n === (await stored(a.context))
+    // Nothing left to send: a debounced upload of A's last answer may still be on its way.
+    return n >= afterB && !(await unsent(a.page)) && n === (await stored(a.context))
   }, { timeout: 20_000 }).toBe(true)
   const n = await count(a.page)
   await a.page.reload()
