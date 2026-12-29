@@ -1,8 +1,17 @@
 import React from 'react'
 import { K } from './course.js'
+import './markup.css'
 
 export const LETTERS = 'ABCDE'
 const ROMAN = ['I', 'II', 'III']
+const BLOCK = /^<(p|ul|ol|table|pre|h[1-6]|blockquote|span class="katex-display")/
+
+/** A text field of the course: HTML rendered and escaped at build time (scripts/markup/render.mjs),
+ * so it is inserted as is. Block Markdown (paragraphs, lists, tables, code) gets a div. */
+export function Rich({ html, as: Tag = 'span', className }) {
+  const Box = BLOCK.test(html) ? 'div' : Tag
+  return <Box className={className} dangerouslySetInnerHTML={{ __html: html }} />
+}
 
 /** Everything that belongs to a question above its options: shared passage, stimulus text, chart or table, the question itself
  * and, in the "Aussagen I–III" format, its numbered statements. */
@@ -10,11 +19,11 @@ export function QuestionBody({ q, compact }) {
   const passage = q.passage && K.PASSAGES[q.passage]
   return (
     <>
-      {passage && <div className="passage"><h3>{passage.title}</h3>{passage.text.map((p, n) => <p key={n}>{p}</p>)}</div>}
-      {q.stem && <div className="stem">{q.stem.map((p, n) => <p key={n}>{p}</p>)}</div>}
+      {passage && <div className="passage"><Rich as="h3" html={passage.title} />{passage.text.map((p, n) => <Rich as="p" key={n} html={p} />)}</div>}
+      {q.stem && <div className="stem">{q.stem.map((p, n) => <Rich as="p" key={n} html={p} />)}</div>}
       {q.fig && <div className="qfig" dangerouslySetInnerHTML={{ __html: q.fig }} />}
-      {compact ? <p className="question compact">{q.q}</p> : <h2 className="question">{q.q}</h2>}
-      {q.claims && <ol className="claims">{q.claims.map((c, n) => <li key={n}><b>{ROMAN[n]}</b><span>{c}</span></li>)}</ol>}
+      {compact ? <Rich as="p" className="question compact" html={q.q} /> : <Rich as="h2" className="question" html={q.q} />}
+      {q.claims && <ol className="claims">{q.claims.map((c, n) => <li key={n}><b>{ROMAN[n]}</b><Rich html={c} /></li>)}</ol>}
     </>
   )
 }

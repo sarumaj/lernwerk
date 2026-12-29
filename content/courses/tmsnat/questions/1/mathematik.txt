@@ -1,12 +1,12 @@
 #M1
 I M1-1
-Q Welchen Wert hat der Term (2 · 10⁻³ × 6 · 10⁵) : (4 · 10⁻²)?
-A 3 · 10⁻⁴
-B 3 · 10⁰
-C 3 · 10²
-D* 3 · 10⁴
-E 3 · 10⁶
-L Zahlen und Zehnerpotenzen getrennt rechnen: 2 × 6 : 4 = 3. Exponenten: −3 + 5 − (−2) = 4. Ergebnis: 3 · 10⁴.
+Q Welchen Wert hat der Term $\dfrac{2 \cdot 10^{-3} \cdot 6 \cdot 10^{5}}{4 \cdot 10^{-2}}$?
+A $3 \cdot 10^{-4}$
+B $3 \cdot 10^{0}$
+C $3 \cdot 10^{2}$
+D* $3 \cdot 10^{4}$
+E $3 \cdot 10^{6}$
+L Zahlen und Zehnerpotenzen getrennt rechnen: $2 \cdot 6 : 4 = 3$. Exponenten: $-3 + 5 - (-2) = 4$. Ergebnis: $3 \cdot 10^{4}$.
 K 2e-3*6e5/4e-2 ~ 3e4
 a Hier wurden die Vorzeichen aller Exponenten vertauscht: 3 − 5 − 2 = −4 statt −3 + 5 + 2 = 4.
 b Hier wurden die Exponenten falsch zusammengefasst; richtig ist −3 + 5 + 2 = 4.

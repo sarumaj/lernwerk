@@ -60,3 +60,17 @@ test('free recall and the true/false blitz run to the end', async ({ page }) => 
   }
   await expect(page.getByRole('heading', { name: 'Blitz round over' })).toBeVisible()
 })
+
+test('formulas arrive rendered: KaTeX markup with MathML and the inlined fonts', async ({ page }) => {
+  await page.locator('.tabsbar').getByRole('button', { name: 'Learn' }).click()
+  await page.locator('.tabs').getByRole('button', { name: /Mathematik/ }).click()
+  await page.locator('.lesson-link', { hasText: 'Potenzrechnung, Logarithmus' }).click()
+  const formulas = page.locator('.points .katex')
+  await expect(formulas.first()).toBeVisible()
+  expect(await formulas.count()).toBeGreaterThan(4)
+  await expect(page.locator('.points .katex math').first()).toBeAttached()
+  await expect(page.locator('.points .katex-html').first()).toBeVisible()
+  // The fonts are inlined in the bundle (data: URLs, allowed by the CSP's font-src).
+  const loaded = await page.evaluate(async () => { await document.fonts.ready; return [...document.fonts].filter((f) => f.family.includes('KaTeX_Main') && f.status === 'loaded').length })
+  expect(loaded).toBeGreaterThan(0)
+})

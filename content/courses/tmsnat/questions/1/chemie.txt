@@ -59,13 +59,13 @@ e 15 ist die Gesamtzahl der Elektronen.
 
 #CA5
 I CA5-1
-Q ²²⁶Ra (Ordnungszahl 88) zerfällt unter Aussendung eines α-Teilchens. Welches Nuklid entsteht?
-A ²²⁶Ac (Z = 89)
-B ²²²Ra (Z = 88)
-C ²²⁴Rn (Z = 86)
-D* ²²²Rn (Z = 86)
-E ²²²Po (Z = 84)
-L Ein α-Teilchen ist ein Heliumkern (2 Protonen, 2 Neutronen). Massenzahl: 226 − 4 = 222; Ordnungszahl: 88 − 2 = 86 (Radon).
+Q $\ce{^{226}_{88}Ra}$ zerfällt unter Aussendung eines α-Teilchens. Welches Nuklid entsteht?
+A $\ce{^{226}_{89}Ac}$
+B $\ce{^{222}_{88}Ra}$
+C $\ce{^{224}_{86}Rn}$
+D* $\ce{^{222}_{86}Rn}$
+E $\ce{^{222}_{84}Po}$
+L Ein α-Teilchen ist ein Heliumkern (2 Protonen, 2 Neutronen). Massenzahl: 226 − 4 = 222; Ordnungszahl: 88 − 2 = 86 (Radon): $$\ce{^{226}_{88}Ra -> ^{222}_{86}Rn + ^{4}_{2}He}$$
 K 226-4 ~ 222
 a Das wäre das Produkt eines β⁻-Zerfalls (Z + 1, Massenzahl gleich).
 b Die Ordnungszahl muss um 2 sinken.
@@ -193,7 +193,7 @@ B 66 g
 C 88 g
 D* 132 g
 E 264 g
-L C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. n(Glucose) = 90 g : 180 g/mol = 0,5 mol. n(CO₂) = 6 × 0,5 mol = 3 mol. m = 3 mol × 44 g/mol = 132 g.
+L $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$. n(Glucose) = 90 g : 180 g/mol = 0,5 mol. n(CO₂) = 6 × 0,5 mol = 3 mol. m = 3 mol × 44 g/mol = 132 g.
 K 90/180*6*44 ~ 132
 a 44 g entspricht nur 1 mol CO₂.
 b 66 g entspricht 1,5 mol CO₂; hier wurde mit dem Faktor 3 statt 6 gerechnet.

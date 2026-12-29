@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react'
 import { grade, touch, shuffle } from './store.js'
 import { say } from './Mascot.jsx'
 import { K, subjectStyle } from './course.js'
-import { LETTERS } from './Question.jsx'
+import { LETTERS, Rich } from './Question.jsx'
 import { t } from './i18n.js'
 
 /** Free recall: the question without options; answer first, then compare and rate yourself. */
@@ -28,7 +28,7 @@ export function Recall({ qs, setState, go }) {
       <div className="run-head"><span className="chip">{ICON[entry.subject]} {entry.subject}</span><span className="muted small">{entry.topic}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
       <div className="track"><i style={{ width: `${(i / qs.length) * 100}%` }} /></div>
       <p className="muted small">{t('recall.count', { i: i + 1, n: qs.length })}</p>
-      <h2 className="question">{q.q}</h2>
+      <Rich as="h2" className="question" html={q.q} />
       {!revealed ? (
         <>
           <textarea rows="3" placeholder={t('recall.placeholder')} value={text} onChange={(e) => setText(e.target.value)} />
@@ -37,8 +37,8 @@ export function Recall({ qs, setState, go }) {
       ) : (
         <div className="feedback">
           {text && <p className="muted"><b>{t('recall.yours')}</b> {text}</p>}
-          <div className="verdict ok">{q.opts[q.a]}</div>
-          <p>{q.sol}</p>
+          <div className="verdict ok"><Rich html={q.opts[q.a]} /></div>
+          <Rich as="p" html={q.sol} />
           <div className="conf"><span>{t('recall.rate')}</span>
             <button onClick={() => rate(0)}>{t('recall.known')}</button><button onClick={() => rate(1)}>{t('recall.partly')}</button><button onClick={() => rate(2)}>{t('recall.unknown')}</button>
           </div>
@@ -73,15 +73,15 @@ export function Blitz({ qs, setState, go }) {
     <section className="card run blitz" style={subjectStyle(entry.subject)}>
       <div className="run-head"><span className="chip">⚡ Blitz</span><span className="muted small">{t('blitz.count', { i: i + 1, n: items.length, s: run })}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
       <div className="track"><i style={{ width: `${(i / items.length) * 100}%` }} /></div>
-      <p className="question compact">{item.q.q}</p>
-      <div className="statement">{item.q.opts[item.shown]}</div>
+      <Rich as="p" className="question compact" html={item.q.q} />
+      <div className="statement"><Rich html={item.q.opts[item.shown]} /></div>
       {result === null ? (
         <div className="tf"><button className="btn-true" onClick={() => answer(true)}>{t('blitz.true')}</button><button className="btn-false" onClick={() => answer(false)}>{t('blitz.false')}</button></div>
       ) : (
         <div className="feedback">
           <div className={`verdict ${result ? 'ok' : 'no'}`}>{t(result ? 'blitz.right' : 'blitz.wrong')} · {t(item.isTrue ? 'blitz.is.true' : 'blitz.is.false')}</div>
-          <p>{item.isTrue ? item.q.sol : item.q.why[item.shown]}</p>
-          {!item.isTrue && <p className="muted">{t('blitz.would')} {LETTERS[item.q.a]} {item.q.opts[item.q.a]}</p>}
+          <Rich as="p" html={item.isTrue ? item.q.sol : item.q.why[item.shown]} />
+          {!item.isTrue && <p className="muted">{t('blitz.would')} {LETTERS[item.q.a]} <Rich html={item.q.opts[item.q.a]} /></p>}
           <div className="row"><button className="primary" onClick={() => { setI(i + 1); setResult(null) }}>{t('next')}</button></div>
         </div>
       )}

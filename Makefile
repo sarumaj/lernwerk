@@ -1,9 +1,13 @@
 # Rebuild everything: validate the content, build the app, render the PDFs.
 all: content app pdf
-content:
+content: scripts/markup/node_modules
 	python3 scripts/build_content.py
+# The build-time renderer of formulas and Markdown (KaTeX, markdown-it), installed once.
+scripts/markup/node_modules: scripts/markup/package-lock.json
+	npm ci --prefix scripts/markup --no-audit --no-fund
+	touch $@
 # Raise the coverage floors of targets.tsv to today's question counts (after adding questions).
-ratchet:
+ratchet: scripts/markup/node_modules
 	python3 scripts/build_content.py --ratchet
 app: content
 	cd app && npm ci --no-audit --no-fund && npx vite build
@@ -17,10 +21,10 @@ icons:
 # The app as one HTML file that works on its own (file://, no server): external figures inlined.
 # Study sheets (PDF) are not part of it. Result: dist/offline/index.html. Afterwards make content
 # (or make app) restores the hosted build's data.json.
-offline:
+offline: scripts/markup/node_modules
 	python3 scripts/build_content.py --inline-figures
 	cd app && npm ci --no-audit --no-fund && npx vite build --outDir ../dist/offline --emptyOutDir
-test:
+test: scripts/markup/node_modules
 	python3 -m unittest discover -s tests
 # Browser tests (e2e/) of the built app, in Playwright's image: headless Chromium, the app served
 # inside the same container. Needs Docker (rootless is fine); Renovate keeps the image in step with

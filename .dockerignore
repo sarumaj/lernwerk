@@ -9,3 +9,4 @@ server/data
 e2e
 tests
 docs
+app/src/markup.css

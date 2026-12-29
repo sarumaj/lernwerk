@@ -8,7 +8,7 @@
 Usage: build_pdf.py [course-id]. Must run after the app build, because that build empties dist/app.
 The printed labels are German because the course itself is German; they are not user-interface strings.
 """
-import base64, html, json, os, pathlib, sys
+import base64, html, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 course_id = sys.argv[1] if len(sys.argv) > 1 else 'tmsnat'
@@ -17,6 +17,20 @@ catalog, lessons, title, passages = course['catalog'], course['lessons'], course
 SUBJECTS = [s['name'] for s in course['subjects']]
 COLOR = {s['name']: s['color'] for s in course['subjects']}
 e = html.escape
+# Text fields of questions, passages and lessons arrive as HTML, rendered and escaped by
+# build_content.py (scripts/markup/render.mjs); r marks the places that insert them as they are.
+r = str
+
+
+def par(h, cls='', label=''):
+    """A paragraph of rendered text after an optional label; a div when the text is block Markdown
+    (paragraphs, a list, a table …), which a p must not contain."""
+    tag = 'div' if re.match(r'<(p|ul|ol|table|pre|h[1-6]|blockquote)\b', h) else 'p'
+    return f'<{tag}' + (f' class="{cls}"' if cls else '') + f'>{label}{h}</{tag}>'
+
+
+# KaTeX's style sheet with its fonts and the code colours, written by build_content.py.
+MARKUP_CSS = (ROOT/'app/src/markup.css').read_text(encoding='utf8')
 LETTERS = 'ABCDE'
 
 CSS = '''
@@ -39,7 +53,7 @@ table { border-collapse: collapse; } td, th { border: .5pt solid #999; padding: 
 .b.z { border-color: #666; background: #f1f3f5; } .b.z ul { margin: .5mm 0 0; }
 figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg, figure img { width: 100%; height: auto; border: .5pt solid #999; border-radius: 2mm; } figcaption { font-size: 8pt; color: #555; }
 .bg { width: 100%; margin: 0 0 2mm; break-inside: avoid; } .bg th { width: 28%; background: #f1f3f5; }
-.st { break-inside: avoid; margin-top: 2mm; } .st ol { margin: 1mm 0 0; padding-left: 5mm; } .st li { margin-bottom: 1mm; } .st span { color: #555; font-size: 8.5pt; }
+.st { break-inside: avoid; margin-top: 2mm; } .st ol { margin: 1mm 0 0; padding-left: 5mm; } .st li { margin-bottom: 1mm; } .st .a { color: #555; font-size: 8.5pt; }
 table.data { margin: 1mm 0 2mm; } table.data th { background: #eee; } table.data td, table.data th { text-align: right; } table.data td:first-child, table.data th:first-child { text-align: left; } table.data caption { text-align: left; font-weight: 700; font-size: 9pt; padding-bottom: 1mm; }
 svg.chart { width: 105mm; height: auto; display: block; margin: 1mm 0 2mm; }
 .passage { border: .6pt solid #666; padding: 2.5mm 4mm; margin: 0 0 5mm; font-size: 10pt; } .passage h4 { margin: 0 0 1.5mm; font-size: 11pt; } .passage p { margin: 0 0 1.6mm; }
@@ -56,7 +70,7 @@ _page = _browser.new_page()
 def print_pdf(parts, pdf, extra_css=''):
     """Prints the HTML parts as a PDF with Chrome (one browser session for all files)."""
     pdf.parent.mkdir(parents=True, exist_ok=True)
-    _page.set_content(f'<!doctype html><html lang="{course.get("lang", "de")}"><meta charset="utf-8"><title>{e(pdf.stem)}</title><style>{CSS}{extra_css}</style>' + '\n'.join(parts))
+    _page.set_content(f'<!doctype html><html lang="{course.get("lang", "de")}"><meta charset="utf-8"><title>{e(pdf.stem)}</title><style>{MARKUP_CSS}{CSS}{extra_css}</style>' + '\n'.join(parts))
     _page.pdf(path=str(pdf), prefer_css_page_size=True, print_background=True)
 
 
@@ -72,29 +86,29 @@ def lesson_html(key):
     """One lesson as an HTML block: goals, introduction, sections with figures, terms, key point, self-test."""
     l = lessons[key]
     h = [f'<div class="t"><h4>{e(catalog[key]["topic"])}</h4>']
-    if l['goals']: h.append('<div class="b z"><b>Lernziele</b><ul>' + ''.join(f'<li>{e(x)}</li>' for x in l['goals']) + '</ul></div>')
-    if l['intro']: h.append(f'<p class="ein">{e(l["intro"])}</p>')
+    if l['goals']: h.append('<div class="b z"><b>Lernziele</b><ul>' + ''.join(f'<li>{r(x)}</li>' for x in l['goals']) + '</ul></div>')
+    if l['intro']: h.append(par(l['intro'], 'ein'))
     numbered = len(l['sections']) > 1
     for n, section in enumerate(l['sections']):
-        h.append('<div class="ab">' + (f'<h5>{n + 1}. {e(section["title"])}</h5>' if numbered else '') + '<ul>' + ''.join(f'<li>{e(x)}</li>' for x in section['points']) + '</ul></div>')
+        h.append('<div class="ab">' + (f'<h5>{n + 1}. {r(section["title"])}</h5>' if numbered else '') + '<ul>' + ''.join(f'<li>{r(x)}</li>' for x in section['points']) + '</ul></div>')
         for figure in l['figures']:
             if figure['after'] == n:
-                h.append(f'<figure>{figure_markup(figure)}<figcaption>{e(figure["caption"])} Abbildung: {e(figure["credit"])}' + (f' · {e(figure["link"])}' if figure.get('link') else '') + '</figcaption></figure>')
-    if l['terms']: h.append('<table class="bg">' + ''.join(f'<tr><th>{e(x)}</th><td>{e(y)}</td></tr>' for x, y in l['terms']) + '</table>')
-    if l['example']: h.append(f'<p class="b"><b>Beispiel:</b> {e(l["example"])}</p>')
-    h.append(f'<p class="b m"><b>Merke:</b> {e(l["remember"])}</p><p class="b f"><b>Typische Falle:</b> {e(l["pitfall"])}</p>')
-    if l['quiz']: h.append('<div class="st"><b>Selbsttest</b><ol>' + ''.join(f'<li>{e(q)}<br><span>{e(a)}</span></li>' for q, a in l['quiz']) + '</ol></div>')
+                h.append(f'<figure>{figure_markup(figure)}<figcaption>{r(figure["caption"])} Abbildung: {e(figure["credit"])}' + (f' · {e(figure["link"])}' if figure.get('link') else '') + '</figcaption></figure>')
+    if l['terms']: h.append('<table class="bg">' + ''.join(f'<tr><th>{r(x)}</th><td>{r(y)}</td></tr>' for x, y in l['terms']) + '</table>')
+    if l['example']: h.append(par(l['example'], 'b', '<b>Beispiel:</b> '))
+    h.append(f'<div class="b m"><b>Merke:</b> {r(l["remember"])}</div><div class="b f"><b>Typische Falle:</b> {r(l["pitfall"])}</div>')
+    if l['quiz']: h.append('<div class="st"><b>Selbsttest</b><ol>' + ''.join(f'<li>{r(q)}<br><span class="a">{r(a)}</span></li>' for q, a in l['quiz']) + '</ol></div>')
     if l.get('video'): h.append(f'<p class="v">Video: {e(l["video"]["title"])} · youtube.com/watch?v={l["video"]["id"]}</p>')
     return ''.join(h) + '</div>'
 
 
 def question_html(n, q):
     """A question with its stimulus text and chart or table (the shared passage is printed once before its first question)."""
-    stem = '<div class="stem">' + ''.join(f'<p>{e(p)}</p>' for p in q['stem']) + '</div>' if q.get('stem') else ''
+    stem = '<div class="stem">' + ''.join(par(p) for p in q['stem']) + '</div>' if q.get('stem') else ''
     wide = ' wide' if q.get('stem') or q.get('fig') else ''
-    return (f'<div class="q{wide}">{stem}{q.get("fig", "")}<p><span class="n">{n}.</span> {e(q["q"])}</p>'
-            + ('<ol class="claims">' + ''.join(f'<li><b>{r}</b>{e(c)}</li>' for r, c in zip(('I', 'II', 'III'), q['claims'])) + '</ol>' if q.get('claims') else '')
-            + ''.join(f'<div class="o"><b>{LETTERS[i]}</b>{e(o)}</div>' for i, o in enumerate(q['opts'])) + '</div>')
+    return (f'<div class="q{wide}">{stem}{q.get("fig", "")}<p><span class="n">{n}.</span> {r(q["q"])}</p>'
+            + ('<ol class="claims">' + ''.join(f'<li><b>{num}</b>{r(c)}</li>' for num, c in zip(('I', 'II', 'III'), q['claims'])) + '</ol>' if q.get('claims') else '')
+            + ''.join(f'<div class="o"><b>{LETTERS[i]}</b>{r(o)}</div>' for i, o in enumerate(q['opts'])) + '</div>')
 
 
 # 1. One question booklet per module
@@ -117,15 +131,15 @@ for module in sorted({q['module'] for q in course['questions']}):
         if subject != last_subject: out.append(f'<h2>{e(subject)}</h2>'); last_subject = subject
         if q.get('passage') and q['passage'] != last_passage:
             p = passages[q['passage']]; last_passage = q['passage']
-            out.append(f'<div class="passage"><h4>{e(p["title"])}</h4>' + ''.join(f'<p>{e(x)}</p>' for x in p['text']) + '</div>')
+            out.append(f'<div class="passage"><h4>{r(p["title"])}</h4>' + ''.join(par(x) for x in p['text']) + '</div>')
         out.append(question_html(n, q))
     out.append('<h2>Antwortbogen</h2><div class="sheet">' + ''.join(f'<div><b>{n:>3}</b>' + ''.join(f'<span class="box">{c}</span>' for c in LETTERS) + '</div>' for n in range(1, len(qs) + 1)) + '</div>')
     out.append('<h2>Lösungsschlüssel</h2><div class="key">' + ''.join(f'<div>{n}. <b>{LETTERS[q["a"]]}</b></div>' for n, q in enumerate(qs, 1)) + '</div>')
     out.append('<h2>Lösungswege und Distraktoren</h2>')
     for n, q in enumerate(qs, 1):
         entry = catalog[q['cat']]
-        out.append(f'<div class="s"><p><b>{n}. Richtig: {LETTERS[q["a"]]}</b> <span class="meta">{e(entry["section"])} · {e(entry["topic"])}</span></p><p>{e(q["sol"])}</p>'
-                   + ''.join(f'<p class="w"><b>{LETTERS[i]}</b> {e(w)}</p>' for i, w in enumerate(q['why']) if i != q['a']) + '</div>')
+        out.append(f'<div class="s"><p><b>{n}. Richtig: {LETTERS[q["a"]]}</b> <span class="meta">{e(entry["section"])} · {e(entry["topic"])}</span></p>{par(q["sol"])}'
+                   + ''.join(par(w, 'w', f'<b>{LETTERS[i]}</b> ') for i, w in enumerate(q['why']) if i != q['a']) + '</div>')
     pdf = ROOT/f'dist/pdf/{title}-Modul{module}-Aufgaben.pdf'
     print_pdf(out, pdf, '@page { size: A4; }')
     print('OK ->', pdf.relative_to(ROOT))
