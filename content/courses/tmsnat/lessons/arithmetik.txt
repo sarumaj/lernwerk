@@ -19,8 +19,8 @@ E Im arithmetischen Problemlösen sind die Rechnungen einfach, die Zeit ist knap
 = Typische Aufgaben und Kontrolle
 - Altersaufgaben: Tabelle heute / später anlegen; alle werden gleich viel älter
 - Am Ende die Probe im Text machen
-- Rückwärtsrechnen mit den Optionen: Die Antworten sind meist der Größe nach geordnet. Mit der mittleren beginnen; ist sie zu groß, kommen nur die kleineren in Frage. So genügen höchstens zwei Proben
-- Plausibilität: Ein Alter ist positiv und ganzzahlig, eine Anzahl ebenfalls; ein Ergebnis wie 7,5 Kinder zeigt einen Fehler in der Gleichung
+- Rückwärtsrechnen mit den Optionen: Die Antworten sind meist der Größe nach geordnet. Mit der mittleren beginnen; ist sie zu groß, kommen nur die kleineren in Frage (das geht, wenn das Ergebnis mit dem eingesetzten Wert stetig wächst oder fällt). So genügen meist höchstens zwei Proben
+- Plausibilität: Eine Anzahl ist eine ganze Zahl ab null, ein Alter in vollen Jahren ebenfalls ganzzahlig; ein Ergebnis wie 7,5 Kinder zeigt einen Fehler in der Gleichung
 = Zusammenhänge und was der TMS fragt
 - Dieselben Übersetzungen braucht man in den Quantitativen Problemen und bei Mischungs- und Konzentrationsaufgaben in der Chemie
 - Typische Aufgaben: Alter heute und später, Preise zweier Waren, Summe und Differenz, Umfang eines Rechtecks, Punkte aus Siegen und Unentschieden, Geld, das zwischen zwei Personen wechselt
@@ -74,11 +74,11 @@ E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehler
 - Durchschnitt × Anzahl = Summe; mit Summen rechnen, nicht mit Durchschnitten
 - Neuer Wert = neue Summe − alte Summe
 - Gewichteter Durchschnitt: jede Gruppe mit ihrer Größe gewichten
-- Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt, sonst fällt er
+- Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt; liegt er darunter, fällt er; genau auf dem Durchschnitt bleibt er gleich
 - Der Gesamtdurchschnitt zweier Gruppen liegt immer zwischen den beiden Gruppendurchschnitten, und zwar näher bei der größeren Gruppe
 = Prozente und Zinsen
 - Prozentänderung als Faktor: +20 % = · 1,2; −20 % = · 0,8; mehrere Änderungen nacheinander multiplizieren, nicht addieren
-- Rückwärts rechnen: Preis mit 19 % Steuer : 1,19 = Nettopreis; ein Rabatt von 20 % wird durch · 0,8 rückgängig gemacht, nicht durch + 20 %
+- Rückwärts rechnen: Preis mit 19 % Steuer : 1,19 = Nettopreis; ein Rabatt von 20 % wird durch : 0,8 (also · 1,25) rückgängig gemacht, nicht durch + 20 %
 - Warum +20 % und −20 % nicht null ergeben: Die 20 % beziehen sich jedes Mal auf einen anderen Grundwert. 1,2 · 0,8 = 0,96, es bleibt ein Verlust von 4 %
 - Einfache Zinsen: Zinsen = Kapital · Zinssatz · Zeit in Jahren; für Monate · Monate/12
 - Zinseszins: Kapital · (1 + p)ⁿ; die Zinsen werden mitverzinst, darum wächst der Betrag schneller als bei einfachen Zinsen
@@ -88,7 +88,7 @@ E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehler
 = Erwartete Anzahlen
 - Mit absoluten Zahlen rechnen: eine bequeme Gesamtzahl annehmen (z. B. 1 000 Personen) und Anteile in Anzahlen umsetzen
 - Anteil der Kranken unter den positiv Getesteten = richtig Positive : alle Positiven; bei seltener Krankheit klein, auch wenn der Test gut ist
-- Der Grund: Die wenigen Fehler bei den vielen Gesunden ergeben mehr falsch Positive, als es Kranke überhaupt gibt
+- Der Grund: Die wenigen Fehler bei den vielen Gesunden können mehr falsch Positive ergeben, als es richtig Positive gibt; wie viele, hängt von Häufigkeit, Sensitivität und Spezifität ab
 = Zusammenhänge und was der TMS fragt
 - Chemie: Verdünnen und Mischen von Lösungen sind Verhältnis- und Durchschnittsaufgaben
 - Medizin: Liegedauern, Testergebnisse, Dosierungen nach Körpergewicht und Preise mit Steuer folgen denselben Regeln
@@ -126,7 +126,7 @@ F 60 Bonbons werden im Verhältnis 2 : 3 geteilt. Wie viele bekommt der Erste? |
 F Der Durchschnitt von fünf Zahlen ist 8. Wie groß ist ihre Summe? | 40.
 F 1 000 € werden zwei Jahre mit 5 % Zinseszins angelegt. Wie hoch ist das Guthaben? | 1 000 € · 1,05² = 1 102,50 €.
 F Zehn Personen wiegen im Schnitt 70 kg, zwanzig im Schnitt 76 kg. Wie groß ist der Gesamtdurchschnitt? | (700 + 1520) : 30 = 74 kg.
-F Man mischt 200 ml einer 20-prozentigen und 300 ml einer 10-prozentigen Lösung. Welche Konzentration hat die Mischung? | (40 ml + 30 ml) : 500 ml = 14 %.
+F Man mischt 200 ml einer 20-prozentigen und 300 ml einer 10-prozentigen Lösung. Welche Konzentration hat die Mischung? | (40 ml + 30 ml) : 500 ml = 14 % (Volumenänderung beim Mischen vernachlässigt).
 
 #AP3
 Z Du kannst Bewegungsaufgaben mit Begegnen, Einholen und Durchschnittsgeschwindigkeit lösen.
@@ -139,12 +139,12 @@ E Bewegungs- und Arbeitsaufgaben folgen demselben Muster: Eine Menge (Weg oder A
 - Vorsprung = Geschwindigkeit des Ersten × Zeitvorsprung
 - Warum man addiert oder subtrahiert: Laufen zwei aufeinander zu, verkürzen beide den Abstand, er schrumpft mit der Summe der Geschwindigkeiten. Läuft einer hinter dem anderen her, holt er pro Stunde nur den Unterschied auf
 - Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit (nicht der Mittelwert der Geschwindigkeiten)
-- Bei zwei gleich langen Abschnitten liegt sie immer unter dem Mittelwert, weil man auf dem langsamen Abschnitt länger unterwegs ist. Mit einer bequemen Strecke (dem kgV der Geschwindigkeiten) rechnet man ohne Brüche
+- Bei zwei gleich langen Abschnitten mit verschiedenen Geschwindigkeiten liegt sie unter dem Mittelwert, weil man auf dem langsamen Abschnitt länger unterwegs ist. Mit einer bequemen Strecke (dem kgV der Geschwindigkeiten) rechnet man ohne Brüche
 - Strömung und Rückenwind: mit der Strömung addieren, gegen die Strömung subtrahieren
 - Einheiten: 36 km/h = 10 m/s (durch 3,6 teilen). Ein Zug, der einen Tunnel ganz durchfährt, legt Tunnellänge plus eigene Länge zurück
 B einholen.svg | Weg-Zeit-Diagramm des Einholens: Der Radfahrer startet eine Stunde später, holt pro Stunde 10 km auf und trifft den Wanderer am Schnittpunkt der Geraden.
 = Arbeit
-- Gemeinsame Arbeit: Leistungen pro Zeit addieren (1/a + 1/b), dann Kehrwert
+- Gemeinsame Arbeit: Arbeitsraten (Anteil der Arbeit pro Stunde) addieren (1/a + 1/b), dann Kehrwert
 - Zwei Arbeiter mit Zeiten a und b: gemeinsam a·b : (a + b)
 - Füllen und Leeren gleichzeitig: Raten subtrahieren
 - Arbeitseinheiten zählen: 3 Maschinen in 8 Stunden sind 24 Maschinenstunden. Was davon erledigt ist, zieht man ab; den Rest teilt man durch die Zahl der verbleibenden Maschinen
@@ -199,13 +199,13 @@ E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. 
 - Warum Differenzen zuerst: Wächst eine Folge gleichmäßig, sind die Differenzen konstant; wachsen die Differenzen selbst gleichmäßig, steckt ein Quadrat dahinter. Verdoppeln sich die Differenzen, ist ein Faktor 2 im Spiel
 - Springt eine Folge auf und ab, sind meist zwei Folgen verschachtelt oder zwei Rechenschritte wechseln sich ab
 = Teilbarkeit
-- Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die letzten zwei Ziffern teilbar sind
+- Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die Zahl aus den letzten zwei Ziffern durch 4 teilbar ist
 - Kleinstes gemeinsames Vielfaches für „wann wieder gleichzeitig“; größter gemeinsamer Teiler für „größte gleiche Portion“
 - Durch 2: letzte Ziffer gerade; durch 5: letzte Ziffer 0 oder 5; durch 6: durch 2 und 3 teilbar
 - Durch 8: wenn die letzten drei Ziffern eine durch 8 teilbare Zahl bilden
 - Primzahlen bis 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
 - ggT und kgV über die Primfaktoren: 12 = 2² · 3, 18 = 2 · 3². Der ggT nimmt jeden gemeinsamen Faktor mit der kleineren Hochzahl (2 · 3 = 6), das kgV jeden Faktor mit der größeren (2² · 3² = 36). Es gilt ggT · kgV = Produkt der beiden Zahlen
-- Zahl der Teiler: aus der Zerlegung n = pᵃ · qᵇ folgen (a + 1) · (b + 1) Teiler
+- Zahl der Teiler: aus der Zerlegung n = pᵃ · qᵇ (p, q verschiedene Primzahlen) folgen (a + 1) · (b + 1) Teiler
 - Wochentage und Uhrzeiten wiederholen sich: Es zählt nur der Rest beim Teilen durch 7 bzw. 24
 = Ziffernaufgaben
 - Zweistellige Zahl: 10a + b; Ziffern vertauschen ändert die Zahl um 9 · (b − a)
@@ -248,8 +248,8 @@ T Primzahl | natürliche Zahl größer als 1, die nur durch 1 und sich selbst te
 + 3. P(mindestens eine rote) = 1 − 5/14 = 9/14.
 + 4. Kontrolle über die drei anderen Pfade: rot-rot 6/56, rot-blau 15/56, blau-rot 15/56, zusammen 36/56 = 9/14.
 ! Merke: kgV(6, 8) = 24, nicht 48.
-? - Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber selten das kleinste.
-+ - Ohne Zurücklegen den zweiten Bruch unverändert lassen: Nach dem ersten Zug fehlt eine Kugel im Zähler und im Nenner.
+? - Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber nur dann das kleinste, wenn ihr ggT 1 ist (bei 12 und 18: Produkt 216, kgV 36).
++ - Ohne Zurücklegen den zweiten Bruch unverändert lassen: Nach dem ersten Zug ist der Nenner um eins kleiner; der Zähler nur, wenn wieder dieselbe Farbe gefragt ist.
 + - Bei gleichberechtigten Paaren nicht durch 2 teilen, oder bei verschiedenen Ämtern doch durch 2 teilen.
 F Wie geht die Folge 3, 6, 12, 24 weiter? | 48 (jeweils mal 2).
 F Ist 738 durch 9 teilbar? | Ja, die Quersumme 18 ist durch 9 teilbar.
@@ -278,7 +278,7 @@ E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegens
 = Überschlagen
 - Prozent tauschen: 16 % von 25 = 25 % von 16 = 4
 - Überschlag reicht oft: Die Optionen liegen meist weit auseinander
-- Zähler und Nenner in dieselbe Richtung runden, damit sich die Fehler aufheben
+- Zähler und Nenner möglichst um denselben Prozentsatz in dieselbe Richtung runden, damit sich die Fehler weitgehend aufheben
 - Bei Produkten gegenläufig runden: 48 · 52 ≈ 50 · 50 = 2500 (genau 2496)
 = Geometrie im Kopf
 - Pythagoras: a² + b² = c²; die Zahlen sind meist Vielfache von 3 : 4 : 5 oder 5 : 12 : 13
@@ -293,7 +293,7 @@ E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegens
 T Überschlag | Rechnung mit gerundeten Zahlen zur Kontrolle der Größenordnung
 T Kürzen | Zähler und Nenner durch dieselbe Zahl teilen
 T Hauptnenner | gemeinsamer Nenner mehrerer Brüche
-T Kehrwert | der umgedrehte Bruch; a/b hat den Kehrwert b/a
+T Kehrwert | der umgedrehte Bruch; a/b hat den Kehrwert b/a (a, b ≠ 0; null hat keinen Kehrwert)
 > **Beispiel 1: Dezimalzahlen als Brüche.** Berechne 0,375 · 32 : 0,25.
 + 1. 0,375 = 3/8, also 32 · 3/8 = 4 · 3 = 12.
 + 2. Durch 0,25 teilen heißt mal 4: 12 · 4 = 48.

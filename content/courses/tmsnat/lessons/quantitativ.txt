@@ -7,11 +7,11 @@ E Die Aufgabengruppe „Quantitative und formale Probleme" prüft, ob du mit Gr�
 - Proportional: doppelt so viel A → doppelt so viel B; der Quotient bleibt gleich
 - Antiproportional: doppelt so viel A → halb so viel B; das Produkt bleibt gleich
 - Dreisatz: auf eine Einheit herunterrechnen, dann hochrechnen
-- Probe mit der Wertetabelle: Wenn sich zu zwei Wertepaaren der Quotient gleich ergibt, ist es proportional; ist das Produkt gleich, antiproportional. Bei Arbeitsaufgaben ist die Menge der Arbeit (Personenstunden, Pumpenstunden) die Größe, die gleich bleibt
+- Probe mit der Wertetabelle: Ist der Quotient bei allen Wertepaaren gleich, ist es proportional; ist das Produkt bei allen gleich, antiproportional. Zwei Paare allein beweisen es nicht. Bei Arbeitsaufgaben ist die Menge der Arbeit (Personenstunden, Pumpenstunden) die Größe, die gleich bleibt
 - Bei mehreren Einflussgrößen jede einzeln behandeln: Doppelt so viele Geräte und die halbe Zeit ergeben dieselbe Menge. Man multipliziert die einzelnen Faktoren
 B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: Hyperbel, das Produkt bleibt gleich.
 = Dosierung und Infusion
-- Dosierungen: mg/kg × Körpermasse → Tagesdosis → durch Zahl der Gaben → mit der Konzentration in ml umrechnen
+- Dosierungen: Tagesdosis in mg/kg × Körpermasse → Tagesmenge → durch Zahl der Gaben → mit der Konzentration in ml umrechnen
 - Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (× 60)
 - Tropfgeschwindigkeit: ml/h × Tropfen pro ml : 60 = Tropfen pro Minute
 - Die Konzentration einer Lösung ist ein Dreisatz für sich: 100 mg in 5 ml sind 20 mg/ml. Gesucht ist meist das Volumen: Menge : Konzentration
@@ -38,7 +38,7 @@ T Perfusor | Spritzenpumpe, die eine kleine Menge Lösung sehr gleichmäßig zuf
 + **Beispiel 2: Rate eines Perfusors.** Ein Patient (50 kg) soll 3 µg pro kg und Minute erhalten. Die Lösung enthält 0,5 mg/ml. Welche Rate in ml/h?
 + 1. Pro Minute: 3 µg · 50 = 150 µg = 0,15 mg.
 + 2. Pro Stunde: 0,15 mg · 60 = 9 mg.
-+ 3. Volumen pro Stunde: 9 mg : 0,5 mg/ml = 18 ml/h.
++ 3. Volumen pro Stunde: 9 mg/h : 0,5 mg/ml = 18 ml/h.
 +
 + **Beispiel 3: Tropfen pro Minute.** 750 ml sollen in 5 h einlaufen; das Besteck liefert 20 Tropfen pro ml.
 + 1. Rate: 750 ml : 5 h = 150 ml/h.
@@ -88,7 +88,7 @@ E Viele Aufgaben sind rechnerisch leicht, aber die Angaben stehen in unterschied
 - Einheit einer Konstanten: die Formel nach der Konstanten umstellen, dann die Einheiten einsetzen
 - Exponenten und die Argumente von Funktionen wie eˣ und log x haben keine Einheit: In $e^{-k \cdot t}$ hat $k$ die Einheit 1/Zeit
 - Zahlenfaktoren (2, ½, π) haben keine Einheit; die Einheitengleichung findet sie nicht, eine Probe mit passend gewählten Zahlen kann sie aufdecken
-- Addieren und vergleichen kann man nur Größen gleicher Einheit; eine Formel, in der kg zu m addiert wird, ist sicher falsch
+- Addieren und vergleichen kann man nur Größen derselben Art, und vorher bringt man sie auf eine Einheit (1 m + 20 cm = 1,2 m); eine Formel, in der kg zu m addiert wird, ist sicher falsch
 = Zusammenhänge und was der TMS fragt
 - Chemie: Stoffmenge = Masse : molare Masse; Konzentrationen in mol/l, mmol/l und mg/dl
 - Physik: Leistung, Arbeit, Druck und ihre Zerlegung in Basiseinheiten
@@ -119,8 +119,8 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. m = 10⁻³
 + 2. 1500 : 1440 ≈ 1,04 ml/min, also etwa 1 ml/min.
 + 3. Plausibilität: Wer nur durch 24 teilt (Stunden statt Minuten), käme auf 62,5 „ml/min“, das wären 90 l am Tag; das ist unmöglich.
 ! Merke: Einheiten mitschreiben und kürzen wie Zahlen. Jede Antwortoption, die die falsche Einheit ergibt, fällt sofort weg.
-? - Deziliter übersehen: mg/dl ist das Zehnfache in mg/l.
-+ - Die Richtung bei Einheiten im Nenner umkehren vergessen: Aus „pro Minute“ wird „pro Stunde“ durch Malnehmen mit 60, nicht durch Teilen.
+? - Deziliter übersehen: 1 mg/dl = 10 mg/l; beim Umrechnen von mg/dl in mg/l wird der Zahlenwert mit 10 multipliziert.
++ - Vergessen, bei Einheiten im Nenner die Richtung umzukehren: Aus „pro Minute“ wird „pro Stunde“ durch Malnehmen mit 60, nicht durch Teilen.
 + - µl und ml oder µg und mg verwechseln; der Fehler um den Faktor 1000 führt zu einer typischen falschen Option.
 F Rechne 90 mg/dl in g/l um. | 0,9 g/l.
 F Wie viele Sekunden hat ein Tag? | 86 400.
@@ -149,9 +149,9 @@ E Viele Aufgaben geben eine Formel vor und fragen, was passiert, wenn eine Grö�
 - y ~ 1/x: Faktor k bei x gibt Faktor 1/k bei y
 - Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
 - Bleibt ein Produkt konstant (z. B. U · V), als eine Größe behandeln
-- Mehrere Änderungen gleichzeitig: jeden Faktor einzeln bestimmen, dann alle multiplizieren
+- Mehrere Änderungen gleichzeitig: Bei Produkten und Quotienten jeden Faktor einzeln bestimmen (Nennergrößen umgekehrt) und alle multiplizieren; bei Summen die Terme neu berechnen
 - Wurzelabhängigkeit: y ~ √x → vierfaches x gibt doppeltes y
-- Potenzen kleiner Faktoren im Kopf: 1,1² = 1,21, 1,1⁴ ≈ 1,46; 0,9² = 0,81; 0,8² = 0,64; 1,2² = 1,44. Faustregel für kleine Änderungen: p % bei xⁿ ergibt ungefähr n · p % (genau nur für sehr kleine p)
+- Potenzen kleiner Faktoren im Kopf: 1,1² = 1,21, 1,1⁴ ≈ 1,46; 0,9² = 0,81; 0,8² = 0,64; 1,2² = 1,44. Faustregel: Ändert sich x um wenige Prozent p, ändert sich xⁿ um ungefähr n · p % (eine Näherung, die für größere p schlechter wird)
 = Zusammenhänge und was der TMS fragt
 - Physik: Gasgesetze, Bewegungsenergie ½ m v², Leistung P = U²/R, Pendel und Fallzeit mit Wurzeln
 - Medizin: Gefäßwiderstand ~ 1/r⁴ (Hagen-Poiseuille), Clearance, BMI, Herzzeitvolumen
@@ -165,7 +165,7 @@ T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe 
 + 2. Einheiten angleichen: 6 l/min = 6000 ml/min.
 + 3. SV = 6000 ml/min : 75/min = 80 ml.
 +
-+ **Beispiel 2: Kleine Änderung, vierte Potenz.** Der Durchfluss eines Gefäßes ist bei gleichem Druck proportional zu r⁴. Ein Medikament weitet das Gefäß um 10 %. Wie ändert sich der Durchfluss?
++ **Beispiel 2: Kleine Änderung, vierte Potenz.** Der Durchfluss eines Gefäßes ist bei gleicher Druckdifferenz, Länge und Viskosität (laminare Strömung) proportional zu r⁴. Ein Medikament weitet das Gefäß um 10 %. Wie ändert sich der Durchfluss?
 + 1. Faktor beim Radius: 1,1.
 + 2. 1,1² = 1,21; 1,21² ≈ 1,46.
 + 3. Der Durchfluss steigt um etwa 46 %, nicht um 10 % und nicht um 40 %.
@@ -198,7 +198,7 @@ E Bei Mischungen und Anteilen hilft immer derselbe Gedanke: Die Menge des betrac
 = Mischen und Verdünnen
 - Bilanz aufstellen: Menge des gelösten Stoffs vorher = nachher
 - Verdünnen: c₁·V₁ = c₂·V₂; reiner Stoff = Anteil × Volumen
-- Mischen zweier Lösungen: (c₁·V₁ + c₂·V₂) : (V₁ + V₂)
+- Mischen zweier Lösungen: (c₁·V₁ + c₂·V₂) : (V₁ + V₂); dabei rechnet man das Volumen der Mischung als Summe (beim Mischen von Ethanol und Wasser nur näherungsweise)
 - Die Mischkonzentration liegt immer zwischen den beiden Ausgangskonzentrationen, und näher bei der Lösung, von der man mehr nimmt. Eine Option außerhalb dieses Bereichs fällt sofort weg
 - Austausch (Blutverlust mit Ersatz): Der Anteil sinkt um den Bruchteil des ausgetauschten Volumens
 - Bei wiederholtem Austausch wird der Faktor jedes Mal angewendet: Zweimal ein Viertel ersetzen ergibt 0,75 · 0,75 ≈ 0,56 des Anfangswerts, nicht die Hälfte
@@ -234,7 +234,7 @@ T Mischungskreuz | Schema, das aus den Abständen zweier Konzentrationen zur Zie
 + 1. Vorher: 4 l · 50 g/l = 200 g gelöster Stoff.
 + 2. Erster Austausch: 1 l mit 50 g geht weg, 150 g bleiben in 4 l, also 37,5 g/l (Faktor 0,75).
 + 3. Zweiter Austausch: Faktor wieder 0,75: 37,5 · 0,75 ≈ 28,1 g/l.
-+ 4. Zum Vergleich: Wer zweimal 25 % abzieht, käme fälschlich auf 25 g/l.
++ 4. Zum Vergleich: Wer zweimal 25 % des Anfangswerts abzieht, käme fälschlich auf 25 g/l.
 +
 + **Beispiel 3: Vorhersagewert.** Eine Krankheit hat eine Häufigkeit von 2 %, der Test hat 95 % Sensitivität und 95 % Spezifität. Wie wahrscheinlich ist man bei positivem Test krank?
 + 1. Von 1000 Personen sind 20 krank, 980 gesund.
@@ -245,13 +245,13 @@ T Mischungskreuz | Schema, das aus den Abständen zweier Konzentrationen zur Zie
 + **Beispiel 4: Kleinste und größte Überschneidung.** Von 30 Patienten haben 18 Diabetes und 15 Bluthochdruck. Wie viele haben mindestens, wie viele höchstens beides?
 + 1. Mindestens: 18 + 15 = 33 Diagnosen bei nur 30 Personen, also mindestens 33 − 30 = 3 mit beidem.
 + 2. Höchstens: Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 15.
-! Merke: Bei seltenen Krankheiten sind die meisten positiven Tests falsch positiv. Erst die Stoffmenge bilanzieren, den Anteil ganz am Schluss.
+! Merke: Bei seltenen Krankheiten sind oft die meisten positiven Tests falsch positiv; wie viele, entscheiden Häufigkeit, Sensitivität und Spezifität. Erst die Stoffmenge bilanzieren, den Anteil ganz am Schluss.
 ? - Sensitivität mit dem Vorhersagewert verwechseln: 95 % Sensitivität heißt nicht, dass ein Positiver zu 95 % krank ist.
 + - Konzentrationen einfach mitteln, ohne die Volumina zu gewichten: 1 l mit 10 % und 3 l mit 30 % ergeben 25 %, nicht 20 %.
 + - Beim Verdünnen das zugegebene Wasser mit dem Endvolumen verwechseln.
 F 200 ml einer 10-%-Lösung werden mit 300 ml Wasser gemischt. Welche Konzentration entsteht? | 4 %.
 F Wie viel reiner Alkohol steckt in 0,5 l Bier mit 5 Vol.-%? | 25 ml.
-F Warum ist der Vorhersagewert bei seltenen Krankheiten niedrig? | Weil die vielen Gesunden auch bei kleiner Fehlerquote mehr falsch positive Ergebnisse liefern, als es Kranke gibt.
+F Warum ist der Vorhersagewert bei seltenen Krankheiten niedrig? | Weil die vielen Gesunden schon bei kleiner Fehlerquote viele falsch positive Ergebnisse liefern, oft mehr als die richtig positiven.
 F In welchem Verhältnis mischt man 50-%- und 20-%-Lösung, um 30 % zu erhalten? | 1 : 2 (Abstände 20 und 10, über Kreuz gelesen).
 F Ändert sich die Sensitivität eines Tests, wenn die Krankheit häufiger wird? | Nein; sie ist eine Eigenschaft des Tests. Der positive Vorhersagewert steigt.
 
@@ -259,17 +259,17 @@ F Ändert sich die Sensitivität eines Tests, wenn die Krankheit häufiger wird?
 Z Du kannst exponentielle Zu- und Abnahme über die Zahl der Verdopplungen oder Halbierungen berechnen.
 Z Du kannst logarithmische Größen in Faktoren übersetzen.
 Z Du kannst exponentielle Vorgänge ohne Taschenrechner abschätzen und lineare von exponentiellen Fragen unterscheiden.
-E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Das alles sind exponentielle Vorgänge. Sie lassen sich im Kopf rechnen, wenn man in Schritten denkt. Verwandt sind die logarithmischen Skalen wie pH und Dezibel. Im TMS tauchen diese Aufgaben in vielen Verkleidungen auf: als Halbwertszeit eines Medikaments, als Wachstum einer Kultur, als Verdünnungsreihe oder als Trainingsplan, der jede Woche um einen festen Prozentsatz steigt. Der Kern ist immer derselbe: Man zählt Schritte und rechnet mit einem festen Faktor pro Schritt.
+E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Das alles beschreibt man meist als exponentielle Vorgänge (Bakterien in der Wachstumsphase, viele Medikamente bei Abbau erster Ordnung). Sie lassen sich im Kopf rechnen, wenn man in Schritten denkt. Verwandt sind die logarithmischen Skalen wie pH und Dezibel. Im TMS tauchen diese Aufgaben in vielen Verkleidungen auf: als Halbwertszeit eines Medikaments, als Wachstum einer Kultur, als Verdünnungsreihe oder als Trainingsplan, der jede Woche um einen festen Prozentsatz steigt. Der Kern ist immer derselbe: Man zählt Schritte und rechnet mit einem festen Faktor pro Schritt.
 = Exponentiell rechnen
 - Exponentiell: pro Zeitschritt gleicher Faktor (nicht gleicher Betrag). Bei linearer Abnahme verschwindet in jeder Stunde dieselbe Menge, bei exponentieller derselbe Anteil des jeweiligen Restes. Deshalb wird eine exponentiell abnehmende Größe nie ganz null, sie wird nur immer kleiner
-- Warum das so oft vorkommt: Wenn die Änderung proportional zur vorhandenen Menge ist, entsteht ein konstanter Faktor pro Zeitschritt. Jede Bakterienzelle teilt sich, jeder Atomkern kann zerfallen, und die Niere scheidet pro Stunde einen festen Anteil des Wirkstoffs aus, der im Plasma ist
+- Warum das so oft vorkommt: Wenn die Änderung proportional zur vorhandenen Menge ist, entsteht ein konstanter Faktor pro Zeitschritt. Jede Bakterienzelle teilt sich, jeder Atomkern kann zerfallen, und bei vielen Medikamenten scheidet die Niere pro Stunde einen festen Anteil des Wirkstoffs aus, der im Plasma ist (Kinetik erster Ordnung; manche Stoffe wie Alkohol werden dagegen mit fester Menge pro Stunde abgebaut)
 - Halbwertszeit: Zahl der Halbierungen zählen (80 → 40 → 20 → 10 = 3)
 - Verdopplung: 2¹⁰ ≈ 10³, 2²⁰ ≈ 10⁶
 B zerfall.svg | Exponentielle Abnahme: In gleichen Zeitabständen halbiert sich der jeweilige Rest.
 - Rechenweg: erst die Zahl der Schritte (Zeit : Schrittdauer), dann den Faktor hoch Schrittzahl. Rückwärts geht es genauso: Wer wissen will, wie viel am Anfang da gewesen sein muss, verdoppelt für jede Halbwertszeit
 - Zinseszins-Muster: Wachstum um p % pro Schritt bedeutet Faktor (1 + p/100) hoch Zahl der Schritte
-- Verdünnungsreihen sind ebenfalls exponentiell: n Schritte 1 : 10 ergeben den Faktor 10ⁿ
-- Wiederholte Gaben: Jede Gabe nimmt für sich exponentiell ab, die Reste aller Gaben addieren sich. Wird jeweils nach einer Halbwertszeit nachdosiert, nähert sich die Menge im Körper dem Doppelten einer Einzelgabe (1 + ½ + ¼ + … = 2)
+- Verdünnungsreihen sind ebenfalls exponentiell: nach n Schritten 1 : 10 ist die Konzentration auf das 10⁻ⁿ-Fache gesunken (rückwärts: mal 10ⁿ)
+- Wiederholte Gaben: Jede Gabe nimmt für sich exponentiell ab, die Reste aller Gaben addieren sich. Wird jeweils nach einer Halbwertszeit nachdosiert, nähert sich die Menge im Körper direkt nach jeder Gabe dem Doppelten einer Einzelgabe (1 + ½ + ¼ + … = 2), direkt vor der nächsten Gabe dem Einfachen
 = Logarithmische Skalen
 - Ein Logarithmus beantwortet die Frage: Mit welcher Hochzahl erhält man die Zahl? lg 1000 = 3, weil 10³ = 1000. Logarithmische Skalen machen aus Faktoren Abstände und fassen so riesige Bereiche auf eine handliche Skala
 - Logarithmische Größen (pH, dB, Extinktion): je Einheit eine Zehnerpotenz bzw. je 10 dB
@@ -303,9 +303,9 @@ T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu
 + 4. Linear gedacht („pro 20 min kommen 500 dazu“) käme man auf fast 14 Tage: der typische Fehler.
 +
 + **Beispiel 3: Aus Logarithmen Faktoren machen.** Eine Lösung hat die Extinktion 1,3. Welcher Anteil des Lichts geht hindurch? Und um welchen Faktor ändert sich [H⁺], wenn der Blut-pH von 7,4 auf 7,1 fällt?
-+ 1. E = 1,3 = 1 + 0,3, also I₀/I = 10 · 2 = 20.
++ 1. E = 1,3 = 1 + 0,3, also I₀/I = 10 · 10⁰·³ ≈ 10 · 2 = 20.
 + 2. Durchgelassen wird 1/20 = 5 % des Lichts.
-+ 3. pH-Differenz 0,3 entspricht dem Faktor 2. Weil der pH sinkt, steigt [H⁺]: Sie verdoppelt sich.
++ 3. pH-Differenz 0,3 entspricht dem Faktor 2. Weil der pH sinkt, steigt [H⁺]: Sie verdoppelt sich ungefähr.
 +
 + **Beispiel 4: Prozentuales Wachstum.** Eine Größe wächst jedes Jahr um 7 %. Nach wie vielen Jahren hat sie sich etwa verdoppelt?
 + 1. 70er-Regel: 70 : 7 = 10 Jahre.
@@ -327,11 +327,11 @@ Z Du kannst Fließgleichgewicht, Clearance und Energieumsatz berechnen.
 Z Du kannst Raten mit verschiedenen Einheiten (pro Minute, pro Stunde, pro Tag) sicher umrechnen.
 E Der Körper ist ein System im Fließgleichgewicht: Ständig kommt etwas hinzu und etwas geht ab. Aufgaben dazu sehen kompliziert aus, folgen aber einer einzigen Gleichung. Wer sie aufschreibt, hat die Aufgabe meist schon gelöst. Die Verkleidungen wechseln: Infusion und Ausscheidung, Wasserbilanz eines Tages, Glykogenvorrat beim Lauf, Herzzeitvolumen und Sauerstoffaufnahme. Wichtig ist, die Einheiten mitzuschreiben, denn sie zeigen, welche Größen multipliziert und welche geteilt werden.
 = Die Bilanzgleichung
-- Rate = Menge pro Zeit; Bilanz: Zufuhr − Abgabe = Änderung
+- Rate = Menge pro Zeit; Bilanz: Zufuhrrate − Abgaberate = Änderungsrate
 - Fließgleichgewicht: Zufuhr = Abgabe, die Menge bleibt konstant
 B bilanz.svg | Bilanz wie bei einer Badewanne: Die Menge ändert sich um die Differenz aus Zufluss und Abfluss.
-- Änderung der Menge = (Zufuhr − Abgabe) × Zeit
-- Warum das so einfach ist: Was hineinkommt und nicht hinausgeht, muss im System bleiben. Diese Erhaltung gilt für Wasser, Energie, Sauerstoff und jeden Wirkstoff
+- Bei konstanten Raten: Änderung der Menge = (Zufuhrrate − Abgaberate) × Zeit
+- Warum das so einfach ist: Was hineinkommt und nicht hinausgeht, muss im System bleiben. Diese Erhaltung gilt für Wasser, Energie, Sauerstoff und jeden Wirkstoff; wird ein Stoff im System gebildet oder verbraucht (Sauerstoff in der Zelle, ein Wirkstoff in der Leber), zählt das als weitere Zufuhr oder Abgabe
 - Gesucht ist meist eine Zeit: verfügbare Menge geteilt durch die Netto-Rate. Netto heißt: Zufuhr und Verbrauch erst verrechnen, dann teilen
 - Einheiten angleichen, bevor man rechnet: 2,5 g/min sind 150 g/h, 1 l/min sind 60 l/h und 1440 l am Tag
 - Bei Spannweiten (Werte „von … bis …“) die Grenzen kombinieren: Die kleinste Bilanz entsteht aus der kleinsten Zufuhr und der größten Abgabe
@@ -342,10 +342,10 @@ B bilanz.svg | Bilanz wie bei einer Badewanne: Die Menge ändert sich um die Dif
 - Energieumsatz: Gesamtenergie → Anteil eines Brennstoffs → durch den Brennwert (Fett 9, Kohlenhydrate 4 kcal/g)
 - Atmung: Atemminutenvolumen = Atemzugvolumen × Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
 - Herzzeitvolumen = Schlagvolumen × Herzfrequenz (in Ruhe etwa 70 ml × 70/min ≈ 5 l/min)
-- Fick-Prinzip: Sauerstoffaufnahme = Herzzeitvolumen × Differenz des Sauerstoffgehalts zwischen arteriellem und venösem Blut
+- Fick-Prinzip: Sauerstoffaufnahme = Herzzeitvolumen × Differenz des Sauerstoffgehalts zwischen arteriellem und gemischtvenösem Blut
 = Zusammenhänge und was der TMS fragt
 - Biologie: Atmung, Kreislauf und Niere sind Bilanzen; Hormonspiegel sind Fließgleichgewichte aus Ausschüttung und Abbau
-- Chemie: Das chemische Gleichgewicht ist ebenfalls ein Fließgleichgewicht: Hin- und Rückreaktion laufen gleich schnell
+- Chemie: Nicht verwechseln: Im chemischen Gleichgewicht laufen Hin- und Rückreaktion gleich schnell, in einem geschlossenen System; im Fließgleichgewicht bleibt eine Größe trotz laufender Zu- und Abflüsse konstant
 - Typische Aufgaben: Konzentration im Fließgleichgewicht, Bilanz eines Tages, Zeit bis ein Vorrat erschöpft ist, Fettmenge aus einem Energieumsatz, alveoläre Ventilation bei flacher Atmung, Sauerstoffaufnahme pro kg Körpermasse
 T Rate | Menge pro Zeit
 T Fließgleichgewicht | Zustand, in dem Zufuhr und Abgabe gleich groß sind
@@ -368,8 +368,8 @@ T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen
 + 3. Die Aufnahme steigt auf das Sechsfache: dreimal mehr Blut, das jeweils doppelt so viel Sauerstoff abgibt.
 +
 + **Beispiel 4: Kohlenhydrate auf dem Rad.** Ein Radfahrer setzt 600 kcal pro Stunde um, die Hälfte davon aus Kohlenhydraten (4 kcal/g). Wie viel Kohlenhydrate verbraucht er in 2 Stunden?
-+ 1. Energie aus Kohlenhydraten: 50 % von 600 kcal = 300 kcal/h.
-+ 2. Masse: 300 kcal : 4 kcal/g = 75 g/h.
++ 1. Energie aus Kohlenhydraten: 50 % von 600 kcal/h = 300 kcal/h.
++ 2. Masse: 300 kcal/h : 4 kcal/g = 75 g/h.
 + 3. In 2 Stunden: 150 g.
 ! Merke: Im Gleichgewicht gilt Zufuhr = Abgabe; daraus folgt die gesuchte Größe direkt.
 ? - Gleiche Gesamtmenge heißt nicht gleiche Wirkung (flache Atmung ventiliert vor allem den Totraum).
