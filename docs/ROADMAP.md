@@ -36,7 +36,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 
 | Group                       | Items per day | Pool now | Four days | To add |
 |-----------------------------|---------------|----------|-----------|--------|
-| Naturwissenschaften         | 40            | 160      | 160       | 0      |
+| Naturwissenschaften         | 40            | 189      | 160       | 0      |
 | MedNat                      | 20            | 80       | 80        | 0      |
 | Quantitative Probleme       | 20            | 80       | 80        | 0      |
 | Textverständnis             | 20            | 80       | 80        | 0      |
