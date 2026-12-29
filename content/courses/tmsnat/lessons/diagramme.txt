@@ -20,6 +20,19 @@ B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläu
 - Säulen- oder Balkendiagramm: Vergleich von Gruppen
 - Gestapelte Säulen: Die Teile ergeben zusammen das Ganze; abzulesen ist die Höhe des Abschnitts, nicht seine Oberkante
 - Streudiagramm: Jeder Punkt ist eine Messung; zeigt Zusammenhänge zwischen zwei Größen
+= Logarithmische Achsen ablesen
+- Die beschrifteten Linien sind Zehnerpotenzen (1, 10, 100 …); der Abschnitt zwischen zwei davon heißt Dekade
+- Die Hilfslinien einer Dekade stehen für das 2-, 3- … 9-Fache des unteren Werts und rücken nach oben zusammen
+- Die Mitte der Dekade zwischen 100 und 1000 liegt bei etwa 316, nicht bei 550
+- Gleich steile Linien bedeuten gleiche Faktoren; wie viel absolut hinzukommt, zeigen erst die abgelesenen Werte
+= Mehrteilige Abbildungen
+- Titel, Achsen und Legende jeder Teilabbildung getrennt lesen, bevor man vergleicht
+- Die Achsen der Teilabbildungen können verschieden skaliert sein; gleich steile Kurven bedeuten dann keine gleichen Änderungen
+- Werte verbinden: in der einen Teilabbildung den x-Wert suchen, in der anderen beim selben x-Wert ablesen
+= Besondere Diagramme
+- Phasendiagramme, Bereichsdiagramme oder Druck-Volumen-Schleifen werden in der Aufgabe erklärt; die Erklärung zuerst genau lesen
+- Im Phasendiagramm steht jede Fläche für einen Zustand; konstanter Druck ist ein waagerechter, konstante Temperatur ein senkrechter Weg
+- Jedes Überschreiten einer Grenzlinie ist ein Wechsel; welche Linien der Weg kreuzt und in welcher Reihenfolge, entscheidet die Antwort
 T Abszisse | waagerechte Achse (x-Achse)
 T Ordinate | senkrechte Achse (y-Achse)
 T Legende | Erklärung der Linien, Farben und Symbole
@@ -110,6 +123,11 @@ E Die meisten Rechenfragen zu Diagrammen und Tabellen laufen auf dasselbe hinaus
 - Zunahme in Prozent = (neu − alt) : alt; in Prozentpunkten = neu − alt
 - Index: Ein Ausgangswert wird gleich 100 gesetzt, alle anderen Werte werden darauf bezogen
 - Verdopplung entspricht +100 %, Halbierung −50 %
+= Gestapelte Säulen und 100-%-Säulen
+- Ein Abschnitt ist so groß wie seine Höhe: Oberkante minus Unterkante; die ganze Säule ist die Summe
+- 100-%-Säulen sind alle gleich hoch; sie zeigen nur Anteile, keine Anzahlen
+- Absolute Werte daraus: Anteil × Gesamtmenge, die dann an anderer Stelle angegeben sein muss
+- Ein größerer Anteil kann eine kleinere Menge sein, wenn das Ganze kleiner ist
 T Inzidenz | Zahl der Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung
 T Prävalenz | Anteil der Erkrankten zu einem Zeitpunkt
 T Relatives Risiko | Verhältnis zweier Risiken
@@ -144,6 +162,12 @@ E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?" Gemei
 - Drei nummerierte Aussagen über die Grafik oder Tabelle; die Optionen nennen, welche davon ableitbar sind („nur I“, „nur II und III“, „keine der drei“ …)
 - Jede Aussage an den Werten prüfen; eine allgemeine Aussage („in jeder Gruppe“) ist schon durch ein einziges Gegenbeispiel widerlegt
 - Mit der Aussage beginnen, die sich mit einem Blick entscheiden lässt, Rechenaussagen zuletzt: Oft entscheidet sich die Aufgabe, bevor gerechnet werden muss
+= Streudiagramme
+- Jeder Punkt ist eine Person oder Messung mit zwei Werten
+- Fällt die Punktwolke von links oben nach rechts unten, gehören zu hohen x-Werten meist niedrige y-Werte; steigt sie, meist hohe
+- Ein Trend gilt nicht für jeden Punkt: Ein einzelner abweichender Punkt widerlegt eine Aussage über „alle“
+- Über einer eingezeichneten Diagonale y = x ist der y-Wert größer als der x-Wert, darunter kleiner
+- Außerhalb der gemessenen Werte ist nichts ableitbar, und ein Zusammenhang ist noch keine Ursache
 T Korrelation | zwei Größen ändern sich gemeinsam
 T Kausalität | eine Größe verursacht die Änderung der anderen
 T Störgröße | dritte Größe, die beide betrachteten Größen beeinflusst

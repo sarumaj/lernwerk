@@ -68,6 +68,23 @@ class Scales(unittest.TestCase):
         self.assertEqual(build_content.log_label(1e-6), '10<tspan dy="-6" font-size="9">−6</tspan>')
         self.assertEqual(build_content.log_label(0.01), '0,01')
 
+    def test_large_numbers_group_their_thousands(self):
+        self.assertEqual(build_content.log_label(100000), '100\u202f000')
+        self.assertEqual(build_content.fmt(2020), '2020')
+        self.assertEqual(build_content.fmt(-12500), '−12\u202f500')
+        self.assertEqual(build_content.fmt(10000.5), '10000,5')
+
+    def test_a_grid_step_can_be_given(self):
+        svg = render(dict(t='stackedbar', rel=True, x=['A'], s={'a': [1], 'b': [3]}, ys=10))
+        self.assertEqual(len(re.findall(r'stroke="#d4d4d8"/><text', svg)), 11)
+        self.assertEqual(build_content.fixed_ticks(0, 4200, 500)[-1], 4500)
+        with self.assertRaises(ValueError): render(dict(t='bar', x=['A'], s={'a': [100]}, ys=1))
+
+    def test_long_tick_labels_widen_the_left_margin(self):
+        x1 = lambda svg: float(re.search(r'<line x1="([^"]+)" x2="[^"]+" y1="[^"]+" y2="[^"]+" stroke="#d4d4d8"', svg).group(1))
+        self.assertEqual(x1(render(dict(t='line', x=[1, 2], s={'a': [1, 50]}))), 62)
+        self.assertGreaterEqual(x1(render(dict(t='log', x=[1, 2], s={'a': [10, 100000]}))), 30 + 6.8 * 7)
+
     def test_a_long_legend_wraps(self):
         places = build_content.legend_rows(['eine lange Bezeichnung'] * 4, 62, 544)
         self.assertGreater(places[-1][1], 0)

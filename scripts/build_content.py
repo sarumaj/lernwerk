@@ -106,14 +106,26 @@ def nice_ticks(lo, hi):
     return ticks
 
 
+def fixed_ticks(lo, hi, step):
+    """Ticks from lo in steps of step up to hi or just above it (the "ys" of a chart)."""
+    if step <= 0 or (hi - lo) / step > 20: raise ValueError(f'"ys" {step} gives no readable grid for {lo}..{hi}')
+    ticks = [lo]
+    while ticks[-1] < hi - 1e-9: ticks.append(round(ticks[-1] + step, 6))
+    return ticks
+
+
 def fmt(v):
-    """Number in German notation (decimal comma, minus sign −), without a trailing ,0; text stays as it is."""
+    """Number in German notation (decimal comma, minus sign −, a narrow space between the thousands of
+    whole numbers from five digits on), without a trailing ,0; text stays as it is."""
     if not isinstance(v, (int, float)): return str(v)
-    return (f'{v:g}' if isinstance(v, float) and not v.is_integer() else str(int(v))).replace('.', ',').replace('-', '−')
+    if isinstance(v, float) and not v.is_integer(): text = f'{v:g}'
+    else: text = f'{int(v):,}'.replace(',', '\u202f') if abs(v) >= 10000 else str(int(v))
+    return text.replace('.', ',').replace('-', '−')
 
 
 def render_graphic(spec):
-    """Turns a G line into markup. Every chart takes "xl"/"yl" (axis labels) and "ti" (a title):
+    """Turns a G line into markup. Every chart takes "xl"/"yl" (axis labels) and "ti" (a title);
+    a linear y axis also "ys", its grid step (default: 1, 2 or 5 times a power of ten):
         {"t":"table","h":[..],"r":[[..]],"cap":..}      an HTML table
         {"t":"line"|"bar","x":[..],"s":{name:[..]},"y":[min,max]}
                                                         lines over the x values (numeric x are spaced
@@ -209,9 +221,11 @@ def render_chart(spec):
         rel = lambda v: (math.log10(v) - math.log10(lo)) / (math.log10(hi) - math.log10(lo))
     else:
         lo, hi = spec.get('y', [0, 100] if t == 'stackedbar' and spec.get('rel') else [min(0, min(ys)), max(ys)])
-        major, minor = nice_ticks(lo, hi), []
+        major, minor = (fixed_ticks(lo, hi, spec['ys']) if spec.get('ys') else nice_ticks(lo, hi)), []
         lo, hi = major[0], major[-1]
         rel = lambda v: (v - lo) / (hi - lo)
+    labels = {v: log_label(v) if t == 'log' else fmt(v) for v in major}
+    L = max(L, round(30 + 6.8 * max(len(re.sub('<[^>]+>', '', text)) for text in labels.values())))  # room for the tick labels left of the y title
     legend = [] if t == 'phase' else list(series) if len(series) > 1 or t == 'stackedbar' else []
     places = legend_rows(legend, L, W - R)
     title_h = 22 if spec.get('ti') else 0
@@ -231,8 +245,7 @@ def render_chart(spec):
     for v in minor:
         o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(v):.1f}" y2="{py(v):.1f}" stroke="#ececf1"/>')
     for v in major:
-        label = log_label(v) if t == 'log' else fmt(v)
-        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(v):.1f}" y2="{py(v):.1f}" stroke="#d4d4d8"/><text x="{L - 7}" y="{py(v) + 4:.1f}" text-anchor="end" fill="#222">{label}</text>')
+        o.append(f'<line x1="{L}" x2="{W - R}" y1="{py(v):.1f}" y2="{py(v):.1f}" stroke="#d4d4d8"/><text x="{L - 7}" y="{py(v) + 4:.1f}" text-anchor="end" fill="#222">{labels[v]}</text>')
     x_labels = [(x, px(x)) for x in xticks] if t in ('scatter', 'phase') else [(x, px(x if numeric else i)) for i, x in enumerate(xs)]
     for x, at in x_labels:
         o.append(f'<text x="{at:.1f}" y="{H - B + 17}" text-anchor="middle" fill="#222">{e(fmt(x))}</text>')
