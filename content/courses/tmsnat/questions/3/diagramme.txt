@@ -586,3 +586,790 @@ a III ist ableitbar. Wer III streicht, vergleicht nur die Abnahmen in Prozentpun
 b II ist ableitbar. Wer II streicht, rechnet den Anteil nicht in eine Anzahl um oder nimmt den Wert nach 3 Monaten.
 d I ist nicht ableitbar. Wer I mitzählt, liest die Säulen nach 3 Monaten statt nach 12 Monaten.
 e II ist ableitbar. Wer II streicht, rechnet den Anteil nicht in eine Anzahl um oder nimmt den Wert nach 3 Monaten. III ist ableitbar. Wer III streicht, vergleicht nur die Abnahmen in Prozentpunkten (25 und 5) und rechnet sie nicht in Personen um.
+
+#DT1
+I DT1-4eb346
+Y source:ai-checked
+G {"t":"bar","x":["Woche 0","Woche 4","Woche 8"],"s":{"Sprunghöhe":[32,34,36]},"xl":"","yl":"mittlere Sprunghöhe (cm)","y":[30,37]}
+Q Die Abbildung zeigt die mittlere Sprunghöhe einer Trainingsgruppe. Wievielmal so hoch wie in Woche 0 ist die Sprunghöhe in Woche 8?
+A* etwa 1,13-mal so hoch
+B 3-mal so hoch
+C 2-mal so hoch
+D etwa 1,06-mal so hoch
+E etwa 1,5-mal so hoch
+L Abzulesen sind 32 cm in Woche 0 und 36 cm in Woche 8: 36 : 32 = 1,125. Die Achse beginnt bei 30 cm; die Säulen ragen deshalb nur 2 und 6 Einheiten darüber und wirken wie das Dreifache.
+K 36/32 ~ 1.125
+b 6 : 2 ist das Verhältnis der sichtbaren Säulenhöhen über dem Achsenbeginn bei 30 cm, nicht das Verhältnis der Werte.
+c Doppelt so hoch ist nur die sichtbare Säule von Woche 4 gegenüber Woche 0 (4 : 2); die Werte selbst sind 34 und 32 cm.
+d 34 : 32 ≈ 1,06 ist das Verhältnis von Woche 4 zu Woche 0, nicht von Woche 8.
+e 6 : 4 = 1,5 vergleicht die sichtbaren Säulen von Woche 8 und Woche 4 über dem Achsenbeginn.
+
+#DT1
+I DT1-df7a44
+Y source:ai-checked
+X Läuferin P hat eine maximale Sauerstoffaufnahme von 60, Läufer Q von 45 ml pro kg Körpermasse und Minute.
+G {"t":"bar","x":["10 km/h","12 km/h","14 km/h"],"s":{"Läuferin P":[40,60,80],"Läufer Q":[60,80,100]},"xl":"Laufgeschwindigkeit","yl":"O₂-Aufnahme (% des Maximums)"}
+Q Die Abbildung zeigt die Sauerstoffaufnahme beider in Prozent ihres jeweiligen Maximums. Wie groß ist bei 12 km/h der Unterschied zwischen der Sauerstoffaufnahme von Läufer Q und der von Läuferin P?
+A 20 ml/(kg·min)
+B 15 ml/(kg·min)
+C 12 ml/(kg·min)
+D 9 ml/(kg·min)
+E* 0 ml/(kg·min)
+L P: 60 % von 60 = 36 ml/(kg·min). Q: 80 % von 45 = 36 ml/(kg·min). Beide erreichen 36 ml/(kg·min), der Unterschied ist null; die höhere Säule von Q zeigt nur einen größeren Anteil an einem kleineren Maximum.
+K 0.8*45 ~ 0.6*60
+a 20 ist der Unterschied in Prozentpunkten des jeweiligen Maximums, keine Sauerstoffmenge.
+b 15 ist der Unterschied der beiden Maxima (60 − 45), nicht der Werte bei 12 km/h.
+c 12 sind 20 % von 60: Der Unterschied der Prozentwerte wird auf das Maximum von P bezogen, obwohl die beiden Prozentwerte verschiedene Bezugsgrößen haben.
+d 9 sind 20 % von 45: derselbe Fehler, bezogen auf das Maximum von Q.
+
+#DT1
+I DT1-f069ea
+Y source:ai-checked
+G {"t":"bar","x":["Anna (55 kg)","Ben (80 kg)","Cem (70 kg)"],"s":{"Flüssigkeitsverlust":[3,2,2.5]},"xl":"","yl":"Verlust (% der Körpermasse)","y":[0,4]}
+Q Die Abbildung zeigt den Flüssigkeitsverlust dreier Personen bei einem Lauf in der Hitze; in Klammern steht die Körpermasse vor dem Lauf. Wer hat die größte Masse an Flüssigkeit verloren?
+A Anna
+B Ben
+C* Cem
+D Anna und Cem gleich viel
+E alle drei gleich viel
+L Verlust in kg = Prozentwert × Körpermasse. Anna: 3 % von 55 kg = 1,65 kg. Ben: 2 % von 80 kg = 1,6 kg. Cem: 2,5 % von 70 kg = 1,75 kg.
+K 0.025*70 ~ 1.75
+a Anna hat den höchsten Prozentwert, wegen ihrer geringeren Körpermasse aber nur 1,65 kg verloren.
+b Ben hat die größte Körpermasse, mit 1,6 kg aber den kleinsten Verlust.
+d Anna verlor 1,65 kg, Cem 1,75 kg. Wer beide Verluste auf etwa 2 kg rundet, übersieht den Unterschied von 0,1 kg.
+e Die Verluste betragen 1,65, 1,6 und 1,75 kg. Die Säulen zeigen Anteile mit verschiedenen Bezugsgrößen, keine Massen.
+
+#DT1
+I DT1-7264c8
+Y source:ai-checked
+G {"t":"bar","x":["Espresso","Filterkaffee","Grüntee","Energydrink"],"s":{"Koffein":[80,120,40,160]},"xl":"","yl":"Koffein (mg je Portion)"}
+Q Jemand trinkt an einem Tag zwei Portionen Espresso und je eine halbe Portion Filterkaffee und Energydrink. Wie viel Koffein nimmt er damit nach der Abbildung insgesamt auf?
+A 0,22 g
+B* 0,30 g
+C 0,36 g
+D 0,38 g
+E 0,44 g
+L Espresso 2 · 80 = 160 mg, Filterkaffee 120 : 2 = 60 mg, Energydrink 160 : 2 = 80 mg. Zusammen 300 mg = 0,30 g.
+K (2*80+120/2+160/2)/1000 ~ 0.3
+a 0,22 g zählt den Espresso nur einmal (80 + 60 + 80 mg).
+c 0,36 g halbiert den Filterkaffee nicht (160 + 120 + 80 mg).
+d 0,38 g halbiert den Energydrink nicht (160 + 60 + 160 mg).
+e 0,44 g halbiert keines der beiden Getränke (160 + 120 + 160 mg).
+
+#DT1
+I DT1-264c72
+Y source:ai-checked
+G {"t":"line","x":["0","1","2","4","8"],"s":{"Produkt":[0,10,20,30,40]},"xl":"Zeit (min)","yl":"gebildetes Produkt (mg)"}
+Q Die Abbildung zeigt, wie viel Produkt bei einer Enzymreaktion bis zum jeweiligen Zeitpunkt entstanden ist. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Weil die Kurve gerade verläuft, entsteht das Produkt die ganze Zeit gleich schnell.
+B Zwischen 4 und 8 min entsteht mehr Produkt als zwischen 0 und 1 min.
+C Ab 2 min verdoppelt sich die Bildungsrate mit jedem weiteren Abschnitt.
+D Zwischen 4 und 8 min entstehen pro Minute 10 mg Produkt.
+E* Von 4 bis 8 min ist die mittlere Rate ein Viertel derjenigen von 0 bis 1 min.
+L Die Messpunkte sind gleich weit auseinander dargestellt, obwohl die Zeitabschnitte 1, 1, 2 und 4 min lang sind. Jeder Abschnitt bringt 10 mg; die mittleren Raten sind also 10, 10, 5 und 2,5 mg/min, und 2,5 : 10 = 1/4.
+K (40-30)/4/10 ~ 0.25
+a Die gerade Linie entsteht nur, weil die Zeitpunkte 0, 1, 2, 4 und 8 min gleich weit auseinander gezeichnet sind; die Raten sinken von 10 auf 2,5 mg/min.
+b In beiden Abschnitten entstehen je 10 mg Produkt, also gleich viel.
+c Die Rate sinkt von 10 auf 5 und dann auf 2,5 mg/min; sie halbiert sich, statt sich zu verdoppeln.
+d 10 mg entstehen im ganzen Abschnitt von 4 Minuten, also 2,5 mg pro Minute.
+
+#DT1
+I DT1-a2dbac
+Y source:ai-checked
+G {"t":"line","x":[0,1,2,3,4,5],"s":{"Geschwindigkeit":[0,4,6,8,10,10]},"xl":"Zeit nach dem Start (s)","yl":"Geschwindigkeit (m/s)"}
+Q Die Abbildung zeigt die Geschwindigkeit eines Sprinters nach dem Start. Um wie viele km/h nimmt seine Geschwindigkeit zwischen der 1. und der 3. Sekunde nach dem Start zu?
+A 4 km/h
+B 7,2 km/h
+C 21,6 km/h
+D 28,8 km/h
+E* 14,4 km/h
+L Nach 1 s sind es 4 m/s, nach 3 s 8 m/s: Zunahme 4 m/s. 1 m/s = 3,6 km/h, also 4 · 3,6 = 14,4 km/h.
+K (8-4)*3.6 ~ 14.4
+a 4 ist die Zunahme in m/s; die Einheit wurde nicht umgerechnet.
+b 7,2 km/h ist die Zunahme je Sekunde, nicht über die zwei Sekunden.
+c 21,6 km/h entspricht 6 m/s, dem Wert nach 2 s, nicht der Zunahme.
+d 28,8 km/h entspricht 8 m/s, dem Wert nach 3 s; die Zunahme ist die Differenz zum Wert nach 1 s.
+
+#DT1
+I DT1-bc7d60
+Y source:ai-checked
+G {"t":"line","x":[0,2,4,6,8],"s":{"Aktivität":[80,40,20,10,5]},"xl":"Zeit (h)","yl":"Aktivität des Tracers (MBq)"}
+Q Die Abbildung zeigt, wie die Aktivität eines radioaktiven Tracers abnimmt. Wie viele Minuten vergehen, bis die Aktivität von 50 % auf 12,5 % des Anfangswerts gefallen ist?
+A 120 min
+B 4 min
+C* 240 min
+D 360 min
+E 400 min
+L 50 % des Anfangswerts (80 MBq) sind 40 MBq, erreicht nach 2 h; 12,5 % sind 10 MBq, erreicht nach 6 h. Dazwischen liegen 4 h = 240 min.
+K (6-2)*60 ~ 240
+a 120 min (2 h) reichen nur für eine Halbierung, von 50 % auf 25 %.
+b 4 ist die Zeit in Stunden; gefragt sind Minuten.
+d 360 min (6 h) rechnen vom Anfangswert an statt von 50 %.
+e 400 min ergibt sich, wenn man eine Stunde mit 100 statt 60 Minuten rechnet.
+
+#DT1
+I DT1-9fb993
+Y source:ai-checked
+G {"t":"table","h":["Läuferin","Strecke (km)","Zeit"],"r":[["Frieda",5,"26 min"],["Greta",10,"0,9 h"],["Hanna",3,"15 min"],["Ida",8,"0,6 h"],["Jule",12,"1 h 6 min"]]}
+Q Die Tabelle zeigt einen Trainingslauf von fünf Läuferinnen. Welche Läuferin hatte die höchste mittlere Geschwindigkeit?
+A Frieda
+B Greta
+C Hanna
+D* Ida
+E Jule
+L Zeit je Kilometer: Frieda 26 : 5 = 5,2 min; Greta 54 : 10 = 5,4 min (0,9 h = 54 min); Hanna 15 : 3 = 5,0 min; Ida 36 : 8 = 4,5 min (0,6 h = 36 min, nicht 60 min); Jule 66 : 12 = 5,5 min. Ida braucht je Kilometer am wenigsten Zeit.
+K 0.6*60/8 ~ 4.5
+a Frieda braucht 5,2 min je Kilometer, mehr als Ida.
+b Greta läuft weit, braucht aber 5,4 min je Kilometer (0,9 h = 54 min).
+c Hanna hat die kürzeste Zeit, läuft aber auch die kürzeste Strecke: 5,0 min je Kilometer.
+e Jule läuft am weitesten, braucht aber 5,5 min je Kilometer.
+
+#DT1
+I DT1-022f30
+Y source:ai-checked
+G {"t":"table","h":["Brunnen","Nitrat (mg/l)"],"r":[["1",12],["2",38],["3",55],["4",49],["5",71],["6",50],["7",4]],"cap":"Grenzwert für Nitrat: 0,05 g/l"}
+Q Wie viele der Brunnen aus der Tabelle überschreiten den Grenzwert?
+A keiner
+B* zwei
+C drei
+D sechs
+E alle sieben
+L 0,05 g/l = 50 mg/l. Darüber liegen nur Brunnen 3 (55 mg/l) und Brunnen 5 (71 mg/l). Brunnen 6 liegt genau auf dem Grenzwert und überschreitet ihn nicht.
+K 0.05*1000 ~ 50
+a Keiner ergibt sich, wenn man 0,05 g/l falsch in 500 mg/l umrechnet.
+c Drei zählt Brunnen 6 mit, der den Grenzwert nur erreicht.
+d Sechs ergibt sich mit einem Grenzwert von 5 mg/l: Das Komma wurde um eine Stelle verschoben.
+e Wer 0,05 g/l irrtümlich als 0,05 mg/l liest, zählt alle sieben Brunnen.
+
+#DT2
+I DT2-a37f60
+Y source:ai-checked
+G {"t":"line","x":[0,2,4,8,16],"s":{"Geschwindigkeit":[0,40,60,70,75]},"xl":"Substratkonzentration (mmol/l)","yl":"Reaktionsgeschwindigkeit (µmol/min)"}
+Q Die Abbildung zeigt die Geschwindigkeit einer Enzymreaktion bei verschiedenen Substratkonzentrationen. Welche Aussage lässt sich aus der Abbildung ableiten?
+A* Von 8 auf 16 mmol/l steigt die Geschwindigkeit um weniger als 10 %.
+B Die Reaktionsgeschwindigkeit ist der Substratkonzentration proportional.
+C Zwischen 4 und 8 mmol/l steigt die Geschwindigkeit stärker als zwischen 2 und 4 mmol/l.
+D Jede Verdopplung der Konzentration erhöht die Geschwindigkeit um denselben Betrag.
+E Bei 32 mmol/l erreicht die Geschwindigkeit 80 µmol/min.
+L Von 8 auf 16 mmol/l steigt der Wert von 70 auf 75 µmol/min, also um 5 : 70 ≈ 7 %. Die Kurve flacht mit steigender Konzentration ab.
+K 5/70 ~ 0.0714
+b Proportional hieße: doppelte Konzentration, doppelte Geschwindigkeit. Von 2 auf 4 mmol/l steigt der Wert aber nur von 40 auf 60 µmol/min.
+c Zwischen 4 und 8 mmol/l steigt der Wert um 10, zwischen 2 und 4 mmol/l um 20 µmol/min.
+d Die Zuwächse je Verdopplung (2 → 4, 4 → 8, 8 → 16 mmol/l) betragen 20, 10 und 5 µmol/min; sie werden kleiner.
+e Für 32 mmol/l enthält die Abbildung keinen Messwert; sie endet bei 16 mmol/l.
+
+#DT2
+I DT2-8170d6
+Y source:ai-checked
+G {"t":"line","x":[50,100,150,200,250],"s":{"Herzfrequenz":[100,110,120,130,140]},"xl":"Leistung (W)","yl":"Herzfrequenz (1/min)","y":[80,150]}
+Q Die Abbildung zeigt die Herzfrequenz eines Radfahrers bei steigender Leistung. Um wie viel Prozent steigt die Herzfrequenz, wenn die Leistung von 100 auf 200 W verdoppelt wird?
+A um 100 %
+B um 20 %
+C um etwa 15 %
+D* um etwa 18 %
+E um 40 %
+L Bei 100 W sind es 110/min, bei 200 W 130/min: ein Anstieg um 20 Schläge, 20 : 110 ≈ 0,18. Die Herzfrequenz steigt linear, aber nicht proportional: Doppelte Leistung bringt nicht die doppelte Herzfrequenz.
+K 20/110 ~ 0.1818
+a Bei proportionalem Zusammenhang würde eine Verdopplung der Leistung die Herzfrequenz verdoppeln (+100 %); hier steigt sie nur von 110 auf 130/min.
+b 20 ist der Anstieg in Schlägen pro Minute, kein Prozentwert.
+c 20 : 130 ≈ 15 % bezieht den Anstieg auf den Endwert statt auf den Ausgangswert.
+e 40 % ist der Anstieg über den ganzen Bereich von 50 bis 250 W (von 100 auf 140/min).
+
+#DT2
+I DT2-6a3398
+Y source:ai-checked
+G {"t":"line","x":[60,70,80,90,100,110,120],"s":{"Leistung":[280,320,360,380,360,320,260]},"xl":"Trittfrequenz (U/min)","yl":"Leistung (W)","y":[240,400]}
+Q Die Abbildung zeigt die Leistung einer Radfahrerin bei kurzen Maximaltests mit verschiedenen Trittfrequenzen. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Die Leistung ist bei 70 und bei 120 U/min gleich groß.
+B Zwischen 60 und 90 U/min steigt die Leistung in jedem der drei Abschnitte um denselben Betrag.
+C Ab 90 U/min sinkt die Leistung in jedem weiteren Abschnitt um jeweils 20 W.
+D Bei 95 U/min ist die Leistung höher als bei 90 U/min.
+E* Von 100 auf 120 U/min sinkt die Leistung um mehr Watt, als sie von 60 auf 80 U/min steigt.
+L Von 100 auf 120 U/min fällt die Leistung von 360 auf 260 W, also um 100 W. Von 60 auf 80 U/min steigt sie von 280 auf 360 W, also nur um 80 W. Gefragt ist der Betrag in Watt, nicht die prozentuale Änderung.
+K 360-260 ~ 100
+a Bei 70 U/min sind es 320 W, bei 120 U/min nur 260 W.
+b Die Anstiege betragen 40, 40 und 20 W.
+c Die Abnahmen betragen 20, 40 und 60 W.
+d 95 U/min wurde nicht gemessen; der höchste gemessene Wert liegt bei 90 U/min.
+
+#DT2
+I DT2-9e6856
+Y source:ai-checked
+G {"t":"line","x":[0,1,2,4,6,8,12],"s":{"schnell freisetzend":[0,8,6,4,2,1,0.5],"Retard":[0,2,3,4,4,3,2]},"xl":"Zeit nach der Einnahme (h)","yl":"Konzentration im Blut (mg/l)"}
+Q Die Abbildung zeigt die Wirkstoffkonzentration im Blut nach getrennter Einnahme zweier Zubereitungen desselben Wirkstoffs (jede Kurve gehört zu einer eigenen Einnahme). Welche Aussage lässt sich aus der Abbildung ableiten?
+A* Ab 6 Stunden liegt das Retardpräparat an jedem Messpunkt über dem anderen Präparat.
+B Das schnell freisetzende Präparat liegt zu jedem Messzeitpunkt über dem Retardpräparat.
+C Beide Präparate erreichen ihren höchsten Wert zum selben Zeitpunkt.
+D Der höchste Wert des Retardpräparats beträgt ein Viertel des höchsten Werts des anderen.
+E Nach 12 Stunden ist von beiden Präparaten kein Wirkstoff mehr im Blut.
+L Bei 4 h sind beide Werte gleich (4 mg/l), danach liegt das Retardpräparat höher: nach 6 h 4 gegen 2, nach 8 h 3 gegen 1, nach 12 h 2 gegen 0,5 mg/l.
+b Ab 6 Stunden liegt das Retardpräparat höher; bei 4 Stunden sind beide gleich.
+c Das schnell freisetzende Präparat erreicht sein Maximum nach 1 h (8 mg/l), das Retardpräparat erst nach 4 und 6 h (4 mg/l).
+d 4 : 8 ist die Hälfte, nicht ein Viertel.
+e Nach 12 Stunden werden noch 0,5 und 2 mg/l gemessen.
+
+#DT2
+I DT2-c4c3f4
+Y source:ai-checked
+G {"t":"line","x":[0,2,4,6,8,10,12],"s":{"Temperatur":[20,20,18,14,8,6,4]},"xl":"Wassertiefe (m)","yl":"Wassertemperatur (°C)","y":[4,20]}
+Q Die Abbildung zeigt die Wassertemperatur eines Sees an einem Sommertag in verschiedenen Tiefen. Zwischen welchen Tiefen nimmt die Temperatur je Meter am stärksten ab?
+A* zwischen 6 und 8 m
+B zwischen 4 und 6 m
+C zwischen 0 und 2 m
+D zwischen 8 und 12 m
+E zwischen 2 und 4 m
+L Die Abnahmen je 2-m-Abschnitt betragen 0, 2, 4, 6, 2 und 2 °C. Am stärksten fällt die Temperatur zwischen 6 und 8 m: um 6 °C, also 3 °C je Meter.
+K (14-8)/2 ~ 3
+b Hier sinkt die Temperatur um 4 °C, also um 2 °C je Meter.
+c Hier bleibt die Temperatur gleich (20 °C).
+d Von 8 bis 12 m sinkt die Temperatur zwar um 4 °C, aber auf 4 m, also nur um 1 °C je Meter.
+e Hier sinkt die Temperatur nur um 2 °C, also um 1 °C je Meter.
+
+#DT2
+I DT2-c4ea02
+Y source:ai-checked
+G {"t":"line","x":[0,2,4,6,8],"s":{"Farbstoff P":[0,0.2,0.4,0.6,0.8],"Farbstoff Q":[0.1,0.2,0.3,0.4,0.5]},"xl":"Konzentration (mg/l)","yl":"Extinktion"}
+Q Die Abbildung zeigt die gemessene Extinktion zweier Farbstofflösungen bei verschiedenen Konzentrationen, ohne Abzug des Blindwerts. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Bei beiden Farbstoffen ist die Extinktion der Konzentration proportional.
+B Die Extinktion von Farbstoff Q steigt je mg/l Konzentration stärker als die von Farbstoff P.
+C Bei 4 mg/l haben beide Farbstoffe dieselbe Extinktion.
+D Bei Farbstoff Q ist die Extinktion bei 8 mg/l viermal so hoch wie bei 2 mg/l.
+E* Nur bei P bewirkt jede gezeigte Verdopplung der Konzentration doppelte Extinktion.
+L P: 0,2 bei 2 mg/l, 0,4 bei 4 mg/l, 0,8 bei 8 mg/l, also proportional. Q: 0,2 bei 2 mg/l, aber nur 0,3 bei 4 mg/l; Q steigt linear, beginnt aber bei 0,1 und ist deshalb nicht proportional.
+a Farbstoff Q hat schon bei 0 mg/l eine Extinktion von 0,1; seine Werte verdoppeln sich bei doppelter Konzentration nicht.
+b Q steigt um 0,05 je mg/l, P um 0,1 je mg/l.
+c Bei 4 mg/l: P 0,4, Q 0,3. Gleich sind die Werte nur bei 2 mg/l.
+d Bei Q ist 0,5 : 0,2 = 2,5. Viermal so hoch ist der Wert nur bei P (0,8 : 0,2).
+
+#DT2
+I DT2-23f883
+Y format:i-iii source:ai-checked
+G {"t":"line","x":[6,9,12,15,18,21],"s":{"Ozon":[40,80,120,160,140,80]},"xl":"Uhrzeit (h)","yl":"Ozon (µg/m³)"}
+Q Die Abbildung zeigt die Ozonkonzentration an einer Messstation im Verlauf eines Sommertags. Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Von 6 bis 15 Uhr steigt die Konzentration in jedem Abschnitt um denselben Betrag.
+S Von 18 bis 21 Uhr sinkt die Konzentration stärker als von 15 bis 18 Uhr.
+S Der höchste gemessene Wert ist viermal so hoch wie der Wert um 21 Uhr.
+A nur I
+B* nur I und II
+C nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Von 6 bis 15 Uhr steigt der Wert in jedem Dreistundenabschnitt um 40 µg/m³ (40, 80, 120, 160). II ist ableitbar: Von 15 bis 18 Uhr sinkt der Wert um 20, von 18 bis 21 Uhr um 60 µg/m³. III ist nicht ableitbar: 160 : 80 = 2; viermal so hoch ist er nur wie der Wert um 6 Uhr (40 µg/m³). Ableitbar sind also I und II.
+a II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Punkte statt der Abnahmen.
+c II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Punkte statt der Abnahmen. III ist nicht ableitbar. Wer III zählt, verwechselt den Wert um 21 Uhr mit dem um 6 Uhr.
+d I ist ableitbar. Wer I verwirft, liest die Punkte ungenau ab oder hält den gleichmäßigen Anstieg für beschleunigt. III ist nicht ableitbar. Wer III zählt, verwechselt den Wert um 21 Uhr mit dem um 6 Uhr.
+e III ist nicht ableitbar. Wer III zählt, verwechselt den Wert um 21 Uhr mit dem um 6 Uhr.
+
+#DT2
+I DT2-47939b
+Y source:ai-checked
+G {"t":"bar","x":["1","2","3","4","5"],"s":{"Zunahme":[0.8,0.6,0.4,0.2,0.1]},"xl":"Trainingsmonat","yl":"Zunahme der Muskelmasse (kg)"}
+Q Die Abbildung zeigt, um wie viel die Muskelmasse einer Person in jedem Monat eines Krafttrainings zugenommen hat. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Ab dem 2. Monat nimmt die Muskelmasse wieder ab.
+B* In allen fünf Monaten nimmt die Masse zu, ab dem 2. Monat jeweils um weniger als im Vormonat.
+C Im 1. Monat ist die Muskelmasse am größten.
+D Nach fünf Monaten ist die Muskelmasse insgesamt um 0,8 kg gestiegen.
+E Am Ende des 5. Monats liegt die Muskelmasse nur noch 0,1 kg über ihrem Ausgangswert vor dem Training.
+L Jede Säule zeigt einen Zuwachs, keinen Bestand. Alle Zuwächse sind positiv (0,8; 0,6; 0,4; 0,2; 0,1 kg) und werden kleiner. Insgesamt sind es 2,1 kg.
+K 0.8+0.6+0.4+0.2+0.1 ~ 2.1
+a Kleinere Säulen bedeuten kleinere Zuwächse; die Masse nimmt weiter zu.
+c Im 1. Monat ist der Zuwachs am größten; die Masse selbst ist am Ende des 5. Monats am größten.
+d 0,8 kg ist nur der Zuwachs im 1. Monat; insgesamt sind es 2,1 kg.
+e 0,1 kg ist der Zuwachs im 5. Monat; gegenüber dem Ausgangswert sind es 2,1 kg.
+
+#DT2
+I DT2-a6ff97
+Y source:ai-checked
+X Außer Zufluss und Verdunstung soll sich das Wasservolumen des Sees durch nichts ändern.
+G {"t":"bar","x":["April","Mai","Juni","Juli","August","September"],"s":{"Zufluss":[8,7,6,5,4,5],"Verdunstung":[2,4,5,7,7,5]},"xl":"","yl":"Wassermenge (Mio. m³ je Monat)"}
+Q Die Abbildung zeigt Zufluss und Verdunstung eines Sees in sechs Monaten. Am Ende welches Monats war das Wasservolumen des Sees am größten?
+A April
+B Mai
+C* Juni
+D Juli
+E September
+L Monatliche Änderung in Mio. m³: April +6, Mai +3, Juni +1, Juli −2, August −3, September 0. Bis Ende Juni wächst das Volumen, danach sinkt es oder bleibt gleich.
+K 6+3+1 ~ 10
+a Im April ist der Überschuss am größten, das Volumen wächst aber auch im Mai und Juni weiter.
+b Auch im Juni fließt noch mehr zu (6), als verdunstet (5).
+d Im Juli verdunstet mehr (7), als zufließt (5); das Volumen sinkt.
+e Im September bleibt das Volumen gleich, nachdem es im Juli und August um 5 Mio. m³ gesunken ist.
+
+#DT2
+I DT2-a04c69
+Y source:ai-checked
+G {"t":"table","h":["Alter (Jahre)","Körpergröße (cm)"],"r":[[0,50],[1,75],[2,87],[4,102],[6,115],[10,138]]}
+Q Die Tabelle zeigt die Körpergröße eines Kindes zu verschiedenen Zeitpunkten. In welchem Abschnitt ist das mittlere Wachstum pro Jahr am geringsten?
+A zwischen Geburt und 1 Jahr
+B zwischen 1 und 2 Jahren
+C zwischen 2 und 4 Jahren
+D zwischen 4 und 6 Jahren
+E* zwischen 6 und 10 Jahren
+L Die mittleren jährlichen Zuwächse betragen der Reihe nach 25 cm, 12 cm, 7,5 cm, 6,5 cm und 5,75 cm. Am geringsten ist es zwischen 6 und 10 Jahren (23 cm in 4 Jahren).
+K 23/4 ~ 5.75
+a Im ersten Jahr wächst das Kind um 25 cm, am stärksten.
+b Hier ist der Zuwachs (12 cm) am kleinsten, er fällt aber in ein einziges Jahr.
+c 15 cm in 2 Jahren sind 7,5 cm je Jahr.
+d 13 cm in 2 Jahren sind 6,5 cm je Jahr.
+
+#DT3
+I DT3-a301a1
+Y source:ai-checked
+G {"t":"table","h":["Lebensmittel","Energie (kcal je 100 g)","Eiweiß (g je 100 g)"],"r":[["Magerquark",70,12],["Hähnchenbrust",110,23],["Linsen, gekocht",120,9],["Thunfisch in Öl",200,24],["Tofu",120,14],["Emmentaler",380,28]]}
+Q Welches Lebensmittel aus der Tabelle liefert je 100 kcal am meisten Eiweiß?
+A* Hähnchenbrust
+B Magerquark
+C Tofu
+D Thunfisch in Öl
+E Emmentaler
+L Eiweiß je 100 kcal = Eiweiß : Energie · 100. Magerquark 17,1 g, Hähnchenbrust 20,9 g, Linsen 7,5 g, Thunfisch 12 g, Tofu 11,7 g, Emmentaler 7,4 g.
+K 23/110*100 ~ 20.9
+b Magerquark hat die wenigsten Kalorien, liefert aber nur 17,1 g Eiweiß je 100 kcal.
+c Tofu liefert zwar je 100 g mehr Eiweiß als Magerquark, je 100 kcal aber nur 11,7 g.
+d Thunfisch hat viel Eiweiß je 100 g, wegen der 200 kcal aber nur 12 g je 100 kcal.
+e Emmentaler hat am meisten Eiweiß je 100 g, wegen der 380 kcal aber nur 7,4 g je 100 kcal.
+
+#DT3
+I DT3-48bb82
+Y source:ai-checked
+G {"t":"table","h":["Trainingsbereich","Herzfrequenz (% des Maximums)"],"r":[["Regeneration","unter 60"],["Grundlage 1","60 bis unter 70"],["Grundlage 2","70 bis unter 80"],["Entwicklung","80 bis unter 90"],["Spitze","90 und mehr"]],"cap":"Trainingsbereiche einer Läuferin mit einer maximalen Herzfrequenz von 190/min"}
+Q In welchem Bereich aus der Tabelle trainiert die Läuferin bei einer Herzfrequenz von 152 pro Minute?
+A Regeneration
+B Grundlage 1
+C Grundlage 2
+D* Entwicklung
+E Spitze
+L 152 : 190 = 0,80, also genau 80 % des Maximums. 80 % gehört zum Bereich „80 bis unter 90“, also zur Entwicklung: Genau 80 % gehören nicht mehr zu „70 bis unter 80“.
+K 152/190 ~ 0.8
+a Unter 60 % wären weniger als 114 Schläge pro Minute; 38 (= 190 − 152) ist kein Prozentwert.
+b 60 bis unter 70 % sind 114 bis unter 133 Schläge pro Minute.
+c Der Bereich reicht nur bis unter 80 %; genau 80 % gehören schon zum nächsten.
+e Ab 90 % wären es mindestens 171 Schläge pro Minute.
+
+#DT3
+I DT3-d27367
+Y format:i-iii source:ai-checked
+G {"t":"table","h":["Person","Körpermasse (kg)","maximale Sauerstoffaufnahme (l/min)"],"r":[["P",60,"3,0"],["Q",75,"3,6"],["R",90,"4,5"],["S",50,"2,8"]]}
+Q Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S P und R haben je kg Körpermasse dieselbe maximale Sauerstoffaufnahme.
+S Q hat je kg Körpermasse den niedrigsten Wert der vier Personen.
+S Die Person mit der höchsten absoluten Sauerstoffaufnahme hat auch je kg Körpermasse den höchsten Wert.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: P: 3000 : 60 = 50, R: 4500 : 90 = 50 ml/(kg·min). II ist ableitbar: Q: 3600 : 75 = 48 ml/(kg·min), weniger als P und R (je 50) und S (56). III ist nicht ableitbar: R hat mit 4,5 l/min den höchsten absoluten Wert, je kg erreicht R 4500 : 90 = 50 ml/(kg·min), S dagegen 2800 : 50 = 56 ml/(kg·min). Ableitbar sind also I und II.
+a II ist ableitbar. Wer II verwirft, verrechnet sich bei 3600 : 75 oder hält wegen des mittleren absoluten Werts eine andere Person für die schwächste.
+b I ist ableitbar. Wer I verwirft, vergleicht nur die absoluten Werte 3,0 und 4,5 l/min.
+d II ist ableitbar. Wer II verwirft, verrechnet sich bei 3600 : 75 oder hält wegen des mittleren absoluten Werts eine andere Person für die schwächste. III ist nicht ableitbar. Wer III zählt, setzt den absoluten Wert mit dem auf die Körpermasse bezogenen gleich.
+e III ist nicht ableitbar. Wer III zählt, setzt den absoluten Wert mit dem auf die Körpermasse bezogenen gleich.
+
+#DT3
+I DT3-e221bb
+Y source:ai-checked
+G {"t":"table","h":["Blutgruppe","Rhesus positiv","Rhesus negativ"],"r":[["A",370,70],["B",90,20],["AB",40,10],["0",340,60]]}
+Q Die Tabelle zeigt die Blutgruppen von 1000 Blutspendern. Bei welcher Blutgruppe ist der Anteil der Rhesus-negativen Personen am größten?
+A bei Blutgruppe A
+B bei Blutgruppe B
+C bei Blutgruppe 0
+D* bei Blutgruppe AB
+E bei allen gleich groß
+L Anteil Rhesus negativ je Blutgruppe: A 70 : 440 ≈ 16 %, B 20 : 110 ≈ 18 %, AB 10 : 50 = 20 %, 0 60 : 400 = 15 %.
+K 10/50 ~ 0.2
+a Gruppe A hat die meisten Rhesus-negativen Personen (70), aber auch die meisten insgesamt: 16 %.
+b 20 : 110 ≈ 18 %, knapp weniger als bei AB.
+c 60 : 400 = 15 %, der kleinste Anteil.
+e Die Anteile liegen zwischen 15 und 20 % und sind verschieden.
+
+#DT3
+I DT3-8cd7ff
+Y source:ai-checked
+X Gewertet wird für jeden Springer die Summe seiner beiden weitesten gültigen Versuche.
+G {"t":"table","h":["Springer","1. Versuch (cm)","2. Versuch (cm)","3. Versuch (cm)"],"r":[["Arne",610,645,620],["Bodo",640,638,642],["Carl",590,650,"ungültig"],["Dirk",648,"ungültig",635],["Emil",644,647,649]]}
+Q Wer belegt nach der Tabelle den zweiten Platz?
+A Arne
+B Bodo
+C Carl
+D* Dirk
+E Emil
+L Summe der beiden weitesten gültigen Versuche: Emil 649 + 647 = 1296, Dirk 648 + 635 = 1283, Bodo 642 + 640 = 1282, Arne 645 + 620 = 1265, Carl 650 + 590 = 1240 cm. Ein ungültiger Versuch zählt nicht; wer nur zwei gültige hat, wird mit diesen beiden gewertet.
+K 648+635 ~ 1283
+a Arne hat mit 645 cm einen weiten Versuch, aber in der Summe nur 1265 cm.
+b Bodo liegt mit 1282 cm nur 1 cm hinter Dirk, also auf Platz 3.
+c Carl hat mit 650 cm den weitesten Einzelversuch; gewertet wird aber die Summe der zwei besten, und seine ist mit 1240 cm die kleinste.
+e Emil gewinnt mit 1296 cm.
+
+#DT3
+I DT3-a7aa59
+Y source:ai-checked
+G {"t":"table","h":["Tag","Station Nord","Station Mitte","Station Süd"],"r":[["Montag",32,48,41],["Dienstag",45,55,38],["Mittwoch",51,62,47],["Donnerstag",28,50,30],["Freitag",36,49,52]],"cap":"Feinstaub (µg/m³); Tagesgrenzwert 50 µg/m³, überschritten bei Werten über 50"}
+Q An wie vielen Tagen lag nach der Tabelle mindestens eine Station über dem Grenzwert?
+A an einem Tag
+B an zwei Tagen
+C* an drei Tagen
+D an vier Tagen
+E an fünf Tagen
+L Über 50 µg/m³ liegen: Dienstag (Mitte 55), Mittwoch (Nord 51, Mitte 62) und Freitag (Süd 52). Am Donnerstag erreicht Mitte genau 50; das ist keine Überschreitung.
+a Ein Tag ergibt sich, wenn man nur Tage zählt, an denen mehr als eine Station über dem Grenzwert liegt (Mittwoch).
+b Wer nur die Station Mitte betrachtet, zählt Dienstag und Mittwoch und übersieht die Überschreitung am Freitag an der Station Süd.
+d Vier zählt entweder den Donnerstag mit genau 50 mit oder zählt Überschreitungen statt Tage (Mittwoch doppelt).
+e Am Montag und am Donnerstag liegt keine Station über 50.
+
+#DT3
+I DT3-bd47fb
+Y source:ai-checked
+G {"t":"table","h":["Medikament","Dosis je Einnahme (mg)","Einnahmen pro Tag","Höchstdosis pro Tag (mg)"],"r":[["P",250,6,1200],["Q",500,4,3000],["R",400,3,1200],["S",100,2,300],["T",50,8,400]]}
+Q Bei welchem Medikament aus der Tabelle überschreitet die angegebene Einnahme die Höchstdosis pro Tag?
+A* P
+B Q
+C R
+D S
+E T
+L Tagesdosis = Dosis je Einnahme × Einnahmen pro Tag: P 1500, Q 2000, R 1200, S 200, T 400 mg. Nur bei P liegt sie über der Höchstdosis (1500 > 1200).
+K 250*6 ~ 1500
+b Q hat die höchste Einzeldosis, kommt aber nur auf 2000 von 3000 mg.
+c R erreicht mit 1200 mg genau die Höchstdosis, überschreitet sie aber nicht.
+d S hat zwar die kleinste Höchstdosis (300 mg), kommt mit 2 · 100 = 200 mg aber nicht an sie heran.
+e T wird am häufigsten eingenommen, erreicht mit 400 mg aber nur genau die Höchstdosis.
+
+#DT3
+I DT3-16e7c3
+Y source:ai-checked
+G {"t":"table","h":["Mahlzeit","Kohlenhydrate (g)","Fett (g)","Eiweiß (g)"],"r":[["Frühstück",60,10,15],["Mittagessen",80,25,35],["Zwischenmahlzeit",30,12,5],["Abendessen",70,30,30]],"cap":"Je Gramm liefern Kohlenhydrate und Eiweiß 4 kcal, Fett 9 kcal"}
+Q In welcher Mahlzeit aus der Tabelle stammt der größte Anteil der Energie aus Fett?
+A Frühstück
+B Mittagessen
+C* Zwischenmahlzeit
+D Abendessen
+E in allen Mahlzeiten gleich
+L Energie in kcal und Fettanteil: Frühstück 240 + 90 + 60 = 390, davon 90 (≈ 23 %); Mittagessen 320 + 225 + 140 = 685, davon 225 (≈ 33 %); Zwischenmahlzeit 120 + 108 + 20 = 248, davon 108 (≈ 44 %); Abendessen 280 + 270 + 120 = 670, davon 270 (≈ 40 %).
+K 108/248 ~ 0.4355
+a Beim Frühstück stammen nur etwa 23 % der Energie aus Fett, der kleinste Anteil.
+b Das Mittagessen liefert insgesamt die meiste Energie (685 kcal), der Fettanteil beträgt aber nur etwa 33 %.
+d Das Abendessen enthält am meisten Fett (30 g), sein Fettanteil an der Energie beträgt aber nur etwa 40 %.
+e Die Anteile reichen von etwa 23 bis 44 % und sind verschieden.
+
+#DT3
+I DT3-2e4f37
+Y source:ai-checked
+G {"t":"table","h":["Salz","20 °C","40 °C","60 °C","80 °C"],"r":[["Kaliumnitrat",32,64,110,169],["Natriumchlorid",36,37,37,38],["Kaliumchlorid",34,40,46,51],["Ammoniumchlorid",37,46,55,66]],"cap":"Löslichkeit in g Salz je 100 g Wasser"}
+Q Eine bei 80 °C gesättigte Kaliumchloridlösung mit 50 g Wasser wird ohne Wasserverlust auf 40 °C abgekühlt. Wie viel Kaliumchlorid ist nach der Tabelle auskristallisiert, wenn sich das Lösungsgleichgewicht eingestellt hat?
+A 11 g
+B* 5,5 g
+C 25,5 g
+D 20 g
+E 22 g
+L Je 100 g Wasser lösen sich bei 80 °C 51 g, bei 40 °C 40 g; es fallen 11 g aus. Für 50 g Wasser ist es die Hälfte: 5,5 g.
+K (51-40)*50/100 ~ 5.5
+a 11 g gelten für 100 g Wasser; die Lösung enthält nur 50 g.
+c 25,5 g sind bei 80 °C in 50 g Wasser gelöst; das ist nicht die Masse, die ausfällt.
+d 20 g bleiben bei 40 °C in 50 g Wasser gelöst.
+e 22 g ergibt sich, wenn man den Unterschied von 11 g verdoppelt statt halbiert.
+
+#DT4
+I DT4-d1eb45
+Y source:ai-checked
+G {"t":"bar","x":["Mädchen","Jungen"],"s":{"2015":[15,25],"2025":[20,30]},"xl":"","yl":"Anteil mit genug Bewegung (%)"}
+Q Die Abbildung zeigt, welcher Anteil der Jugendlichen einer Region die Bewegungsempfehlung erfüllt. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Bei beiden Gruppen stieg der Anteil um 5 %.
+B* Bei den Mädchen stieg der Anteil um etwa 33 %, bei den Jungen um 20 %.
+C Bei den Mädchen stieg der Anteil um 25 %, bei den Jungen um etwa 17 %.
+D Bei den Jungen stieg der Anteil prozentual stärker, weil ihr Ausgangswert höher war.
+E Bei den Mädchen stieg der Anteil um 33 Prozentpunkte, bei den Jungen um 20.
+L Beide Anteile stiegen um 5 Prozentpunkte. Bezogen auf den Ausgangswert: Mädchen 5 : 15 ≈ 33 %, Jungen 5 : 25 = 20 %.
+K 5/15 ~ 0.3333
+a 5 ist der Anstieg in Prozentpunkten, nicht in Prozent.
+c 25 % und 17 % beziehen den Anstieg auf den Wert von 2025 statt auf den von 2015.
+d Gleicher Anstieg in Prozentpunkten bedeutet bei höherem Ausgangswert einen kleineren prozentualen Anstieg: 20 % gegen 33 %.
+e 33 und 20 sind die Anstiege in Prozent; in Prozentpunkten stiegen beide Anteile um 5.
+
+#DT4
+I DT4-9c9a99
+Y source:ai-checked
+G {"t":"bar","x":["Fußball (150 h)","Basketball (300 h)","Laufen (500 h)","Schwimmen (400 h)"],"s":{"Verletzungsrate":[6,4,2,1]},"xl":"","yl":"Verletzungen je 1000 Stunden"}
+Q Die Abbildung zeigt die Verletzungsrate in vier Sportarten eines Vereins; in Klammern stehen die Trainingsstunden aller Teilnehmenden zusammen je Woche. In welcher Sportart sind pro Woche die meisten Verletzungen zu erwarten?
+A Fußball
+B* Basketball
+C Laufen
+D Schwimmen
+E in allen gleich viele
+L Erwartete Verletzungen = Rate × Stunden : 1000. Fußball 6 · 0,15 = 0,9; Basketball 4 · 0,3 = 1,2; Laufen 2 · 0,5 = 1,0; Schwimmen 1 · 0,4 = 0,4.
+K 4*300/1000 ~ 1.2
+a Fußball hat die höchste Rate, wird aber nur 150 Stunden betrieben: 0,9 Verletzungen.
+c Laufen hat die meisten Stunden, aber eine niedrige Rate: 1,0 Verletzungen.
+d Schwimmen: 1 · 0,4 = 0,4, der kleinste Wert.
+e Die erwarteten Zahlen reichen von 0,4 bis 1,2.
+
+#DT4
+I DT4-beeef6
+Y source:ai-checked
+G {"t":"bar","x":["ohne Aufwärmprogramm","mit Aufwärmprogramm"],"s":{"Anteil":[12,9]},"xl":"","yl":"Spieler mit Muskelverletzung (%)","y":[6,12]}
+Q Die Abbildung zeigt, welcher Anteil der Spieler zweier Gruppen in einer Saison eine Muskelverletzung hatte. Um wie viel Prozent ist der Anteil mit Aufwärmprogramm niedriger als ohne?
+A* um 25 %
+B um 3 %
+C um 50 %
+D um etwa 33 %
+E um 25 Prozentpunkte
+L Ohne Programm 12 %, mit Programm 9 %: Unterschied 3 Prozentpunkte. Bezogen auf 12 %: 3 : 12 = 25 %. Die Achse beginnt bei 6 %; deshalb wirkt die rechte Säule halb so hoch.
+K 3/12 ~ 0.25
+b 3 ist der Unterschied in Prozentpunkten, nicht in Prozent.
+c Halb so hoch wirkt nur die sichtbare Säule, weil die Achse bei 6 % beginnt (3 gegen 6 Einheiten).
+d 3 : 9 ≈ 33 % bezieht den Unterschied auf den Anteil mit Programm statt auf den ohne.
+e Der Unterschied beträgt 3 Prozentpunkte; 25 ist der relative Unterschied in Prozent.
+
+#DT4
+I DT4-25c317
+Y source:ai-checked
+G {"t":"bar","x":["Person 1","Person 2","Person 3"],"s":{"Fettmasse":[15,20,15],"fettfreie Masse":[60,80,45]},"xl":"","yl":"Masse (kg)"}
+Q Welche Person aus der Abbildung hat den höchsten Körperfettanteil (Fettmasse in Prozent der Körpermasse)?
+A Person 1
+B Person 2
+C* Person 3
+D Person 1 und Person 2 gleich
+E alle drei gleich
+L Körpermasse = Fettmasse + fettfreie Masse. Person 1: 15 : 75 = 20 %, Person 2: 20 : 100 = 20 %, Person 3: 15 : 60 = 25 %.
+K 15/(15+45) ~ 0.25
+a Person 1: 15 : 75 = 20 %, weniger als Person 3.
+b Person 2 hat die größte Fettmasse, bei 100 kg Körpermasse aber nur 20 %.
+d Person 1 und 2 liegen zwar gleich (20 %), aber unter Person 3 (25 %).
+e Person 1 und Person 3 haben gleich viel Fett (15 kg), wegen verschiedener Körpermassen aber verschiedene Anteile.
+
+#DT4
+I DT4-458b86
+Y source:ai-checked
+G {"t":"bar","x":["Bioabfall","Papier","Kunststoff","Glas","Restmüll"],"s":{"2020":[15,10,10,5,10],"2025":[15,10,5,5,5]},"xl":"","yl":"Abfall (kg je Monat)","y":[0,20]}
+Q Die Abbildung zeigt die Abfallmengen eines Haushalts in zwei Jahren. Um wie viel ist der Anteil des Kunststoffs an der gesamten Abfallmenge von 2020 bis 2025 gesunken?
+A* um 7,5 Prozentpunkte
+B um 5 Prozentpunkte
+C um 37,5 Prozentpunkte
+D um 50 Prozentpunkte
+E um 12,5 Prozentpunkte
+L 2020: insgesamt 15 + 10 + 10 + 5 + 10 = 50 kg, Kunststoffanteil 10 : 50 = 20 %. 2025: insgesamt 15 + 10 + 5 + 5 + 5 = 40 kg, Anteil 5 : 40 = 12,5 %. Der Anteil sank um 7,5 Prozentpunkte.
+K 10/50*100-5/40*100 ~ 7.5
+b 5 ist der Rückgang der Kunststoffmenge in kg, kein Anteil.
+c 37,5 % ist der relative Rückgang des Anteils (7,5 : 20), keine Differenz in Prozentpunkten.
+d 50 % ist der relative Rückgang der Kunststoffmenge (von 10 auf 5 kg).
+e 12,5 % ist der Anteil im Jahr 2025, nicht der Rückgang.
+
+#DT4
+I DT4-c2d9ce
+Y source:ai-checked
+X Zu jeder Dosis gehört eine eigene Placebogruppe.
+G {"t":"bar","x":["10 mg","20 mg","40 mg"],"s":{"Wirkstoff":[6,10,16],"Placebo":[4,4,4]},"xl":"Tagesdosis","yl":"mit Nebenwirkungen (%)"}
+Q Die Abbildung zeigt den Anteil der Behandelten mit Nebenwirkungen. Bei welcher Dosis liegt der Anteil unter dem Wirkstoff um 150 % über dem Anteil unter Placebo?
+A bei 10 mg
+B* bei 20 mg
+C bei 40 mg
+D bei keiner der drei Dosen
+E bei 10 mg und bei 20 mg
+L „Um 150 % höher“ heißt: das 2,5-Fache. Bei 20 mg: 10 : 4 = 2,5. Bei 10 mg ist es das 1,5-Fache (um 50 % höher), bei 40 mg das 4-Fache (um 300 % höher).
+K 10/4 ~ 2.5
+a Bei 10 mg beträgt der Anteil 150 % des Placebowerts (6 : 4), er liegt also nur um 50 % darüber.
+c Bei 40 mg liegt der Anteil um 300 % über dem Placebowert (16 : 4 = 4).
+d Wer einen Anstieg um mehr als 100 % für unmöglich hält, verwechselt den relativen Anstieg mit dem Anteil der Betroffenen; bei 20 mg ist der Anteil 2,5-mal so hoch wie unter Placebo.
+e Bei 10 mg ist der Anteil 150 % so hoch wie unter Placebo, nicht um 150 % höher; das sind verschiedene Aussagen.
+
+#DT4
+I DT4-c3cc1e
+Y source:ai-checked
+G {"t":"table","h":["Schule","Schülerinnen und Schüler","davon im Sportverein (%)"],"r":[["A",100,70],["B",600,40],["C",300,20]]}
+Q Welcher Anteil aller Schülerinnen und Schüler der drei Schulen aus der Tabelle ist im Sportverein?
+A etwa 43 %
+B 40 %
+C* 37 %
+D 45 %
+E 63 %
+L Im Verein sind 70 + 240 + 60 = 370 von 1000, also 37 %. Der einfache Mittelwert der drei Prozentwerte übersieht, dass die Schulen verschieden groß sind.
+K (100*0.7+600*0.4+300*0.2)/1000 ~ 0.37
+a 43 % ist der ungewichtete Mittelwert von 70, 40 und 20 %.
+b 40 % ist der Anteil der größten Schule (und der mittlere der drei Werte), nicht der aller Schulen.
+d 45 % liegt in der Mitte zwischen dem höchsten und dem niedrigsten Anteil (70 und 20 %).
+e 63 % ist der Anteil derer, die nicht im Sportverein sind.
+
+#DT4
+I DT4-a6a253
+Y source:ai-checked
+G {"t":"table","h":["Lösung","Salz (g)","Wasser (g)"],"r":[["1",10,40],["2",30,170],["3",18,62],["4",45,255],["5",21,79]]}
+Q Wie groß ist der höchste Massenanteil an Salz unter den fünf Lösungen aus der Tabelle?
+A 15 %
+B 20 %
+C* 22,5 %
+D etwa 29 %
+E 21 %
+L Massenanteil = Salz : (Salz + Wasser). Lösung 1: 10 : 50 = 20 %, 2: 30 : 200 = 15 %, 3: 18 : 80 = 22,5 %, 4: 45 : 300 = 15 %, 5: 21 : 100 = 21 %. Der höchste ist 22,5 % (Lösung 3).
+K 18/(18+62) ~ 0.225
+a 15 % haben die Lösungen 2 und 4; Lösung 4 enthält zwar am meisten Salz, verteilt auf 300 g Lösung aber nur 15 %.
+b 20 % hat Lösung 1, weniger als Lösung 3.
+d 18 : 62 ≈ 29 % teilt durch die Wassermasse statt durch die Masse der ganzen Lösung.
+e 21 % hat Lösung 5, knapp weniger als 22,5 %.
+
+#DT4
+I DT4-018d97
+Y source:ai-checked
+G {"t":"line","x":[2000,2005,2010,2015,2020],"s":{"Anteil":[40,44,48,50,52]},"xl":"Jahr","yl":"Erwachsene mit Übergewicht (%)","y":[36,52]}
+Q Die Abbildung zeigt den Anteil der Erwachsenen mit Übergewicht in einer Region. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Von 2000 bis 2020 stieg der Anteil um 12 %.
+B Der Anteil hat sich von 2000 bis 2020 mehr als verdoppelt.
+C In jedem Fünfjahresabschnitt stieg der Anteil um gleich viele Prozentpunkte.
+D* Von 2000 bis 2020 stieg der Anteil um 12 Prozentpunkte, also um 30 %.
+E Von 2010 bis 2020 stieg der Anteil um 4 %, halb so stark wie von 2000 bis 2010.
+L Von 40 % auf 52 %: plus 12 Prozentpunkte. Bezogen auf 40 %: 12 : 40 = 30 %.
+K 12/40 ~ 0.3
+a 12 ist der Anstieg in Prozentpunkten; in Prozent sind es 30 %.
+b Die Achse beginnt bei 36 %: Die Linie steigt von 4 auf 16 Einheiten über dem Achsenbeginn, die Werte selbst aber nur von 40 auf 52 %.
+c Die Anstiege betragen 4, 4, 2 und 2 Prozentpunkte.
+e Von 2010 bis 2020 sind es 4 Prozentpunkte (etwa 8 %), nicht 4 %: Prozentpunkte wurden mit Prozent verwechselt.
+
+#DT5
+I DT5-c39fb4
+Y source:ai-checked
+G {"t":"bar","x":["unter 1 h","1 bis unter 2 h","2 bis unter 3 h","ab 3 h"],"s":{"Schlafdauer":[8.5,8,7.5,7]},"xl":"Bildschirmzeit am Abend","yl":"mittlere Schlafdauer (h)","y":[6,9]}
+Q Die Abbildung zeigt die mittlere Schlafdauer von Jugendlichen, eingeteilt nach ihrer Bildschirmzeit am Abend. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Bildschirmzeit am Abend verkürzt den Schlaf.
+B Jede Person mit mindestens 3 h Bildschirmzeit schläft weniger als jede Person mit unter 1 h.
+C In der Gruppe unter 1 h ist die Schlafdauer mehr als doppelt so lang wie in der Gruppe ab 3 h.
+D Mit jeder weiteren Stunde Bildschirmzeit sinkt die Schlafdauer um eine ganze Stunde.
+E* Gruppen mit mehr Bildschirmzeit am Abend schlafen im Mittel kürzer.
+L Die mittlere Schlafdauer sinkt von Gruppe zu Gruppe um je eine halbe Stunde (8,5 → 8 → 7,5 → 7 h). Das ist ein Zusammenhang zwischen Gruppenmittelwerten, keine nachgewiesene Ursache.
+a Die Abbildung zeigt einen Zusammenhang; ob die Bildschirmzeit die Ursache ist, lässt sich daraus nicht ableiten.
+b Es sind Mittelwerte; einzelne Personen können davon abweichen.
+c Die Achse beginnt bei 6 h; die Werte sind 8,5 und 7 h, nur die sichtbaren Säulen wirken so verschieden.
+d Die Gruppenmittelwerte unterscheiden sich jeweils um 0,5 h; eine Änderung je zusätzlicher Stunde Bildschirmzeit lässt sich aus Gruppen ohne genaue Werte nicht bestimmen.
+
+#DT5
+I DT5-3c53fa
+Y format:i-iii source:ai-checked
+G {"t":"bar","x":["Station A","Station B","Station C","Station D"],"s":{"Winter":[40,30,50,20],"Sommer":[30,30,30,20]},"xl":"","yl":"NO₂ (µg/m³)"}
+Q Die Abbildung zeigt die mittlere Stickstoffdioxidkonzentration an vier Messstationen im Winter und im Sommer. Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S An jeder Station ist der Wert im Winter höher als im Sommer.
+S Der größte Unterschied zwischen Winter und Sommer tritt an der Station mit dem höchsten Winterwert auf.
+S Der Mittelwert der vier Winterwerte liegt bei 40 µg/m³.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: An Station B und D sind Winter- und Sommerwert gleich; schon ein Gegenbeispiel widerlegt die Aussage. II ist ableitbar: Station C hat den höchsten Winterwert (50) und mit 20 µg/m³ den größten Unterschied (A 10, B und D 0). III ist nicht ableitbar: (40 + 30 + 50 + 20) : 4 = 35 µg/m³; 40 µg/m³ ist nur der Wert von Station A. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I zählt, schließt von den Stationen A und C auf alle. II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Säulen statt ihrer Differenzen.
+c I ist nicht ableitbar. Wer I zählt, schließt von den Stationen A und C auf alle.
+d III ist nicht ableitbar. Wer III zählt, nimmt den Wert einer einzelnen Station statt des Mittelwerts aller vier.
+e II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Säulen statt ihrer Differenzen.
+
+#DT5
+I DT5-d86be6
+Y source:ai-checked
+G {"t":"bar","x":["0 bis 1 h","2 bis 3 h","4 bis 5 h","6 bis 7 h"],"s":{"Laufzeit":[33,29,27,26]},"xl":"Training pro Woche (ganze Stunden)","yl":"mittlere Zeit für 5 km (min)","y":[25,33]}
+Q Die Abbildung zeigt die mittlere Laufzeit über 5 km in vier Gruppen von Freizeitläufern, eingeteilt nach ihrem wöchentlichen Training. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Wer sein Training von 1 auf 7 Stunden pro Woche steigert, läuft 5 km um 7 Minuten schneller.
+B Mit mehr als 7 Stunden Training pro Woche sinkt die mittlere Laufzeit unter 25 Minuten.
+C In der Gruppe 0 bis 1 h ist die Laufzeit etwa achtmal so lang wie in der Gruppe 6 bis 7 h.
+D* Von Gruppe zu Gruppe wird der Unterschied der mittleren Laufzeit kleiner.
+E Jede Person der Gruppe 6 bis 7 h läuft schneller als jede Person der Gruppe 4 bis 5 h.
+L Die Unterschiede zwischen benachbarten Gruppen betragen 4, 2 und 1 min. Mehr zeigt die Abbildung nicht: Es sind Mittelwerte verschiedener Gruppen, ohne Angaben über einzelne Personen oder über mehr als 7 Stunden Training.
+a Die Abbildung vergleicht verschiedene Personen; dass eine Person durch mehr Training um 7 min schneller wird, lässt sich daraus nicht ableiten.
+b Für Trainingszeiten über 7 h enthält die Abbildung keine Angaben.
+c Die Achse beginnt bei 25 min: Die Säulen ragen 8 und 1 Einheit darüber, die Werte sind aber 33 und 26 min.
+e Gezeigt sind Mittelwerte; die einzelnen Laufzeiten beider Gruppen können sich überschneiden.
+
+#DT5
+I DT5-a38673
+Y source:ai-checked
+G {"t":"bar","x":["Brokkoli","Paprika","Kohlrabi","Spinat"],"s":{"roh":[100,120,60,60],"gedämpft":[80,100,40,40],"gekocht":[60,80,40,20]},"xl":"","yl":"Vitamin C (mg je 100 g)"}
+Q Die Abbildung zeigt Messwerte für den Vitamin-C-Gehalt je 100 g von vier Gemüsearten nach unterschiedlicher Zubereitung. Alle Aussagen beziehen sich auf den Gehalt je 100 g. Welche der folgenden Aussagen wird durch die Abbildung widerlegt?
+A Gedämpftes Gemüse enthält nie weniger Vitamin C als gekochtes.
+B Paprika enthält in jeder Zubereitung am meisten Vitamin C.
+C Beim Spinat sinkt der Gehalt durch Kochen prozentual am stärksten.
+D* Gedämpft enthält jedes der vier Gemüse mehr Vitamin C als gekocht.
+E Gedämpfter Brokkoli enthält ein Fünftel weniger Vitamin C als roher Brokkoli.
+L Kohlrabi enthält gedämpft und gekocht gleich viel Vitamin C (40 mg je 100 g). Dieses eine Gegenbeispiel widerlegt die Aussage über „jedes“ Gemüse.
+a Die Aussage passt zu allen Werten: Gedämpft ist der Gehalt höher (Brokkoli, Paprika, Spinat) oder gleich (Kohlrabi); widerlegt wird sie nicht.
+b Paprika hat roh (120), gedämpft (100) und gekocht (80) jeweils den höchsten Wert; die Aussage stimmt.
+c Relativer Rückgang des Gehalts durch Kochen: Spinat 40 von 60 mg (etwa 67 %), Brokkoli 40 %, Paprika und Kohlrabi je etwa 33 %; die Aussage stimmt.
+e Von 100 auf 80 mg sind 20 % weniger, also ein Fünftel; die Aussage stimmt.
+
+#DT5
+I DT5-e803e1
+Y source:ai-checked
+G {"t":"line","x":[0,15,30,45,60],"s":{"ohne Trinken":[37.0,37.4,37.8,38.0,38.2],"mit Trinken":[37.0,37.2,37.4,37.6,37.6]},"xl":"Belastungsdauer (min)","yl":"Körperkerntemperatur (°C)","y":[37,38.2]}
+Q Die Abbildung zeigt die mittlere Körperkerntemperatur zweier Gruppen bei einer Belastung in der Hitze. Eine Gruppe trinkt während der Belastung, die andere nicht. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Ohne Trinken steigt die Temperatur in jedem Abschnitt um gleich viel.
+B* Nach 60 min ist der mittlere Anstieg ohne Trinken doppelt so groß wie mit Trinken.
+C Nach 90 Minuten hätte die Gruppe ohne Trinken 38,6 °C erreicht.
+D Nach 60 Minuten ist die Temperatur mit Trinken nur halb so hoch wie ohne Trinken.
+E Trinken bremst bei jeder einzelnen Person der Gruppe den Anstieg der Körperkerntemperatur.
+L Anstieg bis 60 min: ohne Trinken 38,2 − 37,0 = 1,2 °C, mit Trinken 37,6 − 37,0 = 0,6 °C; 1,2 : 0,6 = 2.
+K (38.2-37.0)/(37.6-37.0) ~ 2
+a Die Anstiege ohne Trinken betragen 0,4, 0,4, 0,2 und 0,2 °C.
+c 90 Minuten wurden nicht gemessen; die Abbildung endet bei 60 Minuten.
+d Die Werte sind 37,6 und 38,2 °C; halb so groß ist nur der Anstieg seit Beginn (0,6 gegen 1,2 °C), nicht die Temperatur.
+e Gezeigt sind Mittelwerte zweier Gruppen; über einzelne Personen sagt die Abbildung nichts.
+
+#DT5
+I DT5-d4bbc5
+Y source:ai-checked
+G {"t":"line","x":[0,5,10,20,40],"s":{"Wirkung (% des Maximums)":[0,30,50,70,80],"Nebenwirkungen (% der Behandelten)":[0,0,10,20,40]},"xl":"Dosis (mg)","yl":"Prozent"}
+Q Die Abbildung zeigt die Wirkung eines Medikaments in Prozent der größtmöglichen Wirkung und den Anteil der Behandelten mit Nebenwirkungen bei verschiedenen Dosen. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Die Wirkung ist der Dosis proportional: doppelte Dosis, doppelte Wirkung.
+B Bei einer Dosis von 80 mg würde die Wirkung 100 % des größtmöglichen Werts erreichen.
+C Bei 10 mg treten bei der Hälfte aller Behandelten Nebenwirkungen auf.
+D Ab 20 mg nimmt die Wirkung mit steigender Dosis wieder ab.
+E* Von 20 auf 40 mg steigen die Nebenwirkungen um mehr Prozentpunkte als die Wirkung.
+L Von 20 auf 40 mg steigt die Wirkung von 70 auf 80 % (plus 10 Prozentpunkte), der Anteil mit Nebenwirkungen von 20 auf 40 % (plus 20 Prozentpunkte).
+a Von 5 auf 10 mg steigt die Wirkung nur von 30 auf 50 %, von 20 auf 40 mg nur von 70 auf 80 %.
+b 80 mg wurde nicht untersucht; die Abbildung endet bei 40 mg.
+c 50 % ist bei 10 mg der Wert der Wirkung; Nebenwirkungen haben 10 % der Behandelten.
+d Die Wirkung steigt von 70 auf 80 %; die Kurve flacht ab, sinkt aber nicht.
+
+#DT5
+I DT5-8334f7
+Y source:ai-checked
+G {"t":"line","x":[1990,2000,2010,2020],"s":{"Stadt":[10,10.5,11,12],"Umland":[9,9,9.5,10]},"xl":"Jahr","yl":"Jahresmitteltemperatur (°C)","y":[8,12]}
+Q Die Abbildung zeigt die Jahresmitteltemperatur in einer Stadt und ihrem Umland. Welche Aussage lässt sich aus der Abbildung ableiten?
+A In beiden Gebieten liegt jeder Wert höher als der zuvor dargestellte.
+B Die Stadt ist wärmer als das Umland, weil sie dichter bebaut ist.
+C Im Jahr 2030 wird die Stadt eine Jahresmitteltemperatur von 12,5 °C haben.
+D* Die Differenz Stadt minus Umland ist 2020 doppelt so groß wie 1990.
+E Das Umland erwärmte sich von 1990 bis 2020 stärker als die Stadt.
+L 1990: 10 − 9 = 1 °C; 2020: 12 − 10 = 2 °C. Der Abstand hat sich verdoppelt.
+K (12-10)/(10-9) ~ 2
+a Im Umland ist der Wert für 2000 gleich dem für 1990 (9 °C).
+b Eine Ursache zeigt die Abbildung nicht; die Bebauung kommt darin nicht vor.
+c 2030 liegt außerhalb der Messwerte; die Abbildung endet 2020.
+e Das Umland erwärmte sich um 1 °C, die Stadt um 2 °C.
+
+#DT5
+I DT5-6d1133
+Y source:ai-checked
+G {"t":"line","x":[0,10,20,30,40],"s":{"Sauerstoff":[14,11,9,8,7]},"xl":"Wassertemperatur (°C)","yl":"gelöster Sauerstoff (mg/l)","y":[6,14]}
+Q Die Abbildung zeigt die Sättigungskonzentration von Sauerstoff in Süßwasser bei gleichbleibendem Luftdruck in Abhängigkeit von der Temperatur. Welche Aussage lässt sich aus der Abbildung ableiten?
+A* Bei 0 °C löst sich doppelt so viel Sauerstoff wie bei 40 °C.
+B Der gelöste Sauerstoff nimmt linear mit der Temperatur ab.
+C Bei 0 °C löst sich etwa achtmal so viel Sauerstoff wie bei 40 °C.
+D Bei 20 °C löst sich halb so viel Sauerstoff wie bei 10 °C.
+E Fische brauchen in 30 °C warmem Wasser mehr Sauerstoff als in kaltem.
+L Bei 0 °C sind es 14 mg/l, bei 40 °C 7 mg/l: 14 : 7 = 2.
+K 14/7 ~ 2
+b Die Abnahmen je 10 °C betragen 3, 2, 1 und 1 mg/l; die Kurve ist nicht gerade.
+c Die Achse beginnt bei 6 mg/l: Die Punkte liegen 8 und 1 Einheit darüber, die Werte sind aber 14 und 7 mg/l.
+d Bei 10 °C sind es 11, bei 20 °C 9 mg/l; das ist nicht die Hälfte.
+e Über den Sauerstoffbedarf von Fischen sagt die Abbildung nichts.
+
+#DT5
+I DT5-b646e4
+Y format:i-iii source:ai-checked
+G {"t":"table","h":["Kurs","Vorwissen","Teilnehmende","bestanden"],"r":[["P","mit",80,72],["P","ohne",20,10],["Q","mit",20,19],["Q","ohne",80,48]]}
+Q Die Tabelle zeigt die Ergebnisse einer Prüfung nach zwei Vorbereitungskursen, getrennt nach Vorwissen. Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S In beiden Teilgruppen (mit und ohne Vorwissen) ist die Bestehensquote in Kurs Q höher als in Kurs P.
+S Insgesamt bestehen in Kurs P mehr Teilnehmende als in Kurs Q.
+S Die Teilnahme an Kurs Q bewirkt eine höhere Bestehenswahrscheinlichkeit als die Teilnahme an Kurs P.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Mit Vorwissen bestehen in Q 95 % (19 von 20), in P 90 % (72 von 80); ohne Vorwissen in Q 60 % (48 von 80), in P 50 % (10 von 20). II ist ableitbar: In P bestehen 72 + 10 = 82 von 100, in Q 19 + 48 = 67 von 100, weil Q vor allem Teilnehmende ohne Vorwissen hat. III ist nicht ableitbar: Ob der Kurs die Ursache der Unterschiede ist, zeigt die Tabelle nicht; die Kurse unterscheiden sich schon in ihrer Zusammensetzung. Ableitbar sind also I und II.
+b II ist ableitbar. Wer II verwirft, überträgt das Ergebnis der Teilgruppen auf die Gesamtzahl. III ist nicht ableitbar. Wer III zählt, deutet einen Unterschied der Quoten als Wirkung des Kurses.
+c I ist ableitbar. Wer I verwirft, schließt von den Gesamtzahlen auf die Teilgruppen. III ist nicht ableitbar. Wer III zählt, deutet einen Unterschied der Quoten als Wirkung des Kurses.
+d III ist nicht ableitbar. Wer III zählt, deutet einen Unterschied der Quoten als Wirkung des Kurses.
+e I ist ableitbar. Wer I verwirft, schließt von den Gesamtzahlen auf die Teilgruppen. II ist ableitbar. Wer II verwirft, überträgt das Ergebnis der Teilgruppen auf die Gesamtzahl.
