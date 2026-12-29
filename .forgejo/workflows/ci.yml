@@ -148,7 +148,9 @@ jobs:
           git -c http.extraHeader="Authorization: Basic $auth" fetch -q --depth 1 origin "${{ github.sha }}"
           GIT_LFS_SKIP_SMUDGE=1 git checkout -q FETCH_HEAD
           git lfs version >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs; }
-          git -c http.extraHeader="Authorization: Basic $auth" lfs pull
+          # Only for Forgejo's address: git-lfs would also send a plain extraHeader to the object
+          # storage's signed download links, which refuse a request with two kinds of auth.
+          git -c "http.${{ github.server_url }}/.extraHeader=Authorization: Basic $auth" lfs pull
           head -c 4 content/courses/tmsnat/figures/external/tierzelle.png | grep -q PNG || { echo "Git LFS objects missing"; exit 1; }
 
       # Only a plain version tag (v1.2.3) names an image: a tag name is not trusted shell text.
