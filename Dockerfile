@@ -23,6 +23,9 @@ COPY app/ ./
 COPY --from=content /src/app/src/data.json src/data.json
 COPY --from=content /src/app/src/markup.css src/markup.css
 COPY --from=content /src/app/public/figures/ public/figures/
+# KaTeX's and highlight.js's licences for the bundle's third-party notices (their style sheet
+# and fonts reach the bundle through markup.css).
+COPY --from=content /src/scripts/markup/node_modules/ ../scripts/markup/node_modules/
 RUN npx vite build
 
 # ---- pdf: study sheets (into dist/app/sheets) and booklets, printed by Playwright's Chromium ----

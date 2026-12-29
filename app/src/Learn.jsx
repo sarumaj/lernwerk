@@ -71,7 +71,7 @@ export function Lesson({ k, state, setState, go }) {
           {lesson.figures.filter((f) => f.after === n).map((f, m) => (
             <figure key={m}>
               {f.src ? <div><img src={f.src} alt={f.alt} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
-              <figcaption><Rich html={f.caption} /> <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}</span></figcaption>
+              <figcaption><Rich html={f.caption} /> <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}{f.licenseLink && <> · <a href={f.licenseLink} target="_blank" rel="noreferrer">{f.license}</a></>}</span></figcaption>
             </figure>
           ))}
         </React.Fragment>

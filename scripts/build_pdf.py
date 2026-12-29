@@ -94,7 +94,8 @@ def lesson_html(key):
         h.append('<div class="ab">' + (f'<h5>{n + 1}. {r(section["title"])}</h5>' if numbered else '') + '<ul>' + ''.join(f'<li>{r(x)}</li>' for x in section['points']) + '</ul></div>')
         for figure in l['figures']:
             if figure['after'] == n:
-                h.append(f'<figure>{figure_markup(figure)}<figcaption>{r(figure["caption"])} Abbildung: {e(figure["credit"])}' + (f' · {e(figure["link"])}' if figure.get('link') else '') + '</figcaption></figure>')
+                h.append(f'<figure>{figure_markup(figure)}<figcaption>{r(figure["caption"])} Abbildung: {e(figure["credit"])}' + (f' · {e(figure["link"])}' if figure.get('link') else '')
+                         + (f' · {e(figure["license"])}: {e(figure["licenseLink"])}' if figure.get('licenseLink') else '') + '</figcaption></figure>')
     if l['terms']: h.append('<table class="bg">' + ''.join(f'<tr><th>{r(x)}</th><td>{r(y)}</td></tr>' for x, y in l['terms']) + '</table>')
     if l['example']: h.append(par(l['example'], 'b', '<b>Beispiel:</b> '))
     h.append(f'<div class="b m"><b>Merke:</b> {r(l["remember"])}</div><div class="b f"><b>Typische Falle:</b> {r(l["pitfall"])}</div>')

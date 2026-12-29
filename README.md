@@ -1,11 +1,34 @@
 # Lernwerk
 
-A static, client-side study app with printable course material. The first course is **TMSnat**, the
-German admission test for medical studies (first date planned for May 2027). The app is built to hold
-further courses; a course is a folder of plain-text content.
+A study app with printable course material, for learners preparing for German exams. The first
+course is **TMSnat**, the German admission test for medical studies (first held in May 2027):
+lessons, practice questions with worked solutions, exam simulations and a full test day. The app
+is built to hold further courses; a course is a folder of plain-text content.
+
+Everything runs in the browser: one HTML file, no account needed (guest mode, progress in the
+browser). An optional small server adds sign-in through your own identity provider and keeps
+progress in step across devices.
 
 The source code is in English. The user interface is available in English and German. Course content
 is written in the language of the course (TMSnat: German, because the test is held in German).
+
+| Start page                                        | Lesson with a figure                                         |
+|---------------------------------------------------|--------------------------------------------------------------|
+| ![Start page](docs/screenshots/desktop-today.png) | ![Lesson with a figure](docs/screenshots/desktop-lesson.png) |
+
+| Question with worked solution                                           | Phone                                      | Phone, question                                         |
+|-------------------------------------------------------------------------|--------------------------------------------|---------------------------------------------------------|
+| ![Question with worked solution](docs/screenshots/desktop-question.png) | ![Phone](docs/screenshots/phone-today.png) | ![Phone, question](docs/screenshots/phone-question.png) |
+
+## Quick start
+
+```sh
+git lfs install && git clone "$REPOSITORY_URL" lernwerk && cd lernwerk  # figures, icons: Git LFS
+docker compose up --build                                        # http://localhost:8080, guest mode
+```
+
+Or build without Docker (Node 24, Python 3; see "Architecture"): `make`, then open
+`dist/app/index.html`. `make offline` gives one HTML file that works from a USB stick.
 
 ## What the TMSnat course contains
 
@@ -110,8 +133,8 @@ bundle's own inline script (hashes from the build, `dist/app/csp.json`).
 
 ```sh
 cd server && npm ci && cd ..
-# The proxy at 10.0.0.5 sends the same secret in X-Auth-Proxy-Secret.
-AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(cat proxy-secret)" node server/server.mjs
+# The proxy at 192.0.2.10 sends the same secret in X-Auth-Proxy-Secret.
+AUTH_MODE=header TRUSTED_PROXY=192.0.2.10 AUTH_PROXY_SECRET="$(cat proxy-secret)" node server/server.mjs
 ```
 
 `AUTH_MODE` selects how people sign in:
@@ -207,7 +230,7 @@ all practice modes, every exam format, fact learning, a complete test day, migra
 the previous data format, external figures in app and PDF, the mobile layout; the sync server against
 mock tokens (in an earlier revision; since then only messages and the accepted format versions changed).
 
-Not tested: sign-in against a real Authelia instance; video playback (only the existence and
+Not tested: sign-in against a real identity provider or proxy; video playback (only the existence and
 embeddability of the 23 videos was checked through YouTube's oEmbed endpoint); the level of the
 questions against real past papers.
 
@@ -217,13 +240,46 @@ Retrieval practice instead of re-reading, spaced repetition in five boxes (0, 1,
 interleaving of subjects, confidence ratings with a list of "sure but wrong" answers, a daily goal with
 streak, and wrong answers that return at the end of a session.
 
-## Legal
+## Content and sources
 
-Past papers and official sample questions are linked under "Sources" and are not copied. Figures from
-Wikimedia Commons carry their credit; see `content/courses/tmsnat/figures/external/credits.json`.
+All questions, texts and lessons are written for this project. They are not official test items,
+and past papers, official sample questions and paid preparation books are never copied: the app
+links them under "Sources" (with page hints), and learners use them there. The data in the charts
+and tables is invented for practice. Questions written with AI help carry the label
+`source:ai-checked` and were checked by an independent review before they went in.
+
+Figures are the project's own drawings (`scripts/figures_tmsnat.py`), except those listed in
+`content/courses/tmsnat/figures/external.tsv`: files from Wikimedia Commons under public domain,
+CC0, CC BY or CC BY-SA, each shown with author, licence and source below the figure, in the app and
+in the PDFs (`content/courses/tmsnat/figures/external/credits.json`).
+
+## Third-party software
+
+The built app and the server include:
+
+| Component                                  | Licence      | Where                                       |
+|--------------------------------------------|--------------|---------------------------------------------|
+| React, React DOM, scheduler                | MIT          | app                                         |
+| oidc-client-ts                             | Apache-2.0   | app (used in OIDC mode)                     |
+| jwt-decode                                 | MIT          | app (used by oidc-client-ts)                |
+| Nunito (via `@fontsource-variable/nunito`) | OFL-1.1      | app (font, inlined)                         |
+| KaTeX (style sheet), mhchem; KaTeX fonts   | MIT; OFL-1.1 | build-time rendering; CSS and fonts inlined |
+| highlight.js                               | BSD-3-Clause | build-time code highlighting                |
+| markdown-it                                | MIT          | build-time Markdown                         |
+| Vite (helper for loading code on demand)   | MIT          | app                                         |
+| jose                                       | MIT          | server (OIDC tokens)                        |
+
+The build collects the licence texts of everything in the bundle into
+`dist/app/THIRD-PARTY-NOTICES.txt` and appends them to `index.html` as a comment, so the single
+file keeps them; the server's dependency comes with its package (`server/node_modules`).
+
+## Contributing and security
+
+Issues and small pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Please report
+security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 
 Copyright (C) 2026 Dawid Ciepiela. [AGPL-3.0-or-later](LICENSE). Whoever runs a modified version
 for users over a network must offer them its source. Figures from Wikimedia Commons keep their own
-licences (see above).
+licences (see "Content and sources"); the third-party software keeps its own.

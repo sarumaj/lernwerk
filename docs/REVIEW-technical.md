@@ -10,9 +10,9 @@ Line numbers refer to this branch. Severity: **critical** (data loss or exposure
 **high** (fix before hosting or before the learner relies on sync), **medium** (fix soon), **low**
 (when touching the code anyway).
 
-Scope set by the owner: two courses (TMSnat, sat in November 2027, and Abitur Hessen 2027 for the
-learner's subjects), two users (the learner, the owner as admin), sign-in from a single sign-on
-in front of the app, progress per person, hosting as an app of an app platform.
+Scope set by the owner: two courses (TMSnat, towards the November 2027 sitting, and Abitur Hessen
+2027 for a fixed set of subjects), learners and an admin, sign-in from a single sign-on in front
+of the app, progress per person, hosting as an app of an app platform.
 
 ## Summary
 
@@ -270,10 +270,11 @@ What is stored, per person and course:
 | Browser `localStorage` | `lernwerk:lang`, `lernwerk:course`; in OIDC mode the OIDC user: access token, ID token, profile claims (name, e-mail)     |
 | Sync server (file)     | the progress document under the profile's `sub`; any extra fields a client sends (H5)                                     |
 
-This is learning behaviour of an identifiable person, so personal data. The learner's age is not
-recorded here: if he is under 16 and the service counts as an online service offered to him,
-Art. 8 GDPR (16 in Germany) asks for a parent's consent; within the family it is likely the
-household exception. Not a legal opinion; for the owner to decide.
+This is learning behaviour of an identifiable person, so personal data. The app does not record
+a learner's age. Where the processing rests on consent (Art. 6(1)(a) GDPR) and the app is offered
+directly to a child under 16 (the German age limit), Art. 8 GDPR asks for a parent's consent; a
+service run within a household may fall under the household exception. Not a legal opinion; for
+whoever runs the app to decide.
 
 Proposals: a short privacy note in the app (what is stored where, how to delete it); in OIDC mode
 the scope `openid profile` (the server needs no e-mail); `DELETE /progress/<course>` and "delete

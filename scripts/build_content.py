@@ -503,6 +503,8 @@ def read_lessons(course_dir, course_id, catalog, errors):
                     name, caption, after = parts[0], parts[1] if len(parts) > 1 else '', len(lesson['sections']) - 1
                     c = credits.get(name)
                     external, own = course_dir/'figures/external'/(c['file'] if c else name), course_dir/'figures'/name
+                    if c and not all(re.match(r'https?://', url) for url in (c['page'], c.get('license_url') or 'https://')):
+                        errors.append(f'lesson {key}: figure {name}: source page and licence URL must be http(s) links')
                     if c and external.exists():
                         target = ROOT/'app/public/figures'/course_id
                         target.mkdir(parents=True, exist_ok=True)
@@ -510,7 +512,8 @@ def read_lessons(course_dir, course_id, catalog, errors):
                         src = f'./figures/{course_id}/{external.name}'
                         if INLINE_FIGURES: src = f'data:{MIME[external.suffix]};base64,{base64.b64encode(external.read_bytes()).decode()}'
                         lesson['figures'].append(dict(src=src, file=external.relative_to(ROOT).as_posix(), caption=caption,
-                                                      credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
+                                                      credit=f"{c['title'].rsplit('.', 1)[0]}: {c['author']}, {c['license']}, via Wikimedia Commons",
+                                                      link=c['page'], license=c['license'], licenseLink=c.get('license_url', ''), after=after))
                     elif own.exists() and own.suffix == '.svg':
                         # Inline in HTML a stray "<" still renders; as a file (PDF, <img>, other tools) it does not.
                         try: xml.etree.ElementTree.parse(own)
