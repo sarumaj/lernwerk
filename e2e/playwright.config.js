@@ -3,7 +3,9 @@
 // accounts (guest mode, port 4173) and once in header mode as behind a forward-auth proxy (4174),
 // where each test sets the proxy's headers (and its shared secret) itself, and once in header mode
 // with an optional sign-in (4175), a public app whose proxy protects /api/ alone: the guest tests
-// run there too, and public.spec.js plays that proxy. Install server/ first (npm ci).
+// run there too, and public.spec.js plays that proxy. The header-mode server also serves the
+// protected test course (e2e/fixtures/packs, encrypted to a key committed for the tests alone) to
+// the group testers (protected.spec.js). Install server/ first (npm ci).
 import { defineConfig, devices } from '@playwright/test'
 import { PROXY_SECRET } from './tests/helpers.js'
 
@@ -22,9 +24,9 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /accounts|public/ },
+    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /accounts|public|protected/ },
     { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /smoke/ },
-    { name: 'accounts', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4174' }, testMatch: /accounts/ },
+    { name: 'accounts', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4174' }, testMatch: /accounts|protected/ },
     { name: 'public', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4175' }, testMatch: /public|smoke|learn|exams/ },
   ],
   webServer: [
@@ -32,7 +34,10 @@ export default defineConfig({
     {
       command: 'node ../server/server.mjs',
       url: 'http://127.0.0.1:4174/healthz',
-      env: { PORT: '4174', AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: PROXY_SECRET, DATA_DIR: './test-results/server-data' },
+      env: {
+        PORT: '4174', AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: PROXY_SECRET, DATA_DIR: './test-results/server-data',
+        COURSE_PACKS_DIR: './fixtures/packs', COURSE_PACKS_KEY_FILE: './fixtures/packs/test-key.txt',
+      },
     },
     {
       command: 'node ../server/server.mjs',

@@ -121,6 +121,15 @@ confidence, catalog keys, the questions each should have). The build then fails 
 that no target names and on a target that lost questions, and `dist/coverage.md` shows the gap per
 target (columns in `scripts/coverage_rule.py`).
 
+Each course says who may see it in `course.json`: `"visibility": "public"` (everyone, the TMSnat
+course), `"signed-in"` or `{"groups": ["…"]}`. Only public courses are in `content/courses/` and in
+the app's bundle. A protected course is written in the git-ignored `private/courses/<id>/` and
+committed as an age-encrypted pack (`node scripts/packs.mjs pack <id>` into `content/packs/`); the
+server decrypts it at runtime with its key (`COURSE_PACKS_KEY_FILE` or `COURSE_PACKS_KEY`) and
+serves it through the API to whom its visibility names, who can also download an offline copy
+with it. Keys, editing, the CI check and the threat model:
+[docs/DESIGN-protected-courses.md](docs/DESIGN-protected-courses.md).
+
 ### Figures and credits
 
 A lesson refers to a figure by name (`B name.svg | caption`). If `figures/external.tsv` lists that name
@@ -171,7 +180,9 @@ by default every course the app was built with, from the build's `courses.json`;
 does not have is an error; a build without `courses.json` needs `COURSES`), `DATA_DIR`
 (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (`admins`; members of this
 group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
-a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
+a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode),
+`COURSE_PACKS_KEY_FILE` or `COURSE_PACKS_KEY` (the server's age identity for the protected courses'
+packs; without one only the public courses are served) and `COURSE_PACKS_DIR` (`content/packs`).
 Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the `OIDC_*` settings and
 `PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted; everything else has a
 default the app knows itself.
