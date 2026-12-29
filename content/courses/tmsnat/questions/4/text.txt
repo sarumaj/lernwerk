@@ -828,3 +828,689 @@ b I ist nicht ableitbar. Wer I mitzählt, übersieht den zweiten Faktor im zweit
 c I ist nicht ableitbar. Wer I mitzählt, übersieht den zweiten Faktor im zweiten Absatz.
 d II ist nicht ableitbar. Wer II mitzählt, verwechselt das Signal mit dem Baustein.
 e III ist ableitbar. Wer III streicht, hält mehr Training immer für besser.
+
+@T10 Wie Blut gerinnt und wie sich ein Gerinnsel wieder löst
+Wird ein kleines Blutgefäß verletzt, kommt die Blutung meist innerhalb weniger Minuten zum Stehen. Dahinter stehen mehrere Vorgänge, die teils nacheinander, teils überlappend ablaufen: Das Gefäß verengt sich, Blutplättchen verschließen das Leck mit einem vorläufigen Pfropf, und die Gerinnung festigt diesen Pfropf durch ein Netz aus Fibrin. Ist die Wunde verheilt, wird das Gerinnsel wieder aufgelöst. Jeder dieser Schritte wird zugleich gefördert und gebremst, denn ein Gerinnsel an der falschen Stelle kann ebenso gefährlich sein wie eine Blutung, die nicht aufhört.
+Unmittelbar nach der Verletzung zieht sich die glatte Muskulatur in der Gefäßwand zusammen. Der Blutstrom wird dadurch schwächer, das Leck aber nicht verschlossen. In der Gefäßwand liegt unter der inneren Zellschicht, dem Endothel, Kollagen, das normalerweise nicht mit dem Blut in Berührung kommt. Wird es freigelegt, heften sich Blutplättchen daran; als Brücke dient ein Eiweiß des Blutplasmas, der von-Willebrand-Faktor. Die angehefteten Plättchen werden aktiviert: Sie verändern ihre Form, bilden Fortsätze und setzen Stoffe wie ADP und Thromboxan frei, die weitere Plättchen anlocken und aktivieren. So wächst innerhalb von zwei bis fünf Minuten ein Plättchenpfropf. Er dichtet kleine Verletzungen ab, ist aber locker und kann vom Blutstrom wieder abgelöst werden.
+Fest wird der Verschluss erst durch die eigentliche Gerinnung. An ihr ist rund ein Dutzend Gerinnungsfaktoren beteiligt, Eiweiße, die zum größten Teil in der Leber gebildet werden und als inaktive Vorstufen im Blut kreisen. Ausgelöst wird die Gerinnung vor allem durch den Gewebefaktor, der auf Zellen außerhalb der Gefäße sitzt und erst bei einer Verletzung mit dem Blut in Kontakt kommt. Jeder aktivierte Faktor aktiviert viele Moleküle des nächsten Faktors; durch diese Kaskade wird ein kleiner Anstoß stark verstärkt. Am Ende steht das Enzym Thrombin. Es spaltet das im Plasma gelöste Fibrinogen zu Fibrin, dessen Fäden sich zu einem Netz zusammenlagern, und es aktiviert Faktor XIII, der die Fäden quer verknüpft und das Netz so stabil macht. In dem Netz bleiben rote Blutkörperchen hängen, es entsteht ein rotes Gerinnsel. Mehrere Schritte der Kaskade brauchen Calciumionen. Gibt man einer Blutprobe Citrat zu, das Calcium bindet, gerinnt sie deshalb nicht.
+Vier der Gerinnungsfaktoren kann die Leber nur dann in wirksamer Form herstellen, wenn genügend Vitamin K vorhanden ist. Darauf beruhen Medikamente, die die Wirkung von Vitamin K hemmen. Sie wirken nicht sofort, sondern erst nach zwei bis drei Tagen, weil die bereits gebildeten Faktoren im Blut erst nach und nach abgebaut werden. Heparin wirkt dagegen innerhalb von Minuten: Es verstärkt die Wirkung von Antithrombin, einem körpereigenen Hemmstoff, der Thrombin und andere aktivierte Faktoren abfängt.
+Damit die Gerinnung auf den Ort der Verletzung begrenzt bleibt, arbeiten mehrere Bremsen. Antithrombin kreist ständig im Blut. Das unverletzte Endothel setzt Stoffe frei, die Plättchen daran hindern, sich anzuheften, und es aktiviert auf seiner Oberfläche Protein C, das zwei Faktoren der Kaskade abbaut. Außerdem schwemmt der Blutstrom aktivierte Faktoren aus der Wunde fort und verdünnt sie.
+Ein Gerinnsel bleibt nicht auf Dauer. Schon während es entsteht, wird in das Fibrinnetz Plasminogen eingebaut, die Vorstufe des Enzyms Plasmin. Das Endothel gibt langsam einen Aktivator ab, der Plasminogen dort in Plasmin umwandelt, wo es an Fibrin gebunden ist. Plasmin zerlegt das Fibrin in kleine Bruchstücke, die ins Blut gelangen. Beim Abbau des bereits quer verknüpften Fibrins entstehen dabei unter anderem die D-Dimere, die sich im Labor messen lassen. Diese Auflösung, die Fibrinolyse, zieht sich über Tage hin, während das Gewebe darunter heilt. Verschließt ein Gerinnsel eine Hirnarterie, kann der Aktivator als Medikament gegeben werden, um es rasch aufzulösen. Die Behandlung sollte so früh wie möglich beginnen, in der Regel innerhalb weniger Stunden; bei bestimmten Befunden kommt sie auch etwas später noch infrage.
+Fehlen bestimmte Gerinnungsfaktoren, ist die Blutstillung gestört, aber nicht in jedem Schritt. Bei der Hämophilie A ist die Aktivität von Faktor VIII stark vermindert. Die Blutplättchen arbeiten normal, kleine Schnitte schließen sich deshalb zunächst rasch; es fehlt aber das feste Fibrinnetz, und es kommt zu Nachblutungen und zu Blutungen in Gelenke und Muskeln. Acetylsalicylsäure hemmt dagegen die Bildung von Thromboxan in den Plättchen, und zwar dauerhaft. Weil Plättchen keinen Zellkern haben und das gehemmte Enzym nicht neu bilden können, hält die Wirkung an, bis sie nach sieben bis zehn Tagen durch neue Plättchen ersetzt sind. Umgekehrt begünstigen langsam fließendes Blut und langes Stillsitzen Gerinnsel in den Beinvenen. Arbeiten die Wadenmuskeln, drücken sie die Venen zusammen und treiben das Blut zum Herzen; deshalb rät man nach Operationen und auf langen Flügen, die Füße regelmäßig zu bewegen.
+
+#TV1
+I TV1-2a652f
+Y source:ai-checked
+P T10
+Q In welcher Reihenfolge laufen die folgenden Schritte der Gerinnung nach dem Text ab?
+A Thrombin entsteht → Gewebefaktor trifft auf Blut → Fibrinfäden werden quer verknüpft → D-Dimere entstehen
+B Gewebefaktor trifft auf Blut → Fibrinfäden werden quer verknüpft → Thrombin entsteht → D-Dimere entstehen
+C Gewebefaktor trifft auf Blut → Thrombin entsteht → D-Dimere entstehen → Fibrinfäden werden quer verknüpft
+D* Gewebefaktor trifft auf Blut → Thrombin entsteht → Fibrinfäden werden quer verknüpft → D-Dimere entstehen
+E Gewebefaktor trifft auf Blut → D-Dimere entstehen → Thrombin entsteht → Fibrinfäden werden quer verknüpft
+L Absatz 3: Der Gewebefaktor kommt bei der Verletzung mit dem Blut in Kontakt und löst die Kaskade aus, an deren Ende Thrombin steht; Thrombin bildet Fibrin und aktiviert Faktor XIII, der die Fäden quer verknüpft. Absatz 6: Erst beim Abbau des quer verknüpften Fibrins durch Plasmin entstehen die D-Dimere.
+a Thrombin steht laut Absatz 3 am Ende der Kaskade, die der Gewebefaktor auslöst; wer Thrombin an den Anfang stellt, verwechselt Auslöser und Endprodukt.
+b Faktor XIII wird laut Absatz 3 von Thrombin aktiviert und verknüpft Fibrin, das Thrombin erst bildet; die Vernetzung kann Thrombin nicht vorausgehen.
+c D-Dimere entstehen laut Absatz 6 beim Abbau des bereits quer verknüpften Fibrins; wer sie vor die Vernetzung stellt, verwechselt den Einbau des Plasminogens mit dem Abbau.
+e D-Dimere sind laut Absatz 6 Bruchstücke des quer verknüpften Fibrins; wer sie vor Thrombin stellt, übersieht, dass erst Thrombin Fibrin bildet.
+
+#TV2
+I TV2-0b1bf8
+Y format:i-iii source:ai-checked
+P T10
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine Blutprobe, der man Citrat zugibt, bleibt flüssig, weil Calciumionen fehlen, die mehrere Schritte der Kaskade brauchen.
+S Heparin wirkt erst nach zwei bis drei Tagen, weil die bereits gebildeten Faktoren erst abgebaut werden müssen.
+S Alle Gerinnungsfaktoren werden in der Leber gebildet.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laut Text bindet Citrat Calcium, und mehrere Schritte der Kaskade brauchen Calciumionen; deshalb gerinnt die Probe nicht. II ist nicht ableitbar: Diese Verzögerung beschreibt der Text für die Medikamente, die Vitamin K hemmen; Heparin wirkt laut Text innerhalb von Minuten. III ist nicht ableitbar: Laut Text wird nur der größte Teil der Faktoren in der Leber gebildet. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, übersieht, dass Citrat die Calciumionen bindet, die mehrere Schritte der Gerinnung brauchen. II ist nicht ableitbar. Wer II mitzählt, verwechselt Heparin mit den Gegenspielern des Vitamins K.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt Heparin mit den Gegenspielern des Vitamins K.
+d III ist nicht ableitbar. Wer III mitzählt, überliest die Einschränkung „zum größten Teil“.
+e I ist ableitbar. Wer I streicht, übersieht, dass Citrat die Calciumionen bindet, die mehrere Schritte der Gerinnung brauchen.
+
+#TV3
+I TV3-51b4dc
+Y format:i-iii source:ai-checked
+P T10
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach dem Absetzen von Acetylsalicylsäure kann ihre Wirkung auf die Blutplättchen noch mehrere Tage anhalten.
+S Ein erhöhter Wert an D-Dimeren im Blut spricht dafür, dass im Körper Fibrin abgebaut wird.
+S Wird ein Medikament, das die Wirkung von Vitamin K hemmt, neu begonnen, ist die Gerinnbarkeit des Blutes am ersten Tag noch kaum vermindert.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Laut Text hält die Hemmung an, bis die betroffenen Plättchen nach sieben bis zehn Tagen durch neue ersetzt sind. II ist ableitbar: Laut Text sind die D-Dimere ein Teil der Bruchstücke, in die Plasmin das Fibrin zerlegt. III ist ableitbar: Laut Text wirken diese Medikamente erst nach zwei bis drei Tagen, weil die bereits gebildeten Faktoren erst nach und nach abgebaut werden. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, überträgt die rasche Wirkung des Heparins auf die Gegenspieler des Vitamins K.
+b II ist ableitbar. Wer II streicht, hält die D-Dimere für einen Gerinnungsfaktor statt für ein Abbauprodukt des Fibrins.
+c I ist ableitbar. Wer I streicht, nimmt an, die Wirkung ende mit der letzten Tablette, und übersieht, dass Plättchen das gehemmte Enzym nicht neu bilden können.
+e I ist ableitbar. Wer I streicht, nimmt an, die Wirkung ende mit der letzten Tablette, und übersieht, dass Plättchen das gehemmte Enzym nicht neu bilden können. II ist ableitbar. Wer II streicht, hält die D-Dimere für einen Gerinnungsfaktor statt für ein Abbauprodukt des Fibrins. III ist ableitbar. Wer III streicht, überträgt die rasche Wirkung des Heparins auf die Gegenspieler des Vitamins K.
+
+#TV3
+I TV3-862364
+Y source:ai-checked
+P T10
+Q Bei einem Mann mit Hämophilie A wird beobachtet, wie ein kleiner Hautschnitt blutet. Was ist nach dem Text am ehesten zu erwarten?
+A* Die Blutung steht zunächst etwa so rasch wie bei Gesunden, später blutet es nach.
+B Die Blutung steht nicht, weil sich die Blutplättchen nicht an das Kollagen heften können.
+C Die Blutung steht schneller als bei Gesunden, weil Faktor VIII die Plättchen normalerweise bremst.
+D Die Blutung steht erst nach sieben bis zehn Tagen, wenn neue Blutplättchen gebildet sind.
+E Die Blutung ist nur dann verlängert, wenn zusätzlich ein Mangel an Vitamin K besteht.
+L Absatz 7: Bei der Hämophilie A ist die Aktivität von Faktor VIII stark vermindert; die Blutplättchen arbeiten normal, kleine Schnitte schließen sich deshalb zunächst rasch; es fehlt aber das feste Fibrinnetz, und es kommt zu Nachblutungen.
+b Die Plättchen arbeiten laut Absatz 7 normal; wer an ihr Anheften denkt, verwechselt den verminderten Faktor VIII mit dem von-Willebrand-Faktor aus Absatz 2.
+c Dass Faktor VIII die Plättchen bremst, steht nicht im Text; Faktor VIII ist ein Gerinnungsfaktor, seine verminderte Aktivität schwächt den Verschluss.
+d Sieben bis zehn Tage nennt der Text für die Wirkung der Acetylsalicylsäure auf die Plättchen; das ist eine andere Störung.
+e Bereits die verminderte Aktivität von Faktor VIII erklärt laut Absatz 7 die Nachblutung; einen zusätzlichen Mangel an Vitamin K setzt der Text nicht voraus.
+
+#TV3
+I TV3-22dbd0
+Y format:i-iii source:ai-checked
+P T10
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Die Verengung des Gefäßes verschließt das Leck, bevor sich die Plättchen anheften.
+S Das unverletzte Endothel fördert das Anheften der Blutplättchen.
+S Bei einem Gerinnsel in einer Hirnarterie wird die Behandlung mit dem Aktivator des Plasminogens gewöhnlich erst mehrere Tage nach dem Verschluss begonnen, weil sich die Fibrinolyse über Tage hinzieht.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Laut Text wird der Blutstrom dadurch schwächer, das Leck aber nicht verschlossen. II ist nicht ableitbar: Laut Text setzt das unverletzte Endothel Stoffe frei, die das Anheften verhindern; die Plättchen haften am freigelegten Kollagen. III ist nicht ableitbar: Laut Text soll die Behandlung so früh wie möglich beginnen, in der Regel innerhalb weniger Stunden; über Tage zieht sich nur die körpereigene Fibrinolyse hin. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, setzt einen schwächeren Blutstrom mit einem verschlossenen Leck gleich.
+b II ist nicht ableitbar. Wer II mitzählt, verwechselt das unverletzte Endothel mit dem Kollagen darunter.
+c III ist nicht ableitbar. Wer III mitzählt, überträgt die Dauer der natürlichen Fibrinolyse auf das Zeitfenster der Behandlung.
+d I ist nicht ableitbar. Wer I mitzählt, setzt einen schwächeren Blutstrom mit einem verschlossenen Leck gleich. II ist nicht ableitbar. Wer II mitzählt, verwechselt das unverletzte Endothel mit dem Kollagen darunter.
+
+@T11 Wie das Innenohr Schall in Nervensignale übersetzt
+Schall besteht aus Druckschwankungen der Luft. Das Ohr muss diese winzigen Schwankungen auffangen, verstärken und in Nervensignale übersetzen, die dem Gehirn mitteilen, wie laut und wie hoch ein Ton ist. Diese Arbeit verteilt sich auf drei Abschnitte: das Außenohr, das Mittelohr und das Innenohr mit der Hörschnecke.
+Ohrmuschel und Gehörgang leiten den Schall zum Trommelfell, das in Schwingung gerät. Im luftgefüllten Mittelohr übertragen drei Gehörknöchelchen, Hammer, Amboss und Steigbügel, die Schwingung auf eine kleine Membran, das ovale Fenster, das den Eingang zum Innenohr bildet. Dieser Umweg ist nötig, weil das Innenohr mit Flüssigkeit gefüllt ist. Träfe der Schall aus der Luft direkt auf die Flüssigkeit, würde der größte Teil seiner Energie zurückgeworfen. Das Trommelfell ist aber rund zwanzigmal so groß wie das ovale Fenster, und die Knöchelchen wirken zusätzlich wie ein Hebel; dadurch steigt der Druck am ovalen Fenster, und deutlich mehr Schallenergie gelangt in das Innenohr als bei einem direkten Übergang von Luft auf Flüssigkeit. Zwei kleine Muskeln im Mittelohr können sich bei sehr lautem Schall zusammenziehen und die Übertragung dämpfen. Dieser Reflex setzt aber erst mit einer Verzögerung von einigen Hundertstelsekunden ein und schützt deshalb nicht vor einem plötzlichen Knall.
+Die Hörschnecke ist ein gewundener Kanal von etwa drei Zentimetern Länge, den die Basilarmembran der Länge nach unterteilt. Drückt der Steigbügel das ovale Fenster nach innen, läuft eine Welle über die Basilarmembran, die Wanderwelle. Weil die Membran am Anfang der Schnecke schmal und straff, an ihrem Ende breit und weich ist, erreicht die Welle je nach Tonhöhe an einer anderen Stelle ihren größten Ausschlag: hohe Töne nahe dem ovalen Fenster, tiefe Töne nahe der Spitze der Schnecke. Jede Tonhöhe hat damit ihren Ort. Da sich die Flüssigkeit nicht zusammendrücken lässt, muss sie ausweichen; das geschieht über eine zweite Membran, das runde Fenster, das sich nach außen wölbt, wenn das ovale nach innen gedrückt wird.
+Auf der Basilarmembran sitzt das Corti-Organ mit seinen Sinneszellen, den Haarzellen. Auf ihrer Oberseite tragen sie Bündel feiner Fortsätze, die Stereozilien. Werden diese durch die Bewegung der Membran in Richtung ihrer längsten Fortsätze ausgelenkt, öffnen sich Ionenkanäle, Kaliumionen strömen ein, und die Zelle wird erregt. Der Einstrom von Kalium ist möglich, weil die Flüssigkeit über den Haarzellen ungewöhnlich viel Kalium enthält. Rund 3500 innere Haarzellen, in einer Reihe angeordnet, sind die eigentlichen Sinneszellen: An ihnen enden die meisten Fasern des Hörnervs. Die etwa 12 000 äußeren Haarzellen in drei Reihen leiten dagegen kaum Signale weiter. Sie können sich bei Erregung verkürzen und wieder strecken und verstärken so die Wanderwelle an ihrem Ort. Dadurch werden leise Töne hörbar, und benachbarte Tonhöhen lassen sich besser unterscheiden.
+Die Lautstärke wird auf zwei Wegen verschlüsselt: Je lauter der Ton, desto häufiger feuern die einzelnen Nervenfasern und desto mehr Haarzellen rechts und links vom Ort des größten Ausschlags werden mit erregt. Gemessen wird der Schalldruckpegel in Dezibel. Die Skala ist logarithmisch: Eine Zunahme um 10 Dezibel bedeutet die zehnfache Schallintensität und wird etwa als Verdopplung der Lautheit empfunden. Ein Gespräch liegt bei etwa 60 Dezibel, ein Presslufthammer aus der Nähe bei etwa 100.
+Haarzellen werden beim Menschen nicht ersetzt; gehen sie zugrunde, ist der Verlust endgültig. Länger anhaltender Lärm über etwa 85 Dezibel schädigt zuerst die äußeren Haarzellen. Weil ihre Verstärkung fehlt, werden leise Töne nicht mehr gehört, während laute oft noch normal laut erscheinen. Nach einem lauten Konzert ist das Gehör häufig für Stunden bis Tage gedämpft und erholt sich dann. Eine solche vorübergehende Vertäubung zeigt aber an, dass das Ohr an seiner Belastungsgrenze war; wiederholt sie sich oft, können bleibende Schäden entstehen. Mit dem Alter gehen vor allem die Haarzellen am Anfang der Schnecke verloren, sodass zuerst die hohen Töne schlechter gehört werden.
+Von dieser Innenohrschwerhörigkeit unterscheidet man die Schallleitungsschwerhörigkeit. Bei ihr ist das Innenohr gesund, der Schall erreicht es aber nicht ausreichend, etwa wegen eines Pfropfs im Gehörgang, Flüssigkeit im Mittelohr oder versteifter Gehörknöchelchen. Eine schwingende Stimmgabel, die man auf den Schädelknochen setzt, wird dann trotzdem gut gehört, weil der Knochen die Schwingung unter Umgehung des Mittelohrs direkt auf die Schnecke überträgt. Bei einem Schaden des Innenohrs hilft dieser Weg nicht.
+
+#TV1
+I TV1-706556
+Y source:ai-checked
+P T11
+Q In welcher Reihenfolge wird ein Ton nach dem Text vom Außenohr bis zur Erregung der Sinneszellen weitergegeben?
+A Gehörknöchelchen → Trommelfell → ovales Fenster → Wanderwelle → Auslenkung der Stereozilien
+B* Trommelfell → Gehörknöchelchen → ovales Fenster → Wanderwelle → Auslenkung der Stereozilien
+C Trommelfell → ovales Fenster → Gehörknöchelchen → Wanderwelle → Auslenkung der Stereozilien
+D Trommelfell → Gehörknöchelchen → rundes Fenster → Wanderwelle → Auslenkung der Stereozilien
+E Trommelfell → Gehörknöchelchen → ovales Fenster → Auslenkung der Stereozilien → Wanderwelle
+L Absatz 2: Der Schall bringt das Trommelfell in Schwingung, die Gehörknöchelchen übertragen sie auf das ovale Fenster. Absatz 3: Drückt der Steigbügel das ovale Fenster nach innen, läuft die Wanderwelle über die Basilarmembran. Absatz 4: Ihre Bewegung lenkt die Stereozilien aus, und die Haarzelle wird erregt.
+a Laut Absatz 2 gerät zuerst das Trommelfell in Schwingung, die Knöchelchen geben sie danach weiter; die Reihenfolge der ersten beiden Stationen ist vertauscht.
+c Die Knöchelchen liegen laut Absatz 2 zwischen Trommelfell und ovalem Fenster; wer das ovale Fenster vorzieht, übersieht, dass der Steigbügel es nach innen drückt.
+d Das runde Fenster wölbt sich laut Absatz 3 nur nach außen, damit die Flüssigkeit ausweichen kann; der Schall gelangt über das ovale Fenster in die Schnecke.
+e Laut Absatz 4 lenkt die Bewegung der Membran die Stereozilien aus; die Wanderwelle ist also die Ursache, nicht die Folge.
+
+#TV2
+I TV2-5d9b7f
+Y format:i-iii source:ai-checked
+P T11
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Träfe der Schall ohne Mittelohr direkt auf die Flüssigkeit des Innenohrs, würde der größte Teil seiner Energie zurückgeworfen.
+S Ein Ton, der die Basilarmembran nahe dem ovalen Fenster am stärksten auslenkt, ist ein hoher Ton.
+S Die Muskeln des Mittelohrs schützen das Innenohr zuverlässig vor einem plötzlichen Knall.
+A nur I
+B* nur I und II
+C nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Der Text sagt das ausdrücklich und begründet damit den Umweg über Trommelfell und Gehörknöchelchen. II ist ableitbar: Laut Text haben hohe Töne ihren größten Ausschlag nahe dem ovalen Fenster, tiefe nahe der Spitze der Schnecke. III ist nicht ableitbar: Laut Text setzt der Reflex mit einer Verzögerung ein und schützt deshalb gerade nicht vor einem plötzlichen Knall. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, vertauscht Anfang und Spitze der Schnecke.
+c II ist ableitbar. Wer II streicht, vertauscht Anfang und Spitze der Schnecke. III ist nicht ableitbar. Wer III mitzählt, kennt die dämpfende Wirkung, übersieht aber die Verzögerung.
+d I ist ableitbar. Wer I streicht, übersieht die Aufgabe des Mittelohrs bei der Schallübertragung. III ist nicht ableitbar. Wer III mitzählt, kennt die dämpfende Wirkung, übersieht aber die Verzögerung.
+e III ist nicht ableitbar. Wer III mitzählt, kennt die dämpfende Wirkung, übersieht aber die Verzögerung.
+
+#TV3
+I TV3-7f61b5
+Y format:i-iii source:ai-checked
+P T11
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Ton von 80 Dezibel hat die doppelte Schallintensität eines Tons von 70 Dezibel.
+S Nach einem Lärmschaden bilden sich die äußeren Haarzellen innerhalb einiger Tage neu.
+S Ist das Gehör nach einem lauten Konzert vorübergehend gedämpft, war das Ohr an seiner Belastungsgrenze.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text bedeuten 10 Dezibel mehr die zehnfache Intensität; als etwa doppelt so laut wird der Ton nur empfunden. II ist nicht ableitbar: Laut Text werden Haarzellen beim Menschen nicht ersetzt; nach Stunden bis Tagen klingt nur die vorübergehende Vertäubung ab. III ist ableitbar: Der Text sagt, dass eine solche Vertäubung genau das anzeigt. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die empfundene Lautheit mit der Schallintensität. III ist ableitbar. Wer III streicht, hält die Vertäubung für harmlos, weil sie wieder abklingt.
+c I ist nicht ableitbar. Wer I mitzählt, verwechselt die empfundene Lautheit mit der Schallintensität.
+d II ist nicht ableitbar. Wer II mitzählt, deutet das Abklingen der Vertäubung nach einem Konzert als Neubildung von Zellen.
+e III ist ableitbar. Wer III streicht, hält die Vertäubung für harmlos, weil sie wieder abklingt.
+
+#TV2
+I TV2-066c9c
+Y source:ai-checked
+P T11
+Q Welche Fähigkeit wäre nach dem Text bei einem Ausfall allein der äußeren Haarzellen besonders beeinträchtigt?
+A laute Töne überhaupt als laut zu empfinden
+B sich vor einem plötzlichen Knall zu schützen
+C die Schwingung vom Trommelfell auf das ovale Fenster zu übertragen
+D Signale über die meisten Fasern des Hörnervs weiterzuleiten
+E* leise Töne zu hören und ähnliche Tonhöhen zu trennen
+L Absatz 4: Die äußeren Haarzellen verstärken die Wanderwelle an ihrem Ort; dadurch werden leise Töne hörbar, und benachbarte Tonhöhen lassen sich besser unterscheiden. Absatz 6 bestätigt das: Fehlt ihre Verstärkung, werden leise Töne nicht mehr gehört.
+a Laut Absatz 6 erscheinen laute Töne nach einem Schaden der äußeren Haarzellen oft noch normal laut; die Option kehrt das um.
+b Vor einem plötzlichen Knall schützt laut Absatz 2 auch der Reflex der Mittelohrmuskeln nicht; mit den Haarzellen hat dieser Schutz nichts zu tun.
+c Die Übertragung auf das ovale Fenster leisten laut Absatz 2 die Gehörknöchelchen im Mittelohr; wer sie den Haarzellen zuschreibt, verwechselt Mittel- und Innenohr.
+d An den inneren Haarzellen enden laut Absatz 4 die meisten Fasern des Hörnervs; die äußeren leiten kaum Signale weiter, die beiden Zellarten sind verwechselt.
+
+#TV3
+I TV3-db79fc
+Y format:i-iii source:ai-checked
+P T11
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei einer Schallleitungsschwerhörigkeit wird eine auf den Schädelknochen gesetzte Stimmgabel schlecht gehört.
+S Bei der altersbedingten Schwerhörigkeit lässt zuerst das Hören hoher Töne nach.
+S Nach einem Lärmschaden können leise Töne unhörbar sein, obwohl laute Töne normal laut erscheinen.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text wird sie dann trotzdem gut gehört, weil der Knochen die Schwingung unter Umgehung des Mittelohrs auf die Schnecke überträgt. II ist ableitbar: Laut Text gehen im Alter vor allem die Haarzellen am Anfang der Schnecke verloren, sodass zuerst die hohen Töne schlechter gehört werden. III ist ableitbar: Laut Text schädigt Lärm zuerst die äußeren Haarzellen; ohne ihre Verstärkung werden leise Töne nicht mehr gehört, laute oft noch normal laut. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, erwartet, dass ein Hörschaden alle Lautstärken gleich trifft.
+b II ist ableitbar. Wer II streicht, vertauscht die Abschnitte der Schnecke für hohe und tiefe Töne.
+d I ist nicht ableitbar. Wer I mitzählt, überträgt das schlechte Hören über die Luft auf den Weg über den Knochen.
+e II ist ableitbar. Wer II streicht, vertauscht die Abschnitte der Schnecke für hohe und tiefe Töne. III ist ableitbar. Wer III streicht, erwartet, dass ein Hörschaden alle Lautstärken gleich trifft.
+
+@T12 Wie Fett verdaut und aufgenommen wird
+Nahrungsfett besteht überwiegend aus Triglyceriden, Molekülen aus Glycerin und drei Fettsäuren. Es löst sich nicht in Wasser, die Verdauungsenzyme dagegen sind im wässrigen Darminhalt gelöst. Darin liegt das Grundproblem der Fettverdauung: Die Enzyme können nur an der Oberfläche der Fetttröpfchen angreifen. Je kleiner die Tröpfchen sind, desto größer ist ihre Oberfläche im Verhältnis zur Fettmenge und desto schneller geht die Verdauung.
+Ein kleiner Teil des Fetts wird schon im Magen gespalten, durch eine Lipase, die in Zunge und Magen gebildet wird; beim Erwachsenen sind es etwa 10 bis 30 Prozent. Die Bewegungen des Magens zerteilen das Fett zudem in gröbere Tröpfchen. Der weitaus größte Teil wird aber erst im Dünndarm verdaut. Bei Säuglingen, deren Bauchspeicheldrüse noch wenig Lipase bildet, ist der Anteil der Magenlipase größer; zudem enthält die Muttermilch eine eigene Lipase, die im Darm des Kindes wirkt. Fettreiche Speisen bleiben länger im Magen als fettarme, weil Fett im Zwölffingerdarm die Abgabe weiteren Mageninhalts bremst.
+Gelangt Fett in den Zwölffingerdarm, setzen Zellen der Darmwand das Hormon Cholecystokinin frei. Es bewirkt zweierlei: Die Gallenblase zieht sich zusammen und entleert ihre Galle in den Darm, und die Bauchspeicheldrüse gibt Verdauungsenzyme ab, darunter die Pankreaslipase. Die Galle wird ständig in der Leber gebildet, beim Erwachsenen rund einen halben bis einen Liter am Tag. Zwischen den Mahlzeiten wird sie in der Gallenblase gesammelt und dort durch Entzug von Wasser auf ein Mehrfaches eingedickt.
+Die Galle enthält keine Verdauungsenzyme. Ihre wirksamen Bestandteile sind die Gallensäuren, Abkömmlinge des Cholesterins. Sie haben eine wasserliebende und eine fettliebende Seite und lagern sich an die Oberfläche der Fetttröpfchen. Dadurch zerfallen große Tropfen in viele kleine; das Fett wird emulgiert. Die Pankreaslipase spaltet nun von jedem Triglycerid zwei Fettsäuren ab, übrig bleibt ein Monoglycerid. Damit das Enzym an die mit Gallensäuren besetzte Oberfläche gelangt, braucht es einen Helfer, die Colipase, die ebenfalls aus der Bauchspeicheldrüse stammt.
+Die Spaltprodukte werden dann zusammen mit Gallensäuren, Cholesterin und fettlöslichen Vitaminen in winzige Teilchen verpackt, die Mizellen. Sie sind etwa hundertmal kleiner als die emulgierten Tröpfchen und tragen die Fettbausteine durch die wässrige Schicht über der Darmwand bis an die Zellen der Darmschleimhaut. Dort verlassen Fettsäuren und Monoglyceride die Mizellen und treten in die Zellen über; die Gallensäuren bleiben zunächst im Darm zurück. In den Schleimhautzellen werden aus Fettsäuren und Monoglyceriden wieder Triglyceride aufgebaut. Diese werden mit Eiweißen zu Chylomikronen verpackt, großen Teilchen, die nicht in die Blutkapillaren passen. Sie gelangen zunächst in die Lymphgefäße der Darmzotten und erst über den Brustlymphgang ins Blut. Fettsäuren mit kurzer und mittlerer Kettenlänge sind eine Ausnahme: Sie sind besser wasserlöslich und gehen direkt in das Blut der Pfortader, das zur Leber fließt.
+Die Gallensäuren werden dabei nicht verbraucht. Im letzten Abschnitt des Dünndarms werden rund 95 Prozent von ihnen wieder aufgenommen, kehren mit dem Pfortaderblut zur Leber zurück und werden erneut mit der Galle abgegeben. Dieser Kreislauf wird mehrmals am Tag durchlaufen; deshalb reicht ein Vorrat von nur wenigen Gramm aus. Was verloren geht, bildet die Leber aus Cholesterin neu. Auf diesem Weg verbraucht sie täglich einen Teil des Cholesterins im Körper; Medikamente, die Gallensäuren im Darm binden und so ihre Wiederaufnahme verhindern, senken deshalb den Cholesterinspiegel im Blut.
+Störungen zeigen, wie die Schritte zusammenhängen. Verschließt ein Gallenstein den Gallengang, gelangt keine Galle in den Darm. Das Fett wird dann schlecht emulgiert und zum Teil unverdaut ausgeschieden; der Stuhl wird hell und fettig. Fehlt die Pankreaslipase, etwa bei einer Erkrankung der Bauchspeicheldrüse, ist die Folge ähnlich, obwohl die Galle normal fließt. Wird ein größerer Teil des letzten Dünndarmabschnitts entfernt, gehen so viele Gallensäuren mit dem Stuhl verloren, dass die Leber den Verlust nicht mehr vollständig ersetzen kann; auch dann wird Fett schlechter aufgenommen. Bei jeder dieser Störungen können außerdem die fettlöslichen Vitamine A, D, E und K knapp werden. Für Sportlerinnen und Sportler hat der erste Schritt eine praktische Folge: Eine fettreiche Mahlzeit kurz vor einem Wettkampf liegt lange im Magen und kann während der Belastung Beschwerden machen.
+
+#TV1
+I TV1-8ac182
+Y source:ai-checked
+P T12
+Q Wie werden langkettige Fettsäuren nach dem Text weiterverarbeitet, nachdem sie aus den Mizellen in die Zellen der Darmschleimhaut übergetreten sind?
+A Sie werden in neue Mizellen verpackt und abgegeben.
+B Sie gelangen direkt in das Blut der Pfortader.
+C* Sie werden wieder zu Triglyceriden aufgebaut.
+D Sie werden von der Pankreaslipase weiter gespalten.
+E Sie werden in der Zelle zu Gallensäuren umgebaut.
+L Absatz 5: In den Schleimhautzellen werden aus Fettsäuren und Monoglyceriden wieder Triglyceride aufgebaut; erst diese werden zu Chylomikronen verpackt und über die Lymphe abgegeben.
+a Die Mizellen tragen die Fettbausteine laut Absatz 5 nur bis an die Zellen; in der Zelle folgen Triglyceride und Chylomikronen.
+b Direkt ins Pfortaderblut gehen laut Absatz 5 nur kurz- und mittelkettige Fettsäuren; wer das auf langkettige überträgt, übersieht die Ausnahme.
+d Die Pankreaslipase wirkt laut Absatz 4 im Darm an den Fetttröpfchen, nicht in den Schleimhautzellen; die Spaltung ist zu diesem Zeitpunkt abgeschlossen.
+e Gallensäuren bildet laut Absatz 6 die Leber aus Cholesterin; wer sie in der Darmzelle entstehen lässt, verwechselt Fettsäuren mit Cholesterin.
+
+#TV2
+I TV2-c0539e
+Y format:i-iii source:ai-checked
+P T12
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Die Galle spaltet Triglyceride mit eigenen Enzymen.
+S Kleinere Fetttröpfchen bieten der Lipase im Verhältnis zur Fettmenge mehr Angriffsfläche.
+S Chylomikronen gelangen aus den Schleimhautzellen direkt in die Blutkapillaren der Darmzotten.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text enthält die Galle keine Verdauungsenzyme; sie emulgiert das Fett, gespalten wird es von der Pankreaslipase. II ist ableitbar: Laut Text ist die Oberfläche im Verhältnis zur Fettmenge umso größer, je kleiner die Tröpfchen sind, und die Enzyme greifen nur an der Oberfläche an. III ist nicht ableitbar: Laut Text passen sie nicht in die Blutkapillaren und gelangen zuerst in die Lymphgefäße der Zotten. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, hält Galle für einen Verdauungssaft mit Enzymen wie den der Bauchspeicheldrüse. II ist ableitbar. Wer II streicht, verwechselt die kleinere Oberfläche eines einzelnen Tröpfchens mit der größeren Gesamtoberfläche aller Tröpfchen bei gleicher Fettmenge.
+c I ist nicht ableitbar. Wer I mitzählt, hält Galle für einen Verdauungssaft mit Enzymen wie den der Bauchspeicheldrüse.
+d III ist nicht ableitbar. Wer III mitzählt, überträgt den Weg der kurz- und mittelkettigen Fettsäuren auf die Chylomikronen.
+e II ist ableitbar. Wer II streicht, verwechselt die kleinere Oberfläche eines einzelnen Tröpfchens mit der größeren Gesamtoberfläche aller Tröpfchen bei gleicher Fettmenge.
+
+#TV3
+I TV3-f34b1e
+Y format:i-iii source:ai-checked
+P T12
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Auch wenn die Galle normal fließt, kann Fett zum Teil unverdaut ausgeschieden werden.
+S Mittelkettige Fettsäuren gelangen über die Lymphe ins Blut.
+S Bei gleicher Menge an Gallensäuren hat die Galle aus der Gallenblase ein kleineres Volumen als frisch in der Leber gebildete Galle.
+A nur I
+B nur II
+C nur III
+D* nur I und III
+E I, II und III
+L I ist ableitbar: Laut Text ist die Folge ähnlich wie beim Gallenstein, wenn die Pankreaslipase fehlt, obwohl die Galle normal fließt. II ist nicht ableitbar: Laut Text gehen sie als Ausnahme direkt in das Blut der Pfortader. III ist ableitbar: Laut Text wird die Galle in der Gallenblase durch Entzug von Wasser auf ein Mehrfaches eingedickt; dieselbe Menge Gallensäuren steckt dann in weniger Flüssigkeit. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, hält die Gallenblase für einen bloßen Speicher.
+b I ist ableitbar. Wer I streicht, hält die Galle für die einzige Voraussetzung der Fettverdauung. II ist nicht ableitbar. Wer II mitzählt, übersieht die Ausnahme am Ende des fünften Absatzes. III ist ableitbar. Wer III streicht, hält die Gallenblase für einen bloßen Speicher.
+c I ist ableitbar. Wer I streicht, hält die Galle für die einzige Voraussetzung der Fettverdauung.
+e II ist nicht ableitbar. Wer II mitzählt, übersieht die Ausnahme am Ende des fünften Absatzes.
+
+#TV3
+I TV3-38859c
+Y source:ai-checked
+P T12
+Q Einem Patienten wurde ein größerer Teil des letzten Dünndarmabschnitts entfernt. Welche Folge lässt sich aus dem Text ableiten?
+A Er nimmt kurzkettige Fettsäuren schlechter auf als langkettige.
+B* Fettlösliche Vitamine können bei ihm knapp werden.
+C Seine Gallenblase kann sich nach dem Essen nicht mehr zusammenziehen.
+D Seine Pankreaslipase spaltet von jedem Triglycerid nur noch eine Fettsäure ab.
+E Seine Fettaufnahme bleibt ungestört, weil die Leber weiter Galle bildet.
+L Absatz 7: Nach einer solchen Operation gehen so viele Gallensäuren verloren, dass die Leber sie nicht mehr vollständig ersetzen kann, und Fett wird schlechter aufgenommen; bei jeder der genannten Störungen können die fettlöslichen Vitamine A, D, E und K knapp werden.
+a Über die Aufnahme kurzkettiger Fettsäuren nach dieser Operation sagt der Text nichts; die Option erfindet einen Unterschied, der nicht im Text steht.
+c Die Gallenblase wird laut Absatz 3 vom Cholecystokinin aus dem Zwölffingerdarm angeregt; der entfernte Abschnitt liegt am Ende des Dünndarms.
+d Wie viele Fettsäuren die Lipase abspaltet, hängt nach dem Text nicht vom letzten Darmabschnitt ab; wer das ableitet, verbindet zwei unabhängige Angaben.
+e Laut Absatz 7 wird Fett nach der Operation schlechter aufgenommen, weil die Leber den Verlust an Gallensäuren nicht vollständig ersetzen kann; wer das übersieht, liest nur den Satz über die Neubildung in Absatz 6.
+
+#TV2
+I TV2-af4a8e
+Y format:i-iii source:ai-checked
+P T12
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Cholecystokinin regt sowohl die Gallenblase als auch die Bauchspeicheldrüse an.
+S Die meisten Gallensäuren werden nach ihrer Beteiligung an der Fettverdauung wieder aufgenommen und erneut verwendet.
+S Nach einer fettreichen Mahlzeit wird der Magen langsamer entleert als nach einer fettarmen.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Laut Text bewirkt es zweierlei: Die Gallenblase entleert sich, und die Bauchspeicheldrüse gibt Enzyme ab. II ist ableitbar: Laut Text werden rund 95 Prozent im letzten Abschnitt des Dünndarms aufgenommen und erneut mit der Galle abgegeben. III ist ableitbar: Laut Text bleiben fettreiche Speisen länger im Magen, weil Fett im Zwölffingerdarm die Abgabe weiteren Mageninhalts bremst. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, nimmt an, Gallensäuren würden bei der Verdauung verbraucht. III ist ableitbar. Wer III streicht, übersieht die Angabe über den Magen am Ende des zweiten Absatzes.
+b III ist ableitbar. Wer III streicht, übersieht die Angabe über den Magen am Ende des zweiten Absatzes.
+c II ist ableitbar. Wer II streicht, nimmt an, Gallensäuren würden bei der Verdauung verbraucht.
+d I ist ableitbar. Wer I streicht, kennt nur eine der beiden Wirkungen.
+
+@T13 Wie der Körper seine Temperatur hält
+Die Temperatur im Inneren des Körpers, die Kerntemperatur, liegt beim Menschen um 37 °C und schwankt im Tagesverlauf nur um etwa ein Grad; am frühen Morgen ist sie am niedrigsten, am späten Nachmittag am höchsten. Haut, Arme und Beine, die Schale, können dagegen viel kälter sein, an kalten Tagen an Händen und Füßen um mehr als zehn Grad. Geregelt wird die Kerntemperatur, nicht die Temperatur der Schale.
+Die Steuerzentrale sitzt im Hypothalamus, einem Teil des Zwischenhirns. Er erhält Meldungen von Wärme- und Kältefühlern der Haut und von Fühlern im Körperinneren, die die Temperatur des Blutes messen, und vergleicht sie mit einem Sollwert. Die Meldungen der Haut wirken wie eine Vorwarnung: Sie lösen Gegenmaßnahmen oft schon aus, bevor sich die Kerntemperatur verändert hat.
+Wärme entsteht bei jedem Stoffwechselvorgang. In Ruhe stammen etwa zwei Drittel davon aus den Organen des Rumpfes und dem Gehirn. Bei körperlicher Arbeit liefern die Muskeln den weitaus größten Teil, weil nur etwa ein Viertel der Energie, die sie umsetzen, in Bewegung umgewandelt wird und der Rest als Wärme anfällt. Abgegeben wird Wärme auf vier Wegen: durch Strahlung; durch Leitung an Gegenstände und Luft, die die Haut berühren; durch Konvektion, wenn bewegte Luft oder bewegtes Wasser die erwärmte Schicht an der Haut forttragen; und durch Verdunstung von Schweiß. Die ersten drei Wege funktionieren nur, solange die Umgebung, also die Luft und die umgebenden Flächen und Gegenstände, kälter ist als die Haut. Ist die gesamte Umgebung wärmer als die Haut, nimmt der Körper über sie sogar Wärme auf, und als einziger Weg der Abgabe bleibt die Verdunstung.
+Ist es zu warm, erweitern sich zunächst die Blutgefäße der Haut. Mehr warmes Blut fließt aus dem Kern in die Schale, die Haut wird wärmer und gibt mehr Wärme ab. Reicht das nicht, wird Schweiß gebildet. Erst wenn er verdunstet, entzieht er der Haut Wärme; Schweiß, der abtropft, kühlt kaum. Bei hoher Luftfeuchtigkeit verdunstet er schlecht, und die Kühlung bleibt gering, obwohl der Körper reichlich schwitzt. Gut trainierte und an Hitze gewöhnte Menschen beginnen früher zu schwitzen und bilden mehr Schweiß, dessen Salzkonzentration zugleich geringer ist. Diese Anpassung an Hitze entwickelt sich in etwa ein bis zwei Wochen wiederholter Belastung in warmer Umgebung.
+Ist es zu kalt, verengen sich die Hautgefäße. Die Schale kühlt aus und bildet eine isolierende Schicht um den Kern; Hände und Füße, deren Gefäße sich besonders stark verengen, werden dabei zuerst kalt. Reicht das nicht, steigert der Körper die Wärmebildung, vor allem durch Kältezittern: Die Muskeln ziehen sich rasch und ungeordnet zusammen, ohne äußere Arbeit zu leisten, und können die Wärmebildung dabei auf ein Mehrfaches des Ruhewerts steigern. Säuglinge zittern kaum. Sie bilden Wärme vor allem im braunen Fettgewebe, dessen Zellen Fett abbauen, ohne die Energie in ATP zu speichern, sodass sie sofort als Wärme frei wird.
+Bei Fieber ist die Regelung nicht gestört, sondern der Sollwert verstellt. Botenstoffe, die Abwehrzellen bei einer Infektion freisetzen, verschieben ihn nach oben. Die gemessene Temperatur liegt dann unter dem neuen Sollwert, und der Körper reagiert so, als sei ihm zu kalt: Die Haut wird blass, man friert und zittert, bis der neue Wert erreicht ist. Sinkt der Sollwert wieder, etwa wenn die Infektion abklingt oder ein fiebersenkendes Mittel wirkt, ist es dem Körper nun zu warm; die Haut rötet sich, und man schwitzt.
+Anders liegen die Dinge bei einer Überhitzung während körperlicher Belastung. Hier ist der Sollwert unverändert; der Körper bildet mehr Wärme, als er abgeben kann. Beim Laufen in feuchter Hitze kann die Kerntemperatur auf über 40 °C steigen. Erschwerend kommt hinzu, dass Haut und arbeitende Muskeln gleichzeitig viel Blut brauchen. Geht durch Schwitzen viel Flüssigkeit verloren, sinkt das Blutvolumen, und das Herz kann beide nicht mehr ausreichend versorgen. Fiebersenkende Mittel helfen bei einer solchen Überhitzung nicht, weil sie am Sollwert ansetzen, der hier gar nicht erhöht ist. Wirksam ist es, dem Körper von außen Wärme zu entziehen, etwa mit kaltem Wasser.
+
+#TV1
+I TV1-82a1a4
+Y source:ai-checked
+P T13
+Q Eine Läuferin tritt aus einem warmen Raum in kalte Winterluft. In welcher Reihenfolge laufen die Gegenmaßnahmen ihres Körpers nach dem Text ab, wenn die erste Maßnahme gegen den Wärmeverlust nicht ausreicht?
+A* Kältefühler der Haut melden → Hautgefäße verengen sich → Kältezittern setzt ein
+B Kältefühler der Haut melden → Kältezittern setzt ein → Hautgefäße verengen sich
+C Kältezittern setzt ein → Kältefühler der Haut melden → Hautgefäße verengen sich
+D Hautgefäße verengen sich → Kältefühler der Haut melden → Kältezittern setzt ein
+E Kältefühler der Haut melden → Hautgefäße erweitern sich → Kältezittern setzt ein
+L Absatz 2: Die Kältefühler der Haut melden die Kälte an den Hypothalamus, oft bevor sich der Kern abkühlt. Absatz 5: Zuerst verengen sich die Hautgefäße; reicht das nicht, steigert der Körper die Wärmebildung durch Kältezittern.
+b Laut Absatz 5 folgt das Zittern erst, wenn die Verengung der Gefäße nicht reicht; die beiden Maßnahmen sind vertauscht.
+c Das Zittern ist eine Gegenmaßnahme, die der Hypothalamus nach einer Meldung auslöst; wer es an den Anfang stellt, verwechselt Reiz und Antwort.
+d Die Gefäße verengen sich laut Absatz 2 und 5 als Antwort auf die Meldung der Fühler; die Meldung muss vorausgehen.
+e Erweitert werden die Hautgefäße laut Absatz 4 bei Wärme; bei Kälte verengen sie sich. Wer „erweitern“ wählt, verwechselt die beiden Fälle.
+
+#TV3
+I TV3-3efda6
+Y format:i-iii source:ai-checked
+P T13
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Fieber entsteht, weil der Hypothalamus die Temperatur nicht mehr regeln kann.
+S Bei einer Überhitzung während der Belastung liegt die erhöhte Kerntemperatur näher am Sollwert als vor der Belastung.
+S Eine verminderte Fähigkeit zum Kältezittern schränkt bei Säuglingen den wichtigsten Weg der Wärmebildung ein.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Laut Text ist die Regelung bei Fieber nicht gestört, sondern der Sollwert nach oben verstellt. II ist nicht ableitbar: Laut Text ist der Sollwert bei der Überhitzung unverändert, während die Kerntemperatur steigt; sie entfernt sich also vom Sollwert. III ist nicht ableitbar: Laut Text zittern Säuglinge ohnehin kaum und bilden Wärme vor allem im braunen Fettgewebe. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, hält Fieber für einen Ausfall der Regelung.
+b II ist nicht ableitbar. Wer II mitzählt, setzt Überhitzung mit Fieber gleich, bei dem der Sollwert mit ansteigt.
+c III ist nicht ableitbar. Wer III mitzählt, überträgt den Weg der Erwachsenen auf Säuglinge.
+d II ist nicht ableitbar. Wer II mitzählt, setzt Überhitzung mit Fieber gleich, bei dem der Sollwert mit ansteigt. III ist nicht ableitbar. Wer III mitzählt, überträgt den Weg der Erwachsenen auf Säuglinge.
+
+#TV2
+I TV2-cc6b93
+Y format:i-iii source:ai-checked
+P T13
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei körperlicher Arbeit wird der größte Teil der Energie, die die Muskeln umsetzen, als Wärme frei.
+S Schweiß kühlt am besten, wenn er von der Haut abtropft.
+S Die Temperatur von Händen und Füßen wird ebenso eng geregelt wie die Kerntemperatur.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laut Text wird nur etwa ein Viertel in Bewegung umgewandelt, der Rest fällt als Wärme an. II ist nicht ableitbar: Laut Text entzieht Schweiß der Haut erst Wärme, wenn er verdunstet; abtropfender Schweiß kühlt kaum. III ist nicht ableitbar: Laut Text wird die Kerntemperatur geregelt, nicht die der Schale; Hände und Füße können um mehr als zehn Grad kälter sein. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, nimmt an, Muskeln setzten ihre Energie überwiegend in Bewegung um. II ist nicht ableitbar. Wer II mitzählt, setzt viel sichtbaren Schweiß mit viel Kühlung gleich.
+c II ist nicht ableitbar. Wer II mitzählt, setzt viel sichtbaren Schweiß mit viel Kühlung gleich.
+d III ist nicht ableitbar. Wer III mitzählt, überträgt die enge Regelung des Kerns auf die Schale.
+e I ist ableitbar. Wer I streicht, nimmt an, Muskeln setzten ihre Energie überwiegend in Bewegung um.
+
+#TV2
+I TV2-c92f5f
+Y source:ai-checked
+P T13
+Q Welcher Weg der Wärmeabgabe bleibt dem Körper nach dem Text, wenn die Luft und alle umgebenden Flächen und Gegenstände wärmer sind als die Haut?
+A Wärmestrahlung an die Umgebung
+B Leitung an die berührende Luft
+C Konvektion durch bewegte Luft
+D* Verdunstung
+E Weitstellung der Hautgefäße
+L Absatz 3: Strahlung, Leitung und Konvektion funktionieren nur, solange die Umgebung, also Luft, Flächen und Gegenstände, kälter ist als die Haut; ist die gesamte Umgebung wärmer, bleibt als einziger Weg der Abgabe die Verdunstung.
+a Strahlung ist laut Absatz 3 einer der drei Wege, die nur bei kälterer Umgebung funktionieren; sind auch die umgebenden Flächen wärmer als die Haut, nimmt der Körper auf diesem Weg sogar Wärme auf.
+b Leitung gehört laut Absatz 3 zu den Wegen, die bei wärmerer Umgebung versagen; wer sie wählt, übersieht die Bedingung „kälter als die Haut“.
+c Auch Konvektion setzt laut Absatz 3 eine kältere Umgebung voraus; wer an kühlenden Wind denkt, übersieht, dass die bewegte Luft hier wärmer ist als die Haut.
+e Die Weitstellung der Gefäße ist laut Absatz 4 eine Gegenmaßnahme, die mehr Wärme in die Haut bringt, aber kein eigener Weg der Abgabe; bei wärmerer Luft hilft sie nach Absatz 3 nicht.
+
+#TV3
+I TV3-465786
+Y format:i-iii source:ai-checked
+P T13
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach der Anpassung an Hitze ist die Salzkonzentration des Schweißes höher als zuvor.
+S Während das Fieber steigt, kann ein Mensch frieren, obwohl seine Temperatur bereits erhöht ist.
+S Starker Flüssigkeitsverlust durch Schwitzen kann die Versorgung von Haut und Muskeln mit Blut zugleich verschlechtern.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text bilden an Hitze gewöhnte Menschen mehr Schweiß, dessen Salzkonzentration zugleich geringer ist. II ist ableitbar: Laut Text liegt die gemessene Temperatur dann unter dem neuen Sollwert, und man friert und zittert, bis der neue Wert erreicht ist. III ist ableitbar: Laut Text sinkt dann das Blutvolumen, und das Herz kann Haut und arbeitende Muskeln nicht mehr ausreichend versorgen. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, übersieht, dass Haut und Muskeln um dasselbe Blut konkurrieren.
+b II ist ableitbar. Wer II streicht, misst das Frieren an der normalen Temperatur statt am verstellten Sollwert.
+d I ist nicht ableitbar. Wer I mitzählt, schließt von der größeren Schweißmenge auf eine höhere Salzkonzentration.
+e II ist ableitbar. Wer II streicht, misst das Frieren an der normalen Temperatur statt am verstellten Sollwert. III ist ableitbar. Wer III streicht, übersieht, dass Haut und Muskeln um dasselbe Blut konkurrieren.
+
+@T14 Das Lymphsystem: Abfluss und Kontrollstation
+In den Haargefäßen gibt das Blut ständig Flüssigkeit an das umgebende Gewebe ab. Am Anfang einer Kapillare drückt der Blutdruck Wasser und gelöste Stoffe aus dem Gefäß; Eiweiße bleiben weitgehend im Blut zurück, weil die Gefäßwand für sie kaum durchlässig ist. Diese Eiweiße halten Wasser im Gefäß und wirken dem Austritt entgegen, heben ihn aber nicht auf. Lange nahm man an, dass am Ende der Kapillare, wo der Blutdruck gesunken ist, ein großer Teil der Flüssigkeit zurückgezogen wird; heute gilt, dass in den meisten Geweben nur wenig davon in die Blutkapillaren zurückkehrt. Beim Erwachsenen bleiben so jeden Tag mehrere Liter Flüssigkeit im Gewebe, dazu kleine Mengen Eiweiß, die doch durch die Wand gelangt sind. Diese Flüssigkeit führt unter normalen Bedingungen überwiegend das Lymphsystem ins Blut zurück.
+Es beginnt mit feinen, blind endenden Lymphkapillaren, die zwischen den Zellen liegen. Ihre Wandzellen überlappen sich wie Dachziegel und sind über feine Fäden mit dem umgebenden Gewebe verbunden. Steigt der Druck im Gewebe, ziehen die Fäden die Zellränder auseinander, und Flüssigkeit, Eiweiße und Zellen, aber auch Krankheitserreger treten ein. Will die Flüssigkeit zurückströmen, legen sich die Ränder wieder aneinander wie ein Ventil. Die Flüssigkeit in den Lymphgefäßen heißt Lymphe.
+Aus den Kapillaren fließt die Lymphe in immer größere Gefäße. Diese besitzen wie die Venen Klappen, die nur einen Fluss in Richtung Herz zulassen. Ein eigenes Herz, das die Lymphe antreibt, hat das Lymphsystem nicht. Die Lymphe wird zum einen dadurch bewegt, dass sich die Abschnitte zwischen zwei Klappen mit ihrer glatten Muskulatur etwa sechs- bis zehnmal pro Minute zusammenziehen, zum anderen von außen: durch arbeitende Skelettmuskeln, durch die Atembewegungen und durch das Pulsieren benachbarter Arterien. Bei körperlicher Arbeit kann der Lymphfluss deshalb auf ein Vielfaches steigen. Die Lymphe des größten Teils des Körpers sammelt sich im Brustlymphgang, der in der Nähe des Herzens in eine große Vene mündet; nur der rechte obere Abschnitt des Körpers hat einen eigenen, kürzeren Abfluss. So gelangt die Flüssigkeit am Ende ins Blut zurück.
+Auf ihrem Weg passiert die Lymphe mehrere Lymphknoten; beim Menschen gibt es insgesamt etwa 600 bis 700, gehäuft in Achseln, Leisten, am Hals und im Bauchraum. In einem Lymphknoten fließt die Lymphe langsam durch ein Netz aus Bindegewebe, in dem Fresszellen Fremdkörper und Erreger abfangen. Zugleich treffen hier Lymphozyten aus dem Blut auf Bruchstücke von Erregern, die mit der Lymphe oder von Zellen aus dem Gewebe herangebracht werden. Erkennt ein Lymphozyt ein solches Bruchstück, beginnt er sich zu teilen; der Knoten schwillt an und kann schmerzen. Geschwollene Lymphknoten am Hals bei einer Mandelentzündung zeigen also, dass dort eine Abwehrreaktion abläuft, nicht, dass die Lymphknoten selbst erkrankt sind.
+Diese Filterfunktion hat eine Kehrseite. Krebszellen, die sich aus einem Tumor lösen, werden mit der Lymphe ebenfalls zum nächsten Lymphknoten getragen und können sich dort ansiedeln. Bei einer Krebsoperation wird deshalb oft der erste Lymphknoten im Abflussgebiet des Tumors, der Wächterlymphknoten, entnommen und untersucht. Ist er frei von Tumorzellen, sind die weiter entfernten Knoten mit hoher Wahrscheinlichkeit ebenfalls frei.
+Das Lymphsystem hat noch eine dritte Aufgabe. In den Zotten des Dünndarms nehmen Lymphgefäße das Nahrungsfett auf, das die Darmzellen in Form großer Fettteilchen abgeben und das für die Blutkapillaren zu groß ist. Nach einer fettreichen Mahlzeit ist die Lymphe aus dem Darm deshalb milchig trüb.
+Fließt mehr Flüssigkeit ins Gewebe, als das Lymphsystem abführen kann, oder ist der Abfluss gestört, sammelt sie sich im Gewebe an; es entsteht ein Ödem. Wurden zum Beispiel bei einer Operation viele Lymphknoten in der Achsel entfernt, kann der Arm auf dieser Seite dauerhaft anschwellen. Ein solches Lymphödem ist reich an Eiweiß, weil auch die Eiweiße nicht mehr abtransportiert werden. Behandelt wird es mit einer besonderen Massage, die die Lymphe in Richtung intakter Gefäße schiebt, mit Kompressionsstrümpfen und mit Bewegung. Vor allem im frühen Stadium hilft auch Hochlagern; die Schwellung geht dann aber meist nur vorübergehend zurück. Ödeme ganz anderer Ursache entstehen, wenn das Blut zu wenig Eiweiß enthält, etwa bei schwerem Hunger: Dann tritt mehr Flüssigkeit aus den Kapillaren ins Gewebe über, und auch ein gesundes Lymphsystem kommt mit dem Abtransport nicht mehr nach.
+
+#TV1
+I TV1-278eaf
+Y source:ai-checked
+P T14
+Q Flüssigkeit tritt im Unterschenkel aus einer Blutkapillare aus und gelangt ins Lymphsystem. Welchen Weg nimmt sie nach dem Text bis ins Blut?
+A Lymphkapillare → Brustlymphgang → Lymphknoten → große Vene
+B Lymphknoten → Lymphkapillare → Brustlymphgang → große Vene
+C Lymphkapillare → Lymphknoten → große Vene → Brustlymphgang
+D Lymphkapillare → Lymphknoten → rechter kurzer Abfluss → große Vene
+E* Lymphkapillare → Lymphknoten → Brustlymphgang → große Vene
+L Absatz 2: Die Flüssigkeit tritt in die blind endenden Lymphkapillaren ein. Absatz 3 und 4: Auf dem Weg durch immer größere Gefäße passiert die Lymphe Lymphknoten und sammelt sich im Brustlymphgang, der in eine große Vene mündet; nur der rechte obere Körperabschnitt hat einen eigenen Abfluss.
+a Der Brustlymphgang ist laut Absatz 3 die Sammelstelle am Ende, die in die Vene mündet; die Knoten liegen auf dem Weg dorthin.
+b Die Lymphe beginnt laut Absatz 2 in den Lymphkapillaren; ein Lymphknoten kann nicht vor dem ersten Lymphgefäß liegen.
+c Der Brustlymphgang mündet laut Absatz 3 in die große Vene; wer die Vene davorsetzt, kehrt die Mündung um.
+d Den eigenen, kürzeren Abfluss hat laut Absatz 3 nur der rechte obere Körperabschnitt; der Unterschenkel gehört zum Gebiet des Brustlymphgangs.
+
+#TV2
+I TV2-4c1fb5
+Y format:i-iii source:ai-checked
+P T14
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Die Klappen der Lymphgefäße lassen die Lymphe nur in Richtung Herz fließen.
+S Bei körperlicher Arbeit kann der Lymphfluss gegenüber der Ruhe zunehmen.
+S Die Wand der Blutkapillaren lässt Eiweiße ungehindert durch.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: Der Text sagt das ausdrücklich für die größeren Lymphgefäße. II ist ableitbar: Laut Text bewegen arbeitende Skelettmuskeln die Lymphe, und der Lymphfluss kann bei Arbeit auf ein Vielfaches steigen. III ist nicht ableitbar: Laut Text ist die Wand für Eiweiße kaum durchlässig; nur kleine Mengen gelangen hindurch. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht, dass die Lymphe auch von außen angetrieben wird.
+b I ist ableitbar. Wer I streicht, hält die Klappen nur für eine Eigenschaft der Venen.
+c I ist ableitbar. Wer I streicht, hält die Klappen nur für eine Eigenschaft der Venen. II ist ableitbar. Wer II streicht, übersieht, dass die Lymphe auch von außen angetrieben wird. III ist nicht ableitbar. Wer III mitzählt, schließt von den kleinen Mengen, die durchtreten, auf ungehinderten Durchtritt.
+e III ist nicht ableitbar. Wer III mitzählt, schließt von den kleinen Mengen, die durchtreten, auf ungehinderten Durchtritt.
+
+#TV3
+I TV3-6cb81c
+Y format:i-iii source:ai-checked
+P T14
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Geschwollene Lymphknoten am Hals bei einer Mandelentzündung zeigen, dass die Lymphknoten selbst erkrankt sind.
+S Ist der Wächterlymphknoten frei von Tumorzellen, ist ein Befall weiterer Lymphknoten sicher ausgeschlossen.
+S Bei einem frühen Lymphödem kann Hochlagern die Schwellung vorübergehend vermindern.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text zeigen sie, dass dort eine Abwehrreaktion abläuft, nicht, dass die Knoten selbst erkrankt sind. II ist nicht ableitbar: Laut Text sind die weiter entfernten Knoten dann nur mit hoher Wahrscheinlichkeit ebenfalls frei. III ist ableitbar: Laut Text hilft Hochlagern vor allem im frühen Stadium, die Schwellung geht dann aber meist nur vorübergehend zurück. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, deutet die Schwellung als eigene Krankheit des Knotens. III ist ableitbar. Wer III streicht, hält eine Hilfe, die nicht anhält, für gar keine Hilfe.
+c I ist nicht ableitbar. Wer I mitzählt, deutet die Schwellung als eigene Krankheit des Knotens.
+d II ist nicht ableitbar. Wer II mitzählt, macht aus „mit hoher Wahrscheinlichkeit“ eine Gewissheit.
+e III ist ableitbar. Wer III streicht, hält eine Hilfe, die nicht anhält, für gar keine Hilfe.
+
+#TV2
+I TV2-f5d191
+Y source:ai-checked
+P T14
+Q Welcher Vorgang treibt die Lymphe nach dem Text NICHT an?
+A das Zusammenziehen der glatten Muskulatur der Lymphgefäße
+B die Arbeit der Skelettmuskeln
+C* die Teilung von Lymphozyten im Lymphknoten
+D die Atembewegungen
+E das Pulsieren benachbarter Arterien
+L Absatz 3 nennt als Antrieb der Lymphe die glatte Muskulatur der Gefäßabschnitte und, von außen, Skelettmuskeln, Atembewegungen und benachbarte Arterien. Die Teilung der Lymphozyten gehört laut Absatz 4 zur Abwehrreaktion im Lymphknoten und treibt die Lymphe nicht an.
+a Die Abschnitte zwischen zwei Klappen ziehen sich laut Absatz 3 sechs- bis zehnmal pro Minute zusammen; wer das ausschließt, übersieht den Antrieb in der Gefäßwand selbst.
+b Arbeitende Skelettmuskeln nennt Absatz 3 ausdrücklich als Antrieb von außen; wer sie ausschließt, denkt nur an den Antrieb in den Gefäßen.
+d Die Atembewegungen nennt Absatz 3 ausdrücklich als Antrieb von außen; wer sie ausschließt, hält die Atmung nur für den Gasaustausch zuständig.
+e Das Pulsieren benachbarter Arterien nennt Absatz 3 ausdrücklich; wer es ausschließt, hält es für einen Antrieb nur des Blutes.
+
+#TV3
+I TV3-367feb
+Y format:i-iii source:ai-checked
+P T14
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Ödem kann auch entstehen, wenn das Lymphsystem gesund ist.
+S Bei einem Lymphödem werden die Eiweiße weiterhin ungehindert aus dem betroffenen Gewebe abtransportiert.
+S Nach einer fettreichen Mahlzeit führt die Lymphe aus dem Darm Fett mit sich, das für die Blutkapillaren zu groß ist.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Laut Text kommt bei zu wenig Eiweiß im Blut, etwa bei schwerem Hunger, auch ein gesundes Lymphsystem nicht mehr nach. II ist nicht ableitbar: Laut Text ist ein Lymphödem reich an Eiweiß, weil auch die Eiweiße nicht mehr abtransportiert werden. III ist ableitbar: Laut Text nehmen die Lymphgefäße der Zotten das Nahrungsfett in großen Teilchen auf, die für die Blutkapillaren zu groß sind; die Lymphe ist dann milchig trüb. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, kennt nur zwei der drei Aufgaben, die der Text dem Lymphsystem zuschreibt.
+b I ist ableitbar. Wer I streicht, hält jedes Ödem für eine Störung des Lymphabflusses.
+d I ist ableitbar. Wer I streicht, hält jedes Ödem für eine Störung des Lymphabflusses. II ist nicht ableitbar. Wer II mitzählt, nimmt an, nur das Wasser staue sich, und übersieht den Eiweißreichtum des Lymphödems.
+e II ist nicht ableitbar. Wer II mitzählt, nimmt an, nur das Wasser staue sich, und übersieht den Eiweißreichtum des Lymphödems.
+
+@T15 Die Stadien des Schlafs
+Schlaf ist kein gleichförmiger Zustand. Misst man während der Nacht die elektrische Aktivität des Gehirns an der Kopfhaut, dazu die Bewegungen der Augen und die Spannung der Muskeln, lassen sich verschiedene Stadien unterscheiden, die typischerweise in einer charakteristischen Abfolge auftreten. Man teilt sie in den Non-REM-Schlaf mit drei Stadien, N1 bis N3, und den REM-Schlaf, benannt nach den schnellen Augenbewegungen (englisch rapid eye movements), die ihn kennzeichnen.
+Beim Einschlafen geht der Mensch aus dem Wachzustand zunächst in das Stadium N1 über, einen leichten Übergangsschlaf von meist nur wenigen Minuten. Die Hirnströme werden langsamer, die Augen rollen langsam hin und her, und wer jetzt geweckt wird, bestreitet oft, geschlafen zu haben. Es folgt N2, das Stadium, das insgesamt etwa die Hälfte der Nacht ausmacht. In ihm treten kurze Ausbrüche schneller Wellen auf, die Schlafspindeln, dazu einzelne große Wellen. Im Stadium N3, dem Tiefschlaf, bestehen die Hirnströme überwiegend aus langsamen, hohen Wellen. Puls und Atmung sind gleichmäßig und langsam, und der Schlafende ist am schwersten zu wecken; wird er doch geweckt, ist er oft für einige Minuten verwirrt.
+Nach dem Tiefschlaf wird der Schlaf wieder flacher, und es folgt die erste REM-Phase. Die Hirnströme ähneln nun denen im Wachzustand, die Augen bewegen sich ruckartig, Puls und Atmung werden unregelmäßig. Zugleich ist die Spannung fast aller Skelettmuskeln aufgehoben; ausgenommen sind die Augenmuskeln und das Zwerchfell. Wer aus dem REM-Schlaf geweckt wird, berichtet meist von lebhaften, erzählenden Träumen. Die Lähmung der Muskeln verhindert, dass diese Träume ausgelebt werden. Bei einer seltenen Störung fehlt sie; die Betroffenen schlagen oder treten dann im Schlaf um sich, als handelten sie in ihrem Traum.
+Ein Durchgang von N1 bis zum Ende der REM-Phase heißt Schlafzyklus und dauert beim Erwachsenen etwa 90 Minuten; in einer Nacht von acht Stunden werden vier bis sechs Zyklen durchlaufen. Diese gleichen sich nicht: In den ersten Zyklen ist der Tiefschlaf lang und die REM-Phase kurz, oft nur wenige Minuten. Gegen Morgen verschwindet der Tiefschlaf meist ganz, während die REM-Phasen auf eine halbe Stunde und mehr anwachsen. Wer nach vier Stunden geweckt wird, hat daher den größten Teil seines Tiefschlafs bereits hinter sich, aber erst einen kleineren Teil seines REM-Schlafs. Kurzes Erwachen zwischen den Zyklen ist normal und wird am Morgen meist vergessen.
+Wann und wie tief jemand schläft, bestimmen zwei Vorgänge. Der eine ist der Schlafdruck: Je länger man wach ist, desto mehr Adenosin sammelt sich im Gehirn an, ein Abbauprodukt des Energiestoffwechsels, das müde macht und im Schlaf wieder abgebaut wird. Koffein besetzt die Bindungsstellen des Adenosins und unterdrückt so die Müdigkeit, ohne den Schlafdruck abzubauen. Nach einer durchwachten Nacht ist der folgende Schlaf zunächst besonders reich an Tiefschlaf. Der andere Vorgang ist die innere Uhr im Hypothalamus, die über das Licht, das die Augen erreicht, auf den Wechsel von Tag und Nacht eingestellt wird. Sie lässt am Abend das Hormon Melatonin ansteigen und macht uns am späten Abend schläfrig, am Morgen aber wach, selbst wenn der Schlafdruck noch nicht ganz abgebaut ist. Helles Licht am Abend, auch das von Bildschirmen, verzögert den Anstieg des Melatonins.
+Mit dem Alter ändert sich der Aufbau des Schlafs. Neugeborene schlafen häufig etwa 14 bis 17 Stunden am Tag, etwa die Hälfte davon im REM-Schlaf. Bei Jugendlichen verschiebt sich die innere Uhr nach hinten; sie werden abends später müde. Ältere Menschen haben weniger Tiefschlaf als jüngere und wachen nachts häufiger auf.
+Für Sportlerinnen und Sportler ist vor allem der Tiefschlaf bedeutsam. In ihm wird der größte Teil des Wachstumshormons ausgeschüttet, das ein Mensch im Lauf eines Tages bildet und das am Aufbau von Muskeleiweiß beteiligt ist. Ein Wettkampf am späten Abend kann das Einschlafen verzögern, weil Erregung und erhöhte Körpertemperatur noch nachwirken. Ein Mittagsschlaf von 20 bis 30 Minuten bleibt meist im leichten Schlaf; wer länger schläft, gerät eher in den Tiefschlaf und fühlt sich nach dem Wecken zunächst benommen.
+
+#TV1
+I TV1-a33690
+Y source:ai-checked
+P T15
+Q In welcher Reihenfolge treten die folgenden Merkmale im ersten Schlafzyklus einer Nacht nach dem Text erstmals auf?
+A langsames Augenrollen → überwiegend langsame, hohe Wellen → Schlafspindeln → ruckartige Augenbewegungen
+B* langsames Augenrollen → Schlafspindeln → überwiegend langsame, hohe Wellen → ruckartige Augenbewegungen
+C langsames Augenrollen → ruckartige Augenbewegungen → Schlafspindeln → überwiegend langsame, hohe Wellen
+D Schlafspindeln → langsames Augenrollen → überwiegend langsame, hohe Wellen → ruckartige Augenbewegungen
+E langsames Augenrollen → Schlafspindeln → ruckartige Augenbewegungen → überwiegend langsame, hohe Wellen
+L Absatz 2: Im ersten Stadium N1 rollen die Augen langsam, im folgenden N2 treten Schlafspindeln auf, im Tiefschlaf N3 bestehen die Hirnströme überwiegend aus langsamen, hohen Wellen. Absatz 3: Nach dem Tiefschlaf folgt die erste REM-Phase mit ruckartigen Augenbewegungen.
+a Überwiegend langsame, hohe Wellen kennzeichnen laut Absatz 2 den Tiefschlaf N3, die Spindeln das vorausgehende N2; die beiden Stadien sind vertauscht.
+c Die erste REM-Phase folgt laut Absatz 3 erst nach dem Tiefschlaf; wer die ruckartigen Augenbewegungen vorzieht, verwechselt sie mit dem langsamen Augenrollen in N1.
+d Laut Absatz 2 geht der Mensch zuerst in N1 mit dem Augenrollen über, erst danach folgt N2 mit den Spindeln.
+e Laut Absatz 3 folgt die REM-Phase auf den Tiefschlaf; wer sie davorsetzt, übersieht „Nach dem Tiefschlaf“.
+
+#TV2
+I TV2-a758bb
+Y format:i-iii source:ai-checked
+P T15
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Im REM-Schlaf ist die Spannung aller Muskeln aufgehoben, auch die des Zwerchfells.
+S Etwa die Hälfte der Schlafzeit einer Nacht entfällt auf das Stadium N2.
+S Koffein baut das im Gehirn angesammelte Adenosin ab.
+A* nur II
+B nur III
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text sind die Augenmuskeln und das Zwerchfell ausgenommen. II ist ableitbar: Der Text sagt, dass N2 insgesamt etwa die Hälfte der Nacht ausmacht. III ist nicht ableitbar: Laut Text besetzt Koffein nur die Bindungsstellen des Adenosins und unterdrückt die Müdigkeit, ohne den Schlafdruck abzubauen. Ableitbar ist also nur II.
+b II ist ableitbar. Wer II streicht, übersieht die Angabe zum Gesamtanteil von N2 im zweiten Absatz. III ist nicht ableitbar. Wer III mitzählt, verwechselt das Unterdrücken der Müdigkeit mit dem Abbau des Schlafdrucks.
+c I ist nicht ableitbar. Wer I mitzählt, überliest die Ausnahme „fast aller“.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt das Unterdrücken der Müdigkeit mit dem Abbau des Schlafdrucks.
+e II ist ableitbar. Wer II streicht, übersieht die Angabe zum Gesamtanteil von N2 im zweiten Absatz.
+
+#TV3
+I TV3-f9af19
+Y format:i-iii source:ai-checked
+P T15
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach einer durchwachten Nacht kann ein hoher Schlafdruck bestehen, auch wenn Koffein die Müdigkeit vorübergehend unterdrückt.
+S Nach einem längeren Mittagsschlaf ist man beim Wecken eher benommen als nach einem kurzen.
+S Die innere Uhr kann einen Menschen am Morgen wach machen, obwohl sein Schlafdruck noch nicht ganz abgebaut ist.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Laut Text wächst der Schlafdruck mit der Dauer des Wachseins, und Koffein unterdrückt die Müdigkeit, ohne den Schlafdruck abzubauen. II ist ableitbar: Laut Text bleibt ein Mittagsschlaf von 20 bis 30 Minuten meist im leichten Schlaf; wer länger schläft, gerät eher in den Tiefschlaf und ist nach dem Wecken zunächst benommen. III ist ableitbar: Der Text sagt das ausdrücklich über die innere Uhr. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, übersieht, dass ein längerer Mittagsschlaf eher in den Tiefschlaf führt. III ist ableitbar. Wer III streicht, nimmt an, allein der Schlafdruck bestimme das Aufwachen.
+b III ist ableitbar. Wer III streicht, nimmt an, allein der Schlafdruck bestimme das Aufwachen.
+c II ist ableitbar. Wer II streicht, übersieht, dass ein längerer Mittagsschlaf eher in den Tiefschlaf führt.
+d I ist ableitbar. Wer I streicht, setzt fehlende Müdigkeit mit fehlendem Schlafdruck gleich.
+
+#TV3
+I TV3-0c717c
+Y source:ai-checked
+P T15
+Q Eine Ruderin wird vor einer Regatta nach vier Stunden Schlaf geweckt und schläft danach nicht mehr ein. Welche Aussage lässt sich aus dem Text ableiten?
+A Sie hat den größten Teil ihres REM-Schlafs bereits hinter sich.
+B Ihr fehlt vor allem Tiefschlaf, weil er gegen Morgen am längsten ist.
+C Sie hat in dieser Nacht noch keinen vollständigen Schlafzyklus durchlaufen.
+D* Ihr fehlt ein größerer Anteil ihres REM-Schlafs als ihres Tiefschlafs.
+E Die Ausschüttung von Wachstumshormon ist in dieser Nacht fast ganz ausgefallen.
+L Absatz 4: Wer nach vier Stunden geweckt wird, hat den größten Teil seines Tiefschlafs bereits hinter sich, aber erst einen kleineren Teil seines REM-Schlafs. Von ihrem üblichen REM-Schlaf fehlt ihr also ein größerer Anteil als von ihrem Tiefschlaf.
+a Laut Absatz 4 hat sie erst einen kleineren Teil ihres REM-Schlafs hinter sich; die Option kehrt die Aussage um.
+b Laut Absatz 4 ist der Tiefschlaf in den ersten Zyklen lang und verschwindet gegen Morgen; wer ihn für den Morgen erwartet, vertauscht Tiefschlaf und REM-Schlaf.
+c Ein Zyklus dauert laut Absatz 4 typischerweise etwa 90 Minuten; nach vier Stunden sind also bereits mehrere vollständige Zyklen zu erwarten.
+e Wachstumshormon wird laut Absatz 7 vor allem im Tiefschlaf ausgeschüttet, und den hat sie nach Absatz 4 weitgehend schon gehabt; die Ausschüttung ist also nicht fast ganz ausgefallen.
+
+#TV3
+I TV3-0b27cf
+Y format:i-iii source:ai-checked
+P T15
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ältere Menschen haben mehr Tiefschlaf als jüngere.
+S Helles Bildschirmlicht am Abend kann den Anstieg des Melatonins hinauszögern.
+S Ein Schlafzyklus gegen Morgen enthält in der Regel mehr REM-Schlaf als der erste Zyklus der Nacht.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Laut Text haben ältere Menschen weniger Tiefschlaf als jüngere. II ist ableitbar: Laut Text verzögert helles Licht am Abend, auch das von Bildschirmen, den Anstieg des Melatonins. III ist ableitbar: Laut Text ist die REM-Phase in den ersten Zyklen kurz und wächst gegen Morgen auf eine halbe Stunde und mehr an. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, kehrt die Angabe über das Alter um. II ist ableitbar. Wer II streicht, hält nur Tageslicht für wirksam. III ist ableitbar. Wer III streicht, hält alle Zyklen einer Nacht für gleich aufgebaut.
+b III ist ableitbar. Wer III streicht, hält alle Zyklen einer Nacht für gleich aufgebaut.
+c II ist ableitbar. Wer II streicht, hält nur Tageslicht für wirksam.
+e I ist nicht ableitbar. Wer I mitzählt, kehrt die Angabe über das Alter um.
+
+@T16 Wie eine Hautwunde heilt
+Die Haut besteht aus zwei Schichten: außen der Oberhaut, einem Gewebe aus mehreren Lagen von Zellen ohne eigene Blutgefäße, und darunter der Lederhaut, einem Bindegewebe mit Blutgefäßen, Nerven, Haarwurzeln und Drüsen. Wie eine Wunde heilt, hängt vor allem davon ab, wie tief sie reicht. Eine Schürfung, die nur die Oberhaut betrifft, heilt ohne Narbe, weil Zellen aus der untersten Lage der Oberhaut und aus den Haarwurzeln die Lücke vollständig wieder schließen. Reicht eine Wunde tief in die Lederhaut oder darüber hinaus, muss Gewebe ersetzt werden, und es bleibt eine Narbe.
+Bei einer solchen tieferen Wunde laufen vier Phasen ab, die sich zeitlich überlappen. Zuerst wird die Blutung gestillt: Gefäße verengen sich, Blutplättchen und Fibrin verschließen die Wunde. Das Gerinnsel trocknet an der Oberfläche zum Schorf ein, der die Wunde vor Austrocknung und Keimen schützt. Die Blutplättchen setzen zugleich Wachstumsfaktoren frei, die die folgenden Phasen in Gang bringen.
+In der Entzündungsphase, etwa vom ersten bis zum vierten Tag, erweitern sich die Gefäße am Wundrand, und ihre Wände werden durchlässiger. Die Umgebung der Wunde wird rot und warm und schwillt an. Zuerst wandern neutrophile Granulozyten ein, die Keime abtöten; nach ein bis zwei Tagen folgen Makrophagen. Diese räumen abgestorbene Zellen und die Reste der Granulozyten ab und geben ihrerseits Botenstoffe ab, die Bindegewebszellen und Gefäßzellen anlocken. Ohne Makrophagen kommt die Heilung kaum voran; die Granulozyten dagegen sind für den Wundverschluss entbehrlich, wenn keine Keime in die Wunde gelangt sind.
+In der Proliferationsphase, etwa vom vierten Tag bis zur dritten Woche, füllt sich die Wunde von ihrem Grund her mit Granulationsgewebe. Es ist reich an neuen, feinen Blutgefäßen, die ihm ein gekörntes, hellrotes Aussehen geben, und an Fibroblasten. Diese Bindegewebszellen bilden Kollagen, zunächst vor allem eine dünnere, weniger feste Form. Ein Teil von ihnen wandelt sich in Myofibroblasten um, die wie Muskelzellen Fasern enthalten, sich zusammenziehen und so die Wundränder einander nähern. Gleichzeitig wandern Zellen der Oberhaut vom Wundrand und aus erhaltenen Haarwurzeln über das Granulationsgewebe und verschließen die Oberfläche. Auf feuchtem Grund kommen sie schneller voran als unter einem trockenen, harten Schorf, unter dem sie sich hindurcharbeiten müssen.
+Die Umbauphase dauert Monate bis über ein Jahr. Das Kollagen wird nach und nach abgebaut und durch dickere, fester vernetzte Fasern ersetzt, die Zahl der Gefäße und Zellen nimmt ab, und die zunächst rote, erhabene Narbe wird blasser und flacher. Ganz so fest wie gesunde Haut wird sie nie: Nach etwa drei Wochen hat sie rund 20 Prozent der ursprünglichen Reißfestigkeit erreicht, nach einigen Monaten höchstens etwa 80 Prozent. Haarfollikel, Schweißdrüsen und Talgdrüsen werden im Narbengewebe nicht neu gebildet. Bildet sich in der Umbauphase mehr Kollagen, als abgebaut wird, entsteht eine wulstige Narbe. Eine solche hypertrophe Narbe bleibt auf die ursprüngliche Wundfläche begrenzt; ein Keloid dagegen kann darüber hinauswachsen.
+Ärztinnen und Ärzte unterscheiden zwei Wege der Heilung. Werden die Ränder einer glatten, sauberen Schnittwunde mit einer Naht oder einem Pflaster eng aneinandergelegt, ist nur ein schmaler Spalt zu füllen. Die Wunde ist nach wenigen Tagen oberflächlich verschlossen, und es bleibt eine feine, strichförmige Narbe; man spricht von primärer Wundheilung. Klafft die Wunde dagegen weit, ist sie stark verschmutzt oder infiziert, muss sie von Grund auf mit Granulationsgewebe gefüllt werden. Diese sekundäre Wundheilung dauert Wochen, und die Narbe wird breiter. Eine infizierte Wunde lässt man häufig zunächst offen, damit Wundsekret abfließen kann und die Keime nicht in der verschlossenen Wunde eingeschlossen werden.
+Viele Umstände verzögern die Heilung. Bei Diabetes und bei Durchblutungsstörungen erreichen zu wenig Sauerstoff und zu wenige Abwehrzellen die Wunde. Eiweißmangel und Vitamin-C-Mangel beeinträchtigen die Bildung von Kollagen. Kortison in hoher Dosis dämpft die Entzündungsphase und damit auch die Signale, die die Proliferation einleiten. Auch Zug auf die Wundränder, etwa an einer Wunde über einem Gelenk, kann die Narbe breiter werden lassen. Für Sportlerinnen und Sportler bedeutet das: Eine genähte Wunde über dem Knie ist nach wenigen Tagen zwar geschlossen, aber noch längst nicht belastbar.
+
+#TV1
+I TV1-52bd50
+Y source:ai-checked
+P T16
+Q In welcher Reihenfolge werden die folgenden Bestandteile des Blutes und des Gewebes in einer tieferen Hautwunde nach dem Text erstmals wirksam?
+A Blutplättchen → Makrophagen → neutrophile Granulozyten → Myofibroblasten
+B neutrophile Granulozyten → Blutplättchen → Makrophagen → Myofibroblasten
+C* Blutplättchen → neutrophile Granulozyten → Makrophagen → Myofibroblasten
+D Blutplättchen → neutrophile Granulozyten → Myofibroblasten → Makrophagen
+E Makrophagen → Blutplättchen → neutrophile Granulozyten → Myofibroblasten
+L Absatz 2: Zuerst stillen Blutplättchen und Fibrin die Blutung. Absatz 3: In der Entzündungsphase wandern zuerst neutrophile Granulozyten ein, nach ein bis zwei Tagen Makrophagen. Absatz 4: In der Proliferationsphase ab etwa dem vierten Tag entstehen aus Fibroblasten Myofibroblasten.
+a Laut Absatz 3 folgen die Makrophagen den Granulozyten erst nach ein bis zwei Tagen; die beiden Abwehrzellen sind vertauscht.
+b Die Blutstillung durch die Plättchen kommt laut Absatz 2 zuerst; die Plättchen setzen die Wachstumsfaktoren frei, die die folgenden Phasen erst in Gang bringen.
+d Die Makrophagen locken laut Absatz 3 die Bindegewebszellen an; die Myofibroblasten aus der Proliferationsphase kommen also danach.
+e Die Makrophagen gehören laut Absatz 3 zur Entzündungsphase und kommen nach den Granulozyten; wer sie an den Anfang stellt, übersieht die Blutstillung.
+
+#TV3
+I TV3-b805a8
+Y format:i-iii source:ai-checked
+P T16
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine Schürfung, die nur die Oberhaut betrifft, hinterlässt eine feine Narbe.
+S Nach einigen Monaten erreicht eine Narbe wieder die volle Reißfestigkeit gesunder Haut.
+S Auch bei einer keimfreien Wunde sind neutrophile Granulozyten für den Wundverschluss unverzichtbar.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Laut Text heilt sie ohne Narbe, weil Zellen der untersten Lage der Oberhaut und der Haarwurzeln die Lücke vollständig schließen. II ist nicht ableitbar: Laut Text erreicht sie nach einigen Monaten höchstens etwa 80 Prozent und wird nie ganz so fest wie gesunde Haut. III ist nicht ableitbar: Laut Text sind die Granulozyten für den Wundverschluss entbehrlich, wenn keine Keime in die Wunde gelangt sind; ohne Makrophagen kommt die Heilung dagegen kaum voran. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, überträgt die Narbe der tiefen Wunde auf die oberflächliche.
+b II ist nicht ableitbar. Wer II mitzählt, setzt eine verheilte Narbe mit gesunder Haut gleich.
+c III ist nicht ableitbar. Wer III mitzählt, verwechselt die Granulozyten mit den Makrophagen.
+d II ist nicht ableitbar. Wer II mitzählt, setzt eine verheilte Narbe mit gesunder Haut gleich. III ist nicht ableitbar. Wer III mitzählt, verwechselt die Granulozyten mit den Makrophagen.
+
+#TV2
+I TV2-19cc4e
+Y format:i-iii source:ai-checked
+P T16
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Unter einem trockenen, harten Schorf verschließt sich die Oberfläche einer Wunde langsamer als auf feuchtem Grund.
+S Im Narbengewebe werden keine neuen Haarfollikel gebildet.
+S Die Myofibroblasten verschließen die Oberfläche der Wunde.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: Laut Text kommen die Zellen der Oberhaut auf feuchtem Grund schneller voran als unter einem trockenen, harten Schorf. II ist ableitbar: Laut Text werden Haarfollikel, Schweißdrüsen und Talgdrüsen im Narbengewebe nicht neu gebildet. III ist nicht ableitbar: Laut Text nähern die Myofibroblasten die Wundränder einander; die Oberfläche verschließen Zellen der Oberhaut. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht die Angabe am Ende des fünften Absatzes.
+b I ist ableitbar. Wer I streicht, hält den Schorf wegen seiner Schutzwirkung für in jeder Hinsicht günstig.
+d II ist ableitbar. Wer II streicht, übersieht die Angabe am Ende des fünften Absatzes. III ist nicht ableitbar. Wer III mitzählt, verwechselt das Zusammenziehen der Ränder mit dem Verschluss der Oberfläche.
+e III ist nicht ableitbar. Wer III mitzählt, verwechselt das Zusammenziehen der Ränder mit dem Verschluss der Oberfläche.
+
+#TV2
+I TV2-e2336b
+Y source:ai-checked
+P T16
+Q Welchen Vorteil hat es nach dem Text, eine infizierte Wunde zunächst offen zu lassen?
+A* Wundsekret und darin enthaltene Keime können abfließen.
+B Das Granulationsgewebe bildet sich schneller als nach einer Naht.
+C Die Wunde heilt schneller als eine vernähte saubere Schnittwunde.
+D Makrophagen können ungehindert durch die offene Oberfläche einwandern.
+E Die Narbe erreicht später eine höhere Reißfestigkeit.
+L Absatz 6: Eine infizierte Wunde lässt man häufig zunächst offen, damit Wundsekret abfließen kann und die Keime nicht in der verschlossenen Wunde eingeschlossen werden.
+b Dass Granulationsgewebe sich in einer offenen Wunde schneller bildet, steht nicht im Text; laut Absatz 6 muss eine offene Wunde sogar von Grund auf damit gefüllt werden.
+c Laut Absatz 6 ist eine vernähte saubere Wunde nach wenigen Tagen verschlossen, die sekundäre Heilung dauert Wochen; die Option kehrt das um.
+d Über einen Weg der Makrophagen durch die offene Oberfläche sagt der Text nichts; laut Absatz 3 wandern sie aus den Gefäßen am Wundrand ein. Die Option ergänzt eine Begründung, die nicht im Text steht.
+e Über eine höhere Reißfestigkeit nach offener Heilung sagt der Text nichts; laut Absatz 6 wird die Narbe dabei sogar breiter.
+
+#TV3
+I TV3-5707da
+Y format:i-iii source:ai-checked
+P T16
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine hohe Dosis Kortison kann die Heilung schon in einer frühen Phase verzögern.
+S Bei Vitamin-C-Mangel ist vor allem die Einwanderung der Makrophagen gestört.
+S Eine primär heilende Schnittwunde hinterlässt eine breitere Narbe als eine sekundär heilende Wunde.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laut Text dämpft Kortison in hoher Dosis die Entzündungsphase und damit die Signale, die die Proliferation einleiten. II ist nicht ableitbar: Laut Text beeinträchtigt Vitamin-C-Mangel die Bildung von Kollagen; über die Makrophagen sagt der Text dabei nichts. III ist nicht ableitbar: Laut Text bleibt bei primärer Heilung eine feine, strichförmige Narbe; bei sekundärer wird die Narbe breiter. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, hält die Dämpfung der Entzündung für förderlich. II ist nicht ableitbar. Wer II mitzählt, verwechselt die beeinträchtigte Bildung von Kollagen mit der Einwanderung von Abwehrzellen.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt die beeinträchtigte Bildung von Kollagen mit der Einwanderung von Abwehrzellen.
+d III ist nicht ableitbar. Wer III mitzählt, vertauscht primäre und sekundäre Wundheilung.
+e I ist ableitbar. Wer I streicht, hält die Dämpfung der Entzündung für förderlich.

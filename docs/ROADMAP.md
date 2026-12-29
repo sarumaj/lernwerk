@@ -20,9 +20,8 @@ Ranked by exam weight (items per test day) times how far the pool is from four u
 
 | Rank | What                                                                                                                                                                                              | Group, items per day          | Targets                                                |
 |------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------|
-| 1    | Pool of Text to four test days: +35 Text (80; 16 passages of five questions); MedNat and Diagramme are done                                                                                       | Text 20                       | TV-POOL                                                |
 | 3    | NaWi depth: every catalogue bullet to its minimum (3, or 4 for calculation-heavy ones), about 190 new items, which gives about 330 NaWi items or eight unseen 40-item blocks                      | NaWi 40                       | NW-* (one row per bullet)                              |
-| 5    | Realistic stimuli: reading passages of about one page, 600–900 words (T6–T9 done, T1–T5 still 218–263); the MedNat introductions of 100–250 words are done                                        | Text                          | TV-LAENGE                                              |
+| 5    | Realistic stimuli: reading passages of about one page, 600–900 words (T6–T16 done, T1–T5 still 218–263); the MedNat introductions of 100–250 words are done                                       | Text                          | TV-LAENGE                                              |
 | 6    | Diagramme chart types: stacked bars, relative units, logarithmic axis, scatter plot, phase diagram, multi-panel figures; each a new `G` type in `build_content.py`, then at least five items each | DT 20                         | DT-GESTAPELT, DT-LOG, DT-STREU, DT-SONDER, DT-MEHRFACH |
 | 7    | MedNat pathways: a lesson section on supply areas of nerves and vessels (and the visual pathway), then 15 items                                                                                   | MedNat 20                     | MN-BAHNEN                                              |
 | 8    | Arithmetik: the pool to 64 and the HAM-Nat word-problem types: interest, geometry, probability and combinatorics                                                                                  | Arithmetik 16                 | AP-POOL, AP-ZINS, AP-GEOM, AP-WAHRSCH                  |
@@ -46,7 +45,7 @@ becomes an error (a change of `POOL_DAYS` handling in `scripts/coverage_rule.py`
 | Naturwissenschaften         | 40            | 140      | 160       | 20     |
 | MedNat                      | 20            | 80       | 80        | 0      |
 | Quantitative Probleme       | 20            | 66       | 80        | 14     |
-| Textverständnis             | 20            | 45       | 80        | 35     |
+| Textverständnis             | 20            | 80       | 80        | 0      |
 | Diagramme und Tabellen      | 20            | 80       | 80        | 0      |
 | Arithmetisches Problemlösen | 16            | 30       | 64        | 34     |
 
