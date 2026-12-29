@@ -1182,13 +1182,7 @@ T kodominant | beide Allele prägen sich aus (z. B. Blutgruppe AB)
 T Testkreuzung | Kreuzung mit dem homozygot rezessiven Partner, um einen Genotyp zu prüfen
 > **Beispiel 1: Aa × Aa im Schema.** Zwei mischerbige Eltern: Welche Anteile haben die Kinder?
 + 1. Keimzellen jedes Elternteils: A oder a, je 1/2.
-+ 2. Schema zeichnen:
-+
-+ | | A | a |
-+ |---|---|---|
-+ | **A** | AA | Aa |
-+ | **a** | Aa | aa |
-+
++ 2. Schema zeichnen (wie in der Abbildung): Jede Keimzelle der Mutter trifft jede des Vaters, vier gleich wahrscheinliche Felder: A mit A → AA, A mit a → Aa, a mit A → Aa, a mit a → aa.
 + 3. Abzählen: AA 1/4, Aa 2/4 = 1/2, aa 1/4.
 + 4. Phänotyp: dominant 3/4 (AA und Aa), rezessiv 1/4, also 3 : 1.
 +
@@ -1197,7 +1191,7 @@ T Testkreuzung | Kreuzung mit dem homozygot rezessiven Partner, um einen Genotyp
 + 2. Unabhängig, also multiplizieren: 3/4 · 1/4 = 3/16.
 + 3. Kontrolle am Verhältnis 9 : 3 : 3 : 1: Die Gruppe „A dominant, b rezessiv“ ist eine der beiden Dreiergruppen, also 3/16.
 +
-+ **Beispiel 3: Rückkreuzung.** Ein Hund mit dominantem schwarzem Fell (A) wird mit einem rezessiv braunen (aa) gekreuzt. Unter 8 Welpen sind 4 braun. Welchen Genotyp hat der schwarze Hund?
++ **Beispiel 3: Testkreuzung.** Ein Hund mit dominantem schwarzem Fell (A) wird mit einem rezessiv braunen (aa) gekreuzt. Unter 8 Welpen sind 4 braun. Welchen Genotyp hat der schwarze Hund?
 + 1. Der braune Hund ist aa und gibt nur a weiter.
 + 2. Braune Welpen (aa) brauchen auch vom schwarzen Elternteil ein a.
 + 3. Also ist der schwarze Hund Aa; erwartet wird 1 : 1, und 4 : 4 passt genau.
@@ -1356,13 +1350,7 @@ T multiple Allele | ein Gen kommt in der Bevölkerung in mehr als zwei Varianten
 T Rhesusfaktor | Antigen D auf den Erythrozyten; Rh-negativ ist dd
 > **Beispiel 1: Mögliche Kinder.** Mutter A0, Vater AB. Welche Blutgruppen und Anteile haben die Kinder?
 + 1. Keimzellen der Mutter: A oder 0; des Vaters: A oder B.
-+ 2. Schema:
-+
-+ | | A | B |
-+ |---|---|---|
-+ | **A** | AA | AB |
-+ | **0** | A0 | B0 |
-+
++ 2. Schema, vier gleich wahrscheinliche Felder: A mit A → AA, A mit B → AB, 0 mit A → A0, 0 mit B → B0.
 + 3. Ablesen: Blutgruppe A (AA, A0) 1/2, AB 1/4, B 1/4, 0 nie.
 +
 + **Beispiel 2: Wer kommt als Vater infrage?** Mutter Blutgruppe B, Kind Blutgruppe A. Möglich sind drei Männer mit 0, A und AB.
