@@ -172,7 +172,8 @@ async function offline(res, appDir, person, visible, log, cors) {
   const extra = { exportedFor: person.name, exportedAt: at, courses: visible.map((p) => ({ ...served(p), files: [] })) }
   // As data, never as script: "<" cannot end the element, and the CSP does not apply to it.
   const data = JSON.stringify(extra).replace(/</g, '\\u003c')
-  const who = person.name.replace(/[^\p{L}\p{N} ._@']+/gu, ' ').trim()
+  // Letters, digits and a few signs; no "--", so the name cannot end the comment.
+  const who = person.name.replace(/[^\p{L}\p{N} ._@'-]+/gu, ' ').replace(/-{2,}/g, '-').trim()
   const mark = `<!-- Lernwerk offline copy for ${who} (${person.id}), ${at} -->\n`
   // Right after the charset (which must stay in the first 1024 bytes of a file opened locally),
   // before the inlined bundle; a function, so the text goes in literally ($ in it is no pattern).

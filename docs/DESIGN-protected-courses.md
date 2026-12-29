@@ -36,21 +36,21 @@ from, but prevents nothing.
 What stays visible even so (a public repository cannot hide it): that a pack exists, its file
 name (the course id), its size and when it changed, and commit messages. So a protected course's
 id, its pack's commit messages and `content/packs/index.json` (id, visibility, canary) must reveal
-nothing private: use neutral ids (`kurs-b`), not names of people, schools or exams.
+nothing private: use neutral ids (`course-b`), not names of people, schools or exams.
 
 ## At rest in the public repository
 
 Compared:
 
-|                                   | git-crypt                                            | age-encrypted packs (chosen)                                     |
-|-----------------------------------|------------------------------------------------------|------------------------------------------------------------------|
-| Key                               | one symmetric repository key, shared by all          | per recipient key pairs: the owner's and the server's            |
-| Working tree                      | plaintext once unlocked (transparent)                | ciphertext; plaintext only in a git-ignored work folder          |
-| A mistake (unlocked, wrong filter) | plaintext committed, in the history for good        | the plaintext folder is ignored; CI refuses an unencrypted course |
-| Public builds, forks, CI          | must cope with locked binary files                   | never touch the packs; build without any key                     |
-| Rotation, removing someone        | re-key the repository, everyone gets the new key     | re-encrypt the packs to the new recipient list                   |
-| Server                            | would need the repository key, or a decrypted copy   | its own identity decrypts at runtime, nothing else               |
-| File names, sizes                 | visible per file                                     | visible per pack (one file per course)                           |
+|                                  | git-crypt                                          | age-encrypted packs (chosen)                                      |
+|----------------------------------|----------------------------------------------------|-------------------------------------------------------------------|
+| Key                              | one symmetric repository key, shared by all        | per recipient key pairs: the owner's and the server's             |
+| Working tree                     | plaintext once unlocked (transparent)              | ciphertext; plaintext only in a git-ignored work folder           |
+| A mistake (unlocked, bad filter) | plaintext committed, in the history for good       | the plaintext folder is ignored; CI refuses an unencrypted course |
+| Public builds, forks, CI         | must cope with locked binary files                 | never touch the packs; build without any key                      |
+| Rotation, removing someone       | re-key the repository, everyone gets the new key   | re-encrypt the packs to the new recipient list                    |
+| Server                           | would need the repository key, or a decrypted copy | its own identity decrypts at runtime, nothing else                |
+| File names, sizes                | visible per file                                   | visible per pack (one file per course)                            |
 
 git-crypt's transparency is its risk: the plaintext sits in every unlocked working tree, and one
 commit from a clone with a broken filter puts it into the history, which in a public repository
@@ -64,7 +64,7 @@ a public course, its figures inlined) for the server, its source folder for edit
 files (study sheets as PDF) to be served behind the API:
 
 ```json
-{ "lernwerkPack": 1, "id": "kurs-b", "visibility": {"groups": ["kurs-b"]}, "canary": "…",
+{ "lernwerkPack": 1, "id": "course-b", "visibility": {"groups": ["course-b"]}, "canary": "…",
   "course": { …built course… }, "source": { "<path>": "<base64>" }, "files": { "sheets/f1.pdf": "<base64>" } }
 ```
 
@@ -114,8 +114,8 @@ after the build and over the image's file system before it is pushed.
 ## Key management and the owner's steps
 
 1. `node scripts/packs.mjs keygen` twice: the owner's key and the server's. Keep the owner's
-   secret key in the password manager; keep the server's in the secret store of the deployment
-   (in the homelab: OpenBao, then the app's container secret). Never commit a secret key.
+   secret key in a password manager; keep the server's in the secret store of the deployment,
+   which gives it to the container. Never commit a secret key.
 2. Put both public keys (`age1…`) into `content/packs/recipients.txt`, one per line with a comment.
 3. A new course: write it in `private/courses/<id>/` like a public one, with its visibility in
    `course.json`; `node scripts/packs.mjs pack <id>`; commit `content/packs/<id>.age` and

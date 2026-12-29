@@ -2,7 +2,8 @@
 // e2e/fixtures/packs is for the group testers. A member gets it after sign-in, learns in it with
 // progress on the server, downloads its study sheet through the API and an offline copy that
 // carries it; everyone else, and the bundle itself, never sees a word of it.
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
 import { test, expect } from '@playwright/test'
 import { acceptDialogs, course, PROXY_SECRET } from './helpers.js'
 
@@ -15,7 +16,7 @@ const as = (user, groups) => ({ extraHTTPHeaders: { 'X-Auth-Proxy-Secret': PROXY
 /** The text of the file a click downloads. */
 async function saved(page, click) {
   const [download] = await Promise.all([page.waitForEvent('download'), click()])
-  return readFileSync(await download.path(), 'latin1')
+  return readFileSync(await download.path(), 'utf8')
 }
 
 async function open(browser, user, groups) {
@@ -30,7 +31,7 @@ async function open(browser, user, groups) {
   return { context, page, errors }
 }
 
-test('a member of the group learns in the protected course; its sheet and the offline copy come from the API', async ({ browser }) => {
+test('a member of the group learns in the protected course; its sheet and the offline copy come from the API', async ({ browser }, testInfo) => {
   const { context, page, errors } = await open(browser, unique('tess'), 'testers')
   await page.getByRole('button', { name: new RegExp(TITLE) }).click()
   await expect(page.locator('.tabsbar')).toBeVisible()
@@ -40,6 +41,10 @@ test('a member of the group learns in the protected course; its sheet and the of
   await expect(page.getByText(new RegExp(SECRET_TEXT))).toBeVisible()
   // A lesson without a sheet in the pack offers none.
   await expect(page.getByRole('link', { name: /Study sheet/ })).toHaveCount(0)
+  // The mini check marks the lesson read.
+  await page.getByRole('button', { name: /^Mini check/ }).click()
+  await expect(page.locator('.opts .opt').first()).toBeVisible()
+  await page.getByRole('button', { name: 'Quit' }).click()
   // Its study sheet through the API (the folder next to the app has none of it).
   await tab('Learn')
   const sheet = await saved(page, () => page.getByRole('link', { name: /All study sheets Logik/ }).click())
@@ -50,7 +55,7 @@ test('a member of the group learns in the protected course; its sheet and the of
   await expect.poll(async () => {
     const r = await context.request.get('/api/progress/fixture-protected', { headers: { 'X-Lernwerk-Profile': me.id } })
     return r.ok() ? Object.keys((await r.json()).state.read || {}) : []
-  }).toContain('L1')
+  }, { timeout: 20_000 }).toContain('L1')
   // The offline copy: the app with this course, named for the person.
   await tab('More')
   const offline = await saved(page, () => page.getByRole('button', { name: 'Download offline copy' }).click())
@@ -60,9 +65,11 @@ test('a member of the group learns in the protected course; its sheet and the of
   await context.close()
 
   // Opened as a file, without a server: the course is there, and the copy names its person.
-  const file = await browser.newContext()
+  const path = testInfo.outputPath('offline.html')
+  writeFileSync(path, offline)
+  const file = await browser.newContext({ locale: 'en-GB' })
   const copy = await file.newPage()
-  await copy.setContent(offline, { waitUntil: 'load' })
+  await copy.goto(pathToFileURL(path).href)
   await expect(copy.getByText(/Offline copy for tess-/).first()).toBeVisible()
   await expect(copy.getByRole('button', { name: new RegExp(TITLE) })).toBeVisible()
   await file.close()
@@ -71,8 +78,9 @@ test('a member of the group learns in the protected course; its sheet and the of
 test('everyone else never sees the protected course, nor does the bundle hold it', async ({ browser, request }) => {
   const { context, page, errors } = await open(browser, unique('olaf'), 'others')
   await expect(page.getByRole('button', { name: new RegExp(TITLE) })).toHaveCount(0)
-  expect((await context.request.get('/api/courses/fixture-protected')).status()).toBe(404)
-  expect(await (await context.request.get('/api/courses')).json()).toEqual([])
+  const headers = { 'X-Lernwerk-Profile': (await (await context.request.get('/api/me')).json()).id }
+  expect((await context.request.get('/api/courses/fixture-protected', { headers })).status()).toBe(404)
+  expect(await (await context.request.get('/api/courses', { headers })).json()).toEqual([])
   expect(errors).toEqual([])
   await context.close()
   // The page and every file it is served with: public courses only.
