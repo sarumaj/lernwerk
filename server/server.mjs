@@ -148,7 +148,7 @@ export function builtCourses(appDir, readFile = readFileSync) {
   let text
   try { text = readFile(path.join(appDir, 'courses.json'), 'utf8') } catch (err) { if (err.code === 'ENOENT') return null; throw err }
   const { courses } = JSON.parse(text)
-  if (!Array.isArray(courses) || !courses.every((c) => typeof c === 'string' && COURSE.test(c))) throw new Error('courses.json: not a list of course ids')
+  if (!Array.isArray(courses) || !courses.length || !courses.every((c) => typeof c === 'string' && COURSE.test(c))) throw new Error('courses.json: not a list of course ids')
   return courses
 }
 
@@ -161,6 +161,7 @@ export function configFromEnv(env, { readFile } = {}) {
   const here = path.dirname(fileURLToPath(import.meta.url))
   const appDir = env.APP_DIR || path.join(here, '../dist/app')
   const listed = (env.COURSES || '').split(',').map((s) => s.trim()).filter(Boolean)
+  if (env.COURSES && !listed.length) throw new Error('COURSES names no course')
   const built = auth ? builtCourses(appDir, readFile) : null
   if (auth && !built && !listed.length) throw new Error(`no courses.json in ${appDir} (build the app) and no COURSES`)
   for (const c of listed) {

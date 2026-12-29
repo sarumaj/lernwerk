@@ -3,6 +3,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import http from 'node:http'
+import { connect } from 'node:net'
 import { mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -87,7 +88,8 @@ test('admin group: `admins` by default, ADMIN_GROUP names another', async (t) =>
   assert.equal((await byDefault.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'staff' }) })).body.admin, false)
   const other = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'staff' }))
   assert.equal((await other.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'admins' }) })).body.admin, false)
-  assert.equal((await other.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'staff' }) })).body.admin, true)
+  assert.equal((await other.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'staff' }) })).body.admin, true)  // Whole names only: neither part of a group nor a prefix counts.
+  assert.equal((await byDefault.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'project admins, admins-old' }) })).body.admin, false)
 })
 
 test('header mode: the secret is required, long, from the environment or a file, under a configurable header', async (t) => {
@@ -105,13 +107,32 @@ test('header mode: the secret is required, long, from the environment or a file,
   assert.equal((await call('GET', '/api/me', { headers: { 'X-Gate': SECRET, 'Remote-User': 'anna' } })).body.name, 'anna')
 })
 
-test('header mode: the secret is taken off the request before anything else sees it', () => {
+test('header mode: the secret is taken off the request before anything else sees it', async (t) => {
+  // A real request (Node's IncomingMessage), looked at after the API passed on it, as the static
+  // files' handler would; the secret sent twice in different case.
   const auth = headerAuth({ TRUSTED_PROXY: '127.0.0.1' })
-  const req = { socket: { remoteAddress: '127.0.0.1' }, headers: { 'x-auth-proxy-secret': SECRET, 'remote-user': 'anna' }, rawHeaders: ['X-Auth-Proxy-Secret', SECRET, 'Remote-User', 'anna'] }
-  auth.scrub(req)
-  assert.deepEqual(req.headers, { 'remote-user': 'anna' })
-  assert.deepEqual(req.rawHeaders, ['Remote-User', 'anna'])
-  return auth.person(req).then((p) => assert.equal(p.name, 'anna'))
+  const api = createApi({ auth, store: storage(tmpdir()), courses: ['tmsnat'], log: quiet })
+  let seen
+  const server = http.createServer(async (req, res) => {
+    if (!(await api(req, res))) { seen = { headers: req.headers, raw: req.rawHeaders, distinct: req.headersDistinct }; res.writeHead(204).end() }
+  })
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+  t.after(() => server.close())
+  // Written by hand: fetch and http.request would join the two secret headers.
+  const socket = connect(server.address().port, '127.0.0.1')
+  socket.end(`GET /index.html HTTP/1.1\r\nHost: x\r\nX-Auth-Proxy-Secret: ${SECRET}\r\nx-auth-proxy-secret: ${SECRET}\r\nRemote-User: anna\r\nConnection: close\r\n\r\n`)
+  await new Promise((resolve, reject) => socket.on('error', reject).on('close', resolve).resume())
+  assert.equal(JSON.stringify(seen).includes(SECRET), false)
+  assert.equal(seen.headers['remote-user'], 'anna')
+  assert.equal('x-auth-proxy-secret' in seen.headers, false)
+  // The secret sent twice is joined by Node and does not match.
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1' }))
+  assert.equal((await call('GET', '/api/me', { headers: new Headers([['X-Auth-Proxy-Secret', SECRET], ['X-Auth-Proxy-Secret', SECRET], ['Remote-User', 'anna']]) })).status, 401)
+})
+
+test('header mode: header names must be valid and all differ', () => {
+  assert.throws(() => headerAuth({ TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET_HEADER: 'Remote-User' }), /must all differ/)
+  assert.throws(() => headerAuth({ TRUSTED_PROXY: '127.0.0.1', AUTH_HEADER_GROUPS: 'Remote User' }), /not a header name/)
 })
 
 test('header mode: a UTF-8 name and custom header names', async (t) => {
@@ -218,7 +239,10 @@ test('courses: those of the build by default, COURSES narrows them down', async 
   assert.deepEqual(configFromEnv({ ...env, COURSES: ' abitur ' }).courses, ['abitur'])
   assert.throws(() => configFromEnv({ ...env, COURSES: 'tmsnat,other' }), /not a course of this build: other/)
   assert.throws(() => configFromEnv({ ...env, COURSES: '../x' }), /not a course id/)
+  assert.throws(() => configFromEnv({ ...env, COURSES: ' , ' }), /names no course/)
   assert.deepEqual(configFromEnv({ APP_DIR: dir }).courses, [])                          // guest mode needs none
   await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: ['../x'] }))
+  assert.throws(() => configFromEnv(env), /not a list of course ids/)
+  await writeFile(path.join(dir, 'courses.json'), JSON.stringify({ courses: [] }))
   assert.throws(() => configFromEnv(env), /not a list of course ids/)
 })

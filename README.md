@@ -99,7 +99,8 @@ bundle's own inline script (hashes from the build, `dist/app/csp.json`).
 
 ```sh
 cd server && npm ci && cd ..
-AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(openssl rand -hex 32)" node server/server.mjs
+# The proxy at 10.0.0.5 sends the same secret in X-Auth-Proxy-Secret.
+AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(cat proxy-secret)" node server/server.mjs
 ```
 
 `AUTH_MODE` selects how people sign in:
@@ -126,12 +127,13 @@ AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET="$(openssl rand -hex 3
 
 Further variables: `COURSES` (optional: the course ids progress may be stored for, comma-separated;
 by default every course the app was built with, from the build's `courses.json`; an id the build
-does not have is an error), `DATA_DIR` (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080),
-`ADMIN_GROUP` (`admins`; members of this group see the "Learners" view: everyone's progress
-read-only, as a backup download, and can delete a person's data; `OIDC_GROUPS_CLAIM`, default
-`groups`, in OIDC mode). Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the
-`OIDC_*` settings and `PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted;
-everything else has a default the app knows itself.
+does not have is an error; a build without `courses.json` needs `COURSES`), `DATA_DIR`
+(`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (`admins`; members of this
+group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
+a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
+Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the `OIDC_*` settings and
+`PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted; everything else has a
+default the app knows itself.
 
 A forward-auth proxy only needs to protect the app's host, pass the user's name and groups in the
 headers above and add the secret header (for example a headers middleware on the same route); the

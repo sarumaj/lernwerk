@@ -55,7 +55,10 @@ export function isTrusted(ranges, address) {
 /** The group whose members are admins: ADMIN_GROUP, by default `admins`. */
 const adminGroup = (env) => env.ADMIN_GROUP || 'admins'
 
-const split = (v) => (v || '').split(/[,\s]+/).filter(Boolean)
+// Comma-separated, each name whole: the group `project admins` is not `admins`.
+const split = (v) => (typeof v === 'string' ? v : '').split(',').map((s) => s.trim()).filter(Boolean)
+
+const TOKEN = /^[!#$%&'*+.^_`|~0-9A-Za-z-]+$/
 
 const digest = (s) => createHash('sha256').update(s).digest()
 
@@ -81,21 +84,24 @@ export function headerAuth(env, { readFile } = {}) {
   const userHeader = (env.AUTH_HEADER_USER || 'Remote-User').toLowerCase()
   const nameHeader = (env.AUTH_HEADER_NAME || 'Remote-Name').toLowerCase()
   const groupsHeader = (env.AUTH_HEADER_GROUPS || 'Remote-Groups').toLowerCase()
+  const names = [secretHeader, userHeader, nameHeader, groupsHeader]
+  for (const h of names) if (!TOKEN.test(h)) throw new Error(`not a header name: ${h}`)
+  if (new Set(names).size !== names.length) throw new Error('AUTH_PROXY_SECRET_HEADER and the AUTH_HEADER_* names must all differ')
   const admin = adminGroup(env)
   const verified = new WeakMap()
   return {
     mode: 'header',
     ready: async () => true,
     /**
-     * Takes the secret header off the request (headers and rawHeaders), so nothing that logs or
-     * forwards the request can show it, and remembers whether it matched. Call it first, for
-     * every request.
+     * Takes the secret off the request (headers; in rawHeaders the value is blanked in place, as
+     * Node's lazy headersDistinct counts on its length), so nothing that logs or forwards the
+     * request can show it, and remembers whether it matched. Call it first, for every request.
      */
     scrub(req) {
       const sent = req.headers[secretHeader]
       delete req.headers[secretHeader]
       const raw = req.rawHeaders || []
-      for (let i = raw.length - 2; i >= 0; i -= 2) if (raw[i].toLowerCase() === secretHeader) raw.splice(i, 2)
+      for (let i = 0; i < raw.length - 1; i += 2) if (raw[i].toLowerCase() === secretHeader) raw[i + 1] = ''
       verified.set(req, typeof sent === 'string' && timingSafeEqual(digest(sent), expected))
     },
     async person(req) {
