@@ -8,12 +8,14 @@
 // comma-separated; default all of courses.json), PORT (8080),
 // DATA_DIR (data/ next to this file), APP_DIR (dist/app of the repository); for header mode
 // TRUSTED_PROXY, AUTH_PROXY_SECRET (or AUTH_PROXY_SECRET_FILE), AUTH_PROXY_SECRET_HEADER,
-// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL; for OIDC
+// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL, AUTH_OPTIONAL (true: the
+// proxy lets everyone see the app and signs in /api/ alone, so visitors learn as guests); for OIDC
 // OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
 // OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (`admins`; members may read everyone's progress and
 // delete data); CORS_ORIGIN only if the app is served from another origin (not recommended).
 //
 //   GET    /api/me                              the signed-in person { id, name, admin }
+//   GET    /api/login                           back to the app (../), once the proxy signed the person in
 //   DELETE /api/me                              delete all of one's data
 //   GET    /api/progress/<course>               { rev, state } (404: nothing stored)
 //   PUT    /api/progress/<course>  { rev, state }  stores if rev is current, else 409 with the current copy
@@ -78,6 +80,9 @@ export function createApi({ auth, store, courses, corsOrigin = '', log = console
       const courseOk = (c) => COURSE.test(c) && courses.includes(c)
 
       if (at('GET', 'me')) return send(200, { id: person.id, name: person.name, admin: person.admin })
+      // The app's sign-in link: the proxy signs the person in on the way here (an API path, which it
+      // always protects), then they go back to the app, which now finds them at /api/me.
+      if (at('GET', 'login')) { res.writeHead(302, { Location: '../', 'Cache-Control': 'no-store' }).end(); return true }
       // Everything else acts for the person the page was loaded for; a tab left open while the
       // proxy's session changed to someone else must not read, write or delete their data.
       const claimed = req.headers['x-lernwerk-profile']
@@ -169,6 +174,8 @@ export function configFromEnv(env, { readFile } = {}) {
     if (built && !built.includes(c)) throw new Error(`COURSES: not a course of this build: ${c} (built: ${built.join(', ')})`)
   }
   const courses = listed.length ? listed : built || []
+  if (!['true', 'false', undefined, ''].includes(env.AUTH_OPTIONAL)) throw new Error('AUTH_OPTIONAL must be true or false')
+  if (env.AUTH_OPTIONAL === 'true' && auth?.mode !== 'header') throw new Error('AUTH_OPTIONAL=true needs AUTH_MODE=header')
   if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
   return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir,
     port: Number(env.PORT || 8080), corsOrigin: env.CORS_ORIGIN || '' }

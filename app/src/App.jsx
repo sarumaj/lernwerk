@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COURSES, K, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
-import { api, initAuth, login, logout } from './auth.js'
+import { api, canSignIn, initAuth, login, logout } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import { envelope, normalize, same, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
@@ -84,8 +84,8 @@ function Profile({ name, auth }) {
       <LangSwitch />
       <span className="avatar">{shown.slice(0, 1).toUpperCase()}</span>
       <span className="profile-name">{shown}</span>
-      {auth.mode === 'oidc' && (auth.user ? <button className="mini" onClick={logout}>{t('signOut')}</button> : <button className="mini" onClick={login}>{t('signIn')}</button>)}
-      {auth.mode === 'header' && auth.user && auth.cfg.logoutUrl && <button className="mini" onClick={logout}>{t('signOut')}</button>}
+      {!auth.user && canSignIn() && <button className="mini" onClick={login}>{t('signIn')}</button>}
+      {auth.user && (auth.mode === 'oidc' || auth.cfg.logoutUrl) && <button className="mini" onClick={logout}>{t('signOut')}</button>}
     </span>
   )
 }
@@ -686,6 +686,11 @@ function Settings({ state, setState, profile }) {
         <input ref={file} type="file" accept="application/json" hidden onChange={importBackup} />
       </div>
       {msg && <p className="note" role="status">{msg}</p>}
+      {!signedIn && canSignIn() && (<>
+        <h3>{t('set.signIn')}</h3>
+        <p className="muted">{t('set.signIn.sub')}</p>
+        <button onClick={login}>{t('signIn')}</button>
+      </>)}
       {signedIn && (<>
         <h3>{t('set.server')}</h3>
         <p className="muted">{t('set.server.sub')}</p>

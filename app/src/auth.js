@@ -3,13 +3,26 @@ import { t } from './i18n.js'
 // Sign-in, configured at runtime from config.json next to index.html:
 //   { "auth": "header" | "oidc" | "none", "api": "./api", "logoutUrl": "…", "oidc": { … } }
 // header: an authenticating reverse proxy in front of app and API signs the person in (forward
-//   auth); the browser holds no token, the API takes the user from the proxy's header.
+//   auth); the browser holds no token, the API takes the user from the proxy's header. With
+//   "optional": true the proxy lets everyone see the app and protects only the API: visitors learn
+//   as guests, and "Sign in" opens ./api/login, which the proxy signs in and which leads back here.
 // oidc: the app signs in itself (authorization code with PKCE, public client) and sends the access
 //   token to the API. Optional; oidc-client-ts is only loaded in this mode.
 // Without config.json (or with "none", or opened from file://) the app runs in guest mode.
 let cfg = {}
 let mgr = null
 let me = null
+
+// Optional header sign-in: set while this browser may have a session at the proxy (after "Sign in",
+// until it is refused or the person signs out). Without it /api/me is not asked at all, so a visitor
+// causes no request the proxy would refuse.
+const HINT = 'lernwerk:signin'
+const hint = (on) => { try { on ? localStorage.setItem(HINT, '1') : localStorage.removeItem(HINT) } catch { /* private mode */ } }
+const hinted = () => { try { return localStorage.getItem(HINT) === '1' } catch { return false } }
+const optional = () => cfg.auth === 'header' && cfg.optional === true
+
+/** Whether the app offers a sign-in to a guest: OIDC, or the proxy's when it is optional. */
+export const canSignIn = () => cfg.auth === 'oidc' || optional()
 
 /** The person as the API knows them: { id, name, admin }, or null in guest mode. */
 export const currentUser = () => me
@@ -29,10 +42,17 @@ export async function initAuth() {
     if (mode === 'oidc') {
       if (!(await initOidc())) return { mode, user: null, cfg }
     }
-    const r = await request('me')
+    if (optional() && !hinted()) return { mode, user: null, cfg }
+    // A proxy without a session answers 401 (Authelia does so for requests that do not accept
+    // HTML), 403 for a person without access, or redirects to its sign-in page: all of them guest.
+    const r = await request('me', { redirect: optional() ? 'manual' : 'follow' })
+    if (optional() && (r.status === 401 || r.status === 403 || r.type === 'opaqueredirect')) { hint(false); return { mode, user: null, cfg } }
     if (r.status === 401) return { mode, user: null, cfg }
     if (!r.ok) throw new Error(`HTTP ${r.status}`)
     me = await r.json()
+    // Remembered in header mode always, so a person signed in now stays so if the proxy later
+    // makes the sign-in optional.
+    if (mode === 'header') hint(true)
     return { mode, user: me, cfg }
   } catch (e) {
     console.warn('sign-in failed:', e)
@@ -69,7 +89,7 @@ async function initOidc() {
 }
 
 /** Calls the API (path relative to cfg.api); JSON body, the token in OIDC mode, the expected profile as a header. */
-async function request(path, { method = 'GET', body, profile } = {}) {
+async function request(path, { method = 'GET', body, profile, redirect = 'follow' } = {}) {
   const headers = { Accept: 'application/json' }
   if (body !== undefined) headers['Content-Type'] = 'application/json'
   if (profile) headers['X-Lernwerk-Profile'] = profile.replace(/^u:/, '')
@@ -79,15 +99,21 @@ async function request(path, { method = 'GET', body, profile } = {}) {
     headers.Authorization = `Bearer ${user.access_token}`
   }
   const base = (cfg.api || './api').replace(/\/$/, '')
-  return fetch(`${base}/${path}`, { method, headers, body: body === undefined ? undefined : JSON.stringify(body), credentials: 'same-origin' })
+  return fetch(`${base}/${path}`, { method, headers, body: body === undefined ? undefined : JSON.stringify(body), credentials: 'same-origin', redirect })
 }
 
 /** The API client, or null in guest mode. */
 export const api = () => (me ? request : null)
 
-export const login = () => mgr ? mgr.signinRedirect().catch((e) => window.alert(t('auth.failed', { msg: e.message }))) : window.location.reload()
+export function login() {
+  if (mgr) return mgr.signinRedirect().catch((e) => window.alert(t('auth.failed', { msg: e.message })))
+  if (!optional()) return window.location.reload()
+  hint(true)
+  window.location.assign(`${(cfg.api || './api').replace(/\/$/, '')}/login`)
+}
 
 export function logout() {
+  hint(false)
   if (mgr) return mgr.signoutRedirect().catch(() => mgr.removeUser().then(() => window.location.reload()))
   if (cfg.logoutUrl) window.location.assign(cfg.logoutUrl)
 }

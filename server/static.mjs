@@ -13,6 +13,8 @@ const TYPES = {
 export function appConfig(mode, env) {
   const config = { auth: mode || 'none', api: './api' }
   if (env.LOGOUT_URL) config.logoutUrl = env.LOGOUT_URL
+  // The proxy protects /api/ alone: visitors who are not signed in see the app as guests.
+  if (mode === 'header' && env.AUTH_OPTIONAL === 'true') config.optional = true
   if (mode === 'oidc') config.oidc = { authority: env.OIDC_ISSUER, clientId: env.OIDC_CLIENT_ID, redirectUri: env.PUBLIC_URL, scope: env.OIDC_SCOPE || 'openid profile' }
   return config
 }
