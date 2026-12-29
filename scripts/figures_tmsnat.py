@@ -627,6 +627,118 @@ for t in (5, 10, 15, 20): b += [line(X(t), 196, X(t), 204, INK, 1.6), txt(X(t), 
 b += [txt(X(15), 160, 'eine Periode T = 20 ms', size=13), txt(X(15), 178, 'bei 50 Hz', size=13)]
 save('wechselstrom', 720, 400, b)
 
+# ---------------------------------------------------------------- Physics, added with the depth pass
+# 66 Torque: the perpendicular lever arm of a weight on an inclined arm (PM2)
+b = []
+gx, gy, L, al = 150, 250, 300, math.radians(30)
+hx, hy = gx + L * math.cos(al), gy - L * math.sin(al)
+b += [line(gx, gy, gx + 380, gy, GRY, 2, '6 5'),
+      f'<line x1="{gx}" y1="{gy}" x2="{hx:.1f}" y2="{hy:.1f}" stroke="#f08c00" stroke-width="12" stroke-linecap="round"/>',
+      ring(gx, gy, 14, INK, 3, '#fff3bf'), txt(gx - 20, gy - 24, 'Drehachse', 'end', 13, True),
+      f'<path d="M{gx + 70} {gy} A70 70 0 0 0 {gx + 70 * math.cos(al):.1f} {gy - 70 * math.sin(al):.1f}" fill="none" stroke="{INK}" stroke-width="2"/>',
+      txt(gx + 92, gy - 14, 'α', size=16, bold=True),
+      txt(gx + 120, gy - 108, 'Arm, Länge L', size=13),
+      rect(hx - 18, hy - 14, 36, 28, '#d0bfff', INK, 2.5), arrow(hx, hy + 14, hx, hy + 118, 3),
+      txt(hx + 14, hy + 84, 'F (Gewichtskraft)', 'start', 14, True),
+      line(hx, hy + 14, hx, gy, INK, 1.5, '4 4'),
+      arrow((gx + hx) / 2, gy + 30, gx, gy + 30, 1.8), arrow((gx + hx) / 2, gy + 30, hx, gy + 30, 1.8),
+      txt((gx + hx) / 2, gy + 58, 'senkrechter Hebelarm r⊥ = L · cos α', size=14, bold=True),
+      txt(620, 70, 'M = F · r⊥', 'start', 18, True),
+      txt(620, 100, 'Hebelarm = Abstand von der Achse', 'start', 13),
+      txt(620, 120, 'zur Wirkungslinie der Kraft,', 'start', 13),
+      txt(620, 140, 'senkrecht gemessen', 'start', 13),
+      txt(620, 180, 'α: Winkel über der Waagerechten', 'start', 13), txt(620, 200, 'α = 0°: Hebelarm = L (größtes M)', 'start', 13),
+      txt(620, 220, 'α = 90°: Hebelarm = 0 (kein M)', 'start', 13)]
+save('hebelarm', 900, 340, b)
+
+# 67 Pulleys: fixed pulley redirects, loose pulley halves the force (PM5)
+b = []
+b += [rect(40, 30, 780, 16, '#dee2e6', INK, 2, 3)]
+# fixed pulley alone
+b += [line(150, 46, 150, 90, INK, 3), ring(150, 110, 22, INK, 3, '#fff3bf'), ring(150, 110, 4, INK, 2, INK),
+      line(128, 110, 128, 250, '#f08c00', 3), line(172, 110, 172, 210, '#f08c00', 3),
+      f'<path d="M128 110 A22 22 0 0 1 172 110" fill="none" stroke="#f08c00" stroke-width="3"/>',
+      rect(108, 250, 40, 40, '#d0bfff', INK, 2.5), txt(128, 276, 'G', size=15, bold=True),
+      arrow(172, 210, 172, 262, 3), txt(182, 248, 'F = G', 'start', 14, True),
+      txt(150, 330, 'feste Rolle', size=15, bold=True), txt(150, 350, 'lenkt nur um', size=13)]
+# fixed + loose pulley (2 carrying ropes)
+b += [line(560, 46, 560, 90, INK, 3), ring(560, 110, 22, INK, 3, '#fff3bf'), ring(560, 110, 4, INK, 2, INK),
+      line(470, 46, 470, 230, '#f08c00', 3), line(538, 110, 538, 230, '#f08c00', 3), line(582, 110, 582, 190, '#f08c00', 3),
+      f'<path d="M538 110 A22 22 0 0 1 582 110" fill="none" stroke="#f08c00" stroke-width="3"/>',
+      f'<path d="M470 230 A34 34 0 0 0 538 230" fill="none" stroke="#f08c00" stroke-width="3"/>',
+      ring(504, 230, 22, INK, 3, '#fff3bf'), ring(504, 230, 4, INK, 2, INK), line(504, 252, 504, 270, INK, 3),
+      rect(484, 270, 40, 40, '#d0bfff', INK, 2.5), txt(504, 296, 'G', size=15, bold=True),
+      arrow(582, 190, 582, 245, 3), txt(592, 228, 'F = G/2', 'start', 14, True),
+      txt(456, 175, '1', size=14, bold=True), txt(522, 175, '2', size=14, bold=True),
+      txt(560, 340, 'feste + lose Rolle: 2 tragende Seile', size=15, bold=True),
+      txt(560, 360, 'halbe Kraft, doppelter Zugweg', size=13),
+      txt(760, 150, 'n tragende Seile:', 'middle', 13, True), txt(760, 172, 'F = G/n', 'middle', 15, True), txt(760, 194, 'Zugweg = n · Hubweg', 'middle', 13)]
+save('flaschenzug', 860, 380, b)
+
+# 68 Energy flow in the muscle at 25 % efficiency (PW3)
+b = [txt(450, 34, 'Energiefluss im Muskel (Wirkungsgrad 25 %)', size=16, bold=True),
+     rect(40, 90, 150, 200, '#e5dbff', INK, 2.5, 8), txt(115, 180, 'chemische', size=15, bold=True), txt(115, 200, 'Energie (ATP)', size=15, bold=True), txt(115, 228, '100 %', size=16, bold=True, fill=PUR),
+     f'<path d="M190 90 C 330 90, 360 60, 500 60 L 500 110 C 360 110, 330 140, 190 140 Z" fill="#b2f2bb" stroke="{INK}" stroke-width="2"/>',
+     f'<path d="M190 140 C 330 140, 360 170, 500 170 L 500 320 C 360 320, 330 290, 190 290 Z" fill="#ffd8a8" stroke="{INK}" stroke-width="2"/>',
+     arrow(500, 85, 560, 85, 3), arrow(500, 245, 560, 245, 3),
+     txt(575, 80, 'Arbeit (Bewegung)', 'start', 15, True), txt(575, 102, '25 %, z. B. 200 W', 'start', 14, fill=GRN),
+     txt(575, 240, 'Wärme', 'start', 15, True), txt(575, 262, '75 %, z. B. 600 W', 'start', 14, fill=ORA),
+     txt(450, 362, 'Umsatz = Nutzleistung : Wirkungsgrad = 200 W : 0,25 = 800 W', size=14, bold=True)]
+save('wirkungsgrad', 900, 390, b)
+
+# 69 Total internal reflection from water into air (PO1)
+b = [f'<rect x="20" y="190" width="860" height="200" fill="#d0ebff"/>', line(20, 190, 880, 190, INK, 2.5),
+     txt(40, 176, 'Luft, n = 1,0', 'start', 14, True), txt(40, 380, 'Wasser, n = 1,33', 'start', 14, True)]
+for cx, a_in, title, sub in ((160, 30, '30° &lt; Grenzwinkel', 'gebrochen, vom Lot weg'), (450, 49, '49° = Grenzwinkel', 'streifend (β = 90°)'), (740, 65, '65° &gt; Grenzwinkel', 'total reflektiert')):
+    r = 150; s, c = math.sin(math.radians(a_in)), math.cos(math.radians(a_in))
+    b += [line(cx, 60, cx, 360, INK, 1.4, '7 5'), arrow(cx - r * s, 190 + r * c, cx, 190, 3)]
+    if a_in < 49:
+        sb = min(1.0, 1.33 * s); cb = math.sqrt(1 - sb * sb)
+        b += [arrow(cx, 190, cx + 130 * sb, 190 - 130 * cb, 3), arrow(cx, 190, cx + 0.6 * r * s, 190 + 0.6 * r * c, 1.4)]
+    elif a_in == 49:
+        b += [arrow(cx, 190, cx + 125, 186, 3), arrow(cx, 190, cx + 0.6 * r * s, 190 + 0.6 * r * c, 1.4)]
+    else:
+        b += [arrow(cx, 190, cx + r * s, 190 + r * c, 3)]
+    b += [txt(cx, 418, title, size=14, bold=True), txt(cx, 438, sub, size=13)]
+b += [txt(450, 36, 'Grenzwinkel: sin α = n₂ / n₁ = 1,0 : 1,33 ≈ 0,75, also α ≈ 49°', size=15, bold=True)]
+save('totalreflexion', 900, 455, b)
+
+# 70 Sound levels in decibels, from the threshold of hearing to the threshold of pain
+b = []
+X0, X1 = 60, 840
+def dbx(d): return X0 + (X1 - X0) * d / 140
+b += [rect(X0, 150, X1 - X0, 26, '#f3f0ff', INK, 2, 6)]
+for d in range(0, 141, 10):
+    x = dbx(d)
+    b += [line(x, 176, x, 186, INK, 2), txt(x, 204, f'{d}', size=13, bold=d % 20 == 0)]
+b += [f'<rect x="{dbx(85):.1f}" y="152" width="{dbx(140) - dbx(85):.1f}" height="22" fill="#ffc9c9"/>', rect(X0, 150, X1 - X0, 26, 'none', INK, 2, 6),
+      txt(dbx(112), 168, 'Gehörschäden bei Dauerbelastung', size=12, bold=True)]
+for d, name, y in ((0, 'Hörschwelle', 110), (30, 'Flüstern', 70), (60, 'Gespräch', 110), (80, 'Straßenverkehr', 70), (100, 'Diskothek', 110), (130, 'Schmerzgrenze', 70)):
+    x = dbx(d)
+    b += [line(x, y + 8, x, 150, GRY, 1.6, '4 3'), txt(x, y, name, size=14, bold=True)]
+b += [txt(X0 + (X1 - X0) / 2, 236, 'Schallpegel in dB', size=14, bold=True), txt(X0 + (X1 - X0) / 2, 30, 'Jede Stufe von 10 dB: zehnfache Intensität', size=15, bold=True)]
+for d, fac in ((0, '1'), (20, '10²'), (40, '10⁴'), (60, '10⁶'), (80, '10⁸'), (100, '10¹⁰'), (120, '10¹²')):
+    b += [txt(dbx(d), 268, fac, size=13, fill=PUR)]
+b += [txt(X0 + (X1 - X0) / 2, 296, 'Intensität als Vielfaches der Hörschwelle (10⁻¹² W/m²)', size=13, fill=PUR)]
+save('dezibel', 900, 315, b)
+
+# 71 Plate capacitor with a homogeneous field, and the cell membrane as a capacitor
+b = [rect(80, 60, 18, 220, '#ffc9c9'), rect(300, 60, 18, 220, '#d0ebff'), txt(89, 50, '+', size=22, bold=True), txt(309, 50, '−', size=22, bold=True)]
+for y in range(85, 280, 38):
+    b += [arrow(102, y, 294, y, 2)]
+b += [line(98, 300, 300, 300, INK, 1.6), line(98, 292, 98, 308, INK, 1.6), line(300, 292, 300, 308, INK, 1.6), txt(199, 322, 'Abstand d', size=14, bold=True),
+      txt(199, 352, 'homogenes Feld: E = U/d', size=15, bold=True), txt(199, 376, 'Feldlinien von + nach −', size=13)]
+# membrane: two rows of lipid heads, charges outside (+) and inside (−)
+mx = 520
+for y in range(70, 290, 22):
+    b += [ring(mx, y, 8, INK, 1.6, '#ffe8cc'), ring(mx + 90, y, 8, INK, 1.6, '#ffe8cc'), line(mx + 8, y, mx + 38, y, '#f08c00', 2), line(mx + 52, y, mx + 82, y, '#f08c00', 2)]
+    b += [txt(mx - 30, y + 6, '+', size=16, bold=True, fill=RED), txt(mx + 122, y + 6, '−', size=16, bold=True, fill=BLU)]
+b += [txt(mx - 30, 50, 'außen', size=14, bold=True), txt(mx + 122, 50, 'innen', size=14, bold=True),
+      line(mx - 8, 300, mx + 98, 300, INK, 1.6), line(mx - 8, 292, mx - 8, 308, INK, 1.6), line(mx + 98, 292, mx + 98, 308, INK, 1.6),
+      txt(mx + 45, 322, 'etwa 5 bis 10 nm', size=14, bold=True), txt(mx + 45, 352, 'Zellmembran: Lipidschicht isoliert', size=15, bold=True),
+      txt(mx + 45, 376, 'Ruhepotenzial etwa −70 mV innen', size=13)]
+save('kondensator', 760, 395, b)
+
 # ---------------------------------------------------------------- Mathematics and quantitative reasoning
 # 45 Exponential function and logarithm
 X = lambda x: 90 + (x + 2) * 55; Y = lambda y: 330 - (y + 2) * 38
