@@ -447,3 +447,548 @@ b 4 ergibt sich, wenn zweimal durch 5 geteilt wird.
 c 25 ergibt sich, wenn mit 0,25 multipliziert statt geteilt wird.
 d 40 enthält einen Kommafehler.
 e 4000 enthält einen Kommafehler in die andere Richtung.
+
+#AP1
+I AP1-c8f635
+Y tag:geometrie source:ai-checked
+Q Ein rechteckiges Kräuterbeet im Therapiegarten einer Reha-Klinik ist 3 m länger als breit, sein Umfang beträgt 26 m. Wie groß ist seine Fläche?
+A* 40 m²
+B 42,25 m²
+C 65 m²
+D 88 m²
+E 166,75 m²
+L Breite b, Länge b + 3: 2 · (b + b + 3) = 26 → 2b + 3 = 13 → b = 5 m, Länge 8 m. Fläche: 5 m · 8 m = 40 m².
+K 5*8 ~ 40
+b 42,25 m² wäre die Fläche eines Quadrats mit 26 m Umfang (6,5 m · 6,5 m); die Seiten unterscheiden sich aber um 3 m.
+c 65 m² multipliziert die Breite mit dem halben Umfang (5 m · 13 m) statt mit der Länge.
+d 88 m² nimmt 8 m als Breite statt als Länge (8 m · 11 m); dann betrüge der Umfang 38 m.
+e 166,75 m² setzt den ganzen Umfang als Länge plus Breite an (b + b + 3 = 26, also b = 11,5 m); im Umfang kommen Länge und Breite aber jeweils zweimal vor.
+
+#AP1
+I AP1-3cb9c3
+Y source:ai-checked
+Q Ein Verein kauft 20 Bälle für insgesamt 324 €: Fußbälle zu 18 € und Volleybälle zu 12 €. Wie viele Fußbälle sind darunter?
+A 6
+B 7
+C 10
+D* 14
+E 18
+L Fußbälle f, Volleybälle 20 − f: 18f + 12 · (20 − f) = 324 → 6f + 240 = 324 → f = 14. Probe: 14 · 18 € + 6 · 12 € = 252 € + 72 € = 324 €.
+K (324-12*20)/(18-12) ~ 14
+a 6 ist die Zahl der Volleybälle, nicht der Fußbälle.
+b 7 teilt den Mehrbetrag von 84 € (324 € − 20 · 12 €) durch den Volleyballpreis 12 € statt durch den Preisunterschied von 6 € pro Ball.
+c 10 nimmt an, dass es von beiden Sorten gleich viele sind (180 € + 120 € = 300 €).
+e 18 = 324 € : 18 € setzt alle Bälle als Fußbälle an und übersieht die Volleybälle.
+
+#AP1
+I AP1-36ccac
+Y source:ai-checked
+Q Ein Läufer steigert seinen Wochenumfang jede Woche um 4 km. In vier Wochen läuft er insgesamt 120 km. Wie viele Kilometer läuft er in der vierten Woche?
+A 24 km
+B 30 km
+C 34 km
+D 42 km
+E* 36 km
+L Erste Woche x: x + (x + 4) + (x + 8) + (x + 12) = 4x + 24 = 120 → x = 24. Vierte Woche: 24 + 12 = 36 km.
+K (120-24)/4+12 ~ 36
+a 24 km läuft er in der ersten Woche.
+b 30 km ist der Durchschnitt der vier Wochen.
+c 34 km addiert zum Durchschnitt nur eine Steigerung (30 + 4); der Durchschnitt liegt aber zwischen der zweiten und dritten Woche, 6 km unter der vierten.
+d 42 km addiert die ganze Steigerung von 12 km zum Durchschnitt statt zur ersten Woche.
+
+#AP1
+I AP1-a2ebaa
+Y source:ai-checked
+Q In einer Liga gibt es für einen Sieg 3 Punkte, für ein Unentschieden 1 Punkt und für eine Niederlage keinen. Eine Mannschaft hat nach 20 Spielen 4 Niederlagen und 40 Punkte. Wie viele Spiele hat sie gewonnen?
+A 4
+B 10
+C* 12
+D 13
+E 16
+L Siege s, Unentschieden u: s + u = 16 und 3s + u = 40. Subtrahieren: 2s = 24 → s = 12 (und u = 4). Probe: 12 · 3 + 4 · 1 = 40.
+K (40-16)/2 ~ 12
+a 4 ist die Zahl der Unentschieden.
+b 10 = 40 : (3 + 1) nimmt gleich viele Siege wie Unentschieden an; das wären 20 Spiele ohne Niederlage statt 16.
+d 13 = 40 : 3 (abgerundet) übersieht die Punkte aus den Unentschieden.
+e 16 ist die Zahl der Spiele ohne Niederlage, also Siege und Unentschieden zusammen.
+
+#AP2
+I AP2-ddc2c1
+Y tag:zinsen source:ai-checked
+Q Ein Sparbetrag von 2 400 € wird mit 2,5 % pro Jahr verzinst. Die Zinsen werden jedes Jahr ausgezahlt und nicht mitverzinst. Wie viel Zinsen erhält man in 3 Jahren insgesamt?
+A 60 €
+B* 180 €
+C 184,54 €
+D 1 800 €
+E 2 580 €
+L Zinsen pro Jahr: 2,5 % von 2 400 € = 2 400 € : 40 = 60 €. Ohne Zinseszins kommen in drei Jahren 3 · 60 € = 180 € zusammen.
+K 2400*0.025*3 ~ 180
+a 60 € sind die Zinsen eines einzigen Jahres.
+c 184,54 € ergibt sich mit Zinseszins (2 400 € · 1,025³ − 2 400 €); die Zinsen werden hier aber ausgezahlt.
+d 1 800 € entsteht, wenn 2,5 % als 25 % gerechnet werden.
+e 2 580 € ist der gesamte Betrag nach drei Jahren, nicht die Zinsen.
+
+#AP2
+I AP2-f30093
+Y tag:zinsen source:ai-checked
+Q Der Wert eines Fondsanteils steigt im ersten Jahr um 10 %, fällt im zweiten Jahr um 20 % und steigt im dritten Jahr um 25 %. Um wie viel Prozent hat sich der Wert nach den drei Jahren insgesamt verändert?
+A −12 %
+B ±0 %
+C +5,6 %
+D* +10 %
+E +15 %
+L Prozentänderungen werden als Faktoren multipliziert: 1,1 · 0,8 · 1,25 = 1,1 · 1 = 1,1. Der Wert ist insgesamt um 10 % gestiegen.
+K 1.1*0.8*1.25 ~ 1.1
+a −12 % ist der Stand nach zwei Jahren (1,1 · 0,8 = 0,88); das dritte Jahr fehlt.
+b ±0 % berücksichtigt nur das zweite und dritte Jahr (0,8 · 1,25 = 1).
+c +5,6 % rechnet für das dritte Jahr irrtümlich mit demselben Prozentsatz wie für den Rückgang im zweiten Jahr (1,1 · 0,8 · 1,2 = 1,056).
+e +15 % entsteht, wenn die Prozentsätze einfach addiert werden (10 − 20 + 25); jede Änderung bezieht sich aber auf einen anderen Grundwert.
+
+#AP2
+I AP2-64ef34
+Y tag:zinsen source:ai-checked
+Q Eine Pulsuhr kostet 238 € einschließlich 19 % Mehrwertsteuer. Wie viel Mehrwertsteuer ist im Preis enthalten?
+A* 38,00 €
+B 45,22 €
+C 47,60 €
+D 200,00 €
+E 283,22 €
+L 238 € sind 119 % des Nettopreises. Nettopreis: 238 € : 1,19 = 200 €. Die Steuer beträgt 238 € − 200 € = 38 €.
+K 238-238/1.19 ~ 38
+b 45,22 € sind 19 % des Bruttopreises; die 19 % beziehen sich aber auf den Nettopreis.
+c 47,60 € sind 20 % von 238 €: Steuersatz gerundet und zudem auf den Bruttopreis bezogen.
+d 200 € ist der Nettopreis ohne Steuer, nicht die Steuer.
+e 283,22 € entsteht, wenn auf 238 € noch einmal 19 % aufgeschlagen werden.
+
+#AP2
+I AP2-958506
+Y tag:zinsen source:ai-checked
+Q Auf einem Tagesgeldkonto liegen 3 000 € zu 3 % Zinsen pro Jahr. Das Geld wird nach 8 Monaten abgehoben. Wie viel Zinsen sind bis dahin angefallen, ohne Zinseszins und wenn jeder Monat als ein Zwölftel des Jahres zählt?
+A 30 €
+B 45 €
+C* 60 €
+D 90 €
+E 720 €
+L Zinsen pro Jahr: 3 % von 3 000 € = 90 €. Für 8 Monate: 90 € · 8/12 = 60 €.
+K 3000*0.03*8/12 ~ 60
+a 30 € gehört zu den 4 Monaten, die vom Jahr übrig bleiben (90 € · 4/12), nicht zu den 8 Monaten der Anlage.
+b 45 € sind die Zinsen eines halben Jahres.
+d 90 € sind die Zinsen eines ganzen Jahres.
+e 720 € entsteht, wenn die 3 % für jeden einzelnen Monat angesetzt werden (8 · 90 €); der Zinssatz gilt aber pro Jahr.
+
+#AP2
+I AP2-d139da
+Y tag:geometrie source:ai-checked
+Q Auf einem Lageplan im Maßstab 1 : 500 ist ein rechteckiges Kleinspielfeld 8 cm lang und 4 cm breit. Wie groß ist seine Fläche in Wirklichkeit?
+A 1,6 m²
+B 80 m²
+C 120 m²
+D* 800 m²
+E 8 000 m²
+L 8 cm entsprechen 8 · 500 cm = 4 000 cm = 40 m, 4 cm entsprechen 20 m. Fläche: 40 m · 20 m = 800 m². (Flächen wachsen mit dem Quadrat des Maßstabs: 32 cm² · 500² = 8 000 000 cm² = 800 m².)
+K 8*5*4*5 ~ 800
+a 1,6 m² entsteht, wenn die Planfläche (32 cm²) nur einmal mit 500 multipliziert wird (16 000 cm²); für Flächen gilt aber 500².
+b 80 m² rechnet eine Seite mit 4 m statt 40 m (Fehler bei cm in m).
+c 120 m² ist der Zahlenwert des Umfangs (2 · (40 m + 20 m) = 120 m), nicht die Fläche.
+e 8 000 m² entsteht durch einen Fehler beim Umrechnen von cm² in m²: 1 m² = 10 000 cm², nicht 1 000 cm².
+
+#AP2
+I AP2-538ae3
+Y tag:geometrie source:ai-checked
+Q Auf einem ebenen Sportplatz wirft eine aufrecht stehende, 1,80 m große Läuferin einen 2,40 m langen Sonnenschatten. Zur gleichen Zeit ist der Schatten eines senkrechten Flutlichtmasts 32 m lang. Wie hoch ist der Mast?
+A 13,3 m
+B* 24 m
+C 31,4 m
+D 42,7 m
+E 57,6 m
+L Die Dreiecke aus Höhe und Schatten sind ähnlich: Höhe : Schatten = 1,8 : 2,4 = 3 : 4. Mast: 32 m · 3/4 = 24 m.
+K 32*1.8/2.4 ~ 24
+a 13,3 m teilt 32 m nur durch 2,4, ohne mit 1,8 zu multiplizieren.
+c 31,4 m überträgt die Differenz (2,40 m − 1,80 m = 0,60 m) statt des Verhältnisses.
+d 42,7 m nimmt das Verhältnis falsch herum (32 m · 4/3).
+e 57,6 m multipliziert 32 m mit 1,8, ohne durch die Schattenlänge der Läuferin zu teilen.
+
+#AP2
+I AP2-13dd51
+Y tag:wahrscheinlichkeit source:ai-checked
+X In einer angenommenen Reihenuntersuchung werden 5 000 Personen getestet; 2 % von ihnen haben die gesuchte Krankheit. Der Test fällt bei 90 % der Kranken positiv aus und bei 5 % der Gesunden fälschlich ebenfalls positiv.
+Q Welcher Anteil der Personen mit positivem Test ist tatsächlich krank (gerundet)?
+A 2 %
+B* 27 %
+C 36 %
+D 90 %
+E 95 %
+L Kranke: 2 % von 5 000 = 100, davon positiv 90. Gesunde: 4 900, davon falsch positiv 5 % = 245. Positiv insgesamt: 90 + 245 = 335. Anteil der Kranken: 90 : 335 ≈ 0,27 = 27 %.
+K 90/(90+245) ~ 0.2687
+a 2 % ist der Anteil der Kranken unter allen Getesteten, nicht unter den positiv Getesteten.
+c 36 % teilt die 90 richtig Positiven durch 250 (5 % aller 5 000 Personen) statt durch alle 335 Positiven.
+d 90 % ist der Anteil der Kranken, die positiv getestet werden; gefragt ist die umgekehrte Richtung.
+e 95 % ist der Anteil der Gesunden mit negativem Test.
+
+#AP2
+I AP2-c9b401
+Y source:ai-checked
+Q Ein Konzentrat enthält 10 g Kohlenhydrate pro 100 ml. Daraus soll ein Sportgetränk mit 6 g pro 100 ml werden. Wie viel Wasser muss man zu 300 ml Konzentrat geben?
+A 120 ml
+B 180 ml
+C* 200 ml
+D 300 ml
+E 500 ml
+L 300 ml Konzentrat enthalten 30 g Kohlenhydrate. Bei 6 g pro 100 ml gehören 30 g in 500 ml Getränk. Wasser: 500 ml − 300 ml = 200 ml.
+K 30/6*100-300 ~ 200
+a 120 ml = 300 ml · 4/10 wendet die Abnahme der Konzentration um 4/10 direkt auf das Ausgangsvolumen an; 30 g in 420 ml sind aber gut 7 g pro 100 ml.
+b 180 ml = 300 ml · 6/10 gibt Wasser im Verhältnis der Zielkonzentration zu; 30 g in 480 ml sind 6,25 g pro 100 ml.
+d 300 ml halbiert die Konzentration auf 5 g pro 100 ml.
+e 500 ml ist das Endvolumen des Getränks, nicht die zugegebene Wassermenge.
+
+#AP2
+I AP2-5d49d5
+Y source:ai-checked
+Q Auf Station A bleiben 30 Patientinnen und Patienten im Durchschnitt 4 Tage, auf Station B 20 im Durchschnitt 9 Tage. Wie lang ist die durchschnittliche Liegedauer aller 50?
+A* 6 Tage
+B 6,5 Tage
+C 7 Tage
+D 13 Tage
+E 300 Tage
+L Liegetage zusammen: 30 · 4 + 20 · 9 = 120 + 180 = 300. Durchschnitt: 300 : 50 = 6 Tage.
+K (30*4+20*9)/50 ~ 6
+b 6,5 Tage ist der ungewichtete Mittelwert von 4 und 9; auf Station A liegen aber mehr Personen.
+c 7 Tage vertauscht die Gewichte ((30 · 9 + 20 · 4) : 50 = 350 : 50).
+d 13 Tage addiert die beiden Durchschnitte.
+e 300 Tage ist die Summe aller Liegetage, noch nicht durch die Zahl der Personen geteilt.
+
+#AP2
+I AP2-5d8aed
+Y source:ai-checked
+Q Im Kader eines Handballvereins verhalten sich Torhüter zu Abwehrspielern wie 1 : 4 und Abwehrspieler zu Angriffsspielern wie 2 : 3. Jeder der 33 Spieler im Kader gehört genau einer dieser drei Gruppen an. Wie viele davon sind Angriffsspieler?
+A 3
+B 11
+C 12
+D* 18
+E 30
+L Verhältnisse verketten: Die Abwehr hat im ersten Verhältnis 4, im zweiten 2 Teile; das zweite wird mit 2 erweitert: 4 : 6. Torhüter : Abwehr : Angriff = 1 : 4 : 6, zusammen 11 Teile. Ein Teil: 33 : 11 = 3. Angriff: 6 · 3 = 18.
+K 33/11*6 ~ 18
+a 3 ist die Zahl der Torhüter.
+b 11 ist die Zahl der Teile, nicht die Zahl der Spieler.
+c 12 ist die Zahl der Abwehrspieler.
+e 30 zählt Abwehr- und Angriffsspieler zusammen.
+
+#AP3
+I AP3-146877
+Y source:ai-checked
+Q Eine Infusion von 500 ml soll mit 25 Tropfen pro Minute laufen; 20 Tropfen entsprechen 1 ml. Wie lange dauert die Infusion?
+A 20 min
+B 4 h
+C* 6 h 40 min
+D 8 h 20 min
+E 10 h 25 min
+L 25 Tropfen pro Minute sind 25 : 20 = 1,25 ml pro Minute. 500 ml : 1,25 ml/min = 400 min = 6 h 40 min.
+K 500*20/25 ~ 400
+a 20 min = 500 : 25 behandelt die Milliliter, als wären es Tropfen.
+b 4 h liest 400 min als 4 Stunden; eine Stunde hat aber 60, nicht 100 Minuten.
+d 8 h 20 min = 500 min rechnet mit 1 ml pro Minute; es sind aber 1,25 ml pro Minute.
+e 10 h 25 min = 625 min vertauscht die beiden Tropfenzahlen (500 · 25 : 20).
+
+#AP3
+I AP3-02f787
+Y source:ai-checked
+Q Der Zulauf füllt ein leeres Kneippbecken allein in 4 Stunden, der Abfluss leert das volle Becken in 6 Stunden. Zu- und Abfluss arbeiten gleichmäßig. Versehentlich sind beide zugleich geöffnet. Wie lange dauert es, bis das leere Becken voll ist?
+A 2 h
+B 2,4 h
+C 5 h
+D 10 h
+E* 12 h
+L Pro Stunde fließt 1/4 des Beckens zu und 1/6 ab. Netto: 1/4 − 1/6 = 3/12 − 2/12 = 1/12 pro Stunde. Das Becken ist nach 12 Stunden voll.
+K 1/(1/4-1/6) ~ 12
+a 2 h ist die Differenz der beiden Zeiten (6 h − 4 h); subtrahieren darf man aber nur die Raten.
+b 2,4 h = 4 · 6 : (4 + 6) addiert die Raten, als würde auch der Abfluss füllen.
+c 5 h ist der Mittelwert der beiden Zeiten.
+d 10 h ist die Summe der beiden Zeiten.
+
+#AP3
+I AP3-938beb
+Y source:ai-checked
+Q Auf einer 400-m-Bahn laufen eine Läuferin und ein Läufer mit jeweils gleichbleibendem Tempo; sie braucht für eine Runde 80 s, er 100 s. Beide starten gleichzeitig am selben Punkt in dieselbe Richtung. Nach wie vielen Sekunden überrundet die Läuferin den Läufer zum ersten Mal?
+A* 400 s
+B 20 s
+C 44 s
+D 180 s
+E 500 s
+L Geschwindigkeiten: 400 m : 80 s = 5 m/s und 400 m : 100 s = 4 m/s. Die Läuferin gewinnt 1 m pro Sekunde. Für eine ganze Runde Vorsprung (400 m) braucht sie 400 s.
+K 400/(400/80-400/100) ~ 400
+b 20 s ist die Differenz der Rundenzeiten; nach 20 s hat die Läuferin erst 20 m Vorsprung.
+c 44 s ≈ 400 m : 9 m/s addiert die Geschwindigkeiten; das gilt nur, wenn beide einander entgegenlaufen.
+d 180 s ist die Summe der Rundenzeiten.
+e 500 s braucht der Läufer für fünf Runden; überrundet ist er aber schon, wenn die Läuferin fünf Runden hinter sich hat (5 · 80 s = 400 s) und er erst vier.
+
+#AP3
+I AP3-a63887
+Y source:ai-checked
+Q Vier Pflegekräfte richten 120 Medikamentendosetten in 90 Minuten. Wie lange brauchen sechs Pflegekräfte bei gleichem Tempo für 200 Dosetten?
+A 60 min
+B* 100 min
+C 135 min
+D 150 min
+E 225 min
+L Eine Pflegekraft schafft 120 : (4 · 90) = 1/3 Dosette pro Minute, sechs schaffen 2 pro Minute. 200 : 2 = 100 min.
+K 200/(6*120/(4*90)) ~ 100
+a 60 min = 90 · 4/6 berücksichtigt nur die größere Zahl der Pflegekräfte, nicht die größere Zahl der Dosetten.
+c 135 min = 90 · 6/4 rechnet so, als bräuchten mehr Pflegekräfte länger, und vergisst die Dosetten.
+d 150 min = 90 · 200/120 berücksichtigt nur die Dosetten und vergisst die zusätzlichen Pflegekräfte.
+e 225 min = 150 · 6/4 nimmt die Zahl der Pflegekräfte falsch herum: Mehr Personen verkürzen die Zeit.
+
+#AP4
+I AP4-82d210
+Y tag:geometrie source:ai-checked
+Q Ein quadratisches Kleinspielfeld mit 900 m² Fläche wird ringsum eingezäunt. Alle 3 m steht ein Zaunpfosten, auch an den vier Ecken. Wie viele Pfosten werden gebraucht?
+A* 40
+B 41
+C 44
+D 120
+E 300
+L Seitenlänge √(900 m²) = 30 m, Umfang 4 · 30 m = 120 m. Bei einem geschlossenen Zaun gibt es so viele Pfosten wie Abstände: 120 m : 3 m = 40.
+K (900**0.5*4)/3 ~ 40
+b 41 zählt wie bei einem offenen Zaun einen Pfosten mehr als Abstände; beim geschlossenen Zaun fallen Anfang und Ende zusammen.
+c 44 zählt für jede Seite 11 Pfosten und damit die vier Eckpfosten doppelt.
+d 120 ist der Umfang in Metern, nicht die Zahl der Pfosten.
+e 300 teilt die Fläche statt des Umfangs durch 3.
+
+#AP4
+I AP4-24cdc2
+Y tag:wahrscheinlichkeit source:ai-checked
+Q Bei einem Spieleabend wird mit zwei gewöhnlichen Würfeln gewürfelt. Wie groß ist die Wahrscheinlichkeit, eine Augensumme von mindestens 10 zu erzielen?
+A 1/12
+B 1/9
+C* 1/6
+D 3/11
+E 5/18
+L Es gibt 6 · 6 = 36 gleich wahrscheinliche Ergebnisse. Summe 10: (4, 6), (5, 5), (6, 4); Summe 11: (5, 6), (6, 5); Summe 12: (6, 6). Zusammen 6 günstige: 6/36 = 1/6.
+K 6/36 ~ 1/6
+a 1/12 = 3/36 zählt nur die Augensumme 10.
+b 1/9 = 4/36 zählt (4, 6) und (6, 4) sowie (5, 6) und (6, 5) jeweils nur einmal; die beiden Würfel sind aber unterscheidbar.
+d 3/11 nimmt die elf möglichen Augensummen 2 bis 12 als gleich wahrscheinlich an.
+e 5/18 = 10/36 zählt auch die Augensumme 9 mit.
+
+#AP4
+I AP4-04fd56
+Y tag:wahrscheinlichkeit source:ai-checked
+Q Aus den 7 Spielerinnen einer Volleyball-Trainingsgruppe werden eine Kapitänin und eine Stellvertreterin bestimmt. Zwei Schwestern in der Gruppe sollen nicht beide ein Amt bekommen. Wie viele Möglichkeiten gibt es?
+A 20
+B 30
+C 41
+D 42
+E* 40
+L Ohne Einschränkung: 7 Möglichkeiten für die Kapitänin, dann 6 für die Stellvertreterin, also 7 · 6 = 42 (die Ämter sind verschieden). Davon fallen die Besetzungen weg, in denen die Schwestern beide Ämter haben: Schwester 1 Kapitänin und Schwester 2 Stellvertreterin oder umgekehrt, also 2. Es bleiben 42 − 2 = 40.
+K 7*6-2 ~ 40
+a 20 = 7 · 6 : 2 − 1 zählt ungeordnete Paare; Kapitänin und Stellvertreterin sind aber verschiedene Ämter.
+b 30 = 6 · 5 schließt eine Schwester ganz aus; sie darf aber ein Amt bekommen, solange ihre Schwester keines hat.
+c 41 zieht nur eine Besetzung ab; die Schwestern können die beiden Ämter auf zwei Arten unter sich aufteilen.
+d 42 übersieht die Einschränkung für die Schwestern.
+
+#AP4
+I AP4-7c24a0
+Y tag:wahrscheinlichkeit source:ai-checked
+Q Ein Spind hat ein Zahlenschloss mit drei Ringen, jeder mit den Ziffern 0 bis 9. Bekannt ist: Die erste Ziffer ist gerade, und keine Ziffer kommt doppelt vor. Wie viele Kombinationen erfüllen diese Bedingungen?
+A* 360
+B 405
+C 500
+D 720
+E 1 000
+L Erste Ziffer: 5 Möglichkeiten (0, 2, 4, 6, 8). Zweite: 9 (alle außer der ersten). Dritte: 8. Zusammen 5 · 9 · 8 = 360.
+K 5*9*8 ~ 360
+b 405 = 5 · 9 · 9 schließt bei der dritten Ziffer nur eine statt zwei schon benutzte Ziffern aus.
+c 500 = 5 · 10 · 10 lässt doppelte Ziffern zu.
+d 720 = 10 · 9 · 8 übersieht, dass die erste Ziffer gerade sein muss.
+e 1 000 = 10³ beachtet keine der beiden Bedingungen.
+
+#AP4
+I AP4-64b178
+Y tag:wahrscheinlichkeit source:ai-checked
+Q Ein Basketballspieler trifft seine Freiwürfe unabhängig voneinander mit einer Wahrscheinlichkeit von 80 %. Wie groß ist die Wahrscheinlichkeit, dass er von zwei Freiwürfen mindestens einen trifft?
+A 32 %
+B 64 %
+C 80 %
+D* 96 %
+E 4 %
+L Gegenereignis: beide daneben, 0,2 · 0,2 = 0,04. Mindestens ein Treffer: 1 − 0,04 = 0,96 = 96 %.
+K 1-0.2*0.2 ~ 0.96
+a 32 % ist die Wahrscheinlichkeit für genau einen Treffer (2 · 0,8 · 0,2); der Fall „beide getroffen“ fehlt.
+b 64 % ist die Wahrscheinlichkeit, beide zu treffen (0,8 · 0,8).
+c 80 % ist die Trefferwahrscheinlichkeit eines einzelnen Wurfs.
+e 4 % = 0,2 · 0,2 ist die Wahrscheinlichkeit, dass beide Würfe danebengehen; das Gegenereignis wurde nicht gebildet.
+
+#AP4
+I AP4-1fa584
+Y tag:wahrscheinlichkeit source:ai-checked
+Q In einer Kiste liegen 4 rote und 6 blaue Trinkflaschen. Ein Trainer nimmt ohne hinzusehen nacheinander zwei Flaschen heraus, ohne sie zurückzulegen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind?
+A* 2/15
+B 4/25
+C 1/3
+D 2/5
+E 11/15
+L Erste Flasche rot: 4/10. Danach sind noch 3 rote unter 9 Flaschen: 3/9. Beide rot: 4/10 · 3/9 = 12/90 = 2/15.
+K 4/10*3/9 ~ 2/15
+b 4/25 = 4/10 · 4/10 rechnet mit Zurücklegen.
+c 1/3 = 3/9 ist die Wahrscheinlichkeit für eine rote zweite Flasche unter der Bedingung, dass die erste schon rot war; der erste Zug fehlt.
+d 2/5 = 4/10 ist nur die Wahrscheinlichkeit für den ersten Zug.
+e 11/15 addiert die Wahrscheinlichkeiten der beiden Züge (4/10 + 3/9), statt sie zu multiplizieren.
+
+#AP4
+I AP4-d1aea8
+Y source:ai-checked
+Q In einer Zahlenfolge wechseln sich das Addieren einer festen Zahl und das Multiplizieren mit einer festen Zahl ab. Die Folge beginnt mit 1, 2, 6, 7, 21, 22. Wie lautet das nächste Glied?
+A 23
+B 44
+C* 66
+D 67
+E 88
+L Die Rechenschritte wechseln ab: +1, · 3, +1, · 3, +1. Als Nächstes kommt · 3: 22 · 3 = 66.
+K 22*3 ~ 66
+a 23 setzt +1 fort; nach +1 folgt aber · 3.
+b 44 verdoppelt, statt mit 3 zu multiplizieren (2 → 6 und 7 → 21 sind · 3).
+d 67 führt zwei Schritte auf einmal aus (22 · 3 + 1); das ist schon das übernächste Glied.
+e 88 = 22 · 4 vermutet einen wachsenden Faktor; der Faktor bleibt aber 3.
+
+#AP4
+I AP4-cc5cd7
+Y source:ai-checked
+Q 72 Teilnehmende eines Lauftreffs sollen in gleich große Gruppen aufgeteilt werden: mindestens zwei Gruppen mit jeweils mindestens zwei Personen. Wie viele verschiedene Gruppengrößen sind möglich?
+A 6
+B 9
+C* 10
+D 11
+E 12
+L Die Gruppengröße muss 72 teilen. 72 = 2³ · 3² hat (3 + 1) · (2 + 1) = 12 Teiler: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72. Ausgeschlossen sind 1 (Gruppen aus einer Person) und 72 (nur eine Gruppe): 10 Möglichkeiten.
+K (3+1)*(2+1)-2 ~ 10
+a 6 = 3 · 2 multipliziert die Exponenten, ohne zu jedem 1 zu addieren.
+b 9 zählt nur die geraden Teiler (einschließlich 72) und übersieht die ungeraden Gruppengrößen 3 und 9.
+d 11 schließt nur einen der beiden Randfälle (1 oder 72) aus.
+e 12 zählt auch die Gruppengrößen 1 und 72 mit.
+
+#AP4
+I AP4-29826a
+Y source:ai-checked
+Q Eine Patientin erhält ein Medikament alle 5 Tage. Die erste Gabe ist an einem Mittwoch. An welchem Wochentag erhält sie die 20. Gabe?
+A Montag
+B Dienstag
+C Freitag
+D Samstag
+E* Sonntag
+L Zwischen der 1. und der 20. Gabe liegen 19 Abstände: 19 · 5 = 95 Tage = 13 Wochen + 4 Tage. Mittwoch + 4 Tage = Sonntag.
+K 19*5-13*7 ~ 4
+a Montag ergibt sich mit 19 Tagen statt 19 Abständen von je 5 Tagen (19 = 2 Wochen + 5 Tage).
+b Dienstag ergibt sich mit 18 Abständen (90 Tage = 12 Wochen + 6 Tage).
+c Freitag ergibt sich mit 20 Abständen (100 Tage = 14 Wochen + 2 Tage); zwischen der 1. und der 20. Gabe liegen aber nur 19.
+d Samstag zählt den Mittwoch selbst als ersten der vier Resttage mit.
+
+#AP5
+I AP5-defb19
+Y tag:zinsen source:ai-checked
+Q Ein Guthaben wird zwei Jahre lang mit 10 % pro Jahr verzinst, die Zinsen werden mitverzinst. Danach beträgt es 6 050 €. Wie hoch war das Anfangsguthaben?
+A 4 840 €
+B 4 900,50 €
+C* 5 000 €
+D 5 041,67 €
+E 5 500 €
+L Mit Zinseszins wächst das Guthaben in zwei Jahren um den Faktor 1,1² = 1,21. Anfangsguthaben: 6 050 € : 1,21 = 5 000 €. Probe: 5 000 € → 5 500 € → 6 050 €.
+K 6050/1.21 ~ 5000
+a 4 840 € entsteht, wenn zweimal 10 % des Endbetrags (je 605 €) abgezogen werden; die Zinsen jedes Jahres beziehen sich aber auf das Guthaben zu Beginn dieses Jahres.
+b 4 900,50 € verringert den Endbetrag zweimal um 10 % (6 050 € · 0,9²); ein Rückgang um 10 % macht eine Zunahme um 10 % aber nicht rückgängig.
+d 5 041,67 € rechnet mit einfachen Zinsen (6 050 € : 1,2); die Zinsen werden aber mitverzinst.
+e 5 500 € ist das Guthaben nach dem ersten Jahr.
+
+#AP5
+I AP5-e9f4c5
+Y tag:zinsen source:ai-checked
+Q Eine Physiotherapiepraxis leiht sich für ein Behandlungsgerät 8 000 € und zahlt nach zwei Jahren einschließlich Zinseszins 9 331,20 € zurück. Wie hoch ist der jährliche Zinssatz?
+A 7,13 %
+B* 8 %
+C 8,32 %
+D 8,64 %
+E 16,64 %
+L Der Betrag wächst um den Faktor 9 331,20 : 8 000 = 1,1664. Das ist 1,08² (1,08 · 1,08 = 1,1664), also 8 % pro Jahr.
+K 8000*1.08**2 ~ 9331.2
+a 7,13 % bezieht den durchschnittlichen Jahreszins (1 331,20 € : 2 = 665,60 €) auf den Rückzahlungsbetrag 9 331,20 € statt auf den geliehenen Betrag.
+c 8,32 % rechnet mit einfachen Zinsen (1 331,20 € : 2 : 8 000 €); beim Zinseszins werden die Zinsen des ersten Jahres aber mitverzinst, der Satz ist also kleiner.
+d 8,64 % bezieht die Zinsen des zweiten Jahres (9 331,20 € − 8 640 € = 691,20 €) auf die ursprünglichen 8 000 € statt auf den Stand von 8 640 € zu Beginn des zweiten Jahres.
+e 16,64 % ist der Gesamtzuwachs über zwei Jahre, nicht der jährliche Zinssatz.
+
+#AP5
+I AP5-4e9110
+Y tag:geometrie source:ai-checked
+Q Ein rechteckiger Rasenplatz ist 80 m lang und 60 m breit. Eine Joggerin läuft von einer Ecke quer über den Rasen zur gegenüberliegenden Ecke, statt außen an zwei Seiten entlang. Wie viele Meter spart sie?
+A 20 m
+B* 40 m
+C 87 m
+D 100 m
+E 140 m
+L Diagonale nach Pythagoras: √(80² + 60²) = √(6 400 + 3 600) = √10 000 = 100 m (das Dreieck 3 : 4 : 5, mal 20). Außen herum sind es 80 m + 60 m = 140 m. Ersparnis: 140 m − 100 m = 40 m.
+K (80+60)-(80**2+60**2)**0.5 ~ 40
+a 20 m ist der Unterschied der beiden Seitenlängen.
+c 87 m subtrahiert die Quadrate, statt sie zu addieren: √(6 400 − 3 600) ≈ 53 m, Ersparnis ≈ 87 m.
+d 100 m ist die Länge der Diagonale selbst, nicht die Ersparnis.
+e 140 m ist der Weg außen herum, nicht die Ersparnis.
+
+#AP5
+I AP5-eea814
+Y tag:geometrie source:ai-checked
+Q Ein quaderförmiges Bewegungsbecken in einer Physiotherapiepraxis ist innen 4 m lang und 2,5 m breit, das Wasser steht 1,2 m hoch. Wie viele Liter Wasser enthält es?
+A 1 200 l
+B 7 700 l
+C 10 000 l
+D* 12 000 l
+E 120 000 l
+L Volumen: 4 m · 2,5 m · 1,2 m = 10 m² · 1,2 m = 12 m³. Weil 1 m³ = 1 000 l, sind das 12 000 l.
+K 4*2.5*1.2*1000 ~ 12000
+a 1 200 l rechnet mit 1 m³ = 100 l.
+b 7 700 l addiert die drei Maße (4 + 2,5 + 1,2 = 7,7), statt sie zu multiplizieren.
+c 10 000 l berücksichtigt nur die Grundfläche (10 m²), nicht die Wassertiefe.
+e 120 000 l rechnet mit 1 m³ = 10 000 l.
+
+#AP5
+I AP5-996a9d
+Y source:ai-checked
+Q Welchen Wert hat (48 · 125 − 1 200) : 0,48?
+A 2 304
+B 7 500
+C 12 500
+D 100 000
+E* 10 000
+L 48 · 125 = 6 · 8 · 125 = 6 · 1 000 = 6 000. 6 000 − 1 200 = 4 800. Durch 0,48 teilen: 4 800 : 0,48 = 480 000 : 48 = 10 000.
+K (48*125-1200)/0.48 ~ 10000
+a 2 304 = 4 800 · 0,48 multipliziert mit 0,48, statt durch 0,48 zu teilen.
+b 7 500 rechnet 48 · 125 als 48 · 100 = 4 800 und dann (4 800 − 1 200) : 0,48.
+c 12 500 = 6 000 : 0,48 vergisst, die 1 200 abzuziehen.
+d 100 000 teilt durch 0,048 statt durch 0,48 (Kommafehler).
+
+#AP5
+I AP5-75f9d5
+Y source:ai-checked
+Q Für eine Modellrechnung wird angenommen, dass ein Herz während 8 Stunden Schlaf 60-mal und während der übrigen 16 Stunden im Mittel 75-mal pro Minute schlägt. Wie viele Schläge sind das an einem Tag?
+A 86 400
+B 93 600
+C 97 200
+D 108 000
+E* 100 800
+L Schlaf: 8 · 60 min · 60 = 480 · 60 = 28 800. Wach: 16 · 60 min · 75 = 960 · 75 = 72 000. Zusammen 100 800.
+K 8*60*60+16*60*75 ~ 100800
+a 86 400 = 1 440 · 60 rechnet den ganzen Tag mit dem Schlafwert.
+b 93 600 vertauscht die Zeiten (8 h mit 75 und 16 h mit 60 Schlägen pro Minute).
+c 97 200 = 1 440 · 67,5 nimmt den ungewichteten Mittelwert von 60 und 75; die Wachphase dauert aber doppelt so lang.
+d 108 000 = 1 440 · 75 rechnet den ganzen Tag mit dem Wachwert.
+
+#AP5
+I AP5-5de144
+Y source:ai-checked
+Q Welcher Bruch liegt zwischen 3/8 und 2/5?
+A 1/3
+B 4/11
+C* 7/18
+D 5/12
+E 9/22
+L 3/8 = 0,375 und 2/5 = 0,4. 7/18 ≈ 0,389 liegt dazwischen. Kontrolle über Kreuzprodukte: 3 · 18 = 54 < 56 = 7 · 8 und 7 · 5 = 35 < 36 = 2 · 18.
+K 7/18 ~ 0.3889
+a 1/3 ist kleiner als 3/8 (1 · 8 = 8 < 9 = 3 · 3); wer nur die obere Grenze 2/5 prüft, übersieht die untere.
+b 4/11 ≈ 0,364 liegt knapp unter 3/8 = 0,375; ohne genauen Vergleich (Kreuzprodukt 4 · 8 = 32 < 33 = 3 · 11) wirkt er passend.
+d 5/12 ≈ 0,417 ist größer als 2/5 = 0,4 (Kreuzprodukt 5 · 5 = 25 > 24 = 2 · 12).
+e 9/22 ≈ 0,409 ist größer als 2/5 (Kreuzprodukt 9 · 5 = 45 > 44 = 2 · 22).
