@@ -16,10 +16,11 @@ async function proxy(context, user) {
     const req = route.request()
     state.requests.push(`${req.method()} ${new URL(req.url()).pathname}`)
     if (!state.session) {
-      // The sign-in page: here it signs the person in at once and sends them back.
+      // The sign-in page (where the proxy's redirect leads): here it signs the person in at once
+      // and sends them back. A page, not a redirect: Playwright does not route a redirect's target.
       if ((req.headers().accept || '').includes('text/html')) {
         state.session = true
-        return route.fulfill({ status: 302, headers: { Location: req.url() } })
+        return route.fulfill({ status: 200, contentType: 'text/html', body: `<meta http-equiv="refresh" content="0;url=${req.url()}">` })
       }
       return route.fulfill({ status: 401, contentType: 'text/plain', body: '401 Unauthorized' })
     }
