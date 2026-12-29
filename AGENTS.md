@@ -82,7 +82,7 @@ is stored per person.
 ## Layout
 
 ```text
-app/                      React 18 + Vite, bundled into one HTML file (vite-plugin-singlefile)
+app/                      React 19 + Vite, bundled into one HTML file (vite-plugin-singlefile)
   src/App.jsx             root, course list, start page, session, exam, result, progress, settings,
                           fact-learning drill, test day
   src/Learn.jsx           lesson list and lesson view

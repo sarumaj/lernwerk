@@ -73,7 +73,7 @@ opens in a new tab instead, because YouTube refuses playback there.
 
 ## Architecture
 
-- `app/` React 18 + Vite, bundled into a single HTML file. No server-side logic: selection of
+- `app/` React 19 + Vite, bundled into a single HTML file. No server-side logic: selection of
   questions, grading, spaced repetition, timers, the fact-learning generator and all statistics run
   in the browser.
 - `content/courses/<id>/` course content as text files (format documented in
