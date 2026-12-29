@@ -53,6 +53,12 @@
       "color": "#a61e4d"
     },
     {
+      "name": "Hintergrundwissen",
+      "icon": "🫀",
+      "color": "#c92a2a",
+      "background": true
+    },
+    {
       "name": "Fakten lernen",
       "icon": "🗂️",
       "color": "#364fc7",

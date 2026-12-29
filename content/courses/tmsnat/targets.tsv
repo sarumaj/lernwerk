@@ -160,3 +160,8 @@ ST-LERNPLAN	-	Lernplan bis November 2027	-	-	A	ST3	0	0
 ST-TESTTAG	-	Ablauf und Regeln am Testtag	P4T	-	O	ST4	0	0	
 ST-REGELN	-	Testregeln: nur die aufgerufene Gruppe, nicht blättern	P4R	-	O	ST1,ST4	0	0	
 ST-FRISTEN	-	Anmeldung, Fristen, Gebühr	P4F	-	O	ST4	0	0	
+HG-IMMUN	-	Hintergrund: Immunabwehr (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG1	0	0	
+HG-HERZ	-	Hintergrund: Herz und Kreislauf (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG2	0	0	
+HG-NIERE	-	Hintergrund: Niere (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG3	0	0	
+HG-MUSKEL	-	Hintergrund: Muskel (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG4	0	0	
+HG-SYNAPSE	-	Hintergrund: Synapse (für MedNat und Textverständnis, ohne Aufgaben)	-	-	A	HG5	0	0	

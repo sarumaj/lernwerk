@@ -39,7 +39,8 @@ Plain Unicode (H₂O, 10⁻³, →) stays allowed and is the better choice for s
 A formula KaTeX cannot parse fails the build with its file and line.
 
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
-checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
+checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question;
+a subject marked "background" (reading beyond the exam) must have none.
 A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
 to dist/coverage.md. So does the answer-length cue (scripts/cue_rule.py, ceilings in cues.tsv): per
 subject, the correct option may be the longest no more often than chance explains. `--ratchet` raises
@@ -427,7 +428,9 @@ def build(course_dir, raise_floors=False):
         if entry['subject'] not in subjects: errors.append(f'{key}: subject {entry["subject"]!r} not in course.json')
     questions, passages = read_questions(course_dir, catalog, errors)
     asked = collections.Counter(q['cat'] for q in questions)
-    uncovered = [k for k, e in catalog.items() if not asked[k] and not subjects.get(e['subject'], {}).get('generated')]
+    background = {n for n, s in subjects.items() if s.get('background')}
+    errors += [f'{q["id"]}: {catalog[q["cat"]]["subject"]} is background reading without questions' for q in questions if catalog.get(q['cat'], {}).get('subject') in background]
+    uncovered = [k for k, e in catalog.items() if not asked[k] and not (subjects.get(e['subject'], {}).get('generated') or e['subject'] in background)]
     position = collections.Counter(LETTERS[q['a']] for q in questions if q['a'] is not None)
     per_subject = collections.Counter(catalog[q['cat']]['subject'] for q in questions if q['cat'] in catalog)
     print(f'{len(questions)} questions | {dict(per_subject)}')

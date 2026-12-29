@@ -109,6 +109,7 @@ export function Learn({ subject, state, go }) {
       <section className="card" style={subjectStyle(current)}>
         <h1>{t('learn.title')}</h1>
         <p className="muted">{t('learn.sub')}</p>
+        {K.BACKGROUND.includes(current) && <p className="note">{t('learn.background')}</p>}
         <div className="tabs">
           {subjects.map((s) => <button key={s} style={subjectStyle(s)} className={s === current ? 'on' : ''} onClick={() => setCurrent(s)}>{ICON[s]} {s}</button>)}
         </div>
