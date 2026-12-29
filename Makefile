@@ -2,6 +2,9 @@
 all: content app pdf
 content:
 	python3 scripts/build_content.py
+# Raise the coverage floors of targets.tsv to today's question counts (after adding questions).
+ratchet:
+	python3 scripts/build_content.py --ratchet
 app: content
 	cd app && npm ci --no-audit --no-fund && npx vite build
 # After the app build, because that build empties dist/app and the study sheets are placed there.
@@ -20,4 +23,4 @@ PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc3
 e2e: app
 	docker run --rm --ipc=host -v "$(CURDIR)":/w -w /w/e2e $(PLAYWRIGHT_IMAGE) \
 		sh -c '(cd ../server && npm ci --ignore-scripts --no-audit --no-fund) && npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
-.PHONY: all content app pdf icons test e2e
+.PHONY: all content ratchet app pdf icons test e2e

@@ -7,6 +7,8 @@ Question files (questions/<module>/*.txt), blocks separated by a blank line:
     #KEY            catalog key of the topic
     I id            the question's id, unique within the course and never changed (stored progress
                     refers to it); scripts/assign_ids.py gives new questions one
+    Y labels        optional labels, space-separated: format:<x> for an answer format (format:i-iii),
+                    tag:<x> for a sub-topic (tag:mesomerie); targets.tsv counts questions by them
     X text          optional stimulus paragraph shown above the question (repeatable)
     P id            optional reference to a shared reading passage
     G {json}        optional chart or table (see render_graphic)
@@ -23,14 +25,20 @@ Lesson files (lessons/*.txt):
 
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
+A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
+to dist/coverage.md. `--ratchet` raises the rule's floors to today's counts first.
 """
 import ast, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I leaves the script's folder out
+import coverage_rule as coverage  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LETTERS = 'ABCDE'
 QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
 SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
 SERIES_DASH = ['', '7 4', '2 4', '10 3 2 3']
+GRAPHICS = ('table', 'line', 'bar')  # the G types render_graphic draws
 
 
 OPERATORS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
@@ -154,8 +162,15 @@ def read_questions(course_dir, catalog, errors):
                 elif tag == 'K': check = text
                 elif tag == 'X': q.setdefault('stem', []).append(text)
                 elif tag == 'P': q['passage'] = text.strip()
+                elif tag == 'Y':
+                    q['labels'] = text.split()
+                    for label in q['labels']:
+                        if not coverage.LABEL.match(label): errors.append(f'{qid}: label {label!r} is not format:<x> or tag:<x>')
                 elif tag == 'G':
-                    try: q['fig'] = render_graphic(json.loads(text))
+                    try:
+                        spec = json.loads(text)
+                        if spec['t'] not in GRAPHICS: raise ValueError(f'type {spec["t"]!r} is not one of {", ".join(GRAPHICS)}')
+                        q['chart'], q['fig'] = spec['t'], render_graphic(spec)
                     except Exception as err: errors.append(f'{qid}: graphic: {err!r}')
                 elif tag.rstrip('*') in list(LETTERS):
                     if tag.endswith('*'):
@@ -257,7 +272,7 @@ def check_facts(f):
     return errors
 
 
-def build(course_dir):
+def build(course_dir, raise_floors=False):
     course = json.loads((course_dir/'course.json').read_text(encoding='utf8'))
     print(f"== course {course['id']} ==")
     catalog = {}
@@ -288,6 +303,15 @@ def build(course_dir):
         pool = [q for q in questions if catalog.get(q['cat'], {}).get('subject') in exam['subjects']]
         if exam.get('kind') != 'facts' and len(pool) < exam['count']: errors.append(f'exam {exam["name"]}: only {len(pool)} of {exam["count"]} questions')
     if course.get('facts'): errors += check_facts(course['facts'])
+    targets, pools, warnings = coverage.check(course_dir, course, catalog, lessons, questions, passages, errors, raise_floors)
+    report = None
+    if targets is not None:
+        gaps = sum(max(0, t['min'] - t['count']) for t in targets)
+        print(f'coverage: {len(targets)} targets, {sum(t["count"] >= t["min"] for t in targets)} at their minimum, sum of the gaps {gaps}'
+              + ''.join(f'\nwarning: {w}' for w in warnings))
+        report = coverage.report(course, targets, pools, warnings)
+    for q in questions:
+        q.pop('labels', None); q.pop('chart', None)
     if errors or without_lesson or uncovered:
         print('\n'.join(errors))
         return None
@@ -301,12 +325,18 @@ def build(course_dir):
         if len(sections) > 1:
             for section in sections:
                 sheets.append(dict(id=f's{len(sheets):02d}', subject=subject['name'], title=section, keys=[k for k in keys if catalog[k]['section'] == section]))
-    return dict(course, catalog=catalog, questions=questions, passages=passages, lessons=lessons, sheets=sheets)
+    built = dict(course, catalog=catalog, questions=questions, passages=passages, lessons=lessons, sheets=sheets)
+    return built, report
 
 
 if __name__ == '__main__':
-    courses = [build(d) for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
-    if None in courses: sys.exit(1)
+    results = [build(d, '--ratchet' in sys.argv[1:]) for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
+    if None in results: sys.exit(1)
+    courses, reports = [c for c, _ in results], [r for _, r in results if r]
+    if reports:
+        (ROOT/'dist').mkdir(exist_ok=True)
+        (ROOT/'dist/coverage.md').write_text('# Coverage\n\nGenerated by `make content` from each course\'s `targets.tsv`.\n\n'
+                                             + '\n'.join(reports), encoding='utf8')
     out = ROOT/'app/src/data.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(dict(courses=courses), ensure_ascii=False), encoding='utf8')

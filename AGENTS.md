@@ -97,8 +97,10 @@ app/                      React 18 + Vite, bundled into one HTML file (vite-plug
                           bleed), favicon.svg (reduced for 16 px); make icons renders them
   public/                 copied into the bundle's folder: favicon.ico, the icon PNGs (Git LFS),
                           manifest.webmanifest; icon-512.png is a stable name other pages may link to
-content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questions/<module>/, figures/
-scripts/build_content.py  validates content, writes app/src/data.json
+content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questions/<module>/, figures/,
+                          targets.tsv + sources.tsv (the coverage rule)
+scripts/build_content.py  validates content, writes app/src/data.json and dist/coverage.md
+scripts/coverage_rule.py  the coverage rule: targets.tsv against catalogue, lessons and questions
 scripts/assign_ids.py     gives new questions a stable id
 tests/                    unit tests (unittest)
 e2e/                      browser tests (Playwright) of the built app
@@ -118,6 +120,7 @@ dist/                     build output, not committed: dist/app (app, sheets/, f
 ```sh
 make            # content -> app -> PDFs (PDFs must come after the app build, which empties dist/app)
 make content    # validate content only; run this after every content edit
+make ratchet    # raise the coverage floors in targets.tsv to today's counts (after adding questions)
 make test       # unit tests (tests/)
 make e2e        # browser tests (e2e/) in a container, after building the app
 python3 scripts/assign_ids.py            # give new questions their id
@@ -142,7 +145,8 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   `B file | caption`, `T term | definition`, `>` example, `!` key point, `?` pitfall,
   `F question | answer`.
 - Questions (`questions/<module>/*.txt`): `#KEY`, `I` id, optional `X` stimulus paragraph, `P`
-  passage id, `G` chart/table spec (JSON), `Q`, options `A`–`E` with `*` on the correct one, `L`
+  passage id, `Y` labels (`format:i-iii`, `tag:mesomerie`; counted by `targets.tsv`), `G`
+  chart/table spec (JSON), `Q`, options `A`–`E` with `*` on the correct one, `L`
   solution, `K expr ~ value` arithmetic check (plain arithmetic only: numbers, `+ - * / **`,
   parentheses), `a`–`e` distractor explanations. A block starting with `@id Title` defines a reading
   passage.
@@ -156,6 +160,25 @@ The build fails on: a missing, malformed or duplicate id, not exactly five disti
 exactly one correct option, a missing distractor explanation, a failed `K` check (tolerance 1 %), an
 unknown key, a topic without lesson, a topic without question (unless its subject is generated), an
 exam with too few questions, a missing figure, an own SVG figure that is not valid XML.
+
+### Coverage rule
+
+`targets.tsv` lists every target of the course from its sources: for the TMSnat each bullet of the
+HAM-Nat catalogue (July 2024), the groups of the official structure and the task types of the ITB
+brochure, and the test rules; each with source (`sources.tsv`), page, confidence (O official, S
+secondary, A own assumption), catalogue keys, a floor, a minimum and an optional form filter
+(`format:`/`tag:` labels, `chart:<type>`, `words:<n>-<m>` stimulus length, `setting:` a course.json
+value). The columns are described in `scripts/coverage_rule.py`. The build fails on a catalogue key
+that no target names, a key pattern without a catalogue key or lesson, an official target without an
+official source with a URL, and a count that differs from its floor: fewer means questions were
+lost, more means `make ratchet` must raise the floor (commit the raised floors with the questions).
+CI also compares `targets.tsv` with the pull request's base and fails on a lowered floor or a
+dropped target, so the floors only go up; removing a wrong question needs the owner's OK in its pull
+request. It warns while an exam's pool is under four test days (4 × its count). `dist/coverage.md`
+shows question count, floor, minimum and gap per target; the minimums come from the coverage audit
+(3 per catalogue bullet, 4 for calculation-heavy ones, pools of four test days). When a new question
+covers a sub-topic or answer format that a target filters for, give it the `Y` label; a new target
+type needs a row, not a code change.
 
 Question ids are explicit (`I <id>` below `#KEY`) and stored progress refers to them, so questions
 can be inserted, moved and edited freely. Never change or reuse an id: a question that changes its
@@ -213,9 +236,9 @@ still points at the same questions.
 
 ## Testing
 
-CI (`.forgejo/workflows/ci.yml`) validates the content, checks the lock files, audits the shipped
-dependencies, builds the app, runs the unit tests (`tests/`, Python's `unittest`) and the browser
-tests (`e2e/`), and lints the Markdown.
+CI (`.forgejo/workflows/ci.yml`) validates the content, checks that no coverage floor drops,
+checks the lock files, audits the shipped dependencies, builds the app, runs the unit tests
+(`tests/`, Python's `unittest`) and the browser tests (`e2e/`), and lints the Markdown.
 
 The browser tests (`e2e/tests/*.spec.js`, Playwright with headless Chromium) run against the built
 `dist/app`, served by the real server (`server/server.mjs`, with its CSP) in guest mode: both

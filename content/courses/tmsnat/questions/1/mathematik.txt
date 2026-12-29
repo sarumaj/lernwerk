@@ -135,6 +135,7 @@ e Die Summe 25 wird durch die Anzahl 5 geteilt; das ergibt 5, nicht 6.
 
 #M4
 I M4-3
+Y tag:kombinatorik
 Q Aus 10 Athleten werden 3 für eine Dopingkontrolle ausgelost. Wie viele verschiedene Dreiergruppen sind möglich?
 A 30
 B* 120
