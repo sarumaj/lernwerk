@@ -54,7 +54,7 @@ opens in a new tab instead, because YouTube refuses playback there.
   Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
 - `scripts/fetch_figures.py` fetches figures from Wikimedia Commons together with author and licence.
-- `server/sync-server.mjs` optional: stores the progress per signed-in profile (about 70 lines, Node).
+- `server/server.mjs` optional: serves the app and stores the progress per person (accounts and sync).
 
 ```sh
 make            # content -> app -> PDFs
@@ -80,42 +80,54 @@ it instead of the course's own drawing and prints the credit below the figure, i
 PDFs. Only public-domain, CC0, CC BY and CC BY-SA files are accepted. Five figures of the TMSnat course
 come from Commons (animal cell, bacterium, ear, neuron, mitochondrion); all others are own drawings.
 
-## Sign-in with OpenID Connect (optional)
+## Accounts and sync (optional)
 
-Without configuration the app runs in guest mode. To enable profiles, put a `config.json` next to
-`index.html` (see `app/public/config.example.json`):
+Without configuration the app runs in guest mode: progress stays in the browser. With the server
+(`server/server.mjs`, Node 24), the app and its API come from one origin, and progress is stored per
+person and course and kept in step across devices. The server serves the built app (`dist/app`),
+writes `config.json` from its environment, and sends a Content-Security-Policy that allows only the
+bundle's own inline script (hashes from the build, `dist/app/csp.json`).
 
-```json
-{ "oidc": { "authority": "https://auth.example.org", "clientId": "lernwerk", "scope": "openid profile email" },
-  "syncUrl": "https://lernwerk.example.org/api" }
+```sh
+cd server && npm ci && cd ..
+AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat ADMIN_GROUP=admins node server/server.mjs
 ```
 
-The app is a public client using the authorization code flow with PKCE. The redirect URI is the
-URL of `index.html`. Progress is keyed by the `sub` claim; guest progress is taken over on first sign-in.
-`syncUrl` is optional and points to the sync server.
+`AUTH_MODE` selects how people sign in:
 
-Authelia client (verify the keys against the Authelia version in use):
+- **`header`** (recommended): an authenticating reverse proxy in front of the app (forward auth)
+  signs the person in and passes the user in a header. The browser holds no token. The server
+  trusts the headers only from `TRUSTED_PROXY` (addresses or CIDR ranges, required), so the app
+  must not be reachable around the proxy. Header names: `AUTH_HEADER_USER` (`Remote-User`),
+  `AUTH_HEADER_NAME` (`Remote-Name`), `AUTH_HEADER_GROUPS` (`Remote-Groups`, comma-separated);
+  `LOGOUT_URL` shows a sign-out button.
+- **`oidc`**: the app signs in itself with OpenID Connect (authorization code with PKCE, public
+  client; tokens kept in the tab's `sessionStorage`) and sends the access token to the API. The
+  provider must issue JWT access tokens for the audience `OIDC_AUDIENCE`; the server checks
+  signature, issuer (`OIDC_ISSUER`, which must match the provider's discovery document), audience,
+  expiry and the authorised party (`OIDC_CLIENT_ID`). `PUBLIC_URL` is the app's URL and its redirect
+  URI. Opaque tokens are not accepted.
+- **`none`** (default): guest mode; the API is off.
 
-```yaml
-identity_providers:
-  oidc:
-    clients:
-      - client_id: 'lernwerk'
-        client_name: 'Lernwerk'
-        public: true
-        authorization_policy: 'one_factor'
-        require_pkce: true
-        pkce_challenge_method: 'S256'
-        redirect_uris: ['https://lernwerk.example.org/']
-        scopes: ['openid', 'profile', 'email']
-        grant_types: ['authorization_code']
-        response_types: ['code']
-        token_endpoint_auth_method: 'none'
-```
+Further variables: `COURSES` (course ids progress may be stored for, required with accounts),
+`DATA_DIR` (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (members of this
+group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
+a person's data; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode).
 
-Sync server: `OIDC_ISSUER=https://auth.example.org CORS_ORIGIN=https://lernwerk.example.org node server/sync-server.mjs`.
-JWT access tokens are verified against the provider's keys; opaque tokens (Authelia's default) through
-the UserInfo endpoint.
+A forward-auth proxy only needs to protect the app's host and pass the user's name and groups in
+the headers above; the identity provider's own documentation has the snippet for its proxy
+integration. For OIDC, register a public client with PKCE (S256), the redirect URI `PUBLIC_URL`,
+the scopes `openid profile` and an access-token audience.
+
+How sync works: every document has a revision on the server. A device pulls, merges its own
+answers into the server's copy (per question the copy with more answers, per day the higher
+count, exams and lessons united; a reset or a loaded backup wins) and uploads based on that
+revision; if another device wrote in between, the server answers 409 and the device merges again.
+Each request names the profile the tab was loaded for, so a tab opened for one person can never
+write into another person's account on a shared device. Progress files are
+`DATA_DIR/<hash of the user>/<course>.json`; the data directory belongs in the host's backup.
+Deleting a person's data keeps only a marker per course (a revision number, no progress), so a
+device that synced before drops its copy instead of uploading it again.
 
 ## What has been tested, and what has not
 

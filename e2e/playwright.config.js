@@ -1,5 +1,7 @@
 // Browser tests of the built app. Build first (make app), then run them (make e2e runs both in
-// containers). The app is served by serve.mjs from dist/app, in guest mode (no config.json).
+// containers). The app is served by the real server (server/server.mjs, with its CSP): once without
+// accounts (guest mode, port 4173) and once in header mode as behind a forward-auth proxy (4174),
+// where each test sets the proxy's headers itself. Install server/ first (npm ci).
 import { defineConfig, devices } from '@playwright/test'
 
 export default defineConfig({
@@ -17,8 +19,16 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
+    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /accounts/ },
     { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /smoke/ },
+    { name: 'accounts', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4174' }, testMatch: /accounts/ },
   ],
-  webServer: { command: 'node serve.mjs', url: 'http://127.0.0.1:4173/', reuseExistingServer: false },
+  webServer: [
+    { command: 'node ../server/server.mjs', url: 'http://127.0.0.1:4173/healthz', env: { PORT: '4173', AUTH_MODE: 'none' } },
+    {
+      command: 'node ../server/server.mjs',
+      url: 'http://127.0.0.1:4174/healthz',
+      env: { PORT: '4174', AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins', COURSES: 'tmsnat', DATA_DIR: './test-results/server-data' },
+    },
+  ],
 })

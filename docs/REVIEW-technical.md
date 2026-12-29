@@ -43,13 +43,19 @@ Fixed in this pull request, one commit each:
 
 ## Findings
 
+Status (accounts and sync pull request): C2, H1–H5, H7, M1, M3, M4 and M10 are fixed as proposed
+below, with one difference: OIDC accepts JWT access tokens only (no introspection), so the
+provider must issue them for the app's audience. H6: an unsaved change and a failed sync are shown
+in the header; a damaged local copy is kept aside, not yet offered for download. The server now
+also serves the app (one origin, CSP from build-time hashes); see the README.
+
 ### Critical
 
 **C1. (fixed) Course switch uploaded one course's progress as the other's.** *(2nd review)*
 `app/src/App.jsx:146-152`. The debounced upload read `K.course.id` when the timer fired; `K`
 follows the open course. Fixed by taking the id when the upload is scheduled.
 
-**C2. A tab or device can upload one person's progress into another person's account.**
+**C2. (fixed) A tab or device can upload one person's progress into another person's account.**
 *(2nd review)* `app/src/App.jsx:140-152`, `app/src/auth.js:23,45`, `app/src/store.js:39-53`.
 Each tab keeps the state it loaded for profile A but takes the *current* token from shared
 `localStorage` at every upload. When the owner signs in on the learner's laptop in another tab
@@ -60,7 +66,7 @@ client listens to `storage` events and reloads on a change of user.
 
 ### High
 
-**H1. Signing in on a second device, or using two devices in turn, overwrites progress.**
+**H1. (fixed) Signing in on a second device, or using two devices in turn, overwrites progress.**
 `app/src/store.js:31-32`, `app/src/App.jsx:140-152`. A signed-in profile without local progress
 takes over the device's guest progress (`load`). On opening, the remote copy is only taken if its
 `updated` is newer (`App.jsx:144`); the guest copy was saved recently, so it wins, and the next
@@ -77,7 +83,7 @@ and answers `409` to a PUT based on an older one; the client merges and retries.
 on `visibilitychange` and before each push; keep a dirty flag in `localStorage` and retry on start
 and on `online`. Take the guest copy only after asking.
 
-**H2. The sync server accepts tokens of any client and has a weak authentication path.**
+**H2. (fixed) The sync server accepts tokens of any client and has a weak authentication path.**
 `server/sync-server.mjs:15-39`. A JWT for another client of the same issuer passes when
 `OIDC_AUDIENCE` is unset, and every opaque token that UserInfo accepts passes. A JWT that fails
 verification (wrong audience, expired) is then tried against UserInfo, which bypasses the audience
@@ -96,21 +102,21 @@ provider's introspection with the server as a confidential client (check `active
 `exp`); no fallback from a failed JWT; check discovery's `issuer` equals the configured one and
 require HTTPS; negative and outage-aware caching. `AUTH_MODE=header|oidc|none` selects one.
 
-**H3. No limits on the sync server.** `server/sync-server.mjs:19-20,29-39,56-61`. Each request
+**H3. (fixed) No limits on the sync server.** `server/sync-server.mjs:19-20,29-39,56-61`. Each request
 with a new random opaque token makes one UserInfo request to the provider (the cache only keeps
 valid tokens and is emptied at 1000 entries), so the server amplifies a flood. A signed-in user
 can create any number of course files (`/progress/<any 128-character id>`, 2 MB each) and fill the
 disk. *Fix:* only the known course ids (from the build or `COURSES`), a per-profile quota, a small
 per-address limit (or a documented requirement that the reverse proxy limits).
 
-**H4. Directory names derived from `sub` can collide or escape.** `server/sync-server.mjs:19,61`.
+**H4. (fixed) Directory names derived from `sub` can collide or escape.** `server/sync-server.mjs:19,61`.
 `safe` admits `@ | :` and `.`; the file name maps `@`, `|`, `:` to `_`, so `a@b` and `a_b` share
 one directory, and a `sub` of `..` resolves to the parent of `DATA_DIR`. `sub` comes from the
 provider, so this needs a misbehaving or shared provider. *Fix:* directory =
 `sha256(issuer + '\n' + sub)` in hex (with header auth: of the header's user). Locally, key
 profiles by issuer and subject too (`App.jsx:82`) *(2nd review)*.
 
-**H5. Progress documents are not validated.** *(2nd review)* `app/src/store.js:17-23`,
+**H5. (fixed) Progress documents are not validated.** *(2nd review)* `app/src/store.js:17-23`,
 `server/sync-server.mjs:78`, `app/src/App.jsx:589-596`. Both sides check only `v` and that
 `cards` is an object (`null` passes); malformed `log`, `days` or `exams` crash the app on every
 start once stored, and arbitrary extra fields are stored and synced. A backup carries no course
@@ -118,12 +124,12 @@ id, so importing another course's backup replaces this course's progress and is 
 *Fix:* a schema (one module used by app and server) that normalises and rejects; a backup envelope
 `{app: 'lernwerk', course, v, state}` checked on import, with a confirmation before replacing.
 
-**H6. Storage failures are silent.** *(2nd review)* `app/src/store.js:26-35`. Quota errors on
-save are swallowed (progress lives in memory only, without a hint), and an unreadable profile
-state falls back to the guest copy. *Fix:* tell missing, damaged and unavailable storage apart,
-show "not saved" in the header, offer the export.
+**H6. (partly fixed) Storage failures are silent.** *(2nd review)* `app/src/store.js:26-35`. Quota
+errors on save are swallowed (progress lives in memory only, without a hint), and an unreadable
+profile state falls back to the guest copy. *Fix:* tell missing, damaged and unavailable storage
+apart, show "not saved" in the header, offer the export.
 
-**H7. Access tokens in `localStorage`, no Content-Security-Policy.** `app/src/auth.js:23`,
+**H7. (fixed) Access tokens in `localStorage`, no Content-Security-Policy.** `app/src/auth.js:23`,
 `app/vite.config.js:5`. The OIDC user (access token, ID token with name and e-mail) is readable by
 any script on the origin, and nothing restricts which scripts run. There is no XSS path today, so
 this is defence in depth. With forward auth (H2) there are no tokens in the browser at all. *CSP:*
@@ -143,7 +149,7 @@ JavaScript disabled (`java_script_enabled=False` on the page) and requests block
 
 ### Medium
 
-**M1. Token renewal is fragile and failures are silent.** `app/src/auth.js:15-38`,
+**M1. (fixed) Token renewal is fragile and failures are silent.** `app/src/auth.js:15-38`,
 `app/src/store.js:48-53`. `automaticSilentRenew` without a `silent_redirect_uri` loads the whole
 app in the hidden iframe (oidc-client-ts defaults it to `redirect_uri`), which then runs
 `signinRedirectCallback`, not the silent callback, so the parent waits for a message that never
@@ -164,12 +170,12 @@ ids, so stored progress stays valid; validated as unique. *Fixed:* every questio
 the existing ones kept their positional ids, so no stored progress needed migrating, and
 `scripts/assign_ids.py` gives new questions `<key>-<random hex>`.
 
-**M3. Start-up and health.** `server/sync-server.mjs:17`. Discovery runs once at top level; an
-unreachable provider ends the process. There is no health endpoint. *Fix:* retry with backoff and
+**M3. (fixed) Start-up and health.** `server/sync-server.mjs:17`. Discovery runs once at top level;
+an unreachable provider ends the process. There is no health endpoint. *Fix:* retry with backoff and
 answer 503 until ready; `GET /healthz`.
 
-**M4. `CORS_ORIGIN` defaults to `*`.** `server/sync-server.mjs:15`. *Fix:* require it in OIDC mode;
-not needed with one origin.
+**M4. (fixed) `CORS_ORIGIN` defaults to `*`.** `server/sync-server.mjs:15`. *Fix:* require it in
+OIDC mode; not needed with one origin.
 
 **M5. Exam clock and runs.** *(2nd review)* `app/src/App.jsx:417-425`. The exam's interval has no
 dependency list, so it is torn down and recreated on every render; quick answering keeps
@@ -210,7 +216,7 @@ through vite 5.4 (GHSA-67mh-4wv8-2f99: a website can read the *dev server*); onl
 affected, not the built app. `npm outdated`: vite 8, `@vitejs/plugin-react` 6, React 19, `jose` 6.
 Renovate (this pull request) will offer them; vite's configuration here is three lines.
 
-**M10. Default data directory.** *(2nd review)* `server/sync-server.mjs:15`, `.gitignore`.
+**M10. (fixed) Default data directory.** *(2nd review)* `server/sync-server.mjs:15`, `.gitignore`.
 `DATA_DIR` defaults to `./data` of the working directory, while Git ignores `server/data/`; started
 from the root as the README shows, progress lands in an unignored `./data`. A runtime
 `app/public/config.json` is not ignored either. *Fix:* resolve the default relative to the module;

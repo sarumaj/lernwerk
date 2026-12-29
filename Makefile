@@ -15,5 +15,5 @@ test:
 PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
 e2e: app
 	docker run --rm --ipc=host -v "$(CURDIR)":/w -w /w/e2e $(PLAYWRIGHT_IMAGE) \
-		sh -c 'npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
+		sh -c '(cd ../server && npm ci --ignore-scripts --no-audit --no-fund) && npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
 .PHONY: all content app pdf test e2e

@@ -5,3 +5,4 @@ app/public/figures/
 dist/
 __pycache__/
 e2e/test-results/
+app/public/config.json
