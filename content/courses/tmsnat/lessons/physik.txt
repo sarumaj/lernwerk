@@ -363,6 +363,13 @@ B linse.svg | Bildkonstruktion an der Sammellinse mit Parallelstrahl, Mittelpunk
 - g < f: virtuell, aufrecht, vergrößert (Lupe)
 - Zerstreuungslinse: immer virtuell, aufrecht, verkleinert
 - Im Auge entsteht auf der Netzhaut ein reelles, umgekehrtes, verkleinertes Bild; das Gehirn dreht es um
+= Zerstreuungslinse
+- Parallelstrahl: verläuft hinter der Linse so, als käme er vom Brennpunkt auf der Seite des einfallenden Lichts
+- Strahl, der auf den Brennpunkt hinter der Linse zielt: verläuft danach parallel zur Achse; Mittelpunktstrahl geradeaus
+- Das virtuelle Bild liegt auf der Gegenstandsseite zwischen Brennpunkt und Linse
+- Rechnen mit negativer Brennweite: $\frac{1}{f} = \frac{1}{g} + \frac{1}{b}$ mit f < 0; ein negatives b heißt virtuelles Bild auf der Gegenstandsseite
+- Brechkraft D = 1/f (f in m, Einheit Dioptrie dpt); Zerstreuungslinsen haben D < 0
+- Kurzsichtigkeit: Das Auge bricht zu stark, ferne Bilder entstehen vor der Netzhaut; eine Zerstreuungslinse, deren Brennweite dem Fernpunktabstand entspricht, korrigiert (Fernpunkt 0,5 m → −2 dpt)
 T Brennpunkt | Punkt, in dem sich achsenparallele Strahlen hinter der Sammellinse treffen
 T Reelles Bild | Bild, das auf einem Schirm aufgefangen werden kann
 T Virtuelles Bild | Bild, das nur beim Blick durch die Linse sichtbar ist

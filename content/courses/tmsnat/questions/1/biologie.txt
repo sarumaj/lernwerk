@@ -602,3 +602,96 @@ a Ein kleines Km bedeutet hohe Affinität; die Hexokinase hat die höhere.
 c Nur die Hexokinase ist nahezu gesättigt; für die Glucokinase liegen 5 mmol/l unter dem Km.
 d Linear gedacht, Sättigung übersehen: Die Hexokinase arbeitet schon bei 5 mmol/l mit etwa 98 % ihrer Vmax; mehr Glucose steigert ihre Geschwindigkeit kaum.
 e Km sagt nichts über die Höchstgeschwindigkeit; der Umsatz pro Zeit hängt auch von Vmax und Enzymmenge ab, die hier nicht angegeben sind. Bei 5 mmol/l ist zudem gerade die Hexokinase näher an ihrer Vmax.
+
+#BZ5
+I BZ5-f1f0be
+Y tag:keimzellen source:ai-checked
+Q Welche Zelle der menschlichen Oogenese hat einen haploiden Chromosomensatz, dessen Chromosomen noch aus je zwei Chromatiden bestehen?
+A Die Oogonie
+B Die primäre Oozyte
+C* Die sekundäre Oozyte
+D Die Zygote nach der Befruchtung
+E Das zweite Polkörperchen
+L Die primäre Oozyte (2n) hat ihre DNA vor der Meiose I verdoppelt. Die Meiose I trennt die homologen Chromosomen: Es entstehen die sekundäre Oozyte und das erste Polkörperchen, beide haploid (23 Chromosomen), jedes Chromosom noch aus zwei Chromatiden (46 Chromatiden). Erst die Meiose II trennt die Chromatiden.
+a Die Oogonie ist eine diploide Stammzelle, die sich durch Mitose vermehrt.
+b Die primäre Oozyte ist diploid, weil sie die erste Reifeteilung noch nicht abgeschlossen hat.
+d Die Zygote ist diploid: Sie trägt einen Satz der Eizelle und einen des Spermiums.
+e Das zweite Polkörperchen entsteht in der Meiose II; seine Chromosomen bestehen nur noch aus einer Chromatide.
+
+#BZ5
+I BZ5-d16b60
+Y tag:keimzellen source:ai-checked
+Q In einem vereinfachten Modell durchlaufen 100 primäre Spermatozyten und 100 primäre Oozyten beide Reifeteilungen vollständig. Wie viele haploide Keimzellen (Spermatiden und Eizellen zusammen, Polkörperchen nicht mitgezählt) entstehen?
+A 200
+B 300
+C 400
+D* 500
+E 800
+L Aus jeder primären Spermatozyte entstehen vier Spermatiden, die zu Spermien reifen: 100 · 4 = 400. Aus jeder primären Oozyte entsteht nur eine Eizelle; der Rest der Chromosomensätze landet in Polkörperchen, die zugrunde gehen: 100 · 1 = 100. Zusammen 500 Keimzellen.
+K 100*4+100*1 ~ 500
+a Hier wurde für beide Geschlechter nur eine Keimzelle je Ausgangszelle gezählt; die Spermatogenese liefert aber vier.
+b Hier wurde nur die Meiose I berücksichtigt (zwei sekundäre Spermatozyten je Ausgangszelle: 200) und je eine Eizelle addiert.
+c 400 sind nur die Spermatiden; die 100 Eizellen fehlen.
+e Hier wurden auch aus jeder Oozyte vier Zellen gezählt, also die Polkörperchen mit; sie sind keine Keimzellen und gehen zugrunde.
+
+#BZ5
+I BZ5-41eaff
+Y tag:keimzellen source:ai-checked
+Q Welche Aussage über die Oogenese beim Menschen trifft zu?
+A Die Meiose der Eizelle beginnt erst mit der Pubertät.
+B* Die Meiose II wird erst nach Eindringen eines Spermiums beendet.
+C Bei beiden Reifeteilungen wird das Zytoplasma gleich verteilt.
+D Die Polkörperchen haben einen diploiden Chromosomensatz.
+E Aus einer primären Oozyte entstehen vier befruchtungsfähige Eizellen.
+L Die Meiose beginnt schon vor der Geburt und ruht dann in der Prophase I. Die Meiose I endet kurz vor dem Eisprung; die sekundäre Oozyte hält in der Metaphase II an und beendet die Meiose II erst, wenn ein Spermium eingedrungen ist. Dabei entsteht das zweite Polkörperchen.
+a Die Meiose beginnt bereits vor der Geburt; ab der Pubertät wird sie nur bei einzelnen Oozyten fortgesetzt. Ab der Pubertät beginnt die Spermatogenese.
+c Die Teilungen sind ungleich: Die Eizelle behält fast das ganze Zytoplasma, die Polkörperchen sind klein.
+d Polkörperchen entstehen durch die Meiose und sind haploid wie die Eizelle.
+e Vier Keimzellen entstehen nur in der Spermatogenese; die Oogenese liefert eine Eizelle und Polkörperchen.
+
+#BG1
+I BG1-0802e6
+Y tag:vererbung source:ai-checked
+Q Ein schwarzes Meerschweinchen (ein Gen; Allel A für Schwarz dominant über a für Weiß) wird mit einem weißen gekreuzt. Von 24 Jungtieren sind 11 schwarz und 13 weiß. Welche Angabe zu Genotyp und Begründung für das schwarze Elterntier trifft zu?
+A Homozygot dominant, weil Schwarz dominiert
+B* Heterozygot, weil etwa die Hälfte weiß ist
+C Homozygot rezessiv, weil Weiße vorkommen
+D Heterozygot, weil das Verhältnis 3 : 1 ist
+E Nicht bestimmbar, weil 11 : 13 kein exaktes Verhältnis ist
+L Das weiße Tier ist homozygot rezessiv (aa) und gibt nur a weiter (Rückkreuzung). Wäre das schwarze Tier AA, wären alle Jungen schwarz (Aa). Weiße Junge (aa) zeigen, dass es ein a weitergibt: Es ist Aa. Erwartet wird Aa × aa → 1 : 1; 11 : 13 liegt nahe daran.
+a Bei AA × aa wären alle Nachkommen schwarz; weiße Junge schließen AA aus.
+c Ein homozygot rezessives Tier wäre selbst weiß.
+d Der Genotyp stimmt, die Begründung nicht: 11 : 13 entspricht etwa 1 : 1; 3 : 1 erwartet man bei Aa × Aa.
+e Bei kleinen Zahlen weichen beobachtete Verhältnisse zufällig vom erwarteten ab; 11 : 13 passt gut zu 1 : 1, und schon ein weißes Junges schließt AA aus.
+
+#BG1
+I BG1-11719e
+Y tag:vererbung source:ai-checked
+Q Bei einer Zierpflanze wird die Blütenfarbe intermediär vererbt: Rot × Weiß ergibt in der F1 nur rosa Blüten. Die F1-Pflanzen werden untereinander gekreuzt. Welcher Anteil der F2 blüht erwartungsgemäß rosa?
+A 0
+B 1/4
+C 3/4
+D* 1/2
+E 9/16
+L F1: alle Rr (rosa). Rr × Rr ergibt RR : Rr : rr = 1 : 2 : 1. Beim intermediären Erbgang sieht man jeden Genotyp: rot, rosa, weiß im Verhältnis 1 : 2 : 1. Rosa (Rr) sind 2/4 = 1/2.
+K 2/4 ~ 0.5
+a Hier wurde angenommen, dass in der F2 nur die Elternfarben wiederkehren; aus Rr × Rr entstehen aber auch wieder Rr-Pflanzen.
+b 1/4 ist der Anteil roter (RR) oder weißer (rr) Pflanzen, nicht der rosa.
+c 3/4 gälte für den dominanten Phänotyp im dominant-rezessiven Erbgang; hier gibt es keine Dominanz.
+e 9/16 gehört zum dihybriden Erbgang mit zwei Genen; hier ist es eines.
+
+#BG1
+I BG1-4d09c5
+Y tag:vererbung source:ai-checked
+Q Eine Person ist für drei Gene auf verschiedenen Chromosomen heterozygot (AaBbCc). Wie viele genetisch verschiedene Keimzellen kann sie hinsichtlich dieser drei Gene bilden (ohne Crossing-over)?
+A 3
+B 6
+C* 8
+D 9
+E 27
+L Jede Keimzelle erhält von jedem Gen genau ein Allel. Bei unabhängiger Verteilung gibt es pro Gen 2 Möglichkeiten, für drei Gene 2 · 2 · 2 = 2³ = 8 (ABC, ABc, AbC, Abc, aBC, aBc, abC, abc).
+K 2**3 ~ 8
+a 3 zählt nur die Gene, nicht die Kombinationen ihrer Allele.
+b Hier wurden die Möglichkeiten addiert (2 + 2 + 2) statt multipliziert.
+d 9 = 3² verwechselt die Anzahl der Gene mit der Basis; richtig sind 2 Allele hoch 3 Gene.
+e 27 = 3³ ist die Zahl der Genotypen in der F2 einer AaBbCc-Kreuzung (je Gen AA, Aa, aa), nicht der Keimzellen.

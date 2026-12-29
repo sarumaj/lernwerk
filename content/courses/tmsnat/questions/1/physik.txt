@@ -703,3 +703,50 @@ a Die Wurzel wurde vergessen: 2 Hz : 9 ≈ 0,22 Hz.
 c 1,5 s ist die neue Periodendauer (3 · 0,5 s), keine Frequenz.
 d Die Masse ist nur beim Fadenpendel ohne Einfluss, beim Federpendel nicht.
 e Die Richtung ist vertauscht: Eine größere Masse schwingt langsamer, nicht schneller.
+
+#PO2
+I PO2-74a88c
+Y tag:konkav source:ai-checked
+Q Ein Lichtstrahl fällt oberhalb der optischen Achse und parallel zu ihr auf eine dünne Zerstreuungslinse. Wie verläuft er hinter der Linse?
+A Er geht durch den Brennpunkt auf der Rückseite der Linse.
+B Er läuft unverändert parallel zur optischen Achse weiter.
+C Er wird zur optischen Achse hin gebrochen und schneidet sie dahinter.
+D Er läuft durch den Linsenmittelpunkt zurück.
+E* Er entfernt sich von der Achse, als käme er vom vorderen Brennpunkt.
+L Eine Zerstreuungslinse bricht parallele Strahlen von der Achse weg. Rückwärts verlängert treffen sich die gebrochenen Strahlen im Brennpunkt auf der Seite, von der das Licht kommt (virtueller Brennpunkt). Deshalb hat die Zerstreuungslinse eine negative Brennweite.
+a Durch den Brennpunkt auf der Rückseite läuft der Parallelstrahl einer Sammellinse.
+b Unverändert weiter läuft nur der Mittelpunktstrahl; ein Parallelstrahl wird gebrochen.
+c Zur Achse hin bricht eine Sammellinse; die Zerstreuungslinse bricht von der Achse weg.
+d Licht wird an einer Linse gebrochen, nicht zurückgeworfen; der Mittelpunktstrahl ist ein anderer Konstruktionsstrahl.
+
+#PO2
+I PO2-cfd90f
+Y tag:konkav source:ai-checked
+Q Ein Gegenstand steht 30 cm vor einer Zerstreuungslinse mit der Brennweite f = −20 cm. Wo und wie entsteht das Bild? Linsengleichung: 1/f = 1/g + 1/b.
+A Reell, umgekehrt, vergrößert, 60 cm hinter der Linse
+B Virtuell, aufrecht, vergrößert, 60 cm vor der Linse
+C Reell, aufrecht, verkleinert, 12 cm hinter der Linse
+D Virtuell, aufrecht, vergrößert, 12 cm vor der Linse
+E* Virtuell, aufrecht, verkleinert, 12 cm vor der Linse
+L 1/b = 1/f − 1/g = −1/20 − 1/30 = −5/60, also b = −12 cm. Das negative Vorzeichen heißt: virtuelles Bild auf der Gegenstandsseite, 12 cm vor der Linse. Der Betrag des Abbildungsmaßstabs ist |b|/g = 12/30 = 0,4 < 1, das Bild also verkleinert; als virtuelles Bild einer einzelnen Linse steht es aufrecht, wie bei jeder Zerstreuungslinse.
+K 1/(-1/20-1/30) ~ -12
+a Hier wurde f = +20 cm gesetzt (Sammellinse): 1/20 − 1/30 = 1/60, b = 60 cm.
+b Vorzeichenfehler beim Umstellen: 1/b = −1/20 + 1/30 = −1/60 ergibt b = −60 cm; richtig ist 1/b = 1/f − 1/g.
+c Eine Zerstreuungslinse erzeugt von einem realen Gegenstand kein reelles Bild; das negative b bedeutet ein virtuelles Bild vor der Linse.
+d Lage und Art stimmen, die Größe nicht: |b| < g, das Bild ist mit dem Maßstab 0,4 verkleinert.
+
+#PO2
+I PO2-f80ae9
+Y tag:konkav source:ai-checked
+Q Eine kurzsichtige Radsportlerin sieht ohne Brille nur bis 50 cm Entfernung scharf (Fernpunkt). Welche Brillenlinse lässt sie ferne Gegenstände scharf sehen (Abstand Brille–Auge vernachlässigt)?
+A* Zerstreuungslinse, −2 dpt
+B Sammellinse, +2 dpt
+C Zerstreuungslinse, −0,5 dpt
+D Zerstreuungslinse, −50 dpt
+E Sammellinse, +0,5 dpt
+L Die Linse soll von einem sehr fernen Gegenstand ein virtuelles Bild am Fernpunkt erzeugen, also parallele Strahlen so zerstreuen, als kämen sie aus 50 cm. Das leistet eine Zerstreuungslinse mit f = −0,5 m: D = 1/f = 1/(−0,5 m) = −2 dpt.
+K 1/(-0.5) ~ -2
+b Sammellinsen korrigieren Weitsichtigkeit; das kurzsichtige Auge bricht schon zu stark.
+c Hier wurde die Brennweite in Metern als Brechkraft genommen; D ist ihr Kehrwert.
+d Hier wurde der Zahlenwert der Brennweite in Zentimetern direkt als Brechkraft übernommen; richtig ist der Kehrwert der Brennweite in Metern.
+e Sammellinse und Brennweite statt Brechkraft: zwei Fehler zugleich.

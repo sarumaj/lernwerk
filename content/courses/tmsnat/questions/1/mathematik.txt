@@ -196,3 +196,35 @@ a Linear gedacht: Die Masse folgt dem Volumen, also der dritten Potenz der Läng
 b 44 % gilt für Flächen (1,2² = 1,44), etwa für die Körperoberfläche.
 c Die Näherung 3 · 20 % = 60 % gilt nur für kleine Änderungen; bei 20 % fehlt ein großer Teil.
 e Die Potenz wurde als Produkt gerechnet: 1,2 · 3 = 3,6 statt 1,2³.
+
+#M4
+I M4-9787cf
+Y tag:kombinatorik source:ai-checked
+Q Ein Trainer stellt aus 5 Stürmerinnen und 4 Verteidigerinnen ein Team aus genau 2 Stürmerinnen und 2 Verteidigerinnen zusammen. Wie viele verschiedene Teams sind möglich?
+A* 60
+B 16
+C 126
+D 240
+E 3024
+L Die Stürmerinnen wählt man unabhängig von den Verteidigerinnen, jeweils ohne Reihenfolge: (5 · 4) : 2 = 10 und (4 · 3) : 2 = 6. Jede Kombination ist möglich, also 10 · 6 = 60 Teams.
+K (5*4/2)*(4*3/2) ~ 60
+b Die beiden Teilauswahlen wurden addiert (10 + 6) statt multipliziert.
+c 126 = 9 · 8 · 7 · 6 : 24 wählt 4 aus allen 9 Spielerinnen, ohne die Vorgabe 2 + 2 zu beachten.
+d Hier wurde die Reihenfolge innerhalb der Paare mitgezählt: (5 · 4) · (4 · 3) = 240.
+e 9 · 8 · 7 · 6 zählt geordnete Vierergruppen aus allen Spielerinnen; weder Positionen noch Reihenfolge stimmen.
+
+#M4
+I M4-ed738c
+Y tag:kombinatorik source:ai-checked
+Q Aus 6 Läufern eines Vereins werden 4 für eine 4 × 400-m-Staffel ausgewählt und auf die Startplätze 1 bis 4 verteilt. Wie viele verschiedene Staffelaufstellungen gibt es?
+A 15
+B 24
+C 720
+D 1296
+E* 360
+L Die Reihenfolge zählt, Wiederholung ist ausgeschlossen: Für Platz 1 gibt es 6 Läufer, für Platz 2 noch 5, dann 4 und 3. 6 · 5 · 4 · 3 = 360 = 6! : 2!.
+K 6*5*4*3 ~ 360
+a 15 ist die Zahl der Auswahlen von 4 aus 6 ohne Reihenfolge; die Startplätze werden aber verteilt.
+b 24 = 4! zählt nur die Reihenfolgen einer festen Vierergruppe.
+c 720 = 6! verteilt alle sechs Läufer, auch auf nicht vorhandene Plätze 5 und 6.
+d 1296 = 6⁴ ließe denselben Läufer mehrfach laufen (mit Zurücklegen).
