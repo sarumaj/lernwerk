@@ -112,6 +112,8 @@ server/                   app server: static app, config.json, CSP, API (auth mo
 app/src/progress.js       progress document: version, migration, validation, merge (app and server)
 docs/REVIEW-technical.md  technical review with ranked findings and proposals
 docs/ROADMAP.md           what comes next: ranked content growth, pools, watcher, Abitur course
+Dockerfile                content -> app -> PDFs -> app server (non-root, /data); compose.yaml (local run),
+                          docker-compose.yaml (app platform: image by digest, settings from the environment)
 dist/                     build output, not committed: dist/app (app, sheets/, figures/), dist/pdf
 ```
 
@@ -123,6 +125,8 @@ make content    # validate content only; run this after every content edit
 make ratchet    # raise the coverage floors in targets.tsv to today's counts (after adding questions)
 make test       # unit tests (tests/)
 make e2e        # browser tests (e2e/) in a container, after building the app
+make offline    # the app as one self-contained HTML file (dist/offline/index.html)
+docker compose up --build  # the production image locally (compose.yaml, guest mode)
 python3 scripts/assign_ids.py            # give new questions their id
 python3 scripts/figures_tmsnat.py        # regenerate own SVG figures
 python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figures/external.tsv

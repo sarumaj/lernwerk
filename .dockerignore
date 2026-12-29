@@ -1,0 +1,11 @@
+# Only sources go into the build; everything here is rebuilt inside it.
+.git
+**/node_modules
+dist
+app/src/data.json
+app/public/figures
+app/public/config.json
+server/data
+e2e
+tests
+docs

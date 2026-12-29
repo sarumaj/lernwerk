@@ -138,6 +138,40 @@ write into another person's account on a shared device. Progress files are
 Deleting a person's data keeps only a marker per course (a revision number, no progress), so a
 device that synced before drops its copy instead of uploading it again.
 
+## Deployment
+
+The app runs as one container: `Dockerfile` validates the content, builds the single-file app,
+prints the study sheets with Playwright's Chromium and puts it all behind the app server (Node,
+as the unprivileged user `node`). The server serves the app, `/config.json` (from the
+environment), `/api` (accounts and sync, see above) and `/healthz`; progress is stored in the
+volume `/data`. Check out with Git LFS (`git lfs pull`) first: the figures and icons are LFS
+objects.
+
+```sh
+docker compose up --build        # compose.yaml: guest mode on http://localhost:8080
+```
+
+`docker-compose.yaml` is the production stack for an app platform: the image is pinned by digest
+(`LERNWERK_IMAGE=<registry>/<owner>/lernwerk@sha256:…`), the root file system is read-only, all
+capabilities are dropped, and every setting comes from the environment (the variables above,
+default `AUTH_MODE=header`). Behind any authenticating reverse proxy with forward auth, set
+`TRUSTED_PROXY` to the proxy's addresses and let the proxy pass `Remote-User`, `Remote-Name` and
+`Remote-Groups`; make sure the container is reachable only through the proxy. OIDC is the
+alternative when no such proxy exists (`AUTH_MODE=oidc` with `OIDC_ISSUER`, `OIDC_CLIENT_ID`,
+`OIDC_AUDIENCE`, `PUBLIC_URL`). A bind mount for `/data` (`LERNWERK_DATA_DIR`) must be writable for
+UID 1000; it holds everyone's progress and belongs in the backup.
+
+CI (`.forgejo/workflows/ci.yml`) builds and pushes the image after all checks passed: on `main` as
+`main` and `sha-<commit>`, for a tag `v1.2.3` as `1.2.3` and `latest`, to the Forgejo container
+registry of the repository (secret `PACKAGES_TOKEN`, a token allowed to write packages). For `main`
+the job `deploy` then sets `LERNWERK_IMAGE` of the app platform's application named like the
+repository to the pushed digest and redeploys it (variable `APPS_URL`, secret `APPS_TOKEN`; the
+platform's API is Coolify's). Without `APPS_URL` the job is skipped.
+
+`make offline` builds the app as a single HTML file that works without any server (double-click,
+`file://`): `dist/offline/index.html`, with the external figures inlined. It runs in guest mode;
+the study sheets (PDF) are not part of it.
+
 ## What has been tested, and what has not
 
 Tested here: content validation; app build; in a browser (Chrome via Playwright) both languages, lessons,

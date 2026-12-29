@@ -27,13 +27,17 @@ Validation: a unique id, five distinct options, exactly one correct, an explanat
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question.
 A course with a targets.tsv also has to pass the coverage rule (scripts/coverage_rule.py); its report goes
 to dist/coverage.md. `--ratchet` raises the rule's floors to today's counts first.
+With --inline-figures (make offline) external figures become data: URLs inside data.json.
 """
-import ast, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
+import ast, base64, collections, html, json, operator, pathlib, re, shutil, sys, xml.etree.ElementTree
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I leaves the script's folder out
 import coverage_rule as coverage  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+# --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
+INLINE_FIGURES = '--inline-figures' in sys.argv[1:]
+MIME = {'.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml'}
 LETTERS = 'ABCDE'
 QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
 SERIES_COLORS = ['#1c4e9c', '#c2410c', '#15803d', '#7e22ce']
@@ -234,7 +238,9 @@ def read_lessons(course_dir, course_id, catalog, errors):
                         target = ROOT/'app/public/figures'/course_id
                         target.mkdir(parents=True, exist_ok=True)
                         shutil.copy(external, target/external.name)
-                        lesson['figures'].append(dict(src=f'./figures/{course_id}/{external.name}', file=external.relative_to(ROOT).as_posix(), caption=caption,
+                        src = f'./figures/{course_id}/{external.name}'
+                        if INLINE_FIGURES: src = f'data:{MIME[external.suffix]};base64,{base64.b64encode(external.read_bytes()).decode()}'
+                        lesson['figures'].append(dict(src=src, file=external.relative_to(ROOT).as_posix(), caption=caption,
                                                       credit=f"{c['author']}, {c['license']}, via Wikimedia Commons", link=c['page'], after=after))
                     elif own.exists() and own.suffix == '.svg':
                         # Inline in HTML a stray "<" still renders; as a file (PDF, <img>, other tools) it does not.

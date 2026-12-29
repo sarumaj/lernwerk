@@ -1,0 +1,56 @@
+# syntax=docker/dockerfile:1
+# Lernwerk: the built app (one HTML file, study sheets, figures) served by the app server
+# (server/), which also stores progress under /data. Build: docker build -t lernwerk .
+# The figures are Git LFS objects: check out with LFS (git lfs pull) before building.
+
+# ---- content: validate the courses, write app/src/data.json and the figures --------------------
+FROM docker.io/library/python:3.14-slim-bookworm@sha256:4d84f2ac464feeb211ba2fdc3e8766446938404b01ab71b16171404119d20b85 AS content
+WORKDIR /src
+COPY scripts/ scripts/
+COPY content/ content/
+RUN mkdir -p app/src app/public && python3 -I scripts/build_content.py
+
+# ---- app: the single-file bundle --------------------------------------------------------------
+FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 AS app
+WORKDIR /src/app
+COPY app/package.json app/package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY app/ ./
+COPY --from=content /src/app/src/data.json src/data.json
+COPY --from=content /src/app/public/figures/ public/figures/
+RUN npx vite build
+
+# ---- pdf: study sheets (into dist/app/sheets) and booklets, printed by Playwright's Chromium ----
+# The same image and release as the browser tests (Makefile, e2e); the Python package of the
+# same release (requirements.txt) uses the image's browsers.
+FROM mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199 AS pdf
+RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends python3 python3-pip >/dev/null \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY requirements.txt ./
+RUN pip3 install --no-cache-dir --break-system-packages -r requirements.txt
+COPY scripts/ scripts/
+COPY content/ content/
+COPY --from=content /src/app/src/data.json app/src/data.json
+COPY --from=app /src/dist/app/ dist/app/
+RUN python3 -I scripts/build_pdf.py tmsnat
+
+# ---- runtime: the app server as a non-root user ---------------------------------------------------
+FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+WORKDIR /srv/lernwerk
+COPY server/package.json server/package-lock.json server/
+RUN cd server && npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force
+COPY server/*.mjs server/
+COPY app/src/progress.js app/src/progress.js
+COPY --from=pdf /src/dist/app/ dist/app/
+RUN mkdir -p /data && chown node:node /data
+ENV NODE_ENV=production \
+    PORT=8080 \
+    APP_DIR=/srv/lernwerk/dist/app \
+    DATA_DIR=/data
+USER node
+VOLUME ["/data"]
+EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD ["node", "-e", "fetch('http://127.0.0.1:' + process.env.PORT + '/healthz').then((r) => r.json()).then((h) => process.exit(h.ready ? 0 : 1), () => process.exit(1))"]
+CMD ["node", "server/server.mjs"]
