@@ -37,7 +37,9 @@ test('without JavaScript the page says so instead of loading forever', async ({ 
   const context = await browser.newContext({ javaScriptEnabled: false })
   const page = await context.newPage()
   await page.goto('/')
-  await expect(page.getByText('Lernwerk needs JavaScript')).toBeVisible()
+  // Playwright's text queries skip <noscript>; the element itself is what the visitor sees.
+  await expect(page.locator('.boot-noscript')).toBeVisible()
+  await expect(page.locator('.boot-noscript')).toContainText('Lernwerk needs JavaScript')
   await expect(page.locator('.boot')).toBeHidden()
   await context.close()
 })

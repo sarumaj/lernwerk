@@ -106,18 +106,21 @@ function bundleAfterIndicator() {
   return {
     name: 'lernwerk-bundle-after-indicator',
     enforce: 'post',
-    generateBundle(_, bundle) {
+    // After vite-plugin-singlefile's own generateBundle (order post too, listed before this one),
+    // which inlines the style sheet and the script.
+    generateBundle: { order: 'post', handler(_, bundle) {
       const html = bundle['index.html']
       if (!html) return
       let source = String(html.source)
       const [head] = source.split('</head>')
       const big = [...head.matchAll(/<script type="module"[^>]*>[\s\S]*?<\/script>|<style\b[^>]*>[\s\S]*?<\/style>/g)].map((m) => m[0])
-        .filter((tag) => !tag.includes('.boot {'))          // the indicator's own style stays first
+        .filter((tag) => !/<style\b[^>]*>[^<]*\.boot\b/.test(tag))   // the indicator's styles (minified) stay first
       if (!big.some((tag) => tag.startsWith('<script'))) throw new Error('index.html: no inlined module script in the head to move')
-      for (const tag of big) source = source.replace(tag, '')
-      source = source.replace(/<\/body>/, `${big.join('\n')}</body>`)
+      // Functions, not strings: the bundle's text holds $& and $' (replacement patterns).
+      for (const tag of big) source = source.replace(tag, () => '')
+      source = source.replace(/<\/body>/, () => `${big.join('\n')}</body>`)
       html.source = source
-    },
+    } },
   }
 }
 

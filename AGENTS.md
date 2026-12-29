@@ -331,7 +331,10 @@ person, the admin view, deleting one's data, no CSP violations, and user headers
 signing nobody in. A third server in header mode with `AUTH_OPTIONAL=true` (project `public`) runs
 the guest tests again and `public.spec.js`, which plays a proxy that protects `/api/` alone: a
 visitor sends nothing and gets no cookie or console error, the sign-in through `/api/login` takes
-the guest's progress along, and a session that ended leaves a guest.
+the guest's progress along, and a session that ended leaves a guest. `loading.spec.js` checks the
+loading indicator of `index.html`: in the served page before the bundle's script, visible while
+`config.json` is held back and gone once the app mounted, static under reduced motion, and the
+note instead of it without JavaScript.
 Timed phases are skipped with `page.clock`. `make e2e` builds the app and runs them in Playwright's
 image (pinned by digest, the same release as `@playwright/test`); the server and the browser share
 the container, so no port is published. On a machine with rootless Docker, `DOCKER_HOST` must point
