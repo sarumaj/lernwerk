@@ -7,6 +7,10 @@ app: content
 # After the app build, because that build empties dist/app and the study sheets are placed there.
 pdf: app
 	python3 scripts/build_pdf.py tmsnat
+# Render the app's icons (app/icons/*.svg) into app/public/; needs libvips (vips). The results are
+# committed, so a normal build does not run this.
+icons:
+	python3 scripts/build_icons.py
 test:
 	python3 -m unittest discover -s tests
 # Browser tests (e2e/) of the built app, in Playwright's image: headless Chromium, the app served
@@ -16,4 +20,4 @@ PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc3
 e2e: app
 	docker run --rm --ipc=host -v "$(CURDIR)":/w -w /w/e2e $(PLAYWRIGHT_IMAGE) \
 		sh -c '(cd ../server && npm ci --ignore-scripts --no-audit --no-fund) && npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
-.PHONY: all content app pdf test e2e
+.PHONY: all content app pdf icons test e2e

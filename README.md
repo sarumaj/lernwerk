@@ -54,6 +54,8 @@ opens in a new tab instead, because YouTube refuses playback there.
   Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
 - `scripts/fetch_figures.py` fetches figures from Wikimedia Commons together with author and licence.
+- `app/icons/` the icon's SVG sources; `make icons` (libvips) renders the favicon and the app icons
+  into `app/public/`, which are committed. The single-file bundle carries the SVG favicon inline.
 - `server/server.mjs` optional: serves the app and stores the progress per person (accounts and sync).
 
 ```sh

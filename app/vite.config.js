@@ -23,5 +23,19 @@ function cspHashes() {
   }
 }
 
+/**
+ * Puts the SVG favicon into index.html as a data: URL, so the single file shows its icon when opened
+ * on its own (file://); the other icons (favicon.ico, the PNGs of the manifest) come from public/.
+ */
+function inlineFavicon() {
+  return {
+    name: 'lernwerk-inline-favicon',
+    transformIndexHtml(html) {
+      const svg = readFileSync(path.resolve(import.meta.dirname, 'icons/favicon.svg'), 'utf8').replace(/<!--[\s\S]*?-->/g, '').replace(/\s+/g, ' ').trim()
+      return html.replace('href="./favicon.svg"', `href="data:image/svg+xml,${encodeURIComponent(svg)}"`)
+    },
+  }
+}
+
 // One HTML file as the result: runs by double-click (file://) and on any static host.
-export default defineConfig({ plugins: [react(), viteSingleFile(), cspHashes()], build: { outDir: '../dist/app', emptyOutDir: true } })
+export default defineConfig({ plugins: [react(), viteSingleFile(), cspHashes(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true } })
