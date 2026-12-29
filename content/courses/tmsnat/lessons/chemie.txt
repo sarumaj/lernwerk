@@ -29,7 +29,7 @@ T Ordnungszahl Z | Zahl der Protonen; legt das Element fest
 T Massenzahl A | Zahl der Protonen plus Neutronen (Nukleonen)
 T Valenzelektronen | Elektronen der äußersten Schale; sie bestimmen das chemische Verhalten
 T Ion | geladenes Teilchen: Kation positiv, Anion negativ
-T Edelgaskonfiguration | voll besetzte äußere Schale (meist 8 Elektronen), besonders stabil
+T Edelgaskonfiguration | abgeschlossene Valenzschale mit besetztem s- und p-Niveau (8 Außenelektronen, bei Helium 2), besonders stabil
 T Isoelektronisch | gleiche Zahl und Verteilung der Elektronen bei verschiedenen Teilchen
 > **Beispiel 1: Teilchen in einem Ion.** Wie viele Protonen, Neutronen und Elektronen hat ⁴⁰Ca²⁺ (Z = 20)?
 + 1. Protonen = Ordnungszahl = 20.
@@ -64,16 +64,16 @@ Z Du kannst umgekehrt aus der mittleren Atommasse den Anteil eines Isotops besti
 E Atome desselben Elements haben immer gleich viele Protonen, können aber unterschiedlich viele Neutronen besitzen. Solche Varianten heißen Isotope. Weil die Elektronenhülle gleich ist, verhalten sie sich chemisch fast gleich; sie unterscheiden sich in der Masse und darin, ob ihr Kern stabil ist. In der Medizin sind sie wichtig, etwa als radioaktive Marker in der Diagnostik oder als stabile, markierte Stoffe in Atemtests. Im TMS kommen vor allem zwei Dinge: Isotope von Ionen und anderen Atomsorten unterscheiden und mit Isotopenanteilen eine mittlere Atommasse rechnen.
 = Was Isotope sind
 - Isotope: gleiche Protonenzahl, verschiedene Neutronenzahl (z. B. ¹²C, ¹³C, ¹⁴C mit 6, 7 und 8 Neutronen)
-- Chemisch nahezu gleich, verschiedene Masse: Das chemische Verhalten hängt an den Elektronen, und deren Zahl folgt aus der Protonenzahl. Schwerere Isotope reagieren nur etwas langsamer
+- Chemisch nahezu gleich, verschiedene Masse: Das chemische Verhalten hängt an den Elektronen, und deren Zahl folgt aus der Protonenzahl. Schwerere Isotope reagieren oft etwas langsamer (Isotopeneffekt), an den Produkten ändert das nichts
 - Wasserstoff hat drei Isotope: ¹H (Protium), ²H (Deuterium), ³H (Tritium, radioaktiv). Schweres Wasser D₂O hat deshalb die Molekülmasse 20 u statt 18 u
 - Manche Isotope sind stabil, andere zerfallen (Radioisotope, z. B. ¹⁴C, ¹³¹I). Ob ein Kern stabil ist, hängt vom Verhältnis von Neutronen zu Protonen ab
 - Abgrenzung: Isotope unterscheiden sich in den Neutronen, Ionen in den Elektronen. ¹⁴C und ¹⁴N haben dieselbe Massenzahl, sind aber verschiedene Elemente. O₂ und O₃ sind keine Isotope, sondern zwei Molekülformen desselben Elements
 = Atommasse
 - Atommasse im Periodensystem = gewichteter Mittelwert der natürlichen Isotope
-- Einheit u: 1 u = 1/12 der Masse von ¹²C; Zahlenwert in u = molare Masse in g/mol. Ein Mol Kohlenstoff-12 wiegt also genau 12 g
+- Einheit u: 1 u = 1/12 der Masse von ¹²C; Zahlenwert in u = molare Masse in g/mol. Ein Mol Kohlenstoff-12 wiegt also 12 g (seit 2019 nur noch sehr genau, nicht mehr per Definition exakt)
 - Rechenweg: jeden Massenwert mit seinem Anteil multiplizieren und alles addieren. Die Anteile ergänzen sich zu 1 (100 %)
 - Schneller im Kopf: Bei zwei Isotopen nimmt man die leichtere Masse und addiert den Anteil des schwereren Isotops mal den Massenunterschied. Beim Chlor: 35 + 0,25 · 2 = 35,5
-- Die mittlere Atommasse liegt immer näher an der Masse des häufigeren Isotops. Daran lässt sich jedes Ergebnis grob prüfen
+- Bei zwei Isotopen liegt die mittlere Atommasse immer näher an der Masse des häufigeren. Daran lässt sich jedes Ergebnis grob prüfen
 - Genau genommen sind die Isotopenmassen keine ganzen Zahlen (bei ³⁵Cl etwa 34,97 u); im TMS rechnet man mit den Massenzahlen
 = Zusammenhänge und was der TMS fragt
 - Die molare Masse aus dem Periodensystem ist der Ausgangspunkt jeder Stoffmengenrechnung (Lektion zur Stoffmenge)
@@ -127,7 +127,7 @@ E Atome ziehen gemeinsame Bindungselektronen unterschiedlich stark an. Das Maß 
 - Polare Bindungen tragen Teilladungen δ+ und δ−: Das gemeinsame Elektronenpaar ist zum elektronegativeren Partner hin verschoben, gehört ihm aber nicht ganz
 - Das elektronegativere Atom trägt δ−, das andere δ+ (in H–Cl: H δ+, Cl δ−)
 - Bei der Ionenbindung ist die Verschiebung so groß, dass man von einer vollständigen Übertragung spricht: aus Teilladungen werden ganze Ladungen (Na⁺, Cl⁻)
-- Die Grenzen sind Faustregeln; der Übergang zwischen polarer Atombindung und Ionenbindung ist fließend. H–F hat ΔEN = 1,8 und ist trotzdem ein Molekül mit einer stark polaren Atombindung: Zwischen zwei Nichtmetallen entsteht kein Ionengitter
+- Die Grenzen sind Faustregeln; der Übergang zwischen polarer Atombindung und Ionenbindung ist fließend. H–F hat ΔEN = 1,8 und ist trotzdem ein Molekül mit einer stark polaren Atombindung: Zwischen zwei Nichtmetallatomen entsteht eine Atombindung, kein Ionengitter (Salze nur aus Nichtmetallen wie NH₄Cl bestehen aus mehratomigen Ionen)
 = Vom Bindungsdipol zum Moleküldipol
 - Jede polare Bindung ist ein kleiner Dipol mit einer Richtung. Ob das ganze Molekül ein Dipol ist, hängt vom räumlichen Bau ab (Lektion zur Atombindung)
 - Heben sich die Bindungsdipole durch Symmetrie auf, ist das Molekül unpolar (CO₂ linear, CCl₄ tetraedrisch); sonst ist es ein Dipol (H₂O gewinkelt, CH₃Cl, NH₃)
@@ -180,9 +180,9 @@ E Das Periodensystem ordnet alle Elemente so, dass ähnliche untereinanderstehen
 - Wasserstoff steht über den Alkalimetallen, weil er ein Valenzelektron hat, ist aber ein Nichtmetall
 B periodensystem.svg | Hauptgruppen des Periodensystems bis zur 4. Periode mit den wichtigsten Trends.
 = Die wichtigen Gruppen
-- 1. Gruppe Alkalimetalle (+1), 2. Erdalkalimetalle (+2), 7. Halogene (−1), 8. Edelgase
+- 1. Hauptgruppe Alkalimetalle (+1), 2. Hauptgruppe Erdalkalimetalle (+2), 7. Hauptgruppe (Gruppe 17) Halogene (−1), 8. Hauptgruppe (Gruppe 18) Edelgase
 - 6. Gruppe (Chalkogene: O, S) bildet Ionen mit −2, 5. Gruppe (N, P) mit −3
-- Ionenladung der Metalle = Gruppennummer; bei Nichtmetallen = Gruppennummer − 8
+- Faustregel für einatomige Ionen der Hauptgruppen: bei Metallen (1. bis 3. Hauptgruppe) Ladung = Hauptgruppennummer; bei Nichtmetallen (5. bis 7. Hauptgruppe) = Hauptgruppennummer − 8
 - Elemente einer Gruppe reagieren ähnlich: Alle Alkalimetalle reagieren heftig mit Wasser zu Lauge und Wasserstoff, nach unten immer heftiger; bei den Halogenen ist es umgekehrt, Fluor reagiert am heftigsten
 - Edelgase haben eine volle Außenschale und gehen deshalb kaum Verbindungen ein
 - Im Körper wichtige Ionen: Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻
@@ -233,7 +233,7 @@ E Manche Atomkerne sind instabil und wandeln sich von selbst um. Dabei senden si
 - Instabile Kerne zerfallen unter Aussendung von Strahlung. In jeder Kerngleichung bleiben die Summe der Massenzahlen oben und die Summe der Ordnungszahlen unten gleich
 - α-Zerfall: Heliumkern (2 p, 2 n) → Massenzahl −4, Ordnungszahl −2. Typisch für schwere Kerne wie Uran und Radium
 - β⁻-Zerfall: Neutron → Proton + Elektron + Antineutrino → Massenzahl gleich, Ordnungszahl +1. Typisch für Kerne mit zu vielen Neutronen (¹⁴C, ¹³¹I)
-- β⁺-Zerfall: Proton → Neutron + Positron + Neutrino → Massenzahl gleich, Ordnungszahl −1 (Grundlage der PET). Das Positron trifft sofort auf ein Elektron; beide zerstrahlen in zwei γ-Quanten, die in entgegengesetzte Richtungen fliegen und vom Ring der Detektoren gemessen werden
+- β⁺-Zerfall: Proton → Neutron + Positron + Neutrino → Massenzahl gleich, Ordnungszahl −1 (Grundlage der PET). Das Positron trifft nach einer kurzen Strecke (etwa 1 mm im Gewebe) auf ein Elektron; beide zerstrahlen in zwei γ-Quanten, die in entgegengesetzte Richtungen fliegen und vom Ring der Detektoren gemessen werden
 - γ-Strahlung: energiereiche elektromagnetische Welle, Kern bleibt gleich. Sie entsteht, wenn ein angeregter Kern in einen energieärmeren Zustand übergeht, oft direkt nach einem α- oder β-Zerfall. ⁹⁹ᵐTc (das m steht für metastabil, angeregt) sendet fast nur γ-Strahlung aus und eignet sich deshalb gut für die Szintigrafie
 = Abschirmung und Wirkung
 - Durchdringung: α (Papier) < β (Aluminium) < γ (Blei). α-Teilchen sind schwer und doppelt geladen und geben ihre Energie auf kurzer Strecke ab, γ-Quanten sind ungeladen und werden von Blei nur geschwächt, nicht vollständig aufgehalten
@@ -307,7 +307,7 @@ E Wenn ein Metall auf ein Nichtmetall trifft, wechseln Elektronen den Besitzer. 
 - Die Gitterenergie erklärt die hohen Schmelzpunkte. Sie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen: MgO (zweifach geladen, kleine Ionen) schmilzt bei etwa 2800 °C, NaCl bei 801 °C
 - Spröde: Verschiebt ein Schlag eine Ionenschicht um eine Position, stehen sich plötzlich gleich geladene Ionen gegenüber, stoßen sich ab, und der Kristall bricht
 - Strom leiten heißt Ladung transportieren. Im festen Gitter sitzen die Ionen fest; in der Schmelze oder Lösung sind sie beweglich
-- Beim Lösen umhüllen Wassermoleküle die Ionen (Hydratation): Der negativ geladene Sauerstoff zeigt zu den Kationen, die positiv geladenen H-Atome zu den Anionen. Die dabei frei werdende Energie hilft, das Gitter aufzubrechen
+- Beim Lösen umhüllen Wassermoleküle die Ionen (Hydratation): Der partiell negative Sauerstoff (δ−) zeigt zu den Kationen, die partiell positiven H-Atome (δ+) zu den Anionen. Die dabei frei werdende Energie hilft, das Gitter aufzubrechen
 = Zusammenhänge und was der TMS fragt
 - Die Ionenladungen folgen aus der Hauptgruppe (Lektion zum Periodensystem), die Grenze zur Atombindung aus der Elektronegativität
 - Wie viele Teilchen ein Salz beim Lösen liefert, zählt für die Osmolarität: Für die Osmose zählt die Zahl gelöster Teilchen
@@ -334,7 +334,7 @@ T Elektrolyt | Stoff, der gelöst Ionen bildet und den Strom leitet
 + 1. Erst auf die Ladungen schauen: Nur in MgO sind beide Ionen zweifach geladen; die Anziehung ist etwa viermal so stark wie bei gleichem Abstand mit einfach geladenen Ionen.
 + 2. Dann auf die Größe: Bei den einfach geladenen sinkt die Gitterenergie mit größer werdenden Ionen, also NaCl > KBr > CsI.
 + 3. Ergebnis: MgO schmilzt am höchsten, CsI am niedrigsten. Die Masse der Ionen spielt keine Rolle.
-! Merke: Metall + Nichtmetall = Salz; die Ladungen müssen sich zu null addieren; mehratomige Ionen bleiben ganz.
+! Merke: Metall + Nichtmetall = meist ein Salz; die Ladungen müssen sich zu null addieren; mehratomige Ionen bleiben ganz.
 ? - In Wasser gelöst zerfallen Salze in Ionen (Dissoziation); das zählt für die Osmolarität. Mehratomige Ionen wie SO₄²⁻ zählen dabei als ein Teilchen.
 + - Die Klammer vergessen: Ca₃PO₄₂ oder Ca₃PO₄ statt Ca₃(PO₄)₂; ohne Klammer stimmt die Ladungsbilanz nicht.
 + - Den Schmelzpunkt nach der Masse der Ionen beurteilen; entscheidend sind Ladung und Abstand.
@@ -348,7 +348,7 @@ F Warum sind Salzkristalle spröde? | Verschieben sich Ionenschichten, stehen si
 Z Du kannst für einfache Moleküle die Strukturformel mit bindenden und freien Elektronenpaaren zeichnen.
 Z Du kannst aus dem räumlichen Bau ableiten, ob ein Molekül ein Dipol ist.
 Z Du kannst die Zahl der bindenden und freien Elektronenpaare aus den Valenzelektronen bestimmen.
-E Nichtmetallatome geben keine Elektronen ab, sie teilen sie. Ein gemeinsames Elektronenpaar hält zwei Atome zusammen, weil beide Kerne es anziehen. So entstehen Moleküle, vom Wasser bis zum Protein. Der räumliche Bau entscheidet über die Eigenschaften: Ob ein Molekül ein Dipol ist, ob es sich in Wasser löst und wie hoch es siedet, folgt aus der Anordnung seiner Elektronenpaare. Im TMS musst du Lewis-Formeln abzählen, Bindungswinkel kennen und aus dem Bau auf die Polarität schließen.
+E Treffen zwei Nichtmetallatome aufeinander, gibt keines seine Elektronen ganz ab: Sie teilen sie. Ein gemeinsames Elektronenpaar hält zwei Atome zusammen, weil beide Kerne es anziehen. So entstehen Moleküle, vom Wasser bis zum Protein. Der räumliche Bau entscheidet über die Eigenschaften: Ob ein Molekül ein Dipol ist, ob es sich in Wasser löst und wie hoch es siedet, folgt aus der Anordnung seiner Elektronenpaare. Im TMS musst du Lewis-Formeln abzählen, Bindungswinkel kennen und aus dem Bau auf die Polarität schließen.
 = Gemeinsame Elektronenpaare
 - Atombindung: Nichtmetallatome teilen sich Elektronenpaare. Jedes Atom zählt die geteilten Elektronen für sich mit und erreicht so die Edelgaskonfiguration (Oktett, beim Wasserstoff zwei Elektronen)
 - Einfach-, Doppel-, Dreifachbindung: 1, 2, 3 gemeinsame Paare (H–H, O=O, N≡N). Mehrfachbindungen sind kürzer und stärker; die sehr feste Dreifachbindung macht N₂ so reaktionsträge
@@ -385,13 +385,13 @@ T Bindungswinkel | Winkel zwischen zwei Bindungen am selben Atom
 + 1. CO₂: 4 + 2 · 6 = 16 Elektronen, 8 Paare. O=C=O braucht 4 bindende Paare; die übrigen 4 sind freie Paare, je zwei an jedem O.
 + 2. Am C keine freien Paare und zwei Bindungspartner: linear. Die beiden C=O-Dipole heben sich auf, kein Dipol.
 + 3. HCN: 1 + 4 + 5 = 10 Elektronen, 5 Paare. H–C≡N hat 4 bindende Paare, 1 freies Paar am N.
-+ 4. Am C zwei Bindungspartner: ebenfalls linear. Die Dipole von C–H und C≡N sind aber verschieden groß: HCN ist ein Dipol.
++ 4. Am C zwei Bindungspartner: ebenfalls linear. Die Bindungen sind aber gleichsinnig polarisiert (H δ+ → N δ−) und heben sich nicht auf: HCN ist ein Dipol.
 +
 + **Beispiel 3: Ammoniak.** Bau und Polarität von NH₃?
 + 1. N hat 5 Valenzelektronen: drei bilden Bindungen zu H, zwei bleiben als freies Paar.
 + 2. Vier Elektronenpaare stehen tetraedrisch; da nur drei zu Atomen führen, ist der Bau pyramidal (etwa 107°).
 + 3. Die drei N–H-Dipole zeigen alle zum N hin und heben sich in der Pyramide nicht auf: NH₃ ist ein Dipol.
-! Merke: Kohlenstoff ist immer vierbindig; freie Paare zählen beim Bau mit, beim Namen des Baus nicht.
+! Merke: Kohlenstoff ist in organischen Molekülen vierbindig; freie Paare zählen beim Bau mit, beim Namen des Baus nicht.
 ? - CO₂ hat polare Bindungen, ist aber wegen des linearen Baus kein Dipol.
 + - Eine Doppelbindung als ein Elektronenpaar zählen; sie besteht aus zwei Paaren.
 + - Den Bau nach der Anordnung der Elektronenpaare benennen statt nach der Lage der Atome: NH₃ ist pyramidal, nicht tetraedrisch.
@@ -409,8 +409,8 @@ E Zwischen Molekülen wirken Anziehungskräfte, die viel schwächer sind als Bin
 = Voraussetzungen
 - Wasserstoffbrücke: Anziehung zwischen einem H an N, O oder F und einem freien Elektronenpaar an N, O oder F
 - Zwei Rollen: Der Donor liefert das H, das an ein stark elektronegatives Atom gebunden und deshalb deutlich δ+ ist. Der Akzeptor liefert ein freies Elektronenpaar an einem stark elektronegativen Atom
-- Warum gerade N, O und F: Nur sie sind elektronegativ genug, um das H stark positiv zu polarisieren, und klein genug, dass das H nah an das freie Paar herankommt. An C gebundene H-Atome (ΔEN 0,3) sind kaum polarisiert
-- Manche Stoffe können nur Akzeptor sein: Dimethylether CH₃–O–CH₃ und Aceton haben ein freies Paar am O, aber kein H am O. Untereinander bilden sie keine Wasserstoffbrücken, mit Wasser schon
+- Warum gerade N, O und F: Nur sie sind elektronegativ genug, um das H stark positiv zu polarisieren (klassische Wasserstoffbrücken), und klein genug, dass das H nah an das freie Paar herankommt. An C gebundene H-Atome (ΔEN 0,3) sind kaum polarisiert
+- Manche Stoffe können nur Akzeptor sein: Dimethylether CH₃–O–CH₃ und Aceton haben zwei freie Paare am O, aber kein H am O. Untereinander bilden sie keine Wasserstoffbrücken, mit Wasser schon
 - Stärkste zwischenmolekulare Kraft, aber viel schwächer als eine Atombindung: Eine Wasserstoffbrücke im Wasser ist etwa zwanzigmal schwächer als die O–H-Bindung im Molekül
 B wasser.svg | Wassermolekül als Dipol und Wasserstoffbrücken zwischen Wassermolekülen.
 = Folgen
@@ -428,7 +428,7 @@ T Wasserstoffbrücke | Anziehung zwischen einem positiv polarisierten H-Atom und
 T Donor | Gruppe, die das H der Wasserstoffbrücke liefert (O–H, N–H, F–H)
 T Akzeptor | Atom mit freiem Elektronenpaar (N, O, F), an das sich das H anlagert
 T Zwischenmolekulare Kraft | Anziehung zwischen Molekülen, nicht innerhalb eines Moleküls
-T Wärmekapazität | Wärmemenge, die nötig ist, um 1 kg eines Stoffs um 1 K zu erwärmen
+T Spezifische Wärmekapazität | Wärmemenge, die nötig ist, um 1 kg eines Stoffs um 1 K zu erwärmen
 > **Beispiel 1: Gleiche Summenformel, andere Siedepunkte.** Ethanol CH₃–CH₂–OH und Dimethylether CH₃–O–CH₃ haben beide die Formel C₂H₆O. Warum siedet Ethanol bei 78 °C, der Ether bei −24 °C?
 + 1. Gleiche Formel heißt gleiche Masse und gleich viele Elektronen; die Van-der-Waals-Kräfte sind ähnlich.
 + 2. Ethanol hat ein H am O: Donor und Akzeptor, es bildet Brücken zwischen seinen Molekülen.
@@ -447,9 +447,9 @@ T Wärmekapazität | Wärmemenge, die nötig ist, um 1 kg eines Stoffs um 1 K zu
 + 2. Es ist umgekehrt, und zwar in allen drei Paaren: Das jeweils kleine Molekül mit O, N oder F bildet Wasserstoffbrücken.
 + 3. Wasser siedet am höchsten, obwohl die Brücke bei HF einzeln stärker ist: Ein Wassermolekül kann zwei H und zwei freie Paare einsetzen und so ein Netz mit doppelt so vielen Brücken bilden.
 ! Merke: H-Brücke braucht ein H an N, O oder F (Donor) und ein freies Paar an N, O oder F (Akzeptor).
-? - C–H-Gruppen bilden keine Wasserstoffbrücken, auch wenn im Molekül ein O, N oder F vorkommt.
+? - C–H-Gruppen bilden keine (klassischen) Wasserstoffbrücken, auch wenn im Molekül ein O, N oder F vorkommt.
 + - Ein Akzeptor allein reicht nicht für Brücken zwischen gleichen Molekülen: Ether und Aldehyde bilden untereinander keine.
-+ - Beim Sieden oder beim Schmelzen der DNA brechen keine Atombindungen, sondern nur Wasserstoffbrücken.
++ - Beim Sieden oder beim Schmelzen der DNA brechen keine Atombindungen; gelöst werden nur zwischenmolekulare Kräfte (Wasserstoffbrücken, bei der DNA auch die Stapelkräfte der Basen).
 F Kann Methan CH₄ Wasserstoffbrücken bilden? | Nein, das H ist an Kohlenstoff gebunden und nicht ausreichend polarisiert.
 F Warum siedet Wasser viel höher als H₂S? | Wasser bildet Wasserstoffbrücken, Schwefelwasserstoff kaum.
 F Wie viele Wasserstoffbrücken halten ein G-C-Basenpaar zusammen? | Drei (A-T: zwei).
@@ -515,10 +515,10 @@ E Derselbe Stoff kann fest, flüssig oder gasförmig sein. Der Unterschied liegt
 - Schmelzen/Erstarren, Verdampfen/Kondensieren, Sublimieren/Resublimieren
 - Im Feststoff schwingen die Teilchen an festen Plätzen, in der Flüssigkeit gleiten sie aneinander vorbei, im Gas bewegen sie sich frei
 - Was den Zustand bestimmt, ist ein Wettstreit: Die Wärmebewegung treibt die Teilchen auseinander, die Anziehungskräfte (Wasserstoffbrücken, Van-der-Waals-Kräfte, Ionenbindungen) halten sie zusammen. Je stärker die Anziehung, desto höher Schmelz- und Siedepunkt; deshalb siedet Wasser trotz seiner kleinen Moleküle erst bei 100 °C
-- Sublimieren und Resublimieren überspringen die Flüssigkeit: Trockeneis (festes CO₂) verdampft bei −78 °C direkt; Raureif entsteht, wenn Wasserdampf direkt zu Eis wird. Die Gefriertrocknung nutzt das Sublimieren von Eis bei niedrigem Druck
+- Sublimieren und Resublimieren überspringen die Flüssigkeit: Trockeneis (festes CO₂) sublimiert bei Normaldruck bei etwa −78 °C; Raureif entsteht, wenn Wasserdampf direkt zu Eis wird. Die Gefriertrocknung nutzt das Sublimieren von Eis bei niedrigem Druck
 = Energie beim Übergang
 - Übergänge nach oben (fest → flüssig → gasförmig) brauchen Energie, nach unten setzen sie Energie frei
-- Während des Übergangs bleibt die Temperatur konstant
+- Während des Übergangs bleibt die Temperatur eines Reinstoffs (bei gleichem Druck) konstant
 B heizkurve.svg | Erwärmungskurve von Wasser: Während des Schmelzens und Siedens steigt die Temperatur nicht.
 - Die zugeführte Wärme löst beim Übergang die Anziehung zwischen den Teilchen (latente Wärme)
 - Warum ein Plateau? Die Temperatur misst die mittlere Bewegungsenergie der Teilchen. Solange ein Übergang läuft, geht die Energie in das Lösen der Anziehung, nicht in schnellere Bewegung. Erst wenn alles geschmolzen oder verdampft ist, steigt die Temperatur wieder
@@ -551,9 +551,9 @@ T Latente Wärme | Wärme, die beim Phasenübergang aufgenommen oder abgegeben w
 +
 + **Beispiel 3: Eine Kochplatte mit 2 kW.** 1 kg Wasser von 20 °C wird mit konstant 2 kW (2 kJ pro Sekunde, ohne Verluste) erhitzt. Wie lange dauert es bis zum Sieden, wie lange bis alles verdampft ist?
 + 1. Erwärmen um 80 K: 4,2 · 1 · 80 = 336 kJ; 336 kJ : 2 kJ/s = 168 s, knapp 3 Minuten.
-+ 2. Verdampfen: 2260 kJ : 2 kJ/s = 1130 s, fast 19 Minuten.
++ 2. Verdampfen: 2260 kJ : 2 kJ/s = 1130 s, fast 19 Minuten. Bis alles verdampft ist: 168 s + 1130 s = 1298 s, knapp 22 Minuten.
 + 3. In der Erwärmungskurve ist das Siedeplateau also fast siebenmal so lang wie der Anstieg davor; die Temperatur bleibt in dieser Zeit bei 100 °C.
-! Merke: Verdampfen kühlt, Kondensieren wärmt; während eines Übergangs bleibt die Temperatur konstant, die Plateaulänge zeigt die Energie.
+! Merke: Verdampfen kühlt, Kondensieren wärmt; während eines Übergangs bleibt die Temperatur eines Reinstoffs konstant, die Plateaulänge zeigt die Energie.
 ? - Verdunsten geschieht auch unterhalb des Siedepunkts; dafür muss das Wasser nicht 100 °C heiß sein.
 + - Auf dem Plateau wird weiter Energie zugeführt, sie ändert nur nicht die Temperatur.
 + - Kondensieren und Erstarren setzen Energie frei; deshalb verbrüht Wasserdampf von 100 °C die Haut stärker als Wasser von 100 °C.
@@ -571,7 +571,7 @@ E Fast alles um uns herum ist ein Gemisch: Luft, Blut, Milch, Leitungswasser. Ch
 - Reinstoff: Element oder Verbindung; Gemisch: mehrere Stoffe
 - Ein Element besteht aus einer Atomsorte (Sauerstoff, Eisen), eine Verbindung aus mehreren Atomsorten in festem Verhältnis (Wasser H₂O, Kochsalz NaCl). Eine Verbindung lässt sich nur chemisch zerlegen, ein Gemisch physikalisch trennen
 - Ein Reinstoff hat feste Kenngrößen: Wasser schmilzt bei 0 °C und siedet bei 100 °C (bei Normaldruck). Ein Gemisch schmilzt oder siedet meist über einen Temperaturbereich; Salzwasser gefriert unter 0 °C
-- Homogen (einheitlich): Lösung, Gasgemisch, Legierung
+- Homogen (einheitlich): Lösung, Gasgemisch, viele Legierungen
 - Heterogen: Suspension (fest in flüssig), Emulsion (flüssig in flüssig), Aerosol (in Gas), Schaum
 - Aerosole gibt es in zwei Formen: Nebel (flüssig in Gas) und Rauch (fest in Gas). Schaum ist Gas in Flüssigkeit (Schlagsahne, Seifenschaum)
 - Kolloid: Teilchen von 1 bis 1000 nm, mit dem Auge nicht sichtbar, streuen aber Licht (Eiweißlösung, Nebel)
@@ -579,7 +579,7 @@ E Fast alles um uns herum ist ein Gemisch: Luft, Blut, Milch, Leitungswasser. Ch
 = Lösungen
 - Lösung: Lösemittel + gelöster Stoff; gesättigt, wenn nichts mehr gelöst wird
 - Konzentrierte Lösung: viel gelöster Stoff; verdünnte Lösung: wenig
-- In einer echten Lösung sind die Teilchen einzeln verteilt (Ionen oder Moleküle unter etwa 1 nm). Sie ist klar, setzt sich nicht ab und geht durch jeden Filter
+- In einer echten Lösung sind die Teilchen einzeln verteilt (Ionen oder Moleküle unter etwa 1 nm). Sie ist klar, setzt sich nicht ab und geht durch jeden Papierfilter
 = Trennen
 - Trennverfahren: Filtrieren, Destillieren, Zentrifugieren, Chromatografie
 - Jedes Verfahren nutzt einen Unterschied: Teilchengröße (Filtrieren, Dialyse), Siedepunkt (Destillieren), Dichte (Zentrifugieren), Löslichkeit (Extrahieren)
@@ -605,7 +605,7 @@ T Chromatografie | Trennung nach unterschiedlich starker Haftung an einem Träge
 +
 + **Beispiel 2: Sand und Salz aus Meerwasser.** Wie gewinnt man aus einem Gemisch aus Sand und Salzwasser den Sand, das Salz und reines Wasser?
 + 1. Der Sand ist nicht gelöst und grobkörnig: abfiltrieren (Unterschied Teilchengröße).
-+ 2. Das Filtrat ist eine klare Salzlösung; das Salz geht durch jeden Filter.
++ 2. Das Filtrat ist eine klare Salzlösung; das gelöste Salz geht durch den Papierfilter.
 + 3. Salz und Wasser unterscheiden sich im Siedepunkt: Beim Destillieren verdampft das Wasser und wird im Kühler aufgefangen, das Salz bleibt zurück.
 + 4. Braucht man das Wasser nicht, genügt Eindampfen.
 +
@@ -614,14 +614,14 @@ T Chromatografie | Trennung nach unterschiedlich starker Haftung an einem Träge
 + 2. Die Poren lassen kleine Teilchen durch: Harnstoff diffundiert mit seinem Gefälle ins Dialysat, das keinen Harnstoff enthält.
 + 3. Proteine und Zellen sind zu groß und bleiben im Blut.
 + 4. Das Dialysat enthält die Salze (und meist Glucose) in ungefähr der Konzentration des Plasmas, damit davon nicht zu viel verloren geht: Es diffundiert nur, wofür ein Gefälle besteht.
-! Merke: Emulsion = zwei Flüssigkeiten, Suspension = Feststoff in Flüssigkeit; jedes Trennverfahren nutzt einen Unterschied.
+! Merke: Emulsion = zwei nicht mischbare Flüssigkeiten, Suspension = Feststoff in Flüssigkeit; jedes Trennverfahren nutzt einen Unterschied.
 ? - Eine echte Lösung ist klar; trüb bedeutet heterogen oder kolloidal. Farbig heißt nicht trüb: Eine blaue Kupfersulfatlösung ist klar und homogen.
 + - Filtrieren trennt keinen gelösten Stoff ab: Salz geht durch den Filter.
 + - Dialyse trennt nach Teilchengröße, nicht nach Ladung; Zentrifugieren nach Dichte, nicht nach Löslichkeit.
 F Ist Luft ein Reinstoff? | Nein, ein homogenes Gasgemisch, vor allem aus Stickstoff und Sauerstoff.
 F Wie trennt man die Blutzellen vom Plasma? | Durch Zentrifugieren, die dichteren Zellen setzen sich unten ab.
 F Was ist der Unterschied zwischen Emulsion und Suspension? | Emulsion: Flüssigkeit in Flüssigkeit. Suspension: Feststoff in Flüssigkeit.
-F Welchen Unterschied der Stoffe nutzt das Destillieren? | Den Siedepunkt: Der leichter siedende Bestandteil verdampft zuerst und wird im Kühler aufgefangen.
+F Welchen Unterschied der Stoffe nutzt das Destillieren? | Den Siedepunkt: Der leichter siedende Bestandteil reichert sich im Dampf an und wird im Kühler aufgefangen.
 F Woran erkennt man ein Kolloid mit einem Lichtstrahl? | Der Strahl wird als Streifen sichtbar, weil die Teilchen das Licht streuen (Tyndall-Effekt).
 
 #CZ3
@@ -639,7 +639,7 @@ E Ob ein Stoff sich in Wasser löst, entscheidet darüber, wie er im Körper tra
 - Amphiphil: ein polarer Kopf und ein unpolarer Schwanz (Seifen, Phospholipide) → Mizellen, Membranen
 B mizelle.svg | Amphiphile Moleküle in Wasser: Mizelle (links) und Doppelschicht (rechts). Die unpolaren Schwänze meiden das Wasser.
 - Seife löst Fett, indem sie es in Mizellen einschließt; Gallensäuren tun dasselbe im Darm
-- Eine Seife ist das Natriumsalz einer langkettigen Fettsäure: Der Carboxylatkopf (–COO⁻) ist geladen, die Kette unpolar. Die Fettsäure selbst und das Fett (Triglycerid) sind dagegen nicht amphiphil genug und lösen sich nicht in Wasser
+- Eine Seife ist das Natrium- oder Kaliumsalz einer langkettigen Fettsäure: Der Carboxylatkopf (–COO⁻) ist geladen, die Kette unpolar. Die ungeladene Fettsäure (–COOH) ist nur schwach amphiphil und löst sich kaum in Wasser, das Fett (Triglycerid) gar nicht
 - Phospholipide haben zwei Schwänze; dafür ist eine Kugel zu eng, sie bilden die Doppelschicht der Biomembran. Deren unpolares Inneres ist eine Barriere für Ionen, während fettlösliche Stoffe hindurchdiffundieren
 = Temperatur und Druck
 - Löslichkeit von Feststoffen steigt meist mit der Temperatur, die von Gasen sinkt
@@ -661,7 +661,7 @@ T Henry-Gesetz | Die gelöste Gasmenge ist bei gleicher Temperatur proportional 
 + 2. Hexanol hat eine OH-Gruppe, aber eine Kette aus sechs C-Atomen: nur sehr wenig löslich.
 + 3. Ethanol hat eine OH-Gruppe an nur zwei C-Atomen: mit Wasser in jedem Verhältnis mischbar.
 + 4. Glycerin hat auf drei C-Atome drei OH-Gruppen: ebenfalls mischbar, noch hydrophiler.
-+ 5. Reihenfolge: Hexan < Hexanol < Ethanol < Glycerin. Kriterium: polare Gruppen pro C-Atom.
++ 5. Reihenfolge: Hexan < Hexan-1-ol < Ethanol und Glycerin (beide in jedem Verhältnis mit Wasser mischbar). Kriterium: polare Gruppen pro C-Atom.
 +
 + **Beispiel 2: Stickstoff in 30 m Tiefe.** Im Wasser steigt der Druck je 10 m um etwa 1 bar. Wie viel Stickstoff ist im Blut eines Tauchers in 30 m Tiefe gelöst, verglichen mit der Oberfläche (Gleichgewicht vorausgesetzt)?
 + 1. Druck an der Oberfläche 1 bar, in 30 m Tiefe 1 + 3 = 4 bar.
@@ -676,7 +676,7 @@ T Henry-Gesetz | Die gelöste Gasmenge ist bei gleicher Temperatur proportional 
 + 4. Im Dünndarm machen Gallensäuren dasselbe: Sie zerteilen Fett in kleine Tröpfchen, an denen die Lipase angreifen kann.
 ! Merke: polar löst polar, unpolar löst unpolar; Gase lösen sich besser bei hohem Druck und in der Kälte.
 ? - Lange Kohlenwasserstoffketten machen auch Moleküle mit einer OH-Gruppe schlecht wasserlöslich.
-+ - Fett und Fettsäure sind nicht amphiphil genug, um Mizellen zu bilden; das tut erst das Salz der Fettsäure (die Seife) oder ein Phospholipid.
++ - Fett ist nicht amphiphil, die ungeladene Fettsäure kaum: Mizellen bildet erst das Salz der Fettsäure (die Seife); Phospholipide mit zwei Schwänzen bilden Doppelschichten.
 + - Gase verhalten sich umgekehrt wie die meisten Feststoffe: Wärme senkt ihre Löslichkeit.
 F Löst sich Hexan in Wasser? | Nein, es ist unpolar; es löst sich in Fetten und Ölen.
 F Warum lassen sich die Vitamine A, D, E und K im Körper speichern, Vitamin C kaum? | Sie sind fettlöslich und reichern sich im Fettgewebe an; Vitamin C wird mit dem Urin ausgeschieden.
@@ -774,7 +774,7 @@ B energiediagramm.svg | Energieverlauf einer exothermen Reaktion, mit und ohne K
 - Die vier Fälle: ΔH < 0 und ΔS > 0: immer exergon. ΔH > 0 und ΔS < 0: nie freiwillig. ΔH < 0 und ΔS < 0: freiwillig bei tiefer Temperatur (Wasser gefriert unter 0 °C). ΔH > 0 und ΔS > 0: freiwillig bei hoher Temperatur (Eis schmilzt über 0 °C)
 - Die Grenze liegt dort, wo ΔG = 0 ist, also bei T = ΔH / ΔS. Dafür ΔH und ΔS in denselben Einheiten einsetzen: kJ in J umrechnen, die Temperatur in Kelvin
 = Entropie
-- Entropie S: Maß für Unordnung; nimmt zu bei Lösen, Verdampfen, mehr Teilchen
+- Entropie S: Maß für Unordnung; nimmt zu beim Verdampfen, bei mehr (Gas-)Teilchen und meist beim Lösen
 - Genauer zählt die Entropie die Möglichkeiten, wie Teilchen und Energie verteilt sein können. Ein Gas hat viel mehr davon als ein Kristall; deshalb steigt sie stark, wenn aus Feststoffen oder Flüssigkeiten Gase entstehen
 - Endotherme Vorgänge können freiwillig sein, wenn die Entropie stark zunimmt
 - Energetische Kopplung: Eine endergone Reaktion läuft, wenn sie mit einer stärker exergonen (ATP → ADP + P, etwa −30 kJ/mol) verbunden ist
@@ -783,7 +783,7 @@ B energiediagramm.svg | Energieverlauf einer exothermen Reaktion, mit und ohne K
 - Stoffwechsel: Der Abbau von Glucose ist exergon und liefert ATP, der Aufbau von Proteinen und Glykogen ist endergon und verbraucht es (Lektion Energieübertragung durch ATP)
 - Gleichgewicht: Bei ΔG = 0 läuft netto nichts mehr; jede Reaktion strebt dorthin (Lektion Massenwirkungsgesetz)
 - Typische Aufgaben: die vier Begriffe einem Vorgang zuordnen, die Temperaturgrenze T = ΔH / ΔS berechnen, ΔG gekoppelter Reaktionen addieren
-T Enthalpie H | Wärmeinhalt eines Systems bei konstantem Druck
+T Enthalpie H | Energiegröße eines Systems; ihre Änderung ΔH ist die bei konstantem Druck ausgetauschte Wärme
 T Entropie S | Maß für die Unordnung, genauer für die Zahl der möglichen Anordnungen
 T Freie Enthalpie G | Größe, deren Abnahme anzeigt, dass ein Vorgang freiwillig abläuft
 T Energetische Kopplung | Verbindung einer endergonen mit einer stärker exergonen Reaktion, sodass die Summe exergon ist
@@ -817,7 +817,7 @@ F Eine Reaktion hat ΔH = +20 kJ/mol und läuft freiwillig ab. Wie ist das mögl
 F Ist die Spaltung von ATP exergon oder endergon? | Exergon, ΔG ist negativ.
 F Welches Vorzeichen hat ΔH bei einer Verbrennung? | Negativ, es wird Wärme abgegeben.
 F Welchen Wert hat ΔG im Gleichgewicht? | Null.
-F Eine Reaktion ist exotherm, und ihre Entropie nimmt ab. Wann läuft sie freiwillig? | Bei tiefer Temperatur, solange T·ΔS kleiner bleibt als der Betrag von ΔH.
+F Eine Reaktion ist exotherm, und ihre Entropie nimmt ab. Wann läuft sie freiwillig? | Bei tiefer Temperatur, solange T·|ΔS| kleiner bleibt als |ΔH|.
 
 #CR3
 Z Du kannst das Massenwirkungsgesetz für eine Reaktion aufstellen.
@@ -830,15 +830,15 @@ E Viele Reaktionen laufen nicht vollständig ab. Sie kommen zum Stillstand, wenn
 - Dasselbe Gleichgewicht wird von beiden Seiten aus erreicht: ob man mit Edukten oder mit Produkten beginnt
 = Massenwirkungsgesetz
 - Massenwirkungsgesetz für a A + b B ⇌ c C + d D: K = [C]ᶜ·[D]ᵈ / ([A]ᵃ·[B]ᵇ)
-- K > 1: Produkte überwiegen; K < 1: Edukte überwiegen
+- K > 1: Produkte überwiegen; K < 1: Edukte überwiegen (streng nur bei gleich vielen Teilchen auf beiden Seiten, etwa A ⇌ B)
 - Feststoffe und reine Flüssigkeiten (Wasser als Lösemittel) erscheinen nicht im Ausdruck
-- Die Konzentrationen werden multipliziert, nie addiert; der Koeffizient wird zum Exponenten, weil er sagt, wie viele Teilchen dieser Sorte zusammentreffen müssen
+- Die Konzentrationen werden multipliziert, nie addiert; der Koeffizient aus der Reaktionsgleichung wird zum Exponenten (anders als bei der Reaktionsgeschwindigkeit gilt das hier immer, auch bei mehrstufigen Reaktionen)
 - Für die Rückreaktion gilt der Kehrwert: K(rück) = 1 / K(hin)
 - Setzt man Konzentrationen ein, die (noch) nicht im Gleichgewicht sind, erhält man den Reaktionsquotienten Q. Ist Q kleiner als K, läuft die Reaktion netto nach rechts, ist Q größer, nach links
 B gleichgewicht.svg | Gleichgewicht A ⇌ B mit K = 4: Nach dem Zusatz von A stellt es sich neu ein, das Verhältnis [B]/[A] ist danach wieder 4.
 = Le Chatelier
 - Le Chatelier: Das System weicht einem Zwang aus
-- Konzentration erhöhen → Verbrauch dieses Stoffes; Druck erhöhen → Seite mit weniger Gasteilchen; Temperatur erhöhen → endotherme Richtung
+- Konzentration erhöhen → Verbrauch dieses Stoffes; Druck erhöhen (durch Verkleinern des Volumens) → Seite mit weniger Gasteilchen; Temperatur erhöhen → endotherme Richtung
 - Nur die Temperatur ändert den Wert von K
 - Eine Konzentrationsänderung verschiebt die Lage, aber K bleibt: Das System baut so lange um, bis der Quotient wieder K ergibt. Bei einer exothermen Reaktion wird K mit steigender Temperatur kleiner, bei einer endothermen größer
 - Druck wirkt nur, wenn sich die Zahl der Gasteilchen ändert: Bei H₂ + I₂ ⇌ 2 HI (2 zu 2) hat er keinen Einfluss
@@ -864,7 +864,7 @@ T Prinzip des kleinsten Zwangs | Regel von Le Chatelier: Das System weicht einer
 + 3. NH₃ abziehen: Das Produkt wird nachgebildet, nach rechts.
 + 4. Katalysator zugeben: keine Verschiebung, nur schnellere Einstellung.
 +
-+ **Beispiel 3: Milchsäure im Blut.** Bei harter Belastung gelangen zusätzliche H⁺ aus der Milchsäure ins Blut. Was geschieht mit CO₂ + H₂O ⇌ H⁺ + HCO₃⁻?
++ **Beispiel 3: Säure im Blut bei Belastung.** Bei harter Belastung gelangen zusätzliche H⁺ aus dem Muskelstoffwechsel ins Blut. Was geschieht mit CO₂ + H₂O ⇌ H⁺ + HCO₃⁻?
 + 1. Zwang: mehr H⁺ auf der rechten Seite.
 + 2. Ausweichen: H⁺ reagiert mit HCO₃⁻, das Gleichgewicht verschiebt sich nach links.
 + 3. Es entsteht mehr CO₂; der Sportler atmet stärker und gibt es ab. So wird ein Teil der Säure über die Lunge entfernt, der pH sinkt weniger, als er ohne Puffer sänke.
@@ -959,7 +959,7 @@ B kinetik.svg | Abbau nach Kinetik 0. Ordnung (gleiche Menge pro Zeit, Gerade) u
 - Reaktion 0. Ordnung: konstante Menge pro Zeit (z. B. Alkoholabbau)
 - 1. Ordnung: nach etwa 5 Halbwertszeiten sind rund 97 % abgebaut
 - 0. Ordnung tritt auf, wenn das abbauende Enzym gesättigt ist
-- Bei 0. Ordnung arbeitet das Enzym schon mit voller Geschwindigkeit; mehr Substrat macht es nicht schneller. Eine Halbwertszeit gibt es hier nicht, sie würde mit sinkender Menge immer kürzer
+- Bei 0. Ordnung arbeitet das Enzym schon mit voller Geschwindigkeit; mehr Substrat macht es nicht schneller. Eine feste Halbwertszeit gibt es hier nicht: Sie hängt von der Ausgangsmenge ab (t½ = c₀/(2k)), jede weitere Halbierung geht schneller
 - Erkennen an Zahlen: Gleiche Differenzen in gleichen Zeiten → 0. Ordnung; gleiche Quotienten (jedes Mal halbiert, jedes Mal ein Drittel weniger) → 1. Ordnung
 = Zusammenhänge und was der TMS fragt
 - Pharmakologie: Ein Medikament mit Kinetik 1. Ordnung ist nach etwa 4 bis 5 Halbwertszeiten fast ausgeschieden; nach ebenso langer regelmäßiger Einnahme ist ein gleichbleibender Spiegel erreicht
@@ -972,8 +972,8 @@ T Kinetik 1. Ordnung | Geschwindigkeit proportional zur Konzentration; exponenti
 T Kinetik 0. Ordnung | Geschwindigkeit konstant; linearer Abfall
 > **Beispiel 1: Organ auf Eis.** Ein Spenderorgan wird von 37 °C auf etwa 7 °C gekühlt. Um welchen Faktor verlangsamt sich sein Stoffwechsel nach der RGT-Regel?
 + 1. Unterschied: 30 K, also drei Schritte von 10 K.
-+ 2. Faktor 2 je Schritt: 2³ = 8; Faktor 3 je Schritt: 3³ = 27.
-+ 3. Der Stoffwechsel läuft also etwa 8- bis 27-mal langsamer; so übersteht das Organ die Zeit bis zur Transplantation besser.
++ 2. Faktor 2 je Schritt: 2³ = 8; Faktor 4 je Schritt: 4³ = 64.
++ 3. Der Stoffwechsel läuft also etwa 8- bis 64-mal langsamer; so übersteht das Organ die Zeit bis zur Transplantation besser.
 +
 + **Beispiel 2: Ein Medikament mit 1. Ordnung.** Ein Patient erhält 400 mg eines Wirkstoffs mit einer Halbwertszeit von 6 h. Wie viel ist nach 24 h noch im Körper, und wann ist erstmals weniger als 50 mg übrig?
 + 1. 24 h sind 24 : 6 = 4 Halbwertszeiten.
@@ -983,7 +983,7 @@ T Kinetik 0. Ordnung | Geschwindigkeit konstant; linearer Abfall
 +
 + **Beispiel 3: Alkohol mit 0. Ordnung.** Um Mitternacht hat jemand 1,2 ‰ Alkohol im Blut, abgebaut werden 0,15 ‰ pro Stunde. Wann ist er bei 0,5 ‰, wann bei 0 ‰?
 + 1. Bis 0,5 ‰ müssen 0,7 ‰ abgebaut werden: 0,7 : 0,15 = 14/3 h = 4 h 40 min, also um 4:40 Uhr.
-+ 2. Bis 0 ‰: 1,2 : 0,15 = 8 h, also um 8 Uhr.
++ 2. Bis 0 ‰: 1,2 : 0,15 = 8 h, also um 8 Uhr (im linearen Modell; bei sehr niedrigen Werten wird der Abbau langsamer).
 + 3. Der Abbau ist linear, weil das abbauende Enzym gesättigt ist; Kaffee oder Schlaf beschleunigen ihn nicht.
 +
 + **Beispiel 4: Ordnung aus der Geschwindigkeit.** Bei c = 0,2 mol/l läuft eine Reaktion mit 0,01 mol/(l·s). Wie schnell ist sie bei 0,4 mol/l, wenn sie 0. bzw. 1. Ordnung ist?
@@ -1043,7 +1043,7 @@ T Atomare Masseneinheit u | ein Zwölftel der Masse eines C-12-Atoms; Atommasse 
 + 2. mg geteilt durch g/mol gibt mmol: 780 : 39 = 20 mmol.
 + 3. Kontrolle: 39 · 20 = 780. Laborwerte und Dosierungen von Elektrolyten werden meist so in mmol angegeben.
 +
-+ **Beispiel 4: Wie viel O-Atome?** Wie viel mol Sauerstoffatome stecken in 0,5 mol Calciumcarbonat CaCO₃, und welche Masse hat diese Menge CaCO₃?
++ **Beispiel 4: Wie viele O-Atome?** Wie viel mol Sauerstoffatome stecken in 0,5 mol Calciumcarbonat CaCO₃, und welche Masse hat diese Menge CaCO₃?
 + 1. Jede Formeleinheit hat 3 O-Atome: 3 · 0,5 = 1,5 mol O-Atome.
 + 2. M(CaCO₃) = 40 + 12 + 3 · 16 = 100 g/mol.
 + 3. m = 0,5 mol · 100 g/mol = 50 g.
@@ -1072,7 +1072,7 @@ E Im Körper zählt nicht, wie viel von einem Stoff vorhanden ist, sondern wie v
 = Osmolarität
 - Osmolarität: Konzentration aller gelösten Teilchen; Salze zählen mit der Zahl ihrer Ionen
 - Warum zählen Teilchen und nicht Masse? Wasser wandert durch eine Membran zur Seite, auf der es weniger „frei“ ist, und das hängt davon ab, wie viele gelöste Teilchen es binden und verdrängen, nicht wie schwer sie sind (Lektion Membranen)
-- Blutplasma: etwa 300 mosmol/l; isoton = gleiche Osmolarität
+- Blutplasma: etwa 300 mosmol/l; isoton = gleiche Osmolarität der Teilchen, die die Zellmembran nicht passieren
 - Abschätzung für das Plasma: 2 · [Na⁺] + [Glucose] + [Harnstoff], alles in mmol/l. Das Natrium zählt doppelt, weil zu jedem Kation ein Anion gehört
 - Hyperton: höhere Osmolarität als das Zellinnere, die Zelle schrumpft; hypoton: niedrigere, die Zelle schwillt
 - Für die Wirkung auf Zellen zählen nur Teilchen, die die Membran nicht passieren. Harnstoff erhöht die Osmolarität, gelangt aber in die Zellen und hält auf Dauer kein Wasser zurück
@@ -1085,7 +1085,7 @@ E Im Körper zählt nicht, wie viel von einem Stoff vorhanden ist, sondern wie v
 T Molarität | Stoffmengenkonzentration in mol/l, Kurzzeichen M
 T Massenkonzentration β | Masse des gelösten Stoffs pro Volumen der Lösung, in g/l
 T Osmolarität | Stoffmenge aller osmotisch wirksamen Teilchen pro Liter Lösung
-T Isoton | mit gleicher Osmolarität wie das Blutplasma
+T Isoton | mit gleicher wirksamer Osmolarität (Teilchen, die die Membran nicht passieren) wie das Blutplasma
 T Physiologische Kochsalzlösung | 0,9 % NaCl, isoton zum Blut
 > **Beispiel 1: Physiologische Kochsalzlösung.** Welche Osmolarität hat 0,9 % NaCl (M = 58,5 g/mol)?
 + 1. 0,9 % sind 9 g/l.
@@ -1106,9 +1106,9 @@ T Physiologische Kochsalzlösung | 0,9 % NaCl, isoton zum Blut
 + 1. 5 % sind 50 g/l.
 + 2. c = 50 : 180 ≈ 0,28 mol/l = 280 mmol/l (180 · 0,28 = 50,4).
 + 3. Glucose zerfällt nicht: etwa 280 mosmol/l, also annähernd isoton.
-+ 4. Für dieselbe Osmolarität braucht man von Glucose (M 180, 1 Teilchen) also gut fünfmal so viel Masse wie von NaCl (M 58,5, 2 Teilchen): 50 g gegen 9 g.
++ 4. Für dieselbe Osmolarität wie 9 g NaCl (9 : 58,5 ≈ 0,154 mol, mal 2 Teilchen ≈ 308 mosmol) bräuchte man 0,308 mol Glucose, also etwa 55 g: rund sechsmal so viel Masse. Die üblichen 5 % liegen mit 280 mosmol/l etwas darunter.
 ! Merke: Osmolarität = c × Teilchenzahl pro Formeleinheit (Glucose 1, NaCl 2, CaCl₂ 3); % (m/V) × 10 = g/l.
-? - Isoton zu Blut ist 0,9 % NaCl, aber 5 % Glucose, weil Glucose nicht zerfällt und schwerer ist.
+? - Annähernd isoton zu Blut sind 0,9 % NaCl, aber 5 % Glucose, weil Glucose nicht zerfällt und schwerer ist (nach Abbau der Glucose wirkt die Lösung im Körper allerdings wie freies Wasser).
 + - Die Ionenzahl nicht vergessen: 0,1 mol/l CaCl₂ sind 0,3 osmol/l, mehr als 0,25 mol/l Glucose.
 + - mg/dl und mg/l unterscheiden sich um den Faktor 10; vor dem Teilen durch M auf g/l umrechnen.
 F Welche Konzentration hat eine Lösung von 0,5 mol in 250 ml? | 0,5 mol : 0,25 l = 2 mol/l.
@@ -1125,7 +1125,7 @@ E Im Labor und auf Station wird ständig verdünnt: Stammlösungen, Medikamente,
 - Beim Verdünnen bleibt die Stoffmenge gleich: c₁·V₁ = c₂·V₂
 - Warum? c · V ist die Stoffmenge (c = n / V). Vorher und nachher ist dieselbe Stoffmenge in der Lösung, nur in einem größeren Volumen
 - Verdünnungsfaktor = c₁ / c₂ = V₂ / V₁
-- Die Formel gilt für jede Konzentrationseinheit, solange auf beiden Seiten dieselbe steht
+- Die Formel gilt für jede volumenbezogene Konzentrationseinheit (mol/l, g/l, % m/V), solange auf beiden Seiten dieselbe steht
 - Das gilt auch für Prozent (m/V), mg/ml oder mmol/l; die Volumina dürfen in ml stehen, wenn beide in ml stehen
 = Zugabe und Reihen
 - Zuzugebendes Wasser = V₂ − V₁
@@ -1268,7 +1268,7 @@ B oxidationszahlen.svg | Vom Methan zum Kohlenstoffdioxid steigt die Oxidationsz
 - Typische Aufgaben: die Oxidationszahl eines Atoms in einem Ion bestimmen; in einer Reaktion das oxidierte und das reduzierte Element finden; eine Disproportionierung erkennen
 T Oxidationszahl | gedachte Ladung eines Atoms, wenn alle Bindungselektronen dem elektronegativeren Partner zugeschlagen werden
 T Disproportionierung | ein Element wird in derselben Reaktion zugleich oxidiert und reduziert
-T Peroxid | Verbindung mit einer O–O-Bindung; Sauerstoff hat dort die Oxidationszahl −1
+T Peroxid | Verbindung mit einer Peroxidgruppe –O–O–; jeder Sauerstoff hat dort die Oxidationszahl −1
 > **Beispiel 1: Schwefel in drei Stoffen.** Bestimme die Oxidationszahl von S in H₂S, SO₂ und SO₄²⁻.
 + 1. H₂S: 2 · (+1) + x = 0, also x = −2 (die untere Grenze für Gruppe 6).
 + 2. SO₂: x + 2 · (−2) = 0, also x = +4.
@@ -1305,7 +1305,7 @@ Z Du kannst galvanisches Element und Elektrolyse unterscheiden und die Massenän
 E Trennt man Oxidation und Reduktion räumlich, müssen die Elektronen durch einen Draht wandern. Dieser Elektronenstrom lässt sich nutzen: Das ist das Prinzip jeder Batterie. Dasselbe Prinzip erklärt, warum unterschiedliche Metalle im Mund Strom erzeugen können, warum Eisen an manchen Stellen besonders schnell rostet und wie ein Akku geladen wird. Im TMS wird gefragt, wo oxidiert wird, wohin Elektronen und Ionen wandern, welche Elektrode leichter oder schwerer wird und was sich bei der Elektrolyse umkehrt.
 = Aufbau
 - Galvanisches Element: zwei Halbzellen, verbunden durch Draht und Salzbrücke; wandelt chemische in elektrische Energie
-- Jede Halbzelle besteht aus einem Metall in der Lösung seiner Ionen. Zink gibt seine Elektronen leichter ab als Kupfer; deshalb lädt sich die Zinkelektrode stärker negativ auf. Zwischen den Elektroden entsteht eine Spannung, und verbindet man sie, fließen Elektronen
+- Die einfachste Halbzelle besteht aus einem Metall in der Lösung seiner Ionen (allgemein: eine Elektrode in einem Elektrolyten mit einem Redoxpaar). Zink gibt seine Elektronen leichter ab als Kupfer; deshalb lädt sich die Zinkelektrode stärker negativ auf. Zwischen den Elektroden entsteht eine Spannung, und verbindet man sie, fließen Elektronen
 - Kurzschreibweise: Zn | Zn²⁺ || Cu²⁺ | Cu; links die Anode, der Doppelstrich ist die Salzbrücke
 B galvanisch.svg | Daniell-Element: Zink wird oxidiert und löst sich, Kupfer scheidet sich ab. Elektronen fließen im Draht vom Zink zum Kupfer.
 = Die Elektroden
@@ -1320,7 +1320,7 @@ B galvanisch.svg | Daniell-Element: Zink wird oxidiert und löst sich, Kupfer sc
 - Warum? In der Zinkhalbzelle entstehen ständig neue Zn²⁺, dort entsteht ein Überschuss positiver Ladung, den Anionen ausgleichen. In der Kupferhalbzelle werden Cu²⁺ verbraucht, ihre Gegenionen bleiben zurück; Kationen gleichen aus. Ohne Salzbrücke baut sich sofort eine Gegenladung auf, und der Strom bricht ab
 - Elektronen fließen nur im Draht, Ionen nur in den Lösungen und der Salzbrücke
 = Elektrolyse: die erzwungene Umkehr
-- Legt man von außen eine Spannung an, die größer ist als die Spannung der Zelle, läuft die Reaktion rückwärts. Eine solche erzwungene Redoxreaktion heißt Elektrolyse
+- Legt man von außen eine Gegenspannung an, die größer ist als die Spannung der Zelle, läuft die Reaktion rückwärts. Eine solche erzwungene Redoxreaktion heißt Elektrolyse
 - Auch hier gilt: Anode = Oxidation, Kathode = Reduktion. Weil die äußere Spannungsquelle die Elektronen aber von der Anode wegsaugt und zur Kathode drückt, ist die Anode jetzt der Pluspol und die Kathode der Minuspol
 - Ein Akku ist beim Entladen ein galvanisches Element und beim Laden eine Elektrolysezelle
 = Zusammenhänge und was der TMS fragt
@@ -1411,7 +1411,7 @@ T Passivierung | Schutz eines unedlen Metalls durch eine dichte Oxidschicht auf 
 + 1. Cl₂ hat das höhere Potenzial, es ist das stärkere Oxidationsmittel und oxidiert Br⁻.
 + 2. Cl₂ + 2 Br⁻ → 2 Cl⁻ + Br₂; das entstehende Brom färbt die Lösung braun.
 + 3. U = 1,36 V − 1,07 V = 0,29 V > 0. Iod dagegen (+0,54 V) kann Bromid nicht oxidieren.
-! Merke: größeres Potenzial minus kleineres.
+! Merke: U = E°(Kathode, Reduktion) − E°(Anode, Oxidation); ist U > 0, läuft die Reaktion freiwillig ab.
 ? - Potenziale werden nicht mit Koeffizienten multipliziert.
 + - Die Reihenfolge der Subtraktion ist Kathode minus Anode. Kommt eine negative Zahl heraus, läuft die Reaktion freiwillig in der Gegenrichtung.
 + - „Edel“ heißt nicht „reaktionsträge in jeder Form“: Die Ionen edler Metalle (Ag⁺, Au³⁺) sind starke Oxidationsmittel. Umgekehrt ist das unedle Aluminium im Alltag durch seine Oxidschicht geschützt.
@@ -1436,7 +1436,7 @@ E Organische Moleküle bestehen aus einem Gerüst aus Kohlenstoff und Wasserstof
 - Hydroxy –OH (Alkohol) · Aldehyd –CHO · Keto C=O (Keton) · Carboxy –COOH (Carbonsäure)
 B gruppen.svg | Die wichtigsten funktionellen Gruppen mit Stoffklasse und einem Beispiel.
 - Die Carbonylgruppe C=O ist der gemeinsame Kern vieler Gruppen. Wo sie sitzt und was an ihr hängt, entscheidet: am Kettenende mit einem H ein Aldehyd, zwischen zwei C-Atomen ein Keton, mit einer OH-Gruppe eine Carbonsäure, mit O–R ein Ester, mit N ein Amid
-- Ether –O– haben ein O-Atom zwischen zwei C-Atomen, aber keine C=O-Gruppe und keine OH-Gruppe
+- In der Ethergruppe –O– sitzt ein O-Atom zwischen zwei C-Atomen, von denen keines ein Carbonyl-C ist; anders als Alkohol und Ester hat sie weder OH- noch C=O-Gruppe
 = Gruppen mit Stickstoff, Schwefel und Phosphor
 - Ester –COO– · Ether –O– · Amino –NH₂ (Amin) · Amid –CO–NH–
 - Thiol –SH · Phosphat (in ATP, DNA)
@@ -1514,7 +1514,7 @@ T Homologe Reihe | Folge von Verbindungen, die sich jeweils um eine CH₂-Gruppe
 > **Beispiel 1: Was steckt in der Summenformel?** C₅H₁₂, C₅H₁₀ und C₅H₈
 + 1. Das Alkan mit 5 C hat 2 · 5 + 2 = 12 H: C₅H₁₂ ist Pentan (oder ein verzweigtes Isomer), gesättigt.
 + 2. C₅H₁₀: (12 − 10) / 2 = 1, also eine Doppelbindung oder ein Ring: Penten oder Cyclopentan.
-+ 3. C₅H₈: (12 − 8) / 2 = 2, also eine Dreifachbindung (Pentin), zwei Doppelbindungen oder ein Ring mit einer Doppelbindung.
++ 3. C₅H₈: (12 − 8) / 2 = 2, also eine Dreifachbindung (Pentin), zwei Doppelbindungen, ein Ring mit einer Doppelbindung oder zwei Ringe.
 +
 + **Beispiel 2: Bromwasser und Fettsäuren.** Linolsäure hat zwei C=C-Doppelbindungen, Stearinsäure keine. Wie viel mol Br₂ addiert 1 mol jeder Säure?
 + 1. Jede Doppelbindung addiert ein Br₂.
@@ -1533,7 +1533,7 @@ T Homologe Reihe | Folge von Verbindungen, die sich jeweils um eine CH₂-Gruppe
 + 3. Das kugelige 2,2-Dimethylpropan hat die kleinste Kontaktfläche und siedet am tiefsten (etwa 10 °C).
 ! Merke: -an gesättigt, -en Doppel-, -in Dreifachbindung.
 ? - C₄H₈ kann Buten oder Cyclobutan sein: Eine Summenformel CₙH₂ₙ beweist keine Doppelbindung.
-+ - Alkane entfärben Bromwasser im Dunkeln nicht. Addition gehört zu den ungesättigten Stoffen, Alkane reagieren nur durch Substitution und brauchen dafür Licht oder Wärme.
++ - Alkane entfärben Bromwasser im Dunkeln nicht. Addition gehört zu den ungesättigten Stoffen, Alkane reagieren mit Halogenen durch Substitution und brauchen dafür Licht oder Wärme.
 + - Bei Verbrennungsgleichungen wird oft der Sauerstoff im Wasser vergessen: Erst C und H ausgleichen, dann alle O-Atome rechts zählen.
 F Welche Summenformel hat Pentan? | C₅H₁₂.
 F Wie viele H-Atome hat ein Alken mit 4 C-Atomen? | 8, nach CₙH₂ₙ.
@@ -1563,7 +1563,7 @@ E Alkohole, Aldehyde, Ketone und Carbonsäuren hängen über Oxidationen zusamme
 = Aldehyd oder Keton?
 - Aldehyde wirken reduzierend (Fehling-, Tollens-Probe positiv), einfache Ketone wie Aceton nicht. Ausnahme Fructose: Sie lagert sich im Alkalischen über ein Endiol in eine Aldose um und ist deshalb reduzierend
 - Der Grund: Ein Aldehyd kann zur Carbonsäure weiteroxidiert werden und gibt dabei Elektronen ab, ein Keton nicht. Bei der Tollens-Probe wird Ag⁺ zu metallischem Silber reduziert, ein Silberspiegel entsteht
-- Aldehyde und Ketone sind polar, haben aber keine OH-Gruppe und bilden untereinander keine Wasserstoffbrücken; ihre Siedepunkte liegen zwischen denen der Alkane und der Alkohole
+- Einfache Aldehyde und Ketone sind polar, haben aber keine OH-Gruppe und bilden untereinander keine Wasserstoffbrücken; ihre Siedepunkte liegen zwischen denen der Alkane und der Alkohole
 = Zusammenhänge und was der TMS fragt
 - Alkoholabbau in der Leber: Die Alkoholdehydrogenase oxidiert Ethanol mit NAD⁺ zu Ethanal, die Aldehyddehydrogenase Ethanal zu Essigsäure (Acetat). In beiden Schritten wird NAD⁺ zu NADH reduziert (BM4)
 - Methanol ist so giftig, weil daraus auf demselben Weg Formaldehyd und Ameisensäure entstehen
@@ -1584,7 +1584,7 @@ T Fehling-Probe | Nachweis reduzierender Stoffe (Aldehyde, auch Fructose): in de
 + 3. Ethanal ist das giftige Zwischenprodukt, das Übelkeit und Kopfschmerz mitverursacht; wird es langsam abgebaut, staut es sich an.
 +
 + **Beispiel 3: Aldehyd oder Keton?** Zwei Flaschen enthalten Butanal und Butanon. Wie unterscheidet man sie?
-+ 1. Fehling-Probe: Butanal ist ein Aldehyd, wird zur Säure oxidiert und reduziert Cu²⁺ zu ziegelrotem Cu₂O.
++ 1. Fehling-Probe: Butanal ist ein Aldehyd, wird zur Säure oxidiert (in der alkalischen Lösung als Butanoat) und reduziert Cu²⁺ zu ziegelrotem Cu₂O.
 + 2. Butanon ist ein Keton, ein einfaches Keton reduziert nicht: Die Lösung bleibt blau.
 + 3. Also: ziegelroter Niederschlag = Butanal.
 +
@@ -1624,8 +1624,8 @@ E Carbonsäuren sind die Säuren der organischen Chemie. Sie stecken in Essig, i
 - Die Verseifung läuft vollständig ab, weil in der Lauge das Carboxylat-Ion entsteht, das nicht mit dem Alkohol zurückreagiert
 - Fette sind Ester aus Glycerin und drei Fettsäuren
 - Viele Ester riechen fruchtig; Acetylsalicylsäure (Aspirin) ist ein Ester
-- Ester haben keine OH-Gruppe mehr, bilden untereinander keine Wasserstoffbrücken und sieden tiefer als die Säure, aus der sie stammen
-- Mit Aminen bilden Carbonsäuren Amide; die Peptidbindung ist eine Amidbindung
+- Die Estergruppe hat keine OH-Gruppe mehr: Einfache Ester bilden untereinander keine Wasserstoffbrücken und sieden tiefer als Carbonsäuren ähnlicher Größe
+- Mit Aminen bilden Carbonsäuren unter Wasserabspaltung Amide (im Labor und in der Zelle nur über eine aktivierte Säure); die Peptidbindung ist eine Amidbindung
 = Zusammenhänge und was der TMS fragt
 - Die Veresterung ist ein Gleichgewicht (CR3): Überschuss an Alkohol oder Entfernen des Wassers verschiebt es zum Ester
 - Fette (CG8), Phospholipide der Membran und die Phosphorsäureester in DNA und ATP sind Ester; Proteine sind über Amidbindungen verknüpft (CG7)
@@ -1669,7 +1669,7 @@ F Was entsteht bei der Verseifung eines Fettes mit Natronlauge? | Glycerin und d
 Z Du kannst einen Aromaten erkennen und die besondere Stabilität des Benzolrings erklären.
 Z Du kannst Mesomerie von Isomerie unterscheiden.
 Z Du kannst mit Mesomerie begründen, warum ein Anion stabil ist und eine Säure dadurch stärker wird.
-E Benzol sieht auf dem Papier aus wie ein Ring mit drei Doppelbindungen, verhält sich aber ganz anders als ein Alken. Die Erklärung heißt Mesomerie. Aromatische Ringe stecken in drei Aminosäuren, in allen DNA-Basen und in vielen Medikamenten. Mesomerie erklärt auch, warum Carbonsäuren sauer sind und warum die Peptidbindung eben und starr ist. Im TMS geht es darum, Grenzformeln zu erkennen, sie von Isomeren zu unterscheiden und die Folgen für Stabilität und Reaktionen zu nennen.
+E Benzol sieht auf dem Papier aus wie ein Ring mit drei Doppelbindungen, verhält sich aber ganz anders als ein Alken. Die Erklärung heißt Mesomerie. Aromatische Ringe stecken in vier Aminosäuren (Phenylalanin, Tyrosin, Tryptophan, Histidin), in allen DNA-Basen und in vielen Medikamenten. Mesomerie erklärt auch, warum Carbonsäuren sauer sind und warum die Peptidbindung eben und starr ist. Im TMS geht es darum, Grenzformeln zu erkennen, sie von Isomeren zu unterscheiden und die Folgen für Stabilität und Reaktionen zu nennen.
 = Der Benzolring
 - Benzol C₆H₆: ebener Sechsring, sechs delokalisierte π-Elektronen
 - Alle C–C-Bindungen gleich lang (zwischen Einfach- und Doppelbindung)
@@ -1677,7 +1677,7 @@ E Benzol sieht auf dem Papier aus wie ein Ring mit drei Doppelbindungen, verhäl
 - Darstellung als Sechseck mit Kreis oder mit drei abwechselnden Doppelbindungen
 B benzol.svg | Die beiden Grenzformeln des Benzols unterscheiden sich nur in der Lage der Doppelbindungen; der wahre Zustand liegt dazwischen.
 - Der Beweis für die Stabilität: Addiert man Wasserstoff an Cyclohexen (eine Doppelbindung), werden rund 120 kJ/mol frei. Für drei getrennte Doppelbindungen erwartet man 360 kJ/mol, Benzol liefert aber nur etwa 208 kJ/mol. Die Differenz von rund 150 kJ/mol ist die Energie, um die die Delokalisierung das Molekül stabilisiert
-- Aromatisch ist ein Ring, der eben ist und in dem sich die π-Elektronen über den ganzen Ring verteilen; typisch sind sechs π-Elektronen. Auch Ringe mit N-Atomen können aromatisch sein: Pyridin, die DNA-Basen, der Imidazolring des Histidins
+- Aromatisch ist ein Ring, der eben ist und in dem sich die π-Elektronen über den ganzen Ring verteilen; ihre Zahl muss 4n + 2 sein (Hückel-Regel), typisch sind sechs. Auch Ringe mit N-Atomen können aromatisch sein: Pyridin, die DNA-Basen, der Imidazolring des Histidins
 = Mesomerie
 - Mesomerie: Die wahre Struktur liegt zwischen mehreren Grenzformeln und ist stabiler als jede einzelne
 - Mesomerie gibt es auch außerhalb von Ringen: im Carboxylat-Ion und in der Peptidbindung
@@ -1701,7 +1701,7 @@ T Grenzformel | eine der gedachten Strukturformeln, zwischen denen der wahre Zus
 T Tautomerie | echte Isomerie durch Wanderung eines H-Atoms, etwa zwischen Keto- und Enolform
 > **Beispiel 1: Grenzformeln oder Isomere?** Prüfe drei Paare: (a) die beiden Kekulé-Formeln des Benzols, (b) Propanal und Propanon, (c) Aceton und seine Enolform CH₂=C(OH)–CH₃.
 + 1. (a) Alle Atome bleiben an ihrem Platz, nur die Doppelbindungen sind verschoben: Grenzformeln, Pfeil ↔.
-+ 2. (b) Die C=O-Gruppe sitzt an einem anderen C-Atom, ein H-Atom hat seinen Platz gewechselt: zwei verschiedene Stoffe, Konstitutionsisomere.
++ 2. (b) Die C=O-Gruppe sitzt an C1 bzw. C2, Atome sind anders verknüpft (auch H-Atome sitzen anders): zwei verschiedene Stoffe, Konstitutionsisomere.
 + 3. (c) Ein H-Atom ist vom C zum O gewandert: Auch hier hat sich ein Atom bewegt. Keto- und Enolform sind echte Isomere (Tautomere), Pfeil ⇌.
 + 4. Prüffrage für jedes Paar: Hat sich ein Atom bewegt? Wenn ja, keine Mesomerie.
 +
@@ -1787,7 +1787,7 @@ T Aldose / Ketose | Zucker mit einer Aldehydgruppe bzw. einer Ketogruppe in der 
 ! Merke: Der Mensch kann Cellulose nicht verdauen, weil ihm das Enzym Cellulase fehlt. β-1,4-Bindungen an sich sind spaltbar: Lactase spaltet die β-1,4-Bindung der Lactose.
 ? - Saccharose ist nicht reduzierend, Glucose, Fructose und Maltose schon.
 + - α- und β-Glucose sind keine verschiedenen Zucker, die man getrennt aufnehmen muss: Sie wandeln sich in Lösung über die offene Form ineinander um. Erst in einer Kette ist die Stellung festgelegt.
-+ - Muskelglykogen hält den Blutzucker nicht konstant; das kann nur die Leber.
++ - Muskelglykogen hält den Blutzucker nicht konstant: Von den beiden großen Glykogenspeichern gibt nur die Leber freie Glucose ins Blut ab.
 F Aus welchen Bausteinen besteht Lactose? | Aus Galactose und Glucose.
 F Warum kann der Mensch Cellulose nicht verdauen? | Ihm fehlt eine Cellulase, das Enzym, das die β-1,4-Bindungen zwischen Glucose-Einheiten spaltet. Andere β-1,4-Bindungen kann der Mensch durchaus spalten: Lactase spaltet die β-1,4-Bindung der Lactose.
 F Welches Organ hält mit seinem Glykogen den Blutzucker konstant? | Die Leber; Muskelglykogen dient nur dem Muskel selbst.
@@ -1800,9 +1800,9 @@ Z Du kannst die vier Strukturebenen eines Proteins und ihre stabilisierenden Kr�
 Z Du kannst die Zahl der Peptidbindungen, die molare Masse eines Peptids und die Ladung einer Aminosäure bei einem gegebenen pH bestimmen.
 E Proteine erledigen fast alle Aufgaben in der Zelle: Sie sind Enzyme, Transporter und Antikörper, und als Muskelproteine bewegen sie die Muskeln. Alle bestehen aus denselben 20 kanonischen Aminosäuren (dazu kommen selten Selenocystein und Pyrrolysin). Die Reihenfolge der Bausteine legt die Faltung fest, und die Faltung legt die Aufgabe fest. Im TMS verbindet dieses Thema Chemie und Biologie: Gefragt wird nach Peptidbindungen und Wasserabspaltung, nach den Kräften hinter den Strukturebenen, nach der Ladung von Aminosäuren und danach, was beim Erhitzen oder Verdauen eines Proteins geschieht.
 = Aminosäuren: Bausteine mit zwei funktionellen Gruppen
-- Aminosäure: zentrales C (α-C-Atom) mit –NH₂, –COOH, H und Rest R; 20 proteinogene, alle außer Glycin chiral (L-Form). Bei Glycin ist der Rest ein H-Atom, das zentrale C trägt also zwei gleiche Reste (siehe die Lektion zur Isomerie)
+- Aminosäure: zentrales C (α-C-Atom) mit –NH₂, –COOH, H und Rest R (bei Prolin bildet der Rest mit dem N einen Ring); 20 proteinogene, alle außer Glycin chiral (L-Form). Bei Glycin ist der Rest ein H-Atom, das zentrale C trägt also zwei gleiche Reste (siehe die Lektion zur Isomerie)
 - Der Rest R entscheidet: unpolar (Alanin, Valin, Leucin, Phenylalanin), polar ungeladen (Serin, Threonin), sauer (Aspartat, Glutamat, bei pH 7 negativ geladen), basisch (Lysin, Arginin, bei pH 7 positiv geladen). Cystein trägt eine –SH-Gruppe, aus der Disulfidbrücken entstehen
-- Bei pH 7 liegen Aminosäuren als Zwitterion vor: –NH₃⁺ und –COO⁻. Der Grund sind die pKs-Werte: Die Carboxygruppe (pKs ≈ 2) liegt bei pH 7 weit über ihrem pKs und hat ihr Proton abgegeben, die Aminogruppe (pKs von –NH₃⁺ ≈ 9 bis 10) liegt darunter und behält es (siehe die Lektion zur Säurestärke)
+- Bei pH 7 liegen Aminosäuren ohne geladene Seitenkette als Zwitterion vor: –NH₃⁺ und –COO⁻. Der Grund sind die pKs-Werte: Die Carboxygruppe (pKs ≈ 2) liegt bei pH 7 weit über ihrem pKs und hat ihr Proton abgegeben, die Aminogruppe (pKs von –NH₃⁺ ≈ 9 bis 10) liegt darunter und behält es (siehe die Lektion zur Säurestärke)
 - Im stark Sauren ist auch die Carboxygruppe protoniert, die Aminosäure ist ein Kation; im stark Basischen hat auch die Aminogruppe ihr Proton abgegeben, sie ist ein Anion. Aminosäuren sind deshalb Ampholyte
 - Am isoelektrischen Punkt ist die Gesamtladung null; bei Glycin liegt er etwa bei pH 6, in der Mitte zwischen den beiden pKs-Werten. Dort wandert die Aminosäure im elektrischen Feld nicht
 - Essenzielle Aminosäuren kann der Körper nicht selbst herstellen (neun, Histidin eingerechnet); sie müssen mit der Nahrung kommen
@@ -1826,9 +1826,9 @@ B proteinebenen.svg | Die vier Strukturebenen eines Proteins. Peptidbindungen ha
 - Denaturierung und Hydrolyse auseinanderhalten: Die eine zerstört die Form, die andere die Kette
 = Zusammenhänge und was der TMS fragt
 - Enzyme: Das aktive Zentrum entsteht erst durch die Tertiärstruktur; ein denaturiertes Enzym verliert seine Wirkung (siehe die Lektion zu enzymatischen Reaktionen)
-- Mutationen: Schon eine ausgetauschte Aminosäure kann die Faltung ändern, etwa beim Sichelzell-Hämoglobin (siehe die Lektion zu Mutationen)
+- Mutationen: Schon eine ausgetauschte Aminosäure kann die Eigenschaften ändern, etwa beim Sichelzell-Hämoglobin, das ohne Sauerstoff zu Fasern verklumpt (siehe die Lektion zu Mutationen)
 - Typische Aufgaben: Peptidbindungen und abgespaltenes Wasser zählen; die molare Masse eines Peptids berechnen; einer Strukturebene ihre Kraft zuordnen; die Ladung einer Aminosäure bei einem pH angeben; Denaturierung von Hydrolyse unterscheiden
-T Zwitterion | Teilchen mit positiver und negativer Ladung im selben Molekül
+T Zwitterion | Teilchen mit positiver und negativer Ladung im selben Molekül, nach außen neutral
 T Isoelektrischer Punkt | pH-Wert, bei dem die Gesamtladung null ist
 T Disulfidbrücke | S–S-Bindung zwischen zwei Cystein-Resten
 T Denaturierung | Verlust der räumlichen Struktur bei erhaltener Aminosäurekette
@@ -1856,7 +1856,7 @@ T Peptidbindung | Säureamidbindung –CO–NH– zwischen zwei Aminosäuren, en
 + - Die Sekundärstruktur beruht auf H-Brücken im Rückgrat, nicht auf den Seitenketten; Disulfid- und Ionenbindungen gehören zur Tertiär- und Quartärstruktur.
 F Wie viele Peptidbindungen hat ein Tripeptid? | Zwei.
 F Welche Bindungen stabilisieren die α-Helix? | Wasserstoffbrücken zwischen den C=O- und N–H-Gruppen des Rückgrats.
-F Was geschieht mit einem Enzym bei 70 °C? | Es denaturiert: Die Faltung geht verloren und damit die Funktion.
+F Was geschieht mit einem menschlichen Enzym bei 70 °C? | Es denaturiert: Die Faltung geht verloren und damit die Funktion.
 F Welche Ladung trägt Glycin bei pH 1? | +1: Amino- und Carboxygruppe sind protoniert (H₃N⁺–CH₂–COOH).
 F Wo liegen in einem wasserlöslichen Protein die unpolaren Seitenketten, und warum? | Meist im Inneren, wo sie sich gegenseitig vor dem Wasser abschirmen (hydrophobe Wechselwirkung).
 
@@ -1878,7 +1878,7 @@ B fett.svg | Triglycerid (links) und Phospholipid (rechts). Ein cis-Knick in der
 - Essenzielle Fettsäuren: Linolsäure (Omega-6) und α-Linolensäure (Omega-3). Der Körper kann Doppelbindungen so nahe am Kettenende nicht selbst einfügen
 - Trans-Fettsäuren sind gestreckt wie gesättigte und gelten als ungünstig für die Gefäße; sie entstehen vor allem beim industriellen Härten von Ölen
 = Weitere Lipide
-- Phospholipide: Glycerin + 2 Fettsäuren + Phosphatgruppe → amphiphil, bilden Membranen. Der Phosphatkopf (meist mit einem weiteren polaren Rest, etwa Cholin) ist hydrophil, die zwei Fettsäureschwänze sind hydrophob; im Wasser ordnen sie sich zur Doppelschicht (siehe die Lektion zu Membranen)
+- Phospholipide (die typischen Glycerophospholipide): Glycerin + 2 Fettsäuren + Phosphatgruppe → amphiphil, bilden Membranen. Der Phosphatkopf (meist mit einem weiteren polaren Rest, etwa Cholin) ist hydrophil, die zwei Fettsäureschwänze sind hydrophob; im Wasser ordnen sie sich zur Doppelschicht (siehe die Lektion zu Membranen)
 - Verseifung: Fett + Lauge → Glycerin + Seifen (Fettsäuresalze). In der Lauge liegen die Fettsäuren als Anionen vor; die Seifenteilchen sind amphiphil und schließen Fett in Mizellen ein, so waschen sie
 - Bei der Verdauung spalten Lipasen im Dünndarm die Fette; vorher verteilen die Gallensäuren das Fett in feine Tröpfchen (Emulgieren), damit die Enzyme angreifen können
 - Cholesterin: Baustein der Membranen und Ausgangsstoff für Steroidhormone, Gallensäuren und Vitamin D. Es ist ein Steroid aus vier Ringen, ein Lipid, aber kein Ester mit Glycerin
@@ -1920,7 +1920,7 @@ T Verseifung | alkalische Hydrolyse eines Fetts zu Glycerin und Fettsäuresalzen
 ! Merke: mehr Doppelbindungen = niedrigerer Schmelzpunkt. Fett ≈ 39 kJ/g, Kohlenhydrate und Proteine ≈ 17 kJ/g.
 ? - Cholesterin ist ein Lipid, aber kein Fett (kein Ester mit Glycerin).
 + - Bei der Verseifung in Lauge entstehen Fettsäuresalze (Seifen), keine freien Fettsäuren; freie Fettsäuren liefert die saure oder enzymatische Hydrolyse.
-+ - Die Kettenlänge ändert den Schmelzpunkt weniger als die Doppelbindungen: Eine kurze gesättigte Fettsäure ist fest, eine lange mehrfach ungesättigte flüssig.
++ - Auch die Kettenlänge zählt, nicht nur die Doppelbindungen: Bei gleicher Länge schmilzt die gesättigte Fettsäure höher, aber sehr kurze gesättigte (Buttersäure) sind schon flüssig.
 F Welche Produkte entstehen bei der Spaltung eines Fetts? | Glycerin und drei Fettsäuren.
 F Warum ist Olivenöl flüssig, Butter aber fest? | Olivenöl enthält mehr ungesättigte Fettsäuren; ihre Knicke verhindern dichtes Packen.
 F Wie ordnen sich Phospholipide in Wasser an? | Als Doppelschicht: Köpfe zum Wasser, Schwänze nach innen.
@@ -1938,18 +1938,18 @@ E Zwei Moleküle können aus denselben Atomen bestehen und trotzdem verschiedene
 - Konstitutionsisomere können ganz verschiedene Stoffklassen sein: C₂H₆O ist Ethanol (ein Alkohol, siedet bei 78 °C, weil seine OH-Gruppen H-Brücken bilden) oder Dimethylether (siedet bei −24 °C, keine OH-Gruppe)
 = Gleicher Aufbau, andere Raumform
 - Stereoisomere: gleiche Verknüpfung, verschiedene räumliche Anordnung
-- cis-trans-Isomere an Doppelbindungen (und an Ringen): Um eine Doppelbindung kann sich das Molekül nicht drehen, deshalb sind beide Anordnungen feste, getrennte Stoffe. Um Einfachbindungen dreht es sich dagegen frei; solche Drehformen (Konformationen) sind keine Isomere
+- cis-trans-Isomere an Doppelbindungen (und an Ringen): Um eine Doppelbindung kann sich das Molekül nicht drehen, deshalb sind beide Anordnungen feste, getrennte Stoffe. Um Einfachbindungen dreht es sich dagegen frei; solche Drehformen (Konformationen) wandeln sich ständig ineinander um und gelten im TMS nicht als getrennte Isomere
 - cis: gleiche Reste auf derselben Seite der Doppelbindung; trans: auf verschiedenen Seiten
 - Voraussetzung: Jedes der beiden C-Atome der Doppelbindung trägt zwei verschiedene Reste. Trägt eines zwei H-Atome, gibt es kein cis und trans
 - In der Natur sind die Doppelbindungen der Fettsäuren meist cis; der Knick senkt den Schmelzpunkt (siehe die Lektion zu Fetten)
 = Chiralität
-- Enantiomere: Bild und Spiegelbild; Voraussetzung ist ein Chiralitätszentrum (C mit vier verschiedenen Resten)
+- Enantiomere: Bild und nicht deckungsgleiches Spiegelbild; bei den Molekülen im TMS entsteht das durch ein Chiralitätszentrum (C mit vier verschiedenen Resten)
 - Bei n Chiralitätszentren höchstens 2ⁿ Stereoisomere
 B chiral.svg | Milchsäure in der Fischer-Projektion: Die Enantiomere verhalten sich wie linke und rechte Hand, Bild und Spiegelbild lassen sich nicht zur Deckung bringen.
 - Enantiomere drehen die Schwingungsebene von polarisiertem Licht in entgegengesetzte Richtung
 - Sonst haben Enantiomere dieselben physikalischen Eigenschaften (Schmelz- und Siedepunkt, Löslichkeit). Verschieden verhalten sie sich nur gegenüber anderen chiralen Molekülen, also gerade gegenüber Enzymen und Rezeptoren. Ein Racemat dreht polarisiertes Licht nicht, weil sich die beiden Drehungen aufheben
 - Diastereomere unterscheiden sich dagegen auch in ihren physikalischen Eigenschaften
-- Natürliche Aminosäuren haben L-Form, natürliche Zucker D-Form
+- Die Aminosäuren unserer Proteine haben L-Form, die wichtigen natürlichen Zucker D-Form (Ausnahmen gibt es, etwa D-Aminosäuren in Bakterienwänden)
 = Zucker in der Fischer-Projektion
 - Fischer-Projektion: die Kohlenstoffkette senkrecht, das Ende, das der Carbonylgruppe am nächsten liegt, oben (bei Glucose CHO, bei Fructose CH₂OH mit der Ketogruppe an C2); an jedem Kreuzungspunkt sitzt ein C-Atom, waagerechte Bindungen zeigen zum Betrachter, senkrechte von ihm weg
 - D oder L entscheidet das chirale C-Atom, das am weitesten von der Carbonylgruppe entfernt ist (bei Glucose und Fructose C5): OH rechts = D, OH links = L, wie beim Glycerinaldehyd
@@ -1988,7 +1988,7 @@ T Epimere | Diastereomere, die sich an genau einem chiralen C-Atom unterscheiden
 + **Beispiel 4: Wie viele Stereoisomere?** Eine Ketohexose wie Fructose hat in der offenen Kette chirale C-Atome an C3, C4 und C5. Wie viele Stereoisomere gibt es höchstens, und wie viele davon sind D-Zucker?
 + 1. Drei Zentren: 2³ = 8 Stereoisomere.
 + 2. Die Hälfte hat am C5 die OH-Gruppe rechts: 4 D- und 4 L-Ketohexosen.
-! Merke: vier verschiedene Reste am C = chiral. Verknüpfung verschieden → Konstitution; alle Zentren gespiegelt → Enantiomere; genau eines verschieden → Epimere.
+! Merke: vier verschiedene Reste am C = chiral. Verknüpfung verschieden → Konstitution; alle Zentren gespiegelt → Enantiomere; bei mehreren Zentren genau eines verschieden → Epimere.
 ? - Enantiomere haben gleiche Schmelz- und Siedepunkte, wirken im Körper aber oft verschieden.
 + - D und L geben die Stellung der OH-Gruppe am untersten chiralen C-Atom an, nicht die Drehrichtung des Lichts; die wird gemessen.
 + - Zwei gleiche Reste machen ein C-Atom achiral, auch wenn sie in der Formel links und rechts stehen (Glycerin, Propan-2-ol).
@@ -2009,7 +2009,7 @@ E Der pH-Wert gibt an, wie sauer oder basisch eine Lösung ist. Der Körper häl
 - pH + pOH = 14 (bei 25 °C); neutral pH 7, sauer < 7, basisch > 7. Der Grund ist das Ionenprodukt des Wassers (siehe die Lektion zur Autoprotolyse)
 B phskala.svg | pH-Skala mit Beispielen. Jede Stufe bedeutet eine zehnfache Änderung der H⁺-Konzentration.
 - Rechenhilfe: [H⁺] = 10⁻⁵ mol/l → pH 5; lg 2 ≈ 0,3, lg 3 ≈ 0,5, lg 5 ≈ 0,7
-- Steht vor der Zehnerpotenz ein Faktor, zieht man seinen Logarithmus vom Exponenten ab: [H⁺] = 2 · 10⁻⁴ mol/l → pH = 4 − 0,3 = 3,7
+- Steht vor der Zehnerpotenz ein Faktor, gilt für [H⁺] = a · 10⁻ⁿ mol/l: pH = n − lg a. Beispiel: [H⁺] = 2 · 10⁻⁴ mol/l → pH = 4 − 0,3 = 3,7
 = pH berechnen
 - Starke Säure (HCl): [H⁺] = Säurekonzentration → 0,01 mol/l hat pH 2. Starke Säuren geben ihr Proton vollständig ab (siehe die Lektion zur Säurestärke)
 - Starke Base (NaOH): pOH = −lg c, dann pH = 14 − pOH. Ca(OH)₂ liefert zwei OH⁻ pro Formeleinheit
@@ -2044,7 +2044,7 @@ T Alkalose | Blut-pH über 7,45
 + 1. c = 0,1 mol/l: lg c = −1, pH ≈ ½ · (4,75 + 1) = ½ · 5,75 ≈ 2,9.
 + 2. c = 0,001 mol/l: lg c = −3, pH ≈ ½ · (4,75 + 3) = ½ · 7,75 ≈ 3,9.
 + 3. Die Verdünnung 1 : 100 hob den pH um 1, nicht um 2 wie bei einer starken Säure.
-+ 4. Vergleich: Salzsäure mit 0,1 mol/l hat pH 1; die schwache Säure gibt bei gleicher Konzentration hundertmal weniger H⁺ ab.
++ 4. Vergleich: Salzsäure mit 0,1 mol/l hat pH 1; die schwache Säure gibt bei gleicher Konzentration rund achtzigmal weniger H⁺ ab (pH 2,9 statt 1: $10^{1{,}9} \approx 80$).
 +
 + **Beispiel 4: Blut wird saurer.** Der Blut-pH fällt bei einer schweren Azidose von 7,4 auf 7,1. Um welchen Faktor steigt [H⁺]?
 + 1. Der pH sinkt um 0,3.
@@ -2063,10 +2063,10 @@ F Um wie viel steigt der pH einer schwachen Säure, wenn man sie 1 : 100 verdün
 Z Du kannst erklären, wie ein Puffer zugegebene Säure und Base abfängt.
 Z Du kannst mit der Henderson-Hasselbalch-Gleichung den pH eines Puffers berechnen.
 Z Du kannst den pH des Blutes aus Hydrogencarbonat und CO₂-Partialdruck abschätzen.
-E Im Stoffwechsel entstehen ständig Säuren, bei Belastung vor allem CO₂ und Lactat. Trotzdem bleibt der pH des Blutes fast unverändert. Dafür sorgen Puffer. Der wichtigste ist das Paar Kohlensäure und Hydrogencarbonat, weil die Lunge CO₂ abatmen kann. Im TMS kommen Puffer als Rechnung mit der Henderson-Hasselbalch-Gleichung, als Ablesen einer Titrationskurve und als Frage nach der Atmung bei Azidose und Alkalose vor.
+E Im Stoffwechsel entstehen ständig Säuren, bei Belastung vor allem CO₂ und H⁺ (zusammen mit Lactat). Trotzdem bleibt der pH des Blutes fast unverändert. Dafür sorgen Puffer. Der wichtigste ist das Paar Kohlensäure und Hydrogencarbonat, weil die Lunge CO₂ abatmen kann. Im TMS kommen Puffer als Rechnung mit der Henderson-Hasselbalch-Gleichung, als Ablesen einer Titrationskurve und als Frage nach der Atmung bei Azidose und Alkalose vor.
 = Wie ein Puffer arbeitet
 - Puffer: Gemisch aus schwacher Säure HA und ihrer konjugierten Base A⁻; hält den pH nahezu konstant
-- Warum das funktioniert: Zugegebene H⁺ bleiben nicht frei, die Base A⁻ bindet sie zu HA, und HA als schwache Säure gibt sie kaum wieder ab. Zugegebene OH⁻ nimmt HA weg und wird dabei zu Wasser. In beiden Fällen ändert sich nur das Verhältnis A⁻ zu HA ein wenig, und davon hängt der pH nur logarithmisch ab
+- Warum das funktioniert: Zugegebene H⁺ bleiben nicht frei, die Base A⁻ bindet sie zu HA, und HA als schwache Säure gibt sie kaum wieder ab. Zugegebene OH⁻ holen sich ein Proton von HA: Es entstehen A⁻ und Wasser. In beiden Fällen ändert sich nur das Verhältnis A⁻ zu HA ein wenig, und davon hängt der pH nur logarithmisch ab
 - Ein Puffer braucht beide Partner in vergleichbarer Menge; die Kapazität wächst mit der Konzentration. Ist ein Partner aufgebraucht, ist der Puffer erschöpft, und der pH springt
 - Eine starke Säure mit ihrem Salz (HCl/NaCl) puffert nicht: Cl⁻ ist eine so schwache Base, dass es zugegebene H⁺ nicht bindet
 = Die Gleichung
@@ -2081,7 +2081,7 @@ B puffer.svg | Titrationskurve einer schwachen Säure: Im Pufferbereich um den p
 - Blut: pH = 6,1 + lg ([HCO₃⁻] / (0,03 · pCO₂)); normal 24 mmol/l zu 1,2 mmol/l, also 20 : 1
 - 6,1 ist der scheinbare pK von CO₂/HCO₃⁻ im Plasma bei 37 °C; der scheinbare pKs1 des Systems CO₂/HCO₃⁻ in Wasser bei 25 °C ist 6,35 (gerundet 6,4)
 - Lunge regelt CO₂ (schnell), Niere regelt HCO₃⁻ (langsam)
-- Warum der Puffer trotz pK 6,1 bei pH 7,4 so gut wirkt: Das System ist offen. Die Kohlensäure aus abgefangenen H⁺ zerfällt zu CO₂ und Wasser, und die Lunge atmet das CO₂ ab; sie häuft sich nicht an. So puffert Hydrogencarbonat auch das Lactat bei intensiver Belastung, und die vermehrte CO₂-Abgabe treibt die Atmung an
+- Warum der Puffer trotz pK 6,1 bei pH 7,4 so gut wirkt: Das System ist offen. Die Kohlensäure aus abgefangenen H⁺ zerfällt zu CO₂ und Wasser, und die Lunge atmet das CO₂ ab; sie häuft sich nicht an. So puffert Hydrogencarbonat auch die zusätzlichen H⁺ bei intensiver Belastung, und die vermehrte CO₂-Abgabe treibt die Atmung an
 = Zusammenhänge und was der TMS fragt
 - Biologie: Atmung und Niere halten den pH; Azidose und Alkalose werden nach ihrer Ursache als respiratorisch (CO₂) oder metabolisch (HCO₃⁻) bezeichnet
 - Typische Aufgaben: pH eines Puffers aus dem Verhältnis; pH nach Zugabe einer starken Säure oder Base; pKs aus einer Titrationskurve ablesen (pH bei halber Neutralisation); Blut-pH aus HCO₃⁻ und pCO₂
@@ -2108,7 +2108,7 @@ T Halbäquivalenzpunkt | Punkt einer Titration, an dem die Hälfte der Säure um
 + 4. pH ≈ 6,1 + 1,6 = 7,7: eine respiratorische Alkalose.
 ! Merke: Verhältnis 10 : 1 → pKs + 1; 1 : 10 → pKs − 1. Blut: HCO₃⁻ : gelöstes CO₂ = 20 : 1 bei pH 7,4.
 ? - Erst die Stoffmengen nach der Zugabe neu berechnen, dann die Formel anwenden.
-+ - Die Gleichung gilt nur, solange beide Partner vorhanden sind; ist ein Partner verbraucht, bestimmt der Überschuss der starken Säure oder Base den pH.
++ - Die Gleichung gilt nur, solange beide Partner vorhanden sind; ist ein Partner verbraucht, ist die Pufferwirkung vorbei, und bald bestimmt der Überschuss der starken Säure oder Base den pH.
 + - Verdünnen ändert den pH eines Puffers kaum, verringert aber seine Kapazität; den pH gibt das Verhältnis, nicht die Menge an.
 F Welchen pH hat ein Puffer mit gleich viel Essigsäure und Acetat (pKs 4,75)? | pH 4,75.
 F Wie ändert sich der pH, wenn zehnmal mehr Base als Säure vorliegt? | Er liegt eine Einheit über dem pKs.
@@ -2241,8 +2241,8 @@ E Säuren geben ihr Proton unterschiedlich leicht ab. Salzsäure tut es vollstä
 - Verteilte Ladung: Im Carboxylat-Ion verteilt sich die Ladung durch Mesomerie auf zwei O-Atome (siehe die Lektion zu Aromaten und Mesomerie). Deshalb sind Carbonsäuren (pKs um 4 bis 5) viel saurer als Alkohole (Ethanol etwa 16)
 - Elektronegative Nachbarn ziehen Elektronen an und stabilisieren das Anion: Milchsäure mit ihrer OH-Gruppe neben der Carboxygruppe ist stärker als Propionsäure (pKs etwa 4,9)
 = Starke und schwache Säuren
-- Starke Säuren (pKs < 0): HCl, H₂SO₄, HNO₃, vollständig dissoziiert
-- Schwache Säuren: Milchsäure 3,9 · Essigsäure 4,75 · Kohlensäure 6,4 (pKs1, 25 °C) · NH₄⁺ 9,25
+- Starke Säuren (pKs < 0): HCl, H₂SO₄ (erste Stufe), HNO₃, in verdünnter Lösung praktisch vollständig dissoziiert; HSO₄⁻ ist mit pKs ≈ 2 schon schwächer
+- Schwache Säuren: Milchsäure 3,9 · Essigsäure 4,75 · Kohlensäure 6,4 (scheinbarer pKs1 von CO₂/H₂CO₃, 25 °C) · NH₄⁺ 9,25
 - pKs + pKb = 14 für ein konjugiertes Paar. Je stärker die Säure, desto schwächer ihre Base: Cl⁻ ist praktisch keine Base, NH₃ eine deutliche
 - Mehrprotonige Säuren: Jede Stufe hat einen eigenen pKs, und jede ist schwächer als die vorige (Phosphorsäure 2,1 · 7,2 · 12,3). Der Grund: Ein Proton von einem schon negativ geladenen Ion zu lösen, kostet mehr, weil die Ladung es festhält
 = Protoniert oder deprotoniert?
@@ -2268,10 +2268,10 @@ T pKb | Maß für die Stärke einer Base; für ein konjugiertes Paar gilt pKs + 
 + 2. Basen umgekehrt: NH₃ > Acetat > Lactat > Cl⁻.
 + 3. Zahlen dazu: pKb(NH₃) = 14 − 9,25 = 4,75; pKb(Acetat) = 14 − 4,75 = 9,25.
 +
-+ **Beispiel 3: Ammoniak im Blut.** NH₄⁺ hat den pKs 9,25. Welche Form überwiegt bei pH 7,25?
++ **Beispiel 3: Ammoniak bei neutralem pH.** NH₄⁺ hat den pKs 9,25 (25 °C). Welche Form überwiegt in einer Lösung mit pH 7,25?
 + 1. pH − pKs = 7,25 − 9,25 = −2.
 + 2. NH₃ : NH₄⁺ = 1 : 100.
-+ 3. Im Blut liegt also fast alles als Ammonium-Ion vor; nur der kleine ungeladene Anteil NH₃ gelangt leicht durch Membranen.
++ 3. Es liegt also fast alles als Ammonium-Ion vor; im Blut (37 °C, pKs ≈ 9) ist es ähnlich. Nur der kleine ungeladene Anteil NH₃ gelangt leicht durch Membranen.
 ! Merke: kleiner pKs = starke Säure = schwache konjugierte Base. Je pH-Einheit Abstand zum pKs ein Faktor 10 im Verhältnis.
 ? - pKs ist eine Stoffeigenschaft, pH hängt zusätzlich von der Konzentration ab.
 + - Höherer pKs bedeutet schwächere Säure, aber stärkere konjugierte Base; die Reihenfolge der Basen ist die umgekehrte der Säuren.
@@ -2307,7 +2307,7 @@ E Ein kleiner Wortschatz an Formeln und Namen gehört zum Handwerkszeug. Er wird
 = Zusammenhänge und was der TMS fragt
 - Formeln und Namen kommen in jeder Chemieaufgabe vor; die Titrationskurve verbindet dieses Thema mit Puffern (Pufferbereich, pKs bei halber Neutralisation)
 - Typische Aufgaben: Formel eines Salzes; Konzentration aus einer Titration, auch mit Schwefelsäure; sauer, neutral oder basisch für eine Salzlösung; der passende Indikator
-T Neutralisation | Reaktion von Säure und Base zu Salz und Wasser
+T Neutralisation | Reaktion von Säure und Base in passenden Stoffmengen; mit einer Hydroxidbase entstehen Salz und Wasser
 T Titration | Bestimmung einer Konzentration durch Zugabe einer Lösung bekannter Konzentration
 T Äquivalenzpunkt | Punkt, an dem gleich viele H⁺ und OH⁻ zusammengekommen sind
 T Indikator | Farbstoff, der bei einem bestimmten pH die Farbe wechselt
@@ -2334,7 +2334,7 @@ T Säurerest-Ion | Anion, das von einer Säure nach Abgabe ihrer Protonen bleibt
 + 3. CH₃COONa: Acetat nimmt Protonen von Wasser auf, es entsteht OH⁻: basisch.
 ! Merke: Anionen: Chlorid, Sulfat, Nitrat, Phosphat, Carbonat, Acetat. Am Äquivalenzpunkt n(H⁺) = n(OH⁻), mit der Zahl der Protonen pro Molekül.
 ? - H₂SO₄ liefert zwei H⁺ pro Molekül.
-+ - Äquivalenzpunkt und Neutralpunkt sind nur bei starker Säure und starker Base dasselbe; Essigsäure mit Natronlauge endet im Basischen.
++ - Äquivalenzpunkt und Neutralpunkt fallen bei starker Säure und starker Base zusammen, bei schwacher Säure und starker Base nicht: Essigsäure mit Natronlauge endet im Basischen.
 + - In einer Salzformel gleichen die Indizes die Ladungen aus; die Ladung des Ions wird nicht als Zahl vor das Element geschrieben (Calciumphosphat ist Ca₃(PO₄)₂, nicht CaPO₄).
 F Welches Salz entsteht aus Schwefelsäure und Natronlauge? | Natriumsulfat Na₂SO₄.
 F Wie viel NaOH (0,1 mol/l) neutralisiert 10 ml HCl (0,2 mol/l)? | 20 ml.
@@ -2378,7 +2378,7 @@ T Gleichioniger Zusatz | Zugabe eines Ions, das schon im Lösungsgleichgewicht v
 + 1. Reines Wasser: [Ag⁺] = [Cl⁻] = s, also s² = 10⁻¹⁰ und s = 10⁻⁵ mol/l (Wurzel ziehen = Exponent halbieren).
 + 2. In der Kochsalzlösung ist [Cl⁻] durch das NaCl praktisch 0,1 mol/l.
 + 3. [Ag⁺] = KL : [Cl⁻] = 10⁻¹⁰ : 10⁻¹ = 10⁻⁹ mol/l.
-+ 4. Die Löslichkeit sinkt um den Faktor 10 000: gleichioniger Zusatz.
++ 4. Die (berechnete) Löslichkeit sinkt um den Faktor 10 000: gleichioniger Zusatz.
 +
 + **Beispiel 2: Ein Salz vom Typ AB₂.** Für Calciumfluorid sei vereinfacht KL = 3,2 · 10⁻¹¹ mol³/l³. Wie groß sind die Löslichkeit und [F⁻]?
 + 1. KL = s · (2s)² = 4s³.
