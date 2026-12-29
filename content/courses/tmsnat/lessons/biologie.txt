@@ -62,35 +62,70 @@ F Wodurch unterscheiden sich raues und glattes ER? | Das raue ER trägt Ribosome
 F Wo entsteht der größte Teil des ATP? | In den Mitochondrien.
 
 #BZ3
-Z Du kannst den Aufbau einer Biomembran beschreiben.
-Z Du kannst passiven und aktiven Transport unterscheiden und Osmose auf Zellen anwenden.
-E Jede Zelle ist von einer Membran umgeben, die bestimmt, was hinein- und hinausgelangt. Auf diesem Prinzip beruhen Nervenleitung, Muskelkontraktion und die Wirkung von Infusionen.
-= Aufbau
-- Doppelschicht aus Phospholipiden: hydrophile Köpfe außen, hydrophobe Schwänze innen
-- Eingelagerte Proteine als Kanäle, Carrier, Pumpen und Rezeptoren
-- Die Bausteine sind seitlich beweglich (Flüssig-Mosaik-Modell); Cholesterin stabilisiert
+Z Du kannst den Aufbau einer Biomembran beschreiben und begründen, warum sie für Ionen eine Barriere ist.
+Z Du kannst passiven, primär aktiven und sekundär aktiven Transport unterscheiden und Beispiele zuordnen.
+Z Du kannst für eine Zelle in einer Lösung vorhersagen, in welche Richtung Wasser strömt.
+E Jede Zelle ist von einer Membran umgeben, die nur etwa 5 bis 10 nm dick ist und trotzdem genau bestimmt, was hinein- und hinausgelangt. Auf ihr beruhen Nervenleitung, Muskelkontraktion, die Aufnahme der Nährstoffe im Darm und die Wirkung von Infusionen. Im TMS kommen drei Fragen immer wieder: Welche Teilchen gelangen frei durch die Lipidschicht? Welcher Transport braucht Energie? Und wie verhält sich eine Zelle in einer hypotonen, isotonen oder hypertonen Lösung?
+= Aufbau: eine Doppelschicht aus Phospholipiden
+- Ein Phospholipid hat einen hydrophilen (wasserliebenden) Kopf mit der Phosphatgruppe und zwei hydrophobe Fettsäureschwänze. Im Wasser ordnen sich die Moleküle von selbst so an, dass die Köpfe zum Wasser zeigen und die Schwänze sich gegenseitig abschirmen: Es entsteht eine Doppelschicht
+- Das Innere der Doppelschicht ist fettartig und unpolar. Deshalb ist sie für Ionen und große polare Moleküle fast undurchlässig, und nur deshalb kann die Zelle innen eine andere Zusammensetzung halten als außen
+- Eingelagerte Proteine übernehmen alles, was die Lipidschicht nicht kann: Kanäle, Carrier, Pumpen und Rezeptoren für Hormone und Transmitter
+- Zuckerketten auf der Außenseite (an Lipiden und Proteinen) dienen als Erkennungsmerkmale, zum Beispiel die Blutgruppenantigene
+- Flüssig-Mosaik-Modell: Lipide und viele Proteine sind seitlich beweglich wie in einer zähen Flüssigkeit; eingelagertes Cholesterin stabilisiert die Membran und regelt ihre Beweglichkeit
 B membran.svg | Transportwege durch die Membran. Nur primär aktiver Transport wie die Pumpe verbraucht direkt ATP.
-= Passiver Transport (ohne Energie, mit dem Gefälle)
-- Einfache Diffusion: kleine unpolare Teilchen wie O₂ und CO₂ gehen direkt durch die Lipidschicht
-- Erleichterte Diffusion: Ionen und polare Moleküle nutzen Kanäle oder Carrier (z. B. Glucose)
-- Osmose: Wasser wandert zur Seite mit der höheren Teilchenkonzentration
-= Aktiver Transport (mit Energie, gegen das Gefälle)
-- Na⁺/K⁺-ATPase: 3 Na⁺ hinaus, 2 K⁺ hinein pro ATP
-- Sie hält die Ionengradienten aufrecht, die Nerven und Muskeln zum Arbeiten brauchen
-- Sekundär aktiver Transport nutzt das Na⁺-Gefälle, das die Pumpe aufbaut: Der Na⁺-Glucose-Symporter in Darm und Niere bringt Glucose gegen ihr Gefälle in die Zelle, ohne selbst ATP zu spalten
+= Passiver Transport: mit dem Gefälle, ohne Energie
+- Teilchen bewegen sich durch ihre Wärmebewegung ungeordnet. Im Mittel wandern deshalb mehr Teilchen vom Ort hoher zum Ort niedriger Konzentration als umgekehrt; dieser Nettostrom heißt Diffusion und kostet die Zelle keine Energie
+- Einfache Diffusion: Kleine unpolare Moleküle wie O₂ und CO₂ sowie fettlösliche Stoffe (etwa Steroidhormone) lösen sich in der Lipidschicht und gehen direkt hindurch
+- Erleichterte Diffusion: Ionen und polare Moleküle wie Glucose brauchen ein Protein. Kanäle bilden eine Pore und sind sehr schnell (die Na⁺- und K⁺-Kanäle der Nervenzelle); Carrier binden das Teilchen und ändern ihre Form, sie sind langsamer und können gesättigt werden (der Glucosetransporter GLUT). Die Richtung bleibt immer die des Gefälles
+- Bei Ionen zählt neben der Konzentration auch die elektrische Spannung an der Membran; beides zusammen ergibt das elektrochemische Gefälle (mehr dazu in der Lektion zum Aktionspotenzial)
+- Osmose: Wasser diffundiert durch eine selektiv permeable Membran zur Seite mit der höheren Konzentration gelöster Teilchen. Viele Zellen beschleunigen das mit Wasserkanälen (Aquaporinen), besonders die Zellen der Niere
+= Aktiver Transport: gegen das Gefälle, mit Energie
+- Primär aktiv: Das Transportprotein spaltet selbst ATP. Das wichtigste Beispiel ist die Na⁺/K⁺-ATPase: pro ATP 3 Na⁺ nach außen und 2 K⁺ nach innen. Sie hält die Ionengradienten aufrecht, die Nerven und Muskeln zum Arbeiten brauchen, und verbraucht dafür einen beträchtlichen Teil des Energieumsatzes in Ruhe
+- Sekundär aktiv: Ein Carrier koppelt den Transport eines Stoffes gegen sein Gefälle an den Einstrom von Na⁺ mit dessen Gefälle. Der Na⁺-Glucose-Symporter in Dünndarm und Niere nimmt so Glucose auf, ohne selbst ATP zu spalten; die Energie stammt aus dem Na⁺-Gefälle, das die Pumpe aufgebaut hat
+- Symport: beide Teilchen in dieselbe Richtung (Na⁺ und Glucose); Antiport: in entgegengesetzte Richtungen (der Na⁺/Ca²⁺-Austauscher des Herzmuskels bringt Na⁺ hinein und Ca²⁺ hinaus)
+- Große Teilchen reisen in Vesikeln: Endozytose nimmt auf (Fresszellen verschlingen Bakterien), Exozytose gibt ab (Transmitter an der Synapse, Exportproteine aus dem Golgi-Apparat); auch das kostet Energie
 = Osmose an Zellen
-- Isoton (gleiche Teilchenkonzentration, z. B. 0,9 % NaCl): die Zelle bleibt unverändert
-- Hypoton (außen weniger Teilchen): Wasser strömt ein, die Zelle schwillt und kann platzen
-- Hyperton (außen mehr Teilchen): Wasser strömt aus, die Zelle schrumpft
-T Diffusion | Teilchenbewegung vom Ort hoher zum Ort niedriger Konzentration
+- Isoton (gleiche Teilchenkonzentration, z. B. 0,9 % NaCl, die „physiologische Kochsalzlösung“): Ein- und Ausstrom von Wasser halten sich die Waage, die Zelle bleibt unverändert. Deshalb sind Infusionen isoton
+- Hypoton (außen weniger gelöste Teilchen): Wasser strömt ein, die Zelle schwillt; rote Blutkörperchen platzen (Hämolyse)
+- Hyperton (außen mehr gelöste Teilchen): Wasser strömt aus, die Zelle schrumpft; rote Blutkörperchen werden stechapfelförmig
+- Es zählt die Zahl der gelösten Teilchen, nicht ihre Masse: NaCl zerfällt in Na⁺ und Cl⁻ und wirkt deshalb pro Mol etwa doppelt so stark wie Glucose
+- Ein Stoff, der selbst frei durch die Membran gelangt, verteilt sich auf beide Seiten und hält auf Dauer kein Wasser zurück; osmotisch wirksam sind nur Teilchen, die die Membran nicht passieren
+= Zusammenhänge und was der TMS fragt
+- Nerven und Muskeln: Ruhe- und Aktionspotenzial beruhen auf den Gradienten der Pumpe und auf Ionenkanälen
+- Hormone: Fettlösliche Hormone diffundieren durch die Membran und wirken im Zellinneren, wasserlösliche brauchen einen Rezeptor in der Membran
+- Typische Aufgaben: einem Stoff seinen Transportweg zuordnen; vorhersagen, was ein Hemmstoff der Na⁺/K⁺-ATPase bewirkt; entscheiden, ob eine Lösung für Zellen hypo-, iso- oder hyperton ist
+T Diffusion | Nettobewegung von Teilchen vom Ort hoher zum Ort niedriger Konzentration durch die Wärmebewegung
+T Osmose | Diffusion von Wasser durch eine selektiv permeable Membran zur Seite mit mehr gelösten Teilchen
 T Carrier | Membranprotein, das ein Teilchen bindet und durch Formänderung hindurchschleust
 T Gradient | Konzentrationsunterschied zwischen zwei Seiten
-> Beispiel: Rote Blutkörperchen in reinem Wasser platzen (Hämolyse), weil Wasser einströmt.
-! Merke: hypoton außen → Zelle schwillt; hyperton außen → Zelle schrumpft.
-? Falle: Erleichterte Diffusion nutzt Proteine, bleibt aber passiv und verbraucht kein ATP.
-F Welche Teilchen gelangen ohne Hilfe durch die Lipidschicht? | Kleine unpolare Teilchen wie O₂ und CO₂.
+T Symport / Antiport | gekoppelter Transport zweier Teilchen in dieselbe bzw. in entgegengesetzte Richtungen
+> **Beispiel 1: Welcher Transportweg?** Ordne zu: O₂, Na⁺ beim Aktionspotenzial, Glucose aus dem Darm in die Darmzelle, Glucose aus dem Blut in eine Muskelzelle.
++ 1. O₂ ist klein und unpolar: einfache Diffusion durch die Lipidschicht.
++ 2. Na⁺ ist ein Ion und strömt mit seinem Gefälle in die Zelle: Kanal, also erleichterte Diffusion, passiv.
++ 3. Die Darmzelle nimmt Glucose auch dann noch auf, wenn sie innen schon mehr Glucose enthält als der Darminhalt, also gegen das Gefälle. Der Na⁺-Glucose-Symporter nutzt dafür das Na⁺-Gefälle: sekundär aktiver Transport.
++ 4. Im Blut ist mehr Glucose als in der Muskelzelle, die Glucose laufend verbraucht: Sie folgt ihrem Gefälle über einen Carrier (GLUT4), also erleichterte Diffusion.
++
++ **Beispiel 2: Drei Röhrchen mit Erythrozyten.** In Röhrchen 1 ist destilliertes Wasser, in Röhrchen 2 0,9 % NaCl, in Röhrchen 3 3 % NaCl. Was geschieht?
++ 1. Bezugspunkt festlegen: 0,9 % NaCl ist isoton. In Röhrchen 2 bleiben die Zellen unverändert.
++ 2. Röhrchen 1: außen keine gelösten Teilchen, also hypoton. Wasser strömt ein, die Zellen schwellen und platzen (Hämolyse).
++ 3. Röhrchen 3: außen mehr als dreimal so viele Teilchen wie isoton, also hyperton. Wasser strömt aus, die Zellen schrumpfen.
++ 4. Kontrolle: Wasser wandert immer dorthin, wo mehr gelöste Teilchen sind.
++
++ **Beispiel 3: Die Pumpe wird gehemmt.** Ein Stoff blockiert die Na⁺/K⁺-ATPase vollständig. Was folgt daraus?
++ 1. Es wird kein Na⁺ mehr hinaus- und kein K⁺ mehr hineingepumpt.
++ 2. Durch Kanäle sickert Na⁺ weiter ein und K⁺ weiter aus: Die Gradienten werden allmählich kleiner, das Ruhepotenzial wird weniger negativ.
++ 3. Mit dem Na⁺-Gefälle verliert auch der sekundär aktive Transport seinen Antrieb: Die Glucoseaufnahme im Darm geht zurück, obwohl der Symporter selbst gar nicht gehemmt ist.
++ 4. Das zusätzliche Na⁺ in der Zelle zieht Wasser nach: Die Zelle schwillt auf Dauer an.
++ 5. Am Herzen nutzt man eine teilweise Hemmung gezielt: Herzglykoside wie Digitalis erhöhen so das Na⁺ in der Zelle, der Na⁺/Ca²⁺-Austauscher schafft weniger Ca²⁺ hinaus, und der Herzmuskel zieht sich kräftiger zusammen.
+! Merke: Ohne Protein nur klein und unpolar; mit dem Gefälle passiv, gegen das Gefälle aktiv; hypoton außen → Zelle schwillt, hyperton außen → Zelle schrumpft.
+? - Erleichterte Diffusion nutzt Proteine, bleibt aber passiv: kein ATP, nur mit dem Gefälle.
++ - Sekundär aktiver Transport spaltet am Transporter kein ATP, hängt aber indirekt von der ATP-verbrauchenden Na⁺/K⁺-Pumpe ab.
++ - „Hypoton“ und „hyperton“ beschreiben die Lösung außen im Vergleich zur Zelle, nicht die Zelle selbst. Wasser strömt zu den gelösten Teilchen hin, nicht von ihnen weg.
+F Welche Teilchen gelangen ohne Hilfe durch die Lipidschicht? | Kleine unpolare Teilchen wie O₂ und CO₂ sowie fettlösliche Stoffe.
 F Was transportiert die Na⁺/K⁺-ATPase pro ATP? | 3 Na⁺ nach außen und 2 K⁺ nach innen.
 F Was passiert mit einer Zelle in hypertoner Lösung? | Sie gibt Wasser ab und schrumpft.
+F Woher nimmt der Na⁺-Glucose-Symporter die Energie, Glucose gegen ihr Gefälle aufzunehmen? | Aus dem Na⁺-Gefälle, das die Na⁺/K⁺-ATPase unter ATP-Verbrauch aufbaut (sekundär aktiver Transport).
+F Warum wirkt 1 mol NaCl osmotisch etwa doppelt so stark wie 1 mol Glucose? | NaCl zerfällt in zwei Teilchen (Na⁺ und Cl⁻), und es zählt die Zahl der gelösten Teilchen.
 
 #BZ4
 Z Du kannst die Phasen des Zellzyklus und der Mitose in der richtigen Reihenfolge beschreiben.
