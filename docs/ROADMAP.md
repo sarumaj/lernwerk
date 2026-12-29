@@ -82,31 +82,3 @@ from that issue and the owner reviews it. What it checks:
 
 The watcher lives outside this repository (it is part of the hosting); this file only says what it
 must look at.
-
-## Abitur Hessen 2027
-
-The second course: the Landesabitur Hessen 2027 for the target learner's subjects only, Mathematik (LK),
-Informatik (LK), Deutsch (GK), Sport (GK and LK, the theory part) and Ethik (GK). Its catalogue
-comes from the Hessian *Kerncurriculum* (KCGO) and the topics the 2027 *Abiturerlass* sets for each
-subject; to be confirmed with the owner before writing content: which subjects are written, oral or
-the presentation exam, and the aids allowed per subject.
-
-The app first needs what `docs/REVIEW-technical.md`, section "Two courses", lists:
-
-1. Small changes that also help the TMSnat: courses without exam formats (M-C2), TMS texts out of
-   the UI strings into `course.json` (M-C3), provenance per question (M-C6).
-2. Question types (M-C4): `open` (parts with points, material, an expected answer; the learner
-   rates each part as known, partly or not, which feeds the repetition boxes) and `numeric` (value,
-   tolerance, unit; for Mathematik and Informatik). Informatik code shown with highlighting from a
-   package. The TMSnat keeps multiple choice.
-3. The Abitur simulation (M-C5): the choice between proposals, the working time per subject and
-   level, the allowed aids, self-marking against the expected answer with the points-to-grade table.
-4. The PDF build for both courses (M-C7) and lazy loading of a course's content (M-C8), with the
-   fully inlined offline build kept as its own `make` target; with lazy loading, the active course
-   as a React context instead of the `K` singleton and `setCourse` during render (M-C9).
-
-Then the content, subject by subject, each with a `targets.tsv` like the TMSnat's: the topics of the
-*Kerncurriculum* and the *Abiturerlass* as targets, lessons before questions, and exercises in the
-style of the Hessian exam tasks (operators such as *nennen*, *erläutern*, *beweisen*; parts with
-points). Past Hessian exam tasks are linked, not copied. The course ages out after the 2027 exams;
-it is not generalised to other subjects or years.
