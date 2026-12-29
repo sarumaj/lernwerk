@@ -376,3 +376,213 @@ a Erkannt werden 45 von 50 Kranken, das sind 90 %.
 b Als gesund eingestuft werden 855 von 950 Gesunden, das sind 90 %.
 d Krank sind 50 von 1000 Personen, also 5 %.
 e 5 Kranke haben ein negatives Ergebnis.
+
+#DT2
+I DT2-b2413c
+Y format:i-iii source:ai-checked
+X Das Diagramm zeigt die Laktatkonzentration im Blut zweier Personen bei einem Stufentest auf dem Laufband.
+G {"t":"line","x":[8,10,12,14,16],"s":{"Läuferin A":[1.2,1.4,2.0,3.4,6.0],"Läufer B":[1.0,1.1,1.3,1.9,3.2]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)","y":[0,7]}
+K 6.0-3.4 ~ 2.6
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Bei 14 km/h liegt die Laktatkonzentration von A um etwa 1,5 mmol/l über der von B.
+S Bei 18 km/h läge die Laktatkonzentration von B noch unter 4 mmol/l.
+S Der Anstieg bei A zwischen 14 und 16 km/h ist größer als der gesamte Anstieg bei B zwischen 8 und 16 km/h.
+A nur I
+B* nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Abgelesen: 3,4 − 1,9 = 1,5 mmol/l. II ist nicht ableitbar: Gemessen wurde nur bis 16 km/h; über den Wert bei 18 km/h sagt die Abbildung nichts. III ist ableitbar: A steigt von 3,4 auf 6,0, also um 2,6 mmol/l; B steigt insgesamt von 1,0 auf 3,2, also um 2,2 mmol/l. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, vergleicht die Endwerte statt der Differenzen oder schätzt die Steigungen nur nach Augenmaß.
+c I ist ableitbar. Wer I streicht, liest bei 14 km/h einen falschen Kurvenpunkt ab oder vertauscht die beiden Kurven. II ist nicht ableitbar. Wer II mitzählt, verlängert die Kurve über den gemessenen Bereich hinaus, obwohl der weitere Verlauf unbekannt ist.
+d II ist nicht ableitbar. Wer II mitzählt, verlängert die Kurve über den gemessenen Bereich hinaus, obwohl der weitere Verlauf unbekannt ist.
+e I ist ableitbar. Wer I streicht, liest bei 14 km/h einen falschen Kurvenpunkt ab oder vertauscht die beiden Kurven. III ist ableitbar. Wer III streicht, vergleicht die Endwerte statt der Differenzen oder schätzt die Steigungen nur nach Augenmaß.
+
+#DT3
+I DT3-407d40
+Y format:i-iii source:ai-checked
+X Vier Sportler wurden vor und nach einer zweistündigen Trainingseinheit gewogen; die Tabelle nennt außerdem, wie viel sie währenddessen getrunken haben. Der Schweißverlust entspricht näherungsweise der Gewichtsabnahme plus der getrunkenen Menge (1 l ≈ 1 kg).
+G {"t":"table","h":["Person","Gewicht vorher (kg)","Gewicht nachher (kg)","getrunken (l)"],"r":[["Anna",60.0,59.1,0.5],["Ben",80.0,78.4,1.0],["Cem",72.0,71.6,1.5],["Dana",55.0,54.0,0.3]]}
+K 0.4+1.5 ~ 1.9
+Q Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S Bezogen auf das Körpergewicht hat Dana am meisten Gewicht verloren.
+S Cem hat mehr Schweiß verloren als Anna.
+S Wer mehr trinkt, verliert mehr Schweiß.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Dana verlor 1,0 kg von 55 kg, also etwa 1,8 %; Ben verlor 1,6 kg von 80 kg, also 2,0 %. II ist ableitbar: Cem: 0,4 kg + 1,5 kg ≈ 1,9 kg; Anna: 0,9 kg + 0,5 kg ≈ 1,4 kg. III ist nicht ableitbar: Ben trank 1,0 l und verlor etwa 1,6 kg + 1,0 kg ≈ 2,6 kg Schweiß, Cem trank 1,5 l und verlor nur etwa 1,9 kg; ein Gegenbeispiel genügt. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, rechnet den Anteil nicht aus, sondern hält den Verlust beim leichtesten Körper für den größten. II ist ableitbar. Wer II streicht, schaut nur auf die Gewichtsabnahme, bei der Cem den kleinsten Wert hat, und vergisst die getrunkene Menge.
+c I ist nicht ableitbar. Wer I mitzählt, rechnet den Anteil nicht aus, sondern hält den Verlust beim leichtesten Körper für den größten.
+d III ist nicht ableitbar. Wer III mitzählt, macht aus einzelnen Werten eine allgemeine Regel, ohne sie an allen Personen zu prüfen.
+e II ist ableitbar. Wer II streicht, schaut nur auf die Gewichtsabnahme, bei der Cem den kleinsten Wert hat, und vergisst die getrunkene Menge.
+
+#DT4
+I DT4-e7273a
+Y format:i-iii source:ai-checked
+X Bei einer Befragung an einer Gesamtschule gaben die Schülerinnen und Schüler an, wie viel sie sich bewegen. Das Diagramm zeigt für drei Altersgruppen den Anteil derer, die an jedem Tag mindestens 60 Minuten körperlich aktiv sind.
+G {"t":"bar","x":["6–9 Jahre","10–13 Jahre","14–17 Jahre"],"s":{"Jungen":[42,30,18],"Mädchen":[36,22,10]},"xl":"Altersgruppe","yl":"Anteil (%)","y":[0,50]}
+K 10/36 ~ 0.278
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S In jeder Altersgruppe ist der Anteil bei den Jungen höher als bei den Mädchen.
+S Von der jüngsten zur ältesten Gruppe sinkt der Anteil bei den Mädchen auf weniger als ein Drittel.
+S Von allen Befragten zwischen 14 und 17 Jahren sind 14 % täglich mindestens 60 Minuten aktiv.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: 42 > 36, 30 > 22 und 18 > 10. II ist ableitbar: 10 % sind weniger als ein Drittel von 36 % (das wären 12 %). III ist nicht ableitbar: 14 % wäre der Mittelwert von 18 % und 10 %; er gilt nur, wenn es gleich viele Jungen und Mädchen gibt, und darüber sagt die Abbildung nichts. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, rechnet mit der Differenz in Prozentpunkten (26) statt mit dem Verhältnis der Anteile.
+b I ist ableitbar. Wer I streicht, prüft die Aussage nicht in allen drei Gruppen, obwohl sie in jeder zutrifft.
+c I ist ableitbar. Wer I streicht, prüft die Aussage nicht in allen drei Gruppen, obwohl sie in jeder zutrifft. II ist ableitbar. Wer II streicht, rechnet mit der Differenz in Prozentpunkten (26) statt mit dem Verhältnis der Anteile. III ist nicht ableitbar. Wer III mitzählt, mittelt zwei Anteile, ohne die Größe der beiden Gruppen zu kennen.
+e III ist nicht ableitbar. Wer III mitzählt, mittelt zwei Anteile, ohne die Größe der beiden Gruppen zu kennen.
+
+#DT2
+I DT2-6e68b4
+Y format:i-iii source:ai-checked
+X Eine Läuferin lief an zwei Tagen jeweils 60 Minuten mit derselben Geschwindigkeit, einmal bei 12 °C und einmal bei 28 °C. Das Diagramm zeigt ihre Herzfrequenz.
+G {"t":"line","x":[0,10,20,30,40,50,60],"s":{"12 °C":[140,142,144,145,146,147,148],"28 °C":[142,148,153,158,162,164,166]},"xl":"Zeit (min)","yl":"Herzfrequenz (1/min)","y":[130,170]}
+K 166/148 ~ 1.122
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Bei 28 °C steigt die Herzfrequenz in jedem 10-Minuten-Abschnitt um mehr als 3 Schläge pro Minute.
+S Nach 60 Minuten ist die Herzfrequenz bei 28 °C um mehr als 15 % höher als bei 12 °C.
+S Bei 12 °C bleibt die Herzfrequenz über die ganze Zeit gleich.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Die Anstiege betragen 6, 5, 5, 4, 2 und 2; in den letzten beiden Abschnitten sind es nur 2. II ist nicht ableitbar: 166 : 148 ≈ 1,12; sie ist also nur um etwa 12 % höher. III ist nicht ableitbar: Sie steigt von 140 auf 148 pro Minute. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, prüft nur die ersten Abschnitte, in denen die Kurve steil ist, und übersieht, dass sie am Ende flacher wird.
+b II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen als Prozentwert.
+c III ist nicht ableitbar. Wer III mitzählt, hält die flache Kurve für eine waagrechte und liest die Werte nicht ab.
+d I ist nicht ableitbar. Wer I mitzählt, prüft nur die ersten Abschnitte, in denen die Kurve steil ist, und übersieht, dass sie am Ende flacher wird. II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen als Prozentwert.
+
+#DT1
+I DT1-46847e
+Y format:i-iii source:ai-checked
+X Drei Trainingsgruppen eines Fitnessstudios trainierten acht Wochen lang nach unterschiedlichen Plänen. Das Diagramm zeigt die mittlere Last, die sie beim Beinpressen einmal bewältigen konnten (Maximallast), vor und nach dieser Zeit. Die Achse beginnt bei 140 kg.
+G {"t":"bar","x":["Gruppe 1","Gruppe 2","Gruppe 3"],"s":{"vorher":[150,145,152],"nachher":[165,152,170]},"xl":"","yl":"Maximallast (kg)","y":[140,175]}
+K 15/150 ~ 0.1
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S In Gruppe 3 hat sich die Maximallast mehr als verdoppelt.
+S Gruppe 1 hat ihre Maximallast um 10 % gesteigert.
+S Den größten Zuwachs in Prozent hatte Gruppe 3.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Sie stieg von 152 auf 170 kg, also um etwa 12 %; nur die Säule über dem Achsenbeginn von 140 kg ist mehr als doppelt so hoch. II ist ableitbar: Sie stieg von 150 auf 165 kg: 15 : 150 = 0,10. III ist ableitbar: Gruppe 3: 18 : 152 ≈ 11,8 %; Gruppe 1: 10 %; Gruppe 2: 7 : 145 ≈ 4,8 %. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, vermutet, der etwas niedrigere Ausgangswert von Gruppe 1 mache ihren Zuwachs in Prozent größer; 18 von 152 sind aber mehr als 15 von 150.
+b II ist ableitbar. Wer II streicht, bezieht die 15 kg auf den Endwert 165 kg statt auf den Ausgangswert.
+d I ist nicht ableitbar. Wer I mitzählt, vergleicht die Höhen der Säulen, obwohl die Achse nicht bei null beginnt.
+e II ist ableitbar. Wer II streicht, bezieht die 15 kg auf den Endwert 165 kg statt auf den Ausgangswert. III ist ableitbar. Wer III streicht, vermutet, der etwas niedrigere Ausgangswert von Gruppe 1 mache ihren Zuwachs in Prozent größer; 18 von 152 sind aber mehr als 15 von 150.
+
+#DT3
+I DT3-dae8ba
+Y format:i-iii source:ai-checked
+X Die Tabelle zeigt für Athletinnen und Athleten eines Sportinternats aus vier Sportarten, bei wie vielen der Arzt einen Eisenmangel festgestellt hat.
+G {"t":"table","h":["Sportart","Untersuchte","davon mit Eisenmangel"],"r":[["Laufen",40,12],["Radsport",25,5],["Schwimmen",30,6],["Fußball",50,8]]}
+K 12/40 ~ 0.3
+Q Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S Unter den Untersuchten ist der Anteil mit Eisenmangel beim Laufen am höchsten.
+S Im Radsport und im Schwimmen haben gleich viele Untersuchte einen Eisenmangel.
+S Laufen führt häufiger zu Eisenmangel als Fußball.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laufen 12 : 40 = 30 %, Radsport 20 %, Schwimmen 20 %, Fußball 16 %. II ist nicht ableitbar: Gleich ist nur der Anteil (je 20 %); die Zahlen sind 5 und 6. III ist nicht ableitbar: Die Tabelle zeigt nur, wie häufig der Mangel in den untersuchten Gruppen ist; ob die Sportart ihn verursacht, zeigt sie nicht. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, vergleicht nicht die Anteile, sondern hält die große Zahl der Fußballer für entscheidend. II ist nicht ableitbar. Wer II mitzählt, verwechselt einen gleichen Anteil mit einer gleichen Anzahl.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt einen gleichen Anteil mit einer gleichen Anzahl.
+d III ist nicht ableitbar. Wer III mitzählt, liest aus einem Unterschied zwischen Gruppen eine Ursache heraus.
+e I ist ableitbar. Wer I streicht, vergleicht nicht die Anteile, sondern hält die große Zahl der Fußballer für entscheidend.
+
+#DT4
+I DT4-e58c3f
+Y format:i-iii source:ai-checked
+X Bei einer Bergtour wurde bei den Mitgliedern zweier Wandergruppen in verschiedenen Höhen die Sauerstoffsättigung des Blutes gemessen; das Diagramm zeigt die Mittelwerte jeder Gruppe. Die eine Gruppe hatte sich vorher eine Woche lang in mittlerer Höhe an die Höhe gewöhnt (akklimatisiert), die andere nicht.
+G {"t":"line","x":[0,1000,2000,3000,4000],"s":{"akklimatisiert":[98,97,95,92,88],"nicht akklimatisiert":[98,96,93,88,82]},"xl":"Höhe (m)","yl":"Sauerstoffsättigung (%)","y":[80,100]}
+K (93-82)/(98-93) ~ 2.2
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Auf Meereshöhe ist die Sauerstoffsättigung in beiden Gruppen gleich.
+S Der Unterschied zwischen den Gruppen wird mit jeder Höhenstufe größer.
+S Bei der nicht akklimatisierten Gruppe sinkt die Sättigung von 2000 auf 4000 m um mehr als doppelt so viel wie von 0 auf 2000 m.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Beide Kurven beginnen bei 0 m mit 98 %. II ist ableitbar: Die Unterschiede betragen 0, 1, 2, 4 und 6 Prozentpunkte. III ist ableitbar: Von 0 auf 2000 m sinkt sie um 5, von 2000 auf 4000 m um 11 Prozentpunkte; 11 ist mehr als 2 · 5. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, liest die Abstände nicht an jeder Stufe ab. III ist ableitbar. Wer III streicht, schätzt die beiden Abschnitte nach Augenmaß als ungefähr gleich ein.
+b III ist ableitbar. Wer III streicht, schätzt die beiden Abschnitte nach Augenmaß als ungefähr gleich ein.
+c II ist ableitbar. Wer II streicht, liest die Abstände nicht an jeder Stufe ab.
+d I ist ableitbar. Wer I streicht, erwartet schon unten einen Vorteil der akklimatisierten Gruppe, den die Werte nicht zeigen.
+
+#DT5
+I DT5-84bd86
+Y format:i-iii source:ai-checked
+X Die Spielerinnen eines Handballvereins gaben vor einer Saison an, wie lange sie üblicherweise schlafen. Die Tabelle zeigt, wie viele von ihnen sich in der Saison verletzt haben.
+G {"t":"table","h":["Schlaf pro Nacht","Spielerinnen","in der Saison verletzt"],"r":[["unter 6 Stunden",20,9],["6 bis 8 Stunden",50,15],["über 8 Stunden",30,6]]}
+K 6/30 ~ 0.2
+Q Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S Mehr Schlaf schützt vor Verletzungen.
+S Die meisten verletzten Spielerinnen schliefen weniger als 6 Stunden.
+S In der Gruppe mit über 8 Stunden Schlaf war der Anteil der Verletzten weniger als halb so groß wie in der Gruppe mit unter 6 Stunden.
+A* nur III
+B nur I und II
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Die Tabelle zeigt einen Zusammenhang; dass der Schlaf die Ursache ist, zeigt sie nicht (etwa könnten Spielerinnen mit wenig Schlaf auch mehr spielen). II ist nicht ableitbar: Verletzt waren 9, 15 und 6 Spielerinnen; die größte Gruppe der Verletzten (15 von 30) schlief 6 bis 8 Stunden. III ist ableitbar: 6 : 30 = 20 % gegenüber 9 : 20 = 45 %; die Hälfte von 45 % wären 22,5 %. Ableitbar ist also nur III.
+b I ist nicht ableitbar. Wer I mitzählt, deutet einen Zusammenhang als Ursache. II ist nicht ableitbar. Wer II mitzählt, verwechselt den höchsten Anteil (45 %) mit der höchsten Anzahl. III ist ableitbar. Wer III streicht, vergleicht die Anzahlen 6 und 9 statt der Anteile.
+c I ist nicht ableitbar. Wer I mitzählt, deutet einen Zusammenhang als Ursache.
+d II ist nicht ableitbar. Wer II mitzählt, verwechselt den höchsten Anteil (45 %) mit der höchsten Anzahl.
+e III ist ableitbar. Wer III streicht, vergleicht die Anzahlen 6 und 9 statt der Anteile.
+
+#DT2
+I DT2-bf0f2b
+Y format:i-iii source:ai-checked
+X Das Diagramm zeigt den Energieumsatz eines Erwachsenen beim Gehen und beim Laufen auf dem Laufband.
+G {"t":"line","x":[3,4,5,6,7,8],"s":{"Gehen":[3.0,3.6,4.4,5.8,8.8,null],"Laufen":[null,null,6.6,7.2,7.8,8.4]},"xl":"Geschwindigkeit (km/h)","yl":"Energieumsatz (kcal/min)","y":[0,10]}
+K 8.8-7.8 ~ 1.0
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Bei 7 km/h ist der Energieumsatz beim Gehen höher als beim Laufen.
+S Beim Gehen steigt der Energieumsatz zwischen 3 und 7 km/h gleichmäßig an.
+S Beim Laufen steigt der Energieumsatz zwischen 5 und 8 km/h gleichmäßig an.
+A nur I
+B nur II
+C nur III
+D* nur I und III
+E I, II und III
+L I ist ableitbar: Abgelesen: etwa 8,8 kcal/min beim Gehen, etwa 7,8 kcal/min beim Laufen; die Kurven kreuzen sich zwischen 6 und 7 km/h. II ist nicht ableitbar: Die Anstiege betragen 0,6, 0,8, 1,4 und 3,0 kcal/min je km/h; die Kurve wird immer steiler. III ist ableitbar: Die Laufkurve ist eine Gerade: 6,6, 7,2, 7,8 und 8,4 kcal/min, je km/h 0,6 mehr. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, überträgt den immer steileren Verlauf der Gehkurve auf die Laufkurve.
+b I ist ableitbar. Wer I streicht, nimmt an, Laufen sei bei gleicher Geschwindigkeit immer anstrengender, statt die Werte abzulesen. II ist nicht ableitbar. Wer II mitzählt, überträgt den gleichmäßigen Anstieg der Laufkurve auf die Gehkurve. III ist ableitbar. Wer III streicht, überträgt den immer steileren Verlauf der Gehkurve auf die Laufkurve.
+c I ist ableitbar. Wer I streicht, nimmt an, Laufen sei bei gleicher Geschwindigkeit immer anstrengender, statt die Werte abzulesen.
+e II ist nicht ableitbar. Wer II mitzählt, überträgt den gleichmäßigen Anstieg der Laufkurve auf die Gehkurve.
+
+#DT5
+I DT5-3817a0
+Y format:i-iii source:ai-checked
+X Drei Sportprogramme eines Betriebs für seine Beschäftigten begannen mit je 200 Teilnehmenden. Das Diagramm zeigt, welcher Anteil von ihnen nach 3 und nach 12 Monaten noch regelmäßig trainierte.
+G {"t":"bar","x":["Programm A","Programm B","Programm C"],"s":{"nach 3 Monaten":[60,45,50],"nach 12 Monaten":[30,40,25]},"xl":"","yl":"Anteil (%)","y":[0,70]}
+K (0.50-0.25)*200-(0.45-0.40)*200 ~ 40
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Nach 12 Monaten trainierten in Programm A mehr Teilnehmende regelmäßig als in jedem anderen Programm.
+S In Programm B trainierten nach 12 Monaten noch 80 Personen regelmäßig.
+S In Programm C nahm die Zahl der regelmäßig Trainierenden zwischen dem 3. und dem 12. Monat um 40 Personen stärker ab als in Programm B.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Nach 12 Monaten sind es in A 30 %, in B 40 %; A liegt nur nach 3 Monaten vorn. II ist ableitbar: 40 % von 200 sind 80. III ist ableitbar: C: 50 % → 25 % von 200, also 100 → 50 Personen, 50 weniger; B: 45 % → 40 %, also 90 → 80 Personen, 10 weniger; 50 − 10 = 40. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, vergleicht nur die Abnahmen in Prozentpunkten (25 und 5) und rechnet sie nicht in Personen um.
+b II ist ableitbar. Wer II streicht, rechnet den Anteil nicht in eine Anzahl um oder nimmt den Wert nach 3 Monaten.
+d I ist nicht ableitbar. Wer I mitzählt, liest die Säulen nach 3 Monaten statt nach 12 Monaten.
+e II ist ableitbar. Wer II streicht, rechnet den Anteil nicht in eine Anzahl um oder nimmt den Wert nach 3 Monaten. III ist ableitbar. Wer III streicht, vergleicht nur die Abnahmen in Prozentpunkten (25 und 5) und rechnet sie nicht in Personen um.
