@@ -883,3 +883,131 @@ a Dann hätte $k \cdot t$ die Einheit h², der Exponent wäre keine reine Zahl.
 b Das wäre die Einheit einer Abnahme um einen festen Betrag je Stunde (linear); im Exponenten hat eine Konzentration nichts zu suchen.
 c Diese Einheit hat die Konstante einer Reaktion zweiter Ordnung; im Exponenten wäre $k \cdot t$ dann nicht einheitenlos.
 e Eine reine Zahl wäre $k$ nur, wenn auch $t$ keine Einheit hätte; $t$ wird aber in Stunden gemessen.
+
+#QF3
+I QF3-cced90
+Y source:ai-checked
+Q Nach einem Ausdauertraining ist das Herzzeitvolumen in Ruhe, das Produkt aus Schlagvolumen und Herzfrequenz, unverändert. Die Ruheherzfrequenz ist aber um 20 % gesunken. Um wie viel Prozent ist das Schlagvolumen gestiegen?
+A um 20 %
+B* um 25 %
+C um 16,7 %
+D um 40 %
+E um 80 %
+L Schlagvolumen × Frequenz bleibt gleich, also ändert sich das Schlagvolumen mit dem Kehrwert der Frequenz. Die Frequenz sinkt auf das 0,8-Fache; der Faktor für das Schlagvolumen beträgt 1 : 0,8 = 1,25. Es steigt also um 25 %.
+K 1/0.8 ~ 1.25
+a Bei umgekehrter Proportionalität ist die prozentuale Zunahme nicht gleich der prozentualen Abnahme; 1,2 · 0,8 ergibt nur 0,96.
+c 20 : 120 ≈ 16,7 %: Hier wurde der falsche Grundwert gewählt. Richtig ist 20 : 80 = 25 %, weil die Frequenz auf 80 % gesunken ist.
+d Hier wurde die prozentuale Abnahme der Herzfrequenz fälschlich verdoppelt.
+e 80 % ist der Anteil der alten Frequenz, der übrig bleibt, keine Zunahme.
+
+#QF3
+I QF3-9db1b0
+Y format:symbolisch source:ai-checked
+Q Die Bewegungsenergie eines Körpers der Masse $m$ mit der Geschwindigkeit $v$ ist $E = \frac{1}{2} m v^2$. Ein Sprinter der Masse $m$ läuft mit der Geschwindigkeit $v_0$ und erhöht seine Bewegungsenergie um $\Delta E$. Welche Geschwindigkeit $v$ erreicht er?
+A $v = v_0 + \sqrt{\dfrac{2\Delta E}{m}}$
+B $v = \sqrt{v_0^2 + \dfrac{\Delta E}{2m}}$
+C $v = v_0 + \dfrac{2\Delta E}{m}$
+D* $v = \sqrt{v_0^2 + \dfrac{2\Delta E}{m}}$
+E $v = \sqrt{\dfrac{2\Delta E}{m}}$
+L Die neue Energie ist $\frac{1}{2} m v_0^2 + \Delta E = \frac{1}{2} m v^2$. Mit $\frac{2}{m}$ multiplizieren: $v^2 = v_0^2 + \dfrac{2\Delta E}{m}$, dann die Wurzel ziehen. Probe: 80 kg, 5 m/s und 2240 J ergeben $v^2 = 25 + 56 = 81\,\mathrm{m^2/s^2}$, also 9 m/s.
+K (25+2*2240/80)**0.5 ~ 9
+a Hier wurden Geschwindigkeiten addiert; addieren lassen sich aber die Energien, also die Quadrate der Geschwindigkeiten. In der Probe ergäbe A 5 + 7,5 = 12,5 m/s statt 9 m/s.
+b Der Faktor 2 steht im Nenner: Beim Auflösen wurde durch 2 geteilt statt mit 2 multipliziert.
+c Hier fehlt die Wurzel, und $v_0$ wird zu einem Quadrat einer Geschwindigkeit addiert: Die Einheiten passen nicht zusammen.
+e Das ist die Geschwindigkeit, die allein die zusätzliche Energie aus dem Stand ergäbe; die Anfangsgeschwindigkeit $v_0$ fehlt.
+
+#QF3
+I QF3-40999d
+Y format:symbolisch source:ai-checked
+Q Eine Infusionspumpe soll einem Patienten $r$ Milligramm eines Wirkstoffs pro Stunde zuführen. Die Infusionslösung enthält $c$ Milligramm Wirkstoff je Milliliter. Welche Förderrate $q$ in Millilitern pro Minute muss eingestellt werden?
+A $q = \dfrac{60 \cdot r}{c}$
+B $q = \dfrac{r \cdot c}{60}$
+C $q = \dfrac{c}{60 \cdot r}$
+D $q = \dfrac{60 \cdot c}{r}$
+E* $q = \dfrac{r}{60 \cdot c}$
+L Pro Stunde braucht man $\frac{r}{c}$ Milliliter, pro Minute ein Sechzigstel davon: $q = \dfrac{r}{60 \cdot c}$. Probe: 120 mg/h bei 2 mg/ml ergeben 60 ml/h, also 1 ml/min.
+K 120/(60*2) ~ 1
+a Die Stunden wurden falsch umgerechnet: Eine Rate pro Minute ist kleiner als die pro Stunde, also wird durch 60 geteilt, nicht mit 60 multipliziert.
+b Mit der Konzentration wurde multipliziert statt durch sie geteilt; eine stärkere Lösung muss aber langsamer laufen.
+c Wirkstoffrate und Konzentration sind vertauscht und die Zeit falsch umgerechnet: Bei höherem Wirkstoffbedarf würde die Förderrate dann sinken.
+d Hier wurden Wirkstoffrate und Konzentration vertauscht und mit 60 multipliziert: Eine stärkere Lösung würde dann schneller laufen müssen.
+
+#QF3
+I QF3-33d5e3
+Y source:ai-checked
+Q Bei kleinen Auslenkungen ist die Schwingungsdauer eines Fadenpendels proportional zur Quadratwurzel seiner Länge. Auf welches Vielfache muss man die Länge ändern, damit die Schwingungsdauer um 50 % zunimmt?
+A* auf das 2,25-Fache
+B auf das 1,5-Fache
+C auf das 3-Fache
+D auf das 1,22-Fache
+E auf das 0,44-Fache
+L Die Dauer soll auf das 1,5-Fache steigen. Wegen $T \sim \sqrt{l}$ muss die Länge auf das Quadrat davon steigen: 1,5² = 2,25.
+K 1.5**2 ~ 2.25
+b Das gälte bei direkter Proportionalität; die Wurzel verlangt das Quadrat des Faktors.
+c Hier wurde der Faktor verdoppelt statt quadriert.
+d Die Quadratwurzel aus 1,5 beträgt ungefähr 1,22: Die Wurzel wurde gezogen statt quadriert.
+e Der Kehrwert von 2,25 beträgt ungefähr 0,44; das Pendel würde kürzer und damit schneller schwingen.
+
+#QF3
+I QF3-3ab5cd
+Y format:symbolisch source:ai-checked
+Q Ein Medikament der Dosis $D$ verteilt sich sofort gleichmäßig im konstanten Verteilungsvolumen $V$. In jeder Stunde scheidet der Körper den Anteil $k$ der jeweils noch vorhandenen Menge aus ($0 < k < 1$). Welche Konzentration $c$ hat das Medikament nach $t$ vollen Stunden?
+A $c = \dfrac{D}{V} \cdot (1 - k \cdot t)$
+B* $c = \dfrac{D}{V} \cdot (1 - k)^t$
+C $c = D \cdot V \cdot (1 - k)^t$
+D $c = \dfrac{D}{V} \cdot k^t$
+E $c = \dfrac{D}{V \cdot (1 - k)^t}$
+L Die Anfangskonzentration ist $\frac{D}{V}$. Jede Stunde bleibt der Anteil $1 - k$ übrig, nach $t$ Stunden also das $(1-k)^t$-Fache. Probe: $D = 100$ mg, $V = 50$ l, $k = 0{,}2$, $t = 2$: 2 mg/l · 0,8² = 1,28 mg/l.
+K 100/50*0.8**2 ~ 1.28
+a Das ist eine lineare Abnahme um stets dieselbe Menge; ausgeschieden wird aber ein Anteil der jeweils vorhandenen Menge.
+c Dosis und Volumen müssen geteilt werden: Mehr Volumen verdünnt das Medikament.
+d $k^t$ beschreibt den ausgeschiedenen Anteil hoch $t$, nicht den verbleibenden; bei kleinem $k$ wäre fast nichts mehr übrig.
+e Die Abnahme steht im Nenner: Die Konzentration würde mit der Zeit steigen.
+
+#QF3
+I QF3-ec2149
+Y source:ai-checked
+Q Bei gleichem Druck ist das Volumen einer abgeschlossenen Gasmenge proportional zu ihrer absoluten Temperatur (in Kelvin; rechnen Sie mit 0 °C ≈ 273 K). 3,0 Liter trockene Luft werden bei gleichem Druck von 20 °C auf 37 °C erwärmt. Welches Volumen nehmen sie dann ein?
+A 5,55 l
+B 2,84 l
+C 3,00 l
+D 3,41 l
+E* 3,17 l
+L Absolute Temperaturen: 293 K und 310 K. V = 3,0 l · 310 : 293 ≈ 3,17 l.
+K 3*310/293 ~ 3.174
+a Hier wurde mit Celsius-Temperaturen gerechnet (37 : 20); die Proportionalität gilt nur für die absolute Temperatur.
+b Das Verhältnis ist umgedreht: Erwärmtes Gas dehnt sich aus, das Volumen muss größer werden.
+c Das Volumen ändert sich mit der Temperatur; bei gleichem Druck bleibt es nicht gleich.
+d Hier wurde 310 K durch 273 K geteilt, also so gerechnet, als habe die Luft 0 °C statt 20 °C gehabt.
+
+#QF3
+I QF3-a40965
+Y format:symbolisch source:ai-checked
+Q Eine Kletterin der Masse $m$ steigt in der Zeit $t$ eine Wand der Höhe $h$ hinauf ($g$ Fallbeschleunigung). Die Hubarbeit beträgt $W = m \cdot g \cdot h$. Ihre Muskeln setzen nur den Anteil $\eta$ der insgesamt umgesetzten Energie in Hubarbeit um, den Rest in Wärme. Welche mittlere Gesamtleistung $P$ (umgesetzte Energie je Zeit) braucht sie dafür?
+A $P = \dfrac{\eta \cdot m \cdot g \cdot h}{t}$
+B $P = \dfrac{m \cdot g \cdot h \cdot t}{\eta}$
+C* $P = \dfrac{m \cdot g \cdot h}{\eta \cdot t}$
+D $P = \dfrac{m \cdot g \cdot h}{t}$
+E $P = \dfrac{m \cdot g}{\eta \cdot h \cdot t}$
+L Hubarbeit $m \cdot g \cdot h$; nur der Anteil $\eta$ des Umsatzes wird zu Arbeit, der Umsatz ist also $\frac{m g h}{\eta}$. Pro Zeit: $P = \dfrac{m \cdot g \cdot h}{\eta \cdot t}$. Probe: 60 kg, 10 m/s², 15 m, $\eta = 0{,}25$, 60 s ergeben 9000 J : 0,25 : 60 s = 600 W.
+K 60*10*15/(0.25*60) ~ 600
+a Mit dem Wirkungsgrad wurde multipliziert: Das ergibt weniger als die Hubleistung, der Körper muss aber mehr umsetzen.
+b Die Zeit steht im Zähler: Wer schneller klettert, bräuchte dann weniger Leistung.
+d Das ist nur die Hubleistung; die Wärme, die die Muskeln zusätzlich abgeben, fehlt.
+e Die Höhe steht im Nenner: Eine höhere Wand würde dann weniger Leistung erfordern.
+
+#QF3
+I QF3-48a273
+Y source:ai-checked
+Q Der mittlere Betrag der Geschwindigkeit von Gasteilchen ist bei gleicher Temperatur umgekehrt proportional zur Quadratwurzel ihrer molaren Masse. Um wie viel Prozent sind Sauerstoffmoleküle (32 g/mol) im Mittel schneller als Kohlenstoffdioxidmoleküle (44 g/mol)?
+A um etwa 37,5 %
+B um etwa 27 %
+C um etwa 12 %
+D* um etwa 17 %
+E um etwa 15 %
+L Verhältnis der Geschwindigkeiten: $\sqrt{44 : 32} = \sqrt{1{,}375} \approx 1{,}17$. Sauerstoff ist also um etwa 17 % schneller.
+K (44/32)**0.5 ~ 1.1726
+a 37,5 % folgt aus 44 : 32 ohne Wurzel, also aus einfacher statt wurzelförmiger Abhängigkeit.
+b 1 − 32 : 44 ≈ 27 %: ohne Wurzel und auf die falsche Größe bezogen.
+c 12 ist die Differenz der molaren Massen in g/mol, kein Prozentwert.
+e 1 − √(32 : 44) ≈ 15 %: CO₂ ist dann um 15 % langsamer als O₂; gefragt ist, um wie viel O₂ schneller ist, bezogen auf CO₂.
