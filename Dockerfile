@@ -6,7 +6,7 @@
 # ---- content: validate the courses, write app/src/data.json, markup.css and the figures ---------
 # Node's full image brings Python 3 too: the build renders formulas and Markdown with Node
 # (scripts/markup/) and is driven by Python.
-FROM docker.io/library/node:24-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f AS content
+FROM docker.io/library/node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be AS content
 WORKDIR /src
 COPY scripts/markup/package.json scripts/markup/package-lock.json scripts/markup/
 RUN npm ci --prefix scripts/markup --no-audit --no-fund
@@ -15,7 +15,7 @@ COPY content/ content/
 RUN mkdir -p app/src app/public && python3 -I scripts/build_content.py
 
 # ---- app: the single-file bundle --------------------------------------------------------------
-FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 AS app
+FROM docker.io/library/node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS app
 WORKDIR /src/app
 COPY app/package.json app/package-lock.json ./
 RUN npm ci --no-audit --no-fund
@@ -45,7 +45,7 @@ COPY --from=app /src/dist/app/ dist/app/
 RUN python3 -I scripts/build_pdf.py tmsnat
 
 # ---- runtime: the app server as a non-root user ---------------------------------------------------
-FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+FROM docker.io/library/node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214
 WORKDIR /srv/lernwerk
 COPY server/package.json server/package-lock.json server/
 RUN cd server && npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force
