@@ -8,11 +8,16 @@ Question files (questions/<module>/*.txt), blocks separated by a blank line:
     I id            the question's id, unique within the course and never changed (stored progress
                     refers to it); scripts/assign_ids.py gives new questions one
     Y labels        optional labels, space-separated: format:<x> for an answer format (format:i-iii),
-                    tag:<x> for a sub-topic (tag:mesomerie); targets.tsv counts questions by them
+                    tag:<x> for a sub-topic (tag:mesomerie); targets.tsv counts questions by them;
+                    source:<x> for the provenance (source:ai-checked: written with AI help and
+                    checked independently: key, ambiguity, distractors, level, typography)
     X text          optional stimulus paragraph shown above the question (repeatable)
     P id            optional reference to a shared reading passage
     G {json}        optional chart or table (see render_graphic)
     Q text          the question
+    S text          a numbered statement of the "Aussagen I–III" format (format:i-iii), shown as
+                    I, II, III below the question; such a question has exactly three S lines and
+                    its options are combinations of them (I_III_OPTIONS)
     A..E text       the five options; the correct one is marked with * (e.g. "C* text")
     L text          worked solution
     K expr ~ value  optional arithmetic check, both sides are evaluated and must agree within 1 %
@@ -37,6 +42,8 @@ import coverage_rule as coverage  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
 INLINE_FIGURES = '--inline-figures' in sys.argv[1:]
+# The options a format:i-iii question chooses five of, in this order: which statements follow.
+I_III_OPTIONS = ['nur I', 'nur II', 'nur III', 'nur I und II', 'nur I und III', 'nur II und III', 'I, II und III', 'keine der drei']
 MIME = {'.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml'}
 LETTERS = 'ABCDE'
 QUESTION_ID = re.compile(r'^[A-Za-z0-9]+-[0-9a-z]+$')
@@ -165,11 +172,12 @@ def read_questions(course_dir, catalog, errors):
                 elif tag == 'L': q['sol'] = text
                 elif tag == 'K': check = text
                 elif tag == 'X': q.setdefault('stem', []).append(text)
+                elif tag == 'S': q.setdefault('claims', []).append(text)
                 elif tag == 'P': q['passage'] = text.strip()
                 elif tag == 'Y':
                     q['labels'] = text.split()
                     for label in q['labels']:
-                        if not coverage.LABEL.match(label): errors.append(f'{qid}: label {label!r} is not format:<x> or tag:<x>')
+                        if not coverage.LABEL.match(label): errors.append(f'{qid}: label {label!r} is not format:<x>, tag:<x> or source:<x>')
                 elif tag == 'G':
                     try:
                         spec = json.loads(text)
@@ -191,6 +199,7 @@ def read_questions(course_dir, catalog, errors):
             for i in range(5):
                 if i != q['a'] and not q['why'][i]: errors.append(f'{qid}: explanation for {LETTERS[i]} missing')
                 if i == q['a'] and q['why'][i]: errors.append(f'{qid}: explanation given for the correct option')
+            errors += check_i_iii(q)
             if check:
                 expr, _, want = check.partition('~')
                 try: got, want = arithmetic(expr), arithmetic(want)
@@ -202,6 +211,18 @@ def read_questions(course_dir, catalog, errors):
     for q in questions:
         if q.get('passage') and q['passage'] not in passages: errors.append(f'{q["id"]}: passage {q["passage"]} missing')
     return questions, passages
+
+
+def check_i_iii(q):
+    """A format:i-iii question has three statements and five options from I_III_OPTIONS in their order;
+    statements belong to that format only."""
+    if 'format:i-iii' not in q.get('labels', []):
+        return [f'{q["id"]}: S lines without the label format:i-iii'] if q.get('claims') else []
+    errors = []
+    if len(q.get('claims', [])) != 3: errors.append(f'{q["id"]}: format:i-iii needs three S lines')
+    if any(o not in I_III_OPTIONS for o in q['opts']): errors.append(f'{q["id"]}: format:i-iii options must be from {I_III_OPTIONS}')
+    elif q['opts'] != sorted(q['opts'], key=I_III_OPTIONS.index): errors.append(f'{q["id"]}: format:i-iii options out of order')
+    return errors
 
 
 def read_lessons(course_dir, course_id, catalog, errors):

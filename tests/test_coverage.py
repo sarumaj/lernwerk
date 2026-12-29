@@ -117,13 +117,13 @@ class CoverageRule(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         folder = pathlib.Path(tmp.name)/'questions/1'
         folder.mkdir(parents=True)
-        block = '#BZ1\nI BZ1-1\nY tag:x format:i-iii\nG {"t":"stackedbar","x":[1],"s":{"a":[1]}}\nQ q\nA* a\nB b\nC c\nD d\nE e\nL l\nb 1\nc 2\nd 3\ne 4\n'
+        block = '#BZ1\nI BZ1-1\nY tag:x format:y-z\nG {"t":"stackedbar","x":[1],"s":{"a":[1]}}\nQ q\nA* a\nB b\nC c\nD d\nE e\nL l\nb 1\nc 2\nd 3\ne 4\n'
         (folder/'q.txt').write_text(block + '\n' + block.replace('BZ1-1', 'BZ1-2').replace('tag:x', 'colour:red').replace('stackedbar', 'bar'), encoding='utf8')
         errors = []
         questions, _ = build_content.read_questions(pathlib.Path(tmp.name), CATALOG, errors)
         self.assertTrue(any(e.startswith('BZ1-1: graphic:') and 'stackedbar' in e for e in errors), errors)
-        self.assertIn("BZ1-2: label 'colour:red' is not format:<x> or tag:<x>", errors)
-        self.assertEqual((questions[0]['labels'], questions[1]['chart']), (['tag:x', 'format:i-iii'], 'bar'))
+        self.assertIn("BZ1-2: label 'colour:red' is not format:<x>, tag:<x> or source:<x>", errors)
+        self.assertEqual((questions[0]['labels'], questions[1]['chart']), (['tag:x', 'format:y-z'], 'bar'))
 
     def test_an_official_target_needs_an_official_source_with_url(self):
         *_, errors, _ = self.run_rule(row(), row('T2', floor=3, source='S1'), row('T3', floor=3, conf='S', source='X1'),

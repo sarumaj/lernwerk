@@ -357,3 +357,573 @@ a Laut Text bremst Östrogen die Osteoklasten; eine Wirkung auf Osteoblasten wir
 b Belastung regt nach dem Text die Osteoblasten an; über eine Hemmung der Osteoklasten sagt er nichts.
 c In der Schwerelosigkeit fehlt die Belastung; dort überwiegt der Abbau.
 d Osteoklasten lösen Knochen auf; den Aufbau leisten Osteoblasten.
+
+#MN2
+I MN2-9ca544
+Y format:i-iii source:ai-checked
+X Die Niere misst laufend, wie viel Sauerstoff mit dem Blut bei ihr ankommt. Sinkt der Sauerstoffgehalt des Blutes, etwa bei einem Aufenthalt in großer Höhe, bilden bestimmte Zellen der Nierenrinde vermehrt das Hormon Erythropoetin (EPO). EPO gelangt mit dem Blut ins Knochenmark und regt dort die Vorläuferzellen der roten Blutkörperchen an, sich zu teilen und auszureifen. Bis die neuen roten Blutkörperchen im Blut erscheinen, vergehen einige Tage. Mehr rote Blutkörperchen können mehr Sauerstoff transportieren; steigt dadurch der Sauerstoffgehalt des Blutes, bildet die Niere wieder weniger EPO. Rote Blutkörperchen enthalten den Farbstoff Hämoglobin, für dessen Bildung Eisen benötigt wird. Fehlt Eisen, entstehen trotz hoher EPO-Spiegel nur wenige funktionsfähige rote Blutkörperchen. Wird EPO von außen zugeführt, wie beim Doping, steigt der Sauerstoffgehalt des Blutes über das gewohnte Maß, und die Niere drosselt ihre eigene Bildung.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei Eisenmangel kann der EPO-Spiegel hoch sein, ohne dass entsprechend mehr funktionsfähige rote Blutkörperchen entstehen.
+S Nach der Ankunft in großer Höhe steigt die Zahl der roten Blutkörperchen im Blut noch am selben Tag deutlich an.
+S Nach EPO-Doping bildet die Niere des Sportlers weniger eigenes EPO als zuvor.
+A nur I
+B* nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Der Text sagt, dass bei fehlendem Eisen trotz hoher EPO-Spiegel nur wenige funktionsfähige rote Blutkörperchen entstehen. II ist nicht ableitbar: Laut Text vergehen einige Tage, bis die neuen roten Blutkörperchen im Blut erscheinen. III ist ableitbar: Zugeführtes EPO hebt den Sauerstoffgehalt des Blutes, und dann drosselt die Niere laut Text ihre eigene Bildung. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, übersieht die Rückkopplung: Ein höherer Sauerstoffgehalt hemmt die körpereigene EPO-Bildung.
+c I ist ableitbar. Wer I streicht, nimmt an, viel EPO führe immer zu vielen roten Blutkörperchen; der Text nennt Eisen als zusätzliche Bedingung. II ist nicht ableitbar. Wer II mitzählt, setzt die schnelle Hormonantwort der Niere mit der langsamen Bildung neuer Zellen gleich.
+d II ist nicht ableitbar. Wer II mitzählt, setzt die schnelle Hormonantwort der Niere mit der langsamen Bildung neuer Zellen gleich.
+e I ist ableitbar. Wer I streicht, nimmt an, viel EPO führe immer zu vielen roten Blutkörperchen; der Text nennt Eisen als zusätzliche Bedingung. III ist ableitbar. Wer III streicht, übersieht die Rückkopplung: Ein höherer Sauerstoffgehalt hemmt die körpereigene EPO-Bildung.
+
+#MN3
+I MN3-cce9e6
+Y format:i-iii source:ai-checked
+X Bei körperlicher Belastung erzeugen die Muskeln Wärme. Steigt die Temperatur des Blutes, das durch das Gehirn fließt, aktiviert das Wärmezentrum im Zwischenhirn zwei Gegenmaßnahmen: Die Blutgefäße der Haut weiten sich, sodass mehr warmes Blut an die Körperoberfläche gelangt und Wärme an die Umgebung abgibt; außerdem geben die Schweißdrüsen Schweiß ab. Wärme entzieht der Haut vor allem der verdunstende Schweiß; Schweiß, der abtropft, kühlt kaum. Bei hoher Luftfeuchtigkeit verdunstet weniger Schweiß. Die Abgabe von Wärme über die Hautgefäße gelingt nur, solange die Umgebung kühler ist als die Haut. Mit dem Schweiß verliert der Körper Wasser und Kochsalz. Wird dieser Verlust nicht ersetzt, sinkt die Blutmenge, und das Herz kann weniger Blut zugleich in die Haut und in die arbeitenden Muskeln pumpen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei hoher Luftfeuchtigkeit gibt der Körper keine Wärme mehr über die Haut ab.
+S Wer stark schwitzt und dabei viel Wasser ohne Salz trinkt, beugt damit allen Folgen des Schweißverlusts vor.
+S Ist die Umgebung wärmer als die Haut, kühlt ein Sportler, dessen Schweiß abtropft, ebenso gut wie einer, dessen Schweiß verdunstet.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Der Text sagt nur, dass dann weniger Schweiß verdunstet; die Abgabe über die Hautgefäße bleibt möglich, solange die Umgebung kühler ist als die Haut. II ist nicht ableitbar: Laut Text verliert der Körper mit dem Schweiß Wasser und Kochsalz; reines Wasser ersetzt nur einen Teil davon, und über die Folgen eines Salzmangels sagt der Text nichts. III ist nicht ableitbar: Abtropfender Schweiß kühlt laut Text kaum, verdunstender entzieht der Haut Wärme. Keine der drei Aussagen ist ableitbar. Die drei Aussagen übertreiben, verallgemeinern oder widersprechen dem Text.
+a I ist nicht ableitbar. Wer I mitzählt, macht aus „weniger“ ein „gar nicht“ und übersieht den zweiten Weg der Wärmeabgabe.
+b II ist nicht ableitbar. Wer II mitzählt, übersieht, dass der Text zwei verlorene Stoffe nennt; „allen Folgen“ geht weit über den Text hinaus.
+c III ist nicht ableitbar. Wer III mitzählt, übersieht den Unterschied zwischen abtropfendem und verdunstendem Schweiß, den der Text ausdrücklich macht.
+d I ist nicht ableitbar. Wer I mitzählt, macht aus „weniger“ ein „gar nicht“ und übersieht den zweiten Weg der Wärmeabgabe. II ist nicht ableitbar. Wer II mitzählt, übersieht, dass der Text zwei verlorene Stoffe nennt; „allen Folgen“ geht weit über den Text hinaus.
+
+#MN1
+I MN1-36b1a1
+Y format:i-iii source:ai-checked
+X Die Bauchspeicheldrüse gibt nach einer Mahlzeit Insulin ins Blut ab. Insulin bindet an Rezeptoren auf Muskel- und Fettzellen. Daraufhin bauen diese Zellen Transportproteine für Glucose, die sogenannten GLUT4-Transporter, in ihre Zellmembran ein, und Glucose strömt aus dem Blut in die Zellen. Arbeitende Muskeln können GLUT4 auch ohne Insulin in die Membran einbauen: Die Kontraktion selbst löst diesen Einbau aus. Bei einem Typ-2-Diabetes sprechen die Zellen schlechter auf Insulin an; die Bauchspeicheldrüse bildet zunächst mehr Insulin, um das auszugleichen. Leberzellen nehmen Glucose über einen anderen Transporter auf, der nicht von Insulin gesteuert wird. In der Leber fördert Insulin vor allem die Speicherung von Glucose als Glykogen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein Muskel kann während der Arbeit Glucose aufnehmen, auch wenn wenig Insulin im Blut ist.
+S Insulin lässt Leberzellen GLUT4-Transporter in ihre Membran einbauen.
+S Zu Beginn eines Typ-2-Diabetes kann der Insulinspiegel höher sein als bei Gesunden.
+A nur I
+B* nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Laut Text löst die Kontraktion den Einbau von GLUT4 ohne Insulin aus. II ist nicht ableitbar: Leberzellen nehmen Glucose laut Text über einen anderen, nicht von Insulin gesteuerten Transporter auf. III ist ableitbar: Der Text sagt, dass die Bauchspeicheldrüse zunächst mehr Insulin bildet, um das schlechtere Ansprechen auszugleichen. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, verbindet Diabetes mit Insulinmangel; der Text beschreibt für den Anfang des Typ-2-Diabetes das Gegenteil.
+c I ist ableitbar. Wer I streicht, nimmt an, die Glucoseaufnahme des Muskels hänge immer an Insulin; der Text nennt die Kontraktion als zweiten Auslöser. II ist nicht ableitbar. Wer II mitzählt, überträgt den Mechanismus der Muskel- und Fettzellen auf die Leber.
+d II ist nicht ableitbar. Wer II mitzählt, überträgt den Mechanismus der Muskel- und Fettzellen auf die Leber.
+e I ist ableitbar. Wer I streicht, nimmt an, die Glucoseaufnahme des Muskels hänge immer an Insulin; der Text nennt die Kontraktion als zweiten Auslöser. III ist ableitbar. Wer III streicht, verbindet Diabetes mit Insulinmangel; der Text beschreibt für den Anfang des Typ-2-Diabetes das Gegenteil.
+
+#MN2
+I MN2-9f3431
+Y format:i-iii source:ai-checked
+X Der Blutdruck wird an Sinnesrezeptoren in der Wand der Halsschlagader gemessen, den Pressorezeptoren. Sie werden gedehnt, wenn der Druck steigt, und senden dann mehr Impulse an das Kreislaufzentrum im Hirnstamm. Mehr Impulse führen dort zu zwei Antworten: Der Parasympathikus wird aktiver und senkt die Herzfrequenz; der Sympathikus wird gehemmt, sodass sich die Blutgefäße weiten. Beides senkt den Blutdruck. Ausschlaggebend für diese Antwort ist allein, wie stark die Rezeptoren gedehnt werden. Fällt der Druck, etwa beim raschen Aufstehen aus der Hocke, werden die Rezeptoren weniger gedehnt und senden weniger Impulse; das Herz schlägt dann schneller, und die Gefäße verengen sich. Bis dieser Ausgleich greift, vergehen einige Herzschläge; in dieser Zeit kann einem kurz schwindlig werden.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Beim raschen Aufstehen werden die Pressorezeptoren stärker gedehnt.
+S Werden die Pressorezeptoren künstlich gedehnt, etwa durch Druck von außen, sinkt die Herzfrequenz.
+S Der kurze Schwindel beim Aufstehen entsteht, weil der Sympathikus zu stark aktiviert wird.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Beim Aufstehen fällt laut Text der Druck, die Rezeptoren werden weniger gedehnt. II ist ableitbar: Mehr Dehnung bedeutet laut Text mehr Impulse, mehr Parasympathikus und eine niedrigere Herzfrequenz. III ist nicht ableitbar: Der Text erklärt den Schwindel mit der Zeit, bis der Ausgleich greift; eine zu starke Aktivierung des Sympathikus nennt er nicht. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die Richtung: Gedehnt werden die Rezeptoren bei steigendem Druck. II ist ableitbar. Wer II streicht, übersieht, dass der Text die Antwort an die Dehnung der Rezeptoren knüpft, nicht an den tatsächlichen Blutdruck.
+c I ist nicht ableitbar. Wer I mitzählt, verwechselt die Richtung: Gedehnt werden die Rezeptoren bei steigendem Druck.
+d III ist nicht ableitbar. Wer III mitzählt, erfindet eine Ursache: Im Text fehlt der Ausgleich zunächst, er ist nicht zu stark.
+e II ist ableitbar. Wer II streicht, übersieht, dass der Text die Antwort an die Dehnung der Rezeptoren knüpft, nicht an den tatsächlichen Blutdruck.
+
+#MN3
+I MN3-b661bd
+Y format:i-iii source:ai-checked
+X Der Muskel gewinnt Energie für die Kontraktion aus ATP, das bei der Arbeit zu ADP abgebaut wird. Der Vorrat an ATP im Muskel reicht nur für wenige Sekunden. Kreatinphosphat kann seinen Phosphatrest sehr schnell auf ADP übertragen und so ATP zurückbilden; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. Danach stammt das ATP vor allem aus dem Abbau von Glucose. Ohne Sauerstoff wird Glucose nur bis zum Laktat abgebaut; das liefert schnell, aber wenig ATP. Mit Sauerstoff wird Glucose in den Mitochondrien vollständig abgebaut; das liefert viel mehr ATP je Glucose, ist aber langsamer. In der Erholungspause wird Kreatinphosphat mit ATP aus dem Abbau mit Sauerstoff wieder aufgefüllt; je weniger Sauerstoff dabei zur Verfügung steht, desto langsamer geht das.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S In den ersten Sekunden eines Sprints trägt Kreatinphosphat dazu bei, ATP zurückzubilden.
+S Der Abbau ohne Sauerstoff liefert je Glucose weniger ATP als der Abbau mit Sauerstoff.
+S Ist während der Pause die Sauerstoffversorgung gestört, füllt sich der Vorrat an Kreatinphosphat langsamer auf.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Der ATP-Vorrat reicht laut Text nur für wenige Sekunden, und Kreatinphosphat bildet ATP sehr schnell zurück; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. II ist ableitbar: Der Text sagt, dass der Abbau bis zum Laktat wenig, der vollständige Abbau viel mehr ATP je Glucose liefert. III ist ableitbar: Laut Text wird Kreatinphosphat umso langsamer aufgefüllt, je weniger Sauerstoff zur Verfügung steht. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, übersieht den letzten Satz, der das Auffüllen an den Sauerstoff bindet.
+b II ist ableitbar. Wer II streicht, verwechselt Geschwindigkeit und Ausbeute: Schneller heißt hier nicht ergiebiger.
+c I ist ableitbar. Wer I streicht, übersieht, dass der Text dem Kreatinphosphat gerade die ersten Sekunden maximaler Arbeit zuschreibt.
+e I ist ableitbar. Wer I streicht, übersieht, dass der Text dem Kreatinphosphat gerade die ersten Sekunden maximaler Arbeit zuschreibt. II ist ableitbar. Wer II streicht, verwechselt Geschwindigkeit und Ausbeute: Schneller heißt hier nicht ergiebiger. III ist ableitbar. Wer III streicht, übersieht den letzten Satz, der das Auffüllen an den Sauerstoff bindet.
+
+#MN4
+I MN4-812bfd
+Y format:i-iii source:ai-checked
+X Eisen wird im Zwölffingerdarm aufgenommen. Die Darmzellen geben es über das Transportprotein Ferroportin an das Blut weiter. Die Leber bildet das Hormon Hepcidin. Hepcidin bindet an Ferroportin und lässt es abbauen; dann bleibt das Eisen in den Darmzellen und geht mit ihnen verloren, wenn sie nach wenigen Tagen abgestoßen werden. Die Leber bildet mehr Hepcidin, wenn viel Eisen im Blut ist und wenn eine Entzündung abläuft. Nach sehr langen, harten Belastungen steigt der Hepcidinspiegel für einige Stunden an. Bei Eisenmangel und wenn viele neue rote Blutkörperchen gebildet werden, sinkt der Hepcidinspiegel. Der Körper hat keinen geregelten Weg, überschüssiges Eisen auszuscheiden; die Menge im Körper wird deshalb fast nur über die Aufnahme gesteuert.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Hepcidin hemmt die Aufnahme von Eisen aus der Nahrung in die Darmzellen.
+S Eisen, das einige Stunden nach einem sehr langen, harten Lauf aufgenommen wird, gelangt schlechter ins Blut als zu anderen Zeiten.
+S Eine Entzündung senkt den Hepcidinspiegel.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text wirkt Hepcidin am Ferroportin, also bei der Weitergabe aus den Darmzellen ins Blut; über die Aufnahme in die Darmzellen sagt der Text nichts. II ist ableitbar: Nach solchen Belastungen steigt der Hepcidinspiegel für einige Stunden, und Hepcidin lässt Ferroportin abbauen. III ist nicht ableitbar: Der Text nennt die Entzündung als Auslöser für mehr Hepcidin. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, verlegt den Angriffspunkt: Das Eisen gelangt in die Darmzellen, bleibt aber dort. II ist ableitbar. Wer II streicht, verbindet die beiden Textstellen nicht: Belastung → mehr Hepcidin → weniger Ferroportin.
+c I ist nicht ableitbar. Wer I mitzählt, verlegt den Angriffspunkt: Das Eisen gelangt in die Darmzellen, bleibt aber dort.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt die beiden Listen: Gesenkt wird Hepcidin bei Eisenmangel und starker Blutbildung.
+e II ist ableitbar. Wer II streicht, verbindet die beiden Textstellen nicht: Belastung → mehr Hepcidin → weniger Ferroportin.
+
+#MN2
+I MN2-4ad57e
+Y format:i-iii source:ai-checked
+X Das Hormon ADH (Adiuretin) wird im Hypothalamus gebildet und von der Hirnanhangsdrüse ins Blut abgegeben. Fühler im Hypothalamus messen die Konzentration gelöster Teilchen im Blut. Steigt sie, etwa weil ein Läufer viel Wasser verschwitzt hat, wird mehr ADH ausgeschüttet. ADH lässt in den Sammelrohren der Niere Wasserkanäle in die Zellmembran einbauen, sodass mehr Wasser aus dem Harn ins Blut zurückkehrt. Die Harnmenge nimmt dann ab, und der Harn wird dunkler. Gleichzeitig entsteht Durst. Sinkt die Konzentration, weil viel Wasser getrunken wurde, wird ADH gedrosselt, und die Niere scheidet viel hellen, verdünnten Harn aus. Alkohol hemmt die Ausschüttung von ADH. Die Ausschüttung von ADH ändert sich innerhalb von Minuten.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach Alkoholgenuss scheidet die Niere mehr Wasser aus, als es ohne Alkohol bei gleicher Trinkmenge der Fall wäre.
+S Bei einem Läufer, der viel geschwitzt und nichts getrunken hat, ist der Harn dunkler als vor dem Lauf.
+S Ohne ADH können die Zellen der Sammelrohre überhaupt kein Wasser mehr aufnehmen.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: Alkohol hemmt laut Text die Ausschüttung von ADH; weniger ADH heißt weniger Wasserkanäle und mehr Harn. II ist ableitbar: Der Schweißverlust erhöht die Teilchenkonzentration, ADH steigt, und der Harn wird laut Text dunkler. III ist nicht ableitbar: Der Text sagt, dass ADH zusätzliche Wasserkanäle einbauen lässt und mehr Wasser zurückkehrt; ob ohne ADH gar kein Wasser zurückkehrt, sagt er nicht. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, übersieht, dass der Text genau diesen Fall als Beispiel nennt.
+b I ist ableitbar. Wer I streicht, verfolgt die Kette nicht bis zur Niere: Hemmung von ADH wirkt wie viel Trinken.
+d II ist ableitbar. Wer II streicht, übersieht, dass der Text genau diesen Fall als Beispiel nennt. III ist nicht ableitbar. Wer III mitzählt, macht aus „mehr“ mit ADH ein „gar nicht“ ohne ADH.
+e III ist nicht ableitbar. Wer III mitzählt, macht aus „mehr“ mit ADH ein „gar nicht“ ohne ADH.
+
+#MN1
+I MN1-f42f82
+Y format:i-iii source:ai-checked
+X Die Skelettmuskulatur enthält zwei Haupttypen von Fasern. Typ-I-Fasern ziehen sich langsam zusammen, ermüden kaum, enthalten viele Mitochondrien und viel Myoglobin, das ihnen eine rote Farbe gibt. Sie gewinnen ihre Energie überwiegend mit Sauerstoff. Typ-II-Fasern ziehen sich schnell und kräftig zusammen, ermüden aber rasch; sie enthalten weniger Mitochondrien und gewinnen einen großen Teil ihrer Energie ohne Sauerstoff. Bei geringer Kraft setzt das Nervensystem zuerst die Typ-I-Fasern ein; Typ-II-Fasern kommen erst hinzu, wenn mehr Kraft gebraucht wird. Wie viele Fasern welchen Typs ein Muskel hat, ist zu einem großen Teil angeboren. Durch Ausdauertraining nehmen in beiden Typen die Mitochondrien zu. Bei Sprintern überwiegen oft die Typ-II-Fasern, bei Marathonläufern die Typ-I-Fasern.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Durch Ausdauertraining werden Typ-II-Fasern zu Typ-I-Fasern.
+S Bei einer Bewegung, die nur wenig Kraft erfordert, arbeiten vor allem Typ-I-Fasern.
+S Ein Muskel mit vielen Typ-II-Fasern sieht röter aus als einer mit vielen Typ-I-Fasern.
+A nur I
+B* nur II
+C nur I und II
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Der Text sagt nur, dass in beiden Typen die Mitochondrien zunehmen; von einer Umwandlung der Fasertypen ist nicht die Rede. II ist ableitbar: Bei geringer Kraft setzt das Nervensystem laut Text zuerst die Typ-I-Fasern ein. III ist nicht ableitbar: Die rote Farbe kommt laut Text vom Myoglobin, das in den Typ-I-Fasern reichlich vorkommt; über den Myoglobingehalt der Typ-II-Fasern sagt der Text nichts, eine stärkere Rotfärbung der Typ-II-Fasern ist also nicht belegt. Ableitbar ist also nur II.
+a I ist nicht ableitbar. Wer I mitzählt, deutet mehr Mitochondrien als Typwechsel; der Text nennt die Verteilung sogar zu einem großen Teil angeboren. II ist ableitbar. Wer II streicht, übersieht die Reihenfolge der Rekrutierung, die der Text beschreibt.
+c I ist nicht ableitbar. Wer I mitzählt, deutet mehr Mitochondrien als Typwechsel; der Text nennt die Verteilung sogar zu einem großen Teil angeboren.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt die Fasertypen.
+e II ist ableitbar. Wer II streicht, übersieht die Reihenfolge der Rekrutierung, die der Text beschreibt.
+
+#MN3
+I MN3-cc3bed
+Y format:i-iii source:ai-checked
+X Der Sauerstoff wird im Blut an Hämoglobin gebunden. Wie viel Sauerstoff Hämoglobin bindet, hängt vom Sauerstoffdruck seiner Umgebung ab: In der Lunge ist der Druck hoch, das Hämoglobin wird fast vollständig beladen; im Gewebe ist er niedrig, und Sauerstoff wird abgegeben. Zusätzlich gilt: Je saurer das Blut und je höher seine Temperatur ist, desto leichter gibt Hämoglobin bei gleichem Sauerstoffdruck Sauerstoff ab. In einem arbeitenden Muskel entstehen Kohlendioxid und Säure, und die Temperatur steigt. Myoglobin im Muskel bindet Sauerstoff schon bei sehr niedrigem Druck fest und gibt ihn erst ab, wenn der Druck in der Muskelzelle sehr stark fällt. So dient Myoglobin als kleiner Speicher für Phasen, in denen die Zufuhr kurz stockt.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein arbeitender Muskel erhält bei gleichem Sauerstoffdruck mehr Sauerstoff vom Hämoglobin als ein ruhender.
+S Myoglobin hält Sauerstoff bei einem Druck noch fest, bei dem Hämoglobin ihn schon abgibt.
+S Fieber verschlechtert die Abgabe von Sauerstoff an das Gewebe.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: Im arbeitenden Muskel ist es laut Text saurer und wärmer, und unter diesen Bedingungen gibt Hämoglobin leichter Sauerstoff ab. II ist ableitbar: Hämoglobin gibt laut Text bei niedrigem Druck im Gewebe ab, Myoglobin bindet schon bei sehr niedrigem Druck fest. III ist nicht ableitbar: Eine höhere Temperatur erleichtert laut Text die Sauerstoffabgabe bei gleichem Sauerstoffdruck. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, vergleicht die beiden Farbstoffe nicht; der Text stellt sie bewusst nebeneinander.
+b I ist ableitbar. Wer I streicht, verbindet die allgemeine Regel nicht mit dem Beispiel des arbeitenden Muskels.
+d II ist ableitbar. Wer II streicht, vergleicht die beiden Farbstoffe nicht; der Text stellt sie bewusst nebeneinander. III ist nicht ableitbar. Wer III mitzählt, deutet „Fieber“ als Störung, obwohl die Regel des Textes eine bessere Abgabe vorhersagt.
+e III ist nicht ableitbar. Wer III mitzählt, deutet „Fieber“ als Störung, obwohl die Regel des Textes eine bessere Abgabe vorhersagt.
+
+#MN4
+I MN4-503f60
+Y format:i-iii source:ai-checked
+X Asthma ist eine Erkrankung, bei der sich die Muskulatur der Bronchien verkrampft und die Schleimhaut entzündet anschwillt. Beides verengt die Atemwege, vor allem das Ausatmen fällt schwer. Rasch wirksame Beta-2-Sympathomimetika binden an Rezeptoren der Bronchialmuskulatur und entspannen sie innerhalb von Minuten; gegen die Entzündung wirken sie nicht. Kortisonhaltige Sprays hemmen die Entzündung; ihre Wirkung baut sich über Tage auf und lässt einen akuten Anfall nicht sofort abklingen. Bei manchen Menschen löst Anstrengung einen Anfall aus, besonders in kalter, trockener Luft. Wer ein rasch wirksames Beta-2-Sympathomimetikum kurz vor der Belastung inhaliert, kann einem solchen Anfall vorbeugen. Die Engstellung lässt sich mit einem Messgerät erfassen, das die Luftmenge in der ersten Sekunde des Ausatmens bestimmt.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Kortisonhaltige Sprays eignen sich nach dem Text gut, um einen akuten Anfall rasch zu beenden.
+S Beta-2-Sympathomimetika lassen die Schwellung der Schleimhaut abklingen.
+S Eine Läuferin mit anstrengungsbedingtem Asthma kann vor einem Wintertraining mit einem Beta-2-Wirkstoff einem Anfall vorbeugen.
+A nur I
+B nur II
+C* nur III
+D nur I und III
+E nur II und III
+L I ist nicht ableitbar: Laut Text baut sich ihre Wirkung über Tage auf und lässt einen akuten Anfall nicht sofort abklingen. II ist nicht ableitbar: Der Text sagt ausdrücklich, dass sie gegen die Entzündung nicht wirken; sie entspannen nur die Muskulatur. III ist ableitbar: Der Text nennt kalte, trockene Luft als Verstärker und die Inhalation kurz vor der Belastung als Vorbeugung. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, hält das entzündungshemmende Mittel auch für das schnell wirkende. III ist ableitbar. Wer III streicht, übersieht, dass der Text die Vorbeugung ausdrücklich nennt.
+b II ist nicht ableitbar. Wer II mitzählt, schreibt dem Wirkstoff auch eine Wirkung auf die Entzündung zu. III ist ableitbar. Wer III streicht, übersieht, dass der Text die Vorbeugung ausdrücklich nennt.
+d I ist nicht ableitbar. Wer I mitzählt, hält das entzündungshemmende Mittel auch für das schnell wirkende.
+e II ist nicht ableitbar. Wer II mitzählt, schreibt dem Wirkstoff auch eine Wirkung auf die Entzündung zu.
+
+#MN4
+I MN4-09cb48
+Y format:i-iii source:ai-checked
+X Im Blut liegt Natrium in einer recht festen Konzentration vor. Wasser verteilt sich zwischen Blut und Zellen so, dass die Konzentration gelöster Teilchen innen und außen gleich wird. Sinkt die Natriumkonzentration im Blut, strömt deshalb Wasser in die Zellen, und die Zellen schwellen an. Für die meisten Organe ist das harmlos; im Gehirn dagegen ist der Platz durch den Schädel begrenzt, und eine Schwellung kann Kopfschmerz, Verwirrtheit und Krampfanfälle auslösen. Bei langen Wettkämpfen wie einem Marathon verliert der Körper mit dem Schweiß Wasser und Natrium. Trinkt ein Läufer dabei deutlich mehr reines Wasser, als er verschwitzt und über die Niere ausscheidet, sinkt die Natriumkonzentration im Blut. Bei langsamen Läufern, die lange unterwegs sind und an jeder Station trinken, kommt das häufiger vor als bei schnellen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Trinkt ein Läufer während des Rennens deutlich mehr reines Wasser, als er verschwitzt und ausscheidet, können seine Gehirnzellen anschwellen.
+S Eine Schwellung der Zellen ist in allen Organen gleich gefährlich.
+S Bei schnellen Läufern kann die Natriumkonzentration im Blut während eines Marathons nicht zu stark sinken.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Mehr Wasser als Verlust senkt laut Text die Natriumkonzentration, dann strömt Wasser in die Zellen, auch im Gehirn. II ist nicht ableitbar: Der Text nennt sie für die meisten Organe harmlos und im Gehirn gefährlich, weil der Schädel den Platz begrenzt. III ist nicht ableitbar: Der Text sagt nur, dass der Abfall bei langsamen Läufern häufiger vorkommt; ausgeschlossen ist er bei schnellen nicht. Ableitbar ist also nur I. Häufigkeitsangaben und Einschränkungen im Text sind die Stellen, an denen II und III scheitern.
+b I ist ableitbar. Wer I streicht, hält Trinken grundsätzlich für schützend; der Text beschreibt gerade das Zuviel als Ursache. II ist nicht ableitbar. Wer II mitzählt, übersieht den Unterschied, den der Text zwischen dem Gehirn und den meisten anderen Organen macht.
+c II ist nicht ableitbar. Wer II mitzählt, übersieht den Unterschied, den der Text zwischen dem Gehirn und den meisten anderen Organen macht.
+d III ist nicht ableitbar. Wer III mitzählt, macht aus „häufiger bei den einen“ ein „nie bei den anderen“.
+e I ist ableitbar. Wer I streicht, hält Trinken grundsätzlich für schützend; der Text beschreibt gerade das Zuviel als Ursache.
+
+#MN2
+I MN2-8494ec
+Y format:i-iii source:ai-checked
+X Im Muskel liegen Muskelspindeln, kleine Sinnesorgane, die messen, wie stark der Muskel gedehnt wird. Wird ein Muskel plötzlich gedehnt, etwa wenn der Arzt mit dem Reflexhammer auf die Sehne unterhalb der Kniescheibe schlägt, senden die Spindeln Impulse über eine Nervenfaser ins Rückenmark. Dort ist diese Faser direkt mit der Nervenzelle verschaltet, die denselben Muskel ansteuert; der Muskel zieht sich zusammen, und der Unterschenkel schnellt nach vorn. Gleichzeitig wird über eine zwischengeschaltete Nervenzelle der Gegenspieler gehemmt, sodass er der Bewegung nicht entgegenwirkt. Für die Auslösung des Reflexes wird das Gehirn nicht gebraucht; es erfährt über aufsteigende Bahnen nur, dass er abgelaufen ist. Ähnliche Reflexe sichern beim Laufen die Stellung der Gelenke.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ist die Verbindung zwischen Rückenmark und Gehirn unterbrochen, fällt der Kniesehnenreflex aus.
+S Beim Kniesehnenreflex wird der Gegenspieler über dieselbe Nervenzelle aktiviert wie der gedehnte Muskel.
+S Sind die Nervenfasern von den Muskelspindeln zum Rückenmark durchtrennt, bleibt der Reflex aus, obwohl die Sehne getroffen wird.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text wird das Gehirn für die Auslösung nicht gebraucht; der Reflex wird im Rückenmark verschaltet. II ist nicht ableitbar: Der Gegenspieler wird laut Text über eine zwischengeschaltete Nervenzelle gehemmt, nicht aktiviert. III ist ableitbar: Die Impulse der Spindeln erreichen das Rückenmark laut Text über diese Fasern; ohne sie wird die ansteuernde Nervenzelle nicht erregt. Ableitbar ist also nur III. Es genügt, die Kette Spindel → Faser → Rückenmark → Muskel zu verfolgen.
+a I ist nicht ableitbar. Wer I mitzählt, nimmt an, jede Bewegung brauche einen Befehl des Gehirns. III ist ableitbar. Wer III streicht, übersieht, dass der Schlag auf die Sehne nur über die Spindel und ihre Faser wirkt.
+c I ist nicht ableitbar. Wer I mitzählt, nimmt an, jede Bewegung brauche einen Befehl des Gehirns.
+d II ist nicht ableitbar. Wer II mitzählt, überliest „gehemmt“ und den Umweg über die zwischengeschaltete Zelle.
+e III ist ableitbar. Wer III streicht, übersieht, dass der Schlag auf die Sehne nur über die Spindel und ihre Faser wirkt.
+
+#MN3
+I MN3-f33c91
+Y format:i-iii source:ai-checked
+X Während des Tages wird in den Nervenzellen des Gehirns ATP verbraucht. Dabei entsteht Adenosin, das sich zwischen den Zellen anreichert. Adenosin bindet an eigene Rezeptoren und dämpft die Aktivität der Nervenzellen; mit steigendem Spiegel nimmt die Müdigkeit zu. Im Schlaf wird Adenosin wieder abgebaut. Koffein ähnelt Adenosin im Bau. Es besetzt dessen Rezeptoren, ohne sie zu aktivieren, und verdrängt so das Adenosin. Dadurch wird die Müdigkeit für einige Stunden weniger gespürt, obwohl das Adenosin weiter vorhanden ist. Lässt die Wirkung des Koffeins nach, trifft das angesammelte Adenosin wieder auf freie Rezeptoren. Wer täglich viel Koffein zu sich nimmt, bildet mehr Adenosinrezeptoren.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Koffein beschleunigt den Abbau von Adenosin.
+S Nach dem Abklingen der Koffeinwirkung kann die Müdigkeit wieder stärker gespürt werden.
+S Wer nach einem langen Tag ohne Schlaf Koffein trinkt, hat trotzdem viel Adenosin zwischen seinen Nervenzellen.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Der Text sagt, dass das Adenosin unter Koffein weiter vorhanden ist; abgebaut wird es im Schlaf. II ist ableitbar: Das angesammelte Adenosin trifft laut Text dann wieder auf freie Rezeptoren und dämpft die Nervenzellen. III ist ableitbar: Adenosin reichert sich laut Text über den Tag an und wird im Schlaf abgebaut; Koffein verdrängt es nur vom Rezeptor. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt das Verdrängen vom Rezeptor mit dem Abbau des Stoffes. II ist ableitbar. Wer II streicht, übersieht, dass Koffein die Ansammlung nicht verhindert, sondern nur verdeckt. III ist ableitbar. Wer III streicht, schließt von der geringeren Müdigkeit auf weniger Adenosin; der Text trennt das Spüren der Müdigkeit vom Stoff selbst.
+b III ist ableitbar. Wer III streicht, schließt von der geringeren Müdigkeit auf weniger Adenosin; der Text trennt das Spüren der Müdigkeit vom Stoff selbst.
+c II ist ableitbar. Wer II streicht, übersieht, dass Koffein die Ansammlung nicht verhindert, sondern nur verdeckt.
+e I ist nicht ableitbar. Wer I mitzählt, verwechselt das Verdrängen vom Rezeptor mit dem Abbau des Stoffes.
+
+#MN2
+I MN2-b31a4a
+Y format:i-iii source:ai-checked
+X Der Calciumspiegel im Blut wird eng geregelt, weil Nerven und Muskeln auf Änderungen empfindlich reagieren. Sinkt er, geben die Nebenschilddrüsen Parathormon ab. Parathormon löst Calcium aus dem Knochen, verringert die Ausscheidung von Calcium über die Niere und regt die Niere an, Vitamin D in seine wirksame Form umzuwandeln. Wirksames Vitamin D steigert die Aufnahme von Calcium aus dem Darm. Steigt der Calciumspiegel, wird weniger Parathormon abgegeben. Vitamin D entsteht zum größten Teil in der Haut, wenn sie Sonnenlicht ausgesetzt ist; in den Wintermonaten reicht das Licht in Mitteleuropa dafür oft nicht aus. Ohne wirksames Vitamin D wird aus der Nahrung nur wenig Calcium aufgenommen.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ist die Umwandlung von Vitamin D in der Niere gestört, kann die Aufnahme von Calcium aus dem Darm sinken, obwohl genügend Vitamin D in der Haut gebildet wird.
+S Ein dauerhaft erhöhter Parathormonspiegel kann dem Knochen Calcium entziehen.
+S Bei einem Hallensportler, der im Winter kaum ins Freie kommt, kann weniger Vitamin D in der Haut entstehen als im Sommer.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Die Umwandlung in die wirksame Form findet laut Text in der Niere statt, und erst die wirksame Form steigert die Aufnahme. II ist ableitbar: Parathormon löst laut Text Calcium aus dem Knochen. III ist ableitbar: Vitamin D entsteht laut Text vor allem durch Sonnenlicht auf der Haut, und im Winter reicht das Licht oft nicht aus. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, hält „kann“ für zu stark; der Text deckt eine mögliche Abnahme.
+b II ist ableitbar. Wer II streicht, sieht nur die Wirkung auf den Blutspiegel, nicht ihre Quelle.
+c I ist ableitbar. Wer I streicht, übersieht, dass das Vitamin D der Haut erst in der Niere wirksam wird.
+e I ist ableitbar. Wer I streicht, übersieht, dass das Vitamin D der Haut erst in der Niere wirksam wird. II ist ableitbar. Wer II streicht, sieht nur die Wirkung auf den Blutspiegel, nicht ihre Quelle. III ist ableitbar. Wer III streicht, hält „kann“ für zu stark; der Text deckt eine mögliche Abnahme.
+
+#MN1
+I MN1-cee5ce
+Y format:i-iii source:ai-checked
+X Gelenkknorpel überzieht die Enden der Knochen und hat keine eigenen Blutgefäße. Er wird von der Gelenkflüssigkeit ernährt, die den Gelenkspalt füllt. Bei Belastung wird der Knorpel zusammengedrückt wie ein Schwamm und gibt Flüssigkeit ab; bei Entlastung saugt er frische Flüssigkeit mit Nährstoffen wieder auf. Ein Wechsel von Belastung und Entlastung, wie beim Gehen oder Radfahren, versorgt ihn daher besser als langes Stillhalten oder lange Dauerbelastung in einer Haltung. Die Knorpelzellen teilen sich beim Erwachsenen kaum noch. Schäden am Knorpel heilen deshalb schlecht; größere Defekte füllt der Körper, wenn überhaupt, mit einem weniger belastbaren Ersatzgewebe aus. Bei Bewegung verteilt sich die Gelenkflüssigkeit außerdem gleichmäßiger im Gelenk.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Wer viele Stunden in derselben Haltung steht, versorgt seinen Knorpel besonders gut, weil er ihn dauerhaft belastet.
+S Größere Knorpeldefekte heilen beim Erwachsenen mit gleichwertigem Knorpel aus.
+S Knorpel wird über die Blutgefäße des angrenzenden Knochens ernährt.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Der Text nennt den Wechsel von Belastung und Entlastung als günstig und lange Dauerbelastung in einer Haltung als ungünstig. II ist nicht ableitbar: Laut Text füllt der Körper größere Defekte, wenn überhaupt, mit einem weniger belastbaren Ersatzgewebe. III ist nicht ableitbar: Der Text nennt die Gelenkflüssigkeit als Quelle der Ernährung; Blutgefäße des Knochens erwähnt er nicht. Keine der drei Aussagen ist ableitbar. Gerade beim Format I–III ist „keine der drei“ eine echte Möglichkeit.
+a I ist nicht ableitbar. Wer I mitzählt, deutet „Belastung“ als das Entscheidende und übersieht den Wechsel.
+b II ist nicht ableitbar. Wer II mitzählt, setzt „ausgefüllt“ mit „gleichwertig geheilt“ gleich.
+c III ist nicht ableitbar. Wer III mitzählt, ergänzt eine Versorgung, die der Text nicht nennt.
+d II ist nicht ableitbar. Wer II mitzählt, setzt „ausgefüllt“ mit „gleichwertig geheilt“ gleich. III ist nicht ableitbar. Wer III mitzählt, ergänzt eine Versorgung, die der Text nicht nennt.
+
+#MN4
+I MN4-ce2fd4
+Y format:i-iii source:ai-checked
+X Bei sehr harter, ungewohnter Muskelarbeit, etwa einem ersten langen Bergablauf, können Muskelfasern beschädigt werden. Aus beschädigten Fasern treten Bestandteile ins Blut über, darunter das Enzym Kreatinkinase (CK) und der Muskelfarbstoff Myoglobin. Ein erhöhter CK-Wert im Blut zeigt deshalb an, dass Muskelgewebe geschädigt wurde; über die Ursache sagt er nichts, denn auch eine Verletzung oder eine Spritze in den Muskel lassen ihn ansteigen. Myoglobin wird über die Niere ausgeschieden und kann den Harn bräunlich färben. In großen Mengen kann es die feinen Kanäle der Niere verstopfen, besonders wenn zugleich wenig getrunken wurde. Bergablaufen belastet die Muskeln stärker beim Bremsen als beim Anheben des Körpers.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein erhöhter CK-Wert beweist, dass ein Patient zuvor hart trainiert hat.
+S Bräunlicher Harn nach einem ersten langen Bergablauf kann auf Myoglobin aus geschädigten Muskelfasern hinweisen.
+S Wer nach einer solchen Belastung wenig trinkt, hat ein höheres Risiko, dass Myoglobin die Nierenkanäle verstopft.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text sagt der CK-Wert über die Ursache nichts; auch eine Verletzung oder eine Spritze erhöhen ihn. II ist ableitbar: Beim ungewohnten Bergablaufen können Fasern geschädigt werden, und ausgeschiedenes Myoglobin kann den Harn laut Text bräunlich färben. III ist ableitbar: Der Text nennt geringes Trinken ausdrücklich als Umstand, der das Verstopfen begünstigt. Ableitbar sind also II und III.
+a III ist ableitbar. Wer III streicht, überliest den Nachsatz „besonders wenn zugleich wenig getrunken wurde“.
+b II ist ableitbar. Wer II streicht, verbindet die Schädigung der Fasern nicht mit der Ausscheidung über die Niere.
+d I ist nicht ableitbar. Wer I mitzählt, kehrt den Schluss um: Training kann CK erhöhen, ein hoher CK-Wert beweist aber kein Training.
+e II ist ableitbar. Wer II streicht, verbindet die Schädigung der Fasern nicht mit der Ausscheidung über die Niere. III ist ableitbar. Wer III streicht, überliest den Nachsatz „besonders wenn zugleich wenig getrunken wurde“.
+
+#MN3
+I MN3-613de2
+Y format:i-iii source:ai-checked
+X Arbeitet ein Muskel sehr intensiv, baut er Glucose teilweise ohne Sauerstoff ab, und es entsteht Laktat. Laktat ist kein reines Abfallprodukt. Es gelangt ins Blut und wird von anderen Geweben aufgenommen: Herzmuskel und weniger stark beanspruchte Skelettmuskeln verwerten es mit Sauerstoff zur Energiegewinnung. Die Leber baut aus Laktat wieder Glucose auf, die über das Blut zu den Muskeln zurückkehren kann. Der Blutlaktatwert ergibt sich daraus, wie viel Laktat in das Blut gelangt und wie viel daraus aufgenommen wird. Bei leichter Belastung halten sich beide die Waage; erst wenn die Bildung die Aufnahme übersteigt, steigt der Wert an. Auch in Ruhe ist immer etwas Laktat im Blut.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein gleichbleibender Blutlaktatwert schließt nicht aus, dass die Muskeln Laktat bilden.
+S Das Herz kann Laktat aus der arbeitenden Beinmuskulatur als Energiequelle nutzen.
+S Die Leber baut Laktat zu Kohlendioxid und Wasser ab.
+A nur I
+B nur II
+C* nur I und II
+D nur I und III
+E I, II und III
+L I ist ableitbar: Laut Text halten sich bei leichter Belastung Bildung und Aufnahme die Waage; der Wert bleibt gleich, obwohl Laktat entsteht. II ist ableitbar: Laktat gelangt ins Blut, und der Herzmuskel verwertet es laut Text mit Sauerstoff. III ist nicht ableitbar: Für die Leber nennt der Text den Aufbau von Glucose aus Laktat, keinen Abbau zu Kohlendioxid und Wasser; die Verwertung mit Sauerstoff schreibt er Herz und Skelettmuskeln zu. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, hält Laktat für ein reines Abfallprodukt, was der Text ausdrücklich verneint.
+b I ist ableitbar. Wer I streicht, setzt den Blutwert mit der Bildung gleich und übersieht die Aufnahme.
+d II ist ableitbar. Wer II streicht, hält Laktat für ein reines Abfallprodukt, was der Text ausdrücklich verneint. III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rolle der Leber mit der des Herzens.
+e III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rolle der Leber mit der des Herzens.
+
+#MN2
+I MN2-d510f1
+Y format:i-iii source:ai-checked
+X Bei körperlicher oder seelischer Belastung bildet der Hypothalamus das Hormon CRH. CRH regt die Hirnanhangsdrüse an, ACTH abzugeben, und ACTH lässt die Nebennierenrinde Cortisol ausschütten. Cortisol stellt Energie bereit, indem es in der Leber die Neubildung von Glucose fördert. Es dämpft außerdem Entzündungen. Zugleich hemmt Cortisol die Abgabe von CRH und ACTH; so begrenzt es seine eigene Ausschüttung. Wird einem Patienten über Wochen ein cortisolähnlicher Wirkstoff gegeben, sinken Bildung und Blutspiegel von ACTH, und die Nebennierenrinde bildet sich zurück. Wird der Wirkstoff dann plötzlich abgesetzt, kann die zurückgebildete Nebennierenrinde zunächst nicht genug Cortisol herstellen. Der Cortisolspiegel ist am frühen Morgen am höchsten und am späten Abend am niedrigsten.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach wochenlanger Gabe eines cortisolähnlichen Wirkstoffs ist der ACTH-Spiegel niedriger als vor der Behandlung.
+S Cortisol fördert Entzündungen, damit der Körper sich gegen Erreger wehrt.
+S Ein Mangel an CRH erhöht den Cortisolspiegel.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Laut Text sinken Bildung und Blutspiegel von ACTH unter dem Wirkstoff, weil er wie Cortisol die Abgabe hemmt. II ist nicht ableitbar: Der Text sagt, dass Cortisol Entzündungen dämpft. III ist nicht ableitbar: Weniger CRH bedeutet laut Kette weniger ACTH und damit weniger Cortisol. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, übersieht, dass der Wirkstoff in die Rückkopplung eingreift wie das körpereigene Cortisol. II ist nicht ableitbar. Wer II mitzählt, ergänzt eine Abwehrlogik, die dem Text widerspricht.
+c II ist nicht ableitbar. Wer II mitzählt, ergänzt eine Abwehrlogik, die dem Text widerspricht.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rückkopplung (Cortisol hemmt CRH) mit der Wirkrichtung der Kette (CRH fördert Cortisol).
+e I ist ableitbar. Wer I streicht, übersieht, dass der Wirkstoff in die Rückkopplung eingreift wie das körpereigene Cortisol.
+
+#MN3
+I MN3-93287a
+Y format:i-iii source:ai-checked
+X Blutplättchen bilden bei einer Verletzung einen ersten Pfropf. Sie aktivieren sich dabei gegenseitig mit dem Botenstoff Thromboxan, den sie mit Hilfe des Enzyms Cyclooxygenase herstellen. Acetylsalicylsäure (ASS) blockiert dieses Enzym dauerhaft: Ein einmal getroffenes Blutplättchen kann bis zum Ende seiner Lebensdauer von etwa zehn Tagen kein Thromboxan mehr bilden, weil es keinen Zellkern hat und das Enzym nicht neu herstellen kann. Die Wirkung einer Tablette endet daher nicht, wenn der Wirkstoff aus dem Blut verschwunden ist, sondern erst, wenn genügend neue Blutplättchen gebildet worden sind. Die Gefäßwand stellt mit demselben Enzym einen Stoff her, der die Plättchen hemmt; ihre Zellen haben einen Zellkern und bilden gehemmtes Enzym innerhalb von Stunden neu.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Die Wirkung einer ASS-Tablette auf die Blutplättchen endet, sobald der Wirkstoff aus dem Blut verschwunden ist.
+S ASS verhindert, dass Blutplättchen gebildet werden.
+S Einen Tag nach einer ASS-Tablette kann die Gefäßwand ihren hemmenden Stoff wieder bilden, während die getroffenen Blutplättchen weiterhin kein Thromboxan bilden.
+A nur I
+B* nur III
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Der Text sagt ausdrücklich, dass die Wirkung erst endet, wenn genügend neue Blutplättchen gebildet worden sind. II ist nicht ableitbar: Laut Text hemmt ASS ein Enzym in vorhandenen Plättchen; eine Hemmung ihrer Neubildung beschreibt der Text nicht. III ist ableitbar: Die Zellen der Gefäßwand bilden das Enzym laut Text innerhalb von Stunden neu; die getroffenen Plättchen können es bis zum Ende ihrer Lebensdauer von etwa zehn Tagen nicht ersetzen. Ableitbar ist also nur III.
+a I ist nicht ableitbar. Wer I mitzählt, setzt die Verweildauer des Wirkstoffs mit der Dauer der Wirkung gleich. III ist ableitbar. Wer III streicht, vergleicht die beiden Zeitangaben nicht: Stunden für die Gefäßwand, Tage für die Plättchen.
+c I ist nicht ableitbar. Wer I mitzählt, setzt die Verweildauer des Wirkstoffs mit der Dauer der Wirkung gleich.
+d II ist nicht ableitbar. Wer II mitzählt, verwechselt die Funktion der Plättchen mit ihrer Bildung.
+e III ist ableitbar. Wer III streicht, vergleicht die beiden Zeitangaben nicht: Stunden für die Gefäßwand, Tage für die Plättchen.
+
+#MN1
+I MN1-06a616
+Y format:i-iii source:ai-checked
+X In den Lungenbläschen findet der Gasaustausch statt. Ihre Innenseite ist von einem dünnen Flüssigkeitsfilm bedeckt. Die Oberflächenspannung dieses Films zieht die Bläschen zusammen und würde besonders kleine Bläschen beim Ausatmen zusammenfallen lassen. Bestimmte Zellen der Bläschenwand bilden deshalb eine Mischung aus Fetten und Eiweißen, das Surfactant, das sich auf den Film legt und die Oberflächenspannung senkt. Dadurch bleiben die Bläschen offen, und das Einatmen erfordert weniger Kraft. Diese Zellen nehmen ihre Arbeit erst in den letzten Wochen vor der Geburt vollständig auf. Sehr früh geborene Kinder haben deshalb oft zu wenig Surfactant und müssen beim Atmen viel Kraft aufwenden. Bei Erwachsenen wird Surfactant laufend neu gebildet.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Surfactant erhöht die Oberflächenspannung und hält so die Bläschen offen.
+S Ohne Surfactant fallen kleine Lungenbläschen beim Ausatmen eher zusammen als mit Surfactant.
+S Bei einem Kind, das Wochen vor dem errechneten Termin geboren wird, kann das Atmen mehr Kraft erfordern als bei einem Kind, das zum Termin geboren wird.
+A nur I
+B nur II
+C nur III
+D* nur II und III
+E I, II und III
+L I ist nicht ableitbar: Laut Text senkt Surfactant die Oberflächenspannung; die Spannung selbst zieht die Bläschen zusammen. II ist ableitbar: Die Oberflächenspannung würde laut Text besonders kleine Bläschen zusammenfallen lassen, und Surfactant wirkt dem entgegen. III ist ableitbar: Surfactant wird laut Text erst in den letzten Wochen vor der Geburt vollständig gebildet, und ohne genug Surfactant erfordert das Atmen viel Kraft. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die Wirkrichtung. II ist ableitbar. Wer II streicht, übersieht, dass der Text die kleinen Bläschen ausdrücklich nennt. III ist ableitbar. Wer III streicht, verlangt eine Krankheit als Ursache; der Text nennt den Zeitpunkt der Geburt.
+b III ist ableitbar. Wer III streicht, verlangt eine Krankheit als Ursache; der Text nennt den Zeitpunkt der Geburt.
+c II ist ableitbar. Wer II streicht, übersieht, dass der Text die kleinen Bläschen ausdrücklich nennt.
+e I ist nicht ableitbar. Wer I mitzählt, verwechselt die Wirkrichtung.
+
+#MN3
+I MN3-2ea627
+Y format:i-iii source:ai-checked
+X Bei einem Stoffwechsel, der viel Säure erzeugt, hält vor allem das Kohlensäure-Bicarbonat-System den pH-Wert des Blutes stabil. Bicarbonat fängt Säure ab; dabei entsteht Kohlensäure, die zu Wasser und Kohlendioxid zerfällt. Das Kohlendioxid wird abgeatmet. Steigt der Kohlendioxidgehalt des Blutes, wird das Blut saurer; sinkt er, wird es basischer. Das Atemzentrum reagiert darauf: Saureres Blut steigert die Atmung, sodass mehr Kohlendioxid abgeatmet wird. Bei sehr intensiver Belastung kann so viel Säure entstehen, dass das Blut vorübergehend saurer wird. Wer willentlich sehr schnell und tief atmet, ohne sich zu bewegen, atmet mehr Kohlendioxid ab, als der Körper bildet. Das Blut wird dann basischer, und es kann zu Kribbeln in Händen und Lippen kommen. Die Niere kann zusätzlich Säure ausscheiden, braucht dafür aber Stunden bis Tage.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Säure, die bei sehr intensiver Belastung entsteht, kann die Atmung steigern.
+S Wer in Ruhe willentlich schnell und tief atmet, macht sein Blut saurer.
+S Bicarbonat wird über die Lunge abgeatmet.
+A* nur I
+B nur II
+C nur I und II
+D nur I und III
+E keine der drei
+L I ist ableitbar: Bei sehr intensiver Belastung kann laut Text so viel Säure entstehen, dass das Blut saurer wird, und saureres Blut steigert die Atmung. II ist nicht ableitbar: Nach dem Text wird das Blut dann basischer, weil mehr Kohlendioxid abgeatmet wird. III ist nicht ableitbar: Abgeatmet wird laut Text das Kohlendioxid, das aus der Kohlensäure entsteht; Bicarbonat fängt die Säure ab. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, denkt bei der Atmung nur an den Sauerstoff; der Text nennt das saure Blut als Reiz. II ist nicht ableitbar. Wer II mitzählt, verwechselt die Richtung: Weniger Kohlendioxid heißt basischeres Blut.
+c II ist nicht ableitbar. Wer II mitzählt, verwechselt die Richtung: Weniger Kohlendioxid heißt basischeres Blut.
+d III ist nicht ableitbar. Wer III mitzählt, verwechselt die Stoffe der Reaktionskette.
+e I ist ableitbar. Wer I streicht, denkt bei der Atmung nur an den Sauerstoff; der Text nennt das saure Blut als Reiz.
+
+#MN1
+I MN1-5b4c29
+Y format:i-iii source:ai-checked
+X Sehnen verbinden Muskeln mit Knochen und bestehen vor allem aus Kollagenfasern. Kollagen wird von Zellen der Sehne, den Tenozyten, gebildet. Für einen Schritt seiner Herstellung wird Vitamin C benötigt; fehlt es, entsteht weniger reißfestes Kollagen. Sehnen sind schlecht durchblutet. Nährstoffe und Bausteine erreichen die Tenozyten deshalb langsamer als die Zellen eines Muskels, und eine verletzte Sehne heilt viel langsamer als ein verletzter Muskel. Mechanische Belastung regt die Tenozyten an, mehr Kollagen zu bilden. Wird eine Sehne nach einer Verletzung zu lange völlig ruhiggestellt, ordnen sich die neuen Fasern weniger regelmäßig an. Die Achillessehne ist die kräftigste Sehne des menschlichen Körpers.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine Sehne heilt schneller als ein Muskel, weil sie aus festen Kollagenfasern besteht.
+S Vitamin C wird zur Bildung jeder Kollagenfaser in der Sehne als Baustein eingebaut.
+S Eine vollständige Ruhigstellung über lange Zeit kann die Ordnung der neuen Kollagenfasern verschlechtern.
+A* nur III
+B nur I und II
+C nur I und III
+D nur II und III
+E keine der drei
+L I ist nicht ableitbar: Laut Text heilt eine Sehne wegen der schlechten Durchblutung viel langsamer. II ist nicht ableitbar: Laut Text wird Vitamin C für einen Schritt der Herstellung benötigt; dass es als Baustein eingebaut wird, sagt der Text nicht. III ist ableitbar: Der Text beschreibt genau diese Folge einer zu langen völligen Ruhigstellung. Ableitbar ist also nur III.
+b I ist nicht ableitbar. Wer I mitzählt, schließt von der Festigkeit auf die Heilung. II ist nicht ableitbar. Wer II mitzählt, macht aus einem benötigten Hilfsstoff einen Baustein. III ist ableitbar. Wer III streicht, hält Schonung immer für günstig; der Text nennt die Folgen einer zu langen völligen Ruhe.
+c I ist nicht ableitbar. Wer I mitzählt, schließt von der Festigkeit auf die Heilung.
+d II ist nicht ableitbar. Wer II mitzählt, macht aus einem benötigten Hilfsstoff einen Baustein.
+e III ist ableitbar. Wer III streicht, hält Schonung immer für günstig; der Text nennt die Folgen einer zu langen völligen Ruhe.
+
+#MN4
+I MN4-b43517
+Y format:i-iii source:ai-checked
+X Das Fettgewebe bildet das Hormon Leptin, und zwar umso mehr, je größer die Fettreserven sind. Leptin wirkt im Hypothalamus und dämpft das Hungergefühl. Der Magen bildet das Hormon Ghrelin, vor allem wenn er leer ist; Ghrelin verstärkt das Hungergefühl. Nach einer Mahlzeit sinkt der Ghrelinspiegel. Bei vielen Menschen mit großen Fettreserven ist der Leptinspiegel hoch, ohne dass ihr Hungergefühl entsprechend gedämpft ist: Ihr Hypothalamus spricht schlechter auf Leptin an. Schlafmangel kann die Regulation beider Hormone verändern; Menschen, die kurz schlafen, berichten häufiger von Heißhunger. Ghrelin steigt vor gewohnten Mahlzeiten oft schon an, bevor gegessen wird. Leptin wirkt eher über Tage und Wochen, Ghrelin von Mahlzeit zu Mahlzeit.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein hoher Leptinspiegel geht nicht in jedem Fall mit geringem Hunger einher.
+S Ghrelin wird vom Fettgewebe gebildet.
+S Nach einer Mahlzeit wirkt Ghrelin schwächer auf das Hungergefühl als bei leerem Magen.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Bei vielen Menschen mit großen Fettreserven ist der Leptinspiegel laut Text hoch, ohne dass der Hunger gedämpft ist. II ist nicht ableitbar: Laut Text bildet der Magen Ghrelin; das Fettgewebe bildet Leptin. III ist ableitbar: Nach einer Mahlzeit sinkt laut Text der Ghrelinspiegel, und Ghrelin verstärkt den Hunger; weniger Ghrelin bedeutet weniger Verstärkung. Ableitbar sind also I und III. Der Satz über den Schlafmangel wird für keine Aussage gebraucht; solche Sätze sind im Test häufig.
+a III ist ableitbar. Wer III streicht, verbindet die beiden Sätze über Ghrelin nicht.
+b I ist ableitbar. Wer I streicht, wendet die Grundregel an und übersieht die Ausnahme, die der Text beschreibt.
+d I ist ableitbar. Wer I streicht, wendet die Grundregel an und übersieht die Ausnahme, die der Text beschreibt. II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Hormone und ihre Bildungsorte.
+e II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Hormone und ihre Bildungsorte.
+
+#MN2
+I MN2-8eec00
+Y format:i-iii source:ai-checked
+X Das Hormon Melatonin wird in der Zirbeldrüse gebildet, vor allem nachts. Licht, das auf die Netzhaut fällt, hemmt über eine Nervenbahn seine Bildung; besonders wirksam ist blaues Licht. Melatonin gibt dem Körper das Signal „Nacht“ und erleichtert das Einschlafen. Eine innere Uhr im Hypothalamus legt fest, zu welcher Tageszeit die Zirbeldrüse Melatonin bilden soll. Diese Uhr läuft ohne äußere Zeitgeber nicht genau 24 Stunden und wird täglich vor allem durch Licht am Morgen neu gestellt. Fliegt eine Sportlerin über mehrere Zeitzonen nach Osten, beginnt ihre Melatoninbildung zunächst zu spät für die neue Ortszeit; sie wird abends schwer müde und morgens schwer wach.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Blaues Licht am Abend fördert die Bildung von Melatonin.
+S Ohne Licht als Zeitgeber kann die innere Uhr gegenüber der Tageszeit allmählich verrutschen.
+S Nach einem Flug nach Osten fällt der Sportlerin das Einschlafen am Abend der neuen Ortszeit schwerer als zu Hause.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* nur II und III
+L I ist nicht ableitbar: Laut Text hemmt Licht die Bildung, blaues besonders stark. II ist ableitbar: Sie läuft laut Text ohne äußere Zeitgeber nicht genau 24 Stunden und wird vor allem durch Licht neu gestellt. III ist ableitbar: Ihre Melatoninbildung beginnt laut Text zunächst zu spät; Melatonin erleichtert das Einschlafen. Ableitbar sind also II und III.
+a I ist nicht ableitbar. Wer I mitzählt, verwechselt die Wirkrichtung des Lichts. II ist ableitbar. Wer II streicht, übersieht, dass „nicht genau 24 Stunden“ eine schrittweise Verschiebung bedeutet. III ist ableitbar. Wer III streicht, verbindet die verspätete Melatoninbildung nicht mit der Wirkung auf das Einschlafen.
+b III ist ableitbar. Wer III streicht, verbindet die verspätete Melatoninbildung nicht mit der Wirkung auf das Einschlafen.
+c II ist ableitbar. Wer II streicht, übersieht, dass „nicht genau 24 Stunden“ eine schrittweise Verschiebung bedeutet.
+d I ist nicht ableitbar. Wer I mitzählt, verwechselt die Wirkrichtung des Lichts. III ist ableitbar. Wer III streicht, verbindet die verspätete Melatoninbildung nicht mit der Wirkung auf das Einschlafen.
+
+#MN4
+I MN4-61537e
+Y format:i-iii source:ai-checked
+X Knochen werden ständig umgebaut. Osteoklasten bauen Knochensubstanz ab, Osteoblasten bauen neue auf. Ob ein Knochen dichter oder dünner wird, hängt davon ab, welche der beiden Tätigkeiten überwiegt. Mechanische Belastung, besonders Stoß- und Sprungbelastung, regt die Osteoblasten an. Fehlt Belastung, etwa bei Bettruhe oder in der Schwerelosigkeit, überwiegt der Abbau. Das weibliche Sexualhormon Östrogen hemmt die Osteoklasten. Sinkt der Östrogenspiegel, etwa nach den Wechseljahren oder bei Sportlerinnen, die wegen sehr geringer Energiezufuhr keine Regelblutung mehr haben, überwiegt ebenfalls der Abbau. Schwimmen belastet das Skelett kaum durch Stöße, weil das Wasser den Körper trägt. Ein vollständiger Umbau eines Knochenabschnitts dauert mehrere Monate.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Eine Sportlerin, deren Regelblutung wegen sehr geringer Energiezufuhr ausbleibt, kann trotz vielen Trainings an Knochendichte verlieren.
+S Schwimmen regt die Osteoblasten stärker an als Springen.
+S In der Schwerelosigkeit können Astronauten Knochensubstanz verlieren, auch wenn ihr Östrogenspiegel unverändert ist.
+A nur I
+B* nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Der niedrige Östrogenspiegel lässt laut Text den Abbau überwiegen; das Training ändert nichts daran, dass die Osteoklasten weniger gehemmt sind. II ist nicht ableitbar: Laut Text regt vor allem Stoß- und Sprungbelastung die Osteoblasten an, und Schwimmen belastet das Skelett kaum durch Stöße. III ist ableitbar: Fehlende Belastung lässt laut Text den Abbau überwiegen; dafür ist kein Hormonabfall nötig. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, verlangt beide Ursachen zugleich; der Text nennt sie als getrennte Gründe.
+c I ist ableitbar. Wer I streicht, hält Training immer für knochenstärkend und übersieht den zweiten Einfluss des Textes. II ist nicht ableitbar. Wer II mitzählt, hält jede Sportart für gleich wirksam für den Knochen.
+d II ist nicht ableitbar. Wer II mitzählt, hält jede Sportart für gleich wirksam für den Knochen.
+e I ist ableitbar. Wer I streicht, hält Training immer für knochenstärkend und übersieht den zweiten Einfluss des Textes. III ist ableitbar. Wer III streicht, verlangt beide Ursachen zugleich; der Text nennt sie als getrennte Gründe.
+
+#MN3
+I MN3-ebd6cb
+Y format:i-iii source:ai-checked
+X Bei körperlicher Arbeit steigert der Sympathikus die Herzleistung und verteilt das Blut um. Er verengt die Gefäße des Magen-Darm-Trakts und der Nieren, sodass dort weniger Blut fließt. In den arbeitenden Muskeln weiten sich die Gefäße dagegen, weil dort Stoffe aus dem Stoffwechsel der Muskelzellen entstehen, die die Wirkung des Sympathikus übertreffen. Die Durchblutung der Haut richtet sich nach dem Wärmehaushalt. Das Gehirn erhält in Ruhe und bei Belastung etwa gleich viel Blut. Wer kurz vor einer harten Belastung eine große Mahlzeit isst, verlangt vom Darm Arbeit, während dessen Durchblutung gedrosselt wird; Völlegefühl und Übelkeit sind dann häufig. In Ruhe erhalten Darm und Nieren zusammen etwa die Hälfte des Blutes, das das Herz pro Minute auswirft.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Während einer harten Belastung fließt weniger Blut durch die Nieren als in Ruhe.
+S Die Gefäße eines arbeitenden Muskels weiten sich, obwohl der Sympathikus aktiv ist.
+S Übelkeit nach einer großen Mahlzeit kurz vor dem Training kann damit zusammenhängen, dass der Darm dann gedrosselt durchblutet wird.
+A nur I
+B nur I und II
+C nur I und III
+D nur II und III
+E* I, II und III
+L I ist ableitbar: Der Sympathikus verengt laut Text bei körperlicher Arbeit die Gefäße der Nieren. II ist ableitbar: Stoffe aus dem Stoffwechsel der Muskelzellen übertreffen laut Text die Wirkung des Sympathikus. III ist ableitbar: Der Text verbindet die gedrosselte Durchblutung des Darms mit Völlegefühl und Übelkeit. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, wendet die Verengung durch den Sympathikus auf alle Gefäße an. III ist ableitbar. Wer III streicht, verlangt einen Beweis für die Ursache; „kann zusammenhängen“ deckt der Text.
+b III ist ableitbar. Wer III streicht, verlangt einen Beweis für die Ursache; „kann zusammenhängen“ deckt der Text.
+c II ist ableitbar. Wer II streicht, wendet die Verengung durch den Sympathikus auf alle Gefäße an.
+d I ist ableitbar. Wer I streicht, bezieht die Umverteilung nur auf den Darm.
+
+#MN1
+I MN1-21401d
+Y format:i-iii source:ai-checked
+X Bei jeder Erregung einer Muskelfaser strömen Natriumionen in die Zelle, und Kaliumionen strömen hinaus. Eine Pumpe in der Zellmembran, die Natrium-Kalium-Pumpe, befördert die Ionen unter Verbrauch des Energieträgers ATP zurück. Bei sehr häufigen Erregungen, wie bei einem Sprint, kommt die Pumpe nicht ganz nach: Kalium sammelt sich im schmalen Raum außerhalb der Faser an. Das macht die Faser schwerer erregbar und trägt zur Ermüdung bei. In Pausen pumpt die Pumpe das Kalium wieder in die Faser. Training kann die Zahl der Pumpen in der Membran erhöhen. Das Hormon Adrenalin, das bei Belastung ausgeschüttet wird, steigert die Arbeit der Pumpe. Wie viel Kalium sich ansammelt, hängt also von der Zahl der Erregungen und von der Leistung der Pumpen ab.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Mehr Natrium-Kalium-Pumpen können helfen, dass sich bei häufigen Erregungen weniger Kalium außerhalb der Faser ansammelt.
+S Die Natrium-Kalium-Pumpe verbraucht Energie.
+S Adrenalin macht die Muskelfaser über eine Ansammlung von Kalium schwerer erregbar.
+A* nur I und II
+B nur I und III
+C nur II und III
+D I, II und III
+E keine der drei
+L I ist ableitbar: Das Kalium sammelt sich laut Text an, weil die Pumpe nicht nachkommt; mehr Pumpen befördern mehr zurück. II ist ableitbar: Sie verbraucht laut Text den Energieträger ATP. III ist nicht ableitbar: Adrenalin steigert laut Text die Arbeit der Pumpe; das wirkt der Ansammlung eher entgegen. Ableitbar sind also I und II.
+b II ist ableitbar. Wer II streicht, überliest die Angabe zum Verbrauch von ATP. III ist nicht ableitbar. Wer III mitzählt, verknüpft zwei Textstellen in der falschen Richtung.
+c I ist ableitbar. Wer I streicht, verbindet den Satz über das Training nicht mit der Ursache der Ansammlung. III ist nicht ableitbar. Wer III mitzählt, verknüpft zwei Textstellen in der falschen Richtung.
+d III ist nicht ableitbar. Wer III mitzählt, verknüpft zwei Textstellen in der falschen Richtung.
+e I ist ableitbar. Wer I streicht, verbindet den Satz über das Training nicht mit der Ursache der Ansammlung. II ist ableitbar. Wer II streicht, überliest die Angabe zum Verbrauch von ATP.
+
+#MN4
+I MN4-95cd71
+Y format:i-iii source:ai-checked
+X Nervenfasern sind oft von einer Myelinscheide umhüllt, einer fettreichen Schicht, die in regelmäßigen Abständen unterbrochen ist. An diesen Unterbrechungen, den Schnürringen, wird die Erregung neu erzeugt; dazwischen springt sie gleichsam weiter. So leiten umhüllte Fasern die Erregung viel schneller als nicht umhüllte Fasern gleicher Dicke. Bei der Multiplen Sklerose greift das eigene Immunsystem die Myelinscheiden im Gehirn und im Rückenmark an. An geschädigten Stellen wird die Erregung verlangsamt oder gar nicht mehr weitergeleitet. Je nachdem, welche Bahnen betroffen sind, treten zum Beispiel Sehstörungen, Taubheitsgefühle oder Lähmungen auf. Die Nerven in Armen und Beinen außerhalb des Rückenmarks sind bei dieser Krankheit nicht betroffen. Die Krankheit verläuft häufig in Schüben.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Bei der Multiplen Sklerose wird die Erregung an geschädigten Stellen immer vollständig unterbrochen.
+S Ein Taubheitsgefühl im Bein zeigt bei der Multiplen Sklerose eine Schädigung des Nervs im Bein an.
+S Dicke Fasern ohne Myelinscheide leiten schneller als dünne Fasern mit Myelinscheide.
+A nur I
+B nur II
+C nur III
+D nur I und II
+E* keine der drei
+L I ist nicht ableitbar: Der Text nennt zwei Möglichkeiten, Verlangsamung oder fehlende Weiterleitung. II ist nicht ableitbar: Die Krankheit betrifft laut Text die Bahnen in Gehirn und Rückenmark, die Nerven der Beine außerhalb des Rückenmarks nicht. III ist nicht ableitbar: Der Text vergleicht nur Fasern gleicher Dicke mit und ohne Hülle; über den Vergleich unterschiedlich dicker Fasern sagt er nichts. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, macht aus „oder“ ein „immer“.
+b II ist nicht ableitbar. Wer II mitzählt, verlegt den Ort der Schädigung dorthin, wo das Symptom gespürt wird.
+c III ist nicht ableitbar. Wer III mitzählt, überträgt einen Vergleich unter gleichen Bedingungen auf einen anderen Fall.
+d I ist nicht ableitbar. Wer I mitzählt, macht aus „oder“ ein „immer“. II ist nicht ableitbar. Wer II mitzählt, verlegt den Ort der Schädigung dorthin, wo das Symptom gespürt wird.
+
+#MN2
+I MN2-e5cd31
+Y format:i-iii source:ai-checked
+X Ausdauertraining verändert das Herz. Die Kammern werden größer, und ihre Wand wird etwas dicker; bei jedem Schlag wirft das Herz dann mehr Blut aus, das Schlagvolumen steigt. Weil der Körper in Ruhe etwa gleich viel Blut pro Minute braucht wie vor dem Training, kommt das Herz mit weniger Schlägen aus: Die Ruhefrequenz sinkt. Zusätzlich verstärkt Training den Einfluss des Parasympathikus auf den Sinusknoten, der die Schläge auslöst. Die höchste erreichbare Herzfrequenz hängt vor allem vom Alter ab und ändert sich durch Training kaum. Bei Belastung kann das trainierte Herz daher mehr Blut pro Minute fördern als ein untrainiertes. Die Herzfrequenz in Ruhe ist deshalb ein grobes Zeichen für den Trainingszustand.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Durch Ausdauertraining steigt die höchste erreichbare Herzfrequenz deutlich.
+S Ein trainiertes Herz fördert in Ruhe deutlich mehr Blut pro Minute als vor dem Training.
+S Die niedrigere Ruhefrequenz entsteht allein durch das größere Schlagvolumen.
+A nur I
+B nur II
+C nur III
+D nur II und III
+E* keine der drei
+L I ist nicht ableitbar: Laut Text ändert sie sich durch Training kaum; sie hängt vor allem vom Alter ab. II ist nicht ableitbar: Der Körper braucht laut Text in Ruhe etwa gleich viel Blut pro Minute; deshalb sinkt die Ruhefrequenz. III ist nicht ableitbar: Der Text nennt zusätzlich den verstärkten Einfluss des Parasympathikus auf den Sinusknoten. Keine der drei Aussagen ist ableitbar.
+a I ist nicht ableitbar. Wer I mitzählt, hält jede Größe des Herzens für trainierbar.
+b II ist nicht ableitbar. Wer II mitzählt, überträgt den Vorteil unter Belastung auf die Ruhe.
+c III ist nicht ableitbar. Wer III mitzählt, übersieht das „zusätzlich“ und die zweite Ursache.
+d II ist nicht ableitbar. Wer II mitzählt, überträgt den Vorteil unter Belastung auf die Ruhe. III ist nicht ableitbar. Wer III mitzählt, übersieht das „zusätzlich“ und die zweite Ursache.
+
+#MN1
+I MN1-b8f4f4
+Y format:i-iii source:ai-checked
+X Wer mehrere Tage nacheinander in großer Hitze trainiert, passt sich an. Schon nach etwa einer Woche beginnt das Schwitzen früher, also bei einer geringeren Körpertemperatur, und es wird mehr Schweiß gebildet. Der Schweiß enthält dann weniger Kochsalz, weil die Schweißdrüsen mehr davon zurückhalten. Die Menge des Blutplasmas nimmt zu, sodass das Herz bei gleicher Belastung langsamer schlagen kann. Diese Anpassungen gehen nach zwei bis drei Wochen ohne Hitze großenteils wieder verloren. Wer in kühler Umgebung trainiert, aber dabei stark ins Schwitzen kommt, erreicht einen Teil der Anpassung ebenfalls. Die Hitzeanpassung verringert das Risiko, bei Belastung in der Hitze zu überhitzen, hebt es aber nicht auf.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Ein hitzeangepasster Läufer verliert bei gleicher Schweißmenge weniger Kochsalz als vor der Anpassung.
+S Bei gleicher Belastung kann die Herzfrequenz nach der Anpassung niedriger sein als vorher.
+S Nach einem Monat ohne Hitze ist ein großer Teil der Anpassung verschwunden.
+A nur I und II
+B nur I und III
+C nur II und III
+D* I, II und III
+E keine der drei
+L I ist ableitbar: Der Schweiß enthält nach der Anpassung laut Text weniger Kochsalz. II ist ableitbar: Das Plasmavolumen nimmt laut Text zu, sodass das Herz bei gleicher Belastung langsamer schlagen kann. III ist ableitbar: Laut Text geht sie nach zwei bis drei Wochen ohne Hitze großenteils verloren; ein Monat ist länger. Ableitbar sind also alle drei Aussagen.
+a III ist ableitbar. Wer III streicht, übersieht, dass ein Monat länger ist als die genannten zwei bis drei Wochen.
+b II ist ableitbar. Wer II streicht, verbindet die größere Plasmamenge nicht mit der Herzfrequenz.
+c I ist ableitbar. Wer I streicht, achtet nur darauf, dass insgesamt mehr Schweiß gebildet wird; die Frage stellt die gleiche Schweißmenge.
+e I ist ableitbar. Wer I streicht, achtet nur darauf, dass insgesamt mehr Schweiß gebildet wird; die Frage stellt die gleiche Schweißmenge. II ist ableitbar. Wer II streicht, verbindet die größere Plasmamenge nicht mit der Herzfrequenz. III ist ableitbar. Wer III streicht, übersieht, dass ein Monat länger ist als die genannten zwei bis drei Wochen.

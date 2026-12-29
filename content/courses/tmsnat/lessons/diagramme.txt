@@ -140,6 +140,10 @@ E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?" Gemei
 - Jede Option einzeln prüfen und als ableitbar, widerlegt oder nicht ableitbar markieren
 - Bei Rechenoptionen überschlagen; genau rechnen nur, wenn zwei Optionen nah beieinanderliegen
 - Bleibt keine Option übrig, die Lesereihenfolge wiederholen: Meist wurde eine Einheit oder die Legende übersehen
+= Aussagen I–III zu Daten
+- Drei nummerierte Aussagen über die Grafik oder Tabelle; die Optionen nennen, welche davon ableitbar sind („nur I“, „nur II und III“, „keine der drei“ …)
+- Jede Aussage an den Werten prüfen; eine allgemeine Aussage („in jeder Gruppe“) ist schon durch ein einziges Gegenbeispiel widerlegt
+- Mit der Aussage beginnen, die sich mit einem Blick entscheiden lässt, Rechenaussagen zuletzt: Oft entscheidet sich die Aufgabe, bevor gerechnet werden muss
 T Korrelation | zwei Größen ändern sich gemeinsam
 T Kausalität | eine Größe verursacht die Änderung der anderen
 T Störgröße | dritte Größe, die beide betrachteten Größen beeinflusst

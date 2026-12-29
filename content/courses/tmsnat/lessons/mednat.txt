@@ -1,16 +1,24 @@
 #MN1
 Z Du kannst den Aufbau einer Aufgabe zum medizinisch-naturwissenschaftlichen Grundverständnis beschreiben.
 Z Du kannst jede Antwortoption als „steht im Text", „widerspricht dem Text" oder „steht nicht im Text" einordnen.
+Z Du kannst Aufgaben im Format „Aussagen I–III“ lösen, indem du jede Aussage einzeln prüfst und Optionen ausschließt.
 E Diese Aufgabengruppe gibt dir einen kurzen Text über einen Vorgang im Körper, den du nicht kennen musst. Danach sollst du entscheiden, welche Aussage sich aus dem Text ableiten lässt. Geprüft wird nicht dein Wissen, sondern ob du einen unbekannten Sachverhalt genau liest und richtig schließt. Vorwissen kann sogar stören, wenn der Text etwas vereinfacht darstellt.
 = So sind die Aufgaben gebaut
 - Ein Text von meist 100 bis 250 Wörtern (die Übungstexte dieser App sind noch kürzer) beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
 - Darauf folgt eine Frage wie „Welche Aussage lässt sich aus dem Text ableiten?"
-- Fünf Antwortoptionen, genau eine ist richtig
+- Fünf Antwortoptionen, genau eine ist richtig; ein Teil der Aufgaben nennt stattdessen drei Aussagen I, II und III (Format „Aussagen I–III“, unten)
 - Zeit: 50 Minuten für 20 Aufgaben, also 2,5 Minuten pro Aufgabe
 = Die drei Sorten von Aussagen
 - Belegt: Die Aussage steht so im Text oder folgt zwingend aus zwei Textstellen
 - Widerlegt: Der Text sagt das Gegenteil
 - Offen: Der Text sagt dazu nichts; solche Aussagen sind nie ableitbar, auch wenn sie fachlich stimmen. Fragt die Aufgabe, was sich NICHT ableiten lässt, ist genau eine solche Aussage gesucht
+= Das Format „Aussagen I–III“
+- Unter dem Text stehen drei nummerierte Aussagen; die fünf Optionen nennen Kombinationen davon, etwa „nur I“, „nur I und III“, „I, II und III“ oder „keine der drei“
+- Gefragt ist, welche Aussagen ableitbar sind. Jede Aussage wird für sich geprüft: belegt zählt, widerlegt und offen zählen nicht
+- Eine Aussage aus zwei Teilen ist nur ableitbar, wenn beide Teile belegt sind
+- Mit der Aussage beginnen, die sich am schnellsten entscheiden lässt. Ist sie sicher falsch, fallen alle Optionen weg, die sie enthalten; ist sie sicher richtig, alle, die sie nicht enthalten
+- Nach zwei geprüften Aussagen bleiben meist nur noch eine oder zwei Optionen; die dritte prüfst du gezielt an der Textstelle, die zwischen ihnen entscheidet
+- Jede Kombination kann die richtige sein, auch „I, II und III“ und „keine der drei“. Aus der Häufigkeit einer Kombination lässt sich nichts schließen
 = Arbeitsweise
 - Text einmal vollständig lesen und dabei die Akteure markieren (Organe, Stoffe, Zellen)
 - Beziehungen notieren: A fördert B (A → + B), A hemmt B (A → − B)
@@ -25,6 +33,7 @@ T Distraktor | falsche Antwortoption, die plausibel klingt
 F Welche Sorte von Aussage ist nie die richtige Antwort, auch wenn sie fachlich stimmt? | Eine Aussage, zu der der Text nichts sagt.
 F Wie viel Zeit hast du pro Aufgabe? | 2,5 Minuten.
 F Wie gehst du mit unbekannten Fachbegriffen um? | Als Namen behandeln und nur das verwenden, was der Text über sie sagt.
+F Im Format „Aussagen I–III“ ist Aussage II sicher falsch. Welche Optionen kannst du streichen? | Alle, die II enthalten, etwa „nur II“, „nur I und II“, „nur II und III“ und „I, II und III“.
 
 #MN2
 Z Du kannst aus einem Text Wirkungsketten mit fördernden und hemmenden Schritten herauslesen.

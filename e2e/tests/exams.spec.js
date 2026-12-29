@@ -95,3 +95,14 @@ test('a complete test day runs every step in order, with the break, and is evalu
   expect(total).toBe(course.testDay.filter((s) => s.exam).reduce((sum, s) => sum + course.exams.find((e) => e.name === s.exam).count, 0))
   await expect(page.getByText(new RegExp(`^${correct} of ${total} correct`))).toBeVisible()
 })
+
+test('a question in the "Aussagen I–III" format shows its three numbered statements', async ({ page }) => {
+  const exam = course.exams.find((e) => e.subjects.includes('Medizinisch-naturwissenschaftliches Grundverständnis'))
+  await openCourse(page)
+  await simulations(page).getByRole('button', { name: exam.name }).click()
+  // Most of the pool is in this format; walk the exam until one is on screen.
+  for (let n = 1; n < exam.count && !(await page.locator('.claims').count()); n++) await page.locator('.navgrid button').nth(n).click()
+  await expect(page.locator('.claims li')).toHaveCount(3)
+  await expect(page.locator('.claims li b')).toHaveText(['I', 'II', 'III'])
+  await expect(page.locator('.opts .opt').filter({ hasText: /^[A-E](nur |I, II und III|keine der drei)/ })).toHaveCount(5)
+})
