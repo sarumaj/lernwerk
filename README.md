@@ -190,10 +190,11 @@ UID 1000; it holds everyone's progress and belongs in the backup.
 
 CI (`.forgejo/workflows/ci.yml`) builds and pushes the image after all checks passed: on `main` as
 `main` and `sha-<commit>`, for a tag `v1.2.3` as `1.2.3` and `latest`, to the Forgejo container
-registry of the repository (secret `PACKAGES_TOKEN`, a token allowed to write packages). For `main`
-the job `deploy` then sets `LERNWERK_IMAGE` of the app platform's application named like the
-repository to the pushed digest and redeploys it (variable `APPS_URL`, secret `APPS_TOKEN`; the
-platform's API is Coolify's). Without `APPS_URL` the job is skipped.
+registry of the repository (secret `PACKAGES_TOKEN`, a token allowed to write packages). Only a
+release goes live: for a tag `v1.2.3` the job `deploy` then sets `LERNWERK_IMAGE` of the app
+platform's application named like the repository to the pushed digest and redeploys it (variable
+`APPS_URL`, secret `APPS_TOKEN`; the platform's API is Coolify's); `main` only builds its image.
+Without `APPS_URL` the job is skipped.
 
 `make offline` builds the app as a single HTML file that works without any server (double-click,
 `file://`): `dist/offline/index.html`, with the external figures inlined. It runs in guest mode;
