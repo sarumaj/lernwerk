@@ -81,6 +81,15 @@ test('header mode: without the proxy\'s secret nobody is signed in, whatever the
   assert.equal((await outside.call('GET', '/api/me', { headers: asUser('anna') })).status, 403)
 })
 
+test('admin group: `admins` by default, ADMIN_GROUP names another', async (t) => {
+  const byDefault = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1' }))
+  assert.equal((await byDefault.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'admins' }) })).body.admin, true)
+  assert.equal((await byDefault.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'staff' }) })).body.admin, false)
+  const other = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'staff' }))
+  assert.equal((await other.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'admins' }) })).body.admin, false)
+  assert.equal((await other.call('GET', '/api/me', { headers: asUser('o', { 'Remote-Groups': 'staff' }) })).body.admin, true)
+})
+
 test('header mode: the secret is required, long, from the environment or a file, under a configurable header', async (t) => {
   const env = { TRUSTED_PROXY: '127.0.0.1' }
   assert.throws(() => headerAuthOf(env), /AUTH_PROXY_SECRET/)

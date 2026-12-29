@@ -24,7 +24,7 @@ services:
       AUTH_HEADER_USER: ${AUTH_HEADER_USER:-Remote-User}
       AUTH_HEADER_NAME: ${AUTH_HEADER_NAME:-Remote-Name}
       AUTH_HEADER_GROUPS: ${AUTH_HEADER_GROUPS:-Remote-Groups}
-      ADMIN_GROUP: ${ADMIN_GROUP:-}
+      ADMIN_GROUP: ${ADMIN_GROUP:-admins}
       LOGOUT_URL: ${LOGOUT_URL:-}
       PUBLIC_URL: ${PUBLIC_URL:-}
       OIDC_ISSUER: ${OIDC_ISSUER:-}

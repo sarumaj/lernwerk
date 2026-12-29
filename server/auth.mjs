@@ -52,6 +52,9 @@ export function isTrusted(ranges, address) {
   return ranges.some((r) => r.family === family && (value >> BigInt(size - r.prefix)) === (r.value >> BigInt(size - r.prefix)))
 }
 
+/** The group whose members are admins: ADMIN_GROUP, by default `admins`. */
+const adminGroup = (env) => env.ADMIN_GROUP || 'admins'
+
 const split = (v) => (v || '').split(/[,\s]+/).filter(Boolean)
 
 const digest = (s) => createHash('sha256').update(s).digest()
@@ -78,7 +81,7 @@ export function headerAuth(env, { readFile } = {}) {
   const userHeader = (env.AUTH_HEADER_USER || 'Remote-User').toLowerCase()
   const nameHeader = (env.AUTH_HEADER_NAME || 'Remote-Name').toLowerCase()
   const groupsHeader = (env.AUTH_HEADER_GROUPS || 'Remote-Groups').toLowerCase()
-  const admin = env.ADMIN_GROUP || ''
+  const admin = adminGroup(env)
   const verified = new WeakMap()
   return {
     mode: 'header',
@@ -105,7 +108,7 @@ export function headerAuth(env, { readFile } = {}) {
       if (typeof user !== 'string' || !user || user.length > 256) throw new AuthError(401, 'not signed in')
       const key = personKey('header', user)
       const name = typeof req.headers[nameHeader] === 'string' ? Buffer.from(req.headers[nameHeader], 'latin1').toString('utf8') : user
-      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: Boolean(admin) && split(req.headers[groupsHeader]).includes(admin) }
+      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: split(req.headers[groupsHeader]).includes(admin) }
     },
   }
 }
@@ -120,7 +123,7 @@ export function oidcAuth(env, { fetchImpl = fetch, log = console } = {}) {
   if (!/^https:\/\//.test(issuer) && env.OIDC_ALLOW_HTTP !== 'true') throw new Error('OIDC_ISSUER must use https')
   const clientId = env.OIDC_CLIENT_ID || ''
   const groupsClaim = env.OIDC_GROUPS_CLAIM || 'groups'
-  const admin = env.ADMIN_GROUP || ''
+  const admin = adminGroup(env)
   let jwks = null, expected = null, delay = 1000
   const discover = async () => {
     try {
@@ -160,7 +163,7 @@ export function oidcAuth(env, { fetchImpl = fetch, log = console } = {}) {
       const key = personKey(`oidc\n${payload.iss}`, payload.sub)
       const groups = Array.isArray(payload[groupsClaim]) ? payload[groupsClaim] : split(payload[groupsClaim])
       const name = [payload.name, payload.preferred_username].find((x) => typeof x === 'string') || payload.sub
-      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: Boolean(admin) && groups.includes(admin) }
+      return { key, id: key.slice(0, 32), name: name.slice(0, 200), admin: groups.includes(admin) }
     },
   }
 }

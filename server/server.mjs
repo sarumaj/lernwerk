@@ -10,8 +10,8 @@
 // TRUSTED_PROXY, AUTH_PROXY_SECRET (or AUTH_PROXY_SECRET_FILE), AUTH_PROXY_SECRET_HEADER,
 // AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL; for OIDC
 // OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
-// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (members may read everyone's progress and delete
-// data); CORS_ORIGIN only if the app is served from another origin (not recommended).
+// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (`admins`; members may read everyone's progress and
+// delete data); CORS_ORIGIN only if the app is served from another origin (not recommended).
 //
 //   GET    /api/me                              the signed-in person { id, name, admin }
 //   DELETE /api/me                              delete all of one's data

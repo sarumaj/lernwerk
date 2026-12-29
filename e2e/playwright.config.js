@@ -29,7 +29,7 @@ export default defineConfig({
     {
       command: 'node ../server/server.mjs',
       url: 'http://127.0.0.1:4174/healthz',
-      env: { PORT: '4174', AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: PROXY_SECRET, ADMIN_GROUP: 'admins', DATA_DIR: './test-results/server-data' },
+      env: { PORT: '4174', AUTH_MODE: 'header', TRUSTED_PROXY: '127.0.0.1', AUTH_PROXY_SECRET: PROXY_SECRET, DATA_DIR: './test-results/server-data' },
     },
   ],
 })
