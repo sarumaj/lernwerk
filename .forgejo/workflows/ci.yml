@@ -1,7 +1,8 @@
 ---
 # Content validation, the app's and the sync server's dependencies (lock files in sync with
 # package.json, a clean install, the audit of what ships), the app build, and the Markdown's lint
-# and spelling; then, for main and version tags, the image, and for main its deployment.
+# and spelling; then, for main and version tags, the image, and for a version tag (a release) its
+# deployment.
 name: CI
 # A failed job mails whoever started the run. Renovate's bot has no mailbox: when its
 # branch fails, Renovate opens a pull request, which mails the repository's watchers.
@@ -217,13 +218,14 @@ jobs:
         if: always()
         run: docker logout "${GITHUB_SERVER_URL#https://}" || true
 
-  # A new main goes live on the app platform: the app (the platform's application named like
-  # this repository, docker-compose.yaml) gets LERNWERK_IMAGE set to the image's digest and is
-  # redeployed. The platform's address is the variable APPS_URL, its API token the secret
+  # A release goes live on the app platform (main only builds its image): the app (the platform's
+  # application named like this repository, docker-compose.yaml) gets LERNWERK_IMAGE set to the
+  # release image's digest and is redeployed. Releases come from the release bot (weekly, or its
+  # Release button) as version tags v1.2.3. The platform's address is the variable APPS_URL, its API token the secret
   # APPS_TOKEN; the API is Coolify's (applications, their envs, deploy, deployments).
   deploy:
     needs: [image]
-    if: github.ref == 'refs/heads/main' && vars.APPS_URL != ''
+    if: startsWith(github.ref, 'refs/tags/v') && vars.APPS_URL != ''
     runs-on: docker
     timeout-minutes: 20
     container: docker.io/library/alpine:3.24
