@@ -190,9 +190,11 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   count), sources, module texts for the booklets.
 
 The build fails on: a missing, malformed or duplicate id, not exactly five distinct options, not
-exactly one correct option, a missing distractor explanation, a failed `K` check (tolerance 1 %), an
-unknown key, a topic without lesson, a topic without question (unless its subject is generated), an
-exam with too few questions, a missing figure, an own SVG figure that is not valid XML.
+exactly one correct option, a missing distractor explanation, a second line of a field that holds
+one text (a lesson's `E`, `>`, `!`, `?`; a question's `Q`, `L`, `K`, `P`, `Y`, `a`–`e`), a failed
+`K` check (tolerance 1 %), an unknown key, a topic without lesson, a topic without question (unless
+its subject is generated), an exam with too few questions, a missing figure, an own SVG figure that
+is not valid XML.
 
 ### Coverage rule
 

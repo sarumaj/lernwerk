@@ -315,7 +315,7 @@ E Eine Reaktionsgleichung ist ein Rezept: Sie sagt, welche Teilchen in welchem Z
 - Teilgleichungen aufstellen; abgegebene und aufgenommene Elektronen über das kleinste gemeinsame Vielfache gleich machen
 - In saurer Lösung die Ladungen mit H⁺ ausgleichen, in alkalischer mit OH⁻; danach den Sauerstoff (und Wasserstoff) mit H₂O
 - Probe: Atome jedes Elements und Ladungssumme links und rechts gleich
-> Beispiel: $\ce{MnO4- + 5 Fe^2+ + 8 H+ -> Mn^2+ + 5 Fe^3+ + 4 H2O}$; Mn nimmt 5 e⁻ auf (+VII → +II), jedes Fe gibt 1 e⁻ ab.
+- Beispiel: $\ce{MnO4- + 5 Fe^2+ + 8 H+ -> Mn^2+ + 5 Fe^3+ + 4 H2O}$; Mn nimmt 5 e⁻ auf (+VII → +II), jedes Fe gibt 1 e⁻ ab.
 = Rechnen in vier Schritten
 - Rechenweg: Masse → Stoffmenge (n = m/M) → Verhältnis aus der Gleichung → Stoffmenge → Masse oder Volumen
 - Begrenzender Stoff: derjenige, der zuerst verbraucht ist
