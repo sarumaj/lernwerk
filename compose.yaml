@@ -1,0 +1,15 @@
+# Local test run of the production image: docker compose up --build -> http://localhost:8080
+# Guest mode (no sign-in, progress stays in the browser). For accounts behind a forward-auth
+# proxy see docker-compose.yaml and the README's "Deployment".
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      AUTH_MODE: none
+    volumes:
+      - data:/data
+
+volumes:
+  data:

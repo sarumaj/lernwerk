@@ -1,7 +1,7 @@
 ---
 # Content validation, the app's and the sync server's dependencies (lock files in sync with
 # package.json, a clean install, the audit of what ships), the app build, and the Markdown's lint
-# and spelling.
+# and spelling; then, for main and version tags, the image, and for main its deployment.
 name: CI
 # A failed job mails whoever started the run. Renovate's bot has no mailbox: when its
 # branch fails, Renovate opens a pull request, which mails the repository's watchers.
@@ -11,6 +11,8 @@ enable-email-notifications: true
   push:
     # renovate/all-patch: patches merge without a pull request once CI passes.
     branches: [main, renovate/all-patch]
+    # A release (the release bot's tag): the image gets the version's tags.
+    tags: ["v*"]
   pull_request:
   workflow_dispatch:
 
@@ -121,3 +123,122 @@ jobs:
       # The Markdown's English (cspell.json: British spelling, the German course words).
       - name: cspell
         run: npx --yes cspell@10.7.0 --no-progress
+
+  # The image (Dockerfile), after every check passed: on main the tags main and sha-<commit>, for
+  # a tag v1.2.3 the tags 1.2.3 and latest; pushed to this Forgejo's container registry with the
+  # secret PACKAGES_TOKEN (a token of the owner that may write packages; the run's own token may
+  # not). Built in a runner with Docker (docker jobs have none; ubuntu-latest names one), from
+  # fresh base images.
+  image:
+    needs: [build, e2e, markdown]
+    if: >-
+      github.event_name != 'pull_request'
+      && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      digest: ${{ steps.push.outputs.digest }}
+    steps:
+      # With the Git LFS objects (figures, icons): the image must carry the files, not pointers.
+      - name: Check out
+        shell: bash
+        run: |
+          git init -q . && git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
+          auth=$(printf 'ci:%s' "${{ github.token }}" | base64 -w0)
+          git -c http.extraHeader="Authorization: Basic $auth" fetch -q --depth 1 origin "${{ github.sha }}"
+          GIT_LFS_SKIP_SMUDGE=1 git checkout -q FETCH_HEAD
+          git lfs version >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq git-lfs; }
+          git -c http.extraHeader="Authorization: Basic $auth" lfs pull
+          head -c 4 content/courses/tmsnat/figures/external/tierzelle.png | grep -q PNG || { echo "Git LFS objects missing"; exit 1; }
+
+      # Only a plain version tag (v1.2.3) names an image: a tag name is not trusted shell text.
+      - name: Tags
+        id: tags
+        shell: bash
+        run: |
+          image="${GITHUB_SERVER_URL#https://}/${GITHUB_REPOSITORY,,}"
+          if [[ $GITHUB_REF == refs/tags/* ]]; then
+            [[ $GITHUB_REF =~ ^refs/tags/v([0-9]+\.[0-9]+\.[0-9]+)$ ]] || { echo "Not a version tag"; exit 1; }
+            tags="$image:${BASH_REMATCH[1]} $image:latest"
+          else
+            tags="$image:main $image:sha-${GITHUB_SHA::12}"
+          fi
+          echo "image=$image" >> "$GITHUB_OUTPUT"
+          echo "tags=$tags" >> "$GITHUB_OUTPUT"
+
+      - name: Sign in to the registry
+        shell: bash
+        env:
+          PACKAGES_TOKEN: ${{ secrets.PACKAGES_TOKEN }}
+        run: >-
+          printf '%s' "$PACKAGES_TOKEN"
+          | docker login "${GITHUB_SERVER_URL#https://}" -u "${GITHUB_REPOSITORY_OWNER}" --password-stdin
+
+      - name: Build
+        shell: bash
+        env:
+          TAGS: ${{ steps.tags.outputs.tags }}
+        run: |
+          args=()
+          for tag in $TAGS; do args+=(-t "$tag"); done
+          docker build --pull --no-cache --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "${args[@]}" .
+
+      # The digest the registry gave the image: the deploy job pins the app to it.
+      - name: Push
+        id: push
+        shell: bash
+        env:
+          IMAGE: ${{ steps.tags.outputs.image }}
+          TAGS: ${{ steps.tags.outputs.tags }}
+        run: |
+          read -ra tags <<< "$TAGS"
+          for tag in "${tags[@]}"; do docker push -q "$tag"; done
+          digest=$(docker inspect --format '{{range .RepoDigests}}{{println .}}{{end}}' "${tags[0]}" \
+            | grep -m1 -F "$IMAGE@")
+          test -n "$digest" || { echo "No digest for ${tags[0]}"; exit 1; }
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+          echo "Pushed $digest"
+
+      - name: Sign out
+        if: always()
+        run: docker logout "${GITHUB_SERVER_URL#https://}" || true
+
+  # A new main goes live on the app platform: the app (the platform's application named like
+  # this repository, docker-compose.yaml) gets LERNWERK_IMAGE set to the image's digest and is
+  # redeployed. The platform's address is the variable APPS_URL, its API token the secret
+  # APPS_TOKEN; the API is Coolify's (applications, their envs, deploy, deployments).
+  deploy:
+    needs: [image]
+    if: github.ref == 'refs/heads/main' && vars.APPS_URL != ''
+    runs-on: docker
+    timeout-minutes: 20
+    container: docker.io/library/alpine:3.24
+    steps:
+      - name: Deploy
+        env:
+          APPS_URL: ${{ vars.APPS_URL }}
+          APPS_TOKEN: ${{ secrets.APPS_TOKEN }}
+          IMAGE: ${{ needs.image.outputs.digest }}
+        # The repository's name from GITHUB_REPOSITORY: a dispatched run's event has none.
+        run: |
+          APP=${GITHUB_REPOSITORY#*/}
+          apk add --no-cache curl jq >/dev/null
+          api() { curl -fsS --retry 3 -H "Authorization: Bearer $APPS_TOKEN" -H "Content-Type: application/json" "$@"; }
+          uuids=$(api "$APPS_URL/api/v1/applications" | jq -r --arg name "$APP" '.[] | select(.name == $name) | .uuid')
+          test "$(printf '%s' "$uuids" | grep -c .)" = 1 || { echo "Not exactly one app named $APP on the platform"; exit 1; }
+          uuid=$uuids
+          env=$(jq -n --arg value "$IMAGE" '{key: "LERNWERK_IMAGE", value: $value}')
+          api -X PATCH "$APPS_URL/api/v1/applications/$uuid/envs" -d "$env" >/dev/null \
+            || api -X POST "$APPS_URL/api/v1/applications/$uuid/envs" -d "$env" >/dev/null
+          deployment=$(api -X POST "$APPS_URL/api/v1/deploy?uuid=$uuid&force=true" | jq -r '.deployments[0].deployment_uuid')
+          # The platform deploys in the background: wait for its result.
+          for _ in $(seq 120); do
+            status=$(api "$APPS_URL/api/v1/deployments/$deployment" | jq -r .status)
+            case $status in
+              finished) echo "Deployed $IMAGE"; exit 0 ;;
+              failed|cancelled*) echo "Deployment $status"; exit 1 ;;
+            esac
+            sleep 10
+          done
+          echo "Still $status after 20 minutes"; exit 1

@@ -14,6 +14,12 @@ pdf: app
 # committed, so a normal build does not run this.
 icons:
 	python3 scripts/build_icons.py
+# The app as one HTML file that works on its own (file://, no server): external figures inlined.
+# Study sheets (PDF) are not part of it. Result: dist/offline/index.html. Afterwards make content
+# (or make app) restores the hosted build's data.json.
+offline:
+	python3 scripts/build_content.py --inline-figures
+	cd app && npm ci --no-audit --no-fund && npx vite build --outDir ../dist/offline --emptyOutDir
 test:
 	python3 -m unittest discover -s tests
 # Browser tests (e2e/) of the built app, in Playwright's image: headless Chromium, the app served
@@ -23,4 +29,4 @@ PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc3
 e2e: app
 	docker run --rm --ipc=host -v "$(CURDIR)":/w -w /w/e2e $(PLAYWRIGHT_IMAGE) \
 		sh -c '(cd ../server && npm ci --ignore-scripts --no-audit --no-fund) && npm ci --ignore-scripts --no-audit --no-fund && npx playwright test'
-.PHONY: all content ratchet app pdf icons test e2e
+.PHONY: all content ratchet app pdf icons offline test e2e
