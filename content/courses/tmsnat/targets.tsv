@@ -32,26 +32,26 @@ NW-PL3	1	Stromstärke, Spannung, Widerstand, Ohmsches Gesetz	P5	S. 1	O	PL3	4	4
 NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P5	S. 1	O	PL4	4	4	
 NW-PL5	1	elektrische Leistung, Arbeit, Energie	P5	S. 1	O	PL5	3	3	
 NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P5	S. 1	O	PL6	3	3	
-NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P5	S. 1	O	CA1	1	3	
-NW-CA2	1	Atommasse, Isotope	P5	S. 1	O	CA2	1	3	
-NW-CA3	1	Elektronegativität	P5	S. 1	O	CA3	2	3	
-NW-CA4	1	Periodensystem der Elemente	P5	S. 1	O	CA4	2	3	
-NW-CA5	1	Radioaktivität	P5	S. 1	O	CA5	2	4	
-NW-CB1	1	Ionische Bindung	P5	S. 1	O	CB1	1	3	
-NW-CB2	1	kovalente Bindung	P5	S. 1	O	CB2	1	3	
-NW-CB3	1	Wasserstoffbrückenbindung	P5	S. 1	O	CB3	2	3	
-NW-CB4	1	van der Waals Bindungen	P5	S. 1	O	CB4	1	3	
-NW-CZ1	1	Phasen und -übergänge	P5	S. 2	O	CZ1	2	3	
-NW-CZ2	1	Stoffe, Gemische, Lösungen	P5	S. 2	O	CZ2	1	3	
-NW-CZ3	1	hydrophil/hydrophob, Löslichkeit	P5	S. 2	O	CZ3	1	3	
+NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P5	S. 1	O	CA1	3	3	
+NW-CA2	1	Atommasse, Isotope	P5	S. 1	O	CA2	3	3	
+NW-CA3	1	Elektronegativität	P5	S. 1	O	CA3	3	3	
+NW-CA4	1	Periodensystem der Elemente	P5	S. 1	O	CA4	3	3	
+NW-CA5	1	Radioaktivität	P5	S. 1	O	CA5	4	4	
+NW-CB1	1	Ionische Bindung	P5	S. 1	O	CB1	3	3	
+NW-CB2	1	kovalente Bindung	P5	S. 1	O	CB2	3	3	
+NW-CB3	1	Wasserstoffbrückenbindung	P5	S. 1	O	CB3	3	3	
+NW-CB4	1	van der Waals Bindungen	P5	S. 1	O	CB4	3	3	
+NW-CZ1	1	Phasen und -übergänge	P5	S. 2	O	CZ1	3	3	
+NW-CZ2	1	Stoffe, Gemische, Lösungen	P5	S. 2	O	CZ2	3	3	
+NW-CZ3	1	hydrophil/hydrophob, Löslichkeit	P5	S. 2	O	CZ3	3	3	
 NW-CR1	1	Formelschreibweise; Stöchiometrie	P5	S. 2	O	CR1	6	4	
-NW-CR2	1	Exotherm/endotherm und exergon/endergon	P5	S. 2	O	CR2	1	3	
-NW-CR3	1	Massenwirkungsgesetz und Gleichgewichte	P5	S. 2	O	CR3	2	3	
-NW-CR4	1	Aktivierungsenergie, Katalysator	P5	S. 2	O	CR4	1	3	
-NW-CR5	1	Reaktionsgeschwindigkeit	P5	S. 2	O	CR5	2	3	
-NW-CC1	1	Stoffmenge, molare Masse	P5	S. 2	O	CC1	3	4	
-NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P5	S. 2	O	CC2	2	4	
-NW-CC3	1	Verdünnungen	P5	S. 2	O	CC3	3	4	
+NW-CR2	1	Exotherm/endotherm und exergon/endergon	P5	S. 2	O	CR2	3	3	
+NW-CR3	1	Massenwirkungsgesetz und Gleichgewichte	P5	S. 2	O	CR3	3	3	
+NW-CR4	1	Aktivierungsenergie, Katalysator	P5	S. 2	O	CR4	3	3	
+NW-CR5	1	Reaktionsgeschwindigkeit	P5	S. 2	O	CR5	3	3	
+NW-CC1	1	Stoffmenge, molare Masse	P5	S. 2	O	CC1	4	4	
+NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P5	S. 2	O	CC2	4	4	
+NW-CC3	1	Verdünnungen	P5	S. 2	O	CC3	4	4	
 NW-CO1	1	Redoxreaktionen	P5	S. 2	O	CO1	2	3	
 NW-CO2	1	Oxidationszahlen	P5	S. 2	O	CO2	1	3	
 NW-CO3	1	Galvanisches Element	P5	S. 2	O	CO3	1	3	
@@ -112,7 +112,7 @@ NW-CG5-MESO	1	Mesomerie	P5	S. 2	O	CG5	3	3	tag:mesomerie
 NW-CS7-HAERTE	1	Wasserhärte	P5	S. 2	O	CS7	3	3	tag:wasserhaerte
 NW-BZ5-KEIM	1	Keimzellen	P5	S. 2	O	BZ5	3	3	tag:keimzellen
 NW-BG1-GENE	1	Gene und Vererbung	P5	S. 2	O	BG1	3	3	tag:vererbung
-NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	10	10	chart:any
+NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	11	10	chart:any
 MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P1	S. 1	O	MN*	95	80	
 MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	53	30	format:i-iii
 MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beispielaufgaben)	P2	S. 7–11	A	MN*	1	1	setting:exams.1.formatShare.i-iii=0.6
