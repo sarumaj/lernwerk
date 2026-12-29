@@ -2,7 +2,8 @@
 # (LERNWERK_IMAGE=registry/owner/lernwerk@sha256:…, set by the deploy job of
 # .forgejo/workflows/ci.yml), every setting from the environment (README, "Accounts and sync").
 # The platform's proxy routes the app's domain to app:8080; in header mode an authenticating
-# proxy in front of it signs people in, and TRUSTED_PROXY names its addresses.
+# proxy in front of it signs people in, TRUSTED_PROXY names its addresses and AUTH_PROXY_SECRET is
+# the secret it adds to every request.
 services:
   app:
     image: ${LERNWERK_IMAGE:?}
@@ -16,6 +17,10 @@ services:
       AUTH_MODE: ${AUTH_MODE:-header}
       COURSES: ${COURSES:-tmsnat}
       TRUSTED_PROXY: ${TRUSTED_PROXY:-}
+      # Header mode: the secret the authenticating proxy adds to every request (required).
+      AUTH_PROXY_SECRET: ${AUTH_PROXY_SECRET:-}
+      AUTH_PROXY_SECRET_FILE: ${AUTH_PROXY_SECRET_FILE:-}
+      AUTH_PROXY_SECRET_HEADER: ${AUTH_PROXY_SECRET_HEADER:-X-Auth-Proxy-Secret}
       AUTH_HEADER_USER: ${AUTH_HEADER_USER:-Remote-User}
       AUTH_HEADER_NAME: ${AUTH_HEADER_NAME:-Remote-Name}
       AUTH_HEADER_GROUPS: ${AUTH_HEADER_GROUPS:-Remote-Groups}

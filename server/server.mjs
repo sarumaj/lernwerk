@@ -2,11 +2,12 @@
 // Content-Security-Policy) and the API for progress per person and course, kept in step across
 // devices by revisions. One process, one origin.
 //
-//   AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 COURSES=tmsnat node server/server.mjs
+//   AUTH_MODE=header TRUSTED_PROXY=10.0.0.5 AUTH_PROXY_SECRET=… COURSES=tmsnat node server/server.mjs
 //
 // Environment: AUTH_MODE (header | oidc | none), COURSES (course ids, comma-separated), PORT (8080),
 // DATA_DIR (data/ next to this file), APP_DIR (dist/app of the repository); for header mode
-// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, TRUSTED_PROXY, LOGOUT_URL; for OIDC
+// TRUSTED_PROXY, AUTH_PROXY_SECRET (or AUTH_PROXY_SECRET_FILE), AUTH_PROXY_SECRET_HEADER,
+// AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL; for OIDC
 // OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
 // OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (members may read everyone's progress and delete
 // data); CORS_ORIGIN only if the app is served from another origin (not recommended).
@@ -49,6 +50,7 @@ function limiter(perMinute) {
 export function createApi({ auth, store, courses, corsOrigin = '', log = console }) {
   const perPerson = limiter(600), perAddress = limiter(120)
   return async function api(req, res) {
+    auth?.scrub?.(req)
     const url = new URL(req.url, 'http://x')
     const send = (code, body) => {
       const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }

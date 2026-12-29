@@ -1,12 +1,13 @@
 // Accounts in header mode, as behind a forward-auth proxy: each browser context sends the proxy's
 // headers itself. Progress follows a person across devices, another account in the same browser
-// is refused, the admin sees learners read-only, and the page runs under the server's CSP.
+// is refused, the admin sees learners read-only, the page runs under the server's CSP, and headers
+// that did not come with the proxy's secret sign nobody in.
 import { test, expect } from '@playwright/test'
-import { acceptDialogs, course } from './helpers.js'
+import { acceptDialogs, course, PROXY_SECRET } from './helpers.js'
 
 // The server's data directory outlives a run: every test uses fresh names.
 const unique = (name) => `${name}-${Date.now()}-${Math.floor(Math.random() * 1e6)}`
-const as = (user, groups = '') => ({ extraHTTPHeaders: { 'Remote-User': user, 'Remote-Name': user, 'Remote-Groups': groups } })
+const as = (user, groups = '') => ({ extraHTTPHeaders: { 'X-Auth-Proxy-Secret': PROXY_SECRET, 'Remote-User': user, 'Remote-Name': user, 'Remote-Groups': groups } })
 
 async function device(browser, user, groups) {
   const context = await browser.newContext(as(user, groups))
@@ -119,4 +120,19 @@ test('the privacy note and deleting one\'s data', async ({ browser }) => {
   await d.page.locator('.tabsbar').getByRole('button', { name: 'Progress' }).click()
   await expect(worked(d.page)).toHaveText('0')
   await d.context.close()
+})
+
+test('user headers without the proxy\'s secret sign nobody in, not even as admin', async ({ browser }) => {
+  const owner = unique('owner')
+  const context = await browser.newContext({ extraHTTPHeaders: { 'Remote-User': owner, 'Remote-Name': owner, 'Remote-Groups': 'admins' } })
+  expect((await context.request.get('/api/me')).status()).toBe(401)
+  expect((await context.request.get('/api/admin/people', { headers: { 'X-Lernwerk-Profile': 'x' } })).status()).toBe(401)
+  const page = await context.newPage()
+  acceptDialogs(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: new RegExp(course.title) }).click()
+  await expect(page.locator('.tabsbar')).toBeVisible()
+  await expect(page.locator('.profile-name')).not.toHaveText(owner)
+  await expect(page.locator('.tabsbar').getByRole('button', { name: 'Learners' })).toHaveCount(0)
+  await context.close()
 })

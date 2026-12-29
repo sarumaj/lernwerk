@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose'
 import { createApi } from '../server.mjs'
-import { headerAuth, oidcAuth, personKey } from '../auth.mjs'
+import { fromEnv, headerAuth as headerAuthOf, oidcAuth, personKey } from '../auth.mjs'
 import { storage } from '../storage.mjs'
 import { empty } from '../../app/src/progress.js'
 
@@ -30,7 +30,10 @@ async function serve(t, auth, extra = {}) {
 }
 
 const doc = (n) => ({ ...empty(), cards: { 'BZ1-1': { box: 2, due: 20000, seen: n, right: 1, log: [{ t: 20000, ok: true, conf: 'sure', ms: 900 }] } }, updated: n })
-const asUser = (user, extra = {}) => ({ 'Remote-User': user, 'Remote-Name': user, ...extra })
+// The shared secret the authenticating proxy adds; every header-mode test runs with it.
+const SECRET = 'proxy-secret-for-the-tests-0123456789'
+const headerAuth = (env, options) => headerAuthOf({ AUTH_PROXY_SECRET: SECRET, ...env }, options)
+const asUser = (user, extra = {}) => ({ 'X-Auth-Proxy-Secret': SECRET, 'Remote-User': user, 'Remote-Name': user, ...extra })
 
 test('header mode: revisions, conflicts, the profile check and deletion', async (t) => {
   const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }))
@@ -59,14 +62,52 @@ test('header mode: revisions, conflicts, the profile check and deletion', async 
 })
 
 test('header mode: only the trusted proxy may set the user header', async (t) => {
-  assert.throws(() => headerAuth({}), /TRUSTED_PROXY/)
+  assert.throws(() => headerAuthOf({ AUTH_PROXY_SECRET: SECRET }), /TRUSTED_PROXY/)
   const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '10.0.0.0/8, fd00::/8' }))
   assert.equal((await call('GET', '/api/me', { headers: asUser('anna') })).status, 403)
 })
 
+test('header mode: without the proxy\'s secret nobody is signed in, whatever the headers say', async (t) => {
+  const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }))
+  const forged = { 'Remote-User': 'owner', 'Remote-Groups': 'admins' }
+  assert.deepEqual(await call('GET', '/api/me', { headers: forged }), { status: 401, body: { error: 'not signed in' } })
+  assert.equal((await call('GET', '/api/admin/people', { headers: { ...forged, 'X-Lernwerk-Profile': 'x' } })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { ...forged, 'X-Auth-Proxy-Secret': SECRET.slice(0, -1) } })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { ...forged, 'X-Auth-Proxy-Secret': SECRET + 'x' } })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { ...forged, 'X-Auth-Proxy-Secret': '' } })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { ...forged, 'X-Auth-Proxy-Secret': SECRET } })).body.admin, true)
+  // From outside the trusted range even the right secret does not help.
+  const outside = await serve(t, headerAuth({ TRUSTED_PROXY: '10.0.0.0/8' }))
+  assert.equal((await outside.call('GET', '/api/me', { headers: asUser('anna') })).status, 403)
+})
+
+test('header mode: the secret is required, long, from the environment or a file, under a configurable header', async (t) => {
+  const env = { TRUSTED_PROXY: '127.0.0.1' }
+  assert.throws(() => headerAuthOf(env), /AUTH_PROXY_SECRET/)
+  assert.throws(() => headerAuthOf({ ...env, AUTH_PROXY_SECRET: 'short' }), /at least 32/)
+  assert.throws(() => headerAuthOf({ ...env, AUTH_PROXY_SECRET: SECRET, AUTH_PROXY_SECRET_FILE: '/x' }), /not both/)
+  assert.throws(() => fromEnv({ AUTH_MODE: 'header', ...env }), /AUTH_PROXY_SECRET/)
+  const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-secret-'))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  await writeFile(path.join(dir, 'secret'), `${SECRET}\n`)
+  assert.throws(() => headerAuthOf({ ...env, AUTH_PROXY_SECRET_FILE: path.join(dir, 'missing') }), /ENOENT/)
+  const { call } = await serve(t, headerAuthOf({ ...env, AUTH_PROXY_SECRET_FILE: path.join(dir, 'secret'), AUTH_PROXY_SECRET_HEADER: 'X-Gate' }))
+  assert.equal((await call('GET', '/api/me', { headers: asUser('anna') })).status, 401)
+  assert.equal((await call('GET', '/api/me', { headers: { 'X-Gate': SECRET, 'Remote-User': 'anna' } })).body.name, 'anna')
+})
+
+test('header mode: the secret is taken off the request before anything else sees it', () => {
+  const auth = headerAuth({ TRUSTED_PROXY: '127.0.0.1' })
+  const req = { socket: { remoteAddress: '127.0.0.1' }, headers: { 'x-auth-proxy-secret': SECRET, 'remote-user': 'anna' }, rawHeaders: ['X-Auth-Proxy-Secret', SECRET, 'Remote-User', 'anna'] }
+  auth.scrub(req)
+  assert.deepEqual(req.headers, { 'remote-user': 'anna' })
+  assert.deepEqual(req.rawHeaders, ['Remote-User', 'anna'])
+  return auth.person(req).then((p) => assert.equal(p.name, 'anna'))
+})
+
 test('header mode: a UTF-8 name and custom header names', async (t) => {
   const { call } = await serve(t, headerAuth({ TRUSTED_PROXY: '127.0.0.0/8', AUTH_HEADER_USER: 'X-User', AUTH_HEADER_NAME: 'X-Name' }))
-  const me = await call('GET', '/api/me', { headers: { 'X-User': 'zoe', 'X-Name': Buffer.from('Zoë', 'utf8').toString('latin1') } })
+  const me = await call('GET', '/api/me', { headers: { 'X-Auth-Proxy-Secret': SECRET, 'X-User': 'zoe', 'X-Name': Buffer.from('Zoë', 'utf8').toString('latin1') } })
   assert.equal(me.body.name, 'Zoë')
 })
 

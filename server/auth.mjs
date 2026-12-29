@@ -1,12 +1,15 @@
 // Who is asking: the authentication modes of the API (AUTH_MODE).
 //   header  the user comes from a header set by an authenticating reverse proxy (forward auth);
-//           accepted only from TRUSTED_PROXY addresses, because anyone else could set it.
+//           accepted only from TRUSTED_PROXY addresses and only with the shared secret the proxy
+//           adds (AUTH_PROXY_SECRET), because anyone else could set it. The secret also covers a
+//           second proxy in the trusted range that routes to the app without signing people in.
 //   oidc    a JWT access token of the OpenID provider (Bearer); issuer, audience and signature
 //           are checked. Opaque tokens are not accepted (no UserInfo fallback).
 //   none    no accounts: the API answers 404 and the app runs in guest mode.
 // A person is { key, id, name, admin }: key is what their data is stored under, id the public
 // part of it that the app uses as its profile.
-import { createHash } from 'node:crypto'
+import { createHash, timingSafeEqual } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import { isIP } from 'node:net'
 import { createRemoteJWKSet, jwtVerify } from 'jose'
 
@@ -51,19 +54,53 @@ export function isTrusted(ranges, address) {
 
 const split = (v) => (v || '').split(/[,\s]+/).filter(Boolean)
 
-/** Header mode: the proxy's headers, from a trusted address only. */
-export function headerAuth(env) {
+const digest = (s) => createHash('sha256').update(s).digest()
+
+/**
+ * The proxy's shared secret: AUTH_PROXY_SECRET, or the first line of the file AUTH_PROXY_SECRET_FILE
+ * (a container secret). Required, and long enough not to be guessed.
+ */
+export function proxySecret(env, readFile = readFileSync) {
+  if (env.AUTH_PROXY_SECRET && env.AUTH_PROXY_SECRET_FILE) throw new Error('set AUTH_PROXY_SECRET or AUTH_PROXY_SECRET_FILE, not both')
+  const secret = env.AUTH_PROXY_SECRET_FILE ? readFile(env.AUTH_PROXY_SECRET_FILE, 'utf8').split(/\r?\n/)[0] : env.AUTH_PROXY_SECRET || ''
+  if (!secret) throw new Error('AUTH_MODE=header needs AUTH_PROXY_SECRET or AUTH_PROXY_SECRET_FILE (the secret the proxy adds to every request)')
+  if (secret.length < 32) throw new Error('AUTH_PROXY_SECRET must be at least 32 characters long')
+  return secret
+}
+
+/** Header mode: the proxy's headers, from a trusted address and with the proxy's secret only. */
+export function headerAuth(env, { readFile } = {}) {
   const ranges = parseTrusted(env.TRUSTED_PROXY)
   if (!ranges.length) throw new Error('AUTH_MODE=header needs TRUSTED_PROXY (the addresses of the reverse proxy)')
+  // Compared as digests: equal lengths for timingSafeEqual, and the secret's length does not leak.
+  const expected = digest(proxySecret(env, readFile))
+  const secretHeader = (env.AUTH_PROXY_SECRET_HEADER || 'X-Auth-Proxy-Secret').toLowerCase()
   const userHeader = (env.AUTH_HEADER_USER || 'Remote-User').toLowerCase()
   const nameHeader = (env.AUTH_HEADER_NAME || 'Remote-Name').toLowerCase()
   const groupsHeader = (env.AUTH_HEADER_GROUPS || 'Remote-Groups').toLowerCase()
   const admin = env.ADMIN_GROUP || ''
+  const verified = new WeakMap()
   return {
     mode: 'header',
     ready: async () => true,
+    /**
+     * Takes the secret header off the request (headers and rawHeaders), so nothing that logs or
+     * forwards the request can show it, and remembers whether it matched. Call it first, for
+     * every request.
+     */
+    scrub(req) {
+      const sent = req.headers[secretHeader]
+      delete req.headers[secretHeader]
+      const raw = req.rawHeaders || []
+      for (let i = raw.length - 2; i >= 0; i -= 2) if (raw[i].toLowerCase() === secretHeader) raw.splice(i, 2)
+      verified.set(req, typeof sent === 'string' && timingSafeEqual(digest(sent), expected))
+    },
     async person(req) {
+      if (!verified.has(req)) this.scrub(req)
       if (!isTrusted(ranges, req.socket.remoteAddress)) throw new AuthError(403, 'not from the trusted proxy')
+      // Without the proxy's secret the request did not pass the authenticating proxy: the user
+      // headers are anyone's.
+      if (!verified.get(req)) throw new AuthError(401, 'not signed in')
       const user = req.headers[userHeader]
       if (typeof user !== 'string' || !user || user.length > 256) throw new AuthError(401, 'not signed in')
       const key = personKey('header', user)
@@ -131,7 +168,7 @@ export function oidcAuth(env, { fetchImpl = fetch, log = console } = {}) {
 /** The configured mode, or null for AUTH_MODE=none (the default). */
 export function fromEnv(env, options) {
   const mode = env.AUTH_MODE || 'none'
-  if (mode === 'header') return headerAuth(env)
+  if (mode === 'header') return headerAuth(env, options)
   if (mode === 'oidc') return oidcAuth(env, options)
   if (mode === 'none') return null
   throw new Error(`AUTH_MODE must be header, oidc or none, not ${mode}`)

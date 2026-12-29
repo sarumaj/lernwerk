@@ -3,6 +3,9 @@
 import { readFileSync } from 'node:fs'
 import { expect } from '@playwright/test'
 
+/** The shared secret of the header-mode server (playwright.config.js): the forward-auth proxy's. */
+export const PROXY_SECRET = 'e2e-proxy-secret-0123456789abcdefghij'
+
 export const course = JSON.parse(readFileSync(new URL('../../content/courses/tmsnat/course.json', import.meta.url), 'utf8'))
 
 /** Accepts every confirm() (hand in with open questions, abort, reset). */
