@@ -101,6 +101,7 @@
       "name": "Medizinisch-naturwissenschaftliches Grundverständnis",
       "icon": "🩻",
       "color": "#0b7285",
+      "figures": "required",
       "tips": [
         "Der Text entscheidet: Es zählt, was dasteht oder sich daraus ableiten lässt.",
         "Eine kleine Skizze hilft bei Regelkreisen und Signalwegen.",
@@ -120,6 +121,7 @@
       "name": "Hintergrundwissen",
       "icon": "🫀",
       "color": "#c92a2a",
+      "figures": "required",
       "tips": [
         "Hintergrundwissen wird nicht abgefragt, macht die Testtexte aber leichter verständlich."
       ],

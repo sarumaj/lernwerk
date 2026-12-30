@@ -15,7 +15,7 @@ e Die Gefäßverengung geht von Angiotensin II aus, das jetzt fehlt.
 
 #MN2
 I MN2-2
-X Der Hypothalamus bildet das Hormon TRH. TRH regt die Hirnanhangsdrüse an, TSH auszuschütten. TSH bringt die Schilddrüse dazu, die Hormone T3 und T4 zu bilden; dafür braucht sie Jod. T3 und T4 steigern den Energieumsatz der Zellen. Zugleich hemmen sie die Ausschüttung von TRH und TSH. Bei der Hashimoto-Erkrankung zerstört das Immunsystem nach und nach Schilddrüsengewebe.
+X Der Hypothalamus bildet das Hormon TRH. TRH regt die Hirnanhangsdrüse an, TSH auszuschütten. TSH bringt die Schilddrüse dazu, die Hormone T3 und T4 zu bilden; dafür braucht sie Jod. T3 und T4 steigern den Energieumsatz der Zellen. Zugleich hemmen sie die Ausschüttung von TRH und TSH. Bei der Hashimoto-Erkrankung zerstört das Immunsystem nach und nach Schilddrüsengewebe; das verbliebene Gewebe kann seine Hormonbildung auch bei starker Anregung nicht so weit steigern, dass der Verlust ausgeglichen wird.
 Q Was ist nach dem Text bei einer fortgeschrittenen Hashimoto-Erkrankung zu erwarten?
 A T3 und T4 sind erhöht, TSH ist erniedrigt.
 B T3, T4 und TSH sind erniedrigt.
@@ -105,15 +105,15 @@ e Über einen Mangel an Albumin sagt der Text nichts.
 
 #MN1
 I MN1-3
-X Hämoglobin bindet in der Lunge Sauerstoff und gibt ihn im Gewebe wieder ab. Wie fest es den Sauerstoff hält, hängt von der Umgebung ab: Bei niedrigem pH-Wert, hoher CO₂-Konzentration und erhöhter Temperatur gibt Hämoglobin den Sauerstoff leichter ab. Arbeitende Muskeln bilden CO₂ und Milchsäure und erwärmen sich. Der Blutfarbstoff des ungeborenen Kindes, das fetale Hämoglobin, bindet Sauerstoff bei gleichen Bedingungen fester als das Hämoglobin der Mutter.
+X Hämoglobin bindet in der Lunge Sauerstoff und gibt ihn im Gewebe wieder ab. Wie fest es den Sauerstoff hält, hängt von der Umgebung ab: Bei niedrigem pH-Wert, hoher $\ce{CO2}$-Konzentration und erhöhter Temperatur gibt Hämoglobin den Sauerstoff leichter ab. Arbeitende Muskeln bilden $\ce{CO2}$ und Milchsäure und erwärmen sich. Der Blutfarbstoff des ungeborenen Kindes, das fetale Hämoglobin, bindet Sauerstoff bei gleichen Bedingungen fester als das Hämoglobin der Mutter.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Im arbeitenden Muskel hält Hämoglobin den Sauerstoff fester als im ruhenden.
-B* Im arbeitenden Muskel gibt Hämoglobin mehr Sauerstoff ab als im ruhenden.
+B* Im arbeitenden Muskel gibt Hämoglobin den Sauerstoff leichter ab als im ruhenden.
 C Fetales Hämoglobin gibt Sauerstoff leichter ab als das der Mutter.
 D Ein hoher pH-Wert erleichtert die Abgabe von Sauerstoff.
-E In der Lunge wird Sauerstoff abgegeben, weil dort viel CO₂ vorhanden ist.
-L Im arbeitenden Muskel sind pH-Wert niedrig, CO₂ und Temperatur hoch. Alle drei Bedingungen erleichtern die Abgabe von Sauerstoff.
-a Niedriger pH, viel CO₂ und Wärme lockern die Bindung.
+E In der Lunge wird Sauerstoff abgegeben, weil dort viel $\ce{CO2}$ vorhanden ist.
+L Im arbeitenden Muskel sind pH-Wert niedrig, $\ce{CO2}$ und Temperatur hoch. Alle drei Bedingungen erleichtern die Abgabe von Sauerstoff.
+a Niedriger pH, viel $\ce{CO2}$ und Wärme lockern die Bindung.
 c Fetales Hämoglobin bindet fester, gibt also schwerer ab.
 d Die Abgabe wird durch einen niedrigen pH-Wert erleichtert.
 e In der Lunge wird Sauerstoff gebunden, nicht abgegeben.
@@ -182,7 +182,7 @@ d Sauerstoff ist für diesen Schritt ausdrücklich nicht nötig.
 I MN2-5
 X Sinkt die Calciumkonzentration im Blut, geben die Nebenschilddrüsen Parathormon ab. Parathormon setzt Calcium aus dem Knochen frei, lässt die Niere weniger Calcium ausscheiden und regt die Niere an, Vitamin D in seine wirksame Form umzuwandeln. Wirksames Vitamin D steigert die Aufnahme von Calcium aus dem Darm. Steigt die Calciumkonzentration im Blut, wird weniger Parathormon abgegeben.
 Q Ein Mensch nimmt über lange Zeit zu wenig Vitamin D auf und bildet auch in der Haut keines. Was ist nach dem Text zu erwarten?
-A* Es wird dauerhaft mehr Parathormon abgegeben, und der Knochen verliert Calcium.
+A* Es wird mehr Parathormon abgegeben, und der Knochen verliert Calcium.
 B Die Niere scheidet mehr Calcium aus.
 C Es wird weniger Parathormon abgegeben, weil Vitamin D fehlt.
 D Der Darm nimmt mehr Calcium auf.
@@ -204,7 +204,7 @@ D* Unter einem Hemmstoff der Acetylcholinesterase bleibt Acetylcholin länger an
 E Acetylcholinesterase ist für das Auslösen der Erregung notwendig.
 L Wird das abbauende Enzym gehemmt, bleibt Acetylcholin im Spalt und erregt die Faser weiter.
 a Curare besetzt die Rezeptoren der Muskelfaser; die Freisetzung betrifft es nicht.
-b Laut Text bleibt Acetylcholin wirksam, die Erregung hält also an; eine schlaffe Lähmung lässt sich aus dem Text nur für Curare ableiten.
+b Eine Lähmung durch den Hemmstoff beschreibt der Text nicht; ableitbar ist nur, dass Acetylcholin länger wirkt.
 c Curare löst keine Erregung aus und versperrt dem Acetylcholin die Rezeptoren.
 e Das Enzym beendet die Erregung; ausgelöst wird sie durch Acetylcholin am Rezeptor.
 
@@ -249,7 +249,7 @@ D Plasmide werden nur bei der Zellteilung an Tochterzellen weitergegeben.
 E Nach einer Antibiotikabehandlung sind alle Bakterien abgestorben.
 L Plasmide tragen Resistenzgene und können über eine Zellbrücke auch an Bakterien einer anderen Art weitergegeben werden.
 a Der Text sagt ausdrücklich, dass das Antibiotikum keine Resistenzgene erzeugt; es liest die resistenten Bakterien aus.
-b „Häufig" heißt nicht „ausschließlich".
+b „Häufig“ heißt nicht „ausschließlich“.
 d Der Text beschreibt die Weitergabe über eine Zellbrücke an andere Bakterien.
 e Die resistenten Bakterien überleben und vermehren sich.
 
@@ -294,7 +294,7 @@ D* Auch Typ-II-Fasern können durch Ausdauertraining ihre Fähigkeit zur Energie
 E Das Verhältnis der Fasertypen lässt sich durch Training beliebig verändern.
 L Der Text sagt, dass die Zahl der Mitochondrien durch Ausdauertraining in beiden Fasertypen zunimmt, also auch in Typ II.
 a Von einer Umwandlung spricht der Text nicht; es nehmen die Mitochondrien zu.
-b „Überwiegend ohne Sauerstoff" schließt Mitochondrien nicht aus; ihre Zahl kann laut Text sogar zunehmen.
+b „Überwiegend ohne Sauerstoff“ schließt Mitochondrien nicht aus; ihre Zahl kann laut Text sogar zunehmen.
 c Über Sprinter und über „ausschließlich" sagt der Text nichts.
 e Das Verhältnis ist laut Text überwiegend erblich festgelegt.
 
@@ -315,17 +315,17 @@ e Die Spaltung ist Aufgabe der Lipase; Gallensäuren zerteilen die Tropfen nur.
 
 #MN4
 I MN4-5
-X Das Atemzentrum im Hirnstamm passt die Atmung vor allem an die CO₂-Konzentration des Blutes an. Steigt sie, wird die Atmung tiefer und schneller, bis das überschüssige CO₂ abgeatmet ist. Ein Abfall der Sauerstoffkonzentration steigert die Atmung erst, wenn er sehr ausgeprägt ist. Wer vor dem Tauchen absichtlich sehr schnell und tief atmet, senkt seine CO₂-Konzentration stark, erhöht seinen Sauerstoffvorrat aber kaum.
+X Das Atemzentrum im Hirnstamm passt die Atmung vor allem an die $\ce{CO2}$-Konzentration des Blutes an. Steigt sie, wird die Atmung tiefer und schneller, bis das überschüssige $\ce{CO2}$ abgeatmet ist. Ein Abfall der Sauerstoffkonzentration steigert die Atmung erst, wenn er sehr ausgeprägt ist. Wer vor dem Tauchen absichtlich sehr schnell und tief atmet, senkt seine $\ce{CO2}$-Konzentration stark, erhöht seinen Sauerstoffvorrat aber kaum. Während des Tauchens steigt die $\ce{CO2}$-Konzentration im Blut wieder an.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Der Atemreiz entsteht vor allem durch Sauerstoffmangel.
 B Schnelles, tiefes Atmen vor dem Tauchen verlängert die Tauchzeit gefahrlos, weil mehr Sauerstoff gespeichert wird.
 C* Nach schnellem, tiefem Atmen setzt der Atemreiz beim Tauchen später ein, obwohl kaum mehr Sauerstoff vorhanden ist.
-D Eine hohe CO₂-Konzentration hemmt das Atemzentrum.
+D Eine hohe $\ce{CO2}$-Konzentration hemmt das Atemzentrum.
 E Bei jedem Abfall der Sauerstoffkonzentration wird sofort tiefer geatmet.
-L Der Atemreiz hängt vor allem am CO₂. Ist es vorher stark gesenkt, dauert es länger, bis der Reiz einsetzt. Der Sauerstoffvorrat ist dabei kaum größer; der Sauerstoff kann knapp werden, bevor man Atemnot spürt.
-a Der Text nennt die CO₂-Konzentration als wichtigste Größe.
-b Der Sauerstoffvorrat steigt kaum; „gefahrlos" lässt sich daraus nicht ableiten.
-d Eine hohe CO₂-Konzentration steigert die Atmung.
+L Der Atemreiz hängt vor allem am $\ce{CO2}$. Ist es vorher stark gesenkt, dauert es länger, bis der Reiz einsetzt. Der Sauerstoffvorrat ist dabei kaum größer; der Sauerstoff kann knapp werden, bevor man Atemnot spürt.
+a Der Text nennt die $\ce{CO2}$-Konzentration als wichtigste Größe.
+b Der Sauerstoffvorrat steigt kaum; „gefahrlos“ lässt sich daraus nicht ableiten.
+d Eine hohe $\ce{CO2}$-Konzentration steigert die Atmung.
 e Die Sauerstoffkonzentration wirkt erst bei ausgeprägtem Abfall.
 
 #MN3
@@ -459,7 +459,7 @@ Y format:i-iii source:ai-checked
 X Eisen wird im Zwölffingerdarm aufgenommen. Die Darmzellen geben es über das Transportprotein Ferroportin an das Blut weiter. Die Leber bildet das Hormon Hepcidin. Hepcidin bindet an Ferroportin und lässt es abbauen; dann bleibt das Eisen in den Darmzellen und geht mit ihnen verloren, wenn sie nach wenigen Tagen abgestoßen werden. Die Leber bildet mehr Hepcidin, wenn viel Eisen im Blut ist und wenn eine Entzündung abläuft. Nach sehr langen, harten Belastungen steigt der Hepcidinspiegel für einige Stunden an. Bei Eisenmangel und wenn viele neue rote Blutkörperchen gebildet werden, sinkt der Hepcidinspiegel. Der Körper hat keinen geregelten Weg, überschüssiges Eisen auszuscheiden; die Menge im Körper wird deshalb fast nur über die Aufnahme gesteuert.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Hepcidin hemmt die Aufnahme von Eisen aus der Nahrung in die Darmzellen.
-S Eisen, das einige Stunden nach einem sehr langen, harten Lauf aufgenommen wird, gelangt schlechter ins Blut als zu anderen Zeiten.
+S Eisen, das in den ersten Stunden nach einem sehr langen, harten Lauf aufgenommen wird, gelangt schlechter ins Blut als zu anderen Zeiten.
 S Eine Entzündung senkt den Hepcidinspiegel.
 A nur I
 B* nur II
@@ -783,13 +783,13 @@ X Das Fettgewebe bildet das Hormon Leptin, und zwar umso mehr, je größer die F
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Ein hoher Leptinspiegel geht nicht in jedem Fall mit geringem Hunger einher.
 S Ghrelin wird vom Fettgewebe gebildet.
-S Nach einer Mahlzeit wirkt Ghrelin schwächer auf das Hungergefühl als bei leerem Magen.
+S Nach einer Mahlzeit ist weniger Ghrelin im Blut als bei leerem Magen.
 A nur I
 B nur III
 C* nur I und III
 D nur II und III
 E I, II und III
-L I ist ableitbar: Bei vielen Menschen mit großen Fettreserven ist der Leptinspiegel laut Text hoch, ohne dass der Hunger gedämpft ist. II ist nicht ableitbar: Laut Text bildet der Magen Ghrelin; das Fettgewebe bildet Leptin. III ist ableitbar: Nach einer Mahlzeit sinkt laut Text der Ghrelinspiegel, und Ghrelin verstärkt den Hunger; weniger Ghrelin bedeutet weniger Verstärkung. Ableitbar sind also I und III. Der Satz über den Schlafmangel wird für keine Aussage gebraucht; solche Sätze sind im Test häufig.
+L I ist ableitbar: Bei vielen Menschen mit großen Fettreserven ist der Leptinspiegel laut Text hoch, ohne dass der Hunger gedämpft ist. II ist nicht ableitbar: Laut Text bildet der Magen Ghrelin; das Fettgewebe bildet Leptin. III ist ableitbar: Der Magen bildet Ghrelin laut Text vor allem, wenn er leer ist, und nach einer Mahlzeit sinkt der Ghrelinspiegel. Ableitbar sind also I und III. Der Satz über den Schlafmangel wird für keine Aussage gebraucht; solche Sätze sind im Test häufig.
 a III ist ableitbar. Wer III streicht, verbindet die beiden Sätze über Ghrelin nicht.
 b I ist ableitbar. Wer I streicht, wendet die Grundregel an und übersieht die Ausnahme, die der Text beschreibt.
 d I ist ableitbar. Wer I streicht, wendet die Grundregel an und übersieht die Ausnahme, die der Text beschreibt. II ist nicht ableitbar. Wer II mitzählt, verwechselt die beiden Hormone und ihre Bildungsorte.
@@ -1079,9 +1079,9 @@ I MN2-d492f6
 Y format:i-iii source:ai-checked
 X Die innerste Zellschicht der Blutgefäße, das Endothel, bildet den Botenstoff Stickstoffmonoxid (NO), wenn das strömende Blut an ihrer Oberfläche reibt; je stärker diese Reibung, die Schubspannung, ist, desto mehr NO entsteht. NO wandert in die glatte Muskulatur der Gefäßwand und aktiviert dort ein Enzym, das den Botenstoff cGMP bildet. cGMP lässt die Muskelzellen erschlaffen, und das Gefäß weitet sich. Ein anderes Enzym, die Phosphodiesterase Typ 5, baut cGMP laufend wieder ab. Bei körperlicher Arbeit fließt mehr Blut durch die großen Arterien, die die Beine versorgen; sie weiten sich, sodass noch mehr Blut hindurchfließen kann. Bei manchen Erkrankungen ist das Endothel geschädigt und bildet wenig NO. Nitrat-Medikamente werden im Körper zu NO umgesetzt, auch wenn das Endothel geschädigt ist. Medikamente, die die Phosphodiesterase Typ 5 hemmen, wirken dagegen nur dort, wo bereits cGMP gebildet wird.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
-S Ein Hemmstoff der Phosphodiesterase lässt cGMP in der Gefäßmuskulatur länger wirken.
+S Ein Hemmstoff der Phosphodiesterase Typ 5 lässt cGMP in der Gefäßmuskulatur länger wirken.
 S Bei geschädigtem Endothel kann ein Nitrat-Medikament ein Gefäß trotzdem weiten.
-S Ein Hemmstoff der Phosphodiesterase weitet ein Gefäß auch dann, wenn dort kein cGMP gebildet wird.
+S Ein Hemmstoff der Phosphodiesterase Typ 5 weitet ein Gefäß auch dann, wenn dort kein cGMP gebildet wird.
 A nur I
 B* nur I und II
 C nur I und III
@@ -1156,6 +1156,108 @@ a Die Richtung ist vertauscht: In der Lunge verengen sich die Arterien bei Sauer
 b Maßgeblich ist laut Text vor allem der Sauerstoff in der Luft der Bläschen, weniger der im Blut; „allein“ widerspricht dem Text. Wer B wählt, verwechselt den Ort der Messung.
 c Bei einem verschlossenen Bronchus verengen sich nur die Arterien des schlecht belüfteten Bereichs; überall geschieht das nur, wenn alle Bläschen betroffen sind. Die Option verallgemeinert.
 d Der Text nennt die Lunge als Ausnahme; für die meisten Organe gilt das Gegenteil. Wer D wählt, überträgt die Ausnahme auf ein anderes Organ.
+
+#MN2
+I MN2-ee5a91
+Y source:ai-checked
+X Der Bergschläfer ist ein erfundenes kleines Säugetier. Im Sommer hält er seine Körpertemperatur bei etwa 37 °C. Ein Temperaturzentrum im Gehirn vergleicht dazu die Meldungen von Fühlern, die die Körpertemperatur messen, mit einem Sollwert. Liegt die gemessene Temperatur unter dem Sollwert, steigert das Zentrum die Wärmebildung im Körper; liegt sie darüber, drosselt es die Wärmebildung. Im Herbst legt das Tier Fettreserven an und zieht sich zum Winterschlaf in einen Bau zurück. Zu Beginn des Winterschlafs stellt das Gehirn den Sollwert auf etwa 5 °C. Die Wärmebildung ist dann fast eingestellt, und der Körper kühlt auf die Temperatur des Baus ab, solange diese nicht unter 5 °C liegt. Etwa alle zwei Wochen stellt das Gehirn den Sollwert für einen Tag wieder auf 37 °C: Das Tier wärmt sich innerhalb weniger Stunden auf, wacht auf und schläft danach wieder ein. Dieses Aufwärmen verbraucht einen großen Teil der Fettreserven.
+Q Mitten im Winterschlaf, während der Sollwert bei etwa 5 °C liegt, sinkt die Temperatur im Bau in einer Frostnacht auf −2 °C. Was lässt sich aus dem Text ableiten?
+A Das Tier bildet keine Wärme, weil die Wärmebildung im Winterschlaf eingestellt ist.
+B* Sinkt seine Körpertemperatur unter etwa 5 °C, steigert es die Wärmebildung.
+C Das Tier wärmt sich wie beim regelmäßigen Aufwachen auf etwa 37 °C auf.
+D Seine Körpertemperatur folgt der Temperatur des Baus bis auf −2 °C.
+E Die Kälte im Bau stellt den Sollwert sofort auf 37 °C, und das Tier wacht auf.
+L Das Temperaturzentrum vergleicht die gemessene Körpertemperatur mit dem Sollwert, der im Winterschlaf bei etwa 5 °C liegt. Fällt die Körpertemperatur unter diesen Wert, gilt dieselbe Regel wie im Sommer: Die Wärmebildung wird gesteigert. Der Kreis verteidigt also auch im Winterschlaf eine untere Grenze, nur auf einem tieferen Sollwert.
+a „Fast eingestellt“ gilt, solange die Körpertemperatur nicht unter dem Sollwert liegt. Wer A wählt, übersieht, dass der Regelkreis im Winterschlaf weiterarbeitet, nur mit einem anderen Sollwert.
+c Geheizt wird bis zum gültigen Sollwert, und der liegt bei etwa 5 °C. Auf 37 °C wärmt sich das Tier laut Text nur auf, wenn das Gehirn den Sollwert verstellt. Wer C wählt, verwechselt die Gegenwirkung des Kreises mit dem Aufwachen.
+d Der Körper folgt dem Bau laut Text nur, solange dieser nicht unter 5 °C liegt; darunter wirkt die negative Rückkopplung gegen die Abkühlung. Wer D wählt, überträgt eine Aussage über einen Bereich auf einen anderen.
+e Der Text nennt nur das Gehirn als Ursache für das Verstellen des Sollwerts, im Abstand von etwa zwei Wochen; dass Kälte es auslöst, steht nirgends. Wer E wählt, verwechselt die Regelgröße mit dem Sollwert.
+
+#MN2
+I MN2-280168
+Y format:i-iii source:ai-checked
+X Der Magen gibt seinen Inhalt in kleinen Portionen an den Zwölffingerdarm weiter, den ersten Abschnitt des Dünndarms. Der Speisebrei ist dann stark sauer. Zellen in der Schleimhaut des Zwölffingerdarms messen, wie sauer sein Inhalt ist: Je saurer er ist, desto mehr Sekretin geben sie ins Blut ab. Sekretin regt die Bauchspeicheldrüse an, einen Saft mit Hydrogencarbonat in den Zwölffingerdarm abzugeben, und Hydrogencarbonat neutralisiert die Säure. Ist der Inhalt neutralisiert, sinkt die Sekretinabgabe wieder. Die Verdauungsenzyme der Bauchspeicheldrüse arbeiten nur im nahezu neutralen Bereich. Manche Medikamente senken die Säurebildung im Magen, sodass weniger saurer Speisebrei im Zwölffingerdarm ankommt. Bei einer Patientin hat eine lange Entzündung einen großen Teil der Bauchspeicheldrüse zerstört; das verbliebene Gewebe gibt auch bei starker Anregung nur wenig Saft ab.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Nach einer Mahlzeit bleibt der Inhalt des Zwölffingerdarms bei der Patientin länger sauer, und sie gibt mehr Sekretin ab als ein gesunder Mensch.
+S Weil ihr Sekretinspiegel hoch ist, wird der Darminhalt der Patientin schließlich ebenso schnell neutralisiert wie bei einem gesunden Menschen.
+S Bei einem gesunden Menschen sinkt unter einem Medikament, das die Säurebildung im Magen senkt, die Sekretinabgabe nach einer Mahlzeit.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E keine der drei
+L Skizze: Säure im Zwölffingerdarm → + Sekretin → + Hydrogencarbonat → − Säure (negative Rückkopplung). I ist ableitbar: Das zerstörte Gewebe bildet wenig Saft, die Säure wird kaum neutralisiert, und die Bremse der Sekretinabgabe fehlt; Sekretin steigt. II ist nicht ableitbar: Laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab; das hohe Sekretin treibt vergeblich an. III ist ableitbar: Medikament → − Säure → + Sekretin ergibt − · + = −; weniger Säure, weniger Sekretin. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, bestimmt das Vorzeichen der Kette falsch oder übersieht, dass die Säure der Auslöser der Sekretinabgabe ist.
+b I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt: Bleibt die Säure, steigt das Sekretin.
+d I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt. II ist nicht ableitbar. Wer II mitzählt, glaubt, ein hohes Steuersignal gleiche zerstörtes Gewebe aus; laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab.
+e I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt: Bleibt die Säure, steigt das Sekretin. III ist ableitbar. Wer III streicht, bestimmt das Vorzeichen der Kette falsch.
+
+#MN2
+I MN2-4ab72d
+Y source:ai-checked
+X Wird ein Blutgefäß verletzt, setzt an der Wunde eine Kette von Gerinnungsfaktoren ein. Am Ende der Kette steht das Enzym Thrombin. Thrombin wandelt das im Blut gelöste Eiweiß Fibrinogen in Fibrinfäden um, die die Wunde verschließen. Thrombin aktiviert außerdem mehrere Gerinnungsfaktoren weiter vorn in der Kette, sodass immer mehr Thrombin entsteht. Dass sich die Gerinnung nicht über die Wunde hinaus ausbreitet, verhindert vor allem das Bluteiweiß Antithrombin, das ständig im Blut vorhanden ist: Es bindet Thrombin und macht es unwirksam. Der Arzneistoff Heparin wirkt nur über Antithrombin; er beschleunigt dessen Bindung an Thrombin um ein Vielfaches. Die Leber braucht Vitamin K, um mehrere Gerinnungsfaktoren in eine aktivierbare Form zu bringen, und bestimmte Arzneistoffe hemmen diesen Schritt. Bei einer erblichen Störung bildet die Leber nur etwa halb so viel Antithrombin wie üblich.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A Heparin hemmt die Gerinnung, indem es die Bildung von Fibrinogen in der Leber senkt.
+B Bei der erblichen Störung entsteht an einer Wunde weniger wirksames Thrombin.
+C Weil Thrombin seine eigene Bildung verstärkt, endet die Gerinnung erst, wenn alles Fibrinogen im Blut verbraucht ist.
+D Ein Hemmstoff des Vitamin-K-abhängigen Schritts senkt den Antithrombinspiegel.
+E* Bei der erblichen Störung kann Heparin die Gerinnung schwächer hemmen als sonst.
+L Ketten: Thrombin → + Thrombin (positive Rückkopplung); Antithrombin → − Thrombin; Heparin → + Antithrombinbindung, also Heparin → − Thrombin. Heparin wirkt laut Text nur über Antithrombin. Ist nur etwa halb so viel Antithrombin da, kann Heparin weniger Thrombin binden lassen; seine Wirkung kann also schwächer sein. „Kann“ behauptet nicht mehr, als der Text trägt.
+a Heparin wirkt laut Text nur über Antithrombin, das Thrombin bindet; von der Bildung des Fibrinogens sagt der Text nichts. Wer A wählt, setzt einen Angriffspunkt ein, den der Text nicht nennt.
+b Antithrombin macht Thrombin unwirksam (−). Weniger Antithrombin heißt weniger Hemmung, also eher mehr wirksames Thrombin. Wer B wählt, dreht das Vorzeichen um, weil ein Bluteiweiß fehlt.
+c Eine positive Rückkopplung endet, wenn etwas sie begrenzt; der Text nennt dafür Antithrombin. Wer C wählt, übersieht die Bremse und lässt die Gerinnung bis zum Aufbrauchen des Vorrats laufen.
+d Der Vitamin-K-abhängige Schritt betrifft laut Text Gerinnungsfaktoren; dass auch Antithrombin dazugehört, steht nirgends. Wer D wählt, überträgt eine Kette auf ein Glied, das nicht in ihr liegt.
+
+#MN2
+I MN2-6179d7
+Y source:ai-checked
+X Der Hypothalamus gibt das Hormon GnRH ab; GnRH regt die Hirnanhangsdrüse an, die Hormone FSH und LH auszuschütten. FSH und LH lassen in den Eierstöcken Eibläschen (Follikel) heranreifen, und die Zellen dieser Follikel bilden Östrogen. Östrogen hemmt die Ausschüttung von GnRH, FSH und LH. Jede Frau wird mit einem Vorrat an Follikeln geboren, der im Lauf des Lebens aufgebraucht wird; neue Follikel entstehen nicht. In den Wechseljahren ist der Vorrat so klein geworden, dass die Eierstöcke auch bei sehr starker Anregung durch FSH und LH nur noch wenig Östrogen bilden. Ein kleiner Teil des Östrogens entsteht außerdem im Fettgewebe; dieser Weg hängt nicht von FSH und LH ab. Nach den Wechseljahren werden die Knochen oft weniger dicht, weil Östrogen die knochenabbauenden Zellen bremst.
+Q Welche Befunde sind nach dem Text einige Jahre nach den Wechseljahren zu erwarten, verglichen mit einer jüngeren Frau?
+A* Östrogen niedriger, FSH und LH höher.
+B Östrogen höher, FSH und LH niedriger.
+C Östrogen niedriger, FSH und LH ebenfalls niedriger.
+D Östrogen etwa gleich, FSH und LH höher.
+E Östrogen niedriger, FSH und LH etwa gleich.
+L Ohne Follikelvorrat bilden die Eierstöcke laut Text auch bei starker Anregung nur wenig Östrogen. Damit fehlt die Hemmung von GnRH, FSH und LH, und diese steigen. Das höhere FSH und LH gleicht den Mangel nicht aus, weil das Östrogen bildende Gewebe fehlt; das Fettgewebe liefert nur einen kleinen Teil.
+b Die Eierstöcke bilden laut Text nur noch wenig Östrogen, und mit dem Östrogen fällt die Bremse für FSH und LH weg. Beide Richtungen sind vertauscht.
+c Gleichläufig niedrige Werte passen zu einem Ausfall der Steuerung. Hier ist die Drüse selbst betroffen; mit dem Östrogen fällt die Hemmung weg, und FSH und LH steigen.
+d Die stärkere Anregung kann fehlendes Gewebe nicht ersetzen, und das Fettgewebe liefert laut Text nur einen kleinen Teil. Wer D wählt, nimmt an, das hohe FSH und LH gleiche den Mangel aus.
+e Sinkt das Östrogen, entfällt seine Hemmung, und FSH und LH steigen. Wer E wählt, übersieht die Rückkopplung.
+
+#MN2
+I MN2-d17d10
+Y format:i-iii source:ai-checked
+X Der Hypothalamus bildet das Hormon TRH. TRH regt die Hirnanhangsdrüse an, TSH auszuschütten, und TSH bringt die Schilddrüse dazu, die Hormone T3 und T4 zu bilden. T3 und T4 hemmen die Ausschüttung von TRH und TSH. Fehlt TSH über längere Zeit, wird die Schilddrüse kleiner, bleibt aber funktionsfähig und kann auf TSH wieder antworten. Bei einer Patientin hat ein gutartiger Tumor die TSH bildenden Zellen der Hirnanhangsdrüse zerstört; ihr Hypothalamus und ihre Schilddrüse sind unversehrt. Bei einem Patienten hat eine Entzündung den größten Teil der Schilddrüse zerstört; das restliche Gewebe kann seine Hormonbildung auch bei starker Anregung nicht ausreichend steigern. T3 und T4 steigern den Energieumsatz der Zellen; ein Mangel macht müde und lässt frieren. Für die Bildung von T3 und T4 braucht die Schilddrüse Jod aus der Nahrung.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S T3 und T4 sind bei beiden niedrig, TSH aber nur bei der Patientin.
+S Beim Patienten ist TSH niedrig, weil seine Schilddrüse zerstört ist.
+S Gibt man der Patientin TSH, können ihre T3- und T4-Spiegel steigen.
+A nur I
+B nur II
+C nur III
+D* nur I und III
+E I, II und III
+L I ist ableitbar: Bei der Patientin fehlen die TSH bildenden Zellen, also ist TSH niedrig, und ohne Anregung bildet die Schilddrüse wenig T3 und T4. Beim Patienten bildet das zerstörte Gewebe wenig T3 und T4; damit fehlt die Hemmung, und TSH steigt. II ist nicht ableitbar: Wenig T3 und T4 lässt TSH steigen, nicht sinken. III ist ableitbar: Ihre Schilddrüse ist unversehrt und kann laut Text auch nach längerem TSH-Mangel wieder auf TSH antworten. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, hält eine Drüse, die lange kein TSH bekam, für nicht mehr ansprechbar; der Text sagt, sie bleibe funktionsfähig.
+b I ist ableitbar. Wer I streicht, unterscheidet nicht, wo der Schaden sitzt: bei der Patientin in der Steuerung, beim Patienten in der Drüse. II ist nicht ableitbar. Wer II mitzählt, dreht die Rückkopplung um: Fehlen T3 und T4, entfällt die Bremse, und TSH steigt. III ist ableitbar. Wer III streicht, hält eine Drüse, die lange kein TSH bekam, für nicht mehr ansprechbar; der Text sagt, sie bleibe funktionsfähig.
+c I ist ableitbar. Wer I streicht, unterscheidet nicht, wo der Schaden sitzt: bei der Patientin in der Steuerung, beim Patienten in der Drüse.
+e II ist nicht ableitbar. Wer II mitzählt, dreht die Rückkopplung um: Fehlen T3 und T4, entfällt die Bremse, und TSH steigt.
+
+#MN2
+I MN2-ae91b3
+Y source:ai-checked
+X Das Hormon LH aus der Hirnanhangsdrüse regt bestimmte Zellen des Hodens, die Leydig-Zellen, an, Testosteron zu bilden. Testosteron im Blut hemmt die Ausschüttung von LH. Bei einem jungen Mann hat eine Strahlenbehandlung der Hoden den größten Teil seiner Leydig-Zellen zerstört. Die verbliebenen Zellen bilden bereits so viel Testosteron, wie sie können, und lassen sich durch noch mehr LH kaum weiter anregen. Sein Testosteronspiegel ist deutlich zu niedrig. Seine Hirnanhangsdrüse ist gesund. Ein Arzt erwägt zwei Behandlungen: Spritzen mit LH, die die Leydig-Zellen anregen sollen, oder ein Testosteron-Gel, aus dem das Hormon über die Haut ins Blut gelangt. Testosteron von außen wirkt im Körper wie das eigene. Testosteron fördert unter anderem den Aufbau von Muskeleiweiß und die Bildung roter Blutkörperchen.
+Q Welche Aussage lässt sich aus dem Text ableiten?
+A Vor der Behandlung ist sein LH-Spiegel niedriger als bei einem gesunden Mann.
+B* LH-Spritzen würden seinen Testosteronspiegel kaum anheben.
+C Unter dem Testosteron-Gel steigt sein LH-Spiegel weiter an.
+D Vor der Behandlung ist sein Testosteronspiegel normal, weil sein hoher LH-Spiegel den Verlust an Zellen ausgleicht.
+E Das Gel hebt seinen Testosteronspiegel nur, wenn zugleich LH gespritzt wird.
+L Die verbliebenen Leydig-Zellen bilden laut Text schon so viel Testosteron, wie sie können, und lassen sich durch mehr LH kaum weiter anregen. Zusätzliches LH hebt das Testosteron deshalb kaum, zumal sein eigenes LH schon hoch ist: Mit dem Testosteron fehlt die Hemmung.
+a Weniger Testosteron bedeutet weniger Hemmung, LH steigt. Wer A wählt, verwechselt das Muster eines zerstörten Hodens mit dem einer ausgefallenen Steuerung.
+c Testosteron von außen wirkt wie das eigene und hemmt die Ausschüttung von LH; LH sinkt eher. Die Richtung ist vertauscht.
+d Die verbliebenen Zellen arbeiten laut Text schon an ihrer Grenze; ein hoher LH-Spiegel kann fehlendes Gewebe nicht ersetzen. Die Begründung ist erfunden, und die Folge widerspricht dem Text.
+e Das Testosteron des Gels gelangt laut Text direkt ins Blut und wirkt wie das eigene; dafür braucht es weder Leydig-Zellen noch LH. Wer E wählt, ergänzt eine Bedingung, die der Text nicht nennt.
 
 #MN3
 I MN3-1f987f
@@ -1233,7 +1335,7 @@ c I ist nicht ableitbar. Wer I mitzählt, schließt aus dem Fehlen der Beschwerd
 d III ist nicht ableitbar. Wer III mitzählt, übersieht die zeitliche Bedingung, die der Text für die Wirkung nennt.
 e II ist ableitbar. Wer II streicht, verwechselt das Blockieren der Wirkung mit dem Verhindern der Ausschüttung.
 
-#MN3
+#MN3B
 I MN3-d8e284
 Y source:ai-checked
 X Fällt Licht in ein Auge, melden Sinneszellen der Netzhaut das über den Sehnerv dieses Auges an zwei Kerngebiete im Mittelhirn, eines auf jeder Seite. Jedes der beiden Kerngebiete erhält dabei Signale von beiden Augen. Es gibt seine Befehle über den Augenmuskelnerv seiner Seite an den Ringmuskel der Iris desselben Auges weiter. Zieht sich der Ringmuskel zusammen, wird die Pupille eng. Deshalb verengen sich beim Gesunden auch dann beide Pupillen gleich stark, wenn Licht nur in ein Auge fällt. Die Weitstellung der Pupille im Dunkeln oder bei Aufregung übernimmt ein anderer Muskel der Iris, der vom Sympathikus gesteuert wird. Prüft ein Arzt den Reflex, leuchtet er nacheinander mit einer Lampe in jedes Auge und beobachtet dabei jedes Mal beide Pupillen. So kann er unterscheiden, ob eine Störung auf dem Weg der Meldung zum Mittelhirn oder auf dem Weg des Befehls zum Ringmuskel liegt.
@@ -1269,7 +1371,7 @@ e Ohne Spaltung wird weniger Glucose aufgenommen; zu erwarten ist eher ein gerin
 I MN3-6f1c74
 Y source:ai-checked
 X Im Innenohr liegen drei flüssigkeitsgefüllte Bogengänge, die Drehungen des Kopfes melden. In jedem Bogengang ragt eine gallertige Kappe mit Sinneshärchen in die Flüssigkeit. Beginnt der Kopf sich zu drehen, bleibt die Flüssigkeit wegen ihrer Trägheit zunächst zurück und biegt die Kappe; die Sinneszellen melden eine Drehung. Dreht sich der Kopf längere Zeit gleichmäßig weiter, bewegt sich die Flüssigkeit schließlich mit, die Kappe richtet sich wieder auf, und es wird keine Drehung mehr gemeldet, obwohl sie andauert. Stoppt die Drehung plötzlich, strömt die Flüssigkeit noch eine Weile weiter und biegt die Kappe in die Gegenrichtung: Es entsteht das Gefühl, sich in die andere Richtung zu drehen. Auch die Augen geben Auskunft über Bewegungen. Widersprechen sich die Meldungen von Augen und Innenohr, etwa beim Lesen im fahrenden Auto, kann Übelkeit entstehen. Eiskunstläufer üben deshalb, Pirouetten mit einem fest auf einen Punkt gerichteten Blick zu beenden.
-Q Ein Drehstuhl wird so lange gleichmäßig gedreht, bis die Bogengänge keine Drehung mehr melden; dann wird er abrupt angehalten. Welche Meldungen sind unmittelbar danach bei geöffneten Augen und ruhender Umgebung zu erwarten?
+Q Ein Drehstuhl wird so lange gleichmäßig gedreht, bis die Bogengänge keine Drehung mehr melden; dann wird er abrupt angehalten. Welche Meldungen sind nach dem Text unmittelbar danach bei geöffneten Augen und ruhender Umgebung zu erwarten?
 A Die Bogengänge melden eine Drehung in der ursprünglichen Richtung.
 B Augen und Bogengänge melden übereinstimmend Stillstand.
 C Die Bogengänge melden nichts, weil sich ihre Flüssigkeit schon mitbewegt hat.
@@ -1284,7 +1386,7 @@ d Die Zuordnung ist vertauscht: Bei ruhender Umgebung sehen die Augen keine Bewe
 #MN4
 I MN4-0281c4
 Y format:i-iii source:ai-checked
-X Bei jedem Atemzug füllt die eingeatmete Luft zuerst Mund, Rachen, Luftröhre und Bronchien. In diesen Atemwegen findet kein Gasaustausch statt; man nennt sie deshalb Totraum. Beim Erwachsenen fasst er etwa 150 ml. Am Ende des Ausatmens ist der Totraum mit verbrauchter Luft gefüllt, die beim nächsten Einatmen als Erstes wieder in die Lungenbläschen gelangt. Für den Gasaustausch zählt daher nur der Teil eines Atemzugs, der über das Volumen des Totraums hinausgeht. Ein Schnorchel verlängert den Totraum um sein eigenes Volumen. Wer flach atmet, verliert einen größeren Anteil jedes Atemzugs an den Totraum als jemand, der tief atmet. Steigt der CO₂-Gehalt des Blutes, weil zu wenig frische Luft die Lungenbläschen erreicht, steigert das Atemzentrum die Atmung.
+X Bei jedem Atemzug füllt die eingeatmete Luft zuerst Mund, Rachen, Luftröhre und Bronchien. In diesen Atemwegen findet kein Gasaustausch statt; man nennt sie deshalb Totraum. Beim Erwachsenen fasst er etwa 150 ml. Am Ende des Ausatmens ist der Totraum mit verbrauchter Luft gefüllt, die beim nächsten Einatmen als Erstes wieder in die Lungenbläschen gelangt. Für den Gasaustausch zählt daher nur der Teil eines Atemzugs, der über das Volumen des Totraums hinausgeht. Ein Schnorchel verlängert den Totraum um sein eigenes Volumen. Wer flach atmet, verliert einen größeren Anteil jedes Atemzugs an den Totraum als jemand, der tief atmet. Steigt der $\ce{CO2}$-Gehalt des Blutes, weil zu wenig frische Luft die Lungenbläschen erreicht, steigert das Atemzentrum die Atmung.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Atmet ein Erwachsener 10-mal pro Minute je 500 ml oder 20-mal pro Minute je 250 ml, erreicht in beiden Fällen gleich viel frische Luft die Lungenbläschen.
 S Mit einem längeren Schnorchel gleichen Innendurchmessers gelangt bei gleich tiefen Atemzügen mehr frische Luft in die Lungenbläschen.
@@ -1305,7 +1407,7 @@ I MN4-06d45d
 Y format:i-iii source:ai-checked
 X Die meisten Bakterien sind von einer festen Zellwand umgeben, die sie vor dem Platzen schützt, denn in ihrem Inneren herrscht ein hoher Druck. Ein wichtiger Baustein dieser Wand ist Murein. Wächst ein Bakterium und teilt es sich, muss es laufend neues Murein in seine Wand einbauen. Penicillin hemmt das Enzym, das die Mureinbausteine miteinander verknüpft. Die Wand bekommt Schwachstellen, und wachsende Bakterien platzen. Bakterien, die gerade nicht wachsen, werden von Penicillin kaum geschädigt. Menschliche Zellen haben weder eine Zellwand noch Murein; auch Viren haben keine Zellwand. Manche Bakterien bilden ein Enzym, die Penicillinase, das Penicillin zerstört, bevor es wirken kann. Andere Antibiotika, etwa die Tetracycline, halten das Wachstum der Bakterien an, indem sie deren Eiweißbildung blockieren.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
-S Penicillin greift an einer Struktur an, die menschlichen Zellen fehlt.
+S Penicillin stört den Aufbau einer Struktur, die menschlichen Zellen fehlt.
 S Gegen eine Grippe, die durch Viren ausgelöst wird, wirkt Penicillin, solange sich die Viren schnell vermehren.
 S Penicillin zusammen mit einem Tetracyclin tötet Bakterien schneller ab als Penicillin allein.
 A* nur I
@@ -1341,7 +1443,7 @@ e I ist ableitbar. Wer I streicht, hält den Druck in den Kapillaren für die ei
 #MN4
 I MN4-f1042a
 Y source:ai-checked
-X Hämoglobin in den roten Blutkörperchen transportiert den Sauerstoff im Blut. Kohlenmonoxid (CO), ein farb- und geruchloses Gas aus unvollständiger Verbrennung, bindet an dieselbe Stelle des Hämoglobins wie Sauerstoff, und zwar etwa 200-mal fester. Schon wenig CO in der Atemluft besetzt daher einen großen Teil des Hämoglobins, das dann keinen Sauerstoff mehr tragen kann. Die Menge an Sauerstoff, die physikalisch im Blutplasma gelöst ist, ändert sich dadurch nicht; sie ist aber viel zu klein, um den Bedarf der Gewebe zu decken. Das Atemzentrum reagiert vor allem auf den Partialdruck des gelösten Sauerstoffs und auf CO₂; weil der gelöste Sauerstoff unverändert bleibt, löst der verminderte Transport durch Hämoglobin allein keinen starken Atemreiz aus. Ein gewöhnliches Messgerät am Finger, das Pulsoximeter, bestimmt die Farbe des Blutes. Mit CO beladenes Hämoglobin ist hellrot wie mit Sauerstoff beladenes und wird von diesem Gerät nicht unterschieden. Atmet der Betroffene reinen Sauerstoff, wird CO schneller vom Hämoglobin verdrängt.
+X Hämoglobin in den roten Blutkörperchen transportiert den Sauerstoff im Blut. Kohlenmonoxid (CO), ein farb- und geruchloses Gas aus unvollständiger Verbrennung, bindet an dieselbe Stelle des Hämoglobins wie Sauerstoff, und zwar etwa 200-mal fester. Schon wenig CO in der Atemluft besetzt daher einen großen Teil des Hämoglobins, das dann keinen Sauerstoff mehr tragen kann. Die Menge an Sauerstoff, die physikalisch im Blutplasma gelöst ist, ändert sich dadurch nicht; sie ist aber viel zu klein, um den Bedarf der Gewebe zu decken. Das Atemzentrum reagiert vor allem auf den Partialdruck des gelösten Sauerstoffs und auf $\ce{CO2}$; weil der gelöste Sauerstoff unverändert bleibt, löst der verminderte Transport durch Hämoglobin allein keinen starken Atemreiz aus. Ein gewöhnliches Messgerät am Finger, das Pulsoximeter, bestimmt die Farbe des Blutes. Mit CO beladenes Hämoglobin ist hellrot wie mit Sauerstoff beladenes und wird von diesem Gerät nicht unterschieden. Atmet der Betroffene reinen Sauerstoff, wird CO schneller vom Hämoglobin verdrängt.
 Q Ein Mann wird aus einer geschlossenen Garage mit laufendem Motor geborgen. Welche Aussage lässt sich aus dem Text ableiten?
 A Weil sein Atemzentrum den Sauerstoffmangel bemerkt, atmet er schnell und tief.
 B Ein normaler Wert des Pulsoximeters zeigt, dass seine Gewebe genug Sauerstoff erhalten.
@@ -1387,7 +1489,7 @@ c Die geladene Form gelangt laut Text kaum durch die Membran, muss aber hinein, 
 d Laut Text wird das Mittel durch den Zusatz langsamer abtransportiert und wirkt länger. Die Wirkung ist ins Gegenteil verkehrt.
 e Die Kanäle sind zwar dieselben, dünne Fasern werden laut Text aber schneller blockiert als dicke. Wer E wählt, verallgemeinert den Mechanismus und übersieht die genannte Reihenfolge.
 
-#MN3
+#MN3B
 I MN3-28ba3d
 Y tag:leitungsbahnen source:ai-checked
 X Die Netzhaut jedes Auges hat eine nasenseitige (nasale) und eine schläfenseitige (temporale) Hälfte. Weil die Linse das Bild seitenverkehrt abbildet, sieht die nasale Netzhauthälfte die äußere Hälfte des Gesichtsfelds, die temporale Hälfte die innere. Beim Blick geradeaus sehen so die nasale Hälfte des linken Auges und die temporale Hälfte des rechten Auges gemeinsam die linke Hälfte der Umwelt. Die Fasern jedes Auges laufen zunächst im Sehnerv dieses Auges. In der Sehnervenkreuzung wechseln die Fasern der nasalen Netzhauthälften auf die Gegenseite, die Fasern der temporalen Hälften bleiben auf ihrer Seite. Die kreuzenden Fasern verlaufen in der Mitte der Kreuzung. Hinter der Kreuzung führt deshalb der rechte Sehtrakt die Fasern der rechten Netzhauthälften beider Augen, also alles, was beide Augen von der linken Hälfte der Umwelt sehen; für den linken Sehtrakt gilt das Entsprechende. Jeder Sehtrakt endet an einer Umschaltstelle, von der Fasern zur Sehrinde derselben Hirnhälfte ziehen. Ausfälle werden für jedes Auge einzeln geprüft.
@@ -1403,7 +1505,7 @@ c In der Mitte der Kreuzung verlaufen nur die kreuzenden Fasern der nasalen Häl
 d Der Sehnerv des rechten Auges führt nur dessen Fasern; das linke Auge sähe normal. Wer D wählt, übersieht, dass beide Augen betroffen sind.
 e Die rechte Sehrinde erhält über die Umschaltstelle die Meldungen aus dem rechten Sehtrakt und damit die linke Hälfte der Umwelt. Wer E wählt, verwechselt die Seite wie bei A.
 
-#MN2
+#MN3B
 I MN2-79e7ef
 Y tag:leitungsbahnen source:ai-checked
 X Das Herz wird von zwei Herzkranzarterien versorgt, die direkt oberhalb der Aortenklappe aus der Hauptschlagader abgehen. Die linke Herzkranzarterie teilt sich kurz nach ihrem Ursprung in zwei Äste. Der vordere Ast zieht an der Vorderseite des Herzens zur Herzspitze und versorgt die Vorderwand der linken Kammer und den vorderen Teil der Scheidewand zwischen den Kammern. Der umlaufende Ast zieht in einer Furche nach links um das Herz herum und versorgt die Seitenwand der linken Kammer. Die rechte Herzkranzarterie versorgt im häufigsten Fall die rechte Kammer, die Hinterwand des Herzens und den Sinusknoten, den Taktgeber des Herzschlags. Zwischen den Gebieten der Arterien gibt es nur feine Verbindungen; einen plötzlichen Verschluss können sie nicht ausgleichen. Bleibt die Durchblutung länger unterbrochen, stirbt der Herzmuskel im betroffenen Gebiet ab (Herzinfarkt). Hinter einem Verschluss fällt der gesamte weitere Verlauf des Gefäßes mit allen seinen Ästen aus; Äste, die vor dem Verschluss abgehen, bleiben durchblutet.
@@ -1419,7 +1521,7 @@ b Die Hinterwand versorgt laut Text im häufigsten Fall die rechte Herzkranzarte
 c Den Sinusknoten versorgt im häufigsten Fall die rechte Herzkranzarterie. Wer C wählt, verwechselt die Bedeutung eines Gebiets mit seiner Versorgung.
 e Laut Text können die feinen Verbindungen einen plötzlichen Verschluss nicht ausgleichen. Wer E wählt, überschätzt die Umgehungen.
 
-#MN3
+#MN3B
 I MN3-a8e61c
 Y tag:leitungsbahnen source:ai-checked
 X Der Speichennerv (Nervus radialis) zieht von der Achsel an der Rückseite des Oberarms nach unten. Noch in der Achselgegend gibt er Äste an den Muskel ab, der den Ellenbogen streckt. Danach windet er sich in einer Rinne eng um den Oberarmknochen herum. Dort liegt er dem Knochen direkt an und kann bei einem Bruch oder durch Druck geschädigt werden, etwa wenn jemand lange mit dem Arm über einer Stuhllehne schläft. Unterhalb der Rinne, noch oberhalb des Ellenbogens, gehen Äste zu einem Teil der Muskeln ab, die das Handgelenk strecken. In Höhe des Ellenbogens teilt sich der Nerv in einen tiefen Ast, der die übrigen Strecker von Handgelenk und Fingern versorgt, und einen oberflächlichen Ast, der nur Gefühl vermittelt, und zwar aus der Haut auf dem Handrücken zwischen Daumen und Zeigefinger. Ist ein Nerv an einer Stelle unterbrochen, fallen alle Muskeln und Hautgebiete aus, deren Äste unterhalb dieser Stelle abgehen; was oberhalb abzweigt, arbeitet weiter.
@@ -1435,7 +1537,7 @@ b Der tiefe Ast vermittelt kein Gefühl; der taube Handrücken und die Handgelen
 d Der oberflächliche Ast versorgt nur die Haut; die Streckmuskeln wären intakt. Wer D wählt, beachtet nur das Gefühl und nicht die Lähmung.
 e Am Handgelenk sind laut Text alle Muskeläste schon abgegangen; keine Lähmung der Strecker wäre zu erwarten. Wer E wählt, sucht die Läsion dort, wo das Symptom spürbar ist.
 
-#MN3
+#MN3B
 I MN3-a4fd60
 Y tag:leitungsbahnen source:ai-checked
 X Die Muskeln der Mimik werden auf jeder Seite vom Gesichtsnerv dieser Seite gesteuert. Der Nerv verlässt den Hirnstamm, verläuft im Schädel durch einen engen Knochenkanal und tritt hinter dem Ohr aus dem Schädel aus. Erst im Gesicht vor dem Ohr verzweigt er sich fächerförmig zu Stirn, Augenlid, Wange und Mund. Die Nervenzellen, aus denen der Gesichtsnerv entspringt, liegen im Hirnstamm. Sie erhalten ihre Befehle über eine Bahn aus der Bewegungsrinde des Großhirns. Dabei gibt es eine Besonderheit: Die Zellen für die Stirnmuskeln erhalten Befehle aus beiden Hirnhälften, die Zellen für Wange und Mund fast ausschließlich aus der gegenüberliegenden Hirnhälfte. Ist der Gesichtsnerv selbst geschädigt, bevor er sich verzweigt, fällt die gesamte Mimik seiner Seite aus, die Stirn eingeschlossen. Ist dagegen auf einer Seite die Bahn von der Hirnrinde zum Hirnstamm unterbrochen, erhalten die Zellen für die Stirn weiterhin Befehle aus der anderen Hirnhälfte.
@@ -1451,7 +1553,7 @@ b Der linke Gesichtsnerv steuert die linke Gesichtshälfte; zudem fiele dort auc
 c Die rechte Hirnrinde steuert Wange und Mund der linken Seite. Wer C wählt, vergisst, dass diese Befehle fast nur von der Gegenseite kommen.
 d Fielen die Bahnen beider Hirnhälften aus, wären Wange und Mund auf beiden Seiten und die Stirn ebenfalls betroffen. Wer D wählt, erklärt einen einseitigen Befund mit einer beidseitigen Ursache.
 
-#MN2
+#MN3B
 I MN2-33e9c7
 Y tag:leitungsbahnen source:ai-checked
 X Die Hand wird über zwei Arterien des Unterarms mit Blut versorgt: die Speichenarterie an der Daumenseite, deren Puls man am Handgelenk tastet, und die Ellenarterie an der Kleinfingerseite. In der Hohlhand sind beide über Gefäßbögen verbunden; aus diesen Bögen gehen die Arterien zu den Fingern ab. Ist eine der beiden Unterarmarterien verschlossen, kann die andere über die Bögen die ganze Hand versorgen, sofern die Verbindung bei diesem Menschen weit genug ist. Das prüft ein einfacher Test: Der Arzt drückt beide Arterien am Handgelenk ab, und der Patient ballt mehrmals die Faust, bis die Hand blass ist. Dann gibt der Arzt nur eine Arterie frei und drückt die andere weiter ab. Rötet sich die ganze Hand innerhalb weniger Sekunden, spricht das dafür, dass die freigegebene Arterie allein die Hand versorgen kann; bleibt ein Teil lange blass, spricht es dagegen. Vor manchen Operationen wird eine Kanüle in die Speichenarterie gelegt, um den Blutdruck fortlaufend zu messen; dabei kann sich diese Arterie verschließen.
@@ -1467,7 +1569,7 @@ c Für eine ausreichende Versorgung spräche eine rasche Rötung der ganzen Hand
 d Geprüft wird die freigegebene Arterie, hier also die Ellenarterie. Wer D wählt, vertauscht die Rollen der beiden Arterien im Test.
 e Glichen die Bögen den Ausfall der Speichenarterie aus, müsste sich bei abgedrückter Speichenarterie die ganze Hand rasch röten. Wer E wählt, leitet aus dem Befund das Gegenteil ab.
 
-#MN3
+#MN3B
 I MN3-79f5a7
 Y tag:leitungsbahnen source:ai-checked
 X Das Rückenmark gibt in jeder Höhe ein Paar Nerven ab; jede Höhe heißt Segment und ist nach ihrem Abschnitt benannt: C für Hals, T für Brust, L für Lende, S für Kreuzbein. Von oben nach unten folgen C1 bis C8, T1 bis T12, L1 bis L5 und S1 bis S5. Wird das Rückenmark vollständig quer durchtrennt, fallen alle Muskeln und Hautgebiete aus, deren Nerven unterhalb der Verletzung austreten; was oberhalb austritt, bleibt erhalten. Der wichtigste Atemmuskel, das Zwerchfell, wird vom Zwerchfellnerv gesteuert, dessen Fasern aus den Halssegmenten C3 bis C5 stammen. Die Zwischenrippenmuskeln, die beim Atmen helfen, werden aus den Brustsegmenten T1 bis T11 versorgt. Die Nerven für die Muskeln von Schulter und Oberarm stammen vor allem aus C5 und C6, die für Handgelenk und Finger aus C6 bis T1, die für die Beine aus den Lenden- und Kreuzbeinsegmenten. Fällt das Zwerchfell aus, kann ein Mensch nicht mehr selbstständig ausreichend atmen.
@@ -1483,7 +1585,7 @@ b Die Zwischenrippenmuskeln stammen aus T1 bis T11, unterhalb der Verletzung; si
 d Die Muskeln von Schulter und Oberarm (vor allem C5, C6) werden von oberhalb versorgt und bleiben weitgehend erhalten; die Finger hängen auch an C7 bis T1 und sind betroffen. Die Option vertauscht oben und unten.
 e Handgelenk und Finger werden auch aus C7 bis T1 versorgt, die unterhalb der Verletzung liegen. Wer E wählt, setzt „Halsbereich“ mit „Arme erhalten“ gleich und übersieht die Segmente.
 
-#MN3
+#MN3B
 I MN3-da4618
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Jedes Auge bildet die Umwelt auf seiner Netzhaut ab, und zwar seitenverkehrt: Was im Gesichtsfeld außen liegt, trifft auf die innere Hälfte der Netzhaut, und umgekehrt. Die Netzhauthälfte zur Nase hin, die nasale Hälfte, sieht also die äußere, schläfenwärts gelegene Hälfte des Gesichtsfelds; die Hälfte zur Schläfe hin, die temporale Hälfte, sieht die innere, nasenwärts gelegene Hälfte. Die Fasern jeder Netzhaut ziehen im Sehnerv ihres Auges nach hinten. Hinter den Augen treffen sich beide Sehnerven in der Sehnervenkreuzung, dem Chiasma. Dort wechseln nur die Fasern aus den nasalen Netzhauthälften auf die Gegenseite; die Fasern aus den temporalen Hälften bleiben auf ihrer Seite. Hinter der Kreuzung zieht auf jeder Seite ein Sehtrakt weiter; an einer Umschaltstelle übernehmen neue Nervenzellen die Meldungen und leiten sie zur Sehrinde derselben Hirnhälfte. Direkt unter der Kreuzung liegt die Hirnanhangsdrüse. Ein Tumor dieser Drüse kann von unten gegen die Mitte der Kreuzung drücken, wo die kreuzenden Fasern verlaufen, und diese schädigen.
@@ -1502,7 +1604,7 @@ c II ist nicht ableitbar. Wer II mitzählt, verwechselt die Kreuzung mit dem Seh
 d III ist nicht ableitbar. Wer III mitzählt, vergisst, dass ein Teil der Fasern jedes Auges ungekreuzt bleibt und von der Läsion nicht betroffen ist.
 e I ist ableitbar. Wer I streicht, verwechselt Netzhauthälfte und Gesichtsfeldhälfte und sucht den Ausfall im inneren Gesichtsfeld.
 
-#MN2
+#MN3B
 I MN2-875044
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Die Sehrinde jeder Hirnhälfte liegt im Hinterkopf und verarbeitet die gegenüberliegende Hälfte des Gesichtsfelds beider Augen: Die rechte Sehrinde erhält alles, was beide Augen links vom Blickpunkt sehen, die linke alles rechts davon. Den größten Teil der Sehrinde versorgt auf jeder Seite die hintere Hirnarterie dieser Seite. Ihren hintersten Zipfel, in dem die Mitte des Gesichtsfelds nahe am Blickpunkt verarbeitet wird, erreicht bei vielen Menschen zusätzlich Blut aus Ästen der mittleren Hirnarterie; bei ihnen reicht diese zusätzliche Versorgung allein aus, um den Zipfel am Leben zu halten. Der übrige, größte Teil der Sehrinde verarbeitet den Rest der gegenüberliegenden Gesichtsfeldhälfte und ist allein auf die hintere Hirnarterie angewiesen. Die mittlere Hirnarterie versorgt vor allem die Seitenfläche ihrer Hirnhälfte, darunter die Gebiete, die die Bewegungen von Gesicht und Arm der Gegenseite steuern. Wird eine Hirnarterie verschlossen, stirbt das Gewebe in ihrem Versorgungsgebiet innerhalb kurzer Zeit ab, sofern es nicht ausreichend Blut aus einer anderen Arterie erhält.
@@ -1521,7 +1623,7 @@ b I ist ableitbar. Wer I streicht, erwartet den Ausfall auf der Seite des Versch
 d I ist ableitbar. Wer I streicht, erwartet den Ausfall auf der Seite des Verschlusses, also rechts. II ist nicht ableitbar. Wer II mitzählt, hält jeden Verschluss einer Hirnarterie für eine Ursache von Lähmungen.
 e II ist nicht ableitbar. Wer II mitzählt, hält jeden Verschluss einer Hirnarterie für eine Ursache von Lähmungen.
 
-#MN2
+#MN3B
 I MN2-64aba4
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Das Gehirn erhält sein Blut über vier große Arterien: vorn die linke und die rechte innere Halsschlagader, hinten die beiden Wirbelarterien, die sich zur Basilararterie vereinen. An der Hirnbasis sind diese Zuflüsse durch Verbindungsarterien zu einem Ring zusammengeschlossen, dem Willis-Ring. Aus dem Ring gehen die Hirnarterien ab, von denen jede ein bestimmtes Gebiet des Gehirns versorgt. Ist ein Zufluss vor dem Ring verschlossen, kann Blut aus den anderen Zuflüssen über den Ring in die Hirnarterien dieses Zuflusses gelangen. Das gelingt umso besser, je weiter die Verbindungsarterien sind. Bei manchen Menschen ist eine Verbindungsarterie sehr dünn oder fehlt ganz. Verengt sich ein Zufluss langsam über Jahre, weiten sich die Verbindungen allmählich, und kleine zusätzliche Umgehungen entstehen; bei einem plötzlichen Verschluss fehlt diese Zeit. Einen Verschluss hinter dem Ring, also in einer Hirnarterie selbst, kann der Ring nicht überbrücken, denn sein Blut bleibt vor der Verschlussstelle. Zwischen den Gebieten benachbarter Hirnarterien gibt es nur feine Verbindungen, die einen plötzlichen Verschluss meist nicht ausgleichen.
@@ -1540,7 +1642,7 @@ b I ist ableitbar. Wer I streicht, hält jeden Verschluss eines Zuflusses für e
 c I ist ableitbar. Wer I streicht, hält jeden Verschluss eines Zuflusses für einen sicheren Schlaganfall. II ist ableitbar. Wer II streicht, übersieht, dass die Weite der Verbindungen über den Ausgleich entscheidet. III ist nicht ableitbar. Wer III mitzählt, beachtet nicht, ob der Verschluss vor oder hinter dem Ring liegt.
 e III ist nicht ableitbar. Wer III mitzählt, beachtet nicht, ob der Verschluss vor oder hinter dem Ring liegt.
 
-#MN3
+#MN3B
 I MN3-8c8859
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Im Rückenmark verlaufen Bahnen in beide Richtungen. Die Bahn für Bewegungsbefehle kommt aus der Großhirnrinde und kreuzt im untersten Teil des Hirnstamms auf die Gegenseite; im Rückenmark läuft sie auf der Seite der Muskeln, die sie steuert, und gibt die Befehle in der Höhe ab, in der deren Nerven austreten. Die Fasern für feine Berührung (aus der Haut) und für die Stellung der Gelenke (aus Muskeln und Gelenken) treten ins Rückenmark ein, steigen auf derselben Seite bis in den Hirnstamm auf und kreuzen erst dort. Die Fasern für Schmerz und Temperatur werden dagegen gleich nach ihrem Eintritt umgeschaltet, kreuzen innerhalb von ein bis zwei Segmenten auf die Gegenseite und steigen dort zum Gehirn auf. Wird das Rückenmark in einer bestimmten Höhe auf einer Seite durchtrennt, sind an dieser Stelle alle Bahnen dieser Hälfte unterbrochen. Betroffen sind die Körperteile unterhalb der Verletzung, deren Bahn durch die verletzte Hälfte zieht. Die Nerven der Beine treten weit unterhalb der mittleren Brustwirbelsäule ein und aus.
@@ -1559,7 +1661,7 @@ b III ist ableitbar. Wer III streicht, behandelt Berührung wie Schmerz und erwa
 c II ist ableitbar. Wer II streicht, übersieht die frühe Kreuzung der Schmerzfasern.
 d I ist ableitbar. Wer I streicht, wendet die Kreuzung im Hirnstamm ein zweites Mal an und erwartet die Lähmung rechts.
 
-#MN3
+#MN3B
 I MN3-bee0cc
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Fast jeder Rückenmarksnerv versorgt mit seinen Gefühlsfasern einen Hautstreifen, sein Dermatom. Am Rumpf liegen die Dermatome wie Gürtel übereinander, an Armen und Beinen ziehen sie als Längsstreifen. Benannt sind sie nach der Höhe, in der ihr Nerv das Rückenmark verlässt: C für Hals, T für Brust, L für Lende, S für Kreuzbein, dazu eine Nummer von oben nach unten. Das Dermatom T4 liegt etwa in Höhe der Brustwarzen, T10 in Höhe des Nabels. Am Fuß versorgt L5 den Fußrücken bis zur großen Zehe, S1 den äußeren Fußrand mit der kleinen Zehe. Benachbarte Dermatome überlappen sich; fällt ein einzelner Nerv aus, wird sein Hautstreifen deshalb meist nur schwächer empfunden, nicht völlig taub. Ein Bandscheibenvorfall drückt oft auf einen einzelnen Nerv. Bei der Gürtelrose werden ruhende Viren meist in einem einzelnen Nervenknoten neben dem Rückenmark wieder aktiv und lösen Schmerz und Bläschen im Dermatom dieses Nervs aus, fast immer auf nur einer Körperseite.
@@ -1578,7 +1680,7 @@ c I ist nicht ableitbar. Wer I mitzählt, übersieht die Überlappung benachbart
 d III ist nicht ableitbar. Wer III mitzählt, verwechselt den Ausfall eines Nervs mit dem vieler Nerven.
 e II ist ableitbar. Wer II streicht, übersieht die Zuordnung der Nabelhöhe zum Dermatom T10 oder hält den Ausschlag für eine Erkrankung der Haut selbst.
 
-#MN3
+#MN3B
 I MN3-03295f
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Bewegungsbefehle für die Skelettmuskeln entstehen in der Bewegungsrinde, einem Streifen der Großhirnrinde. Die Fasern ihrer Nervenzellen ziehen durch das Gehirn nach unten. Im untersten Abschnitt des Hirnstamms kreuzt der größte Teil von ihnen auf die Gegenseite; so steuert die linke Hirnhälfte die Muskeln der rechten Körperhälfte. Danach laufen die Fasern im Rückenmark nach unten, auf der Seite der Muskeln, die sie steuern. In der Höhe, in der die Nerven zu diesen Muskeln austreten, übergeben sie ihre Befehle an eine zweite Nervenzelle. Deren Faser zieht im Nerv bis zum Muskel. Ist die erste Nervenzelle auf ihrem Weg geschädigt, wird der gelähmte Muskel nach einiger Zeit steif, und seine Reflexe sind gesteigert, weil eine dämpfende Wirkung von oben fehlt. Ist die zweite Nervenzelle oder ihre Faser im Nerv geschädigt, bleibt der Muskel schlaff, und seine Reflexe fehlen. Die Nerven für die Arme treten überwiegend im Halsbereich aus dem Rückenmark aus, die für die Beine im Lenden- und Kreuzbeinbereich.
@@ -1597,7 +1699,7 @@ b II ist nicht ableitbar. Wer II mitzählt, wendet die Kreuzung ein zweites Mal 
 d I ist nicht ableitbar. Wer I mitzählt, vergisst die Kreuzung im Hirnstamm.
 e II ist nicht ableitbar. Wer II mitzählt, wendet die Kreuzung ein zweites Mal an, obwohl sie oberhalb des Rückenmarks liegt.
 
-#MN2
+#MN3B
 I MN2-3b13d9
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Jede Niere erhält ihr Blut aus einer Nierenarterie, die direkt aus der Hauptschlagader abgeht. In der Niere teilt sich die Nierenarterie in mehrere Segmentarterien, von denen jede einen eigenen Abschnitt des Organs versorgt. Die Segmentarterien sind Endarterien: Zwischen ihnen gibt es keine Verbindungen, über die ein Abschnitt Blut aus einer Nachbararterie erhalten könnte. Verstopft ein mit dem Blut angeschwemmtes Gerinnsel eine Segmentarterie, stirbt der von ihr versorgte Abschnitt ab. Er hat die Form eines Keils, dessen Spitze zur Nierenmitte zeigt, weil sich die Arterie von dort zur Oberfläche hin verzweigt. Die übrigen Abschnitte der Niere arbeiten weiter. Die Nieren filtern das Blut und bilden den Harn; eine einzige gesunde Niere reicht dafür aus. Die dünne Kapsel, die die Niere außen umhüllt, erhält zusätzlich Blut aus kleinen Gefäßen der Umgebung; es erreicht höchstens eine dünne äußere Gewebeschicht, nicht die tieferen Abschnitte der Niere.
@@ -1616,7 +1718,7 @@ b III ist ableitbar. Wer III streicht, schließt vom Ausfall eines Organs auf de
 c II ist ableitbar. Wer II streicht, hält den Verschluss eines Astes für den Ausfall des ganzen Organs.
 d I ist nicht ableitbar. Wer I mitzählt, nimmt Umgehungen an, wo der Text sie ausdrücklich ausschließt. III ist ableitbar. Wer III streicht, schließt vom Ausfall eines Organs auf den Ausfall seiner Aufgabe.
 
-#MN2
+#MN3B
 I MN2-887e10
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Das Blut aus Magen, Darm und Milz fließt nicht direkt zum Herzen, sondern zuerst über die Pfortader in die Leber. Erst von dort gelangt es über die Lebervenen in die untere Hohlvene und weiter zum Herzen. Ist der Durchfluss durch die Leber behindert, etwa weil das Lebergewebe vernarbt ist, staut sich das Blut vor der Leber: Der Druck steigt in der Pfortader und in allen Venen, die in sie münden. Die Milz, deren Blut über die Pfortader abfließt, schwillt an. An einigen Stellen gibt es dünne Verbindungen zwischen Zuflüssen der Pfortader und Venen, die direkt zu den Hohlvenen führen, etwa in der Wand der unteren Speiseröhre. Bei hohem Druck in der Pfortader fließt Blut über diese Umgehungen an der Leber vorbei; die dünnen Venen dort erweitern sich stark und können reißen. Stoffe, die die Leber sonst aus dem Blut des Darms entfernt, gelangen über die Umgehungen ungefiltert in den übrigen Körper.
@@ -1635,7 +1737,7 @@ b II ist nicht ableitbar. Wer II mitzählt, verwechselt die Entlastung des gesta
 c III ist nicht ableitbar. Wer III mitzählt, vertauscht Ausgangs- und Zielseite der Umgehung.
 d I ist nicht ableitbar. Wer I mitzählt, verwechselt die Seite vor dem Hindernis mit der Seite dahinter. II ist nicht ableitbar. Wer II mitzählt, verwechselt die Entlastung des gestauten Zuflusses mit einem besseren Durchfluss durch die Leber.
 
-#MN3
+#MN3B
 I MN3-803d20
 Y format:i-iii tag:leitungsbahnen source:ai-checked
 X Der Ellennerv (Nervus ulnaris) zieht an der Innenseite des Oberarms nach unten und läuft am Ellenbogen in einer Rinne hinter dem inneren Knochenvorsprung, dem „Musikantenknochen“; dort liegt er dicht unter der Haut und kann durch Druck geschädigt werden. Am Unterarm gibt er Äste an zwei Muskeln ab: Der eine beugt das Handgelenk, der andere unter anderem die Endgelenke von Ring- und Kleinfinger. Etwa eine Handbreit oberhalb des Handgelenks zweigt ein Hautast ab, der den Handrücken an der Kleinfingerseite mit Gefühl versorgt. Der Hauptstamm zieht weiter über das Handgelenk in die Hand. Dort versorgt er die Haut der Handfläche am Kleinfinger und an der angrenzenden Hälfte des Ringfingers sowie die meisten kleinen Handmuskeln, die die Finger spreizen und wieder zusammenführen. Ist ein Nerv an einer Stelle unterbrochen, kommt nichts mehr in den Ästen an, die unterhalb dieser Stelle abgehen; Äste oberhalb arbeiten weiter.
@@ -1653,3 +1755,57 @@ a II ist ableitbar. Wer II streicht, meint, eine Läsion wirke nur in ihrer Näh
 b I ist ableitbar. Wer I streicht, übersieht, dass dieser Hautast schon vor dem Handgelenk abgeht.
 c I ist ableitbar. Wer I streicht, übersieht, dass dieser Hautast schon vor dem Handgelenk abgeht. II ist ableitbar. Wer II streicht, meint, eine Läsion wirke nur in ihrer Nähe. III ist nicht ableitbar. Wer III mitzählt, setzt die Läsion an die bekannteste Druckstelle, statt die erhaltenen Äste zu prüfen.
 e III ist nicht ableitbar. Wer III mitzählt, setzt die Läsion an die bekannteste Druckstelle, statt die erhaltenen Äste zu prüfen.
+
+#MN3B
+I MN3B-ae4ec0
+Y tag:leitungsbahnen source:ai-checked
+X Die vordere Herzkranzarterie zieht an der Vorderseite des Herzens zur Herzspitze. Auf ihrem Weg gibt sie nacheinander drei Äste ab, A1, A2 und A3, die jeweils ein Stück der Vorderwand versorgen; A1 geht nahe am Ursprung ab, A3 kurz vor der Herzspitze. Die Gebiete der Äste sind nur durch feine Verbindungen verknüpft, die einen plötzlichen Verschluss nicht ausgleichen. Bei einer Patientin ist die Arterie zwischen dem Abgang von A1 und dem von A2 stark verengt; die Engstelle ist über Jahre gewachsen. Bei Belastung bekommt sie Brustschmerzen, weil der Herzmuskel hinter der Engstelle dann mehr Blut braucht, als durch die Engstelle fließt. Bei einer Bypassoperation wird ein Stück Vene so eingenäht, dass Blut aus der Hauptschlagader über diese Vene direkt in die Herzkranzarterie fließt. Von der Mündungsstelle aus fließt das Blut in der Arterie nur in Richtung Herzspitze weiter und gelangt in alle Äste, die dahinter abgehen.
+Q An welcher Stelle muss die Vene in die Herzkranzarterie münden, damit nach der Operation die Gebiete aller drei Äste ausreichend versorgt sind?
+A vor dem Abgang von A1, nahe am Ursprung der Arterie
+B zwischen dem Abgang von A1 und der Engstelle
+C* zwischen der Engstelle und dem Abgang von A2
+D zwischen dem Abgang von A2 und dem von A3
+E hinter dem Abgang von A3, kurz vor der Herzspitze
+L A1 geht vor der Engstelle ab und ist ohnehin versorgt. A2 und A3 liegen hinter der Engstelle. Das Blut aus der Vene fließt von der Mündung nur in Richtung Herzspitze; damit es A2 und A3 erreicht, ohne durch die Engstelle zu müssen, muss die Vene hinter der Engstelle und vor dem Abgang von A2 münden.
+a Von dort müsste das Blut weiter durch die Engstelle fließen, um A2 und A3 zu erreichen. Wer A wählt, bringt nur mehr Blut vor das Hindernis, statt es zu umgehen.
+b Auch diese Mündung liegt vor der Engstelle; das Blut für A2 und A3 müsste weiter durch sie hindurch. Wer B wählt, beachtet die Flussrichtung nicht.
+d Von dort fließt das Blut nur noch zu A3; das Gebiet von A2 bliebe hinter der Engstelle unterversorgt. Wer D wählt, übersieht, dass die Umgehung vor dem ersten bedrohten Ast münden muss.
+e Hinter dem Abgang von A3 erreicht das Blut keinen der bedrohten Äste mehr. Wer E wählt, setzt die Mündung ans Ende statt hinter das Hindernis.
+
+#MN3B
+I MN3B-ccdf2b
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Der Dünndarm erhält sein Blut aus einer großen Darmarterie. Sie gibt viele Äste ab, die im Gekröse, dem Aufhängeband des Darms, zum Darm ziehen. Benachbarte Äste sind dort durch weite Gefäßbögen miteinander verbunden; oft liegen zwei oder drei Reihen solcher Bögen hintereinander. Aus der letzten Bogenreihe gehen kurze, gerade Gefäße ab, von denen jedes ein schmales Stück der Darmwand versorgt. Diese geraden Gefäße sind Endarterien: Zwischen ihnen gibt es keine Verbindungen. Verschließt sich ein einzelner Ast der Darmarterie vor den Bögen, erhält sein Darmabschnitt über die Bögen Blut aus den Nachbarästen. Verschließt sich ein gerades Gefäß, stirbt das schmale Wandstück ab, das es versorgt. Verschließt sich die große Darmarterie selbst nahe an ihrem Ursprung, erhalten alle ihre Äste und damit auch die Bögen kein Blut mehr, und ein großer Teil des Dünndarms ist bedroht. Abgestorbene Darmwand wird undicht, sodass Darminhalt in die Bauchhöhle gelangen kann.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der plötzliche Verschluss eines einzelnen Astes vor den Bögen muss nicht zum Absterben von Darmwand führen.
+S Weil benachbarte Äste über Bögen verbunden sind, übersteht die Darmwand auch den Verschluss eines geraden Gefäßes.
+S Ein Verschluss der großen Darmarterie nahe an ihrem Ursprung wird über die Gefäßbögen ausgeglichen.
+A* nur I
+B nur II
+C nur III
+D nur I und III
+E I, II und III
+L I ist ableitbar: Laut Text erhält der Abschnitt eines verschlossenen Astes über die Bögen Blut aus den Nachbarästen; die Bögen münden hinter dem Verschluss. II ist nicht ableitbar: Die geraden Gefäße gehen erst aus der letzten Bogenreihe ab und sind Endarterien; hinter ihnen gibt es keine Verbindung, das Wandstück stirbt laut Text ab. III ist nicht ableitbar: Die Bögen verbinden nur Äste derselben Arterie und liegen alle hinter dem Verschluss am Ursprung; laut Text erhalten dann auch sie kein Blut. Ableitbar ist also nur I.
+b I ist ableitbar. Wer I streicht, hält jeden plötzlichen Verschluss für einen Infarkt und übersieht die weiten Bögen. II ist nicht ableitbar. Wer II mitzählt, überträgt die Umgehung auf Gefäße, die hinter den Bögen liegen.
+c I ist ableitbar. Wer I streicht, hält jeden plötzlichen Verschluss für einen Infarkt und übersieht die weiten Bögen. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass eine Umgehung hinter dem Verschluss Blut aus einer anderen Quelle braucht.
+d III ist nicht ableitbar. Wer III mitzählt, übersieht, dass eine Umgehung hinter dem Verschluss Blut aus einer anderen Quelle braucht.
+e II ist nicht ableitbar. Wer II mitzählt, überträgt die Umgehung auf Gefäße, die hinter den Bögen liegen. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass eine Umgehung hinter dem Verschluss Blut aus einer anderen Quelle braucht.
+
+#MN3B
+I MN3B-27bbc7
+Y format:i-iii tag:leitungsbahnen source:ai-checked
+X Die Leber erhält Blut aus zwei Quellen. Etwa drei Viertel fließen über die Pfortader zu, die Blut aus Magen, Darm und Milz bringt; dieses Blut hat seinen Sauerstoff zum Teil schon abgegeben. Etwa ein Viertel kommt über die Leberarterie, die sauerstoffreiches Blut aus der Hauptschlagader führt. Beide Ströme vermischen sich in den feinen Gefäßen zwischen den Leberzellen, und Pfortader und Leberarterie liefern der Leber je etwa die Hälfte ihres Sauerstoffs. Verschließt sich die Leberarterie oder einer ihrer Äste, erhalten die Leberzellen in dem betroffenen Gebiet weiter Blut aus der Pfortader und bleiben meist am Leben; ein Absterben von Lebergewebe ist deshalb selten. Die Gallengänge, die die Galle aus der Leber ableiten, werden dagegen nur aus Ästen der Leberarterie versorgt. Bleibt die Leberarterie verschlossen, können die Wände der Gallengänge absterben und undicht werden.
+Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
+S Der Verschluss eines Astes der Leberarterie lässt die Leberzellen in seinem Gebiet meist nicht absterben.
+S Bei einem anhaltenden Verschluss der Leberarterie sind die Gallengänge stärker gefährdet als die Leberzellen.
+S Weil die Pfortader drei Viertel des Blutes liefert, versorgt sie bei einem Verschluss der Leberarterie auch die Gallengänge ausreichend.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: Die Leberzellen erhalten laut Text Blut aus zwei Quellen und bleiben bei einem Verschluss eines Astes der Leberarterie über die Pfortader meist am Leben. II ist ableitbar: Die Gallengänge hängen laut Text nur an der Leberarterie und können absterben, während die Leberzellen meist überleben. III ist nicht ableitbar: Die Gallengänge werden laut Text nur aus der Leberarterie versorgt; die Menge des Pfortaderbluts ändert nichts daran, dass es sie nicht erreicht. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, behandelt Leber und Gallengänge als ein einziges Versorgungsgebiet.
+b I ist ableitbar. Wer I streicht, hält jeden Arterienverschluss für einen Infarkt und übersieht die zweite Blutquelle.
+c I ist ableitbar. Wer I streicht, hält jeden Arterienverschluss für einen Infarkt und übersieht die zweite Blutquelle. II ist ableitbar. Wer II streicht, behandelt Leber und Gallengänge als ein einziges Versorgungsgebiet. III ist nicht ableitbar. Wer III mitzählt, schließt von der Menge des Blutes auf seinen Weg.
+e III ist nicht ableitbar. Wer III mitzählt, schließt von der Menge des Blutes auf seinen Weg.

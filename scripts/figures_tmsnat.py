@@ -8980,4 +8980,1035 @@ fig_rest_b += [line(fig_rest_dx(0), 130, fig_rest_dx(153), 130, '#adb5bd', 2),
 save('s-termine-november', 700, 262, fig_rest_b)
 # ---- end Übrige Fächer ----
 
+# ---- MedNat (n-*) und Hintergrund (h-*): own figures of the lessons ----
+
+# mn, mna
+# ---- MedNat (n-*), group mna: MN1, MN2, MN4 ----
+n_mna_GRN, n_mna_RED, n_mna_GRY, n_mna_BLU = '#2f9e44', '#e03131', '#868e96', '#1c7ed6'
+def n_mna_arr(x1, y1, x2, y2, col=INK, w=2, head=9, dash=''):
+    """Straight arrow in any colour, optionally dashed."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 5*math.cos(ang), y2 - 5*math.sin(ang), col, w, dash)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def n_mna_bigarr(x, y, up, col):
+    """Thick block arrow (up = higher, down = lower), centred on x, y."""
+    s = -1 if up else 1
+    return (f'<polygon points="{x-5},{y-11*s} {x+5},{y-11*s} {x+5},{y+1*s} {x+11},{y+1*s} {x},{y+13*s} {x-11},{y+1*s} {x-5},{y+1*s}" fill="{col}"/>')
+
+# n-aufgabe-aufbau: text, question, five options A-E sorted into three bins (exactly C in "belegt")
+n_mna_b = [rect(40, 18, 450, 104, '#f8f9fa', INK, 2.2, 12), txt(58, 44, 'Text (Stimulus)', 'start', 15, True)]
+for n_mna_i, n_mna_w in enumerate((400, 380, 410, 250)):
+    n_mna_b.append(rect(58, 56 + n_mna_i * 15, n_mna_w, 7, '#ced4da', '#ced4da', 0, 3))
+n_mna_b += [ring(535, 58, 15, INK, 3, '#e7f5ff'), line(546, 69, 560, 83, INK, 5),
+            txt(548, 108, 'Textstelle', 'middle', 13), txt(548, 124, 'suchen', 'middle', 13)]
+n_mna_b += [rect(110, 138, 420, 38, '#f3f0ff', INK, 2, 10), txt(320, 163, 'Frage: Welche Aussage lässt sich ableiten?', 'middle', 14, True)]
+n_mna_ox = {k: 160 + i * 80 for i, k in enumerate('ABCDE')}
+for n_mna_k, n_mna_x in n_mna_ox.items():
+    n_mna_b += [rect(n_mna_x - 24, 192, 48, 36, '#ffffff', INK, 2, 8), txt(n_mna_x, 216, n_mna_k, 'middle', 16, True)]
+n_mna_bins = {'belegt': (130, n_mna_GRN, '#d3f9d8', 'folgt aus dem Text'), 'widerlegt': (320, n_mna_RED, '#ffe3e3', 'widerspricht dem Text'),
+              'offen': (510, n_mna_GRY, '#f1f3f5', 'nicht ableitbar')}
+for n_mna_k, (n_mna_x, n_mna_col, n_mna_fill, n_mna_sub) in n_mna_bins.items():
+    n_mna_b += [f'<path d="M{n_mna_x-70} 296 V346 Q{n_mna_x-70} 352 {n_mna_x-64} 352 H{n_mna_x+64} Q{n_mna_x+70} 352 {n_mna_x+70} 346 V296" fill="{n_mna_fill}" stroke="{n_mna_col}" stroke-width="3.5"/>',
+                txt(n_mna_x, 330, n_mna_k, 'middle', 16, True, n_mna_col), txt(n_mna_x, 376, n_mna_sub, 'middle', 13, False, n_mna_col)]
+for n_mna_k, (n_mna_dx, n_mna_tgt) in {'A': (-12, 'offen'), 'B': (-12, 'widerlegt'), 'C': (0, 'belegt'), 'D': (12, 'widerlegt'), 'E': (12, 'offen')}.items():
+    n_mna_b.append(n_mna_arr(n_mna_ox[n_mna_k], 230, n_mna_bins[n_mna_tgt][0] + n_mna_dx, 290, '#adb5bd', 2))
+n_mna_b += [rect(24, 270, 84, 24, '#2f9e44', '#2f9e44', 0, 12), txt(66, 287, '= Antwort', 'middle', 13, True, '#ffffff')]
+save('n-aufgabe-aufbau', 640, 400, n_mna_b)
+
+# n-aussagen-i-iii: three steps of elimination; II false strikes B, E; I true strikes C; A and D differ only in III
+n_mna_cards = ('A  nur I', 'B  nur II', 'C  nur III', 'D  nur I und III', 'E  I, II und III')
+n_mna_steps = ((20, 'Schritt 1', 'II nicht ableitbar', n_mna_RED, {1, 4}, set()),
+               (220, 'Schritt 2', 'I ableitbar', n_mna_GRN, {1, 2, 4}, {2}),
+               (420, 'Schritt 3', 'III entscheidet', n_mna_BLU, {1, 2, 4}, set()))
+n_mna_b = []
+for n_mna_x, n_mna_t1, n_mna_t2, n_mna_col, n_mna_out, n_mna_new in n_mna_steps:
+    n_mna_b += [txt(n_mna_x + 80, 28, n_mna_t1, 'middle', 14, False, '#495057'), txt(n_mna_x + 80, 50, n_mna_t2, 'middle', 15, True, n_mna_col)]
+    for n_mna_i, n_mna_c in enumerate(n_mna_cards):
+        n_mna_y = 66 + n_mna_i * 50
+        n_mna_gone = n_mna_i in n_mna_out
+        n_mna_left = n_mna_x == 420 and not n_mna_gone
+        n_mna_b += [rect(n_mna_x, n_mna_y, 160, 38, '#f1f3f5' if n_mna_gone else ('#e7f5ff' if n_mna_left else '#ffffff'),
+                         '#ced4da' if n_mna_gone else (n_mna_BLU if n_mna_left else INK), 3 if n_mna_left else 2, 8),
+                    txt(n_mna_x + 14, n_mna_y + 25, n_mna_c, 'start', 14, not n_mna_gone, '#adb5bd' if n_mna_gone else INK)]
+        if n_mna_x < 420 and (n_mna_i in n_mna_new or (n_mna_x == 20 and n_mna_gone)):
+            n_mna_b.append(line(n_mna_x + 8, n_mna_y + 34, n_mna_x + 152, n_mna_y + 4, n_mna_RED, 3))
+n_mna_b += [f'<path d="M588 85 H598 V235 H588" fill="none" stroke="{n_mna_BLU}" stroke-width="3"/>',
+            txt(606, 156, 'nur noch', 'start', 14, True, n_mna_BLU), txt(606, 174, 'III prüfen', 'start', 14, True, n_mna_BLU),
+            txt(350, 356, 'Mit der schnellsten Aussage beginnen', 'middle', 15, True, '#495057')]
+save('n-aussagen-i-iii', 700, 372, n_mna_b)
+
+# n-regelkreis-fuehler: negative feedback loop Regelgröße -> Fühler -> Regler (Sollwert) -> Stellglied -(−)-> Regelgröße
+n_mna_LB = '#e7f5ff'
+def n_mna_sbox(x, y, w, h, title, sub):
+    """Light blue box with a bold title and a 14 px sub-label below it."""
+    return rect(x, y, w, h, n_mna_LB, INK, 2.2, 12) + txt(x + w/2, y + h/2 - 3, title, 'middle', 15, True) + txt(x + w/2, y + h/2 + 17, sub, 'middle', 14)
+n_mna_b = [n_mna_sbox(60, 110, 150, 58, 'Fühler', 'misst'), n_mna_sbox(330, 110, 150, 58, 'Regler', 'vergleicht'),
+           n_mna_sbox(330, 250, 150, 58, 'Stellglied', 'greift ein'), n_mna_sbox(60, 250, 150, 58, 'Regelgröße', 'z. B. Blutdruck'),
+           box(355, 22, 100, 40, 'Sollwert', '#fff3bf', 14), n_mna_arr(405, 62, 405, 108, INK, 2.2),
+           n_mna_arr(135, 248, 135, 170, '#495057', 2.5), txt(125, 213, 'Messung', 'end', 14, True, '#495057'),
+           n_mna_arr(212, 139, 328, 139, '#495057', 2.5), txt(270, 129, 'Signal', 'middle', 14, True, '#495057'),
+           n_mna_arr(405, 170, 405, 248, '#495057', 2.5), txt(415, 213, 'Befehl', 'start', 14, True, '#495057'),
+           n_mna_arr(328, 279, 212, 279, n_mna_RED, 3.5, 12), txt(270, 269, '−', 'middle', 30, True, n_mna_RED),
+           txt(270, 336, 'wirkt der Abweichung entgegen', 'middle', 14, True, n_mna_RED),
+           txt(468, 38, 'Fieber: Sollwert', 'start', 14, False, '#495057'), txt(468, 56, 'verstellt', 'start', 14, False, '#495057'),
+           txt(40, 22, 'Fühler von außen gereizt:', 'start', 14, False, '#495057'),
+           txt(40, 40, 'Regler reagiert, obwohl der', 'start', 14, False, '#495057'),
+           txt(40, 58, 'Blutdruck normal ist', 'start', 14, False, '#495057'),
+           line(110, 66, 120, 106, n_mna_GRY, 1.2, '3 3')]
+save('n-regelkreis-fuehler', 640, 360, n_mna_b)
+
+# n-hormonachse-ausfall: axis healthy / gland destroyed (control ↑, end ↓) / control failed (both ↓)
+n_mna_b = ['<defs><pattern id="n_mna_hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           '<rect width="8" height="8" fill="#f1f3f5"/><line x1="0" y1="0" x2="0" y2="8" stroke="#ced4da" stroke-width="2.5"/></pattern></defs>']
+for n_mna_k, (n_mna_title, n_mna_t2) in enumerate((('gesund', ''), ('Drüse zerstört', '(primär)'), ('Steuerung ausgefallen', '(sekundär)'))):
+    n_mna_x0 = 6 + n_mna_k * 240; n_mna_cx = n_mna_x0 + 108
+    if n_mna_k: n_mna_b.append(line(n_mna_x0 - 3, 14, n_mna_x0 - 3, 398, '#dee2e6', 1.5))
+    n_mna_b += [txt(n_mna_cx, 26, n_mna_title, 'middle', 15, True), txt(n_mna_cx, 44, n_mna_t2, 'middle', 14)]
+    for n_mna_j, (n_mna_y, n_mna_name) in enumerate(((54, 'Hypothalamus'), (144, 'Hirnanhangsdrüse'), (254, 'Drüse'))):
+        n_mna_broken = (n_mna_k == 1 and n_mna_j == 2) or (n_mna_k == 2 and n_mna_j == 1)
+        n_mna_b.append(rect(n_mna_cx - 82, n_mna_y, 164, 44, 'url(#n_mna_hatch)' if n_mna_broken else '#f3f0ff', '#868e96' if n_mna_broken else INK, 2.2, 10))
+        if n_mna_broken:
+            n_mna_b += [line(n_mna_cx - 76, n_mna_y + 4, n_mna_cx + 76, n_mna_y + 40, '#868e96', 2.5), line(n_mna_cx - 76, n_mna_y + 40, n_mna_cx + 76, n_mna_y + 4, '#868e96', 2.5),
+                        rect(n_mna_cx - len(n_mna_name) * 4.9 - 6, n_mna_y + 11, len(n_mna_name) * 9.8 + 12, 23, '#f8f9fa', '#f8f9fa', 0, 5),
+                        txt(n_mna_cx, n_mna_y + 28, n_mna_name, 'middle', 15, True)]
+        else:
+            n_mna_b.append(txt(n_mna_cx, n_mna_y + 28, n_mna_name, 'middle', 15, True))
+    # + arrows down the axis (weak, dashed, when the control hormone is missing)
+    n_mna_weak = n_mna_k == 2
+    n_mna_b += [n_mna_arr(n_mna_cx, 100, n_mna_cx, 142, n_mna_GRN, 2.5), txt(n_mna_cx + 9, 128, '+', 'start', 18, True, n_mna_GRN),
+                n_mna_arr(n_mna_cx, 190, n_mna_cx, 252, n_mna_GRN, 1.5 if n_mna_weak else 2.5, 9, '5 4' if n_mna_weak else ''),
+                txt(n_mna_cx - 9, 230, '+', 'end', 18, True, n_mna_GRN),
+                txt(n_mna_cx + 8, 212, 'Steuerhormon', 'start', 14, True),
+                line(n_mna_cx, 300, n_mna_cx, 316, INK, 2.5), txt(n_mna_cx, 334, 'Endhormon', 'middle', 14, True)]
+    # − feedback from the end hormone up to hypothalamus and pituitary (thin and dashed = weak brake)
+    n_mna_fw, n_mna_fd = (2.5, '') if n_mna_k == 0 else (1.4, '5 4')
+    n_mna_b += [f'<path d="M{n_mna_cx - 40} 329 H{n_mna_x0 + 12} V76 H{n_mna_cx - 86}" fill="none" stroke="{n_mna_RED}" stroke-width="{n_mna_fw}"{" stroke-dasharray=\"5 4\"" if n_mna_fd else ""}/>',
+                n_mna_arr(n_mna_cx - 94, 76, n_mna_cx - 81, 76, n_mna_RED, n_mna_fw),
+                n_mna_arr(n_mna_x0 + 12, 166, n_mna_cx - 81, 166, n_mna_RED, n_mna_fw, 9, n_mna_fd),
+                ''.join(ring(n_mna_x0 + 12, n_mna_y, 9, n_mna_RED, 2, '#ffffff') + line(n_mna_x0 + 7, n_mna_y, n_mna_x0 + 17, n_mna_y, n_mna_RED, 2.5)
+                        for n_mna_y in (121, 248))]
+    if n_mna_k == 0:
+        n_mna_b += [txt(n_mna_cx + 8, 232, 'normal', 'start', 14, False, n_mna_GRY), txt(n_mna_cx, 352, 'normal', 'middle', 14, False, n_mna_GRY)]
+    else:
+        n_mna_b += [n_mna_bigarr(n_mna_cx + 58, 236, n_mna_k == 1, n_mna_RED if n_mna_k == 1 else n_mna_BLU),
+                    n_mna_bigarr(n_mna_cx + 64, 328, False, n_mna_BLU)]
+n_mna_b += [txt(354, 372, 'mehr Anregung hilft nicht:', 'middle', 14, False, '#495057'), txt(354, 389, 'Gewebe fehlt', 'middle', 14, False, '#495057'),
+            txt(594, 372, 'beide niedrig', 'middle', 14, False, '#495057'),
+            line(20, 408, 700, 408, '#dee2e6', 1.5),
+            txt(360, 436, 'gegenläufig → Drüse, gleichläufig niedrig → Steuerung', 'middle', 15, True)]
+save('n-hormonachse-ausfall', 720, 460, n_mna_b)
+
+# n-distraktor-typen: one text sentence on top; below, the lesson's four families (vertauscht, übertrieben, hinzugefügt,
+# verrechnet) with one or more distractors each, every one changed in one point (underlined)
+def n_mna_card(x, y, w, title, lines):
+    """Red-bordered distractor card: bold type label and up to two example lines whose changed words (marked by *) are underlined."""
+    out = rect(x, y, w, 24 + 21 * len(lines) + 8, '#fff5f5', n_mna_RED, 2.2, 10) + txt(x + 12, y + 23, title, 'start', 15, True, '#c92a2a')
+    for i, parts in enumerate(lines):
+        spans = ''.join(f'<tspan text-decoration="underline" fill="{n_mna_RED}" font-weight="800">{p[1:]}</tspan>' if p.startswith('*') else p for p in parts)
+        out += f'<text x="{x + 12}" y="{y + 46 + 21 * i}" font-size="15">{spans}</text>'
+    return out
+n_mna_b = [rect(130, 10, 560, 66, '#ebfbee', n_mna_GRN, 3, 12),
+           f'<text x="410" y="36" text-anchor="middle" font-size="15"><tspan font-weight="800" fill="{n_mna_GRN}">Text:</tspan>&#160;Hormon H aus der Leber fördert die Aufnahme</text>',
+           txt(410, 60, 'von Stoff S in den Muskel, von 2 auf 6 mg pro Minute.', 'middle', 15)]
+n_mna_fam = (('vertauscht', (('Richtung vertauscht', (('*Die Aufnahme von S',), (' fördert ', '*H', '.'))),
+                             ('Richtungsfehler', (('H ', '*hemmt', ' die'), ('Aufnahme von S.',))),
+                             ('Ort vertauscht', (('H ', '*aus der Niere',), ('fördert …',))))),
+             ('übertrieben', (('Übertreibung', (('*Nur', ' H fördert die'), ('Aufnahme, ', '*immer', '.'))),)),
+             ('hinzugefügt', (('Fremdwissen', (('H ', '*ist ein Eiweiß', '.'),)),
+                              ('Grund erfunden', (('H fördert sie,',), ('*weil S knapp ist', '.'))))),
+             ('verrechnet', (('Falsch gerechnet', (('H ', '*verdoppelt', ' die'), ('Aufnahme.',))),)))
+for n_mna_k, (n_mna_f, n_mna_cs) in enumerate(n_mna_fam):
+    n_mna_x, n_mna_w = (8, 230) if n_mna_k == 0 else (8 + 238 + (n_mna_k - 1) * 188, 180)
+    n_mna_b += [line(410, 76, n_mna_x + n_mna_w / 2, 98, '#ced4da', 2),
+                rect(n_mna_x, 98, n_mna_w, 290, '#f8f9fa', '#dee2e6', 1.5, 12),
+                txt(n_mna_x + n_mna_w / 2, 122, n_mna_f, 'middle', 16, True)]
+    n_mna_y = 134
+    for n_mna_t, n_mna_l in n_mna_cs:
+        n_mna_b.append(n_mna_card(n_mna_x + 6, n_mna_y, n_mna_w - 12, n_mna_t, n_mna_l))
+        n_mna_y += 24 + 21 * len(n_mna_l) + 8 + 10
+save('n-distraktor-typen', 820, 398, n_mna_b)
+
+# mn, mnb
+# ---- MedNat (n-*), group mnb: MN3, MN3B ----
+n_mnb_GRN, n_mnb_RED, n_mnb_GRY, n_mnb_BLU, n_mnb_ORA = '#2f9e44', '#e03131', '#868e96', '#1c7ed6', '#f08c00'
+def n_mnb_arr(x1, y1, x2, y2, col=INK, w=2, head=9):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 5*math.cos(ang), y2 - 5*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def n_mnb_check(x, y, col=n_mnb_GRN):
+    """Check mark, about 16 px wide, its lower tip near (x, y)."""
+    return f'<path d="M{x-7} {y-7} L{x} {y} L{x+11} {y-13}" fill="none" stroke="{col}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'
+def n_mnb_cross(x, y, col=n_mnb_GRY):
+    """Cross, about 14 px wide, centred on (x, y)."""
+    return line(x - 6, y - 6, x + 6, y + 6, col, 3.5) + line(x - 6, y + 6, x + 6, y - 6, col, 3.5)
+def n_mnb_zig(x, y, h, col=n_mnb_RED, w=4):
+    """Vertical lesion zigzag of height h centred on (x, y)."""
+    pts = ' '.join(f'{x + (7 if k % 2 else -7)},{y - h/2 + k * h/6:.1f}' for k in range(7))
+    return f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+def n_mnb_zigh(x, y, w_, col=n_mnb_RED, w=4):
+    """Horizontal lesion zigzag of width w_ centred on (x, y)."""
+    pts = ' '.join(f'{x - w_/2 + k * w_/6:.1f},{y + (6 if k % 2 else -6)}' for k in range(7))
+    return f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+
+# n-notwendig-hinreichend: circle A wholly inside circle B; dots in A, in B outside A, outside both
+n_mnb_b = [ring(230, 210, 165, n_mnb_BLU, 3, '#e7f5ff'), txt(230, 78, 'B (Folge)', 'middle', 16, True, '#1864ab'),
+           ring(195, 240, 72, '#1864ab', 3, '#a5d8ff'), txt(195, 215, 'A (Bedingung)', 'middle', 14, True, '#1864ab'),
+           ring(195, 252, 7, INK, 2, n_mnb_GRN), n_mnb_check(213, 258), txt(195, 282, 'A und B', 'middle', 14, True, '#2b8a3e'),
+           ring(318, 150, 7, INK, 2, n_mnb_ORA), line(325, 154, 408, 204, INK, 1.4),
+           txt(414, 206, 'B ohne A:', 'start', 14, True, '#d9480f'), txt(414, 224, 'Umkehrschluss scheitert', 'start', 14, True, '#d9480f'),
+           ring(462, 330, 7, INK, 2, n_mnb_GRN), txt(478, 336, 'nicht B → nicht A', 'start', 14, True, '#2b8a3e'),
+           rect(416, 26, 212, 132, '#f8f9fa', '#ced4da', 1.5, 10),
+           txt(430, 52, 'A hinreichend für B:', 'start', 14, True), txt(430, 72, 'wenn A, dann B', 'start', 14),
+           txt(430, 110, 'B notwendig für A:', 'start', 14, True), txt(430, 130, 'ohne B kein A', 'start', 14)]
+save('n-notwendig-hinreichend', 640, 400, n_mnb_b)
+
+# n-engstelle-umweg: chain A -> B -> C -> D, block between B and C, pile-up before it, bypass B -> D skipping C
+n_mnb_b = ['<defs><pattern id="n_mnb_hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           '<rect width="8" height="8" fill="#f1f3f5"/><line x1="0" y1="0" x2="0" y2="8" stroke="#74c0fc" stroke-width="4"/></pattern></defs>']
+for n_mnb_k, (n_mnb_x, n_mnb_n) in enumerate(((40, 'A'), (210, 'B'), (420, 'C'), (590, 'D'))):
+    n_mnb_ok = n_mnb_k < 2
+    n_mnb_fill = '#ebfbee' if n_mnb_ok else ('url(#n_mnb_hatch)' if n_mnb_n == 'D' else '#f1f3f5')
+    n_mnb_b += [rect(n_mnb_x, 140, 90, 56, n_mnb_fill, n_mnb_GRN if n_mnb_ok else n_mnb_GRY, 3, 12),
+                txt(n_mnb_x + 45, 176, n_mnb_n, 'middle', 22, True, INK if n_mnb_ok or n_mnb_n == 'D' else '#868e96')]
+n_mnb_b += [n_mnb_arr(130, 168, 208, 168, INK, 2.5), line(300, 168, 362, 168, INK, 2.5),
+            n_mnb_arr(378, 168, 418, 168, '#adb5bd', 2.5), n_mnb_arr(510, 168, 588, 168, '#adb5bd', 2.5),
+            rect(363, 140, 12, 56, n_mnb_RED, n_mnb_RED, 0, 3),
+            dots([(318 + 10 * i, 156 - 10 * j + (5 if i % 2 else 0)) for i in range(4) for j in range(3) if not (j == 2 and i % 2)], 4.5, '#5c940d'),
+            txt(340, 116, 'staut sich', 'middle', 14, True, '#5c940d'),
+            txt(130, 228, 'läuft weiter', 'middle', 14, True, '#2b8a3e'), line(40, 210, 300, 210, n_mnb_GRN, 2),
+            txt(369, 228, 'Engstelle', 'middle', 14, True, n_mnb_RED),
+            txt(465, 228, 'fehlt', 'middle', 14, True, '#868e96'),
+            txt(465, 250, 'vom Umweg', 'middle', 14, False, '#868e96'), txt(465, 267, 'übersprungen', 'middle', 14, False, '#868e96'),
+            txt(635, 228, 'über den Umweg', 'middle', 14, True, n_mnb_BLU), txt(635, 245, 'versorgt', 'middle', 14, True, n_mnb_BLU),
+            f'<path d="M255 138 C290 20 580 20 628 128" fill="none" stroke="{n_mnb_BLU}" stroke-width="3" stroke-dasharray="9 6"/>',
+            f'<polygon points="635,138 620,126 634,122" fill="{n_mnb_BLU}"/>',
+            txt(440, 34, 'Umweg', 'middle', 15, True, n_mnb_BLU)]
+save('n-engstelle-umweg', 720, 290, n_mnb_b)
+
+# n-nerv-aeste-laesion: nerve with branches 1-4, branches 1 and 2 work, 3 and 4 fail; lesion between 2 and 3
+n_mnb_b = [rect(8, 104, 112, 34, '#f3f0ff', INK, 2, 8), txt(64, 127, 'Rückenmark', 'middle', 14, True),
+           line(118, 121, 388, 121, n_mnb_GRN, 9), line(388, 121, 640, 121, '#adb5bd', 9),
+           txt(650, 126, 'Hand', 'start', 15, True),
+           n_mnb_arr(130, 96, 196, 96, INK, 2), txt(130, 86, 'Befehle', 'start', 14, True),
+           f'<path d="M326 96 V86 H450 V96" fill="none" stroke="{n_mnb_RED}" stroke-width="2"/>',
+           txt(388, 52, 'hinter dem letzten intakten,', 'middle', 14, False, '#c92a2a'), txt(388, 72, 'vor dem ersten ausgefallenen Ast', 'middle', 14, False, '#c92a2a'),
+           n_mnb_zig(388, 121, 40), txt(388, 176, 'Läsion', 'middle', 15, True, n_mnb_RED)]
+for n_mnb_i, n_mnb_x in enumerate((206, 326, 450, 570)):
+    n_mnb_ok = n_mnb_i < 2; n_mnb_c = n_mnb_GRN if n_mnb_ok else '#adb5bd'
+    n_mnb_b += [line(n_mnb_x, 121, n_mnb_x + 26, 196, n_mnb_c, 4), rect(n_mnb_x + 6, 196, 40, 24, '#ffc9c9' if n_mnb_ok else '#f1f3f5', n_mnb_c, 2, 5),
+                txt(n_mnb_x + 26, 244, f'Ast {n_mnb_i + 1}', 'middle', 15, True)]
+    if n_mnb_ok: n_mnb_b += [n_mnb_check(n_mnb_x - 2, 272), txt(n_mnb_x + 14, 270, 'arbeitet', 'start', 14, False, '#2b8a3e')]
+    else: n_mnb_b += [n_mnb_cross(n_mnb_x - 2, 265), txt(n_mnb_x + 12, 270, 'fällt aus', 'start', 14, False, '#868e96')]
+save('n-nerv-aeste-laesion', 720, 300, n_mnb_b)
+
+# n-sehbahn-laesionen: visual pathway from above (patient's left = picture left); nasal fibres (blue) cross in the chiasm,
+# temporal fibres (orange) stay; lesions 1 left optic nerve, 2 middle of the chiasm, 3 right optic tract; fields as the patient sees
+n_mnb_N, n_mnb_T, n_mnb_V = n_mnb_BLU, n_mnb_ORA, '#7048e8'
+def n_mnb_eye(cx, cy, nasal_right):
+    """Eye from above, cornea up; the back half (retina) split into nasal (blue) and temporal (orange)."""
+    r = 46
+    nasal = f'M{cx} {cy + r} A{r} {r} 0 0 {0 if nasal_right else 1} {cx + (r if nasal_right else -r)} {cy}'
+    temp = f'M{cx} {cy + r} A{r} {r} 0 0 {1 if nasal_right else 0} {cx + (-r if nasal_right else r)} {cy}'
+    return (ring(cx, cy, r, INK, 2.5, '#f8f9fa') + f'<path d="M{cx-18} {cy-r+6} Q{cx} {cy-r-10} {cx+18} {cy-r+6}" fill="none" stroke="{INK}" stroke-width="2"/>'
+            + f'<path d="{nasal}" fill="none" stroke="{n_mnb_N}" stroke-width="7"/>' + f'<path d="{temp}" fill="none" stroke="{n_mnb_T}" stroke-width="7"/>')
+def n_mnb_field(cx, cy, half):
+    """Visual field circle of one eye; half = 'all', 'left', 'right' or '' for the black (lost) part."""
+    r = 26
+    s = ring(cx, cy, r, INK, 2, '#ffffff')
+    if half == 'all': s = ring(cx, cy, r, INK, 2, '#212529')
+    elif half: s += f'<path d="M{cx} {cy - r} A{r} {r} 0 0 {0 if half == "left" else 1} {cx} {cy + r} Z" fill="#212529"/>' + ring(cx, cy, r, INK, 2)
+    return s
+n_mnb_b = [line(270, 30, 270, 520, '#dee2e6', 1.5, '6 6'), n_mnb_eye(150, 80, True), n_mnb_eye(390, 80, False),
+           txt(150, 20, 'linkes Auge', 'middle', 15, True), txt(390, 20, 'rechtes Auge', 'middle', 15, True),
+           txt(97, 140, 'temporal', 'end', 14, True, '#d9480f'), txt(200, 140, 'nasal', 'start', 14, True, '#1864ab')]
+# fibres: (points, colour); chiasm between y 212 and 248
+n_mnb_fib = ((((138, 126), (246, 212), (246, 248), (186, 330)), n_mnb_T),   # left eye, temporal: stays left
+             (((162, 126), (258, 212), (286, 248), (346, 330)), n_mnb_N),   # left eye, nasal: crosses to the right
+             (((378, 126), (282, 212), (254, 248), (194, 330)), n_mnb_N),   # right eye, nasal: crosses to the left
+             (((402, 126), (294, 212), (294, 248), (354, 330)), n_mnb_T))   # right eye, temporal: stays right
+for n_mnb_pts, n_mnb_c in n_mnb_fib:
+    n_mnb_b.append(curve(n_mnb_pts, n_mnb_c, 5))
+n_mnb_b += [rect(124, 330, 132, 32, '#f3f0ff', INK, 2, 8), txt(190, 351, 'Umschaltstelle', 'middle', 14, True),
+            rect(284, 330, 132, 32, '#f3f0ff', INK, 2, 8), txt(350, 351, 'Umschaltstelle', 'middle', 14, True)]
+for n_mnb_sx, n_mnb_ends in ((190, (110, 160, 210)), (350, (330, 380, 430))):
+    for n_mnb_ex in n_mnb_ends:
+        n_mnb_b.append(f'<path d="M{n_mnb_sx} 362 Q{(n_mnb_sx + n_mnb_ex) / 2 + (n_mnb_ex - n_mnb_sx) * 0.3} 400 {n_mnb_ex} 452" fill="none" stroke="{n_mnb_V}" stroke-width="3"/>')
+n_mnb_b += [f'<path d="M90 452 Q160 476 230 452 V500 Q160 524 90 500 Z" fill="#e5dbff" stroke="{INK}" stroke-width="2"/>',
+            f'<path d="M310 452 Q380 476 450 452 V500 Q380 524 310 500 Z" fill="#e5dbff" stroke="{INK}" stroke-width="2"/>',
+            txt(270, 544, 'Sehrinde (Hinterkopf)', 'middle', 15, True), f'<text x="270" y="410" text-anchor="middle" font-size="14" font-weight="800" fill="{n_mnb_V}" stroke="#ffffff" stroke-width="5" paint-order="stroke">Sehstrahlung</text>',
+            txt(178, 244, 'Kreuzung', 'end', 14, True), txt(178, 261, '(Chiasma)', 'end', 14, True),
+            txt(176, 186, 'Sehnerv', 'end', 14, True),
+            txt(196, 300, 'Sehtrakt links', 'end', 14, True), txt(344, 300, 'Sehtrakt rechts', 'start', 14, True)]
+# lesions: 1 across the left optic nerve, 2 on the crossing fibres only, 3 across the right tract
+n_mnb_b += [line(186, 184, 214, 150, n_mnb_RED, 6), badge(226, 158, '1'),
+            line(270, 222, 270, 238, n_mnb_RED, 6), badge(270, 196, '2'),
+            line(310, 300, 340, 274, n_mnb_RED, 6), badge(326, 258, '3')]
+# visual fields column (as the patient sees: left = left)
+n_mnb_b += [txt(610, 44, 'Gesichtsfeld', 'middle', 15, True), txt(570, 70, 'linkes', 'middle', 14), txt(570, 86, 'Auge', 'middle', 14), txt(650, 70, 'rechtes', 'middle', 14), txt(650, 86, 'Auge', 'middle', 14),
+            line(480, 30, 480, 520, '#dee2e6', 1.5)]
+for n_mnb_y, n_mnb_n, n_mnb_l, n_mnb_r, n_mnb_t in ((122, '1', 'all', '', 'linkes Auge blind'), (242, '2', 'left', 'right', 'beide außen'),
+                                                   (362, '3', 'left', 'left', 'beide links')):
+    n_mnb_b += [badge(512, n_mnb_y, n_mnb_n), n_mnb_field(570, n_mnb_y, n_mnb_l), n_mnb_field(650, n_mnb_y, n_mnb_r),
+                txt(610, n_mnb_y + 50, n_mnb_t, 'middle', 14, True, '#495057')]
+n_mnb_b += [rect(554, 452, 14, 14, '#212529', INK, 1, 2), txt(574, 464, '= Ausfall', 'start', 14, True),
+            txt(600, 492, 'Felder so, wie der', 'middle', 14, False, '#495057'), txt(600, 509, 'Patient sie sieht', 'middle', 14, False, '#495057')]
+save('n-sehbahn-laesionen', 720, 560, n_mnb_b)
+
+# n-bewegungsbahn-kreuzung: back view; left motor cortex -> crossing in the lowest brainstem -> right half of the cord -> right muscles
+n_mnb_b = [txt(540, 30, 'Ansicht von hinten', 'end', 14, False, '#495057'),
+           f'<ellipse cx="280" cy="140" rx="210" ry="96" fill="#fff0f6" stroke="{INK}" stroke-width="3"/>',
+           line(280, 46, 280, 234, INK, 2),
+           txt(170, 198, 'linke', 'middle', 14, True), txt(170, 215, 'Hirnhälfte', 'middle', 14, True),
+           txt(380, 196, 'rechte', 'middle', 14, True), txt(380, 213, 'Hirnhälfte', 'middle', 14, True),
+           f'<path d="M248 228 V330 Q248 346 256 352 H304 Q312 346 312 330 V228" fill="#fff0f6" stroke="{INK}" stroke-width="3"/>',
+           rect(256, 352, 48, 260, '#fff9db', INK, 3, 14), line(280, 236, 280, 606, '#adb5bd', 1.5, '5 5'),
+           txt(236, 290, 'Hirnstamm', 'end', 14, True), txt(244, 480, 'Rückenmark', 'end', 14, True),
+           txt(20, 622, 'links', 'start', 14, True, '#495057'), txt(540, 622, 'rechts', 'end', 14, True, '#495057'),
+           # motor pathway
+           f'<path d="M160 78 Q220 150 266 236 V318 L294 346 V540 H370" fill="none" stroke="{n_mnb_RED}" stroke-width="5" stroke-linejoin="round"/>',
+           n_mnb_arr(366, 540, 400, 540, n_mnb_RED, 5, 13), rect(404, 518, 140, 44, '#ffe3e3', INK, 2, 10), txt(474, 546, 'Muskeln rechts', 'middle', 14, True),
+           ring(160, 78, 7, n_mnb_RED, 2, n_mnb_RED), txt(100, 40, 'Bewegungsrinde', 'middle', 14, True), line(120, 46, 155, 72, INK, 1.4),
+           txt(324, 334, 'Kreuzung', 'start', 14, True, '#c92a2a'), line(296, 330, 320, 330, '#c92a2a', 1.4),
+           # lesions
+           n_mnb_zigh(222, 150, 34), badge(191, 150, '1'),
+           txt(175, 134, 'Folge:', 'end', 14, True, '#c92a2a'), txt(175, 151, 'rechte Seite', 'end', 14, True, '#c92a2a'),
+           txt(175, 168, 'gelähmt', 'end', 14, True, '#c92a2a'),
+           n_mnb_zigh(294, 440, 30), badge(330, 440, '2'),
+           txt(350, 436, 'Folge: rechte Seite', 'start', 14, True, '#c92a2a'), txt(350, 454, 'unterhalb gelähmt', 'start', 14, True, '#c92a2a')]
+save('n-bewegungsbahn-kreuzung', 560, 640, n_mnb_b)
+
+# n-kollaterale-endarterie: left, collateral joining artery 1 behind its occlusion (flow 2 -> 1, tissue red);
+# right, end artery: occluded middle branch, its wedge (tip towards the artery) grey
+n_mnb_AR, n_mnb_DR, n_mnb_TI = '#e03131', '#862e2e', '#ffc9c9'
+n_mnb_b = [txt(190, 30, 'Kollaterale', 'middle', 16, True), txt(570, 30, 'Endarterie', 'middle', 16, True), line(380, 16, 380, 344, '#dee2e6', 1.5),
+           rect(50, 244, 290, 92, n_mnb_TI, '#c92a2a', 2, 14), txt(195, 318, 'Gewebe durchblutet', 'middle', 14, True, '#c92a2a'),
+           txt(130, 56, 'Arterie 1', 'middle', 14, True), txt(260, 56, 'Arterie 2', 'middle', 14, True),
+           line(130, 66, 130, 270, n_mnb_AR, 12), line(260, 66, 260, 270, n_mnb_AR, 12), line(130, 176, 260, 176, n_mnb_AR, 8),
+           rect(112, 104, 36, 12, '#212529', '#212529', 0, 2), txt(104, 115, 'Verschluss', 'end', 14, True),
+           txt(195, 166, 'Kollaterale', 'middle', 14, True),
+           n_mnb_arr(278, 80, 278, 120, n_mnb_DR, 2.5), n_mnb_arr(230, 194, 170, 194, n_mnb_DR, 2.5),
+           n_mnb_arr(112, 196, 112, 236, n_mnb_DR, 2.5), n_mnb_arr(278, 196, 278, 236, n_mnb_DR, 2.5)]
+n_mnb_ox, n_mnb_oy = 570, 110
+for n_mnb_k, (n_mnb_a0, n_mnb_a1) in enumerate(((50, 76), (78, 102), (104, 130))):
+    n_mnb_p = lambda a, r: (n_mnb_ox + r * math.cos(math.radians(a)), n_mnb_oy + r * math.sin(math.radians(a)))
+    (n_mnb_x1, n_mnb_y1), (n_mnb_x2, n_mnb_y2), (n_mnb_x3, n_mnb_y3), (n_mnb_x4, n_mnb_y4) = n_mnb_p(n_mnb_a0, 40), n_mnb_p(n_mnb_a0, 225), n_mnb_p(n_mnb_a1, 225), n_mnb_p(n_mnb_a1, 40)
+    n_mnb_dead = n_mnb_k == 1
+    n_mnb_b.append(f'<path d="M{n_mnb_x1:.1f} {n_mnb_y1:.1f} L{n_mnb_x2:.1f} {n_mnb_y2:.1f} A225 225 0 0 1 {n_mnb_x3:.1f} {n_mnb_y3:.1f} L{n_mnb_x4:.1f} {n_mnb_y4:.1f} A40 40 0 0 0 {n_mnb_x1:.1f} {n_mnb_y1:.1f} Z" '
+                   f'fill="{"#ced4da" if n_mnb_dead else n_mnb_TI}" stroke="{"#868e96" if n_mnb_dead else "#c92a2a"}" stroke-width="2"/>')
+    n_mnb_am = (n_mnb_a0 + n_mnb_a1) / 2; n_mnb_ex, n_mnb_ey = n_mnb_p(n_mnb_am, 150)
+    n_mnb_b.append(f'<path d="M{n_mnb_ox} {n_mnb_oy} L{n_mnb_ex:.1f} {n_mnb_ey:.1f}" stroke="{"#adb5bd" if n_mnb_dead else n_mnb_AR}" stroke-width="6" stroke-linecap="round"/>')
+n_mnb_b += [line(n_mnb_ox, 46, n_mnb_ox, n_mnb_oy, n_mnb_AR, 12), txt(n_mnb_ox + 14, 58, 'Arterie', 'start', 14, True),
+            line(n_mnb_ox, n_mnb_oy, n_mnb_ox, 150, n_mnb_AR, 6), rect(n_mnb_ox - 16, 150, 32, 11, '#212529', '#212529', 0, 2), txt(n_mnb_ox - 30, 126, 'Verschluss', 'end', 14, True), line(n_mnb_ox - 28, 128, n_mnb_ox - 14, 150, INK, 1.4),
+            f'<text x="{n_mnb_ox}" y="290" text-anchor="middle" font-size="15" font-weight="800" fill="#495057" stroke="#ced4da" stroke-width="4" paint-order="stroke">Infarkt</text>',
+            line(n_mnb_ox + 170 * math.cos(math.radians(77)), n_mnb_oy + 170 * math.sin(math.radians(77)), 694, 204, INK, 1.4),
+            txt(706, 178, 'keine', 'middle', 14, True), txt(706, 195, 'Verbindung', 'middle', 14, True)]
+save('n-kollaterale-endarterie', 760, 360, n_mnb_b)
+
+# mn, hga
+# ---- Hintergrund (h-*), group hga: HG6, HG7, HG8, HG1 ----
+h_hga_BLU, h_hga_RED, h_hga_GRY, h_hga_YEL, h_hga_ORA, h_hga_GRN = '#1c7ed6', '#e03131', '#868e96', '#f59f00', '#f76707', '#2f9e44'
+h_hga_CNS, h_hga_PNS = '#74c0fc', '#fab005'
+def h_hga_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Straight arrow in any colour, its tip at (x2, y2)."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def h_hga_head(x, y, ang_deg, col=INK, head=11, spread=.38):
+    """Arrowhead alone, tip at (x, y), pointing in direction ang_deg (0 = right, 90 = down)."""
+    a = math.radians(ang_deg)
+    p = [(x, y), (x - head*math.cos(a - spread), y - head*math.sin(a - spread)), (x - head*math.cos(a + spread), y - head*math.sin(a + spread))]
+    return f'<polygon points="{" ".join(f"{px:.1f},{py:.1f}" for px, py in p)}" fill="{col}"/>'
+def h_hga_path(d, col, w, fill='none', dash='', cap='round'):
+    return (f'<path d="{d}" fill="{fill}" stroke="{col}" stroke-width="{w}" stroke-linecap="{cap}" stroke-linejoin="round"'
+            + (f' stroke-dasharray="{dash}"' if dash else '') + '/>')
+def h_hga_t(x, y, text, anchor='start', size=14, bold=False, fill=INK):
+    """Text with a white halo, readable on top of lines."""
+    return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" fill="{fill}" stroke="#ffffff" stroke-width="4" paint-order="stroke"'
+            + (' font-weight="800"' if bold else '') + f'>{text}</text>')
+def h_hga_lab(px, py, tx, ty, text, anchor='start', col=INK, bold=True, size=14):
+    """Label at (tx, ty) with a pointer line to (px, py), text in any colour."""
+    ex = tx - 5 if anchor == 'start' else tx + 5 if anchor == 'end' else tx
+    ey = ty - 5 if anchor != 'middle' else (ty - 16 if py < ty else ty + 5)
+    return (line(px, py, ex, ey, INK, 1.3) + f'<circle cx="{px}" cy="{py}" r="3" fill="{INK}"/>' + h_hga_t(tx, ty, text, anchor, size, bold, col))
+def h_hga_butterfly(cx, cy, s, fill='#868e96'):
+    """Grey matter of the spinal cord in cross-section, back (dorsal) side up: narrow rear horns, broad front horns."""
+    half = [(0, -7), (6, -9), (12, -26), (17, -44), (24, -47), (25, -38), (20, -18), (30, -4), (40, 12), (39, 30), (28, 39), (14, 33), (7, 14), (0, 11)]
+    pts = half + [(-x, y) for x, y in reversed(half)]
+    return f'<polygon points="{" ".join(f"{cx + x*s:.1f},{cy + y*s:.1f}" for x, y in pts)}" fill="{fill}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
+def h_hga_cord(cx, cy, s, white='#d0ebff', grey='#868e96'):
+    """Spinal cord cross-section: white matter oval with the grey butterfly and the central canal."""
+    return (f'<ellipse cx="{cx}" cy="{cy}" rx="{64*s}" ry="{54*s}" fill="{white}" stroke="{INK}" stroke-width="2.5"/>'
+            + h_hga_butterfly(cx, cy, s, grey) + ring(cx, cy + 2*s, 2.5*s, INK, 1, '#ffffff'))
+
+# h-nervensystem-gliederung: body with CNS (blue) and PNS nerves (yellow); spinal cord cross-section with dorsal root in, ventral root out
+h_hga_b = []
+h_hga_limbs = [(150, 120, 150, 240, 92), (108, 118, 78, 246, 26), (192, 118, 222, 246, 26), (130, 236, 122, 396, 34), (170, 236, 178, 396, 34)]
+for h_hga_x1, h_hga_y1, h_hga_x2, h_hga_y2, h_hga_w in h_hga_limbs:   # grey outline first, fill on top, so the parts merge
+    h_hga_b.append(line(h_hga_x1, h_hga_y1, h_hga_x2, h_hga_y2, '#adb5bd', h_hga_w + 5).replace('/>', ' stroke-linecap="round"/>'))
+h_hga_b.append(ring(150, 68, 36, '#adb5bd', 5, '#f1f3f5'))
+for h_hga_x1, h_hga_y1, h_hga_x2, h_hga_y2, h_hga_w in h_hga_limbs:
+    h_hga_b.append(line(h_hga_x1, h_hga_y1, h_hga_x2, h_hga_y2, '#f1f3f5', h_hga_w).replace('/>', ' stroke-linecap="round"/>'))
+h_hga_b += [line(150, 100, 150, 112, '#f1f3f5', 26), ring(150, 68, 33.5, 'none', 0, '#f1f3f5')]
+# nerves (yellow) from the cord to arms and legs
+h_hga_b += [h_hga_path('M150 128 L112 124 L80 236', h_hga_PNS, 4), h_hga_path('M150 128 L188 124 L220 236', h_hga_PNS, 4),
+            h_hga_path('M150 222 L128 244 L122 384', h_hga_PNS, 4), h_hga_path('M150 222 L172 244 L178 384', h_hga_PNS, 4),
+            h_hga_path('M150 160 L124 170 M150 160 L176 170 M150 192 L124 202 M150 192 L176 202', h_hga_PNS, 3)]
+# CNS (blue): brain and spinal cord down to about the waist
+h_hga_b += [f'<ellipse cx="150" cy="62" rx="25" ry="20" fill="{h_hga_CNS}" stroke="#1864ab" stroke-width="2"/>',
+            line(150, 80, 150, 226, '#1864ab', 9).replace('/>', ' stroke-linecap="round"/>'), line(150, 80, 150, 226, h_hga_CNS, 5).replace('/>', ' stroke-linecap="round"/>'),
+            h_hga_lab(170, 56, 214, 40, 'ZNS: Gehirn + Rückenmark', 'start', '#1864ab'), h_hga_lab(179, 330, 214, 340, 'PNS: Nerven', 'start', '#e67700')]
+# cross-section of the spinal cord, back side up; roots of one side drawn, arrowheads on the roots show the direction
+h_hga_cx, h_hga_cy = 350, 232
+h_hga_b += [rect(146, 170, 8, 10, 'none', INK, 1.5, 1), line(156, 175, h_hga_cx - 74, h_hga_cy, '#adb5bd', 1.5, '5 4')]
+h_hga_b += [h_hga_path(f'M{h_hga_cx + 18} {h_hga_cy - 44} C{h_hga_cx + 44} {h_hga_cy - 72}, {h_hga_cx + 80} {h_hga_cy - 72}, {h_hga_cx + 100} {h_hga_cy - 58} C{h_hga_cx + 122} {h_hga_cy - 40}, {h_hga_cx + 134} {h_hga_cy - 6}, {h_hga_cx + 142} {h_hga_cy + 4}', h_hga_PNS, 6),
+            h_hga_path(f'M{h_hga_cx + 28} {h_hga_cy + 34} C{h_hga_cx + 56} {h_hga_cy + 58}, {h_hga_cx + 110} {h_hga_cy + 46}, {h_hga_cx + 142} {h_hga_cy + 4}', h_hga_PNS, 6),
+            line(h_hga_cx + 142, h_hga_cy + 4, 620, h_hga_cy + 4, h_hga_PNS, 8),
+            f'<ellipse cx="{h_hga_cx + 98}" cy="{h_hga_cy - 60}" rx="16" ry="10" transform="rotate(25 {h_hga_cx + 98} {h_hga_cy - 60})" fill="#ffe066" stroke="{INK}" stroke-width="1.8"/>',
+            h_hga_head(h_hga_cx + 48, h_hga_cy - 64, 170, h_hga_BLU, 24, .3), h_hga_head(h_hga_cx + 116, h_hga_cy + 32, -35, h_hga_RED, 24, .3),
+            h_hga_cord(h_hga_cx, h_hga_cy, 1.15),
+            h_hga_t(h_hga_cx, h_hga_cy + 9, 'grau', 'middle', 13, True), h_hga_lab(h_hga_cx - 58, h_hga_cy + 22, h_hga_cx - 88, h_hga_cy + 58, 'weiß', 'end', INK, True, 13),
+            txt(h_hga_cx - 34, h_hga_cy - 74, 'hinten (Rücken)', 'middle', 13, False, '#495057'), txt(h_hga_cx - 34, h_hga_cy + 84, 'vorn (Bauch)', 'middle', 13, False, '#495057')]
+h_hga_b += [h_hga_lab(h_hga_cx + 112, h_hga_cy - 62, h_hga_cx + 132, h_hga_cy - 66, 'Spinalganglion', 'start', INK, False),
+            h_hga_t(h_hga_cx + 40, h_hga_cy - 112, 'Hinterwurzel', 'start', 14, True),
+            h_hga_t(h_hga_cx + 40, h_hga_cy - 94, 'Meldungen (afferent) hinein', 'start', 14, True, h_hga_BLU),
+            h_hga_t(h_hga_cx + 48, h_hga_cy + 96, 'Vorderwurzel', 'start', 14, True),
+            h_hga_t(h_hga_cx + 48, h_hga_cy + 114, 'Befehle (efferent) hinaus', 'start', 14, True, h_hga_RED),
+            h_hga_t(560, h_hga_cy + 28, 'Spinalnerv', 'middle', 14, True), h_hga_t(560, h_hga_cy + 46, '(gemischt)', 'middle', 13, False)]
+save('h-nervensystem-gliederung', 640, 420, h_hga_b)
+
+# h-rueckenmark-reflexbogen: cross-section (back up); muscle spindle -> dorsal root (ganglion) -> one synapse on the motoneuron
+# in the front horn -> ventral root -> same muscle; side branch over an inhibitory interneuron to the antagonist's motoneuron
+h_hga_cx, h_hga_cy, h_hga_s = 168, 210, 1.9
+def h_hga_P(x, y): return (h_hga_cx + x * h_hga_s, h_hga_cy + y * h_hga_s)
+def h_hga_D(*pts):
+    """Path through local cord coordinates (or absolute ones given as ('a', x, y))."""
+    out = []
+    for k, p in enumerate(pts):
+        x, y = (p[1], p[2]) if p[0] == 'a' else h_hga_P(*p)
+        out.append(f'{"M" if k == 0 else "L"}{x:.1f} {y:.1f}')
+    return ' '.join(out)
+h_hga_b = [h_hga_cord(h_hga_cx, h_hga_cy, h_hga_s, '#e7f5ff', '#ced4da')]
+# muscles and leg (right side)
+h_hga_b += [h_hga_path('M556 206 L534 356', '#dee2e6', 24), h_hga_path('M556 206 L534 356', '#f1f3f5', 19),
+            ring(556, 196, 17, '#adb5bd', 2, '#f1f3f5'),
+            f'<ellipse cx="452" cy="176" rx="104" ry="27" fill="#e599a8" stroke="#a61e4d" stroke-width="2.5"/>',
+            f'<ellipse cx="462" cy="234" rx="86" ry="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/>',
+            h_hga_path('M548 170 Q578 178 574 204 L566 236', '#fff9db', 6), h_hga_path('M548 170 Q578 178 574 204 L566 236', '#868e96', 1.2),
+            f'<g transform="rotate(-35 598 236)"><rect x="590" y="226" width="34" height="20" rx="6" fill="#f08c00" stroke="{INK}" stroke-width="1.8"/><line x1="607" y1="246" x2="607" y2="292" stroke="{INK}" stroke-width="4" stroke-linecap="round"/></g>']
+h_hga_b.append(f'<ellipse cx="470" cy="174" rx="24" ry="8" fill="#fff" stroke="{INK}" stroke-width="1.6"/>'
+               + ''.join(line(458 + 6*k, 167, 458 + 6*k, 181, INK, 1.2) for k in range(5)))
+# afferent (blue): spindle -> ganglion -> dorsal horn -> straight down to the motoneuron
+h_hga_gx, h_hga_gy = 318, 104
+h_hga_b += [h_hga_path(f'M446 172 C400 166, 372 128, {h_hga_gx} {h_hga_gy} C290 92, 262 100, {h_hga_P(40, -42)[0]:.0f} {h_hga_P(40, -42)[1]:.0f} '
+                       + h_hga_D((24, -40), (20, -18), (20, 6), (24, 12))[h_hga_D((24, -40), (20, -18), (20, 6), (24, 12)).index('M') + 1:].join(['L', '']), h_hga_BLU, 4),
+            f'<ellipse cx="{h_hga_gx}" cy="{h_hga_gy}" rx="17" ry="11" transform="rotate(15 {h_hga_gx} {h_hga_gy})" fill="#a5d8ff" stroke="{INK}" stroke-width="1.8"/>',
+            ring(h_hga_gx + 2, h_hga_gy, 4, INK, 1.2, h_hga_BLU)]
+# inhibitory side branch: blue -> interneuron (black) -> minus on the antagonist motoneuron (grey) -> antagonist
+h_hga_b += [h_hga_path(h_hga_D((20, -2), (12, 18), (13, 25)), h_hga_BLU, 2.5),
+            h_hga_path(h_hga_D((13, 25), (26, 34)), INK, 2.5),
+            h_hga_path(h_hga_D((30, 34), (50, 42)) + ' C300 352, 350 330, 378 242', '#868e96', 3),
+            ring(*h_hga_P(13, 25), 4.5, INK, 1, INK), ring(*h_hga_P(31, 35), 6, INK, 1.5, '#adb5bd'),
+            h_hga_t(h_hga_P(22, 37)[0] - 4, h_hga_P(22, 37)[1] + 22, '−', 'middle', 26, True, INK)]
+# efferent (red): motoneuron -> ventral root -> same muscle
+h_hga_b += [h_hga_path(h_hga_D((27, 16), (46, 30)) + ' C296 318, 330 300, 352 194', h_hga_RED, 4),
+            ring(*h_hga_P(26, 15), 8.5, INK, 1.8, h_hga_RED),
+            f'<polygon points="{" ".join(f"{h_hga_P(22, 9)[0] + 7*math.cos(math.radians(a)):.1f},{h_hga_P(22, 9)[1] + 7*math.sin(math.radians(a)):.1f}" for a in range(-90, 270, 36))}" fill="#ffd43b" stroke="{INK}" stroke-width="1"/>']
+# brain arrow (dashed, optional for the reflex)
+h_hga_b += [h_hga_path(h_hga_D((2, -30), ('a', h_hga_cx + 4, 54)), '#868e96', 2, dash='6 5'), h_hga_head(h_hga_cx + 4, 44, -90, '#868e96', 12),
+            h_hga_t(h_hga_cx + 14, 40, 'Info ans Gehirn', 'start', 13, True, '#495057'), h_hga_t(h_hga_cx + 14, 57, '(nicht nötig für den Reflex)', 'start', 13, False, '#495057')]
+# labels
+h_hga_b += [h_hga_lab(*h_hga_P(-22, -38), 112, 104, 'Hinterhorn', 'end', INK, True),
+            h_hga_lab(*h_hga_P(-34, 24), 102, 352, 'Vorderhorn', 'end', INK, True),
+            h_hga_lab(*h_hga_P(-54, -14), 92, 70, 'weiße Substanz (Bahnen)', 'middle', INK, False, 13),
+            h_hga_lab(h_hga_gx + 6, h_hga_gy - 10, h_hga_gx + 20, 78, 'Spinalganglion', 'start', INK, False),
+            h_hga_t(392, 122, '1 Meldung: Dehnung', 'start', 14, True, h_hga_BLU),
+            h_hga_lab(476, 168, 488, 140, 'Muskelspindel', 'start', INK, False),
+            h_hga_t(452, 207, 'Strecker', 'middle', 13, True, '#a61e4d'),
+            h_hga_lab(h_hga_P(22, 9)[0] + 5, h_hga_P(22, 9)[1] - 3, 278, 178, '1 Synapse', 'start', INK, False),
+            h_hga_lab(*h_hga_P(30, 17), 278, 232, 'Motoneuron', 'start', INK, True),
+            h_hga_t(262, 356, '2 Befehl: zusammenziehen', 'start', 14, True, h_hga_RED),
+            h_hga_t(462, 272, 'Gegenspieler gehemmt', 'middle', 13, True, '#495057'),
+            h_hga_lab(*h_hga_P(13, 25), 150, 386, 'Hemmzelle', 'start', INK, False),
+            h_hga_t(636, 392, 'Schlag auf die Sehne', 'end', 13, True)]
+save('h-rueckenmark-reflexbogen', 640, 400, h_hga_b)
+
+# h-sympathikus-parasympathikus: origins (T1-L2 vs brainstem + S2-S4), ganglia (chain near the spine vs next to the organ),
+# opposite effects on five organs, transmitters in the legend
+h_hga_SY, h_hga_PA, h_hga_SYd, h_hga_PAd = '#f76707', '#2f9e44', '#d9480f', '#2b8a3e'
+h_hga_rows = [(104, 'Auge (Pupille)', 'weit', 'eng'), (176, 'Herz', 'schneller', 'langsamer'), (248, 'Bronchien', 'weit', 'eng'),
+              (320, 'Magen-Darm', 'gebremst', 'aktiv'), (392, 'Blase', 'halten', 'entleeren')]
+h_hga_ox = 380
+def h_hga_organ(k, x, y):
+    """Small organ icon centred on (x, y)."""
+    if k == 0:
+        return f'<ellipse cx="{x}" cy="{y}" rx="19" ry="11" fill="#fff" stroke="{INK}" stroke-width="2"/>' + ring(x, y, 7, INK, 1, '#74c0fc') + ring(x, y, 3, 'none', 0, INK)
+    if k == 1:
+        return f'<path d="M{x} {y+14} C{x-22} {y}, {x-18} {y-16}, {x-8} {y-14} C{x-3} {y-13}, {x} {y-9}, {x} {y-7} C{x} {y-9}, {x+3} {y-13}, {x+8} {y-14} C{x+18} {y-16}, {x+22} {y}, {x} {y+14} Z" fill="#ff8787" stroke="{INK}" stroke-width="2"/>'
+    if k == 2:
+        return h_hga_path(f'M{x} {y-16} V{y-2} M{x} {y-2} L{x-12} {y+12} M{x} {y-2} L{x+12} {y+12} M{x-7} {y+6} L{x-3} {y+14} M{x+7} {y+6} L{x+3} {y+14}', '#4dabf7', 5)
+    if k == 3:
+        return h_hga_path(f'M{x-18} {y-8} q6 -8 12 0 t12 0 t12 0 M{x-18} {y+6} q6 8 12 0 t12 0 t12 0 M{x+18} {y-8} q6 7 0 14', '#e599a8', 6) 
+    return f'<path d="M{x-14} {y-8} Q{x} {y-18} {x+14} {y-8} Q{x+18} {y+8} {x+4} {y+14} L{x-4} {y+14} Q{x-18} {y+8} {x-14} {y-8} Z" fill="#ffe066" stroke="{INK}" stroke-width="2"/>'
+def h_hga_tag(x, y, text, col, fill):
+    w = 9 * len(text) + 16
+    return rect(x - w/2, y - 15, w, 22, fill, col, 1.5, 8) + txt(x, y + 1, text, 'middle', 13, True, col)
+h_hga_b = []
+# green routes (parasympathetic): brainstem -> eye (cranial nerve), brainstem -> vagus -> heart, bronchi, gut; sacral -> bladder
+h_hga_b += [h_hga_path('M150 42 V26 H596 V320', h_hga_PA, 3.5, cap='butt'), h_hga_path('M164 66 H560 V104 H428', h_hga_PA, 3.5, cap='butt'),
+            h_hga_path('M150 420 V446 H596 V392 H428', h_hga_PA, 3.5, cap='butt')]
+for h_hga_y, *_ in h_hga_rows[1:4]:
+    h_hga_b.append(line(596, h_hga_y, 428, h_hga_y, h_hga_PA, 3.5))
+for h_hga_y, *_ in h_hga_rows:
+    h_hga_b += [line(428, h_hga_y, h_hga_ox + 20, h_hga_y, h_hga_PA, 2), ring(428, h_hga_y, 6, h_hga_PAd, 1.5, h_hga_PA)]
+h_hga_b += [h_hga_t(380, 21, 'Vagus (Hirnnerv X)', 'middle', 13, True, h_hga_PAd), h_hga_t(470, 61, 'Hirnnerv III', 'middle', 13, True, h_hga_PAd),
+            h_hga_t(470, 441, 'Beckennerven', 'middle', 13, True, h_hga_PAd)]
+# orange (sympathetic): T1-L2 -> chain (Grenzstrang) -> long fibres to the organs; one fibre straight to the adrenal medulla
+for h_hga_y in (160, 190, 220, 250, 280):
+    h_hga_b.append(line(150, h_hga_y, 200, h_hga_y, h_hga_SY, 2.5))
+h_hga_b.append(line(200, h_hga_rows[0][0], 200, h_hga_rows[-1][0], h_hga_SY, 2.5))
+for h_hga_y, *_ in h_hga_rows:
+    h_hga_b += [line(200, h_hga_y, h_hga_ox - 22, h_hga_y, h_hga_SY, 3)]
+h_hga_b.append(dots([(200, y) for y in range(104, 393, 24)], 6, h_hga_SY))
+h_hga_b += [h_hga_path('M150 272 Q130 286 118 300', h_hga_SY, 2.5), rect(4, 300, 124, 58, '#fff4e6', h_hga_SY, 1.8, 8),
+            txt(66, 318, 'Nebennieren-', 'middle', 13, True, h_hga_SYd), txt(66, 334, 'mark → Adrenalin', 'middle', 13, False, h_hga_SYd), txt(66, 350, 'ins Blut', 'middle', 13, False, h_hga_SYd)]
+# brain stem and spinal cord (blue), region labels
+h_hga_b += [f'<path d="M136 46 Q136 34 150 34 Q164 34 164 46 L162 122 L157 132 L157 420 Q150 428 143 420 L143 132 L138 122 Z" fill="{h_hga_CNS}" stroke="#1864ab" stroke-width="2"/>',
+            txt(128, 84, 'Hirnstamm', 'end', 13, True, '#1864ab'),
+            line(134, 152, 134, 288, h_hga_SY, 4), txt(126, 206, 'Brust + Lende', 'end', 13, True, h_hga_SYd), txt(126, 222, '(T1–L2)', 'end', 13, True, h_hga_SYd),
+            line(134, 380, 134, 418, h_hga_PA, 4), txt(126, 396, 'Kreuzbein', 'end', 13, True, h_hga_PAd), txt(126, 412, '(S2–S4)', 'end', 13, True, h_hga_PAd),
+            h_hga_t(208, 437, 'Grenzstrang (Ganglien)', 'start', 13, False, h_hga_SYd)]
+for h_hga_k, (h_hga_y, h_hga_n, h_hga_s1, h_hga_p1) in enumerate(h_hga_rows):
+    h_hga_b += [h_hga_organ(h_hga_k, h_hga_ox, h_hga_y), txt(h_hga_ox, h_hga_y + 34, h_hga_n, 'middle', 13, True),
+                h_hga_tag(290, h_hga_y - 14, h_hga_s1, h_hga_SYd, '#fff4e6'), h_hga_tag(490, h_hga_y - 14, h_hga_p1, h_hga_PAd, '#ebfbee')]
+h_hga_b += [line(24, 480, 64, 480, h_hga_SY, 4), txt(74, 485, 'Sympathikus: im Ganglion ACh, am Organ Noradrenalin', 'start', 14, False),
+            line(24, 504, 64, 504, h_hga_PA, 4), txt(74, 509, 'Parasympathikus: im Ganglion ACh, am Organ ACh', 'start', 14, False)]
+save('h-sympathikus-parasympathikus', 640, 520, h_hga_b)
+
+# h-atemwege-alveole: airway tree trachea -> main bronchi -> bronchi -> bronchioles -> alveoli (dead space = the tubes);
+# zoom on one alveolus with capillary, thin wall and surfactant
+h_hga_b = []
+def h_hga_tube(x1, y1, x2, y2, w, col='#495057', fill='#fff5f5'):
+    return line(x1, y1, x2, y2, col, w + 4).replace('/>', ' stroke-linecap="round"/>') + line(x1, y1, x2, y2, fill, w).replace('/>', ' stroke-linecap="round"/>')
+h_hga_tx = 216
+h_hga_br = [((h_hga_tx, 128), (h_hga_tx - 64, 182), 15), ((h_hga_tx, 128), (h_hga_tx + 64, 182), 15)]
+h_hga_lv2, h_hga_lv3 = [], []
+for (h_hga_a, h_hga_e, h_hga_u) in h_hga_br:
+    for h_hga_dx in (-30, 30):
+        h_hga_lv2.append((h_hga_e, (h_hga_e[0] + h_hga_dx, h_hga_e[1] + 56), 10))
+for (h_hga_a, h_hga_e, h_hga_u) in h_hga_lv2:
+    for h_hga_dx in (-12, 12):
+        h_hga_lv3.append((h_hga_e, (h_hga_e[0] + h_hga_dx, h_hga_e[1] + 50), 4))
+for h_hga_a, h_hga_e, h_hga_w in h_hga_br + h_hga_lv2 + h_hga_lv3:
+    h_hga_b.append(h_hga_tube(*h_hga_a, *h_hga_e, h_hga_w))
+h_hga_b.append(h_hga_tube(h_hga_tx, 30, h_hga_tx, 130, 22))
+h_hga_b.append(''.join(line(h_hga_tx - 12, y, h_hga_tx + 12, y, '#868e96', 3) for y in range(38, 124, 10)))   # cartilage rings
+def h_hga_rings(a, e, w, ts, sw):
+    """Short cartilage rings across the tube from a to e (inner width w) at the fractions ts of its length."""
+    dx, dy = e[0] - a[0], e[1] - a[1]
+    n = math.hypot(dx, dy); nx, ny, h = -dy / n, dx / n, w / 2 - 0.5
+    return ''.join(line(a[0] + t*dx - nx*h, a[1] + t*dy - ny*h, a[0] + t*dx + nx*h, a[1] + t*dy + ny*h, '#868e96', sw) for t in ts)
+h_hga_b += [h_hga_rings(h_hga_a, h_hga_e, 15, (0.3, 0.5, 0.7, 0.88), 2.5) for h_hga_a, h_hga_e, h_hga_w in h_hga_br]   # main bronchi
+h_hga_b += [h_hga_rings(h_hga_a, h_hga_e, 10, (0.25, 0.55, 0.8), 2) for h_hga_a, h_hga_e, h_hga_w in h_hga_lv2]       # bronchi; none on the bronchioles
+for h_hga_u, (h_hga_x, h_hga_y), h_hga_u2 in h_hga_lv3:   # grape-like alveoli at the end of each bronchiole
+    h_hga_b.append(''.join(ring(h_hga_x + dx, h_hga_y + dy, 6.5, '#1864ab', 1.6, '#d0ebff') for dx, dy in ((-6, 4), (6, 4), (0, 12), (-7, 15), (7, 15), (0, 1))))
+h_hga_b += [line(358, 30, 358, 280, '#adb5bd', 3), line(350, 30, 358, 30, '#adb5bd', 3), line(350, 280, 358, 280, '#adb5bd', 3),
+            txt(366, 52, 'Totraum', 'start', 14, True, '#495057'), txt(366, 70, '(ca. 150 ml):', 'start', 13, False, '#495057'),
+            txt(366, 88, 'kein Gas-', 'start', 13, False, '#495057'), txt(366, 104, 'austausch', 'start', 13, False, '#495057')]
+h_hga_b += [h_hga_lab(h_hga_tx - 13, 60, 150, 52, 'Luftröhre', 'end'), h_hga_lab(h_hga_tx - 36, 152, 140, 118, 'Hauptbronchus', 'end', INK, True, 13),
+            h_hga_lab(h_hga_tx - 76, 204, 96, 172, 'Bronchien', 'end', INK, True, 13), h_hga_lab(h_hga_tx - 102, 260, 90, 238, 'Bronchiolen', 'end', INK, True, 13),
+            h_hga_lab(h_hga_tx - 108, 302, 130, 352, 'Lungenbläschen', 'middle', INK, True, 13),
+            txt(216, 386, 'Knorpel nur in Luftröhre und Bronchien', 'middle', 13, False, '#495057')]
+# magnifier from the right-most cluster to the big alveolus
+h_hga_mx, h_hga_my = h_hga_lv3[-1][1][0], h_hga_lv3[-1][1][1] + 8
+h_hga_b += [ring(h_hga_mx, h_hga_my, 20, '#495057', 2, dash='4 3'), line(h_hga_mx + 14, h_hga_my - 14, 452, 160, '#adb5bd', 1.5, '4 3'),
+            line(h_hga_mx + 14, h_hga_my + 14, 470, 286, '#adb5bd', 1.5, '4 3')]
+h_hga_ax, h_hga_ay = 540, 222
+h_hga_b += [f'<path d="M{h_hga_ax - 74} {h_hga_ay + 56} A92 92 0 1 1 {h_hga_ax + 74} {h_hga_ay + 56}" fill="none" stroke="#e03131" stroke-width="14" stroke-linecap="round"/>',
+            ring(h_hga_ax, h_hga_ay, 80, '#1864ab', 2.5, '#d0ebff'),
+            f'<path d="M{h_hga_ax - 56} {h_hga_ay + 50} A75 75 0 1 1 {h_hga_ax + 56} {h_hga_ay + 50}" fill="none" stroke="#ffd43b" stroke-width="5"/>',
+            txt(h_hga_ax, h_hga_ay + 6, 'Luft', 'middle', 16, True, '#1864ab'),
+            h_hga_lab(h_hga_ax - 80, h_hga_ay + 44, 520, 362, 'Kapillare', 'middle', '#c92a2a', True),
+            h_hga_lab(h_hga_ax + 36, h_hga_ay - 64, h_hga_ax + 4, h_hga_ay - 28, 'Surfactant', 'middle', '#e67700', True, 13),
+            h_hga_lab(h_hga_ax + 66, h_hga_ay - 46, 632, 70, 'Wand &lt; 1 µm', 'end', INK, True, 13)]
+save('h-atemwege-alveole', 640, 400, h_hga_b)
+
+# h-gasaustausch-partialdruck: alveolar air O2 100 / CO2 40 mmHg above, capillary below (in: O2 40 / CO2 46, out: about alveolar values)
+h_hga_b = ['<defs><linearGradient id="h_hga_blood" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7d2a2a"/><stop offset=".55" stop-color="#e03131"/><stop offset="1" stop-color="#ff6b6b"/></linearGradient></defs>',
+           rect(30, 30, 580, 100, '#d0ebff', '#1864ab', 2, 14), txt(320, 58, 'Lungenbläschen (Luft)', 'middle', 16, True, '#1864ab'),
+           txt(150, 100, 'O₂: 100 mmHg', 'middle', 16, True), txt(500, 100, 'CO₂: 40 mmHg', 'middle', 16, True),
+           line(30, 150, 610, 150, INK, 2.5), h_hga_t(604, 145, 'dünne Wand', 'end', 13, False, '#495057'),
+           rect(30, 174, 580, 50, 'url(#h_hga_blood)', '#7d2a2a', 2, 25),
+           h_hga_arr(70, 199, 170, 199, '#ffffff', 3), h_hga_arr(470, 199, 570, 199, '#ffffff', 3),
+           h_hga_arr(270, 92, 270, 206, h_hga_BLU, 9, 22), h_hga_t(286, 170, 'O₂', 'start', 17, True, h_hga_BLU),
+           h_hga_arr(360, 206, 360, 92, '#495057', 9, 22), h_hga_t(376, 170, 'CO₂', 'start', 17, True, '#495057'),
+           txt(30, 254, 'Blut aus dem Körper:', 'start', 14, True, '#7d2a2a'), txt(30, 274, 'O₂ 40, CO₂ 46 mmHg', 'start', 14, False, '#7d2a2a'),
+           txt(610, 254, 'Blut zum Herzen:', 'end', 14, True, '#e03131'), txt(610, 274, 'O₂ ≈ 100, CO₂ ≈ 40 mmHg', 'end', 14, False, '#e03131'),
+           txt(320, 332, 'Gase wandern vom höheren zum niedrigeren Partialdruck', 'middle', 14, False, '#495057')]
+save('h-gasaustausch-partialdruck', 640, 360, h_hga_b)
+
+# h-verdauungstrakt: front view (the person's right = picture left: liver left, stomach right); bile + pancreatic duct into the
+# duodenum, portal vein from stomach and intestines into the liver, hepatic veins on to the heart
+def h_hga_gut(d, col, w, edge):
+    """Tube drawn as a dark edge with a lighter core."""
+    return h_hga_path(d, edge, w + 4) + h_hga_path(d, col, w)
+h_hga_PV = '#9c36b5'
+h_hga_b = [h_hga_path('M272 88 V102 Q172 106 150 150 V512 H450 V150 Q428 106 328 102 V88', '#ced4da', 2.5, '#f8f9fa'),
+           ring(300, 50, 38, '#ced4da', 2.5, '#f8f9fa'), h_hga_path('M288 66 Q300 76 312 66', '#c2255c', 3)]
+h_hga_b.append(h_hga_gut('M300 76 L302 120 L318 190', '#fcc2d7', 8, '#a61e4d'))   # oesophagus
+# small intestine (behind the colon), duodenum, pancreas, stomach, liver, gallbladder
+h_hga_b.append(h_hga_gut('M324 318 C330 344 340 372 356 378 H394 q12 0 12 12 t-12 12 H214 q-12 0 -12 12 t12 12 H394 q12 0 12 12 t-12 12 H196', '#fcc2d7', 9, '#a61e4d'))
+h_hga_b.append(h_hga_gut('M190 474 V352 H414 V448 C414 480 330 466 306 486 V508', '#e8b07a', 18, '#8b5a2b'))
+h_hga_b.append(h_hga_path('M270 296 C268 314 292 318 302 308 C330 300 370 302 394 290 C398 282 388 278 380 280 C350 288 320 290 300 288 C288 286 272 286 270 296 Z', '#e67700', 1.8, '#fff3bf'))
+h_hga_b.append(h_hga_gut('M298 274 C268 272 250 286 252 306 C254 330 290 340 324 318', '#fcc2d7', 12, '#a61e4d'))
+h_hga_b.append(h_hga_path('M316 190 C322 160 384 156 390 200 C396 244 372 284 330 284 L300 280 L298 266 L326 264 C344 258 346 226 334 204 Z', '#a61e4d', 2.5, '#f783ac'))
+h_hga_b.append(h_hga_path('M170 168 C200 148 290 148 330 170 C318 190 300 206 276 216 C240 230 196 234 172 224 C160 208 160 182 170 168 Z', '#5c2018', 2.5, '#a5503e'))
+h_hga_b.append(f'<ellipse cx="230" cy="238" rx="10" ry="16" transform="rotate(-20 230 238)" fill="#8ce99a" stroke="#2b8a3e" stroke-width="2"/>')
+# ducts: bile (green) from liver and gallbladder, pancreatic duct (orange), joining at the papilla in the duodenum
+h_hga_b += [h_hga_path('M252 218 L256 250 L262 302', '#2b8a3e', 3.5), h_hga_path('M236 250 Q244 256 256 252', '#2b8a3e', 3.5),
+            h_hga_path('M384 286 C350 294 310 296 264 303', '#e67700', 3), ring(262, 303, 4, INK, 1.5, '#ffd43b')]
+# portal vein (purple) from stomach, small intestine and colon into the liver; hepatic veins (blue) up to the heart
+h_hga_b += [h_hga_path('M318 366 L262 214', h_hga_PV, 7), h_hga_path('M364 250 Q320 262 284 272', h_hga_PV, 3),
+            h_hga_path('M300 426 Q312 396 318 366', h_hga_PV, 3), h_hga_path('M404 372 Q360 372 318 366', h_hga_PV, 3),
+            h_hga_path('M236 166 V112', h_hga_BLU, 6), h_hga_head(236, 104, -90, h_hga_BLU, 16, .45)]
+# labels: left side (person's right), right side
+h_hga_b += [h_hga_t(226, 118, 'Lebervenen → Hohlvene', 'end', 13, True, '#1864ab'), h_hga_t(226, 134, '→ Herz', 'end', 13, True, '#1864ab'),
+            h_hga_lab(184, 196, 140, 196, 'Leber', 'end'),
+            h_hga_lab(224, 246, 140, 252, 'Gallenblase', 'end'),
+            h_hga_lab(250, 318, 140, 304, 'Zwölffingerdarm', 'end'), txt(140, 322, 'Galle + Pankreas-', 'end', 13, False, '#495057'), txt(140, 338, 'enzyme', 'end', 13, False, '#495057'),
+            h_hga_lab(186, 420, 140, 412, 'Dickdarm', 'end'), txt(140, 430, 'Wasser', 'end', 13, False, '#495057'),
+            h_hga_t(250, 282, 'Galle', 'end', 13, True, '#2b8a3e'),
+            h_hga_lab(312, 64, 360, 60, 'Mund'), txt(360, 78, 'Amylase', 'start', 13, False, '#495057'),
+            h_hga_lab(310, 150, 466, 140, 'Speiseröhre'), txt(466, 158, 'nur Transport', 'start', 13, False, '#495057'),
+            h_hga_lab(390, 214, 466, 210, 'Magen'), txt(466, 228, 'Säure, Pepsin', 'start', 13, False, '#495057'),
+            h_hga_lab(392, 288, 466, 278, 'Bauchspeicheldrüse'), txt(466, 296, 'Pankreassaft', 'start', 13, True, '#e67700'),
+            h_hga_lab(308, 340, 466, 328, 'Pfortader', 'start', h_hga_PV), txt(466, 346, 'Blut aus Magen und', 'start', 13, False, '#495057'), txt(466, 362, 'Darm zur Leber', 'start', 13, False, '#495057'),
+            h_hga_lab(404, 420, 466, 418, 'Dünndarm'), txt(466, 436, 'Aufnahme', 'start', 13, False, '#495057'),
+            h_hga_lab(308, 498, 466, 498, 'Mastdarm')]
+save('h-verdauungstrakt', 640, 520, h_hga_b)
+
+# h-darmzotte: one villus with brush border, capillary loop (red up, blue down) and central lymph vessel; sugar and amino acids
+# into the capillary -> portal vein, fat as chylomicrons into the lymph vessel -> lymph -> blood at the neck
+h_hga_b = []
+h_hga_b += [h_hga_path('M40 350 H236 V330', h_hga_RED, 6, cap='butt'), h_hga_path('M294 330 V356 H540', h_hga_PV, 6, cap='butt'),
+            h_hga_path('M265 330 V400 H540', '#e67700', 13, cap='butt'), h_hga_path('M265 330 V400 H540', '#fff3bf', 9, cap='butt')]
+# brush border: short lines standing on the surface
+h_hga_mv = []
+for h_hga_y in range(326, 170, -7):
+    h_hga_mv += [line(200, h_hga_y, 193, h_hga_y, '#c2255c', 1.6), line(330, h_hga_y, 337, h_hga_y, '#c2255c', 1.6)]
+for h_hga_a in range(180, 361, 7):
+    h_hga_r = math.radians(h_hga_a)
+    h_hga_mv.append(line(265 + 65*math.cos(h_hga_r), 170 + 65*math.sin(h_hga_r), 265 + 72*math.cos(h_hga_r), 170 + 72*math.sin(h_hga_r), '#c2255c', 1.6))
+h_hga_b += h_hga_mv
+h_hga_b += [h_hga_path('M200 330 V170 A65 65 0 0 1 330 170 V330', '#a61e4d', 2.5, '#ffc9c9'),
+            h_hga_path('M214 330 V170 A51 51 0 0 1 316 170 V330', '#e599a8', 1.2, '#fff5f5')]
+for h_hga_y in range(310, 170, -26):   # cell borders in the epithelium
+    h_hga_b += [line(200, h_hga_y, 214, h_hga_y, '#e599a8', 1.2), line(316, h_hga_y, 330, h_hga_y, '#e599a8', 1.2)]
+for h_hga_a in range(200, 345, 24):
+    h_hga_r = math.radians(h_hga_a)
+    h_hga_b.append(line(265 + 51*math.cos(h_hga_r), 170 + 51*math.sin(h_hga_r), 265 + 65*math.cos(h_hga_r), 170 + 65*math.sin(h_hga_r), '#e599a8', 1.2))
+h_hga_b += [line(186, 330, 344, 330, INK, 2),
+            h_hga_path('M265 330 V190', '#e67700', 15), h_hga_path('M265 330 V190', '#fff3bf', 11),
+            h_hga_path('M236 330 V172 A29 29 0 0 1 265 143', h_hga_RED, 6), h_hga_path('M265 143 A29 29 0 0 1 294 172 V330', h_hga_BLU, 6),
+            h_hga_head(236, 236, -90, '#ffffff', 9, .5), h_hga_head(294, 270, 90, '#ffffff', 9, .5)]
+# nutrients
+h_hga_hex = lambda x, y: f'<polygon points="{" ".join(f"{x + 9*math.cos(math.radians(a)):.1f},{y + 9*math.sin(math.radians(a)):.1f}" for a in range(0, 360, 60))}" fill="#b2f2bb" stroke="#2b8a3e" stroke-width="1.6"/>'
+h_hga_b += [h_hga_hex(56, 120), h_hga_hex(80, 108), h_hga_hex(80, 132), txt(68, 160, 'Zucker', 'middle', 14, True, '#2b8a3e'),
+            dots([(52, 214), (68, 206), (84, 214), (68, 224), (100, 206)], 5.5, '#7048e8'), txt(76, 250, 'Aminosäuren', 'middle', 14, True, '#7048e8'),
+            h_hga_arr(104, 124, 230, 196, INK, 2.5), h_hga_arr(112, 216, 230, 232, INK, 2.5),
+            dots([(430, 134), (448, 124), (448, 146), (466, 136)], 8, '#ffd43b'), ''.join(ring(x, y, 8, '#e67700', 1.5) for x, y in ((430, 134), (448, 124), (448, 146), (466, 136))),
+            txt(448, 176, 'Fett', 'middle', 14, True, '#e67700'), txt(448, 193, '(Chylomikronen)', 'middle', 14, True, '#e67700'),
+            h_hga_arr(420, 142, 266, 214, INK, 2.5)]
+h_hga_b += [rect(302, 12, 252, 52, '#f8f9fa', '#ced4da', 1.5, 10), txt(428, 33, 'Falten × Zotten × Mikrovilli', 'middle', 13, True),
+            txt(428, 53, '= 3 × 10 × 20 ≈ 600-fache Fläche', 'middle', 13, False)]
+h_hga_b += [h_hga_lab(337, 250, 356, 262, 'Mikrovilli (Bürstensaum)', 'start', INK, True, 13),
+            h_hga_lab(270, 300, 356, 304, 'Lymphgefäß', 'start', '#e67700', True, 13),
+            h_hga_lab(236, 290, 150, 296, 'Kapillare', 'end', h_hga_RED, True, 13),
+            txt(40, 340, 'Arteriole', 'start', 13, True, h_hga_RED),
+            h_hga_t(540, 347, '→ Pfortader → Leber', 'end', 13, True, h_hga_PV), h_hga_t(540, 389, '→ Lymphe → Blut am Hals', 'end', 13, True, '#e67700')]
+save('h-darmzotte', 560, 420, h_hga_b)
+
+# h-immunantwort-zeitachse: when each defence line starts (bars) and antibody curves of the first and second contact
+# (IgM before IgG in the first response; second response faster, about 5-fold higher, mainly IgG); no absolute units
+def h_hga_X(t): return 90 + t * 62
+def h_hga_Y(v): return 330 - v * 25
+def h_hga_bump(t, t0, tp, A, k=3):
+    if t <= t0: return 0.0
+    u = (t - t0) / tp
+    return A * u**k * math.exp(k * (1 - u))
+def h_hga_igm(t): return h_hga_bump(t, 0.6, 0.9, 1.0) + h_hga_bump(t, 5.2, 0.6, 0.45)
+def h_hga_igg(t):
+    first = h_hga_bump(t, 1.0, 1.6, 1.4) if t < 2.6 else 0.8 + 0.6 * math.exp(-(t - 2.6) / 0.8)
+    second = (h_hga_bump(t, 5.15, 0.85, 7.0) if t < 6.0 else 7.0 * math.exp(-(t - 6.0) / 2.5)) if t > 5.15 else 0.0
+    return first + second
+h_hga_ts = [i / 50 for i in range(0, 401)]
+h_hga_b = [rect(h_hga_X(0), 22, h_hga_X(8) - h_hga_X(0), 22, '#dee2e6', '#868e96', 1.5, 6), txt(h_hga_X(0) + 10, 38, 'Barrieren (sofort)', 'start', 13, True),
+           rect(h_hga_X(0) + 7, 50, h_hga_X(8) - h_hga_X(0) - 7, 22, '#ffd8a8', '#f76707', 1.5, 6), txt(h_hga_X(0) + 17, 66, 'angeborene Abwehr (Minuten bis Stunden)', 'start', 13, True, '#d9480f'),
+           '<defs><linearGradient id="h_hga_adapt" x1="0" x2="1"><stop offset="0" stop-color="#e7f5ff"/><stop offset=".15" stop-color="#a5d8ff"/><stop offset="1" stop-color="#a5d8ff"/></linearGradient></defs>',
+           rect(h_hga_X(1), 78, h_hga_X(8) - h_hga_X(1), 22, 'url(#h_hga_adapt)', '#1c7ed6', 1.5, 6), txt(h_hga_X(1) + 30, 94, 'erworbene Abwehr (1. Kontakt: nach 1–2 Wochen)', 'start', 13, True, '#1864ab')]
+h_hga_b += [h_hga_arr(h_hga_X(0), 330, h_hga_X(8) + 18, 330, INK, 2.2), h_hga_arr(h_hga_X(0), 330, h_hga_X(0), 116, INK, 2.2)]
+for h_hga_w in range(0, 9):
+    h_hga_b += [line(h_hga_X(h_hga_w), 330, h_hga_X(h_hga_w), 336, INK, 2), txt(h_hga_X(h_hga_w), 352, str(h_hga_w), 'middle', 13)]
+h_hga_b += [txt((h_hga_X(0) + h_hga_X(8)) / 2, 374, 'Zeit (Wochen)', 'middle', 14, True),
+            f'<text x="62" y="{h_hga_Y(4.2)}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 62 {h_hga_Y(4.2)})">Antikörper im Blut</text>',
+            line(h_hga_X(5), 120, h_hga_X(5), 330, '#adb5bd', 1.5, '5 4'), h_hga_t(h_hga_X(5) - 6, 132, '2. Kontakt', 'end', 13, True),
+            h_hga_t(h_hga_X(0) + 8, 132, '1. Kontakt', 'start', 13, True),
+            curve([(h_hga_X(t), h_hga_Y(h_hga_igm(t))) for t in h_hga_ts], '#2f9e44', 3.5),
+            curve([(h_hga_X(t), h_hga_Y(h_hga_igg(t))) for t in h_hga_ts], '#7048e8', 3.5),
+            h_hga_t(h_hga_X(1.5) - 4, h_hga_Y(1.0) - 8, 'IgM', 'end', 14, True, '#2f9e44'),
+            h_hga_t(h_hga_X(2.8), h_hga_Y(1.35) - 10, 'IgG', 'start', 14, True, '#7048e8'),
+            h_hga_t(h_hga_X(6) + 30, 274, 'Gedächtniszellen:', 'start', 13, True, '#7048e8'),
+            h_hga_t(h_hga_X(6) + 30, 291, 'schneller, stärker', 'start', 13, True, '#7048e8'),
+            h_hga_t(h_hga_X(5.5) + 26, h_hga_Y(0.45) - 6, 'IgM', 'start', 13, True, '#2f9e44')]
+save('h-immunantwort-zeitachse', 640, 380, h_hga_b)
+
+# mn, hgb
+# ---- Hintergrund (h-*), group hgb: HG9, HG10, HG2, HG4 ----
+h_hgb_RED, h_hgb_BLU, h_hgb_GRN, h_hgb_ORA, h_hgb_GRY = '#e03131', '#1c7ed6', '#2f9e44', '#f76707', '#868e96'
+def h_hgb_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Straight arrow in any colour, its tip at (x2, y2)."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def h_hgb_head(x, y, ang_deg, col=INK, head=12, spread=.42):
+    """Arrowhead alone, tip at (x, y), pointing in direction ang_deg (0 = right, 90 = down)."""
+    a = math.radians(ang_deg)
+    p = [(x, y), (x - head*math.cos(a - spread), y - head*math.sin(a - spread)), (x - head*math.cos(a + spread), y - head*math.sin(a + spread))]
+    return f'<polygon points="{" ".join(f"{px:.1f},{py:.1f}" for px, py in p)}" fill="{col}"/>'
+def h_hgb_path(d, col, w, fill='none', dash='', cap='round'):
+    return (f'<path d="{d}" fill="{fill}" stroke="{col}" stroke-width="{w}" stroke-linecap="{cap}" stroke-linejoin="round"'
+            + (f' stroke-dasharray="{dash}"' if dash else '') + '/>')
+def h_hgb_t(x, y, text, anchor='start', size=14, bold=False, fill=INK):
+    """Text with a white halo, readable on top of lines."""
+    return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" fill="{fill}" stroke="#ffffff" stroke-width="4" paint-order="stroke"'
+            + (' font-weight="800"' if bold else '') + f'>{text}</text>')
+def h_hgb_lab(px, py, tx, ty, text, anchor='start', col=INK, bold=True, size=14):
+    """Label at (tx, ty) with a pointer line to (px, py), text in any colour."""
+    ex = tx - 5 if anchor == 'start' else tx + 5 if anchor == 'end' else tx
+    ey = ty - 5 if anchor != 'middle' else (ty - 16 if py < ty else ty + 5)
+    return (line(px, py, ex, ey, INK, 1.3) + f'<circle cx="{px}" cy="{py}" r="3" fill="{INK}"/>' + h_hgb_t(tx, ty, text, anchor, size, bold, col))
+def h_hgb_brace(x, y1, y2, col=INK, left=True):
+    """Square bracket from y1 to y2 at x, open to the left (left=True: ticks point left) or to the right."""
+    d = -8 if left else 8
+    return h_hgb_path(f'M{x + d} {y1} H{x} V{y2} H{x + d}', col, 2, cap='butt')
+
+# h-blut-haematokrit: centrifuged tube, red cells 45 % at the bottom, thin white band (about 1 %), plasma 55 % on top
+h_hgb_top, h_hgb_bot = 110, 430
+h_hgb_H = h_hgb_bot - h_hgb_top
+h_hgb_red = h_hgb_bot - 0.45 * h_hgb_H
+h_hgb_wbc = h_hgb_red - 4
+h_hgb_b = ['<defs><clipPath id="h_hgb_tube"><path d="M172 60 V418 Q172 430 184 430 H216 Q228 430 228 418 V60 Z"/></clipPath></defs>',
+           f'<g clip-path="url(#h_hgb_tube)"><rect x="160" y="{h_hgb_top}" width="80" height="{h_hgb_wbc - h_hgb_top}" fill="#ffec99"/>'
+           f'<rect x="160" y="{h_hgb_wbc}" width="80" height="4" fill="#f8f9fa"/><rect x="160" y="{h_hgb_red}" width="80" height="{h_hgb_bot - h_hgb_red + 2}" fill="#a61e2d"/></g>',
+           line(172, h_hgb_wbc, 228, h_hgb_wbc, '#adb5bd', 1), line(172, h_hgb_red, 228, h_hgb_red, '#adb5bd', 1),
+           h_hgb_path('M172 56 V418 Q172 430 184 430 H216 Q228 430 228 418 V56', INK, 3), line(166, 56, 178, 56, INK, 3), line(222, 56, 234, 56, INK, 3),
+           h_hgb_path('M150 40 Q200 6 250 40', INK, 2.5), h_hgb_head(254, 44, 50, INK, 12), txt(200, 22, 'zentrifugiert', 'middle', 14, True),
+           h_hgb_brace(156, h_hgb_red, h_hgb_bot), txt(140, (h_hgb_red + h_hgb_bot) / 2 - 2, 'Hämatokrit', 'end', 14, True, '#a61e2d'),
+           txt(140, (h_hgb_red + h_hgb_bot) / 2 + 16, '≈ 45 %', 'end', 14, True, '#a61e2d'),
+           h_hgb_brace(156, h_hgb_top, h_hgb_wbc - 1), txt(140, (h_hgb_top + h_hgb_wbc) / 2 + 5, '≈ 55 %', 'end', 14, True, '#e67700'),
+           h_hgb_lab(222, 360, 250, 356, 'rote Blutkörperchen', 'start', '#a61e2d', True), txt(250, 374, '(Erythrozyten)', 'start', 14, False, '#a61e2d'),
+           h_hgb_lab(224, h_hgb_wbc + 2, 250, h_hgb_wbc + 4, 'weiße Blutkörperchen', 'start', INK, True, 13), txt(250, h_hgb_wbc + 21, 'und Blutplättchen (≈ 1 %)', 'start', 13, False),
+           h_hgb_lab(222, 170, 250, 150, 'Plasma:', 'start', '#e67700', True)]
+for h_hgb_k, h_hgb_s in enumerate(['Wasser, Eiweiße (Albumin,', 'Gerinnungsfaktoren,', 'Antikörper), Salze,', 'Nährstoffe']):
+    h_hgb_b.append(txt(250, 170 + 18 * h_hgb_k, h_hgb_s, 'start', 14, False))
+save('h-blut-haematokrit', 480, 480, h_hgb_b)
+
+# h-blutstillung: four steps in vessels with a gap in the lower wall: 1 constriction, 2 platelet plug on exposed collagen,
+# 3 cascade (amplifies) to thrombin, fibrinogen -> fibrin mesh with red cells, 4 plasmin dissolves the mesh
+h_hgb_panels = [(12, 155, 'Gefäßverengung'), (177, 155, 'Plättchenpfropf'), (342, 200, 'Gerinnung'), (552, 155, 'Auflösung')]
+h_hgb_WY1, h_hgb_WY2 = 76, 158     # inner edges of upper and lower wall
+def h_hgb_vessel(x0, w, gx, pinch):
+    """Longitudinal section of a small vessel, lumen between y 76 and 158, gap in the lower wall at gx; pinch narrows it at the gap."""
+    p, x1 = pinch, x0 + w
+    up = f'M{x0} 64 H{x1} V{h_hgb_WY1} C{gx + 46} {h_hgb_WY1}, {gx + 30} {h_hgb_WY1 + p}, {gx} {h_hgb_WY1 + p} C{gx - 30} {h_hgb_WY1 + p}, {gx - 46} {h_hgb_WY1}, {x0} {h_hgb_WY1} Z'
+    lo_l = f'M{x0} 170 H{gx - 14} V{h_hgb_WY2 - p} C{gx - 34} {h_hgb_WY2 - p}, {gx - 46} {h_hgb_WY2}, {x0} {h_hgb_WY2} Z'
+    lo_r = f'M{x1} 170 H{gx + 14} V{h_hgb_WY2 - p} C{gx + 34} {h_hgb_WY2 - p}, {gx + 46} {h_hgb_WY2}, {x1} {h_hgb_WY2} Z'
+    return (rect(x0, h_hgb_WY1, w, h_hgb_WY2 - h_hgb_WY1, '#fff0f0', 'none', 0, 0)
+            + ''.join(h_hgb_path(d, '#a61e4d', 1.8, '#f3a6b8') for d in (up, lo_l, lo_r)))
+def h_hgb_plt(x, y, rot=0):
+    return f'<ellipse cx="{x}" cy="{y}" rx="6.5" ry="3.6" transform="rotate({rot} {x} {y})" fill="#d0bfff" stroke="#5f3dc4" stroke-width="1.2"/>'
+def h_hgb_rbc(x, y):
+    return f'<ellipse cx="{x}" cy="{y}" rx="7" ry="5" fill="#ff6b6b" stroke="#c92a2a" stroke-width="1.2"/>'
+h_hgb_b = []
+for h_hgb_k, (h_hgb_x0, h_hgb_w, h_hgb_n) in enumerate(h_hgb_panels):
+    h_hgb_gx = h_hgb_x0 + h_hgb_w / 2 if h_hgb_k != 2 else h_hgb_x0 + 120
+    h_hgb_b += [rect(h_hgb_x0 - 4, 8, h_hgb_w + 8, 378, '#f8f9fa', '#dee2e6', 1.2, 10), badge(h_hgb_x0 + 11, 28, str(h_hgb_k + 1)),
+                txt(h_hgb_x0 + 25, 33, h_hgb_n, 'start', 14, True),
+                h_hgb_vessel(h_hgb_x0, h_hgb_w, h_hgb_gx, 14 if h_hgb_k == 0 else 0)]
+    h_hgb_g = h_hgb_gx
+    if h_hgb_k == 0:   # constriction arrows and blood leaking
+        h_hgb_b += [h_hgb_arr(h_hgb_g - 50, 52, h_hgb_g - 50, 70, INK, 2, 8), h_hgb_arr(h_hgb_g + 50, 52, h_hgb_g + 50, 70, INK, 2, 8),
+                    h_hgb_arr(h_hgb_g - 50, 186, h_hgb_g - 50, 166, INK, 2, 8), h_hgb_arr(h_hgb_g + 50, 186, h_hgb_g + 50, 166, INK, 2, 8),
+                    h_hgb_rbc(h_hgb_g, 178), h_hgb_rbc(h_hgb_g - 6, 194)]
+    if h_hgb_k >= 1:   # exposed collagen on the cut faces and the bottom of the gap
+        h_hgb_b += [rect(h_hgb_g - 17, h_hgb_WY2, 4, 12, '#e9c46a', '#b08900', 1, 1), rect(h_hgb_g + 13, h_hgb_WY2, 4, 12, '#e9c46a', '#b08900', 1, 1)]
+    if h_hgb_k in (1, 2):   # platelets on the collagen and on each other (plug in the gap)
+        h_hgb_b += [h_hgb_plt(h_hgb_g - 8, 166, 90), h_hgb_plt(h_hgb_g + 8, 166, 90), h_hgb_plt(h_hgb_g, 160), h_hgb_plt(h_hgb_g - 10, 152, 20),
+                    h_hgb_plt(h_hgb_g + 10, 152, -20), h_hgb_plt(h_hgb_g, 145), h_hgb_plt(h_hgb_g - 20, 154, 0), h_hgb_plt(h_hgb_g + 20, 154, 0)]
+    if h_hgb_k == 1:
+        h_hgb_b += [h_hgb_plt(h_hgb_g - 34, 110, 30), h_hgb_arr(h_hgb_g - 30, 118, h_hgb_g - 14, 138, '#5f3dc4', 2, 8),
+                    h_hgb_plt(h_hgb_g + 36, 104, -30), h_hgb_arr(h_hgb_g + 32, 112, h_hgb_g + 14, 136, '#5f3dc4', 2, 8)]
+    if h_hgb_k == 2:   # fibrin mesh with caught red cells over the plug, closing the gap
+        h_hgb_b.append(''.join(line(h_hgb_g + a, 124, h_hgb_g + b_, 168, '#343a40', 1.6) for a, b_ in ((-36, -6), (-18, 14), (0, 30), (18, -30), (36, -12), (-6, -34), (8, 22))))
+        h_hgb_b.append(''.join(line(h_hgb_g - 38, y, h_hgb_g + 38, y + d, '#343a40', 1.6) for y, d in ((130, 6), (146, -4))))
+        h_hgb_b += [h_hgb_rbc(h_hgb_g - 22, 136), h_hgb_rbc(h_hgb_g + 22, 140), h_hgb_rbc(h_hgb_g + 2, 128)]
+    if h_hgb_k == 3:   # mesh in fragments, wall gap closed by repair tissue
+        h_hgb_b += [rect(h_hgb_g - 13, h_hgb_WY2, 26, 12, '#f3a6b8', '#a61e4d', 1.2, 2)]
+        h_hgb_b.append(''.join(line(h_hgb_g + x, y, h_hgb_g + x + dx, y + dy, '#868e96', 1.6) for x, y, dx, dy in
+                               ((-34, 120, 10, 6), (-14, 108, 8, -6), (8, 124, 10, 4), (24, 104, 6, 8), (-26, 140, 8, -4), (14, 140, 10, -6), (-4, 96, 8, 6))))
+# texts under the panels
+h_hgb_lines = [['Der Gefäßmuskel', 'zieht sich', 'zusammen:', 'weniger Blut', 'fließt aus.'],
+               ['Plättchen haften', 'am Kollagen (über', 'den von-', 'Willebrand-Faktor),', 'ADP und', 'Thromboxan locken', 'weitere an.'],
+               [], ['Plasmin (aus', 'Plasminogen, durch', 't-PA aktiviert)', 'löst das', 'Fibrinnetz auf.']]
+for h_hgb_k, h_hgb_ls in enumerate(h_hgb_lines):
+    for h_hgb_i, h_hgb_s in enumerate(h_hgb_ls):
+        h_hgb_b.append(txt(h_hgb_panels[h_hgb_k][0] + 2, 222 + 20 * h_hgb_i, h_hgb_s, 'start', 14, False))
+# cascade (panel 3): tissue factor -> factors -> one arrow fans out into three (amplification) -> thrombin -> fibrinogen to fibrin
+h_hgb_cx3 = 442
+h_hgb_b += [txt(h_hgb_cx3, 212, 'Gewebefaktor', 'middle', 14, True), h_hgb_arr(h_hgb_cx3, 218, h_hgb_cx3, 232, INK, 2, 8),
+            txt(h_hgb_cx3, 248, 'Faktoren aus der Leber', 'middle', 14, False), txt(h_hgb_cx3, 265, '(brauchen Vitamin K', 'middle', 14, False),
+            txt(h_hgb_cx3, 282, 'und Ca²⁺)', 'middle', 14, False),
+            h_hgb_arr(h_hgb_cx3, 288, h_hgb_cx3 - 26, 308, INK, 2, 8), h_hgb_arr(h_hgb_cx3, 288, h_hgb_cx3, 308, INK, 2, 8), h_hgb_arr(h_hgb_cx3, 288, h_hgb_cx3 + 26, 308, INK, 2, 8),
+            txt(h_hgb_cx3 + 34, 304, 'verstärkt', 'start', 14, False, '#495057'),
+            rect(h_hgb_cx3 - 42, 312, 84, 24, '#ffe3e3', '#c92a2a', 1.5, 6), txt(h_hgb_cx3, 329, 'Thrombin', 'middle', 14, True, '#c92a2a'),
+            h_hgb_arr(h_hgb_cx3, 336, h_hgb_cx3, 350, INK, 2, 8), txt(h_hgb_cx3, 368, 'Fibrinogen → Fibrin', 'middle', 14, True)]
+h_hgb_b += [rect(150, 394, 420, 28, '#e9ecef', '#adb5bd', 1.5, 8), txt(360, 413, 'Bremsen: Antithrombin, Protein C, intaktes Endothel', 'middle', 14, False, INK)]
+save('h-blutstillung', 720, 432, h_hgb_b)
+
+# h-lymphe-abfluss: more fluid filtered out of the capillary than comes back; the rest enters a blind lymph capillary, flows
+# through vessels with valves and a lymph node to the left venous angle (inner jugular + subclavian vein) into the blood
+h_hgb_LY = '#2b8a3e'
+h_hgb_b = ['<defs><linearGradient id="h_hgb_cap" x1="0" x2="1"><stop offset="0" stop-color="#e03131"/><stop offset="1" stop-color="#1c7ed6"/></linearGradient></defs>',
+           rect(30, 92, 408, 260, '#fffdf3', '#e9ecef', 1, 12)]
+h_hgb_b.append(''.join(f'<ellipse cx="{x}" cy="{y}" rx="22" ry="14" fill="#fff3bf" stroke="#e8b100" stroke-width="1.4"/>' + ring(x + 4, y, 4, 'none', 0, '#e8b100')
+                       for x, y in ((66, 194), (186, 200), (320, 194), (404, 196), (236, 272), (300, 276))))
+# blood capillary
+h_hgb_b += [rect(40, 300, 390, 36, 'url(#h_hgb_cap)', INK, 2, 18), dots([(x, 318 + (5 if x % 40 else -5)) for x in range(70, 410, 20)], 3, '#ffe066'),
+            h_hgb_arr(170, 318, 300, 318, '#ffffff', 2.5, 9),
+            txt(40, 356, 'Arteriole', 'start', 14, True, h_hgb_RED), txt(430, 356, 'Venole', 'end', 14, True, h_hgb_BLU),
+            txt(235, 380, 'Eiweiße (gelb) bleiben im Blut und halten Wasser', 'middle', 14, False)]
+for h_hgb_x in (80, 120, 160):
+    h_hgb_b.append(h_hgb_arr(h_hgb_x, 298, h_hgb_x, 246, h_hgb_BLU, 6, 15))
+h_hgb_b += [h_hgb_arr(360, 248, 360, 296, h_hgb_BLU, 2.5, 10), h_hgb_t(120, 240, 'Filtration (Blutdruck)', 'middle', 14, True, h_hgb_BLU),
+            h_hgb_t(360, 240, 'wenig zurück', 'middle', 14, True, h_hgb_BLU)]
+# lymph capillary: blind start, overlapping wall flaps (open inward), fluid enters; vessel with valves, node, up to the venous angle
+h_hgb_b += [h_hgb_path('M440 136 H120 A16 16 0 0 0 120 168 H440', h_hgb_LY, 3, '#d3f9d8')]
+for h_hgb_x in range(140, 430, 28):
+    h_hgb_b.append(line(h_hgb_x, 168, h_hgb_x + 14, 160, h_hgb_LY, 2.5))
+h_hgb_b += [h_hgb_arr(250, 214, 250, 162, h_hgb_GRN, 3, 10), h_hgb_arr(170, 152, 230, 152, h_hgb_LY, 2, 8),
+            h_hgb_lab(130, 140, 120, 116, 'Lymphkapillare (blind)', 'start', h_hgb_LY, True, 13),
+            h_hgb_path('M440 152 H596 V74 H634', h_hgb_LY, 12, cap='butt'), h_hgb_path('M440 152 H596 V74 H634', '#d3f9d8', 7, cap='butt')]
+for h_hgb_x in (474, 512):   # valves as > marks in flow direction
+    h_hgb_b.append(h_hgb_path(f'M{h_hgb_x - 5} 146 L{h_hgb_x + 3} 152 L{h_hgb_x - 5} 158', h_hgb_LY, 2))
+h_hgb_b.append(h_hgb_path('M596 110 L590 118 M596 110 L602 118', h_hgb_LY, 2))
+h_hgb_b += [f'<path d="M534 152 C534 132 584 130 584 150 C584 164 566 166 560 160 C552 166 534 168 534 152 Z" fill="#b2f2bb" stroke="{h_hgb_LY}" stroke-width="2"/>',
+            txt(493, 136, 'Klappen', 'middle', 14, False, h_hgb_LY), txt(558, 176, 'Lymphknoten', 'middle', 14, True, h_hgb_LY)]
+# venous angle: inner jugular vein from above, subclavian from the right, joined vein down towards the heart
+h_hgb_b += [line(646, 14, 646, 74, '#1864ab', 14), line(712, 74, 646, 74, '#1864ab', 14), line(646, 74, 622, 112, '#1864ab', 16),
+            line(646, 14, 646, 74, '#74c0fc', 9), line(712, 74, 646, 74, '#74c0fc', 9), line(646, 74, 622, 112, '#74c0fc', 11),
+            h_hgb_head(612, 128, 122, '#1864ab', 15), txt(622, 146, 'zum Herzen', 'start', 14, True, '#1864ab'),
+            h_hgb_t(656, 30, 'Halsvene', 'start', 14, False, '#1864ab'), line(694, 80, 694, 87, INK, 1.3), f'<circle cx="694" cy="74" r="3" fill="{INK}"/>',
+            h_hgb_t(716, 101, 'Schlüssel-', 'end', 14, False, '#1864ab'), h_hgb_t(716, 117, 'beinvene', 'end', 14, False, '#1864ab'),
+            ring(640, 74, 4, INK, 1.5, '#ffd43b'),
+            h_hgb_t(632, 30, 'Venenwinkel (links):', 'end', 14, True), h_hgb_t(632, 47, 'Brustlymphgang mündet ins Blut', 'end', 14, False)]
+h_hgb_b += [rect(452, 258, 260, 116, '#fff5f5', '#c92a2a', 1.5, 10), txt(464, 280, 'Ödem: Zufluss > Abfluss', 'start', 15, True, '#c92a2a'),
+            txt(464, 301, 'Druck in der Kapillare ↑', 'start', 14, False), txt(464, 319, 'Eiweiß im Blut ↓', 'start', 14, False),
+            txt(464, 337, 'Durchlässigkeit ↑', 'start', 14, False), txt(464, 355, 'Lymphabfluss ↓', 'start', 14, False)]
+save('h-lymphe-abfluss', 720, 400, h_hgb_b)
+
+# h-knochen-aufbau: long bone cut lengthwise (compact wall thick in the shaft, spongy bone in the ends, marrow cavity, periosteum
+# outside but not on the joint cartilage, growth plate); zoom on the surface: osteoclast (many nuclei) removes, osteoblasts add
+h_hgb_cx = 222
+def h_hgb_bw(y):
+    """Half width of the bone at height y (top end 30, bottom end 420)."""
+    if y < 70: return 66 * max(0.0, 1 - ((70 - y) / 40) ** 4) ** 0.25
+    if y < 110: return 66
+    if y < 170: return 36 + 30 * (1 + math.cos(math.pi * (y - 110) / 60)) / 2
+    if y < 320: return 36
+    if y < 370: return 36 + 24 * (1 - math.cos(math.pi * (y - 320) / 50)) / 2
+    if y < 392: return 60
+    return 60 * max(0.0, 1 - ((y - 392) / 28) ** 4) ** 0.25
+def h_hgb_bthick(y): return 16 if 160 < y < 330 else (16 * (y - 130) / 30 if 130 < y <= 160 else (16 * (360 - y) / 30 if 330 <= y < 360 else 5))
+h_hgb_ys = [30 + 0.5 * i for i in range(0, 781)]
+def h_hgb_outline(f, ys):
+    return ' '.join(f'{h_hgb_cx - f(y):.1f},{y:.1f}' for y in ys) + ' ' + ' '.join(f'{h_hgb_cx + f(y):.1f},{y:.1f}' for y in reversed(ys))
+h_hgb_inner = lambda y: max(0.0, h_hgb_bw(y) - h_hgb_bthick(y))
+h_hgb_yi = [y for y in h_hgb_ys if 35 <= y <= 415]
+h_hgb_b = ['<defs><pattern id="h_hgb_spong" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#ffa8a8"/>'
+           '<path d="M0 0 L11 11 M11 0 L0 11" stroke="#f1f3f5" stroke-width="2.6"/></pattern></defs>',
+           f'<polygon points="{h_hgb_outline(h_hgb_bw, h_hgb_ys)}" fill="#dee2e6" stroke="{INK}" stroke-width="1.5"/>',
+           f'<polygon points="{h_hgb_outline(h_hgb_inner, h_hgb_yi)}" fill="url(#h_hgb_spong)"/>',
+           rect(h_hgb_cx - 20, 150, 40, 196, '#ffe8a1', 'none', 0, 18)]
+# growth plate (blue wavy band below the upper end), joint cartilage caps, periosteum (only along the non-joint surface)
+h_hgb_gw = h_hgb_bw(122) - 2
+h_hgb_b.append(h_hgb_path(f'M{h_hgb_cx - h_hgb_gw:.1f} 122 ' + ' '.join(f'Q{h_hgb_cx - h_hgb_gw + 10 + 20*k:.1f} {116 if k % 2 else 128} {h_hgb_cx - h_hgb_gw + 20 + 20*k:.1f} 122' for k in range(int(2 * h_hgb_gw // 20))), '#4dabf7', 5))
+for h_hgb_yr in ([y for y in h_hgb_ys if y <= 56], [y for y in h_hgb_ys if y >= 398]):
+    h_hgb_yo = h_hgb_yr if h_hgb_yr[0] > 200 else list(reversed(h_hgb_yr))   # go round the end, never across the bone
+    h_hgb_b.append(f'<polyline points="{" ".join(f"{h_hgb_cx - h_hgb_bw(y):.1f},{y:.1f}" for y in h_hgb_yo)} {" ".join(f"{h_hgb_cx + h_hgb_bw(y):.1f},{y:.1f}" for y in reversed(h_hgb_yo))}" fill="none" stroke="#74c0fc" stroke-width="9" stroke-linejoin="round"/>')
+for h_hgb_sg in (-1, 1):
+    h_hgb_b.append(f'<polyline points="{" ".join(f"{h_hgb_cx + h_hgb_sg * (h_hgb_bw(y) + 3):.1f},{y:.1f}" for y in h_hgb_ys if 64 <= y <= 388)}" fill="none" stroke="#862e9c" stroke-width="3"/>')
+h_hgb_b += [h_hgb_lab(h_hgb_cx + 30, 40, 306, 30, 'Gelenkknorpel (ohne Gefäße)', 'start', '#1971c2', True, 14),
+            h_hgb_lab(h_hgb_cx + 30, 86, 306, 74, 'Spongiosa', 'start', INK, True, 14), txt(306, 91, '(rotes Mark dazwischen)', 'start', 14, False),
+            h_hgb_lab(h_hgb_cx + 44, 122, 306, 128, 'Wachstumsfuge', 'start', '#1971c2', True, 14), txt(306, 145, '(nur bei Kindern)', 'start', 14, False),
+            h_hgb_lab(h_hgb_cx + 30, 220, 306, 214, 'Kompakta', 'start', INK, True, 14),
+            h_hgb_lab(h_hgb_cx - 39, 200, 150, 186, 'Knochenhaut', 'end', '#862e9c', True, 14), txt(150, 203, '(Periost):', 'end', 14, False, '#862e9c'),
+            txt(150, 220, 'Nerven, Gefäße', 'end', 14, False, '#862e9c'),
+            h_hgb_lab(h_hgb_cx - 6, 290, 150, 290, 'Markhöhle', 'end', INK, True, 14), txt(150, 307, '(Fettmark)', 'end', 14, False)]
+# zoom on the bone surface
+h_hgb_b += [line(h_hgb_cx + 38, 270, 492, 262, '#adb5bd', 1.5, '4 3'), ring(h_hgb_cx + 36, 270, 8, '#495057', 1.5, dash='3 2'),
+            txt(602, 132, 'Umbau an der', 'middle', 14, True), txt(602, 150, 'Oberfläche', 'middle', 14, True),
+            h_hgb_path('M494 240 H504 C506 272, 582 272, 584 240 H710 V330 H494 Z', '#868e96', 1.5, '#dee2e6'),
+            rect(598, 232, 112, 8, '#c3fae8', '#2b8a3e', 1, 2)]
+h_hgb_b.append(f'<ellipse cx="544" cy="244" rx="32" ry="19" fill="#ffd8a8" stroke="#e8590c" stroke-width="2"/>' + dots([(530, 240), (544, 236), (558, 241), (538, 252), (552, 253)], 4, '#d9480f'))
+for h_hgb_i in range(4):
+    h_hgb_x = 600 + 27 * h_hgb_i
+    h_hgb_b += [rect(h_hgb_x, 210, 25, 22, '#b2f2bb', '#2b8a3e', 1.6, 4), ring(h_hgb_x + 12.5, 220, 4, 'none', 0, '#2b8a3e')]
+h_hgb_b += [f'<ellipse cx="648" cy="288" rx="10" ry="6" fill="#ced4da" stroke="{INK}" stroke-width="1.5"/>',
+            h_hgb_path('M638 288 l-12 -6 M658 288 l12 -6 M644 282 l-4 -10 M652 294 l6 8 M644 294 l-6 8', '#495057', 1.2),
+            h_hgb_t(604, 322, 'Osteozyt', 'end', 14, True), line(606, 318, 638, 292, INK, 1.2),
+            txt(530, 184, 'Osteoklast:', 'middle', 14, True, '#d9480f'), txt(530, 200, 'baut ab −', 'middle', 14, True, '#d9480f'),
+            txt(654, 184, 'Osteoblast:', 'middle', 14, True, '#2b8a3e'), txt(654, 200, 'baut auf +', 'middle', 14, True, '#2b8a3e'),
+            txt(500, 356, 'Belastung, Östrogen', 'start', 14, True, '#2b8a3e'), txt(500, 373, '→ mehr Aufbau', 'start', 14, False, '#2b8a3e'),
+            txt(500, 398, 'Bettruhe, Östrogenmangel', 'start', 14, True, '#d9480f'), txt(500, 415, '→ mehr Abbau', 'start', 14, False, '#d9480f')]
+save('h-knochen-aufbau', 720, 440, h_hgb_b)
+
+# h-haut-schichten: epidermis (with horny layer, no vessels), dermis (vessel loops up into the papillae, nerve with receptor,
+# hair root with sebaceous gland, sweat gland coiled deep with its duct to a pore), subcutis of fat cells
+h_hgb_X0, h_hgb_X1, h_hgb_S, h_hgb_EB, h_hgb_DB, h_hgb_SB = 120, 480, 86, 136, 300, 410
+h_hgb_wave = f'M{h_hgb_X0} {h_hgb_EB} ' + ' '.join(f'Q{x + 20} 100 {x + 40} {h_hgb_EB}' for x in range(h_hgb_X0, h_hgb_X1, 40))
+h_hgb_b = ['<defs><clipPath id="h_hgb_block"><rect x="120" y="86" width="360" height="324"/></clipPath></defs>',
+           rect(h_hgb_X0, h_hgb_S, h_hgb_X1 - h_hgb_X0, h_hgb_SB - h_hgb_S, '#fff9db', 'none', 0, 0),
+           rect(h_hgb_X0, h_hgb_S, h_hgb_X1 - h_hgb_X0, 60, '#f3d9c4', 'none', 0, 0),
+           h_hgb_path(h_hgb_wave + f' V{h_hgb_DB} H{h_hgb_X0} Z', '#c2255c', 1.2, '#ffe3e3'),
+           rect(h_hgb_X0, h_hgb_S, h_hgb_X1 - h_hgb_X0, 7, '#d4a373', 'none', 0, 0)]
+h_hgb_b.append('<g clip-path="url(#h_hgb_block)">' + ''.join(h_hgb_path(f'M{h_hgb_X0} {y} q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0', '#f3a6b8', 1.2) for y in (170, 210, 250, 285))
+               + ''.join(ring(x + (10 if (y // 34) % 2 else 0), y, 17, '#e8b100', 1.4, '#ffec99') for y in range(318, 412, 34) for x in range(132, 480, 36)) + '</g>')
+h_hgb_b.append(line(h_hgb_X0, h_hgb_DB, h_hgb_X1, h_hgb_DB, '#e8b100', 1.5))
+# vessel loops (red up, blue down) reaching into two papillae, not into the epidermis
+for h_hgb_px in (260, 380):
+    h_hgb_b += [h_hgb_path(f'M{h_hgb_px - 7} {h_hgb_DB} V128 A7 7 0 0 1 {h_hgb_px} 121', h_hgb_RED, 4.5),
+                h_hgb_path(f'M{h_hgb_px} 121 A7 7 0 0 1 {h_hgb_px + 7} 128 V{h_hgb_DB}', h_hgb_BLU, 4.5)]
+# nerve with a small receptor in a papilla
+h_hgb_b += [h_hgb_path(f'M332 {h_hgb_DB} C330 240, 344 180, 340 132', '#f59f00', 3.5),
+            f'<ellipse cx="340" cy="126" rx="5" ry="8" fill="#ffe066" stroke="#e67700" stroke-width="1.6"/>']
+# hair: follicle, bulb, shaft through the surface; sebaceous gland at its side
+h_hgb_b += [h_hgb_path('M160 278 V96', '#d4a373', 16), h_hgb_path('M160 278 V96', '#f3d9c4', 10),
+            f'<ellipse cx="160" cy="280" rx="11" ry="13" fill="#d4a373" stroke="#8b5a2b" stroke-width="1.6"/>',
+            h_hgb_path('M160 276 Q158 160 152 40', '#5c3d2e', 4),
+            f'<path d="M168 162 q18 -10 26 4 q10 14 -6 22 q-14 6 -20 -6 Z" fill="#ffe066" stroke="#e67700" stroke-width="1.6"/>']
+# sweat gland: coil deep in the dermis, duct spiralling up to a pore
+h_hgb_coil = 'M440 300 ' + ' '.join(f'a9 7 0 1 {1 if k % 2 else 0} {12 if k % 2 else -12} -2' for k in range(6))
+h_hgb_b += [h_hgb_path('M446 272 C446 250 432 250 432 232 C432 214 446 210 446 190 C446 170 434 166 434 146 C434 128 448 122 440 108 C434 98 446 94 440 86', '#1971c2', 3),
+            h_hgb_path('M424 290 q8 -14 16 -4 q10 12 -2 18 q-12 4 -16 -6 q-4 -12 10 -16 q14 -2 16 8 q2 12 -10 14 q-10 0 -10 -10 q2 -8 12 -8', '#1971c2', 3.5),
+            h_hgb_path('M436 82 Q440 72 444 82', '#1971c2', 2)]
+h_hgb_b.append(''.join(f'<path d="M{x} {y} q-4 6 0 9 q4 -3 0 -9 Z" fill="#74c0fc" stroke="#1971c2" stroke-width="1"/>' for x, y in ((432, 60), (446, 52), (440, 68))))
+h_hgb_b += [rect(h_hgb_X0, h_hgb_S, h_hgb_X1 - h_hgb_X0, h_hgb_SB - h_hgb_S, 'none', INK, 2, 0)]
+# labels: left, top, bottom; layer brackets right
+h_hgb_b += [h_hgb_lab(154, 56, 108, 56, 'Haar', 'end', INK, True, 13),
+            h_hgb_lab(188, 172, 108, 172, 'Talgdrüse', 'end', '#e67700', True, 13),
+            h_hgb_lab(150, 282, 108, 276, 'Haarwurzel', 'end', INK, True, 13),
+            h_hgb_lab(250, 89, 252, 52, 'Hornschicht', 'middle', '#8b5a2b', True, 13),
+            h_hgb_t(440, 30, 'Schweiß verdunstet → kühlt', 'middle', 13, True, '#1971c2'),
+            h_hgb_lab(253, 270, 236, 440, 'Blutgefäße', 'middle', INK, True, 13),
+            h_hgb_lab(332, 280, 336, 440, 'Nerv', 'middle', '#e67700', True, 13),
+            h_hgb_lab(432, 300, 440, 440, 'Schweißdrüse', 'middle', '#1971c2', True, 13)]
+h_hgb_b += [h_hgb_brace(496, h_hgb_S, 128), h_hgb_brace(496, 132, h_hgb_DB - 2), h_hgb_brace(496, h_hgb_DB + 2, h_hgb_SB)]
+h_hgb_b += [txt(506, 94, 'Oberhaut', 'start', 14, True), txt(506, 111, '(Epidermis):', 'start', 13, False), txt(506, 127, 'ohne Blutgefäße', 'start', 13, False, h_hgb_RED),
+            txt(506, 212, 'Lederhaut', 'start', 14, True), txt(506, 229, '(Dermis)', 'start', 13, False),
+            txt(506, 348, 'Unterhaut', 'start', 14, True), txt(506, 365, '(Subkutis):', 'start', 13, False), txt(506, 381, 'Fett', 'start', 13, False)]
+save('h-haut-schichten', 640, 460, h_hgb_b)
+
+# h-herz-kreislauf: front view (right heart on the drawing's left); RV -> pulmonary artery (blue) -> lung -> pulmonary veins (red)
+# -> LA -> LV (thickest wall) -> aorta (red) -> body -> venae cavae (blue) -> RA; four valves; both circuits in series
+h_hgb_V = 12   # vessel width
+def h_hgb_vessel_path(d, col):
+    return h_hgb_path(d, '#ffffff', h_hgb_V + 6, cap='butt') + h_hgb_path(d, col, h_hgb_V, cap='butt')
+h_hgb_b = ['<defs><linearGradient id="h_hgb_lung" x1="0" x2="1"><stop offset="0" stop-color="#d0ebff"/><stop offset="1" stop-color="#ffc9c9"/></linearGradient>'
+           '<linearGradient id="h_hgb_body" x1="0" x2="1"><stop offset="0" stop-color="#d0ebff"/><stop offset="1" stop-color="#ffc9c9"/></linearGradient></defs>',
+           rect(190, 24, 270, 56, 'url(#h_hgb_lung)', INK, 2, 14), txt(325, 50, 'Lunge', 'middle', 15, True), txt(325, 68, '(Lungenkapillaren)', 'middle', 13),
+           rect(190, 420, 270, 56, 'url(#h_hgb_body)', INK, 2, 14), txt(325, 446, 'Körper', 'middle', 15, True), txt(325, 464, '(Kapillaren der Organe)', 'middle', 13),
+           h_hgb_arr(216, 44, 252, 44, '#495057', 2, 8), h_hgb_arr(434, 446, 398, 446, '#495057', 2, 8)]
+# vessels (drawn first; the chambers cover their ends)
+h_hgb_b += [h_hgb_vessel_path('M450 80 V180', h_hgb_RED),                                   # pulmonary veins: lung -> LA
+            h_hgb_vessel_path('M304 270 V80', h_hgb_BLU),                                   # pulmonary artery: RV -> lung
+            rect(441, 94, 18, 32, '#ffffff', 'none', 0, 0),                                # gap: the lung veins pass under the aorta
+            h_hgb_vessel_path('M336 270 V128 Q336 110 354 110 H504 Q522 110 522 128 V446 H460', h_hgb_RED),   # aorta: LV -> body
+            h_hgb_vessel_path('M190 446 H150 V216 H200', h_hgb_BLU)]                        # venae cavae: body -> RA
+h_hgb_b += [h_hgb_head(304, 96, -90, '#ffffff', 10), h_hgb_head(450, 160, 90, '#ffffff', 10), h_hgb_head(522, 300, 90, '#ffffff', 10),
+            h_hgb_head(150, 300, -90, '#ffffff', 10), h_hgb_head(186, 216, 0, '#ffffff', 10), h_hgb_head(474, 446, 180, '#ffffff', 10),
+            h_hgb_head(336, 200, -90, '#ffffff', 10)]
+# chambers: right side blue, left side red; the left ventricle with the thickest wall
+h_hgb_MW = '#a61e4d'
+h_hgb_b += [rect(198, 176, 90, 80, '#a5d8ff', h_hgb_MW, 4, 18), rect(352, 176, 108, 80, '#ffa8a8', h_hgb_MW, 4, 18),
+            rect(200, 270, 114, 120, '#a5d8ff', h_hgb_MW, 7, 22), rect(332, 270, 120, 128, '#ffa8a8', h_hgb_MW, 15, 26)]
+# atrioventricular valves (sail valves, leaflets pointing into the ventricle)
+for h_hgb_x1, h_hgb_x2, h_hgb_f in ((222, 266, '#a5d8ff'), (378, 426, '#ffa8a8')):
+    h_hgb_b += [rect(h_hgb_x1, 250, h_hgb_x2 - h_hgb_x1, 30, h_hgb_f, 'none', 0, 0),
+                h_hgb_path(f'M{h_hgb_x1} 260 L{h_hgb_x1 + 12} 282', INK, 3), h_hgb_path(f'M{h_hgb_x2} 260 L{h_hgb_x2 - 12} 282', INK, 3)]
+# semilunar valves at the roots of the pulmonary artery and the aorta
+for h_hgb_x in (304, 336):
+    h_hgb_b.append(h_hgb_path(f'M{h_hgb_x - 6} 176 Q{h_hgb_x - 6} 186 {h_hgb_x - 1} 186 M{h_hgb_x + 6} 176 Q{h_hgb_x + 6} 186 {h_hgb_x + 1} 186', INK, 2.5))
+h_hgb_b += [txt(243, 212, 'rechter', 'middle', 13, True), txt(243, 228, 'Vorhof', 'middle', 13, True),
+            txt(406, 212, 'linker', 'middle', 13, True), txt(406, 228, 'Vorhof', 'middle', 13, True),
+            txt(257, 326, 'rechte', 'middle', 13, True), txt(257, 342, 'Kammer', 'middle', 13, True),
+            txt(392, 330, 'linke', 'middle', 13, True), txt(392, 346, 'Kammer', 'middle', 13, True),
+            h_hgb_lab(226, 266, 134, 266, 'Trikuspidal-', 'end', INK, False, 13), txt(134, 282, 'klappe', 'end', 13),
+            h_hgb_lab(422, 266, 584, 262, 'Mitral-', 'start', INK, False, 13), txt(584, 278, 'klappe', 'start', 13),
+            h_hgb_lab(298, 182, 286, 160, 'Pulmonalklappe', 'end', INK, False, 13),
+            h_hgb_lab(342, 182, 354, 160, 'Aortenklappe', 'start', INK, False, 13),
+            h_hgb_t(296, 120, 'Lungen-', 'end', 13, True, '#1864ab'), h_hgb_t(296, 136, 'arterie', 'end', 13, True, '#1864ab'),
+            h_hgb_t(440, 98, 'Lungenvenen', 'end', 13, True, '#c92a2a'),
+            h_hgb_t(532, 220, 'Aorta', 'start', 14, True, '#c92a2a'), h_hgb_t(140, 380, 'Hohl-', 'end', 14, True, '#1864ab'), h_hgb_t(140, 397, 'venen', 'end', 14, True, '#1864ab'),
+            h_hgb_lab(452, 360, 584, 380, 'dickste', 'start', INK, False, 13), txt(584, 396, 'Wand', 'start', 13)]
+h_hgb_b += [line(150, 502, 186, 502, h_hgb_RED, 8), txt(194, 507, 'sauerstoffreich', 'start', 13), line(330, 502, 366, 502, h_hgb_BLU, 8), txt(374, 507, 'sauerstoffarm', 'start', 13)]
+save('h-herz-kreislauf', 640, 520, h_hgb_b)
+
+# h-sarkomer: relaxed (2.5 µm) and contracted (2.0 µm) sarcomere at the same scale (200 px per µm); actin 0.95 µm from each
+# Z-disc, myosin 1.6 µm in the middle; filaments keep their length, A band stays, I band and H zone shrink
+h_hgb_um = 200
+h_hgb_AL, h_hgb_ML = 0.95 * h_hgb_um, 1.6 * h_hgb_um
+h_hgb_mid = 340
+def h_hgb_sarc(y0, length_um, label, contracted):
+    L = length_um * h_hgb_um
+    zl, zr = h_hgb_mid - L / 2, h_hgb_mid + L / 2
+    ml, mr = h_hgb_mid - h_hgb_ML / 2, h_hgb_mid + h_hgb_ML / 2
+    al, ar = zl + h_hgb_AL, zr - h_hgb_AL
+    out = [txt(16, y0 - 78, label, 'start', 16, True)]
+    for yy in (y0 - 26, y0, y0 + 26):   # actin from each Z-disc inwards
+        out += [line(zl, yy, al, yy, h_hgb_BLU, 3.5), line(ar, yy, zr, yy, h_hgb_BLU, 3.5)]
+    for yy in (y0 - 13, y0 + 13):       # myosin in the middle, heads point towards the Z-discs, bare zone in the centre
+        out.append(rect(ml, yy - 4.5, h_hgb_ML, 9, '#ff8787', '#c92a2a', 1.5, 4))
+        for x in range(int(ml) + 8, int(mr) - 6, 14):
+            if abs(x - h_hgb_mid) < 22: continue
+            d = -1 if x < h_hgb_mid else 1
+            out += [line(x, yy - 4.5, x + 6 * d, yy - 10, '#c92a2a', 2), line(x, yy + 4.5, x + 6 * d, yy + 10, '#c92a2a', 2)]
+    out += [line(zl, y0 - 40, zl, y0 + 40, INK, 5), line(zr, y0 - 40, zr, y0 + 40, INK, 5), line(h_hgb_mid, y0 - 20, h_hgb_mid, y0 + 20, '#c92a2a', 1.5)]
+    # bands above: A band (myosin length) on top, I bands and H zone below it
+    out += [h_hgb_path(f'M{ml} {y0 - 68} V{y0 - 74} H{mr} V{y0 - 68}', '#c92a2a', 1.8, cap='butt'),
+            txt(h_hgb_mid, y0 - 79, 'A-Band' + (' (gleich lang)' if contracted else ''), 'middle', 13, True, '#c92a2a'),
+            h_hgb_path(f'M{zl} {y0 - 46} V{y0 - 52} H{ml} V{y0 - 46}', '#495057', 1.8, cap='butt'),
+            h_hgb_path(f'M{mr} {y0 - 46} V{y0 - 52} H{zr} V{y0 - 46}', '#495057', 1.8, cap='butt'),
+            txt((zl + ml) / 2, y0 - 57, 'I', 'middle', 13, True, '#495057'), txt((zr + mr) / 2, y0 - 57, 'I', 'middle', 13, True, '#495057')]
+    if ar - al > 4:
+        out += [h_hgb_path(f'M{al} {y0 - 46} V{y0 - 52} H{ar} V{y0 - 46}', '#495057', 1.8, cap='butt'),
+                txt(h_hgb_mid, y0 - 57, 'H-Zone' if not contracted else '', 'middle', 13, True, '#495057')]
+    out += [h_hgb_path(f'M{zl} {y0 + 50} V{y0 + 56} H{zr} V{y0 + 50}', INK, 1.8, cap='butt'),
+            txt(h_hgb_mid, y0 + 74, 'ca. ' + f'{length_um:.1f}'.replace('.', ',') + ' µm', 'middle', 14, True)]
+    if contracted:
+        out += [h_hgb_arr(zl - 40, y0, zl - 8, y0, INK, 3, 11), h_hgb_arr(zr + 40, y0, zr + 8, y0, INK, 3, 11),
+                txt(zl - 8, y0 - 57, 'I kürzer', 'end', 13, False, '#495057'), txt(h_hgb_mid + 30, y0 - 57, 'H fast weg', 'start', 13, False, '#495057')]
+    else:
+        out += [txt(zl, y0 + 74, 'Z-Scheibe', 'middle', 13, False), txt(zr, y0 + 74, 'Z-Scheibe', 'middle', 13, False),
+                ]
+    return out
+h_hgb_b = h_hgb_sarc(120, 2.5, 'erschlafft', False) + h_hgb_sarc(300, 2.0, 'kontrahiert', True)
+h_hgb_b += [line(150, 390, 190, 390, h_hgb_BLU, 3.5), txt(198, 395, 'Aktin (dünn, an der Z-Scheibe)', 'start', 13),
+            rect(420, 386, 40, 9, '#ff8787', '#c92a2a', 1.5, 4), txt(468, 395, 'Myosin (dick, Mitte)', 'start', 13)]
+save('h-sarkomer', 680, 410, h_hgb_b)
+# ---- end MedNat (n-*) und Hintergrund (h-*) ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
