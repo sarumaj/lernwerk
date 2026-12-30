@@ -16,7 +16,9 @@ It has one course:
 
 This course is the scope; a second course (an Abitur course was planned) is not. Lernwerk is not a
 general course system: content and progress stay per course and person, as they are, but nothing is
-generalised beyond the TMSnat.
+generalised beyond the TMSnat. The one exception, asked for by the owner: further courses that are
+not public can be added as encrypted packs (`docs/DESIGN-protected-courses.md`); the public
+bundle, image and repository never hold their plaintext.
 
 Users: learners and admins; an admin sees everyone's progress read-only, downloads it as a backup
 and can delete a person's data. Sign-in comes from a single sign-on in front of the app; progress
