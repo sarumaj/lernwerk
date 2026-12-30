@@ -40,7 +40,8 @@ scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
     + text          a line starting with "+ " continues the field above on a new line, so a field
                     can hold block Markdown: lists, tables, fenced code (```python … ```, highlighted)
 Plain Unicode (H₂O, 10⁻³, →) stays allowed and is the better choice for short inline symbols.
-A formula KaTeX cannot parse fails the build with its file and line.
+A formula KaTeX cannot parse fails the build with its file and line. So does a plain-text sub- or
+superscript outside math (m_s, x^2, 10^-3: write $m_s$; scripts/notation_rule.py).
 
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question;
@@ -69,6 +70,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I le
 import coverage_rule as coverage  # noqa: E402
 import course_summary  # noqa: E402
 import cue_rule  # noqa: E402
+import notation_rule  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
@@ -638,6 +640,7 @@ def build(course_dir, raise_floors=False):
     full = sum(1 for l in lessons.values() if l['goals'] and l['quiz'])
     print(f'lessons: {len(lessons)}/{len(catalog)} ({full} in full format, {sum(len(l["figures"]) for l in lessons.values())} figures)'
           + (f' | missing: {without_lesson}' if without_lesson else '') + f' | videos: {len(videos)}')
+    errors += notation_rule.check(course_dir)
     if planned:
         pending = sorted(set(planned) - set(credits))
         print(f'external figures: {len(credits)} fetched' + (f' | not fetched yet (scripts/fetch_figures.py): {pending}' if pending else ''))
