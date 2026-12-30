@@ -50,22 +50,22 @@ B 2 m
 C 4 m
 D* 8 m
 E 16 m
-L Gleichmäßig beschleunigte Bewegung aus der Ruhe: s = ½·a·t² = ½ × 4 m/s² × (2 s)² = 8 m.
+L Gleichmäßig beschleunigte Bewegung aus der Ruhe: $s = \tfrac{1}{2} \cdot a \cdot t^2 = \tfrac{1}{2} \times 4\ \text{m/s}^2 \times (2\ \text{s})^2 = 8\ \text{m}$.
 K 0.5*4*2**2 ~ 8
-a Hier wurde durch t² geteilt, statt mit t² zu multiplizieren: ½ × 4 : 2² = 0,5.
-b Hier wurde s = ½·t² ohne die Beschleunigung gerechnet.
+a Hier wurde durch $t^2$ geteilt, statt mit $t^2$ zu multiplizieren: ½ × 4 : 2² = 0,5.
+b Hier wurde $s = \tfrac{1}{2} \cdot t^2$ ohne die Beschleunigung gerechnet.
 c Hier wurde t nicht quadriert: ½ × 4 × 2.
-e Hier fehlt der Faktor ½; 16 m = v·t mit der Endgeschwindigkeit 8 m/s.
+e Hier fehlt der Faktor ½; $16\ \text{m} = v \cdot t$ mit der Endgeschwindigkeit 8 m/s.
 
 #PM1I
 I PM1-2
-Q Ein ruhender Fußball (m = 0,45 kg) verlässt den Fuß nach einer Kontaktzeit von 0,01 s mit 20 m/s. Wie groß ist die mittlere Kraft auf den Ball?
+Q Ein ruhender Fußball ($m = 0{,}45\ \text{kg}$) verlässt den Fuß nach einer Kontaktzeit von 0,01 s mit 20 m/s. Wie groß ist die mittlere Kraft auf den Ball?
 A 9 N
 B 90 N
 C 450 N
 D* 900 N
 E 9000 N
-L Kraftstoß = Impulsänderung: F·Δt = m·Δv. F = 0,45 kg × 20 m/s : 0,01 s = 9 kg·m/s : 0,01 s = 900 N.
+L Kraftstoß = Impulsänderung: $F \cdot \Delta t = m \cdot \Delta v$. $F = 0{,}45\ \text{kg} \times 20\ \text{m/s} : 0{,}01\ \text{s} = 9\ \text{kg} \cdot \text{m/s} : 0{,}01\ \text{s} = 900\ \text{N}$.
 K 0.45*20/0.01 ~ 900
 a 9 kg·m/s ist der Impuls, noch nicht durch die Zeit geteilt.
 b Hier wurde durch 0,1 s geteilt.
@@ -80,7 +80,7 @@ B 1,5π rad/s
 C* 3π rad/s
 D 90π rad/s
 E 180π rad/s
-L f = 90 : 60 s = 1,5 Hz. ω = 2π·f = 2π × 1,5 s⁻¹ = 3π rad/s ≈ 9,4 rad/s.
+L $f = 90 : 60\ \text{s} = 1{,}5\ \text{Hz}$. $\omega = 2\pi \cdot f = 2\pi \times 1{,}5\ \text{s}^{-1} = 3\pi\ \text{rad/s} \approx 9{,}4\ \text{rad/s}$.
 K 2*90/60 ~ 3
 a 1,5 s⁻¹ ist die Frequenz, nicht die Winkelgeschwindigkeit.
 b Hier fehlt der Faktor 2 (eine Umdrehung = 2π).
@@ -89,13 +89,13 @@ e 180π ist der Winkel pro Minute, nicht pro Sekunde.
 
 #PM3L
 I PM3-1
-Q Ein 80 kg schwerer Athlet läuft in 20 s eine Treppe mit 15 m Höhenunterschied hinauf. Welche mittlere Hubleistung erbringt er? (g = 10 m/s²)
+Q Ein 80 kg schwerer Athlet läuft in 20 s eine Treppe mit 15 m Höhenunterschied hinauf. Welche mittlere Hubleistung erbringt er? ($g = 10\ \text{m/s}^2$)
 A 60 W
 B 120 W
 C* 600 W
 D 1200 W
 E 12 000 W
-L Hubarbeit W = m·g·h = 80 kg × 10 m/s² × 15 m = 12 000 J. Leistung P = W : t = 12 000 J : 20 s = 600 W.
+L Hubarbeit $W = m \cdot g \cdot h = 80\ \text{kg} \times 10\ \text{m/s}^2 \times 15\ \text{m} = 12\,000\ \text{J}$. Leistung $P = W : t = 12\,000\ \text{J} : 20\ \text{s} = 600\ \text{W}$.
 K 80*10*15/20 ~ 600
 a Hier wurde g vergessen (80 × 15 : 20).
 b Hier wurde g vergessen und durch 10 s geteilt (80 × 15 : 10).
@@ -104,28 +104,28 @@ e 12 000 J ist die Arbeit, nicht die Leistung.
 
 #PM3
 I PM3-2
-Q Eine Volleyballspielerin springt mit einer senkrechten Abfluggeschwindigkeit von 3 m/s ab. Wie hoch steigt ihr Körperschwerpunkt? (g = 10 m/s², ohne Luftwiderstand)
+Q Eine Volleyballspielerin springt mit einer senkrechten Abfluggeschwindigkeit von 3 m/s ab. Wie hoch steigt ihr Körperschwerpunkt? ($g = 10\ \text{m/s}^2$, ohne Luftwiderstand)
 A 0,15 m
 B 0,30 m
 C* 0,45 m
 D 0,90 m
 E 4,5 m
-L Energieerhaltung: ½·m·v² = m·g·h, also h = v² : (2g) = 9 m²/s² : 20 m/s² = 0,45 m.
+L Energieerhaltung: $\tfrac{1}{2} \cdot m \cdot v^2 = m \cdot g \cdot h$, also $h = v^2 : (2g) = 9\ \text{m}^2/\text{s}^2 : 20\ \text{m/s}^2 = 0{,}45\ \text{m}$.
 K 3**2/(2*10) ~ 0.45
 a Hier wurde v : (2g) gerechnet, ohne zu quadrieren.
 b Hier wurde v : g gerechnet.
-d Hier fehlt der Faktor ½: v² : g.
+d Hier fehlt der Faktor ½: $v^2 : g$.
 e Hier wurde nicht durch g geteilt.
 
 #PM4
 I PM4-1
-Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, g = 10 m/s²)
+Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, $g = 10\ \text{m/s}^2$)
 A* 3 bar
 B 2 bar
 C 1 bar
 D 20 bar
 E 21 bar
-L Hydrostatischer Druck: p = ρ·g·h = 1000 kg/m³ × 10 m/s² × 20 m = 200 000 Pa = 2 bar. Dazu kommt der Luftdruck: 2 bar + 1 bar = 3 bar.
+L Hydrostatischer Druck: $p = \rho \cdot g \cdot h = 1000\ \text{kg/m}^3 \times 10\ \text{m/s}^2 \times 20\ \text{m} = 200\,000\ \text{Pa} = 2\ \text{bar}$. Dazu kommt der Luftdruck: 2 bar + 1 bar = 3 bar.
 K 1000*10*20/1e5+1 ~ 3
 b 2 bar ist nur der Druck der Wassersäule.
 c 1 bar herrscht an der Wasseroberfläche.
@@ -140,7 +140,7 @@ B 100 N
 C 350 N
 D* 700 N
 E 3500 N
-L Momentengleichgewicht um das Gelenk: F·5 cm = 100 N·35 cm, also F = 100 N × 35 : 5 = 700 N. Der Muskel arbeitet am kurzen Hebelarm und braucht das Siebenfache der Last.
+L Momentengleichgewicht um das Gelenk: $F \cdot 5\ \text{cm} = 100\ \text{N} \cdot 35\ \text{cm}$, also $F = 100\ \text{N} \times 35 : 5 = 700\ \text{N}$. Der Muskel arbeitet am kurzen Hebelarm und braucht das Siebenfache der Last.
 K 100*35/5 ~ 700
 a Hier wurden die Hebelarme vertauscht (100 × 5 : 35).
 b Gleich groß wären Kraft und Last nur bei gleichen Hebelarmen.
@@ -155,7 +155,7 @@ B 80 N/m
 C* 500 N/m
 D 800 N/m
 E 5000 N/m
-L Hookesches Gesetz: F = D·s, also D = F : s = 20 N : 0,04 m = 500 N/m.
+L Hookesches Gesetz: $F = D \cdot s$, also $D = F : s = 20\ \text{N} : 0{,}04\ \text{m} = 500\ \text{N/m}$.
 K 20/0.04 ~ 500
 a 5 N/cm ist richtig, aber in N/m umgerechnet sind das 500, nicht 5.
 b Hier wurde multipliziert statt geteilt (20 × 4).
@@ -170,7 +170,7 @@ B 300 N und 2 m
 C* 150 N und 4 m
 D 150 N und 1 m
 E 2400 N und 0,25 m
-L Die Last verteilt sich auf vier Seilabschnitte: F = 600 N : 4 = 150 N. Die Arbeit bleibt gleich (goldene Regel der Mechanik), daher vierfacher Weg: 4 m.
+L Die Last verteilt sich auf vier Seilabschnitte: $F = 600\ \text{N} : 4 = 150\ \text{N}$. Die Arbeit bleibt gleich (goldene Regel der Mechanik), daher vierfacher Weg: 4 m.
 K 600/4 ~ 150
 a Das gilt für eine einzelne feste Rolle.
 b Das gilt für zwei tragende Seilabschnitte (eine lose Rolle).
@@ -200,7 +200,7 @@ B 1,7 K
 C 3,4 K
 D* 4,9 K
 E 17 K
-L Abgeführte Wärme: Q = 0,5 kg × 2400 kJ/kg = 1200 kJ. Wärmekapazität des Körpers: 70 kg × 3,5 kJ/(kg·K) = 245 kJ/K. ΔT = 1200 kJ : 245 kJ/K ≈ 4,9 K.
+L Abgeführte Wärme: $Q = 0{,}5\ \text{kg} \times 2400\ \text{kJ/kg} = 1200\ \text{kJ}$. Wärmekapazität des Körpers: 70 kg × 3,5 kJ/(kg·K) = 245 kJ/K. $\Delta T = 1200\ \text{kJ} : 245\ \text{kJ/K} \approx 4{,}9\ \text{K}$.
 K 0.5*2400/(70*3.5) ~ 4.9
 a Dieser Wert ist um den Faktor 10 zu klein.
 b Hier wurde nur durch die Masse und einen Faktor 10 geteilt (1200 : 700).
@@ -215,7 +215,7 @@ B −300 J
 C +200 J
 D* +300 J
 E +700 J
-L Erster Hauptsatz: ΔU = Q + W. Zugeführte Wärme zählt positiv, vom Gas abgegebene Arbeit negativ: ΔU = 500 J − 200 J = +300 J.
+L Erster Hauptsatz: $\Delta U = Q + W$. Zugeführte Wärme zählt positiv, vom Gas abgegebene Arbeit negativ: $\Delta U = 500\ \text{J} - 200\ \text{J} = +300\ \text{J}$.
 K 500-200 ~ 300
 a Hier wurden beide Beträge mit negativem Vorzeichen addiert.
 b Das Vorzeichen ist vertauscht.
@@ -245,9 +245,9 @@ B 5,6 l
 C* 6,0 l
 D 6,5 l
 E 10 l
-L Bei konstantem Druck gilt V/T = konstant: V₂ = V₁·T₂/T₁ = 5 l × 360 K : 300 K = 5 l × 1,2 = 6,0 l.
+L Bei konstantem Druck gilt $V/T = \text{konstant}$: $V_2 = V_1 \cdot T_2/T_1 = 5\ \text{l} \times 360\ \text{K} : 300\ \text{K} = 5\ \text{l} \times 1{,}2 = 6{,}0\ \text{l}$.
 K 5*360/300 ~ 6
-a Hier wurde mit T₁/T₂ gerechnet; beim Erwärmen dehnt sich das Gas aus.
+a Hier wurde mit $T_1/T_2$ gerechnet; beim Erwärmen dehnt sich das Gas aus.
 b Hier wurde mit dem Faktor 1,12 statt 1,2 gerechnet.
 d Hier wurde mit dem Faktor 1,3 gerechnet.
 e Eine Verdopplung erfordert die doppelte absolute Temperatur (600 K).
@@ -260,7 +260,7 @@ B* Er wird zum Lot hin gebrochen; Geschwindigkeit und Wellenlänge nehmen ab, di
 C Er wird zum Lot hin gebrochen, seine Frequenz nimmt zu.
 D Er wird zum Lot hin gebrochen, seine Wellenlänge nimmt zu.
 E Er läuft ohne Richtungsänderung weiter, nur langsamer.
-L Wasser ist optisch dichter (n ≈ 1,33). Die Lichtgeschwindigkeit sinkt auf c/n; da die Frequenz erhalten bleibt, sinkt die Wellenlänge im gleichen Verhältnis. Nach dem Brechungsgesetz wird der Strahl zum Lot hin gebrochen.
+L Wasser ist optisch dichter ($n \approx 1{,}33$). Die Lichtgeschwindigkeit sinkt auf $c/n$; da die Frequenz erhalten bleibt, sinkt die Wellenlänge im gleichen Verhältnis. Nach dem Brechungsgesetz wird der Strahl zum Lot hin gebrochen.
 a Vom Lot weg wird beim Übergang ins optisch dünnere Medium gebrochen; die Frequenz ändert sich nie.
 c Die Frequenz ist durch die Lichtquelle festgelegt.
 d Die Wellenlänge nimmt mit der Geschwindigkeit ab.
@@ -288,22 +288,22 @@ B* 15 cm
 C 20 cm
 D 30 cm
 E 40 cm
-L Linsengleichung: 1/f = 1/g + 1/b. 1/b = 1/(10 cm) − 1/(30 cm) = 3/(30 cm) − 1/(30 cm) = 2/(30 cm), also b = 15 cm. Das Bild ist halb so groß wie der Gegenstand (b/g = 0,5).
+L Linsengleichung: $1/f = 1/g + 1/b$. $1/b = 1/(10\ \text{cm}) - 1/(30\ \text{cm}) = 3/(30\ \text{cm}) - 1/(30\ \text{cm}) = 2/(30\ \text{cm})$, also $b = 15\ \text{cm}$. Das Bild ist halb so groß wie der Gegenstand ($b/g = 0{,}5$).
 K 1/(1/10-1/30) ~ 15
-a Hier wurden die Kehrwerte addiert: 1/b = 1/10 + 1/30.
-c Hier wurde b = g − f gerechnet.
-d b = g gilt nur für g = 2f = 20 cm.
-e Hier wurde b = g + f gerechnet.
+a Hier wurden die Kehrwerte addiert: $1/b = 1/10 + 1/30$.
+c Hier wurde $b = g - f$ gerechnet.
+d $b = g$ gilt nur für $g = 2f = 20\ \text{cm}$.
+e Hier wurde $b = g + f$ gerechnet.
 
 #PO3
 I PO3-2
 Q Eine Schwimmerin trägt eine Schwimmbrille mit Korrekturgläsern von −2 dpt. Welche Aussage trifft zu?
-A Sammellinsen mit f = 2 m; sie ist weitsichtig.
-B Sammellinsen mit f = 0,5 m; sie ist weitsichtig.
-C Zerstreuungslinsen mit f = −2 m; sie ist kurzsichtig.
-D* Zerstreuungslinsen mit f = −0,5 m; sie ist kurzsichtig.
-E Zerstreuungslinsen mit f = −0,5 m; sie ist weitsichtig.
-L Brechkraft D = 1/f, also f = 1 : (−2 m⁻¹) = −0,5 m. Negative Brechkraft bedeutet Zerstreuungslinse. Sie korrigiert die Kurzsichtigkeit, bei der das Bild ferner Objekte vor der Netzhaut entsteht.
+A Sammellinsen mit $f = 2\ \text{m}$; sie ist weitsichtig.
+B Sammellinsen mit $f = 0{,}5\ \text{m}$; sie ist weitsichtig.
+C Zerstreuungslinsen mit $f = -2\ \text{m}$; sie ist kurzsichtig.
+D* Zerstreuungslinsen mit $f = -0{,}5\ \text{m}$; sie ist kurzsichtig.
+E Zerstreuungslinsen mit $f = -0{,}5\ \text{m}$; sie ist weitsichtig.
+L Brechkraft $D = 1/f$, also $f = 1 : (-2\ \text{m}^{-1}) = -0{,}5\ \text{m}$. Negative Brechkraft bedeutet Zerstreuungslinse. Sie korrigiert die Kurzsichtigkeit, bei der das Bild ferner Objekte vor der Netzhaut entsteht.
 K 1/(-2) ~ -0.5
 a Das Vorzeichen ist negativ, und f ist der Kehrwert der Brechkraft.
 b Positive Brennweiten haben Sammellinsen (Plusgläser).
@@ -318,7 +318,7 @@ B Sie bleibt gleich.
 C* Sie verdoppelt sich.
 D Sie vervierfacht sich.
 E Sie versechzehnfacht sich.
-L T = 2π·√(l/g). Die Schwingungsdauer ist proportional zur Wurzel aus der Länge: √4 = 2.
+L $T = 2\pi \cdot \sqrt{l/g}$. Die Schwingungsdauer ist proportional zur Wurzel aus der Länge: √4 = 2.
 K 4**0.5 ~ 2
 a Halbiert wird die Frequenz, nicht die Schwingungsdauer.
 b Unabhängig ist T von der Masse, nicht von der Länge.
@@ -333,7 +333,7 @@ B 0,3 mm
 C* 0,75 mm
 D 3 mm
 E 7,5 mm
-L λ = c : f = 1500 m/s : (2 · 10⁶ s⁻¹) = 7,5 · 10⁻⁴ m = 0,75 mm. Die Wellenlänge begrenzt die erreichbare Auflösung.
+L $\lambda = c : f = 1500\ \text{m/s} : (2 \cdot 10^6\ \text{s}^{-1}) = 7{,}5 \cdot 10^{-4}\ \text{m} = 0{,}75\ \text{mm}$. Die Wellenlänge begrenzt die erreichbare Auflösung.
 K 1500/2e6*1000 ~ 0.75
 a Dieser Wert ist um eine Zehnerpotenz zu klein (das wären 20 MHz).
 b Hier wurde mit 5 MHz gerechnet.
@@ -362,7 +362,7 @@ B 10 dB
 C* 20 dB
 D 100 dB
 E 200 dB
-L ΔL = 10 · lg (I₂/I₁) dB = 10 · lg 100 dB = 10 × 2 dB = 20 dB.
+L $\Delta L = 10 \cdot \lg (I_2/I_1)\ \text{dB} = 10 \cdot \lg 100\ \text{dB} = 10 \times 2\ \text{dB} = 20\ \text{dB}$.
 K 10*2 ~ 20
 a 2 ist nur der Logarithmus von 100; der Faktor 10 fehlt.
 b 10 dB entsprechen der zehnfachen Intensität.
@@ -371,13 +371,13 @@ e Hier wurde 2 × 100 gerechnet.
 
 #PL1K
 I PL1-1
-Q Der Kondensator eines Defibrillators (C = 50 µF) wird auf 4000 V aufgeladen. Welche Energie ist gespeichert?
+Q Der Kondensator eines Defibrillators ($C = 50\ \mu\text{F}$) wird auf 4000 V aufgeladen. Welche Energie ist gespeichert?
 A 0,1 J
 B 100 J
 C 200 J
 D* 400 J
 E 800 J
-L W = ½·C·U² = ½ × 50 · 10⁻⁶ F × (4000 V)² = ½ × 50 · 10⁻⁶ × 16 · 10⁶ J = 400 J.
+L $W = \tfrac{1}{2} \cdot C \cdot U^2 = \tfrac{1}{2} \times 50 \cdot 10^{-6}\ \text{F} \times (4000\ \text{V})^2 = \tfrac{1}{2} \times 50 \cdot 10^{-6} \times 16 \cdot 10^6\ \text{J} = 400\ \text{J}$.
 K 0.5*50e-6*4000**2 ~ 400
 a Hier wurde U nicht quadriert: ½ × 50 · 10⁻⁶ × 4000.
 b Dieser Wert ergäbe sich bei halber Spannung (2000 V).
@@ -392,7 +392,7 @@ B F/2
 C* F
 D 2F
 E 4F
-L Coulombsches Gesetz: F ~ Q₁·Q₂ / r². Der Zähler wächst um 2 × 2 = 4, der Nenner um 2² = 4. Die Kraft bleibt unverändert.
+L Coulombsches Gesetz: $F \sim Q_1 \cdot Q_2 / r^2$. Der Zähler wächst um 2 × 2 = 4, der Nenner um 2² = 4. Die Kraft bleibt unverändert.
 K 2*2/2**2 ~ 1
 a F/4 ergäbe sich, wenn nur der Abstand verdoppelt würde.
 b Hier wurde nur eine Ladung verdoppelt und der Abstand quadratisch berücksichtigt.
@@ -407,7 +407,7 @@ B 23 mA
 C* 230 mA
 D 2,3 A
 E 4,3 A
-L Ohmsches Gesetz: I = U : R = 230 V : 1000 Ω = 0,23 A = 230 mA.
+L Ohmsches Gesetz: $I = U : R = 230\ \text{V} : 1000\ \Omega = 0{,}23\ \text{A} = 230\ \text{mA}$.
 K 230/1000*1000 ~ 230
 a Hier wurde mit 100 kΩ gerechnet.
 b Hier wurde mit 10 kΩ gerechnet.
@@ -422,7 +422,7 @@ B 4 V
 C 6 V
 D* 9 V
 E 12 V
-L Gesamtwiderstand: 400 Ω. Strom: I = 12 V : 400 Ω = 0,03 A. Teilspannung: U = 300 Ω × 0,03 A = 9 V. Die Spannungen teilen sich im Verhältnis der Widerstände (1 : 3).
+L Gesamtwiderstand: 400 Ω. Strom: $I = 12\ \text{V} : 400\ \Omega = 0{,}03\ \text{A}$. Teilspannung: $U = 300\ \Omega \times 0{,}03\ \text{A} = 9\ \text{V}$. Die Spannungen teilen sich im Verhältnis der Widerstände (1 : 3).
 K 12/(100+300)*300 ~ 9
 a 3 V fallen am 100-Ω-Widerstand ab.
 b Hier wurden die 12 V durch das Widerstandsverhältnis 3 geteilt, statt den Anteil 300 Ω : 400 Ω = 3/4 zu nehmen.
@@ -437,7 +437,7 @@ B* 20 Ω
 C 45 Ω
 D 60 Ω
 E 90 Ω
-L 1/R = 1/(60 Ω) + 1/(30 Ω) = 1/(60 Ω) + 2/(60 Ω) = 3/(60 Ω), also R = 60 Ω : 3 = 20 Ω. Der Gesamtwiderstand einer Parallelschaltung ist stets kleiner als der kleinste Einzelwiderstand.
+L $1/R = 1/(60\ \Omega) + 1/(30\ \Omega) = 1/(60\ \Omega) + 2/(60\ \Omega) = 3/(60\ \Omega)$, also $R = 60\ \Omega : 3 = 20\ \Omega$. Der Gesamtwiderstand einer Parallelschaltung ist stets kleiner als der kleinste Einzelwiderstand.
 K 1/(1/60+1/30) ~ 20
 a 15 Ω ergäben sich bei zwei parallelen 30-Ω-Widerständen.
 c 45 Ω ist der Mittelwert der beiden Widerstände.
@@ -446,13 +446,13 @@ e 90 Ω ergibt die Reihenschaltung.
 
 #PL5
 I PL5-1
-Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten? (Rechne vereinfacht mit P = U · I.)
+Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten? (Rechne vereinfacht mit $P = U \cdot I$.)
 A 0,023 kWh
 B 0,115 kWh
 C* 0,23 kWh
 D 0,46 kWh
 E 13,8 kWh
-L P = U·I = 230 V × 2 A = 460 W = 0,46 kW. W = P·t = 0,46 kW × 0,5 h = 0,23 kWh.
+L $P = U \cdot I = 230\ \text{V} \times 2\ \text{A} = 460\ \text{W} = 0{,}46\ \text{kW}$. $W = P \cdot t = 0{,}46\ \text{kW} \times 0{,}5\ \text{h} = 0{,}23\ \text{kWh}$.
 K 230*2/1000*0.5 ~ 0.23
 a Dieser Wert ist um den Faktor 10 zu klein.
 b Hier wurde mit 1 A gerechnet.
@@ -467,7 +467,7 @@ B 163 V
 C 230 V
 D* 325 V
 E 460 V
-L Für sinusförmige Wechselspannung gilt Û = U_eff · √2 = 230 V × 1,41 ≈ 325 V. Die Periodendauer beträgt 1 : 50 Hz = 20 ms.
+L Für sinusförmige Wechselspannung gilt $\hat{U} = U_{\text{eff}} \cdot \sqrt{2} = 230\ \text{V} \times 1{,}41 \approx 325\ \text{V}$. Die Periodendauer beträgt 1 : 50 Hz = 20 ms.
 K 230*2**0.5 ~ 325
 a Hier wurde halbiert.
 b Hier wurde durch √2 geteilt statt multipliziert.
@@ -476,22 +476,22 @@ e Hier wurde mit 2 statt mit √2 multipliziert.
 
 #PM1A
 I PM1-3
-Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? (g = 10 m/s², ohne Luftwiderstand, √2 ≈ 1,4)
+Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? ($g = 10\ \text{m/s}^2$, ohne Luftwiderstand, √2 ≈ 1,4)
 A 5 m/s
 B 10 m/s
 C 12 m/s
 D* 14 m/s
 E 20 m/s
-L Fallzeit: h = ½·g·t² → t = √(2 × 5 : 10) s = 1 s. Vertikal: v = g·t = 10 m/s. Horizontal bleibt 10 m/s. Betrag: √(10² + 10²) m/s = 10·√2 m/s ≈ 14 m/s.
+L Fallzeit: $h = \tfrac{1}{2} \cdot g \cdot t^2 \Rightarrow t = \sqrt{2 \times 5 : 10}\ \text{s} = 1\ \text{s}$. Vertikal: $v = g \cdot t = 10\ \text{m/s}$. Horizontal bleibt 10 m/s. Betrag: √(10² + 10²) m/s = 10·√2 m/s ≈ 14 m/s.
 K (10**2+10**2)**0.5 ~ 14.1
 a Dieser Wert ist kleiner als die Abwurfgeschwindigkeit; der Ball wird aber schneller.
 b 10 m/s ist nur die horizontale (oder nur die vertikale) Komponente.
-c Hier fehlt in der Fallzeit der Faktor 2: t = √(5 : 10) s ≈ 0,7 s ergibt nur etwa 7 m/s senkrecht und √(100 + 50) m/s ≈ 12 m/s.
+c Hier fehlt in der Fallzeit der Faktor 2: $t = \sqrt{5 : 10}\ \text{s} \approx 0{,}7\ \text{s}$ ergibt nur etwa 7 m/s senkrecht und √(100 + 50) m/s ≈ 12 m/s.
 e Hier wurden die Komponenten einfach addiert.
 
 #PM3
 I PM3-3
-Q Eine 80 kg schwere Skifahrerin fährt aus dem Stand einen Hang mit 20 m Höhenunterschied hinab und erreicht unten 16 m/s. Wie viel Energie ging durch Reibung verloren? (g = 10 m/s²)
+Q Eine 80 kg schwere Skifahrerin fährt aus dem Stand einen Hang mit 20 m Höhenunterschied hinab und erreicht unten 16 m/s. Wie viel Energie ging durch Reibung verloren? ($g = 10\ \text{m/s}^2$)
 A* 5760 J
 B 10 240 J
 C 15 360 J
@@ -521,17 +521,17 @@ e 25 = 75 : 3; die scheinbare Masse ist nicht das Volumen.
 
 #PM2
 I PM2-2
-Q Ein Hammerwerfer bewegt die Kugel (m = 7 kg) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Wie groß ist die dafür nötige Zentripetalkraft?
+Q Ein Hammerwerfer bewegt die Kugel ($m = 7\ \text{kg}$) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Wie groß ist die dafür nötige Zentripetalkraft?
 A 70 N
 B 140 N
 C 700 N
 D* 1400 N
 E 2800 N
-L F = m·v²/r = 7 kg × (20 m/s)² : 2 m = 7 × 400 : 2 N = 1400 N.
+L $F = m \cdot v^2/r = 7\ \text{kg} \times (20\ \text{m/s})^2 : 2\ \text{m} = 7 \times 400 : 2\ \text{N} = 1400\ \text{N}$.
 K 7*20**2/2 ~ 1400
-a Hier wurde v nicht quadriert: 7 × 20 : 2 = 70. Die Geschwindigkeit geht aber quadratisch ein (m·v/r hat die Einheit kg/s, keine Kraft).
-b 140 ist m·v = 7 × 20, der Zahlenwert des Impulses in kg·m/s; das ist keine Kraft.
-c Hier wurde durch r² geteilt.
+a Hier wurde v nicht quadriert: 7 × 20 : 2 = 70. Die Geschwindigkeit geht aber quadratisch ein ($m \cdot v/r$ hat die Einheit kg/s, keine Kraft).
+b 140 ist $m \cdot v = 7 \times 20$, der Zahlenwert des Impulses in kg·m/s; das ist keine Kraft.
+c Hier wurde durch $r^2$ geteilt.
 e Hier wurde nicht durch den Radius geteilt.
 
 #PW4
@@ -542,7 +542,7 @@ B 2 l
 C 4 l
 D 6 l
 E* 8 l
-L In 30 m Tiefe herrschen 1 bar + 3 bar = 4 bar. Bei konstanter Temperatur gilt p₁·V₁ = p₂·V₂: V₂ = 4 bar × 2 l : 1 bar = 8 l.
+L In 30 m Tiefe herrschen 1 bar + 3 bar = 4 bar. Bei konstanter Temperatur gilt $p_1 \cdot V_1 = p_2 \cdot V_2$: $V_2 = 4\ \text{bar} \times 2\ \text{l} : 1\ \text{bar} = 8\ \text{l}$.
 K (1+3)*2/1 ~ 8
 a Hier wurde durch 4 geteilt; beim Aufsteigen dehnt sich das Gas aus.
 b Das Volumen bleibt nur bei gleichem Druck erhalten.
@@ -557,7 +557,7 @@ B* 44 °C
 C 50 °C
 D 56 °C
 E 60 °C
-L Abgegebene Wärme = aufgenommene Wärme. Bei gleichem Stoff: T = (m₁·T₁ + m₂·T₂) : (m₁ + m₂) = (200 × 80 + 300 × 20) : 500 °C = 22 000 : 500 °C = 44 °C.
+L Abgegebene Wärme = aufgenommene Wärme. Bei gleichem Stoff: $T = (m_1 \cdot T_1 + m_2 \cdot T_2) : (m_1 + m_2) = (200 \times 80 + 300 \times 20) : 500\ {}^\circ\text{C} = 22\,000 : 500\ {}^\circ\text{C} = 44\ {}^\circ\text{C}$.
 K (200*80+300*20)/500 ~ 44
 a Die Temperatur liegt näher an der der größeren Wassermenge, aber nicht so tief.
 c 50 °C ergäbe sich nur bei gleichen Massen.
@@ -581,18 +581,18 @@ e 3,0 A flössen ohne die Parallelschaltung (18 V : 6 Ω).
 
 #PO1
 I PO1-2
-Q Licht läuft in einem Medium mit der Brechzahl n = 2,0 auf die Grenzfläche zu Luft (n = 1,0). Wie groß ist der Grenzwinkel der Totalreflexion?
+Q Licht läuft in einem Medium mit der Brechzahl $n = 2{,}0$ auf die Grenzfläche zu Luft ($n = 1{,}0$). Wie groß ist der Grenzwinkel der Totalreflexion?
 A* 30°
 B 45°
 C 60°
 D 90°
 E Totalreflexion ist hier nicht möglich.
-L Grenzwinkel: sin α = n₂/n₁ = 1,0 : 2,0 = 0,5, also α = 30°. Für größere Einfallswinkel wird das Licht vollständig reflektiert (Prinzip des Lichtleiters im Endoskop).
+L Grenzwinkel: $\sin \alpha = n_2/n_1 = 1{,}0 : 2{,}0 = 0{,}5$, also $\alpha = 30^\circ$. Für größere Einfallswinkel wird das Licht vollständig reflektiert (Prinzip des Lichtleiters im Endoskop).
 K 1/2 ~ 0.5
-b 45° gälte für n ≈ 1,41.
+b 45° gälte für $n \approx 1{,}41$.
 c sin 60° ≈ 0,87; hier wurde Sinus mit Kosinus verwechselt.
 d 90° ist der Brechungswinkel im Grenzfall, nicht der Einfallswinkel.
-e Totalreflexion setzt nur n₁ > n₂ voraus, und das ist hier erfüllt (2,0 > 1,0).
+e Totalreflexion setzt nur $n_1 > n_2$ voraus, und das ist hier erfüllt (2,0 > 1,0).
 
 #PO7
 I PO7-2
@@ -617,7 +617,7 @@ B 10³ V/m
 C 10⁵ V/m
 D* 10⁷ V/m
 E 10¹⁰ V/m
-L E = U : d = 70 · 10⁻³ V : (7 · 10⁻⁹ m) = 10 · 10⁶ V/m = 10⁷ V/m.
+L $E = U : d = 70 \cdot 10^{-3}\ \text{V} : (7 \cdot 10^{-9}\ \text{m}) = 10 \cdot 10^6\ \text{V/m} = 10^7\ \text{V/m}$.
 K 70e-3/7e-9 ~ 1e7
 a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).
 b Hier wurde der Abstand als 7 · 10⁻⁵ m statt 7 · 10⁻⁹ m eingesetzt: 0,07 V : (7 · 10⁻⁵ m) = 10³ V/m.
@@ -649,7 +649,7 @@ B F/3
 C F
 D 3F
 E* 9F
-L Coulombsches Gesetz: F ~ |Q₁·Q₂|/r². Der Abstand sinkt auf ein Drittel, die Kraft steigt also auf das 3² = 9-Fache.
+L Coulombsches Gesetz: $F \sim \lvert Q_1 \cdot Q_2 \rvert / r^2$. Der Abstand sinkt auf ein Drittel, die Kraft steigt also auf das 3² = 9-Fache.
 K (6/2)**2 ~ 9
 a Der Abstand wurde in den Zähler gesetzt: Ein kleinerer Abstand bedeutet eine größere, nicht kleinere Kraft.
 b Hier wurde der Abstand nur linear und zudem in der falschen Richtung berücksichtigt.
@@ -665,9 +665,9 @@ B R/2
 C R
 D 2R
 E* 4R
-L R = ρ·l/A. Bei gleichem Volumen V = l·A halbiert sich die Querschnittsfläche, wenn sich die Länge verdoppelt. R wächst um den Faktor 2 : ½ = 4.
+L $R = \rho \cdot l/A$. Bei gleichem Volumen $V = l \cdot A$ halbiert sich die Querschnittsfläche, wenn sich die Länge verdoppelt. R wächst um den Faktor 2 : ½ = 4.
 K 2/0.5 ~ 4
-a Länge und Querschnitt wurden vertauscht (R ~ A/l angenommen); das ergibt den Kehrwert.
+a Länge und Querschnitt wurden vertauscht ($R \sim A/l$ angenommen); das ergibt den Kehrwert.
 b Hier wurde nur der Querschnitt betrachtet und R fälschlich proportional zu A gesetzt.
 c Länge und Querschnitt heben sich nicht auf: Beide Änderungen erhöhen R, jede um den Faktor 2.
 d Nur die Verlängerung wurde berücksichtigt; bei gleichem Volumen halbiert sich auch der Querschnitt.
@@ -681,12 +681,12 @@ B 75 V
 C 300 V
 D 30 kV
 E 75 kV
-L U = R · I = 1500 Ω · 0,02 A = 30 V.
+L $U = R \cdot I = 1500\ \Omega \cdot 0{,}02\ \text{A} = 30\ \text{V}$.
 K 1500*0.02 ~ 30
 b Der Widerstand wurde durch die Stromstärke geteilt und zusätzlich Milli übersehen: 1500 : 20 = 75.
 c Kommafehler: 20 mA = 0,02 A, nicht 0,2 A.
 d Das Präfix Milli wurde vergessen (1500 Ω · 20 A = 30 000 V).
-e Widerstand und Stromstärke wurden dividiert statt multipliziert (U = R : I); 1500 : 0,02 = 75 000 hat zudem gar nicht die Einheit Volt.
+e Widerstand und Stromstärke wurden dividiert statt multipliziert ($U = R : I$); 1500 : 0,02 = 75 000 hat zudem gar nicht die Einheit Volt.
 
 #PO4
 I PO4-9e5864
@@ -697,7 +697,7 @@ B* 0,67 Hz
 C 1,5 Hz
 D 2 Hz
 E 6 Hz
-L T = 2π·√(m/D): Die neunfache Masse ergibt die dreifache Periodendauer. Die Frequenz f = 1/T sinkt auf ein Drittel: 2 Hz : 3 ≈ 0,67 Hz.
+L $T = 2\pi \cdot \sqrt{m/D}$: Die neunfache Masse ergibt die dreifache Periodendauer. Die Frequenz $f = 1/T$ sinkt auf ein Drittel: 2 Hz : 3 ≈ 0,67 Hz.
 K 2/3 ~ 0.667
 a Die Wurzel wurde vergessen: 2 Hz : 9 ≈ 0,22 Hz.
 c 1,5 s ist die neue Periodendauer (3 · 0,5 s), keine Frequenz.
@@ -722,16 +722,16 @@ d Gefragt ist der Strahl, der durch die Linse hindurchgeht und dabei gebrochen w
 #PO2
 I PO2-cfd90f
 Y tag:konkav source:ai-checked
-Q Ein Gegenstand steht 30 cm vor einer Zerstreuungslinse mit der Brennweite f = −20 cm. Wo und wie entsteht das Bild? Linsengleichung: 1/f = 1/g + 1/b.
+Q Ein Gegenstand steht 30 cm vor einer Zerstreuungslinse mit der Brennweite $f = -20\ \text{cm}$. Wo und wie entsteht das Bild? Linsengleichung: $1/f = 1/g + 1/b$.
 A Reell, umgekehrt, vergrößert, 60 cm hinter der Linse
 B Virtuell, aufrecht, vergrößert, 60 cm vor der Linse
 C Reell, aufrecht, verkleinert, 12 cm hinter der Linse
 D Virtuell, aufrecht, vergrößert, 12 cm vor der Linse
 E* Virtuell, aufrecht, verkleinert, 12 cm vor der Linse
-L 1/b = 1/f − 1/g = −1/20 − 1/30 = −5/60, also b = −12 cm. Das negative Vorzeichen heißt: virtuelles Bild auf der Gegenstandsseite, 12 cm vor der Linse. Der Betrag des Abbildungsmaßstabs ist |b|/g = 12/30 = 0,4 < 1, das Bild also verkleinert; als virtuelles Bild einer einzelnen Linse steht es aufrecht, wie bei jeder Zerstreuungslinse.
+L $1/b = 1/f - 1/g = -1/20 - 1/30 = -5/60$, also $b = -12\ \text{cm}$. Das negative Vorzeichen heißt: virtuelles Bild auf der Gegenstandsseite, 12 cm vor der Linse. Der Betrag des Abbildungsmaßstabs ist $\lvert b \rvert / g = 12/30 = 0{,}4 < 1$, das Bild also verkleinert; als virtuelles Bild einer einzelnen Linse steht es aufrecht, wie bei jeder Zerstreuungslinse.
 K 1/(-1/20-1/30) ~ -12
-a Hier wurde f = +20 cm gesetzt (Sammellinse): 1/20 − 1/30 = 1/60, b = 60 cm.
-b Vorzeichenfehler beim Umstellen: 1/b = −1/20 + 1/30 = −1/60 ergibt b = −60 cm; richtig ist 1/b = 1/f − 1/g.
+a Hier wurde $f = +20\ \text{cm}$ gesetzt (Sammellinse): 1/20 − 1/30 = 1/60, $b = 60\ \text{cm}$.
+b Vorzeichenfehler beim Umstellen: $1/b = -1/20 + 1/30 = -1/60$ ergibt $b = -60\ \text{cm}$; richtig ist $1/b = 1/f - 1/g$.
 c Eine Zerstreuungslinse erzeugt von einem realen Gegenstand kein reelles Bild; das negative b bedeutet ein virtuelles Bild vor der Linse.
 d Lage und Art stimmen, die Größe nicht: |b| < g, das Bild ist mit dem Maßstab 0,4 verkleinert.
 
@@ -744,7 +744,7 @@ B Sammellinse, +2 dpt
 C Zerstreuungslinse, −0,5 dpt
 D Zerstreuungslinse, −50 dpt
 E Sammellinse, +0,5 dpt
-L Die Linse soll von einem sehr fernen Gegenstand ein virtuelles Bild am Fernpunkt erzeugen, also parallele Strahlen so zerstreuen, als kämen sie aus 50 cm. Das leistet eine Zerstreuungslinse mit f = −0,5 m: D = 1/f = 1/(−0,5 m) = −2 dpt.
+L Die Linse soll von einem sehr fernen Gegenstand ein virtuelles Bild am Fernpunkt erzeugen, also parallele Strahlen so zerstreuen, als kämen sie aus 50 cm. Das leistet eine Zerstreuungslinse mit $f = -0{,}5\ \text{m}$: $D = 1/f = 1/(-0{,}5\ \text{m}) = -2\ \text{dpt}$.
 K 1/(-0.5) ~ -2
 b Sammellinsen korrigieren Weitsichtigkeit; das kurzsichtige Auge bricht schon zu stark.
 c Hier wurde die Brennweite in Metern als Brechkraft genommen; D ist ihr Kehrwert.
@@ -780,7 +780,7 @@ B 250 J/(kg · K)
 C 500 J/(kg · K)
 D 4000 J/(kg · K)
 E 16,7 J/(kg · K)
-L Probe B erwärmt sich um 60 K pro Minute (von 20 auf 260 °C in 4 min). In einer Minute nimmt sie Q = P · t = 500 W · 60 s = 30 000 J auf. c = Q/(m · ΔT) = 30 000 J / (0,5 kg · 60 K) = 1000 J/(kg · K).
+L Probe B erwärmt sich um 60 K pro Minute (von 20 auf 260 °C in 4 min). In einer Minute nimmt sie $Q = P \cdot t = 500\ \text{W} \cdot 60\ \text{s} = 30\,000\ \text{J}$ auf. $c = Q/(m \cdot \Delta T) = 30\,000\ \text{J} / (0{,}5\ \text{kg} \cdot 60\ \text{K}) = 1000\ \text{J}/(\text{kg} \cdot \text{K})$.
 K 500*60/(0.5*60) ~ 1000
 b 250 J/(kg · K): Hier wurde mit der Masse multipliziert statt durch sie geteilt (30 000 · 0,5 / 60).
 c 500 J/(kg · K): Die Masse von 0,5 kg wurde vergessen (30 000 / 60).
@@ -792,16 +792,16 @@ I PL3-18b6c7
 Y source:ai-checked
 X Für zwei Bauteile wurde die Stromstärke bei verschiedenen Spannungen gemessen.
 G {"t":"line","x":[0,2,4,6,8,10,12],"s":{"Bauteil 1":[0,20,40,60,80,100,120],"Bauteil 2":[0,50,80,100,114,125,134]},"xl":"Spannung U (V)","yl":"Stromstärke I (mA)","y":[0,140]}
-Q Wie groß ist der Widerstand R = U/I von Bauteil 2 bei 4 V, und wie ändert er sich mit steigender Spannung?
+Q Wie groß ist der Widerstand $R = U/I$ von Bauteil 2 bei 4 V, und wie ändert er sich mit steigender Spannung?
 A 50 Ω; er nimmt ab.
 B 80 Ω; er nimmt zu.
 C 0,05 Ω; er nimmt zu.
 D 100 Ω; er bleibt gleich.
 E* 50 Ω; er nimmt zu.
-L R = U/I = 4 V / 0,08 A = 50 Ω. Bei 12 V ist R = 12 V / 0,134 A ≈ 90 Ω: Die Kennlinie wird flacher, der Strom wächst langsamer als die Spannung, der Widerstand steigt (typisch für einen Draht, der sich erwärmt).
+L $R = U/I = 4\ \text{V} / 0{,}08\ \text{A} = 50\ \Omega$. Bei 12 V ist $R = 12\ \text{V} / 0{,}134\ \text{A} \approx 90\ \Omega$: Die Kennlinie wird flacher, der Strom wächst langsamer als die Spannung, der Widerstand steigt (typisch für einen Draht, der sich erwärmt).
 K 4/0.08 ~ 50
-a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bedeutet steigenden Widerstand; hier wurde die flacher werdende Kurve als sinkender Widerstand gedeutet. Maßgeblich ist R = U/I am Messpunkt (der Leitwert I/U ist die Steigung der Geraden vom Ursprung zum Punkt, nicht die Steigung der Kurve).
-b 80 Ω ergibt ΔU/ΔI zwischen 2 und 6 V (4 V / 50 mA), eine Näherung des differentiellen Widerstands bei 4 V; gefragt ist R = U/I mit den Werten des Messpunkts selbst.
+a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bedeutet steigenden Widerstand; hier wurde die flacher werdende Kurve als sinkender Widerstand gedeutet. Maßgeblich ist $R = U/I$ am Messpunkt (der Leitwert $I/U$ ist die Steigung der Geraden vom Ursprung zum Punkt, nicht die Steigung der Kurve).
+b 80 Ω ergibt $\Delta U/\Delta I$ zwischen 2 und 6 V (4 V / 50 mA), eine Näherung des differentiellen Widerstands bei 4 V; gefragt ist $R = U/I$ mit den Werten des Messpunkts selbst.
 c Hier wurden die Milliampere nicht in Ampere umgerechnet: 4/80 = 0,05.
 d 100 Ω ist der konstante Widerstand von Bauteil 1 (Gerade durch den Ursprung); Bauteil 2 verhält sich nicht ohmsch.
 
@@ -826,7 +826,7 @@ e II ist falsch: Wer II mitzählt, hält wegen des Präfixes das Gramm für die 
 #PE1
 I PE1-59c8e5
 Y source:ai-checked
-Q Der Strömungswiderstand eines Blutgefäßes ist definiert als R = Δp / Q (Druckdifferenz durch Volumenstrom, Q in m³/s). Welche Einheit hat R, ausgedrückt in SI-Basiseinheiten?
+Q Der Strömungswiderstand eines Blutgefäßes ist definiert als $R = \Delta p / Q$ (Druckdifferenz durch Volumenstrom, Q in m³/s). Welche Einheit hat R, ausgedrückt in SI-Basiseinheiten?
 A kg·m⁻²·s⁻¹
 B kg·m²·s⁻³
 C kg·m⁻⁴·s⁻³
@@ -834,7 +834,7 @@ D kg·m⁻¹·s⁻²
 E* kg·m⁻⁴·s⁻¹
 L 1 Pa = 1 N/m² = 1 kg·m⁻¹·s⁻². Durch m³·s⁻¹ teilen heißt mit m⁻³·s multiplizieren: kg·m⁻¹·s⁻² · m⁻³·s = kg·m⁻⁴·s⁻¹.
 a Hier wurde für den Druck das Newton (kg·m·s⁻²) eingesetzt; die Division durch die Fläche fehlt.
-b Das ist die Einheit des Produkts Δp · Q, also der Leistung (Watt), nicht des Quotienten.
+b Das ist die Einheit des Produkts $\Delta p \cdot Q$, also der Leistung (Watt), nicht des Quotienten.
 c Hier wurde beim Teilen durch s⁻¹ der Exponent falsch behandelt: s⁻² : s⁻¹ = s⁻¹, nicht s⁻³.
 d Das ist das Pascal; die Division durch den Volumenstrom fehlt.
 
@@ -847,12 +847,12 @@ B* 63 cm
 C 126 cm
 D 251 cm
 E 36 m
-L Im Bogenmaß sind 90° = π/2 rad. Bogenlänge s = r·φ = 40 cm × π/2 ≈ 40 cm × 1,57 ≈ 63 cm.
+L Im Bogenmaß sind 90° = π/2 rad. Bogenlänge $s = r \cdot \varphi = 40\ \text{cm} \times \pi/2 \approx 40\ \text{cm} \times 1{,}57 \approx 63\ \text{cm}$.
 K 40*3.14/2 ~ 62.8
 a 31 cm entsprechen π/4, also einem Winkel von 45°.
-c π·r ≈ 126 cm ist der Bogen für 180° (Halbkreis), nicht für 90°.
-d 2π·r ≈ 251 cm ist der ganze Kreisumfang.
-e Hier wurde der Winkel in Grad eingesetzt (40 cm × 90 = 3600 cm); s = r·φ gilt nur im Bogenmaß.
+c $\pi \cdot r \approx 126\ \text{cm}$ ist der Bogen für 180° (Halbkreis), nicht für 90°.
+d $2\pi \cdot r \approx 251\ \text{cm}$ ist der ganze Kreisumfang.
+e Hier wurde der Winkel in Grad eingesetzt (40 cm × 90 = 3600 cm); $s = r \cdot \varphi$ gilt nur im Bogenmaß.
 
 #PE2
 I PE2-56fc1f
@@ -895,7 +895,7 @@ B* 40 µs
 C 0,4 ms
 D 4 ms
 E 40 ms
-L t = s : v = 2 · 10⁻³ m : (5 · 10¹ m/s) = 0,4 · 10⁻⁴ s = 4 · 10⁻⁵ s = 40 µs.
+L $t = s : v = 2 \cdot 10^{-3}\ \text{m} : (5 \cdot 10^1\ \text{m/s}) = 0{,}4 \cdot 10^{-4}\ \text{s} = 4 \cdot 10^{-5}\ \text{s} = 40\ \mu\text{s}$.
 K 2e-3/50*1e6 ~ 40
 a Beim Teilen der Zehnerpotenzen wurde eine Zehnerpotenz zu viel abgezogen: 10⁻³ : 10¹ = 10⁻⁴, nicht 10⁻⁵.
 c Hier wurden 2 mm als 2 cm (0,02 m) eingesetzt.
@@ -911,7 +911,7 @@ B 6,0 m/s
 C 8,5 m/s
 D* 6,5 m/s
 E 42 m/s
-L Die Eigengeschwindigkeit (quer) und die Strömung (längs des Ufers) stehen senkrecht aufeinander; der Betrag der Summe folgt aus Pythagoras: v = √(6² + 2,5²) m/s = √(36 + 6,25) m/s = √42,25 m/s = 6,5 m/s.
+L Die Eigengeschwindigkeit (quer) und die Strömung (längs des Ufers) stehen senkrecht aufeinander; der Betrag der Summe folgt aus Pythagoras: $v = \sqrt{6^2 + 2{,}5^2}\ \text{m/s} = \sqrt{36 + 6{,}25}\ \text{m/s} = \sqrt{42{,}25}\ \text{m/s} = 6{,}5\ \text{m/s}$.
 K (6**2+2.5**2)**0.5 ~ 6.5
 a 3,5 m/s = 6 − 2,5: Subtrahieren gilt nur, wenn die Strömung dem Boot genau entgegenkommt; hier steht sie senkrecht.
 b 6,0 m/s lässt die Strömung weg; sie ändert nicht die Querungszeit, wohl aber die Geschwindigkeit gegenüber dem Ufer.
@@ -927,7 +927,7 @@ B* 1,5 kJ
 C 2,6 kJ
 D 3,0 kJ
 E 4,1 kJ
-L Arbeit verrichtet nur die Komponente der Kraft längs des Weges: W = F · s · cos α = 150 N · 20 m · 0,5 = 1500 J = 1,5 kJ. Die senkrechte Komponente (150 N · 0,87 ≈ 130 N) drückt das Bett nur auf den Boden und steht senkrecht zum Weg.
+L Arbeit verrichtet nur die Komponente der Kraft längs des Weges: $W = F \cdot s \cdot \cos \alpha = 150\ \text{N} \cdot 20\ \text{m} \cdot 0{,}5 = 1500\ \text{J} = 1{,}5\ \text{kJ}$. Die senkrechte Komponente (150 N · 0,87 ≈ 130 N) drückt das Bett nur auf den Boden und steht senkrecht zum Weg.
 K 150*20*0.5 ~ 1500
 a 0 J gälte nur für eine Kraft genau senkrecht zum Weg; die schräge Kraft hat eine Komponente in Wegrichtung.
 c 150 N · 20 m · 0,87 = 2610 J ≈ 2,6 kJ: Sinus und Kosinus vertauscht; die Kraftkomponente in Wegrichtung ist die Ankathete zum 60°-Winkel und gehört zum Kosinus.
@@ -943,7 +943,7 @@ B 8 m/s
 C* 20 m/s
 D 14,4 m/s
 E 10 m/s
-L Geschwindigkeiten sind Vektoren. Zählt man die Richtung zur Wand positiv, ist v₁ = +12 m/s (vorher) und v₂ = −8 m/s (nachher). Δv = v₂ − v₁ = −8 m/s − 12 m/s = −20 m/s, der Betrag ist 20 m/s.
+L Geschwindigkeiten sind Vektoren. Zählt man die Richtung zur Wand positiv, ist $v_1 = +12\ \text{m/s}$ (vorher) und $v_2 = -8\ \text{m/s}$ (nachher). $\Delta v = v_2 - v_1 = -8\ \text{m/s} - 12\ \text{m/s} = -20\ \text{m/s}$, der Betrag ist 20 m/s.
 K 12+8 ~ 20
 a 4 m/s = 12 − 8 behandelt beide Geschwindigkeiten, als zeigten sie in dieselbe Richtung; die Richtung kehrt sich aber um.
 b 8 m/s ist nur die Geschwindigkeit nach dem Abprall, nicht ihre Änderung.
@@ -975,7 +975,7 @@ B A prallt mit 0,5 m/s zurück, B bleibt stehen.
 C* A bleibt stehen, B fährt mit 0,5 m/s weiter.
 D A prallt mit 0,25 m/s zurück, B fährt mit 0,25 m/s weiter.
 E Beide fahren mit 0,5 m/s weiter.
-L Beim elastischen Stoß bleiben Impuls und Bewegungsenergie erhalten. Vorher: p = 0,4 kg · 0,5 m/s = 0,2 kg·m/s, Ekin = ½ · 0,4 · 0,5² = 0,05 J. Bei gleichen Massen werden die Geschwindigkeiten getauscht: A ruht, B hat 0,5 m/s, also p = 0,2 kg·m/s und Ekin = 0,05 J wie vorher.
+L Beim elastischen Stoß bleiben Impuls und Bewegungsenergie erhalten. Vorher: $p = 0{,}4\ \text{kg} \cdot 0{,}5\ \text{m/s} = 0{,}2\ \text{kg} \cdot \text{m/s}$, $E_{\text{kin}} = \tfrac{1}{2} \cdot 0{,}4 \cdot 0{,}5^2 = 0{,}05\ \text{J}$. Bei gleichen Massen werden die Geschwindigkeiten getauscht: A ruht, B hat 0,5 m/s, also $p = 0{,}2\ \text{kg} \cdot \text{m/s}$ und $E_{\text{kin}} = 0{,}05\ \text{J}$ wie vorher.
 K 0.5*0.4*0.5**2 ~ 0.05
 a Das ist der vollständig unelastische Stoß: Der Impuls stimmt (0,8 · 0,25 = 0,2), aber die Bewegungsenergie beträgt nur 0,025 J; die andere Hälfte würde in innere Energie umgewandelt.
 b So prallt ein Ball von einer sehr schweren Wand ab; hier wäre der Impuls −0,2 statt +0,2 kg·m/s, B ist gleich schwer und nimmt den Impuls auf.
@@ -991,7 +991,7 @@ B 33 N·m
 C 12 N·m
 D* 10,4 N·m
 E 6,0 N·m
-L Drehmoment = Kraft × senkrechter Hebelarm. Die Gewichtskraft wirkt senkrecht nach unten; ihr Hebelarm ist der waagerechte Abstand zwischen Gelenk und Hantel: 0,6 m × cos 30° ≈ 0,52 m. M = 20 N × 0,52 m ≈ 10,4 N·m.
+L Drehmoment = Kraft × senkrechter Hebelarm. Die Gewichtskraft wirkt senkrecht nach unten; ihr Hebelarm ist der waagerechte Abstand zwischen Gelenk und Hantel: 0,6 m × cos 30° ≈ 0,52 m. $M = 20\ \text{N} \times 0{,}52\ \text{m} \approx 10{,}4\ \text{N} \cdot \text{m}$.
 K 20*0.6*0.87 ~ 10.4
 a Hier wurden die 60 cm nicht in Meter umgerechnet und der Winkel nicht berücksichtigt (20 × 60).
 b Hier wurde die Kraft durch die Armlänge geteilt (20 : 0,6 ≈ 33); für das Drehmoment wird sie mit dem senkrechten Hebelarm multipliziert.
@@ -1007,23 +1007,23 @@ B* 4,8
 C 2,4
 D 1,2
 E 0,3
-L In der Luft wirkt kein äußeres Drehmoment, also bleibt der Drehimpuls J·ω erhalten: J₁·f₁ = J₂·f₂. Mit J₂ = J₁/4 folgt f₂ = 4 · f₁ = 4 · 1,2 = 4,8 Umdrehungen pro Sekunde.
+L In der Luft wirkt kein äußeres Drehmoment, also bleibt der Drehimpuls $J \cdot \omega$ erhalten: $J_1 \cdot f_1 = J_2 \cdot f_2$. Mit $J_2 = J_1/4$ folgt $f_2 = 4 \cdot f_1 = 4 \cdot 1{,}2 = 4{,}8$ Umdrehungen pro Sekunde.
 K 4*1.2 ~ 4.8
 a Hier wurde mit dem Quadrat des Faktors gerechnet (16 · 1,2); die Drehzahl wächst aber nur im selben Verhältnis, wie das Trägheitsmoment sinkt.
-c 2,4 = √4 · 1,2 erhält man, wenn man die Drehenergie ½·J·ω² statt des Drehimpulses gleichsetzt; die Energie nimmt aber durch die Muskelarbeit zu.
-d Die Drehzahl bleibt nicht gleich: Mit kleinerem Trägheitsmoment muss ω größer werden, damit J·ω erhalten bleibt.
+c 2,4 = √4 · 1,2 erhält man, wenn man die Drehenergie $\tfrac{1}{2} \cdot J \cdot \omega^2$ statt des Drehimpulses gleichsetzt; die Energie nimmt aber durch die Muskelarbeit zu.
+d Die Drehzahl bleibt nicht gleich: Mit kleinerem Trägheitsmoment muss ω größer werden, damit $J \cdot \omega$ erhalten bleibt.
 e Hier wurde durch 4 geteilt statt mit 4 multipliziert; ein kleineres Trägheitsmoment bedeutet eine schnellere Drehung.
 
 #PM3K
 I PM3K-3a7c41
 Y source:ai-checked
-Q Ein Aktenschrank (50 kg) steht auf waagerechtem Boden. Die Haftreibungszahl beträgt 0,4, die Gleitreibungszahl 0,3. Jemand versucht, ihn mit einer waagerechten Kraft von 180 N anzuschieben. Wie groß ist die Reibungskraft, die der Boden dabei auf den Aktenschrank ausübt? (g = 10 m/s²)
+Q Ein Aktenschrank (50 kg) steht auf waagerechtem Boden. Die Haftreibungszahl beträgt 0,4, die Gleitreibungszahl 0,3. Jemand versucht, ihn mit einer waagerechten Kraft von 180 N anzuschieben. Wie groß ist die Reibungskraft, die der Boden dabei auf den Aktenschrank ausübt? ($g = 10\ \text{m/s}^2$)
 A 0 N
 B 150 N
 C* 180 N
 D 200 N
 E 500 N
-L Normalkraft auf waagerechtem Boden: F = m·g = 500 N. Höchstwert der Haftreibung: 0,4 × 500 N = 200 N. Die schiebende Kraft von 180 N bleibt darunter, der Aktenschrank rutscht also nicht. Die Haftreibung hält dann genau so stark dagegen, wie geschoben wird: 180 N (resultierende Kraft null, der Aktenschrank bleibt in Ruhe).
+L Normalkraft auf waagerechtem Boden: $F = m \cdot g = 500\ \text{N}$. Höchstwert der Haftreibung: 0,4 × 500 N = 200 N. Die schiebende Kraft von 180 N bleibt darunter, der Aktenschrank rutscht also nicht. Die Haftreibung hält dann genau so stark dagegen, wie geschoben wird: 180 N (resultierende Kraft null, der Aktenschrank bleibt in Ruhe).
 a Auch ein ruhender Körper erfährt Reibung: Ohne die Haftreibung würde ihn die Schiebekraft beschleunigen.
 b 150 N ist die Gleitreibung (0,3 × 500 N); sie wirkt erst, wenn der Aktenschrank rutscht.
 d 200 N ist nur der Höchstwert der Haftreibung; wäre die Reibung größer als die Schiebekraft, würde der Aktenschrank rückwärts beschleunigt.
@@ -1033,18 +1033,18 @@ e 500 N ist hier der Betrag der Normalkraft; er ist gleich dem Betrag der Gewich
 I PM3K-b92e05
 Y source:ai-checked
 X Eine 5 m lange Rampe überwindet einen Höhenunterschied von 3 m; waagerecht gemessen ist sie 4 m lang.
-Q Eine Kiste (20 kg) soll mit einer Kraft parallel zur Rampe gleichförmig hinaufgeschoben werden. Die Gleitreibungszahl zwischen Kiste und Rampe beträgt 0,25. Welche Kraft ist nötig? (g = 10 m/s²)
+Q Eine Kiste (20 kg) soll mit einer Kraft parallel zur Rampe gleichförmig hinaufgeschoben werden. Die Gleitreibungszahl zwischen Kiste und Rampe beträgt 0,25. Welche Kraft ist nötig? ($g = 10\ \text{m/s}^2$)
 A 80 N
 B 120 N
 C 150 N
 D* 160 N
 E 170 N
-L Aus dem Rampendreieck: sin α = 3 : 5 = 0,6 und cos α = 4 : 5 = 0,8. Hangabtriebskraft: 200 N × 0,6 = 120 N. Normalkraft: 200 N × 0,8 = 160 N, Gleitreibung 0,25 × 160 N = 40 N. Beim Hinaufschieben zeigen Hangabtrieb und Reibung beide die Rampe hinab, also F = 120 N + 40 N = 160 N.
+L Aus dem Rampendreieck: $\sin \alpha = 3 : 5 = 0{,}6$ und $\cos \alpha = 4 : 5 = 0{,}8$. Hangabtriebskraft: 200 N × 0,6 = 120 N. Normalkraft: 200 N × 0,8 = 160 N, Gleitreibung 0,25 × 160 N = 40 N. Beim Hinaufschieben zeigen Hangabtrieb und Reibung beide die Rampe hinab, also $F = 120\ \text{N} + 40\ \text{N} = 160\ \text{N}$.
 K 20*10*(0.6+0.25*0.8) ~ 160
 a Hier wurde die Reibung vom Hangabtrieb abgezogen (120 N − 40 N); das gilt beim Hinabrutschen, beim Hinaufschieben wirkt sie ebenfalls nach unten.
 b 120 N ist nur die Hangabtriebskraft; die Reibung fehlt.
-c Hier wurde die Normalkraft mit sin α statt cos α berechnet: 200 N × 0,6 = 120 N, Reibung 0,25 × 120 N = 30 N, zusammen 120 N + 30 N = 150 N.
-e Hier wurde die Reibung mit der vollen Gewichtskraft statt mit der Normalkraft m·g·cos α berechnet (0,25 × 200 N = 50 N).
+c Hier wurde die Normalkraft mit $\sin \alpha$ statt $\cos \alpha$ berechnet: 200 N × 0,6 = 120 N, Reibung 0,25 × 120 N = 30 N, zusammen 120 N + 30 N = 150 N.
+e Hier wurde die Reibung mit der vollen Gewichtskraft statt mit der Normalkraft $m \cdot g \cdot \cos \alpha$ berechnet (0,25 × 200 N = 50 N).
 
 #PM3
 I PM3-e4d817
@@ -1055,7 +1055,7 @@ B* 2700 J
 C 4700 J
 D 5400 J
 E 10 800 J
-L Nur der Anteil der Kraft in Wegrichtung verrichtet Arbeit: W = F·s·cos α = 45 N · 120 m · 0,5 = 2700 J. Der senkrechte Anteil (45 N · 0,87 ≈ 39 N) wirkt quer zum Weg und verrichtet keine Arbeit.
+L Nur der Anteil der Kraft in Wegrichtung verrichtet Arbeit: $W = F \cdot s \cdot \cos \alpha = 45\ \text{N} \cdot 120\ \text{m} \cdot 0{,}5 = 2700\ \text{J}$. Der senkrechte Anteil (45 N · 0,87 ≈ 39 N) wirkt quer zum Weg und verrichtet keine Arbeit.
 K 45*120*0.5 ~ 2700
 a Hier wurde der Faktor 0,5 zweimal angewendet (45 · 120 · 0,25 = 1350 J).
 c Hier wurde sin 60° statt cos 60° genommen: 45 N · 120 m · 0,87 = 4698 J ≈ 4700 J. Das ist das Produkt aus der Kraftkomponente senkrecht zum Weg und der Weglänge; diese Komponente verrichtet aber keine Arbeit.
@@ -1071,23 +1071,23 @@ B 300 W
 C 450 W
 D* 675 W
 E 1013 W
-L Bei 10 m/s: F = P : v = 200 W : 10 m/s = 20 N. Bei 15 m/s: F = 20 N × 1,5² = 45 N. P = F·v = 45 N × 15 m/s = 675 W. Die Leistung wächst also mit der dritten Potenz der Geschwindigkeit (200 W × 1,5³).
+L Bei 10 m/s: $F = P : v = 200\ \text{W} : 10\ \text{m/s} = 20\ \text{N}$. Bei 15 m/s: $F = 20\ \text{N} \times 1{,}5^2 = 45\ \text{N}$. $P = F \cdot v = 45\ \text{N} \times 15\ \text{m/s} = 675\ \text{W}$. Die Leistung wächst also mit der dritten Potenz der Geschwindigkeit (200 W × 1,5³).
 K 200*1.5**3 ~ 675
 a 45 N ist die Luftwiderstandskraft bei 15 m/s, keine Leistung.
 b Hier wurde die Leistung proportional zur Geschwindigkeit angenommen (200 W × 1,5).
-c Hier wurde nur die quadratisch wachsende Kraft berücksichtigt; in P = F·v steckt die Geschwindigkeit ein weiteres Mal.
+c Hier wurde nur die quadratisch wachsende Kraft berücksichtigt; in $P = F \cdot v$ steckt die Geschwindigkeit ein weiteres Mal.
 e Hier wurde mit der vierten Potenz gerechnet (200 W × 1,5⁴).
 
 #PM4
 I PM4-8955c7
 Y source:ai-checked
-Q Eine Infusionslösung (Dichte 1000 kg/m³) aus einer zur Luft hin offenen Flasche soll in eine Vene einlaufen, in der ein Überdruck von 15 mmHg herrscht. Wie hoch muss der Flüssigkeitsspiegel über der Einstichstelle stehen, damit der Druck der Flüssigkeitssäule den Venendruck gerade ausgleicht? (1 mmHg ≈ 133 Pa, g = 10 m/s²)
+Q Eine Infusionslösung (Dichte 1000 kg/m³) aus einer zur Luft hin offenen Flasche soll in eine Vene einlaufen, in der ein Überdruck von 15 mmHg herrscht. Wie hoch muss der Flüssigkeitsspiegel über der Einstichstelle stehen, damit der Druck der Flüssigkeitssäule den Venendruck gerade ausgleicht? (1 mmHg ≈ 133 Pa, $g = 10\ \text{m/s}^2$)
 A 2 m
 B* 20 cm
 C 15 cm
 D 1,5 cm
 E 0,2 cm
-L Der hydrostatische Druck der Flüssigkeitssäule muss den Venendruck ausgleichen (erst darüber läuft die Lösung ein): p = 15 × 133 Pa ≈ 2000 Pa. h = p : (ρ·g) = 2000 Pa : (1000 kg/m³ × 10 m/s²) = 0,2 m = 20 cm.
+L Der hydrostatische Druck der Flüssigkeitssäule muss den Venendruck ausgleichen (erst darüber läuft die Lösung ein): $p = 15 \times 133\ \text{Pa} \approx 2000\ \text{Pa}$. $h = p : (\rho \cdot g) = 2000\ \text{Pa} : (1000\ \text{kg/m}^3 \times 10\ \text{m/s}^2) = 0{,}2\ \text{m} = 20\ \text{cm}$.
 K 15*133/(1000*10) ~ 0.2
 a Hier wurde g vergessen (2000 : 1000).
 c Hier wurde die Zahl der mmHg direkt als Zentimeter Wassersäule gelesen; die Lösung ist viel leichter als Quecksilber, ihre Säule muss höher sein.
@@ -1103,7 +1103,7 @@ B 16 000 N
 C 31 N
 D* 250 N
 E 128 000 N
-L An beiden Kolben herrscht derselbe Druck, also F₁/A₁ = F₂/A₂. Der Durchmesser des großen Kolbens ist 24 : 3 = 8-mal so groß, seine Fläche 8² = 64-mal so groß. F₁ = 16 000 N : 64 = 250 N.
+L An beiden Kolben herrscht derselbe Druck, also $F_1/A_1 = F_2/A_2$. Der Durchmesser des großen Kolbens ist 24 : 3 = 8-mal so groß, seine Fläche 8² = 64-mal so groß. $F_1 = 16\,000\ \text{N} : 64 = 250\ \text{N}$.
 K 16000/(24/3)**2 ~ 250
 a Hier wurde mit dem Verhältnis der Durchmesser (8) statt mit dem der Flächen (64) gerechnet.
 b Gleich ist an beiden Kolben der Druck, nicht die Kraft.
@@ -1113,7 +1113,7 @@ e Hier wurde mit dem Durchmesserverhältnis 8 multipliziert (16 000 N · 8 = 128
 #PM4A
 I PM4A-ca07bc
 Y source:ai-checked
-Q Ein Stein mit der Masse 6 kg und dem Volumen 2,5 l hängt vollständig untergetaucht an einem Seil im Wasser. Wie groß ist die Kraft im Seil? (Dichte des Wassers 1 kg/l, g = 10 m/s²)
+Q Ein Stein mit der Masse 6 kg und dem Volumen 2,5 l hängt vollständig untergetaucht an einem Seil im Wasser. Wie groß ist die Kraft im Seil? (Dichte des Wassers 1 kg/l, $g = 10\ \text{m/s}^2$)
 A 60 N
 B* 35 N
 C 25 N
@@ -1135,7 +1135,7 @@ B 10 cm/s
 C 160 cm/s
 D 22,5 cm/s
 E* 40 cm/s
-L Volumenstrom in der Arterie: Q = A·v = 0,8 cm² · 30 cm/s = 24 cm³/s. Er verteilt sich gleichmäßig auf die Äste, je 6 cm³/s; jeder Ast hat 0,15 cm². Geschwindigkeit: 6 cm³/s : 0,15 cm² = 40 cm/s, dasselbe wie 24 cm³/s : Gesamtquerschnitt 0,6 cm².
+L Volumenstrom in der Arterie: $Q = A \cdot v = 0{,}8\ \text{cm}^2 \cdot 30\ \text{cm/s} = 24\ \text{cm}^3/\text{s}$. Er verteilt sich gleichmäßig auf die Äste, je 6 cm³/s; jeder Ast hat 0,15 cm². Geschwindigkeit: 6 cm³/s : 0,15 cm² = 40 cm/s, dasselbe wie 24 cm³/s : Gesamtquerschnitt 0,6 cm².
 K 0.8*30/(4*0.15) ~ 40
 a Hier wurde die Geschwindigkeit einfach durch die Zahl der Äste geteilt; geteilt wird der Volumenstrom, und die Äste sind zusammen enger als die Arterie.
 b Hier wurde der Volumenstrom eines Asts (6 cm³/s) durch den Gesamtquerschnitt aller Äste geteilt statt durch den eines Asts.
@@ -1151,10 +1151,10 @@ B auf 1/16
 C er bleibt gleich
 D auf 1/2
 E auf 1/32
-L Nach Hagen-Poiseuille gilt bei gleicher Druckdifferenz und Länge Q ∝ r⁴. Ein Gefäß mit halbem Radius führt (1/2)⁴ = 1/16 des ursprünglichen Volumenstroms. Parallel addieren sich die Volumenströme: 2 · 1/16 = 1/8.
+L Nach Hagen-Poiseuille gilt bei gleicher Druckdifferenz und Länge $Q \propto r^4$. Ein Gefäß mit halbem Radius führt (1/2)⁴ = 1/16 des ursprünglichen Volumenstroms. Parallel addieren sich die Volumenströme: 2 · 1/16 = 1/8.
 K 2*(1/2)**4 ~ 0.125
 b 1/16 fließt nur durch eines der beiden Gefäße; die Ströme der parallelen Gefäße addieren sich.
-c Hier wurde linear mit dem Radius gerechnet (zweimal die Hälfte ergibt ein Ganzes); der Volumenstrom hängt aber von r⁴ ab.
+c Hier wurde linear mit dem Radius gerechnet (zweimal die Hälfte ergibt ein Ganzes); der Volumenstrom hängt aber von $r^4$ ab.
 d Hier wurde nur mit der Querschnittsfläche gerechnet (je 1/4, zusammen 1/2); die bremsende Wirkung der Wand im engeren Gefäß fehlt.
 e Hier wurden die Widerstände der beiden Gefäße addiert, als lägen sie in Reihe (2 · 16 = 32-facher Widerstand); parallel wird der Gesamtwiderstand kleiner.
 
@@ -1201,10 +1201,10 @@ B 12 cm
 C* 24 cm
 D 18 cm
 E 1,8 m
-L ΔT = 30 °C − (−10 °C) = 40 K; Differenzen sind in K und °C gleich. ΔL = α · L₀ · ΔT = 1,2 · 10⁻⁵ K⁻¹ · 500 m · 40 K = 1,2 · 10⁻⁵ · 2 · 10⁴ m = 0,24 m = 24 cm.
+L $\Delta T = 30\ {}^\circ\text{C} - (-10\ {}^\circ\text{C}) = 40\ \text{K}$; Differenzen sind in K und °C gleich. $\Delta L = \alpha \cdot L_0 \cdot \Delta T = 1{,}2 \cdot 10^{-5}\ \text{K}^{-1} \cdot 500\ \text{m} \cdot 40\ \text{K} = 1{,}2 \cdot 10^{-5} \cdot 2 \cdot 10^4\ \text{m} = 0{,}24\ \text{m} = 24\ \text{cm}$.
 K 1.2e-5*500*40 ~ 0.24
-a Hier wurde ΔT vergessen: α · L₀ = 6 mm/K, und diese Zahl wurde fälschlich als 6 mm übernommen.
-b Hier wurde ΔT als 30 − 10 = 20 K gebildet; das Minuszeichen der Anfangstemperatur wurde übersehen.
+a Hier wurde $\Delta T$ vergessen: $\alpha \cdot L_0 = 6\ \text{mm/K}$, und diese Zahl wurde fälschlich als 6 mm übernommen.
+b Hier wurde $\Delta T$ als 30 − 10 = 20 K gebildet; das Minuszeichen der Anfangstemperatur wurde übersehen.
 d Hier wurde die Endtemperatur 30 °C als Temperaturänderung genommen.
 e Hier wurde die Endtemperatur in Kelvin (303 K) statt der Differenz eingesetzt.
 
@@ -1250,7 +1250,7 @@ B 40 %
 C* 60 %
 D 94 %
 E 100 %
-L Carnot-Wirkungsgrad mit Temperaturen in Kelvin: 477 °C ≈ 750 K, 27 °C ≈ 300 K. η = 1 − T(kalt)/T(warm) = 1 − 300/750 = 1 − 0,4 = 0,6, also höchstens 60 %. Mindestens 40 % der aufgenommenen Wärme gehen als Abwärme an den kalten Speicher.
+L Carnot-Wirkungsgrad mit Temperaturen in Kelvin: 477 °C ≈ 750 K, 27 °C ≈ 300 K. $\eta = 1 - T(\text{kalt})/T(\text{warm}) = 1 - 300/750 = 1 - 0{,}4 = 0{,}6$, also höchstens 60 %. Mindestens 40 % der aufgenommenen Wärme gehen als Abwärme an den kalten Speicher.
 K 1-300/750 ~ 0.6
 a 6 % ist das Verhältnis der Celsius-Temperaturen (27 : 477); weder ist Celsius erlaubt, noch ist das Verhältnis selbst der Wirkungsgrad.
 b 40 % ist T(kalt)/T(warm), also der kleinstmögliche Anteil der Abwärme (eine reale Maschine gibt mehr ab), nicht der Wirkungsgrad.
@@ -1276,13 +1276,13 @@ e 500 hPa ist der Gesamtdruck aller Gase zusammen.
 #PW4
 I PW4-b63ba9
 Y source:ai-checked
-Q Ein Atemzug von 0,5 l Luft hat in der Lunge 37 °C und einen Druck von 100 kPa. Wie viel Mol Gas enthält er ungefähr? (R ≈ 8,3 J/(mol·K))
+Q Ein Atemzug von 0,5 l Luft hat in der Lunge 37 °C und einen Druck von 100 kPa. Wie viel Mol Gas enthält er ungefähr? ($R \approx 8{,}3\ \text{J}/(\text{mol} \cdot \text{K})$)
 A 0,022 mol
 B 0,16 mol
 C 0,19 mol
 D* 0,019 mol
 E 19 mol
-L Gasgleichung nach n umgestellt, alle Größen in SI-Einheiten: p = 10⁵ Pa, V = 0,5 l = 5 × 10⁻⁴ m³, T = 37 °C ≈ 310 K. n = p·V/(R·T) = 10⁵ Pa × 5 × 10⁻⁴ m³ : (8,3 × 310 J/mol) = 50 J : 2573 J/mol ≈ 0,019 mol.
+L Gasgleichung nach n umgestellt, alle Größen in SI-Einheiten: $p = 10^5\ \text{Pa}$, $V = 0{,}5\ \text{l} = 5 \times 10^{-4}\ \text{m}^3$, $T = 37\ {}^\circ\text{C} \approx 310\ \text{K}$. $n = p \cdot V/(R \cdot T) = 10^5\ \text{Pa} \times 5 \times 10^{-4}\ \text{m}^3 : (8{,}3 \times 310\ \text{J/mol}) = 50\ \text{J} : 2573\ \text{J/mol} \approx 0{,}019\ \text{mol}$.
 K 100000*0.0005/(8.3*310) ~ 0.0194
 a 0,022 mol ergibt sich mit dem Molvolumen 22,4 l/mol; das gilt bei 0 °C und 1013 hPa, nicht bei 37 °C (bei 100 kPa und 0 °C wären es schon etwa 22,7 l/mol).
 b Hier wurde die Temperatur in Celsius eingesetzt (8,3 × 37 statt 8,3 × 310).
@@ -1292,18 +1292,18 @@ e Hier wurde das Volumen in Litern statt in Kubikmetern eingesetzt.
 #PO1
 I PO1-cddf6e
 Y source:ai-checked
-Q Ein Lichtstrahl fällt aus Luft (n = 1,0) unter einem Einfallswinkel von 45° auf eine Kunststoffscheibe mit der Brechzahl n = 1,41. Wie groß ist der Brechungswinkel? (sin 45° ≈ 0,71)
+Q Ein Lichtstrahl fällt aus Luft ($n = 1{,}0$) unter einem Einfallswinkel von 45° auf eine Kunststoffscheibe mit der Brechzahl $n = 1{,}41$. Wie groß ist der Brechungswinkel? (sin 45° ≈ 0,71)
 A* 30°
 B 32°
 C 45°
 D 60°
 E 90°
-L Brechungsgesetz: n₁·sin α = n₂·sin β, also sin β = 1,0 × 0,71 : 1,41 ≈ 0,5 und β = 30°. Der Strahl wird zum Lot hin gebrochen.
+L Brechungsgesetz: $n_1 \cdot \sin \alpha = n_2 \cdot \sin \beta$, also $\sin \beta = 1{,}0 \times 0{,}71 : 1{,}41 \approx 0{,}5$ und $\beta = 30^\circ$. Der Strahl wird zum Lot hin gebrochen.
 K 0.71/1.41 ~ 0.5
 b Hier wurde der Winkel selbst statt seines Sinus durch die Brechzahl geteilt (45° : 1,41 ≈ 32°).
 c Ohne Richtungsänderung läuft nur ein senkrecht einfallender Strahl weiter.
-d Hier wurde cos β = 0,5 gesetzt; sin 60° ≈ 0,87, nicht 0,5.
-e Hier wurden die Brechzahlen vertauscht (sin β = 0,71 × 1,41 ≈ 1); beim Übergang ins optisch dichtere Medium wird der Strahl aber zum Lot hin gebrochen.
+d Hier wurde $\cos \beta = 0{,}5$ gesetzt; sin 60° ≈ 0,87, nicht 0,5.
+e Hier wurden die Brechzahlen vertauscht ($\sin \beta = 0{,}71 \times 1{,}41 \approx 1$); beim Übergang ins optisch dichtere Medium wird der Strahl aber zum Lot hin gebrochen.
 
 #PO1
 I PO1-f6027c
@@ -1314,7 +1314,7 @@ B Beide werden gleich stark gebrochen; nur ihre Frequenzen ändern sich verschie
 C* Blau hat die größere Brechzahl, läuft langsamer und wird stärker gebrochen.
 D Blau ist im Glas schneller als Rot und wird deshalb weniger zum Lot hin gebrochen.
 E Beide laufen im Glas gleich schnell; die Farben trennen sich erst bei der Reflexion.
-L Dispersion: In Glas ist die Brechzahl für kurzwelliges (blaues) Licht größer als für langwelliges (rotes). Größere Brechzahl heißt kleinere Geschwindigkeit c/n und nach n₁·sin α = n₂·sin β ein kleinerer Brechungswinkel: Blau wird stärker zum Lot hin gebrochen. Darauf beruht die Farbzerlegung im Prisma.
+L Dispersion: In Glas ist die Brechzahl für kurzwelliges (blaues) Licht größer als für langwelliges (rotes). Größere Brechzahl heißt kleinere Geschwindigkeit $c/n$ und nach $n_1 \cdot \sin \alpha = n_2 \cdot \sin \beta$ ein kleinerer Brechungswinkel: Blau wird stärker zum Lot hin gebrochen. Darauf beruht die Farbzerlegung im Prisma.
 a Rot hat die kleinere Brechzahl und wird schwächer gebrochen; die jeweilige Vakuumwellenlänge wird durch die zugehörige Brechzahl geteilt.
 b Die Frequenzen ändern sich beim Übergang nie; verschieden sind die Brechzahlen, darum die Brechung.
 d Blau ist im Glas langsamer als Rot, nicht schneller, und wird stärker gebrochen.
@@ -1324,17 +1324,17 @@ e Im betrachteten Glas sind die Brechzahlen für Blau und Rot verschieden, daher
 I PO3-4e13c3
 Y source:ai-checked
 Q Ein Gegenstand steht 15 cm vor einer Sammellinse. Auf einem Schirm 30 cm hinter der Linse entsteht ein scharfes Bild. Welche Brennweite hat die Linse, und wie groß ist das Bild im Vergleich zum Gegenstand?
-A f = 10 cm; Bild halb so groß
-B f = 30 cm; Bild doppelt so groß
-C f = 45 cm; Bild doppelt so groß
-D f = 15 cm; Bild doppelt so groß
-E* f = 10 cm; Bild doppelt so groß
-L Linsengleichung: 1/f = 1/g + 1/b = 1/(15 cm) + 1/(30 cm) = 3/(30 cm) = 1/(10 cm), also f = 10 cm. Abbildungsmaßstab b/g = 30 cm : 15 cm = 2: Das reelle, umgekehrte Bild ist doppelt so groß wie der Gegenstand.
+A $f = 10\ \text{cm}$; Bild halb so groß
+B $f = 30\ \text{cm}$; Bild doppelt so groß
+C $f = 45\ \text{cm}$; Bild doppelt so groß
+D $f = 15\ \text{cm}$; Bild doppelt so groß
+E* $f = 10\ \text{cm}$; Bild doppelt so groß
+L Linsengleichung: $1/f = 1/g + 1/b = 1/(15\ \text{cm}) + 1/(30\ \text{cm}) = 3/(30\ \text{cm}) = 1/(10\ \text{cm})$, also $f = 10\ \text{cm}$. Abbildungsmaßstab $b/g = 30\ \text{cm} : 15\ \text{cm} = 2$: Das reelle, umgekehrte Bild ist doppelt so groß wie der Gegenstand.
 K 1/(1/15+1/30) ~ 10
-a Die Brennweite stimmt, der Maßstab wurde aber als g/b statt b/g berechnet.
+a Die Brennweite stimmt, der Maßstab wurde aber als $g/b$ statt $b/g$ berechnet.
 b Hier wurden die Kehrwerte subtrahiert statt addiert (1/15 − 1/30 = 1/30).
 c Hier wurden g und b selbst addiert statt ihrer Kehrwerte.
-d Hier wurde die Gegenstandsweite als Brennweite genommen; bei g = f verlaufen die Strahlen hinter der Linse parallel, auf einem Schirm entstünde kein scharfes Bild.
+d Hier wurde die Gegenstandsweite als Brennweite genommen; bei $g = f$ verlaufen die Strahlen hinter der Linse parallel, auf einem Schirm entstünde kein scharfes Bild.
 
 #PO4
 I PO4-eb8824
@@ -1345,7 +1345,7 @@ B 1,25 Hz und 0,8 s
 C 25 Hz und 0,04 s
 D 150 Hz und 0,0067 s
 E* 2,5 Hz und 0,4 s
-L f = 150 Schwingungen : 60 s = 2,5 Hz. T = 1/f = 1 : 2,5 Hz = 0,4 s.
+L $f = 150\ \text{Schwingungen} : 60\ \text{s} = 2{,}5\ \text{Hz}$. $T = 1/f = 1 : 2{,}5\ \text{Hz} = 0{,}4\ \text{s}$.
 K 150/60 ~ 2.5
 a Frequenz und Periodendauer wurden vertauscht.
 b Hier wurde ein Doppelschritt als eine Schwingung gezählt; laut Aufgabe schwingt der Schwerpunkt bei jedem einzelnen Schritt einmal.
@@ -1361,12 +1361,12 @@ B 2,2 km/h
 C 7,2 km/h
 D* 28,8 km/h
 E 57,6 km/h
-L Am stärksten schaukelt er bei Resonanz, wenn die Rillen im Takt der Eigenfrequenz kommen: zwei Rillen pro Sekunde. Dafür muss er in 1 s zweimal 4 m zurücklegen: v = s · f = 4 m · 2 Hz = 8 m/s = 8 · 3,6 km/h = 28,8 km/h. Bei schwacher Dämpfung liegt die stärkste Resonanz praktisch bei der Eigenfrequenz.
+L Am stärksten schaukelt er bei Resonanz, wenn die Rillen im Takt der Eigenfrequenz kommen: zwei Rillen pro Sekunde. Dafür muss er in 1 s zweimal 4 m zurücklegen: $v = s \cdot f = 4\ \text{m} \cdot 2\ \text{Hz} = 8\ \text{m/s} = 8 \cdot 3{,}6\ \text{km/h} = 28{,}8\ \text{km/h}$. Bei schwacher Dämpfung liegt die stärkste Resonanz praktisch bei der Eigenfrequenz.
 K 4*2*3.6 ~ 28.8
 a Hier wurde die Frequenz durch den Abstand geteilt: 2 Hz : 4 m ergibt 0,5 mit der Einheit 1/(m·s), keine Geschwindigkeit, und die Zahl wurde fälschlich als 0,5 m/s gelesen; eine Geschwindigkeit ist Weg mal Frequenz, nicht Frequenz durch Weg.
 b Hier wurden die 8 m/s durch 3,6 geteilt statt mit 3,6 multipliziert; km/h ist die kleinere Einheit, der Zahlenwert muss größer werden.
 c Hier wurde der Abstand durch die Frequenz geteilt: 4 m : 2 Hz ergibt 2 mit der Einheit m·s, keine Geschwindigkeit, und die Zahl wurde fälschlich als 2 m/s gelesen; in einer Sekunde müssen aber zwei Rillen überfahren werden, also 8 m.
-e Hier wurde v = 2 · s · f gerechnet, als bräuchte jede Schwingung zwei Rillen; für Resonanz genügt ein Anstoß pro Periode, eine Rille alle 0,5 s.
+e Hier wurde $v = 2 \cdot s \cdot f$ gerechnet, als bräuchte jede Schwingung zwei Rillen; für Resonanz genügt ein Anstoß pro Periode, eine Rille alle 0,5 s.
 
 #PO5
 I PO5-85472d
@@ -1377,7 +1377,7 @@ B 0,33 m
 C 0,68 m
 D* 3,0 m
 E 4,4 m
-L Beim Wechsel des Mediums bleibt die Frequenz gleich, Geschwindigkeit und Wellenlänge ändern sich. λ = c : f = 1500 m/s : 500 Hz = 3,0 m (in Luft waren es 0,68 m).
+L Beim Wechsel des Mediums bleibt die Frequenz gleich, Geschwindigkeit und Wellenlänge ändern sich. $\lambda = c : f = 1500\ \text{m/s} : 500\ \text{Hz} = 3{,}0\ \text{m}$ (in Luft waren es 0,68 m).
 K 1500/500 ~ 3
 a Hier wurde das Verhältnis der Geschwindigkeiten falsch herum angewendet (0,68 m × 340 : 1500); im schnelleren Medium wird die Welle länger.
 b Hier wurde f : c statt c : f gerechnet (500 : 1500).
@@ -1393,7 +1393,7 @@ B Röntgen, UV, Infrarot, sichtbares Licht, Mikrowellen
 C UV, Röntgen, sichtbares Licht, Infrarot, Mikrowellen
 D Röntgen, sichtbares Licht, UV, Infrarot, Mikrowellen
 E* Röntgen, UV, sichtbares Licht, Infrarot, Mikrowellen
-L Nach steigender Frequenz lautet die Reihe Mikrowellen, Infrarot, sichtbares Licht, UV, Röntgen. Weil im Vakuum für alle diese Strahlungen c = λ·f mit derselben Lichtgeschwindigkeit c gilt, kehrt sich die Reihenfolge für die Wellenlänge um: Röntgen hat die kürzeste Wellenlänge (energiereichste Photonen), Mikrowellen die längste.
+L Nach steigender Frequenz lautet die Reihe Mikrowellen, Infrarot, sichtbares Licht, UV, Röntgen. Weil im Vakuum für alle diese Strahlungen $c = \lambda \cdot f$ mit derselben Lichtgeschwindigkeit c gilt, kehrt sich die Reihenfolge für die Wellenlänge um: Röntgen hat die kürzeste Wellenlänge (energiereichste Photonen), Mikrowellen die längste.
 a Das ist die Reihenfolge nach steigender Frequenz; Wellenlänge und Frequenz verhalten sich umgekehrt.
 b Infrarot ist langwelliger als sichtbares Licht (über 750 nm), nicht kurzwelliger.
 c Röntgenstrahlung ist kurzwelliger als UV und steht deshalb ganz am Anfang.
@@ -1417,15 +1417,15 @@ e Beim Mediumwechsel bleibt die Frequenz gleich; es ändern sich Geschwindigkeit
 #PO5U
 I PO5U-f53965
 Y source:ai-checked
-Q Ein Doppler-Ultraschallgerät sendet mit 5 MHz. Das Echo aus einer Arterie, die genau in Richtung des Schallstrahls verläuft, ist um 2 kHz höher als die Sendefrequenz. Wie schnell und in welche Richtung fließt das Blut? (Schallgeschwindigkeit im Gewebe 1500 m/s; Näherung |Δf| ≈ 2 · f · v / c mit dem Geschwindigkeitsbetrag v)
+Q Ein Doppler-Ultraschallgerät sendet mit 5 MHz. Das Echo aus einer Arterie, die genau in Richtung des Schallstrahls verläuft, ist um 2 kHz höher als die Sendefrequenz. Wie schnell und in welche Richtung fließt das Blut? (Schallgeschwindigkeit im Gewebe 1500 m/s; Näherung $\lvert \Delta f \rvert \approx 2 \cdot f \cdot v / c$ mit dem Geschwindigkeitsbetrag v)
 A 0,6 m/s auf den Schallkopf zu
 B* 0,3 m/s auf den Schallkopf zu
 C 0,3 m/s vom Schallkopf weg
 D 0,15 m/s auf den Schallkopf zu
 E 3 m/s auf den Schallkopf zu
-L Umgestellt: v ≈ |Δf| · c / (2 · f) = 2000 Hz · 1500 m/s : (2 · 5 · 10⁶ Hz) = 3 · 10⁶ : 10⁷ m/s ≈ 0,3 m/s. Die Richtung folgt getrennt aus dem Vorzeichen der Verschiebung: Das Echo ist höher als die Sendefrequenz, also bewegt sich das Blut auf den Schallkopf zu.
+L Umgestellt: $v \approx \lvert \Delta f \rvert \cdot c / (2 \cdot f) = 2000\ \text{Hz} \cdot 1500\ \text{m/s} : (2 \cdot 5 \cdot 10^6\ \text{Hz}) = 3 \cdot 10^6 : 10^7\ \text{m/s} \approx 0{,}3\ \text{m/s}$. Die Richtung folgt getrennt aus dem Vorzeichen der Verschiebung: Das Echo ist höher als die Sendefrequenz, also bewegt sich das Blut auf den Schallkopf zu.
 K 2000*1500/(2*5e6) ~ 0.3
-a Hier fehlt der Faktor 2 (v = Δf · c / f); beim Echo vom bewegten Blut wird die Frequenz zweimal verschoben, erst beim Empfang, dann beim Zurückwerfen.
+a Hier fehlt der Faktor 2 ($v = \Delta f \cdot c / f$); beim Echo vom bewegten Blut wird die Frequenz zweimal verschoben, erst beim Empfang, dann beim Zurückwerfen.
 c Der Betrag stimmt, die Richtung nicht: Ein höheres Echo bedeutet Annäherung, ein tieferes Entfernung.
 d Hier wurde durch 4 · f geteilt, der Faktor 2 also doppelt berücksichtigt.
 e Hier wurde mit 0,5 MHz = 5 · 10⁵ Hz statt mit 5 · 10⁶ Hz gerechnet; das Ergebnis ist um eine Zehnerpotenz zu groß.
@@ -1433,13 +1433,13 @@ e Hier wurde mit 0,5 MHz = 5 · 10⁵ Hz statt mit 5 · 10⁶ Hz gerechnet; das 
 #PO6
 I PO6-0a496d
 Y source:ai-checked
-Q Ein Lichtmikroskop arbeitet mit blaugrünem Licht (λ = 500 nm) und einem Ölimmersionsobjektiv der numerischen Apertur NA = 1,25. Welchen kleinsten Abstand d feiner Strukturen kann es nach der Abbe-Formel noch auflösen? (d = λ / (2 · NA))
+Q Ein Lichtmikroskop arbeitet mit blaugrünem Licht ($\lambda = 500\ \text{nm}$) und einem Ölimmersionsobjektiv der numerischen Apertur $\text{NA} = 1{,}25$. Welchen kleinsten Abstand d feiner Strukturen kann es nach der Abbe-Formel noch auflösen? ($d = \lambda / (2 \cdot \text{NA})$)
 A* 200 nm
 B 250 nm
 C 400 nm
 D 625 nm
 E 1250 nm
-L d = 500 nm : (2 × 1,25) = 500 nm : 2,5 = 200 nm. Die Beugung begrenzt die Auflösung auf weniger als die halbe Wellenlänge, feinere Strukturen verschwimmen.
+L $d = 500\ \text{nm} : (2 \times 1{,}25) = 500\ \text{nm} : 2{,}5 = 200\ \text{nm}$. Die Beugung begrenzt die Auflösung auf weniger als die halbe Wellenlänge, feinere Strukturen verschwimmen.
 K 500/(2*1.25) ~ 200
 b Hier wurde die numerische Apertur weggelassen (λ : 2).
 c Hier fehlt der Faktor 2 im Nenner (500 nm : 1,25).
@@ -1483,15 +1483,15 @@ e Hier wurden nur 3 dB abgezogen, als ob sich die Intensität bloß halbierte.
 #PL1
 I PL1-0190ad
 Y source:ai-checked
-Q Ein Ca²⁺-Ion strömt durch einen Kanal in der Zellmembran und durchläuft dabei eine Spannung von 90 mV. Wie groß ist der Betrag der elektrischen Arbeit, die das Feld dabei am Ion verrichtet? (e = 1,6 · 10⁻¹⁹ C)
+Q Ein $\ce{Ca^2+}$-Ion strömt durch einen Kanal in der Zellmembran und durchläuft dabei eine Spannung von 90 mV. Wie groß ist der Betrag der elektrischen Arbeit, die das Feld dabei am Ion verrichtet? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
 A 1,44 · 10⁻²⁰ J
 B 3,6 · 10⁻¹⁸ J
 C 2,88 · 10⁻¹⁷ J
 D* 2,88 · 10⁻²⁰ J
 E 0,18 J
-L Spannung ist Energie pro Ladung, also W = Q · U. Ca²⁺ trägt zwei Elementarladungen: Q = 2 · 1,6 · 10⁻¹⁹ C = 3,2 · 10⁻¹⁹ C. Mit U = 90 mV = 9 · 10⁻² V folgt W = 3,2 · 10⁻¹⁹ C · 9 · 10⁻² V = 28,8 · 10⁻²¹ J = 2,88 · 10⁻²⁰ J (das sind 2 · 0,09 eV = 0,18 eV).
+L Spannung ist Energie pro Ladung, also $W = Q \cdot U$. $\ce{Ca^2+}$ trägt zwei Elementarladungen: $Q = 2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 3{,}2 \cdot 10^{-19}\ \text{C}$. Mit $U = 90\ \text{mV} = 9 \cdot 10^{-2}\ \text{V}$ folgt $W = 3{,}2 \cdot 10^{-19}\ \text{C} \cdot 9 \cdot 10^{-2}\ \text{V} = 28{,}8 \cdot 10^{-21}\ \text{J} = 2{,}88 \cdot 10^{-20}\ \text{J}$ (das sind 2 · 0,09 eV = 0,18 eV).
 K 2*1.6e-19*0.09 ~ 2.88e-20
-a Hier wurde mit nur einer Elementarladung gerechnet; Ca²⁺ trägt aber zwei, die Energie ist doppelt so groß.
+a Hier wurde mit nur einer Elementarladung gerechnet; $\ce{Ca^2+}$ trägt aber zwei, die Energie ist doppelt so groß.
 b Hier wurde die Ladung durch die Spannung geteilt (3,2 · 10⁻¹⁹ : 0,09 ≈ 3,6 · 10⁻¹⁸) statt mit ihr multipliziert; dieser Quotient hat die Einheit C/V und ist gar keine Energie.
 c Hier wurden die 90 mV als 90 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
 e Hier wurde die Energie in Elektronenvolt (0,18 eV) als Joule gelesen; 1 eV sind nur 1,6 · 10⁻¹⁹ J.
@@ -1505,7 +1505,7 @@ B C halbiert sich, Q halbiert sich.
 C C vervierfacht sich, Q vervierfacht sich.
 D C bleibt gleich, Q verdoppelt sich.
 E* C verdoppelt sich, Q verdoppelt sich.
-L Die Kapazität eines Plattenkondensators ist umgekehrt proportional zum Plattenabstand (C = ε·A/d): Halber Abstand bedeutet doppelte Kapazität. Weil die Spannung fest bleibt, verdoppelt sich mit Q = C·U auch die Ladung.
+L Die Kapazität eines Plattenkondensators ist umgekehrt proportional zum Plattenabstand ($C = \varepsilon \cdot A/d$): Halber Abstand bedeutet doppelte Kapazität. Weil die Spannung fest bleibt, verdoppelt sich mit $Q = C \cdot U$ auch die Ladung.
 a Q bliebe nur gleich, wenn der Kondensator von der Batterie getrennt wäre; hier bleibt U fest, also wächst Q mit C.
 b Die Kapazität sinkt mit wachsendem Abstand; ein kleinerer Abstand erhöht sie also.
 c Der Abstand geht linear in den Nenner ein, nicht quadratisch wie beim Coulombschen Gesetz.
@@ -1514,15 +1514,15 @@ d Die Kapazität hängt von der Geometrie ab und ändert sich mit dem Plattenabs
 #PL1K
 I PL1K-545a00
 Y source:ai-checked
-Q Die Zellmembran hat eine Kapazität von etwa 1 µF pro cm². Beim Aufstrich eines Aktionspotenzials ändert sich die Membranspannung um 100 mV. Wie viele einfach positiv geladene Ionen müssen dafür im Kondensatormodell je µm² Membran netto die Seite wechseln, wenn nur diese Ionen die Membran passieren? (e = 1,6 · 10⁻¹⁹ C)
+Q Die Zellmembran hat eine Kapazität von etwa 1 µF pro cm². Beim Aufstrich eines Aktionspotenzials ändert sich die Membranspannung um 100 mV. Wie viele einfach positiv geladene Ionen müssen dafür im Kondensatormodell je µm² Membran netto die Seite wechseln, wenn nur diese Ionen die Membran passieren? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
 A 3 125
 B* 6 250
 C 6,25 · 10⁶
 D 6,25 · 10⁷
 E 6,25 · 10¹¹
-L Im Kondensatormodell zählt nur die netto verschobene Ladung: ΔQ/A = (C/A) · ΔU = 10⁻⁶ F/cm² · 0,1 V = 10⁻⁷ C/cm². Pro cm² sind das 10⁻⁷ C : (1,6 · 10⁻¹⁹ C) = 6,25 · 10¹¹ Ionen. Wegen 1 cm² = (10⁴ µm)² = 10⁸ µm² kommen auf 1 µm² davon 6,25 · 10¹¹ : 10⁸ = 6 250 Ionen.
+L Im Kondensatormodell zählt nur die netto verschobene Ladung: $\Delta Q/A = (C/A) \cdot \Delta U = 10^{-6}\ \text{F/cm}^2 \cdot 0{,}1\ \text{V} = 10^{-7}\ \text{C/cm}^2$. Pro cm² sind das 10⁻⁷ C : (1,6 · 10⁻¹⁹ C) = 6,25 · 10¹¹ Ionen. Wegen 1 cm² = (10⁴ µm)² = 10⁸ µm² kommen auf 1 µm² davon 6,25 · 10¹¹ : 10⁸ = 6 250 Ionen.
 K 1e-6*0.1/1.6e-19/1e8 ~ 6250
-a Hier wurde der Faktor ½ aus der Energieformel W = ½ · C · U² übernommen; für die Ladung gilt Q = C · U ohne ½.
+a Hier wurde der Faktor ½ aus der Energieformel $W = \tfrac{1}{2} \cdot C \cdot U^2$ übernommen; für die Ladung gilt $Q = C \cdot U$ ohne ½.
 c Hier wurden die 100 mV als 100 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
 d Hier wurde 1 cm² = 10⁴ µm² gesetzt; bei Flächen wird der Faktor quadriert, 1 cm² = 10⁸ µm².
 e Das ist die Zahl pro cm²; die Umrechnung auf µm² fehlt.
@@ -1530,16 +1530,16 @@ e Das ist die Zahl pro cm²; die Umrechnung auf µm² fehlt.
 #PL2
 I PL2-3fa433
 Y source:ai-checked
-Q Zwei kleine Kugeln (Punktladungen) tragen je +1 µC und sind 3 cm voneinander entfernt. Mit welcher Kraft stoßen sie sich ab? (k = 9 · 10⁹ N·m²/C²)
+Q Zwei kleine Kugeln (Punktladungen) tragen je +1 µC und sind 3 cm voneinander entfernt. Mit welcher Kraft stoßen sie sich ab? ($k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$)
 A 10⁻⁵ N
 B 10⁻³ N
 C 0,3 N
 D* 10 N
 E 10⁷ N
-L F = k·Q₁·Q₂/r² = 9 · 10⁹ N·m²/C² × 10⁻⁶ C × 10⁻⁶ C : (3 · 10⁻² m)² = 9 · 10⁻³ N·m² : (9 · 10⁻⁴ m²) = 10 N.
+L $F = k \cdot Q_1 \cdot Q_2/r^2 = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2 \times 10^{-6}\ \text{C} \times 10^{-6}\ \text{C} : (3 \cdot 10^{-2}\ \text{m})^2 = 9 \cdot 10^{-3}\ \text{N} \cdot \text{m}^2 : (9 \cdot 10^{-4}\ \text{m}^2) = 10\ \text{N}$.
 K 9e9*1e-6*1e-6/0.03**2 ~ 10
 a Hier wurde µC mit nC (10⁻⁹ C) verwechselt.
-b Hier wurde der Abstand in Zentimetern statt in Metern eingesetzt (r² = 9).
+b Hier wurde der Abstand in Zentimetern statt in Metern eingesetzt ($r^2 = 9$).
 c Hier wurde der Abstand nicht quadriert (9 · 10⁻³ : 0,03).
 e Hier wurde µC wie mC (10⁻³ C) behandelt.
 
@@ -1552,7 +1552,7 @@ B Der Gesamtstrom sinkt, weil der Gesamtwiderstand steigt.
 C Der Gesamtstrom steigt, der Strom durchs Laufband sinkt.
 D Der Gesamtstrom sinkt, der Strom durchs Laufband bleibt gleich.
 E* Der Gesamtstrom steigt, der Strom durchs Laufband bleibt gleich.
-L Die Geräte sind parallel geschaltet, jedes liegt an der vollen Netzspannung; der Strom durch jedes Gerät, I = U/R, ändert sich also nicht. Ein zusätzlicher Zweig senkt den Gesamtwiderstand, und nach der Knotenregel ist der Gesamtstrom die Summe der Zweigströme: Er steigt um den Strom des Ventilators.
+L Die Geräte sind parallel geschaltet, jedes liegt an der vollen Netzspannung; der Strom durch jedes Gerät, $I = U/R$, ändert sich also nicht. Ein zusätzlicher Zweig senkt den Gesamtwiderstand, und nach der Knotenregel ist der Gesamtstrom die Summe der Zweigströme: Er steigt um den Strom des Ventilators.
 a Das gälte für eine Quelle mit festem Strom; an fester Spannung kommt der Strom des neuen Zweigs hinzu.
 b Parallel geschaltete Widerstände verringern den Gesamtwiderstand; er steigt nur bei Reihenschaltung.
 c Jeder Zweig liegt an derselben Spannung, sein Strom hängt nur von seinem eigenen Widerstand ab.
@@ -1561,17 +1561,17 @@ d Der Gesamtstrom ist die Summe der Zweigströme und wächst mit jedem zusätzli
 #PL4
 I PL4-9ba260
 Y source:ai-checked
-Q Drei Widerstände R₁, R₂ und R₃ liegen in Reihe an einer Quelle mit 12 V. Ein idealer Spannungsmesser zeigt an R₁ eine Spannung von 3 V und an R₂ eine Spannung von 5 V; R₃ hat 20 Ω. Wie groß ist R₁?
+Q Drei Widerstände $R_1$, $R_2$ und $R_3$ liegen in Reihe an einer Quelle mit 12 V. Ein idealer Spannungsmesser zeigt an $R_1$ eine Spannung von 3 V und an $R_2$ eine Spannung von 5 V; $R_3$ hat 20 Ω. Wie groß ist $R_1$?
 A 5 Ω
 B 7,5 Ω
 C 12 Ω
 D* 15 Ω
 E 26,7 Ω
-L Maschenregel: Die Quellenspannung ist die Summe der Teilspannungen, also liegen an R₃ 12 V − 3 V − 5 V = 4 V. In Reihe fließt überall derselbe Strom: I = 4 V : 20 Ω = 0,2 A. Damit ist R₁ = 3 V : 0,2 A = 15 Ω.
+L Maschenregel: Die Quellenspannung ist die Summe der Teilspannungen, also liegen an $R_3$ 12 V − 3 V − 5 V = 4 V. In Reihe fließt überall derselbe Strom: $I = 4\ \text{V} : 20\ \Omega = 0{,}2\ \text{A}$. Damit ist $R_1 = 3\ \text{V} : 0{,}2\ \text{A} = 15\ \Omega$.
 K 3/((12-3-5)/20) ~ 15
-a Hier wurde die ganze Quellenspannung an R₃ gelegt (12 V : 20 Ω = 0,6 A); in Reihe teilt sich die Spannung auf alle drei Widerstände auf.
-b Hier wurde für R₃ die Summe der gemessenen Spannungen genommen (8 V : 20 Ω = 0,4 A); an R₃ liegt aber der Rest, 12 V − 8 V.
-c Hier wurde die Spannung an R₂ dem Widerstand R₃ zugeordnet (5 V : 20 Ω = 0,25 A).
+a Hier wurde die ganze Quellenspannung an $R_3$ gelegt (12 V : 20 Ω = 0,6 A); in Reihe teilt sich die Spannung auf alle drei Widerstände auf.
+b Hier wurde für $R_3$ die Summe der gemessenen Spannungen genommen (8 V : 20 Ω = 0,4 A); an $R_3$ liegt aber der Rest, 12 V − 8 V.
+c Hier wurde die Spannung an $R_2$ dem Widerstand $R_3$ zugeordnet (5 V : 20 Ω = 0,25 A).
 e Hier wurden die Spannungen umgekehrt zu den Widerständen angesetzt (20 Ω · 4 V : 3 V); in Reihe fällt am größeren Widerstand die größere Spannung ab.
 
 #PL5
@@ -1583,7 +1583,7 @@ B* 11,5 W
 C 23 W
 D 46 W
 E 92 W
-L P = U²/R. Bei gleichem Widerstand und halber Spannung sinkt die Leistung auf (½)² = ¼: 46 W : 4 = 11,5 W. Anschaulich: Mit der Spannung halbiert sich auch der Strom, und P = U·I.
+L $P = U^2/R$. Bei gleichem Widerstand und halber Spannung sinkt die Leistung auf (½)² = ¼: 46 W : 4 = 11,5 W. Anschaulich: Mit der Spannung halbiert sich auch der Strom, und $P = U \cdot I$.
 K 46/4 ~ 11.5
 a Hier wurde durch 8 geteilt, als ginge die Spannung mit der dritten Potenz ein.
 c Hier wurde die Leistung proportional zur Spannung angenommen; mit der Spannung halbiert sich aber auch der Strom.
@@ -1599,7 +1599,7 @@ B 40 s
 C* 168 s
 D 210 s
 E 336 s
-L Benötigte Wärme: Q = m·c·ΔT = 1 kg × 4,2 kJ/(kg·K) × 80 K = 336 kJ. Elektrische Arbeit W = P·t, also t = 336 kJ : 2 kW = 168 s, knapp 3 Minuten.
+L Benötigte Wärme: $Q = m \cdot c \cdot \Delta T = 1\ \text{kg} \times 4{,}2\ \text{kJ}/(\text{kg} \cdot \text{K}) \times 80\ \text{K} = 336\ \text{kJ}$. Elektrische Arbeit $W = P \cdot t$, also $t = 336\ \text{kJ} : 2\ \text{kW} = 168\ \text{s}$, knapp 3 Minuten.
 K 1*4.2*80/2 ~ 168
 a 336 kJ : 2000 W = 0,168 ks: Hier wurde das Ergebnis in Kilosekunden als Sekunden gelesen. Kilojoule durch Kilowatt ergibt Sekunden.
 b Hier fehlt die spezifische Wärmekapazität (80 : 2).
@@ -1615,7 +1615,7 @@ B* 30 mA
 C 300 mA
 D 1,15 A
 E 44 A
-L Beim idealen Transformator verhalten sich die Stromstärken umgekehrt wie die Windungszahlen: I₁ = I₂ · N₂/N₁ = 1,15 A × 60 : 2300 = 0,03 A = 30 mA. Probe über die Leistung: U₂ = 230 V × 60 : 2300 = 6 V, und 6 V × 1,15 A = 6,9 W = 230 V × 0,03 A.
+L Beim idealen Transformator verhalten sich die Stromstärken umgekehrt wie die Windungszahlen: $I_1 = I_2 \cdot N_2/N_1 = 1{,}15\ \text{A} \times 60 : 2300 = 0{,}03\ \text{A} = 30\ \text{mA}$. Probe über die Leistung: $U_2 = 230\ \text{V} \times 60 : 2300 = 6\ \text{V}$, und 6 V × 1,15 A = 6,9 W = 230 V × 0,03 A.
 K 1.15*60/2300*1000 ~ 30
 a Hier wurde die Sekundärleistung (6,9 W) durch die Windungszahl statt durch die Primärspannung geteilt (6,9 : 2300).
 c Hier wurden Windungszahl und Spannung vermischt (1,15 A × 60 : 230).
@@ -1631,7 +1631,7 @@ B 400 Hz; 20 V
 C 40 Hz; 10 V
 D 0,4 Hz; 10 V
 E 400 Hz; 7,1 V
-L f = 1/T = 1 : 0,0025 s = 400 Hz. U_eff = Û : √2 = 14,1 V : 1,41 = 10 V.
+L $f = 1/T = 1 : 0{,}0025\ \text{s} = 400\ \text{Hz}$. $U_{\text{eff}} = \hat{U} : \sqrt{2} = 14{,}1\ \text{V} : 1{,}41 = 10\ \text{V}$.
 K 1/0.0025 ~ 400
 b Hier wurde mit √2 multipliziert statt geteilt; der Effektivwert ist kleiner als der Scheitelwert.
 c Hier wurden Millisekunden mit 10⁻² s statt 10⁻³ s umgerechnet.

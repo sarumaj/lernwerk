@@ -481,7 +481,7 @@ T Basis | die Zahl, die potenziert wird
 T Exponent | die Hochzahl
 T Negative Hochzahl | a⁻ⁿ ist der Kehrwert von aⁿ, also 1/aⁿ (a ≠ 0)
 T Wissenschaftliche Schreibweise | Zahl als Vorzahl zwischen 1 und 10 mal einer Zehnerpotenz, z. B. 4,2 · 10⁻³
-T n-te Wurzel | die Potenz mit der Hochzahl 1/n; die Quadratwurzel ist a^½
+T n-te Wurzel | die Potenz mit der Hochzahl 1/n; die Quadratwurzel ist $a^{1/2}$
 > **Beispiel 1 (leicht): Hochzahl null und negative Hochzahlen.** Berechne $2^{-2} \cdot 2^{5}$, $7^0 + 10^{-1}$ und $\dfrac{3}{10^{-2}}$.
 + 1. Gleiche Basis: Hochzahlen addieren, −2 + 5 = 3, also $2^3 = 8$. Probe: $\dfrac{1}{4} \cdot 32 = 8$.
 + 2. $7^0 = 1$ und $10^{-1} = 0{,}1$, zusammen 1,1.
