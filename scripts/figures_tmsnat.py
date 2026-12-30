@@ -1138,7 +1138,7 @@ py = lambda p: 290 - p / 25 * 200
 b += [axes(90, 290, 330, 80, 'Klinik', 'Anteil mit Komplikation', 60), txt(210, 40, 'Anteil in %', size=15, bold=True)]
 for p in (0, 5, 10, 15, 20, 25): b += [line(90, py(p), 330, py(p), GRY, 1, '3 4'), txt(82, py(p) + 5, str(p), 'end', 12)]
 cy = lambda n: 290 - n / 150 * 200
-b += [axes(520, 290, 760, 80, 'Klinik', 'Zahl der Komplikationen', 60), txt(640, 40, 'Anzahl', size=15, bold=True)]
+b += [axes(520, 290, 760, 80, 'Klinik', 'Zahl der Betroffenen', 60), txt(640, 40, 'Anzahl', size=15, bold=True)]
 for n in (0, 50, 100, 150): b += [line(520, cy(n), 760, cy(n), GRY, 1, '3 4'), txt(512, cy(n) + 5, str(n), 'end', 12)]
 for k, (name, total, p, col) in enumerate(data):
     x = 130 + k * 110; n = total * p // 100

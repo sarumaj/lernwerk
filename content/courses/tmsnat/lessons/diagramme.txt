@@ -2,17 +2,17 @@
 Z Du kannst an einem Diagramm in fester Reihenfolge Titel, Achsen, Einheiten, Skala und Legende erfassen.
 Z Du kannst lineare und logarithmische Achsen unterscheiden und Werte richtig ablesen.
 Z Du kannst erkennen, wann die Form eines Diagramms (abgeschnittene Achse, zwei y-Achsen, verschiedene Skalen) einen falschen Eindruck erzeugt.
-E In der Aufgabengruppe „Diagramme und Tabellen“ bekommst du eine Grafik oder Tabelle und sollst entscheiden, welche Aussage sich daraus ableiten lässt. Fachwissen brauchst du kaum. Fast alle Fehler entstehen, weil Achsen, Einheiten oder die Legende übersehen werden. Deshalb gibt es eine feste Lesereihenfolge. Sie kostet beim ersten Diagramm 20 bis 30 Sekunden und spart danach Zeit, weil du jede Option nur noch an der richtigen Stelle nachschlagen musst.
+E In der Aufgabengruppe „Diagramme und Tabellen“ bekommst du eine Grafik oder Tabelle und sollst entscheiden, welche Aussage sich daraus ableiten lässt. Fachwissen brauchst du kaum. Viele Fehler entstehen, weil Achsen, Einheiten oder die Legende übersehen werden. Deshalb gibt es eine feste Lesereihenfolge. Sie kostet beim ersten Diagramm 20 bis 30 Sekunden und spart danach Zeit, weil du jede Option nur noch an der richtigen Stelle nachschlagen musst.
 = Die Lesereihenfolge
 - 1. Was wird gezeigt? Titel und Bildunterschrift lesen; oft steht dort die wichtigste Einschränkung („Mittelwerte“, „nur Frauen“, „je 100 000 Einwohner“)
 - 2. Achsen: Welche Größe steht waagerecht (x), welche senkrecht (y)? Meist steht die Größe, die man einstellt (Zeit, Dosis), auf der x-Achse und die gemessene auf der y-Achse
 - 3. Einheiten: Prozent oder absolute Zahl? Pro Tag, pro Jahr, pro 100 000? Wer hier falsch liest, rechnet danach richtig mit den falschen Zahlen
-- 4. Skala: Wo beginnt die Achse, wie groß ist ein Teilstrich? Zwei Beschriftungen ansehen und durch die Zahl der Teilstriche dazwischen teilen
+- 4. Skala: Wo beginnt die Achse, wie groß ist ein Teilstrich? Die Differenz zweier Beschriftungen durch die Zahl der Zwischenräume dazwischen teilen
 - 5. Legende: Welche Linie oder Säule steht für welche Gruppe?
 - Erst danach die Frage lesen und die Optionen einzeln prüfen
 = Skalen
 - Lineare Achse: gleiche Abstände bedeuten gleiche Differenzen
-- Logarithmische Achse: gleiche Abstände bedeuten gleiche Faktoren (1, 10, 100, 1000); eine Gerade bedeutet dort exponentielles Wachstum
+- Logarithmische Achse: gleiche Abstände bedeuten gleiche Faktoren (1, 10, 100, 1000); bei linearer x-Achse bedeutet eine steigende Gerade dort exponentielles Wachstum, eine fallende exponentiellen Zerfall
 - Abgeschnittene Achse: Beginnt die y-Achse nicht bei null, wirken kleine Unterschiede groß. Höhen von Säulen darf man dann nicht als Verhältnis vergleichen, nur die abgelesenen Werte
 - Zwei y-Achsen: Jede Kurve gehört zu einer Achse; die Zuordnung steht in der Legende. Ein Schnittpunkt zweier Kurven mit verschiedenen Achsen bedeutet nicht, dass die Werte gleich sind
 B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläufe, Säulendiagramm für Vergleiche, Streudiagramm für Zusammenhänge.
@@ -22,9 +22,9 @@ B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläu
 - Gestapelte Säulen: Die Teile ergeben zusammen das Ganze; abzulesen ist die Höhe des Abschnitts, nicht seine Oberkante
 - Streudiagramm: Jeder Punkt ist eine Messung; zeigt Zusammenhänge zwischen zwei Größen
 = Logarithmische Achsen ablesen
-- Die beschrifteten Linien sind Zehnerpotenzen (1, 10, 100 …); der Abschnitt zwischen zwei davon heißt Dekade
+- Meist sind die beschrifteten Linien Zehnerpotenzen (1, 10, 100 …); der Abschnitt zwischen zwei davon heißt Dekade
 - Die Hilfslinien einer Dekade stehen für das 2-, 3- … 9-Fache des unteren Werts und rücken nach oben zusammen
-- Die Mitte der Dekade zwischen 100 und 1000 liegt bei etwa 316, nicht bei 550; ein Drittel der Dekade über 100 liegt bei etwa 200 (lg 2 ≈ 0,3)
+- Die Mitte der Dekade zwischen 100 und 1000 liegt bei etwa 316, nicht bei 550; drei Zehntel der Dekade über 100 liegen bei 200 (lg 2 ≈ 0,3)
 - Gleich steile Linien bedeuten gleiche Faktoren; wie viel absolut hinzukommt, zeigen erst die abgelesenen Werte
 - Warum man so etwas zeichnet: Werte über mehrere Zehnerpotenzen (Bakterienzahlen, Viruslast, Konzentrationen) würden auf einer linearen Achse am Anfang alle auf der Null kleben
 B logachse.svg | Dieselben Werte (je Stunde zehnmal so viele Zellen) auf einer linearen und auf einer logarithmischen Achse. Links scheint am Anfang nichts zu geschehen, rechts liegt alles auf einer Geraden.
@@ -34,12 +34,12 @@ B logachse.svg | Dieselben Werte (je Stunde zehnmal so viele Zellen) auf einer l
 - Werte verbinden: in der einen Teilabbildung den x-Wert suchen, in der anderen beim selben x-Wert ablesen
 = Besondere Diagramme
 - Phasendiagramme, Bereichsdiagramme oder Druck-Volumen-Schleifen werden in der Aufgabe erklärt; die Erklärung zuerst genau lesen
-- Im Phasendiagramm steht jede Fläche für einen Zustand; konstanter Druck ist ein waagerechter, konstante Temperatur ein senkrechter Weg
+- Im Phasendiagramm steht jede Fläche für einen Zustand; steht die Temperatur auf der x- und der Druck auf der y-Achse, ist konstanter Druck ein waagerechter, konstante Temperatur ein senkrechter Weg
 - Jedes Überschreiten einer Grenzlinie ist ein Wechsel; welche Linien der Weg kreuzt und in welcher Reihenfolge, entscheidet die Antwort
 = Zusammenhänge und was der TMS fragt
 - Die Lesereihenfolge ist die Grundlage aller anderen Lektionen dieses Moduls: Steigungen (DT2), Tabellen (DT3), Anteile und Risiken (DT4) und die Frage, was ableitbar ist (DT5)
 - Logarithmische Achsen kennst du aus Mathematik (Exponentialfunktion, Logarithmus) und Chemie (pH-Wert, eine Einheit = Faktor 10)
-- Typische Aufgaben: einen Wert richtig ablesen, zwei Werte vergleichen (Differenz oder Faktor), einen Faktor auf einer log-Achse bestimmen, eine Säule einer gestapelten Säule ablesen, die richtige Kurve über die Legende zuordnen
+- Typische Aufgaben: einen Wert richtig ablesen, zwei Werte vergleichen (Differenz oder Faktor), einen Faktor auf einer log-Achse bestimmen, einen Abschnitt einer gestapelten Säule ablesen, die richtige Kurve über die Legende zuordnen
 T Abszisse | waagerechte Achse (x-Achse)
 T Ordinate | senkrechte Achse (y-Achse)
 T Legende | Erklärung der Linien, Farben und Symbole
@@ -59,18 +59,18 @@ T Dekade | Abschnitt einer logarithmischen Achse zwischen zwei Zehnerpotenzen, a
 +
 + **Beispiel 3: Zwei y-Achsen.** Ein Diagramm zeigt über 12 Monate die Zahl der Grippefälle einer Region (linke Achse, 0 bis 2000 Fälle) und die mittlere Tagestemperatur (rechte Achse, −5 bis 25 °C). Im Oktober kreuzen sich die beiden Kurven. Prüfe die Aussage „Im Oktober war die Zahl der Fälle gleich der Temperatur.“
 + 1. Legende lesen: Die Fallzahl gehört zur linken, die Temperatur zur rechten Achse.
-+ 2. Der Schnittpunkt ist nur ein Ort auf dem Papier; dort gilt etwa „500 Fälle“ auf der linken und „12 °C“ auf der rechten Achse.
++ 2. Der Schnittpunkt ist nur ein Ort auf dem Papier; dort gilt etwa „500 Fälle“ auf der linken Achse (ein Viertel der Höhe) und „2,5 °C“ auf der rechten (−5 + 30 : 4).
 + 3. Fälle und Grad Celsius haben verschiedene Einheiten und lassen sich nicht gleichsetzen. Die Aussage ist sinnlos und damit nicht ableitbar.
-+ 4. Ableitbar wäre dagegen etwa: „Die Fallzahl stieg in den Monaten, in denen die Temperatur sank.“ Ob die Kälte die Ursache ist, zeigt das Diagramm nicht.
++ 4. Ableitbar sind nur Aussagen über die getrennt abgelesenen Verläufe, etwa ob die Fallzahl in den Monaten stieg, in denen die Temperatur sank. Ob die Kälte die Ursache ist, zeigt das Diagramm nicht.
 ! Merke: Erst Achsen, Einheiten und Legende, dann die Frage. Auf der log-Achse bedeuten gleiche Abstände gleiche Faktoren.
 ? - Prozentwerte und absolute Zahlen verwechseln: Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Gruppe größer ist.
 + - Bei abgeschnittener Achse die Säulenhöhen als Verhältnis lesen statt die Werte abzulesen.
 + - Auf einer logarithmischen Achse zwischen zwei Hilfslinien linear schätzen: Die Mitte zwischen 10 und 100 ist etwa 32, nicht 55.
-F Was bedeutet eine Gerade in einem Diagramm mit logarithmischer y-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.
+F Was bedeutet eine Gerade in einem Diagramm mit logarithmischer y-Achse und linearer x-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.
 F Worauf musst du achten, wenn die y-Achse bei 80 statt bei 0 beginnt? | Die Unterschiede zwischen den Säulen wirken größer, als sie sind; man muss die Werte ablesen statt die Höhen vergleichen.
 F Wie liest man in einer gestapelten Säule den Wert des oberen Abschnitts ab? | Oberkante minus Unterkante des Abschnitts.
 F Ein Punkt liegt auf einer log-Achse zwei Dekaden über einem anderen. Wievielmal so groß ist sein Wert? | 100-mal (10 · 10).
-F Zwei Kurven mit verschiedenen y-Achsen kreuzen sich. Sind ihre Werte dort gleich? | Nein; jede Kurve wird an ihrer eigenen Achse abgelesen, der Schnittpunkt hat keine Bedeutung für die Werte.
+F Zwei Kurven mit verschiedenen y-Achsen kreuzen sich. Sind ihre Werte dort gleich? | Das zeigt der Schnittpunkt nicht; jede Kurve wird an ihrer eigenen Achse abgelesen.
 
 #DT2
 Z Du kannst Steigung, Maximum, Plateau und Schnittpunkt einer Kurve bestimmen und deuten.
@@ -79,26 +79,26 @@ Z Du kannst aus einem Diagramm einer Rate (pro Zeit) die Gesamtmenge bestimmen.
 E Kurven erzählen einen Verlauf: Etwas steigt, erreicht einen Höchstwert, fällt ab. Viele Aufgaben fragen nicht nach einem einzelnen Wert, sondern nach diesem Verlauf: Wann ist der Anstieg am steilsten? Wo kreuzen sich zwei Kurven? Ab wann ändert sich nichts mehr? Wer die Form einer Kurve in Worte fassen kann, beantwortet solche Fragen oft ohne eine einzige Rechnung.
 = Die Form einer Kurve
 - Steigung: Änderung von y geteilt durch Änderung von x; steil bedeutet schnelle Änderung. Die Steigung hat eine Einheit, zum Beispiel mmol/l pro Minute
-- Maximum und Minimum: höchster und tiefster Punkt; dort ist die Steigung null
+- Maximum und Minimum: höchster und tiefster Punkt; liegt er innerhalb einer glatten Kurve, ist die Steigung dort null (am Rand des Diagramms nicht unbedingt)
 - Plateau: Die Kurve verläuft waagerecht, die Größe ändert sich nicht mehr (Sättigung)
 - Schnittpunkt zweier Kurven: Beide Größen sind dort gleich groß (wenn beide an derselben Achse abgelesen werden)
-- Wendepunkt: Der Anstieg ist dort am steilsten und flacht danach ab (S-Kurve)
-- Hoch ist nicht dasselbe wie steil: Am Maximum ist der Wert am größten, die Steigung aber null
+- Wendepunkt: Die Krümmung wechselt; bei einer steigenden S-Kurve ist der Anstieg dort am steilsten und flacht danach ab
+- Hoch ist nicht dasselbe wie steil: Am Maximum ist der Wert am größten, die Steigung aber null oder klein
 = Rechnen mit abgelesenen Werten
 - Änderungsrate = (y₂ − y₁) : (x₂ − x₁), Einheit beachten (z. B. mmol/l pro Minute)
-- Prozentuale Änderung = (neu − alt) : alt
-- Fläche unter einer Kurve: Rate über die Zeit ergibt eine Menge (z. B. l/min über Minuten ergibt Liter). Bei Säulen „pro Stunde“ addiert man einfach die Säulen
-- Zeigt das Diagramm die Änderung pro Zeitabschnitt (Zuwachs je Monat), dann ist der Bestand am größten, solange die Änderung positiv ist, also am Ende des letzten Abschnitts mit Zuwachs, nicht beim höchsten Zuwachs
+- Prozentuale Änderung = (neu − alt) : alt × 100 %
+- Fläche unter einer Kurve: Rate über die Zeit ergibt eine Menge (z. B. l/min über Minuten ergibt Liter). Zeigt jede Säule die Menge pro Stunde für genau eine Stunde, addiert man die Säulen; sonst jede Rate mit ihrer Dauer malnehmen
+- Zeigt das Diagramm die Änderung pro Zeitabschnitt (Zuwachs je Monat), dann die Änderungen fortlaufend zum Anfangsbestand addieren: Der höchste Bestand ist der größte Wert dieser laufenden Summe; er liegt am Ende eines Abschnitts mit Zuwachs, nicht beim höchsten Zuwachs
 - Zwischen zwei Messpunkten ist der Verlauf nicht gemessen; Aussagen über Zwischenwerte sind nur Näherungen
 = Typische Kurven in der Medizin
-- Sättigungskurve: steigt erst steil, dann flach (Enzymkinetik, Sauerstoffbindung)
-- Dosis-Wirkungs-Kurve: S-förmig; die Dosis mit halbmaximaler Wirkung kennzeichnet die Wirkstärke
+- Sättigungskurve: steigt erst steil, dann flach (Enzymkinetik, Sauerstoffbindung am Myoglobin); die Sauerstoffbindungskurve des Hämoglobins ist dagegen S-förmig
+- Dosis-Wirkungs-Kurve: bei logarithmischer Dosisachse meist S-förmig; die Dosis mit halbmaximaler Wirkung kennzeichnet die Wirkstärke
 - Abklingkurve: exponentieller Abfall mit konstanter Halbwertszeit
 - Laktatkurve: bleibt bei steigender Belastung zunächst flach und steigt dann steil an
-- Konzentrations-Zeit-Kurve eines Medikaments: steigt nach der Einnahme an (Aufnahme überwiegt), erreicht ein Maximum (Aufnahme und Abbau gleich schnell) und fällt dann ab (Abbau überwiegt)
+- Konzentrations-Zeit-Kurve eines Medikaments: steigt nach der Einnahme an (Aufnahme überwiegt), erreicht ein Maximum (Aufnahme und Elimination gleich schnell) und fällt dann ab (Elimination überwiegt)
 = Zusammenhänge und was der TMS fragt
-- Steigung und Fläche sind die beiden Grundideen der Analysis; in der Physik sind sie Geschwindigkeit (Steigung im Weg-Zeit-Diagramm) und Weg (Fläche im Geschwindigkeit-Zeit-Diagramm)
-- In der Biologie begegnen dir Sättigungskurven bei Enzymen und beim Hämoglobin, in der Chemie die Reaktionsgeschwindigkeit
+- Steigung und Fläche sind die beiden Grundideen der Analysis; in der Physik sind sie Geschwindigkeit (Steigung im Weg-Zeit-Diagramm) und Weg (Fläche im Geschwindigkeit-Zeit-Diagramm, bei positiver Geschwindigkeit)
+- In der Biologie begegnen dir Sättigungskurven bei Enzymen und beim Hämoglobin (dort S-förmig), in der Chemie die Reaktionsgeschwindigkeit
 - Typische Aufgaben: den Abschnitt mit dem stärksten Anstieg finden, eine Rate aus zwei Punkten berechnen, eine Gesamtmenge aus einer Rate bestimmen, eine Aussage über das Plateau oder das Maximum prüfen
 T Steigung | Maß dafür, wie stark sich y ändert, wenn x um eine Einheit wächst
 T Plateau | Bereich, in dem die Kurve waagerecht verläuft
@@ -119,14 +119,14 @@ T Änderungsrate | Änderung einer Größe geteilt durch die Änderung der ander
 +
 + **Beispiel 3: Aussagen I–III zu einer Sättigungskurve.** Ein Diagramm zeigt die Aufnahmerate eines Stoffes in Zellen bei steigender Konzentration außen: bei 1 mmol/l 20, bei 2 mmol/l 35, bei 4 mmol/l 50, bei 8 mmol/l 58, bei 16 mmol/l 60 (in nmol pro Minute). Welche Aussagen sind ableitbar? I: Eine Verdopplung der Konzentration verdoppelt immer die Rate. II: Zwischen 8 und 16 mmol/l ändert sich die Rate kaum. III: Bei 32 mmol/l beträgt die Rate 60.
 + 1. I: Von 1 auf 2 mmol/l steigt die Rate von 20 auf 35, also nicht auf das Doppelte. Ein Gegenbeispiel genügt: widerlegt.
-+ 2. II: 58 → 60, nur 2 nmol/min mehr bei doppelter Konzentration: ableitbar (Plateau, Sättigung).
++ 2. II: 58 → 60, nur 2 nmol/min mehr bei doppelter Konzentration: ableitbar (die Kurve flacht stark ab und nähert sich einer Sättigung).
 + 3. III: 32 mmol/l liegt außerhalb des gemessenen Bereichs. Plausibel, aber eine Extrapolation: nicht ableitbar.
 + 4. Ergebnis: nur II.
 ! Merke: Fragen nach „am schnellsten“ meinen die größte Steigung, nicht den höchsten Wert. Rate mal Zeit ergibt eine Menge.
-? - Den höchsten Wert für den stärksten Anstieg halten; am Maximum ist die Steigung null.
+? - Den höchsten Wert für den stärksten Anstieg halten; an einem Maximum innerhalb der Kurve ist die Steigung null.
 + - Über den gemessenen Bereich hinaus Aussagen treffen, auch wenn die Kurve klar in eine Richtung zeigt.
 + - Abschnitte verschiedener Länge nur nach ihrer Differenz vergleichen; erst durch die Länge des Abschnitts teilen.
-F Wo steigt eine Größe am schnellsten? | Dort, wo die Kurve am steilsten ist.
+F Wo steigt eine Größe am schnellsten? | Wo die Änderung pro x-Einheit am größten ist; bei gleichmäßig eingeteilten Achsen dort, wo die Kurve am steilsten ist.
 F Eine Kurve steigt in 4 Minuten von 60 auf 100. Wie groß ist die mittlere Änderungsrate? | 10 pro Minute.
 F Was bedeutet der Schnittpunkt der Kurven zweier Gruppen? | Bei diesem x-Wert haben beide Gruppen denselben y-Wert.
 F Eine Pumpe fördert 3 Stunden lang 2 l/h und dann 1 Stunde lang 4 l/h. Wie viel hat sie gefördert? | 3 · 2 + 1 · 4 = 10 l.
@@ -136,7 +136,7 @@ F Was zeigt ein Plateau in einer Sättigungskurve? | Dass eine weitere Erhöhung
 Z Du kannst eine Tabelle über Kopfzeile, Vorspalte und Fußnoten erschließen.
 Z Du kannst Zeilen und Spalten gezielt vergleichen, ohne die ganze Tabelle durchzurechnen.
 Z Du kannst Werte einer Tabelle auf eine gemeinsame Bezugsgröße bringen, bevor du sie vergleichst.
-E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur die Zellen zu lesen, die eine Aussage betrifft. Wer jede Option der Reihe nach an der Tabelle prüft, ist schneller als jemand, der erst die ganze Tabelle verstehen will. Anders als ein Diagramm zeigt eine Tabelle die Werte genau; dafür sieht man Trends nicht auf einen Blick und muss sie sich aus wenigen Zellen erschließen.
+E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur die Zellen zu lesen, die eine Aussage betrifft. Wer jede Option der Reihe nach an der Tabelle prüft, ist schneller als jemand, der erst die ganze Tabelle verstehen will. Anders als ein Diagramm zeigt eine Tabelle die Zahlenwerte direkt, wenn auch oft gerundet; dafür sieht man Trends nicht auf einen Blick und muss sie sich aus wenigen Zellen erschließen.
 = Aufbau erfassen
 - Kopfzeile: Was steht in den Spalten, in welcher Einheit?
 - Vorspalte: Welche Gruppen oder Zeitpunkte stehen in den Zeilen?
@@ -151,7 +151,7 @@ E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur 
 - Fragt die Aufgabe nach einem Wert „je“ etwas (je Person, je 100 kcal, je Stunde), muss man zuerst dividieren: Die größte absolute Zahl ist dann oft nicht die Antwort
 = Rechnen mit Tabellenwerten
 - Differenzen und Verhältnisse überschlagen; meist genügt die Größenordnung
-- Prozentangaben beziehen sich auf die Zeilen- oder die Spaltensumme: vorher klären, auf welche
+- Prozentangaben beziehen sich auf eine Zeilen-, Spalten- oder Gesamtsumme oder einen anderen Ausgangswert: vorher klären, auf welche
 - Mittelwerte verschieden großer Gruppen nicht einfach mitteln; über die Summen rechnen
 - Vierfeldertafel: zwei Merkmale mit je zwei Ausprägungen, dazu die Randsummen. Jede Frage „Anteil der A unter den B“ teilt eine Zelle durch die Randsumme von B
 = Zusammenhänge und was der TMS fragt
@@ -168,11 +168,11 @@ T Vierfeldertafel | Tabelle für zwei Merkmale mit je zwei Ausprägungen und ihr
 + 2. Anteilig: 30 : 120 = 1/4 = 25 %; 40 : 200 = 1/5 = 20 %.
 + 3. Absolut sind es mehr Männer, anteilig mehr Frauen. Welche Antwort richtig ist, hängt davon ab, ob die Frage nach der Zahl oder nach dem Anteil fragt.
 +
-+ **Beispiel 2: Wert je Einheit.** Eine Tabelle nennt für drei Stationen eines Krankenhauses im Monat die Zahl der Stürze und die Zahl der Pflegetage: Station 1: 12 Stürze, 3000 Pflegetage; Station 2: 9 Stürze, 1500 Pflegetage; Station 3: 15 Stürze, 5000 Pflegetage. Wo ist das Sturzrisiko je 1000 Pflegetage am höchsten?
++ **Beispiel 2: Wert je Einheit.** Eine Tabelle nennt für drei Stationen eines Krankenhauses im Monat die Zahl der Stürze und die Zahl der Pflegetage: Station 1: 12 Stürze, 3000 Pflegetage; Station 2: 9 Stürze, 1500 Pflegetage; Station 3: 15 Stürze, 5000 Pflegetage. Wo ist die Sturzrate je 1000 Pflegetage am höchsten?
 + 1. Bezugsgröße festlegen: je 1000 Pflegetage.
 + 2. Station 1: 12 : 3 = 4; Station 2: 9 : 1,5 = 6; Station 3: 15 : 5 = 3.
 + 3. Am höchsten ist es auf Station 2, obwohl sie die wenigsten Stürze hat.
-+ 4. Die Station mit den meisten Stürzen (Station 3) hat sogar das niedrigste Risiko.
++ 4. Die Station mit den meisten Stürzen (Station 3) hat sogar die niedrigste Rate.
 +
 + **Beispiel 3: Aussagen I–III zu einer Vierfeldertafel.** Von 400 Beschäftigten einer Firma arbeiten 160 im Schichtdienst. Von diesen klagen 64 über Schlafstörungen, von den 240 anderen 48. Welche Aussagen sind ableitbar? I: Die Mehrheit der Personen mit Schlafstörungen arbeitet im Schichtdienst. II: 40 % der Schichtarbeitenden haben Schlafstörungen. III: Schichtdienst verursacht Schlafstörungen.
 + 1. Randsumme der Personen mit Schlafstörungen: 64 + 48 = 112.
@@ -198,18 +198,18 @@ E Die meisten Rechenfragen zu Diagrammen und Tabellen laufen auf dasselbe hinaus
 = Anteile und Raten
 - Anteil = Teil : Ganzes; in Prozent mal 100
 - Rate = Ereignisse pro Personenzahl und Zeit, z. B. Fälle pro 100 000 Einwohner pro Jahr
-- Inzidenz: neue Fälle in einem Zeitraum; Prävalenz: alle Fälle zu einem Zeitpunkt
+- Inzidenz: Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung; Prävalenz: Anteil der Erkrankten zu einem Zeitpunkt
 - Vergleichbar sind nur Werte mit derselben Bezugsgröße
 - Aus einer Rate wird eine erwartete Anzahl, indem man mit der Bezugsgröße malnimmt: 3 Verletzungen je 1000 Stunden bei 2000 Stunden ergeben 6 Verletzungen
 = Risiken vergleichen
-- Absolutes Risiko: Anteil der Betroffenen in einer Gruppe
+- Absolutes Risiko: Anteil einer Gruppe, bei dem das Ereignis in einem festgelegten Zeitraum eintritt
 - Absolute Risikodifferenz: Risiko der einen minus Risiko der anderen Gruppe (in Prozentpunkten)
 - Relatives Risiko: Risiko der einen geteilt durch Risiko der anderen Gruppe
 - Relative Risikosenkung: Differenz geteilt durch das Ausgangsrisiko
-- Zahl der nötigen Behandlungen = 1 : absolute Risikodifferenz
+- Zahl der nötigen Behandlungen = 1 : absolute Risikosenkung (als Dezimalzahl, Risiko ohne minus Risiko mit Behandlung), auf eine ganze Zahl aufgerundet
 - Warum beides wichtig ist: Die relative Angabe sagt, wie stark eine Maßnahme wirkt, die absolute, wie viele Menschen tatsächlich etwas davon haben
 = Veränderungen
-- Zunahme in Prozent = (neu − alt) : alt; in Prozentpunkten = neu − alt
+- Zunahme in Prozent = (neu − alt) : alt × 100 %; in Prozentpunkten = neuer minus alter Prozentwert
 - Index: Ein Ausgangswert wird gleich 100 gesetzt, alle anderen Werte werden darauf bezogen. Ein Index von 130 bedeutet +30 % gegenüber dem Ausgangsjahr; von 120 auf 150 sind es aber +25 %, nicht +30 %
 - Verdopplung entspricht +100 %, Halbierung −50 %
 - Ein Plus und ein gleich großes Minus heben sich nicht auf: +50 % und dann −50 % ergeben 100 → 150 → 75
@@ -218,7 +218,7 @@ E Die meisten Rechenfragen zu Diagrammen und Tabellen laufen auf dasselbe hinaus
 - 100-%-Säulen sind alle gleich hoch; sie zeigen nur Anteile, keine Anzahlen
 - Absolute Werte daraus: Anteil × Gesamtmenge, die dann an anderer Stelle angegeben sein muss
 - Ein größerer Anteil kann eine kleinere Menge sein, wenn das Ganze kleiner ist
-B anteilanzahl.svg | Klinik A hat den größeren Anteil an Komplikationen, Klinik B die größere Zahl, weil sie mehr Patientinnen und Patienten behandelt.
+B anteilanzahl.svg | Klinik A hat den größeren Anteil an Behandelten mit Komplikation, Klinik B die größere Zahl Betroffener, weil sie mehr Patientinnen und Patienten behandelt.
 = Zusammenhänge und was der TMS fragt
 - Prozentrechnung und Dreisatz aus der Mathematik sind das Werkzeug; neu ist hier nur die Frage „Prozent wovon?“
 - Relative und absolute Risiken begegnen dir auch in medizinischen Texten (Modul Medizinisch-naturwissenschaftliches Grundverständnis)
@@ -231,16 +231,16 @@ T Index | auf einen Ausgangswert von 100 bezogene Zahl
 > **Beispiel 1: Relative und absolute Senkung.** Ohne Behandlung erkranken 4 von 100, mit Behandlung 2 von 100. Wie groß sind relative Risikosenkung, absolute Risikodifferenz und die Zahl der nötigen Behandlungen?
 + 1. Absolute Risikodifferenz: 4 % − 2 % = 2 Prozentpunkte.
 + 2. Relative Risikosenkung: 2 : 4 = 50 %.
-+ 3. Zahl der nötigen Behandlungen: 1 : 0,02 = 50. Es müssen 50 Personen behandelt werden, damit eine davon profitiert.
++ 3. Zahl der nötigen Behandlungen: 1 : 0,02 = 50. Rechnerisch muss man im Mittel 50 Personen behandeln, um eine Erkrankung zu verhindern.
 + 4. Läge das Ausgangsrisiko nur bei 4 von 10 000 und sänke auf 2 von 10 000, bliebe die relative Senkung 50 %, die Zahl der nötigen Behandlungen wäre aber 5000.
 +
-+ **Beispiel 2: Index umrechnen.** Ein Diagramm zeigt die Zahl der Arztbesuche einer Praxis als Index (2020 = 100): 2021: 110, 2022: 125, 2023: 150. Um wie viel Prozent stiegen die Besuche von 2022 bis 2023?
++ **Beispiel 2: Index umrechnen.** Ein Diagramm zeigt die Zahl der Arztbesuche einer Praxis als Index (2020 = 100): 2021: 110, 2022: 120, 2023: 138. Um wie viel Prozent stiegen die Besuche von 2022 bis 2023?
 + 1. Der Index bezieht sich auf 2020, die Frage aber auf 2022.
-+ 2. (150 − 125) : 125 = 25 : 125 = 1/5 = 20 %.
-+ 3. Die Differenz von 25 Indexpunkten bedeutet nur gegenüber 2020 25 %; gegenüber 2022 sind es 20 %.
++ 2. (138 − 120) : 120 = 18 : 120 = 0,15 = 15 %.
++ 3. Die Differenz von 18 Indexpunkten bedeutet nur gegenüber 2020 18 %; gegenüber 2022 sind es 15 %.
 +
-+ **Beispiel 3: Anteil und Anzahl (die Abbildung).** In Klinik A hatten 20 % von 400 Behandelten eine Komplikation, in Klinik B 12 % von 1000. Wo gab es mehr Komplikationen, und um wie viel Prozent ist der Anteil in B niedriger als in A?
-+ 1. Anzahlen: A: 0,2 · 400 = 80; B: 0,12 · 1000 = 120. In B gab es mehr Komplikationen.
++ **Beispiel 3: Anteil und Anzahl (die Abbildung).** In Klinik A hatten 20 % von 400 Behandelten eine Komplikation, in Klinik B 12 % von 1000. Wo hatten mehr Behandelte eine Komplikation, und um wie viel Prozent ist der Anteil in B niedriger als in A?
++ 1. Anzahlen: A: 0,2 · 400 = 80; B: 0,12 · 1000 = 120. In B waren mehr Behandelte betroffen.
 + 2. Differenz der Anteile: 20 % − 12 % = 8 Prozentpunkte.
 + 3. Relativ: 8 : 20 = 0,4, der Anteil ist in B um 40 % niedriger.
 + 4. Die drei Antworten (120 gegen 80, 8 Prozentpunkte, 40 %) beschreiben dieselben Daten; die Frage entscheidet, welche gemeint ist.
@@ -255,7 +255,7 @@ T Index | auf einen Ausgangswert von 100 bezogene Zahl
 F In einer Stadt mit 200 000 Einwohnern gibt es 50 neue Fälle im Jahr. Wie groß ist die Inzidenz pro 100 000? | 25 pro 100 000 pro Jahr.
 F Ein Anteil steigt von 10 % auf 15 %. Wie groß ist die Zunahme? | 5 Prozentpunkte oder 50 %.
 F Risiko 6 % gegen 2 %. Wie groß ist das relative Risiko? | 3.
-F Die absolute Risikodifferenz beträgt 5 Prozentpunkte. Wie viele müssen behandelt werden, damit eine Person profitiert? | 1 : 0,05 = 20.
+F Die absolute Risikodifferenz beträgt 5 Prozentpunkte. Wie viele müssen behandelt werden, damit rechnerisch eine Person profitiert? | 1 : 0,05 = 20.
 F Ein Wert steigt um 50 % und fällt dann um 50 %. Wo liegt er am Ende? | Bei 75 % des Ausgangswerts (100 → 150 → 75).
 
 #DT5
@@ -267,7 +267,7 @@ E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?“ Gem
 - Ableitbar: Die Aussage lässt sich an den gezeigten Werten direkt belegen
 - Widerlegt: Die gezeigten Werte sagen das Gegenteil
 - Nicht ableitbar: Die Daten sagen dazu nichts, auch wenn die Aussage in Wirklichkeit stimmen mag
-- Richtig ist nur, was ableitbar ist
+- Welche Sorte gesucht ist, sagt die Frage: meist die ableitbare, manchmal die widerlegte oder die nicht ableitbare Aussage
 = Wo Aussagen zu weit gehen
 - Ursache statt Zusammenhang: Zwei Größen verlaufen parallel, daraus folgt keine Verursachung
 - Verallgemeinerung: Die Daten zeigen eine Gruppe, die Aussage spricht von allen
@@ -279,12 +279,12 @@ E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?“ Gem
 - Eine Störgröße kann beide Größen beeinflussen: Im Sommer steigen Eisverkauf und Badeunfälle, beide wegen der Hitze
 - Die Richtung kann umgekehrt sein: Wer krank ist, bewegt sich weniger, nicht unbedingt umgekehrt
 - Auswahl: Wer an einem Programm bis zum Ende teilnimmt, unterscheidet sich oft von denen, die abbrechen
-- Eine Ursache zeigen erst Versuche, in denen die Gruppen zufällig eingeteilt wurden, und auch das nur, wenn die Aufgabe es so beschreibt
+- Starke Hinweise auf eine Ursache geben vor allem Versuche, in denen die Gruppen zufällig eingeteilt wurden, und auch das nur, wenn die Aufgabe es so beschreibt
 = Arbeitsweise
 - Jede Option einzeln prüfen und als ableitbar, widerlegt oder nicht ableitbar markieren
-- Bei Rechenoptionen überschlagen; genau rechnen nur, wenn zwei Optionen nah beieinanderliegen
+- Bei Rechenoptionen überschlagen; genau rechnen, wenn der Überschlag nicht entscheidet (knappe Unterschiede, Grenzwerte)
 - Bleibt keine Option übrig, die Lesereihenfolge wiederholen: Meist wurde eine Einheit oder die Legende übersehen
-- Zeit: Bei etwa einer Minute pro Aufgabe lohnt es, eine hängende Aufgabe zu markieren und später zurückzukehren
+- Zeit: Bei zweieinhalb Minuten pro Aufgabe (20 in 50 Minuten) lohnt es, eine hängende Aufgabe zu markieren und später zurückzukehren
 = Aussagen I–III zu Daten
 - Drei nummerierte Aussagen über die Grafik oder Tabelle; die Optionen nennen, welche davon ableitbar sind („nur I“, „nur II und III“, „keine der drei“ …)
 - Jede Aussage an den Werten prüfen; eine allgemeine Aussage („in jeder Gruppe“) ist schon durch ein einziges Gegenbeispiel widerlegt
@@ -297,11 +297,11 @@ E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?“ Gem
 - Außerhalb der gemessenen Werte ist nichts ableitbar, und ein Zusammenhang ist noch keine Ursache
 = Zusammenhänge und was der TMS fragt
 - Dieselbe Prüfung („steht das im Text?“) verlangt das Modul Medizinisch-naturwissenschaftliches Grundverständnis und das Textverständnis; dort sind Aussagen, die in Wirklichkeit stimmen, aber nicht im Text stehen, ebenso falsch
-- Typische Aufgaben: die einzige ableitbare Aussage unter fachlich klingenden finden, eine Kausalaussage als nicht ableitbar erkennen, eine „alle“-Aussage mit einem Gegenbeispiel widerlegen, Aussagen I–III zu einer Tabelle oder einem Streudiagramm bewerten
+- Typische Aufgaben: die einzige ableitbare Aussage unter fachlich klingenden finden, eine Kausalaussage als nicht ableitbar erkennen, eine „alle“-Aussage mit einem Gegenbeispiel widerlegen, in diesem Kurs zusätzlich Aussagen I–III zu einer Tabelle oder einem Streudiagramm bewerten (die offiziellen Beispielaufgaben zeigen dieses Format hier nicht)
 T Korrelation | zwei Größen ändern sich gemeinsam
 T Kausalität | eine Größe verursacht die Änderung der anderen
 T Störgröße | dritte Größe, die beide betrachteten Größen beeinflusst
-T Streuung | Maß dafür, wie weit die Einzelwerte um den Mittelwert liegen
+T Streuung | wie weit die Einzelwerte auseinanderliegen; die Standardabweichung misst sie um den Mittelwert
 T Extrapolation | Aussage über Werte außerhalb des gemessenen Bereichs
 > **Beispiel 1: Zusammenhang, keine Ursache.** Eine Grafik zeigt, dass Menschen mit mehr Sport seltener Bluthochdruck haben. Welche Aussage ist ableitbar?
 + 1. Ableitbar ist der Zusammenhang: In der Gruppe mit mehr Sport ist Bluthochdruck seltener.
@@ -314,9 +314,9 @@ T Extrapolation | Aussage über Werte außerhalb des gemessenen Bereichs
 + 3. Es fehlen eine Vergleichsabteilung und die Zahl der Operationen je Jahr (die Bezugsgröße).
 + 4. Die Aussage ist nicht ableitbar. Ableitbar ist nur: „Die Zahl der Infektionen sank von 2021 bis 2024 jedes Jahr um 6.“
 +
-+ **Beispiel 3: Aussagen I–III zu einem Streudiagramm.** Ein Streudiagramm zeigt für 20 Kinder das Alter (6 bis 12 Jahre, x-Achse) und die Zahl der Liegestütze (y-Achse). Die Punktwolke steigt; das älteste Kind schafft 14, ein Kind von 7 Jahren schafft 18, kein anderes Kind mehr als 15. I: Ältere Kinder schaffen in diesem Diagramm im Mittel mehr Liegestütze. II: Jedes ältere Kind schafft mehr als jedes jüngere. III: Mit 16 Jahren schaffen die Kinder etwa 25.
++ **Beispiel 3: Aussagen I–III zu einem Streudiagramm.** Ein Streudiagramm zeigt für 20 Kinder das Alter (6 bis 12 Jahre, x-Achse) und die Zahl der Liegestütze (y-Achse). Die Punktwolke steigt; das älteste Kind schafft 14, ein Kind von 7 Jahren schafft 18, kein anderes Kind mehr als 15. I: In diesem Diagramm schaffen ältere Kinder tendenziell mehr Liegestütze. II: Jedes ältere Kind schafft mehr als jedes jüngere. III: Mit 16 Jahren schaffen die Kinder etwa 25.
 + 1. II zuerst, weil ein Gegenbeispiel reicht: Das 7-jährige Kind mit 18 schafft mehr als das älteste mit 14. Widerlegt.
-+ 2. I: Die Punktwolke steigt, das ist ein Trend über die Gruppe: ableitbar.
++ 2. I: Die Punktwolke steigt, das ist ein positiver Zusammenhang in der Gruppe: ableitbar.
 + 3. III: 16 Jahre liegen außerhalb des gemessenen Bereichs (6 bis 12): eine Extrapolation, nicht ableitbar.
 + 4. Ergebnis: nur I.
 ! Merke: Gefragt ist, was die Daten zeigen, nicht, was stimmt. Ein Gegenbeispiel widerlegt jede „alle“-Aussage.
