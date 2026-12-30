@@ -882,7 +882,7 @@ function Settings({ state, setState, profile, go }) {
       {music.available && (<>
         <h3>{t('set.music')}</h3>
         <p className="muted">{t('set.music.sub')}</p>
-        <button onClick={() => go('music')}>{t('music.credits')}</button>
+        {music.tracks && <button onClick={() => go('music')}>{t('music.credits')}</button>}
       </>)}
       <h3>{t('set.backup')}</h3>
       <p className="muted">{t('set.backup.sub')}</p>

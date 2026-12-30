@@ -1,12 +1,15 @@
 import React, { useEffect, useId, useRef, useState } from 'react'
 import { t } from './i18n.js'
-import { audioFormat, musicMode, nextTrack, readMusicPrefs, readTracks } from './music.js'
+import { MOODS, audioFormat, musicMode, musicSource, nextTrack, readMusicPrefs, readTracks } from './music.js'
+import { createLofi } from './lofiEngine.js'
 
-// The optional background music: one audio element for the whole app, created at the first press
-// of play, playing the tracks the app server lists in /music/tracks.json (server/music.mjs). Off
-// until the learner presses play, never started by itself (also not after a reload); it plays in
-// lessons and free practice only and pauses everywhere else (music.js). Without the server's list
-// (the offline file, a server without music) the control is not shown.
+// The optional background music, from one of two sources: the tracks the app server lists in
+// /music/tracks.json (server/music.mjs), played by one audio element; or lo-fi generated in the
+// browser (lofi.js, lofiEngine.js), played by one AudioContext, which needs no server and works
+// in the offline file too. Both are made at the first press of play. Off until the learner
+// presses play, never started by itself (also not after a reload); it plays in lessons and free
+// practice only and pauses everywhere else (music.js). Without either source (no list and no
+// Web Audio) the control is not shown.
 const PREFS = 'lernwerk:music'
 const MAX_ERRORS = 3          // tracks in a row that fail to load before the player gives up
 
@@ -18,20 +21,74 @@ let mode = 'off'
 let errors = 0
 let attempt = 0               // the latest play() call: an older one's failure (a skip aborted it) is ignored
 let ownPauses = 0             // pause events the player caused itself (a view without music, a new track)
-let state = { available: null, playing: false, wanted: false, failed: false, track: null, volume: prefs.volume }
+let ctx = null                // the generator's AudioContext, its volume and its player
+let master = null
+let lofi = null
+let state = { available: null, tracks: false, generator: false, source: null, mood: prefs.mood, playing: false, wanted: false, failed: false, track: null, volume: prefs.volume }
 const listeners = new Set()
 
 function safeGet() { try { return localStorage.getItem(PREFS) } catch { return null } }
 function store() { try { localStorage.setItem(PREFS, JSON.stringify(prefs)) } catch { /* private mode */ } }
 function set(patch) { state = { ...state, ...patch }; listeners.forEach((f) => f(state)) }
 
-/** Asks the server for the list once; the control appears only if there is one. */
+const AudioCtx = () => (typeof window === 'undefined' ? null : window.AudioContext || window.webkitAudioContext || null)
+
+/** Asks the server for the list once; the control appears if there is one or Web Audio is here. */
 function loadTracks() {
   if (asked) return asked
+  // The generator is offered at once, the tracks when the list has come.
+  const generator = !!AudioCtx()
+  if (generator) set({ available: true, generator, source: musicSource(prefs.source, { tracks: false, generator }) })
   asked = (location.protocol === 'file:' ? Promise.resolve(null)
     : fetch('./music/tracks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then(readTracks, () => null))
-    .then((list) => { tracks = list || false; set({ available: !!list }); return tracks })
+    .then((list) => {
+      tracks = list || false
+      // Music started meanwhile keeps its source.
+      const source = state.wanted ? state.source : musicSource(prefs.source, { tracks: !!list, generator })
+      set({ available: !!list || generator, tracks: !!list, generator, source })
+      return tracks
+    })
   return asked
+}
+
+/** The generator, made at the first play (in the click: browsers allow sound only then), with a new seed each page load. */
+function generator() {
+  if (lofi) return true
+  try {
+    ctx = new (AudioCtx())()
+    master = ctx.createGain()
+    master.gain.value = prefs.volume
+    master.connect(ctx.destination)
+    const seed = (globalThis.crypto?.getRandomValues?.(new Uint32Array(1))[0] ?? Math.floor(Math.random() * 2 ** 32)) >>> 0
+    lofi = createLofi(ctx, { mood: prefs.mood, seed, out: master })
+    ctx.addEventListener('statechange', syncGenerator)
+    return true
+  } catch {
+    ctx?.close?.().catch(() => {})
+    ctx = master = lofi = null
+    set({ playing: false, wanted: false, failed: true })
+    return false
+  }
+}
+
+const generatorWanted = () => state.wanted && mode === 'play' && state.source === 'generated'
+
+/**
+ * Brings the generator in line with what is wanted: resumed and planning ahead, or suspended
+ * (its notes wait, planned in the context's own time) and idle. Run again at each change of the
+ * context's state, so a resume that ends after a pause, or a pause after a resume, is undone.
+ */
+function syncGenerator() {
+  if (!ctx) return
+  const want = generatorWanted()
+  if (want) {
+    lofi.start()
+    if (ctx.state === 'suspended') ctx.resume().catch(() => { if (generatorWanted()) { lofi.hold(); set({ playing: false, wanted: false, failed: true }) } })
+  } else {
+    lofi.hold()
+    if (ctx.state === 'running') ctx.suspend().catch(() => {})
+  }
+  if (state.source === 'generated') set({ playing: want && ctx.state === 'running' })
 }
 
 function player() {
@@ -81,7 +138,9 @@ function load(track) {
 }
 
 function resume() {
-  if (!state.wanted || mode !== 'play' || !audio) return
+  if (!state.wanted || mode !== 'play') return
+  if (state.source === 'generated') { if (generator()) syncGenerator(); return }
+  if (!audio) return
   const mine = ++attempt
   audio.play().then(() => { if (mine === attempt) set({ playing: true, failed: false }) }, (err) => {
     // Aborted by a newer track or a pause: not a failure. Refused (no user action, no source): off.
@@ -89,6 +148,9 @@ function resume() {
     set({ playing: false, wanted: false })
   })
 }
+
+/** Pauses whichever source should not play now (called after the state changed), not as the learner's pause. */
+function holdAll() { attempt++; hold(); syncGenerator() }
 
 /** The next track of the shuffle (without repeats until all were heard, kept across reloads). */
 function skip() {
@@ -102,39 +164,58 @@ function skip() {
 
 /** Starts the music (a learner's action only). */
 export function play() {
-  if (!tracks || mode !== 'play') return
+  if (!state.source || mode !== 'play') return
   set({ wanted: true, failed: false })
   errors = 0
-  if (!state.track) skip()
+  if (state.source === 'tracks' && !state.track) skip()
   else resume()
 }
 
-/** The next track, playing (a learner's action: it starts the music too). */
+/** The next track or generated song, playing (a learner's action: it starts the music too). */
 export function next() {
-  if (!tracks || mode !== 'play') return
+  if (!state.source || mode !== 'play') return
   set({ wanted: true, failed: false })
   errors = 0
-  skip()
+  if (state.source === 'generated') { if (lofi) lofi.skip(); resume() } else skip()
 }
 
 export function pause() {
-  attempt++
-  hold()
   set({ wanted: false, playing: false })
+  holdAll()
 }
 
 export function setVolume(volume) {
   prefs = { ...prefs, volume }
   store()
   if (audio) audio.volume = volume
+  if (master) master.gain.setTargetAtTime(volume, ctx.currentTime, 0.05)
   set({ volume })
+}
+
+/** Tracks or generated: the other one pauses; the music goes on if it was playing. */
+export function setSource(source) {
+  if (source === state.source || musicSource(source, state) !== source) return
+  prefs = { ...prefs, source }
+  store()
+  set({ source, playing: false, failed: false })
+  holdAll()
+  if (state.wanted) play()
+}
+
+/** The generator's mood: the song playing fades out and the next starts in the new mood. */
+export function setMood(mood) {
+  if (!MOODS.includes(mood) || mood === state.mood) return
+  prefs = { ...prefs, mood }
+  store()
+  if (lofi) lofi.setMood(mood)
+  set({ mood })
 }
 
 /** The view on screen decides whether the music may play: it pauses outside lessons and practice. */
 function setMode(next) {
   if (next === mode) return
   mode = next
-  if (next !== 'play') { attempt++; hold(); set({ playing: false }) } else resume()
+  if (next !== 'play') { set({ playing: false }); holdAll() } else resume()
 }
 
 /** The player's state, re-rendered on every change; loads the list on first use. */
@@ -145,8 +226,8 @@ export function useMusic() {
 }
 
 /**
- * The music control in the header: a button that opens a small panel (play or pause, next track,
- * volume, what is playing, the credits). In a timed view only a note that the music is paused, if
+ * The music control in the header: a button that opens a small panel (tracks or generated, the
+ * generator's mood, play or pause, next, volume, what is playing, the credits). In a timed view only a note that the music is paused, if
  * it was on. view: the name of the view on screen.
  */
 export function MusicControl({ view, openCredits }) {
@@ -170,23 +251,39 @@ export function MusicControl({ view, openCredits }) {
   return (
     // Closes when the focus leaves it (tabbing away), as on a click outside.
     <div className="music" ref={box} onBlur={(e) => { if (e.relatedTarget && !box.current?.contains(e.relatedTarget)) setOpen(false) }}>
-      <button className={`music-toggle ${s.playing ? 'playing' : ''}`} aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}
+      <button className={`music-toggle ${s.playing ? 'playing' : ''}`} aria-expanded={open} aria-controls={open ? id : undefined} onClick={() => setOpen(!open)}
         aria-label={s.wanted ? t('music.openOn') : t('music.open')} title={t('music.open')}>
         <span aria-hidden="true">♪</span>{s.playing && <span className="eq" aria-hidden="true"><i /><i /><i /></span>}
       </button>
       {open && (
         <div className="music-panel" id={id} role="group" aria-label={t('music.open')}>
+          {s.tracks && s.generator && (
+            <div className="music-source row tight" role="group" aria-label={t('music.source')}>
+              {['tracks', 'generated'].map((x) => (
+                <button key={x} className={s.source === x ? 'on' : ''} aria-pressed={s.source === x} onClick={() => setSource(x)}>{t(`music.source.${x}`)}</button>
+              ))}
+            </div>
+          )}
+          {s.source === 'generated' && (
+            <label className="music-volume">{t('music.mood')}
+              <select value={s.mood} onChange={(e) => setMood(e.target.value)}>
+                {MOODS.map((m) => <option key={m} value={m}>{t(`music.mood.${m}`)}</option>)}
+              </select>
+            </label>
+          )}
           <div className="row tight">
             <button className="primary" onClick={() => (s.wanted ? pause() : play())}>{s.wanted ? `⏸ ${t('music.pause')}` : `▶ ${t('music.play')}`}</button>
-            <button onClick={next} aria-label={t('music.next')} title={t('music.next')}>⏭</button>
+            <button onClick={next} aria-label={t(s.source === 'generated' ? 'music.nextSong' : 'music.next')} title={t(s.source === 'generated' ? 'music.nextSong' : 'music.next')}>⏭</button>
           </div>
           <label className="music-volume">{t('music.volume')}
             <input type="range" min="0" max="1" step="0.05" value={s.volume} onChange={(e) => setVolume(Number(e.target.value))} />
           </label>
           <p className="small muted" aria-live="polite">
-            {s.failed ? t('music.failed') : !s.track ? t('music.idle') : t(s.wanted ? 'music.now' : 'music.paused', { title: s.track.title, artist: s.track.artist })}
+            {s.failed ? t('music.failed')
+              : s.source === 'generated' ? t(s.wanted ? 'music.gen.now' : 'music.gen.idle', { mood: t(`music.mood.${s.mood}`) })
+                : !s.track ? t('music.idle') : t(s.wanted ? 'music.now' : 'music.paused', { title: s.track.title, artist: s.track.artist })}
           </p>
-          <button className="link small" onClick={() => { setOpen(false); openCredits() }}>{t('music.credits')}</button>
+          {s.tracks && <button className="link small" onClick={() => { setOpen(false); openCredits() }}>{t('music.credits')}</button>}
         </div>
       )}
     </div>
@@ -205,7 +302,7 @@ export function MusicCredits({ back }) {
     <section className="card">
       <div className="row tight"><button className="link" onClick={back}>{t('back')}</button></div>
       <h1>{t('music.credits')}</h1>
-      {list === null ? <p className="muted">{t('loading')}</p> : !s.available ? <p className="muted">{t('music.none')}</p> : (<>
+      {list === null ? <p className="muted">{t('loading')}</p> : !s.tracks ? <p className="muted">{t('music.none')}</p> : (<>
         <p className="muted">{t('music.credits.sub', { n: list.length, h: hours(total) })}</p>
         <ol className="music-credits">
           {list.map((x) => (
