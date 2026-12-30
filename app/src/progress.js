@@ -120,11 +120,72 @@ export function merge(a, b) {
 /** True when two documents hold the same progress (ignoring `updated`). */
 export const same = (a, b) => canonical({ ...a, updated: 0 }) === canonical({ ...b, updated: 0 })
 
-/** A backup file: the document with the course it belongs to, so it cannot land in another course. */
-export const envelope = (course, state) => ({ app: 'lernwerk', course, v: VERSION, state })
+/**
+ * A backup file: the document with the course it belongs to, so it cannot land in another course,
+ * and when it was made; an admin's backup of one person also names them (person: { id, name }).
+ */
+export const envelope = (course, state, extra = {}) => ({ app: 'lernwerk', course, v: VERSION, created: Date.now(), ...extra, state })
+
+/**
+ * Takes a backup's answers into the current copy with the merge: at the current copy's epoch, so
+ * they join it instead of losing to a reset made since, and a reset in the backup wipes nothing.
+ * A question answered in both keeps the copy answered last, not the one with more answers: an
+ * old backup never replaces an answer given since (after a reset the current copy has fewer).
+ */
+export function takeIn(current, backup) {
+  const merged = merge(current, { ...backup, epoch: current.epoch || 0 })
+  for (const [id, c] of Object.entries(current.cards)) {
+    const b = backup.cards[id]
+    if (b && lastAnswer(c) >= lastAnswer(b)) merged.cards[id] = c
+  }
+  return merged
+}
+
+/** Whether a document may be stored: valid, and within the size the server accepts (1 MB). */
+export const storable = (doc) => Boolean(normalize(doc)) && JSON.stringify({ rev: 0, state: doc }).length < 1_000_000
+
+/** An admin's backup of everyone: [{ id, name, courses: { <course>: document } }]. */
+export const peopleBackup = (people, created = Date.now()) => ({ app: 'lernwerk', kind: 'people', v: VERSION, created, people })
+
+const PERSON_ID = /^[0-9a-f]{32}$/
+const COURSE_ID = /^[a-z0-9][a-z0-9-]{0,39}$/
+
+/**
+ * Reads an admin's backup: one of everyone (peopleBackup) or of one person (an envelope naming
+ * them). Returns { created, people: [{ id, name, courses: { <course>: document } }] }, every
+ * document validated, or { error: 'format' } (not such a file, or a document that does not
+ * validate: nothing of a damaged file is used) or { error: 'person' } (a learner's own backup,
+ * which names nobody).
+ */
+export function readPeople(data) {
+  if (!isObject(data) || data.app !== 'lernwerk') return { error: 'format' }
+  const created = num(data.created) ? data.created : 0
+  let list
+  if (data.kind === 'people') list = data.people
+  else if (typeof data.course === 'string') {
+    if (!isObject(data.person)) return { error: 'person' }
+    list = [{ ...data.person, courses: { [data.course]: data.state } }]
+  } else return { error: 'format' }
+  if (!Array.isArray(list) || list.length > 10_000) return { error: 'format' }
+  const people = [], ids = new Set()
+  for (const p of list) {
+    if (!isObject(p) || typeof p.id !== 'string' || !PERSON_ID.test(p.id) || !isObject(p.courses) || ids.has(p.id)) return { error: 'format' }
+    ids.add(p.id)
+    const name = typeof p.name === 'string' ? p.name.slice(0, MAX.nameLength) : ''
+    const courses = {}
+    for (const [course, doc] of own(p.courses)) {
+      const state = COURSE_ID.test(course) ? normalize(doc) : null
+      if (!state) return { error: 'format' }
+      courses[course] = state
+    }
+    people.push({ id: p.id, name, courses })
+  }
+  return { created, people }
+}
 
 /** Reads a backup file: { state } or { error: 'format' | 'course' }. Older bare documents are accepted for any course. */
 export function unwrap(data, course) {
+  if (isObject(data) && data.app === 'lernwerk' && data.kind === 'people') return { error: 'format' }
   if (isObject(data) && data.app === 'lernwerk') {
     if (data.course !== course) return { error: 'course', course: data.course }
     const state = normalize(data.state)

@@ -179,10 +179,13 @@ Further variables: `COURSES` (optional: the course ids progress may be stored fo
 by default every course the app was built with, from the build's `courses.json`; an id the build
 does not have is an error; a build without `courses.json` needs `COURSES`), `DATA_DIR`
 (`server/data`), `APP_DIR` (`dist/app`), `PORT` (8080), `ADMIN_GROUP` (`admins`; members of this
-group see the "Learners" view: everyone's progress read-only, as a backup download, and can delete
-a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default `groups`, in OIDC mode),
-`COURSE_PACKS_KEY_FILE` or `COURSE_PACKS_KEY` (the server's age identity for the protected courses'
-packs; without one only the public courses are served) and `COURSE_PACKS_DIR` (`content/packs`).
+group see the "Learners" view: everyone's progress read-only, as a backup download (one person's or
+everyone's), a restore from such a file (a preview per person and course, then merge or replace,
+confirmed by typing a word; a copy changed since the preview is not overwritten; each restore is
+logged), and can delete a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default
+`groups`, in OIDC mode), `COURSE_PACKS_KEY_FILE` or `COURSE_PACKS_KEY` (the server's age identity
+for the protected courses' packs; without one only the public courses are served) and
+`COURSE_PACKS_DIR` (`content/packs`).
 Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the `OIDC_*` settings and
 `PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted; everything else has a
 default the app knows itself.
@@ -208,7 +211,8 @@ nothing else. Without `AUTH_OPTIONAL` the proxy protects everything, as before.
 
 How sync works: every document has a revision on the server. A device pulls, merges its own
 answers into the server's copy (per question the copy with more answers, per day the higher
-count, exams and lessons united; a reset or a loaded backup wins) and uploads based on that
+count, exams and lessons united; a reset or an admin's replacing restore wins, a loaded backup
+joins) and uploads based on that
 revision; if another device wrote in between, the server answers 409 and the device merges again.
 Each request names the profile the tab was loaded for, so a tab opened for one person can never
 write into another person's account on a shared device. Progress files are

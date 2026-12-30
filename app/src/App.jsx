@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COURSES, K, OFFLINE, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
 import { api, canSignIn, initAuth, login, logout } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
-import { envelope, normalize, same, unwrap } from './progress.js'
+import { envelope, normalize, peopleBackup, readPeople, same, storable, takeIn, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
 import Mascot, { say, setBusy, setSubject, getPrefs, setPrefs, onPrefs } from './Mascot.jsx'
 import { TALK, DAY_MILESTONES, answerEvent, greetingEvent, isPersonalBest } from './mito.js'
@@ -686,8 +686,10 @@ function Settings({ state, setState, profile }) {
       const r = unwrap(JSON.parse(await e.target.files[0].text()), K.course.id)
       if (r.error === 'course') setMsg(t('set.backup.wrongCourse', { c: r.course }))
       else if (r.error) setMsg(t('set.invalid'))
-      // A backup replaces the progress, also on the server: a new epoch makes it win every merge.
-      else if (window.confirm(t('set.import.confirm'))) { setState({ ...r.state, epoch: Date.now() }); setMsg(t('set.loaded')) }
+      // A backup's answers join this copy (and, signed in, the server's): nothing here is lost.
+      // Merged with the copy as it is then (a sync may have changed it meanwhile).
+      else if (!storable(takeIn(state, r.state))) setMsg(t('set.invalid'))
+      else if (window.confirm(t('set.import.confirm'))) { setState((s) => (storable(takeIn(s, r.state)) ? takeIn(s, r.state) : s)); setMsg(t('set.loaded')) }
     } catch { setMsg(t('set.invalid')) }
     e.target.value = ''
   }
@@ -770,6 +772,122 @@ function Settings({ state, setState, profile }) {
   )
 }
 
+/** Admin: the progress of everyone in every course, as one backup file (peopleBackup). */
+async function everyone(people, profile) {
+  const created = Date.now(), out = []
+  for (const p of people) {
+    const courses = {}
+    for (const { course } of p.courses) {
+      const r = await api()(`admin/people/${p.id}/progress/${course}`, { profile })
+      if (r.ok) courses[course] = (await r.json()).state
+      else if (r.status !== 404) throw new Error(`HTTP ${r.status}`)
+    }
+    out.push({ id: p.id, name: p.name, courses })
+  }
+  return peopleBackup(out, created)
+}
+
+/** Largest backup file the admin's restore reads (a whole family's progress is far smaller). */
+const MAX_BACKUP = 50_000_000
+const answered = (state) => Object.keys(state.cards).length
+
+/**
+ * Admin: restore from a backup file (everyone's, or one person's). The file is validated as a
+ * whole, then previewed per person and course next to the server's copy; each row is merged into
+ * it (the default), replaces it, or is skipped, and nothing runs before the admin types the
+ * confirmation word. The server refuses a row whose copy changed since the preview.
+ */
+function Restore({ people, profile, done }) {
+  const [plan, setPlan] = useState(null)              // { created, rows }
+  const [typed, setTyped] = useState('')
+  const [msg, setMsg] = useState('')
+  const [busy, setBusy] = useState(false)
+  const file = useRef(null)
+  const pick = async (e) => {
+    const f = e.target.files[0]
+    e.target.value = ''
+    setPlan(null); setTyped(''); setMsg('')
+    if (!f) return
+    if (f.size > MAX_BACKUP) return setMsg(t('admin.restore.tooLarge'))
+    let data
+    try { data = JSON.parse(await f.text()) } catch { return setMsg(t('set.invalid')) }
+    const r = readPeople(data)
+    if (r.error) return setMsg(t(r.error === 'person' ? 'admin.restore.noPerson' : 'set.invalid'))
+    setBusy(true)
+    try {
+      const rows = []
+      for (const p of r.people) for (const [course, state] of Object.entries(p.courses)) {
+        const known = people.find((x) => x.id === p.id)
+        const title = COURSES.find((c) => c.id === course)?.title
+        const row = { key: `${p.id}:${course}`, id: p.id, name: known?.name || p.name || p.id, course, title: title || course, state,
+          usable: Boolean(known && title), current: null, base: 0, mode: known && title ? 'merge' : 'skip', result: '' }
+        if (row.usable) {
+          const res = await api()(`admin/people/${p.id}/progress/${course}`, { profile })
+          const body = await res.json().catch(() => ({}))
+          if (res.ok) Object.assign(row, { current: normalize(body.state), base: body.rev })
+          else if (res.status === 404) row.base = body.rev || 0
+          else throw new Error(`HTTP ${res.status}`)
+        }
+        // Changed on the server after the backup was made: replacing would drop that.
+        row.newer = Boolean(row.current && row.current.updated > (r.created || row.state.updated))
+        rows.push(row)
+      }
+      setPlan({ created: r.created, rows })
+    } catch (err) { setMsg(t('admin.failed', { msg: err.message })) } finally { setBusy(false) }
+  }
+  const setMode = (key, mode) => setPlan((p) => ({ ...p, rows: p.rows.map((r) => (r.key === key ? { ...r, mode } : r)) }))
+  const chosen = plan ? plan.rows.filter((r) => r.mode !== 'skip') : []
+  const run = async () => {
+    setBusy(true)
+    const results = {}
+    for (const r of chosen) {
+      const res = await api()(`admin/people/${r.id}/progress/${r.course}`, { method: 'PUT', profile, body: { mode: r.mode, base: r.base, state: r.state } }).catch(() => null)
+      results[r.key] = res?.ok ? 'done' : res?.status === 409 ? 'changed' : 'failed'
+    }
+    setPlan((p) => ({ ...p, rows: p.rows.map((r) => ({ ...r, result: results[r.key] || '' })) }))
+    setTyped(''); setBusy(false)
+    done()
+  }
+  const word = t('admin.restore.word')
+  return (
+    <div className="restore">
+      <h3>{t('admin.restore')}</h3>
+      <p className="muted">{t('admin.restore.sub')}</p>
+      <button disabled={busy} onClick={() => file.current.click()}>{t('admin.restore.pick')}</button>
+      <input ref={file} type="file" accept="application/json" hidden onChange={pick} aria-label={t('admin.restore.pick')} />
+      {msg && <p className="note warn" role="status">{msg}</p>}
+      {plan && (<>
+        <p className="muted small">{plan.created ? t('admin.restore.created', { d: new Date(plan.created).toLocaleString(getLang()) }) : t('admin.restore.undated')}</p>
+        <table className="restore-plan">
+          <thead><tr><th>{t('admin.restore.person')}</th><th>{t('admin.restore.course')}</th><th>{t('admin.restore.inFile')}</th><th>{t('admin.restore.onServer')}</th><th>{t('admin.restore.mode')}</th></tr></thead>
+          <tbody>
+            {plan.rows.map((r) => (
+              <tr key={r.key}>
+                <td>{r.name}</td>
+                <td>{r.title}</td>
+                <td>{answered(r.state)}</td>
+                <td>{r.current ? answered(r.current) : '–'}{r.newer && <span className="warn small"> {t('admin.restore.newer')}</span>}</td>
+                <td>
+                  {r.usable ? (
+                    <select aria-label={t('admin.restore.modeOf', { n: r.name, c: r.title })} value={r.mode} disabled={busy} onChange={(e) => setMode(r.key, e.target.value)}>
+                      <option value="merge">{t('admin.restore.merge')}</option>
+                      <option value="replace">{t('admin.restore.replace')}</option>
+                      <option value="skip">{t('admin.restore.skip')}</option>
+                    </select>
+                  ) : <span className="muted small">{t('admin.restore.unknown')}</span>}
+                  {r.result && <span className={`restore-result ${r.result}`}> {t(`admin.restore.${r.result}`)}</span>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <label className="restore-confirm">{t('admin.restore.type', { w: word })} <input value={typed} disabled={busy} onChange={(e) => setTyped(e.target.value)} /></label>
+        <button className="danger" disabled={busy || !chosen.length || typed.trim() !== word} onClick={run}>{t('admin.restore.run', { n: chosen.length })}</button>
+      </>)}
+    </div>
+  )
+}
+
 /** Admin: everyone with stored progress in this course, each viewable read-only, downloadable and deletable. */
 function Learners({ profile }) {
   const [people, setPeople] = useState(null)
@@ -801,6 +919,10 @@ function Learners({ profile }) {
       {error && <p className="note warn">{t('admin.failed', { msg: error })}</p>}
       {!people && !error && <Spinner />}
       {people && !here.length && <p className="muted">{t('admin.none')}</p>}
+      {people && (<div className="row">
+        <button disabled={!people.length} onClick={() => act(async () => download(`lernwerk-backup-${new Date().toISOString().slice(0, 10)}.json`, await everyone(people, profile)))}>{t('admin.backupAll')}</button>
+      </div>)}
+      {people && <Restore people={people} profile={profile} done={refresh} />}
       <ul className="learners">
         {here.map((p) => {
           const c = p.courses.find((x) => x.course === K.course.id)
@@ -809,7 +931,7 @@ function Learners({ profile }) {
               <strong>{p.name || p.id}</strong> <span className="muted small">{c.updated ? t('admin.updated', { d: new Date(c.updated).toLocaleString(getLang()) }) : ''}</span>
               <div className="row">
                 <button className="primary" onClick={() => act(async () => setViewing({ person: p, state: await progressOf(p) }))}>{t('admin.open')}</button>
-                <button onClick={() => act(async () => download(`${K.course.id}-progress-${(p.name || p.id).replace(/[^\w.-]+/g, '_')}.json`, envelope(K.course.id, await progressOf(p))))}>{t('admin.backup')}</button>
+                <button onClick={() => act(async () => download(`${K.course.id}-progress-${(p.name || p.id).replace(/[^\w.-]+/g, '_')}.json`, envelope(K.course.id, await progressOf(p), { person: { id: p.id, name: p.name } })))}>{t('admin.backup')}</button>
                 <button className="danger" onClick={() => window.confirm(t('admin.delete.confirm', { n: p.name || p.id })) && act(async () => { await call(`admin/people/${p.id}`, { method: 'DELETE' }); refresh() })}>{t('admin.delete')}</button>
               </div>
             </li>

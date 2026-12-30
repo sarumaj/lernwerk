@@ -23,3 +23,11 @@ export const simulations = (page) => page.locator('section', { has: page.getByRo
 
 /** Answers the visible exam question with its first option. */
 export const answerFirstOption = (page) => page.locator('.opts .opt').first().click()
+
+/** The text of the file a click downloads. */
+export async function saved(page, click) {
+  const [download] = await Promise.all([page.waitForEvent('download'), click()])
+  const chunks = []
+  for await (const chunk of await download.createReadStream()) chunks.push(chunk)
+  return Buffer.concat(chunks).toString('utf8')
+}

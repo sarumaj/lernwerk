@@ -21,8 +21,10 @@ not public can be added as encrypted packs (`docs/DESIGN-protected-courses.md`);
 bundle, image and repository never hold their plaintext.
 
 Users: learners and admins; an admin sees everyone's progress read-only, downloads it as a backup
-and can delete a person's data. Sign-in comes from a single sign-on in front of the app; progress
-is stored per person.
+(one person's or everyone's), restores it from one (merged into the stored copy, or replacing it)
+and can delete a person's data. Learners and guests download their own backup and load it
+(merged), also to move a guest's progress to another browser. Sign-in comes from a single sign-on
+in front of the app; progress is stored per person.
 
 ## Requirements that were set and must keep holding
 
@@ -283,7 +285,12 @@ still points at the same questions.
   Its shape lives in `app/src/progress.js`, shared by app and server: any change needs a step in
   `migrate()`, a rule in `normalize()` (which rejects rather than repairs) and in `merge()`, whose
   rules must stay commutative and idempotent (tests in `server/test/progress.test.mjs`). A reset or
-  a loaded backup sets a new `epoch`, which wins every merge.
+  an admin's restore that replaces sets a new `epoch`, which wins every merge; a loaded backup and
+  a restore that merges are taken in at the current epoch (`takeIn`), so nothing stored is lost.
+  Backup files: `envelope()` (one course; an admin's names the person) and `peopleBackup()`
+  (everyone's), read by `unwrap()` and `readPeople()`, which reject a file with any invalid part.
+  An admin's restore (`PUT /api/admin/people/<id>/progress/<course>`) names the revision its
+  preview saw and is refused (409) if the copy changed since; the server logs every restore.
 - localStorage keys: `lernwerk:<profile>:<course>` (profile `guest` or `u:<id>`, the id from
   `/api/me`), `…:sync` (server revision, unsent changes), `…:damaged` (a stored copy that did not
   validate, kept aside), `lernwerk:course`, `lernwerk:lang`, `lernwerk:signin` (header mode: this
@@ -323,11 +330,13 @@ The browser tests (`e2e/tests/*.spec.js`, Playwright with headless Chromium) run
 `dist/app`, served by the real server (`server/server.mjs`, with its CSP) in guest mode: both
 languages (also on a phone viewport), a lesson, a practice session with its stored progress, free
 recall and the blitz, every exam format of `course.json` (read from the course, not hard-coded), an
-exam that runs out of time, the fact-learning drill, a complete test day and the mascot
+exam that runs out of time, the fact-learning drill, a complete test day, a guest's backup moved
+to another browser (`backup.spec.js`) and the mascot
 (`mito.spec.js`: greetings, tips, taps, the talk setting, dragging, sleep, confetti, reduced motion;
 `Math.random` pinned). A second server in header mode runs `accounts.spec.js`, where each test
 sets the proxy's headers (with its shared secret) itself: sync across two devices, a tab of another
-person, the admin view, deleting one's data, no CSP violations, and user headers without the secret
+person, the admin view, the admin's restore (merge and replace, from the downloaded files),
+deleting one's data, no CSP violations, and user headers without the secret
 signing nobody in. A third server in header mode with `AUTH_OPTIONAL=true` (project `public`) runs
 the guest tests again and `public.spec.js`, which plays a proxy that protects `/api/` alone: a
 visitor sends nothing and gets no cookie or console error, the sign-in through `/api/login` takes
