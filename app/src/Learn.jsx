@@ -114,7 +114,7 @@ export function Lesson({ k, state, setState, go }) {
   return (
     <section className="card lesson" style={subjectStyle(entry.subject)}>
       <div className="row tight noprint">
-        <button className="link" onClick={() => go('learn', { subject: entry.subject })}>← {entry.subject}</button>
+        <button className="link" onClick={() => go('learn', { subject: entry.subject }, { exit: true })}>← {entry.subject}</button>
         <span className="spacer" />
         {state.read[k] && <span className="pill ok">{t('lesson.read')}</span>}
         <Sheet id={k} name={`Lernzettel ${entry.topic}.pdf`} />
@@ -145,7 +145,7 @@ export function Lesson({ k, state, setState, go }) {
         <h3>{t('lesson.video')}</h3>
         <Video video={lesson.video} topic={entry.topic} />
         <div className="row">
-          {qs.length > 0 && <button className="primary" onClick={() => { markRead(); go('session', { qs, title: t('minicheck', { t: entry.topic }) }) }}>{t('lesson.check', { n: qs.length, unit: unit('question', qs.length) })}</button>}
+          {qs.length > 0 && <button className="primary" onClick={() => { markRead(); go('session', { kind: 'lesson', of: k }) }}>{t('lesson.check', { n: qs.length, unit: unit('question', qs.length) })}</button>}
           {qs.length === 0 && isFacts && <button className="primary" onClick={() => { markRead(); go('facts') }}>{t('modes.facts')}</button>}
           {K.PATH[i + 1] && <button onClick={() => { markRead(); go('lesson', { k: K.PATH[i + 1] }) }}>{t('lesson.next')}</button>}
           <button onClick={() => window.print()}>{t('lesson.print')}</button>
@@ -155,11 +155,18 @@ export function Lesson({ k, state, setState, go }) {
   )
 }
 
-/** Lesson list of one subject, grouped by catalog section, with links to the printable collections. */
+/**
+ * Lesson list of one subject, grouped by catalog section, with links to the printable collections.
+ * The subject is part of the route (learn/<subject>); its tabs change the URL in place, so a
+ * reload or Back from a lesson comes back to the same subject without a history entry per tab.
+ */
 export function Learn({ subject, state, go }) {
   const { CAT, QUESTIONS, ICON } = K
   const subjects = K.SUBJECTS.filter((s) => K.PATH.some((k) => CAT[k].subject === s))
-  const [current, setCurrent] = useState(subject || subjects[0])
+  const current = subjects.includes(subject) ? subject : subjects[0]
+  const setCurrent = (s) => go('learn', { subject: s }, { quiet: true })
+  // The plain learn route names its subject, so a lesson's way back finds this entry.
+  useEffect(() => { if (subject !== current) setCurrent(current) }, [])
   useEffect(() => { setSubject(current); return () => setSubject(null) }, [current])
   const keys = K.PATH.filter((k) => CAT[k].subject === current)
   const sections = [...new Set(keys.map((k) => CAT[k].section))]

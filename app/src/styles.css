@@ -28,6 +28,8 @@ button:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 4px 
 button:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--edge); }
 button:disabled { opacity: .45; cursor: not-allowed; }
 button:focus-visible, button.link:focus-visible, a:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+/* The heading (or main) that takes the focus after a view change, for screen readers: no ring. */
+[data-view-focus]:focus { outline: none; }
 button.primary { background: var(--f); color: #fff; }
 button.on { background: var(--sun); color: #1c1642; }
 button.danger { color: var(--no); }

@@ -61,9 +61,7 @@ test('talk level and corner are settings: quiet answers only taps, both are kept
   await page.getByRole('button', { name: 'Quietly', exact: true }).click()
   await page.getByRole('button', { name: 'Bottom left', exact: true }).click()
   await expect(page.locator('.mascot')).toHaveClass(/mascot-left/)
-  await page.reload()  // the course stays open
-  await expect(page.getByRole('button', { name: 'Start daily session' }).first()).toBeVisible()
-  await page.locator('.tabsbar').getByRole('button', { name: 'More' }).click()
+  await page.reload()  // the view stays open
   await expect(page.getByRole('button', { name: 'Quietly', exact: true })).toHaveClass(/on/)
   await expect(page.locator('.mascot')).toHaveClass(/mascot-left/)
   // Quiet: an answer gets no line, a tap does.

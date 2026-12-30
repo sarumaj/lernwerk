@@ -103,6 +103,9 @@ app/                      React 19 + Vite, bundled into one HTML file (vite-plug
                           fact-learning drill, test day
   src/Learn.jsx           lesson list and lesson view
   src/Practice.jsx        free recall, true/false blitz
+  src/router.js           hash routes (#/c/<course>/<view>…) and the browser history: Back/Forward,
+                          the question before a run is left, scroll per entry (tested in
+                          server/test/router.test.mjs); src/navigation.js its React hooks
   src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
@@ -363,7 +366,11 @@ deleting one's data, no CSP violations, and user headers without the secret
 signing nobody in. A third server in header mode with `AUTH_OPTIONAL=true` (project `public`) runs
 the guest tests again and `public.spec.js`, which plays a proxy that protects `/api/` alone: a
 visitor sends nothing and gets no cookie or console error, the sign-in through `/api/login` takes
-the guest's progress along, and a session that ended leaves a guest. `loading.spec.js` checks the
+the guest's progress along, and a session that ended leaves a guest. `navigation.spec.js` checks
+the hash routes: Back and Forward through course, lesson and practice,
+a reload and a direct link on a deep URL (also as a guest), the question before Back drops a
+round, a simulation that Forward does not resume, and the result in place of its simulation;
+`public.spec.js` also signs in from a lesson and comes back to it. `loading.spec.js` checks the
 loading indicator of `index.html`: in the served page before the bundle's script, visible while
 `config.json` is held back and gone once the app mounted, static under reduced motion, and the
 note instead of it without JavaScript.

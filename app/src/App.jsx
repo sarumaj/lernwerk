@@ -12,6 +12,8 @@ import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
 import { drawExam } from './exam.js'
 import { MusicControl, MusicCredits, useMusic } from './Music.jsx'
+import { current, exit, format, keepData, markDone, mayLeave, navigate, startHistory } from './router.js'
+import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -58,23 +60,36 @@ function stats(state) {
   return { per, due, seen, solid, sureRight, sureAll, traps, doneToday: state.days[now] || 0 }
 }
 
-/** Entry point: resolve sign-in, pick a course, then open the course view. */
+const STORED = 'lernwerk:course'
+const stored = () => { try { return localStorage.getItem(STORED) || localStorage.getItem('lernwerk:kurs') } catch { return null } }
+const store = (id) => { try { id ? localStorage.setItem(STORED, id) : localStorage.removeItem(STORED) } catch { /* private mode */ } }
+
+/**
+ * Entry point: resolve sign-in, then show the route of the URL (router.js): the course list or a
+ * view of a course. Opened without a route, the app starts in the course chosen last.
+ */
 export default function Root() {
   const [auth, setAuth] = useState(null)
   const [, setLanguage] = useState(getLang())
-  const [courseId, setCourseId] = useState(() => { try { return localStorage.getItem('lernwerk:course') || localStorage.getItem('lernwerk:kurs') } catch { return null } })
-  useEffect(() => { initAuth().then(setAuth) }, [])
+  // The history starts once the sign-in has rewritten the URL (the OIDC callback replaces it).
+  useEffect(() => { initAuth().then((a) => { startHistory(stored() ? format(stored()) : '#/'); setAuth(a) }) }, [])
   useEffect(() => onLangChange(setLanguage), [])
-  if (!auth) return <Spinner />
+  const now = useRoute()
+  const route = now?.route
+  useEffect(() => { if (route?.bad) navigate(format(route.course), { replace: true }) }, [route])
+  // The public courses of the bundle, and the protected ones this person may see (from the API).
+  const courses = auth ? [...COURSES, ...(auth.courses || []).filter((c) => !COURSES.some((p) => p.id === c.id))] : []
+  const course = courses.find((c) => c.id === route?.course)
+  useEffect(() => { if (course) store(course.id) }, [course?.id])
+  if (!auth || !now) return <Spinner />
   const profile = auth.user ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
-  // The public courses of the bundle, and the protected ones this person may see (from the API).
-  const courses = [...COURSES, ...(auth.courses || []).filter((c) => !COURSES.some((p) => p.id === c.id))]
-  const course = courses.find((c) => c.id === courseId)
-  const choose = (id) => { try { id ? localStorage.setItem('lernwerk:course', id) : localStorage.removeItem('lernwerk:course') } catch { /* private mode */ } setCourseId(id) }
-  if (!course) return <CourseList profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
+  const choose = (id) => navigate(format(id))
+  // A link to a course this person cannot see (a protected one, as a guest): the list, with a note.
+  if (!course) return <CourseList now={now} missing={Boolean(route?.course)} profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
   setCourse(course)
-  return <CourseApp key={`${profile}:${course.id}`} profile={profile} name={name} auth={auth} leave={() => choose(null)} />
+  const leave = () => { if (!mayLeave()) return; store(null); navigate(format(null)) }
+  return <CourseApp key={`${profile}:${course.id}`} now={now} profile={profile} name={name} auth={auth} leave={leave} />
 }
 
 /** The loading indicator, the same markup as index.html's before the app mounts (no jump). */
@@ -99,7 +114,8 @@ function Profile({ name, auth }) {
   )
 }
 
-function CourseList({ profile, name, auth, choose, courses }) {
+function CourseList({ now, missing, profile, name, auth, choose, courses }) {
+  useViewChange(now, 'Lernwerk')
   return (
     <div className="shell">
       <header className="top"><span className="brand">Lern<span>werk</span></span><span className="spacer" /><Profile name={name} auth={auth} /></header>
@@ -107,6 +123,7 @@ function CourseList({ profile, name, auth, choose, courses }) {
         <section className="card">
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
           <p className="muted">{t('courses.intro')}{!auth.user && t('courses.guest')}</p>
+          {missing && <p className="note warn">{t('courses.missing')}{!auth.user && canSignIn() && t('courses.missing.guest')}</p>}
           {auth.error && <p className="note warn">{t('auth.error', { msg: auth.error })}</p>}
           {OFFLINE && <p className="note">{t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}</p>}
         </section>
@@ -138,11 +155,91 @@ const SYNC_TEXT = { synced: 'sync.synced', offline: 'sync.offline', error: 'sync
 const SYNC_ICON = { synced: '✓', offline: '⏸', error: '!', unsaved: '!', 'user-changed': '!', deleted: '!', expired: '!' }
 const RUN_VIEWS = ['session', 'exam', 'recall', 'blitz', 'testday', 'facts']
 
-function CourseApp({ profile, name, auth, leave }) {
+// The questions a view keeps in its history entry (router.js keepData): ids, and the generated
+// questions of fact learning, which have none in the pool, whole.
+const packQs = (qs) => qs.map((q) => (q.generated ? q : q.id))
+const unpackQs = (list) => {
+  const byId = new Map(K.QUESTIONS.map((q) => [q.id, q]))
+  return (Array.isArray(list) ? list : []).map((x) => (typeof x === 'string' ? byId.get(x) : x)).filter(Boolean)
+}
+const packResult = (r) => ({ ...r, qs: packQs(r.qs) })
+const unpackResult = (r) => ({ ...r, qs: unpackQs(r.qs) })
+
+/** The questions that open with the free-recall and blitz modes: known ones once there are enough. */
+function quickPool(state) {
+  const quick = K.QUESTIONS.filter((q) => !needsMaterial(q))
+  const known = quick.filter((q) => state.cards[q.id])
+  return known.length >= 8 ? known : quick
+}
+
+/** Draws the questions of a practice route (a session of some kind, free recall, blitz). */
+function drawRun(view, state) {
+  if (view.name === 'recall') return interleave(shuffle(quickPool(state))).slice(0, 8)
+  if (view.name === 'blitz') return shuffle(quickPool(state)).slice(0, 12)
+  switch (view.kind) {
+    case 'daily': { const left = Math.max(0, state.goal - (state.days[today()] || 0)); return buildSession(state, null, Math.max(5, left || state.goal)) }
+    case 'subject': return buildSession(state, view.of, 10)
+    case 'errors': return shuffle(K.QUESTIONS.filter((q) => state.cards[q.id]?.box === 1)).slice(0, 15)
+    case 'traps': return shuffle(stats(state).traps)
+    case 'lesson': return K.QUESTIONS.filter((q) => q.cat === view.of)
+    default: return []
+  }
+}
+
+const sessionTitle = (view) => ({ daily: t('session.daily'), subject: view.of, errors: t('modes.errors'), traps: t('prog.trap.title') })[view.kind]
+  ?? t('minicheck', { t: K.CAT[view.of]?.topic })
+
+/** Whether the course can show a route (a lesson key that exists, an exam it has, …). */
+function canShow(view, admin) {
+  const hasLessons = (subject) => K.PATH.some((k) => K.CAT[k].subject === subject)
+  switch (view.name) {
+    case 'learn': return !view.subject || hasLessons(view.subject)
+    case 'lesson': return Object.hasOwn(K.CAT, view.k) && Object.hasOwn(K.LESSONS, view.k)
+    case 'session': return view.kind === 'subject' ? K.SUBJECTS.includes(view.of) : view.kind === 'lesson' ? Object.hasOwn(K.CAT, view.of) : true
+    case 'exam': return K.EXAMS.some((e) => e.name === view.exam && e.kind !== 'facts')
+    case 'facts': return Boolean(K.FACTS && K.EXAMS.some((e) => e.kind === 'facts'))
+    case 'testday': return K.TESTDAY.length > 0
+    case 'admin': return Boolean(admin)
+    default: return true
+  }
+}
+
+/**
+ * The view of a route with what it needs beyond the URL: the questions of a practice run (kept in
+ * the history entry, so a reload or Back asks the same ones; drawn anew when the entry has none:
+ * a shared link), the exam of a simulation, a result (only from its entry). null: not showable.
+ */
+function resolve(now, state, admin, profile) {
+  // An entry's data belongs to the person who made it: after a change of person in this tab
+  // (sign-out, sign-in), their results and rounds are not shown to the next one.
+  const view = now.route.view, data = now.data?.who === profile ? now.data : null
+  if (!canShow(view, admin)) return null
+  if (['session', 'recall', 'blitz'].includes(view.name)) {
+    if (data?.done) return null
+    const qs = data?.qs ? unpackQs(data.qs) : drawRun(view, state)
+    return qs.length ? { ...view, qs, fresh: !data?.qs, title: view.name === 'session' ? sessionTitle(view) : '' } : null
+  }
+  // A simulation opened by a click starts at once; from the history or a link, its start card shows.
+  if (view.name === 'exam') return { ...view, exam: K.EXAMS.find((e) => e.name === view.exam), autostart: now.how === 'push' || now.how === 'replace' }
+  if (view.name === 'result') return data?.r ? { ...view, r: unpackResult(data.r) } : null
+  if (view.name === 'testday') return { ...view, results: data?.results ? data.results.map(unpackResult) : null }
+  return view
+}
+
+/** The document title of a view. */
+function viewTitle(view) {
+  const label = {
+    start: t('nav.today'), learn: view.subject ? `${t('nav.learn')}: ${view.subject}` : t('nav.learn'), lesson: K.CAT[view.k]?.topic,
+    session: view.title, recall: t('modes.recall'), blitz: t('modes.blitz'), exam: view.exam?.name, facts: t('modes.facts'),
+    testday: t('td.title'), result: t('res.title'), progress: t('nav.progress'), sources: t('nav.sources'), settings: t('nav.more'), music: t('music.credits'), admin: t('nav.admin'),
+  }[view.name]
+  return [label, K.course.title, 'Lernwerk'].filter(Boolean).join(' · ')
+}
+
+function CourseApp({ now, profile, name, auth, leave }) {
   // The course id is fixed for this component (it is rebuilt on every switch); K follows the open course.
   const course = useRef(K.course.id).current
   const [state, setState] = useState(() => load(profile, course))
-  const [view, setView] = useState({ name: 'start' })
   const [status, setStatus] = useState('off')        // off | synced | offline | error | unsaved | user-changed | deleted | expired
   const latest = useRef(state), first = useRef(true), timer = useRef(null), stopped = useRef(false)
   // Pull, merge and push (store.sync); answers given while it runs are merged in, not dropped.
@@ -207,7 +304,21 @@ function CourseApp({ profile, name, auth, leave }) {
     else if (answered && isPersonalBest(state.days, now)) say('best', 'party', { n: done })
     before.current = { days, day: now, done }
   }, [state])
-  const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
+  // The view comes from the route; it is resolved once per history entry (its id) and URL, not per answer.
+  const resolved = useMemo(() => resolve(now, state, auth.user?.admin, profile), [now.id, now.route])
+  const view = resolved || { name: 'start' }
+  useEffect(() => {
+    if (!resolved) navigate(format(course), { replace: true })
+    else if (resolved.fresh) keepData({ qs: packQs(resolved.qs), who: profile })
+  }, [now.id])
+  useViewChange(now, viewTitle(view))
+  // Opens a view (a new history entry); replace: in place of this one; quiet: only the URL (a tab
+  // within a view); data: what the view keeps beyond the URL; exit: leaves a run by its own button,
+  // back in the history when the run was opened from that view.
+  const go = (viewName, params = {}, opts = {}) => {
+    const hash = format(course, { name: viewName, ...params })
+    if (opts.exit) exit(hash); else navigate(hash, opts.data ? { ...opts, data: { ...opts.data, who: profile } } : opts)
+  }
   const inRun = RUN_VIEWS.includes(view.name)
   const tab = view.name === 'lesson' ? 'learn' : view.name === 'music' ? 'settings' : view.name
   return (
@@ -225,25 +336,28 @@ function CourseApp({ profile, name, auth, leave }) {
       )}
       {!inRun && (
         <nav className="tabsbar">
-          {NAV.filter(([id]) => id !== 'admin' || auth.user?.admin).map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => go(id)}><span>{icon}</span>{t(label)}</button>)}
+          {NAV.filter(([id]) => id !== 'admin' || auth.user?.admin).map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => view.name !== id && mayLeave() && go(id)}><span>{icon}</span>{t(label)}</button>)}
         </nav>
       )}
       <main>
-        {view.name === 'start' && <Start state={state} go={go} name={name} />}
-        {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
-        {view.name === 'lesson' && <Lesson key={view.k} k={view.k} state={state} setState={setState} go={go} />}
-        {view.name === 'session' && <Session key={view.title} state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
-        {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
-        {view.name === 'blitz' && <Blitz key={view.round || 0} qs={view.qs} setState={setState} go={go} />}
-        {view.name === 'exam' && <Exam setState={setState} qs={view.qs} exam={view.exam} go={go} />}
-        {view.name === 'facts' && <FactsDrill setState={setState} go={go} />}
-        {view.name === 'result' && <Result r={view.r} go={go} />}
-        {view.name === 'testday' && <TestDay setState={setState} go={go} />}
-        {view.name === 'progress' && <Progress state={state} go={go} />}
-        {view.name === 'sources' && <Sources />}
-        {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} go={go} />}
-        {view.name === 'music' && <MusicCredits back={() => go('settings')} />}
-        {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} />}
+        {/* Keyed by the history entry: a view opened again (or in place) starts afresh. */}
+        <React.Fragment key={resolved ? now.id : 'start'}>
+          {view.name === 'start' && <Start state={state} go={go} name={name} />}
+          {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
+          {view.name === 'lesson' && <Lesson key={view.k} k={view.k} state={state} setState={setState} go={go} />}
+          {view.name === 'session' && <Session state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
+          {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
+          {view.name === 'blitz' && <Blitz qs={view.qs} setState={setState} go={go} />}
+          {view.name === 'exam' && <ExamRoute setState={setState} exam={view.exam} autostart={view.autostart} go={go} />}
+          {view.name === 'facts' && <FactsDrill setState={setState} go={go} />}
+          {view.name === 'result' && <Result r={view.r} go={go} />}
+          {view.name === 'testday' && <TestDay setState={setState} go={go} results={view.results} who={profile} />}
+          {view.name === 'progress' && <Progress state={state} go={go} />}
+          {view.name === 'sources' && <Sources />}
+          {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} go={go} />}
+          {view.name === 'music' && <MusicCredits back={() => go('settings', {}, { exit: true })} />}
+          {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} person={view.person} go={go} />}
+        </React.Fragment>
       </main>
       <footer>{K.course.note}{OFFLINE && ` · ${t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}`}</footer>
       <Mascot active={state.mascot && !['testday', 'facts', 'exam'].includes(view.name)} />
@@ -266,12 +380,9 @@ function Ring({ value, max, label }) {
 function Start({ state, go, name }) {
   const s = useMemo(() => stats(state), [state])
   const left = Math.max(0, state.goal - s.doneToday)
-  const start = (subject) => go('session', { qs: buildSession(state, subject, subject ? 10 : Math.max(5, left || state.goal)), title: subject || t('session.daily') })
+  const start = (subject) => go('session', subject ? { kind: 'subject', of: subject } : { kind: 'daily' })
   const wrong = K.QUESTIONS.filter((q) => state.cards[q.id]?.box === 1)
   const nextLesson = K.PATH.find((k) => !state.read[k])
-  const quick = K.QUESTIONS.filter((q) => !needsMaterial(q))
-  const known = quick.filter((q) => state.cards[q.id])
-  const pool = known.length >= 8 ? known : quick
   const hour = new Date().getHours(), greeting = t(hour < 11 ? 'greet.morning' : hour < 18 ? 'greet.day' : 'greet.evening')
   const days = streak(state), lastExam = state.exams.at(-1)
   return (
@@ -304,9 +415,9 @@ function Start({ state, go, name }) {
         <h2>{t('modes.title')}</h2>
         <div className="modes">
           <button onClick={() => start(null)}><span>🎯</span><strong>{t('modes.mc')}</strong><small>{t('modes.mc.sub')}</small></button>
-          <button onClick={() => go('recall', { qs: interleave(shuffle(pool)).slice(0, 8) })}><span>🧠</span><strong>{t('modes.recall')}</strong><small>{t('modes.recall.sub')}</small></button>
-          <button onClick={() => go('blitz', { qs: pool })}><span>⚡</span><strong>{t('modes.blitz')}</strong><small>{t('modes.blitz.sub')}</small></button>
-          <button disabled={!wrong.length} onClick={() => go('session', { qs: shuffle(wrong).slice(0, 15), title: t('modes.errors') })}><span>🩹</span><strong>{t('modes.errors')}</strong><small>{wrong.length ? t('modes.errors.some', { n: wrong.length }) : t('modes.errors.none')}</small></button>
+          <button onClick={() => go('recall')}><span>🧠</span><strong>{t('modes.recall')}</strong><small>{t('modes.recall.sub')}</small></button>
+          <button onClick={() => go('blitz')}><span>⚡</span><strong>{t('modes.blitz')}</strong><small>{t('modes.blitz.sub')}</small></button>
+          <button disabled={!wrong.length} onClick={() => go('session', { kind: 'errors' })}><span>🩹</span><strong>{t('modes.errors')}</strong><small>{wrong.length ? t('modes.errors.some', { n: wrong.length }) : t('modes.errors.none')}</small></button>
           {K.FACTS && <button onClick={() => go('facts')}><span>🗂️</span><strong>{t('modes.facts')}</strong><small>{t('modes.facts.sub')}</small></button>}
         </div>
       </section>
@@ -316,7 +427,7 @@ function Start({ state, go, name }) {
         <p className="muted small">{t('sim.sub')}{lastExam ? t('sim.last', { c: lastExam.correct, n: lastExam.total }) : ''}</p>
         <div className="modes">
           {K.EXAMS.map((exam) => (
-            <button key={exam.name} onClick={() => (exam.kind === 'facts' ? go('facts') : go('exam', { qs: buildExam(exam), exam }))}>
+            <button key={exam.name} onClick={() => (exam.kind === 'facts' ? go('facts') : go('exam', { exam: exam.name }))}>
               <span>⏱️</span><strong>{exam.name}</strong><small>{t('sim.format', { n: exam.count, min: exam.minutes })}</small>
             </button>
           ))}
@@ -353,6 +464,8 @@ function Session({ state, setState, qs, title, go }) {
   // While a question is open, Mito keeps spontaneous lines to itself; a tap brings tips for its subject.
   useEffect(() => { setBusy(!!q && !done); setSubject(q ? subjectOf(q) : null) }, [q, done])
   useEffect(() => () => { setBusy(false); setSubject(null) }, [])
+  // Once something was answered, Back asks before the rest of the round is dropped.
+  useLeaveGuard(q && log.length > 0 ? t('run.leave') : null)
 
   useEffect(() => {
     if (done || !q) return
@@ -392,7 +505,7 @@ function Session({ state, setState, qs, title, go }) {
   })
 
   if (!q) {
-    if (!celebrated.current) { celebrated.current = true; setTimeout(() => say('finished', 'party'), 200) }
+    if (!celebrated.current) { celebrated.current = true; markDone(); setTimeout(() => say('finished', 'party'), 200) }
     const firstTries = log.filter((entry, n) => log.findIndex((x) => x.q.id === entry.q.id) === n)
     const traps = firstTries.filter((entry) => !entry.ok && entry.conf === 'sure')
     return (
@@ -406,7 +519,7 @@ function Session({ state, setState, qs, title, go }) {
           </div>
         )}
         <p className="muted">{t('done.note')}</p>
-        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
+        <div className="row"><button className="primary" onClick={() => go('start', {}, { exit: true })}>{t('overview')}</button></div>
       </section>
     )
   }
@@ -419,7 +532,7 @@ function Session({ state, setState, qs, title, go }) {
         <span className="muted small">{entry.section} · {entry.topic}</span>
         <span className="spacer" />
         <span className={`clock ${!done && secs > targetSecs(q) ? 'late' : ''}`} title={t('run.target')}>{mmss(done ? done.secs : secs)}</span>
-        <button className="link" onClick={() => go('start')}>{t('quit')}</button>
+        <button className="link" onClick={() => go('start', {}, { exit: true })}>{t('quit')}</button>
       </div>
       <div className="track"><i style={{ width: `${(i / queue.length) * 100}%` }} /></div>
       <p className="muted small">{t('run.count', { i: i + 1, n: queue.length })}</p>
@@ -461,14 +574,35 @@ function Session({ state, setState, qs, title, go }) {
   )
 }
 
-/** Timed exam without feedback. Hands the result to onFinish (test day, fact drill) or opens the result view. */
+/**
+ * A simulation's route: opened by a click it starts at once; opened from the history (Back,
+ * Forward, a reload) or a link it shows a start card first, so an attempt that was left never
+ * resumes with a fresh clock, and a link never starts a clock by itself.
+ */
+function ExamRoute({ setState, exam, autostart, go }) {
+  const [qs, setQs] = useState(() => (autostart ? buildExam(exam) : null))
+  if (qs) return <Exam setState={setState} qs={qs} exam={exam} go={go} />
+  return (
+    <section className="card">
+      <div className="row tight"><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('back')}</button></div>
+      <h1>{exam.name}</h1>
+      <p>{t('sim.format', { n: exam.count, min: exam.minutes })}</p>
+      <p className="muted small">{t('exam.intro')}</p>
+      <div className="row"><button className="primary" onClick={() => setQs(buildExam(exam))}>{t('exam.start')}</button></div>
+    </section>
+  )
+}
+
+/** Timed exam without feedback. Hands the result to onFinish (test day) or opens the result view in its place. */
 function Exam({ setState, qs, exam, go, onFinish }) {
   const TOTAL = Math.round((exam.minutes * 60 * qs.length) / exam.count)
   const [answers, setAnswers] = useState({})
   const [flags, setFlags] = useState({})
   const [i, setI] = useState(0)
   const [left, setLeft] = useState(TOTAL)
-  const endsAt = useRef(Date.now() + TOTAL * 1000)
+  const endsAt = useRef(Date.now() + TOTAL * 1000), home = useRef(current()?.id)
+  // Leaving ends the attempt; inside the test day, the test day asks for itself.
+  useLeaveGuard(onFinish ? null : t('exam.leave'), { unload: true })
   const finish = () => {
     const isRight = (q) => answers[q.id] === q.a
     const per = Object.fromEntries(K.SUBJECTS.map((s) => {
@@ -483,7 +617,9 @@ function Exam({ setState, qs, exam, go, onFinish }) {
       for (const q of qs) if (!q.generated) next = grade(next, q.id, isRight(q), isRight(q) ? 'unsure' : null, 0)
       return next
     })
-    if (onFinish) onFinish({ ...r, qs, answers }); else go('result', { r: { ...r, qs, answers } })
+    // The result takes the exam's place in the history: Back from it does not lead into the exam again.
+    // Its clock may run out just after a confirmed Back, before it unmounts: then it is gone already.
+    if (onFinish) onFinish({ ...r, qs, answers }); else if (current()?.id === home.current) go('result', {}, { replace: true, data: { r: packResult({ ...r, qs, answers }) } })
   }
   useEffect(() => {
     const id = setInterval(() => {
@@ -543,7 +679,7 @@ function Result({ r, go }) {
             </div>
           ))}
         </div>
-        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
+        <div className="row"><button className="primary" onClick={() => go('start', {}, { exit: true })}>{t('overview')}</button></div>
       </section>
       <section className="card">
         <h2>{t('res.items')}</h2>
@@ -616,7 +752,7 @@ function Progress({ state, go, readOnly }) {
           <h2>{t('prog.trap')}</h2>
           <p className="muted">{t('prog.trap.sub')}</p>
           <ul>{s.traps.map((q) => <li key={q.id}>{subjectOf(q)} · {K.CAT[q.cat].topic}</li>)}</ul>
-          {!readOnly && <button onClick={() => go('session', { qs: shuffle(s.traps), title: t('prog.trap.title') })}>{t('prog.trap.repeat')}</button>}
+          {!readOnly && <button onClick={() => go('session', { kind: 'traps' })}>{t('prog.trap.repeat')}</button>}
         </section>
       )}
       {weak.length > 0 && (
@@ -898,9 +1034,9 @@ function Restore({ people, profile, done }) {
 }
 
 /** Admin: everyone with stored progress in this course, each viewable read-only, downloadable and deletable. */
-function Learners({ profile }) {
+function Learners({ profile, person, go }) {
   const [people, setPeople] = useState(null)
-  const [viewing, setViewing] = useState(null)        // { person, state }
+  const [viewing, setViewing] = useState(null)        // { person, state }: the person of the route, once loaded
   const [error, setError] = useState('')
   const call = async (path, options) => {
     const r = await api()(path, { ...options, profile })
@@ -911,13 +1047,22 @@ function Learners({ profile }) {
   useEffect(() => { refresh() }, [])
   const progressOf = async (person) => normalize((await call(`admin/people/${person.id}/progress/${K.course.id}`)).state)
   const act = (fn) => fn().catch((e) => setError(e.message))
-  if (viewing) return (
+  // A person's progress has its own route (admin/<id>), so Back closes it like a page.
+  useEffect(() => {
+    if (!person || !people) return
+    const p = people.find((x) => x.id === person)
+    if (!p) { setError('HTTP 404'); return }
+    let live = true
+    progressOf(p).then((state) => live && setViewing({ person: p, state })).catch((e) => setError(e.message))
+    return () => { live = false }
+  }, [person, people])
+  if (person) return (
     <>
       <section className="card">
-        <div className="row tight"><button className="link" onClick={() => setViewing(null)}>{t('admin.back')}</button></div>
-        <h1>{t('admin.viewing', { n: viewing.person.name || viewing.person.id })}</h1>
+        <div className="row tight"><button className="link" onClick={() => go('admin', {}, { exit: true })}>{t('admin.back')}</button></div>
+        {viewing ? <h1>{t('admin.viewing', { n: viewing.person.name || viewing.person.id })}</h1> : error ? <p className="note warn">{t('admin.failed', { msg: error })}</p> : <Spinner />}
       </section>
-      <Progress state={viewing.state} go={() => {}} readOnly />
+      {viewing && <Progress state={viewing.state} go={() => {}} readOnly />}
     </>
   )
   const here = (people || []).filter((p) => p.courses.some((c) => c.course === K.course.id))
@@ -939,7 +1084,7 @@ function Learners({ profile }) {
             <li key={p.id}>
               <strong>{p.name || p.id}</strong> <span className="muted small">{c.updated ? t('admin.updated', { d: new Date(c.updated).toLocaleString(getLang()) }) : ''}</span>
               <div className="row">
-                <button className="primary" onClick={() => act(async () => setViewing({ person: p, state: await progressOf(p) }))}>{t('admin.open')}</button>
+                <button className="primary" onClick={() => go('admin', { person: p.id })}>{t('admin.open')}</button>
                 <button onClick={() => act(async () => download(`${K.course.id}-progress-${(p.name || p.id).replace(/[^\w.-]+/g, '_')}.json`, envelope(K.course.id, await progressOf(p), { person: { id: p.id, name: p.name } })))}>{t('admin.backup')}</button>
                 <button className="danger" onClick={() => window.confirm(t('admin.delete.confirm', { n: p.name || p.id })) && act(async () => { await call(`admin/people/${p.id}`, { method: 'DELETE' }); refresh() })}>{t('admin.delete')}</button>
               </div>
@@ -990,11 +1135,12 @@ function FactsDrill({ setState, go }) {
   const [cases, setCases] = useState(K.FACTS.cases)
   const patients = useMemo(() => generatePatients(K.FACTS, cases), [cases])
   const qs = useMemo(() => factQuestions(K.FACTS, patients, exam.count), [patients])
+  useLeaveGuard(phase === 'memorize' ? t('exam.leave') : null, { unload: true })
   if (phase === 'memorize') return <Memorize patients={patients} minutes={K.FACTS.minutes} allowSkip onDone={() => { setPhase('recall'); window.scrollTo(0, 0) }} />
   if (phase === 'recall') return <><p className="muted small">{t('facts.gap')}</p><Exam setState={setState} qs={qs} exam={exam} go={go} /></>
   return (
     <section className="card">
-      <div className="row tight"><button className="link" onClick={() => go('start')}>{t('back')}</button></div>
+      <div className="row tight"><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('back')}</button></div>
       <h1>{t('facts.title')}</h1>
       <p>{t('facts.intro', { n: patients.length, m: K.FACTS.minutes, q: exam.count, r: exam.minutes })}</p>
       {K.FACTS.caseOptions?.length > 1 && (
@@ -1008,16 +1154,18 @@ function FactsDrill({ setState, go }) {
 }
 
 /** Test day: all task groups in the order and with the times of the test, no feedback, evaluation at the end. */
-function TestDay({ setState, go }) {
+function TestDay({ setState, go, results: kept, who }) {
   const steps = K.TESTDAY.map((step) => {
     if (step.break) return { type: 'break', name: t('td.break'), minutes: step.break }
     if (step.memorize) return { type: 'memorize', name: t('td.memorize', { name: step.memorize }), minutes: K.FACTS.minutes }
     const exam = K.EXAMS.find((e) => e.name === step.exam)
     return { type: 'exam', name: exam.kind === 'facts' ? t('td.recall', { name: exam.name }) : exam.name, exam, minutes: exam.minutes }
   })
-  const [i, setI] = useState(-1)                 // -1 preparation, steps.length = evaluation
+  // A test day that was evaluated keeps its results in its history entry: Back from one of its
+  // result views (or a reload) shows the evaluation again. One that was left starts anew.
+  const [i, setI] = useState(kept ? steps.length : -1)   // -1 preparation, steps.length = evaluation
   const [breakMode, setBreakMode] = useState('test')   // test | short | none
-  const [results, setResults] = useState([])
+  const [results, setResults] = useState(kept || [])
   const [left, setLeft] = useState(0)
   const endsAt = useRef(0), patients = useRef(null)
   const breakMinutes = (step) => (breakMode === 'short' ? 10 : step.minutes)
@@ -1038,12 +1186,8 @@ function TestDay({ setState, go }) {
     const id = setInterval(() => { const remaining = Math.round((endsAt.current - Date.now()) / 1000); setLeft(remaining); if (remaining <= 0) { clearInterval(id); advance(i) } }, 500)
     return () => clearInterval(id)
   }, [i])
-  useEffect(() => {
-    if (i < 0 || i >= steps.length) return
-    const warn = (e) => { e.preventDefault(); e.returnValue = '' }
-    window.addEventListener('beforeunload', warn)
-    return () => window.removeEventListener('beforeunload', warn)
-  }, [i])
+  useLeaveGuard(i >= 0 && i < steps.length ? t('td.abort.confirm') : null, { unload: true })
+  useEffect(() => { if (i >= steps.length && !kept) keepData({ results: results.map(packResult), who }) }, [i >= steps.length])
   const Schedule = () => (
     <ol className="schedule">
       {steps.map((x, n) => (
@@ -1061,7 +1205,7 @@ function TestDay({ setState, go }) {
     const testBreak = steps.find((x) => x.type === 'break')
     return (
       <section className="card">
-        <div className="row tight"><button className="link" onClick={() => go('start')}>{t('back')}</button></div>
+        <div className="row tight"><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('back')}</button></div>
         <h1>{t('td.title')}</h1>
         <p className="muted">{t('td.sub')}</p>
         <ul className="points">{[1, 2, 3, 4].map((n) => <li key={n}>{t(`td.rule${n}`)}</li>)}</ul>
@@ -1089,8 +1233,8 @@ function TestDay({ setState, go }) {
         </table>
         <p className="muted small">{t('td.norm')}</p>
         <h3>{t('td.view')}</h3>
-        <div className="row">{results.map((r) => <button key={r.name} onClick={() => go('result', { r })}>{r.name}</button>)}</div>
-        <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div>
+        <div className="row">{results.map((r) => <button key={r.name} onClick={() => go('result', {}, { data: { r: packResult(r) } })}>{r.name}</button>)}</div>
+        <div className="row"><button className="primary" onClick={() => go('start', {}, { exit: true })}>{t('overview')}</button></div>
       </section>
     )
   }
@@ -1104,7 +1248,7 @@ function TestDay({ setState, go }) {
     </section>
   )
   const part = <p className="muted small">{t('td.part', { i: active.slice(0, i + 1).filter(Boolean).length, n: active.filter(Boolean).length })}</p>
-  const abort = <div className="row"><button className="link" onClick={() => window.confirm(t('td.abort.confirm')) && go('start')}>{t('td.abort')}</button></div>
+  const abort = <div className="row"><button className="link" onClick={() => window.confirm(t('td.abort.confirm')) && go('start', {}, { exit: true })}>{t('td.abort')}</button></div>
   if (step.type === 'memorize') return <>{part}<Memorize key={i} patients={patients.current} minutes={step.minutes} onDone={() => advance(i)} />{abort}</>
   return (
     <>
