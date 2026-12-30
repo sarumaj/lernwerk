@@ -7,7 +7,7 @@ id	group	topic	source	page	conf	keys	floor	min	form
 NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1	4	4	
 NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	4	4	
 NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	3	3	
-NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4	6	4	
+NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4*	16	4	
 NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P6	S. 1	O	PE1	3	3	
 NW-PE2	1	Winkelmaße (Grad und Radiant)	P6	S. 1	O	PE2	3	3	
 NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P6	S. 1	O	PE3	4	4	
@@ -107,7 +107,7 @@ NW-BT2	1	Reverse Transkriptase, cDNA	P6	S. 3	O	BT2	3	3
 NW-BT3	1	Klonierung	P6	S. 3	O	BT3	3	3	
 NW-BV1	1	Darwinsche Theorie	P6	S. 3	O	BV1	3	3	
 NW-BV2	1	Endosymbiontentheorie	P6	S. 3	O	BV2	3	3	
-NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P6	S. 1	O	M4	3	3	tag:kombinatorik
+NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P6	S. 1	O	M4*	9	3	tag:kombinatorik
 NW-PO2-KONKAV	1	Strahlengang an konkaven Linsen	P6	S. 1	O	PO2	3	3	tag:konkav
 NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P6	S. 2	O	CR1	3	3	tag:redoxgleichung
 NW-CG5-MESO	1	Mesomerie	P6	S. 2	O	CG5	3	3	tag:mesomerie
