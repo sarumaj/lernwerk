@@ -13,7 +13,7 @@ test('a lesson shows its parts, reveals the self-test and counts as read', async
   await expect(page.getByText('Typical pitfall', { exact: true })).toBeVisible()
   const reveal = page.getByRole('button', { name: 'Show answer' }).first()
   await reveal.click()
-  await expect(page.locator('.quiz .answer:not(.printonly)').first()).toBeVisible()
+  await expect(page.locator('.quiz:not(.exercises) .answer:not(.printonly)').first()).toBeVisible()
   await page.getByRole('button', { name: 'Next lesson →' }).click()
   await page.locator('.tabsbar').getByRole('button', { name: 'Learn' }).click()
   await expect(page.getByText(/^1 of \d+ lessons read$/)).toBeVisible()

@@ -4746,4 +4746,2931 @@ b = [f'<path d="M260 50 H480 V290 H260Z M296 86 H444 V254 H296Z" fill="#ced4da" 
      txt(370, 344, 'nur mit Wechselspannung: Nur ein sich änderndes Magnetfeld induziert eine Spannung', size=12)]
 save('p-trafo', 760, 356, b)
 
+# ---- Biologie (b-*): own figures of the biology lessons ----
+
+# Biologie, cell1
+# ---------------------------------------------------------------- Biology: cells (BZ1-BZ3)
+def b_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Arrow in any colour, head at (x2, y2)."""
+    a = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(a - .45), y2 - head*math.sin(a - .45)), (x2 - head*math.cos(a + .45), y2 - head*math.sin(a + .45))]
+    return line(x1, y1, x2 - 6*math.cos(a), y2 - 6*math.sin(a), col, w) + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_rod(x, y, fill, stroke=INK, w=64, h=28): return rect(x - w/2, y - h/2, w, h, fill, stroke, 2.2, h/2)
+def b_mem(d, w=10):
+    """Membrane along an SVG path: dark double line (dark wide stroke, light narrow stroke on top)."""
+    return (f'<path d="{d}" fill="none" stroke="#495057" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="{d}" fill="none" stroke="#e9ecef" stroke-width="{w - 5}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+# b-gram-faerbung: Gram stain, envelope of both groups and the cell colour after each of the four steps
+VIO, GRED, GRYL = '#6a3d9a', '#d62728', '#868e96'
+b = ['<defs><pattern id="bgram-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+     '<rect width="8" height="8" fill="#fff3bf"/><line x1="0" y1="0" x2="0" y2="8" stroke="#e8590c" stroke-width="3"/></pattern></defs>',
+     rect(462, 14, 116, 318, '#e9ecef', 'none', 0, 10)]
+def b_gmem(y, x0=24, x1=118): return rect(x0, y, x1 - x0, 8, '#ffe066', 'none', 0, 0) + line(x0, y, x1, y, INK, 1.6) + line(x0, y + 8, x1, y + 8, INK, 1.6)
+def b_murein(y, h, x0=24, x1=118): return rect(x0, y, x1 - x0, h, 'url(#bgram-hatch)', INK, 1.6, 0)
+COLX = [300, 410, 520, 630]
+for k, name in enumerate(['Kristallviolett', 'Iod', 'Alkohol', 'Gegenfärbung']):
+    b += [badge(COLX[k], 32, str(k + 1)), txt(COLX[k], 64, name, size=14, bold=True)]
+# grampositiv: thick murein, no outer membrane
+b += [txt(24, 104, 'grampositiv', 'start', 15, True), b_murein(114, 52), b_gmem(170),
+      txt(128, 145, 'Murein (dick)', 'start', 14), txt(128, 179, 'Zellmembran', 'start', 14)]
+# gramnegativ: outer membrane, thin murein in the space between, cell membrane
+b += [txt(24, 236, 'gramnegativ', 'start', 15, True), b_gmem(248), b_murein(268, 10), b_gmem(290),
+      txt(128, 257, 'äußere Membran', 'start', 14), txt(128, 278, 'Murein (dünn)', 'start', 14), txt(128, 299, 'Zellmembran', 'start', 14)]
+for k, (top, bot) in enumerate([(VIO, VIO), (VIO, VIO), (VIO, '#ffffff'), (VIO, GRED)]):
+    b += [b_rod(COLX[k], 145, top), b_rod(COLX[k], 273, bot, GRYL if bot == '#ffffff' else INK)]
+b += [dots([(552, 262), (560, 276), (548, 288)], 3.5, VIO), b_arr(556, 296, 572, 312, VIO, 2, 8), txt(520, 324, 'ausgewaschen', size=14, fill=VIO),
+      txt(630, 184, 'blauviolett', size=14, bold=True, fill=VIO), txt(630, 312, 'rot', size=14, bold=True, fill=GRED),
+      txt(520, 356, 'hier trennen sich', size=14, bold=True), txt(520, 374, 'die Gruppen', size=14, bold=True)]
+save('b-gram-faerbung', 720, 400, b)
+
+# b-wachstumskurve: growth curve of a closed culture, log axis: lag, exponential (straight), stationary, death phase
+def b_sp(z, s=.2): return s * math.log1p(math.exp(z / s)) if z / s < 50 else z
+def b_logn(x):
+    up = 6 + b_sp((x - 178) * 3 / 140)           # lag at 10⁶, then three decades in 150 px
+    return 9 - b_sp(9 - up) - b_sp((x - 468) * 1.6 / 110)   # plateau at 10⁹, then a straight fall
+YG = lambda L: 274 - (L - 5) * 48
+b = []
+for (x0, x1, col, name, notes) in [(100, 176, '#fff3bf', ['Lag-', 'Phase'], ['Anpassung']), (176, 326, '#d3f9d8', ['exponentielle', 'Phase'], ['Verdopplung je', 'Generationszeit']),
+                                   (326, 460, '#d0ebff', ['stationäre', 'Phase'], ['Nährstoffe', 'knapp']), (460, 580, '#ffe3e3', ['Absterbe-', 'phase'], ['mehr Zellen', 'sterben als', 'entstehen'])]:
+    b += [rect(x0, 20, x1 - x0, 270, col, 'none', 0, 0)] + [txt((x0 + x1) / 2, 38 + 16 * i, n, size=13, bold=True) for i, n in enumerate(name)]
+    b += [txt((x0 + x1) / 2, 312 + 17 * i, n, size=13) for i, n in enumerate(notes)]
+for L, sup in zip(range(5, 10), '⁵⁶⁷⁸⁹'):
+    b += [line(100, YG(L), 580, YG(L), GRY, 1, '4 4'), txt(92, YG(L) + 5, '10' + sup, 'end', 13)]
+b += [arrow(100, 290, 594, 290, 2.2), arrow(100, 290, 100, 26, 2.2), txt(596, 315, 'Zeit', 'start', 14, True),
+      f'<text x="40" y="155" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 40 155)">lebende Zellen (log)</text>',
+      curve([(x, YG(b_logn(x))) for x in range(102, 580, 2)], '#1864ab', 4)]
+save('b-wachstumskurve', 640, 360, b)
+
+# b-sekretionsweg: protein path rough ER -> Golgi -> exocytosis, membrane protein or lysosome; endocytosis -> endosome -> lysosome or back
+BLUA = '#1c7ed6'
+b = [f'<path d="M0 50 H580 Q600 50 600 70 V420 H0Z" fill="#fff3bf"/>',
+     b_mem('M0 50 H182 C186 50 188 54 188 60 M212 60 C212 54 214 50 218 50 H580 Q600 50 600 70 V146 M600 174 V330 M600 346 V420', 10),
+     b_mem('M188 60 C188 70 182 74 182 86 A18 18 0 1 0 218 86 C218 74 212 70 212 60', 10),   # pit closing to a vesicle
+     dots([(194, 86), (206, 92), (200, 80)], 4, ORA), dots([(170, 24), (232, 30), (200, 32)], 4, ORA),
+     txt(248, 30, 'Endozytose', 'start', 14, True, ORA), txt(660, 34, 'außen', size=14, bold=True)]
+# nucleus with envelope, pore and mRNA
+b += [ring(0, 330, 140, INK, 3, '#e5dbff'), ring(0, 330, 131, INK, 1.6), ring(114, 249, 9, 'none', 0, '#fff3bf'),
+      txt(50, 370, 'Zellkern', size=14, bold=True), b_arr(84, 272, 158, 214, PUR, 2.5), txt(116, 210, 'mRNA', 'end', 14, True, PUR)]
+# rough ER
+for i, (x, q) in enumerate([(176, 40), (196, 52), (216, 62)]):
+    b.append(f'<path d="M{x} {200 + i*6} q{q} {55 - i*6} 0 {110 - i*12}" fill="none" stroke="#ffa94d" stroke-width="8" stroke-linecap="round"/>')
+b += [dots([(196, 214), (204, 255), (196, 296), (222, 214), (230, 255), (222, 292), (246, 222), (254, 255), (246, 286)], 3.4), txt(215, 342, 'raues ER', size=14, bold=True)]
+# vesicle to Golgi, Golgi stack
+b += [b_arr(262, 250, 330, 250, BLUA, 2.5), ring(292, 250, 8, INK, 1.8, '#d0ebff'), txt(296, 278, 'Vesikel', size=14)]
+for i in range(4):
+    b.append(f'<path d="M{344 - i*3} {228 + i*14} q{40 + i*3} -18 {80 + i*6} 0" fill="none" stroke="#f06595" stroke-width="7" stroke-linecap="round"/>')
+b.append(txt(384, 312, 'Golgi-Apparat', size=14, bold=True))
+# (1) exocytosis at the right membrane: open vesicle, dots released outside
+b += [b_arr(432, 226, 562, 164, BLUA, 2.5), ring(492, 198, 9, INK, 1.8, '#d0ebff') + dots([(492, 198)], 3, BLUA), b_mem('M600 146 C590 146 568 146 568 160 C568 174 590 174 600 174', 7),
+      dots([(612, 150), (626, 164), (614, 176), (640, 150), (636, 180)], 4, BLUA), txt(660, 210, 'Exozytose', size=14, bold=True)]
+# (2) vesicle carrying a membrane protein, then the protein in the cell membrane
+b += [b_arr(432, 262, 532, 300, BLUA, 2.5), ring(552, 304, 14, '#495057', 4, '#d0ebff'), rect(560, 292, 8, 12, '#1864ab', INK, 1.4, 2),
+      b_arr(568, 316, 590, 330, BLUA, 2.5, 8), rect(593, 330, 14, 16, '#1864ab', INK, 1.6, 3),
+      txt(614, 336, 'Membran-', 'start', 14, True), txt(614, 354, 'protein', 'start', 14, True)]
+# (3) lysosome; endosome with degradation and recycling
+b += [b_arr(388, 224, 412, 156, BLUA, 2.5), ring(399, 190, 8, INK, 1.8, '#d0ebff'), ring(424, 128, 28, INK, 2.5, '#b2f2bb'), txt(424, 133, 'pH 5', size=14, bold=True), txt(460, 112, 'Lysosom', 'start', 14, True),
+      b_arr(220, 96, 260, 116, ORA, 2.5),
+      f'<path d="M262 116 q6 -16 24 -10 q18 -8 22 10 q8 14 -8 22 q-14 10 -26 0 q-18 -6 -12 -22Z" fill="#ffe8cc" stroke="{INK}" stroke-width="2.2"/>',
+      dots([(278, 118), (292, 126)], 4, ORA), txt(284, 162, 'Endosom', size=14, bold=True),
+      b_arr(314, 124, 394, 128, ORA, 2.5), txt(354, 116, 'Abbau', size=14, fill=ORA),
+      b_arr(296, 104, 316, 60, ORA, 2.5), txt(322, 84, 'Recycling', 'start', 14, fill=ORA)]
+save('b-sekretionsweg', 720, 420, b)
+
+# b-zytoskelett: microfilament 7 nm, intermediate filament 10 nm, microtubule 25 nm (hollow) to scale (2 px per nm); centriole 9 x 3
+x0, x1 = 30, 330
+def b_sine(y, amp, period, phase, col, w): return curve([(x, y + amp * math.sin((x - x0) / period * 2 * math.pi + phase)) for x in range(x0, x1 + 1, 2)], col, w)
+b = [txt(x0, 46, 'Mikrofilament (Actin), 7 nm', 'start', 14, True)]
+for ph, col in ((0, '#ff8787'), (math.pi, '#c92a2a')):   # two twisted bead strands
+    b.append(dots([(x, 72 + 3.5 * math.sin((x - x0) / 60 * 2 * math.pi + ph)) for x in range(x0, x1 + 1, 7)], 3.6, col))
+b += [txt(x0, 104, 'Zug, Bewegung, Teilungsring', 'start', 13),
+      txt(x0, 152, 'Intermediärfilament, 10 nm', 'start', 14, True)]
+b += [b_sine(180, 7.75, 46, k * 2 * math.pi / 3, '#2f9e44', 4.5) for k in range(3)]
+b += [txt(x0, 214, 'Festigkeit (Keratin)', 'start', 13),
+      txt(x0, 262, 'Mikrotubulus (Tubulin), 25 nm, hohl', 'start', 14, True),
+      rect(x0, 272, x1 - x0, 50, '#d0ebff', INK, 2, 0)]
+b += [line(x0, y, x1, y, '#74c0fc', 1.6) for y in (282, 292, 302, 312)]
+b += [f'<ellipse cx="{x1}" cy="297" rx="13" ry="25" fill="#a5d8ff" stroke="{INK}" stroke-width="2"/>',
+      f'<ellipse cx="{x1}" cy="297" rx="6" ry="14" fill="#ffffff" stroke="{INK}" stroke-width="1.6"/>',
+      txt(x0, 346, 'Schienen, Spindel, Zilien', 'start', 13), line(370, 30, 370, 370, GRY, 1.2, '4 4')]
+# centriole cross-section: 9 triplets in a ring, each slanted
+cx, cy = 530, 120
+for p in range(9):
+    a = math.radians(-90 + 40 * p); t = a + math.radians(90 + 35)
+    for j in (-1, 0, 1):
+        r = 58 + 3 * j
+        b.append(ring(cx + r * math.cos(a) + 9.5 * j * math.cos(t), cy + r * math.sin(a) + 11 * j * math.sin(t), 6, INK, 1.6, '#74c0fc'))
+b += [txt(cx, 214, 'Zentriol: 9 × 3 Mikrotubuli', size=14, bold=True)]
+# centrosome: two centrioles at right angles
+b += [rect(444, 290, 78, 30, '#d0ebff', INK, 2, 4), f'<ellipse cx="522" cy="305" rx="7" ry="15" fill="#a5d8ff" stroke="{INK}" stroke-width="2"/>', rect(536, 246, 30, 78, '#d0ebff', INK, 2, 4), f'<ellipse cx="551" cy="246" rx="15" ry="7" fill="#a5d8ff" stroke="{INK}" stroke-width="2"/>',
+      txt(525, 352, 'Zentrosom: 2 Zentriolen', size=14, bold=True), txt(525, 370, 'im rechten Winkel', size=13)]
+save('b-zytoskelett', 680, 400, b)
+
+# b-transport-saettigung: transport rate against outside concentration, linear diffusion vs saturating carrier 80·c/(3 + c)
+XT = lambda c: 100 + c * 21; YT = lambda r: 300 - r * 2.3
+b = [axes(100, 300, 520, 70, 'Konzentration außen in mmol/l', 'Transportrate (relativ)', 56), txt(310, 366, 'Konzentration innen konstant 0 mmol/l', size=13, fill='#495057')]
+for c in (5, 10, 15, 20): b += [line(XT(c), 296, XT(c), 304, INK, 1.6), txt(XT(c), 322, str(c), size=13)]
+for r in (25, 50, 75, 100): b += [line(96, YT(r), 104, YT(r), INK, 1.6), txt(90, YT(r) + 5, str(r), 'end', 13)]
+b += [txt(90, 305, '0', 'end', 13), line(100, YT(80), XT(20), YT(80), BLU, 1.8, '7 5'), txt(108, YT(80) - 10, 'Maximum (alle Carrier besetzt)', 'start', 13, True, BLU),
+      curve([(XT(0), YT(0)), (XT(20), YT(100))], '#868e96', 3.5), txt(XT(20) - 6, YT(100) - 4, 'einfache Diffusion', 'end', 13, True, '#495057'),
+      curve([(XT(c / 10), YT(80 * (c / 10) / (3 + c / 10))) for c in range(0, 201)], BLU, 4), txt(XT(17), YT(68) + 30, 'Carrier', size=14, bold=True, fill=BLU)]
+save('b-transport-saettigung', 600, 380, b)
+
+# b-endozytose-exozytose: phagocytosis, pinocytosis, receptor-mediated endocytosis (clathrin), exocytosis, two steps each
+GRNB, LDL, CLA, MY = '#2f9e44', '#f76707', '#1c7ed6', 150
+def b_Y(x, y, ang, col='#7048e8'):
+    """Receptor: stem from (x, y) in direction ang (degrees), two arms at its end."""
+    a = math.radians(ang); ex, ey = x + 8 * math.cos(a), y + 8 * math.sin(a)
+    arms = ''.join(line(ex, ey, ex + 8 * math.cos(a + s), ey + 8 * math.sin(a + s), col, 2.5) for s in (-.7, .7))
+    return line(x, y, ex, ey, col, 2.5) + arms, (ex + 5 * math.cos(a), ey + 5 * math.sin(a))   # tip: the ligand in the fork
+def b_bristles(cx, cy, r, a0, a1, n):
+    return ''.join(line(cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)), cx + (r + 9) * math.cos(math.radians(a)), cy + (r + 9) * math.sin(math.radians(a)), CLA, 2.5)
+                   for a in [a0 + (a1 - a0) * k / (n - 1) for k in range(n)])
+b = [txt(10, 120, 'außen', 'start', 14, True), txt(10, 196, 'innen', 'start', 14, True)]
+P = [60 + 175 * k for k in range(4)]   # left edge of each panel
+for k, (title, note) in enumerate([('Phagozytose', ['große Partikel']), ('Pinozytose', ['Flüssigkeit,', 'unspezifisch']),
+                                   ('rezeptorvermittelt', ['spezifisch,', 'über Rezeptoren']), ('Exozytose', ['Vesikel verschmilzt'])]):
+    b += [txt(P[k] + 87, 36, title, size=15, bold=True)] + [txt(P[k] + 87, 300 + 17 * i, n, size=14) for i, n in enumerate(note)]
+    if k: b.append(line(P[k], 50, P[k], 330, GRY, 1.2, '4 4'))
+    b.append(b_arr(P[k] + 62, 266, P[k] + 112, 266, INK, 2.2, 8))
+# 1 phagocytosis: arms around a bacterium, then a phagosome
+a, c = P[0] + 60, P[0] + 130
+b += [b_mem(f'M50 {MY} H{a - 62} Q{a - 52} {MY} {a - 52} {MY - 10} V96 A11 11 0 0 1 {a - 30} 96 V122 Q{a - 30} 132 {a - 20} 132 '   # one continuous membrane:
+             f'H{a + 20} Q{a + 30} 132 {a + 30} 122 V96 A11 11 0 0 1 {a + 52} 96 V{MY - 10} Q{a + 52} {MY} {a + 62} {MY} H{P[1] - 4}'),   # pseudopods around the bacterium
+      b_rod(a, 110, '#b2f2bb', GRNB, 40, 22), ring(c, 216, 34, '#495057', 9), ring(c, 216, 34, '#e9ecef', 4), b_rod(c, 216, '#b2f2bb', GRNB, 46, 22),
+      txt(a, 70, 'Bakterium', size=14, fill=GRNB)]
+# 2 pinocytosis: small pit with fluid and mixed particles, then a small vesicle
+a, c = P[1] + 44, P[1] + 130
+b_mix = lambda x, y: dots([(x - 6, y - 4)], 3.5, ORA) + dots([(x + 6, y - 2)], 3.5, GRNB) + dots([(x, y + 7)], 3.5, '#495057')
+b += [f'<path d="M{a - 22} {MY} Q{a - 22} {MY + 34} {a} {MY + 34} Q{a + 22} {MY + 34} {a + 22} {MY}Z" fill="#d0ebff"/>',
+      b_mem(f'M{P[1] + 4} {MY} H{a - 24} Q{a - 20} {MY} {a - 20} {MY + 10} Q{a - 20} {MY + 34} {a} {MY + 34} Q{a + 20} {MY + 34} {a + 20} {MY + 10} Q{a + 20} {MY} {a + 24} {MY} H{P[2] - 4}'),
+      b_mix(a, MY + 16), ring(c, 206, 20, '#495057', 9, '#d0ebff'), ring(c, 206, 20, '#e9ecef', 4), b_mix(c, 206)]
+# 3 receptor-mediated: Y receptors with LDL in a clathrin-coated pit, then a coated vesicle
+a, c = P[2] + 48, P[2] + 128
+pit = f'M{P[2] + 4} {MY} H{a - 36} Q{a - 32} {MY} {a - 32} {MY + 10} A32 32 0 0 0 {a + 32} {MY + 10} Q{a + 32} {MY} {a + 36} {MY} H{P[3] - 4}'
+b += [b_bristles(a, MY + 10, 37, 12, 168, 10), b_mem(pit)]
+for th in (40, 90, 140):   # receptors on the outer face of the pit, pointing into it, each with a bound LDL
+    rad = math.radians(th); y_, tip = b_Y(a + 27 * math.cos(rad), MY + 10 + 27 * math.sin(rad), th + 180)
+    b += [y_, dots([tip], 3.4, LDL)]
+b += [b_bristles(c, 214, 32, 0, 345, 26), ring(c, 214, 28, '#495057', 9), ring(c, 214, 28, '#e9ecef', 4)]
+for th in (45, 135, 225, 315):   # inside the vesicle, the receptors face its lumen
+    rad = math.radians(th); y_, tip = b_Y(c + 23.5 * math.cos(rad), 214 + 23.5 * math.sin(rad), th + 180)
+    b += [y_, dots([tip], 3.4, LDL)]
+b += [txt(a + 4, 98, 'LDL', size=14, bold=True, fill=LDL), b_arr(a + 4, 104, a + 2, MY + 18, LDL, 1.6, 7),
+      txt(a, MY + 76, 'Clathrin', size=14, bold=True, fill=CLA), dots([(a - 30, 108), (a + 44, 96)], 4.5, LDL), dots([(a - 16, 124)], 4, '#495057')]
+# 4 exocytosis: vesicle under the membrane, then fused with its content released
+a, c = P[3] + 44, P[3] + 130
+b += [b_mem(f'M{P[3] + 4} {MY} H{c - 26} Q{c - 18} {MY} {c - 18} {MY + 10} Q{c - 18} {MY + 30} {c} {MY + 30} Q{c + 18} {MY + 30} {c + 18} {MY + 10} Q{c + 18} {MY} {c + 26} {MY} H750'),
+      ring(a, 200, 20, '#495057', 9, '#fff3bf'), ring(a, 200, 20, '#e9ecef', 4), dots([(a - 7, 196), (a + 6, 193), (a, 207)], 4, PUR),
+      dots([(c - 10, 128), (c + 8, 120), (c - 2, 106), (c + 18, 100)], 4, PUR), b_arr(c, MY + 20, c, 92, PUR, 1.8, 7)]
+save('b-endozytose-exozytose', 760, 340, b)
+
+# Biologie, cell2
+# ---------------------------------------------------------------- Biology: cell cycle, meiosis, blood groups, viruses (BZ4-BZ7)
+# Each figure is drawn inside its own function, so its local names stay out of the module namespace.
+b_cell2_BLU, b_cell2_ORA, b_cell2_RED, b_cell2_GRN, b_cell2_GRY = '#1c7ed6', '#f76707', '#e03131', '#2f9e44', '#868e96'
+def b_cell2_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Arrow in any colour (optionally dashed), head at (x2, y2)."""
+    a = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(a - .45), y2 - head*math.sin(a - .45)), (x2 - head*math.cos(a + .45), y2 - head*math.sin(a + .45))]
+    return line(x1, y1, x2 - 6*math.cos(a), y2 - 6*math.sin(a), col, w, dash) + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_cell2_rod(x, y0, y1, col, col2=None, split=None, w=10, cen=None, bg='#ffffff'):
+    """One chromatid from y0 to y1; below `split` it has colour col2 (crossing-over); `cen` draws the centromere waist."""
+    col2 = col2 or col; split = split if split is not None else y1
+    s = (f'<line x1="{x}" y1="{y0}" x2="{x}" y2="{split}" stroke="{col}" stroke-width="{w}"/>'
+         f'<line x1="{x}" y1="{split}" x2="{x}" y2="{y1}" stroke="{col2}" stroke-width="{w}"/>'
+         f'<circle cx="{x}" cy="{y0}" r="{w/2}" fill="{col}"/><circle cx="{x}" cy="{y1}" r="{w/2}" fill="{col2}"/>')
+    if cen is not None:
+        s += f'<circle cx="{x - w*.72}" cy="{cen}" r="{w*.4}" fill="{bg}"/><circle cx="{x + w*.72}" cy="{cen}" r="{w*.4}" fill="{bg}"/>'
+    return s
+def b_cell2_sis(x, y0, cen, y1, col, splay=8, w=9):
+    """Chromosome with two sister chromatids joined at the centromere (X shape)."""
+    h = w / 2 + .5
+    return ''.join(f'<polyline points="{x + k*(h + splay)},{y0} {x + k*h},{cen} {x + k*(h + splay)},{y1}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+                   for k in (-1, 1))
+def b_cell2_band(x, y, letter, w=18):
+    """Gene locus on a wide chromatid: light band with the allele letter."""
+    return rect(x - w/2, y - 10, w, 20, '#ffffff', INK, 1.5, 3) + txt(x, y + 5, letter, size=14, bold=True)
+def b_cell2_lab(px, py, tx, ty, text, anchor='start', size=13):
+    """Label in 13 px with a leader line to the point (px, py)."""
+    ex = tx - 4 if anchor == 'start' else tx + 4
+    return line(px, py, ex, ty - 5, INK, 1.3) + ring(px, py, 3, INK, 0, INK) + txt(tx, ty, text, anchor, size)
+def b_cell2_arc(cx, cy, r, a0, a1, col, w, dash=''):
+    """Circular arc from angle a0 to a1 (degrees, clockwise, 0 = right)."""
+    p0 = (cx + r*math.cos(math.radians(a0)), cy + r*math.sin(math.radians(a0)))
+    p1 = (cx + r*math.cos(math.radians(a1)), cy + r*math.sin(math.radians(a1)))
+    big = 1 if (a1 - a0) % 360 > 180 else 0
+    return (f'<path d="M{p0[0]:.1f} {p0[1]:.1f} A{r} {r} 0 {big} 1 {p1[0]:.1f} {p1[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}"'
+            f'{" stroke-dasharray=\"" + dash + "\"" if dash else ""}/>')
+def b_cell2_pol(cx, cy, r, a):
+    return cx + r*math.cos(math.radians(a)), cy + r*math.sin(math.radians(a))
+def b_cell2_light(x, y):
+    """Traffic light (checkpoint), centred at (x, y)."""
+    return rect(x - 8, y - 20, 16, 40, INK, INK, 1, 4) + ''.join(ring(x, y + dy, 4.5, INK, 0, c) for dy, c in ((-11, '#fa5252'), (0, '#fcc419'), (11, '#51cf66')))
+def b_cell2_stop(x, y, r=12):
+    """Red stop sign: here acts a drug."""
+    pts = ' '.join(f'{x + r*math.cos(math.radians(22.5 + 45*k)):.1f},{y + r*math.sin(math.radians(22.5 + 45*k)):.1f}' for k in range(8))
+    return f'<polygon points="{pts}" fill="{b_cell2_RED}" stroke="#ffffff" stroke-width="1.5"/>' + rect(x - r*.6, y - 2.2, r*1.2, 4.4, '#ffffff', 'none', 0, 1)
+def b_cell2_scissors(x, y, rot=0):
+    return (f'<g transform="translate({x} {y}) rotate({rot})" stroke="{INK}" stroke-width="2.2" fill="#ffffff">'
+            f'<line x1="-12" y1="-6" x2="12" y2="5"/><line x1="-12" y1="6" x2="12" y2="-5"/><circle cx="-15" cy="-7" r="4.5"/><circle cx="-15" cy="7" r="4.5"/></g>')
+def b_cell2_y(x, y, col, s=1.0, rot=0):
+    """Antibody (Y), stem end at (x, y), arms pointing up before rotation."""
+    return (f'<path d="M{x} {y} v{-12*s} l{-7*s} {-9*s} M{x} {y - 12*s} l{7*s} {-9*s}" fill="none" stroke="{col}" stroke-width="{3*s}" '
+            f'stroke-linecap="round" stroke-linejoin="round" transform="rotate({rot} {x} {y})"/>')
+
+# b-chromosom-chromatiden: one chromatid before S phase, two sister chromatids after it, a homologous pair with alleles A/a
+def b_cell2_fig_chromosom():
+    B, O = b_cell2_BLU, b_cell2_ORA
+    b = [txt(95, 46, '1 Chromosom,', size=15, bold=True), txt(95, 66, '1 Chromatide', size=15, bold=True),
+         b_cell2_rod(95, 100, 230, B, cen=145, w=11),
+         b_cell2_arr(140, 165, 222, 165), txt(181, 152, 'Replikation', size=14),
+         txt(300, 46, '1 Chromosom,', size=15, bold=True), txt(300, 66, '2 Chromatiden', size=15, bold=True),
+         b_cell2_sis(300, 100, 145, 230, B, 9, 10),
+         lab(300, 145, 334, 150, 'Zentromer'),
+         line(287, 205, 291, 244, INK, 1.4), line(313, 205, 309, 244, INK, 1.4), dots([(287, 205), (313, 205)], 3.2, INK),
+         txt(300, 262, 'Schwesterchromatiden', size=14),
+         txt(95, 310, 'vor der S-Phase (G1)', size=14, bold=True), txt(300, 310, 'nach der S-Phase (G2)', size=14, bold=True),
+         line(424, 28, 424, 322, '#ced4da', 1.5),
+         f'<path d="M478 96 V84 H602 V96" fill="none" stroke="{INK}" stroke-width="2"/>', txt(540, 72, 'homologes Paar', size=15, bold=True),
+         b_cell2_rod(490, 108, 230, B, cen=150, w=11), b_cell2_rod(590, 108, 230, O, cen=150, w=11),
+         rect(481, 191, 18, 6, INK, INK, 0, 1), rect(581, 191, 18, 6, INK, INK, 0, 1),
+         txt(470, 200, 'A', 'end', 16, True), txt(610, 200, 'a', 'start', 16, True),
+         txt(492, 262, 'von der Mutter', size=13), txt(590, 262, 'vom Vater', size=13),
+         txt(540, 296, 'gleiche Gene,', size=14), txt(540, 314, 'evtl. andere Allele', size=14)]
+    save('b-chromosom-chromatiden', 640, 340, b)
+b_cell2_fig_chromosom()
+
+# b-zellzyklus: cell cycle ring G1 -> S -> G2 -> M (lengths to scale, M slightly widened), three checkpoints, G0 branch from G1
+def b_cell2_fig_zellzyklus():
+    cx, cy, r, w = 290, 222, 112, 62
+    P = lambda rr, a: b_cell2_pol(cx, cy, rr, a)
+    phases = [('G1', -90, 70, '#d3f9d8', 'ca. 11 h', -8), ('S', 70, 185, '#a5d8ff', 'ca. 8 h', 127), ('G2', 185, 245, '#fff3bf', 'ca. 4 h', 215), ('M', 245, 270, '#ffa8a8', '', 255.5)]
+    b = []
+    for name, a0, a1, col, dur, am in phases:
+        b.append(b_cell2_arc(cx, cy, r, a0, a1, col, w))
+    for name, a0, a1, col, dur, am in phases:   # borders
+        x0, y0 = P(r - w/2, a0); x1, y1 = P(r + w/2, a0)
+        b.append(line(x0, y0, x1, y1, '#ffffff', 3))
+    b += [ring(cx, cy, r - w/2, INK, 2), ring(cx, cy, r + w/2, INK, 2)]
+    for name, a0, a1, col, dur, am in phases:
+        x, y = P(r, am)
+        if dur: b += [txt(x, y - 2, name, size=17, bold=True), txt(x, y + 15, dur, size=13)]
+        else: b.append(txt(x, y + 6, name, size=17, bold=True))
+    # inside: M explained, S explained, direction
+    b += [txt(cx, 168, 'M: Mitose +', size=13, bold=True), txt(cx, 184, 'Zytokinese (ca. 1 h)', size=13),
+          txt(cx - 6, 264, 'S: DNA wird', size=13, bold=True), txt(cx - 6, 280, 'verdoppelt', size=13, bold=True),
+          b_cell2_arc(cx, cy, 26, 200, 330, INK, 2.5)]
+    hx, hy = P(26, 330)
+    b.append(b_cell2_arr(hx - 6, hy - 6, hx + 3, hy + 3, INK, 2.5, 9))
+    # interphase bracket
+    b.append(b_cell2_arc(cx, cy, 154, -88, 243, '#495057', 2))
+    for a in (-88, 243):
+        x0, y0 = P(147, a); x1, y1 = P(161, a); b.append(line(x0, y0, x1, y1, '#495057', 2))
+    b.append(txt(cx - 164, cy + 5, 'Interphase', 'end', 15, True))
+    # checkpoints
+    for a, (lx, ly, anc, lines) in [(70, (0, 0, 'start', ['DNA-Schaden?'])), (245, (0, 0, 'end', ['DNA vollständig', 'kopiert?'])), (266, (0, 0, 'start', ['alle Chromosomen', 'an der Spindel?']))]:
+        x0, y0 = P(r - w/2, a); x1, y1 = P(r + w/2 + 12, a); b.append(line(x0, y0, x1, y1, INK, 3))
+        x, y = P(184, a); b.append(b_cell2_light(x, y))
+        tx = x + 14 if anc == 'start' else x - 14
+        ty = y + 5 if len(lines) == 1 else y - 4
+        b += [txt(tx, ty + 16*i, t, anc, 13, i == 0 and len(lines) > 1 or len(lines) == 1) for i, t in enumerate(lines)]
+    # G0
+    gx, gy = 508, 222
+    x0, y0 = P(r + w/2, -10); b.append(b_cell2_arr(x0, y0, gx - 36, gy - 10))
+    x1, y1 = P(r + w/2, 10); b.append(b_cell2_arr(gx - 35, gy + 14, x1 + 2, y1, INK, 2.2, 10, '6 4'))
+    b += [ring(gx, gy, 34, INK, 2, '#dee2e6'), txt(gx, gy - 2, 'G0', size=17, bold=True), txt(gx, gy + 15, '(Ruhe)', size=13),
+          txt(596, gy + 84, 'dauerhaft: Nervenzellen', 'end', 13), txt(596, gy + 102, 'zurück: z. B. Leberzellen', 'end', 13)]
+    save('b-zellzyklus', 600, 420, b)
+b_cell2_fig_zellzyklus()
+
+# b-dna-gehalt-zellzyklus: DNA per cell over the cycle: m in G1, ramp in S, 2m through G2 and M, drop at cytokinesis
+def b_cell2_fig_dnagehalt():
+    X0, Y0 = 96, 250
+    ym, y2m = 180, 110
+    bands = [('G1', 96, 206, '#d3f9d8'), ('S', 206, 336, '#a5d8ff'), ('G2', 336, 426, '#fff3bf'), ('M', 426, 476, '#ffc9c9'), ('G1', 476, 596, '#d3f9d8')]
+    b = []
+    for n, x0, x1, col in bands:
+        b += [rect(x0, 40, x1 - x0, Y0 - 40, col, 'none', 0, 0), txt((x0 + x1) / 2, 60, n, size=15, bold=True)]
+    b += [line(X0, ym, 596, ym, '#adb5bd', 1, '4 4'), line(X0, y2m, 596, y2m, '#adb5bd', 1, '4 4'),
+          b_cell2_arr(X0, Y0, 612, Y0, INK, 2.2), b_cell2_arr(X0, Y0, X0, 26, INK, 2.2),
+          txt(X0 - 10, Y0 + 5, '0', 'end', 14), txt(X0 - 10, ym + 5, 'm', 'end', 15, True), txt(X0 - 10, y2m + 5, '2m', 'end', 15, True),
+          txt(612, Y0 + 24, 'Zeit', 'end', 14, True),
+          f'<text x="40" y="{(Y0 + 40) / 2}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 40 {(Y0 + 40) / 2})">DNA-Menge pro Zelle</text>',
+          curve([(X0, ym), (206, ym), (336, y2m), (476, y2m), (476, ym), (596, ym)], '#1864ab', 4),
+          txt(484, 150, 'Zytokinese', 'start', 14, True),
+          line(452, y2m - 10, 452, y2m + 10, INK, 2), lab(452, y2m + 10, 444, 136, 'Anaphase:', 'end'),
+          txt(444, 153, 'Chromatiden getrennt,', 'end', 14), txt(444, 170, 'DNA bleibt gleich', 'end', 14)]
+    # chromosome icons under the axis
+    for x, kind in [(151, 1), (381, 2), (451, 3), (536, 1)]:
+        if kind == 1: b.append(b_cell2_rod(x, 272, 300, b_cell2_BLU, w=7))
+        elif kind == 2: b.append(b_cell2_sis(x, 272, 284, 300, b_cell2_BLU, 4, 6))
+        else: b += [line(x, 268, x, 304, '#adb5bd', 1.5, '3 3'), b_cell2_rod(x - 11, 276, 296, b_cell2_BLU, w=6), b_cell2_rod(x + 11, 276, 296, b_cell2_BLU, w=6)]
+    b.append(txt(271, 292, 'Kopie läuft', size=13, fill='#495057'))
+    save('b-dna-gehalt-zellzyklus', 640, 340, b)
+b_cell2_fig_dnagehalt()
+
+# b-unabhaengige-verteilung: two pairs in metaphase I, two possible orientations, four gamete types
+def b_cell2_fig_verteilung():
+    B, O = b_cell2_BLU, b_cell2_ORA
+    b = []
+    for k, (cx, orient) in enumerate([(170, ((B, O), (B, O))), (510, ((B, O), (O, B)))]):
+        b += [txt(cx, 30, f'Anordnung {k + 1}', size=16, bold=True),
+              f'<ellipse cx="{cx}" cy="140" rx="118" ry="88" fill="#fff3bf" stroke="{INK}" stroke-width="3"/>',
+              line(cx, 60, cx, 220, '#495057', 1.6, '6 5')]
+        (l1, r1), (l2, r2) = orient
+        b += [b_cell2_sis(cx - 24, 82, 108, 134, l1, 6, 9), b_cell2_sis(cx + 24, 82, 108, 134, r1, 6, 9),
+              b_cell2_sis(cx - 24, 162, 177, 192, l2, 5, 9), b_cell2_sis(cx + 24, 162, 177, 192, r2, 5, 9)]
+        gam = [(cx - 64, l1, l2), (cx + 64, r1, r2)]
+        for gx, cl, cs in gam:
+            b += [b_cell2_arr(cx + (gx - cx) * .35, 228, gx, 264), ring(gx, 296, 30, INK, 2.5, '#fff3bf'),
+                  b_cell2_rod(gx - 9, 280, 312, cl, w=7), b_cell2_rod(gx + 9, 288, 304, cs, w=7)]
+            n = lambda c: 'blau' if c == B else 'orange'
+            if cl == cs: b.append(txt(gx, 350, f'{n(cl)} + {n(cs)}', size=14))
+            else: b += [txt(gx, 344, f'{n(cl)} lang +', size=14), txt(gx, 362, f'{n(cs)} kurz', size=14)]
+    b += [lab(170, 214, 300, 236, 'Äquatorialebene'),
+          ring(318, 112, 6, B, 0, B), txt(330, 117, 'Mutter', 'start', 13), ring(318, 136, 6, O, 0, O), txt(330, 141, 'Vater', 'start', 13),
+          txt(340, 392, '2 Paare: 2² = 4 Keimzelltypen; Mensch: 2²³ ≈ 8 Mio.', size=15, bold=True)]
+    save('b-unabhaengige-verteilung', 680, 404, b)
+b_cell2_fig_verteilung()
+
+# b-crossing-over: paired homologues (4 chromatids), chiasma between non-sister chromatids, 2 recombinant + 2 parental products
+def b_cell2_fig_crossing():
+    B, O, w = b_cell2_BLU, b_cell2_ORA, 16
+    top, bot, yA, cen, yc0, yc1, yB = 80, 236, 104, 132, 152, 182, 210
+    rel = (-42, -22, 22, 42)
+    def pair_joins(cx):
+        return rect(cx - 42, cen - 3, 20, 6, B, 'none', 0, 1) + rect(cx + 22, cen - 3, 20, 6, O, 'none', 0, 1)
+    b = []
+    for cx, title in ((100, 'Paarung'), (320, 'Chiasma'), (540, 'nach dem Austausch')):
+        b.append(txt(cx, 40, title, size=16, bold=True))
+    b.append(txt(100, 60, '(Prophase I)', size=13, fill='#495057'))
+    # 1 pairing
+    cx = 100
+    for dx, col, (a1, a2) in zip(rel, (B, B, O, O), (('A', 'B'), ('A', 'B'), ('a', 'b'), ('a', 'b'))):
+        b += [b_cell2_rod(cx + dx, top, bot, col, w=w)]
+    b.append(pair_joins(cx))
+    for dx, (a1, a2) in zip(rel, (('A', 'B'), ('A', 'B'), ('a', 'b'), ('a', 'b'))):
+        b += [b_cell2_band(cx + dx, yA, a1), b_cell2_band(cx + dx, yB, a2)]
+    # 2 chiasma: inner blue and inner orange chromatid cross between A and B
+    cx = 320
+    pl = lambda pts, col: f'<polyline points="{" ".join(f"{x},{y}" for x, y in pts)}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += [b_cell2_rod(cx - 42, top, bot, B, w=w), b_cell2_rod(cx + 42, top, bot, O, w=w),
+          pl([(cx + 22, top), (cx + 22, yc0), (cx - 22, yc1), (cx - 22, bot)], O),
+          pl([(cx - 22, top), (cx - 22, yc0), (cx + 22, yc1), (cx + 22, bot)], B), pair_joins(cx)]
+    for x, y, a in ((cx - 42, yA, 'A'), (cx - 42, yB, 'B'), (cx - 22, yA, 'A'), (cx + 22, yB, 'B'), (cx + 22, yA, 'a'), (cx - 22, yB, 'b'), (cx + 42, yA, 'a'), (cx + 42, yB, 'b')):
+        b.append(b_cell2_band(x, y, a))
+    b += [line(cx, (yc0 + yc1) / 2, cx, 258, INK, 1.4), ring(cx, (yc0 + yc1) / 2, 3.2, INK, 0, INK), txt(cx, 276, 'Chiasma', size=15, bold=True),
+          txt(cx - 14, 300, 'Nicht-Schwesterchromatiden', size=13, fill='#495057'), txt(cx - 14, 316, 'tauschen Abschnitte', size=13, fill='#495057')]
+    # 3 after the exchange
+    cx = 540; sp = (yc0 + yc1) / 2
+    for dx, c1, c2, a1, a2 in ((-42, B, B, 'A', 'B'), (-22, B, O, 'A', 'b'), (22, O, B, 'a', 'B'), (42, O, O, 'a', 'b')):
+        b.append(b_cell2_rod(cx + dx, top, bot, c1, c2, sp, w=w))
+    b.append(pair_joins(cx))
+    for dx, a1, a2 in ((-42, 'A', 'B'), (-22, 'A', 'b'), (22, 'a', 'B'), (42, 'a', 'b')):
+        b += [b_cell2_band(cx + dx, yA, a1), b_cell2_band(cx + dx, yB, a2)]
+    b += [b_cell2_arr(168, 158, 250, 158), b_cell2_arr(388, 158, 470, 158), b_cell2_arr(cx, 250, cx, 272)]
+    # meiotic products
+    for k, (c1, c2, name) in enumerate(((B, B, 'AB'), (B, O, 'Ab'), (O, B, 'aB'), (O, O, 'ab'))):
+        gx = cx - 108 + 72 * k
+        b += [ring(gx, 304, 24, INK, 2.5, '#fff3bf'), b_cell2_rod(gx, 290, 318, c1, c2, 304, w=8), txt(gx, 346, name, size=15, bold=True)]
+        if k in (1, 2): b.append(txt(gx + 22, 286, '★', size=16, fill='#f59f00'))
+    b += [txt(cx, 370, '★ rekombinant', size=14, bold=True),
+          txt(cx - 108, 368, 'Eltern-', size=13), txt(cx - 108, 384, 'kombination', size=13),
+          txt(cx + 108, 368, 'Eltern-', size=13), txt(cx + 108, 384, 'kombination', size=13),
+          txt(cx + 12, 266, 'Meioseprodukte', 'start', 13, fill='#495057')]
+    save('b-crossing-over', 700, 396, b)
+b_cell2_fig_crossing()
+
+# b-keimzellbildung: spermatogenesis (1 -> 4 equal cells) next to oogenesis (1 egg + polar bodies, arrests)
+def b_cell2_fig_keimzellen():
+    M, F, MI = '#d0ebff', '#ffdeeb', '#c2255c'
+    def sperm(x, y):
+        return (f'<path d="M{x} {y + 6} q6 8 0 14 t0 14 t0 12" fill="none" stroke="{INK}" stroke-width="2"/>'
+                f'<ellipse cx="{x}" cy="{y}" rx="6" ry="8" fill="{M}" stroke="{INK}" stroke-width="2"/>')
+    b = [txt(180, 30, 'Mann', size=17, bold=True), txt(540, 30, 'Frau', size=17, bold=True), line(360, 20, 360, 384, '#ced4da', 1.5)]
+    # man
+    xs2, xs4 = (205, 295), (182, 228, 274, 320)
+    b += [ring(250, 72, 26, INK, 2.5, M), txt(250, 77, '2n', size=14, bold=True),
+          txt(20, 68, 'primärer', 'start', 14, True), txt(20, 86, 'Spermatozyt (2n)', 'start', 14, True),
+          txt(20, 132, 'Meiose I', 'start', 14, True, MI)]
+    for x in xs2: b += [b_cell2_arr(250, 100, x, 154), ring(x, 176, 20, INK, 2.5, M), txt(x, 181, 'n', size=14, bold=True)]
+    b += [txt(20, 172, 'sekundäre', 'start', 14, True), txt(20, 190, 'Spermatozyten (n)', 'start', 14, True), txt(20, 230, 'Meiose II', 'start', 14, True, MI)]
+    for i, x in enumerate(xs4):
+        px = xs2[i // 2]
+        b += [b_cell2_arr(px, 198, x, 248), ring(x, 264, 13, INK, 2.2, M), b_cell2_arr(x, 280, x, 312, INK, 2, 8), sperm(x, 326)]
+    b += [txt(20, 269, 'Spermatiden (n)', 'start', 14, True), txt(20, 340, 'Spermien', 'start', 14, True),
+          txt(180, 400, '1 → 4 Spermien', size=15, bold=True)]
+    # woman
+    cx = 540
+    b += [ring(cx, 72, 36, INK, 2.5, F), txt(cx, 77, '2n', size=14, bold=True),
+          txt(374, 62, 'primäre', 'start', 14, True), txt(374, 80, 'Oozyte (2n)', 'start', 14, True),
+          txt(374, 98, 'ruht in Prophase I,', 'start', 14), txt(374, 114, 'oft Jahrzehnte', 'start', 14),
+          txt(374, 142, 'Meiose I', 'start', 14, True, MI), txt(374, 158, '(vor dem Eisprung)', 'start', 14),
+          b_cell2_arr(cx, 110, cx, 150),
+          ring(cx, 186, 33, INK, 2.5, F), txt(cx, 191, 'n', size=14, bold=True),
+          ring(cx + 48, 160, 8, INK, 2, F), txt(cx + 58, 152, '1. Polkörperchen', 'start', 14),
+          txt(374, 190, 'sekundäre', 'start', 14, True), txt(374, 208, 'Oozyte (n)', 'start', 14, True),
+          txt(374, 226, 'hält in', 'start', 14), txt(374, 242, 'Metaphase II,', 'start', 14), txt(374, 258, 'Eisprung', 'start', 14),
+          txt(374, 284, 'Meiose II', 'start', 14, True, MI), txt(374, 300, '(nach Eindringen', 'start', 14), txt(374, 316, 'des Spermiums)', 'start', 14),
+          b_cell2_arr(cx, 222, cx, 284),
+          ring(cx, 322, 34, INK, 2.5, F), txt(cx, 327, 'Eizelle', size=14, bold=True),
+          ring(cx + 48, 296, 7, INK, 2, F), txt(cx + 58, 300, '2. Polkörperchen', 'start', 14),
+          b_cell2_arr(cx + 54, 168, cx + 88, 206, INK, 1.8, 8, '5 4'), ring(cx + 90, 216, 6, INK, 2, F), ring(cx + 108, 216, 6, INK, 2, F),
+          txt(540, 400, '1 → 1 Eizelle + bis zu 3 Polkörperchen', size=15, bold=True)]
+    save('b-keimzellbildung', 720, 420, b)
+b_cell2_fig_keimzellen()
+
+# b-nondisjunction: nondisjunction in meiosis I (all four products abnormal) and in meiosis II (two abnormal, two normal)
+def b_cell2_fig_nondisjunction():
+    B, O, R, G = b_cell2_BLU, b_cell2_ORA, b_cell2_RED, b_cell2_GRN
+    X = lambda x, y, col: b_cell2_sis(x, y - 15, y, y + 15, col, 4, 7)
+    rod = lambda x, y, col: b_cell2_rod(x, y - 11, y + 11, col, w=6)
+    b = []
+    for yc, title, mi, gam in [
+            (122, 'Fehler in Meiose I', ([B, O], []), [([B, O], 'n + 1'), ([B, O], 'n + 1'), ([], 'n − 1'), ([], 'n − 1')]),
+            (350, 'Fehler in Meiose II', ([B], [O]), [([B, B], 'n + 1'), ([], 'n − 1'), ([O], 'normal'), ([O], 'normal')])]:
+        b += [txt(20, yc - 92, title, 'start', 16, True), ring(80, yc, 42, INK, 2.5, '#fff3bf'), X(66, yc, B), X(94, yc, O),
+              b_cell2_arr(120, yc - 14, 222, yc - 42), b_cell2_arr(120, yc + 14, 222, yc + 42), txt(168, yc + 5, 'Meiose I', size=14, bold=True)]
+        for k, cont in enumerate(mi):
+            my = yc - 48 + 96 * k
+            b.append(ring(255, my, 33, INK, 2.5, '#fff3bf'))
+            b += [X(255 + (i - (len(cont) - 1) / 2) * 24, my, c) for i, c in enumerate(cont)]
+            for j in range(2):
+                gy = yc - 69 + 46 * (2 * k + j)
+                b.append(b_cell2_arr(289, my + (j - .5) * 16, 388, gy))
+        b.append(txt(350, yc + 5, 'Meiose II', size=14, bold=True))
+        for i, (cont, name) in enumerate(gam):
+            gy = yc - 69 + 46 * i; ok = name == 'normal'
+            b.append(ring(410, gy, 20, G if ok else R, 3, '#fff3bf'))
+            b += [rod(410 + (j - (len(cont) - 1) / 2) * 12, gy, c) for j, c in enumerate(cont)]
+            b.append(txt(440, gy + 5, name, 'start', 14, True, G if ok else R))
+    b += [txt(214, 200, 'kein Chromosom', 'end', 14, fill='#495057'), txt(214, 216, 'dieses Paars', 'end', 14, fill='#495057')]
+    # lightning at the failing division in meiosis II
+    b += [f'<polygon points="336,234 326,254 335,254 327,272 346,248 337,248 346,234" fill="#ffd43b" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>',
+          txt(354, 230, 'Chromatiden', 'start', 14, True, R), txt(354, 246, 'bleiben zusammen', 'start', 14, True, R)]
+    b += [rect(506, 184, 206, 104, '#f8f9fa', '#ced4da', 1.5, 10),
+          txt(518, 206, 'Befruchtung mit', 'start', 14), txt(518, 224, 'normaler Keimzelle:', 'start', 14),
+          txt(518, 252, 'n + 1 → Trisomie (47)', 'start', 14, True), txt(518, 274, 'n − 1 → Monosomie (45)', 'start', 14, True)]
+    save('b-nondisjunction', 720, 460, b)
+b_cell2_fig_nondisjunction()
+
+# b-agglutination: IgM antibodies crosslink erythrocytes carrying antigen A; test card read-out A Rh-positive
+def b_cell2_fig_agglutination():
+    RC, TRI, AB = '#ff8787', b_cell2_BLU, '#1864ab'
+    R = 27
+    cells = [(70, 120), (170, 112), (118, 200), (218, 200), (168, 288), (66, 290)]
+    edges = [(0, 1), (0, 2), (1, 3), (2, 4), (3, 4), (2, 3), (2, 5)]
+    def tri(x, y, a):
+        p = [b_cell2_pol(x, y, R + 9, a), b_cell2_pol(x, y, R + 1, a - 8), b_cell2_pol(x, y, R + 1, a + 8)]
+        return f'<polygon points="{" ".join(f"{u:.1f},{v:.1f}" for u, v in p)}" fill="{TRI}" stroke="{INK}" stroke-width="1"/>'
+    def igm(x, y, s, dirs):
+        return ring(x, y, 3.5 * s, AB, 0, AB) + ''.join(b_cell2_y(x, y, AB, s, d + 90) for d in dirs)
+    b = [txt(150, 40, 'Agglutination', size=16, bold=True)]
+    for x, y in cells: b.append(ring(x, y, R, INK, 2.2, RC) + ring(x, y, 11, '#fa5252', 0, '#fa5252'))
+    for i, j in edges:
+        (x1, y1), (x2, y2) = cells[i], cells[j]
+        a = math.degrees(math.atan2(y2 - y1, x2 - x1))
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        D = math.hypot(x2 - x1, y2 - y1) / 2   # arm tip at 21s along, 7s across: put it exactly R + 9 from both centres
+        s = (42*D - math.sqrt(1764*D*D - 1960*(D*D - (R + 9)**2))) / 980
+        ar = math.radians(a); ux, uy, px, py = math.cos(ar), math.sin(ar), -math.sin(ar), math.cos(ar)
+        tj = (mx + 21*s*ux - 7*s*px, my + 21*s*uy - 7*s*py); ti = (mx - 21*s*ux + 7*s*px, my - 21*s*uy + 7*s*py)
+        b += [tri(x1, y1, math.degrees(math.atan2(ti[1] - y1, ti[0] - x1))), tri(x2, y2, math.degrees(math.atan2(tj[1] - y2, tj[0] - x2)))]
+        b.append(igm(mx, my, s, (a, a + 180, a + 90, a + 230, a + 310)))
+    for k, (x, y) in enumerate(cells):   # free antigens
+        for a in ((150, 250), (300,), (20, 320), (330,), (90, 30), (150, 210))[k]: b.append(tri(x, y, a))
+    b += [lab(193, 244, 252, 250, 'Anti-A (IgM)'), lab(59, 88, 250, 72, 'Antigen A'), lab(176, 290, 252, 306, 'Erythrozyt')]
+    # inset IgM
+    b += [igm(320, 128, 1.25, tuple(-90 + 72 * k for k in range(5))), txt(320, 182, 'IgM:', size=14, bold=True), txt(320, 200, '10 Bindungsstellen', size=14)]
+    # test card
+    b += [txt(559, 40, 'Testkarte', size=16, bold=True), rect(404, 60, 310, 210, '#f8f9fa', INK, 2, 14)]
+    for k, (name, clump, l1, l2) in enumerate((('Anti-A', True, 'verklumpt:', 'Antigen da'), ('Anti-B', False, 'glatt:', 'Antigen fehlt'), ('Anti-D', True, 'verklumpt:', 'Antigen da'))):
+        fx, fy = 462 + 97 * k, 160
+        b.append(txt(fx, 96, name, size=15, bold=True))
+        if clump:
+            b.append(ring(fx, fy, 38, INK, 2, '#fff5f5'))
+            for ox, oy, n in ((-14, -12, 7), (12, -4, 6), (-6, 16, 6), (16, 18, 4), (-22, 8, 3)):
+                b.append(dots([(fx + ox + 5 * math.cos(t * 2.4), fy + oy + 5 * math.sin(t * 2.4) * (t % 3) / 2) for t in range(n)], 4.5, '#c92a2a'))
+        else:
+            b.append(ring(fx, fy, 38, INK, 2, '#ff8787'))
+        b += [txt(fx, 226, l1, size=13, bold=clump), txt(fx, 243, l2, size=13, bold=clump)]
+    b.append(txt(559, 300, 'Ergebnis: A Rh-positiv', size=16, bold=True))
+    save('b-agglutination', 720, 380, b)
+b_cell2_fig_agglutination()
+
+# b-vertraeglichkeit: AB0 compatibility for red cells (recipient's antibodies count) and for plasma (donor's antibodies count)
+def b_cell2_fig_vertraeglichkeit():
+    G = ['0', 'A', 'B', 'AB']; AG = {'0': set(), 'A': {'A'}, 'B': {'B'}, 'AB': {'A', 'B'}}
+    cs, y0 = 48, 104
+    b = []
+    for x0, title, ok, note in ((112, 'Erythrozyten', lambda d, r: AG[d] <= AG[r], 'zählt: Antikörper des Empfängers'),
+                                (468, 'Plasma', lambda d, r: AG[r] <= AG[d], 'zählt: Antikörper des Spenders')):
+        b += [txt(x0 + 2 * cs, 28, title, size=17, bold=True), txt(x0 + 2 * cs, y0 - 36, 'Empfänger', size=14, bold=True),
+              f'<text x="{x0 - 50}" y="{y0 + 2 * cs}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 {x0 - 50} {y0 + 2 * cs})">Spender</text>']
+        for i, g in enumerate(G):
+            b += [txt(x0 + cs * i + cs / 2, y0 - 10, g, size=15, bold=True), txt(x0 - 12, y0 + cs * i + cs / 2 + 5, g, 'end', 15, True)]
+            for j, r in enumerate(G):
+                good = ok(g, r)
+                b += [rect(x0 + cs * j + 2, y0 + cs * i + 2, cs - 4, cs - 4, '#b2f2bb' if good else '#e9ecef', '#2f9e44' if good else '#ced4da', 1.5, 6),
+                      txt(x0 + cs * j + cs / 2, y0 + cs * i + cs / 2 + 7, '✓' if good else '✗', size=20, bold=True, fill='#2b8a3e' if good else '#adb5bd')]
+        b.append(txt(x0 + 2 * cs, y0 + 4 * cs + 34, note, size=14, bold=True))
+    save('b-vertraeglichkeit', 700, 340, b)
+b_cell2_fig_vertraeglichkeit()
+
+# b-rhesus-schwangerschaft: Rh- mother, Rh+ child: sensitisation at birth, IgG anti-D crosses the placenta in the 2nd pregnancy
+def b_cell2_fig_rhesus():
+    R, AB = b_cell2_RED, '#1864ab'
+    def rbc(x, y, broken=False):
+        if broken:
+            return b_cell2_arc(x, y, 6, 0, 110, R, 3) + b_cell2_arc(x, y, 6, 160, 250, R, 3) + b_cell2_arc(x, y, 6, 290, 340, R, 3)
+        return ring(x, y, 6.5, '#a61e4d', 1.2, '#ff6b6b') + ring(x + 5, y - 5, 2.2, INK, 0, INK)
+    def person(cx):
+        return [ring(cx - 40, 68, 20, INK, 2.5, '#fff0f6'),
+                f'<path d="M{cx - 60} 96 H{cx - 20} Q{cx - 6} 96 {cx - 6} 112 V136 C{cx + 66} 146 {cx + 66} 262 {cx - 6} 272 V290 H{cx - 74} V110 Q{cx - 74} 96 {cx - 60} 96 Z" fill="#fff0f6" stroke="{INK}" stroke-width="2.5"/>',
+                f'<ellipse cx="{cx + 14}" cy="204" rx="36" ry="50" fill="#ffe3e3" stroke="#c2255c" stroke-width="2"/>',
+                f'<path d="M{cx + 10} 214 q-14 -14 -28 -10" fill="none" stroke="#c2255c" stroke-width="2.5"/>',
+                f'<path d="M{cx - 18} 178 Q{cx - 26} 204 {cx - 18} 230" fill="none" stroke="#c2255c" stroke-width="10" stroke-linecap="round"/>',
+                ring(cx + 24, 182, 12, INK, 2, '#ffe8cc'), f'<ellipse cx="{cx + 22}" cy="218" rx="14" ry="22" fill="#ffe8cc" stroke="{INK}" stroke-width="2"/>',
+                txt(cx - 40, 262, 'Mutter', size=14), txt(cx - 40, 280, 'Rh−', size=15, bold=True),
+                txt(cx + 56, 186, 'Kind', 'start', 14), txt(cx + 56, 204, 'Rh+', 'start', 15, True)]
+    b = [line(240, 20, 240, 300, '#ced4da', 1.5), line(480, 20, 480, 300, '#ced4da', 1.5)]
+    for i, title in enumerate(('1. Schwangerschaft', 'Geburt', '2. Schwangerschaft')):
+        cx = 110 + 240 * i
+        b += [txt(cx + 10, 28, title, size=16, bold=True)] + person(cx)
+    # panel 1: only fetal cells, no antibodies
+    cx = 110
+    b += [rbc(cx + 18, 214), rbc(cx + 26, 230), txt(cx + 16, 74, 'noch keine', 'start', 14), txt(cx + 16, 92, 'Antikörper', 'start', 14)]
+    # panel 2: fetal cells enter the mother's blood, anti-D and memory cells appear
+    cx = 350
+    b += [rbc(cx + 18, 214), rbc(cx - 46, 192), rbc(cx - 60, 212), rbc(cx - 32, 218),
+          b_cell2_arr(cx + 4, 206, cx - 34, 206, R, 2.2, 9),
+          b_cell2_y(cx - 60, 156, AB, .8), b_cell2_y(cx - 36, 150, AB, .8), b_cell2_y(cx - 50, 176, AB, .8, 30),
+          ring(cx - 58, 238, 7, INK, 1.5, '#d0bfff'), ring(cx - 38, 240, 7, INK, 1.5, '#d0bfff'),
+          txt(cx + 8, 60, 'danach möglich:', 'start', 13, True), b_cell2_lab(cx - 30, 146, cx + 8, 78, 'Anti-D (IgG) und', 'start', 13), txt(cx + 8, 94, 'Gedächtniszellen', 'start', 13)]
+    # panel 3: many antibodies, IgG crosses the placenta, fetal red cells destroyed
+    cx = 590
+    for x, y, r in ((-62, 130, 0), (-40, 124, 20), (-56, 160, -20), (-30, 170, 10), (-62, 200, 0), (-40, 214, 30), (-60, 234, -15)):
+        b.append(b_cell2_y(cx + x, y, AB, .8, r))
+    b += [b_cell2_arr(cx - 30, 186, cx - 2, 186, AB, 2.2, 9), b_cell2_y(cx - 4, 250, AB, .7, 60),
+          rbc(cx + 18, 220, True), rbc(cx + 28, 236, True), rbc(cx + 20, 204),
+          b_cell2_lab(cx + 36, 228, cx + 14, 74, 'Zerstörung der', 'start', 14), txt(cx + 14, 92, 'Erythrozyten', 'start', 14)]
+    # prophylaxis
+    b += [rbc(30, 338), txt(46, 343, 'Rh+-Erythrozyt', 'start', 14), b_cell2_y(30, 380, AB, .8), txt(46, 375, 'Anti-D', 'start', 14),
+          rect(190, 320, 370, 92, '#d3f9d8', '#2f9e44', 2, 10), b_cell2_arr(360, 320, 360, 296, '#2f9e44', 2.5), b_cell2_arr(214, 320, 170, 294, '#2f9e44', 2.5),
+          txt(375, 340, 'Anti-D-Prophylaxe', size=14, bold=True), txt(375, 358, 'in der Schwangerschaft und nach der Geburt:', size=14),
+          txt(375, 376, 'gespritztes Anti-D beseitigt die kindlichen', size=14), txt(375, 394, 'Zellen, bevor die Mutter selbst Anti-D bildet', size=14)]
+    save('b-rhesus-schwangerschaft', 720, 424, b)
+b_cell2_fig_rhesus()
+
+# b-lytisch-lysogen: phage infection, lytic cycle (replication, lysis) and lysogenic cycle (prophage, copied at division, induction by UV)
+def b_cell2_phage(x, y, s=1.0, rot=0):
+    """Phage (head, tail, tail fibres) with the tail tip at (x, y), pointing down before rotation."""
+    hexa = ' '.join(f'{11*math.cos(math.radians(30 + 60*k)):.1f},{-31 + 11*math.sin(math.radians(30 + 60*k)):.1f}' for k in range(6))
+    return (f'<g transform="translate({x} {y}) rotate({rot}) scale({s})" stroke="{INK}" stroke-width="2">'
+            f'<polygon points="{hexa}" fill="#e5dbff"/><rect x="-3" y="-20" width="6" height="16" fill="#d0bfff"/>'
+            f'<path d="M0 -4 L-9 4 M0 -4 L9 4" fill="none"/></g>')
+def b_cell2_bact(x, y, w=124, h=54, fill='#d8f5a2'):
+    return rect(x - w/2, y - h/2, w, h, fill, INK, 2.5, h/2)
+def b_cell2_chrom(x, y, rx=34, ry=13, pro=True):
+    """Circular bacterial chromosome (black), with the prophage (red segment) built in."""
+    pts = lambda a0, a1: ' '.join(f'{x + rx*math.cos(math.radians(a)):.1f},{y + ry*math.sin(math.radians(a)):.1f}' for a in range(a0, a1 + 1, 6))
+    s = f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="none" stroke="{INK}" stroke-width="2.5"/>'
+    return s + (f'<polyline points="{pts(234, 306)}" fill="none" stroke="{b_cell2_RED}" stroke-width="5" stroke-linecap="round"/>' if pro else '')
+def b_cell2_fig_lytisch():
+    R = b_cell2_RED
+    b = [b_cell2_bact(110, 130), b_cell2_phage(110, 103),
+         f'<path d="M110 104 q-8 10 0 18 t0 18 q12 6 20 -2" fill="none" stroke="{R}" stroke-width="3" stroke-linecap="round"/>',
+         txt(110, 184, 'Infektion', size=15, bold=True),
+         txt(445, 38, 'lytischer Zyklus', size=16, bold=True, fill='#c2255c'),
+         b_cell2_arr(186, 130, 250, 130), b_cell2_bact(330, 130)]
+    for x, y in ((296, 118), (318, 142), (346, 116), (366, 140)):
+        b.append(f'<path d="M{x} {y} q4 -6 8 0 t8 0" fill="none" stroke="{R}" stroke-width="2.5" stroke-linecap="round"/>')
+    for x, y in ((290, 142), (330, 124), (352, 146), (372, 120), (308, 120)):
+        hx = ' '.join(f'{x + 6*math.cos(math.radians(30 + 60*k)):.1f},{y + 6*math.sin(math.radians(30 + 60*k)):.1f}' for k in range(6))
+        b.append(f'<polygon points="{hx}" fill="#e5dbff" stroke="{INK}" stroke-width="1.5"/>')
+    b += [txt(330, 184, 'Vermehrung', size=15, bold=True), b_cell2_arr(410, 130, 474, 130),
+          f'<path d="M556 103 H544 A27 27 0 0 0 544 157 H552" fill="#d8f5a2" stroke="{INK}" stroke-width="2.5"/>',
+          f'<path d="M566 103 H578 A27 27 0 0 1 578 157 H570" fill="#d8f5a2" stroke="{INK}" stroke-width="2.5" transform="rotate(14 572 130)"/>']
+    for x, y, r in ((520, 86, -40), (556, 74, 0), (600, 84, 40), (628, 130, 90), (500, 130, -90), (606, 180, 140), (530, 182, -140), (562, 132, 0)):
+        b.append(b_cell2_phage(x, y, .62, r + 180))
+    b += [txt(565, 222, 'Lyse', size=15, bold=True),
+          b_cell2_arr(140, 162, 262, 290), txt(16, 300, 'lysogener Zyklus', 'start', 16, True, '#1864ab'),
+          b_cell2_bact(330, 310), b_cell2_chrom(330, 310), b_cell2_lab(330, 297, 290, 362, 'Prophage', 'end', 14),
+          b_cell2_arr(410, 310, 474, 310)]
+    for y in (272, 348):
+        b += [b_cell2_bact(560, y, 108, 48), b_cell2_chrom(560, y, 30, 11)]
+    b += [txt(560, 396, 'Teilung: Prophage wird mitkopiert', size=14, bold=True),
+          b_cell2_arr(400, 286, 400, 160, INK, 2.2, 10, '7 5'),
+          f'<polygon points="424,206 414,226 423,226 415,244 434,220 425,220 434,206" fill="#ffd43b" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>',
+          txt(442, 220, 'UV, Stress:', 'start', 14, True), txt(442, 238, 'Wechsel', 'start', 14)]
+    save('b-lytisch-lysogen', 720, 420, b)
+b_cell2_fig_lytisch()
+
+# b-virostatika-angriffspunkte: HIV replication cycle with the targets of antivirals; influenza inset with neuraminidase
+def b_cell2_virus(x, y, r=18, inner=''):
+    sp = ''.join(line(*b_cell2_pol(x, y, r, a), *b_cell2_pol(x, y, r + 6, a), b_cell2_RED, 3) for a in range(0, 360, 40))
+    return sp + ring(x, y, r, INK, 2.2, '#ffec99') + inner
+def b_cell2_fig_virostatika():
+    R, GRY = b_cell2_RED, '#868e96'
+    wave = lambda x0, y, n, col=R: f'<path d="M{x0} {y} ' + ' '.join('q5 -7 10 0 t10 0' for _ in range(n)) + f'" fill="none" stroke="{col}" stroke-width="3" stroke-linecap="round"/>'
+    stop = lambda x, y, t: b_cell2_stop(x, y) + txt(x + 17, y + 5, t, 'start', 14, True, R)
+    beads = lambda pts, rr=5: ''.join(ring(x, y, rr, INK, 1.2, '#9775fa') for x, y in pts)
+    b = [rect(20, 110, 545, 320, '#fff9db', INK, 3, 30),
+         f'<ellipse cx="290" cy="376" rx="175" ry="44" fill="#e5dbff" stroke="{INK}" stroke-width="2" stroke-dasharray="8 5"/>',
+         line(140, 380, 440, 380, GRY, 6), line(268, 380, 318, 380, R, 6),
+         txt(195, 368, 'Wirts-DNA', size=14, fill='#495057'), txt(293, 402, 'Provirus', size=14, bold=True, fill=R), txt(398, 400, 'Zellkern', size=14, fill='#495057'),
+         txt(40, 300, 'HIV', 'start', 18, True), txt(40, 318, 'in einer', 'start', 13, fill='#495057'), txt(40, 334, 'T-Helferzelle', 'start', 13, fill='#495057')]
+    # 1 attachment, 2 fusion
+    b += [badge(32, 26, '1'), txt(50, 31, 'Anheften (CD4)', 'start', 14, True),
+          f'<path d="M92 110 V96 M84 88 Q92 98 100 88" fill="none" stroke="{b_cell2_GRN}" stroke-width="3.5" stroke-linecap="round"/>',
+          b_cell2_virus(92, 62, 16, wave(84, 62, 1)),
+          badge(200, 26, '2'), txt(218, 31, 'Eindringen', 'start', 14, True),
+          f'<path d="M218 110 A18 18 0 0 1 254 110" fill="#fff9db" stroke="{INK}" stroke-width="3"/>', line(221, 110, 251, 110, '#fff9db', 5),
+          ''.join(line(*b_cell2_pol(236, 110, 19.5, a), *b_cell2_pol(236, 110, 26, a), R, 3) for a in range(200, 341, 35)),
+          rect(226, 118, 24, 18, '#ffe066', INK, 1.8, 5), wave(228, 127, 1), txt(262, 72, 'Hülle', 'start', 13, fill='#495057'), txt(262, 88, 'verschmilzt', 'start', 13, fill='#495057'),
+          stop(148, 158, 'Eintrittshemmer')]
+    # 3 reverse transcription, integration
+    b += [badge(36, 200, '3'), wave(56, 200, 4), b_cell2_arr(146, 200, 238, 200), txt(192, 188, 'reverse Transkriptase', size=14),
+          line(246, 196, 326, 196, '#1864ab', 3), line(246, 204, 326, 204, '#1864ab', 3), txt(300, 186, 'DNA', size=14, bold=True, fill='#1864ab'),
+          stop(178, 226, 'RT-Hemmer'),
+          b_cell2_arr(300, 234, 294, 370), txt(306, 290, 'Integrase', 'start', 14), b_cell2_stop(318, 312), txt(335, 310, 'Integrase-', 'start', 14, True, R), txt(335, 326, 'hemmer', 'start', 14, True, R)]
+    # 4 mRNA, host ribosome, polyprotein; 5 budding, maturation by the protease outside
+    chain = [(452 - k * 3, 258 - k * 13) for k in range(10)]
+    b += [f'<path d="M304 374 C330 328 432 346 439 298" fill="none" stroke="{R}" stroke-width="3"/>', b_cell2_arr(439, 304, 439, 287, R, 3, 9),
+          txt(450, 320, 'virale mRNA', 'start', 13, True, R), badge(476, 346, '4'), txt(494, 351, 'Proteine', 'start', 14, True),
+          f'<ellipse cx="438" cy="276" rx="16" ry="9" fill="#ced4da" stroke="{GRY}" stroke-width="2"/><ellipse cx="438" cy="264" rx="11" ry="7" fill="#ced4da" stroke="{GRY}" stroke-width="2"/>',
+          txt(462, 284, 'Ribosom', 'start', 14, fill='#495057'), txt(462, 300, '(Wirt)', 'start', 14, fill='#495057'),
+          beads(chain), txt(462, 190, 'Vorläufer-', 'start', 14), txt(462, 206, 'protein', 'start', 14),
+          badge(356, 26, '5'), txt(374, 31, 'Ausschleusen', 'start', 14, True),
+          b_cell2_virus(420, 94, 18, beads([(414, 90), (420, 98), (426, 90)], 3.5)), line(398, 110, 442, 110, '#ffec99', 4),
+          b_cell2_arr(444, 82, 482, 70, INK, 2, 8),
+          b_cell2_virus(508, 64, 18, ''.join(line(x, y, x + 6, y + 4, '#7048e8', 3) for x, y in ((499, 58), (507, 66), (500, 70), (510, 54)))),
+          b_cell2_scissors(548, 50, 200), txt(522, 102, 'Protease: Reifung', size=14, bold=True),
+          b_cell2_stop(470, 140), txt(487, 138, 'Protease-', 'start', 14, True, R), txt(487, 154, 'hemmer', 'start', 14, True, R)]
+    # influenza inset
+    b += [rect(598, 110, 150, 320, '#f1f3f5', '#ced4da', 1.5, 12), txt(673, 136, 'Grippe', size=15, bold=True),
+          rect(606, 300, 134, 60, '#fff9db', 'none', 0, 0), line(606, 300, 740, 300, INK, 3),
+          b_cell2_virus(673, 226, 18), line(673, 250, 673, 300, b_cell2_GRN, 3), b_cell2_scissors(694, 276, 180),
+          txt(673, 162, 'Freisetzung', size=14, fill='#495057'), txt(673, 324, 'Neuraminidase', size=14, bold=True), txt(673, 342, 'löst ab', size=14),
+          b_cell2_stop(673, 380), txt(673, 408, 'Neuraminidase-', size=14, bold=True, fill=R), txt(673, 424, 'hemmer', size=14, bold=True, fill=R)]
+    save('b-virostatika-angriffspunkte', 760, 440, b)
+b_cell2_fig_virostatika()
+
+# b-impfung-immunantwort: antibody level over time: primary and secondary response (active), decay after passive immunisation
+def b_cell2_fig_impfung():
+    X0, Y0, U = 90, 310, 34
+    X = lambda wk: X0 + 21 + wk * 40
+    sm = lambda t: 0 if t <= 0 else 1 if t >= 1 else t * t * (3 - 2 * t)
+    def act(wk):
+        v = 1.1 * sm((wk - .7) / 1.3) * (math.exp(-(wk - 2) / 2.5) if wk > 2 else 1)
+        return v + 6 * sm((wk - 6.3) / .7) * (math.exp(-(wk - 7) / 6) if wk > 7 else 1)
+    pas = lambda wk: 3.6 * math.exp(-wk / 2.4)
+    b = [line(X0, Y0 - U * k, X(12), Y0 - U * k, '#f1f3f5', 1) for k in range(1, 8)]
+    for wk in range(0, 13, 2):
+        b += [line(X(wk), Y0, X(wk), Y0 + 6, INK, 2), txt(X(wk), Y0 + 24, str(wk), size=14)]
+    b += [b_cell2_arr(X0, Y0, X(12) + 22, Y0, INK, 2.2), b_cell2_arr(X0, Y0, X0, 30, INK, 2.2),
+          txt(X(6), Y0 + 50, 'Zeit (Wochen)', size=14, bold=True),
+          f'<text x="46" y="{(Y0 + 40) / 2}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 46 {(Y0 + 40) / 2})">Antikörper im Blut</text>',
+          curve([(X(t / 20), Y0 - U * pas(t / 20)) for t in range(0, 241)], ORA, 4, '9 6'),
+          curve([(X0, Y0)] + [(X(t / 20), Y0 - U * act(t / 20)) for t in range(0, 241)], '#1864ab', 4)]
+    for wk, name in ((0, '1. Kontakt'), (6, '2. Kontakt')):
+        b += [b_cell2_arr(X(wk), 52, X(wk), Y0 - 6, '#1864ab', 2, 9, '4 4'), txt(X(wk), 44, name, 'middle' if wk else 'start', 14, True, '#1864ab')]
+    b += [b_cell2_lab(X(2), Y0 - U * act(2), X(3.1), 198, 'vor allem IgM,'), txt(X(3.1), 214, 'dann IgG;', 'start', 13), txt(X(3.1), 230, 'Gedächtniszellen', 'start', 13), txt(X(3.1), 246, 'entstehen', 'start', 13),
+          b_cell2_lab(X(7.2), Y0 - U * act(7.2), X(8.4), 96, 'vor allem IgG,', 'start'), txt(X(8.4), 112, 'schnell dank', 'start', 13), txt(X(8.4), 128, 'Gedächtniszellen', 'start', 13),
+          txt(X(0) + 10, Y0 - U * pas(0) - 8, 'Antikörper gespritzt', 'start', 13, True, ORA),
+          line(452, 40, 484, 40, '#1864ab', 4), txt(492, 45, 'aktive Impfung / Infektion', 'start', 13),
+          line(452, 64, 484, 64, ORA, 4, '9 6'), txt(492, 69, 'passive Impfung', 'start', 13)]
+    save('b-impfung-immunantwort', 680, 380, b)
+b_cell2_fig_impfung()
+
+# Biologie, sense
+# ---------------------------------------------------------------- Biology figures, group sense (BS1–BS4)
+b_sense_RED, b_sense_GRN, b_sense_BLU, b_sense_GRY = '#e03131', '#2f9e44', '#1c7ed6', '#868e96'
+b_sense_ORA, b_sense_PUR, b_sense_YEL, b_sense_RAY = '#f76707', '#7048e8', '#fcc419', '#f59f00'
+b_sense_PERI, b_sense_ENDO = '#d0ebff', '#d3f9d8'
+def b_sense_head(x2, y2, ang, col, head=10):
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_sense_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    return line(x1, y1, round(x2 - 0.6*head*math.cos(ang), 1), round(y2 - 0.6*head*math.sin(ang), 1), col, w, dash) + b_sense_head(x2, y2, ang, col, head)
+def b_sense_arc(cx, cy, r, a0, a1, col=INK, w=2.5, head=10, dash=''):
+    """Arc arrow around (cx, cy) from angle a0 to a1 (degrees, SVG sense: positive = clockwise), head at a1."""
+    n = 40
+    pts = [(cx + r*math.cos(math.radians(a0 + (a1 - a0)*k/n)), cy + r*math.sin(math.radians(a0 + (a1 - a0)*k/n))) for k in range(n + 1)]
+    ang = math.atan2(pts[-1][1] - pts[-3][1], pts[-1][0] - pts[-3][0])
+    return curve(pts[:-2], col, w, dash) + b_sense_head(pts[-1][0], pts[-1][1], ang, col, head)
+def b_sense_poly(pts, fill, stroke=INK, sw=2):
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" stroke-linejoin="round"/>'
+def b_sense_smooth(keys, n=160):
+    """Monotone cubic through the key points (t, v); returns n+1 sampled points."""
+    t = [k[0] for k in keys]; v = [k[1] for k in keys]; m = len(keys)
+    d = [(v[i+1] - v[i]) / (t[i+1] - t[i]) for i in range(m - 1)]
+    s = [d[0]] + [0 if d[i-1] * d[i] <= 0 else 2 * d[i-1] * d[i] / (d[i-1] + d[i]) for i in range(1, m - 1)] + [d[-1]]
+    out = []
+    for j in range(n + 1):
+        x = t[0] + (t[-1] - t[0]) * j / n
+        i = min(max(k for k in range(m - 1) if t[k] <= x), m - 2)
+        h = t[i+1] - t[i]; u = (x - t[i]) / h
+        out.append((x, (2*u**3 - 3*u**2 + 1) * v[i] + (u**3 - 2*u**2 + u) * h * s[i] + (-2*u**3 + 3*u**2) * v[i+1] + (u**3 - u**2) * h * s[i+1]))
+    return out
+
+# b-fehlsichtigkeit: normal, short-sighted (too long) and long-sighted (too short) eye, each with its correcting glass
+def b_sense_eye(L, cy, D, glass=0.0, f=100):
+    """Eye with its lens at x=L and the retina at L+D; parallel rays; optional glass of focal length glass (px) 36 px in front."""
+    x0, x1, ry = L - 18, L + D, 44
+    cx, rx = (x0 + x1) / 2, (x1 - x0) / 2
+    o = [f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#f8f9fa" stroke="{INK}" stroke-width="2.5"/>',
+         curve([(cx + rx*math.cos(math.radians(a)), cy + ry*math.sin(math.radians(a))) for a in range(-60, 61, 4)], b_sense_RED, 6)]
+    G = L - 40
+    for h in (-22, 0, 22):
+        if glass:
+            s1 = -h / glass; h1 = h + s1 * (L - G); s2 = s1 - h1 / f
+            o += [line(G - 70, cy + h, G, cy + h, b_sense_RAY, 2.2), line(G, cy + h, L, cy + h1, b_sense_RAY, 2.2),
+                  line(L, cy + h1, x1, cy + h1 + s2 * D, b_sense_RAY, 2.2)]
+        else:
+            o.append(line(L - 85, cy + h, L, cy + h, b_sense_RAY, 2.2))
+            if D >= f:
+                o.append(line(L, cy + h, x1, cy + h * (1 - D / f), b_sense_RAY, 2.2))
+            else:
+                o += [line(L, cy + h, x1, cy + h * (1 - D / f), b_sense_RAY, 2.2), line(x1, cy + h * (1 - D / f), L + f, cy, b_sense_RAY, 2, '5 4')]
+    o.append(f'<ellipse cx="{L}" cy="{cy}" rx="8" ry="28" fill="#a5d8ff" stroke="{INK}" stroke-width="2"/>')
+    if glass < 0:
+        o.append(f'<path d="M{G-9} {cy-32} L{G+9} {cy-32} Q{G+2} {cy} {G+9} {cy+32} L{G-9} {cy+32} Q{G-2} {cy} {G-9} {cy-32} Z" fill="#e7f5ff" stroke="{INK}" stroke-width="2"/>')
+    elif glass > 0:
+        o.append(f'<path d="M{G} {cy-32} Q{G+16} {cy} {G} {cy+32} Q{G-16} {cy} {G} {cy-32} Z" fill="#e7f5ff" stroke="{INK}" stroke-width="2"/>')
+    fx = x1 if glass or D == f else L + f
+    o.append(f'<circle cx="{fx}" cy="{cy}" r="5" fill="{INK}"/>')
+    return ''.join(o), fx
+def b_sense_glass(D, f=100, gap=40):
+    """Focal length of the glass that moves the image of a far object onto the retina at distance D behind the eye lens."""
+    return gap + 1 / (1 / D - 1 / f)
+def b_sense_fehlsichtigkeit():
+    b = []
+    rows = [(78, 'normalsichtig', 100, None), (232, 'kurzsichtig (Auge zu lang)', 140, 'mit Minusglas (Zerstreuungslinse)'),
+            (386, 'weitsichtig (Auge zu kurz)', 66, 'mit Plusglas (Sammellinse)')]
+    for cy, title, D, ctitle in rows:
+        b.append(txt(20, cy - 54, title, 'start', 15, True))
+        e, fx = b_sense_eye(110, cy, D)
+        b.append(e)
+        note = 'Bild auf der Netzhaut' if D == 100 else 'Bild vor der Netzhaut' if D > 100 else 'Bild hinter der Netzhaut'
+        b.append(txt(fx, cy + 66, note, 'middle', 13))
+        if ctitle:
+            b.append(txt(370, cy - 54, ctitle, 'start', 15, True))
+            e, fx = b_sense_eye(480, cy, D, b_sense_glass(D))
+            b += [e, txt(480 + D / 2 - 9, cy + 66, 'Bild auf der Netzhaut', 'middle', 13)]
+    b.append(line(345, 160, 345, 456, '#dee2e6', 2))
+    return b
+save('b-fehlsichtigkeit', 680, 460, b_sense_fehlsichtigkeit())
+
+# b-stabchen-zapfen-dichte: density of rods and cones across the horizontal meridian of the retina
+def b_sense_dichte():
+    X = lambda d: 100 + (d + 80) * 3.2
+    Y = lambda v: 290 - v * 1.4
+    b = [rect(X(13), Y(165), X(18) - X(13), Y(0) - Y(165), '#e9ecef', 'none', 0, 0),
+         txt(X(13), 44, 'blinder Fleck', 'start', 13, True, '#495057')]
+    for v in range(0, 161, 40):
+        b += [line(X(-80), Y(v), X(80), Y(v), '#f1f3f5', 1.5) if v else '', line(X(-80) - 5, Y(v), X(-80), Y(v), INK, 2), txt(X(-80) - 9, Y(v) + 5, str(v), 'end', 13)]
+    for d in range(-80, 81, 20):
+        b += [line(X(d), Y(0), X(d), Y(0) + 5, INK, 2), txt(X(d), Y(0) + 22, str(d).replace('-', '−'), 'middle', 13)]
+    b.append(axes(X(-80), Y(0), X(80), Y(165), 'Abstand von der Fovea (Grad)', 'Zellen pro mm² (in Tausend)', 48))
+    b += [txt(X(-80), Y(0) + 44, '← zur Schläfe', 'start', 13), txt(X(80), Y(0) + 44, 'zur Nase →', 'end', 13)]
+    rk = [(0, 0), (4, 45), (9, 115), (20, 150), (35, 125), (55, 85), (80, 50)]
+    rods = [(-x, v) for x, v in reversed(b_sense_smooth(rk))] + b_sense_smooth(rk)[1:]
+    cones = [(d / 4, 5 + 145 * math.exp(-abs(d / 4) / 2.6)) for d in range(-320, 321)]
+    blind = lambda pts: [[(X(d), Y(v)) for d, v in pts if d <= 13], [(X(d), Y(v)) for d, v in pts if d >= 18]]
+    for seg in blind(rods):
+        b.append(curve(seg, '#495057', 3.5))
+    for seg in blind(cones):
+        b.append(curve(seg, b_sense_BLU, 3.5))
+    r13 = [v for d, v in rods if d <= 13][-1]; r18 = [v for d, v in rods if d >= 18][0]
+    b += [curve([(X(13), Y(r13)), (X(13), Y(0)), (X(18), Y(0)), (X(18), Y(r18))], '#495057', 3.5),
+          curve([(X(13), Y(5)), (X(13), Y(0)), (X(18), Y(0)), (X(18), Y(5))], b_sense_BLU, 3.5)]
+    b += [txt(X(-40), Y(12), 'Zapfen', 'middle', 15, True, b_sense_BLU), txt(X(-40), Y(140), 'Stäbchen', 'middle', 15, True, '#495057'),
+          txt(X(0), 44, 'Fovea', 'middle', 13, True)]
+    return b
+save('b-stabchen-zapfen-dichte', 640, 360, b_sense_dichte())
+
+# b-fototransduktion: rod outer segment in the dark (cGMP high, channels open, depolarised) and in light (cascade, channels shut)
+def b_sense_photo(x0, light):
+    W = 320; cx = x0 + W / 2
+    b = [rect(x0, 50, W, 250, '#fff9db', '#dee2e6', 1.5, 10),
+         txt(cx, 32, 'Licht' if light else 'Dunkel', 'middle', 17, True)]
+    # disc membrane (top) and plasma membrane (bottom)
+    b += [rect(x0, 70, W, 22, '#f8ecd4', '#9c7c4a', 1.5, 4), txt(x0 + W - 8, 64, 'Disk-Membran', 'end', 13, False, '#495057'),
+          rect(x0, 236, W, 22, '#f8ecd4', '#9c7c4a', 1.5, 4), txt(x0 + 8, 278, 'Zellmembran', 'start', 13, False, '#495057'),
+          txt(x0 + W - 8, 292, 'außen', 'end', 13, True)]
+    rnd = [(0.08, 0.1), (0.22, 0.55), (0.35, 0.25), (0.5, 0.7), (0.62, 0.15), (0.75, 0.5), (0.9, 0.3), (0.15, 0.85), (0.42, 0.95),
+           (0.68, 0.88), (0.86, 0.75), (0.3, 0.6), (0.56, 0.4), (0.95, 0.05), (0.05, 0.45), (0.78, 0.98)]
+    pts = rnd[:3] if light else rnd
+    for u, v in pts:
+        x, y = x0 + 20 + u * (W - 40), (152 if light else 116) + v * (76 if light else 104)
+        b.append(ring(x, y, 7, b_sense_PUR, 1.5, '#e5dbff'))
+    b.append(txt(x0 + 12, 230 if not light else 230, 'cGMP' + ('' if not light else ' (wenig)'), 'start', 14, True, b_sense_PUR))
+    # cGMP-gated channel in the plasma membrane
+    k = cx + 70
+    if light:
+        b += [rect(k - 16, 230, 14, 34, '#ffd8a8', INK, 2, 5), rect(k + 2, 230, 14, 34, '#ffd8a8', INK, 2, 5), txt(k, 222, 'zu', 'middle', 13, True)]
+    else:
+        b += [rect(k - 22, 230, 14, 34, '#ffd8a8', INK, 2, 5), rect(k + 8, 230, 14, 34, '#ffd8a8', INK, 2, 5),
+              b_sense_arr(k, 296, k, 196, b_sense_ORA, 4, 13), txt(k + 14, 210, 'Na⁺', 'start', 15, True, b_sense_ORA), txt(k - 30, 290, 'offen', 'end', 13, True)]
+    if light:
+        rx = x0 + 34
+        b += [f'<path d="M{rx-6} 38 L{rx+6} 52 L{rx-2} 54 L{rx+8} 70" fill="none" stroke="{b_sense_YEL}" stroke-width="4" stroke-linejoin="round"/>',
+              b_sense_head(rx + 8, 72, math.radians(70), b_sense_YEL, 11),
+              f'<ellipse cx="{rx+6}" cy="81" rx="15" ry="17" fill="#ffc9c9" stroke="{INK}" stroke-width="2"/>',
+              txt(rx + 6, 122, 'Rhodopsin', 'middle', 13, True)]
+        g = x0 + 128; p = x0 + 236
+        b += [b_sense_arr(rx + 22, 96, g - 26, 103, INK, 2), ring(g - 10, 103, 13, INK, 2, '#ffec99'), ring(g + 12, 103, 11, INK, 2, '#ffec99'),
+              txt(g, 132, 'G-Protein', 'middle', 13, True), txt(g, 147, '(Transducin)', 'middle', 13),
+              b_sense_arr(g + 25, 103, p - 32, 103, INK, 2), f'<ellipse cx="{p}" cy="105" rx="30" ry="14" fill="#b2f2bb" stroke="{INK}" stroke-width="2"/>',
+              txt(p, 110, 'PDE', 'middle', 13, True), txt(p, 132, 'cGMP → GMP', 'middle', 14, True, b_sense_PUR)]
+    # result below
+    b += [rect(x0, 312, W, 80, '#f8f9fa', '#dee2e6', 1.5, 10),
+          txt(cx, 338, '−70 mV (hyperpolarisiert)' if light else '−40 mV (depolarisiert)', 'middle', 15, True)]
+    n = 3 if light else 12
+    b += [txt(x0 + 16, 372, 'wenig Glutamat' if light else 'viel Glutamat', 'start', 14, True)]
+    b += [ring(x0 + 150 + 12 * (j % 12) + (6 if j % 2 else 0), 362 + (j % 2) * 10, 4, '#2b8a3e', 1.2, '#8ce99a') for j in range(n)]
+    return b
+def b_sense_fototransduktion():
+    return b_sense_photo(14, False) + b_sense_photo(346, True)
+save('b-fototransduktion', 680, 400, b_sense_fototransduktion())
+
+# b-corti-organ: cross-section of one cochlear turn (three scalae, organ of Corti) with an enlarged hair cell
+def b_sense_lab(px, py, tx, ty, text, anchor='start', size=13, bold=False):
+    """Label at (tx, ty) with a leader line to (px, py)."""
+    ex = tx - 4 if anchor == 'start' else tx + 4
+    return line(px, py, ex, ty - 5, INK, 1.3) + f'<circle cx="{px}" cy="{py}" r="3" fill="{INK}"/>' + txt(tx, ty, text, anchor, size, bold)
+def b_sense_hairs(bx, by, a, n=5, step=11, L0=12, dL=8, w=3):
+    """Staircase bundle on a cell top: n hairs from bx to the right, tallest at the right, all tilted by a degrees (+ = right)."""
+    o = []
+    for k in range(n):
+        L = L0 + dL * k; x = bx + step * k
+        o.append(line(x, by, round(x + L * math.sin(math.radians(a)), 1), round(by - L * math.cos(math.radians(a)), 1), '#862e9c', w))
+    return ''.join(o)
+def b_sense_corti():
+    cx, cy, r = 215, 255, 190
+    A, B = (112, 288), (cx + r * math.cos(math.radians(-62)), cy + r * math.sin(math.radians(-62)))
+    arc = [(cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))) for a in range(-62, 13, 2)]
+    C = arc[-1]
+    bm = lambda x: A[1] + (x - A[0]) * (C[1] - A[1]) / (C[0] - A[0])
+    xl = cx - math.sqrt(r * r - (A[1] - cy) ** 2)
+    b = [ring(cx, cy, r, INK, 3, b_sense_PERI), b_sense_poly([A] + arc, b_sense_ENDO, INK, 0),
+         line(A[0], A[1], B[0], B[1], INK, 1.8), line(xl, A[1], A[0], A[1], '#adb5bd', 12), ring(cx, cy, r, INK, 3)]
+    # organ of Corti on the basilar membrane
+    b.append(f'<path d="M180 {bm(180):.1f} Q262 222 350 {bm(350):.1f} Z" fill="#fff0f6" stroke="{INK}" stroke-width="1.5"/>')
+    for x in (208, 280, 302, 324):   # outer bundles reach into the tectorial membrane, the inner bundle stands free below it
+        top = 254 if x == 208 else 252
+        b += [rect(x - 8, top, 16, bm(x) - top - 6, '#ffc9c9', INK, 1.6, 5), b_sense_hairs(x - 6, top, 0, 3, 6, 3 if x == 208 else 4, 2, 2)]
+    b.append(f'<path d="M118 276 Q128 236 175 229 L345 227 L345 247 L240 248 Q226 236 210 236 Q190 236 178 246 Q140 254 126 280 Z" fill="#ffe066" stroke="{INK}" stroke-width="1.5"/>')
+    b.append(line(A[0], A[1], C[0], C[1], INK, 5))
+    b.append(curve([(208, bm(208) - 6), (150, A[1] + 1), (xl + 4, A[1])], b_sense_YEL, 4))
+    b += [txt(150, 140, 'Vorhoftreppe', 'middle', 15, True), txt(150, 160, '(Perilymphe)', 'middle', 13),
+          txt(215, 410, 'Paukentreppe', 'middle', 15, True), txt(215, 430, '(Perilymphe)', 'middle', 13),
+          txt(312, 158, 'mittlerer Gang', 'middle', 13, True), txt(320, 176, 'Endolymphe:', 'middle', 13), txt(326, 194, 'viel K⁺, +80 mV', 'middle', 13, True),
+          txt(262, 220, 'Deckmembran', 'middle', 13)]
+    b += [b_sense_lab(208, 274, 66, 336, 'innere Haarzelle'), b_sense_lab(302, 272, 236, 356, 'äußere Haarzellen'),
+          b_sense_lab(270, bm(270), 280, 318, 'Basilarmembran', 'start'), b_sense_lab(60, A[1], 50, 316, 'Hörnerv'),
+          line(245, 278, 184, 368, INK, 1.3), f'<circle cx="245" cy="278" r="3" fill="{INK}"/>', txt(176, 382, 'Corti-Organ', 'middle', 13, True)]
+    # inset: one hair cell enlarged
+    X0, X1 = 432, 628
+    b += [rect(X0, 50, X1 - X0, 400, '#ffffff', INK, 2, 10), txt((X0 + X1) / 2, 74, 'Haarzelle, vergrößert', 'middle', 14, True),
+          rect(X0 + 2, 86, X1 - X0 - 4, 124, b_sense_ENDO, 'none', 0, 0), line(X0, 210, X1, 210, '#adb5bd', 1.5),
+          txt(X0 + 10, 104, 'Endolymphe', 'start', 13)]
+    b += [rect(462, 210, 140, 150, '#ffc9c9', INK, 2.2, 16), b_sense_hairs(500, 210, 18, 5, 15, 30, 14, 4)]
+    b.append(b_sense_carr_q((500, 120), (540, 96), (586, 112), INK))
+    kt = (515 + 44 * math.sin(math.radians(18)), 210 - 44 * math.cos(math.radians(18)))   # tip of the second stereocilium (channel)
+    b += [f'<polyline points="470,130 {kt[0] - 2:.1f},{kt[1] - 3:.1f} 513,212 511,236" fill="none" stroke="{b_sense_GRN}" stroke-width="3.5" stroke-linejoin="round"/>',
+          b_sense_head(511, 246, math.radians(92), b_sense_GRN, 12), txt(466, 136, 'K⁺', 'end', 16, True, b_sense_GRN)]
+    b += [txt(540, 270, 'innen −50 mV', 'middle', 13), txt(540, 290, '→ depolarisiert', 'middle', 13, True),
+          txt(532, 334, 'Ca²⁺ → Glutamat', 'middle', 13, True),
+          dots([(522, 368), (532, 374), (542, 368), (552, 374)], 3.5, b_sense_GRN),
+          curve([(536, 384), (536, 412), (560, 430)], b_sense_YEL, 5), txt(572, 420, 'Hörnerv', 'start', 13)]
+    return b
+def b_sense_carr_q(p0, c, p1, col=INK, w=2.2, head=10):
+    """Quadratic curved arrow p0 → p1 bending through control point c."""
+    ang = math.atan2(p1[1] - c[1], p1[0] - c[0])
+    return (f'<path d="M{p0[0]} {p0[1]} Q{c[0]} {c[1]} {p1[0] - 0.6*head*math.cos(ang):.1f} {p1[1] - 0.6*head*math.sin(ang):.1f}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+            + b_sense_head(p1[0], p1[1], ang, col, head))
+save('b-corti-organ', 640, 480, b_sense_corti())
+
+# b-tonotopie-basilarmembran: unrolled basilar membrane, place map of frequencies, travelling waves of a high and a low tone
+def b_sense_tonotopie():
+    X = lambda u: 80 + u * 540
+    b = [b_sense_poly([(X(0), 88), (X(1), 69), (X(1), 121), (X(0), 102)], '#ffd8a8', INK, 2),
+         txt(X(0), 32, 'Basis (am ovalen Fenster)', 'start', 14, True), txt(X(0), 52, 'schmal, straff', 'start', 13),
+         txt(X(1), 32, 'Spitze', 'end', 14, True), txt(X(1), 52, 'breit, schlaff', 'end', 13)]
+    for u, f in [(0, '20 kHz'), (0.47, '2 kHz'), (0.85, '200 Hz'), (1, '20 Hz')]:
+        b += [line(X(u), 128, X(u), 136, INK, 2), txt(X(u), 154, f, 'middle', 13, True)]
+    b.append(line(X(0), 128, X(1), 128, INK, 1.5))
+    def wave(pk, y0, col, cyc, rise, fall):
+        env = lambda u: (u / pk) ** rise if u <= pk else max(0.0, math.cos((u - pk) / fall * math.pi / 2))
+        us = [k / 600 for k in range(601)]
+        us = [u for u in us if u <= pk + fall]
+        up = [(X(u), y0 - 34 * env(u)) for u in us]; lo = [(X(u), y0 + 34 * env(u)) for u in us]
+        wv = [(X(u), y0 - 34 * env(u) * math.sin(2 * math.pi * cyc * (u / pk) ** 1.6)) for u in us]
+        return [b_sense_poly(up + lo[::-1], col + '22', 'none', 0), curve(up, col, 1.5, '4 3'), curve(lo, col, 1.5, '4 3'),
+                line(X(0), y0, X(1), y0, '#dee2e6', 1.5), curve(wv, col, 2.5), line(X(pk), y0 - 40, X(pk), 124, col, 1.5, '3 4')]
+    b += wave(0.19, 212, b_sense_RED, 6, 1.8, 0.06) + wave(0.92, 286, b_sense_BLU, 4, 2.2, 0.06)
+    b += [txt(X(0.29), 206, 'hoher Ton (8 kHz)', 'start', 14, True, b_sense_RED),
+          txt(X(0.42), 256, 'tiefer Ton (100 Hz)', 'start', 14, True, b_sense_BLU)]
+    b += [b_sense_arr(X(0), 326, X(1), 326, INK, 2.2), txt(X(0.5), 350, 'Wanderwelle läuft von der Basis zur Spitze', 'middle', 13)]
+    return b
+save('b-tonotopie-basilarmembran', 680, 360, b_sense_tonotopie())
+
+# b-haarzelle-richtung: vestibular hair cell at rest, bent towards and away from the kinocilium, with the firing of its fibre
+def b_sense_haarzelle():
+    b = []
+    for cx, title, a, state, n, rate in [(115, 'Ruhe', 0, 'Ruhepotenzial', 6, 'Ruheaktivität'),
+                                         (340, 'zum Kinozilium', 18, 'Depolarisation', 12, 'feuert schneller'),
+                                         (565, 'vom Kinozilium weg', -18, 'Hyperpolarisation', 2, 'feuert langsamer')]:
+        b += [txt(cx, 30, title, 'middle', 15, True), rect(cx - 74, 130, 148, 86, '#ffc9c9', INK, 2.2, 18),
+              b_sense_hairs(cx - 38, 130, a, 5, 13, 22, 10, 3.5)]
+        kx = cx + 30; L = 82
+        b.append(line(kx, 130, round(kx + L * math.sin(math.radians(a)), 1), round(130 - L * math.cos(math.radians(a)), 1), b_sense_PUR, 6))
+        b += [txt(cx, 180, state, 'middle', 14, True), line(cx, 216, cx, 252, b_sense_YEL, 5)]
+        b += [line(cx - 92, 286, cx + 92, 286, INK, 2)]
+        b += [line(cx - 92 + 184 * (k + 0.5) / n, 286, cx - 92 + 184 * (k + 0.5) / n, 258, INK, 2.5) for k in range(n)]
+        b.append(txt(cx, 316, rate, 'middle', 14, True))
+        if a > 0:
+            hx = cx - 25; tx, ty = hx + 32 * math.sin(math.radians(a)), 130 - 32 * math.cos(math.radians(a))   # tip of the second stereocilium
+            b += [f'<polyline points="{cx - 72},66 {tx - 2:.1f},{ty - 2:.1f} {hx},130 {hx - 1},146" fill="none" stroke="{b_sense_GRN}" stroke-width="3.5" stroke-linejoin="round"/>',
+                  b_sense_head(hx - 1, 156, math.radians(94), b_sense_GRN, 11), txt(cx - 76, 82, 'K⁺', 'end', 16, True, b_sense_GRN)]
+    b += [b_sense_lab(145, 66, 168, 62, 'Kinozilium'), b_sense_lab(115, 240, 132, 244, 'Nervenfaser')]
+    b.append(txt(340, 346, 'Aktionspotenziale der Nervenfaser', 'middle', 13, False, '#495057'))
+    return b
+save('b-haarzelle-richtung', 680, 360, b_sense_haarzelle())
+
+# b-cupula-drehung: semicircular canal seen from above at the start, during and at the end of a clockwise head rotation
+def b_sense_canal(px, cy, bend, head, flow, title, l1, l2):
+    """Canal ring with ampulla and cupula; head = 'start'/'run'/'stop', flow = +1 clockwise, -1 counter-clockwise, 0 none."""
+    ay = cy + 66
+    b = [txt(px, 24, title, 'middle', 15, True),
+         f'<ellipse cx="{px}" cy="{ay}" rx="30" ry="21" fill="{b_sense_PERI}" stroke="{INK}" stroke-width="2.2"/>',
+         ring(px, cy, 70, INK, 2.2, b_sense_PERI), f'<ellipse cx="{px}" cy="{ay}" rx="28.5" ry="19.5" fill="{b_sense_PERI}"/>',
+         ring(px, cy, 52, INK, 2.2, '#ffffff')]
+    b += [f'<path d="M{px-7} {ay+21} Q{px} {ay+12} {px+7} {ay+21} Z" fill="#ffa8a8" stroke="{INK}" stroke-width="1.5"/>',
+          curve([(px, ay + 16), (px + bend * 0.25, ay + 2), (px + bend, cy + 54)], '#e64980', 8)]
+    if head == 'stop':
+        b += [b_sense_arc(px, cy, 92, -150, -30, '#adb5bd', 2.5, 11, '6 5'), txt(px, cy - 74, 'Stopp', 'middle', 14, True, b_sense_RED)]
+    else:
+        b.append(b_sense_arc(px, cy, 92, -150, -30, INK, 4 if head == 'start' else 2.5, 13))
+    if flow:
+        a0, a1 = (-40, -140) if flow < 0 else (-140, -40)
+        b.append(b_sense_arc(px, cy, 61, a0, a1, b_sense_BLU, 2.2, 9))
+    b += [txt(px, cy + 116, l1, 'middle', 14, False, b_sense_BLU), txt(px, cy + 140, l2, 'middle', 15, True)]
+    return b
+def b_sense_cupula():
+    cy = 138
+    b = b_sense_canal(120, cy, 15, 'start', -1, 'Anfahren', 'Endolymphe bleibt zurück', 'Signal: Drehung')
+    b += b_sense_canal(360, cy, 0, 'run', 0, 'gleichförmig (nach 20–30 s)', 'Endolymphe dreht mit', 'kein Drehsignal')
+    b += b_sense_canal(600, cy, -15, 'stop', 1, 'Abbremsen', 'Endolymphe strömt weiter', 'Signal: Gegendrehung')
+    b += [txt(120 - 70, cy - 74, 'Kopf', 'end', 13, True), txt(360, cy + 6, 'Bogengang', 'middle', 14),
+          line(360, cy + 54, 360, cy + 40, INK, 1.3), f'<circle cx="360" cy="{cy + 54}" r="3" fill="{INK}"/>', txt(360, cy + 34, 'Cupula', 'middle', 14)]
+    return b
+save('b-cupula-drehung', 720, 300, b_sense_cupula())
+
+# b-makula-otolithen: utricle macula upright, tilted and accelerated forwards; the otolith layer bends the hairs
+def b_sense_macula(px, cy, rot, s):
+    """Macula block centred at (px, cy), rotated by rot degrees; gel and otoliths shifted by s along the block."""
+    o = [f'<g transform="translate({px} {cy}) rotate({rot})">']
+    for k in range(5):
+        x = -48 + 24 * k
+        o.append(rect(x - 10, 20, 20, 36, '#ffc9c9', INK, 1.6, 6))
+    o.append(rect(-62 + s, -24, 124, 40, '#dee2e6', '#868e96', 1.5, 8))
+    for k in range(5):
+        x = -48 + 24 * k
+        for j, L in enumerate((26, 32, 38)):
+            hx = x - 4 + 4 * j
+            o.append(f'<path d="M{hx} 20 Q{hx} {20 - L/2} {hx + s * 0.9:.1f} {20 - L}" fill="none" stroke="#862e9c" stroke-width="2"/>')
+    for k in range(11):
+        x = -59 + s + 11.3 * k; y = -30 - (k % 2) * 4
+        o.append(f'<rect x="{x:.1f}" y="{y}" width="9" height="9" transform="rotate(45 {x+4.5:.1f} {y+4.5})" fill="#ffffff" stroke="{INK}" stroke-width="1.4"/>')
+    o.append('</g>')
+    return ''.join(o)
+def b_sense_makula():
+    cy = 168
+    b = [txt(360, 24, 'Utriculus', 'middle', 16, True)]
+    b += [txt(150, 58, 'aufrecht, in Ruhe', 'middle', 15, True), b_sense_macula(150, cy, 0, 0),
+          b_sense_arr(150, 232, 150, 268, INK, 2.5), txt(150, 288, 'Schwerkraft', 'middle', 14)]
+    b += [b_sense_lab(94, cy - 30, 80, cy - 40, 'Otolithen', 'end', 14), b_sense_lab(90, cy - 4, 80, cy + 2, 'Gallerte', 'end', 14),
+          b_sense_lab(92, cy + 38, 80, cy + 44, 'Haarzellen', 'end', 14)]
+    b += [txt(385, 58, 'Kopf geneigt', 'middle', 15, True), b_sense_macula(385, cy - 6, 28, 11),
+          b_sense_arr(318, 226, 318, 262, INK, 2.5), txt(318, 284, 'Schwerkraft', 'middle', 14)]
+    b += [txt(615, 58, 'Beschleunigung', 'middle', 15, True), b_sense_macula(615, cy, 0, -12),
+          b_sense_arr(555, 250, 675, 250, b_sense_RED, 3.5, 12), txt(615, 284, 'Kopf beschleunigt →', 'middle', 14, True, b_sense_RED)]
+    return b
+save('b-makula-otolithen', 720, 300, b_sense_makula())
+
+# b-camp-kaskade: glucagon → receptor → G protein → adenylyl cyclase → cAMP → PKA → phosphorylase kinase → phosphorylase → glucose
+def b_sense_pc(x, y):
+    return ring(x, y, 9, INK, 1.5, '#ffd8a8') + txt(x, y + 4.5, 'P', 'middle', 11, True)
+def b_sense_camp():
+    M0, M1, R0 = 96, 128, 548
+    b = [rect(20, M0, R0 + 24 - 20, M1 - M0, '#f8ecd4', '#9c7c4a', 1.5, 0), rect(R0, M0, 24, 500 - M0, '#f8ecd4', '#9c7c4a', 1.5, 0),
+         txt(536, 82, 'außen', 'end', 14, True), txt(530, 160, 'Zytosol', 'end', 14, True)]
+    # receptor with 7 transmembrane helices, hormone on top
+    d = 'M110 78'
+    for i in range(7):
+        x = 114 + i * 10
+        d += f' L{x} {M0 - 6 if i % 2 == 0 else M1 + 6}' if i == 0 else f' Q{x - 5} {M0 - 14 if i % 2 else M1 + 14} {x} {M0 - 6 if i % 2 else M1 + 6}'
+        d += f' L{x} {M1 + 6 if i % 2 == 0 else M0 - 6}'
+    d += ' L180 146'
+    b += [f'<path d="{d}" fill="none" stroke="#4c6ef5" stroke-width="4" stroke-linejoin="round"/>',
+          rect(126, 64, 36, 22, '#ff8787', INK, 1.8, 8), txt(118, 80, 'Glukagon', 'end', 14, True), txt(146, 160, 'Rezeptor', 'middle', 13, True)]
+    # G protein (α, β, γ), adenylyl cyclase
+    b += [ring(200, 146, 11, INK, 1.8, '#fff3bf'), ring(218, 139, 8, INK, 1.8, '#fff3bf'), ring(256, 146, 14, INK, 1.8, '#ffe066'),
+          txt(256, 151, 'α', 'middle', 13, True), txt(232, 184, 'G-Protein', 'middle', 13, True), txt(232, 202, 'Gα: GDP → GTP', 'middle', 13),
+          b_sense_arr(268, 138, 298, 126, INK, 2), rect(300, M0 - 8, 52, M1 - M0 + 16, '#b2f2bb', INK, 2, 10),
+          txt(326, 82, 'Adenylatcyclase', 'middle', 13, True)]
+    b += [b_sense_arr(326, 136, 326, 178, INK, 2.2), txt(334, 162, 'ATP → cAMP', 'start', 13, True, b_sense_PUR)]
+    cyc = [(296, 196), (314, 206), (334, 194), (352, 208), (306, 222), (326, 226), (346, 224), (366, 196), (370, 218)]
+    b += [ring(x, y, 6, b_sense_PUR, 1.5, '#e5dbff') for x, y in cyc]
+    # phosphodiesterase branch
+    b += [b_sense_arr(380, 210, 402, 210, '#868e96', 2), rect(404, 196, 140, 28, '#f1f3f5', '#868e96', 1.6, 8),
+          txt(474, 215, 'Phosphodiesterase', 'middle', 13, False, '#495057'),
+          b_sense_arr(478, 226, 478, 250, '#868e96', 2), txt(478, 266, 'AMP (abschalten)', 'middle', 13, False, '#495057')]
+    # PKA: R2C2 holoenzyme, cAMP frees the two catalytic subunits
+    b.append(b_sense_carr_q((300, 232), (250, 250), (214, 276), INK))
+    b += [rect(150, 280, 40, 18, '#ced4da', INK, 1.6, 6), rect(150, 302, 40, 18, '#ced4da', INK, 1.6, 6),
+          ring(204, 289, 10, INK, 1.6, '#8ce99a'), ring(204, 311, 10, INK, 1.6, '#8ce99a'),
+          txt(98, 296, 'Protein-', 'middle', 13, True), txt(98, 312, 'kinase A', 'middle', 13, True),
+          b_sense_arr(220, 300, 262, 300, INK, 2.2), ring(278, 292, 10, INK, 1.6, '#8ce99a'), ring(300, 306, 10, INK, 1.6, '#8ce99a'),
+          txt(318, 300, 'aktiv', 'start', 13, True, '#2b8a3e')]
+    # kinase chain
+    b += [b_sense_arr(290, 318, 290, 346, INK, 2.2), box(196, 348, 188, 32, 'Phosphorylase-Kinase', '#d3f9d8', 13), b_sense_pc(384, 350),
+          b_sense_arr(290, 380, 290, 404, INK, 2.2), box(176, 406, 228, 32, 'Glykogen-Phosphorylase (an)', '#d3f9d8', 13), b_sense_pc(404, 408),
+          b_sense_arr(290, 438, 290, 462, INK, 2.2), box(136, 464, 308, 32, 'Glykogen → Glucose-1-P → … → Glucose', '#fff3bf', 13)]
+    b += [txt(480, 440, 'Glykogen-Synthase', 'middle', 13, True, '#868e96'), txt(470, 458, '(aus)', 'middle', 13, True, '#868e96'), b_sense_pc(500, 453),
+          line(366, 296, 480, 296, '#adb5bd', 1.6, '5 4'), b_sense_arr(480, 296, 480, 424, '#adb5bd', 1.6, 9, '5 4')]
+    b += [b_sense_arr(444, 480, 612, 480, INK, 2.5), txt(626, 446, 'Glucose', 'middle', 13, True), txt(626, 464, 'ins Blut', 'middle', 13, True)]
+    # amplification wedge
+    b += [b_sense_poly([(54, 180), (58, 180), (80, 496), (32, 496)], '#e5dbff', b_sense_PUR, 1.5), txt(58, 170, 'Verstärkung', 'middle', 13, True, b_sense_PUR)]
+    return b
+save('b-camp-kaskade', 680, 520, b_sense_camp())
+
+# b-hormondruesen: body outline with the main endocrine glands and their hormones, coloured by hormone class
+def b_sense_gbox(x, y, w, lines, px, py, side):
+    """Label box at (x, y) of width w with lines [(svg text, size, bold)], leader to the gland at (px, py)."""
+    h = 10 + 17 * len(lines)
+    ex = x + w if side == 'left' else x
+    o = [line(ex, y + 14, px, py, '#868e96', 1.3), f'<circle cx="{px}" cy="{py}" r="2.8" fill="{INK}"/>', rect(x, y, w, h, '#ffffff', '#ced4da', 1.5, 8)]
+    for k, (t, sz, bd) in enumerate(lines):
+        o.append(txt(x + 8, y + 19 + 17 * k, t, 'start', sz, bd))
+    return ''.join(o)
+def b_sense_hormondruesen():
+    P, S, A = b_sense_BLU, '#e8590c', b_sense_GRN
+    PF, SF, AF = '#a5d8ff', '#ffc078', '#8ce99a'
+    c = lambda t, col: f'<tspan fill="{col}">{t}</tspan>'
+    b = [f'<path d="M281 176 L232 188 Q202 196 202 232 L214 420 Q206 500 218 580 L382 580 Q394 500 386 420 L398 232 Q398 196 368 188 L319 176 Z" fill="#f8f9fa" stroke="#adb5bd" stroke-width="3"/>',
+         rect(281, 140, 38, 44, '#f8f9fa', 'none', 0, 0), line(281, 140, 281, 177, '#adb5bd', 3), line(319, 140, 319, 177, '#adb5bd', 3),
+         ring(300, 92, 54, '#adb5bd', 3, '#f8f9fa')]
+    b += [f'<ellipse cx="300" cy="98" rx="11" ry="6" fill="{PF}" stroke="{INK}" stroke-width="1.5"/>', line(300, 104, 300, 112, INK, 1.8),
+          ring(300, 116, 6, INK, 1.5, PF), ring(318, 88, 5, INK, 1.5, AF)]
+    b += [f'<ellipse cx="290" cy="166" rx="9" ry="13" fill="{AF}" stroke="{INK}" stroke-width="1.5"/>',
+          f'<ellipse cx="310" cy="166" rx="9" ry="13" fill="{AF}" stroke="{INK}" stroke-width="1.5"/>', rect(294, 166, 12, 7, AF, 'none', 0, 2),
+          dots([(285, 160), (285, 174), (315, 160), (315, 174)], 2.8, P)]
+    for x in (250, 350):
+        b += [f'<ellipse cx="{x}" cy="410" rx="16" ry="27" fill="#e9ecef" stroke="#868e96" stroke-width="1.5"/>',
+              b_sense_poly([(x - 20, 388), (x, 356), (x + 20, 388)], SF, INK, 1.5), b_sense_poly([(x - 9, 383), (x, 368), (x + 9, 383)], AF, 'none', 0)]
+    b += [f'<path d="M266 398 Q300 382 338 388 Q350 394 338 400 Q300 404 272 412 Q258 410 266 398 Z" fill="{PF}" stroke="{INK}" stroke-width="1.5"/>']
+    b += [rect(226, 594, 148, 76, '#ffffff', '#ced4da', 1.5, 8), line(300, 622, 300, 662, '#ced4da', 1.5),
+          txt(300, 612, 'je nach Geschlecht', 'middle', 12, False, '#868e96'),
+          f'<ellipse cx="248" cy="644" rx="10" ry="7" fill="{SF}" stroke="{INK}" stroke-width="1.5"/>',
+          f'<ellipse cx="278" cy="644" rx="10" ry="7" fill="{SF}" stroke="{INK}" stroke-width="1.5"/>',
+          f'<ellipse cx="324" cy="644" rx="8" ry="11" fill="{SF}" stroke="{INK}" stroke-width="1.5"/>',
+          f'<ellipse cx="348" cy="644" rx="8" ry="11" fill="{SF}" stroke="{INK}" stroke-width="1.5"/>']
+    L, R, W = 12, 412, 176
+    b += [b_sense_gbox(L, 36, W, [('Hypothalamus', 14, True), (c('Freisetzungshormone,', P), 13, False), (c('ADH, Oxytocin', P), 13, False)], 292, 98, 'left'),
+          b_sense_gbox(L, 150, W, [('Schilddrüse', 14, True), (c('T₃, T₄', A) + ', ' + c('Calcitonin', P), 13, False)], 286, 166, 'left'),
+          b_sense_gbox(L, 300, W, [('Nebennierenrinde', 14, True), (c('Cortisol, Aldosteron', S), 13, False)], 247, 364, 'left'),
+          b_sense_gbox(L, 372, W, [('Nebennierenmark', 14, True), (c('Adrenalin, Noradrenalin', A), 13, False)], 250, 379, 'left'),
+          b_sense_gbox(L, 600, W, [('Eierstöcke', 14, True), (c('Östrogene, Progesteron', S), 13, False)], 240, 644, 'left')]
+    b += [b_sense_gbox(R, 26, W, [('Zirbeldrüse', 14, True), (c('Melatonin', A), 13, False)], 320, 88, 'right'),
+          b_sense_gbox(R, 96, W, [('Hypophyse', 14, True), (c('TSH, ACTH, LH, FSH,', P), 13, False), (c('Wachstumshormon,', P), 13, False), (c('Prolaktin', P), 13, False)], 304, 117, 'right'),
+          b_sense_gbox(R, 196, W, [('Nebenschilddrüsen', 14, True), (c('Parathormon', P), 13, False)], 315, 174, 'right'),
+          b_sense_gbox(R, 404, W, [('Bauchspeicheldrüse', 14, True), ('Inselzellen:', 13, True), (c('Insulin (B-Zellen),', P), 13, False), (c('Glukagon (A-Zellen)', P), 13, False)], 330, 393, 'right'),
+          b_sense_gbox(R, 600, W, [('Hoden', 14, True), (c('Testosteron', S), 13, False)], 356, 644, 'right')]
+    x = 84
+    for col, fill, t in [(P, PF, 'Peptid'), (S, SF, 'Steroid'), (A, AF, 'Aminosäure-Abkömmling')]:
+        b += [rect(x, 688, 16, 16, fill, col, 1.5, 4), txt(x + 22, 701, t, 'start', 13, True, col)]
+        x += 22 + {'Peptid': 70, 'Steroid': 80}.get(t, 0)
+    return b
+save('b-hormondruesen', 600, 720, b_sense_hormondruesen())
+
+# Biologie, nerve
+# ---------------------------------------------------------------- Biology figures, group nerve (BS5R, BS5, BM1, BM2)
+b_K, b_NA, b_CL, b_CA, b_AN = '#2ca02c', '#ff7f0e', '#1f77b4', '#7048e8', '#adb5bd'
+b_GRN, b_RED, b_GRY = '#2f9e44', '#e03131', '#868e96'
+def b_head(x2, y2, ang, col, head=10):
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    return line(x1, y1, round(x2 - 0.6*head*math.cos(ang), 1), round(y2 - 0.6*head*math.sin(ang), 1), col, w, dash) + b_head(x2, y2, ang, col, head)
+def b_carr(p0, c1, c2, p3, col=INK, w=2.5, head=10, dash=''):
+    """Cubic Bezier arrow from p0 to p3 with the head at p3."""
+    ang = math.atan2(p3[1] - c2[1], p3[0] - c2[0])
+    e = (p3[0] - 0.6*head*math.cos(ang), p3[1] - 0.6*head*math.sin(ang))
+    d = f' stroke-dasharray="{dash}"' if dash else ''
+    return (f'<path d="M{p0[0]:.1f} {p0[1]:.1f} C{c1[0]:.1f} {c1[1]:.1f} {c2[0]:.1f} {c2[1]:.1f} {e[0]:.1f} {e[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}"{d}/>'
+            + b_head(p3[0], p3[1], ang, col, head))
+def b_sub(base, sub, rest='', fs=11):
+    """Text with a lowered index: b_sub('E', 'K', ' −90') gives E with index K, then ' −90'."""
+    dx = ' dx="4"' if rest.startswith(' ') else ''
+    r = f'<tspan dy="-4"{dx}>{rest.lstrip().replace(" ", chr(160))}</tspan>' if rest else ''
+    return f'{base}<tspan font-size="{fs}" dy="4">{sub}</tspan>' + r
+def b_smooth(keys, n=200):
+    """Monotone cubic (Fritsch-Carlson) through the key points (t, v); returns n+1 sampled points."""
+    t = [k[0] for k in keys]; v = [k[1] for k in keys]; m = len(keys)
+    d = [(v[i+1] - v[i]) / (t[i+1] - t[i]) for i in range(m - 1)]
+    s = [d[0]] + [0 if d[i-1] * d[i] <= 0 else 2 * d[i-1] * d[i] / (d[i-1] + d[i]) for i in range(1, m - 1)] + [d[-1]]
+    out = []
+    for j in range(n + 1):
+        x = t[0] + (t[-1] - t[0]) * j / n
+        i = min(max(k for k in range(m - 1) if t[k] <= x), m - 2)
+        h = t[i+1] - t[i]; u = (x - t[i]) / h
+        out.append((x, (2*u**3 - 3*u**2 + 1) * v[i] + (u**3 - 2*u**2 + u) * h * s[i] + (-2*u**3 + 3*u**2) * v[i+1] + (u**3 - u**2) * h * s[i+1]))
+    return out
+def b_bilayer(x0, x1, y0, y1, gaps=(), step=14, r=6):
+    """Membrane band from x0 to x1 between y0 and y1 (two rows of lipid heads), left open in the gaps (a, b)."""
+    out = [rect(x0, y0, x1 - x0, y1 - y0, '#f8ecd4', 'none', 0, 0)]
+    x = x0 + step / 2
+    while x < x1:
+        if not any(a - r <= x <= b + r for a, b in gaps):
+            out.append(ring(x, y0 + r, r, '#9c7c4a', 1.4, '#e8c98f') + ring(x, y1 - r, r, '#9c7c4a', 1.4, '#e8c98f'))
+        x += step
+    return ''.join(out)
+
+# b-ionenverteilung: ion concentrations at rest, K⁺ and Na⁺ channels and the Na⁺/K⁺ pump in the membrane
+b = []
+M0, M1 = 182, 242
+b.append(b_bilayer(20, 590, M0, M1, gaps=[(201, 259), (329, 369), (448, 514)]))
+b += [txt(30, 36, 'außen', 'start', 16, True), txt(30, 282, 'innen', 'start', 16, True), txt(90, 36, '(mmol/l)', 'start', 13)]
+for k, (s, c) in enumerate([('Na⁺  145', b_NA), ('Cl⁻  110', b_CL), ('K⁺  5', b_K)]):
+    b.append(txt(30, 64 + 24 * k, s, 'start', 15, True, c))
+for k, (s, c) in enumerate([('K⁺  150', b_K), ('Na⁺  15', b_NA), ('Cl⁻  10', b_CL), ('A⁻  (Proteine)', '#495057')]):
+    b.append(txt(30, 310 + 24 * k, s, 'start', 15, True, c))
+for x in range(30, 590, 20):
+    if not any(a - 6 <= x <= c + 6 for a, c in [(201, 259), (329, 369), (448, 514)]):
+        b += [txt(x, M0 - 6, '+', 'middle', 15, True, b_RED), txt(x, M1 + 18, '−', 'middle', 17, True)]
+# K⁺ channel (wide pore), Na⁺ channel (narrow pore), pump
+b += [rect(203, M0 - 12, 20, M1 - M0 + 24, '#b2f2bb', INK, 2, 8), rect(237, M0 - 12, 20, M1 - M0 + 24, '#b2f2bb', INK, 2, 8),
+      rect(331, M0 - 12, 17, M1 - M0 + 24, '#ffd8a8', INK, 2, 7), rect(350, M0 - 12, 17, M1 - M0 + 24, '#ffd8a8', INK, 2, 7),
+      rect(450, M0 - 16, 62, M1 - M0 + 32, '#d0bfff', INK, 2.2, 20)]
+b += [b_arr(230, 290, 230, 112, b_K, 7, 18), txt(244, 124, 'K⁺', 'start', 16, True, b_K),
+      b_arr(349, 112, 349, 290, b_NA, 2, 9), txt(359, 124, 'Na⁺', 'start', 15, True, b_NA),
+      b_arr(466, 288, 466, 108, b_NA, 3, 11), txt(458, 124, '3 Na⁺', 'end', 15, True, b_NA),
+      b_arr(496, 108, 496, 288, b_K, 3, 11), txt(506, 282, '2 K⁺', 'start', 15, True, b_K)]
+b += [txt(230, 82, 'K⁺-Kanal (offen)', 'middle', 14, True), txt(349, 82, 'Na⁺-Kanal', 'middle', 14, True),
+      txt(481, 82, 'Na⁺/K⁺-ATPase', 'middle', 14, True), txt(481, 318, 'ATP → ADP + Pᵢ', 'middle', 13)]
+# organic anions: large, stay inside
+for x, y in [(300, 352), (380, 366), (600, 322)]:
+    b.append(f'<ellipse cx="{x}" cy="{y}" rx="30" ry="17" fill="#dee2e6" stroke="{INK}" stroke-width="1.8"/>' + txt(x, y + 5, 'A⁻', 'middle', 14, True, '#495057'))
+b += [txt(664, 206, '−70 mV', 'end', 16, True), txt(664, 226, '(innen)', 'end', 13)]
+save('b-ionenverteilung', 680, 400, b)
+
+# b-gleichgewichtspotenziale: voltage scale with the equilibrium potentials, rest, threshold and AP peak
+A = 250
+Y = lambda mv: 480 - (mv + 100) / 230 * 420
+b = [line(30, Y(0), 500, Y(0), '#ced4da', 2), b_arr(A, Y(-100), A, 44, INK, 2.2), txt(A, 26, 'Membranpotenzial (mV)', 'middle', 15, True)]
+for mv in range(-100, 130, 20):
+    b += [line(A - 5, Y(mv), A + 5, Y(mv), INK, 2), txt(A - 10, Y(mv) + 5, ('+' if mv > 0 else '') + str(mv).replace('-', '−'), 'end', 13, mv == 0)]
+for mv, t1 in [(-70, 'Ruhepotenzial −70'), (-55, 'Schwelle −55'), (30, 'Spitze AP +30')]:
+    b += [line(A - 62, Y(mv), A, Y(mv), b_GRY, 2.5), txt(A - 68, Y(mv) + 5, t1, 'end', 14, True, '#495057')]
+b.append(txt(A - 68, Y(-70) + 22, '(Membran jetzt)', 'end', 13))
+for mv, sub, val, col in [(-90, 'K', ' −90', b_K), (60, 'Na', ' +60', b_NA), (120, 'Ca', ' ≈ +120', b_CA)]:
+    b += [line(A, Y(mv), A + 74, Y(mv), col, 3.5), f'<text x="{A + 80}" y="{Y(mv) + 6}" font-size="15" font-weight="800" fill="{col}">{b_sub("E", sub, val)}</text>']
+b += [line(A + 52, Y(-70), A + 74, Y(-70), b_CL, 3.5), f'<text x="{A + 80}" y="{Y(-70) + 6}" font-size="15" font-weight="800" fill="{b_CL}">{b_sub("E", "Cl", " ≈ −70")}</text>']
+b += [b_carr((A + 7, Y(-70) - 6), (A + 150, Y(-60)), (A + 150, Y(40)), (A + 30, Y(60) + 5), b_NA, 3),
+      b_carr((A + 7, Y(-70) + 5), (A + 44, Y(-72)), (A + 44, Y(-86)), (A + 30, Y(-90) - 5), b_K, 3),
+      ring(A, Y(-70), 7, INK, 1, INK)]
+b += [f'<text x="{A + 132}" y="{Y(5)}" font-size="14" font-weight="800" fill="{b_NA}">{b_sub("g", "Na", " steigt")}</text>', txt(A + 132, Y(5) + 20, '→ Depolarisation', 'start', 14, True, b_NA),
+      f'<text x="{A + 20}" y="506" font-size="14" font-weight="800" fill="{b_K}">{b_sub("g", "K", " steigt → Hyperpolarisation")}</text>']
+save('b-gleichgewichtspotenziale', 520, 520, b)
+
+# b-ap-leitfaehigkeit: membrane potential (top) and g_Na, g_K (bottom) during an action potential, refractory periods
+X = lambda t: 100 + t * 92
+Y = lambda mv: 214 - (mv + 90) / 130 * 170
+G = lambda g: 352 - g * 94
+b = [txt(30, 30, 'Membranpotenzial (mV)', 'start', 14, True), txt(30, 244, 'Leitfähigkeit (relativ)', 'start', 14, True)]
+b += [line(100, 214, 100, 44, INK, 2.2), line(100, 214, X(5), 214, '#ced4da', 1.5), line(100, 352, 100, 252, INK, 2.2), b_arr(100, 352, X(5) + 16, 352, INK, 2.2)]
+for mv, t1 in [(30, '+30'), (0, '0'), (-55, '−55'), (-70, '−70'), (-90, '−90')]:
+    b += [line(95, Y(mv), 100, Y(mv), INK, 2), txt(90, Y(mv) + 5, t1, 'end', 13)]
+for mv, t1 in [(-55, 'Schwelle'), (-70, 'Ruhe')]:
+    b += [line(100, Y(mv), X(5), Y(mv), '#adb5bd', 1.4, '5 5'), txt(X(5) + 8, Y(mv) + 5, t1, 'start', 13)]
+for t in range(6):
+    b += [line(X(t), 352, X(t), 358, INK, 2), txt(X(t), 376, str(t), 'middle', 13)]
+b.append(txt(X(2.5), 398, 'Zeit (ms)', 'middle', 14, True))
+ap = b_smooth([(0, -70), (0.5, -70), (0.62, -64), (0.75, -40), (0.9, 10), (1.0, 30), (1.12, 18), (1.5, -30), (2.0, -70), (2.5, -80), (3.5, -75), (4.5, -70), (5, -70)])
+gna = b_smooth([(0, 0.03), (0.5, 0.03), (0.65, 0.12), (0.78, 0.6), (0.9, 1.0), (1.0, 0.88), (1.25, 0.38), (1.5, 0.12), (1.8, 0.03), (5, 0.03)])
+gk = b_smooth([(0, 0.05), (0.9, 0.05), (1.2, 0.28), (1.6, 0.6), (2.0, 0.6), (2.5, 0.38), (3.5, 0.13), (4.5, 0.05), (5, 0.05)])
+for x in (0.6, 2.0, 4.5):
+    b.append(line(X(x), 44, X(x), 416, '#ced4da', 1.3, '3 4'))
+b += [curve([(X(t), Y(v)) for t, v in ap], PUR, 4), curve([(X(t), G(v)) for t, v in gk], b_K, 4), curve([(X(t), G(v)) for t, v in gna], b_NA, 4)]
+b += [f'<text x="{X(0.82)}" y="{G(1) + 4}" text-anchor="end" font-size="15" font-weight="800" fill="{b_NA}">{b_sub("g", "Na")}</text>',
+      f'<text x="{X(2.1)}" y="{G(0.6) - 8}" font-size="15" font-weight="800" fill="{b_K}">{b_sub("g", "K")}</text>',
+      b_arr(X(1.55), G(0.98), X(1.2), G(0.62), b_NA, 1.8, 8), txt(X(1.6), G(0.98) + 5, 'Inaktivierung', 'start', 13, False, b_NA)]
+b += [rect(X(0.6), 410, X(2.0) - X(0.6), 26, '#495057', INK, 0, 4), txt((X(0.6) + X(2.0)) / 2, 428, 'absolut refraktär', 'middle', 13, True, '#ffffff'),
+      rect(X(2.0), 410, X(4.5) - X(2.0), 26, '#dee2e6', INK, 0, 4), txt((X(2.0) + X(4.5)) / 2, 428, 'relativ refraktär', 'middle', 13, True)]
+save('b-ap-leitfaehigkeit', 640, 456, b)
+
+# b-natriumkanal-zustaende: voltage-gated Na⁺ channel closed (activatable), open, inactivated
+def b_nachan(cx, act_open, ball_in, M0=110, M1=170):
+    """Na⁺ channel as two pillars; activation gate on the outer side, ball-and-chain inactivation gate inside."""
+    out = [b_bilayer(cx - 72, cx + 72, M0, M1, gaps=[(cx - 34, cx + 34)]),
+           rect(cx - 33, M0 - 12, 22, M1 - M0 + 24, '#ffd8a8', INK, 2, 8), rect(cx + 11, M0 - 12, 22, M1 - M0 + 24, '#ffd8a8', INK, 2, 8)]
+    if act_open:
+        out.append(line(cx - 12, M0 - 10, cx - 24, M0 - 36, PUR, 6))
+    else:
+        out.append(line(cx - 12, M0 - 10, cx + 12, M0 - 10, PUR, 6))
+    if ball_in:
+        out.append(f'<path d="M{cx + 20} {M1 + 12} q-2 14 -12 16 q-8 0 -8 -8" fill="none" stroke="{INK}" stroke-width="2"/>' + ring(cx, M1 + 2, 10, INK, 2, b_RED))
+    else:
+        out.append(f'<path d="M{cx + 20} {M1 + 12} q2 16 14 18" fill="none" stroke="{INK}" stroke-width="2"/>' + ring(cx + 42, M1 + 32, 10, INK, 2, b_RED))
+    return ''.join(out)
+C = (122, 345, 568)
+b = [b_nachan(C[0], False, False), b_nachan(C[1], True, False), b_nachan(C[2], True, True)]
+b += [txt(C[0], 30, 'geschlossen (aktivierbar)', 'middle', 15, True), txt(C[1], 30, 'offen', 'middle', 15, True), txt(C[2], 30, 'inaktiviert', 'middle', 15, True),
+      txt(24, 96, 'außen', 'start', 13), txt(24, 196, 'innen', 'start', 13)]
+b += [b_arr(C[1], 56, C[1], 206, b_NA, 4, 14), txt(C[1] + 10, 66, 'Na⁺', 'start', 15, True, b_NA)]
+b += [txt(C[0], 232, '−70 mV', 'middle', 14), txt(C[1], 232, 'Depolarisation', 'middle', 14), txt(C[2], 232, 'nach ~1 ms', 'middle', 14)]
+b += [b_arr(196, 140, 254, 140, INK, 2.5), txt(225, 118, 'Schwelle', 'middle', 13), txt(225, 166, 'erreicht', 'middle', 13),
+      b_arr(426, 140, 484, 140, INK, 2.5), txt(455, 118, 'von', 'middle', 13), txt(455, 166, 'selbst', 'middle', 13),
+      b_carr((C[2], 244), (C[2], 276), (C[0], 276), (C[0], 246), INK, 2.5), txt(C[1], 292, 'Membran wieder negativ (Refraktärzeit)', 'middle', 14, True)]
+b += [lab(C[0] + 4, 100, C[0] + 60, 66, 'Aktivierungstor', 'start'), lab(C[0] + 48, 208, C[0] + 66, 214, 'Inaktivierungstor', 'start')]
+save('b-natriumkanal-zustaende', 680, 300, b)
+
+# b-saltatorische-leitung: continuous conduction (unmyelinated) versus saltatory conduction (myelinated, nodes of Ranvier)
+b = [txt(20, 76, 'marklos', 'start', 15, True)]
+b += [rect(140, 64, 520, 24, '#fff3bf', INK, 2.2, 12)]
+for x in range(152, 660, 22):
+    b += [rect(x - 3, 58, 6, 8, b_NA, 'none', 0, 2), rect(x - 3, 86, 6, 8, b_NA, 'none', 0, 2)]
+    if x + 22 < 660:
+        b.append(b_arr(x + 4, 48, x + 18, 48, INK, 1.6, 6))
+b.append(txt(400, 120, 'kontinuierlich, etwa 1 m/s', 'middle', 14, True))
+NODES = [150, 270, 390, 510, 630]
+b.append(txt(20, 220, 'myelinisiert', 'start', 15, True))
+for a, c in zip(NODES, NODES[1:]):
+    b.append(f'<rect x="{a + 9}" y="186" width="{c - a - 18}" height="52" rx="22" fill="#d0ebff" stroke="{INK}" stroke-width="2"/>')
+b.append(rect(140, 200, 520, 24, '#fff3bf', INK, 2.2, 12))
+for x in NODES:
+    b += [rect(x - 6, 192, 12, 9, b_NA, 'none', 0, 2), rect(x - 6, 223, 12, 9, b_NA, 'none', 0, 2)]
+for a, c in zip(NODES, NODES[1:]):
+    b.append(b_carr((a + 4, 184), (a + 30, 140), (c - 30, 140), (c - 4, 182), b_NA, 2.5))
+b += [lab(590, 234, 600, 274, 'Myelin', 'start'),
+      b_arr(424, 212, 478, 212, INK, 1.6, 8, '4 3'), lab(450, 214, 440, 274, 'Strom im Inneren', 'end'),
+      lab(270, 236, 250, 274, 'Ranvier-Schnürring', 'end'), txt(400, 310, 'saltatorisch, bis etwa 100 m/s', 'middle', 14, True)]
+save('b-saltatorische-leitung', 680, 330, b)
+
+# b-temperatur-ph-optimum: enzyme activity against temperature (optimum 37 °C) and against pH (pepsin, trypsin)
+X = lambda T: 70 + T * 3.6
+V = lambda a: 250 - a * 190
+def b_tact(T):
+    """RGT rise (factor 2 per 10 °C) times a denaturation step; the optimum lies at 37 °C, value 1 there."""
+    f = lambda t: 2 ** (t / 10) / (1 + math.exp((t - 40.9) / 2.5))
+    return f(T) / f(37)
+b = [axes(70, 250, X(70), 44, 'Temperatur (°C)', 'Aktivität', 26)]
+for T in range(0, 71, 10):
+    b += [line(X(T), 250, X(T), 256, INK, 2), txt(X(T), 272, str(T), 'middle', 13)]
+b += [line(X(37), 250, X(37), V(1), '#adb5bd', 1.4, '5 5'), curve([(X(T / 4), V(b_tact(T / 4))) for T in range(0, 281)], PUR, 4),
+      txt(X(41), V(1) + 4, 'Optimum 37 °C', 'start', 14, True),
+      txt(X(3), V(0.78), 'schnellere', 'start', 13), txt(X(3), V(0.78) + 17, 'Teilchen', 'start', 13), txt(X(3), V(0.78) + 34, '(RGT)', 'start', 13),
+      txt(X(50) + 4, V(0.6), 'Denaturierung', 'start', 13)]
+P = lambda ph: 420 + ph * 20
+gauss = lambda ph, m, s: math.exp(-((ph - m) / s) ** 2 / 2)
+b += [axes(420, 250, P(12), 44, 'pH', 'Aktivität', 26)]
+for ph in range(0, 13, 2):
+    b += [line(P(ph), 250, P(ph), 256, INK, 2), txt(P(ph), 272, str(ph), 'middle', 13)]
+b += [curve([(P(k / 20), V(gauss(k / 20, 2, 0.95))) for k in range(0, 241)], b_RED, 4), curve([(P(k / 20), V(gauss(k / 20, 8, 1.0))) for k in range(0, 241)], b_CL, 4),
+      txt(P(3.1), V(0.85), 'Pepsin', 'start', 14, True, b_RED), txt(P(9.1), V(0.85), 'Trypsin', 'start', 14, True, b_CL)]
+save('b-temperatur-ph-optimum', 680, 320, b)
+
+# b-hemmtypen: where the inhibitor binds: competitive (active site), noncompetitive (other site), uncompetitive (ES complex only)
+def b_enzyme(cx, cy, skew=0):
+    """Enzyme blob with a V-shaped active site on top (apex moved by skew) and a round second site on the right."""
+    return (f'<path d="M{cx-80} {cy-18} Q{cx-80} {cy-48} {cx-50} {cy-48} L{cx-18} {cy-48} L{cx+skew} {cy-22} L{cx+18} {cy-48} L{cx+50} {cy-48} '
+            f'Q{cx+80} {cy-48} {cx+80} {cy-18} L{cx+80} {cy-12} A12 12 0 0 0 {cx+80} {cy+12} L{cx+80} {cy+18} Q{cx+80} {cy+48} {cx+50} {cy+48} '
+            f'L{cx-50} {cy+48} Q{cx-80} {cy+48} {cx-80} {cy+18} Z" fill="#dee2e6" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/>' + txt(cx - 30, cy + 22, 'Enzym', 'middle', 13, True, '#495057'))
+def b_substrate(x, y, col=b_GRN, round_top=False):
+    """Substrate (green) or substrate-like inhibitor: block with a V tip at (x, y)."""
+    top = f'L{x+16} {y-40} Q{x} {y-54} {x-16} {y-40}' if round_top else f'L{x+16} {y-46} L{x-16} {y-46}'
+    return f'<path d="M{x} {y} L{x+16} {y-24} {top} L{x-16} {y-24} Z" fill="{col}" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>'
+C = (125, 365, 605); CY = 160
+b = [txt(C[0], 30, 'kompetitiv', 'middle', 16, True), txt(C[1], 30, 'nichtkompetitiv', 'middle', 16, True), txt(C[2], 30, 'unkompetitiv', 'middle', 16, True)]
+b += [b_enzyme(C[0], CY), b_substrate(C[0], CY - 24, b_RED, True), b_substrate(C[0] - 62, CY - 70), txt(C[0] - 34, CY - 92, '⇄', 'middle', 20, True),
+      lab(C[0] + 12, CY - 33, C[0] + 40, CY - 92, 'aktives Zentrum', 'start')]   # dot on the enzyme's pocket wall
+b += [b_enzyme(C[1], CY), b_substrate(C[1], CY - 24), ring(C[1] + 80, CY, 12, INK, 2.2, b_RED), lab(C[1] + 90, CY - 6, C[1] + 66, CY - 70, 'andere Stelle', 'start')]
+b += [b_enzyme(C[2], CY), b_substrate(C[2], CY - 24), rect(C[2] + 17, CY - 66, 22, 18, b_RED, INK, 2.2, 5)]
+b += [f'<text x="{C[0]}" y="268" text-anchor="middle" font-size="14">{b_sub("K", "m", " steigt,")}<tspan dx="5">{b_sub("V", "max", " bleibt")}</tspan></text>',
+      f'<text x="{C[1]}" y="268" text-anchor="middle" font-size="14">{b_sub("V", "max", " sinkt,")}<tspan dx="5">{b_sub("K", "m", " bleibt")}</tspan></text>',
+      f'<text x="{C[2]}" y="268" text-anchor="middle" font-size="14">{b_sub("V", "max", " und")}<tspan dx="5">{b_sub("K", "m", " sinken")}</tspan></text>',
+      txt(C[0], 244, 'verdrängt das Substrat', 'middle', 13), txt(C[1], 244, 'Enzym stillgelegt', 'middle', 13), txt(C[2], 244, 'bindet nur an den ES-Komplex', 'middle', 13)]
+save('b-hemmtypen', 720, 290, b)
+
+# b-allosterie: allosteric enzyme with activator (active site fits) and inhibitor (active site narrowed); sigmoid curves shifted
+def b_allo(cx, top, half, col):
+    """Enzyme with the active site on top (half width of its mouth: half) and a diamond regulator in the site below."""
+    bot = top + 70
+    e = (f'<path d="M{cx-64} {top+18} Q{cx-64} {top} {cx-46} {top} L{cx-half} {top} L{cx-10} {top+22} L{cx+10} {top+22} L{cx+half} {top} L{cx+46} {top} '
+         f'Q{cx+64} {top} {cx+64} {top+18} L{cx+64} {bot-18} Q{cx+64} {bot} {cx+46} {bot} L{cx+14} {bot} L{cx} {bot-14} L{cx-14} {bot} L{cx-46} {bot} '
+         f'Q{cx-64} {bot} {cx-64} {bot-18} Z" fill="#dee2e6" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/>')
+    d = f'<polygon points="{cx},{bot-14} {cx+14},{bot} {cx},{bot+14} {cx-14},{bot}" fill="{col}" stroke="{INK}" stroke-width="2.2"/>'
+    return e + d
+def b_sub_trap(cx, y):
+    """Substrate: trapezoid that fits an active site of mouth half width 22."""
+    return f'<polygon points="{cx-21},{y} {cx+21},{y} {cx+10},{y+21} {cx-10},{y+21}" fill="{b_GRN}" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>'
+EX = 200
+b = [b_allo(EX, 44, 22, b_GRN), b_sub_trap(EX, 44), b_allo(EX, 204, 15, b_RED), b_sub_trap(EX, 204 - 11.5)]   # narrowed site: substrate only half in
+b += [txt(EX + 82, 134, 'Aktivator', 'start', 14, True, b_GRN), txt(EX + 82, 294, 'Hemmstoff', 'start', 14, True, b_RED),
+      txt(EX + 82, 64, 'Substrat', 'start', 14, True, b_GRN), txt(EX + 82, 84, 'passt', 'start', 13), txt(EX + 82, 224, 'passt', 'start', 13), txt(EX + 82, 242, 'schlechter', 'start', 13),
+      lab(EX - 16, 52, EX - 86, 40, 'aktives', 'end'), txt(EX - 86, 58, 'Zentrum', 'end', 15),
+      lab(EX - 10, 120, EX - 86, 140, 'allosterisches', 'end'), txt(EX - 86, 158, 'Zentrum', 'end', 15)]
+SX = lambda c: 420 + c * 14.4
+SV = lambda v: 262 - v * 200
+hill = lambda c, k: c ** 3 / (k ** 3 + c ** 3)
+b += [axes(420, 262, SX(15), 50, 'Substratkonzentration', 'Geschwindigkeit', 22), line(420, SV(1), SX(15), SV(1), '#adb5bd', 1.4, '5 5'),
+      f'<text x="{SX(15)}" y="{SV(1) - 8}" text-anchor="end" font-size="13" font-weight="800" fill="#495057">{b_sub("V", "max", " gleich")}</text>']
+for k, col in [(3, INK), (1.8, b_GRN), (5, b_RED)]:
+    b.append(curve([(SX(i / 20), SV(hill(i / 20, k))) for i in range(0, 301)], col, 4))
+for k, (t1, col) in enumerate([('mit Aktivator', b_GRN), ('ohne Regler', INK), ('mit Hemmstoff', b_RED)]):
+    b += [line(526, SV(0.36) + k * 22, 548, SV(0.36) + k * 22, col, 4), txt(556, SV(0.36) + k * 22 + 5, t1, 'start', 13, True, col)]
+save('b-allosterie', 680, 320, b)
+
+# b-phosphorylierung-glykogen: kinase cascade phosphorylates phosphorylase (active) and synthase (inactive); phosphatase reverses
+def b_box(x, y, w, h, main, fill, sub=None):
+    """Rounded box with a bold line and an optional second line, both 13 px."""
+    return (rect(x, y, w, h, fill, INK, 2.2, 12) + txt(x + w / 2, y + h / 2 + (5 if not sub else -4), main, 'middle', 13, True)
+            + (txt(x + w / 2, y + h / 2 + 15, sub, 'middle', 13) if sub else ''))
+b = []
+for x, w, t1, sub in [(12, 174, 'Glukagon / Adrenalin', None), (204, 72, 'cAMP', None), (300, 124, 'Proteinkinase A', None), (448, 232, 'Kinasekaskade', 'u. a. Phosphorylasekinase')]:
+    b.append(b_box(x, 18, w, 48, t1, '#fff3bf' if x < 290 else '#ffe8cc', sub))
+b += [b_arr(186, 42, 202, 42, INK, 2.2, 9), b_arr(276, 42, 298, 42, INK, 2.2, 9), b_arr(424, 42, 446, 42, INK, 2.2, 9)]
+b += [b_box(20, 362, 100, 44, 'Insulin', '#fff3bf'), b_arr(120, 384, 148, 384, INK, 2.2, 9), b_box(150, 362, 190, 44, 'Proteinphosphatase 1', '#e7f5ff')]
+R = ((176, 'Glykogenphosphorylase', ('inaktiv', 'aktiv: Glykogenabbau'), ('#e9ecef', '#d3f9d8')),
+     (292, 'Glykogensynthase', ('aktiv: Glykogenaufbau', 'inaktiv'), ('#d3f9d8', '#e9ecef')))
+for cy, name, (s0, s1), (f0, f1) in R:
+    b += [b_box(30, cy - 25, 210, 50, name, f0, s0), b_box(470, cy - 25, 210, 50, name, f1, s1),
+          ring(672, cy - 25, 12, INK, 2, '#ffd43b'), txt(672, cy - 20, 'P', 'middle', 13, True),
+          b_arr(262, cy - 10, 430, cy - 10, INK, 2.5), b_arr(430, cy + 10, 262, cy + 10, INK, 2.5),
+          txt(330, cy - 18, 'Kinase, ATP → ADP', 'middle', 13), txt(370, cy + 28, 'Phosphatase, Pᵢ ab', 'middle', 13)]
+KC, PC = '#e8590c', '#1971c2'
+# PKA phosphorylates the synthase directly; the cascade (phosphorylase kinase) the phosphorylase; white gap where they cross
+b += [f'<polyline points="412,66 412,92 440,92 440,{292 - 40} 420,{292 - 40}" fill="none" stroke="{KC}" stroke-width="2" stroke-dasharray="6 4"/>', b_arr(420, 292 - 40, 420, 292 - 14, KC, 2, 9, '6 4'),
+      line(432, 176 - 40, 448, 176 - 40, '#ffffff', 8),
+      f'<polyline points="456,66 456,{176 - 40} 420,{176 - 40}" fill="none" stroke="{KC}" stroke-width="2" stroke-dasharray="6 4"/>', b_arr(420, 176 - 40, 420, 176 - 14, KC, 2, 9, '6 4'),
+      f'<polyline points="250,362 250,{176 + 40} 280,{176 + 40}" fill="none" stroke="{PC}" stroke-width="2" stroke-dasharray="6 4"/>', b_arr(280, 176 + 40, 280, 176 + 14, PC, 2, 9, '6 4'),
+      f'<polyline points="250,{292 + 40} 280,{292 + 40}" fill="none" stroke="{PC}" stroke-width="2" stroke-dasharray="6 4"/>', b_arr(280, 292 + 40, 280, 292 + 14, PC, 2, 9, '6 4')]
+save('b-phosphorylierung-glykogen', 700, 420, b)
+
+# Biologie, energy
+# ---------------------------------------------------------------- Biology: energy metabolism (BM3-BM7)
+# Every figure is drawn inside its own function so that only b_energy_* names reach the module level.
+b_energy_RED, b_energy_GRN, b_energy_BLU, b_energy_GRY = '#e03131', '#2f9e44', '#1c7ed6', '#868e96'
+b_energy_PUR, b_energy_ORA, b_energy_YEL, b_energy_BRN = '#7048e8', '#e8590c', '#fcc419', '#8d5524'
+def b_energy_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Straight arrow in any colour, head at (x2, y2)."""
+    a = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(a - .45), y2 - head*math.sin(a - .45)), (x2 - head*math.cos(a + .45), y2 - head*math.sin(a + .45))]
+    return line(x1, y1, x2 - 6*math.cos(a), y2 - 6*math.sin(a), col, w, dash) + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_energy_carr(x1, y1, cx, cy, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Curved arrow (quadratic Bézier through the control point cx, cy), head at (x2, y2)."""
+    a = math.atan2(y2 - cy, x2 - cx)
+    p = [(x2, y2), (x2 - head*math.cos(a - .45), y2 - head*math.sin(a - .45)), (x2 - head*math.cos(a + .45), y2 - head*math.sin(a + .45))]
+    d = f' stroke-dasharray="{dash}"' if dash else ''
+    return (f'<path d="M{x1} {y1} Q{cx} {cy} {x2 - 6*math.cos(a):.1f} {y2 - 6*math.sin(a):.1f}" fill="none" stroke="{col}" stroke-width="{w}"{d}/>'
+            f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def b_energy_box(x, y, w, h, lines, fill='#f3f0ff', stroke=INK, sizes=(15, 13), step=18, cols=None):
+    """Rounded box with centred lines: the first bold, the others normal."""
+    n = len(lines); y0 = y + h/2 - (n - 1) * step / 2 + 5
+    out = rect(x, y, w, h, fill, stroke, 2.2, 10)
+    for i, t in enumerate(lines):
+        out += txt(x + w/2, y0 + i*step, t, 'middle', sizes[0] if i == 0 else sizes[1], i == 0, (cols or {}).get(i, INK))
+    return out
+def b_energy_poly(pts, fill, stroke=INK, sw=2.2):
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" stroke-linejoin="round"/>'
+def b_energy_wave(x1, x2, y, col=INK, w=2.5):
+    """Wavy bond between x1 and x2 at height y."""
+    n = 4; dx = (x2 - x1) / n
+    return f'<path d="M{x1} {y}' + ''.join(f' q{dx/4:.1f} -6 {dx/2:.1f} 0 t{dx/2:.1f} 0' for _ in range(n)) + f'" fill="none" stroke="{col}" stroke-width="{w}"/>'
+def b_energy_bracket(x1, x2, y, col=INK):
+    return f'<path d="M{x1} {y - 7} V{y} H{x2} V{y - 7}" fill="none" stroke="{col}" stroke-width="2"/>'
+
+# b-atp-aufbau: ATP schematic, adenine + ribose = adenosine, then alpha, beta, gamma phosphate; brackets for adenosine, AMP, ADP, ATP
+def b_energy_atp_aufbau():
+    b = []
+    cy = 110
+    # adenine: six-ring fused with a five-ring (purine), NH2 on top
+    hx, r = 88, 30
+    hexa = [(hx + r*math.cos(math.radians(a)), cy + r*math.sin(math.radians(a))) for a in range(-30, 330, 60)]
+    xm = hx + r*math.cos(math.radians(30)); R5 = r / (2*math.sin(math.radians(36))); a5 = r / (2*math.tan(math.radians(36)))
+    pent = [(xm + a5 + R5*math.cos(math.radians(a)), cy + R5*math.sin(math.radians(a))) for a in (144, 216, 288, 0, 72)]
+    n9 = pent[4]   # lower right vertex of the five-ring: N9 carries the ribose; C6 (top vertex) the NH₂
+    b += [b_energy_poly(hexa, '#a5d8ff'), b_energy_poly(pent, '#a5d8ff'), line(hexa[5][0], hexa[5][1], hexa[5][0], hexa[5][1] - 18, INK, 2.2),
+          txt(hexa[5][0], hexa[5][1] - 22, 'NH₂', 'middle', 13, True), txt(n9[0] + 2, n9[1] + 18, 'N9', 'middle', 13, True, '#1864ab'), txt(110, 172, 'Adenin', 'middle', 15, True, '#1864ab')]
+    # ribose: pentagon with O at the top; C1' upper left (to adenine), C4' upper right (C5' to the phosphates), OH at 2' and 3'
+    rx = 226; R = 34
+    rib = [(rx + R*math.cos(math.radians(a)), cy + 6 + R*math.sin(math.radians(a))) for a in (-90, -18, 54, 126, 198)]
+    b += [line(n9[0], n9[1], rib[4][0], rib[4][1], INK, 2.2), b_energy_poly(rib, '#ffd8a8'), txt(rib[0][0], rib[0][1] + 5, 'O', 'middle', 13, True),
+          f'<circle cx="{rib[0][0]}" cy="{rib[0][1]}" r="9" fill="#ffd8a8"/>', txt(rib[0][0], rib[0][1] + 5, 'O', 'middle', 13, True),
+          txt(rx, cy + 14, 'Ribose', 'middle', 13, True, '#d9480f'),
+          line(rib[3][0], rib[3][1], rib[3][0] - 6, rib[3][1] + 18, INK, 2), txt(rib[3][0] - 10, rib[3][1] + 34, 'OH', 'middle', 13),
+          line(rib[2][0], rib[2][1], rib[2][0] + 6, rib[2][1] + 18, INK, 2), txt(rib[2][0] + 10, rib[2][1] + 34, 'OH', 'middle', 13)]
+    # phosphates
+    PX = [330, 396, 462]; py = 96; pr = 21
+    c4 = rib[1]
+    b += [f'<path d="M{c4[0]:.1f} {c4[1]:.1f} L{c4[0] + 20:.1f} {py} H{PX[0] - pr}" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+          b_energy_wave(PX[0] + pr, PX[1] - pr, py), b_energy_wave(PX[1] + pr, PX[2] - pr, py)]
+    for x, g in zip(PX, 'αβγ'):
+        b += [ring(x, py, pr, INK, 2.2, '#ffe066'), txt(x, py + 6, 'P', 'middle', 16, True), txt(x, py + 40, g, 'middle', 15, True)]
+    b += [txt(x + 19, py - 15, '−', 'middle', 18, True, b_energy_RED) for x in PX] + [txt(PX[2] + 23, py + 20, '−', 'middle', 18, True, b_energy_RED)]
+    # bond labels with leader lines
+    b += [txt(250, 34, 'Esterbindung', 'middle', 13, True), line(258, 40, 285, py - 2, INK, 1.4),
+          txt(396, 34, 'Anhydridbindungen', 'middle', 13, True), line(380, 40, 363, py - 6, INK, 1.4), line(412, 40, 429, py - 6, INK, 1.4)]
+    # hydrolysis of the gamma phosphate
+    b += [b_energy_arr(PX[2] + 18, py - 14, 494, 66, b_energy_GRY, 2.5), txt(500, 40, '+ H₂O →', 'start', 13, True, '#495057'), txt(500, 58, 'ADP + Pᵢ', 'start', 13, True, '#495057'),
+          txt(500, 78, 'ΔG°′ ≈ −30 kJ/mol', 'start', 13, False, '#495057')]
+    # brackets: adenosine, AMP, ADP, ATP
+    x0 = 62
+    for i, (x2, name) in enumerate([(262, 'Adenosin'), (PX[0] + pr + 4, 'AMP'), (PX[1] + pr + 4, 'ADP'), (PX[2] + pr + 4, 'ATP')]):
+        y = 206 + 24 * i
+        b += [b_energy_bracket(x0, x2, y), txt(x2 + 10, y + 5, name, 'start', 14, True)]
+    save('b-atp-aufbau', 640, 310, b)
+b_energy_atp_aufbau()
+
+# b-atp-zyklus: ATP cycle, catabolism builds ATP from ADP + Pi, work in the cell splits it; storage in glycogen and fat, not in ATP
+def b_energy_atp_zyklus():
+    b = [b_energy_box(270, 34, 110, 44, ['ATP'], '#b2f2bb', sizes=(18, 13)),
+         b_energy_box(255, 276, 140, 44, ['ADP + Pᵢ'], '#dee2e6', sizes=(17, 13)),
+         b_energy_carr(286, 274, 172, 176, 282, 82, b_energy_GRN, 6, 16), b_energy_carr(364, 82, 478, 176, 368, 274, b_energy_RED, 6, 16),
+         txt(250, 134, 'Aufbau', 'start', 15, True, b_energy_GRN), txt(400, 134, 'Spaltung', 'end', 15, True, b_energy_RED),
+         txt(325, 172, 'rund 1000 Runden', 'middle', 13), txt(325, 190, 'pro Molekül', 'middle', 13), txt(325, 208, 'und Tag', 'middle', 13)]
+    # inputs: nutrients (with storage) and creatine phosphate
+    b += [b_energy_box(14, 128, 160, 92, ['Nährstoffe abbauen', '(Glucose, Fett)', 'Glykolyse, Citratzyklus,', 'Atmungskette'], '#ffe3e3', b_energy_RED, (14, 13), 18),
+          b_energy_arr(176, 174, 222, 174, INK, 2.5),
+          b_energy_box(14, 290, 160, 44, ['Speicher:', 'Glykogen, Fett'], '#fff3bf', sizes=(13, 13), step=17), line(94, 222, 94, 288, INK, 2, '6 4'),
+          b_energy_box(14, 50, 140, 36, ['Kreatinphosphat'], '#f8f9fa', sizes=(13, 13)), b_energy_arr(156, 72, 230, 110, INK, 2)]
+    # outputs: work in the cell
+    ys = [110, 176, 242]
+    for y, name in zip(ys, ['Muskelarbeit', 'Ionenpumpen', 'Synthesen']):
+        b.append(b_energy_arr(424, 176, 472, y, INK, 2))
+    ic = 492
+    b += [line(ic - 12, 110, ic + 12, 110, INK, 3), rect(ic - 16, 100, 6, 20, '#495057', INK, 1, 2), rect(ic + 10, 100, 6, 20, '#495057', INK, 1, 2),    # dumbbell
+          rect(ic - 16, 160, 32, 32, '#d0bfff', INK, 2, 8), b_energy_arr(ic, 190, ic, 160, INK, 2, 8),                                                # pump
+          ''.join(ring(ic - 12 + 12 * k, 242, 6, INK, 1.8, '#ffd8a8') for k in range(3))]                                                            # beads
+    b += [txt(516, y + 5, n, 'start', 14, True) for y, n in zip(ys, ['Muskelarbeit', 'Ionenpumpen', 'Synthesen'])]
+    save('b-atp-zyklus', 640, 350, b)
+b_energy_atp_zyklus()
+
+# b-nad-pendel: NAD+ shuttles electrons: reduced in catabolism, reoxidised in the respiratory chain or by lactate formation (LDH)
+def b_energy_nad_pendel():
+    b = [b_energy_box(16, 60, 180, 104, ['Abbauweg', 'Substrat-H₂ → Substrat', 'Oxidation'], '#ffe8cc', b_energy_ORA, (16, 13), 24),
+         b_energy_box(444, 60, 180, 104, ['Atmungskette', 'O₂ → H₂O', 'Reduktion'], '#d0ebff', b_energy_BLU, (16, 13), 24)]
+    # upper arrow: NADH + H+ carries 2 e- to the right; lower arrow: NAD+ comes back
+    b += [b_energy_carr(198, 84, 320, 0, 442, 84, '#1864ab', 5, 14), txt(320, 28, 'NADH + H⁺', 'middle', 16, True, '#1864ab'),
+          dots([(306, 60), (322, 60)], 6, b_energy_YEL), txt(336, 66, '2 e⁻', 'start', 15, True),
+          b_energy_carr(442, 144, 320, 236, 198, 144, '#74c0fc', 5, 14), txt(320, 216, 'NAD⁺', 'middle', 16, True, '#339af0')]
+    # alternative without O2: LDH, inside the loop
+    b += [b_energy_box(232, 98, 176, 52, ['ohne O₂ (LDH):', 'Pyruvat → Lactat'], '#e9ecef', b_energy_GRY, (13, 13), 18),
+          b_energy_arr(250, 58, 262, 96, '#495057', 2, 8, '5 4'), b_energy_arr(388, 152, 390, 182, '#495057', 2, 8, '5 4'),
+          txt(320, 270, 'NAD⁺ wird nicht verbraucht, der Vorrat ist klein:', 'middle', 13),
+          txt(320, 290, 'NADH muss ständig wieder zu NAD⁺ werden.', 'middle', 13)]
+    save('b-nad-pendel', 640, 310, b)
+b_energy_nad_pendel()
+
+# b-cori-zyklus: muscle makes lactate from glucose (+2 ATP), the liver makes glucose from 2 lactate (-4 ATP, -2 GTP), blood in between
+def b_energy_cori():
+    b = [rect(214, 30, 212, 268, '#fff0f0', 'none', 0, 0), txt(320, 56, 'Blut', 'middle', 16, True, '#c92a2a'),
+         rect(16, 30, 200, 268, '#ffe3e3', b_energy_RED, 3, 16), txt(116, 58, 'Muskel', 'middle', 17, True, '#c92a2a'),
+         rect(424, 30, 200, 268, '#f3e3d3', b_energy_BRN, 3, 16), txt(524, 58, 'Leber', 'middle', 17, True, b_energy_BRN)]
+    # muscle: glucose (bottom) -> 2 lactate (top)
+    b += [txt(34, 115, '2 Lactat', 'start', 15, True), txt(34, 245, 'Glucose', 'start', 15, True), b_energy_arr(60, 222, 60, 128, INK, 3),
+          txt(78, 170, 'Glykolyse', 'start', 14, True), rect(78, 182, 64, 24, '#d3f9d8', b_energy_GRN, 2, 8), txt(110, 199, '+2 ATP', 'middle', 13, True, b_energy_GRN)]
+    # liver: 2 lactate (top) -> glucose (bottom)
+    b += [txt(444, 115, '2 Lactat', 'start', 15, True), txt(444, 245, 'Glucose', 'start', 15, True), b_energy_arr(470, 128, 470, 222, INK, 3),
+          txt(486, 170, 'Gluconeogenese', 'start', 14, True), rect(486, 182, 124, 24, '#ffe3e3', b_energy_RED, 2, 8),
+          txt(548, 199, '−4 ATP, −2 GTP', 'middle', 13, True, b_energy_RED)]
+    # transport in the blood
+    b += [b_energy_arr(112, 110, 438, 110, INK, 3), txt(320, 100, 'Lactat', 'middle', 15, True),
+          b_energy_arr(438, 240, 112, 240, INK, 3), txt(320, 230, 'Glucose', 'middle', 15, True),
+          txt(320, 322, 'pro Runde kostet der Zyklus den Körper netto 4 ATP-Äquivalente', 'middle', 13)]
+    save('b-cori-zyklus', 640, 340, b)
+b_energy_cori()
+
+# b-glykolyse-schritte: the ten steps of glycolysis, investment phase (-2 ATP), payoff phase twice (+4 ATP, +2 NADH)
+def b_energy_glykolyse():
+    cx = 220
+    b = [rect(14, 58, 612, 214, '#fff5f5', 'none', 0, 12), rect(14, 330, 612, 388, '#ebfbee', 'none', 0, 12),
+         txt(530, 150, 'Investitionsphase', 'middle', 15, True, b_energy_RED), txt(530, 172, '−2 ATP', 'middle', 15, True, b_energy_RED),
+         txt(530, 466, 'Ertragsphase,', 'middle', 15, True, b_energy_GRN), txt(530, 488, 'läuft 2 ×', 'middle', 15, True, b_energy_GRN),
+         txt(530, 514, '+4 ATP, +2 NADH', 'middle', 14, False, b_energy_GRN), txt(24, 34, 'im Zytosol', 'start', 14, True, '#495057')]
+    def side(y1, y2, top, bot, col):
+        """Side reaction on the right of a main arrow: top species in, bottom species out."""
+        return b_energy_carr(cx + 70, y1 + 4, cx + 22, (y1 + y2) / 2, cx + 70, y2 - 6, col, 2, 8) + txt(cx + 76, y1 + 9, top, 'start', 13, True, col) + txt(cx + 76, y2 + 2, bot, 'start', 13, True, col)
+    def step(y1, y2, n, enzyme=None, irrev=False):
+        out = b_energy_arr(cx, y1, cx, y2, INK, 5 if irrev else 2.5, 16 if irrev else 10)
+        out += ''.join(badge(cx - 22 - 26 * (len(n) - 1 - k), (y1 + y2) / 2, m) for k, m in enumerate(n))
+        if enzyme: out += txt(cx - 40 - 26 * (len(n) - 1), (y1 + y2) / 2 + 5, enzyme, 'end', 13)
+        return out
+    names = [(40, 'Glucose (6 C)'), (110, 'Glucose-6-phosphat'), (176, 'Fructose-6-phosphat'), (248, 'Fructose-1,6-bisphosphat (6 C)'),
+             (318, '2 Glycerinaldehyd-3-phosphat (je 3 C)'), (390, '1,3-Bisphosphoglycerat'), (462, '3-Phosphoglycerat'), (534, '2-Phosphoglycerat'),
+             (606, 'Phosphoenolpyruvat'), (682, '2 Pyruvat (je 3 C)')]
+    b += [txt(cx, y, t, 'middle', 15, True) for i, (y, t) in enumerate(names)]
+    b += [step(48, 94, ['1'], 'Hexokinase', True), side(56, 88, 'ATP', 'ADP', b_energy_RED),
+          step(118, 160, ['2']),
+          step(184, 232, ['3'], 'PFK (Schlüsselenzym)', True), side(192, 226, 'ATP', 'ADP', b_energy_RED)]
+    # steps 4 and 5: cleavage into two triose phosphates
+    b += [b_energy_arr(cx, 256, cx - 30, 300, INK, 2.5), b_energy_arr(cx, 256, cx + 30, 300, INK, 2.5),
+          badge(cx - 76, 280, '4'), badge(cx - 50, 280, '5'), txt(cx + 48, 284, 'Aldolase, Isomerase', 'start', 13)]
+    b += [step(326, 374, ['6'], 'GAPDH'), side(332, 368, 'NAD⁺ + Pᵢ', 'NADH + H⁺', b_energy_BLU),
+          step(398, 446, ['7']), side(404, 438, 'ADP', 'ATP', b_energy_GRN),
+          step(470, 518, ['8'], 'Phosphoglyceratmutase'),
+          step(542, 590, ['9'], 'Enolase'), txt(cx + 22, 571, '⊣ Fluorid hemmt', 'start', 13, True, b_energy_RED),
+          step(614, 666, ['10'], None, True), txt(cx - 66, 645, 'Pyruvatkinase', 'end', 13), side(622, 658, 'ADP', 'ATP', b_energy_GRN)]
+    # legend and summary
+    b += [b_energy_arr(440, 30, 486, 30, INK, 5, 16), txt(494, 35, 'nicht umkehrbar', 'start', 13),
+          b_energy_box(60, 732, 520, 44, ['netto: 2 ATP, 2 NADH, 2 Pyruvat, kein CO₂'], '#fff3bf', sizes=(15, 13))]
+    save('b-glykolyse-schritte', 640, 792, b)
+b_energy_glykolyse()
+
+# b-pyruvat-wege: pyruvate at the fork: with O2 to acetyl-CoA in the matrix (CO2, NADH), without O2 to lactate (human) or ethanol + CO2 (yeast)
+def b_energy_pyruvat():
+    b = [rect(412, 14, 294, 352, '#fff4e6', 'none', 0, 14), line(404, 14, 404, 366, '#495057', 3), line(412, 14, 412, 366, '#495057', 3),
+         txt(20, 34, 'Zytosol', 'start', 15, True, '#495057'), txt(698, 354, 'Mitochondrium (Matrix)', 'end', 15, True, b_energy_ORA),
+         ring(200, 96, 50, INK, 2.5, '#fff3bf'), txt(200, 92, 'Pyruvat', 'middle', 15, True), txt(200, 112, '(3 C)', 'middle', 13)]
+    # (1) with O2 into the matrix: PDH, CO2 and NADH
+    b += [b_energy_arr(252, 96, 520, 96, INK, 3), txt(320, 86, 'mit O₂', 'middle', 14, True),
+          b_energy_carr(456, 96, 460, 60, 488, 44, b_energy_GRY, 2, 8), txt(494, 48, 'CO₂', 'start', 14, True, '#495057'),
+          b_energy_carr(432, 106, 434, 132, 460, 138, b_energy_BLU, 2, 8), txt(466, 143, 'NAD⁺ → NADH', 'start', 13, True, b_energy_BLU),
+          b_energy_box(524, 72, 170, 48, ['Acetyl-CoA', '(2 C)'], '#fff3bf', sizes=(15, 13), step=18),
+          b_energy_arr(609, 122, 609, 196, INK, 2.5), txt(609, 218, 'Citratzyklus', 'middle', 14, True)]
+    # (2) without O2, human: lactate; (3) without O2, yeast: ethanol + CO2
+    b += [b_energy_arr(172, 138, 96, 268, INK, 3), txt(134, 162, 'O₂-Mangel oder', 'end', 13, True), txt(128, 180, 'hoher Bedarf,', 'end', 13, True), txt(122, 198, 'Mensch', 'end', 13, True),
+          txt(112, 226, 'NADH → NAD⁺', 'end', 13, True, b_energy_BLU),
+          b_energy_box(20, 270, 150, 48, ['Lactat', '(3 C)'], '#ffe3e3', sizes=(15, 13), step=18),
+          b_energy_arr(228, 138, 304, 268, INK, 3), txt(270, 166, 'ohne O₂, Hefe', 'start', 14, True),
+          b_energy_carr(258, 190, 300, 180, 330, 192, b_energy_GRY, 2, 8), txt(334, 198, 'CO₂', 'start', 14, True, '#495057'),
+          txt(300, 250, 'NADH → NAD⁺', 'start', 13, True, b_energy_BLU),
+          b_energy_box(234, 270, 150, 48, ['Ethanol', '(2 C)'], '#e7f5ff', sizes=(15, 13), step=18),
+          txt(202, 348, 'beide: kein ATP, aber NAD⁺ zurück', 'middle', 13)]
+    save('b-pyruvat-wege', 720, 380, b)
+b_energy_pyruvat()
+
+# b-citratzyklus: citric acid cycle, eight intermediates with C numbers clockwise; CO2, NADH, GTP, FADH2 outside, acetyl-CoA and H2O in
+def b_energy_citrat():
+    cx, cy, R = 320, 338, 200
+    pos = lambda a, r=R: (cx + r*math.cos(math.radians(a)), cy + r*math.sin(math.radians(a)))
+    b = [ring(cx, cy, R, '#adb5bd', 4)]
+    # clockwise direction: arrow heads on the ring between the boxes
+    for a in [-67.5 + 45 * k for k in range(8)]:
+        x1, y1 = pos(a - 4); x2, y2 = pos(a + 4)
+        b.append(b_energy_arr(x1, y1, x2, y2, '#868e96', 4, 14))
+    names = [('Citrat', 6), ('Isocitrat', 6), ('α-Ketoglutarat', 5), ('Succinyl-CoA', 4), ('Succinat', 4), ('Fumarat', 4), ('Malat', 4), ('Oxalacetat', 4)]
+    for k, (n, c) in enumerate(names):
+        x, y = pos(-90 + 45 * k)
+        b.append(b_energy_box(x - 62, y - 25, 124, 50, [n, f'{c} C'], '#f3f0ff' if c == 4 else '#e5dbff' if c == 6 else '#d0bfff', sizes=(14, 13), step=18))
+    def out(a, items, inward=False):
+        """Side arrows on the outer edge at angle a; items = [(text, colour)]."""
+        x0, y0 = pos(a, R + 6); x1, y1 = pos(a, R + 46)
+        o = b_energy_arr(x1, y1, x0, y0, items[0][1], 2.5, 9) if inward else b_energy_arr(x0, y0, x1, y1, items[0][1], 2.5, 9)
+        tx, ty = pos(a, R + 54)
+        anchor = 'start' if math.cos(math.radians(a)) > .3 else 'end' if math.cos(math.radians(a)) < -.3 else 'middle'
+        dy = 14 if math.sin(math.radians(a)) > .3 else 0
+        for i, (t, col) in enumerate(items):
+            o += txt(tx, ty + dy + i * 18 - (len(items) - 1) * 9 + 5, t, anchor, 14, True, col)
+        return o
+    b += [out(-22.5, [('CO₂', '#495057'), ('NADH', b_energy_BLU)]), out(22.5, [('CO₂', '#495057'), ('NADH', b_energy_BLU)]),
+          out(67.5, [('GTP', b_energy_GRN)]), out(112.5, [('FADH₂', b_energy_PUR), ('Komplex II', b_energy_PUR)]),
+          out(157.5, [('H₂O', '#0b7285')], True), out(202.5, [('NADH', b_energy_BLU)])]
+    # acetyl-CoA enters between oxaloacetate and citrate
+    ex, ey = pos(-112.5, R + 4)
+    b += [b_energy_carr(120, 52, ex - 30, 52, ex, ey, INK, 3, 12), txt(20, 40, 'Acetyl-CoA (2 C)', 'start', 15, True)]
+    b += [txt(cx, cy - 46, 'Mitochondrienmatrix', 'middle', 15, True, b_energy_ORA), txt(cx, cy - 8, 'pro Runde:', 'middle', 14, True),
+          txt(cx, cy + 14, '2 CO₂, 3 NADH,', 'middle', 14), txt(cx, cy + 34, '1 FADH₂, 1 GTP', 'middle', 14)]
+    save('b-citratzyklus', 640, 640, b)
+b_energy_citrat()
+
+# b-beta-oxidation: palmitate activated in the cytosol, carried into the matrix, 7 rounds of four steps, 7 FADH2, 7 NADH, 8 acetyl-CoA
+def b_energy_beta():
+    b = [b_energy_box(16, 20, 150, 44, ['Fettsäure (16 C)'], '#fff3bf', sizes=(14, 13)),
+         b_energy_arr(168, 42, 336, 42, INK, 2.5), txt(252, 30, 'Aktivierung im Zytosol:', 'middle', 13), txt(252, 62, 'ATP → AMP + PPᵢ', 'middle', 13, True, b_energy_RED), txt(252, 80, '(2 ATP-Äquivalente)', 'middle', 13, False, b_energy_RED),
+         b_energy_box(340, 20, 150, 44, ['Acyl-CoA (16 C)'], '#ffe8cc', sizes=(14, 13)),
+         rect(0, 94, 640, 14, '#e9ecef', 'none', 0, 0), line(0, 94, 640, 94, '#495057', 2.5), line(0, 108, 640, 108, '#495057', 2.5),
+         txt(16, 88, 'Zytosol', 'start', 13, True, '#495057'), txt(16, 128, 'Matrix', 'start', 13, True, b_energy_ORA),
+         b_energy_arr(415, 66, 415, 138, INK, 3), txt(424, 128, 'Carnitin, in die Matrix', 'start', 13, True)]
+    steps = [('FAD → FADH₂', b_energy_PUR), ('+ H₂O', '#0b7285'), ('NAD⁺ → NADH', b_energy_BLU), ('+ CoA', INK)]
+    rows = [(140, '16 C → 14 C', 1), (222, '14 C → 12 C', 1), (318, '4 C → 2 Acetyl-CoA', 2)]
+    for i, (y, lab_, n_out) in enumerate(rows):
+        x0 = 16 + 22 * i
+        b += [rect(x0, y, 440 - 22 * i, 64, '#f8f9fa', INK, 1.8, 10), txt(x0 + 12, y + 24, f'Runde {"1" if i == 0 else "2" if i == 1 else "7"}: {lab_}', 'start', 14, True)]
+        x = x0 + 12
+        for k, (t, col) in enumerate(steps):
+            b.append(txt(x, y + 50, t, 'start', 13, True, col))
+            x += {0: 116, 1: 64, 2: 124, 3: 0}[k]
+            if k < 3: b.append(txt(x - 9, y + 50, '›', 'middle', 15, True, '#868e96'))
+        ax = 456
+        b += [b_energy_arr(ax, y + 32, 480, y + 32, b_energy_ORA, 2.5), txt(486, y + 37, ('2 × ' if n_out == 2 else '') + 'Acetyl-CoA', 'start', 13, True, b_energy_ORA),
+              txt(486, y + 55, '(je 2 C)' if n_out == 2 else '(2 C)', 'start', 13, False, b_energy_ORA)]
+        if i < 2: b.append(b_energy_arr(x0 + 30, y + 64, x0 + 52, y + 78 + (18 if i == 1 else 0), INK, 2.5))
+    b += [txt(110, 308, '…  Runden 3 bis 6  …', 'start', 14, True, '#868e96')]
+    b += [b_energy_box(480, 400, 150, 92, ['7 Runden:', '7 FADH₂, 7 NADH', '8 Acetyl-CoA', '→ Citratzyklus'], '#fff3bf', sizes=(14, 13), step=19),
+          txt(16, 424, 'Jede Runde kürzt die Kette um 2 C:', 'start', 13), txt(16, 444, 'Oxidation (FAD), Wasseranlagerung,', 'start', 13),
+          txt(16, 464, 'Oxidation (NAD⁺), Spaltung mit CoA.', 'start', 13)]
+    save('b-beta-oxidation', 640, 510, b)
+b_energy_beta()
+
+# b-atmungskette: complexes I-IV, Q, cytochrome c and ATP synthase in the inner membrane; electrons (yellow) to O2, H+ pumped up (4, 0, 4, 2), back through the synthase
+def b_energy_atmungskette():
+    W, top, bot = 700, 166, 238
+    EY = '#f59f00'
+    b = [rect(0, top, W, bot - top, '#fff9db', 'none', 0, 0)]
+    for x in range(8, W, 16):
+        b += [line(x - 2, top + 8, x - 2, 196, '#adb5bd', 1.5), line(x + 2, top + 8, x + 2, 196, '#adb5bd', 1.5), line(x - 2, 208, x - 2, bot - 8, '#adb5bd', 1.5), line(x + 2, 208, x + 2, bot - 8, '#adb5bd', 1.5),
+              ring(x, top + 4, 6, 'none', 0, '#ffd43b'), ring(x, bot - 4, 6, 'none', 0, '#ffd43b')]
+    b += [txt(12, 28, 'Intermembranraum (viele H⁺)', 'start', 15, True), txt(12, 388, 'Matrix (wenige H⁺)', 'start', 15, True),
+          txt(12, 270, 'innere', 'start', 13, True), txt(12, 288, 'Membran', 'start', 13, True),
+          txt(688, 28, 'H⁺-Zahlen: pro Elektronenpaar', 'end', 13, False, b_energy_RED)]
+    # proteins (drawn 40 px further left through the group)
+    b += ['<g transform="translate(-40 0)">', rect(110, 140, 80, 128, '#d0bfff', INK, 2.5, 18), rect(228, 198, 50, 64, '#eebefa', INK, 2.5, 14),
+          b_energy_poly(on_ring(314, 202, 16, 6, 0), '#ffa94d', INK, 2), rect(354, 146, 70, 116, '#a5d8ff', INK, 2.5, 18),
+          rect(508, 146, 70, 116, '#96f2d7', INK, 2.5, 18), ring(466, 136, 23, INK, 2.2, '#ffc9c9'),
+          rect(642, 166, 56, 72, '#ffd8a8', INK, 2.5, 12), rect(665, 238, 10, 40, '#ffd8a8', INK, 2, 3), ring(670, 306, 32, INK, 2.5, '#ffc078')]
+    b += [txt(150, 256, 'I', 'middle', 18, True), txt(253, 256, 'II', 'middle', 16, True), txt(314, 207, 'Q', 'middle', 14, True),
+          txt(389, 256, 'III', 'middle', 18, True), txt(543, 256, 'IV', 'middle', 18, True), txt(466, 141, 'Cyt c', 'middle', 13, True)]
+    # electron path (yellow)
+    def epath(pts, head=True):
+        o = curve(pts, EY, 4.5)
+        if head: o += b_energy_arr(pts[-2][0], pts[-2][1], pts[-1][0], pts[-1][1], EY, 4.5, 12)
+        return o
+    b += [epath([(140, 292), (140, 186), (290, 186), (300, 194)]), epath([(253, 286), (253, 222), (298, 210)]),
+          epath([(330, 202), (372, 202), (443, 146)]), epath([(488, 146), (526, 200), (526, 282)])]
+    b += [txt(140, 308, 'NADH → NAD⁺', 'middle', 13, True), txt(253, 302, 'FADH₂ → FAD', 'middle', 13, True), txt(270, 322, '(Succinat → Fumarat)', 'middle', 13),
+          txt(526, 302, '½ O₂ + 2 H⁺ → H₂O', 'middle', 13, True)]
+    # protons
+    for x, n in [(170, '4 H⁺'), (408, '4 H⁺'), (562, '2 H⁺')]:
+        b += [b_energy_arr(x, 284, x, 108, b_energy_RED, 3, 12), txt(x, 98, n, 'middle', 15, True, b_energy_RED)]
+    b += [txt(253, 98, '0', 'middle', 15, True, b_energy_GRY),
+          b_energy_arr(670, 106, 670, 250, b_energy_GRN, 4, 14), txt(670, 98, 'H⁺', 'middle', 15, True, b_energy_GRN),
+          txt(670, 360, 'ADP + Pᵢ → ATP', 'middle', 13, True, b_energy_GRN), txt(670, 380, 'ATP-Synthase', 'middle', 13, True),
+          b_energy_arr(610, 128, 610, 270, b_energy_GRY, 2.5, 10, '6 4'), txt(610, 120, 'Entkoppler', 'middle', 13, False, '#495057')]
+    # inhibitors
+    for x, n in [(150, 'Rotenon'), (389, 'Antimycin'), (543, 'Cyanid, CO'), (670, 'Oligomycin')]:
+        b.append(txt(x, 62, '✕ ' + n, 'middle', 13, True, '#868e96'))
+    b.append('</g>')
+    save('b-atmungskette', W, 400, b)
+b_energy_atmungskette()
+
+# b-sauerstoffelektrode: O2 in the chamber over time: slow, fast with ADP, slow when ADP is used up and with oligomycin, very fast with uncoupler, flat with cyanide
+def b_energy_o2():
+    X = lambda t: 90 + t * 50; Y = lambda p: 320 - p * 2.3
+    pts = [(0, 100), (2, 95), (3.5, 75), (5, 72), (6.5, 69), (8, 35), (10, 35)]
+    b = [axes(90, 320, 590, 70, 'Zeit in min', 'O₂ in der Lösung in %', 50)]
+    for p in range(0, 101, 25):
+        b += [line(90, Y(p), 590, Y(p), '#e9ecef', 1), txt(82, Y(p) + 5, str(p), 'end', 13)]
+    for t in range(0, 11, 2):
+        b += [line(X(t), 320, X(t), 326, INK, 2), txt(X(t), 344, str(t), 'middle', 13)]
+    events = [(2, 'ADP', 0), (5, 'ADP + Oligomycin', 1), (6.5, 'Entkoppler', 0), (8, 'Cyanid', 1)]
+    for t, n, row in events:
+        b += [line(X(t), 50 + 20 * row, X(t), 320, '#adb5bd', 1.5, '5 4'), txt(X(t), 42 + 20 * row, n, 'middle', 13, True)]
+    b += [txt(100, 150, 'Start:', 'start', 13, True), txt(100, 168, 'Mitochondrien', 'start', 13, True), txt(100, 186, '+ Substrat', 'start', 13, True),
+          b_energy_arr(110, 136, 94, 104, INK, 2, 8),
+          curve([(X(t), Y(p)) for t, p in pts], b_energy_BLU, 4)]
+    # white patches interrupt the dashed event lines behind the labels they would cross
+    b += [rect(X(4.25) - 58, Y(73.5) + 27, 116, 18, '#ffffff', 'none', 0, 3), rect(X(7.25) + 8, Y(52) - 10, 92, 18, '#ffffff', 'none', 0, 3)]
+    b += [txt(X(1), Y(97.5) - 12, 'langsam', 'middle', 13, False, '#495057'), txt(X(2.75) + 10, Y(85) + 4, 'schnell', 'start', 13, True, b_energy_BLU),
+          txt(X(4.25), Y(73.5) + 22, 'langsam', 'middle', 13, False, '#495057'), txt(X(4.25), Y(73.5) + 40, '(ADP verbraucht)', 'middle', 13, False, '#495057'),
+          txt(X(5.75), Y(70.5) - 12, 'langsam', 'middle', 13, False, '#495057'), txt(X(7.25) + 12, Y(52) + 4, 'sehr schnell', 'start', 13, True, b_energy_BLU),
+          txt(X(9) + 12, Y(35) - 12, 'Verbrauch = 0', 'middle', 13, True, '#495057')]
+    save('b-sauerstoffelektrode', 640, 380, b)
+b_energy_o2()
+
+# Biologie, gen
+# ---------------------------------------------------------------- Biology: genetics (BG1-BG4)
+b_gen_A_COL, b_gen_a_COL = '#3b6ea5', '#f08c00'          # allele A / B blue, allele a / b orange (chromosomes, HW square)
+b_gen_BG = {'A': '#a5d8ff', 'B': '#b2f2bb', 'AB': '#d0bfff', '0': '#dee2e6'}   # blood groups, same in both blood group figures
+def b_gen_brace(x1, y1, x2, y2, d=10):
+    """Curly brace from (x1, y1) to (x2, y2), horizontal or vertical, its tip pointing d px to the left of the direction."""
+    if y1 == y2:
+        m, y = (x1 + x2) / 2, y1
+        return (f'<path d="M{x1} {y+d} Q{x1} {y} {x1+d} {y} L{m-d} {y} Q{m} {y} {m} {y-d} Q{m} {y} {m+d} {y} L{x2-d} {y} Q{x2} {y} {x2} {y+d}" '
+                f'fill="none" stroke="{INK}" stroke-width="2"/>')
+    m, x = (y1 + y2) / 2, x1
+    return (f'<path d="M{x+d} {y1} Q{x} {y1} {x} {y1+d} L{x} {m-d} Q{x} {m} {x-d} {m} Q{x} {m} {x} {m+d} L{x} {y2-d} Q{x} {y2} {x+d} {y2}" '
+            f'fill="none" stroke="{INK}" stroke-width="2"/>')
+def b_gen_rot(x, y, text, size=14, bold=False):
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}"{" font-weight=\"800\"" if bold else ""} transform="rotate(-90 {x} {y})">{text}</text>'
+def b_gen_legend(y, x0):
+    """Pedigree legend in one row: square man, circle woman, filled affected, open healthy (as in stammbaum.svg)."""
+    def sm(x, mann, typ): return f'<g transform="translate({x} {y}) scale(.6) translate({-x} {-y})">{person(x, y, mann, typ)}</g>'
+    return (sm(x0, True, 'gesund') + txt(x0 + 20, y + 5, 'Mann', 'start', 14) + sm(x0 + 110, False, 'gesund') + txt(x0 + 130, y + 5, 'Frau', 'start', 14)
+            + sm(x0 + 220, True, 'krank') + sm(x0 + 250, False, 'krank') + txt(x0 + 270, y + 5, 'betroffen', 'start', 14)
+            + txt(x0 + 370, y + 5, 'leer: gesund', 'start', 14))
+
+# b-dihybrid-kreuzung: Punnett square AaBb x AaBb, 16 cells coloured by phenotype 9 : 3 : 3 : 1
+b_gen_gam = ['AB', 'Ab', 'aB', 'ab']
+b_gen_pheno = {(True, True): '#c6d9ec', (True, False): '#fdd9b5', (False, True): '#cfe8c9', (False, False): '#dee2e6'}
+b = [txt(320, 34, 'AaBb × AaBb', size=18, bold=True), txt(384, 64, 'Eizellen', size=14), b_gen_rot(72, 270, 'Spermien')]
+for i, g in enumerate(b_gen_gam):
+    b += [box(168 + i * 108, 76, 108, 38, g, '#f1f3f5', 17), box(92, 122 + i * 74, 70, 74, g, '#f1f3f5', 17)]
+for r, gr in enumerate(b_gen_gam):
+    for c, gc in enumerate(b_gen_gam):
+        ga, gb = ''.join(sorted(gr[0] + gc[0])), ''.join(sorted(gr[1] + gc[1]))
+        b.append(box(168 + c * 108, 122 + r * 74, 108, 74, ga + gb, b_gen_pheno[('A' in ga, 'B' in gb)], 19, False))
+for k, (key, t) in enumerate([((True, True), 'A und B dominant: 9'), ((True, False), 'nur A dominant: 3'),
+                              ((False, True), 'nur B dominant: 3'), ((False, False), 'beide rezessiv: 1')]):
+    x, y = 120 + (k % 2) * 220, 452 + (k // 2) * 36
+    b += [rect(x, y - 17, 24, 24, b_gen_pheno[key], INK, 2), txt(x + 34, y, t, 'start', 15)]
+b.append(txt(320, 538, 'jedes Feld: 1/16', size=15, bold=True))
+save('b-dihybrid-kreuzung', 640, 560, b)
+
+# b-genkopplung: linked genes A-B; without crossing-over only parental gametes, one crossover between the loci gives recombinants
+def b_gen_rod(x, y0, y1, top, bot=None, w=14):
+    """Chromosome rod from y0 to y1; upper half colour top, lower half bot (recombinant if different)."""
+    bot = bot or top; m = (y0 + y1) / 2
+    r = w / 2
+    return (rect(x - r, y0, w, y1 - y0, bot, 'none', 0, r)
+            + f'<path d="M{x - r} {m} V{y0 + r} A{r} {r} 0 0 1 {x + r} {y0 + r} V{m} Z" fill="{top}"/>'
+            + rect(x - r, y0, w, y1 - y0, 'none', INK, 1.8, r))
+def b_gen_locus(x, y, w=14): return line(x - w/2 - 3, y, x + w/2 + 3, y, INK, 3)
+b_gen_YA, b_gen_YB = 118, 202          # heights of the loci A/a and B/b
+b = [txt(150, 40, 'ohne Crossing-over', size=16, bold=True), txt(520, 40, 'mit Crossing-over', size=16, bold=True),
+     line(296, 24, 296, 326, '#adb5bd', 1.5, '6 5')]
+# left: homologous pair, then the two gametes
+b += [b_gen_rod(80, 80, 240, b_gen_A_COL), b_gen_rod(112, 80, 240, b_gen_a_COL)]
+b += [b_gen_locus(x, y) for x in (80, 112) for y in (b_gen_YA, b_gen_YB)]
+b += [txt(60, b_gen_YA + 6, 'A', 'end', 17, True), txt(60, b_gen_YB + 6, 'B', 'end', 17, True),
+      txt(132, b_gen_YA + 6, 'a', 'start', 17, True), txt(132, b_gen_YB + 6, 'b', 'start', 17, True),
+      arrow(154, 160, 192, 160)]
+for x, col, t in ((220, b_gen_A_COL, 'AB'), (262, b_gen_a_COL, 'ab')):
+    b += [b_gen_rod(x, 80, 240, col), b_gen_locus(x, b_gen_YA), b_gen_locus(x, b_gen_YB), txt(x, 266, t, size=17, bold=True)]
+b += [txt(241, 298, 'Elterntypen', size=14, bold=True), txt(241, 316, '(nur diese)', size=14)]
+# right: four chromatids, the inner blue and orange (non-sister) chromatids cross between the loci (chiasma)
+b_gen_cx = [352, 372, 398, 418]
+b += [rect(b_gen_cx[0] - 7, 80, 14, 160, b_gen_A_COL, INK, 1.8, 7), rect(b_gen_cx[3] - 7, 80, 14, 160, b_gen_a_COL, INK, 1.8, 7)]
+for xa, xb, col in ((b_gen_cx[1], b_gen_cx[2], b_gen_A_COL), (b_gen_cx[2], b_gen_cx[1], b_gen_a_COL)):
+    d = f'M{xa} 87 L{xa} 140 L{xb} 180 L{xb} 233'
+    b += [f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="15.6" stroke-linecap="round" stroke-linejoin="round"/>',
+          f'<path d="{d}" fill="none" stroke="{col}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>']
+b += [b_gen_locus(x, y) for x in b_gen_cx for y in (b_gen_YA, b_gen_YB)]
+b += [txt(334, b_gen_YA + 6, 'A', 'end', 17, True), txt(334, b_gen_YB + 6, 'B', 'end', 17, True),
+      txt(436, b_gen_YA + 6, 'a', 'start', 17, True), txt(436, b_gen_YB + 6, 'b', 'start', 17, True),
+      line(385, 160, 385, 268, INK, 1.4), f'<circle cx="385" cy="160" r="3.5" fill="{INK}"/>', txt(385, 286, 'Chiasma', size=14, bold=True), arrow(458, 160, 492, 160)]
+for x, top, bot, t in ((506, b_gen_A_COL, None, 'AB'), (544, b_gen_a_COL, None, 'ab'),
+                       (616, b_gen_A_COL, b_gen_a_COL, 'Ab*'), (660, b_gen_a_COL, b_gen_A_COL, 'aB*')):
+    b += [b_gen_rod(x, 80, 240, top, bot), b_gen_locus(x, b_gen_YA), b_gen_locus(x, b_gen_YB), txt(x + (4 if '*' in t else 0), 266, t, size=17, bold=True)]
+b += [txt(520, 298, 'Elterntypen', size=13, bold=True), txt(520, 316, '2 von 4', size=13),
+      txt(644, 298, 'Rekombinanten', size=13, bold=True), txt(644, 316, '2 von 4', size=13),
+      txt(360, 358, 'Über viele Meiosen sind Rekombinanten selten; je größer der', size=15, bold=True),
+      txt(360, 380, 'Abstand von A und B, desto häufiger (höchstens 50 %)', size=15, bold=True)]
+save('b-genkopplung', 720, 400, b)
+
+# b-hardy-weinberg: square with sides p + q (p = 0,6); areas are the genotype frequencies p², pq, pq, q²
+b_gen_x0, b_gen_y0, b_gen_s = 170, 112, 320
+b_gen_m = b_gen_s * 0.6
+b = [txt(b_gen_x0 + b_gen_s / 2, 44, 'Eizellen', size=15, bold=True), b_gen_rot(62, b_gen_y0 + b_gen_s / 2, 'Spermien', 15, True)]
+for (x, y, w, h, g, f, v, col) in [(0, 0, b_gen_m, b_gen_m, 'AA', 'p²', '0,36', '#a5c8ec'), (b_gen_m, 0, b_gen_s - b_gen_m, b_gen_m, 'Aa', 'pq', '0,24', '#e5dbff'),
+                                    (0, b_gen_m, b_gen_m, b_gen_s - b_gen_m, 'Aa', 'pq', '0,24', '#e5dbff'), (b_gen_m, b_gen_m, b_gen_s - b_gen_m, b_gen_s - b_gen_m, 'aa', 'q²', '0,16', '#ffd8a8')]:
+    cx, cy = b_gen_x0 + x + w / 2, b_gen_y0 + y + h / 2
+    b += [rect(b_gen_x0 + x, b_gen_y0 + y, w, h, col, INK, 2.5, 0), txt(cx, cy - 6, g, size=22, bold=True), txt(cx, cy + 20, f'{f} = {v}', size=16)]
+b += [b_gen_brace(b_gen_x0 + 4, b_gen_y0 - 12, b_gen_x0 + b_gen_m - 4, b_gen_y0 - 12), b_gen_brace(b_gen_x0 + b_gen_m + 4, b_gen_y0 - 12, b_gen_x0 + b_gen_s - 4, b_gen_y0 - 12),
+      txt(b_gen_x0 + b_gen_m / 2, b_gen_y0 - 32, 'A: p', size=17, bold=True, fill=b_gen_A_COL), txt(b_gen_x0 + (b_gen_s + b_gen_m) / 2, b_gen_y0 - 32, 'a: q', size=17, bold=True, fill='#d9480f'),
+      b_gen_brace(b_gen_x0 - 12, b_gen_y0 + 4, b_gen_x0 - 12, b_gen_y0 + b_gen_m - 4), b_gen_brace(b_gen_x0 - 12, b_gen_y0 + b_gen_m + 4, b_gen_x0 - 12, b_gen_y0 + b_gen_s - 4),
+      txt(b_gen_x0 - 30, b_gen_y0 + b_gen_m / 2 + 6, 'A: p', 'end', 17, True, b_gen_A_COL), txt(b_gen_x0 - 30, b_gen_y0 + (b_gen_s + b_gen_m) / 2 + 6, 'a: q', 'end', 17, True, '#d9480f'),
+      txt(280, 470, 'p² + 2pq + q² = (p + q)² = 1', size=18, bold=True),
+      txt(280, 498, 'Beispiel p = 0,6; q = 0,4: 0,36 + 0,48 + 0,16 = 1', size=15)]
+save('b-hardy-weinberg', 560, 520, b)
+
+# b-traeger-und-kranke: 10 000 people at q = 0,01: about 200 healthy carriers (one icon each) against 1 patient
+def b_gen_icon(x, y, col): return f'<circle cx="{x}" cy="{y - 5}" r="3.2" fill="{col}"/><path d="M{x - 4.5} {y + 7} v-5 a4.5 4.5 0 0 1 9 0 v5 z" fill="{col}"/>'
+b = [txt(320, 34, 'unter 10 000 Menschen, q = 0,01', size=17, bold=True)]
+b += [b_gen_icon(52 + c * 16, 72 + r * 17, '#5c7cfa') for r in range(10) for c in range(20)]
+b += [b_gen_icon(520, 150, '#e03131'), ring(520, 150, 17, '#e03131', 2),
+      txt(196, 260, '≈ 200 Träger (Aa), gesund', size=16, bold=True, fill='#3b5bdb'),
+      txt(196, 284, '2pq · 10 000 ≈ 198 ≈ 200', size=14),
+      txt(520, 260, '1 krank (aa)', size=16, bold=True, fill='#c92a2a'),
+      txt(520, 284, 'q² · 10 000 = 1', size=14),
+      txt(520, 205, 'übrige ≈ 9 800: AA', size=14, fill='#868e96')]
+save('b-traeger-und-kranke', 640, 300, b)
+
+# b-stammbaum-autosomal-dominant: three generations, affected in every generation, father-to-son transmission
+def b_gen_couple(x1, x2, y): return line(x1 + 21, y, x2 - 21, y, INK, 2.5)
+def b_gen_kids(xm, y, ys, xs, yc):
+    """Descent line from the couple line at (xm, y) to a sibling bar at ys over the children xs (symbols centred at yc)."""
+    d = f'M{xm} {y} V{ys} M{min(xs + [xm])} {ys} H{max(xs + [xm])}' + ''.join(f' M{x} {ys} V{yc - 21}' for x in xs)
+    return f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="2.5"/>'
+b_gen_Y = (88, 196, 304)
+b = [txt(30, 34, 'Autosomal-dominanter Erbgang', 'start', 16, True)]
+b += [txt(30, y + 6, g, 'middle', 16, True) for y, g in zip(b_gen_Y, ('I', 'II', 'III'))]
+b += [b_gen_couple(250, 370, b_gen_Y[0]), b_gen_kids(310, b_gen_Y[0], 146, [110, 265, 420, 570], b_gen_Y[1]),
+      person(250, b_gen_Y[0], True, 'krank'), person(370, b_gen_Y[0], False, 'gesund'),
+      txt(250, b_gen_Y[0] + 40, 'Aa', size=14), txt(370, b_gen_Y[0] + 40, 'aa', size=14)]
+b_gen_II = [(110, True, 'krank', 'Aa'), (175, False, 'gesund', 'aa'), (265, False, 'gesund', 'aa'), (330, True, 'gesund', 'aa'),
+            (420, False, 'krank', 'Aa'), (485, True, 'gesund', 'aa'), (570, True, 'gesund', 'aa')]
+b += [b_gen_couple(110, 175, b_gen_Y[1]), b_gen_couple(265, 330, b_gen_Y[1]), b_gen_couple(420, 485, b_gen_Y[1])]
+b += [b_gen_kids(142.5, b_gen_Y[1], 254, [112, 172], b_gen_Y[2]), b_gen_kids(297.5, b_gen_Y[1], 254, [297.5], b_gen_Y[2]),
+      b_gen_kids(452.5, b_gen_Y[1], 254, [422, 482], b_gen_Y[2])]
+b_gen_III = [(112, True, 'krank', 'Aa'), (172, False, 'gesund', 'aa'), (297.5, False, 'gesund', 'aa'), (422, False, 'krank', 'Aa'), (482, True, 'gesund', 'aa')]
+for yy, row in ((b_gen_Y[1], b_gen_II), (b_gen_Y[2], b_gen_III)):
+    for x, mann, typ, g in row:
+        b += [person(x, yy, mann, typ), txt(x, yy + 40, g, size=14)]
+b.append(b_gen_legend(394, 110))
+save('b-stammbaum-autosomal-dominant', 640, 420, b)
+
+# b-stammbaum-x-dominant: affected father -> all daughters affected, all sons healthy; affected mother -> half of the children
+b_gen_XA, b_gen_Xa = 'Xᴬ', 'Xᵃ'
+b = [txt(180, 36, 'betroffener Vater', size=16, bold=True), txt(540, 36, 'betroffene Mutter', size=16, bold=True),
+     line(360, 22, 360, 340, '#adb5bd', 1.5, '6 5'), txt(22, 116, 'I', 'middle', 16, True), txt(22, 236, 'II', 'middle', 16, True)]
+for (xf, xm, fam, kids, note) in [
+        (120, 240, ('krank', 'gesund', b_gen_XA + 'Y', b_gen_Xa + b_gen_Xa),
+         [(75, False, 'krank', b_gen_XA + b_gen_Xa), (145, False, 'krank', b_gen_XA + b_gen_Xa), (215, True, 'gesund', b_gen_Xa + 'Y'), (285, True, 'gesund', b_gen_Xa + 'Y')],
+         'alle Töchter krank, alle Söhne gesund|(Mutter gesund)'),
+        (480, 600, ('gesund', 'krank', b_gen_Xa + 'Y', b_gen_XA + b_gen_Xa),
+         [(435, True, 'krank', b_gen_XA + 'Y'), (505, True, 'gesund', b_gen_Xa + 'Y'), (575, False, 'krank', b_gen_XA + b_gen_Xa), (645, False, 'gesund', b_gen_Xa + b_gen_Xa)],
+         'je Kind 1/2, Söhne wie Töchter|(Vater gesund)')]:
+    b += [b_gen_couple(xf, xm, 110), b_gen_kids((xf + xm) / 2, 110, 186, [k[0] for k in kids], 230),
+          person(xf, 110, True, fam[0]), person(xm, 110, False, fam[1]),
+          txt(xf, 80, fam[2], size=14), txt(xm, 80, fam[3], size=14)]
+    for x, mann, typ, g in kids:
+        b += [person(x, 230, mann, typ), txt(x, 270, g, size=14)]
+    b += [txt((xf + xm) / 2, 310 + 20 * k, t, size=14, bold=True) for k, t in enumerate(note.split('|'))]
+b.append(b_gen_legend(372, 150))
+save('b-stammbaum-x-dominant', 720, 400, b)
+
+# b-bedingte-wahrscheinlichkeit: Aa x Aa; the condition "healthy" strikes aa, 2 of the 3 remaining are carriers
+b_gen_cell = {'AA': '#d0ebff', 'Aa': '#ffd8a8', 'aA': '#ffd8a8', 'aa': '#e9ecef'}
+def b_gen_carrier(x, y): return f'<circle cx="{x}" cy="{y}" r="5" fill="{INK}"/>'
+b = [txt(150, 30, 'Kinder von Aa × Aa', size=15, bold=True), txt(495, 30, 'nur gesunde Kinder', size=15, bold=True)]
+for i, g in enumerate('Aa'):
+    b += [box(80 + i * 70, 44, 70, 32, g, '#f1f3f5', 17), box(44, 80 + i * 60, 32, 60, g, '#f1f3f5', 17)]
+for r in range(2):
+    for c in range(2):
+        g = 'Aa'[r] + 'Aa'[c]; x, y = 80 + c * 70, 80 + r * 60
+        b.append(box(x, y, 70, 60, g, b_gen_cell[g], 19, False))
+        if g in ('Aa', 'aA'): b.append(b_gen_carrier(x + 60, y + 10))
+b += ['<g opacity="0.5">' + line(156, 146, 214, 194, '#e03131', 5) + line(214, 146, 156, 194, '#e03131', 5) + '</g>',
+      txt(150, 226, 'aa krank: gestrichen', size=14, bold=True, fill='#c92a2a'),
+      arrow(238, 140, 368, 140), txt(303, 128, 'Bedingung:', size=14), txt(303, 164, 'gesund', size=14, bold=True)]
+for k, g in enumerate(['AA', 'Aa', 'aA']):
+    x = 390 + k * 80
+    b.append(box(x, 110, 70, 60, g, b_gen_cell[g], 19, False))
+    if g != 'AA': b.append(b_gen_carrier(x + 60, 120))
+b += [b_gen_carrier(440, 196), txt(452, 201, '= Träger', 'start', 14),
+      txt(495, 236, 'Träger: 2 von 3 = 2/3', size=17, bold=True),
+      txt(320, 296, 'ohne Bedingung: Aa = 2 von 4 = 1/2', size=14)]
+save('b-bedingte-wahrscheinlichkeit', 640, 320, b)
+
+# b-blutgruppen-kreuzung: A0 x B0 gives AB, A, B and 0, each 1/4
+b_gen_bgname = {'AB': 'AB', 'A0': 'A', 'B0': 'B', '00': '0'}
+b = [txt(290, 36, 'Mutter A (A0) × Vater B (B0)', size=17, bold=True), txt(320, 68, 'Eizellen (Mutter)', size=14), b_gen_rot(84, 230, 'Spermien (Vater)')]
+for i, (gm, gv) in enumerate(zip('A0', 'B0')):
+    b += [box(170 + i * 150, 80, 150, 36, gm, '#f1f3f5', 18), box(110, 122 + i * 110, 54, 110, gv, '#f1f3f5', 18)]
+for r, gv in enumerate('B0'):
+    for c, gm in enumerate('A0'):
+        g = ''.join(sorted(gm + gv, key='AB0'.index)); x, y = 170 + c * 150, 122 + r * 110
+        b += [rect(x, y, 150, 110, b_gen_BG[b_gen_bgname[g]], INK, 2.2, 12), txt(x + 75, y + 50, g, size=24, bold=True),
+              txt(x + 75, y + 80, 'Blutgruppe ' + b_gen_bgname[g], size=15)]
+b.append(txt(320, 380, 'jede Blutgruppe 1/4', size=16, bold=True))
+save('b-blutgruppen-kreuzung', 560, 410, b)
+
+# b-blutgruppen-eltern-kinder: possible child blood groups for every pair of parental blood groups (all genotypes considered)
+b_gen_geno = {'0': ['00'], 'A': ['AA', 'A0'], 'B': ['BB', 'B0'], 'AB': ['AB']}
+def b_gen_pheno_of(a1, a2): return '0' if a1 == a2 == '0' else ''.join(sorted({a1, a2} - {'0'}))
+def b_gen_children(p1, p2):
+    out = {b_gen_pheno_of(a1, a2) for g1 in b_gen_geno[p1] for g2 in b_gen_geno[p2] for a1 in g1 for a2 in g2}
+    return [g for g in ('A', 'B', 'AB', '0') if g in out]
+def b_gen_chip(x, y, g): return rect(x - 22, y - 15, 44, 30, b_gen_BG[g], INK, 1.8, 8) + txt(x, y + 6, g, size=16, bold=True)
+b_gen_grp = ['0', 'A', 'B', 'AB']
+b = [rect(20, 20, 90, 60, '#f1f3f5', INK, 2, 0), txt(65, 56, 'Eltern', size=15, bold=True)]
+for i, g in enumerate(b_gen_grp):
+    b += [rect(110 + i * 117, 20, 117, 60, b_gen_BG[g], INK, 2, 0), txt(168.5 + i * 117, 58, g, size=22, bold=True),
+          rect(20, 80 + i * 105, 90, 105, b_gen_BG[g], INK, 2, 0), txt(65, 140 + i * 105, g, size=22, bold=True)]
+for r, p1 in enumerate(b_gen_grp):
+    for c, p2 in enumerate(b_gen_grp):
+        x, y = 110 + c * 117, 80 + r * 105; kids = b_gen_children(p1, p2)
+        b.append(rect(x, y, 117, 105, '#ffffff', INK, 2, 0))
+        n = len(kids)
+        pos = {1: [(0, 0)], 2: [(-27, 0), (27, 0)], 3: [(-27, -20), (27, -20), (0, 20)], 4: [(-27, -20), (27, -20), (-27, 20), (27, 20)]}[n]
+        b += [b_gen_chip(x + 58.5 + dx, y + 52.5 + dy, g) for (dx, dy), g in zip(pos, kids)]
+save('b-blutgruppen-eltern-kinder', 600, 520, b)
+
+# Biologie, mol1
+# ---------------------------------------------------------------- Biology: nucleic acids, replication, gene transfer, transcription (BN1-BN4)
+b_mol1_BLU, b_mol1_DBL, b_mol1_GRY, b_mol1_RED = '#1c7ed6', '#1b3a8c', '#868e96', '#e03131'
+b_mol1_GRN, b_mol1_ORA, b_mol1_YEL, b_mol1_SUG = '#2f9e44', '#f76707', '#ffd43b', '#ffd8a8'
+def b_mol1_pent(b_mol1_cx, cy, b_mol1_r, fill=b_mol1_SUG):
+    """Sugar ring as a pentagon with the ring O at the top; returns (svg, {name: point}) with C1' right, C2' lower right,
+    C3' lower left, C4' left."""
+    p = [(b_mol1_cx + b_mol1_r * math.cos(math.radians(a)), cy + b_mol1_r * math.sin(math.radians(a))) for a in (-90, -18, 54, 126, 198)]
+    b_mol1_s = f'<polygon points="{" ".join(f"{b_mol1_x:.1f},{b_mol1_y:.1f}" for b_mol1_x, b_mol1_y in p)}" fill="{fill}" stroke="{INK}" stroke-width="2.2"/>'
+    return b_mol1_s, dict(zip(('O', 'C1', 'C2', 'C3', 'C4'), p))
+def b_mol1_nt(b_mol1_x, b_mol1_y, letter, fill, w=24, b_mol1_col=INK):
+    """One nucleotide as a lettered square, top left corner (x, y)."""
+    return rect(b_mol1_x, b_mol1_y, w, w, fill, INK, 1.5, 4) + txt(b_mol1_x + w / 2, b_mol1_y + w / 2 + 5, letter, 'middle', 14, True, b_mol1_col)
+def b_mol1_scis(b_mol1_x, b_mol1_y, b_mol1_col=INK):
+    """Small open scissors, blades pointing down to the cut at (x, y)."""
+    return (line(b_mol1_x - 6, b_mol1_y - 20, b_mol1_x + 4, b_mol1_y, b_mol1_col, 2.2) + line(b_mol1_x + 6, b_mol1_y - 20, b_mol1_x - 4, b_mol1_y, b_mol1_col, 2.2)
+            + ring(b_mol1_x - 7, b_mol1_y - 24, 4.5, b_mol1_col, 2, '#fff') + ring(b_mol1_x + 7, b_mol1_y - 24, 4.5, b_mol1_col, 2, '#fff'))
+def b_mol1_tick(b_mol1_x, b_mol1_y): return f'<polyline points="{b_mol1_x-7},{b_mol1_y} {b_mol1_x-2},{b_mol1_y+6} {b_mol1_x+8},{b_mol1_y-7}" fill="none" stroke="{b_mol1_GRN}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>'
+def b_mol1_cross(b_mol1_x, b_mol1_y): return line(b_mol1_x - 6, b_mol1_y - 6, b_mol1_x + 6, b_mol1_y + 6, b_mol1_RED, 3.5) + line(b_mol1_x - 6, b_mol1_y + 6, b_mol1_x + 6, b_mol1_y - 6, b_mol1_RED, 3.5)
+
+# b-nukleotid: one nucleotide (P at C5', base at C1', OH at C3', H at C2') and a three-nucleotide strand from 5' to 3'
+b = [txt(20, 32, 'Ein Nukleotid', 'start', 15, True), txt(400, 32, 'Ein DNA-Strang', 'start', 15, True)]
+b_mol1_s, b_mol1_v = b_mol1_pent(165, 212, 62)
+b_mol1_c5 = (b_mol1_v['C4'][0], b_mol1_v['C4'][1] - 56)
+b += [line(*b_mol1_v['C4'], *b_mol1_c5, INK, 2.5), line(*b_mol1_c5, 72, 104, INK, 2.5), ring(60, 94, 22, INK, 2.2, b_mol1_YEL), txt(60, 100, 'P', 'middle', 17, True),
+      txt(60, 138, 'Phosphat', 'middle', 13), dots([b_mol1_c5], 3.5, INK), txt(b_mol1_c5[0] + 10, b_mol1_c5[1] + 5, '5′', 'start', 14, True),
+      line(*b_mol1_v['C1'], 238, b_mol1_v['C1'][1], INK, 2.5), rect(238, b_mol1_v['C1'][1] - 20, 66, 40, '#a5d8ff', INK, 2, 6), txt(271, b_mol1_v['C1'][1] + 5, 'Base', 'middle', 14, True),
+      txt(271, b_mol1_v['C1'][1] + 42, 'A, G, C', 'middle', 13), txt(271, b_mol1_v['C1'][1] + 59, 'oder T', 'middle', 13),
+      line(*b_mol1_v['C3'], b_mol1_v['C3'][0], 296, INK, 2.5), txt(b_mol1_v['C3'][0], 314, 'OH', 'middle', 15, True, b_mol1_RED),
+      line(*b_mol1_v['C2'], b_mol1_v['C2'][0], 296, INK, 2.5), txt(b_mol1_v['C2'][0], 314, 'H', 'middle', 15, True), txt(b_mol1_v['C2'][0], 334, 'RNA: OH', 'middle', 13, False, '#868e96'),
+      b_mol1_s, ring(*b_mol1_v['O'], 11, INK, 2, '#fff'), txt(b_mol1_v['O'][0], b_mol1_v['O'][1] + 5, 'O', 'middle', 13, True),
+      txt(165, 222, 'Desoxy-', 'middle', 13), txt(165, 238, 'ribose', 'middle', 13)]
+for b_mol1_k, (b_mol1_dx, b_mol1_dy) in zip(('C1', 'C2', 'C3', 'C4'), ((-16, 6), (-8, -8), (8, -8), (16, 6))):
+    b.append(txt(b_mol1_v[b_mol1_k][0] + b_mol1_dx, b_mol1_v[b_mol1_k][1] + b_mol1_dy, {'C1': '1′', 'C2': '2′', 'C3': '3′', 'C4': '4′'}[b_mol1_k], 'middle', 13, True))
+# right: strand of three nucleotides, P - sugar - P - sugar - P - sugar, 5' end at the top
+b_mol1_px, b_mol1_step = 380, 88
+for b_mol1_i, b_mol1_base in enumerate('ACG'):
+    b_mol1_py = 74 + b_mol1_i * b_mol1_step
+    b_mol1_s, b_mol1_v = b_mol1_pent(b_mol1_px + 40, b_mol1_py + 56, 24)
+    b_mol1_c5 = (b_mol1_v['C4'][0], b_mol1_py + 26)
+    b_mol1_nxt = (b_mol1_px, b_mol1_py + b_mol1_step) if b_mol1_i < 2 else (b_mol1_v['C3'][0], b_mol1_py + b_mol1_step - 6)
+    b += [line(b_mol1_px, b_mol1_py, *b_mol1_c5, INK, 2.2), line(*b_mol1_c5, *b_mol1_v['C4'], INK, 2.2), line(*b_mol1_v['C3'], *b_mol1_nxt, INK, 2.2), line(*b_mol1_v['C1'], b_mol1_px + 76, b_mol1_v['C1'][1], INK, 2.2),
+          ring(b_mol1_px, b_mol1_py, 13, INK, 2, b_mol1_YEL), txt(b_mol1_px, b_mol1_py + 5, 'P', 'middle', 13, True), b_mol1_s,
+          rect(b_mol1_px + 76, b_mol1_v['C1'][1] - 14, 30, 28, '#a5d8ff', INK, 1.8, 5), txt(b_mol1_px + 91, b_mol1_v['C1'][1] + 5, b_mol1_base, 'middle', 14, True)]
+b += [txt(b_mol1_v['C3'][0], 74 + 2 * b_mol1_step + b_mol1_step + 10, 'OH', 'middle', 14, True, b_mol1_RED), txt(b_mol1_v['C3'][0] + 26, 74 + 3 * b_mol1_step + 10, '3′-Ende (OH)', 'start', 13, True),
+      txt(b_mol1_px + 24, 56, '5′-Ende (Phosphat)', 'middle', 13, True),
+      line(396, 155, 494, 172, INK, 1.4), dots([(396, 155)], 3.2, INK),
+      txt(500, 172, 'Phosphodiester-', 'start', 13), txt(500, 189, 'bindung', 'start', 13),
+      arrow(342, 92, 342, 330, 2.2), f'<text x="326" y="211" text-anchor="middle" font-size="13" font-weight="800" transform="rotate(90 326 211)">Leserichtung 5′ → 3′</text>']
+save('b-nukleotid', 640, 380, b)
+
+# b-chromatin-verpackung: from the 2 nm double helix via nucleosomes, fibre and loops to the metaphase chromosome
+def b_mol1_bead(b_mol1_x, b_mol1_y, b_mol1_r=13):
+    """Nucleosome: grey histone octamer with the DNA wrapped about twice around it."""
+    return (ring(b_mol1_x, b_mol1_y, b_mol1_r, INK, 1.5, '#adb5bd')
+            + f'<ellipse cx="{b_mol1_x}" cy="{b_mol1_y}" rx="{b_mol1_r+4}" ry="{b_mol1_r*0.45:.1f}" transform="rotate(25 {b_mol1_x} {b_mol1_y})" fill="none" stroke="{b_mol1_BLU}" stroke-width="3"/>'
+            + f'<ellipse cx="{b_mol1_x}" cy="{b_mol1_y}" rx="{b_mol1_r+4}" ry="{b_mol1_r*0.45:.1f}" transform="rotate(-20 {b_mol1_x} {b_mol1_y})" fill="none" stroke="{b_mol1_BLU}" stroke-width="3"/>')
+b_mol1_yt, b_mol1_yb, b_mol1_ym = 92, 228, 160
+b = []
+b_mol1_cx = 62   # (1) double helix
+b_mol1_h1 = [(b_mol1_cx + 13 * math.sin((b_mol1_y - b_mol1_yt) / 34 * math.pi), b_mol1_y) for b_mol1_y in range(b_mol1_yt, b_mol1_yb + 1, 2)]
+b_mol1_h2 = [(b_mol1_cx - 13 * math.sin((b_mol1_y - b_mol1_yt) / 34 * math.pi), b_mol1_y) for b_mol1_y in range(b_mol1_yt, b_mol1_yb + 1, 2)]
+b += [line(b_mol1_cx + 13 * math.sin((b_mol1_y - b_mol1_yt) / 34 * math.pi), b_mol1_y, b_mol1_cx - 13 * math.sin((b_mol1_y - b_mol1_yt) / 34 * math.pi), b_mol1_y, '#adb5bd', 2) for b_mol1_y in range(b_mol1_yt + 6, b_mol1_yb, 11)]
+b += [curve(b_mol1_h1, b_mol1_DBL, 4), curve(b_mol1_h2, b_mol1_BLU, 4), txt(b_mol1_cx, 70, '2 nm', 'middle', 13, True), line(b_mol1_cx - 14, 77, b_mol1_cx + 14, 77, INK, 1.5)]
+b += [txt(b_mol1_cx, 262, 'DNA-Doppel-', 'middle', 13), txt(b_mol1_cx, 279, 'helix', 'middle', 13)]
+b_mol1_cx = 190  # (2) beads on a string
+b_mol1_bp = [(b_mol1_cx - 16, 104), (b_mol1_cx + 16, 140), (b_mol1_cx - 16, 180), (b_mol1_cx + 16, 216)]
+b.append(curve([(b_mol1_cx, b_mol1_yt - 6)] + b_mol1_bp + [(b_mol1_cx, b_mol1_yb + 8)], b_mol1_BLU, 2.5))
+b += [b_mol1_bead(b_mol1_x, b_mol1_y) for b_mol1_x, b_mol1_y in b_mol1_bp]
+b += [txt(b_mol1_cx, 262, 'Nukleosomen:', 'middle', 13), txt(b_mol1_cx, 279, 'DNA um', 'middle', 13), txt(b_mol1_cx, 296, '8 Histone', 'middle', 13)]
+b_mol1_cx = 315  # (3) fibre of packed nucleosomes
+for b_mol1_k in range(16):
+    b_mol1_y = b_mol1_yt + 6 + b_mol1_k * 8.4; b_mol1_x = b_mol1_cx + 14 * math.sin(b_mol1_k * 1.9)
+    b.append(ring(b_mol1_x, b_mol1_y, 8, b_mol1_BLU, 2, '#adb5bd'))
+b += [txt(b_mol1_cx, 262, 'Chromatin-', 'middle', 13), txt(b_mol1_cx, 279, 'faser', 'middle', 13)]
+b_mol1_cx = 440  # (4) loops on a central axis
+for b_mol1_k in range(5):
+    b_mol1_y = b_mol1_yt + 12 + b_mol1_k * 28
+    for b_mol1_sgn in (-1, 1):
+        b.append(f'<path d="M{b_mol1_cx} {b_mol1_y} C{b_mol1_cx + b_mol1_sgn*60} {b_mol1_y - 22}, {b_mol1_cx + b_mol1_sgn*60} {b_mol1_y + 30}, {b_mol1_cx} {b_mol1_y + 10}" fill="none" stroke="#748ffc" stroke-width="5" stroke-linecap="round"/>')
+b += [line(b_mol1_cx, b_mol1_yt, b_mol1_cx, b_mol1_yb, '#495057', 6), txt(b_mol1_cx, 262, 'Schleifen an', 'middle', 13), txt(b_mol1_cx, 279, 'einem Gerüst', 'middle', 13)]
+b_mol1_cx = 580  # (5) metaphase chromosome: two sister chromatids joined at the centromere
+b += [f'<path d="M{b_mol1_cx-18} {b_mol1_yt+4} Q{b_mol1_cx+2} {b_mol1_ym} {b_mol1_cx-18} {b_mol1_yb-4}" fill="none" stroke="{PUR}" stroke-width="20" stroke-linecap="round"/>',
+      f'<path d="M{b_mol1_cx+18} {b_mol1_yt+4} Q{b_mol1_cx-2} {b_mol1_ym} {b_mol1_cx+18} {b_mol1_yb-4}" fill="none" stroke="{PUR}" stroke-width="20" stroke-linecap="round"/>',
+      ring(b_mol1_cx, b_mol1_ym, 5, INK, 1.5, '#fff'), txt(b_mol1_cx, 70, 'etwa 1 µm breit', 'middle', 13, True),
+      line(b_mol1_cx + 6, b_mol1_ym, 626, b_mol1_ym, INK, 1.4), txt(632, b_mol1_ym + 5, 'Zentromer', 'start', 13),
+      line(b_mol1_cx + 24, 112, 626, 108, INK, 1.4), dots([(b_mol1_cx + 24, 112)], 3.2, INK), txt(632, 106, 'Schwester-', 'start', 13), txt(632, 122, 'chromatide', 'start', 13),
+      f'<polyline points="{b_mol1_cx-20},222 {b_mol1_cx-20},244 626,244" fill="none" stroke="{INK}" stroke-width="1.4"/>',
+      dots([(b_mol1_cx - 20, 222)], 3.2, INK), txt(632, 241, 'Schwester-', 'start', 13), txt(632, 257, 'chromatide', 'start', 13),
+      txt(b_mol1_cx, 262, 'Metaphase-', 'middle', 13, True), txt(b_mol1_cx, 279, 'Chromosom', 'middle', 13, True)]
+for b_mol1_xa in (96, 222, 352, 488):
+    b.append(arrow(b_mol1_xa, b_mol1_ym, b_mol1_xa + 24, b_mol1_ym, 2.2))
+b += [arrow(40, 322, 690, 322, 2), txt(365, 346, 'immer dichter gepackt', 'middle', 14, True)]
+save('b-chromatin-verpackung', 720, 360, b)
+
+# b-meselson-stahl: bands in the density gradient at start and after 1, 2, 3 generations in 14N, with the double helices below
+b_mol1_HV, b_mol1_HY, b_mol1_LT = 180, 150, 120           # band heights: heavy (low in the tube), hybrid, light
+b_mol1_bandcol = {b_mol1_HV: b_mol1_RED, b_mol1_HY: PUR, b_mol1_LT: b_mol1_BLU}
+b = []
+for b_mol1_y, b_mol1_t in ((b_mol1_LT, 'leicht (¹⁴N)'), (b_mol1_HY, 'hybrid'), (b_mol1_HV, 'schwer (¹⁵N)')):
+    b += [line(140, b_mol1_y, 690, b_mol1_y, '#adb5bd', 1.3, '5 5'), txt(130, b_mol1_y + 5, b_mol1_t, 'end', 14, True, b_mol1_bandcol[b_mol1_y])]
+b_mol1_tubes = [('Start', [(b_mol1_HV, 8)], ['100 % schwer'], 1, 0),
+         ('1. Generation', [(b_mol1_HY, 8)], ['100 % hybrid'], 2, 2),
+         ('2. Generation', [(b_mol1_HY, 8), (b_mol1_LT, 8)], ['50 % hybrid', '50 % leicht'], 4, 2),
+         ('3. Generation', [(b_mol1_HY, 4), (b_mol1_LT, 12)], ['25 % hybrid', '75 % leicht'], 8, 2)]
+for b_mol1_i, (b_mol1_head, b_mol1_bands, b_mol1_share, b_mol1_n, b_mol1_hyb) in enumerate(b_mol1_tubes):
+    b_mol1_cx = 212 + b_mol1_i * 136
+    b += [txt(b_mol1_cx, 40, b_mol1_head, 'middle', 14, True),
+          f'<path d="M{b_mol1_cx-24} 58 V196 A24 24 0 0 0 {b_mol1_cx+24} 196 V58" fill="#f8f9fa" stroke="{INK}" stroke-width="2.5"/>', line(b_mol1_cx - 30, 58, b_mol1_cx + 30, 58, INK, 2.5)]
+    b += [rect(b_mol1_cx - 20, b_mol1_y - b_mol1_t / 2, 40, b_mol1_t, b_mol1_bandcol[b_mol1_y], 'none', 0, 2) for b_mol1_y, b_mol1_t in b_mol1_bands]
+    b += [txt(b_mol1_cx, 252 + 18 * b_mol1_k, b_mol1_s, 'middle', 13) for b_mol1_k, b_mol1_s in enumerate(b_mol1_share)]
+    b_mol1_x0 = b_mol1_cx - (b_mol1_n * 18 - 12) / 2
+    for b_mol1_k in range(b_mol1_n):
+        b_mol1_x = b_mol1_x0 + b_mol1_k * 18
+        if b_mol1_i == 0: b_mol1_c1, b_mol1_c2 = b_mol1_RED, b_mol1_RED
+        else: b_mol1_c1, b_mol1_c2 = (b_mol1_RED, b_mol1_BLU) if b_mol1_k < b_mol1_hyb else (b_mol1_BLU, b_mol1_BLU)
+        b += [line(b_mol1_x, 304, b_mol1_x, 344, b_mol1_c1, 3.5), line(b_mol1_x + 6, 304, b_mol1_x + 6, 344, b_mol1_c2, 3.5)]
+b += [txt(130, 322, 'Doppel-', 'end', 14, True), txt(130, 340, 'helices', 'end', 14, True),
+      line(150, 394, 172, 394, b_mol1_RED, 4), txt(180, 399, 'schwerer Strang (¹⁵N)', 'start', 13),
+      line(380, 394, 402, 394, b_mol1_BLU, 4), txt(410, 399, 'leichter Strang (¹⁴N)', 'start', 13)]
+save('b-meselson-stahl', 720, 420, b)
+
+# b-dna-reparatur: proofreading (3'->5' exonuclease), mismatch repair in the new (unmethylated) strand, nucleotide excision of a thymine dimer
+b_mol1_P = 26                    # pitch of the nucleotide squares
+def b_mol1_row(b_mol1_x0, b_mol1_y, b_mol1_seq, b_mol1_cols, fill='#e9ecef'):
+    """A strand as a row of lettered squares; cols maps a position to its fill colour."""
+    return ''.join(b_mol1_nt(b_mol1_x0 + b_mol1_k * b_mol1_P, b_mol1_y, ch, b_mol1_cols.get(b_mol1_k, fill), b_mol1_col='#fff' if b_mol1_cols.get(b_mol1_k) in (b_mol1_RED, b_mol1_GRN) else INK) for b_mol1_k, ch in enumerate(b_mol1_seq))
+def b_mol1_ends(b_mol1_x0, b_mol1_n, b_mol1_y, left, right):
+    return txt(b_mol1_x0 - 6, b_mol1_y + 17, left, 'end', 13, True) + txt(b_mol1_x0 + b_mol1_n * b_mol1_P + 4, b_mol1_y + 17, right, 'start', 13, True)
+b_mol1_XA, b_mol1_XB = 50, 484   # left drawing (before), right drawing (after)
+b = [line(14, 158, 706, 158, '#ced4da', 1.5), line(14, 318, 706, 318, '#ced4da', 1.5)]
+# panel 1: proofreading; template 3'-TACGTACG-5', the new strand 5'-ATGC... got a G opposite T
+b.append(txt(20, 28, 'Korrekturlesen (während des Einbaus)', 'start', 15, True))
+for b_mol1_x0, b_mol1_last, b_mol1_col in ((b_mol1_XA, 'G', b_mol1_RED), (b_mol1_XB, 'A', b_mol1_GRN)):
+    b += [f'<ellipse cx="{b_mol1_x0 + 5 * b_mol1_P}" cy="92" rx="48" ry="34" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="2"/>',
+          b_mol1_row(b_mol1_x0, 66, 'ATGC' + b_mol1_last, {4: b_mol1_col}, '#a5d8ff'), b_mol1_ends(b_mol1_x0, 5, 66, '5′', '3′'),
+          b_mol1_row(b_mol1_x0, 94, 'TACGTACG', {}), b_mol1_ends(b_mol1_x0, 8, 94, '3′', '5′')]
+b_mol1_rx = b_mol1_XA + 4 * b_mol1_P + 12          # centre of the wrong G
+b += [txt(b_mol1_XA + 5 * b_mol1_P, 146, 'Polymerase', 'middle', 13, True, '#2b8a3e'),
+      f'<path d="M{b_mol1_rx} 64 C{b_mol1_rx} 34, {b_mol1_rx + 48} 34, {b_mol1_rx + 48} 56" fill="none" stroke="{b_mol1_RED}" stroke-width="2.2"/>',
+      f'<polygon points="{b_mol1_rx + 48},66 {b_mol1_rx + 42},54 {b_mol1_rx + 54},54" fill="{b_mol1_RED}"/>',
+      txt(290, 78, '3′→5′-Exonuklease', 'start', 13, True, b_mol1_RED), txt(290, 96, 'entfernt das', 'start', 13, False, b_mol1_RED),
+      txt(290, 112, 'falsche G', 'start', 13, False, b_mol1_RED), arrow(432, 106, 458, 106, 2.5),
+      txt(b_mol1_XB + 5 * b_mol1_P, 146, 'richtig weiterbauen', 'middle', 13, True, b_mol1_GRN)]
+# panel 2: mismatch repair (E. coli); new 5'-GATCAGTC-3' with a wrong G at position 4 (old strand T); only the old strand's GATC carries CH3 on its A
+b.append(txt(20, 186, 'Fehlpaarungsreparatur (nach der Replikation)', 'start', 15, True))
+for b_mol1_x0, b_mol1_done in ((b_mol1_XA, False), (b_mol1_XB, True)):
+    b += [b_mol1_row(b_mol1_x0, 228, 'GATC' + ('A' if b_mol1_done else 'G') + 'GTC', {b_mol1_k: b_mol1_GRN for b_mol1_k in range(2, 7)} if b_mol1_done else {4: b_mol1_RED}, '#a5d8ff'),
+          b_mol1_ends(b_mol1_x0, 8, 228, '5′', '3′'), b_mol1_row(b_mol1_x0, 256, 'CTAGTCAG', {}), b_mol1_ends(b_mol1_x0, 8, 256, '3′', '5′')]
+    b += [txt(b_mol1_x0 + b_mol1_k * b_mol1_P + 12, 298, 'CH₃', 'middle', 13, True, '#495057') for b_mol1_k in (2,)]
+b += [f'<rect x="{b_mol1_XA + 2*b_mol1_P - 3}" y="223" width="{5*b_mol1_P + 4}" height="34" rx="6" fill="none" stroke="{INK}" stroke-width="1.8" stroke-dasharray="5 4"/>',
+      b_mol1_scis(b_mol1_XA + 2 * b_mol1_P - 1, 222), b_mol1_scis(b_mol1_XA + 7 * b_mol1_P - 1, 222),
+      txt(282, 246, 'neu', 'start', 13, True, b_mol1_BLU), txt(282, 274, 'alt, methyliert', 'start', 13, True, '#495057'), txt(282, 298, '(Beispiel E. coli)', 'start', 13, False, '#495057'),
+      arrow(432, 268, 458, 268, 2.5), txt(b_mol1_XB + 4 * b_mol1_P, 220, 'Polymerase füllt, Ligase schließt', 'middle', 13, False, b_mol1_GRN)]
+# panel 3: nucleotide excision repair; upper 5'-GCATTGCA-3' with a thymine dimer (positions 3-4), lower 3'-CGTAACGT-5'
+b.append(txt(20, 346, 'Nukleotid-Exzisionsreparatur (UV-Schaden)', 'start', 15, True))
+for b_mol1_x0, b_mol1_done in ((b_mol1_XA, False), (b_mol1_XB, True)):
+    b += [b_mol1_row(b_mol1_x0, 398, 'GCATTGCA', {b_mol1_k: b_mol1_GRN for b_mol1_k in range(1, 7)} if b_mol1_done else {3: '#ffc078', 4: '#ffc078'}),
+          b_mol1_ends(b_mol1_x0, 8, 398, '5′', '3′'), b_mol1_row(b_mol1_x0, 426, 'CGTAACGT', {}), b_mol1_ends(b_mol1_x0, 8, 426, '3′', '5′')]
+b_mol1_x0 = b_mol1_XA
+b += [f'<path d="M{b_mol1_x0 + 3*b_mol1_P + 6} 390 v-7 h{b_mol1_P + 12} v7" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>',
+      f'<polyline points="{b_mol1_x0 + 4*b_mol1_P + 30},354 {b_mol1_x0 + 4*b_mol1_P + 18},368 {b_mol1_x0 + 4*b_mol1_P + 28},368 {b_mol1_x0 + 4*b_mol1_P + 14},382" fill="none" stroke="{b_mol1_ORA}" stroke-width="2.5" stroke-linejoin="round"/>',
+      txt(b_mol1_x0 + 4 * b_mol1_P + 36, 372, 'UV', 'start', 13, True, b_mol1_ORA), txt(282, 416, 'Thymin-Dimer', 'start', 13, True, b_mol1_ORA), b_mol1_scis(b_mol1_x0 + b_mol1_P - 1, 392), b_mol1_scis(b_mol1_x0 + 7 * b_mol1_P - 1, 392),
+      f'<rect x="{b_mol1_x0 + b_mol1_P - 3}" y="393" width="{6*b_mol1_P + 4}" height="34" rx="6" fill="none" stroke="{INK}" stroke-width="1.8" stroke-dasharray="5 4"/>',
+      txt(20, 472, 'Stück heraus (beim Menschen etwa 30 Nukleotide)', 'start', 13),
+      arrow(432, 438, 458, 438, 2.5), txt(b_mol1_XB + 4 * b_mol1_P, 472, 'Lücke nach dem Gegenstrang gefüllt', 'middle', 13, False, b_mol1_GRN)]
+save('b-dna-reparatur', 720, 490, b)
+
+# b-gentransfer-wege: conjugation, transformation, transduction, and which intervention blocks which
+def b_mol1_rod(b_mol1_x, b_mol1_y, w=92, h=42): return rect(b_mol1_x, b_mol1_y, w, h, '#f1f3f5', b_mol1_GRY, 3, h / 2)
+b = [txt(120, 32, 'Konjugation', 'middle', 15, True), txt(360, 32, 'Transformation', 'middle', 15, True), txt(600, 32, 'Transduktion', 'middle', 15, True),
+     line(240, 16, 240, 206, '#dee2e6', 1.5), line(480, 16, 480, 206, '#dee2e6', 1.5)]
+# conjugation
+b += [line(108, 104, 132, 104, b_mol1_GRY, 12), b_mol1_rod(18, 84), b_mol1_rod(130, 84), rect(106, 98, 28, 12, '#f1f3f5', 'none', 0, 2),
+      line(108, 98, 132, 98, b_mol1_GRY, 2.5), line(108, 110, 132, 110, b_mol1_GRY, 2.5),
+      ring(70, 105, 12, b_mol1_ORA, 3.5), f'<path d="M82 105 C 100 104, 130 104, 150 108" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>',
+      line(120, 96, 120, 72, INK, 1.4), txt(120, 66, 'Plasmabrücke', 'middle', 13),
+      txt(120, 176, 'Zellkontakt', 'middle', 14, True)]
+# transformation: burst cell releases DNA pieces, one enters an intact cell
+b += [f'<path d="M262 84 h40 l6 10 l-8 8 l10 10 l-6 14 h-42 a21 21 0 0 1 0 -42z" fill="#f1f3f5" stroke="{b_mol1_GRY}" stroke-width="3" stroke-dasharray="10 5"/>',
+      b_mol1_rod(376, 96)]
+for b_mol1_x, b_mol1_y in ((330, 80), (340, 128), (352, 100)):
+    b.append(f'<path d="M{b_mol1_x} {b_mol1_y} q5 -8 10 0 t10 0" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>')
+b += [f'<path d="M378 116 q6 -8 12 0 t12 0" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>', arrow(360, 108, 380, 114, 1.8),
+      txt(276, 144, 'zerfallene', 'middle', 13, False, '#495057'), txt(276, 159, 'Zelle', 'middle', 13, False, '#495057'), txt(360, 176, 'freie DNA', 'middle', 14, True)]
+# transduction: phage on a bacterium injecting (bacterial) DNA
+b_mol1_hx = ' '.join(f'{630 + 17*math.cos(math.radians(a)):.1f},{63 + 17*math.sin(math.radians(a)):.1f}' for a in range(30, 390, 60))
+b += [b_mol1_rod(584, 104), f'<polygon points="{b_mol1_hx}" fill="#fff" stroke="{INK}" stroke-width="2.5"/>',
+      f'<path d="M622 61 q4 -6 8 0 t8 0" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>',
+      rect(626, 75, 8, 24, '#dee2e6', INK, 1.8, 2), line(626, 99, 614, 106, INK, 2), line(634, 99, 646, 106, INK, 2),
+      line(630, 99, 630, 118, b_mol1_ORA, 2.5), f'<path d="M630 118 q6 6 0 10 t2 6" fill="none" stroke="{b_mol1_ORA}" stroke-width="3"/>',
+      txt(606, 62, 'Phage mit', 'end', 13, False, '#495057'), txt(606, 78, 'Bakterien-DNA', 'end', 13, False, '#495057'),
+      txt(630, 176, 'Phage', 'middle', 14, True)]
+# table
+b_mol1_cols = (390, 510, 630)
+b += [rect(14, 206, 692, 222, '#f8f9fa', '#dee2e6', 1.5, 10)]
+b += [txt(b_mol1_c, 232, b_mol1_n, 'middle', 13, True) for b_mol1_c, b_mol1_n in zip(b_mol1_cols, ('Konjugation', 'Transformation', 'Transduktion'))]
+b_mol1_rows = [('DNA-abbauendes Enzym', '(DNase)', (True, False, True)),
+        ('Bakterienfilter', '(Viren und DNA passieren)', (False, True, True)),
+        ('virendichter Filter', '(DNA passiert)', (False, True, False))]
+for b_mol1_r, (b_mol1_t1, b_mol1_t2, b_mol1_ok) in enumerate(b_mol1_rows):
+    b_mol1_y = 270 + b_mol1_r * 56
+    b += [line(24, b_mol1_y - 26, 696, b_mol1_y - 26, '#dee2e6', 1.5), txt(28, b_mol1_y, b_mol1_t1, 'start', 14, True), txt(28, b_mol1_y + 18, b_mol1_t2, 'start', 13)]
+    for b_mol1_c, b_mol1_o in zip(b_mol1_cols, b_mol1_ok):
+        b += [(b_mol1_tick if b_mol1_o else b_mol1_cross)(b_mol1_c - 34, b_mol1_y + 4), txt(b_mol1_c - 20, b_mol1_y + 9, 'läuft' if b_mol1_o else 'blockiert', 'start', 14, True, b_mol1_GRN if b_mol1_o else b_mol1_RED)]
+save('b-gentransfer-wege', 720, 440, b)
+
+# b-transkriptionsblase: RNA polymerase opens the DNA, reads the template 3'->5', makes RNA 5'->3', DNA closes behind it
+b_mol1_yu, b_mol1_yl = 150, 172               # upper (coding) and lower (template) strand of the closed DNA
+b_mol1_bx0, b_mol1_bx1 = 330, 486             # bubble
+def b_mol1_bub(b_mol1_y, b_mol1_dy):
+    return f'M30 {b_mol1_y} H{b_mol1_bx0} C{b_mol1_bx0 + 30} {b_mol1_y + b_mol1_dy}, {b_mol1_bx1 - 30} {b_mol1_y + b_mol1_dy}, {b_mol1_bx1} {b_mol1_y} H690'
+b = [rect(52, 136, 84, 50, '#dee2e6', 'none', 0, 6), txt(94, 126, 'Promotor', 'middle', 13, True),
+     rect(606, 136, 84, 50, '#dee2e6', 'none', 0, 6), txt(648, 126, 'Terminator', 'middle', 13, True)]
+b += [line(b_mol1_x, b_mol1_yu, b_mol1_x, b_mol1_yl, '#adb5bd', 2) for b_mol1_x in list(range(40, b_mol1_bx0, 14)) + list(range(b_mol1_bx1 + 8, 690, 14))]
+b += [line(b_mol1_x, 196, b_mol1_x, 210, '#adb5bd', 2) for b_mol1_x in range(368, 452, 12)]
+b_mol1_rna = f'M228 62 C 270 70, 300 100, 330 130 S 350 196, 370 196 H452'
+b += [f'<path d="{b_mol1_rna}" fill="none" stroke="{b_mol1_RED}" stroke-width="5" stroke-linecap="round"/>',
+      f'<path d="{b_mol1_bub(b_mol1_yu, -56)}" fill="none" stroke="{b_mol1_DBL}" stroke-width="5"/>',
+      f'<path d="{b_mol1_bub(b_mol1_yl, 56)}" fill="none" stroke="{b_mol1_GRY}" stroke-width="5"/>',
+      f'<ellipse cx="410" cy="164" rx="84" ry="74" fill="#b2f2bb" fill-opacity=".38" stroke="{INK}" stroke-width="2.2"/>',
+      txt(410, 258, 'RNA-Polymerase', 'middle', 14, True, '#2b8a3e'),
+      txt(22, b_mol1_yu + 5, '5′', 'end', 14, True, b_mol1_DBL), txt(698, b_mol1_yu + 5, '3′', 'start', 14, True, b_mol1_DBL),
+      txt(22, b_mol1_yl + 10, '3′', 'end', 14, True, '#495057'), txt(698, b_mol1_yl + 10, '5′', 'start', 14, True, '#495057'),
+      txt(232, b_mol1_yu - 12, 'codierender Strang', 'middle', 13, True, b_mol1_DBL), txt(232, b_mol1_yl + 26, 'Matrizenstrang', 'middle', 13, True, '#495057'),
+      txt(218, 60, '5′', 'end', 15, True, b_mol1_RED), txt(240, 46, 'mRNA', 'start', 14, True, b_mol1_RED),
+      lab(452, 196, 530, 250, '3′-Ende wächst'),
+      arrow(360, 52, 470, 52, 3), txt(415, 40, 'Laufrichtung', 'middle', 14, True)]
+b[-2] = b[-2].replace('<text ', f'<text fill="{b_mol1_RED}" font-weight="800" ', 1)
+# inset with three bases
+b += [rect(30, 236, 290, 94, '#f8f9fa', '#dee2e6', 1.5, 8)]
+for b_mol1_k, (b_mol1_name, b_mol1_seq, b_mol1_col) in enumerate((('codierender Strang', '5′-ATG-3′', b_mol1_DBL), ('mRNA', '5′-AUG-3′', b_mol1_RED), ('Matrize', '3′-TAC-5′', '#495057'))):
+    b += [txt(176, 262 + 26 * b_mol1_k, b_mol1_name, 'end', 13, False, b_mol1_col), txt(190, 262 + 26 * b_mol1_k, b_mol1_seq, 'start', 15, True, b_mol1_col)]
+save('b-transkriptionsblase', 720, 340, b)
+
+# b-mrna-reifung: gene -> pre-mRNA (cap, poly-A) -> spliced mature mRNA; alternative splicing gives two variants
+b_mol1_EX = {'E1': ('#4dabf7', 50), 'E2': ('#51cf66', 40), 'E3': ('#ff922b', 50), 'E4': ('#9775fa', 60)}
+b_mol1_IN = 66
+def b_mol1_exon(b_mol1_x, b_mol1_y, b_mol1_name, h=24):
+    b_mol1_col, w = b_mol1_EX[b_mol1_name]
+    return rect(b_mol1_x, b_mol1_y - h / 2, w, h, b_mol1_col, INK, 1.8, 4) + txt(b_mol1_x + w / 2, b_mol1_y + 5, b_mol1_name, 'middle', 13, True, INK), b_mol1_x + w
+def b_mol1_mrna(b_mol1_x, b_mol1_y, exons, cap=True, tail=True):
+    """Spliced mRNA: cap, exons back to back, poly-A; returns (svg, right end)."""
+    b_mol1_s = ''; b_mol1_x0 = b_mol1_x
+    for e in exons:
+        b_mol1_t, b_mol1_x = b_mol1_exon(b_mol1_x, b_mol1_y, e); b_mol1_s += b_mol1_t
+    b_mol1_s = line(b_mol1_x0 - 8, b_mol1_y, b_mol1_x + 6, b_mol1_y, b_mol1_RED, 3) + b_mol1_s
+    if cap: b_mol1_s += ring(b_mol1_x0 - 12, b_mol1_y, 7, INK, 1.5, '#495057')
+    if tail: b_mol1_s += txt(b_mol1_x + 8, b_mol1_y + 5, 'AAAA', 'start', 13, True, b_mol1_RED); b_mol1_x += 50
+    return b_mol1_s, b_mol1_x
+def b_mol1_gene(b_mol1_x, b_mol1_y, base_col, w=3):
+    b_mol1_s = ''; segs = []
+    for b_mol1_k, e in enumerate(('E1', 'E2', 'E3', 'E4')):
+        b_mol1_t, x1 = b_mol1_exon(b_mol1_x, b_mol1_y, e); segs.append(b_mol1_t); b_mol1_x = x1
+        if b_mol1_k < 3: segs.insert(0, line(b_mol1_x, b_mol1_y, b_mol1_x + b_mol1_IN, b_mol1_y, base_col, w)); b_mol1_x += b_mol1_IN
+    return ''.join(segs), b_mol1_x
+b_mol1_gx = 196
+b = [txt(20, 78, 'Gen (DNA)', 'start', 14, True), txt(20, 178, 'Vorläufer-', 'start', 14, True), txt(20, 196, 'mRNA', 'start', 14, True), txt(20, 278, 'reife mRNA', 'start', 14, True)]
+b_mol1_g, b_mol1_xe = b_mol1_gene(b_mol1_gx, 74, '#495057')
+b += [line(116, 74, b_mol1_xe + 20, 74, '#495057', 3), rect(116, 62, b_mol1_gx - 116, 24, '#dee2e6', INK, 1.8, 4), txt((116 + b_mol1_gx) / 2, 79, 'Promotor', 'middle', 13), b_mol1_g,
+      f'<path d="M{b_mol1_gx} 60 V42 H{b_mol1_gx + 16}" fill="none" stroke="{INK}" stroke-width="2.2"/><polygon points="{b_mol1_gx+24},42 {b_mol1_gx+14},36 {b_mol1_gx+14},48" fill="{INK}"/>',
+      txt(b_mol1_gx + 30, 47, 'Start', 'start', 13, True)]
+b += [txt(b_mol1_gx + 50 + b_mol1_IN / 2, 102, 'Intron', 'middle', 13, False, '#495057')]
+b += [arrow(420, 98, 420, 160, 2.2), txt(430, 134, 'Transkription', 'start', 13, True)]
+b_mol1_g, b_mol1_xe2 = b_mol1_gene(b_mol1_gx, 182, b_mol1_RED)
+b += [b_mol1_g, ring(b_mol1_gx - 8, 182, 7, INK, 1.5, '#495057'), txt(b_mol1_xe2 + 6, 187, 'AAAA…', 'start', 13, True, b_mol1_RED),
+      txt(b_mol1_gx - 8, 214, 'Kappe (5′)', 'middle', 13, True), txt(b_mol1_xe2 + 30, 214, 'Poly-A-Schwanz (3′)', 'middle', 13, True)]
+b += [arrow(420, 200, 420, 258, 2.2), txt(430, 234, 'Spleißen', 'start', 13, True)]
+for b_mol1_k in range(3):
+    b_mol1_x = 570 + b_mol1_k * 54
+    b += [ring(b_mol1_x - 6, 252, 11, b_mol1_RED, 2.5, 'none'), f'<path d="M{b_mol1_x - 6} 263 q6 6 12 1 t12 1" fill="none" stroke="{b_mol1_RED}" stroke-width="2.5" stroke-linecap="round"/>',
+          dots([(b_mol1_x - 6, 263)], 3.5, b_mol1_RED)]   # lariat: loop closed at the branch point (dot), free 3' tail
+b.append(txt(624, 290, 'Introns entfernt', 'middle', 13, False, '#495057'))
+b_mol1_s, b_mol1_xm = b_mol1_mrna(b_mol1_gx, 276, ('E1', 'E2', 'E3', 'E4'))
+b += [b_mol1_s, arrow(b_mol1_xm + 6, 276, b_mol1_xm + 50, 276, 2.2), txt(b_mol1_xm + 28, 298, 'durch die', 'middle', 13), txt(b_mol1_xm + 28, 314, 'Kernpore', 'middle', 13)]
+b += [line(14, 330, 706, 330, '#ced4da', 1.5), txt(20, 356, 'alternatives Spleißen', 'start', 15, True)]
+for b_mol1_x0, b_mol1_exs, b_mol1_nb, b_mol1_name in ((60, ('E1', 'E2', 'E3', 'E4'), 11, 'Variante 1'), (420, ('E1', 'E3', 'E4'), 8, 'Variante 2')):
+    b_mol1_s, b_mol1_xr = b_mol1_mrna(b_mol1_x0 + 30, 392, b_mol1_exs)
+    b += [b_mol1_s, txt(b_mol1_x0 + 30 - 12, 374, b_mol1_name + ': ' + '–'.join(b_mol1_exs), 'start', 13, True),
+          arrow(b_mol1_x0 + 50, 410, b_mol1_x0 + 50, 438, 2)]
+    b += [dots([(b_mol1_x0 + 72 + b_mol1_k * 15, 450 + 5 * math.sin(b_mol1_k * 1.3)) for b_mol1_k in range(b_mol1_nb)], 6.5, '#2f9e44'),
+          txt(b_mol1_x0 + 72 + b_mol1_nb * 15 + 4, 455, 'Protein', 'start', 13)]
+save('b-mrna-reifung', 720, 480, b)
+
+# Biologie, mol2
+# ---------------------------------------------------------------- Biology: genetic code, mutations, PCR (BN5, BN6, BT1)
+b_mol2_RED, b_mol2_GRN, b_mol2_BLU, b_mol2_ORA, b_mol2_GRY = '#c92a2a', '#2b8a3e', '#1864ab', '#e8590c', '#868e96'
+def b_mol2_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Arrow in any colour, head at (x2, y2)."""
+    a = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(a - .45), y2 - head*math.sin(a - .45)), (x2 - head*math.cos(a + .45), y2 - head*math.sin(a + .45))]
+    return line(x1, y1, x2 - 0.6*head*math.cos(a), y2 - 0.6*head*math.sin(a), col, w) + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def b_mol2_head(x, y, ang, col, head=9):
+    """Arrowhead alone, tip at (x, y), pointing in direction ang (radians)."""
+    p = [(x, y), (x - head*math.cos(ang - .45), y - head*math.sin(ang - .45)), (x - head*math.cos(ang + .45), y - head*math.sin(ang + .45))]
+    return f'<polygon points="{" ".join(f"{px:.1f},{py:.1f}" for px, py in p)}" fill="{col}"/>'
+
+# b-codesonne: the standard genetic code as a sun, first base (5′) inside, third base (3′) outside
+b_mol2_CX, b_mol2_CY = 320, 362
+b_mol2_R = (0, 66, 132, 200, 286)
+b_mol2_AA3 = {'F': 'Phe', 'L': 'Leu', 'S': 'Ser', 'Y': 'Tyr', '*': 'Stopp', 'C': 'Cys', 'W': 'Trp', 'P': 'Pro', 'H': 'His', 'Q': 'Gln',
+              'R': 'Arg', 'I': 'Ile', 'M': 'Met', 'T': 'Thr', 'N': 'Asn', 'K': 'Lys', 'V': 'Val', 'A': 'Ala', 'D': 'Asp', 'E': 'Glu', 'G': 'Gly'}
+# standard code (NCBI table 1), codons in the order U C A G for the first, second and third base
+b_mol2_CODE = 'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'
+def b_mol2_pt(r, th): return (b_mol2_CX + r * math.sin(math.radians(th)), b_mol2_CY - r * math.cos(math.radians(th)))
+def b_mol2_sector(r0, r1, a0, a1, fill, stroke='#adb5bd', sw=1.2):
+    """Ring sector between radii r0, r1 and angles a0, a1 (degrees, clockwise from the top)."""
+    big = 1 if a1 - a0 > 180 else 0
+    (x0, y0), (x1, y1) = b_mol2_pt(r1, a0), b_mol2_pt(r1, a1)
+    if r0 == 0:
+        d = f'M{b_mol2_CX} {b_mol2_CY} L{x0:.1f} {y0:.1f} A{r1} {r1} 0 {big} 1 {x1:.1f} {y1:.1f}Z'
+    else:
+        (x2, y2), (x3, y3) = b_mol2_pt(r0, a1), b_mol2_pt(r0, a0)
+        d = f'M{x0:.1f} {y0:.1f} A{r1} {r1} 0 {big} 1 {x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f} A{r0} {r0} 0 {big} 0 {x3:.1f} {y3:.1f}Z'
+    return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+def b_mol2_letter(r, th, s, size, col=INK):
+    x, y = b_mol2_pt(r, th)
+    return txt(f'{x:.1f}', f'{y + size * .36:.1f}', s, 'middle', size, True, col)
+def b_mol2_radial(r, th, s, size, col=INK):
+    """Text centred at radius r, running along the radius, never upside down."""
+    x, y = b_mol2_pt(r, th)
+    rot = th - 90 if th <= 180 else th + 90
+    return (f'<text transform="translate({x:.1f} {y:.1f}) rotate({rot:.1f})" x="0" y="{size * .36:.1f}" text-anchor="middle" '
+            f'font-size="{size}" font-weight="800" fill="{col}">{s}</text>')
+b_mol2_ex = 'UGG'   # example path, blue
+b = []
+for i, b1 in enumerate('UCAG'):
+    b.append(b_mol2_sector(0, b_mol2_R[1], 90 * i, 90 * i + 90, '#e7f5ff' if b1 == 'U' else '#e9ecef'))
+    for j, b2 in enumerate('UCAG'):
+        a = 90 * i + 22.5 * j
+        b.append(b_mol2_sector(b_mol2_R[1], b_mol2_R[2], a, a + 22.5, '#d0ebff' if b1 + b2 == 'UG' else '#f1f3f5'))
+        for k, b3 in enumerate('UCAG'):
+            cod, aa = b1 + b2 + b3, b_mol2_CODE[16 * i + 4 * j + k]
+            fill = '#a5d8ff' if cod == b_mol2_ex else '#ffc9c9' if aa == '*' else '#b2f2bb' if cod == 'AUG' else '#f8f9fa'
+            b.append(b_mol2_sector(b_mol2_R[2], b_mol2_R[3], a + 5.625 * k, a + 5.625 * (k + 1), fill))
+        # amino-acid band: one sector per run of equal amino acids inside this second-base sector
+        k = 0
+        while k < 4:
+            aa = b_mol2_CODE[16 * i + 4 * j + k]; n = 1
+            while k + n < 4 and b_mol2_CODE[16 * i + 4 * j + k + n] == aa: n += 1
+            a0, a1 = a + 5.625 * k, a + 5.625 * (k + n)
+            b_mol2_cods = [b1 + b2 + 'UCAG'[k + m] for m in range(n)]
+            col = b_mol2_RED if aa == '*' else b_mol2_GRN if aa == 'M' else b_mol2_BLU if b_mol2_ex in b_mol2_cods else INK
+            fill = '#ffe3e3' if aa == '*' else '#d3f9d8' if aa == 'M' else '#ffffff'
+            b.append(b_mol2_sector(b_mol2_R[3], b_mol2_R[4], a0, a1, fill))
+            b.append(b_mol2_radial(220 if aa == 'M' else 229, (a0 + a1) / 2, b_mol2_AA3[aa], 16, col))
+            if aa == 'M': b.append(b_mol2_radial(262, (a0 + a1) / 2, 'Start', 13, b_mol2_GRN))
+            k += n
+# letters on top of all sectors
+for i, b1 in enumerate('UCAG'):
+    b.append(b_mol2_letter(38, 90 * i + 45, b1, 32, b_mol2_BLU if b1 == 'U' else INK))
+    for j, b2 in enumerate('UCAG'):
+        b.append(b_mol2_letter(100, 90 * i + 22.5 * j + 11.25, b2, 22, b_mol2_BLU if b1 + b2 == 'UG' else INK))
+        for k, b3 in enumerate('UCAG'):
+            b.append(b_mol2_letter(167, 90 * i + 22.5 * j + 5.625 * (k + .5), b3, 16, b_mol2_BLU if b1 + b2 + b3 == b_mol2_ex else INK))
+for q in range(4):   # quarter borders drawn strong
+    x1, y1 = b_mol2_pt(b_mol2_R[4], 90 * q)
+    b.append(line(b_mol2_CX, b_mol2_CY, f'{x1:.1f}', f'{y1:.1f}', INK, 1.8))
+b += [ring(b_mol2_CX, b_mol2_CY, r, INK, 1.8) for r in b_mol2_R[1:]]
+b += [b_mol2_arr(b_mol2_CX, b_mol2_CY, b_mol2_CX, b_mol2_CY - b_mol2_R[4] - 34, INK, 3, 13),
+      ring(b_mol2_CX, b_mol2_CY, 5, INK, 1, INK),
+      txt(b_mol2_CX + 12, 36, '5′ → 3′: innen beginnen', 'start', 15, True),
+      txt(16, 662, '1. Base innen, 2. Mitte, 3. außen', 'start', 14),
+      txt(16, 682, 'Beispiel (blau): U → G → G = Trp', 'start', 14, False, b_mol2_BLU),
+      txt(624, 662, 'grün: Start (AUG = Met)', 'end', 14, False, b_mol2_GRN),
+      txt(624, 682, 'rot: Stopp (UAA, UAG, UGA)', 'end', 14, False, b_mol2_RED)]
+save('b-codesonne', 640, 696, b)
+
+# b-trna-beladung: synthetase charges a tRNA with Trp; the anticodon 3′-ACC-5′ pairs antiparallel with the codon 5′-UGG-3′
+def b_mol2_clover(cx, top, s=1.0, col='#9775fa', fill='#e5dbff', w=3):
+    """Cloverleaf tRNA, acceptor stem on top; mirrored so the 3′ end is on the left (anticodon read 3′→5′ left to right).
+    Returns svg and the y of the anticodon base row."""
+    g = lambda v: v * s
+    sw = f'stroke="{col}" stroke-width="{w}" fill="none" stroke-linecap="round" stroke-linejoin="round"'
+    jy = top + g(96)                                     # junction of the arms
+    o = [f'<path d="M{cx - g(10)} {top} V{jy - g(8)} H{cx - g(58)} M{cx + g(10)} {top + g(14)} V{jy - g(8)} H{cx + g(58)} '
+         f'M{cx - g(58)} {jy + g(8)} H{cx - g(10)} V{jy + g(50)} M{cx + g(58)} {jy + g(8)} H{cx + g(10)} V{jy + g(50)}" {sw}/>']
+    for i in range(4):                                   # base-pair rungs in the stems
+        y = top + g(22 + i * 16); o.append(line(cx - g(10), y, cx + g(10), y, col, max(1, w * .5)))
+        y = jy + g(18 + i * 9) if i < 3 else None
+        if y: o.append(line(cx - g(10), y, cx + g(10), y, col, max(1, w * .5)))
+    for i in range(3):
+        for sx in (-1, 1):
+            x = cx + sx * g(22 + i * 12); o.append(line(x, jy - g(8), x, jy + g(8), col, max(1, w * .5)))
+    o += [ring(cx - g(80), jy, g(22), col, w, fill), ring(cx + g(80), jy, g(22), col, w, fill),
+          f'<path d="M{cx - g(10)} {jy + g(50)} C{cx - g(46)} {jy + g(60)} {cx - g(46)} {jy + g(100)} {cx - g(30)} {jy + g(106)} '
+          f'H{cx + g(30)} C{cx + g(46)} {jy + g(100)} {cx + g(46)} {jy + g(60)} {cx + g(10)} {jy + g(50)}" {sw}/>']
+    return ''.join(o), jy + g(106)
+b_mol2_tx = 400
+b_mol2_cl, b_mol2_ay = b_mol2_clover(b_mol2_tx, 70, 1.0)
+b = [b_mol2_cl,
+     line(b_mol2_tx - 10, 70, b_mol2_tx - 10, 52, '#9775fa', 3), ring(b_mol2_tx - 10, 34, 18, INK, 2, '#ffa94d'), txt(b_mol2_tx - 10, 39, 'Trp', 'middle', 13, True),
+     txt(b_mol2_tx - 24, 66, 'CCA-3′', 'end', 14, True), txt(b_mol2_tx + 20, 90, '5′', 'start', 14, True),
+     txt(b_mol2_tx + 32, 39, 'Aminosäure am 3′-Ende', 'start', 13)]
+# anticodon (3′-ACC-5′ from left to right) and codon (5′-UGG-3′); pairs A–U, C–G, C–G
+b_mol2_mx = [b_mol2_tx - 32, b_mol2_tx, b_mol2_tx + 32]
+for x, ac, co in zip(b_mol2_mx, 'ACC', 'UGG'):
+    b += [rect(x - 13, b_mol2_ay - 12, 26, 26, '#e5dbff', INK, 1.8, 4), txt(x, b_mol2_ay + 7, ac, 'middle', 16, True),
+          line(x, b_mol2_ay + 16, x, b_mol2_ay + 34, INK, 2, '3 3'),
+          rect(x - 13, b_mol2_ay + 36, 26, 26, '#ffe8cc', INK, 1.8, 4), txt(x, b_mol2_ay + 55, co, 'middle', 16, True)]
+b_mol2_my = b_mol2_ay + 49
+b += [txt(b_mol2_mx[0] - 22, b_mol2_ay + 7, '3′', 'end', 14, True), txt(b_mol2_mx[2] + 22, b_mol2_ay + 7, '5′', 'start', 14, True),
+      txt(b_mol2_mx[0] - 46, b_mol2_ay - 20, 'Anticodon', 'end', 14, True),
+      line(262, b_mol2_my, b_mol2_mx[0] - 14, b_mol2_my, b_mol2_ORA, 4), line(b_mol2_mx[2] + 14, b_mol2_my, 580, b_mol2_my, b_mol2_ORA, 4),
+      txt(252, b_mol2_my + 5, '5′', 'end', 14, True), txt(590, b_mol2_my + 5, '3′', 'start', 14, True), txt(300, b_mol2_my - 10, 'mRNA', 'middle', 14, True),
+      f'<rect x="{b_mol2_mx[0] - 19}" y="{b_mol2_ay + 30}" width="102" height="38" rx="7" fill="none" stroke="{b_mol2_ORA}" stroke-width="2.5"/>',
+      txt(b_mol2_tx, b_mol2_ay + 90, 'Codon', 'middle', 14, True)]
+# synthetase on the left
+b += [f'<path d="M30 165 C26 118 92 100 135 108 C190 118 212 160 198 196 C184 236 110 246 70 228 C40 214 32 190 30 165Z" fill="#e5dbff" stroke="{INK}" stroke-width="2.5"/>',
+      ring(76, 152, 18, INK, 2, '#ffa94d'), txt(76, 157, 'Trp', 'middle', 13, True),
+      b_mol2_clover(146, 128, .4, '#9775fa', '#f3f0ff', 2)[0],
+      txt(118, 266, 'Synthetase', 'middle', 15, True), txt(118, 285, '(je Aminosäure eine)', 'middle', 13),
+      b_mol2_arr(34, 68, 60, 112, INK, 2.2), txt(18, 60, 'ATP', 'start', 14, True),
+      b_mol2_arr(120, 106, 132, 70, INK, 2.2), txt(110, 60, 'AMP + Diphosphat', 'start', 14, True),
+      b_mol2_arr(206, 150, 296, 118, INK, 3), txt(212, 188, 'beladen', 'start', 14, True)]
+b += [rect(520, 140, 154, 100, '#f8f9fa', '#adb5bd', 1.5, 10), txt(597, 166, 'Das Ribosom prüft', 'middle', 14),
+      txt(597, 186, 'nur: Passt das', 'middle', 14), txt(597, 206, 'Anticodon zum', 'middle', 14), txt(597, 226, 'Codon?', 'middle', 14)]
+save('b-trna-beladung', 680, 400, b)
+
+# b-ribosom-stellen: one elongation cycle, sites E, P, A from 5′ to 3′; chain moves from the P-site tRNA to the A-site tRNA
+b_mol2_BEAD = {'Met': '#ffd43b', 'Ala': '#8ce99a', 'Trp': '#ff8787', 'Lys': '#74c0fc'}
+def b_mol2_trna(x, y0, beads=(), up=False):
+    """tRNA body from y0 down to y0 + 56 at x; beads listed from the attached one outward (N-terminus last)."""
+    o = [rect(x - 9, y0, 18, 56, '#d0bfff', INK, 2, 5)]
+    for n, aa in enumerate(beads):
+        by = y0 - 10 - n * 19
+        if n: o.append(line(x, by + 19, x, by, INK, 2.5))
+        o.append(ring(x, by, 9, INK, 1.8, b_mol2_BEAD[aa]))
+    return ''.join(o)
+b_mol2_COD = ['GCU', 'UGG', 'AAA', 'CUG']
+def b_mol2_ribo(b_mol2_X0, shift):
+    b_mol2_cen = lambda i: b_mol2_X0 + 46 + 46 * i
+    xl = b_mol2_cen(shift) - 28
+    o = [rect(xl, 140, 148, 112, '#ffd8a8', INK, 2.5, 34)]
+    for i in range(3): o.append(rect(b_mol2_cen(shift + i) - 19, 168, 38, 84, '#fff4e6', '#e8590c', 1.2, 6))
+    o += [rect(xl, 262, 148, 40, '#ffe8cc', INK, 2.5, 18),
+          line(b_mol2_X0 + 22, 257, b_mol2_X0 + 216, 257, b_mol2_ORA, 4), txt(b_mol2_X0 + 14, 262, '5′', 'end', 14, True), txt(b_mol2_X0 + 222, 262, '3′', 'start', 14, True)]
+    o += [txt(b_mol2_cen(i), 286, c, 'middle', 14, True) for i, c in enumerate(b_mol2_COD)]
+    o += [txt(b_mol2_cen(shift + i), 324, s, 'middle', 16, True) for i, s in enumerate('EPA')]
+    return ''.join(o), b_mol2_cen
+b = []
+for k, b_mol2_title in enumerate(['1. tRNA kommt an', '2. Peptidbindung', '3. Weiterrücken']):
+    b_mol2_X0 = 6 + k * 250
+    b_mol2_rb, b_mol2_cen = b_mol2_ribo(b_mol2_X0, 1 if k == 2 else 0)
+    b += [txt(b_mol2_X0 + 120, 28, b_mol2_title, 'middle', 15, True), b_mol2_rb]
+    if k < 2: b.append(b_mol2_arr(b_mol2_X0 + 236, 110, b_mol2_X0 + 256, 110, INK, 2.5))
+    if k == 0:
+        b += [b_mol2_trna(b_mol2_cen(1), 196, ['Trp', 'Ala', 'Met']), txt(b_mol2_cen(1) + 4, 128, 'N-Terminus', 'end', 13, True),
+              b_mol2_trna(b_mol2_cen(2), 76, ['Lys']), b_mol2_arr(b_mol2_cen(2), 138, b_mol2_cen(2), 166, INK, 2.2)]
+    if k == 1:
+        b += [b_mol2_trna(b_mol2_cen(1), 196), b_mol2_trna(b_mol2_cen(2), 196, ['Lys', 'Trp', 'Ala', 'Met']), txt(b_mol2_cen(2), 108, 'N-Terminus', 'middle', 13, True),
+              f'<polyline points="{b_mol2_cen(2)-9},176.5 {b_mol2_cen(2)-4.5},172 {b_mol2_cen(2)},181 {b_mol2_cen(2)+4.5},172 {b_mol2_cen(2)+9},176.5" fill="none" stroke="{b_mol2_RED}" stroke-width="2.4" stroke-linejoin="round"/>',
+              line(b_mol2_cen(2) + 10, 178, b_mol2_X0 + 204, 86, INK, 1.4), txt(b_mol2_X0 + 210, 62, 'Peptidbindung', 'middle', 13, True), txt(b_mol2_X0 + 210, 80, '(rRNA)', 'middle', 13)]
+    if k == 2:
+        b += [b_mol2_trna(b_mol2_cen(2), 196, ['Lys', 'Trp', 'Ala', 'Met']), txt(b_mol2_cen(2), 108, 'N-Terminus', 'middle', 13, True),
+              b_mol2_trna(b_mol2_cen(1) - 38, 66), b_mol2_arr(b_mol2_cen(1) - 14, 186, b_mol2_cen(1) - 34, 132, INK, 2.2),
+              b_mol2_arr(b_mol2_X0 + 102, 344, b_mol2_X0 + 146, 344, INK, 2.5), txt(b_mol2_X0 + 158, 349, 'GTP', 'start', 13, True),
+              txt(b_mol2_X0 + 124, 370, '1 Codon in Richtung 3′', 'middle', 13, True)]
+save('b-ribosom-stellen', 760, 380, b)
+
+# b-punktmutationen: original mRNA and four mutants: silent, missense, nonsense, frameshift by one inserted base
+b_mol2_rows = [('Original', None, [('AUG', 'Met'), ('GAA', 'Glu'), ('AAA', 'Lys'), ('UGG', 'Trp'), ('CCU', 'Pro')], {}, ''),
+               ('still', None, [('AUG', 'Met'), ('GAG', 'Glu'), ('AAA', 'Lys'), ('UGG', 'Trp'), ('CCU', 'Pro')], {(1, 2)}, 'ok'),
+               ('Missense', None, [('AUG', 'Met'), ('GUA', 'Val'), ('AAA', 'Lys'), ('UGG', 'Trp'), ('CCU', 'Pro')], {(1, 1)}, 'mis'),
+               ('Nonsense', None, [('AUG', 'Met'), ('UAA', 'Stopp'), ('AAA', ''), ('UGG', ''), ('CCU', '')], {(1, 0)}, 'non'),
+               ('Raster-', 'verschiebung', [('AUG', 'Met'), ('GGA', 'Gly'), ('AAA', 'Lys'), ('AUG', 'Met'), ('GCC', 'Ala'), ('U…', '')], {(1, 0)}, 'shift')]
+b = []
+for r, (name, b_mol2_name2, b_mol2_cods, b_mol2_hits, b_mol2_kind) in enumerate(b_mol2_rows):
+    y = 22 + r * 78
+    b.append(txt(20, y + (24 if not b_mol2_name2 else 14), name, 'start', 15, True))
+    if b_mol2_name2: b += [txt(20, y + 32, b_mol2_name2, 'start', 15, True), txt(20, y + 52, '(+1 Base)', 'start', 13)]
+    for c, (cod, aa) in enumerate(b_mol2_cods):
+        x = 186 + c * 80
+        b_mol2_grey = b_mol2_kind == 'non' and c > 1
+        b.append(rect(x, y, 70 if len(cod) == 3 else 30, 34, '#f8f9fa' if not b_mol2_grey else '#ffffff', '#adb5bd' if b_mol2_grey else INK, 1.6, 6))
+        for p, base in enumerate(cod.rstrip('…')):
+            bx = x + 14 + p * 21
+            if (c, p) in b_mol2_hits: b.append(rect(bx - 9, y + 4, 18, 26, '#ffe066', 'none', 0, 3))
+            b.append(txt(bx, y + 24, base, 'middle', 18, True, '#adb5bd' if b_mol2_grey else INK))
+        if cod == 'U…': b.append(txt(x + 44, y + 24, '…', 'middle', 18, True))
+        b_mol2_changed = b_mol2_kind in ('mis', 'shift') and aa and aa != b_mol2_rows[0][2][c][1]   # differs from the original at this position
+        col = b_mol2_RED if aa == 'Stopp' else b_mol2_ORA if b_mol2_changed else b_mol2_GRN if b_mol2_kind == 'ok' else INK
+        if aa: b.append(txt(x + 35, y + 56, aa, 'middle', 15, True, col))
+    b_mol2_note = {'ok': ('✓ gleiches', 'Protein', b_mol2_GRN), 'mis': ('andere', 'Aminosäure', b_mol2_ORA), 'non': ('Kette bricht', 'früh ab', b_mol2_RED)}.get(b_mol2_kind)
+    if b_mol2_note: b += [txt(588, y + 14, b_mol2_note[0], 'start', 14, True, b_mol2_note[2]), txt(588, y + 32, b_mol2_note[1], 'start', 14, True, b_mol2_note[2])]
+b += [f'<path d="M266 402 v8 H660 v-8" fill="none" stroke="{b_mol2_ORA}" stroke-width="2"/>', txt(463, 432, 'alle folgenden Basen neu gruppiert', 'middle', 14, True, b_mol2_ORA)]
+save('b-punktmutationen', 700, 446, b)
+
+# b-chromosomenmutationen: deletion, duplication, inversion, reciprocal translocation of a chromosome A–H
+b_mol2_SEG = {'A': '#ffc9c9', 'B': '#ffd8a8', 'C': '#ffec99', 'D': '#d8f5a2', 'E': '#b2f2bb', 'F': '#c5f6fa', 'G': '#d0bfff', 'H': '#fcc2d7',
+              'M': '#dbe4ee', 'N': '#c3d1e0', 'O': '#adc0d4', 'P': '#9db3ca', 'Q': '#8ea7c0', 'R': '#7f9bb7'}
+def b_mol2_chrom(x, y, segs, b_mol2_cen, sw=30, h=30, gap_after=None, mark=()):
+    """Chromosome as a bar of lettered segments; b_mol2_cen = number of segments before the centromere.
+    gap_after: index after which a small gap (lost piece) is shown; mark: indices outlined thick (dashed)."""
+    o, b_mol2_xs = [], []
+    for n, s in enumerate(segs):
+        if n == b_mol2_cen: x += 14
+        if gap_after is not None and n == gap_after + 1: x += 12
+        rx = 10 if n in (0, len(segs) - 1) else 0
+        o.append(rect(x, y, sw, h, b_mol2_SEG[s], INK, 1.8, rx))
+        if n == 0 and rx: o.append(rect(x + sw / 2, y, sw / 2, h, b_mol2_SEG[s], 'none', 0, 0) + line(x + sw / 2, y, x + sw, y, INK, 1.8) + line(x + sw / 2, y + h, x + sw, y + h, INK, 1.8) + line(x + sw, y, x + sw, y + h, INK, 1.8))
+        if n == len(segs) - 1 and rx: o.append(rect(x, y, sw / 2, h, b_mol2_SEG[s], 'none', 0, 0) + line(x, y, x + sw / 2, y, INK, 1.8) + line(x, y + h, x + sw / 2, y + h, INK, 1.8) + line(x, y, x, y + h, INK, 1.8))
+        if n in mark: o.append(f'<rect x="{x + 2}" y="{y + 2}" width="{sw - 4}" height="{h - 4}" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="4 3"/>')
+        o.append(txt(x + sw / 2, y + h / 2 + 6, s, 'middle', 16, True))
+        b_mol2_xs.append(x); x += sw
+        if n == b_mol2_cen - 1: o.append(rect(x, y + h / 2 - 6, 14, 12, '#868e96', 'none', 0, 3))
+    return ''.join(o), b_mol2_xs
+def b_mol2_clen(n, gap=False): return n * 30 + 14 + (12 if gap else 0)
+b = [txt(24, 44, 'normal', 'start', 15, True), b_mol2_chrom(360 - b_mol2_clen(8) / 2, 24, 'ABCDEFGH', 4)[0]]
+b += [rect(14, 86, 340, 134, '#ffffff', '#ced4da', 1.5, 12), rect(366, 86, 340, 134, '#ffffff', '#ced4da', 1.5, 12),
+      rect(14, 232, 340, 200, '#ffffff', '#ced4da', 1.5, 12), rect(366, 232, 340, 200, '#ffffff', '#ced4da', 1.5, 12)]
+# deletion
+b.append(txt(30, 112, 'Deletion', 'start', 15, True))
+b_mol2_cs, b_mol2_xs = b_mol2_chrom(184 - b_mol2_clen(7, True) / 2, 140, 'ABDEFGH', 3, gap_after=1)
+b += [b_mol2_cs, f'<g opacity=".5">{rect(b_mol2_xs[1] + 21, 96, 30, 30, b_mol2_SEG["C"], INK, 1.8, 0)}{txt(b_mol2_xs[1] + 36, 117, "C", "middle", 16, True)}</g>',
+      txt(b_mol2_xs[1] + 58, 118, '✗', 'start', 20, True, b_mol2_RED), txt(b_mol2_xs[1] + 80, 116, 'fehlt', 'start', 13, True, b_mol2_RED),
+      line(b_mol2_xs[1] + 36, 128, b_mol2_xs[1] + 36, 172, b_mol2_RED, 2, '3 3'),
+      txt(184, 204, 'Genmenge verändert', 'middle', 14, True, b_mol2_RED)]
+# duplication
+b.append(txt(382, 112, 'Duplikation', 'start', 15, True))
+b += [b_mol2_chrom(536 - b_mol2_clen(10) / 2, 140, 'ABCDEFEFGH', 4, mark=(6, 7))[0], txt(536, 204, 'Genmenge verändert', 'middle', 14, True, b_mol2_RED)]
+# inversion
+b.append(txt(30, 258, 'Inversion', 'start', 15, True))
+b_mol2_cs, b_mol2_xs = b_mol2_chrom(184 - b_mol2_clen(8) / 2, 312, 'ADCBEFGH', 4)
+b += [b_mol2_cs, f'<path d="M{b_mol2_xs[3] + 22} 306 C{b_mol2_xs[3] + 14} 274 {b_mol2_xs[1] + 16} 274 {b_mol2_xs[1] + 8} 306" fill="none" stroke="{INK}" stroke-width="2.2"/>',
+      b_mol2_head(b_mol2_xs[1] + 8, 307, math.radians(105), INK), b_mol2_head(b_mol2_xs[3] + 22, 307, math.radians(75), INK),
+      txt(184, 404, 'Genmenge gleich (balanciert)', 'middle', 14, True, b_mol2_GRN)]
+# reciprocal translocation, right ends aligned
+b.append(txt(382, 258, 'Translokation (reziprok)', 'start', 15, True))
+b_mol2_xe = 656
+b_mol2_c1, b_mol2_x1s = b_mol2_chrom(b_mol2_xe - b_mol2_clen(8), 284, 'ABCDEFQR', 4)
+b_mol2_c2, b_mol2_x2s = b_mol2_chrom(b_mol2_xe - b_mol2_clen(6), 346, 'MNOPGH', 3)
+b += [b_mol2_c1, b_mol2_c2, f'<path d="M{b_mol2_xe + 6} 302 C{b_mol2_xe + 34} 312 {b_mol2_xe + 34} 348 {b_mol2_xe + 6} 360" fill="none" stroke="{INK}" stroke-width="2.2"/>',
+      b_mol2_head(b_mol2_xe + 4, 301, math.radians(195), INK), b_mol2_head(b_mol2_xe + 4, 361, math.radians(165), INK),
+      txt(536, 404, 'Genmenge gleich (balanciert)', 'middle', 14, True, b_mol2_GRN)]
+save('b-chromosomenmutationen', 720, 446, b)
+
+# b-pcr-produkte: the first three PCR cycles; primers with 3′ ends facing each other; exact-length strands from cycle 2, double strands from cycle 3
+b_mol2_T0, b_mol2_T1 = 38, 62          # target region in sequence units (template 0 … 100)
+def b_mol2_strand(b_mol2_X, y, u0, u1, col, new, three_right, w=4):
+    """One strand from u0 to u1 at height y. A new strand of exact target length (green) ends in an arrowhead whose tip
+    sits exactly on the target boundary; a long new strand ends in a ragged zigzag at its undefined 3′ end."""
+    x0, x1 = b_mol2_X(u0), b_mol2_X(u1)
+    if not new: return line(x0, y, x1, y, col, w)
+    e, d = (x1, 1) if three_right else (x0, -1)        # 3′ end and its direction
+    if col == b_mol2_GN:
+        return line(x0 + (0 if three_right else 6), y, x1 - (6 if three_right else 0), y, col, w) + b_mol2_head(e, y, 0 if three_right else math.pi, col, 8)
+    z = ' '.join(f'{e + d * 3 * i:.1f},{y + (0 if i == 0 else (-4 if i % 2 else 4))}' for i in range(4))
+    return line(x0, y, x1, y, col, w) + f'<polyline points="{z}" fill="none" stroke="{col}" stroke-width="2.2" stroke-linejoin="round"/>'
+def b_mol2_duplex(x0, y, s, top, bot, gap=12):
+    """Small double strand; top runs 5′→3′ left to right, bottom 3′→5′. top/bot = (u0, u1, colour, new)."""
+    b_mol2_X = lambda u: x0 + u * s
+    o = [rect(b_mol2_X(b_mol2_T0), y - 5, (b_mol2_T1 - b_mol2_T0) * s, gap + 10, '#fff3bf', 'none', 0, 2)]
+    o.append(b_mol2_strand(b_mol2_X, y, *top[:3], top[3], True))
+    o.append(b_mol2_strand(b_mol2_X, y + gap, *bot[:3], bot[3], False))
+    return ''.join(o)
+b_mol2_K, b_mol2_RD, b_mol2_BL, b_mol2_GN = INK, '#e03131', '#1c7ed6', '#2f9e44'
+b_mol2_OT, b_mol2_OB = (0, 100, b_mol2_K, False), (0, 100, b_mol2_K, False)
+b_mol2_EF, b_mol2_ER = (b_mol2_T0, b_mol2_T1, b_mol2_GN, True), (b_mol2_T0, b_mol2_T1, b_mol2_GN, True)
+def b_mol2_LF(end): return (b_mol2_T0, end, b_mol2_RD, True)    # long strand from the forward primer, open 3′ end
+def b_mol2_LR(end): return (end, b_mol2_T1, b_mol2_BL, True)    # long strand from the reverse primer, open 3′ end
+b = []
+for y, name, n in [(70, 'Start', '1 Doppelstrang'), (172, 'Zyklus 1', '2 Doppelstränge'), (250, 'Zyklus 2', '4 Doppelstränge'), (330, 'Zyklus 3', '8 Doppelstränge')]:
+    b += [txt(16, y, name, 'start', 15, True), txt(16, y + 19, n, 'start', 13)]
+# start: separated strands with both primers bound
+b_mol2_X = lambda u: 160 + u * 4.4
+b += [rect(b_mol2_X(b_mol2_T0), 34, (b_mol2_T1 - b_mol2_T0) * 4.4, 76, '#fff3bf', 'none', 0, 4),
+      line(b_mol2_X(0), 44, b_mol2_X(100), 44, INK, 3.5), line(b_mol2_X(0), 100, b_mol2_X(100), 100, INK, 3.5),
+      txt(b_mol2_X(0) - 8, 49, '5′', 'end', 14, True), txt(b_mol2_X(100) + 8, 49, '3′', 'start', 14, True), txt(b_mol2_X(0) - 8, 105, '3′', 'end', 14, True), txt(b_mol2_X(100) + 8, 105, '5′', 'start', 14, True),
+      b_mol2_arr(b_mol2_X(b_mol2_T1), 56, b_mol2_X(b_mol2_T1 - 9), 56, b_mol2_BL, 4, 11), b_mol2_arr(b_mol2_X(b_mol2_T0), 88, b_mol2_X(b_mol2_T0 + 9), 88, b_mol2_RD, 4, 11),
+      txt(b_mol2_X(b_mol2_T1) + 6, 76, 'Rückwärts-Primer', 'start', 13, True, b_mol2_BL), txt(b_mol2_X(b_mol2_T0) - 6, 76, 'Vorwärts-Primer', 'end', 13, True, b_mol2_RD),
+      txt(b_mol2_X(50), 128, '3′-Enden zeigen aufeinander zu', 'middle', 13, True)]
+# cycle 1
+b += [b_mol2_duplex(160, 160, 2.3, b_mol2_OT, b_mol2_LR(14)), b_mol2_duplex(440, 160, 2.3, b_mol2_LF(84), b_mol2_OB),
+      txt(160 + 14 * 2.3, 196, 'lang, offenes Ende', 'start', 13, True, b_mol2_BL), txt(440 + 84 * 2.3, 196, 'lang, offenes Ende', 'end', 13, True, b_mol2_RD)]
+# cycle 2: two duplexes keep the old strands, two have a strand of exactly the target length
+b_mol2_S = 1.32
+for c, (t, u) in enumerate([(b_mol2_OT, b_mol2_LR(20)), (b_mol2_EF, b_mol2_LR(14)), (b_mol2_LF(84), b_mol2_ER), (b_mol2_LF(80), b_mol2_OB)]):
+    b.append(b_mol2_duplex(150 + c * 140, 240, b_mol2_S, t, u))
+b += [txt(150 + 140 * 1.5 + 50 * b_mol2_S, 282, 'neu: genau von Primer zu Primer (grün)', 'middle', 13, True, b_mol2_GN)]
+# cycle 3: eight duplexes, the two of exact length boxed
+b_mol2_C3 = [[(b_mol2_OT, b_mol2_LR(18)), (b_mol2_EF, b_mol2_LR(14)), (b_mol2_EF, b_mol2_LR(20)), (b_mol2_EF, b_mol2_ER)],
+             [(b_mol2_LF(82), b_mol2_OB), (b_mol2_LF(84), b_mol2_ER), (b_mol2_LF(80), b_mol2_ER), (b_mol2_EF, b_mol2_ER)]]
+for rr, row in enumerate(b_mol2_C3):
+    for c, (t, u) in enumerate(row): b.append(b_mol2_duplex(150 + c * 140, 318 + rr * 36, b_mol2_S, t, u))
+b += [rect(150 + 3 * 140 + 30 * b_mol2_S, 304, 40 * b_mol2_S, 78, 'none', b_mol2_GN, 2.5, 8),
+      txt(616, 400, '2 von 8 Doppelsträngen', 'middle', 13, True, b_mol2_GN),
+      txt(616, 418, 'genau Ziellänge', 'middle', 13, True, b_mol2_GN),
+      txt(16, 448, 'Nach n Zyklen: 2ⁿ Doppelstränge, davon 2ⁿ − 2n mit genau der Ziellänge.', 'start', 14, True)]
+save('b-pcr-produkte', 720, 464, b)
+
+# b-pcr-ct-kurven: real-time PCR, three samples 10 000 / 1000 / 100 copies, Ct 20 / 23,3 / 26,6, similar plateaus
+b_mol2_X = lambda c: 90 + c * 13.5; b_mol2_Y = lambda f: 290 - f * 200
+b_mol2_THR, b_mol2_SL = 0.15, 2.0
+b = [line(90, 290, 640, 290, INK, 2.2), b_mol2_arr(90, 290, 90, 40, INK, 2.2),
+     f'<text x="52" y="170" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 52 170)">Fluoreszenz (relativ)</text>',
+     txt(b_mol2_X(40), 334, 'Zyklus', 'middle', 14, True)]
+for c in range(0, 41, 5): b += [line(b_mol2_X(c), 290, b_mol2_X(c), 296, INK, 2), txt(b_mol2_X(c), 312, str(c), 'middle', 13)]
+b += [line(90, b_mol2_Y(b_mol2_THR), 630, b_mol2_Y(b_mol2_THR), '#495057', 1.6, '7 5'), txt(98, b_mol2_Y(b_mol2_THR) - 8, 'Schwelle', 'start', 13, True, '#495057')]
+b.append(curve([(b_mol2_X(c / 4), b_mol2_Y(0.012 + 0.004 * math.sin(c))) for c in range(0, 161)], '#adb5bd', 3))
+b.append(txt(b_mol2_X(40), b_mol2_Y(0.012) - 10, 'Negativkontrolle', 'end', 13, True, '#868e96'))
+for n, (b_mol2_ct, b_mol2_plat, col, name, row) in enumerate([(20, 1.0, '#1c3f94', '10 000 Kopien', 0), (23.3, .95, '#0ca678', '1000 Kopien', 1), (26.6, .98, '#4dabf7', '100 Kopien', 0)]):
+    m = b_mol2_ct + b_mol2_SL * math.log(b_mol2_plat / b_mol2_THR - 1)       # logistic curve crossing the threshold exactly at b_mol2_ct
+    f = lambda c: b_mol2_plat / (1 + math.exp(-(c - m) / b_mol2_SL))
+    b += [line(b_mol2_X(b_mol2_ct), b_mol2_Y(b_mol2_THR), b_mol2_X(b_mol2_ct), 290, col, 1.6, '3 3'), curve([(b_mol2_X(c / 4), b_mol2_Y(f(c / 4))) for c in range(0, 161)], col, 3.5),
+          ring(b_mol2_X(b_mol2_ct), b_mol2_Y(b_mol2_THR), 4.5, INK, 1.5, col),
+          txt(b_mol2_X(b_mol2_ct), 340 + row * 20, 'Ct ≈ ' + str(b_mol2_ct).replace('.', ','), 'middle', 13, True, col),
+          line(110, 66 + n * 22, 134, 66 + n * 22, col, 4), txt(142, 71 + n * 22, name, 'start', 13, True)]
+b += [f'<path d="M{b_mol2_X(20)} 286 v-6 H{b_mol2_X(23.3)} v6" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+      line(b_mol2_X(21.65), 280, b_mol2_X(16), 216, INK, 1.2), txt(b_mol2_X(16) - 4, 198, '≈ 3,3 Zyklen = Faktor 10', 'end', 13, True), txt(b_mol2_X(16) - 4, 215, 'bei idealer Verdopplung', 'end', 13),
+      txt(b_mol2_X(40), 50, 'Plateau: Primer und', 'end', 13, True), txt(b_mol2_X(40), 68, 'Nukleotide knapp', 'end', 13, True)]
+save('b-pcr-ct-kurven', 680, 380, b)
+
+# b-str-vaterschaft: STR gel, child has one maternal band (140) and one paternal band (152) found only in man B
+b_mol2_LANES = [('Marker', [130, 140, 150, 160]), ('Mutter', [140, 148]), ('Kind', [140, 152]), ('Mann A', [144, 160]), ('Mann B', [152, 156]), ('Mann C', [136, 148])]
+b_mol2_PINK, b_mol2_PAT = '#e64980', '#1c7ed6'
+b_mol2_LX = lambda i: 160 + i * 66; b_mol2_BY = lambda L: 116 + (160 - L) * 6.4
+b = [rect(124, 72, 400, 260, '#f1f3f5', INK, 2, 8)]
+for i, (name, b_mol2_bands) in enumerate(b_mol2_LANES):
+    b += [txt(b_mol2_LX(i), 60, name, 'middle', 14, True), rect(b_mol2_LX(i) - 22, 80, 44, 10, '#495057', 'none', 0, 2)]
+    for L in b_mol2_bands:
+        col = b_mol2_PINK if (L == 140 and name in ('Mutter', 'Kind')) else b_mol2_PAT if (L == 152 and name in ('Kind', 'Mann B')) else '#868e96' if name == 'Marker' else '#343a40'
+        b.append(rect(b_mol2_LX(i) - 22, b_mol2_BY(L) - 4, 44, 8, col, 'none', 0, 2))
+for L in (130, 140, 150, 160): b.append(txt(116, b_mol2_BY(L) + 5, f'{L} bp', 'end', 13))
+b += [line(b_mol2_LX(2) + 24, b_mol2_BY(152), b_mol2_LX(4) - 24, b_mol2_BY(152), b_mol2_PAT, 1.8, '5 4'), line(b_mol2_LX(1) + 24, b_mol2_BY(140), b_mol2_LX(2) - 24, b_mol2_BY(140), b_mol2_PINK, 1.8, '5 4'),
+      txt(116, 90, 'Taschen', 'end', 13, True), txt(544, 92, '−', 'middle', 22, True), txt(544, 330, '+', 'middle', 22, True),
+      b_mol2_arr(544, 104, 544, 306, INK, 2.2),
+      f'<text x="570" y="205" text-anchor="middle" font-size="13" font-weight="800" transform="rotate(90 570 205)">Wanderrichtung</text>']
+b += [txt(b_mol2_LX(3), 360, '✗', 'middle', 22, True, b_mol2_RED), txt(b_mol2_LX(4), 360, '✓', 'middle', 22, True, b_mol2_GRN), txt(b_mol2_LX(5), 360, '✗', 'middle', 22, True, b_mol2_RED),
+      rect(24, 376, 14, 10, b_mol2_PINK, 'none', 0, 2), txt(44, 386, 'von der Mutter', 'start', 13),
+      rect(160, 376, 14, 10, b_mol2_PAT, 'none', 0, 2), txt(180, 386, 'vom Vater', 'start', 13),
+      txt(616, 386, '✗ an diesem Ort ausgeschlossen', 'end', 13, True, b_mol2_RED), txt(616, 410, '✓ möglich', 'end', 13, True, b_mol2_GRN),
+      txt(24, 410, 'Länge = 100 bp + 4 bp × Wiederholungen', 'start', 13)]
+save('b-str-vaterschaft', 640, 420, b)
+
+# Biologie, tech
+# ---------------------------------------------------------------- Biology figures, group tech (BT2, BT3, BV1, BV2)
+b_tech_RNA, b_tech_DNA, b_tech_DNA2, b_tech_GRY = '#e03131', '#1c7ed6', '#2f9e44', '#868e96'
+def b_tech_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Straight arrow in any colour, head at (x2, y2)."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, round(x2 - 0.6*head*math.cos(ang), 1), round(y2 - 0.6*head*math.sin(ang), 1), col, w, dash)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def b_tech_rot(x, y, text, size=14, bold=True, fill=INK):
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" fill="{fill}"{" font-weight=\"800\"" if bold else ""} transform="rotate(-90 {x} {y})">{text}</text>'
+def b_tech_rand(seed):
+    """Small deterministic pseudo-random generator (no import): returns a function giving floats in [0, 1)."""
+    st = [seed]
+    def nxt():
+        st[0] = (st[0] * 1103515245 + 12345) % 2147483648
+        return st[0] / 2147483648
+    return nxt
+def b_tech_ends(x0, x1, y, left, right, col=INK):
+    """5′/3′ labels at both ends of a horizontal strand from x0 to x1."""
+    return txt(x0 - 8, y + 5, left, 'end', 14, True, col) + txt(x1 + 8, y + 5, right, 'start', 14, True, col)
+
+# b-cdna-herstellung: mRNA with poly-A tail, oligo-dT primer + reverse transcriptase, RNA-DNA hybrid with RNA degraded, double-stranded cDNA
+def b_tech_cdna():
+    X0, XA, X1 = 90, 410, 520                                   # strand start, start of the poly-A tail, strand end
+    def wavy(y):
+        pts = [(x, y + 4 * math.sin((x - X0) / 14)) for x in range(X0, XA + 1, 2)]
+        return curve(pts + [(X1, y)], b_tech_RNA, 4)
+    def letters(x0, x1, y, ch, col):
+        n = 6; return ''.join(txt(x0 + (k + .5) * (x1 - x0) / n, y, ch, 'middle', 13, True, col) for k in range(n))
+    def blob(x, y, t, rx=24):
+        return f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="14" fill="#adb5bd" stroke="{INK}" stroke-width="2"/>' + txt(x, y + 5, t, 'middle', 13, True)
+    def head(n, y, t):
+        return badge(30, y - 5, str(n)) + txt(52, y, t, 'start', 15, True)
+    b = []
+    # 1 mRNA
+    y = 70
+    b += [head(1, 34, 'mRNA'), wavy(y), letters(XA, X1, y - 9, 'A', b_tech_RNA), b_tech_ends(X0, X1, y, '5′', '3′', b_tech_RNA)]
+    # 2 primer binds, RT extends its 3' end to the left
+    y = 158
+    b += [head(2, 120, 'Oligo-dT-Primer bindet an den Poly-A-Schwanz'), wavy(y), letters(XA, X1, y - 9, 'A', b_tech_RNA),
+          txt(X0 - 8, y + 5, '5′', 'end', 14, True, b_tech_RNA), txt(X1 + 8, y + 5, '3′', 'start', 14, True, b_tech_RNA),
+          line(XA, y + 24, X1, y + 24, b_tech_DNA, 4), letters(XA, X1, y + 44, 'T', b_tech_DNA),
+          txt(X1 + 8, y + 29, '5′', 'start', 14, True, b_tech_DNA), blob(XA - 18, y + 24, 'RT'), txt(XA - 48, y + 29, '3′', 'end', 14, True, b_tech_DNA),
+          b_tech_arr(XA - 74, y + 24, XA - 170, y + 24, INK, 2.5), txt(XA - 122, y + 48, 'RT verlängert nach links', 'middle', 13),
+          txt(X1 + 30, y + 29, 'Primer', 'start', 13, False, b_tech_DNA)]
+    # 3 RNA-DNA hybrid, RNA degraded
+    y = 278
+    sx = 240
+    b += [head(3, 246, 'RNA-DNA-Hybrid'), line(X0, y, X1, y, b_tech_RNA, 4, '9 6'), line(X0, y + 22, X1, y + 22, b_tech_DNA, 4),
+          b_tech_ends(X0, X1, y, '5′', '3′', b_tech_RNA), b_tech_ends(X0, X1, y + 22, '3′', '5′', b_tech_DNA),
+          ring(sx - 6, y - 16, 5, INK, 2), ring(sx + 6, y - 16, 5, INK, 2), line(sx - 4, y - 11, sx + 8, y + 6, INK, 2), line(sx + 4, y - 11, sx - 8, y + 6, INK, 2),
+          txt(sx + 20, y - 10, 'RNA wird abgebaut', 'start', 13, True, b_tech_RNA), txt(X1 + 30, y + 27, '1. DNA-Strang', 'start', 13, False, b_tech_DNA)]
+    # 4 double-stranded cDNA: second strand 5' left -> 3' right, polymerase at its growing 3' end
+    y = 382
+    b += [head(4, 350, 'doppelsträngige cDNA'), line(X0, y, X1 - 40, y, b_tech_DNA2, 4), line(X0, y + 22, X1, y + 22, b_tech_DNA, 4),
+          txt(X0 - 8, y + 5, '5′', 'end', 14, True, b_tech_DNA2), b_tech_ends(X0, X1, y + 22, '3′', '5′', b_tech_DNA),
+          blob(X1 - 40, y, 'Pol', 22), b_tech_arr(X1 - 14, y - 2, X1 + 22, y - 2, INK, 2.2, 9),
+          txt(X1 + 30, y + 5, 'DNA-Polymerase', 'start', 13), txt(X1 - 40, y - 22, '3′', 'middle', 14, True, b_tech_DNA2)]
+    b.append(txt(X1 + 30, y + 27, '(T statt U)', 'start', 13, False, b_tech_GRY))
+    save('b-cdna-herstellung', 680, 420, b)
+b_tech_cdna()
+
+# b-gen-vs-cdna: gene with promoter, exons and introns -> spliced mRNA (exons only, cap, poly-A) -> cDNA (exons only)
+def b_tech_genvs():
+    EX, IN, PR = '#4dabf7', ORA, '#adb5bd'
+    xs = [(108, 168), (288, 348), (468, 528)]            # exon positions in the gene
+    def exon(x, y, w, h, n, stroke=INK):
+        return rect(x, y, w, h, EX, stroke, 2, 4) + txt(x + w / 2, y + h / 2 + 5, f'Exon {n}', 'middle', 13, True)
+    b = [txt(30, 30, 'Gen (genomische DNA)', 'start', 15, True)]
+    y = 56
+    b += [rect(22, y, 82, 28, PR, INK, 2, 4), txt(63, y + 19, 'Promotor', 'middle', 13, True)]
+    for k, (a, e) in enumerate(xs):
+        b.append(exon(a, y, e - a, 28, k + 1))
+        if k < 2:
+            b += [line(e, y + 14, xs[k + 1][0], y + 14, IN, 6), txt((e + xs[k + 1][0]) / 2, y - 4, 'Intron', 'middle', 13, True, IN)]
+    b += [txt(548, y + 10, 'abgelesen:', 'start', 13), txt(548, y + 28, '9000 bp', 'start', 13, True)]
+    b += [arrow(220, 92, 220, 128), txt(234, 115, 'Transkription + Spleißen', 'start', 13, True)]
+    # mature mRNA: exons joined, cap left, poly-A right
+    y = 160
+    b += [txt(30, 154, 'reife mRNA', 'start', 15, True, b_tech_RNA), ring(98, y + 14, 7, b_tech_RNA, 2, b_tech_RNA)]
+    for k in range(3):
+        b.append(exon(108 + 60 * k, y, 60, 28, k + 1, b_tech_RNA))
+    b += [txt(292, y + 19, 'AAAA', 'start', 13, True, b_tech_RNA), txt(548, y + 10, '1500 Basen', 'start', 13, True), txt(548, y + 28, '+ Poly-A', 'start', 13)]
+    b += [arrow(220, 196, 220, 232), txt(234, 219, 'reverse Transkriptase (+ 2. Strang)', 'start', 13, True)]
+    # cDNA: two strands
+    y = 262
+    b += [txt(30, 256, 'cDNA', 'start', 15, True, b_tech_DNA)]
+    for k in range(3):
+        b.append(exon(108 + 60 * k, y, 60, 18, k + 1, b_tech_DNA))
+        b.append(rect(108 + 60 * k, y + 20, 60, 14, '#a5d8ff', b_tech_DNA, 2, 3))
+    b += [txt(292, y + 14, 'AAAA', 'start', 13, True, b_tech_DNA), txt(292, y + 33, 'TTTT', 'start', 13, True, b_tech_DNA),
+          txt(548, y + 14, '1500 bp', 'start', 13, True), txt(548, y + 32, '+ Poly-A', 'start', 13),
+          txt(30, 326, 'Kein Promotor, keine Introns: nur die Exons in derselben Reihenfolge, dazu Poly-A', 'start', 13),
+          txt(30, 346, '(nicht maßstabsgetreu)', 'start', 13, False, b_tech_GRY)]
+    save('b-gen-vs-cdna', 680, 360, b)
+b_tech_genvs()
+
+# b-rt-qpcr-kurven: two sigmoid amplification curves crossing the threshold at cycles 22 and 25, flat -RT control
+def b_tech_qpcr():
+    X = lambda c: 90 + c * 12.5
+    Y = lambda f: 320 - f * 250
+    s = 2.2
+    F = lambda c, ct: 1 / (1 + math.exp(-(c - ct - s * math.log(4)) / s))      # crosses 0.2 exactly at c = ct
+    b = [axes(90, 320, 590, 40, 'Zyklus', 'Signal (Fluoreszenz)', 30)]
+    for c in range(0, 41, 5):
+        b += [line(X(c), 320, X(c), 326, INK, 2), txt(X(c), 342, str(c), 'middle', 13)]
+    b += [line(90, Y(.2), 600, Y(.2), INK, 2, '8 5'), txt(600, Y(.2) - 8, 'Schwelle', 'end', 13, True)]
+    b += [line(X(22), Y(.2), X(22), 320, b_tech_DNA, 2, '3 4'), line(X(25), Y(.2), X(25), 320, ORA, 2, '3 4')]
+    b += [curve([(X(c / 4), Y(.012)) for c in range(0, 161)], '#adb5bd', 3), txt(590, Y(.012) - 10, 'Kontrolle ohne RT', 'end', 13, True, b_tech_GRY)]
+    for ct, col, name in ((22, b_tech_DNA, 'Probe A'), (25, ORA, 'Probe B')):
+        b.append(curve([(X(c / 4), Y(F(c / 4, ct) * .96 + .012)) for c in range(0, 161)], col, 4))
+    cA = 22 + s * math.log(4) + s * math.log(.6 / .4)       # cycle where A reaches 0.6
+    b += [txt(X(cA) - 10, Y(.6) + 4, 'Probe A', 'end', 14, True, b_tech_DNA), txt(X(cA + 3) + 10, Y(.6) + 4, 'Probe B', 'start', 14, True, ORA),
+          txt(X(22) - 8, Y(.2) - 8, 'Ct = 22', 'end', 13, True, b_tech_DNA), txt(X(25) + 8, Y(.2) + 20, 'Ct = 25', 'start', 13, True, ORA),
+          txt(110, 70, 'A ist 3 Zyklen früher über der Schwelle:', 'start', 13), txt(110, 90, '2³ = 8-mal so viel RNA am Anfang', 'start', 13, True),
+          txt(110, 110, '(ideale Verdopplung, vergleichbare Proben)', 'start', 13, False, '#495057')]
+    save('b-rt-qpcr-kurven', 640, 380, b)
+b_tech_qpcr()
+
+# b-restriktionsschnitt: EcoRI cuts G^AATTC on both strands -> 5' overhangs AATT; a foreign EcoRI end pairs, ligase seals the two nicks
+def b_tech_ecori():
+    D = 22                                                   # letter spacing
+    TOP = 'ACGAATTCTG'; BOT = 'TGCTTAAGAC'                   # top 5'->3', bottom 3'->5' (complementary)
+    GTOP = {3: 'A', 4: 'A', 5: 'T', 6: 'T', 7: 'C', 8: 'G', 9: 'T'}; GBOT = {7: 'G', 8: 'C', 9: 'A'}
+    OH = '#ffd8a8'
+    def L(x, y, ch): return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="17" font-weight="800" font-family="DejaVu Sans Mono, monospace">{ch}</text>'
+    def strand(x0, y, cols, seq, col, oh=()):
+        """Letters of one strand at columns cols (x = x0 + col * D), backbone line above (top) or below (bottom)."""
+        s = ''.join(rect(x0 + c * D - 10, y - 17, 20, 23, OH, 'none', 0, 3) for c in cols if c in oh)
+        return s + ''.join(L(x0 + c * D, y, seq[c]) for c in cols)
+    def bb(x0, y, c0, c1, col): return line(x0 + c0 * D - 10, y, x0 + c1 * D + 10, y, col, 4)
+    def pairs(x0, yt, cols, dash=''): return ''.join(line(x0 + c * D, yt + 6, x0 + c * D, yt + 18, '#adb5bd', 2, dash) for c in cols)
+    def head(n, y, t): return badge(30, y - 5, str(n)) + txt(52, y, t, 'start', 15, True)
+    b = []
+    # 1 intact site with the staggered cut
+    x0, yt = 236, 78; yb = yt + 34
+    b += [head(1, 30, 'EcoRI erkennt GAATTC'), rect(x0 + 2 * D - 12, yt - 22, 6 * D + 2, 62, '#fff3bf', '#f08c00', 2, 6),
+          bb(x0, yt - 22, 0, 9, b_tech_DNA), bb(x0, yb + 8, 0, 9, b_tech_DNA), pairs(x0, yt, range(10)),
+          strand(x0, yt, range(10), TOP, b_tech_DNA), strand(x0, yb, range(10), BOT, b_tech_DNA),
+          b_tech_ends(x0 - 12, x0 + 9 * D + 12, yt - 5, '5′', '3′'), b_tech_ends(x0 - 12, x0 + 9 * D + 12, yb - 5, '3′', '5′'),
+          f'<path d="M{x0 + 2.5 * D} {yt - 30} V{yt + 12} H{x0 + 6.5 * D} V{yb + 16}" fill="none" stroke="{b_tech_RNA}" stroke-width="2.5" stroke-dasharray="6 4"/>',
+          txt(x0 + 2.5 * D, yt - 36, 'Schnitt', 'middle', 13, True, b_tech_RNA), txt(x0 + 6.5 * D, yb + 36, 'Schnitt', 'middle', 13, True, b_tech_RNA),
+          txt(498, yt + 2, 'beide Stränge 5′→3′', 'start', 13), txt(498, yt + 20, 'gelesen: GAATTC', 'start', 13)]
+    # 2 pieces with 5' overhangs AATT, and a foreign (green) DNA with the same end
+    yt = 200; yb = yt + 34
+    xl, xr, xg = 60, 262 - 3 * D, 470 - 3 * D
+    b += [head(2, 154, 'Klebrige Enden: Überhang AATT'),
+          bb(xl, yt - 22, 0, 2, b_tech_DNA), bb(xl, yb + 8, 0, 6, b_tech_DNA), pairs(xl, yt, range(3)),
+          strand(xl, yt, range(3), TOP, b_tech_DNA), strand(xl, yb, range(7), BOT, b_tech_DNA, range(3, 7)),
+          bb(xr, yt - 22, 3, 9, b_tech_DNA), bb(xr, yb + 8, 7, 9, b_tech_DNA), pairs(xr, yt, range(7, 10)),
+          strand(xr, yt, range(3, 10), TOP, b_tech_DNA, range(3, 7)), strand(xr, yb, range(7, 10), BOT, b_tech_DNA),
+          bb(xg, yt - 22, 3, 9, b_tech_DNA2), bb(xg, yb + 8, 7, 9, b_tech_DNA2), pairs(xg, yt, range(7, 10)),
+          strand(xg, yt, range(3, 10), ''.join(GTOP.get(c, ' ') for c in range(10)), b_tech_DNA2, range(3, 7)),
+          strand(xg, yb, range(7, 10), ''.join(GBOT.get(c, ' ') for c in range(10)), b_tech_DNA2),
+          txt(xl - 20, yt - 1, '5′', 'end', 14, True), txt(xl - 20, yb - 1, '3′', 'end', 14, True),
+          txt(xg + 9 * D + 20, yt - 1, '3′', 'start', 14, True), txt(xg + 9 * D + 20, yb - 1, '5′', 'start', 14, True),
+          txt(xl + 6 * D + 14, yb - 1, '5′', 'start', 13, True, ORA), txt(xr + 3 * D - 14, yt - 1, '5′', 'end', 13, True, ORA),
+          txt(xg + 3 * D - 14, yt - 1, '5′', 'end', 13, True, ORA),
+          txt((xl + xr + 9 * D) / 2, yb + 34, 'Blau: die beiden Teile der geschnittenen DNA', 'middle', 13, False, b_tech_DNA),
+          txt(xg + 6 * D, yb + 34, 'Grün: fremde DNA, auch mit EcoRI', 'middle', 13, False, b_tech_DNA2)]
+    # 3 blue left piece + green piece paired; two nicks closed by ligase
+    x0, yt = 330, 334; yb = yt + 34
+    b += [head(3, 290, 'Basenpaarung, dann Ligase'),
+          bb(x0, yt - 22, 0, 2, b_tech_DNA), line(x0 + 3 * D - 8, yt - 22, x0 + 9 * D + 10, yt - 22, b_tech_DNA2, 4),
+          line(x0 - 10, yb + 8, x0 + 6 * D + 8, yb + 8, b_tech_DNA, 4), bb(x0, yb + 8, 7, 9, b_tech_DNA2),
+          pairs(x0, yt, (0, 1, 2, 7, 8, 9)), pairs(x0, yt, range(3, 7), '2 3'),
+          strand(x0, yt, range(3), TOP, b_tech_DNA), strand(x0, yt, range(3, 10), ''.join(GTOP.get(c, ' ') for c in range(10)), b_tech_DNA2, range(3, 7)),
+          strand(x0, yb, range(7), BOT, b_tech_DNA, range(3, 7)), strand(x0, yb, range(7, 10), ''.join(GBOT.get(c, ' ') for c in range(10)), b_tech_DNA2),
+          b_tech_ends(x0 - 12, x0 + 9 * D + 12, yt - 5, '5′', '3′'), b_tech_ends(x0 - 12, x0 + 9 * D + 12, yb - 5, '3′', '5′'),
+          b_tech_arr(x0 + 2.5 * D - 26, yt - 46, x0 + 2.5 * D - 3, yt - 26, b_tech_RNA, 2.2, 9),
+          b_tech_arr(x0 + 6.5 * D + 30, yb + 30, x0 + 6.5 * D + 3, yb + 12, b_tech_RNA, 2.2, 9),
+          txt(52, yt - 4, 'Die Ligase schließt die', 'start', 13, True), txt(52, yt + 16, 'zwei Lücken im Rückgrat', 'start', 13, True), txt(52, yt + 36, '(rote Pfeile).', 'start', 13)]
+    save('b-restriktionsschnitt', 680, 400, b)
+b_tech_ecori()
+
+# b-insertionsinaktivierung: empty plasmid (ampR + tetR) vs. recombinant (gene inside tetR); replica plating ampicillin -> tetracycline
+def b_tech_insert():
+    AMP, TET, GEN = b_tech_DNA, b_tech_DNA2, b_tech_RNA
+    def arc(cx, cy, r, a0, a1, col, w=10):
+        p0 = (cx + r * math.cos(math.radians(a0)), cy + r * math.sin(math.radians(a0)))
+        p1 = (cx + r * math.cos(math.radians(a1)), cy + r * math.sin(math.radians(a1)))
+        return f'<path d="M{p0[0]:.1f} {p0[1]:.1f} A{r} {r} 0 {1 if a1 - a0 > 180 else 0} 1 {p1[0]:.1f} {p1[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+    def plas(cx, cy, rec):
+        s = ring(cx, cy, 46, '#ced4da', 10) + arc(cx, cy, 46, 110, 200, AMP) + txt(cx - 62, cy + 46, 'ampR', 'end', 14, True, AMP)
+        if rec:
+            s += arc(cx, cy, 46, -60, -30, TET) + arc(cx, cy, 46, 0, 30, TET) + arc(cx, cy, 46, -30, 0, GEN, 14)
+            s += txt(cx + 64, cy + 5, 'Gen', 'start', 14, True, GEN)
+            s += txt(cx + 50, cy - 50, 'tetR', 'start', 14, True, TET) + line(cx + 48, cy - 55, cx + 84, cy - 55, INK, 2.5)
+            s += txt(cx + 50, cy - 32, 'zerstört', 'start', 14, False, GEN)
+        else:
+            s += arc(cx, cy, 46, -60, 30, TET) + txt(cx + 60, cy - 30, 'tetR', 'start', 14, True, TET)
+        return s
+    b = [plas(120, 110, False), txt(120, 190, 'leeres Plasmid', 'middle', 14, True),
+         plas(120, 290, True), txt(120, 370, 'rekombinantes Plasmid', 'middle', 14, True)]
+    pos = [(-34, -46), (20, -46), (46, 0), (14, 42), (-30, 34), (-46, -2)]      # colony positions 1 to 6
+    grows = {2, 5}                                                               # empty plasmid: grows on tetracycline
+    for cx, name, tet in ((400, 'Ampicillin', False), (616, 'Tetracyclin', True)):
+        b += [ring(cx, 190, 86, INK, 3, '#fff9db'), ring(cx, 190, 80, '#adb5bd', 1.5), txt(cx, 88, name, 'middle', 15, True)]
+        for k, (dx, dy) in enumerate(pos):
+            n = k + 1
+            if tet and n not in grows:
+                b.append(ring(cx + dx, 190 + dy, 13, '#adb5bd', 2, 'none', '4 3'))
+                b.append(txt(cx + dx, 190 + dy + 5, str(n), 'middle', 14, False, '#adb5bd'))
+            else:
+                b += [ring(cx + dx, 190 + dy, 13, INK, 2, '#e9d8a6'), txt(cx + dx, 190 + dy + 5, str(n), 'middle', 14, True)]
+            if not tet and n not in grows:
+                b.append(ring(cx + dx, 190 + dy, 19, GEN, 2.5))
+    b += [b_tech_arr(490, 190, 526, 190, INK, 2.5), rect(494, 140, 28, 18, '#ced4da', INK, 2, 3), line(508, 140, 508, 124, INK, 4),
+          txt(508, 116, 'Stempel', 'middle', 14, True),
+          txt(400, 300, 'rot umkreist: rekombinant,', 'middle', 14, True, GEN), txt(400, 318, 'hier abnehmen', 'middle', 14, True, GEN),
+          txt(616, 300, 'wachsen nur 2 und 5:', 'middle', 14), txt(616, 318, 'leeres Plasmid', 'middle', 14),
+          txt(490, 362, 'Zellen ohne Plasmid wachsen auf keiner der beiden Platten.', 'middle', 14, False, b_tech_GRY)]
+    save('b-insertionsinaktivierung', 720, 400, b)
+b_tech_insert()
+
+# b-gelelektrophorese: wells at the minus pole, DNA runs to plus; size ladder (log spacing), two sample lanes
+def b_tech_gel():
+    Y = lambda s: 120 + (math.log10(5000) - math.log10(s)) * 240
+    BAND = '#1c3d7a'
+    lanes = [(230, 'Standard'), (320, 'Beispiel 1'), (410, 'Beispiel 2')]
+    b = [txt(320, 28, '− (Minuspol)', 'middle', 15, True), rect(180, 66, 280, 334, '#e9ecef', INK, 2.5, 6), txt(320, 428, '+ (Pluspol)', 'middle', 15, True)]
+    for x, name in lanes:
+        b += [txt(x, 56, name, 'middle', 13, True), rect(x - 24, 76, 48, 10, INK, INK, 0, 2)]
+    def band(x, s, h=6): return rect(x - 22, Y(s) - h / 2, 44, h, BAND, 'none', 0, 2)
+    for s in (5000, 3000, 2000, 1500, 1000, 500):
+        b += [band(230, s), txt(170, Y(s) + 5, f'{s} bp', 'end', 13)]
+    b += [band(320, 2000), band(320, 1800), band(320, 1200), band(410, 3000), band(410, 2500, 10)]
+    b += [line(434, Y(2500), 470, Y(2500), INK, 1.4), txt(476, Y(2500) + 5, '2 Stücke', 'start', 13, True),
+          b_tech_arr(60, 110, 60, 370, INK, 2.5), b_tech_rot(40, 240, 'Laufrichtung der DNA', 13),
+          txt(476, 370, 'klein =', 'start', 13, True), txt(476, 388, 'weit', 'start', 13, True)]
+    save('b-gelelektrophorese', 560, 440, b)
+b_tech_gel()
+
+# b-natuerliche-selektion: before (few resistant), during antibiotic (sensitive die), after (resistant multiplied)
+def b_tech_selection():
+    GR, RD = '#adb5bd', b_tech_RNA
+    def rod(x, y, a, col, dead=False):
+        s = f'<rect x="{x - 9}" y="{y - 4.5}" width="18" height="9" rx="4.5" fill="{col}" stroke="{INK}" stroke-width="1.2" transform="rotate({a:.0f} {x:.1f} {y:.1f})"{" opacity=\".35\"" if dead else ""}/>'
+        if dead: s += line(x - 6, y - 6, x + 6, y + 6, INK, 1.5) + line(x - 6, y + 6, x + 6, y - 6, INK, 1.5)
+        return s
+    def spots(x0, n, seed):
+        """n rods at random spots, at least 21 px apart (rods are 18 px long, so they never touch)."""
+        r = b_tech_rand(seed); pts = []
+        for _ in range(20000):
+            if len(pts) == n: break
+            x, y = x0 + 13 + r() * 124, 67 + r() * 150
+            if all((x - px) ** 2 + (y - py) ** 2 >= 21 ** 2 for px, py, _a in pts): pts.append((x, y, r() * 180))
+        return pts
+    panels = [(20, 'vorher'), (275, 'während'), (530, 'danach')]
+    b = []
+    for x0, t in panels:
+        b += [rect(x0, 54, 150, 176, '#f8f9fa', INK, 2, 14), txt(x0 + 75, 40, t, 'middle', 15, True)]
+    red1 = {7, 26}
+    for k, (x, y, a) in enumerate(spots(20, 32, 7)):
+        b.append(rod(x, y, a, RD if k in red1 else GR))
+    for k, (x, y, a) in enumerate(spots(275, 32, 7)):
+        b.append(rod(x, y, a, RD) if k in red1 else rod(x, y, a, GR, True))
+    for k, (x, y, a) in enumerate(spots(530, 26, 11)):
+        b.append(rod(x, y, a, GR if k == 13 else RD))
+    b += [b_tech_arr(178, 150, 267, 150, INK, 2.5), b_tech_arr(433, 150, 522, 150, INK, 2.5),
+          rect(208, 112, 28, 12, '#ffffff', INK, 1.5, 6), f'<path d="M222 112 h8 a6 6 0 0 1 0 12 h-8 z" fill="{ORA}" stroke="{INK}" stroke-width="1.5"/>',
+          txt(222, 140, 'Antibiotikum', 'middle', 13, True), txt(477, 140, 'Vermehrung', 'middle', 13, True),
+          txt(95, 252, 'zufällige Mutation:', 'middle', 13), txt(95, 270, 'wenige resistent', 'middle', 13),
+          txt(350, 252, 'empfindliche', 'middle', 13), txt(350, 270, 'sterben', 'middle', 13),
+          txt(605, 252, 'Anteil resistenter', 'middle', 13), txt(605, 270, 'Bakterien gestiegen', 'middle', 13),
+          rod(250, 302, 0, GR), txt(266, 307, 'empfindlich', 'start', 13), rod(390, 302, 0, RD), txt(406, 307, 'resistent', 'start', 13)]
+    save('b-natuerliche-selektion', 700, 320, b)
+b_tech_selection()
+
+# b-selektionsformen: directional, stabilizing, disruptive selection on a bell-shaped trait distribution
+def b_tech_forms():
+    G = lambda x, m, sd: math.exp(-((x - m) / sd) ** 2 / 2)
+    BL, GR, RD = b_tech_DNA, '#adb5bd', b_tech_RNA
+    after = [lambda x: G(x, .65, .14), lambda x: 1.5 * G(x, .5, .09), lambda x: .8 * G(x, .24, .1) + .8 * G(x, .76, .1)]
+    bad = [(.25,), (.2, .8), (.5,)]
+    titles = ['gerichtet', 'stabilisierend', 'aufspaltend']
+    b = []
+    for k in range(3):
+        x0 = 60 + k * 245; W, H = 190, 100; y0 = 220
+        X = lambda u: x0 + u * W; Y = lambda v: y0 - v * H
+        b += [b_tech_arr(x0, y0, x0 + W + 14, y0, INK, 2), b_tech_arr(x0, y0, x0, y0 - 168, INK, 2),
+              txt(x0 + W / 2, 40, titles[k], 'middle', 16, True), txt(x0 + W / 2, y0 + 24, 'Merkmal (z. B. Größe)', 'middle', 13),
+              b_tech_rot(x0 - 14, y0 - 80, 'Häufigkeit', 14, False),
+              curve([(X(i / 100), Y(G(i / 100, .5, .14))) for i in range(101)], GR, 3.5),
+              curve([(X(i / 100), Y(after[k](i / 100))) for i in range(101)], BL, 3.5)]
+        for u in bad[k]:
+            yy = Y(G(u, .5, .14))
+            b.append(b_tech_arr(X(u), yy - 34, X(u), yy - 8, RD, 2.5, 9))
+    b += [line(200, 282, 230, 282, GR, 3.5), txt(238, 287, 'vorher', 'start', 14), line(320, 282, 350, 282, BL, 3.5), txt(358, 287, 'nachher', 'start', 14),
+          b_tech_arr(460, 272, 460, 292, RD, 2.5, 9), txt(472, 287, 'benachteiligt', 'start', 14)]
+    save('b-selektionsformen', 760, 300, b)
+b_tech_forms()
+
+# b-gendrift-flaschenhals: bottle with 4 allele colours, 4 random survivors in the neck (no yellow), regrown population without yellow
+def b_tech_bottle():
+    C = {'r': '#e03131', 'b': '#1c7ed6', 'g': '#2f9e44', 'y': '#fcc419'}
+    def fill(cx, cy, colours, seed):
+        r = b_tech_rand(seed); pts = []
+        for i in range(-5, 6):
+            for j in range(-5, 6):
+                x = cx + i * 23 + (j % 2) * 11.5; y = cy + j * 20
+                if (x - cx) ** 2 + (y - cy) ** 2 < 92 ** 2: pts.append((x, y))
+        pts.sort(key=lambda p: (p[0] - cx) ** 2 + (p[1] - cy) ** 2)
+        pts = pts[:len(colours)]
+        order = sorted(range(len(colours)), key=lambda k: r())
+        return ''.join(ring(pts[i][0], pts[i][1], 9, INK, 1.2, C[colours[order[i]]]) for i in range(len(colours)))
+    b = [f'<path d="M255.8 150 L384.2 150 A110 110 0 1 1 384.2 210 L255.8 210 A110 110 0 1 1 255.8 150 Z" fill="#f1f3f5" stroke="{INK}" stroke-width="3"/>',
+         fill(150, 180, 'r' * 10 + 'b' * 10 + 'g' * 10 + 'y' * 10, 3),
+         ''.join(ring(x, 180, 9, INK, 1.2, C[c]) for x, c in zip((278, 306, 334, 362), 'bgbr')),
+         fill(490, 180, 'b' * 22 + 'g' * 10 + 'r' * 8, 5),
+         txt(150, 46, 'Ausgangspopulation:', 'middle', 14, True), txt(150, 64, '4 Allele', 'middle', 14, True),
+         txt(320, 98, 'zufällig', 'middle', 14, True), txt(320, 116, 'überleben wenige', 'middle', 14, True),
+         txt(490, 46, 'neue Population:', 'middle', 14, True), txt(490, 64, 'gelb verloren, blau häufig', 'middle', 14, True),
+         b_tech_arr(270, 232, 370, 232, INK, 2.2, 9),
+         txt(320, 336, 'Zufall, nicht Anpassung', 'middle', 15, True, b_tech_RNA)]
+    save('b-gendrift-flaschenhals', 640, 360, b)
+b_tech_bottle()
+
+# b-endosymbiose: host takes up an aerobic bacterium (-> mitochondria); later such a cell takes up a cyanobacterium (-> chloroplasts)
+def b_tech_endo():
+    HOST, MIT, CHL = '#fff3bf', '#d0bfff', '#b2f2bb'
+    def host(cx, cy, r=60):
+        return ring(cx, cy, r, INK, 3, HOST) + ring(cx - 18, cy - 14, 18, INK, 2, '#e5dbff', '5 3')
+    def dnaring(x, y, col): return ring(x, y, 4, col, 1.8)
+    def bact(x, y, fill, col, rot=0, inner=None, outer=False, s=1.0):
+        """Bacterium or organelle (20 x 11 base half-axes, scaled by s); outer = second (host-derived) membrane;
+        inner 'mit' = cristae zigzag, 'chl' = thylakoid lines; the DNA ring always lies inside the inner membrane."""
+        rx, ry = 20, 11
+        g = f'<g transform="translate({x} {y}) rotate({rot}) scale({s})">'
+        if outer: g += f'<ellipse rx="{rx + 4}" ry="{ry + 4}" fill="none" stroke="{INK}" stroke-width="1.6"/>'
+        g += f'<ellipse rx="{rx}" ry="{ry}" fill="{fill}" stroke="{col}" stroke-width="2"/>'
+        if inner == 'mit': g += f'<path d="M{-rx + 4} 0 l4 -6 l4 12 l4 -12 l4 12 l4 -12 l4 6" fill="none" stroke="{col}" stroke-width="1.6"/>'
+        if inner == 'chl': g += ''.join(f'<line x1="{-rx + 7}" y1="{d}" x2="{rx - 13}" y2="{d}" stroke="{col}" stroke-width="2"/>' for d in (-4, 0, 4))
+        g += f'<circle cx="{13 if inner else 14}" cy="{-3 if inner else 0}" r="3" fill="none" stroke="{col}" stroke-width="1.6"/></g>'
+        return g
+    S = 0.85                                   # organelles inside a host: small enough to leave cytoplasm around them
+    PU, GN = PUR, b_tech_DNA2
+    b = []
+    # row 1
+    b += [host(80, 120), bact(184, 120, MIT, PU), txt(80, 206, 'Wirtszelle', 'middle', 14, True), txt(184, 92, 'aerobes', 'middle', 14, True, PU), txt(184, 150, 'Bakterium', 'middle', 14, True, PU),
+          badge(26, 52, '1'),
+          b_tech_arr(212, 120, 242, 120), badge(250, 52, '2'),
+          host(310, 120), bact(332, 142, MIT, PU, 0, None, True, S), txt(310, 206, 'Aufnahme, nicht verdaut', 'middle', 14, True),
+          txt(310, 226, 'vor ca. 1,5–2 Mrd. Jahren', 'middle', 14, False, b_tech_GRY),
+          b_tech_arr(378, 120, 410, 120), badge(422, 52, '3'),
+          host(480, 120), bact(464, 146, MIT, PU, -40, 'mit', True, S), bact(511, 105, MIT, PU, 60, 'mit', True, S), bact(503, 148, MIT, PU, -40, 'mit', True, S),
+          txt(480, 206, 'Mitochondrien', 'middle', 14, True, PU),
+          b_tech_arr(548, 120, 590, 120), txt(600, 114, 'Tiere, Pilze:', 'start', 14, True), txt(600, 134, 'nur Mitochondrien', 'start', 14)]
+    # row 2
+    b += [b_tech_arr(470, 236, 390, 282), badge(284, 262, '4'),
+          host(340, 330), bact(359, 298, MIT, PU, 0, 'mit', True, S), bact(309, 354, MIT, PU, 30, 'mit', True, S), bact(456, 330, CHL, GN, 0, 'chl', False, 1.2),
+          txt(462, 366, 'Cyanobakterium', 'middle', 14, True, GN), txt(340, 412, 'später', 'middle', 14, False, b_tech_GRY),
+          b_tech_arr(490, 330, 532, 330), badge(540, 262, '5'),
+          host(600, 330), bact(619, 298, MIT, PU, 0, 'mit', True, S), bact(569, 354, MIT, PU, 30, 'mit', True, S),
+          bact(606, 352, CHL, GN, 60, 'chl', True, S), bact(638, 336, CHL, GN, -90, 'chl', True, S),
+          txt(600, 404, 'Chloroplasten', 'middle', 14, True, GN), txt(600, 422, '(Pflanzen, Algen)', 'middle', 13)]
+    # legend: one organelle enlarged
+    b += [txt(30, 284, 'jedes Organell:', 'start', 14, False, b_tech_GRY), bact(80, 340, MIT, PU, 0, 'mit', True, 1.7),
+          lab(86, 315, 140, 306, 'Doppelmembran'), line(90, 322, 134, 301, INK, 1.4), dots([(90, 322)], 3.2, INK),
+          lab(107, 335, 140, 356, 'eigene Ring-DNA')]
+    save('b-endosymbiose', 760, 440, b)
+b_tech_endo()
+
+# b-mitochondriale-vererbung: affected mother -> all children affected; affected son -> no child; affected daughter -> all children
+def b_tech_mtped():
+    K, H = 'krank', 'gesund'
+    b = [f'<path d="M281 80 H339 M310 80 V130 M130 130 H510 M130 130 V150 M330 130 V150 M510 130 V150" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+         f'<path d="M150 172 H189 M170 172 V232 M130 232 H210 M130 232 V250 M210 232 V250" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+         f'<path d="M351 172 H390 M370 172 V232 M330 232 H410 M330 232 V250 M410 232 V250" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+         person(260, 80, False, K), person(360, 80, True, H),
+         person(130, 172, True, K), person(210, 172, False, H), person(330, 172, False, K), person(410, 172, True, H), person(510, 172, True, K),
+         person(130, 272, True, H), person(210, 272, False, H), person(330, 272, True, K), person(410, 272, False, K),
+         txt(40, 86, 'I', 'middle', 16, True), txt(40, 178, 'II', 'middle', 16, True), txt(40, 278, 'III', 'middle', 16, True),
+         txt(40, 332, 'Mutter → mtDNA an alle Kinder', 'start', 14, True), txt(40, 354, 'Vater → an kein Kind', 'start', 14, True)]
+    def sm(x, y, mann, typ): return f'<g transform="translate({x} {y}) scale(.6) translate({-x} {-y})">{person(x, y, mann, typ)}</g>'
+    b += [sm(360, 340, True, K), sm(392, 340, False, K), txt(410, 345, 'betroffen', 'start', 14),
+          sm(500, 340, True, H), sm(532, 340, False, H), txt(550, 345, 'gesund', 'start', 14)]
+    save('b-mitochondriale-vererbung', 640, 400, b)
+b_tech_mtped()
+# ---- end Biologie ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')

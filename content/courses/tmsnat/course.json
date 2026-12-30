@@ -12,6 +12,7 @@
       "name": "Biologie",
       "icon": "🧬",
       "color": "#12a15f",
+      "figures": "required",
       "tips": [
         "DNA-Basenpaare: A–T mit zwei, G–C mit drei Wasserstoffbrücken.",
         "Mitose erhält den Chromosomensatz, Meiose halbiert ihn und mischt das Erbgut neu.",
