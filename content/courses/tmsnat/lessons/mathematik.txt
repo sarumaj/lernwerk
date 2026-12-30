@@ -878,6 +878,12 @@ T Bernoulli-Kette | n unabhängige Wiederholungen eines Versuchs mit zwei Ausgä
 + 2. Eine bestimmte Folge, etwa krank–gesund–gesund: ¼ · ¾ · ¾ = 9/64.
 + 3. Das kranke Kind kann das erste, zweite oder dritte sein: $\binom{3}{1} = 3$ Folgen.
 + 4. P = 3 · 9/64 = 27/64 ≈ 42 %.
++
++ **Beispiel 5 (mittel): Ohne Reihenfolge, mit Wiederholung.** Ein Sportler stellt sich für eine Woche 3 Riegel aus 4 Sorten zusammen; eine Sorte darf mehrfach vorkommen, die Reihenfolge ist egal. Wie viele Zusammenstellungen gibt es?
++ 1. Unten rechts in der Tafel: ohne Reihenfolge, mit Wiederholung, also $\binom{n+k-1}{k}$ mit n = 4 Sorten und k = 3 Riegeln.
++ 2. Grund: 3 Riegel und 3 Trennstriche zwischen den 4 Sorten bilden eine Reihe aus 6 Zeichen; man wählt, welche 3 davon Riegel sind: $\binom{6}{3} = 20$.
++ 3. Kontrolle durch Fälle: drei verschiedene Sorten $\binom{4}{3} = 4$; zwei gleiche und eine andere 4 · 3 = 12; dreimal dieselbe 4. Zusammen 4 + 12 + 4 = 20.
++ 4. Falsch wären 4³ = 64 (Reihenfolge mitgezählt) oder 64 : 3! ≈ 10,7 (durch k! teilen geht bei Wiederholungen nicht; das Ergebnis ist nicht einmal ganzzahlig).
 ! Merke: Gruppe ohne Wiederholung statt Rangliste: geordnet zählen und durch k! teilen, das ist $\binom{n}{k}$. Erst die zwei Fragen stellen: Zählt die Reihenfolge? Darf sich etwas wiederholen? „Mindestens eine“: alle minus keine.
 ? - Bei einer Gruppe mit Reihenfolge zählen (10 · 9 · 8 statt $\binom{10}{3}$) oder bei verschiedenen Ämtern ohne.
 + - „Mindestens eine Pflegekraft“ als „eine fest wählen, Rest beliebig“ zählen; Teams mit mehreren Pflegekräften werden dann mehrfach gezählt.
@@ -990,8 +996,8 @@ F Was unterscheidet P(krank ∣ positiv) von P(positiv ∣ krank)? | Der Nenner:
 #M4S
 Z Du kannst Mittelwert, gewichteten Mittelwert, Median und Modus bestimmen und begründen, welches Maß bei Ausreißern besser passt.
 Z Du kannst Spannweite, Quartile und Standardabweichung deuten und die 68-95-Regel der Normalverteilung anwenden.
-Z Du kannst aus einer Vierfeldertafel Sensitivität, Spezifität und Vorhersagewerte berechnen und Korrelation von Ursache unterscheiden.
-E Statistik fasst viele Messwerte in wenigen Zahlen zusammen: Wo liegt die Mitte, und wie stark streuen die Werte? Außerdem bewertet sie Tests: Wie oft erkennt ein Test eine Krankheit, wie oft schlägt er falsch an? Im TMS kommen diese Größen in Mathematik, in Diagrammen und in den quantitativen Problemen vor, meist mit kleinen, gut rechenbaren Zahlen.
+Z Du kannst Quartile und Boxplots lesen, eine kleine Standardabweichung von Hand berechnen und Korrelation von Ursache unterscheiden.
+E Statistik fasst viele Messwerte in wenigen Zahlen zusammen: Wo liegt die Mitte, und wie stark streuen die Werte? Hängen zwei Größen zusammen, und heißt das, dass die eine die andere verursacht? Im TMS kommen diese Größen in Mathematik, in Diagrammen und in den quantitativen Problemen vor, meist mit kleinen, gut rechenbaren Zahlen. Wie gut ein diagnostischer Test ist (Sensitivität, Spezifität, Vorhersagewerte), erklärt die Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“.
 = Lagemaße: Wo liegt die Mitte?
 P Der **Mittelwert** (das arithmetische Mittel) verteilt die Summe gleichmäßig: Summe aller Werte durch ihre Anzahl. Man kann ihn sich als Schwerpunkt vorstellen, an dem sich die Abweichungen nach oben und nach unten genau ausgleichen. Darum zieht ein einzelner extremer Wert, ein Ausreißer, den Mittelwert stark zu sich. Der **Median** ist dagegen der mittlere Wert der *sortierten* Reihe: Er teilt die Reihe in zwei gleich große Hälften: Mindestens die Hälfte der Werte ist kleiner oder gleich dem Median, mindestens die Hälfte größer oder gleich. Wie weit der größte Wert entfernt ist, spielt für ihn keine Rolle.
 - Mittelwert = Summe : Anzahl, und umgekehrt Summe = Mittelwert · Anzahl. Damit löst man „Wie groß war der fehlende Wert?“: fehlender Wert = neue Summe − alte Summe
@@ -1000,46 +1006,46 @@ P Der **Mittelwert** (das arithmetische Mittel) verteilt die Summe gleichmäßig
 - Gewichteter Mittelwert aus einer Häufigkeitstabelle: Summe von (Wert · Häufigkeit) durch die Gesamtzahl. Zwei Gruppen mit 10 Personen (Mittel 70 kg) und 30 Personen (Mittel 80 kg): (10 · 70 + 30 · 80) : 40 = 77,5 kg, nicht 75 kg
 - Welches Maß wann? Bei schiefen Verteilungen oder Ausreißern (Einkommen, Liegedauern) beschreibt der Median den typischen Fall besser. Liegt der Mittelwert deutlich über dem Median, deutet das auf hohe Ausreißer oder eine nach oben lang auslaufende (rechtsschiefe) Verteilung hin
 = Streumaße: Wie stark weichen die Werte ab?
+P Zwei Gruppen können denselben Mittelwert haben und doch ganz verschieden sein: Die Ruhepulse 70, 70, 70 und 50, 70, 90 haben beide den Mittelwert 70, aber in der zweiten Gruppe weichen die Werte stark ab. Ein **Streumaß** misst, wie weit die Werte typischerweise auseinanderliegen. Das einfachste ist die Spannweite, ein robustes der Quartilsabstand, das gebräuchlichste die Standardabweichung.
 - Spannweite = größter − kleinster Wert; einfach, aber von einem einzigen Ausreißer bestimmt
-- Quartile teilen die sortierte Reihe in Viertel: Q1, der Median und Q3 liegen bei etwa 25 %, 50 % und 75 % der sortierten Werte (bei wenigen Werten rechnen Bücher sie leicht verschieden). Der Quartilsabstand Q3 − Q1 umfasst die mittleren 50 %. Ein Boxplot zeigt genau diese Box, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen an einer Ausreißergrenze, und Ausreißer erscheinen als einzelne Punkte
-- Die Standardabweichung (σ oder s) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind; genauer ist sie die Wurzel aus dem Mittel der quadrierten Abweichungen (für eine Stichprobe teilt man meist durch n − 1 statt durch n; für das Deuten macht das keinen Unterschied). Sind alle Werte gleich, ist sie 0; je breiter die Verteilung, desto größer
-- Kleines Rechenbeispiel: Werte 2, 4, 6; Mittelwert 4; Abweichungen −2, 0, 2; Quadrate 4, 0, 4; deren Mittel 8/3; σ = √(8/3) ≈ 1,6. Im TMS muss man σ selten berechnen, aber deuten können
 - Addiert man zu allen Werten denselben Betrag, verschiebt sich der Mittelwert, die Streuung bleibt gleich. Multipliziert man alle Werte mit einem positiven Faktor a, werden Mittelwert und Standardabweichung mit a multipliziert
+= Quartile und Boxplot
+P Der Median teilt die sortierte Reihe in zwei Hälften. Die **Quartile** teilen jede Hälfte noch einmal: Das untere Quartil Q1 ist der Median der unteren Hälfte, das obere Quartil Q3 der Median der oberen Hälfte. Damit liegen etwa ein Viertel der Werte unter Q1, die Hälfte unter dem Median und drei Viertel unter Q3. Der **Quartilsabstand** Q3 − Q1 umfasst die mittleren 50 % der Werte; ein einzelner Ausreißer ändert ihn kaum. Bei wenigen Werten rechnen Bücher die Quartile leicht verschieden (mit oder ohne den Median in den Hälften); im TMS sind die Zahlen so gewählt, dass das nicht entscheidet, oder die Aufgabe nennt das Verfahren.
+- Verfahren: sortieren, Median bestimmen, dann den Median der unteren und der oberen Hälfte (bei ungerader Anzahl ohne den Median selbst)
+- Ein **Boxplot** zeichnet die Box von Q1 bis Q3, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen am äußersten Wert, der noch innerhalb einer Ausreißergrenze liegt (oft 1,5 Quartilsabstände über die Box hinaus); Werte jenseits davon erscheinen als einzelne Punkte
+- Lesen: Eine lange Box heißt große Streuung in der Mitte; ein Median nahe Q1 und eine lange obere Antenne deuten auf eine rechtsschiefe Verteilung hin (einige hohe Werte)
+- Perzentile verallgemeinern das: Das 90. Perzentil ist der Wert, unter dem etwa 90 % der Werte liegen. Q1, Median und Q3 sind das 25., 50. und 75. Perzentil
+= Die Standardabweichung
+P Die **Standardabweichung** (σ oder s) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind. Mittelt man die Abweichungen mit ihrem Vorzeichen, kommt immer null heraus, weil sich die Abweichungen nach oben und unten genau aufheben. Man könnte ihre Beträge mitteln (die mittlere absolute Abweichung); die Standardabweichung quadriert sie stattdessen, so werden alle nichtnegativ, mittelt die Quadrate (das ist die **Varianz**) und zieht am Ende die Wurzel, damit die Einheit wieder stimmt. Große Abweichungen zählen durch das Quadrieren stärker. Sind alle Werte gleich, ist die Standardabweichung 0; je breiter die Verteilung, desto größer.
+- Rechenweg: 1. Mittelwert; 2. jede Abweichung vom Mittelwert; 3. Abweichungen quadrieren; 4. die Quadrate mitteln; 5. Wurzel ziehen
+- Für eine Stichprobe teilt man in Schritt 4 meist durch n − 1 statt durch n (um den Stichprobenmittelwert ist die Summe der quadrierten Abweichungen am kleinsten, kleiner als um den wahren Mittelwert; mit n würde die Streuung darum im Mittel unterschätzt); für das Deuten macht das keinen Unterschied, und Aufgaben nennen den Nenner
+- Im TMS muss man σ selten berechnen, aber deuten können: Wer liegt mehr als zwei Standardabweichungen vom Mittelwert entfernt? Welche Gruppe streut stärker?
 = Normalverteilung: die 68-95-Regel
 - Manche biologische Messgrößen, etwa die Körpergröße in einer einheitlichen Gruppe, verteilen sich näherungsweise glockenförmig und symmetrisch um den Mittelwert μ (Normalverteilung); Mittelwert, Median und Modus fallen dann zusammen. Viele Laborwerte sind dagegen schief verteilt
 - Für normalverteilte Werte gilt: Etwa 68 % der Werte liegen in μ ± 1σ, etwa 95 % in μ ± 2σ, etwa 99,7 % in μ ± 3σ
 - Wegen der Symmetrie liegt der Rest je zur Hälfte auf beiden Seiten: über μ + 2σ etwa 2,5 %, über μ + 1σ etwa 16 %, denn (100 % − 68 %) : 2 = 16 %
 - Referenzbereiche von Laborwerten umfassen oft die mittleren 95 % der Gesunden. Darum liegen etwa 5 % der Gesunden definitionsgemäß außerhalb des Referenzbereichs
-= Testgüte: die Vierfeldertafel
-P Ein diagnostischer Test teilt Menschen in positiv und negativ. Ob er recht hat, sieht man erst, wenn man den wahren Zustand kennt. Ordnet man beides in einer Tabelle an, entstehen vier Felder:
-+
-+ |                  | krank                   | gesund                  |
-+ |------------------|-------------------------|-------------------------|
-+ | **Test positiv** | richtig positiv (RP)    | falsch positiv (FP)     |
-+ | **Test negativ** | falsch negativ (FN)     | richtig negativ (RN)    |
-+
-+ Jede Kenngröße ist ein Anteil, und der Trick ist immer der richtige Nenner: eine Spalte (alle Kranken oder alle Gesunden) oder eine Zeile (alle Positiven oder alle Negativen).
-- Sensitivität = RP : (RP + FN), der Anteil der Kranken, die der Test erkennt (Spalte „krank“). Ein sehr sensitiver Test übersieht wenige Kranke, ein negatives Ergebnis spricht dann deutlich gegen die Krankheit; wie sicher es sie ausschließt, hängt aber auch von der Spezifität und der Häufigkeit der Krankheit ab
-- Spezifität = RN : (RN + FP), der Anteil der Gesunden, die der Test als gesund erkennt (Spalte „gesund“)
-- Positiver Vorhersagewert = RP : (RP + FP): Wie viele Positive sind wirklich krank? (Zeile „positiv“). Negativer Vorhersagewert = RN : (RN + FN)
-- Die Vorhersagewerte hängen davon ab, wie häufig die Krankheit in der getesteten Gruppe ist (Prävalenz); Sensitivität und Spezifität nicht. Bei einer seltenen Krankheit sind selbst bei einem guten Test viele oder sogar die meisten Positiven gesund, weil schon ein kleiner Anteil der vielen Gesunden viele Falschpositive ergibt
-- Rechenweg: die vier Felder für eine gedachte Gruppe (1000 oder 10 000 Personen) füllen, dann teilen (Beispiel 4)
+= Testgüte: ein Überblick
+- Sensitivität = Anteil der Kranken, die der Test erkennt; Spezifität = Anteil der Gesunden, die er als gesund erkennt; positiver Vorhersagewert = Anteil der Kranken unter allen Positiven
+- Rechenweg: eine gedachte Gruppe (1000 oder 10 000 Personen) in eine Vierfeldertafel verteilen, dann teilen. Ausführlich mit Beispielen und Übungen: Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“
 = Korrelation und Ursache
-- Zwei Größen korrelieren positiv, wenn große Werte der einen tendenziell mit großen Werten der anderen einhergehen, und negativ, wenn mit kleinen. Das beweist keine Ursache: Eine dritte Größe kann beide beeinflussen (Störgröße), oder die Wirkung läuft umgekehrt
-- Beispiel: An Tagen mit mehr Eisverkauf gibt es mehr Sonnenbrände; die gemeinsame Ursache ist das sonnige Wetter
+P Zwei Größen **korrelieren positiv**, wenn große Werte der einen tendenziell mit großen Werten der anderen einhergehen (Körpergröße und Schuhgröße), und **negativ**, wenn mit kleinen (Trainingsumfang und Ruhepuls). Im Streudiagramm liegen die Punkte dann um eine steigende bzw. fallende Linie. Der Korrelationskoeffizient r liegt zwischen −1 und +1: Bei ±1 liegen alle Punkte genau auf einer Geraden, bei 0 gibt es keinen linearen Zusammenhang. Eine Korrelation beweist aber keine Ursache. Drei andere Erklärungen muss man immer prüfen: eine **dritte Größe** (Störgröße), die beide beeinflusst; die **umgekehrte Richtung** (nicht A bewirkt B, sondern B bewirkt A); und den **Zufall**, besonders bei wenigen Daten.
+- Störgröße: An Tagen mit mehr Eisverkauf gibt es mehr Sonnenbrände; die gemeinsame Ursache ist das sonnige Wetter
+- Umgekehrte Richtung: Wer krank ist, bewegt sich weniger; dass Menschen mit wenig Bewegung häufiger krank sind, zeigt allein noch nicht, dass der Bewegungsmangel die Ursache ist
+- r = 0 heißt nur „kein *linearer* Zusammenhang“: Ein U-förmiger Zusammenhang (zu wenig und zu viel ist schlecht) kann r ≈ 0 haben
+- Am sichersten zeigen Experimente mit zufälliger Zuteilung (randomisierte Studien) eine Ursache: Das Los verteilt bekannte und unbekannte Störgrößen im Mittel gleich auf die Gruppen, systematische Unterschiede entstehen so nicht
 = Zusammenhänge und was der TMS fragt
 - Diagramme und Tabellen: Mittelwert und Median aus einer Grafik, Streuung vergleichen, Aussagen über „die meisten“ oder „die Hälfte“ prüfen
-- Medizin: Referenzbereiche, Studien mit Gruppenmittelwerten, Screening und die Frage, wie viele Positive wirklich krank sind (auch in der Lektion Mischen, Verdünnen, Anteile)
-- Typische Aufgaben: Mittelwert gegen Median bei einem Ausreißer, fehlender Wert bei bekanntem Mittelwert, gewichtetes Mittel zweier Gruppen, Anteil außerhalb von ± 2σ, Sensitivität und positiver Vorhersagewert aus Zahlen
+- Medizin: Referenzbereiche, Studien mit Gruppenmittelwerten und Streuung, Beobachtungsstudien mit Korrelationen
+- Typische Aufgaben: Mittelwert gegen Median bei einem Ausreißer, fehlender Wert bei bekanntem Mittelwert, gewichtetes Mittel zweier Gruppen, Quartile aus einer Reihe, Boxplots vergleichen, Anteil außerhalb von ± 2σ, Aussagen über Korrelation und Ursache prüfen
 T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
 T Median | mittlerer Wert der sortierten Reihe; teilt sie in zwei gleich große Hälften
 T Modus | häufigster Wert
 T Quartilsabstand | Q3 − Q1, der Bereich der mittleren 50 % der Werte
-T Standardabweichung | typischer Abstand der Werte vom Mittelwert
-T Sensitivität | Anteil der Kranken, die der Test als krank erkennt
-T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt
-T Positiver Vorhersagewert | Anteil der wirklich Kranken unter allen Testpositiven
-T Prävalenz | Anteil der Kranken in der untersuchten Gruppe
+T Standardabweichung | typischer Abstand der Werte vom Mittelwert: Wurzel aus dem Mittel der quadrierten Abweichungen
+T Varianz | Mittel der quadrierten Abweichungen vom Mittelwert; das Quadrat der Standardabweichung
+T Boxplot | Diagramm aus Box (Q1 bis Q3), Median-Strich und Antennen bis zu den äußersten Werten
+T Korrelation | gleich- oder gegenläufiger Zusammenhang zweier Größen; kein Beweis für eine Ursache
 > **Beispiel 1 (leicht): Median bei gerader Anzahl.** Sechs Ruhepulswerte: 72, 58, 64, 90, 60, 66. Bestimme Median und Mittelwert.
 + 1. Sortieren: 58, 60, 64, 66, 72, 90.
 + 2. Gerade Anzahl: Median = (64 + 66) : 2 = 65.
@@ -1054,22 +1060,41 @@ T Prävalenz | Anteil der Kranken in der untersuchten Gruppe
 + 1. 106 = 90 + 2 · 8, also μ + 2σ. Innerhalb von ± 2σ liegen 95 %, außerhalb 5 %, je zur Hälfte oben und unten: über 106 mg/dl etwa 2,5 %.
 + 2. 82 bis 98 mg/dl ist μ ± 1σ: etwa 68 %.
 +
-+ **Beispiel 4 (TMS-Niveau): Wie viele Positive sind krank?** Eine Krankheit hat eine Prävalenz von 1 %. Ein Test hat 90 % Sensitivität und 95 % Spezifität. Wie wahrscheinlich ist eine positiv getestete Person wirklich krank?
-+ 1. Gedachte Gruppe: 10 000 Personen, davon 100 krank und 9900 gesund.
-+ 2. Richtig positiv: 90 % von 100 = 90. Falsch positiv: 5 % von 9900 = 495.
-+ 3. Alle Positiven: 90 + 495 = 585. Positiver Vorhersagewert = 90 : 585 ≈ 0,15, also etwa 15 %.
-+ 4. Deutung: Obwohl der Test gut ist, sind die meisten Positiven gesund, weil es 99-mal so viele Gesunde wie Kranke gibt.
-! Merke: Mittelwert = Summe : Anzahl (zieht zu Ausreißern), Median = Mitte der sortierten Reihe (robust). Bei einer Normalverteilung liegen in μ ± 1σ etwa 68 %, in μ ± 2σ etwa 95 %. Sensitivität und Spezifität teilen durch die Kranken bzw. Gesunden, die Vorhersagewerte durch die Positiven bzw. Negativen.
++ **Beispiel 4 (mittel): Quartile und Boxplot.** Elf Sprintzeiten (s), sortiert: 11,8; 12,0; 12,1; 12,3; 12,4; 12,6; 12,7; 12,9; 13,2; 13,5; 15,0. Bestimme Median, Q1, Q3 und den Quartilsabstand.
++ 1. Median: Platz (11 + 1) : 2 = 6, also 12,6 s.
++ 2. Untere Hälfte (Platz 1 bis 5): 11,8; 12,0; 12,1; 12,3; 12,4. Ihr Median Q1 = 12,1 s.
++ 3. Obere Hälfte (Platz 7 bis 11): 12,7; 12,9; 13,2; 13,5; 15,0. Ihr Median Q3 = 13,2 s.
++ 4. Quartilsabstand: 13,2 − 12,1 = 1,1 s. Die Spannweite (3,2 s) wird vom Ausreißer 15,0 bestimmt, der Quartilsabstand nicht.
++ 5. Im Boxplot mit der Grenze 13,2 + 1,5 · 1,1 = 14,85 s endet die obere Antenne bei 13,5 s, und 15,0 s erscheint als einzelner Punkt.
++
++ **Beispiel 5 (mittel): Korrelation deuten.** In einer Beobachtungsstudie haben Menschen, die viel Kaffee trinken, häufiger Lungenkrebs. Folgt daraus, dass Kaffee Lungenkrebs verursacht?
++ 1. Nein: Es ist eine Korrelation aus einer Beobachtung, kein Experiment.
++ 2. Mögliche Störgröße: Wer viel Kaffee trinkt, raucht vielleicht auch häufiger, und Rauchen verursacht Lungenkrebs.
++ 3. Prüfen ließe sich das, indem man Raucher und Nichtraucher getrennt auswertet; sicherer wäre ein Experiment mit zufälliger Zuteilung.
++
++ **Beispiel 6 (TMS-Niveau): Standardabweichung von Hand.** Fünf Messungen der Herzfrequenz: 60, 64, 68, 72, 76. Wie groß ist die Standardabweichung (Nenner n)? Und was wird aus ihr, wenn jedes Gerät 2 Schläge zu viel anzeigt?
++ 1. Mittelwert: 340 : 5 = 68.
++ 2. Abweichungen: −8, −4, 0, 4, 8 (Summe 0, wie immer).
++ 3. Quadrate: 64, 16, 0, 16, 64; Summe 160; Mittel 160 : 5 = 32 (Varianz).
++ 4. σ = √32 ≈ 5,7 Schläge pro Minute (32 liegt zwischen 5² = 25 und 6² = 36, also √32 zwischen 5 und 6, nahe bei 6; 5,7² ≈ 32,5).
++ 5. Zeigt jedes Gerät 2 mehr an, steigt der Mittelwert auf 70; die Standardabweichung bleibt 5,7, weil sich keine Abweichung vom Mittelwert ändert.
+! Merke: Mittelwert = Summe : Anzahl (zieht zu Ausreißern), Median = Mitte der sortierten Reihe (robust). Quartilsabstand = Q3 − Q1, die mittleren 50 %. Standardabweichung: Abweichungen quadrieren, mitteln, Wurzel. Bei einer Normalverteilung liegen in μ ± 1σ etwa 68 %, in μ ± 2σ etwa 95 %. Korrelation ist keine Ursache.
 ? - Den Median aus der unsortierten Reihe ablesen.
 + - Bei Gruppen unterschiedlicher Größe die Mittelwerte einfach mitteln, statt sie zu gewichten.
 + - Die etwa 5 % außerhalb von ± 2σ ganz einer Seite zuschlagen; oberhalb liegen nur etwa 2,5 %.
-+ - Sensitivität mit dem positiven Vorhersagewert verwechseln: Die Sensitivität sagt, wie viele Kranke positiv sind, nicht wie viele Positive krank sind.
++ - Bei der Standardabweichung die Abweichungen ohne Quadrieren mitteln: Ihre Summe ist immer null.
++ - Aus einer Korrelation auf eine Ursache schließen, ohne Störgrößen und die umgekehrte Richtung zu prüfen.
++ - Den Quartilsabstand mit der Spannweite verwechseln.
 U Bestimme Median und Modus von 4, 7, 2, 7, 9, 3, 7. | Erst sortieren; bei sieben Werten steht der Median auf Platz 4. | Sortiert 2, 3, 4, 7, 7, 7, 9: Median 7, Modus 7.
 U Eine Klasse mit 20 Kindern hat im Mittel 1,5 Geschwister pro Kind, eine mit 30 Kindern im Mittel 2. Wie viele Geschwister haben die 50 Kinder im Mittel? | Gewichten: erst die beiden Summen bilden. | (20 · 1,5 + 30 · 2) : 50 = (30 + 60) : 50 = 1,8.
 U Ein Wert ist normalverteilt mit μ = 50 und σ = 5. Etwa welcher Anteil liegt unter 45? | 45 ist μ − 1σ; innerhalb von ± 1σ liegen etwa 68 %. | Außerhalb liegen 32 %, die Hälfte davon unten: etwa 16 %.
-U Ein Test wird an 50 Kranken und 450 Gesunden geprüft: 45 Kranke und 45 Gesunde sind positiv. Bestimme Sensitivität, Spezifität und positiven Vorhersagewert. | Die Vierfeldertafel füllen; für jede Größe den richtigen Nenner wählen. | Sensitivität 45 : 50 = 90 %; Spezifität (450 − 45) : 450 = 405 : 450 = 90 %; positiver Vorhersagewert 45 : (45 + 45) = 50 %.
+U Bestimme Q1, Median und Q3 von 3, 5, 6, 8, 9, 11, 14. | Sieben Werte: Median auf Platz 4; dann die Mediane der drei Werte darunter und darüber. | Median 8; Q1 = 5 (Median von 3, 5, 6), Q3 = 11 (Median von 9, 11, 14); Quartilsabstand 6.
+U Berechne die Standardabweichung (Nenner n) von 2, 4, 4, 6. | Mittelwert, Abweichungen, Quadrate, Mittel, Wurzel. | Mittelwert 4; Abweichungen −2, 0, 0, 2; Quadrate 4, 0, 0, 4; Mittel 2; σ = √2 ≈ 1,4.
+U Alle Werte einer Reihe werden verdoppelt. Was geschieht mit Mittelwert, Standardabweichung und Quartilsabstand? | Ein positiver Faktor streckt alle Abstände. | Alle drei verdoppeln sich.
+U In Städten mit mehr Ärzten pro Einwohner gibt es mehr Krankheitsfälle pro Einwohner. Nenne eine Erklärung ohne „Ärzte machen krank“. | Umgekehrte Richtung oder dritte Größe. | Wo viele Kranke sind, lassen sich mehr Ärzte nieder (umgekehrte Richtung); oder ältere Bevölkerung als Störgröße; oder mehr Ärzte finden mehr Fälle (mehr Diagnosen).
 F Was ist der Median von 3, 9, 4, 20, 5? | Sortiert 3, 4, 5, 9, 20: Der Median ist 5.
 F Fünf Werte haben den Mittelwert 8. Wie groß ist ihre Summe? | 40.
 F Ein Laborwert ist normalverteilt mit Mittelwert 100 und Standardabweichung 10. In welchem Bereich liegen etwa 95 % der Werte? | Zwischen 80 und 120 (± 2 Standardabweichungen).
-F Was bedeutet eine Spezifität von 98 %? | 98 % der Gesunden werden richtig als negativ erkannt, 2 % der Gesunden sind falsch positiv.
-F Warum sinkt der positive Vorhersagewert, wenn eine Krankheit seltener wird? | Es gibt dann mehr Gesunde und damit mehr Falschpositive im Verhältnis zu den wenigen richtig Positiven.
+F Welcher Anteil der Werte liegt zwischen Q1 und Q3? | Etwa die Hälfte, die mittleren 50 %.
+F Warum quadriert man bei der Standardabweichung die Abweichungen? | Weil sich die Abweichungen nach oben und unten sonst zu null aufheben; das Quadrat macht alle nichtnegativ.
+F Was bedeutet ein Korrelationskoeffizient von r = −0,9? | Ein starker negativer linearer Zusammenhang; über eine Ursache sagt er nichts.
