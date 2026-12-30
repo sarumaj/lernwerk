@@ -49,7 +49,7 @@ table { border-collapse: collapse; } td, th { border: .5pt solid #999; padding: 
 .t { margin: 0 0 6mm; } .t h4 { font-size: 11.5pt; margin: 0 0 1.5mm; } .t ul { margin: 0 0 1.5mm; padding-left: 5mm; } .t li { margin-bottom: .7mm; }
 .b { margin: 0 0 1mm; padding: 1.2mm 2.5mm; border-left: 2.5pt solid #999; } .b.m { border-color: #e0a800; background: #fff6d6; } .b.f { border-color: #d9480f; background: #ffe8e0; }
 .v { font-size: 8.5pt; color: #555; }
-.t h5 { font-size: 10pt; margin: 2.5mm 0 1mm; break-after: avoid; } .ab { break-inside: avoid; } .ein { margin: 0 0 2mm; }
+.t h5 { font-size: 10pt; margin: 2.5mm 0 1mm; break-after: avoid; } .ab { break-inside: avoid; } .ein { margin: 0 0 2mm; } .pr { margin: 0 0 1.5mm; } .pr p { margin: 0 0 1mm; }
 .b.z { border-color: #666; background: #f1f3f5; } .b.z ul { margin: .5mm 0 0; }
 figure { margin: 2mm 0 3mm; break-inside: avoid; } figure svg, figure img { width: 100%; height: auto; border: .5pt solid #999; border-radius: 2mm; } figcaption { font-size: 8pt; color: #555; }
 .bg { width: 100%; margin: 0 0 2mm; break-inside: avoid; } .bg th { width: 28%; background: #f1f3f5; }
@@ -83,6 +83,18 @@ def figure_markup(figure):
     return f'<img alt="" src="data:image/{mime};base64,{base64.b64encode(f.read_bytes()).decode()}">'
 
 
+def points_html(section):
+    """A section's points: runs of bullets as lists, the points its prose names as paragraphs."""
+    out, items = [], []
+    for n, x in enumerate(section['points']):
+        if n in section.get('prose', []):
+            if items: out.append('<ul>' + ''.join(items) + '</ul>'); items = []
+            out.append(f'<div class="pr">{r(x)}</div>')
+        else: items.append(f'<li>{r(x)}</li>')
+    if items: out.append('<ul>' + ''.join(items) + '</ul>')
+    return ''.join(out)
+
+
 def lesson_html(key):
     """One lesson as an HTML block: goals, introduction, sections with figures, terms, key point, self-test."""
     l = lessons[key]
@@ -91,7 +103,7 @@ def lesson_html(key):
     if l['intro']: h.append(par(l['intro'], 'ein'))
     numbered = len(l['sections']) > 1
     for n, section in enumerate(l['sections']):
-        h.append('<div class="ab">' + (f'<h5>{n + 1}. {r(section["title"])}</h5>' if numbered else '') + '<ul>' + ''.join(f'<li>{r(x)}</li>' for x in section['points']) + '</ul></div>')
+        h.append('<div class="ab">' + (f'<h5>{n + 1}. {r(section["title"])}</h5>' if numbered else '') + points_html(section) + '</div>')
         for figure in l['figures']:
             if figure['after'] == n:
                 h.append(f'<figure>{figure_markup(figure)}<figcaption>{r(figure["caption"])} Abbildung: {e(figure["credit"])}' + (f' · {e(figure["link"])}' if figure.get('link') else '')
@@ -99,6 +111,7 @@ def lesson_html(key):
     if l['terms']: h.append('<table class="bg">' + ''.join(f'<tr><th>{r(x)}</th><td>{r(y)}</td></tr>' for x, y in l['terms']) + '</table>')
     if l['example']: h.append(par(l['example'], 'b', '<b>Beispiel:</b> '))
     h.append(f'<div class="b m"><b>Merke:</b> {r(l["remember"])}</div><div class="b f"><b>Typische Falle:</b> {r(l["pitfall"])}</div>')
+    if l.get('exercises'): h.append('<div class="st"><b>Übungen</b><ol>' + ''.join(f'<li>{r(q)}<br><span class="a">Tipp: {r(hint)}</span><br><span class="a">Lösung: {r(a)}</span></li>' for q, hint, a in l['exercises']) + '</ol></div>')
     if l['quiz']: h.append('<div class="st"><b>Selbsttest</b><ol>' + ''.join(f'<li>{r(q)}<br><span class="a">{r(a)}</span></li>' for q, a in l['quiz']) + '</ol></div>')
     if l.get('video'): h.append(f'<p class="v">Video: {e(l["video"]["title"])} · youtube.com/watch?v={l["video"]["id"]}</p>')
     return ''.join(h) + '</div>'

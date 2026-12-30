@@ -62,7 +62,43 @@ function Quiz({ items }) {
   )
 }
 
-/** One lesson: goals, introduction, sections with figures, terms, key point, self-test, video, mini check. */
+/** Practice of a lesson: each exercise reveals its hint first, then its worked solution; printing shows both. */
+function Exercises({ items }) {
+  const [open, setOpen] = useState({})
+  const reveal = (n, level) => setOpen({ ...open, [n]: level })
+  return (
+    <ol className="quiz exercises">
+      {items.map(([task, hint, solution], n) => (
+        <li key={n}>
+          <Rich className="quiz-q" html={task} />
+          {(open[n] || 0) >= 1 && <div className="hint"><b>{t('lesson.hint')}</b><Rich html={hint} /></div>}
+          {(open[n] || 0) >= 2 && <div className="answer"><b>{t('lesson.solution')}</b><Rich html={solution} /></div>}
+          <div className="row tight noprint">
+            {(open[n] || 0) < 1 && <button className="mini" onClick={() => reveal(n, 1)}>{t('lesson.showHint')}</button>}
+            {(open[n] || 0) < 2 && <button className="mini" onClick={() => reveal(n, 2)}>{t('lesson.showSolution')}</button>}
+          </div>
+          {(open[n] || 0) < 2 && <div className="printonly"><div className="hint"><b>{t('lesson.hint')}</b><Rich html={hint} /></div><div className="answer"><b>{t('lesson.solution')}</b><Rich html={solution} /></div></div>}
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+/** A section's points: runs of bullets as a list, the points named in prose as paragraphs between them. */
+function Points({ section }) {
+  const runs = []
+  section.points.forEach((html, n) => {
+    const prose = (section.prose || []).includes(n)
+    if (prose) runs.push({ prose, items: [html] })
+    else if (runs.length && !runs.at(-1).prose) runs.at(-1).items.push(html)
+    else runs.push({ prose, items: [html] })
+  })
+  return runs.map((run, n) => run.prose
+    ? <Rich key={n} as="div" className="prose" html={run.items[0]} />
+    : <ul key={n} className="points">{run.items.map((p, m) => <li key={m}><Rich html={p} /></li>)}</ul>)
+}
+
+/** One lesson: goals, introduction, sections with figures, terms, example, key point, pitfall, exercises, self-test, video, mini check. */
 export function Lesson({ k, state, setState, go }) {
   const { CAT, LESSONS, QUESTIONS, ICON } = K
   const entry = CAT[k], lesson = LESSONS[k], i = K.PATH.indexOf(k)
@@ -90,7 +126,7 @@ export function Lesson({ k, state, setState, go }) {
       {lesson.sections.map((section, n) => (
         <React.Fragment key={n}>
           <h2 className="section-title"><i>{n + 1}</i><Rich html={section.title} /></h2>
-          <ul className="points">{section.points.map((p, m) => <li key={m}><Rich html={p} /></li>)}</ul>
+          <Points section={section} />
           {lesson.figures.filter((f) => f.after === n).map((f, m) => (
             <figure key={m}>
               {f.src ? <div><img src={f.src} alt={f.alt} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
@@ -103,6 +139,7 @@ export function Lesson({ k, state, setState, go }) {
       {lesson.example && <div className="box example"><b>{t('lesson.example')}</b><Rich html={lesson.example} /></div>}
       <div className="box remember"><b>{t('lesson.remember')}</b><Rich html={lesson.remember} /></div>
       <div className="box pitfall"><b>{t('lesson.pitfall')}</b><Rich html={lesson.pitfall} /></div>
+      {lesson.exercises?.length > 0 && (<><h3>{t('lesson.exercises')}</h3><p className="muted small noprint">{t('lesson.exercises.sub')}</p><Exercises items={lesson.exercises} /></>)}
       {lesson.quiz.length > 0 && (<><h3>{t('lesson.quiz')}</h3><p className="muted small noprint">{t('lesson.quiz.sub')}</p><Quiz items={lesson.quiz} /></>)}
       <div className="noprint">
         <h3>{t('lesson.video')}</h3>

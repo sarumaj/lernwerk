@@ -201,10 +201,18 @@ figure svg, figure img { width: 100%; height: auto; display: block; } .credit { 
 @media (max-width: 520px) { .terms div { grid-template-columns: 1fr; gap: 0; } }
 .quiz { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 10px; } .quiz li .quiz-q { font-weight: 700; margin-right: 10px; }
 .answer { margin: 4px 0 0; padding: 6px 10px; background: var(--ok-soft); border-radius: 10px; } .printonly { display: none; }
+/* Lessons: connected text between the bullets, practice with hint and solution, tables written in Markdown */
+.lesson .prose { margin: 0 0 12px; line-height: 1.6; } .lesson .prose p { margin: 0 0 8px; }
+.exercises .hint { margin: 4px 0 0; padding: 6px 10px; background: color-mix(in srgb, var(--sun) 45%, var(--card)); border-radius: 10px; }
+.exercises .hint b, .exercises .answer b { display: block; font-size: .74rem; text-transform: uppercase; letter-spacing: .09em; font-weight: 900; }
+.exercises .row { margin-top: 6px; }
+.lesson table:not(.data) { border-collapse: collapse; margin: 8px 0; font-size: .95rem; display: block; overflow-x: auto; max-width: 100%; }
+.lesson table:not(.data) th, .lesson table:not(.data) td { border: 2px solid var(--edge); padding: 6px 10px; text-align: left; vertical-align: top; }
+.lesson table:not(.data) th { background: color-mix(in srgb, var(--f) 18%, var(--card)); font-weight: 800; }
 @media print {
   body { background: #fff; color: #000; } .top, .tabsbar, .mascot, footer, .noprint { display: none !important; } .printonly { display: block; }
   .shell { max-width: none; padding: 0; } .card { border: 0; box-shadow: none; padding: 0; margin: 0; }
-  .points li, .box, .terms div { break-inside: avoid; } figure { break-inside: avoid; }
+  .points li, .box, .terms div, .exercises li { break-inside: avoid; } figure { break-inside: avoid; }
 }
 
 /* Test day */

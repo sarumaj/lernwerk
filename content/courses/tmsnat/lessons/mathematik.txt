@@ -66,6 +66,7 @@ Z Du kannst proportionale und antiproportionale Zuordnungen mit dem Dreisatz lö
 Z Du kannst von einem Wert nach einer Änderung auf den Ausgangswert zurückrechnen und Prozent von Prozentpunkten unterscheiden.
 E Prozentrechnung und Dreisatz stecken in fast jeder Rechenaufgabe des Tests, von der Dosierung bis zur Statistik. Der sicherste Weg ist immer derselbe: Prozentangaben in Faktoren umwandeln und bei jedem Prozent fragen, worauf es sich bezieht. „Prozent“ heißt nichts anderes als „Hundertstel“: 7 % sind 7/100 = 0,07. Wer so denkt, braucht keine eigenen Formeln für Zuwachs, Abnahme oder Rückrechnung, sondern multipliziert und teilt nur.
 = Prozent
+P „Prozent“ heißt „von Hundert“. Jede Prozentaufgabe hat drei Größen: das Ganze (den Grundwert G), den Teil (den Prozentwert W) und den Anteil (den Prozentsatz p %). Eine einzige Gleichung verbindet sie: W = G · p/100. Sind zwei der drei Größen bekannt, folgt die dritte durch Umstellen: G = W : (p/100) und p = W : G · 100. Man braucht also keine drei Formeln, sondern nur die Frage, welche Größe fehlt, und für das Kopfrechnen den Prozentsatz als Bruch.
 - Prozentwert = Grundwert × Prozentsatz/100
 - Zum Kopfrechnen helfen Brüche: 50 % = ½, 25 % = ¼, 20 % = ⅕, 12,5 % = ⅛, 10 % = 1/10, 33⅓ % = ⅓. Und Prozent ist vertauschbar: 8 % von 50 = 50 % von 8 = 4
 - Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen multiplizieren. Der Grund: Jede neue Änderung bezieht sich auf den schon geänderten Wert, nicht auf den Anfang. Dreimal +10 % ergibt 1,1³ = 1,331, also +33,1 % und nicht +30 %
@@ -114,6 +115,8 @@ T Änderungsfaktor | Zahl, mit der man multipliziert, um den neuen Wert zu erhal
 ? - Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), den Anteil neu berechnen.
 + - Beim Rückrechnen den Prozentsatz vom neuen Wert abziehen, statt durch den Faktor zu teilen.
 + - Prozentpunkte und Prozent verwechseln, oder +20 % und −20 % für „unverändert“ halten.
+U Eine Tablette enthält 250 mg Wirkstoff, das sind 5 % ihrer Masse. Wie schwer ist die Tablette? | Gesucht ist das Ganze, der Grundwert; 5 % sind 1/20. | G = 250 mg : 0,05 = 5000 mg = 5 g. Probe: 5 % von 5 g sind 0,25 g = 250 mg.
+U Ein Preis steigt erst um 10 %, dann um weitere 20 %. Um wie viel Prozent ist er insgesamt gestiegen? | Jede Änderung als Faktor schreiben und die Faktoren multiplizieren. | 1,1 · 1,2 = 1,32, also um 32 %. Nicht 30 %: Die 20 % beziehen sich auf den schon erhöhten Preis.
 F Wie viel sind 15 % von 80? | 12.
 F Ein Wert steigt um 20 % und fällt dann um 20 %. Wo liegt er? | Bei 96 % des Ausgangswerts (1,2 · 0,8).
 F 4 Pumpen füllen ein Becken in 6 h. Wie lange brauchen 3 Pumpen? | 8 h.

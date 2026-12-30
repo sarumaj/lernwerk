@@ -177,9 +177,12 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
   its logical-reasoning part. `QF*`, `AP*`, `DT*`, `MN*`,
   `TV*`, `FL*`, `ST*` are this project's own breakdown, because no official catalogue exists for
   those groups.
-- Lessons (`lessons/*.txt`): `#KEY`, `Z` goal, `E` introduction, `=` section, `-` bullet,
+- Lessons (`lessons/*.txt`): `#KEY`, `Z` goal, `E` introduction, `=` section, `-` bullet, `P`
+  paragraph (connected text in a section, shown as prose between its bullets),
   `B file | caption`, `T term | definition`, `>` example, `!` key point, `?` pitfall,
-  `F question | answer`.
+  `U task | hint | solution` (an exercise: the hint is revealed first, then the worked solution;
+  the hint holds no ` | `), `F question | answer`. Markdown tables in a lesson field are styled
+  (written with continuation lines).
 - Questions (`questions/<module>/*.txt`): `#KEY`, `I` id, optional `X` stimulus paragraph, `P`
   passage id, `Y` labels (`format:i-iii`, `tag:mesomerie`, counted by `targets.tsv`;
   `source:ai-checked`, the provenance), `G` chart/table spec (JSON), `Q`, `S` statements of the
