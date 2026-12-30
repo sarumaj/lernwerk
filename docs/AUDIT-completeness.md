@@ -989,3 +989,30 @@ request, and the coverage and length-cue rules stay green.
 
 Progress is measured with the numbers of this audit: concepts taught, thin and missing per subject,
 and the questions that are not or only partly solvable from the lessons.
+
+## Final audit (30 December 2026)
+
+After the rewrite of every subject, the KaTeX pass and the figures for every lesson, a second full
+audit with the same criterion: 16 independent read-only reviewers (one per subject group) graded
+every concept and checked every one of the 946 bank questions (key, recomputed numbers, distractor
+explanations, solvability from the lessons alone), the figures, the notation and the
+cross-references; the fixes were reviewed again by a second model. Result after the fixes:
+
+| Area                              | Lessons | Figures (min/lesson) | Concepts taught / thin / missing (before → after) | Questions | not / partly solvable (before → after) |
+|-----------------------------------|---------|----------------------|---------------------------------------------------|-----------|----------------------------------------|
+| Mathematik                        | 13      | 22 (1)               | 88/9/0 → 97/0/0                                   | 57        | 0/0 → 0/0                              |
+| Arithmetisches Problemlösen       | 9       | 14 (1)               | 45/0/0 → 45/0/0                                   | 69        | 0/0 → 0/0                              |
+| Quantitative und formale Probleme | 7       | 8 (1)                | 48/3/0 → 51/0/0                                   | 93        | 0/0 → 0/0                              |
+| Physik                            | 34      | 83 (1)               | 144/1/0 → 145/0/0                                 | 105       | 0/0 → 0/0                              |
+| Chemie                            | 46      | 123 (1)              | 198/7/0 → 205/0/0                                 | 170       | 0/0 → 0/0                              |
+| Biologie                          | 35      | 120 (2)              | 154/5/0 → 159/0/0                                 | 141       | 0/0 → 0/0                              |
+| Diagramme und Tabellen            | 7       | 20 (2)               | 41/1/0 → 42/0/0                                   | 124       | 0/1 → 0/0                              |
+| MedNat-Grundverständnis           | 5       | 11 (1)               | 25/8/0 → 33/0/0                                   | 104       | 0/0 → 0/0                              |
+| Textverständnis                   | 3       | 5 (1)                | 23/8/0 → 31/0/0                                   | 83        | 0/1 → 0/0                              |
+| Hintergrundwissen                 | 10      | 17 (1)               | 9/1/0 → 10/0/0                                    | –         | –                                      |
+| Fakten lernen                     | 3       | 4 (1)                | 3/0/0 → 3/0/0                                     | –         | –                                      |
+| Strategie und Testtag             | 4       | 6 (1)                | 4/0/0 → 4/0/0                                     | –         | –                                      |
+| All                               | 176     | 433                  | 782/43/0 → 825/0/0                                | 946       | 0/2 → 0/0                              |
+
+Every lesson of every subject has at least one own figure (all subjects are `"figures": "required"`),
+the notation rule finds nothing, and no question was found with a wrong key.
