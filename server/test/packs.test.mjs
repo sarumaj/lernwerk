@@ -43,7 +43,7 @@ test('packs: decrypted with the server\'s key, refused with another, skipped wit
   assert.deepEqual([...packs.keys()], [ID])
   const pack = packs.get(ID)
   assert.deepEqual(pack.visibility, { groups: ['testers'] })
-  assert.equal(pack.course.questions.length, 2)
+  assert.equal(pack.course.questions.length, 3)
   assert.ok(pack.files[`sheets/${ID}/f1.pdf`])
   assert.ok(pack.source['course.json'])
   const infos = []
@@ -103,7 +103,7 @@ test('the API: a protected course only for whom may see it, to everyone else it 
   assert.deepEqual(list.map((c) => c.id), [ID]); assert.equal(list[0].questions, undefined)
   assert.deepEqual((await (await get('/api/courses', { ...admin, 'X-Lernwerk-Profile': ids.admin })).json()).map((c) => c.id), [ID])
   const course = await (await get(`/api/courses/${ID}`, tester)).json()
-  assert.equal(course.id, ID); assert.equal(course.questions.length, 2); assert.deepEqual(course.files, [`sheets/${ID}/f1.pdf`])
+  assert.equal(course.id, ID); assert.equal(course.questions.length, 3); assert.deepEqual(course.files, [`sheets/${ID}/f1.pdf`])
   assert.equal(course.source, undefined)
   const pdf = await get(`/api/courses/${ID}/files/sheets/${ID}/f1.pdf`, tester)
   assert.equal(pdf.status, 200); assert.equal(pdf.headers.get('content-type'), 'application/pdf'); assert.match(pdf.headers.get('cache-control'), /no-store/)

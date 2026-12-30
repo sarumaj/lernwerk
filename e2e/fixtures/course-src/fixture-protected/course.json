@@ -3,12 +3,13 @@
   "lang": "de",
   "title": "Geschützter Testkurs",
   "subtitle": "Nur für die Tests",
-  "description": "Ein kleiner Kurs, den nur die Gruppe testers sieht: für die Tests der geschützten Kurse.",
+  "description": "Ein kleiner Kurs, den nur die Gruppe testers sieht: für die Tests der geschützten Kurse und der geteilten Links (zwei Module).",
   "icon": "🔒",
   "color": "#0f9d58",
   "visibility": {"groups": ["testers"]},
   "subjects": [
-    {"name": "Logik", "icon": "🧩", "color": "#1f7ae0"}
+    {"name": "Logik", "icon": "🧩", "color": "#1f7ae0"},
+    {"name": "Mengen", "icon": "⭕", "color": "#e8590c"}
   ],
   "note": "Testkurs · nur für die Browsertests",
   "sources": [

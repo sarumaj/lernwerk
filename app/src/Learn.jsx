@@ -4,6 +4,8 @@ import { api, currentUser } from './auth.js'
 import { K, subjectStyle } from './course.js'
 import { t, unit } from './i18n.js'
 import { Rich } from './Question.jsx'
+import { canShare } from './share.js'
+import { ShareButton } from './Share.jsx'
 
 /** YouTube embed that is only loaded after a click; from file:// YouTube refuses playback, so a new tab opens instead. */
 function Video({ video, topic }) {
@@ -33,10 +35,12 @@ function Video({ video, topic }) {
 function Sheet({ id, name, className = 'btn', label = t('learn.sheet') }) {
   const file = `sheets/${K.course.id}/${id}.pdf`
   if (!K.course.files) return <a className={className} href={`./${file}`} download={name}>{label}</a>
-  if (!K.course.files.includes(file) || !api()) return null
+  // A course shared by a link: its sheets within the share's scope, by the share's cookie.
+  const shared = Boolean(K.course.shared)
+  if (!K.course.files.includes(file) || (!api() && !shared)) return null
   const open = async (e) => {
     e.preventDefault()
-    const r = await api()(`courses/${encodeURIComponent(K.course.id)}/files/${file}`, { profile: currentUser().id }).catch(() => null)
+    const r = await (shared ? fetch(`./s/files/${file}`, { credentials: 'same-origin' }) : api()(`courses/${encodeURIComponent(K.course.id)}/files/${file}`, { profile: currentUser().id })).catch(() => null)
     if (!r?.ok) return
     const a = document.createElement('a')
     a.href = URL.createObjectURL(await r.blob())
@@ -187,6 +191,7 @@ export function Learn({ subject, state, go }) {
         <div className="row">
           <span className="muted small">{t('learn.read', { n: read, total: keys.length })}</span><span className="spacer" />
           {sheet(current, 'f') && <Sheet id={sheet(current, 'f').id} name={`Lernzettel ${current}.pdf`} label={t('learn.all', { s: current })} />}
+          {canShare(K.course) && <ShareButton course={K.course} module={current} className="" />}
         </div>
       </section>
       {sections.map((section) => (
