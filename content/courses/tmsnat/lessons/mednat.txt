@@ -465,7 +465,7 @@ T Endarterie | Arterie ohne ausreichende Verbindung zu Nachbararterien; bleibt s
 + **Beispiel 7 (mittel): Vom Segment zur Funktion.** Text: „Das Zwerchfell wird aus C3 bis C5 versorgt, die Schultermuskeln aus C5 und C6, die Fingermuskeln aus C7 bis T1, die Zwischenrippenmuskeln aus T1 bis T11, die Beine aus den Lenden- und Kreuzbeinsegmenten.“ Das Rückenmark ist zwischen C6 und C7 vollständig durchtrennt. Was arbeitet noch?
 + 1. Grenze ziehen: Alles, was aus C6 oder höher austritt, bleibt erhalten; alles ab C7 fällt aus.
 + 2. Zwerchfell (C3 bis C5) und Schultermuskeln (C5, C6) liegen oberhalb: Die Person atmet selbst und kann die Schultern bewegen.
-+ 3. Fingermuskeln (C7 bis T1), Zwischenrippenmuskeln (T1 bis T11) und Beine liegen unterhalb: gelähmt. Die Atmung läuft nur über das Zwerchfell.
++ 3. Fingermuskeln (C7 bis T1), Zwischenrippenmuskeln (T1 bis T11) und Beine liegen unterhalb: gelähmt. Die Atmung läuft hauptsächlich über das Zwerchfell (dazu kommen Atemhilfsmuskeln am Hals).
 + 4. Gefühl: Alle Dermatome ab C7 abwärts fallen aus; erhalten sind nur die Streifen von C6 und höher.
 + 5. Die Versuchung: eine Funktion nach der Lage des Organs zu beurteilen. Das Zwerchfell sitzt unten im Brustkorb, sein Nerv tritt aber am Hals aus; entscheidend ist das Segment, nicht der Ort des Muskels.
 ! Merke: Ausfallen kann nur, was seinen Weg durch die Läsion nimmt. Rückwärts: Die Läsion liegt hinter dem letzten intakten und vor dem ersten ausgefallenen Abzweig. Liegt zwischen Körperteil und Läsion eine Kreuzung, ist die Gegenseite betroffen. Eine Kollaterale rettet ein Gebiet nur, wenn sie hinter dem Verschluss mündet und weit genug ist; Zeit macht sie weiter, Endarterien haben keine.

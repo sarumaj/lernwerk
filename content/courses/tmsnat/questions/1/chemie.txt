@@ -673,12 +673,12 @@ I CS5-1
 Q Fünf Säuren liegen jeweils in der Konzentration 0,1 mol/l vor. Welche Lösung hat den niedrigsten pH-Wert?
 A* Milchsäure ($\mathrm{p}K_\text{s} = 3{,}9$)
 B Essigsäure ($\mathrm{p}K_\text{s} = 4{,}75$)
-C Kohlensäure ($\mathrm{p}K_\text{s} = 6{,}4$)
+C Kohlensäure (System $\ce{CO2}/\ce{H2CO3}$, scheinbarer $\mathrm{p}K_\text{s} = 6{,}4$)
 D Ammonium-Ion ($\mathrm{p}K_\text{s} = 9{,}25$)
 E Phenol ($\mathrm{p}K_\text{s} = 10$)
 L Je kleiner der $\mathrm{p}K_\text{s}$-Wert, desto stärker die Säure und desto mehr $\ce{H+}$ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten $\mathrm{p}K_\text{s}$.
 b Essigsäure ist knapp eine Zehnerpotenz schwächer als Milchsäure.
-c Kohlensäure ist deutlich schwächer.
+c Kohlensäure ist mit dem angegebenen scheinbaren $\mathrm{p}K_\text{s}$ von 6,4 (gelöstes $\ce{CO2}$ und $\ce{H2CO3}$ zusammen) deutlich schwächer.
 d Das Ammonium-Ion ist eine sehr schwache Säure.
 e Phenol ist die schwächste Säure der Auswahl.
 

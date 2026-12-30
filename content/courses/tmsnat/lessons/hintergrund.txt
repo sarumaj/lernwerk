@@ -763,7 +763,7 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 = Bestandteile des Blutes und Hämatokrit
 P Blut ist eine Flüssigkeit, in der Zellen schwimmen. Ein Erwachsener hat etwa 7 bis 8 % seiner Körpermasse an Blut, bei 70 kg also rund 5 l. Lässt man eine Blutprobe, die man vorher ungerinnbar gemacht hat, in einem Röhrchen schnell schleudern (zentrifugieren), trennt sie sich nach der Dichte: Unten sammeln sich die schweren roten Blutkörperchen, darüber liegt eine dünne weißliche Schicht aus weißen Blutkörperchen und Blutplättchen, und oben steht das gelbliche **Blutplasma**. Der Anteil der Zellen am ganzen Blutvolumen heißt **Hämatokrit**; praktisch sind das die roten Blutkörperchen, weil die anderen Zellen kaum Volumen haben. Er liegt bei Männern bei etwa 40 bis 50 %, bei Frauen bei etwa 37 bis 45 % (die Grenzen unterscheiden sich je nach Buch und Labor ein wenig). Wichtig ist, dass der Hämatokrit ein **Anteil** ist, kein Gehalt: Er steigt, wenn mehr Zellen da sind (etwa nach Wochen in großer Höhe, weil die Niere dann mehr Erythropoetin bildet, Lektion „Ursache, Wirkung und Regelkreise“), aber ebenso, wenn bei gleicher Zellzahl Plasma fehlt (starkes Schwitzen, Durchfall, zu wenig Trinken). Er sinkt, wenn Zellen fehlen (Blutarmut, Anämie) oder wenn das Plasma zunimmt; Ausdauertraining und Hitzeanpassung vergrößern das Plasmavolumen und senken den Hämatokrit darum leicht, obwohl der Körper eher mehr rote Blutkörperchen hat. Nach einer plötzlichen Blutung ist er zunächst unverändert, denn es geht vollständiges Blut verloren, Zellen und Plasma im selben Verhältnis. Erst in den folgenden Stunden strömt Flüssigkeit aus dem Gewebe nach und verdünnt das Blut; jetzt sinkt er.
 - Blut = Blutplasma (etwa 55 %) + Blutzellen (etwa 45 %); Blutvolumen etwa 7 bis 8 % der Körpermasse, rund 5 l
-- $\text{Hämatokrit} = V_\text{Blutzellen} : V_\text{Blut}$; Männer etwa 40 bis 50 %, Frauen etwa 37 bis 45 %
+- $\text{Hämatokrit} = V_\text{Erythrozyten} : V_\text{Blut}$; Männer etwa 40 bis 50 %, Frauen etwa 37 bis 45 %
 - Hämatokrit höher: mehr rote Blutkörperchen (Höhe, Erythropoetin) oder weniger Plasma (Wasserverlust); viele Zellen machen das Blut zähflüssiger. Niedriger: Blutarmut oder mehr Plasma (Training, Infusion, Flüssigkeit nach einer Blutung)
 - Direkt nach einer akuten Blutung ist der Hämatokrit unverändert; er fällt erst, wenn Flüssigkeit aus dem Gewebe nachströmt
 - Alle Blutzellen entstehen aus Stammzellen im **roten Knochenmark** (beim Erwachsenen vor allem in Becken, Wirbelkörpern, Brustbein, Rippen und Schädel; Lektion „Knochen und Haut“)
@@ -836,8 +836,8 @@ T Kolloidosmotischer Druck | Sog der Plasmaeiweiße, vor allem Albumin, der Wass
 T Gerinnungskaskade | Kette von Gerinnungsfaktoren, in der die meisten aktivierten Faktoren als Enzym viele Moleküle des nächsten aktivieren; endet mit Thrombin und Fibrin
 T Fibrinolyse | Auflösung des Fibrinnetzes durch Plasmin, nachdem die Wunde verheilt ist
 T Lymphe | Flüssigkeit in den Lymphgefäßen: Gewebeflüssigkeit, die nicht direkt ins Blut zurückkehrt, mit Eiweißen und Zellen
-> **Beispiel 1 (leicht): Was steckt in 5 Litern Blut?** Ein Mann hat 5 l Blut und einen Hämatokrit von 45 %. Wie viel Plasma und wie viel Zellvolumen hat er?
-+ 1. $\text{Zellvolumen} = \text{Hämatokrit} \cdot \text{Blutvolumen} = 0{,}45 \cdot 5\ \text{l} = 2{,}25\ \text{l}$.
+> **Beispiel 1 (leicht): Was steckt in 5 Litern Blut?** Ein Mann hat 5 l Blut und einen Hämatokrit von 45 %. Wie viel Plasma und wie viel Erythrozytenvolumen hat er (die übrigen Zellen sind vernachlässigbar)?
++ 1. $\text{Erythrozytenvolumen} = \text{Hämatokrit} \cdot \text{Blutvolumen} = 0{,}45 \cdot 5\ \text{l} = 2{,}25\ \text{l}$.
 + 2. Plasma = 5 l − 2,25 l = 2,75 l.
 + 3. Kontrolle: Plasma ist etwa 55 %, wie erwartet.
 +
@@ -880,7 +880,7 @@ T Lymphe | Flüssigkeit in den Lymphgefäßen: Gewebeflüssigkeit, die nicht dir
 + - Annehmen, jeder Gerinnungshemmer wirke sofort: Wer nur die Neubildung von Faktoren hemmt, wirkt erst, wenn die vorhandenen abgebaut sind.
 + - Glauben, ein Ödem entstehe nur bei Herzschwäche: Es gibt vier Ursachen, und der Text sagt, welche gemeint ist.
 + - Aus einem normalen Hämatokrit direkt nach einer Blutung schließen, es sei kaum Blut verloren gegangen.
-U Eine Frau hat 4,5 l Blut, davon 2,7 l Plasma. Wie groß ist ihr Hämatokrit? | Zellvolumen bestimmen, dann durch das Blutvolumen teilen. | Zellen 4,5 − 2,7 = 1,8 l; 1,8 : 4,5 = 0,40, also 40 %.
+U Eine Frau hat 4,5 l Blut, davon 2,7 l Plasma. Wie groß ist ihr Hämatokrit? | Erythrozytenvolumen bestimmen, dann durch das Blutvolumen teilen. | Zellen 4,5 − 2,7 = 1,8 l; 1,8 : 4,5 = 0,40, also 40 %.
 U Ein Patient hat gestern einmalig ASS genommen und soll in fünf Tagen operiert werden. Der Wirkstoff ist nach wenigen Stunden aus dem Blut verschwunden. Ist seine Plättchenfunktion zur Operation wieder normal? | Wie lange lebt ein Plättchen, und kann es das gehemmte Enzym ersetzen? | Wahrscheinlich nicht ganz: Die getroffenen Plättchen bleiben gehemmt, bis sie nach etwa 7 bis 10 Tagen ersetzt sind; nach fünf Tagen ist erst ein Teil erneuert.
 U Bei schwerem Hunger schwellen Beine und Bauch an. Welche der vier Ödemursachen liegt vor, und warum? | Was fehlt dem Blut bei Eiweißmangel? | Zu wenig Plasmaeiweiß (Albumin): Der kolloidosmotische Druck sinkt, weniger Wasser bleibt im Gefäß, und mehr tritt ins Gewebe, als die Lymphe abführen kann.
 U Eine Blutprobe wird in ein Röhrchen mit Citrat gefüllt. Warum gerinnt sie nicht, und warum bleibt der Hämatokrit trotzdem messbar? | Was bindet Citrat, und was braucht die Kaskade? | Citrat bindet $\ce{Ca^2+}$, das mehrere Schritte der Kaskade brauchen; es entsteht kein Fibrin. Die Zellen bleiben unverändert und setzen sich beim Zentrifugieren unten ab.

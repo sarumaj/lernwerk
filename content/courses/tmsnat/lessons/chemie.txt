@@ -577,7 +577,7 @@ P Die Metallbindung steht nicht ausdrücklich im Themenkatalog; wir behandeln si
 B c-metallbindung.svg | Metallbindung: Positive Atomrümpfe im Elektronengas. Beim Verschieben einer Schicht fließen die Elektronen mit, das Metall verformt sich, statt zu brechen.
 - Die Schmelzpunkte der Metalle streuen stark: Je mehr Außenelektronen jedes Atom beisteuert und je kleiner die Atome, desto fester die Bindung (Natrium 98 °C, Magnesium 650 °C, Eisen 1538 °C, Wolfram über 3400 °C; Quecksilber ist bei Raumtemperatur flüssig)
 - Überblick über die drei Bindungsarten: Metall + Nichtmetall → Ionenbindung (Salz); Nichtmetall + Nichtmetall → Atombindung (Molekül, Lektion „Kovalente Bindung“); Metall + Metall → Metallbindung (Metall, Legierung)
-- Vierter Fall, das Atomgitter (Diamant, Graphit, Quarz $\ce{SiO2}$): Nichtmetallatome sind über Atombindungen zu einem einzigen Riesengitter verknüpft, es gibt keine einzelnen Moleküle. Folgen: sehr hoher Schmelzpunkt, sehr hart, spröde, leitet nicht (Ausnahme Graphit, dessen bewegliche Elektronen zwischen den Schichten den Strom leiten)
+- Vierter Fall, das Atomgitter (Diamant, Graphit, Quarz $\ce{SiO2}$): Nichtmetallatome sind über Atombindungen zu einem einzigen Riesengitter verknüpft, es gibt keine einzelnen Moleküle. Folgen: sehr hoher Schmelzpunkt, sehr hart, spröde, leitet nicht (Ausnahme Graphit: Es ist weich, weil die Schichten nur schwach zusammenhalten, und leitet den Strom über delokalisierte Elektronen innerhalb der Schichten)
 = Zusammenhänge und was der TMS fragt
 - Die Ionenladungen folgen aus der Hauptgruppe (Lektion „Periodensystem“), die Grenze zur Atombindung aus der Elektronegativität (Lektion „Elektronegativität“)
 - Wie viele Teilchen ein Salz beim Lösen liefert, zählt für die Osmolarität (Lektion „Osmolarität und Tonizität“); Formeln von Säuren, Basen und Salzen stehen in der Lektion „Häufige Säuren, Basen und Salze“
@@ -642,7 +642,7 @@ F Warum leitet festes Kochsalz keinen Strom, eine Kochsalzlösung aber schon? | 
 F In wie viele Teilchen zerfällt eine Formeleinheit $\ce{CaCl2}$ in Wasser? | In drei: ein $\ce{Ca^2+}$ und zwei $\ce{Cl-}$.
 F Warum schmilzt $\ce{MgO}$ viel höher als $\ce{NaCl}$? | Die Ionen sind zweifach geladen und klein; die Gitterenergie ist dadurch viel größer.
 F Warum leiten Metalle schon im festen Zustand den Strom? | Ihre Außenelektronen sind als Elektronengas frei beweglich und transportieren die Ladung.
-F Warum schmilzt Diamant erst bei sehr hohen Temperaturen (über 3500 °C), Traubenzucker dagegen schon unter 200 °C? | Diamant ist ein Atomgitter: Beim Schmelzen müssten Atombindungen brechen. Im Zucker brechen nur die schwachen Kräfte zwischen den Molekülen.
+F Warum schmilzt Quarz ($\ce{SiO2}$) erst bei sehr hohen Temperaturen (über 1700 °C), Traubenzucker dagegen schon unter 200 °C? | Quarz ist ein Atomgitter: Beim Schmelzen müssen Atombindungen brechen. Im Zucker brechen nur die schwachen Kräfte zwischen den Molekülen.
 
 #CB2
 Z Du kannst für einfache Moleküle und Ionen ($\ce{NH4+}$, $\ce{H3O+}$, $\ce{OH-}$) die Lewis-Formel mit bindenden und freien Elektronenpaaren aufstellen und abzählen.
@@ -1060,7 +1060,7 @@ T Tripelpunkt | einziger Punkt aus Temperatur und Druck, an dem fest, flüssig u
 + 1. Wasser siedet, wenn sein Dampfdruck den äußeren Druck erreicht; bei 1013 hPa ist das bei 100 °C so.
 + 2. Zugspitze: Der äußere Druck ist kleiner, der Dampfdruck erreicht ihn schon bei etwa 90 °C. Heißer wird das offene Wasser nicht, egal wie stark man heizt; Nudeln und Kartoffeln garen langsamer.
 + 3. Schnellkochtopf: Bei etwa 2 bar muss der Dampfdruck doppelt so groß werden wie bei Normaldruck; das ist erst bei etwa 120 °C so. Das heißere Wasser gart schneller.
-+ 4. Falle: Stärkeres Heizen erhöht die Temperatur siedenden Wassers nicht, es verdampft nur schneller. Den Siedepunkt verschiebt allein der Druck.
++ 4. Falle: Stärkeres Heizen erhöht die Temperatur siedenden Wassers nicht, es verdampft nur schneller. Bei reinem Wasser verschiebt nur der äußere Druck den Siedepunkt.
 ! Merke: Verdampfen kühlt, Kondensieren wärmt; während ein Reinstoff bei konstantem Druck schmilzt oder siedet, bleibt seine Temperatur konstant, die Plateaulänge zeigt die Energie ($Q = m \cdot q$, bei konstanter Leistung $Q = P \cdot t$). Im Phasendiagramm ist jede Fläche ein Zustand, jede Linie ein Übergang; unterhalb des Tripelpunktdrucks gibt es keine Flüssigkeit.
 ? - Verdunsten geschieht auch unterhalb des Siedepunkts; dafür muss das Wasser nicht 100 °C heiß sein.
 + - Auf dem Plateau wird weiter Energie zugeführt, sie ändert nur nicht die Temperatur.
@@ -1071,7 +1071,7 @@ U Wie viel Energie braucht man, um 2 kg Eis von 0 °C zu schmelzen? | $Q = m \cd
 U Eine Kochplatte liefert verlustfrei 1 kW. Wie lange dauert es, 0,5 kg siedendes Wasser von 100 °C vollständig zu verdampfen? | Erst die Wärme, dann $t = Q : P$; 1 kW = 1 kJ/s. | 0,5 · 2260 = 1130 kJ; 1130 kJ : 1 kJ/s = 1130 s, knapp 19 Minuten.
 U In einer Erwärmungskurve bei konstanter Leistung dauert das Schmelzplateau 4 min, das Siedeplateau 10 min. Wie verhalten sich Verdampfungs- und Schmelzwärme? | Energie ist bei konstanter Leistung proportional zur Zeit. | 10 : 4 = 2,5; das Verdampfen braucht 2,5-mal so viel Energie wie das Schmelzen.
 U Was liegt am Tripelpunkt von Wasser (0,01 °C und 6,1 hPa) vor, und was geschieht mit Eis bei 3 hPa, wenn man es erwärmt? | Tripelpunkt: alle drei Linien treffen sich. Was gibt es unterhalb seines Drucks nicht? | Am Tripelpunkt liegen Eis, Wasser und Dampf nebeneinander vor. Bei 3 hPa (unter 6,1 hPa) gibt es kein flüssiges Wasser: Das Eis sublimiert direkt.
-U Warum sterilisiert ein Autoklav mit Dampf von etwa 2 bar und nicht ein offener Topf mit kochendem Wasser? | Siedepunkt und äußerer Druck. | Offen siedet Wasser bei 100 °C und wird nicht heißer; mehr Heizleistung verdampft nur mehr Wasser. Unter etwa 2 bar siedet es erst bei etwa 121 °C, und erst diese Temperatur tötet auch hitzebeständige Bakteriensporen in kurzer Zeit sicher ab.
+U Warum sterilisiert ein Autoklav mit Dampf von etwa 2 bar und nicht ein offener Topf mit kochendem Wasser? | Siedepunkt und äußerer Druck. | Offen siedet Wasser bei 100 °C und wird nicht heißer; mehr Heizleistung verdampft nur mehr Wasser. Unter etwa 2 bar siedet es erst bei etwa 121 °C, und bei dieser Temperatur werden bei ausreichender Einwirkzeit auch hitzebeständige Bakteriensporen sicher abgetötet.
 U Ein Radfahrer gibt eine Stunde lang 500 W allein durch Verdunsten ab (2400 kJ/kg). Wie viel Schweiß verdunstet? | Erst $Q = P \cdot t$ in kJ, dann durch die Verdampfungswärme teilen. | 500 W · 3600 s = 1 800 000 J = 1800 kJ; 1800 : 2400 = 0,75 kg.
 F Was passiert mit der Temperatur, solange Eis schmilzt? | Sie bleibt bei 0 °C, bis alles geschmolzen ist.
 F Warum friert man nach dem Schwimmen im Wind? | Das Wasser auf der Haut verdunstet und entzieht dem Körper dabei Wärme.
@@ -1566,7 +1566,7 @@ P Ob ein Vorgang von selbst abläuft, entscheidet nicht allein die Wärme. Es z�
 - „Freiwillig“ sagt nichts über die Geschwindigkeit: Zucker an der Luft zu verbrennen ist stark exergon, geschieht aber ohne Zündung nicht messbar schnell (Lektion „Aktivierungsenergie, Katalysator“)
 - Die vier Fälle: ΔH < 0 und ΔS > 0: immer exergon. ΔH > 0 und ΔS < 0: nie freiwillig. ΔH < 0 und ΔS < 0: freiwillig bei tiefer Temperatur (Wasser gefriert unter 0 °C). ΔH > 0 und ΔS > 0: freiwillig bei hoher Temperatur (Eis schmilzt über 0 °C)
 - Die Grenze liegt dort, wo ΔG = 0 ist, also bei $T = \frac{\Delta H}{\Delta S}$ (aus $0 = \Delta H - T \cdot \Delta S$ umgeformt). Dafür ΔH und ΔS mit derselben Energieeinheit einsetzen (J/mol und J/(mol·K)): kJ in J umrechnen (1 kJ = 1000 J), die Temperatur in Kelvin
-- Temperatur in Kelvin: $T = \vartheta + 273$ mit der Celsius-Temperatur $\vartheta$ (Zahlenwert in °C); 0 °C = 273 K, 25 °C = 298 K, 37 °C = 310 K (Lektion „Temperatur“)
+- Temperatur in Kelvin: $T \approx \vartheta + 273$ mit der Celsius-Temperatur $\vartheta$ (Zahlenwert in °C); 0 °C = 273 K, 25 °C = 298 K, 37 °C = 310 K (Lektion „Temperatur“)
 - Der Kühlbeutel: Ein Salz löst sich freiwillig in Wasser, der Beutel wird kalt. Das ist endotherm (ΔH > 0) und trotzdem exergon (ΔG < 0), weil die Entropie beim Lösen stark zunimmt
 B c-gibbs-vier-faelle.svg | Die vier Fälle der Gibbs-Gleichung: Die Vorzeichen von ΔH und ΔS entscheiden, ob ein Vorgang immer, nie, nur bei tiefer oder nur bei hoher Temperatur freiwillig abläuft.
 = Entropie und energetische Kopplung
@@ -2631,7 +2631,7 @@ P Wie viel Metall ein Strom abscheidet, ist reine Elektronenzählung. Ein Strom 
 - Rechenkette: $Q = I \cdot t$ → $n(\ce{e-}) = \frac{Q}{F}$ → $n(\text{Stoff}) = \frac{n(\ce{e-})}{z}$ → $m = n \cdot M$
 - Zusammengefasst (Faradaysches Gesetz): $m = \frac{M \cdot I \cdot t}{z \cdot F}$
 - 1 mol Elektronen scheidet 1 mol Ag, 0,5 mol Cu oder Zn, $\frac{1}{3}$ mol Al ab
-- Handliche Zahlen: 9650 C = 0,1 mol Elektronen; 1 A während 1 Stunde = 3600 C ≈ 0,037 mol Elektronen
+- Handliche Zahlen: 9650 C entsprechen 0,1 mol Elektronen; 1 A während 1 Stunde = 3600 C ≈ 0,037 mol Elektronen
 B c-faraday-kette.svg | Von der Stromstärke zur Masse: Ladung, Mol Elektronen, Mol Metall, Gramm Metall.
 = Zusammenhänge und was der TMS fragt
 - Welches Metall Anode wird und welche Spannung entsteht, sagt die Spannungsreihe (Lektion „Spannungsreihe“); Oxidation und Reduktion als Elektronenabgabe und -aufnahme: Lektion „Redoxreaktionen“

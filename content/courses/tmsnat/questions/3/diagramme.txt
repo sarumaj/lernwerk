@@ -632,9 +632,9 @@ B Ben
 C* Cem
 D Anna und Cem gleich viel
 E alle drei gleich viel
-L $\text{Verlust in kg} = \text{Prozentwert} \cdot \text{Körpermasse}$. Anna: 3 % von 55 kg = 1,65 kg. Ben: 2 % von 80 kg = 1,6 kg. Cem: 2,5 % von 70 kg = 1,75 kg.
+L $\text{Verlust in kg} = \text{Prozentsatz} \cdot \text{Körpermasse}$. Anna: 3 % von 55 kg = 1,65 kg. Ben: 2 % von 80 kg = 1,6 kg. Cem: 2,5 % von 70 kg = 1,75 kg.
 K 0.025*70 ~ 1.75
-a Anna hat den höchsten Prozentwert, wegen ihrer geringeren Körpermasse aber nur 1,65 kg verloren.
+a Anna hat den höchsten Prozentsatz, wegen ihrer geringeren Körpermasse aber nur 1,65 kg verloren.
 b Ben hat die größte Körpermasse, mit 1,6 kg aber den kleinsten Verlust.
 d Anna verlor 1,65 kg, Cem 1,75 kg. Wer beide Verluste auf etwa 2 kg rundet, übersieht den Unterschied von 0,1 kg.
 e Die Verluste betragen 1,65, 1,6 und 1,75 kg. Die Säulen zeigen Anteile mit verschiedenen Bezugsgrößen, keine Massen.
