@@ -5,9 +5,9 @@
 # min is the aim; floor is today's count and only rises (make ratchet).
 id	group	topic	source	page	conf	keys	floor	min	form
 NW-MG	1	Mathematische Grundlagen: Rechnen, Brüche, Gleichungen, Wurzeln	-	-	A	MG*	12	12	
-NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1	4	4	
-NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	4	4	
-NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	3	3	
+NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1*	11	4	
+NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	7	4	
+NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	7	3	
 NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4*	16	4	
 NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P6	S. 1	O	PE1	3	3	
 NW-PE2	1	Winkelmaße (Grad und Radiant)	P6	S. 1	O	PE2	3	3	
