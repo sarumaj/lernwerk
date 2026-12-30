@@ -266,10 +266,10 @@ B 2 NADH, 2 FADH₂, 2 GTP, 1 CO₂
 C 3 NADH, 1 FADH₂, 1 GTP, 3 CO₂
 D 4 NADH, 1 FADH₂, 2 GTP, 2 CO₂
 E* 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂
-L Die zwei C-Atome der Acetylgruppe verlassen den Zyklus als 2 CO₂. Die Elektronen werden auf 3 NAD⁺ und 1 FAD übertragen, dazu entsteht 1 GTP (bzw. ATP). Der Zyklus läuft in der Mitochondrienmatrix ab.
+L Mit der Acetylgruppe kommen zwei C-Atome in den Zyklus, und in jeder Runde verlassen ihn zwei C-Atome als 2 CO₂ (bei der Isocitrat- und der α-Ketoglutarat-Dehydrogenase). In der Bilanz geht also so viel Kohlenstoff, wie kommt; die beiden in einer Runde abgegebenen C-Atome stammen aber aus dem Oxalacetat-Teil des Citrats, die C-Atome der Acetylgruppe werden erst in späteren Runden frei. Die Elektronen werden auf 3 NAD⁺ und 1 FAD übertragen, dazu entsteht 1 GTP (bzw. ATP). Der Zyklus läuft in der Mitochondrienmatrix ab.
 a NADH und FADH₂ sind vertauscht.
 b Es entstehen 2 CO₂, 3 NADH und nur 1 GTP.
-c Eine Acetylgruppe hat nur zwei C-Atome, es können nur 2 CO₂ entstehen.
+c Mit einer Acetylgruppe kommen nur zwei C-Atome in den Zyklus; in der Bilanz entstehen je Runde also nur 2 CO₂, nicht 3.
 d Es entstehen 3 NADH und 1 GTP.
 
 #BM7
@@ -633,7 +633,7 @@ B 300
 C 400
 D* 500
 E 800
-L Aus jeder primären Spermatozyte entstehen vier Spermatiden, die zu Spermien reifen: 100 · 4 = 400. Aus jeder primären Oozyte entsteht nur eine Eizelle; der Rest der Chromosomensätze landet in Polkörperchen, die zugrunde gehen: 100 · 1 = 100. Zusammen 500 Keimzellen.
+L Aus jedem primären Spermatozyten entstehen vier Spermatiden, die zu Spermien reifen: 100 · 4 = 400. Aus jeder primären Oozyte entsteht nur eine Eizelle; der Rest der Chromosomensätze landet in Polkörperchen, die zugrunde gehen: 100 · 1 = 100. Zusammen 500 Keimzellen.
 K 100*4+100*1 ~ 500
 a Hier wurde für beide Geschlechter nur eine Keimzelle je Ausgangszelle gezählt; die Spermatogenese liefert aber vier.
 b Hier wurde nur die Meiose I berücksichtigt (zwei sekundäre Spermatozyten je Ausgangszelle: 200) und je eine Eizelle addiert.
