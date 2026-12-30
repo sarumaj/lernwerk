@@ -127,3 +127,34 @@ after the build and over the image's file system before it is pushed.
 6. Rotation (a key lost or a person removed): new key pair, update `recipients.txt`, unpack and
    pack every course again, deploy the server's new key. Old packs in the history stay readable
    with the old keys: rotation protects what comes after, not what was.
+
+## Share links
+
+Asked for by the owner (2026-12-30): a person who may see a protected course can give someone
+without an account a link to the whole course or to one module (a subject of it), for 1 to 90
+days. Built in `server/shares.mjs` and `app/src/share.js`.
+
+- **The link** is `s/<code>`, the code a random UUIDv4 (`crypto.randomUUID()`, 122 random bits).
+  The server stores only its SHA-256 hash (`DATA_DIR/shares.json`), with the scope, the creator,
+  the times, a revocation and the number of uses; the creator sees the code once, when it is made.
+- **Who:** any signed-in person who may see the course creates links; they see and revoke their
+  own (under *More*), admins everyone's. Guests cannot share. Deleting one's data deletes one's
+  links.
+- **Expiry:** whole days, 1 to 90 (default 30), checked by the server. An unknown, expired and
+  revoked code all get the same "this link has expired" page, which tells nothing about the course.
+- **The visitor:** opening the link sets an HttpOnly cookie (path `/s`, SameSite=Lax, until the
+  expiry) and leads to the app, which loads the course from `s/course`, cut to the scope on the
+  server: a module's lessons, questions, passages, its own exams and study sheets, nothing of the
+  other modules. Every request checks the share again, so a revoked link ends at once. The
+  visitor learns as a guest (progress in their browser) and gets nothing of `/api/`. The course
+  comes from the packs in the server's memory, as for a member; the key never leaves the server.
+- **Abuse:** code lookups are limited per address (30 a minute; behind the trusted proxy by the
+  address it names in `X-Forwarded-For`) and overall; the hashes are compared in constant time; at
+  most 50 live links per person. The log notes creation, revocation and each use (no addresses).
+- **Hosting:** the `/s/` paths must reach the app without a sign-in. With `AUTH_OPTIONAL=true` the
+  proxy protects `/api/` alone, so nothing changes; a proxy that protects everything needs an
+  exception for `/s/`.
+- **Backups:** the links live in `DATA_DIR` with the progress, so a backup of the data volume
+  covers them; the progress backups of the app (one person's, everyone's) do not hold them.
+- **Limits of the design:** a link lasts until it expires or is revoked, even if its creator later
+  loses access to the course (a group changed); admins see every link and revoke such ones.

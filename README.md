@@ -223,6 +223,11 @@ may serve every other path without asking, with the visitor's user headers remov
 forward-auth proxy that answers 401 to requests that do not accept HTML (Authelia does) needs
 nothing else. Without `AUTH_OPTIONAL` the proxy protects everything, as before.
 
+**Share links** of protected courses (`docs/DESIGN-protected-courses.md`): a person who may see a
+protected course can share it, or one module of it, with someone without an account, for 1 to 90
+days; the visitor's link lies under `/s/`, which the proxy must let through without a sign-in
+(with `AUTH_OPTIONAL=true` it does already).
+
 How sync works: every document has a revision on the server. A device pulls, merges its own
 answers into the server's copy (per question the copy with more answers, per day the higher
 count, exams and lessons united; a reset or an admin's replacing restore wins, a loaded backup

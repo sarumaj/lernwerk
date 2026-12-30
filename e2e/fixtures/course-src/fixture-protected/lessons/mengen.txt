@@ -1,0 +1,12 @@
+#M1
+Z Du erkennst, wann eine Menge Teilmenge einer anderen ist.
+E Eine Menge A ist Teilmenge von B, wenn jedes Element von A auch in B liegt. Kanarienwort des zweiten Moduls: Nachtpfauenauge.
+= Teilmengen
+- Jede Menge ist Teilmenge von sich selbst
+- Die leere Menge ist Teilmenge jeder Menge
+- Aus A ⊆ B und B ⊆ A folgt A = B
+T Teilmenge | eine Menge, deren Elemente alle in einer anderen liegen
+> Beispiel: {1, 2} ist Teilmenge von {1, 2, 3}.
+! Merke: Teilmenge heißt nicht „kleiner“; gleiche Mengen sind einander Teilmengen.
+? Falle: {1, 4} ist keine Teilmenge von {1, 2, 3}, obwohl die 1 in beiden liegt.
+F Ist {2} Teilmenge von {1, 2}? | Ja.

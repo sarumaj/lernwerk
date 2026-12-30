@@ -285,3 +285,18 @@ table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text
 .music-credits { padding-left: 1.4rem; display: grid; gap: 6px; }
 @media (max-width: 520px) { .music { position: static; } .music-panel { left: 0; right: 0; width: auto; top: 100%; } .top { position: relative; } }
 @media (prefers-reduced-motion: reduce) { .music .eq i { animation: none; transform: scaleY(.6); } }
+
+/* Share links: the button on a protected course's card, the dialog, the list, the note in a shared course */
+.course-wrap { position: relative; display: flex; } .course-wrap > .course { flex: 1; }
+.course-share { position: absolute; top: 14px; right: 14px; z-index: 1; }
+.share-dialog { max-width: min(480px, calc(100vw - 32px)); border: 2.5px solid var(--edge); border-radius: var(--r); box-shadow: 5px 5px 0 var(--edge); background: var(--card); color: var(--ink); padding: 22px; }
+.share-dialog::backdrop { background: rgb(28 22 66 / .45); }
+.share-dialog h2 { margin-top: 0; }
+.share-dialog fieldset { border: 0; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px; }
+.share-dialog legend { font-weight: 800; margin-bottom: 6px; }
+.share-dialog select, .share-dialog input[type="date"], .share-link { font: inherit; padding: 8px 10px; border: 2.5px solid var(--edge); border-radius: 12px; background: var(--card); color: var(--ink); }
+.share-link { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: .85rem; }
+.share-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.share-list li { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; padding: 10px 12px; border: 2px solid var(--edge); border-radius: 14px; }
+.share-list li.ended { opacity: .6; } .share-what { flex: 1 1 100%; }
+.shared-note { margin: 0 0 14px; }

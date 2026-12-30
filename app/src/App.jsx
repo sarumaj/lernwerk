@@ -12,6 +12,8 @@ import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
 import { drawExam } from './exam.js'
 import { MusicControl, MusicCredits, useMusic } from './Music.jsx'
+import { canShare, loadShared } from './share.js'
+import { MyShares, ShareButton, SharedNote } from './Share.jsx'
 import { current, exit, format, keepData, markDone, mayLeave, navigate, startHistory } from './router.js'
 import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
 import { SearchField, SearchPage } from './Search.jsx'
@@ -73,17 +75,27 @@ export default function Root() {
   const [auth, setAuth] = useState(null)
   const [, setLanguage] = useState(getLang())
   // The history starts once the sign-in has rewritten the URL (the OIDC callback replaces it).
-  useEffect(() => { initAuth().then((a) => { startHistory(stored() ? format(stored()) : '#/'); setAuth(a) }) }, [])
+  // A share link just opened (shared.arrived) starts in its course.
+  useEffect(() => {
+    Promise.all([initAuth(), loadShared()]).then(([a, shared]) => {
+      startHistory(shared?.arrived ? format(shared.course.id) : stored() ? format(stored()) : '#/')
+      setAuth({ ...a, shared })
+    })
+  }, [])
   useEffect(() => onLangChange(setLanguage), [])
   const now = useRoute()
   const route = now?.route
   useEffect(() => { if (route?.bad) navigate(format(route.course), { replace: true }) }, [route])
-  // The public courses of the bundle, and the protected ones this person may see (from the API).
-  const courses = auth ? [...COURSES, ...(auth.courses || []).filter((c) => !COURSES.some((p) => p.id === c.id))] : []
+  // The public courses of the bundle, the protected ones this person may see (from the API), and a
+  // course shared with this browser by a link, unless the person sees that course anyway.
+  const own = auth ? [...COURSES, ...(auth.courses || []).filter((c) => !COURSES.some((p) => p.id === c.id))] : []
+  const shared = auth?.shared?.course
+  const courses = shared && !own.some((c) => c.id === shared.id) ? [...own, shared] : own
   const course = courses.find((c) => c.id === route?.course)
   useEffect(() => { if (course) store(course.id) }, [course?.id])
   if (!auth || !now) return <Spinner />
-  const profile = auth.user ? `u:${auth.user.id}` : 'guest'
+  // A shared course is learnt as a guest: its progress stays in this browser.
+  const profile = auth.user && !course?.shared ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
   const choose = (id) => navigate(format(id))
   if (route?.view?.name === 'search') {
@@ -133,19 +145,24 @@ function CourseList({ now, missing, profile, name, auth, choose, courses }) {
           {missing && <p className="note warn">{t('courses.missing')}{!auth.user && canSignIn() && t('courses.missing.guest')}</p>}
           {auth.error && <p className="note warn">{t('auth.error', { msg: auth.error })}</p>}
           {OFFLINE && <p className="note">{t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}</p>}
+          {auth.shared?.ended && <p className="note warn" role="status">{t('shared.ended')}</p>}
         </section>
         <div className="course-grid">
           {courses.map((c) => {
-            const s = load(profile, c.id), seen = c.questions.filter((q) => s.cards[q.id]).length
+            const s = load(c.shared ? 'guest' : profile, c.id), seen = c.questions.filter((q) => s.cards[q.id]).length
             return (
-              <button key={c.id} className="course" style={{ '--f': c.color }} onClick={() => choose(c.id)}>
+              <div key={c.id} className="course-wrap">
+              {canShare(c) && <span className="course-share"><ShareButton course={c} /></span>}
+              <button className="course" style={{ '--f': c.color }} onClick={() => choose(c.id)}>
                 <span className="course-icon">{c.icon}</span>
                 <strong>{c.title}</strong>
                 <span className="muted small">{c.subtitle}</span>
                 <p>{c.description}</p>
                 <span className="bar"><i style={{ width: `${(seen / c.questions.length) * 100}%` }} /></span>
                 <span className="muted small">{t('courses.stats', { seen, total: c.questions.length, topics: Object.keys(c.catalog).length })}</span>
+                {c.shared && <span className="pill">{t('shared.pill', { d: new Date(c.shared.expires).toLocaleDateString(getLang()) })}</span>}
               </button>
+              </div>
             )
           })}
         </div>
@@ -343,6 +360,7 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
       {['unsaved', 'user-changed', 'error', 'deleted', 'expired'].includes(status) && (
         <p className="note warn sync-note">{t(SYNC_TEXT[status])} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}{status === 'expired' && <button className="mini" onClick={login}>{t('signIn')}</button>}</p>
       )}
+      {K.course.shared && !inRun && <SharedNote shared={K.course.shared} />}
       {!inRun && (
         <nav className="tabsbar">
           {NAV.filter(([id]) => id !== 'admin' || auth.user?.admin).map(([id, icon, label]) => <button key={id} className={tab === id ? 'on' : ''} onClick={() => view.name !== id && mayLeave() && go(id)}><span>{icon}</span>{t(label)}</button>)}
@@ -364,7 +382,7 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
           {view.name === 'testday' && <TestDay setState={setState} go={go} results={view.results} who={profile} />}
           {view.name === 'progress' && <Progress state={state} go={go} />}
           {view.name === 'sources' && <Sources />}
-          {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} go={go} />}
+          {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} go={go} auth={auth} courses={courses} />}
           {view.name === 'music' && <MusicCredits back={() => go('settings', {}, { exit: true })} />}
           {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} person={view.person} go={go} />}
         </React.Fragment>
@@ -846,7 +864,7 @@ function download(name, data) {
   URL.revokeObjectURL(a.href)
 }
 
-function Settings({ state, setState, profile, go }) {
+function Settings({ state, setState, profile, go, auth, courses }) {
   const music = useMusic()
   const [msg, setMsg] = useState('')
   const [mito, setMito] = useState(getPrefs())
@@ -935,6 +953,7 @@ function Settings({ state, setState, profile, go }) {
         <p className="muted">{t('set.offline.sub')}</p>
         <button onClick={offlineCopy}>{t('set.offline.btn')}</button>
       </>)}
+      {signedIn && (auth.user.admin || courses.some((c) => canShare(c))) && <MyShares admin={auth.user.admin} titles={Object.fromEntries(courses.map((c) => [c.id, c.title]))} />}
       {signedIn && (<>
         <h3>{t('set.server')}</h3>
         <p className="muted">{t('set.server.sub')}</p>

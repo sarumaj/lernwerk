@@ -52,6 +52,18 @@ export function isTrusted(ranges, address) {
   return ranges.some((r) => r.family === family && (value >> BigInt(size - r.prefix)) === (r.value >> BigInt(size - r.prefix)))
 }
 
+/**
+ * The client's address of a request: from a trusted proxy the last hop it names in X-Forwarded-For
+ * (the address it saw), else the socket's. For rate limits only, never for access.
+ */
+export const clientAddress = (ranges) => (req) => {
+  const socket = req.socket.remoteAddress || ''
+  const forwarded = req.headers['x-forwarded-for']
+  if (typeof forwarded !== 'string' || !isTrusted(ranges, socket)) return socket
+  const last = forwarded.split(',').map((s) => s.trim()).filter(Boolean).at(-1)
+  return last && isIP(last) ? last : socket
+}
+
 /** The group whose members are admins: ADMIN_GROUP, by default `admins`. */
 const adminGroup = (env) => env.ADMIN_GROUP || 'admins'
 
@@ -104,6 +116,7 @@ export function headerAuth(env, { readFile } = {}) {
       for (let i = 0; i < raw.length - 1; i += 2) if (raw[i].toLowerCase() === secretHeader) raw[i + 1] = ''
       verified.set(req, typeof sent === 'string' && timingSafeEqual(digest(sent), expected))
     },
+    address: clientAddress(ranges),
     async person(req) {
       if (!verified.has(req)) this.scrub(req)
       if (!isTrusted(ranges, req.socket.remoteAddress)) throw new AuthError(403, 'not from the trusted proxy')
@@ -148,8 +161,11 @@ export function oidcAuth(env, { fetchImpl = fetch, log = console } = {}) {
     }
   }
   const started = discover()
+  // Optional here: the reverse proxy in front, whose X-Forwarded-For the rate limits may use.
+  const ranges = parseTrusted(env.TRUSTED_PROXY)
   return {
     mode: 'oidc',
+    address: clientAddress(ranges),
     ready: async () => { await started; return Boolean(jwks) },
     // For tests: use these keys instead of the provider's.
     useKeys(keys) { jwks = keys },
