@@ -1,3 +1,324 @@
+#MG1
+Z Du kannst mit negativen Zahlen sicher addieren, subtrahieren, multiplizieren und dividieren und begründen, warum Minus mal Minus Plus ergibt.
+Z Du kennst die Rechenreihenfolge (Klammer vor Potenz vor Punkt vor Strich) und wendest sie auch in langen Termen fehlerfrei an.
+Z Du kannst mit dem Distributivgesetz ausmultiplizieren und ausklammern und damit im Kopf schneller rechnen.
+E Diese Lektion ist das Fundament aller Rechenaufgaben im TMS. Wer bei negativen Zahlen oder bei der Reihenfolge der Rechenschritte unsicher ist, verliert Punkte nicht, weil eine Formel fehlt, sondern weil ein Vorzeichen kippt oder ein Schritt in der falschen Reihenfolge passiert. Im Test gibt es keinen Taschenrechner. Darum lohnt es sich, die Regeln nicht nur zu kennen, sondern zu verstehen, woher sie kommen: Wer den Grund kennt, kann eine Regel in der Prüfung jederzeit selbst prüfen. Am Ende stehen einige Rechentricks, die aus denselben Gesetzen folgen.
+= Negative Zahlen: der Zahlenstrahl
+P Stell dir die Zahlen auf einer Linie vor, wie ein Thermometer: rechts von der Null die positiven, links die negativen Zahlen. −3 °C liegt drei Schritte unter dem Gefrierpunkt. Eine positive Zahl addieren heißt auf diesem Strahl nach rechts gehen, eine positive Zahl subtrahieren nach links. Von −3 aus 5 nach rechts landet man bei 2, also −3 + 5 = 2. Von 4 aus 7 nach links landet man bei −3, also 4 − 7 = −3. Bei negativen Zahlen kehrt sich die Richtung um. Eine negative Zahl abzuziehen ist wie eine Schuld zu streichen: Wem eine Schuld von 10 € erlassen wird, dessen Vermögen steigt um 10 €. Darum gilt 6 − (−4) = 6 + 4 = 10.
+- Plus einer negativen Zahl ist Minus: 8 + (−3) = 8 − 3 = 5. Minus einer negativen Zahl ist Plus: 8 − (−3) = 8 + 3 = 11
+- Zwei negative Zahlen addieren: Die Beträge addieren, das Vorzeichen bleibt negativ: −4 + (−6) = −10
+- Unterschiedliche Vorzeichen: den kleineren Betrag vom größeren abziehen, das Vorzeichen des größeren Betrags nehmen: −9 + 4 = −5, 9 + (−4) = 5
+- Der Abstand zweier Werte ist immer „größerer minus kleinerer“: Von −5 °C auf 3 °C steigt die Temperatur um 3 − (−5) = 8 Grad
+= Multiplizieren und Dividieren mit Vorzeichen
+P Warum ist Minus mal Minus Plus? Man kann es aus einem Muster ablesen. 3 · (−2) = −6, 2 · (−2) = −4, 1 · (−2) = −2, 0 · (−2) = 0: Jedes Mal, wenn der erste Faktor um 1 kleiner wird, wächst das Ergebnis um 2. Setzt man das Muster fort, folgt (−1) · (−2) = 2 und (−2) · (−2) = 4. Eine zweite Begründung: Das Minuszeichen bedeutet „umdrehen“. Einmal umdrehen zeigt in die Gegenrichtung, zweimal umdrehen wieder in die ursprüngliche Richtung.
+- Gleiche Vorzeichen ergeben ein positives, verschiedene ein negatives Ergebnis; für die Division gilt dasselbe: (−12) : (−3) = 4, (−12) : 3 = −4
+- Bei mehreren Faktoren, von denen keiner null ist, zählt man die Minuszeichen: gerade Anzahl → positiv, ungerade → negativ. (−1) · (−2) · (−3) = −6
+- Potenzen: (−3)² = 9, aber −3² = −9, denn die Hochzahl gehört nur zur 3, das Minus kommt danach. Eine negative Zahl hoch einer ungeraden Zahl bleibt negativ: (−2)³ = −8
+- Durch null kann man nicht teilen: 5 : 0 hat kein Ergebnis, denn keine Zahl mal 0 ergibt 5. 0 : 5 = 0 ist dagegen erlaubt
+= Die Rechenreihenfolge
+P In einem Term wie 3 + 4 · 2 muss klar sein, was zuerst geschieht, sonst hätte er zwei Werte (14 oder 11). Die Vereinbarung lautet: zuerst Klammern, dann Potenzen und Wurzeln, dann Punktrechnung (mal, geteilt), zuletzt Strichrechnung (plus, minus). Mal und geteilt untereinander sowie plus und minus untereinander rechnet man von links nach rechts (übereinandergestellte Potenzen wie $2^{3^2}$ dagegen von oben nach unten). Also 3 + 4 · 2 = 3 + 8 = 11. Der Grund für „Punkt vor Strich“: Ein Produkt wie 4 · 2 ist eine Abkürzung für eine Menge (vier Zweier) und wird als ein Block behandelt.
+- Reihenfolge: Klammer → Potenz/Wurzel → Punkt → Strich; Punkt- und Strichrechnung untereinander von links nach rechts: 24 : 4 · 2 = 6 · 2 = 12, nicht 24 : 8 = 3
+- Ein Bruchstrich wirkt wie eine Klammer um Zähler und Nenner: $\dfrac{6 + 4}{2}$ = 10 : 2 = 5, nicht 6 + 2 = 8
+- Bei verschachtelten Klammern von innen nach außen: 2 · (3 + (5 − 1) · 2) = 2 · (3 + 8) = 22
+- Ein Minus vor einer Klammer dreht jedes Vorzeichen darin um: 10 − (4 − 3) = 10 − 4 + 3 = 9
+= Distributivgesetz: ausmultiplizieren und ausklammern
+P Das Distributivgesetz sagt: a · (b + c) = a · b + a · c. Man sieht es an einem Rechteck mit der Höhe a, dessen Breite aus zwei Stücken b und c besteht. Seine Fläche ist einmal Höhe mal ganze Breite, a · (b + c), und einmal die Summe der beiden Teilflächen, a · b + a · c. Liest man die Gleichung von links nach rechts, multipliziert man aus; liest man sie von rechts nach links, klammert man einen gemeinsamen Faktor aus.
+- Ausmultiplizieren: 3 · (x + 4) = 3x + 12; mit Minus: −2 · (x − 5) = −2x + 10
+- Zwei Klammern: jedes Glied mit jedem: (a + b) · (c + d) = ac + ad + bc + bd
+- Ausklammern: 6x + 9 = 3 · (2x + 3); 7 · 13 + 7 · 7 = 7 · (13 + 7) = 7 · 20 = 140
+- Kürzen in Brüchen geht nur mit Faktoren, nicht mit Summanden: $\dfrac{3x + 6}{3}$ = x + 2, weil man erst 3 ausklammert: 3 · (x + 2) : 3
+= Rechentricks im Kopf
+- Zerlegen: 48 · 25 = 12 · 4 · 25 = 12 · 100 = 1200; mal 5 heißt mal 10 und halbieren: 64 · 5 = 320
+- Ergänzen: 99 · 7 = (100 − 1) · 7 = 700 − 7 = 693; 198 + 57 = 200 + 57 − 2 = 255
+- Teilen durch 25 heißt mal 4 und durch 100: 350 : 25 = 1400 : 100 = 14
+- Vor dem Rechnen überschlagen: Liegt das Ergebnis eher bei 100 oder bei 1000? Das fängt verrutschte Kommas und Vorzeichenfehler ab
+= Zusammenhänge und was der TMS fragt
+- Physik und Chemie: Temperaturdifferenzen über null hinweg, Ladungen (+ und −), Oxidationszahlen, negative Hochzahlen bei Zehnerpotenzen (Lektion Potenzrechnung, Logarithmus)
+- Quantitative Probleme: lange Terme ohne Taschenrechner, Bilanzen mit Zu- und Abfluss
+- Typische Fehler im Test entstehen hier: ein vergessenes Vorzeichen, Strich vor Punkt gerechnet, ein Bruch nur teilweise gekürzt
+T Betrag | Abstand einer Zahl von null, ohne Vorzeichen: |−7| = 7
+T Gegenzahl | Zahl mit demselben Betrag und anderem Vorzeichen: Gegenzahl von 4 ist −4
+T Term | Rechenausdruck aus Zahlen, Variablen und Rechenzeichen
+T Distributivgesetz | a · (b + c) = a · b + a · c
+T Ausklammern | einen gemeinsamen Faktor vor eine Klammer ziehen: 4x + 8 = 4 · (x + 2)
+> **Beispiel 1 (leicht): Temperatur.** Ein Kühlschrank hat 4 °C, ein Gefrierfach −18 °C. Wie groß ist der Unterschied? Wie kalt ist es, wenn das Gefrierfach um 5 Grad wärmer wird?
++ 1. Unterschied: größerer minus kleinerer Wert: 4 − (−18) = 4 + 18 = 22 Grad.
++ 2. Wärmer heißt nach rechts auf dem Zahlenstrahl: −18 + 5 = −13 °C.
++
++ **Beispiel 2 (mittel): Rechenreihenfolge.** Berechne 20 − 3 · (2 − 6)² : 4.
++ 1. Klammer: 2 − 6 = −4.
++ 2. Potenz: (−4)² = 16 (gerade Hochzahl, positiv).
++ 3. Punktrechnung von links nach rechts: 3 · 16 = 48; 48 : 4 = 12.
++ 4. Strichrechnung zuletzt: 20 − 12 = 8.
++
++ **Beispiel 3 (mittel): Ausklammern zum Kopfrechnen.** Berechne 17 · 36 + 17 · 64 und 0,8 · 45 − 0,8 · 15.
++ 1. Gemeinsamer Faktor 17: 17 · (36 + 64) = 17 · 100 = 1700.
++ 2. Gemeinsamer Faktor 0,8: 0,8 · (45 − 15) = 0,8 · 30 = 24.
++
++ **Beispiel 4 (TMS-Niveau): Bilanz mit Vorzeichen.** Ein Patient nimmt am Tag 2,5 l Flüssigkeit auf und scheidet 1,6 l Urin, 0,4 l über die Atmung und 0,9 l Schweiß aus. Wie groß ist seine Bilanz, und wie viel muss er zusätzlich trinken, damit die Bilanz ausgeglichen ist?
++ 1. Ausgaben als negative Beiträge: 2,5 + (−1,6) + (−0,4) + (−0,9).
++ 2. Ausgaben zusammen: 1,6 + 0,4 + 0,9 = 2,9; Bilanz 2,5 − 2,9 = −0,4 l.
++ 3. Ausgeglichen (Bilanz 0) heißt: 0,4 l zusätzlich trinken.
++ 4. Probe: 2,9 − 2,9 = 0.
+! Merke: Minus einer negativen Zahl ist Plus; gleiche Vorzeichen beim Multiplizieren ergeben Plus. Klammer vor Potenz vor Punkt vor Strich; mal und geteilt (ebenso plus und minus) untereinander von links nach rechts. Kürzen nur mit Faktoren.
+? - −3² mit (−3)² verwechseln: Ohne Klammer gehört die Hochzahl nur zur 3, das Ergebnis ist −9.
++ - Strich vor Punkt rechnen oder gleichrangige Schritte von rechts nach links ausführen (24 : 4 · 2 ist 12, nicht 3).
++ - Beim Minus vor einer Klammer nur das erste Vorzeichen umdrehen: 10 − (4 − 3) ist 9, nicht 3.
++ - Aus einer Summe kürzen: (x + 6) : 3 ist nicht x + 2, sondern x/3 + 2.
+U Berechne −7 − (−12) + (−3). | Minus einer negativen Zahl wird Plus, Plus einer negativen Zahl wird Minus. | −7 + 12 − 3 = 2.
+U Berechne (−2) · 3 · (−5) · (−1). | Erst die Minuszeichen zählen, dann die Beträge multiplizieren. | Drei Minuszeichen, also negativ; 2 · 3 · 5 · 1 = 30; Ergebnis −30.
+U Berechne 5 + 2 · 3² − 8 : 2. | Potenz zuerst, dann Punkt, dann Strich. | 3² = 9; 2 · 9 = 18; 8 : 2 = 4; 5 + 18 − 4 = 19.
+U Multipliziere aus und fasse zusammen: 4 · (x − 3) − 2 · (x + 1). | Jede Klammer für sich ausmultiplizieren; das Minus vor der 2 gilt für beide Glieder. | 4x − 12 − 2x − 2 = 2x − 14.
+U Berechne im Kopf 98 · 15. | 98 = 100 − 2. | 100 · 15 − 2 · 15 = 1500 − 30 = 1470.
+U Klammere aus: 12a² − 18a. | Größter gemeinsamer Faktor von Zahl und Variable. | 6a · (2a − 3); Probe: 6a · 2a = 12a², 6a · 3 = 18a.
+F Was ergibt −5 − (−8)? | 3.
+F Wie groß ist (−2)⁴, wie groß −2⁴? | (−2)⁴ = 16; −2⁴ = −16.
+F In welcher Reihenfolge wird gerechnet? | Klammer, Potenz, Punkt, Strich; mal und geteilt untereinander sowie plus und minus untereinander von links nach rechts.
+F Was ist 7 · 18 + 7 · 2? | 7 · 20 = 140.
+F Warum ergibt (−3) · (−4) eine positive Zahl? | Das Muster 2 · (−4) = −8, 1 · (−4) = −4, 0 · (−4) = 0 wächst um 4 pro Schritt; fortgesetzt ergibt (−3) · (−4) = 12. Zweimal „umdrehen“ führt zur ursprünglichen Richtung zurück.
+
+#MG2
+Z Du kannst erklären, was ein Bruch bedeutet, und Brüche erweitern, kürzen und vergleichen.
+Z Du kannst Brüche addieren, subtrahieren, multiplizieren und dividieren und begründen, warum man beim Teilen mit dem Kehrwert multipliziert.
+Z Du kannst Brüche, Dezimalzahlen und Prozent ineinander umrechnen und mit Bruchtermen wie 1/a + 1/b rechnen.
+E Brüche sind überall im TMS: in Wahrscheinlichkeiten, Mischungen, Dosierungen, Linsen- und Schaltungsformeln und in jeder Aufgabe, in der zwei Pumpen gemeinsam ein Becken füllen. Viele haben die Regeln in der Schule auswendig gelernt und wieder vergessen. Diese Lektion baut sie von Grund auf neu auf: Jede Regel folgt aus einem Bild, einer Pizza oder einem Zahlenstrahl. Wer diese Bilder vor Augen hat, kann die Regeln im Test selbst wieder herleiten, auch mit Buchstaben statt Zahlen.
+= Was ein Bruch ist
+P Ein Bruch $\dfrac{a}{b}$ beschreibt zweierlei. Erstens einen Anteil: Teilt man eine Pizza in b gleiche Stücke und nimmt a davon, hat man a/b der Pizza. Der Nenner b sagt, wie groß die Stücke sind (in wie viele Teile geteilt wurde), der Zähler a, wie viele Stücke man nimmt. Zweitens eine Division: 3/4 ist dasselbe wie 3 : 4 = 0,75. Beide Sichtweisen passen zusammen, denn verteilt man drei Pizzen gerecht auf vier Personen, erhält jede Person 3/4 einer Pizza.
+- Je größer der Nenner, desto kleiner die Stücke: 1/8 ist weniger als 1/5
+- Ist der Zähler größer als der Nenner, ist der Bruch größer als 1: 7/4 = 1 3/4 (gemischte Zahl: 1 Ganzes und 3/4)
+- Ein Bruch mit dem Nenner 1 ist eine ganze Zahl: 5/1 = 5. Ein Nenner 0 ist verboten (Teilen durch null)
+= Erweitern und Kürzen: derselbe Wert in anderer Form
+P Schneidet man jedes Pizzastück noch einmal in zwei Hälften, hat man doppelt so viele Stücke, jedes halb so groß; die Menge Pizza ist dieselbe. Darum gilt 3/4 = 6/8: Zähler und Nenner wurden mit derselben von null verschiedenen Zahl multipliziert. Das heißt **erweitern**. Umgekehrt darf man Zähler und Nenner durch dieselbe von null verschiedene Zahl teilen, das heißt **kürzen**: 18/24 = 3/4 (durch 6 geteilt). Der Wert bleibt gleich, weil man den Bruch nur mit $\dfrac{k}{k}$ = 1 (k ≠ 0) multipliziert.
+- Kürzen mit dem größten gemeinsamen Teiler spart Schritte: 36/48, beide durch 12 → 3/4
+- Brüche vergleichen: auf einen gemeinsamen Nenner bringen (5/6 = 10/12, 3/4 = 9/12, also ist 5/6 größer) oder, bei positiven Nennern, über Kreuz multiplizieren: 5 · 4 = 20 > 3 · 6 = 18
+- Kürzen nur bei Produkten: (2 + 3)/(2 + 5) ist 5/7, nicht 3/5
+= Addieren und Subtrahieren: erst gleich große Stücke
+P 1/2 + 1/3 ist nicht 2/5. Man kann nur Stücke derselben Größe zusammenzählen, so wie man Meter und Zentimeter erst in dieselbe Einheit bringt. Halbe und Drittel macht man zu Sechsteln: 1/2 = 3/6 und 1/3 = 2/6. Jetzt sind die Stücke gleich groß, und 3/6 + 2/6 = 5/6. Den gemeinsamen Nenner findet man, indem man die Nenner multipliziert (immer richtig) oder das kleinste gemeinsame Vielfache nimmt (kleinere Zahlen).
+- Gleicher Nenner: Zähler addieren, Nenner bleibt: 2/9 + 5/9 = 7/9
+- Verschiedene Nenner: erweitern auf den Hauptnenner: 3/4 − 1/6 = 9/12 − 2/12 = 7/12
+- Mit ganzen Zahlen: 2 − 3/5 = 10/5 − 3/5 = 7/5
+= Multiplizieren und Dividieren
+P Multiplizieren heißt „ein Anteil von einem Anteil“: Die Hälfte von einem Drittel ist ein Sechstel, also 1/2 · 1/3 = 1/6. Allgemein: Zähler mal Zähler, Nenner mal Nenner. Dividieren fragt: Wie oft passt der zweite Bruch in den ersten? In 3 Pizzen passen 6 halbe Pizzen, also 3 : 1/2 = 6 = 3 · 2. Durch einen Bruch teilen heißt darum mit seinem Kehrwert multiplizieren: Durch 1/2 teilen ist dasselbe wie mal 2, durch 2/3 teilen dasselbe wie mal 3/2.
+- Multiplizieren: $\dfrac{a}{b} \cdot \dfrac{c}{d} = \dfrac{a \cdot c}{b \cdot d}$; vorher über Kreuz kürzen: 4/9 · 3/8 = (1 · 1)/(3 · 2) = 1/6
+- Dividieren: $\dfrac{a}{b} : \dfrac{c}{d} = \dfrac{a}{b} \cdot \dfrac{d}{c}$: 3/4 : 3/8 = 3/4 · 8/3 = 2 (3/8 passt zweimal in 3/4)
+- Ein Doppelbruch ist eine Division: $\dfrac{2/3}{4/5}$ = 2/3 · 5/4 = 10/12 = 5/6
+- Teilt man eine positive Zahl durch eine Zahl zwischen 0 und 1, wird sie größer; multipliziert man sie damit, wird sie kleiner
+= Bruch, Dezimalzahl, Prozent
+- Bruch → Dezimalzahl: Zähler durch Nenner teilen, oder auf Nenner 10, 100, 1000 erweitern: 3/8 = 375/1000 = 0,375
+- Dezimalzahl → Prozent: mal 100: 0,375 = 37,5 %. Prozent → Bruch: durch 100 und kürzen: 15 % = 15/100 = 3/20
+- Zum Auswendigkennen: 1/2 = 50 %, 1/3 ≈ 33,3 %, 1/4 = 25 %, 1/5 = 20 %, 1/6 ≈ 16,7 %, 1/8 = 12,5 %, 1/10 = 10 %, 1/20 = 5 %, 1/25 = 4 %
+= Bruchterme mit Buchstaben
+P Mit Buchstaben gelten genau dieselben Regeln. Der gemeinsame Nenner von 1/a und 1/b ist a · b: $\dfrac{1}{a} + \dfrac{1}{b} = \dfrac{b}{ab} + \dfrac{a}{ab} = \dfrac{a + b}{ab}$. Diesen Term braucht man bei Arbeitsaufgaben. Füllt Pumpe 1 ein Becken allein in a Stunden, schafft sie 1/a Becken pro Stunde; Pumpe 2 schafft 1/b. Zusammen schaffen sie (a + b)/(ab) Becken pro Stunde, und für ein ganzes Becken brauchen sie den Kehrwert: $t = \dfrac{ab}{a + b}$. Mit a = 3 h und b = 6 h: 18/9 = 2 h.
+- Der Kehrwert einer Summe ist nicht die Summe der Kehrwerte: 1/(1/3 + 1/6) = 2, nicht 3 + 6 = 9
+- Zeiten bei verschiedenen Geschwindigkeiten: Eine Strecke s hin mit v₁, zurück mit v₂ dauert $\dfrac{s}{v_1} + \dfrac{s}{v_2} = \dfrac{s \cdot (v_1 + v_2)}{v_1 v_2}$; die Durchschnittsgeschwindigkeit ist die Gesamtstrecke 2s durch diese Zeit, also $\dfrac{2 v_1 v_2}{v_1 + v_2}$, nicht das arithmetische Mittel der Geschwindigkeiten
+- Die gleiche Form hat die Parallelschaltung zweier Widerstände (R = R₁R₂/(R₁ + R₂)) und die Linsengleichung (Lektionen Physik)
+= Zusammenhänge und was der TMS fragt
+- Wahrscheinlichkeit: die Zweigwahrscheinlichkeiten entlang eines Pfades multiplizieren (Anteil vom Anteil), die Wahrscheinlichkeiten der zum Ereignis gehörenden, einander ausschließenden Pfade addieren (gemeinsamer Nenner)
+- Arithmetik und quantitative Probleme: Pumpen- und Arbeitsaufgaben, Mischungen, Durchschnittsgeschwindigkeiten, Dosierungen pro kg
+- Physik: Parallelschaltung, Linsengleichung; Chemie: Verdünnungsfaktoren
+T Zähler | Zahl über dem Bruchstrich: wie viele Teile
+T Nenner | Zahl unter dem Bruchstrich: in wie viele gleiche Teile das Ganze geteilt ist
+T Erweitern | Zähler und Nenner mit derselben von null verschiedenen Zahl multiplizieren; der Wert bleibt gleich
+T Kürzen | Zähler und Nenner durch dieselbe Zahl teilen; der Wert bleibt gleich
+T Kehrwert | Bruch mit vertauschtem Zähler und Nenner (nur für Brüche ungleich null): Kehrwert von 3/5 ist 5/3
+T Hauptnenner | kleinster gemeinsamer Nenner mehrerer Brüche
+> **Beispiel 1 (leicht): Addieren mit Hauptnenner.** Berechne 2/3 + 3/4 − 1/2.
++ 1. Hauptnenner von 3, 4 und 2 ist 12.
++ 2. Erweitern: 8/12 + 9/12 − 6/12.
++ 3. Zähler verrechnen: 8 + 9 − 6 = 11, Ergebnis 11/12.
++
++ **Beispiel 2 (mittel): Teilen durch einen Bruch.** Eine Infusionsflasche enthält 3/4 l. Wie viele Portionen zu je 3/20 l lassen sich daraus abfüllen?
++ 1. „Wie oft passt 3/20 in 3/4?“ ist eine Division: 3/4 : 3/20.
++ 2. Mit dem Kehrwert multiplizieren: 3/4 · 20/3.
++ 3. Kürzen: 3 gegen 3, 20 gegen 4 ergibt 5: Ergebnis 5 Portionen.
++ 4. Probe: 5 · 3/20 = 15/20 = 3/4.
++
++ **Beispiel 3 (mittel): Bruch, Dezimalzahl, Prozent.** In einer Studie sprechen 21 von 28 Patienten auf ein Medikament an. Wie viel Prozent sind das?
++ 1. Anteil als Bruch: 21/28; kürzen durch 7 ergibt 3/4.
++ 2. 3/4 = 0,75 = 75 %.
++
++ **Beispiel 4 (TMS-Niveau): zwei Pumpen.** Ein Becken wird von Zulauf A allein in 4 h gefüllt, von Zulauf B allein in 12 h. Wie lange dauert es mit beiden zusammen? Und wie lange, wenn gleichzeitig ein Abfluss offen ist, der ein volles Becken in 6 h leert?
++ 1. Leistungen pro Stunde: A 1/4, B 1/12 Becken.
++ 2. Zusammen: 1/4 + 1/12 = 3/12 + 1/12 = 4/12 = 1/3 Becken pro Stunde; Zeit ist der Kehrwert: 3 h. Mit der Formel: 4 · 12/(4 + 12) = 48/16 = 3 h.
++ 3. Mit Abfluss: 1/4 + 1/12 − 1/6 = 3/12 + 1/12 − 2/12 = 2/12 = 1/6 Becken pro Stunde.
++ 4. Zeit: Kehrwert von 1/6, also 6 h.
+! Merke: Addieren nur bei gleichem Nenner (vorher erweitern). Multiplizieren: oben mal oben, unten mal unten. Teilen: mit dem Kehrwert multiplizieren. Bei Arbeitsaufgaben die Leistungen (1/Zeit) addieren und am Ende den Kehrwert nehmen.
+? - Zähler und Nenner getrennt addieren: 1/2 + 1/3 ist 5/6, nicht 2/5.
++ - Aus Summen kürzen: (4 + x)/(4 + y) lässt sich nicht durch 4 kürzen.
++ - Bei Arbeitsaufgaben die Zeiten addieren oder mitteln, statt die Leistungen pro Stunde zu addieren.
++ - Beim Teilen durch einen Bruch den Kehrwert des ersten statt des zweiten Bruchs nehmen.
+U Kürze 45/60 vollständig und schreibe das Ergebnis als Prozent. | Der größte gemeinsame Teiler von 45 und 60 ist 15. | 45/60 = 3/4 = 75 %.
+U Berechne 5/6 − 3/8. | Hauptnenner 24. | 20/24 − 9/24 = 11/24.
+U Berechne 2/5 · 15/4 und 2/5 : 4/15. | Beim Multiplizieren über Kreuz kürzen, beim Teilen erst mit dem Kehrwert multiplizieren. | 2/5 · 15/4 = 30/20 = 3/2. 2/5 : 4/15 = 2/5 · 15/4 = 3/2; beide Ergebnisse sind gleich, weil der Kehrwert von 4/15 gerade 15/4 ist.
+U Wie viele Dosen zu 1/4 Tablette ergeben 2 1/2 Tabletten? | Gemischte Zahl als Bruch schreiben, dann teilen. | 2 1/2 = 5/2; 5/2 : 1/4 = 5/2 · 4 = 10 Dosen.
+U Fasse zusammen: 1/x + 2/(3x). | Hauptnenner 3x. | 3/(3x) + 2/(3x) = 5/(3x).
+U Ein Läufer läuft 6 km hin mit 12 km/h und zurück mit 6 km/h. Wie groß ist seine Durchschnittsgeschwindigkeit? | Gesamtstrecke durch Gesamtzeit, nicht das arithmetische Mittel der Geschwindigkeiten. | Zeiten: 6/12 = 0,5 h und 6/6 = 1 h, zusammen 1,5 h; 12 km : 1,5 h = 8 km/h (nicht 9 km/h).
+F Was ist 3/4 : 1/8? | 3/4 · 8 = 6.
+F Wie schreibt man 1/8 als Prozent? | 12,5 %.
+F Warum darf man einen Bruch erweitern, ohne seinen Wert zu ändern? | Man multipliziert ihn mit k/k = 1 (k ≠ 0): mehr Stücke, jedes entsprechend kleiner.
+F Was ist 1/a + 1/b auf einem Bruchstrich? | (a + b)/(ab).
+F Zwei Maler brauchen allein 2 h und 3 h für eine Wand. Wie lange brauchen sie zusammen? | 2 · 3/(2 + 3) = 6/5 h = 1,2 h = 72 min.
+
+#MG3
+Z Du kannst Gleichungen mit Äquivalenzumformungen lösen, auch mit Klammern und Brüchen, und jede Umformung mit dem Bild der Waage begründen.
+Z Du kannst Formeln mit mehreren Schritten nach einer Größe umstellen, auch wenn sie im Nenner oder unter einer Wurzel steht, und kennst die binomischen Formeln.
+Z Du kannst zwei Gleichungen mit zwei Unbekannten lösen und einen Zusammenhang (proportional, antiproportional, quadratisch, Wurzel) aus einer Wertetabelle erkennen.
+E Physik, Chemie und die quantitativen Probleme verlangen ständig, eine Formel nach der gesuchten Größe umzustellen: Aus F = m · a wird a = F/m, aus der Linsengleichung die Bildweite. Wer das sicher kann, braucht nur eine Formel statt drei. Das Werkzeug dafür ist immer dasselbe: Man tut auf beiden Seiten einer Gleichung dasselbe, bis die gesuchte Größe allein steht. Diese Lektion zeigt, warum das funktioniert, in welcher Reihenfolge man vorgeht, und wie man aus Messwerten erkennt, welches Gesetz dahintersteckt.
+= Die Waage: auf beiden Seiten dasselbe tun
+P Eine Gleichung ist wie eine Waage im Gleichgewicht: Links und rechts liegt gleich viel. Das Gleichgewicht bleibt, wenn man auf beiden Seiten dasselbe dazulegt, wegnimmt, verdoppelt oder halbiert. Genau das sind die erlaubten Umformungen (Äquivalenzumformungen): auf beiden Seiten dieselbe Zahl addieren oder subtrahieren, mit derselben Zahl (außer null) multiplizieren oder durch sie teilen. Ziel ist, die Unbekannte auf einer Seite allein zu haben. Man macht dabei die Rechenschritte, die mit ihr geschehen sind, in umgekehrter Reihenfolge rückgängig, so wie man beim Ausziehen zuerst die Schuhe und dann die Socken auszieht.
+- Gegenoperationen: + ↔ −, · ↔ :, Quadrat ↔ Wurzel (nur für nicht negative Größen; allgemein hat x² = c die Lösungen ±√c), 10ˣ ↔ lg
+- Beispiel 3x + 5 = 20: erst −5 (das zuletzt Hinzugefügte), dann :3: 3x = 15, x = 5. Probe: 3 · 5 + 5 = 20
+- Mit Klammern: erst ausmultiplizieren, dann ordnen: 2 · (x − 4) = x + 1 → 2x − 8 = x + 1 → x = 9
+- Mit Brüchen: mit dem Hauptnenner multiplizieren, dann sind die Brüche weg: x/3 + x/6 = 5, mal 6: 2x + x = 30, x = 10
+- Teilen durch einen Ausdruck mit der Unbekannten ist nur erlaubt, wenn er nicht null sein kann; im Zweifel ausklammern statt teilen
+= Formeln umstellen
+P Beim Umstellen einer Formel behandelt man alle anderen Buchstaben wie Zahlen. Gesucht sei v in $F = \dfrac{m v^2}{r}$. Mit v ist nacheinander geschehen: quadrieren, mal m, durch r. Rückwärts: mal r, durch m, Wurzel ziehen. Also $F r = m v^2$, $v^2 = \dfrac{F r}{m}$, $v = \sqrt{\dfrac{F r}{m}}$. Eine Einheitenprobe oder ein Zahlenbeispiel zeigt, ob das Ergebnis stimmt.
+- Gesuchte Größe im Nenner: zuerst mit ihr multiplizieren, damit sie in den Zähler kommt: c = n/V nach V: c · V = n, V = n/c
+- Kehrwerte: $\dfrac{1}{f} = \dfrac{1}{g} + \dfrac{1}{b}$ nach b: erst $\dfrac{1}{b} = \dfrac{1}{f} - \dfrac{1}{g} = \dfrac{g - f}{f g}$, dann den Kehrwert beider Seiten: $b = \dfrac{f g}{g - f}$
+- Unter einer Wurzel: beide Seiten quadrieren. $T = 2\pi\sqrt{\dfrac{l}{g}}$ nach l: durch 2π, quadrieren, mal g: $l = g \cdot \left(\dfrac{T}{2\pi}\right)^2$
+- Kommt die gesuchte Größe zweimal vor, etwa im Zähler und im Nenner, erst den Nenner wegmultiplizieren, dann alle Glieder mit ihr auf eine Seite bringen und sie ausklammern: $y = \dfrac{a x}{b + x}$ → y · (b + x) = a · x → y · b = a · x − y · x = x · (a − y) → $x = \dfrac{y b}{a - y}$ (für y ≠ a)
+- Steht die Wurzel in einer Summe, zuerst die Wurzel isolieren, dann quadrieren: a = 2 + √x → a − 2 = √x → x = (a − 2)², das gilt für a ≥ 2; für a < 2 gibt es keine Lösung, denn √x ist nie negativ. Quadrieren kann Scheinlösungen erzeugen, darum am Ende einsetzen und prüfen. Falsch wäre x = a² − 4
+= Binomische Formeln
+- (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b². Alle drei folgen aus dem Distributivgesetz: Jedes Glied der ersten Klammer mal jedes der zweiten
+- Das Rechteckbild: Ein Quadrat mit der Seite a + b besteht aus a², b² und zwei Rechtecken a · b. Darum ist (a + b)² nicht a² + b²
+- Mit kleinen Zahlen: (1 + a)(1 − a) = 1 − a², also 1,1 · 0,9 = 1 − 0,01 = 0,99. Ein Wert, der um 10 % steigt und dann um 10 % fällt, landet bei 99 %
+- Kopfrechnen: 49 · 51 = (50 − 1)(50 + 1) = 2500 − 1 = 2499; 31² = 900 + 60 + 1 = 961
+= Zwei Gleichungen, zwei Unbekannte
+P Hat eine Aufgabe zwei Unbekannte, braucht man für eine eindeutige Lösung zwei voneinander unabhängige Gleichungen. Beispiel: Ein Getränk und ein Riegel kosten zusammen 3,50 €, das Getränk kostet 1,50 € mehr als der Riegel. Mit x für das Getränk und y für den Riegel: x + y = 3,5 und x − y = 1,5. Addiert man die Gleichungen, fällt y heraus: 2x = 5, x = 2,5 €, y = 1 €. Das ist das **Additionsverfahren**. Beim **Einsetzungsverfahren** löst man eine Gleichung nach einer Unbekannten auf und setzt sie in die andere ein: x = y + 1,5 in die erste: 2y + 1,5 = 3,5, y = 1.
+- Additionsverfahren: Gleichungen so mit Zahlen multiplizieren, dass eine Unbekannte beim Addieren oder Subtrahieren wegfällt
+- Am Ende immer beide Werte in beide Gleichungen einsetzen (Probe)
+- Im TMS oft schneller: die Antwortoptionen einsetzen und prüfen
+= Zusammenhänge erkennen: welche Proportionalität?
+- y ∝ x (proportional): y/x konstant; doppeltes x → doppeltes y. y ∝ 1/x (antiproportional): x · y konstant; doppeltes x → halbes y
+- y ∝ x²: y/x² konstant; doppeltes x → vierfaches y. y ∝ √x: y/√x konstant; vierfaches x → doppeltes y. y ∝ 1/√x: y · √x konstant; vierfaches x → halbes y
+- Aus einer Wertetabelle: zuerst schauen, wie sich y ändert, wenn x sich verdoppelt oder vervierfacht; dann die passende Größe (Quotient, Produkt, y/x², y · √x) für alle Zeilen ausrechnen. Bleibt die Prüfgröße konstant, passt der vermutete Zusammenhang zu allen angegebenen Werten
+- Verhältnisrechnung statt Formel: Bei y ∝ 1/√x gilt y₂/y₁ = √(x₁/x₂); bei y ∝ x² gilt y₂/y₁ = (x₂/x₁)²
+= Zusammenhänge und was der TMS fragt
+- Physik: Formeln nach jeder Größe umstellen (s = ½at² nach t, P = U²/R nach U), Linsengleichung, Pendel
+- Chemie: c = n/V, Verdünnung c₁V₁ = c₂V₂, n = m/M
+- Quantitative Probleme: „Wie ändert sich y, wenn x verdoppelt wird?“, Gesetze aus Tabellen, Textaufgaben mit zwei Unbekannten
+T Äquivalenzumformung | Umformung, die auf beiden Seiten einer Gleichung dasselbe tut und die Lösung nicht ändert
+T Variable | Buchstabe für eine unbekannte oder veränderliche Größe
+T Binomische Formeln | (a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b²; (a + b)(a − b) = a² − b²
+T Proportional | y/x bleibt konstant
+T Antiproportional | x · y bleibt konstant
+> **Beispiel 1 (leicht): Gleichung mit Klammer.** Löse 5 · (x − 2) = 3x + 4.
++ 1. Ausmultiplizieren: 5x − 10 = 3x + 4.
++ 2. −3x auf beiden Seiten: 2x − 10 = 4.
++ 3. +10: 2x = 14; :2: x = 7.
++ 4. Probe: 5 · 5 = 25 und 3 · 7 + 4 = 25.
++
++ **Beispiel 2 (mittel): Formel mit Wurzel umstellen.** Die Geschwindigkeit beim freien Fall aus der Ruhe aus der Höhe h (ohne Luftwiderstand, konstantes g) ist $v = \sqrt{2 g h}$. Stelle nach h um und berechne h für v = 20 m/s und g = 10 m/s².
++ 1. Wurzel rückgängig: beide Seiten quadrieren: v² = 2gh.
++ 2. Durch 2g teilen: h = v²/(2g).
++ 3. Einsetzen: h = 400 : 20 = 20 m.
++ 4. Einheitenprobe: (m²/s²) : (m/s²) = m.
++
++ **Beispiel 3 (mittel): Kehrwertformel.** Zwei Widerstände parallel: 1/R = 1/R₁ + 1/R₂. Gegeben R = 4 Ω und R₁ = 12 Ω. Wie groß ist R₂?
++ 1. Nach 1/R₂ auflösen: 1/R₂ = 1/R − 1/R₁ = 1/4 − 1/12.
++ 2. Hauptnenner 12: 3/12 − 1/12 = 2/12 = 1/6.
++ 3. Kehrwert: R₂ = 6 Ω.
++ 4. Probe: 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4.
++
++ **Beispiel 4 (TMS-Niveau): Gesetz aus einer Tabelle.** Die Diffusionszeit t eines Gases wird bei verschiedenen Molmassen M gemessen: M = 4 → t = 10 s; M = 16 → t = 20 s; M = 36 → t = 30 s. Welcher Zusammenhang gilt, und welche Zeit erwartet man für M = 64?
++ 1. M wird von 4 auf 16 vervierfacht, t verdoppelt sich: Das spricht für t ∝ √M.
++ 2. Prüfen: t/√M = 10/2 = 5, 20/4 = 5, 30/6 = 5; der Quotient ist konstant.
++ 3. Also t = 5 · √M; für M = 64: t = 5 · 8 = 40 s.
++ 4. Gegenprobe: t/M ist 2,5; 1,25; ≈ 0,83, also nicht konstant: t ist nicht direkt proportional zu M.
+! Merke: Auf beiden Seiten dasselbe tun; die Schritte, die mit der Unbekannten geschehen sind, rückwärts rückgängig machen. Steht sie im Nenner, erst hochmultiplizieren; bei Kehrwertformeln erst den Kehrwert isolieren, dann umdrehen. Ein Gesetz aus einer Tabelle gilt, wenn die passende Größe in allen Zeilen gleich bleibt.
+? - Nur eine Seite umformen oder nur einen Summanden einer Seite durch eine Zahl teilen: Aus 2x + 6 = 10 wird x + 3 = 5, nicht x + 6 = 5.
++ - Den Kehrwert gliedweise bilden: Aus 1/b = 1/f − 1/g folgt nicht b = f − g.
++ - (a + b)² als a² + b² rechnen; das Glied 2ab fehlt.
++ - Bei a = 2 + √x zuerst quadrieren statt zuerst die 2 abzuziehen.
+U Löse x/4 − 2 = x/6. | Mit dem Hauptnenner 12 multiplizieren. | 3x − 24 = 2x, also x = 24. Probe: 6 − 2 = 4 = 24/6.
+U Stelle s = ½ · a · t² nach t um (t ≥ 0, a > 0). | Rückwärts: mal 2, durch a, Wurzel. | t² = 2s/a, also $t = \sqrt{\dfrac{2s}{a}}$.
+U Stelle c = n/V nach V um und berechne V für n = 0,5 mol und c = 2 mol/l. | V steht im Nenner: erst mit V multiplizieren. | V = n/c = 0,5 : 2 = 0,25 l.
+U Löse $\dfrac{60 \cdot (x + 100)}{x + 50} = 80$ nach x auf (x > 0). | x steht oben und unten: erst mit dem Nenner multiplizieren, dann alle Glieder mit x auf eine Seite. | 80 · (x + 50) = 60 · (x + 100) → 80x + 4000 = 60x + 6000 → 20x = 2000 → x = 100. Probe: 60 · 200 : 150 = 80.
+U Berechne 1,05 · 0,95 und 102² im Kopf. | Binomische Formeln: (1 + a)(1 − a) und (a + b)². | 1,05 · 0,95 = 1 − 0,05² = 0,9975. 102² = 10 000 + 400 + 4 = 10 404.
+U Drei Äpfel und zwei Birnen kosten 2,60 €, ein Apfel und zwei Birnen 1,80 €. Was kostet ein Apfel? | Die zweite Gleichung von der ersten abziehen: Die Birnen fallen weg. | 2 Äpfel = 0,80 €, ein Apfel 0,40 €; Birne (1,80 − 0,40) : 2 = 0,70 €.
+U Die Schwingungsdauer eines Pendels ist proportional zu √l. Um welchen Faktor muss man die Länge ändern, damit die Schwingungsdauer dreimal so groß wird? | Verhältnis: T₂/T₁ = √(l₂/l₁). | 3 = √(l₂/l₁), also l₂/l₁ = 9: neunmal so lang.
+F Was ist die Gegenoperation zum Quadrieren? | Die Wurzel ziehen (bei positiven Größen).
+F Stelle P = U²/R nach U um (U ≥ 0, R > 0). | U = √(P · R).
+F Was ergibt (a − b)²? | a² − 2ab + b².
+F Woran erkennt man in einer Tabelle einen antiproportionalen Zusammenhang? | Das Produkt x · y ist in allen Zeilen gleich.
+F Wie ändert sich y, wenn x vervierfacht wird und y ∝ 1/√x gilt? | y halbiert sich.
+
+#MG4
+Z Du kennst die Quadratzahlen bis 20² und die wichtigsten Wurzeln (√2, √3, √10) auswendig.
+Z Du kannst Wurzeln zwischen zwei bekannten Quadratzahlen schätzen und die Schätzung verfeinern, auch bei Verhältnissen und Zehnerpotenzen.
+Z Du kannst (1 + x)ⁿ ≈ 1 + n · x für kleine Änderungen anwenden und beim Überschlagen einschätzen, ob du zu hoch oder zu tief liegst.
+E Ohne Taschenrechner werden Wurzeln und Potenzen schnell zum Hindernis: die Geschwindigkeit nach einem Fall, das Verhältnis zweier Gasgeschwindigkeiten, die Standardabweichung, eine Wachstumsrate. Fast immer genügt eine gute Schätzung, weil die Antwortoptionen weit genug auseinanderliegen; manchmal aber liegen zwei Optionen nah beieinander, und dann braucht man eine verfeinerte Schätzung. Diese Lektion zeigt, wie man beides schnell und sicher macht, und warum die Näherungen funktionieren.
+= Quadratzahlen und feste Wurzeln
+P Für a ≥ 0 ist die Wurzel √a die nicht negative Zahl, die mit sich selbst multipliziert a ergibt: √49 = 7, weil 7 · 7 = 49. Darum ist jede Quadratzahl, die man kennt, auch eine Wurzel, die man kennt. Die Quadratzahlen bis 20² auswendig zu kennen, ist deshalb die wichtigste Vorbereitung für das Schätzen: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225, 16² = 256, 17² = 289, 18² = 324, 19² = 361, 20² = 400.
+- Feste Werte: √2 ≈ 1,41, √3 ≈ 1,73, √5 ≈ 2,24, √10 ≈ 3,16. Kontrolle: 1,41² = 1,9881 ≈ 2
+- Quadrate mit 5 am Ende: (10a + 5)² = 100 · a · (a + 1) + 25: 35² = 100 · 12 + 25 = 1225
+- Wurzeln aus Produkten zerlegen: √(a · b) = √a · √b für a, b ≥ 0. √50 = 5 · √2 ≈ 5 · 1,414 = 7,07; √12 = 2 · √3 ≈ 3,46
+- Eine Summe zerlegt man nicht: √(9 + 16) = √25 = 5, nicht 3 + 4 = 7
+= Wurzeln schätzen und verfeinern
+P Liegt a zwischen zwei bekannten Quadratzahlen, liegt √a zwischen ihren Wurzeln. √55 liegt zwischen √49 = 7 und √64 = 8. Wo genau? 55 liegt 6 über 49, und das ganze Intervall von 49 bis 64 ist 15 breit; also etwa 6/15 = 0,4 des Weges: √55 ≈ 7,4. Probe: 7,4² = 54,76, sehr nah an 55. Diese lineare Verfeinerung liefert zwischen den Stützstellen einen zu kleinen Wert, weil die Wurzel umso langsamer wächst, je größer die Zahl wird. Zwischen großen Quadratzahlen ist der Fehler klein und reicht im Test fast immer; bei kleinen Zahlen kann er erheblich sein (zwischen 0 und 1 ergäbe sie für √0,25 nur 0,25 statt 0,5).
+- Schritt 1: die beiden benachbarten Quadratzahlen suchen. Schritt 2: den Anteil des Weges dazwischen schätzen. Schritt 3: die Schätzung quadrieren und vergleichen
+- Für Zahlen knapp über 1 hilft die Näherung √(1 + x) ≈ 1 + x/2: √1,375 ≈ 1 + 0,375/2 ≈ 1,19; die Probe mit 1,17² ≈ 1,369 und 1,18² ≈ 1,392 zeigt, dass √1,375 ≈ 1,17 ist. Für größere x liegt die Näherung zu hoch
+- Verhältnisse: √(44/32) = √1,375 ≈ 1,17. Oft lohnt es sich, erst zu kürzen: 44/32 = 11/8
+- Prüfen durch Quadrieren ist schneller als Wurzelziehen: Welche Option ergibt quadriert den Ausgangswert?
+= Wurzeln aus Zehnerpotenzen
+- Gerade Hochzahl halbieren: √(10⁸) = 10⁴; √(9 · 10⁻⁶) = 3 · 10⁻³
+- Ungerade Hochzahl erst gerade machen: 4 · 10⁻⁷ = 40 · 10⁻⁸, √ ≈ 6,3 · 10⁻⁴ (√40 = 2 · √10 ≈ 6,32)
+- Zahl in Zweiergruppen vom Komma aus: √0,0049 = 0,07, denn 0,07² = 0,0049; √1600 = 40
+= Kleine Änderungen: (1 + x)ⁿ ≈ 1 + n · x
+P Wächst eine Länge um 3 %, wie stark wächst eine Fläche (Länge zum Quadrat)? Genau: 1,03² = 1,0609, also +6,09 %. Näherungsweise: +2 · 3 % = +6 %. Allgemein gilt für kleine x: (1 + x)ⁿ ≈ 1 + n · x. Der Grund: Beim Ausmultiplizieren von (1 + x)² = 1 + 2x + x² ist x² für kleine x winzig (0,03² = 0,0009). Für Wurzeln ist n = ½: √(1,04) ≈ 1,02.
+- Gilt gut bis etwa x = 10 % und nicht zu großes n; bei 10 % und n = 2 ist der Fehler 1 Prozentpunkt (1,1² = 1,21 statt 1,20)
+- Bei großen Änderungen versagt die Näherung: 1,5² = 2,25, nicht 2,0; zehnmal +10 % ergibt 1,1¹⁰ ≈ 2,59, nicht 2
+- Mit Abnahmen genauso: 0,98³ ≈ 1 − 3 · 0,02 = 0,94 (genau 0,941192)
+- Bei Zunahmen und ganzzahligem n ≥ 2 liegt die Näherung immer etwas zu tief, weil die weggelassenen Glieder positiv sind; bei der Wurzel (n = ½) liegt sie etwas zu hoch
+= Überschlagen: zu hoch oder zu tief?
+- Beim Runden notieren, in welche Richtung: Bei ausschließlich positiven Zahlen gilt: Rundet man einen Faktor im Zähler auf, wird das Ergebnis größer; rundet man einen Faktor im Nenner auf, wird es kleiner
+- Gegenläufig runden, damit sich die Fehler ausgleichen: 48 · 21 ≈ 50 · 20 = 1000 (genau 1008); 396 : 19 ≈ 400 : 20 = 20 (auf eine Nachkommastelle gerundet 20,8)
+- Liegen zwei Optionen nah beieinander (15 % und 17 %), reicht der grobe Überschlag nicht: dann verfeinern oder die Optionen zurückrechnen
+= Zusammenhänge und was der TMS fragt
+- Physik: v = √(2gh), Pendel T ∝ √l, Effektivwert mit √2
+- Chemie und quantitative Probleme: Gasgeschwindigkeiten (v ∝ 1/√M), Diffusion, Flächen- und Volumenänderungen in Prozent
+- Statistik: Standardabweichung als Wurzel; Diagramme: Wachstumsraten
+T Quadratwurzel √a | für a ≥ 0 die nicht negative Zahl, die mit sich selbst multipliziert a ergibt
+T Quadratzahl | Produkt einer ganzen Zahl mit sich selbst: 1, 4, 9, 16 …
+T Lineare Näherung | (1 + x)ⁿ ≈ 1 + n · x für kleine x
+T Überschlag | Rechnung mit gerundeten Zahlen, um die Größenordnung und die Richtung eines Ergebnisses zu prüfen
+> **Beispiel 1 (leicht): Wurzel zerlegen.** Bestimme √72 und √0,09.
++ 1. 72 = 36 · 2, also √72 = 6 · √2 ≈ 6 · 1,41 = 8,46.
++ 2. Probe: zwischen √64 = 8 und √81 = 9, passt.
++ 3. 0,09 = 9/100, also √0,09 = 3/10 = 0,3.
++
++ **Beispiel 2 (mittel): Wurzel schätzen.** Eine Turnerin lässt sich aus der Ruhe aus h = 1,6 m auf die Matte fallen; ohne Luftwiderstand landet sie mit v = √(2 · 10 · 1,6) m/s. Wie groß ist v ungefähr?
++ 1. Unter der Wurzel: 2 · 10 · 1,6 = 32.
++ 2. 32 liegt zwischen 25 und 36, näher an 36: √32 ≈ 5,6 (32 = 16 · 2, also 4 · √2 ≈ 5,66).
++ 3. v ≈ 5,7 m/s.
++
++ **Beispiel 3 (mittel): kleine Änderung.** Der Radius eines Gefäßes nimmt um 5 % zu. Um wie viel Prozent nimmt die Querschnittsfläche zu? Und der Durchfluss, wenn er mit r⁴ wächst?
++ 1. Fläche ∝ r²: 1,05² ≈ 1 + 2 · 0,05 = 1,10, also etwa +10 % (genau 1,1025).
++ 2. Durchfluss ∝ r⁴: 1,05⁴ ≈ 1 + 4 · 0,05 = 1,20, also etwa +20 %.
++ 3. Genau: 1,1025² = 1,21550625, also rund +21,6 %; die Näherung liegt etwas zu tief.
++
++ **Beispiel 4 (TMS-Niveau): Gasgeschwindigkeiten.** Die mittlere Geschwindigkeit von Gasmolekülen ist bei gleicher Temperatur proportional zu 1/√M. Um wie viel Prozent sind N₂-Moleküle (M = 28 g/mol) schneller als CO₂-Moleküle (M = 44 g/mol)?
++ 1. Verhältnis: v(N₂)/v(CO₂) = √(M(CO₂)/M(N₂)) = √(44/28); die größere Masse steht oben, weil die Masse im Nenner des Gesetzes steht.
++ 2. Kürzen: 44/28 = 11/7 ≈ 1,57.
++ 3. Einschachteln: 1,2² = 1,44 und 1,3² = 1,69; verfeinern: 1,25² = 1,5625 und 1,26² = 1,5876, also √1,57 ≈ 1,25.
++ 4. N₂ ist also etwa 25 % schneller. Die Näherung 1 + x/2 = 1,285 ≈ 1,29 läge hier schon deutlich zu hoch, weil x = 0,57 nicht mehr klein ist.
+! Merke: Quadratzahlen bis 20² und √2 ≈ 1,41, √3 ≈ 1,73, √10 ≈ 3,16 kennen. Wurzeln zwischen bekannten Quadraten einschachteln und durch Quadrieren prüfen. Für kleine Änderungen (1 + x)ⁿ ≈ 1 + n · x, bei großen genau rechnen.
+? - Wurzeln aus Summen gliedweise ziehen: √(36 + 64) ist 10, nicht 14.
++ - Bei ungerader Zehnerhochzahl einfach halbieren und runden: √(10⁻⁵) ist etwa 3,2 · 10⁻³ (aus 10 · 10⁻⁶), nicht 10⁻² oder 10⁻³.
++ - Die Näherung 1 + n · x bei großen Änderungen verwenden: Wächst die Seitenlänge eines Quadrats um 50 %, wächst seine Fläche auf das 2,25-Fache, nicht auf das 2-Fache.
++ - Beim Verhältnis von Wurzeln die Brüche vertauschen: Bei y ∝ 1/√x gehört der größere x-Wert in den Zähler, wenn man nach dem schnelleren y fragt.
+U Wie groß ist √300 ungefähr? | 300 = 100 · 3. | 10 · √3 ≈ 17,3; Probe: 17² = 289, 18² = 324.
+U Schätze √90 auf eine Nachkommastelle. | Zwischen 81 und 100; welcher Anteil des Weges? | 9 von 19, also etwa 0,5: √90 ≈ 9,5; genauer 9,49 (9,5² = 90,25).
+U Berechne √(1,6 · 10⁻⁵). | Hochzahl gerade machen: 16 · 10⁻⁶. | √16 · √10⁻⁶ = 4 · 10⁻³.
+U Die Kantenlänge eines Würfels wächst um 2 %. Um wie viel Prozent wächst das Volumen ungefähr? | Volumen ∝ Länge³; Näherung für kleine Änderungen. | 1,02³ ≈ 1 + 3 · 0,02 = 1,06, also etwa +6 % (gerundet +6,12 %).
+U Bei gleicher Temperatur: Um wie viel Prozent unterscheidet sich die mittlere Geschwindigkeit von He-Atomen (M = 4) von der mittleren Geschwindigkeit der H₂-Moleküle (M = 2)? | v ∝ 1/√M: das leichtere ist schneller. | v(He)/v(H₂) = √(2/4) = 1/√2 ≈ 0,71: Helium ist etwa 29 % langsamer.
+U Überschlage 49 · 31 : 19 und sage, ob der Überschlag zu hoch oder zu tief liegt. | 49 → 50 und 31 → 30 im Zähler gleichen sich fast aus; 19 → 20 im Nenner macht das Ergebnis kleiner. | 50 · 30 : 20 = 75; der aufgerundete Nenner drückt das Ergebnis, es liegt etwas zu tief (genau 1519 : 19 ≈ 79,9).
+F Was ist 17²? | 289.
+F Wie groß ist √2 auf zwei Nachkommastellen? | 1,41.
+F Zwischen welchen ganzen Zahlen liegt √130? | Zwischen 11 (121) und 12 (144), knapp über 11,4.
+F Wie groß ist √(10⁻⁸)? | 10⁻⁴.
+F Um wie viel Prozent wächst x² ungefähr, wenn x um 4 % wächst? | Um etwa 8 % (genau 8,16 %).
+
 #M1
 Z Du kannst die Potenzgesetze anwenden und mit Zehnerpotenzen im Kopf rechnen.
 Z Du kannst Logarithmen zur Basis 10 bestimmen und mit lg 2 und lg 3 abschätzen.

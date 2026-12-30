@@ -1,3 +1,195 @@
+#MG1
+I MG1-6cebe6
+Y source:ai-checked
+Q Berechne 12 − 3 · (−2)² + (−6) : 3.
+A* −2
+B 34
+C 22
+D 2
+E −6
+L Klammer und Potenz zuerst: (−2)² = 4. Dann Punktrechnung: 3 · 4 = 12 und (−6) : 3 = −2. Zuletzt Strichrechnung: 12 − 12 + (−2) = −2.
+K 12-3*(-2)**2+(-6)/3 ~ -2
+b 34 = (12 − 3) · 4 − 2 rechnet Strich vor Punkt: Die Subtraktion 12 − 3 wurde vor der Multiplikation ausgeführt.
+c 22 = 12 + 12 − 2 nimmt (−2)² als −4; eine negative Zahl hoch zwei ist aber positiv.
+d 2 = 12 − 12 + 2 dreht das Vorzeichen der Division um; (−6) : 3 ist negativ, weil die Vorzeichen verschieden sind.
+e −6 = 12 − 12 − 6 vergisst, die −6 noch durch 3 zu teilen.
+
+#MG1
+I MG1-1063ef
+Y source:ai-checked
+Q Welcher Term ist gleich 3 · (2x − 5) − (x − 4)?
+A 5x − 19
+B* 5x − 11
+C 7x − 11
+D 5x − 1
+E 6x − 11
+L Ausmultiplizieren: 3 · (2x − 5) = 6x − 15. Das Minus vor der zweiten Klammer dreht beide Vorzeichen um: −(x − 4) = −x + 4. Zusammen 6x − 15 − x + 4 = 5x − 11. Probe mit x = 2: 3 · (−1) − (−2) = −1 und 5 · 2 − 11 = −1.
+K 3*(2*2-5)-(2-4) ~ -1
+a 5x − 19 dreht beim Minus vor der Klammer nur das erste Vorzeichen um und rechnet −x − 4 statt −x + 4.
+c 7x − 11 nimmt das Minus vor der Klammer beim x nicht mit (+x statt −x), bei der 4 aber schon.
+d 5x − 1 multipliziert nur das erste Glied der Klammer mit 3 (6x − 5 statt 6x − 15).
+e 6x − 11 lässt das x der zweiten Klammer weg und verrechnet nur die 4.
+
+#MG1
+I MG1-e2bafd
+Y source:ai-checked
+Q Berechne ohne Taschenrechner 35 · 67 + 35 · 33 − 15 · 40.
+A 3500
+B 4100
+C 139 400
+D 2975
+E* 2900
+L Die ersten beiden Produkte haben den gemeinsamen Faktor 35: 35 · (67 + 33) = 35 · 100 = 3500. Punkt vor Strich: 15 · 40 = 600 wird abgezogen. 3500 − 600 = 2900.
+K 35*67+35*33-15*40 ~ 2900
+a 3500 ist nur der ausgeklammerte Teil; das Produkt 15 · 40 wurde vergessen.
+b 4100 = 3500 + 600 addiert das letzte Produkt, statt es abzuziehen (Vorzeichenfehler).
+c 139 400 = (3500 − 15) · 40 rechnet Strich vor Punkt: Erst wird 15 abgezogen, dann mit 40 multipliziert.
+d 2975 = 35 · (67 + 33 − 15) nimmt die 15 mit in die Klammer und vergisst den Faktor 40; 15 · 40 hat keinen Faktor 35.
+
+#MG2
+I MG2-aff21f
+Y source:ai-checked
+Q Ein Becken wird von Zulauf A allein in 12 Stunden gefüllt, von Zulauf B allein in 6 Stunden. Zuerst ist nur A offen; nach 2 Stunden wird B zusätzlich geöffnet. Wie lange dauert es insgesamt, bis das Becken voll ist?
+A* 5 h 20 min
+B 4 h
+C 6 h
+D 9 h
+E 3 h 20 min
+L In den ersten 2 Stunden schafft A allein 2 · 1/12 = 1/6 Becken; es fehlen 5/6. Gemeinsam schaffen beide 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4 Becken pro Stunde. Für 5/6 Becken brauchen sie 5/6 : 1/4 = 5/6 · 4 = 20/6 = 3 1/3 h = 3 h 20 min. Insgesamt 2 h + 3 h 20 min = 5 h 20 min.
+K 2+(1-2/12)/(1/12+1/6) ~ 5.3333
+b 4 h = 1 : (1/4) ist die Zeit, wenn beide Zuläufe von Anfang an offen wären; die 2 Stunden mit A allein fehlen.
+c 6 h = 4 h + 2 h addiert die Verzögerung zur Zeit mit beiden Zuläufen; dabei wird vergessen, dass A in den ersten 2 Stunden schon 1/6 gefüllt hat.
+d 9 h ist der Mittelwert der beiden Einzelzeiten; gemeinsam geht es aber schneller als mit dem schnelleren Zulauf allein.
+e 3 h 20 min ist nur die Zeit, nachdem B geöffnet wurde; die ersten 2 Stunden fehlen.
+
+#MG2
+I MG2-aa9522
+Y source:ai-checked
+Q Eine Flasche enthält 2 1/4 l Lösung. Wie viele Messbecher zu je 3/8 l lassen sich damit vollständig füllen?
+A 5
+B 8
+C* 6
+D 18
+E 3
+L „Wie oft passt 3/8 in 2 1/4?“ ist eine Division. 2 1/4 = 9/4. Mit dem Kehrwert multiplizieren: 9/4 · 8/3 = 72/12 = 6.
+K (9/4)/(3/8) ~ 6
+a 5 = 2 : 3/8 = 16/3 ≈ 5,3, abgerundet: Das Viertel der gemischten Zahl wurde weggelassen.
+b 8 = 3 : 3/8 liest die gemischte Zahl 2 1/4 als 2 + 1 = 3 Liter.
+d 18 = 9/4 · 8 multipliziert nur mit dem Nenner 8 des Bechers und vergisst, durch seinen Zähler 3 zu teilen.
+e 3 = 9 : 3 teilt nur die Zähler und lässt die Nenner 4 und 8 weg.
+
+#MG2
+I MG2-335ef8
+Y source:ai-checked
+Q Eine Radfahrerin fährt eine Strecke hin mit 20 km/h und auf demselben Weg zurück mit 30 km/h. Wie groß ist ihre Durchschnittsgeschwindigkeit für Hin- und Rückweg?
+A 25 km/h
+B 50 km/h
+C 12 km/h
+D 10 km/h
+E* 24 km/h
+L Durchschnittsgeschwindigkeit = Gesamtstrecke : Gesamtzeit. Für eine Strecke s: Zeit s/20 + s/30 = 3s/60 + 2s/60 = 5s/60 = s/12. Gesamtstrecke 2s, also 2s : (s/12) = 24 km/h. Mit der Formel 2 · 20 · 30 : (20 + 30) = 1200 : 50 = 24 km/h.
+K 2*20*30/(20+30) ~ 24
+a 25 km/h ist das arithmetische Mittel der Geschwindigkeiten; auf dem langsameren Hinweg ist sie aber länger unterwegs, deshalb zählt dessen Geschwindigkeit stärker.
+b 50 km/h addiert die beiden Geschwindigkeiten.
+c 12 km/h ist s geteilt durch die Gesamtzeit; die Gesamtstrecke ist aber 2s, der Faktor 2 fehlt.
+d 10 km/h ist die Differenz der Geschwindigkeiten und hat mit dem Durchschnitt nichts zu tun.
+
+#MG3
+I MG3-1ac1dd
+Y source:ai-checked
+Q Die kinetische Energie ist $E = \dfrac{1}{2} m v^2$; dabei ist v der Betrag der Geschwindigkeit und m > 0. Welche Gleichung erhält man, wenn man nach v umstellt?
+A* $v = \sqrt{\dfrac{2E}{m}}$
+B $v = \sqrt{\dfrac{E}{2m}}$
+C $v = \dfrac{2E}{m}$
+D $v = \sqrt{2E \cdot m}$
+E $v = \dfrac{\sqrt{2E}}{m}$
+L Mit v ist nacheinander geschehen: quadrieren, mal m, mal ½. Rückwärts: mal 2 (2E = m v²), durch m (v² = 2E/m), Wurzel ziehen: v = √(2E/m). Probe mit Zahlen: E = 50 J, m = 4 kg ergibt v = √25 = 5 m/s, und ½ · 4 · 25 = 50.
+K (2*50/4)**0.5 ~ 5
+b Das ½ wurde falsch rückgängig gemacht: durch 2 geteilt statt mit 2 multipliziert.
+c Die Wurzel fehlt; so erhält man v², nicht v.
+d Mit m multipliziert statt durch m geteilt; m stand auf der rechten Seite als Faktor und muss durch Teilen weg.
+e Die Wurzel wurde nur aus 2E gezogen, m steht aber auch unter ihr, weil zuerst durch m geteilt und dann die Wurzel gezogen wird.
+
+#MG3
+I MG3-068496
+Y source:ai-checked
+Q 500 ml einer Glucoselösung sollen 30 g Glucose enthalten. Man mischt sie aus Lösung A (10 g pro 100 ml) und Lösung B (5 g pro 100 ml). Wie viele Milliliter von Lösung A braucht man?
+A 250 ml
+B* 100 ml
+C 400 ml
+D 300 ml
+E 200 ml
+L Mit x ml von A und y ml von B: x + y = 500 und 0,1 · x + 0,05 · y = 30. Einsetzen von y = 500 − x: 0,1x + 25 − 0,05x = 30, also 0,05x = 5 und x = 100 ml (y = 400 ml). Probe: 10 g + 20 g = 30 g.
+K (30-0.05*500)/(0.1-0.05) ~ 100
+a 250 ml nimmt beide Lösungen zu gleichen Teilen; das ergäbe 25 g + 12,5 g = 37,5 g, nicht 30 g.
+c 400 ml ist die Menge von Lösung B; die beiden Unbekannten wurden vertauscht.
+d 300 ml = 30 : 0,1 rechnet, als enthielte nur Lösung A Glucose, und lässt den Glucoseanteil von Lösung B weg.
+e 200 ml = 30 : 0,15 addiert die beiden Konzentrationen, statt sie mit ihren Mengen zu gewichten.
+
+#MG3
+I MG3-1c9b4f
+Y source:ai-checked
+Q In einer Messreihe gehören zu x = 1, 4, 9 und 16 die Werte y = 12, 6, 4 und 3. Welcher Zusammenhang beschreibt die Werte?
+A y ∝ 1/x
+B y ∝ √x
+C* y ∝ 1/√x
+D y ∝ 1/x²
+E y ∝ x²
+L Wird x vervierfacht (1 → 4), halbiert sich y (12 → 6): Das passt zu y ∝ 1/√x. Prüfen: y · √x = 12 · 1 = 6 · 2 = 4 · 3 = 3 · 4 = 12 ist in allen Zeilen gleich.
+K 6*4**0.5 ~ 12
+a Bei y ∝ 1/x müsste x · y konstant sein; es ist aber 12, 24, 36, 48.
+b y nimmt ab, während x wächst; √x würde mit x wachsen.
+d Bei y ∝ 1/x² müsste y bei vierfachem x auf ein Sechzehntel fallen, nicht auf die Hälfte.
+e x² wächst mit x; y fällt aber.
+
+#MG4
+I MG4-abf319
+Y source:ai-checked
+Q Wie groß ist $\sqrt{2{,}5 \cdot 10^{-5}}$?
+A* 5 · 10⁻³
+B 5 · 10⁻⁶
+C 1,6 · 10⁻³
+D 1,25 · 10⁻⁵
+E 3,2 · 10⁻³
+L Die Hochzahl erst gerade machen: 2,5 · 10⁻⁵ = 25 · 10⁻⁶. Dann Vorzahl und Zehnerpotenz getrennt: √25 = 5 und √(10⁻⁶) = 10⁻³. Ergebnis 5 · 10⁻³. Probe: (5 · 10⁻³)² = 25 · 10⁻⁶.
+K (2.5*10**-5)**0.5 ~ 0.005
+b Die Hochzahl wurde nach dem Umschreiben nicht halbiert; √(10⁻⁶) ist 10⁻³.
+c Die Vorzahl 2,5 wurde gewurzelt (≈ 1,6), die ungerade Hochzahl aber einfach als −6 behandelt; dabei fehlt der Faktor 10, um den man umschreiben muss.
+d 1,25 · 10⁻⁵ halbiert die Zahl, statt die Wurzel zu ziehen.
+e 3,2 · 10⁻³ ist näherungsweise √(10⁻⁵) allein; die Vorzahl 2,5 wurde vergessen.
+
+#MG4
+I MG4-c7a272
+Y source:ai-checked
+Q Welcher Wert liegt am nächsten an √150?
+A 12,0
+B* 12,2
+C 12,5
+D 75
+E 17,1
+L 150 liegt zwischen 144 = 12² und 169 = 13², 6 der 25 Schritte über 144, also etwa 0,24 des Weges: √150 ≈ 12,24 (genau 12,247…). Probe: 12,2² = 148,84, 12,3² = 151,29. Am nächsten liegt 12,2.
+K 150**0.5 ~ 12.2
+a 12,0 ist die Wurzel der nächstkleineren Quadratzahl 144; 150 liegt merklich darüber.
+c 12,5 schätzt die Mitte zwischen 12 und 13, obwohl 150 viel näher an 144 als an 169 liegt (12,5² = 156,25).
+d 75 halbiert die Zahl, statt die Wurzel zu ziehen.
+e 17,1 = √100 + √50 ≈ 10 + 7,1 zerlegt die Summe 100 + 50 und zieht die Wurzeln gliedweise; die Wurzel einer Summe ist aber nicht die Summe der Wurzeln.
+
+#MG4
+I MG4-9ca4f6
+Y source:ai-checked
+Q Der Durchfluss durch ein Blutgefäß ist bei sonst gleichen Bedingungen proportional zur vierten Potenz des Radius. Um wie viel Prozent nimmt der Durchfluss ab, auf ganze Prozent gerundet, wenn der Radius um 10 % abnimmt?
+A 10 %
+B 40 %
+C 19 %
+D 66 %
+E* 34 %
+L Faktor des Radius 0,9; Durchfluss ∝ r⁴: 0,9² = 0,81 und 0,81² ≈ 0,656. Der Durchfluss sinkt auf etwa 66 %, also um etwa 34 %. Die Näherung 1 − 4 · 0,1 = 0,6 läge 6 Prozentpunkte daneben, weil der Betrag |n · x| = 0,4 nicht mehr klein ist.
+K 1-0.9**4 ~ 0.3439
+a 10 % überträgt die Änderung des Radius unverändert auf den Durchfluss und vergisst die vierte Potenz.
+b 40 % = 4 · 10 % nutzt die Näherung 1 + n · x bei einer zu großen Änderung; genau gerechnet sind es etwa 34 %.
+c 19 % = 1 − 0,9² rechnet nur mit dem Quadrat des Radius, das gilt für die Querschnittsfläche, nicht für den Durchfluss.
+d 66 % ist der verbleibende Anteil (0,9⁴ ≈ 0,66), nicht die Abnahme.
+
 #M1
 I M1-1
 Q Welchen Wert hat der Term $\dfrac{2 \cdot 10^{-3} \cdot 6 \cdot 10^{5}}{4 \cdot 10^{-2}}$?
