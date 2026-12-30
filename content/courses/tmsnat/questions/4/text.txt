@@ -1451,7 +1451,7 @@ e Die Makrophagen gehören laut Absatz 3 zur Entzündungsphase und kommen nach d
 I TV1-2dd2b2
 Y source:ai-checked
 P T6
-Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. In welcher Reihenfolge füllen die folgenden Gewebe nach dem Text den Bruchbereich?
+Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. In welcher Reihenfolge treten die folgenden Veränderungen im Bruchbereich nach dem Text auf?
 A* Bluterguss → lockeres Bindegewebe → Knorpel → Geflechtknochen → Lamellenknochen
 B Bluterguss → Knorpel → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
 C Bluterguss → lockeres Bindegewebe → Knorpel → Lamellenknochen → Geflechtknochen
@@ -1460,7 +1460,7 @@ E lockeres Bindegewebe → Bluterguss → Knorpel → Geflechtknochen → Lamell
 L Absatz 1: Zwischen den Bruchenden sammelt sich Blut, der Bluterguss (Frakturhämatom). Absatz 2: Das Hämatom wird durch lockeres Bindegewebe ersetzt; wo die Versorgung schlechter ist und sich die Bruchenden ein wenig bewegen, entsteht anschließend zunächst Knorpel (weicher Kallus). Absatz 3: Der Knorpel wird abgebaut und durch Geflechtknochen ersetzt (harter Kallus). Absatz 4: Beim Umbau ersetzen Osteoblasten den Geflechtknochen durch Lamellenknochen.
 b Laut Absatz 2 wird zuerst das Hämatom durch lockeres Bindegewebe ersetzt; erst anschließend entwickeln sich die Vorläuferzellen zu Knorpel- oder Knochenzellen. Wer den Knorpel vorzieht, übersieht diese Reihenfolge.
 c Lamellenknochen entsteht laut Absatz 4 erst beim Umbau, wenn der Geflechtknochen des harten Kallus abgebaut wird; wer ihn davorsetzt, verwechselt die dritte mit der vierten Phase.
-d Direkt Knochenzellen bilden sich laut Absatz 2 dort, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
+d Laut Absatz 2 bilden sich dort direkt Knochenzellen, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
 e Laut Absatz 1 bildet sich zuerst der Bluterguss; erst in der zweiten Phase wird er durch Bindegewebe ersetzt. Die ersten beiden Gewebe sind vertauscht.
 
 #TV1
@@ -1476,7 +1476,7 @@ E Bronchien → Lungenbläschen → Hämoglobin → Mitochondrien → Myoglobin
 L Absatz 2: Die Luft gelangt über Luftröhre und Bronchien in die Lungenbläschen. Absatz 3: Aus den Lungenbläschen tritt der Sauerstoff ins Blut über. Absatz 4: Im Blut ist er fast vollständig an das Hämoglobin gebunden. Absatz 6: In der Muskelzelle übernimmt Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter.
 a Myoglobin übernimmt den Sauerstoff laut Absatz 6 erst in der Muskelzelle; im Blut trägt ihn laut Absatz 4 das Hämoglobin. Die beiden Farbstoffe sind vertauscht.
 b Laut Absatz 2 gelangt die Luft über die Bronchien in die Lungenbläschen; wer die Bläschen davorsetzt, kehrt den Weg der Atemluft um.
-c Ins Blut und damit an das Hämoglobin gelangt der Sauerstoff laut Absatz 3 erst aus den Lungenbläschen; wer das Hämoglobin davorsetzt, übersieht die zweite Station.
+c Laut Absatz 3 tritt der Sauerstoff aus den Lungenbläschen ins Blut über. Dort bindet er sich laut Absatz 4 fast vollständig an Hämoglobin. Wer das Hämoglobin davorsetzt, übersieht die zweite Station.
 e Laut Absatz 6 gibt Myoglobin den Sauerstoff an die Mitochondrien weiter; die Mitochondrien sind das Ziel, keine Zwischenstation vor dem Myoglobin.
 
 #TV1
