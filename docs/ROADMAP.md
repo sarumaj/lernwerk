@@ -15,6 +15,14 @@ catalogue of July 2024). `make content` writes `dist/coverage.md`, which shows t
 `content/courses/tmsnat/targets.tsv`; this file says in which order the gaps close. When an item is
 done, its targets reach their minimum in the report and the item leaves this file.
 
+## TMSnat: a self-sufficient course
+
+The lessons must teach every concept the TMSnat needs, school basics included, so that every
+question of the bank can be solved from them alone. `docs/AUDIT-completeness.md` grades each
+concept (taught, thin, missing) and each question against that, and ends with the order of the
+work: the lesson format first, then Kombinatorik and probability, the maths basics, physics,
+chemistry, biology and the skill groups, one pull request each.
+
 ## TMSnat: content growth, ranked
 
 Every ranked item of the audit is done: all targets of `targets.tsv` are at their minimum
