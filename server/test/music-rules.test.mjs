@@ -2,7 +2,8 @@
 // the file format and the stored settings.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { DEFAULT_VOLUME, audioFormat, musicMode, nextTrack, readMusicPrefs, readTracks } from '../../app/src/music.js'
+import { DEFAULT_VOLUME, MOODS, audioFormat, musicMode, musicSource, nextTrack, readMusicPrefs, readTracks } from '../../app/src/music.js'
+import { MOOD_NAMES } from '../../app/src/lofi.js'
 
 test('music plays in lessons and free practice, is muted in timed views and off elsewhere', () => {
   for (const view of ['learn', 'lesson', 'session', 'recall', 'blitz']) assert.equal(musicMode(view), 'play', view)
@@ -47,10 +48,30 @@ test('Opus in WebM where the browser plays it, else AAC', () => {
 })
 
 test('stored settings are cleaned', () => {
-  assert.deepEqual(readMusicPrefs(null), { volume: DEFAULT_VOLUME, played: [] })
-  assert.deepEqual(readMusicPrefs('not json'), { volume: DEFAULT_VOLUME, played: [] })
-  assert.deepEqual(readMusicPrefs(JSON.stringify({ volume: 3, played: ['a', 4, 'b'] })), { volume: 1, played: ['a', 'b'] })
+  const none = { volume: DEFAULT_VOLUME, played: [], source: null, mood: 'focus' }
+  assert.deepEqual(readMusicPrefs(null), none)
+  assert.deepEqual(readMusicPrefs('not json'), none)
+  assert.deepEqual(readMusicPrefs(JSON.stringify({ volume: 3, played: ['a', 4, 'b'] })), { ...none, volume: 1, played: ['a', 'b'] })
   assert.equal(readMusicPrefs(JSON.stringify({ volume: -1 })).volume, 0)
+  assert.deepEqual(readMusicPrefs(JSON.stringify({ source: 'generated', mood: 'night' })), { ...none, source: 'generated', mood: 'night' })
+  assert.deepEqual(readMusicPrefs(JSON.stringify({ source: 'radio', mood: 'loud' })), none)
+})
+
+test('the generator\'s moods are the ones the settings know', () => {
+  assert.deepEqual(MOODS, MOOD_NAMES)
+})
+
+test('musicSource keeps the chosen source if it is here, else falls back', () => {
+  const both = { tracks: true, generator: true }
+  assert.equal(musicSource(null, both), 'tracks')
+  assert.equal(musicSource('generated', both), 'generated')
+  assert.equal(musicSource('tracks', both), 'tracks')
+  // The offline file and a server without music: the generator.
+  assert.equal(musicSource('tracks', { tracks: false, generator: true }), 'generated')
+  assert.equal(musicSource(null, { tracks: false, generator: true }), 'generated')
+  // No Web Audio: the tracks, whatever was chosen.
+  assert.equal(musicSource('generated', { tracks: true, generator: false }), 'tracks')
+  assert.equal(musicSource('generated', { tracks: false, generator: false }), null)
 })
 
 test('readTracks keeps the usable tracks of a list', () => {

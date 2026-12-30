@@ -76,12 +76,15 @@ only taps and milestones; normally; a lot). Its animations follow the system's r
 setting.
 
 Background music is optional and off by default: in lessons and free practice the ♪ button in the
-header opens a small player (play or pause, next track, volume; the volume and the shuffle's place
-are kept in the browser). It never starts by itself, pauses on every other page and in timed tasks
-(the exam simulations, the fact-learning drill and the test day, where it says why: the real test
-is silent), and is not part of the single-file app: the app server streams the tracks of
-`content/music/` (`server/music.mjs`) only after the first press of play, so without the server
-(the offline file, `file://`) the button is not shown. Every track is CC0 or CC BY; "More" →
+header opens a small player (tracks or generated, play or pause, next, volume; volume, source,
+mood and the shuffle's place are kept in the browser). It never starts by itself, pauses on every
+other page and in timed tasks (the exam simulations, the fact-learning drill and the test day,
+where it says why: the real test is silent). The tracks are not part of the single-file app: the
+app server streams those of `content/music/` (`server/music.mjs`) only after the first press of
+play. "Generated" plays lo-fi made in the browser instead (`app/src/lofi.js` composes seeded songs
+in three moods, focus, night and dreamy; `app/src/lofiEngine.js` synthesises them with Web Audio,
+no samples, about 10 kB in the bundle), so it works without the server and in the offline file
+(`file://`), where it is the only source. Every track is CC0 or CC BY; "More" →
 "Music credits" lists them with artist, licence and source, as does `content/music/CREDITS.md`
 (written from `tracks.json` by `scripts/check_music.py --write`, which CI runs as a check: every
 audio file is a listed track with an allowed licence and its source page).

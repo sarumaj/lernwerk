@@ -263,6 +263,9 @@ table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text
 .music-panel p { margin: 0; }
 .music-volume { display: grid; gap: 4px; font-weight: 700; font-size: .9rem; }
 .music-volume input { width: 100%; accent-color: var(--course); }
+.music-volume select { width: 100%; }
+.music-source button { flex: 1; }
+.music-source button.on { background: var(--course); color: #fff; }
 .music-muted { font-size: .85rem; font-weight: 700; color: var(--muted); }
 .music-credits { padding-left: 1.4rem; display: grid; gap: 6px; }
 @media (max-width: 520px) { .music { position: static; } .music-panel { left: 0; right: 0; width: auto; top: 100%; } .top { position: relative; } }

@@ -39,14 +39,30 @@ export function audioFormat(canPlayType) {
 }
 
 export const DEFAULT_VOLUME = 0.4
+/** The two kinds of music: the server's tracks, or lo-fi generated in the browser (lofi.js). */
+export const SOURCES = ['tracks', 'generated']
+export const MOODS = ['focus', 'night', 'dreamy']
 
-/** The stored settings, cleaned: { volume (0..1), played (ids heard in this round) }. */
+/**
+ * The stored settings, cleaned: { volume (0..1), played (ids heard in this round), source (null
+ * until chosen), mood }.
+ */
 export function readMusicPrefs(raw) {
   let p = {}
   try { p = JSON.parse(raw) || {} } catch { /* damaged */ }
   const volume = Number.isFinite(p.volume) ? Math.min(1, Math.max(0, p.volume)) : DEFAULT_VOLUME
   const played = Array.isArray(p.played) ? p.played.filter((id) => typeof id === 'string').slice(-500) : []
-  return { volume, played }
+  return { volume, played, source: SOURCES.includes(p.source) ? p.source : null, mood: MOODS.includes(p.mood) ? p.mood : 'focus' }
+}
+
+/**
+ * The source to play: the chosen one if it is here, else the tracks where the server has them and
+ * the generator otherwise (the offline file); null without either.
+ */
+export function musicSource(chosen, { tracks, generator }) {
+  if (chosen === 'tracks' && tracks) return 'tracks'
+  if (chosen === 'generated' && generator) return 'generated'
+  return tracks ? 'tracks' : generator ? 'generated' : null
 }
 
 /** Checks a parsed tracks.json; returns its tracks (id, title, artist, license, ...) or null. */

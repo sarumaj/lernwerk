@@ -1,9 +1,12 @@
-// The optional background music (Music.jsx, server/music.mjs): hidden without the server's list,
-// nothing fetched or played before a click, paused in the test day with a note, and the credits.
-// The audio element is replaced by a recorder: no sound, and CI's checkout has the LFS pointers only.
-import { readFileSync } from 'node:fs'
+// The optional background music (Music.jsx, server/music.mjs, lofiEngine.js): the tracks and the
+// generated lo-fi, nothing fetched or played before a click, paused in the test day with a note,
+// the generator without the server's list and in the offline file, and the credits. The audio
+// element is replaced by a recorder (no sound; CI's checkout has the LFS pointers only); the
+// generator's AudioContext is the browser's own, counted.
+import { readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
 import { test, expect } from '@playwright/test'
-import { openCourse, simulations } from './helpers.js'
+import { course, openCourse, simulations } from './helpers.js'
 
 const tracks = JSON.parse(readFileSync(new URL('../../content/music/tracks.json', import.meta.url), 'utf8')).tracks
 
@@ -15,6 +18,9 @@ test.beforeEach(async ({ page }) => {
     Object.defineProperty(HTMLMediaElement.prototype, 'paused', { get() { return this.fakePaused ?? true }, configurable: true })
     HTMLMediaElement.prototype.play = function () { window.played.push(this.src); this.fakePaused = false; return Promise.resolve() }
     HTMLMediaElement.prototype.pause = function () { window.paused++; this.fakePaused = true }
+    window.contexts = []
+    const Real = window.AudioContext
+    window.AudioContext = class extends Real { constructor(...args) { super(...args); window.contexts.push(this) } }
   })
 })
 
@@ -27,16 +33,87 @@ const audioRequests = (page) => {
 
 const toLearn = (page) => page.locator('.tabsbar').getByRole('button', { name: 'Learn' }).click()
 const musicButton = (page) => page.getByRole('button', { name: 'Background music' })
+/** The states of the generator's AudioContexts (none before the first play). */
+const contexts = (page) => page.evaluate(() => window.contexts.map((c) => c.state))
 
-test('without the server\'s track list the music control is not shown', async ({ page }) => {
+test('without the server\'s track list only the generated lo-fi is offered, and it plays', async ({ page }) => {
   await page.route('**/music/tracks.json', (route) => route.fulfill({ status: 404 }))
   await openCourse(page)
   await toLearn(page)
-  await expect(page.getByRole('heading').first()).toBeVisible()
-  await expect(musicButton(page)).toHaveCount(0)
-  await page.locator('.tabsbar').getByRole('button', { name: 'More' }).click()
-  await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible()
+  await musicButton(page).click()
+  await expect(page.getByRole('group', { name: 'Music source' })).toHaveCount(0)
   await expect(page.getByRole('button', { name: 'Music credits' })).toHaveCount(0)
+  await expect(page.getByText(/^Generated lo-fi, Focus: /)).toBeVisible()
+  expect(await contexts(page)).toEqual([])
+  await page.getByRole('button', { name: /Play music/ }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
+  await expect(musicButton(page)).toHaveClass(/playing/)
+  await page.getByRole('button', { name: /Pause music/ }).click()
+  await expect.poll(() => contexts(page)).toEqual(['suspended'])
+  expect(await page.evaluate(() => window.played.length)).toBe(0)
+  await page.keyboard.press('Escape')
+  await page.locator('.tabsbar').getByRole('button', { name: 'More' }).click()
+  await expect(page.getByRole('heading', { name: 'Music', exact: true })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Music credits' })).toHaveCount(0)
+})
+
+test('the generated lo-fi: chosen in the control, its mood kept, and never started by a reload', async ({ page }) => {
+  const requests = audioRequests(page)
+  await openCourse(page)
+  await toLearn(page)
+  await musicButton(page).click()
+  const source = page.getByRole('group', { name: 'Music source' })
+  await expect(source.getByRole('button', { name: 'Tracks' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByLabel('Mood')).toHaveCount(0)
+  await source.getByRole('button', { name: 'Generated' }).click()
+  await expect(source.getByRole('button', { name: 'Generated' })).toHaveAttribute('aria-pressed', 'true')
+  await page.getByLabel('Mood').selectOption('night')
+  expect(await contexts(page)).toEqual([])                 // choosing is not playing
+  await page.getByRole('button', { name: /Play music/ }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
+  await expect(page.getByText(/^Generated lo-fi, Night: /)).toBeVisible()
+  await page.getByLabel('Mood').selectOption('dreamy')
+  await page.getByRole('button', { name: 'Next song' }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
+  // Back to the tracks: the generator pauses, a track plays.
+  await source.getByRole('button', { name: 'Tracks' }).click()
+  await expect.poll(() => contexts(page)).toEqual(['suspended'])
+  expect(await page.evaluate(() => window.played.length)).toBe(1)
+  await source.getByRole('button', { name: 'Generated' }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
+  expect(requests).toEqual([])                             // the generator fetches nothing (nor does the recorder)
+  // After a reload: the generator and its mood are remembered, nothing plays by itself.
+  await page.reload()
+  await toLearn(page)
+  await musicButton(page).click()
+  await expect(page.getByRole('group', { name: 'Music source' }).getByRole('button', { name: 'Generated' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByLabel('Mood')).toHaveValue('dreamy')
+  await expect(page.getByRole('button', { name: /Play music/ })).toBeVisible()
+  expect(await contexts(page)).toEqual([])
+})
+
+test('the test day suspends the generated lo-fi and says why', async ({ page }) => {
+  await page.route('**/music/tracks.json', (route) => route.fulfill({ status: 404 }))
+  await openCourse(page)
+  await toLearn(page)
+  await musicButton(page).click()
+  await page.getByRole('button', { name: /Play music/ }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
+  await page.locator('.tabsbar').getByRole('button', { name: 'Today' }).click()
+  await simulations(page).getByRole('button', { name: 'Full test day under exam conditions' }).click()
+  await expect(page.getByText('Music paused: the real test is silent.')).toBeVisible()
+  await expect.poll(() => contexts(page)).toEqual(['suspended'])
+})
+
+test('the offline file offers the generated lo-fi', async ({ page, request }, testInfo) => {
+  const path = testInfo.outputPath('lernwerk.html')
+  writeFileSync(path, await (await request.get('/')).text())
+  await page.goto(pathToFileURL(path).href)
+  await page.getByRole('button', { name: new RegExp(course.title) }).click()
+  await toLearn(page)
+  await musicButton(page).click()
+  await page.getByRole('button', { name: /Play music/ }).click()
+  await expect.poll(() => contexts(page)).toEqual(['running'])
 })
 
 test('music starts only after a click, in lessons, and nothing is fetched before', async ({ page }) => {
