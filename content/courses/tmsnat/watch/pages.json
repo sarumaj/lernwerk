@@ -1,0 +1,107 @@
+{
+  "issue": "tmsnat.org changed",
+  "pages": [
+    {
+      "id": "start",
+      "title": "Startseite und Aktuelles",
+      "url": "https://service.tmsnat.org/",
+      "facts": "news: dates, test places, fee, new material",
+      "lessons": ["ST4"]
+    },
+    {
+      "id": "der-tmsnat",
+      "title": "Der TMSnat",
+      "url": "https://service.tmsnat.org/info/ueber/der-tmsnat",
+      "facts": "two sittings a year, repeats allowed, a score is valid for 26 months",
+      "lessons": ["ST4"]
+    },
+    {
+      "id": "ergebnis",
+      "title": "Ergebnis und Bewerbung",
+      "url": "https://service.tmsnat.org/info/ueber/ergebnis",
+      "facts": "one point per correct answer, equating, standard score (mean 100, SD 10), percentile rank, at most four application dates",
+      "lessons": ["ST2", "ST4"]
+    },
+    {
+      "id": "inhalt",
+      "title": "Inhalt",
+      "url": "https://service.tmsnat.org/info/vorbereitung/inhalt",
+      "facts": "the seven groups, their order, item counts and times, the break, 15 patients in Fakten lernen",
+      "lessons": ["ST1", "ST3", "ST4", "FL1"],
+      "course": "course.json exams, testDay and facts"
+    },
+    {
+      "id": "training",
+      "title": "Training",
+      "url": "https://service.tmsnat.org/info/vorbereitung/training",
+      "facts": "what Lernplattform 1 and 2 hold, the TMS Originalversionen",
+      "lessons": ["ST3"],
+      "course": "course.json sources"
+    },
+    {
+      "id": "am-testtag",
+      "title": "Am Testtag",
+      "url": "https://service.tmsnat.org/info/vorbereitung/am-testtag",
+      "facts": "entry 8:30 to 10:00, break, end, the allowed and forbidden items, photo ID",
+      "lessons": ["ST1", "ST4"]
+    },
+    {
+      "id": "bearbeitung",
+      "title": "Hinweise und Techniken",
+      "url": "https://service.tmsnat.org/info/vorbereitung/bearbeitung",
+      "facts": "answer sheet rules (pencil, only the sheet counts, two marks are wrong), notes in the booklet, easier items first, about half solved",
+      "lessons": ["ST1", "ST2"]
+    },
+    {
+      "id": "regeln",
+      "title": "Regeln",
+      "url": "https://service.tmsnat.org/info/vorbereitung/regeln",
+      "facts": "work only in the current group, notes for Fakten lernen only in the recall phase, no marking after each part",
+      "lessons": ["ST2", "ST4", "FL1"]
+    },
+    {
+      "id": "termine",
+      "title": "Termine und Fristen",
+      "url": "https://service.tmsnat.org/info/anmeldung/termine",
+      "facts": "registration windows, test days and result dates, exclusion deadlines",
+      "lessons": ["ST3", "ST4"]
+    },
+    {
+      "id": "ablauf",
+      "title": "Ablauf der Anmeldung",
+      "url": "https://service.tmsnat.org/info/anmeldung/ablauf",
+      "facts": "account, reserve place and day, then pay 100 Euro, refund and waiver rules",
+      "lessons": ["ST4"]
+    },
+    {
+      "id": "themenkatalog",
+      "title": "Themenkatalog Naturwissenschaftliche Kenntnisse (PDF)",
+      "url": "https://service.tmsnat.org/docs/Themenkatalog-NAT.pdf",
+      "facts": "the NaWi catalogue (Stand Dezember 2026)",
+      "lessons": [],
+      "course": "catalog.tsv, targets.tsv (source P6)"
+    },
+    {
+      "id": "antwortbogen",
+      "title": "Muster-Antwortbogen (PDF)",
+      "url": "https://service.tmsnat.org/docs/muster-antwortbogen.pdf",
+      "facts": "the answer sheet's layout",
+      "lessons": ["ST2"]
+    },
+    {
+      "id": "durchfuehrungssatzung",
+      "title": "Satzung zur Durchführung des TMSnat (PDF)",
+      "url": "https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf",
+      "facts": "registration, admission, repeats, cheating, scoring (§§ 3 to 12)",
+      "lessons": ["ST1", "ST2", "ST4"],
+      "course": "targets.tsv (source P3)"
+    },
+    {
+      "id": "gebuehrensatzung",
+      "title": "Gebührensatzung TMSnat (PDF)",
+      "url": "https://backend.uni-heidelberg.de/de/dokumente/gebuehrensatzung-test-fuer-medizinische-studiengaenge-tms/download",
+      "facts": "the fee (100 Euro), when it is due, refund, waiver",
+      "lessons": ["ST4"]
+    }
+  ]
+}

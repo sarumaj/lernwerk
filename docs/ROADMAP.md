@@ -64,9 +64,10 @@ format from them. Scans of bought or copyrighted material are not used.
 ## TMSnat: watching tmsnat.org
 
 The official site moved from tms-info.org to tmsnat.org (service.tmsnat.org) in December 2026;
-tms-info.org now only points there. A scheduled agent (monthly, more often around registration)
-checks the official pages and opens an issue when something changed; an agent updates the course
-from that issue and the owner reviews it. What it checks:
+tms-info.org now only points there. The workflow `.forgejo/workflows/watch.yml` checks the official
+pages every week and opens one issue, "tmsnat.org changed", when something changed; an agent
+updates the course from that issue and the owner reviews it (README.md, "Watching the official
+pages"). What has to be watched:
 
 | Watch                                                       | Signal                                                              | Course impact                     |
 |-------------------------------------------------------------|---------------------------------------------------------------------|-----------------------------------|
@@ -80,5 +81,8 @@ from that issue and the owner reviews it. What it checks:
 | Heidelberg Durchführungssatzung and fee statute             | a new version or amendment                                          | ST2, ST4                          |
 | viaMINT                                                     | back online (04.01.2027), TMSnat material                           | sources                           |
 
-The watcher lives outside this repository (it is part of the hosting); this file only says what it
-must look at.
+The watcher covers the tmsnat.org pages, both PDFs from tmsnat.org (the catalogue only by its
+digest, so a change shows up as a new digest and is then read by hand) and both Heidelberg
+statutes; `content/courses/tmsnat/watch/pages.json` lists them with the facts each one backs. The
+two learning platforms (one needs an account, the other is a script-driven app) and viaMINT are
+checked by hand, along with any new version of a statute published under a new address.

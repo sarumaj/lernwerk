@@ -1,0 +1,39 @@
+---
+# Watches the official TMSnat pages the course relies on (content/courses/tmsnat/watch/pages.json):
+# weekly and on demand, it compares them with the snapshots in the repository and opens, updates
+# or closes the one issue "tmsnat.org changed" (scripts/watch_official.py). It changes no content.
+# A page that cannot be fetched is noted in the issue, not a failed run.
+name: Watch the official pages
+"on":
+  schedule:
+    # Mondays, 05:17 UTC: off the full hour, once a week.
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: watch-official
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: docker
+    # CI's image (ci.yml): Python 3 is all the watcher needs.
+    container: docker.io/library/node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        run: |
+          git init -q . && git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
+          auth=$(printf 'ci:%s' "${{ github.token }}" | base64 -w0)
+          git -c http.extraHeader="Authorization: Basic $auth" fetch -q --depth 1 origin "${{ github.sha }}"
+          git checkout -q FETCH_HEAD
+
+      # The workflow's own token writes the issue. Where it may not (the run fails with HTTP 401
+      # or 403), the secret WATCH_TOKEN takes over: a token with the scope write:issue (README.md).
+      - name: Compare with the snapshots and report
+        env:
+          FORGEJO_API: ${{ github.server_url }}/api/v1
+          REPOSITORY: ${{ github.repository }}
+          FORGEJO_TOKEN: ${{ secrets.WATCH_TOKEN || github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_number }}
+        run: python3 -I scripts/watch_official.py --course tmsnat
