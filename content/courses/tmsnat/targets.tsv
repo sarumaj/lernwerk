@@ -4,7 +4,7 @@
 # the official structure (P7) and the brochure's task types (P2).
 # min is the aim; floor is today's count and only rises (make ratchet).
 id	group	topic	source	page	conf	keys	floor	min	form
-NW-MG	1	Mathematische Grundlagen: Rechnen, Brüche, Gleichungen, Wurzeln	-	-	A	MG*	12	12	
+NW-MG	1	Mathematische Grundlagen: Rechnen, Brüche, Gleichungen, Wurzeln	-	-	A	MG*	15	12	
 NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1*	11	4	
 NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	7	4	
 NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	7	3	
@@ -12,28 +12,29 @@ NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4*	17	4
 NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P6	S. 1	O	PE1	3	3	
 NW-PE2	1	Winkelmaße (Grad und Radiant)	P6	S. 1	O	PE2	3	3	
 NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P6	S. 1	O	PE3	4	4	
-NW-PM1	1	Geschwindigkeit, Beschleunigung, Impuls	P6	S. 1	O	PM1	4	4	
-NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P6	S. 1	O	PM2	3	3	
-NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P6	S. 1	O	PM3	4	4	
-NW-PM4	1	(hydrostatischer) Druck, Dichte	P6	S. 1	O	PM4	3	3	
+NW-PM1	1	Geschwindigkeit, Beschleunigung, Impuls	P6	S. 1	O	PM1*	6	4	
+NW-PM2	1	Rotation, Winkelgeschwindigkeit, Drehmoment	P6	S. 1	O	PM2	4	3	
+NW-PM3	1	Kraft, Arbeit, Leistung, Energie (potenziell, kinetisch)	P6	S. 1	O	PM3*	7	4	
+NW-PM4	1	(hydrostatischer) Druck, Dichte	P6	S. 1	O	PM4*	7	3	
 NW-PM5	1	Hebel, Feder, Flaschenzug	P6	S. 1	O	PM5	3	3	
-NW-PW1	1	Temperatur	P6	S. 1	O	PW1	3	3	
-NW-PW2	1	Wärme, Wärmekapazität	P6	S. 1	O	PW2	3	3	
-NW-PW3	1	Hauptsätze der Wärmelehre	P6	S. 1	O	PW3	3	3	
-NW-PW4	1	allgemeine Gasgleichung	P6	S. 1	O	PW4	3	3	
-NW-PO1	1	Brechung, Reflexion	P6	S. 1	O	PO1	3	3	
+NW-PW1	1	Temperatur	P6	S. 1	O	PW1	4	3	
+NW-PW2	1	Wärme, Wärmekapazität	P6	S. 1	O	PW2	4	3	
+NW-PW3	1	Hauptsätze der Wärmelehre	P6	S. 1	O	PW3	4	3	
+NW-PW4	1	allgemeine Gasgleichung	P6	S. 1	O	PW4	4	3	
+NW-PO1	1	Brechung, Reflexion	P6	S. 1	O	PO1	4	3	
 NW-PO2	1	Strahlengang an konvexen und konkaven Linsen	P6	S. 1	O	PO2	4	3	
 NW-PO3	1	Linsengleichung	P6	S. 1	O	PO3	3	3	
-NW-PO4	1	Schwingungen, Frequenz	P6	S. 1	O	PO4	3	3	
-NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P6	S. 1	O	PO5	3	3	
+NW-PO4	1	Schwingungen, Frequenz	P6	S. 1	O	PO4	4	3	
+NW-PO5	1	Wellenlänge, Wellengeschwindigkeit	P6	S. 1	O	PO5*	5	3	
 NW-PO6	1	Interferenz	P6	S. 1	O	PO6	3	3	
 NW-PO7	1	Akustik, Dämpfung (dB)	P6	S. 1	O	PO7	3	3	
-NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P6	S. 1	O	PL1	3	3	
+NW-PL1	1	Ladung, Elektrostatisches Feld, Kapazität	P6	S. 1	O	PL1*	5	3	
 NW-PL2	1	Coulombsches Gesetz	P6	S. 1	O	PL2	3	3	
 NW-PL3	1	Stromstärke, Spannung, Widerstand, Ohmsches Gesetz	P6	S. 1	O	PL3	4	4	
-NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P6	S. 1	O	PL4	4	4	
+NW-PL4	1	Schaltkreise, Serien- und Parallelschaltungen	P6	S. 1	O	PL4	5	4	
 NW-PL5	1	elektrische Leistung, Arbeit, Energie	P6	S. 1	O	PL5	3	3	
 NW-PL6	1	Amplitude und Frequenz von Wechselstrom	P6	S. 1	O	PL6	3	3	
+PH-VEKTOR	1	Vektoren: Komponenten zerlegen, Resultierende bilden (in Mechanik-Aufgaben vorausgesetzt)	-	-	A	PE4	3	2	
 NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P6	S. 2	O	CA1	3	3	
 NW-CA2	1	Atommasse, Isotope	P6	S. 2	O	CA2	3	3	
 NW-CA3	1	Elektronegativität	P6	S. 2	O	CA3	3	3	
@@ -115,7 +116,7 @@ NW-CG5-MESO	1	Mesomerie	P6	S. 2	O	CG5	3	3	tag:mesomerie
 NW-CS7-HAERTE	1	Wasserhärte	P6	S. 2	O	CS7	3	3	tag:wasserhaerte
 NW-BZ5-KEIM	1	Keimzellen	P6	S. 3	O	BZ5	3	3	tag:keimzellen
 NW-BG1-GENE	1	Gene und Vererbung	P6	S. 3	O	BG1	3	3	tag:vererbung
-NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	12	10	chart:any
+NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	13	10	chart:any
 MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P7	-	O	MN*	95	80	
 MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	53	30	format:i-iii
 MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beispielaufgaben)	P2	S. 7–11	A	MN*	1	1	setting:exams.1.formatShare.i-iii=0.6

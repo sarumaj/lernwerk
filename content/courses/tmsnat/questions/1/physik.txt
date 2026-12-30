@@ -42,7 +42,7 @@ c Ein Faktor 10 tritt bei den Präfixen Milli und Mikro nicht auf.
 d 300 ist der Wert in µg/ml.
 e Hier wurde mit 10⁴ multipliziert.
 
-#PM1
+#PM1A
 I PM1-1
 Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit 4 m/s². Welche Strecke legt er in dieser Zeit zurück?
 A 0,5 m
@@ -57,7 +57,7 @@ b Hier wurde s = ½·t² ohne die Beschleunigung gerechnet.
 c Hier wurde t nicht quadriert: ½ × 4 × 2.
 e Hier fehlt der Faktor ½; 16 m = v·t mit der Endgeschwindigkeit 8 m/s.
 
-#PM1
+#PM1I
 I PM1-2
 Q Ein ruhender Fußball (m = 0,45 kg) verlässt den Fuß nach einer Kontaktzeit von 0,01 s mit 20 m/s. Wie groß ist die mittlere Kraft auf den Ball?
 A 9 N
@@ -87,7 +87,7 @@ b Hier fehlt der Faktor 2 (eine Umdrehung = 2π).
 d Hier wurde nicht von Minuten in Sekunden umgerechnet und der Faktor 2 fehlt.
 e 180π ist der Winkel pro Minute, nicht pro Sekunde.
 
-#PM3
+#PM3L
 I PM3-1
 Q Ein 80 kg schwerer Athlet läuft in 20 s eine Treppe mit 15 m Höhenunterschied hinauf. Welche mittlere Hubleistung erbringt er? (g = 10 m/s²)
 A 60 W
@@ -175,7 +175,7 @@ K 600/4 ~ 150
 a Das gilt für eine einzelne feste Rolle.
 b Das gilt für zwei tragende Seilabschnitte (eine lose Rolle).
 d Kraft sparen ohne längeren Weg würde die Energieerhaltung verletzen.
-e Kraft und Weg sind vertauscht.
+e Hier wurde die Last mit vier multipliziert und der Weg durch vier geteilt; beim idealen Flaschenzug ist es umgekehrt.
 
 #PW1
 I PW1-1
@@ -288,7 +288,7 @@ B* 15 cm
 C 20 cm
 D 30 cm
 E 40 cm
-L Linsengleichung: 1/f = 1/g + 1/b. 1/b = 1/10 cm − 1/30 cm = 3/30 cm − 1/30 cm = 2/30 cm, also b = 15 cm. Das Bild ist halb so groß wie der Gegenstand (b/g = 0,5).
+L Linsengleichung: 1/f = 1/g + 1/b. 1/b = 1/(10 cm) − 1/(30 cm) = 3/(30 cm) − 1/(30 cm) = 2/(30 cm), also b = 15 cm. Das Bild ist halb so groß wie der Gegenstand (b/g = 0,5).
 K 1/(1/10-1/30) ~ 15
 a Hier wurden die Kehrwerte addiert: 1/b = 1/10 + 1/30.
 c Hier wurde b = g − f gerechnet.
@@ -325,7 +325,7 @@ b Unabhängig ist T von der Masse, nicht von der Länge.
 d T wächst mit der Wurzel der Länge, nicht linear.
 e Hier wurde quadriert statt die Wurzel gezogen.
 
-#PO5
+#PO5U
 I PO5-1
 Q Ein Ultraschallkopf zur Untersuchung einer Muskelverletzung arbeitet mit 2 MHz. Die Schallgeschwindigkeit im Gewebe beträgt 1500 m/s. Wie groß ist die Wellenlänge?
 A 0,075 mm
@@ -369,7 +369,7 @@ b 10 dB entsprechen der zehnfachen Intensität.
 d Der Pegel ist ein logarithmisches Maß, nicht proportional zur Intensität.
 e Hier wurde 2 × 100 gerechnet.
 
-#PL1
+#PL1K
 I PL1-1
 Q Der Kondensator eines Defibrillators (C = 50 µF) wird auf 4000 V aufgeladen. Welche Energie ist gespeichert?
 A 0,1 J
@@ -437,7 +437,7 @@ B* 20 Ω
 C 45 Ω
 D 60 Ω
 E 90 Ω
-L 1/R = 1/60 Ω + 1/30 Ω = 1/60 Ω + 2/60 Ω = 3/60 Ω, also R = 20 Ω. Der Gesamtwiderstand einer Parallelschaltung ist stets kleiner als der kleinste Einzelwiderstand.
+L 1/R = 1/(60 Ω) + 1/(30 Ω) = 1/(60 Ω) + 2/(60 Ω) = 3/(60 Ω), also R = 60 Ω : 3 = 20 Ω. Der Gesamtwiderstand einer Parallelschaltung ist stets kleiner als der kleinste Einzelwiderstand.
 K 1/(1/60+1/30) ~ 20
 a 15 Ω ergäben sich bei zwei parallelen 30-Ω-Widerständen.
 c 45 Ω ist der Mittelwert der beiden Widerstände.
@@ -474,7 +474,7 @@ b Hier wurde durch √2 geteilt statt multipliziert.
 c 230 V ist schon der Effektivwert; bei einer sinusförmigen Spannung liegt der Scheitelwert um den Faktor √2 darüber.
 e Hier wurde mit 2 statt mit √2 multipliziert.
 
-#PM1
+#PM1A
 I PM1-3
 Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? (g = 10 m/s², ohne Luftwiderstand, √2 ≈ 1,4)
 A 5 m/s
@@ -504,7 +504,7 @@ c Hier wurde v nicht quadriert: ½ × 80 × 16 = 640 J und 16 000 − 640 = 15 3
 d 16 000 J ist die gesamte potenzielle Energie.
 e Hier wurden die Energien addiert statt subtrahiert.
 
-#PM4
+#PM4A
 I PM4-2
 Q Bei der hydrostatischen Körperfettbestimmung wiegt ein 75 kg schwerer Athlet vollständig unter Wasser scheinbar nur noch 3 kg. Wie groß ist seine mittlere Körperdichte? (Dichte des Wassers 1,00 kg/l, Restluft vernachlässigt)
 A 0,96 kg/l
@@ -521,7 +521,7 @@ e 25 = 75 : 3; die scheinbare Masse ist nicht das Volumen.
 
 #PM2
 I PM2-2
-Q Ein Hammerwerfer bewegt die Kugel (m = 7 kg) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Welche Zentripetalkraft muss er aufbringen?
+Q Ein Hammerwerfer bewegt die Kugel (m = 7 kg) auf einer Kreisbahn mit 2 m Radius und einer Geschwindigkeit von 20 m/s. Wie groß ist die dafür nötige Zentripetalkraft?
 A 70 N
 B 140 N
 C 700 N
@@ -581,7 +581,7 @@ e 3,0 A flössen ohne die Parallelschaltung (18 V : 6 Ω).
 
 #PO1
 I PO1-2
-Q Licht läuft in einem Medium mit der Brechzahl n = 2,0 auf die Grenzfläche zu Luft (n = 1,0). Ab welchem Einfallswinkel tritt Totalreflexion auf?
+Q Licht läuft in einem Medium mit der Brechzahl n = 2,0 auf die Grenzfläche zu Luft (n = 1,0). Wie groß ist der Grenzwinkel der Totalreflexion?
 A* 30°
 B 45°
 C 60°
@@ -592,7 +592,7 @@ K 1/2 ~ 0.5
 b 45° gälte für n ≈ 1,41.
 c sin 60° ≈ 0,87; hier wurde Sinus mit Kosinus verwechselt.
 d 90° ist der Brechungswinkel im Grenzfall, nicht der Einfallswinkel.
-e Nicht möglich wäre sie nur beim Übergang ins optisch dichtere Medium.
+e Totalreflexion setzt nur n₁ > n₂ voraus, und das ist hier erfüllt (2,0 > 1,0).
 
 #PO7
 I PO7-2
@@ -620,9 +620,9 @@ E 10¹⁰ V/m
 L E = U : d = 70 · 10⁻³ V : (7 · 10⁻⁹ m) = 10 · 10⁶ V/m = 10⁷ V/m.
 K 70e-3/7e-9 ~ 1e7
 a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).
-b Hier wurde mit Mikrometern statt Nanometern gerechnet und zusätzlich falsch gekürzt.
+b Hier wurde der Abstand als 7 · 10⁻⁵ m statt 7 · 10⁻⁹ m eingesetzt: 0,07 V : (7 · 10⁻⁵ m) = 10³ V/m.
 c Hier wurde mit 7 · 10⁻⁷ m gerechnet.
-e Hier wurde die Spannung in Volt statt Millivolt eingesetzt.
+e Hier wurden 70 mV als 70 V eingesetzt (Präfix Milli vergessen).
 
 #PE3
 I PE3-0fcce7
@@ -717,7 +717,7 @@ L Eine Zerstreuungslinse bricht parallele Strahlen von der Achse weg. Rückwärt
 a Durch den Brennpunkt auf der Rückseite läuft der Parallelstrahl einer Sammellinse.
 b Unverändert weiter läuft nur der Mittelpunktstrahl; ein Parallelstrahl wird gebrochen.
 c Zur Achse hin bricht eine Sammellinse; die Zerstreuungslinse bricht von der Achse weg.
-d Licht wird an einer Linse gebrochen, nicht zurückgeworfen; der Mittelpunktstrahl ist ein anderer Konstruktionsstrahl.
+d Gefragt ist der Strahl, der durch die Linse hindurchgeht und dabei gebrochen wird; der Mittelpunktstrahl ist ein anderer Konstruktionsstrahl.
 
 #PO2
 I PO2-cfd90f
@@ -756,7 +756,7 @@ I PM1-69b8ef
 Y source:ai-checked
 X Eine Radfahrerin fährt an einer Ampel los und hält an der nächsten Ampel wieder an. Das Diagramm zeigt ihre Geschwindigkeit.
 G {"t":"line","x":[0,2,4,6,8,10,12,14],"s":{"Geschwindigkeit":[0,4,8,8,8,8,4,0]},"xl":"Zeit (s)","yl":"Geschwindigkeit (m/s)","y":[0,10]}
-Q Wie weit liegen die beiden Ampeln auseinander?
+Q Welche Strecke legt sie zwischen den beiden Ampeln zurück?
 A 48 m
 B 56 m
 C* 80 m
@@ -800,7 +800,7 @@ D 100 Ω; er bleibt gleich.
 E* 50 Ω; er nimmt zu.
 L R = U/I = 4 V / 0,08 A = 50 Ω. Bei 12 V ist R = 12 V / 0,134 A ≈ 90 Ω: Die Kennlinie wird flacher, der Strom wächst langsamer als die Spannung, der Widerstand steigt (typisch für einen Draht, der sich erwärmt).
 K 4/0.08 ~ 50
-a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bedeutet steigenden Widerstand; hier wurde die Steigung als Widerstand statt als Leitwert gedeutet.
+a Der Wert stimmt, die Richtung nicht: Eine I-U-Kennlinie, die flacher wird, bedeutet steigenden Widerstand; hier wurde die flacher werdende Kurve als sinkender Widerstand gedeutet. Maßgeblich ist R = U/I am Messpunkt (der Leitwert I/U ist die Steigung der Geraden vom Ursprung zum Punkt, nicht die Steigung der Kurve).
 b 80 Ω ergibt ΔU/ΔI zwischen 2 und 6 V (4 V / 50 mA), eine Näherung des differentiellen Widerstands bei 4 V; gefragt ist R = U/I mit den Werten des Messpunkts selbst.
 c Hier wurden die Milliampere nicht in Ampere umgerechnet: 4/80 = 0,05.
 d 100 Ω ist der konstante Widerstand von Bauteil 1 (Gerade durch den Ursprung); Bauteil 2 verhält sich nicht ohmsch.
@@ -865,7 +865,7 @@ D 115°
 E 180°
 L Grad = rad · 180°/π. 1 rad ≈ 57°, also 0,5 rad ≈ 0,5 × 57° ≈ 29°.
 K 0.5*180/3.1416 ~ 28.6
-b 57° entsprechen 1 rad, nicht 0,5 rad.
+b 57° entsprechen ungefähr 1 rad, nicht 0,5 rad.
 c Hier wurde 0,5 rad mit 0,5π rad verwechselt; π/2 sind 90°.
 d Hier wurde durch 0,5 geteilt, statt mit 0,5 zu multiplizieren (180° : π : 0,5 ≈ 115°).
 e Hier wurde 1 rad mit 360° gleichgesetzt; 360° sind 2π rad.
@@ -902,6 +902,86 @@ c Hier wurden 2 mm als 2 cm (0,02 m) eingesetzt.
 d Hier wurden 2 mm als 2 dm (0,2 m) eingesetzt.
 e Hier wurde das Präfix Milli vergessen und mit 2 m gerechnet.
 
+#PE4
+I PE4-980826
+Y source:ai-checked
+Q Ein Rettungsboot fährt über einen Fluss, der mit 2,5 m/s strömt. Die Geschwindigkeit des Bootes relativ zum Wasser beträgt 6 m/s und ist senkrecht zum Ufer gerichtet. Wie groß ist die Geschwindigkeit des Bootes gegenüber dem Ufer?
+A 3,5 m/s
+B 6,0 m/s
+C 8,5 m/s
+D* 6,5 m/s
+E 42 m/s
+L Die Eigengeschwindigkeit (quer) und die Strömung (längs des Ufers) stehen senkrecht aufeinander; der Betrag der Summe folgt aus Pythagoras: v = √(6² + 2,5²) m/s = √(36 + 6,25) m/s = √42,25 m/s = 6,5 m/s.
+K (6**2+2.5**2)**0.5 ~ 6.5
+a 3,5 m/s = 6 − 2,5: Subtrahieren gilt nur, wenn die Strömung dem Boot genau entgegenkommt; hier steht sie senkrecht.
+b 6,0 m/s lässt die Strömung weg; sie ändert nicht die Querungszeit, wohl aber die Geschwindigkeit gegenüber dem Ufer.
+c 8,5 m/s = 6 + 2,5: Beträge addieren gilt nur für gleichgerichtete Geschwindigkeiten.
+e 42 entsteht, wenn man die Quadrate addiert (36 + 6,25 = 42,25 m²/s²), die Wurzel vergisst und auf 42 rundet; dabei passt auch die Einheit m²/s² nicht mehr zu einer Geschwindigkeit.
+
+#PE4
+I PE4-535712
+Y source:ai-checked
+Q Ein Pfleger schiebt ein Krankenbett 20 m weit über einen ebenen Flur. Seine Kraft auf den Griff beträgt 150 N und ist um 60° gegen die Waagerechte nach unten geneigt. Welche Arbeit verrichtet seine Kraft am Bett? (cos 60° = 0,5; sin 60° ≈ 0,87)
+A 0 J
+B* 1,5 kJ
+C 2,6 kJ
+D 3,0 kJ
+E 4,1 kJ
+L Arbeit verrichtet nur die Komponente der Kraft längs des Weges: W = F · s · cos α = 150 N · 20 m · 0,5 = 1500 J = 1,5 kJ. Die senkrechte Komponente (150 N · 0,87 ≈ 130 N) drückt das Bett nur auf den Boden und steht senkrecht zum Weg.
+K 150*20*0.5 ~ 1500
+a 0 J gälte nur für eine Kraft genau senkrecht zum Weg; die schräge Kraft hat eine Komponente in Wegrichtung.
+c 150 N · 20 m · 0,87 = 2610 J ≈ 2,6 kJ: Sinus und Kosinus vertauscht; die Kraftkomponente in Wegrichtung ist die Ankathete zum 60°-Winkel und gehört zum Kosinus.
+d 3,0 kJ = 150 N · 20 m lässt den Winkel weg, als würde waagerecht geschoben.
+e 4,1 kJ entsteht, wenn beide Komponenten addiert werden (75 N + 130 N); die senkrechte Komponente verrichtet aber keine Arbeit.
+
+#PE4
+I PE4-4687a8
+Y source:ai-checked
+Q Ein Ball trifft mit 12 m/s senkrecht auf eine Wand und springt mit 8 m/s auf demselben Weg zurück. Wie groß ist der Betrag seiner Geschwindigkeitsänderung?
+A 4 m/s
+B 8 m/s
+C* 20 m/s
+D 14,4 m/s
+E 10 m/s
+L Geschwindigkeiten sind Vektoren. Zählt man die Richtung zur Wand positiv, ist v₁ = +12 m/s (vorher) und v₂ = −8 m/s (nachher). Δv = v₂ − v₁ = −8 m/s − 12 m/s = −20 m/s, der Betrag ist 20 m/s.
+K 12+8 ~ 20
+a 4 m/s = 12 − 8 behandelt beide Geschwindigkeiten, als zeigten sie in dieselbe Richtung; die Richtung kehrt sich aber um.
+b 8 m/s ist nur die Geschwindigkeit nach dem Abprall, nicht ihre Änderung.
+d 14,4 m/s ≈ √(12² + 8²) m/s: Pythagoras gilt nur für senkrecht aufeinander stehende Vektoren; hier liegen sie auf einer Linie, entgegengesetzt.
+e 10 m/s ist der Mittelwert der beiden Beträge und keine Änderung.
+
+#PM1
+I PM1-01ea42
+Y source:ai-checked
+Q Ein Rettungswagen fährt zuerst 6 km durch die Stadt mit 36 km/h und danach 24 km über die Landstraße mit 96 km/h. Wie groß ist seine Durchschnittsgeschwindigkeit auf der ganzen Strecke?
+A 52 km/h
+B 66 km/h
+C* 72 km/h
+D 84 km/h
+E 120 km/h
+L Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit. Stadt: 6 km : 36 km/h = 1/6 h = 10 min. Landstraße: 24 km : 96 km/h = 0,25 h = 15 min. Gesamt: 30 km in 25 min, also 30 km : (5/12) h = 72 km/h.
+K 30/(6/36+24/96) ~ 72
+a 52 km/h ≈ 2 · 36 · 96 : (36 + 96) km/h gilt nur für zwei gleich lange Strecken; hier ist die Landstraße viermal so lang.
+b 66 km/h ist der einfache Mittelwert der beiden Geschwindigkeiten; er gälte nur bei gleich langen Fahrzeiten.
+d 84 km/h = (6 · 36 + 24 · 96) : 30 ist mit den Strecken statt mit den Zeiten gewichtet.
+e Hier wurden die 25 min als 0,25 h gerechnet (30 : 0,25 = 120); 25 min sind aber 5/12 h.
+
+#PM1I
+I PM1I-6755e4
+Y source:ai-checked
+Q Auf einer Luftkissenbahn stößt Gleiter A (0,4 kg) mit 0,5 m/s zentral und vollkommen elastisch auf den ruhenden, gleich schweren Gleiter B. Wie bewegen sich die Gleiter direkt nach dem Stoß? (Reibung vernachlässigt)
+A Beide fahren gemeinsam mit 0,25 m/s weiter.
+B A prallt mit 0,5 m/s zurück, B bleibt stehen.
+C* A bleibt stehen, B fährt mit 0,5 m/s weiter.
+D A prallt mit 0,25 m/s zurück, B fährt mit 0,25 m/s weiter.
+E Beide fahren mit 0,5 m/s weiter.
+L Beim elastischen Stoß bleiben Impuls und Bewegungsenergie erhalten. Vorher: p = 0,4 kg · 0,5 m/s = 0,2 kg·m/s, Ekin = ½ · 0,4 · 0,5² = 0,05 J. Bei gleichen Massen werden die Geschwindigkeiten getauscht: A ruht, B hat 0,5 m/s, also p = 0,2 kg·m/s und Ekin = 0,05 J wie vorher.
+K 0.5*0.4*0.5**2 ~ 0.05
+a Das ist der vollständig unelastische Stoß: Der Impuls stimmt (0,8 · 0,25 = 0,2), aber die Bewegungsenergie beträgt nur 0,025 J; die andere Hälfte würde in innere Energie umgewandelt.
+b So prallt ein Ball von einer sehr schweren Wand ab; hier wäre der Impuls −0,2 statt +0,2 kg·m/s, B ist gleich schwer und nimmt den Impuls auf.
+d Der Gesamtimpuls wäre danach null (−0,1 + 0,1); vorher war er 0,2 kg·m/s.
+e Der Impuls wäre auf 0,4 kg·m/s verdoppelt; ohne äußere Kraft bleibt der Gesamtimpuls aber gleich, und auch die Energie würde sich verdoppeln.
+
 #PM2
 I PM2-a815db
 Y source:ai-checked
@@ -918,7 +998,71 @@ b Hier wurde die Kraft durch die Armlänge geteilt (20 : 0,6 ≈ 33); für das D
 c 12 N·m gälten nur bei waagerecht gehaltenem Arm; bei angehobenem Arm ist der senkrechte Hebelarm kürzer.
 e Hier wurde sin 30° = 0,5 statt cos 30° verwendet; das wäre der Hebelarm bei einem Arm 60° über der Waagerechten.
 
+#PM2
+I PM2-224870
+Y source:ai-checked
+Q Eine Turmspringerin dreht sich in gestreckter Haltung mit 1,2 Umdrehungen pro Sekunde. In der Hocke sinkt ihr Trägheitsmoment auf ein Viertel. Mit wie vielen Umdrehungen pro Sekunde dreht sie sich dann? (Luftwiderstand vernachlässigt)
+A 19,2
+B* 4,8
+C 2,4
+D 1,2
+E 0,3
+L In der Luft wirkt kein äußeres Drehmoment, also bleibt der Drehimpuls J·ω erhalten: J₁·f₁ = J₂·f₂. Mit J₂ = J₁/4 folgt f₂ = 4 · f₁ = 4 · 1,2 = 4,8 Umdrehungen pro Sekunde.
+K 4*1.2 ~ 4.8
+a Hier wurde mit dem Quadrat des Faktors gerechnet (16 · 1,2); die Drehzahl wächst aber nur im selben Verhältnis, wie das Trägheitsmoment sinkt.
+c 2,4 = √4 · 1,2 erhält man, wenn man die Drehenergie ½·J·ω² statt des Drehimpulses gleichsetzt; die Energie nimmt aber durch die Muskelarbeit zu.
+d Die Drehzahl bleibt nicht gleich: Mit kleinerem Trägheitsmoment muss ω größer werden, damit J·ω erhalten bleibt.
+e Hier wurde durch 4 geteilt statt mit 4 multipliziert; ein kleineres Trägheitsmoment bedeutet eine schnellere Drehung.
+
+#PM3K
+I PM3K-3a7c41
+Y source:ai-checked
+Q Ein Aktenschrank (50 kg) steht auf waagerechtem Boden. Die Haftreibungszahl beträgt 0,4, die Gleitreibungszahl 0,3. Jemand versucht, ihn mit einer waagerechten Kraft von 180 N anzuschieben. Wie groß ist die Reibungskraft, die der Boden dabei auf den Aktenschrank ausübt? (g = 10 m/s²)
+A 0 N
+B 150 N
+C* 180 N
+D 200 N
+E 500 N
+L Normalkraft auf waagerechtem Boden: F = m·g = 500 N. Höchstwert der Haftreibung: 0,4 × 500 N = 200 N. Die schiebende Kraft von 180 N bleibt darunter, der Aktenschrank rutscht also nicht. Die Haftreibung hält dann genau so stark dagegen, wie geschoben wird: 180 N (resultierende Kraft null, der Aktenschrank bleibt in Ruhe).
+a Auch ein ruhender Körper erfährt Reibung: Ohne die Haftreibung würde ihn die Schiebekraft beschleunigen.
+b 150 N ist die Gleitreibung (0,3 × 500 N); sie wirkt erst, wenn der Aktenschrank rutscht.
+d 200 N ist nur der Höchstwert der Haftreibung; wäre die Reibung größer als die Schiebekraft, würde der Aktenschrank rückwärts beschleunigt.
+e 500 N ist hier der Betrag der Normalkraft; er ist gleich dem Betrag der Gewichtskraft. Die Normalkraft bestimmt zusammen mit der Haftreibungszahl nur den Höchstwert der Haftreibung, und die Haftreibung ist ohnehin nur so groß wie nötig.
+
+#PM3K
+I PM3K-b92e05
+Y source:ai-checked
+X Eine 5 m lange Rampe überwindet einen Höhenunterschied von 3 m; waagerecht gemessen ist sie 4 m lang.
+Q Eine Kiste (20 kg) soll mit einer Kraft parallel zur Rampe gleichförmig hinaufgeschoben werden. Die Gleitreibungszahl zwischen Kiste und Rampe beträgt 0,25. Welche Kraft ist nötig? (g = 10 m/s²)
+A 80 N
+B 120 N
+C 150 N
+D* 160 N
+E 170 N
+L Aus dem Rampendreieck: sin α = 3 : 5 = 0,6 und cos α = 4 : 5 = 0,8. Hangabtriebskraft: 200 N × 0,6 = 120 N. Normalkraft: 200 N × 0,8 = 160 N, Gleitreibung 0,25 × 160 N = 40 N. Beim Hinaufschieben zeigen Hangabtrieb und Reibung beide die Rampe hinab, also F = 120 N + 40 N = 160 N.
+K 20*10*(0.6+0.25*0.8) ~ 160
+a Hier wurde die Reibung vom Hangabtrieb abgezogen (120 N − 40 N); das gilt beim Hinabrutschen, beim Hinaufschieben wirkt sie ebenfalls nach unten.
+b 120 N ist nur die Hangabtriebskraft; die Reibung fehlt.
+c Hier wurde die Normalkraft mit sin α statt cos α berechnet: 200 N × 0,6 = 120 N, Reibung 0,25 × 120 N = 30 N, zusammen 120 N + 30 N = 150 N.
+e Hier wurde die Reibung mit der vollen Gewichtskraft statt mit der Normalkraft m·g·cos α berechnet (0,25 × 200 N = 50 N).
+
 #PM3
+I PM3-e4d817
+Y source:ai-checked
+Q Ein Kind zieht einen Bollerwagen 120 m weit über einen ebenen Weg. Die Kraft an der Deichsel beträgt 45 N und ist um 60° gegen den Boden geneigt. Welche Arbeit verrichtet diese Kraft am Wagen? (cos 60° = 0,5; sin 60° ≈ 0,87)
+A 1350 J
+B* 2700 J
+C 4700 J
+D 5400 J
+E 10 800 J
+L Nur der Anteil der Kraft in Wegrichtung verrichtet Arbeit: W = F·s·cos α = 45 N · 120 m · 0,5 = 2700 J. Der senkrechte Anteil (45 N · 0,87 ≈ 39 N) wirkt quer zum Weg und verrichtet keine Arbeit.
+K 45*120*0.5 ~ 2700
+a Hier wurde der Faktor 0,5 zweimal angewendet (45 · 120 · 0,25 = 1350 J).
+c Hier wurde sin 60° statt cos 60° genommen: 45 N · 120 m · 0,87 = 4698 J ≈ 4700 J. Das ist das Produkt aus der Kraftkomponente senkrecht zum Weg und der Weglänge; diese Komponente verrichtet aber keine Arbeit.
+d Hier wurde der Winkel nicht berücksichtigt (45 N · 120 m, als zöge die Kraft waagerecht).
+e Hier wurde durch cos 60° geteilt statt damit multipliziert (5400 J : 0,5 = 10 800 J).
+
+#PM3L
 I PM3-56d930
 Y source:ai-checked
 Q Ein Radfahrer bringt bei 10 m/s eine Leistung von 200 W allein gegen den Luftwiderstand auf. Die Luftwiderstandskraft wächst mit dem Quadrat der Geschwindigkeit. Welche Leistung braucht er dafür bei 15 m/s?
@@ -949,6 +1093,70 @@ a Hier wurde g vergessen (2000 : 1000).
 c Hier wurde die Zahl der mmHg direkt als Zentimeter Wassersäule gelesen; die Lösung ist viel leichter als Quecksilber, ihre Säule muss höher sein.
 d Hier wurde mit der Dichte von Quecksilber (13 600 kg/m³) statt mit der der Lösung gerechnet: Das sind die 15 mm der Quecksilbersäule.
 e Hier wurden 0,2 m fälschlich als 0,2 cm angegeben.
+
+#PM4
+I PM4-b6b2bc
+Y source:ai-checked
+Q Bei einer hydraulischen Hebebühne hat der kleine Kolben einen Durchmesser von 3 cm, der große einen Durchmesser von 24 cm. Welche Kraft muss am kleinen Kolben wirken, damit der große eine Last mit 16 000 N Gewichtskraft hält? (Beide Kolben auf gleicher Höhe, Reibung und Kolbenmassen vernachlässigt)
+A 2 000 N
+B 16 000 N
+C 31 N
+D* 250 N
+E 128 000 N
+L An beiden Kolben herrscht derselbe Druck, also F₁/A₁ = F₂/A₂. Der Durchmesser des großen Kolbens ist 24 : 3 = 8-mal so groß, seine Fläche 8² = 64-mal so groß. F₁ = 16 000 N : 64 = 250 N.
+K 16000/(24/3)**2 ~ 250
+a Hier wurde mit dem Verhältnis der Durchmesser (8) statt mit dem der Flächen (64) gerechnet.
+b Gleich ist an beiden Kolben der Druck, nicht die Kraft.
+c Hier wurde mit der dritten Potenz des Durchmesserverhältnisses (8³ = 512) gerechnet: 16 000 N : 512 = 31,25 N ≈ 31 N. Hier wurde wie bei einem Volumen mit der dritten Potenz gerechnet; für die Fläche gilt jedoch die zweite Potenz.
+e Hier wurde mit dem Durchmesserverhältnis 8 multipliziert (16 000 N · 8 = 128 000 N), statt durch das Flächenverhältnis 64 zu teilen; am kleinen Kolben ist die Kraft kleiner, nicht größer.
+
+#PM4A
+I PM4A-ca07bc
+Y source:ai-checked
+Q Ein Stein mit der Masse 6 kg und dem Volumen 2,5 l hängt vollständig untergetaucht an einem Seil im Wasser. Wie groß ist die Kraft im Seil? (Dichte des Wassers 1 kg/l, g = 10 m/s²)
+A 60 N
+B* 35 N
+C 25 N
+D 85 N
+E 57,5 N
+L Gewichtskraft: 6 kg · 10 m/s² = 60 N. Der Stein verdrängt 2,5 l Wasser, also 2,5 kg; Auftrieb 2,5 kg · 10 m/s² = 25 N. Das Seil trägt das scheinbare Gewicht: 60 N − 25 N = 35 N.
+K 6*10-2.5*1*10 ~ 35
+a 60 N ist die Gewichtskraft des Steins, auch unter Wasser; für die Seilkraft muss aber der Auftrieb abgezogen werden.
+c 25 N ist nur der Auftrieb, nicht die Seilkraft.
+d Hier wurde der Auftrieb zur Gewichtskraft addiert; er wirkt aber nach oben und entlastet das Seil.
+e Hier wurde das verdrängte Volumen direkt als 2,5 N Auftrieb gelesen; g wurde vergessen (2,5 kg Wasser wiegen 25 N).
+
+#PM4S
+I PM4S-f93a07
+Y source:ai-checked
+Q In einer Arterie mit 0,8 cm² Querschnitt fließt das Blut mit 30 cm/s. Die Arterie teilt sich in 4 gleiche Äste mit je 0,15 cm² Querschnitt; der Volumenstrom verteilt sich gleichmäßig auf die vier Äste. Wie schnell fließt das Blut in jedem Ast?
+A 7,5 cm/s
+B 10 cm/s
+C 160 cm/s
+D 22,5 cm/s
+E* 40 cm/s
+L Volumenstrom in der Arterie: Q = A·v = 0,8 cm² · 30 cm/s = 24 cm³/s. Er verteilt sich gleichmäßig auf die Äste, je 6 cm³/s; jeder Ast hat 0,15 cm². Geschwindigkeit: 6 cm³/s : 0,15 cm² = 40 cm/s, dasselbe wie 24 cm³/s : Gesamtquerschnitt 0,6 cm².
+K 0.8*30/(4*0.15) ~ 40
+a Hier wurde die Geschwindigkeit einfach durch die Zahl der Äste geteilt; geteilt wird der Volumenstrom, und die Äste sind zusammen enger als die Arterie.
+b Hier wurde der Volumenstrom eines Asts (6 cm³/s) durch den Gesamtquerschnitt aller Äste geteilt statt durch den eines Asts.
+c Hier wurde der ganze Volumenstrom durch den Querschnitt eines einzigen Asts geteilt.
+d Hier wurde das Verhältnis der Querschnitte umgekehrt (30 · 0,6 : 0,8); im engeren Gesamtquerschnitt muss das Blut schneller fließen.
+
+#PM4S
+I PM4S-8f1ada
+Y source:ai-checked
+Q Ein Blutgefäß wird durch zwei parallel geschaltete Gefäße ersetzt, jedes genauso lang wie das ursprüngliche Gefäß und mit dem halben Radius des ursprünglichen. Auf welchen Bruchteil ändert sich der gesamte Volumenstrom bei gleicher Druckdifferenz? (Laminare Strömung nach Hagen-Poiseuille, gleiche Viskosität)
+A* auf 1/8
+B auf 1/16
+C er bleibt gleich
+D auf 1/2
+E auf 1/32
+L Nach Hagen-Poiseuille gilt bei gleicher Druckdifferenz und Länge Q ∝ r⁴. Ein Gefäß mit halbem Radius führt (1/2)⁴ = 1/16 des ursprünglichen Volumenstroms. Parallel addieren sich die Volumenströme: 2 · 1/16 = 1/8.
+K 2*(1/2)**4 ~ 0.125
+b 1/16 fließt nur durch eines der beiden Gefäße; die Ströme der parallelen Gefäße addieren sich.
+c Hier wurde linear mit dem Radius gerechnet (zweimal die Hälfte ergibt ein Ganzes); der Volumenstrom hängt aber von r⁴ ab.
+d Hier wurde nur mit der Querschnittsfläche gerechnet (je 1/4, zusammen 1/2); die bremsende Wirkung der Wand im engeren Gefäß fehlt.
+e Hier wurden die Widerstände der beiden Gefäße addiert, als lägen sie in Reihe (2 · 16 = 32-facher Widerstand); parallel wird der Gesamtwiderstand kleiner.
 
 #PW1
 I PW1-9c0873
@@ -984,6 +1192,37 @@ c Hier wurde die Differenz von 3 K direkt als Prozentwert gelesen.
 d Hier wurde auf die Celsius-Temperatur bezogen (3 : 37 ≈ 8 %); die Celsius-Skala hat ihren Nullpunkt nicht am absoluten Nullpunkt.
 e 108 % ist das Verhältnis 40 : 37, also der neue Celsius-Wert in Prozent des alten, nicht der Anstieg der absoluten Temperatur.
 
+#PW1
+I PW1-88aa6e
+Y source:ai-checked
+Q Eine Stahlschiene ist bei −10 °C genau 500 m lang. Die Schiene kann sich frei ausdehnen. Um wie viel ist sie bei 30 °C länger? (Längenausdehnungskoeffizient von Stahl 1,2 · 10⁻⁵ K⁻¹)
+A 6 mm
+B 12 cm
+C* 24 cm
+D 18 cm
+E 1,8 m
+L ΔT = 30 °C − (−10 °C) = 40 K; Differenzen sind in K und °C gleich. ΔL = α · L₀ · ΔT = 1,2 · 10⁻⁵ K⁻¹ · 500 m · 40 K = 1,2 · 10⁻⁵ · 2 · 10⁴ m = 0,24 m = 24 cm.
+K 1.2e-5*500*40 ~ 0.24
+a Hier wurde ΔT vergessen: α · L₀ = 6 mm/K, und diese Zahl wurde fälschlich als 6 mm übernommen.
+b Hier wurde ΔT als 30 − 10 = 20 K gebildet; das Minuszeichen der Anfangstemperatur wurde übersehen.
+d Hier wurde die Endtemperatur 30 °C als Temperaturänderung genommen.
+e Hier wurde die Endtemperatur in Kelvin (303 K) statt der Differenz eingesetzt.
+
+#PW2
+I PW2-347cb7
+Y source:ai-checked
+Q Eine Läuferin ist bei 38 °C Lufttemperatur in praller Sonne unterwegs. Die Luft ist trocken, Boden und Wände ringsum sind heißer als ihre Haut (33 °C); zusammen mit der Sonne strahlen sie ihr mehr Energie zu, als sie selbst abstrahlt. Welcher Weg kann ihren Körper unter diesen Bedingungen noch wirksam kühlen?
+A Durch Wärmeleitung an die umgebende Luft
+B Durch Konvektion, weil der Fahrtwind die Haut kühlt
+C Durch Wärmestrahlung an die Umgebung
+D Durch Schweiß, der von der Haut abtropft
+E* Durch Verdunstung von Schweiß auf der Haut
+L Durch Leitung, Konvektion und Strahlung wird hier netto Wärme auf die Haut übertragen: Luft und Umgebungsflächen sind wärmer als die Haut, und netto fließt Wärme stets vom wärmeren zum kälteren Körper. Es bleibt die Verdunstung: Verdunstender Schweiß nimmt etwa 2400 kJ pro Kilogramm mit, und in trockener Luft verdunstet er gut.
+a Die Luft (38 °C) ist wärmer als die Haut (33 °C); durch Leitung fließt Wärme in den Körper hinein.
+b Konvektion bringt ständig neue 38 °C warme Luft an die Haut; sie verstärkt hier die Wärmeaufnahme, statt zu kühlen.
+c Die Umgebungsflächen sind heißer als die Haut; der Körper empfängt mehr Strahlung, als er abgibt.
+d Abtropfender Schweiß verdunstet nicht und nimmt deshalb keine Verdampfungswärme mit; die Wärme, die er als hautwarme Flüssigkeit mitträgt, ist dagegen verschwindend klein.
+
 #PW3
 I PW3-ebcd16
 Y format:i-iii source:ai-checked
@@ -1002,6 +1241,22 @@ c III ist nicht vereinbar, und I fehlt: Wärme kann von kalt nach warm beförder
 d III ist nicht vereinbar: Wer III mitzählt, verwechselt innere Energie mit Temperatur.
 e I und II sind vereinbar: Der 2. Hauptsatz verbietet nur den Wärmefluss von kalt nach warm ohne Arbeit, und dass eine Wärmekraftmaschine Abwärme abgibt, fordert er gerade.
 
+#PW3
+I PW3-469b53
+Y source:ai-checked
+Q Eine Wärmekraftmaschine arbeitet zwischen einem heißen Speicher von 477 °C und einem kalten Speicher von 27 °C. Wie groß ist ihr Wirkungsgrad höchstens?
+A 6 %
+B 40 %
+C* 60 %
+D 94 %
+E 100 %
+L Carnot-Wirkungsgrad mit Temperaturen in Kelvin: 477 °C ≈ 750 K, 27 °C ≈ 300 K. η = 1 − T(kalt)/T(warm) = 1 − 300/750 = 1 − 0,4 = 0,6, also höchstens 60 %. Mindestens 40 % der aufgenommenen Wärme gehen als Abwärme an den kalten Speicher.
+K 1-300/750 ~ 0.6
+a 6 % ist das Verhältnis der Celsius-Temperaturen (27 : 477); weder ist Celsius erlaubt, noch ist das Verhältnis selbst der Wirkungsgrad.
+b 40 % ist T(kalt)/T(warm), also der kleinstmögliche Anteil der Abwärme (eine reale Maschine gibt mehr ab), nicht der Wirkungsgrad.
+d 94 % ergibt sich mit Celsius-Temperaturen (1 − 27/477); die Formel verlangt Kelvin.
+e 100 % schließt der 2. Hauptsatz aus: Eine Wärmekraftmaschine muss Abwärme an den kalten Speicher abgeben.
+
 #PW4
 I PW4-c13bdb
 Y source:ai-checked
@@ -1018,6 +1273,22 @@ c 210 hPa ist der Sauerstoffpartialdruck auf Meereshöhe; der niedrigere Gesamtd
 d 395 hPa ist die Summe der Partialdrücke der übrigen Gase (500 − 105).
 e 500 hPa ist der Gesamtdruck aller Gase zusammen.
 
+#PW4
+I PW4-b63ba9
+Y source:ai-checked
+Q Ein Atemzug von 0,5 l Luft hat in der Lunge 37 °C und einen Druck von 100 kPa. Wie viel Mol Gas enthält er ungefähr? (R ≈ 8,3 J/(mol·K))
+A 0,022 mol
+B 0,16 mol
+C 0,19 mol
+D* 0,019 mol
+E 19 mol
+L Gasgleichung nach n umgestellt, alle Größen in SI-Einheiten: p = 10⁵ Pa, V = 0,5 l = 5 × 10⁻⁴ m³, T = 37 °C ≈ 310 K. n = p·V/(R·T) = 10⁵ Pa × 5 × 10⁻⁴ m³ : (8,3 × 310 J/mol) = 50 J : 2573 J/mol ≈ 0,019 mol.
+K 100000*0.0005/(8.3*310) ~ 0.0194
+a 0,022 mol ergibt sich mit dem Molvolumen 22,4 l/mol; das gilt bei 0 °C und 1013 hPa, nicht bei 37 °C (bei 100 kPa und 0 °C wären es schon etwa 22,7 l/mol).
+b Hier wurde die Temperatur in Celsius eingesetzt (8,3 × 37 statt 8,3 × 310).
+c Hier wurde das Volumen falsch umgerechnet (0,5 l = 5 × 10⁻³ m³ statt 5 × 10⁻⁴ m³).
+e Hier wurde das Volumen in Litern statt in Kubikmetern eingesetzt.
+
 #PO1
 I PO1-cddf6e
 Y source:ai-checked
@@ -1033,6 +1304,21 @@ b Hier wurde der Winkel selbst statt seines Sinus durch die Brechzahl geteilt (4
 c Ohne Richtungsänderung läuft nur ein senkrecht einfallender Strahl weiter.
 d Hier wurde cos β = 0,5 gesetzt; sin 60° ≈ 0,87, nicht 0,5.
 e Hier wurden die Brechzahlen vertauscht (sin β = 0,71 × 1,41 ≈ 1); beim Übergang ins optisch dichtere Medium wird der Strahl aber zum Lot hin gebrochen.
+
+#PO1
+I PO1-f6027c
+Y source:ai-checked
+Q Weißes Licht fällt aus Luft schräg auf eine Glasplatte. Welche Aussage über den blauen und den roten Anteil des Lichts im Glas trifft zu?
+A Rot wird stärker gebrochen, weil seine Wellenlänge im Glas stärker abnimmt.
+B Beide werden gleich stark gebrochen; nur ihre Frequenzen ändern sich verschieden.
+C* Blau hat die größere Brechzahl, läuft langsamer und wird stärker gebrochen.
+D Blau ist im Glas schneller als Rot und wird deshalb weniger zum Lot hin gebrochen.
+E Beide laufen im Glas gleich schnell; die Farben trennen sich erst bei der Reflexion.
+L Dispersion: In Glas ist die Brechzahl für kurzwelliges (blaues) Licht größer als für langwelliges (rotes). Größere Brechzahl heißt kleinere Geschwindigkeit c/n und nach n₁·sin α = n₂·sin β ein kleinerer Brechungswinkel: Blau wird stärker zum Lot hin gebrochen. Darauf beruht die Farbzerlegung im Prisma.
+a Rot hat die kleinere Brechzahl und wird schwächer gebrochen; die jeweilige Vakuumwellenlänge wird durch die zugehörige Brechzahl geteilt.
+b Die Frequenzen ändern sich beim Übergang nie; verschieden sind die Brechzahlen, darum die Brechung.
+d Blau ist im Glas langsamer als Rot, nicht schneller, und wird stärker gebrochen.
+e Im betrachteten Glas sind die Brechzahlen für Blau und Rot verschieden, daher sind auch die Geschwindigkeiten verschieden, und schon die Brechung trennt die Farben.
 
 #PO3
 I PO3-4e13c3
@@ -1066,6 +1352,22 @@ b Hier wurde ein Doppelschritt als eine Schwingung gezählt; laut Aufgabe schwin
 c Hier wurde durch 6 statt durch 60 geteilt.
 d Hier wurde nicht von Minuten in Sekunden umgerechnet.
 
+#PO4
+I PO4-419ff4
+Y source:ai-checked
+Q Die Federung eines Anhängers hat eine Eigenfrequenz von 2 Hz. Sie ist nur schwach gedämpft. Der Anhänger wird über eine Straße mit gleichmäßigen Querrillen im Abstand von 4 m gezogen. Bei welcher Geschwindigkeit schaukelt er sich am stärksten auf?
+A 1,8 km/h
+B 2,2 km/h
+C 7,2 km/h
+D* 28,8 km/h
+E 57,6 km/h
+L Am stärksten schaukelt er bei Resonanz, wenn die Rillen im Takt der Eigenfrequenz kommen: zwei Rillen pro Sekunde. Dafür muss er in 1 s zweimal 4 m zurücklegen: v = s · f = 4 m · 2 Hz = 8 m/s = 8 · 3,6 km/h = 28,8 km/h. Bei schwacher Dämpfung liegt die stärkste Resonanz praktisch bei der Eigenfrequenz.
+K 4*2*3.6 ~ 28.8
+a Hier wurde die Frequenz durch den Abstand geteilt: 2 Hz : 4 m ergibt 0,5 mit der Einheit 1/(m·s), keine Geschwindigkeit, und die Zahl wurde fälschlich als 0,5 m/s gelesen; eine Geschwindigkeit ist Weg mal Frequenz, nicht Frequenz durch Weg.
+b Hier wurden die 8 m/s durch 3,6 geteilt statt mit 3,6 multipliziert; km/h ist die kleinere Einheit, der Zahlenwert muss größer werden.
+c Hier wurde der Abstand durch die Frequenz geteilt: 4 m : 2 Hz ergibt 2 mit der Einheit m·s, keine Geschwindigkeit, und die Zahl wurde fälschlich als 2 m/s gelesen; in einer Sekunde müssen aber zwei Rillen überfahren werden, also 8 m.
+e Hier wurde v = 2 · s · f gerechnet, als bräuchte jede Schwingung zwei Rillen; für Resonanz genügt ein Anstoß pro Periode, eine Rille alle 0,5 s.
+
 #PO5
 I PO5-85472d
 Y source:ai-checked
@@ -1096,6 +1398,37 @@ a Das ist die Reihenfolge nach steigender Frequenz; Wellenlänge und Frequenz ve
 b Infrarot ist langwelliger als sichtbares Licht (über 750 nm), nicht kurzwelliger.
 c Röntgenstrahlung ist kurzwelliger als UV und steht deshalb ganz am Anfang.
 d UV ist kurzwelliger als sichtbares Licht (unter 400 nm) und steht deshalb davor.
+
+#PO5
+I PO5-36efd5
+Y source:ai-checked
+Q Ein Schallpuls läuft erst durch Luft, dann durch Wasser und schließlich durch eine Stahlplatte. Welche Wellenarten können sich grundsätzlich im Inneren dieser drei Medien ausbreiten?
+A In Luft schwingen die Teilchen quer zur Ausbreitungsrichtung, weil Schall eine Transversalwelle ist.
+B Im Wasser kann der Puls auch als Transversalwelle laufen, weil Wasser kaum zusammendrückbar ist.
+C* In Luft und Wasser läuft er nur longitudinal; in Stahl ist auch eine Transversalwelle möglich.
+D In Stahl ist nur eine Longitudinalwelle möglich, im Wasser zusätzlich eine Transversalwelle.
+E Beim Übergang von Luft in Wasser ändert sich seine Frequenz, damit die Wellenart wechseln kann.
+L Für eine Transversalwelle muss jedes Teilchen sein Nachbarteilchen seitlich mitziehen; das erfordert eine elastische Rückstellkraft gegen Scherung, die nur feste Körper haben (Flüssigkeiten bremsen Scherung nur durch innere Reibung, ziehen aber nicht zurück). Gase und das Innere von Flüssigkeiten leiten mechanische Wellen deshalb nur longitudinal (Verdichtungen und Verdünnungen), feste Körper wie Stahl longitudinal und transversal.
+a Schall in Luft ist eine Druckwelle aus Verdichtungen und Verdünnungen; die Teilchen schwingen längs, weil Gasen die elastische Rückstellkraft gegen Scherung fehlt.
+b Dass Wasser schwer zusammenzudrücken ist, macht die Longitudinalwelle schnell; für eine Transversalwelle bräuchte es eine elastische Rückstellkraft gegen Scherung, die Flüssigkeiten fehlt.
+d Umgekehrt: Feste Körper haben eine elastische Rückstellkraft gegen Scherung und erlauben beide Arten, Flüssigkeiten nur die longitudinale.
+e Beim Mediumwechsel bleibt die Frequenz gleich; es ändern sich Geschwindigkeit und Wellenlänge, die Wellenart im Wasser bleibt longitudinal.
+
+#PO5U
+I PO5U-f53965
+Y source:ai-checked
+Q Ein Doppler-Ultraschallgerät sendet mit 5 MHz. Das Echo aus einer Arterie, die genau in Richtung des Schallstrahls verläuft, ist um 2 kHz höher als die Sendefrequenz. Wie schnell und in welche Richtung fließt das Blut? (Schallgeschwindigkeit im Gewebe 1500 m/s; Näherung |Δf| ≈ 2 · f · v / c mit dem Geschwindigkeitsbetrag v)
+A 0,6 m/s auf den Schallkopf zu
+B* 0,3 m/s auf den Schallkopf zu
+C 0,3 m/s vom Schallkopf weg
+D 0,15 m/s auf den Schallkopf zu
+E 3 m/s auf den Schallkopf zu
+L Umgestellt: v ≈ |Δf| · c / (2 · f) = 2000 Hz · 1500 m/s : (2 · 5 · 10⁶ Hz) = 3 · 10⁶ : 10⁷ m/s ≈ 0,3 m/s. Die Richtung folgt getrennt aus dem Vorzeichen der Verschiebung: Das Echo ist höher als die Sendefrequenz, also bewegt sich das Blut auf den Schallkopf zu.
+K 2000*1500/(2*5e6) ~ 0.3
+a Hier fehlt der Faktor 2 (v = Δf · c / f); beim Echo vom bewegten Blut wird die Frequenz zweimal verschoben, erst beim Empfang, dann beim Zurückwerfen.
+c Der Betrag stimmt, die Richtung nicht: Ein höheres Echo bedeutet Annäherung, ein tieferes Entfernung.
+d Hier wurde durch 4 · f geteilt, der Faktor 2 also doppelt berücksichtigt.
+e Hier wurde mit 0,5 MHz = 5 · 10⁵ Hz statt mit 5 · 10⁶ Hz gerechnet; das Ergebnis ist um eine Zehnerpotenz zu groß.
 
 #PO6
 I PO6-0a496d
@@ -1148,6 +1481,22 @@ d Hier wurde nur eine Verdopplung des Abstands berücksichtigt (−6 dB); von 2 
 e Hier wurden nur 3 dB abgezogen, als ob sich die Intensität bloß halbierte.
 
 #PL1
+I PL1-0190ad
+Y source:ai-checked
+Q Ein Ca²⁺-Ion strömt durch einen Kanal in der Zellmembran und durchläuft dabei eine Spannung von 90 mV. Wie groß ist der Betrag der elektrischen Arbeit, die das Feld dabei am Ion verrichtet? (e = 1,6 · 10⁻¹⁹ C)
+A 1,44 · 10⁻²⁰ J
+B 3,6 · 10⁻¹⁸ J
+C 2,88 · 10⁻¹⁷ J
+D* 2,88 · 10⁻²⁰ J
+E 0,18 J
+L Spannung ist Energie pro Ladung, also W = Q · U. Ca²⁺ trägt zwei Elementarladungen: Q = 2 · 1,6 · 10⁻¹⁹ C = 3,2 · 10⁻¹⁹ C. Mit U = 90 mV = 9 · 10⁻² V folgt W = 3,2 · 10⁻¹⁹ C · 9 · 10⁻² V = 28,8 · 10⁻²¹ J = 2,88 · 10⁻²⁰ J (das sind 2 · 0,09 eV = 0,18 eV).
+K 2*1.6e-19*0.09 ~ 2.88e-20
+a Hier wurde mit nur einer Elementarladung gerechnet; Ca²⁺ trägt aber zwei, die Energie ist doppelt so groß.
+b Hier wurde die Ladung durch die Spannung geteilt (3,2 · 10⁻¹⁹ : 0,09 ≈ 3,6 · 10⁻¹⁸) statt mit ihr multipliziert; dieser Quotient hat die Einheit C/V und ist gar keine Energie.
+c Hier wurden die 90 mV als 90 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
+e Hier wurde die Energie in Elektronenvolt (0,18 eV) als Joule gelesen; 1 eV sind nur 1,6 · 10⁻¹⁹ J.
+
+#PL1K
 I PL1-6536d1
 Y source:ai-checked
 Q Ein Plattenkondensator bleibt an eine Batterie mit fester Spannung angeschlossen. Der Abstand der Platten wird halbiert. Wie ändern sich seine Kapazität C und die gespeicherte Ladung Q?
@@ -1161,6 +1510,22 @@ a Q bliebe nur gleich, wenn der Kondensator von der Batterie getrennt wäre; hie
 b Die Kapazität sinkt mit wachsendem Abstand; ein kleinerer Abstand erhöht sie also.
 c Der Abstand geht linear in den Nenner ein, nicht quadratisch wie beim Coulombschen Gesetz.
 d Die Kapazität hängt von der Geometrie ab und ändert sich mit dem Plattenabstand.
+
+#PL1K
+I PL1K-545a00
+Y source:ai-checked
+Q Die Zellmembran hat eine Kapazität von etwa 1 µF pro cm². Beim Aufstrich eines Aktionspotenzials ändert sich die Membranspannung um 100 mV. Wie viele einfach positiv geladene Ionen müssen dafür im Kondensatormodell je µm² Membran netto die Seite wechseln, wenn nur diese Ionen die Membran passieren? (e = 1,6 · 10⁻¹⁹ C)
+A 3 125
+B* 6 250
+C 6,25 · 10⁶
+D 6,25 · 10⁷
+E 6,25 · 10¹¹
+L Im Kondensatormodell zählt nur die netto verschobene Ladung: ΔQ/A = (C/A) · ΔU = 10⁻⁶ F/cm² · 0,1 V = 10⁻⁷ C/cm². Pro cm² sind das 10⁻⁷ C : (1,6 · 10⁻¹⁹ C) = 6,25 · 10¹¹ Ionen. Wegen 1 cm² = (10⁴ µm)² = 10⁸ µm² kommen auf 1 µm² davon 6,25 · 10¹¹ : 10⁸ = 6 250 Ionen.
+K 1e-6*0.1/1.6e-19/1e8 ~ 6250
+a Hier wurde der Faktor ½ aus der Energieformel W = ½ · C · U² übernommen; für die Ladung gilt Q = C · U ohne ½.
+c Hier wurden die 100 mV als 100 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
+d Hier wurde 1 cm² = 10⁴ µm² gesetzt; bei Flächen wird der Faktor quadriert, 1 cm² = 10⁸ µm².
+e Das ist die Zahl pro cm²; die Umrechnung auf µm² fehlt.
 
 #PL2
 I PL2-3fa433
@@ -1193,6 +1558,22 @@ b Parallel geschaltete Widerstände verringern den Gesamtwiderstand; er steigt n
 c Jeder Zweig liegt an derselben Spannung, sein Strom hängt nur von seinem eigenen Widerstand ab.
 d Der Gesamtstrom ist die Summe der Zweigströme und wächst mit jedem zusätzlichen Gerät.
 
+#PL4
+I PL4-9ba260
+Y source:ai-checked
+Q Drei Widerstände R₁, R₂ und R₃ liegen in Reihe an einer Quelle mit 12 V. Ein idealer Spannungsmesser zeigt an R₁ eine Spannung von 3 V und an R₂ eine Spannung von 5 V; R₃ hat 20 Ω. Wie groß ist R₁?
+A 5 Ω
+B 7,5 Ω
+C 12 Ω
+D* 15 Ω
+E 26,7 Ω
+L Maschenregel: Die Quellenspannung ist die Summe der Teilspannungen, also liegen an R₃ 12 V − 3 V − 5 V = 4 V. In Reihe fließt überall derselbe Strom: I = 4 V : 20 Ω = 0,2 A. Damit ist R₁ = 3 V : 0,2 A = 15 Ω.
+K 3/((12-3-5)/20) ~ 15
+a Hier wurde die ganze Quellenspannung an R₃ gelegt (12 V : 20 Ω = 0,6 A); in Reihe teilt sich die Spannung auf alle drei Widerstände auf.
+b Hier wurde für R₃ die Summe der gemessenen Spannungen genommen (8 V : 20 Ω = 0,4 A); an R₃ liegt aber der Rest, 12 V − 8 V.
+c Hier wurde die Spannung an R₂ dem Widerstand R₃ zugeordnet (5 V : 20 Ω = 0,25 A).
+e Hier wurden die Spannungen umgekehrt zu den Widerständen angesetzt (20 Ω · 4 V : 3 V); in Reihe fällt am größeren Widerstand die größere Spannung ab.
+
 #PL5
 I PL5-6b9fe3
 Y source:ai-checked
@@ -1220,7 +1601,7 @@ D 210 s
 E 336 s
 L Benötigte Wärme: Q = m·c·ΔT = 1 kg × 4,2 kJ/(kg·K) × 80 K = 336 kJ. Elektrische Arbeit W = P·t, also t = 336 kJ : 2 kW = 168 s, knapp 3 Minuten.
 K 1*4.2*80/2 ~ 168
-a Hier wurden Kilojoule durch Watt geteilt (336 : 2000); das Präfix Kilo muss in Zähler und Nenner gleich behandelt werden.
+a 336 kJ : 2000 W = 0,168 ks: Hier wurde das Ergebnis in Kilosekunden als Sekunden gelesen. Kilojoule durch Kilowatt ergibt Sekunden.
 b Hier fehlt die spezifische Wärmekapazität (80 : 2).
 d Hier wurde mit der Endtemperatur 100 °C statt mit der Temperaturdifferenz von 80 K gerechnet.
 e 336 kJ ist die benötigte Wärme; hier wurde sie nicht durch 2 kW, sondern durch 1 kW geteilt.
