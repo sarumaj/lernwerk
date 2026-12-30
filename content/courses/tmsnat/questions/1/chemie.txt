@@ -36,7 +36,7 @@ B N–H
 C O–H
 D Cl–Cl
 E* H–F
-L Die Polarität wächst mit der Differenz der Elektronegativitäten. Fluor ist das elektronegativste Element (EN 4,0; H 2,2), die Differenz ist bei H–F am größten.
+L Die Polarität wächst mit der Differenz der Elektronegativitäten. Fluor ist das elektronegativste Element (EN 4,0; H 2,2), die Differenz ist bei H–F am größten (ΔEN = 1,8). Das liegt knapp über der Faustregel-Grenze von 1,7 für Ionenbindungen, doch H–F ist eine stark polare Atombindung: Zwischen zwei Nichtmetallatomen entsteht keine Ionenbindung.
 a C und H unterscheiden sich kaum (2,5 und 2,2); die Bindung ist nahezu unpolar.
 b Die Differenz bei N–H (3,0 und 2,2) ist kleiner als bei O–H und H–F.
 c O–H ist deutlich polar (3,5 und 2,2), aber weniger als H–F.
@@ -874,7 +874,7 @@ E Schwefelwasserstoff (H₂S)
 L Eine Wasserstoffbrücke braucht ein H-Atom, das direkt an N, O oder F gebunden ist, und ein freies Elektronenpaar an N, O oder F eines Nachbarmoleküls. Nur Methylamin hat beides: die N–H-Gruppen und das freie Elektronenpaar am N.
 a Der Sauerstoff hat freie Elektronenpaare, aber alle H-Atome sitzen an C. Dimethylether kann Wasserstoffbrücken nur annehmen (etwa von Wasser), nicht untereinander bilden.
 b Fluor ist stark elektronegativ, doch die H-Atome sind an C gebunden, nicht an F.
-c Der Carbonyl-Sauerstoff kann eine Brücke annehmen, die H-Atome hängen aber am C; C–H-Gruppen bilden keine Wasserstoffbrücken.
+c Der Carbonyl-Sauerstoff kann eine Brücke annehmen, die H-Atome hängen aber am C; C–H-Gruppen bilden keine klassischen Wasserstoffbrücken.
 e Schwefel zählt nicht zu N, O, F und ist kaum elektronegativer als Wasserstoff (EN etwa 2,6). H₂S bildet allenfalls sehr schwache Wasserstoffbrücken, keine klassischen; es siedet deshalb weit unter 0 °C, anders als Wasser.
 
 #CC1

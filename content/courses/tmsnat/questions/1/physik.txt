@@ -342,7 +342,7 @@ e Dieser Wert ist um eine Zehnerpotenz zu groß (das wären 0,2 MHz).
 
 #PO6
 I PO6-1
-Q Zwei kohärente Wellen gleicher Amplitude und Wellenlänge λ überlagern sich an einem Punkt mit dem Gangunterschied 1,5 λ. Was ist dort zu beobachten?
+Q Zwei kohärente, gleichphasig ausgesandte Wellen gleicher Amplitude und Wellenlänge λ überlagern sich an einem Punkt mit dem Gangunterschied 1,5 λ. Was ist dort zu beobachten?
 A* Auslöschung
 B Verstärkung auf die 1,5-fache Amplitude
 C Maximale Verstärkung
@@ -446,7 +446,7 @@ e 90 Ω ergibt die Reihenschaltung.
 
 #PL5
 I PL5-1
-Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten?
+Q Ein Laufband nimmt an 230 V einen Strom von 2 A auf. Wie viel elektrische Energie verbraucht es in 30 Minuten? (Rechne vereinfacht mit P = U · I.)
 A 0,023 kWh
 B 0,115 kWh
 C* 0,23 kWh
@@ -471,7 +471,7 @@ L Für sinusförmige Wechselspannung gilt Û = U_eff · √2 = 230 V × 1,41 ≈
 K 230*2**0.5 ~ 325
 a Hier wurde halbiert.
 b Hier wurde durch √2 geteilt statt multipliziert.
-c Effektivwert und Scheitelwert sind nur bei Gleichspannung identisch.
+c 230 V ist schon der Effektivwert; bei einer sinusförmigen Spannung liegt der Scheitelwert um den Faktor √2 darüber.
 e Hier wurde mit 2 statt mit √2 multipliziert.
 
 #PM1
@@ -529,8 +529,8 @@ D* 1400 N
 E 2800 N
 L F = m·v²/r = 7 kg × (20 m/s)² : 2 m = 7 × 400 : 2 N = 1400 N.
 K 7*20**2/2 ~ 1400
-a 70 N = m·v/r; die Geschwindigkeit geht quadratisch ein.
-b 140 N = m·v; das ist der Impuls, keine Kraft.
+a Hier wurde v nicht quadriert: 7 × 20 : 2 = 70. Die Geschwindigkeit geht aber quadratisch ein (m·v/r hat die Einheit kg/s, keine Kraft).
+b 140 ist m·v = 7 × 20, der Zahlenwert des Impulses in kg·m/s; das ist keine Kraft.
 c Hier wurde durch r² geteilt.
 e Hier wurde nicht durch den Radius geteilt.
 
