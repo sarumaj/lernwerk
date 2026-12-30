@@ -300,8 +300,13 @@ still points at the same questions.
   that mistake.
 - MedNat and reading questions must be answerable from the text alone. Options that are true in
   reality but not stated in the text are deliberate distractors; say so in the explanation.
-- Reading passages currently have five questions each, and the exam draws four passages. That split
-  is an assumption; only the total of 20 questions is published.
+- Reading passages have five or six questions each (T6–T8 six; only the total of 20 questions per
+  test is published, the split is an assumption). The Text simulation (`kind: grouped`) takes whole
+  passages only, never cuts one: passages in random order are added until the exam has at least
+  its `count` (20), so it ends with 20–23 questions, four passages with today's sizes. The time
+  follows the questions drawn: `minutes / count` per question (2.5 minutes, 50 for 20, 57.5 for
+  23), and `formatShare` caps by the questions drawn once they pass the count
+  (⌊share × max(count, drawn)⌋). Keep passages at five or six questions so a draw stays near 20.
 - Data in charts and tables is invented. Keep it plausible and say nothing that reads like a study
   result.
 - Keep the position of the correct option balanced (the build prints the distribution per letter).

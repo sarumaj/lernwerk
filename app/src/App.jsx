@@ -43,6 +43,14 @@ function buildSession(state, subject, size) {
 /** Draws the questions for one exam format of the active course (rules in exam.js). */
 const buildExam = (exam) => drawExam(exam, K.QUESTIONS.filter((q) => exam.subjects.includes(subjectOf(q))), subjectOf, shuffle)
 
+/**
+ * An exam format's size and time for its card: a grouped exam takes whole passages, at least
+ * exam.count questions, each with exam.minutes / exam.count minutes (the clock follows the draw).
+ */
+const examFormat = (exam) => (exam.kind === 'grouped'
+  ? t('sim.format.grouped', { n: exam.count, per: (exam.minutes / exam.count).toLocaleString(getLang()) })
+  : t('sim.format', { n: exam.count, min: exam.minutes }))
+
 function stats(state) {
   const now = today()
   const per = Object.fromEntries(K.SUBJECTS.map((s) => [s, { total: 0, seen: 0, solid: 0 }]))
@@ -457,7 +465,7 @@ function Start({ state, go, name }) {
         <div className="modes">
           {K.EXAMS.map((exam) => (
             <button key={exam.name} onClick={() => (exam.kind === 'facts' ? go('facts') : go('exam', { exam: exam.name }))}>
-              <span>⏱️</span><strong>{exam.name}</strong><small>{t('sim.format', { n: exam.count, min: exam.minutes })}</small>
+              <span>⏱️</span><strong>{exam.name}</strong><small>{examFormat(exam)}</small>
             </button>
           ))}
         </div>
@@ -615,7 +623,7 @@ function ExamRoute({ setState, exam, autostart, go }) {
     <section className="card">
       <div className="row tight"><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('back')}</button></div>
       <h1>{exam.name}</h1>
-      <p>{t('sim.format', { n: exam.count, min: exam.minutes })}</p>
+      <p>{examFormat(exam)}</p>
       <p className="muted small">{t('exam.intro')}</p>
       <div className="row"><button className="primary" onClick={() => setQs(buildExam(exam))}>{t('exam.start')}</button></div>
     </section>
@@ -1253,7 +1261,7 @@ function TestDay({ setState, go, results: kept, who }) {
           <span>{x.type === 'break' ? '☕' : x.type === 'memorize' ? '👀' : '📝'}</span>
           <span>{x.name}</span>
           <span className="spacer" />
-          <span className="time">{x.type === 'exam' ? `${x.exam.count} ${unit('question', x.exam.count)} · ${x.minutes} min` : x.type === 'break' ? (breakMode === 'none' ? t('td.break.skipped') : `${breakMinutes(x)} min`) : `${x.minutes} min`}</span>
+          <span className="time">{x.type === 'exam' ? (x.exam.kind === 'grouped' ? `${x.exam.count}+ ${unit('question', x.exam.count)} · ${x.minutes}+ min` : `${x.exam.count} ${unit('question', x.exam.count)} · ${x.minutes} min`) : x.type === 'break' ? (breakMode === 'none' ? t('td.break.skipped') : `${breakMinutes(x)} min`) : `${x.minutes} min`}</span>
         </li>
       ))}
     </ol>

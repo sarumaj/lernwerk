@@ -46,6 +46,10 @@ def markdown(course, catalog, questions, lessons):
         bullets.append(f'All {len(course["exams"])} task groups can be simulated with their real size and time, and the '
                        f'whole test day runs in the order of the test ({day_items} questions, {day_minutes} minutes, '
                        f'{breaks} break{"" if breaks == 1 else "s"}).')
+        grouped = [e['name'] for e in course['exams'] if e.get('kind') == 'grouped']
+        if grouped:
+            bullets[-1] = bullets[-1][:-1] + (f'; {", ".join(grouped)} takes whole reading passages, so it may have a few '
+                                              'questions more, each with the same time.')
     lines = [table(['Part', 'Lessons', 'Questions'], rows), '']
     lines += [textwrap.fill(b, 100, initial_indent='- ', subsequent_indent='  ', break_on_hyphens=False) for b in bullets]
     return '\n'.join(lines)

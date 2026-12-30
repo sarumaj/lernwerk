@@ -53,7 +53,8 @@ Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then op
 - 946 questions, each with a worked solution and a note on every wrong option. 523 carry an
   arithmetic check that the build evaluates.
 - All 7 task groups can be simulated with their real size and time, and the whole test day runs in
-  the order of the test (156 questions, 298 minutes, 1 break).
+  the order of the test (156 questions, 298 minutes, 1 break); Textverständnis takes whole reading
+  passages, so it may have a few questions more, each with the same time.
 
 <!-- /counts:tmsnat -->
 

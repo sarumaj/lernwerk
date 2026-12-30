@@ -111,6 +111,14 @@ class FormatShare(unittest.TestCase):
         errors = build_content.check_format_shares(self.course(0.4, 'grouped'), CATALOG, pool)
         self.assertTrue(any('fills only 5 of 10' in e for e in errors), errors)
 
+    def test_grouped_exams_never_cut_a_passage(self):
+        # Passages of six fill 10 with two (12 questions); the cap then counts 12: 6 capped of 12
+        # is within 0.5, though over floor(0.5 x 10).
+        pool = [q('B1', 0, False, 'i-iii' if i < 3 else None, p) for p in 'ab' for i in range(6)]
+        self.assertEqual(build_content.check_format_shares(self.course(0.5, 'grouped'), CATALOG, pool), [])
+        errors = build_content.check_format_shares(self.course(0.4, 'grouped'), CATALOG, pool)
+        self.assertTrue(any('fills only 6 of 10' in e for e in errors), errors)
+
     def test_an_unknown_format_or_share_fails(self):
         pool = [q('B1', 0, False) for _ in range(10)]
         self.assertTrue(build_content.check_format_shares(self.course(0.5), CATALOG, pool))

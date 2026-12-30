@@ -466,7 +466,7 @@
     "4": {
       "title": "Medizinisch-naturwissenschaftliches Grundverständnis und Textverständnis",
       "pace": "Im Test: je 20 Aufgaben in 50 Minuten. Beim Textverständnis gehören mehrere Fragen zu einem längeren Text; plane pro Text mit Fragen etwa 12 Minuten ein.",
-      "basis": "Die Texte sind eigens für diese Aufgaben geschrieben und vereinfachen die Sachverhalte. Alle Fragen sind allein mit dem Text lösbar. Die Aufteilung von 20 Aufgaben auf vier Texte mit je fünf Fragen ist eine Annahme; offiziell ist nur die Gesamtzahl."
+      "basis": "Die Texte sind eigens für diese Aufgaben geschrieben und vereinfachen die Sachverhalte. Alle Fragen sind allein mit dem Text lösbar. Offiziell ist nur die Gesamtzahl von 20 Aufgaben. Die Simulation zieht immer ganze Texte mit fünf oder sechs Fragen, bis es mindestens 20 Aufgaben sind (also 20 bis 23), und gibt jeder Aufgabe 2,5 Minuten."
     }
   },
   "testDay": [
