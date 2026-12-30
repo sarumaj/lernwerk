@@ -16,7 +16,7 @@ const GAP = 1.2               // seconds between two songs
 const mtof = (m) => 440 * 2 ** ((m - 69) / 12)
 
 /** A buffer of white noise (seconds long, mono), from a seed. */
-function noiseBuffer(ctx, seconds, random) {
+export function noiseBuffer(ctx, seconds, random) {
   const b = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * seconds), ctx.sampleRate)
   const d = b.getChannelData(0)
   for (let i = 0; i < d.length; i++) d[i] = random() * 2 - 1
@@ -57,7 +57,8 @@ function impulse(ctx, seconds, random) {
   return b
 }
 
-function saturation(amount) {
+/** A soft-clipping curve for a WaveShaper (tanh, normalised): more amount, more warmth. */
+export function saturation(amount) {
   const n = 1024, curve = new Float32Array(n)
   for (let i = 0; i < n; i++) { const x = (i / (n - 1)) * 2 - 1; curve[i] = Math.tanh(amount * x) / Math.tanh(amount) }
   return curve

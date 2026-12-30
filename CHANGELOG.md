@@ -8,6 +8,13 @@ Unreleased section.
 
 ## Unreleased
 
+- **mascot:** Mito's own voice and sounds, off by default (a setting next to the talk level): a
+  babble of pitched syllables synthesised with Web Audio, timed to its line, seeded by the line,
+  in a mood per event (bright, calm, sleepy, curious), capped in length; a pop for a tap, a giggle,
+  a whoosh for a spin, a fanfare with the confetti and a yawn on waking. No speech and no audio
+  files; silent in timed tasks and while the page is hidden; the music dips while Mito speaks; one
+  AudioContext shared with the generated lo-fi
+
 ## 0.3.0 - 2026-12-30
 
 ### Added

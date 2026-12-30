@@ -2,11 +2,12 @@ import React, { useEffect, useId, useRef, useState } from 'react'
 import { t } from './i18n.js'
 import { MOODS, audioFormat, musicMode, musicSource, nextTrack, readMusicPrefs, readTracks } from './music.js'
 import { createLofi } from './lofiEngine.js'
+import { audioContext, hasAudio, hold as holdContext, onDuck } from './audio.js'
 
 // The optional background music, from one of two sources: the tracks the app server lists in
 // /music/tracks.json (server/music.mjs), played by one audio element; or lo-fi generated in the
-// browser (lofi.js, lofiEngine.js), played by one AudioContext, which needs no server and works
-// in the offline file too. Both are made at the first press of play. Off until the learner
+// browser (lofi.js, lofiEngine.js), played in the app's AudioContext (audio.js, shared with Mito's
+// sounds), which needs no server and works in the offline file too. Both are made at the first press of play. Off until the learner
 // presses play, never started by itself (also not after a reload); it plays in lessons and free
 // practice only and pauses everywhere else (music.js). Without either source (no list and no
 // Web Audio) the control is not shown.
@@ -21,9 +22,13 @@ let mode = 'off'
 let errors = 0
 let attempt = 0               // the latest play() call: an older one's failure (a skip aborted it) is ignored
 let ownPauses = 0             // pause events the player caused itself (a view without music, a new track)
-let ctx = null                // the generator's AudioContext, its volume and its player
+let ctx = null                // the shared AudioContext; the generator's volume, its gate, its dip under Mito and its player
 let master = null
+let gate = null               // closed while the generator is paused: Mito may run the context meanwhile
+let dip = null
 let lofi = null
+let undip = 0
+const DUCK = 0.45             // the music's level while Mito speaks
 let state = { available: null, tracks: false, generator: false, source: null, mood: prefs.mood, playing: false, wanted: false, failed: false, track: null, volume: prefs.volume }
 const listeners = new Set()
 
@@ -31,13 +36,11 @@ function safeGet() { try { return localStorage.getItem(PREFS) } catch { return n
 function store() { try { localStorage.setItem(PREFS, JSON.stringify(prefs)) } catch { /* private mode */ } }
 function set(patch) { state = { ...state, ...patch }; listeners.forEach((f) => f(state)) }
 
-const AudioCtx = () => (typeof window === 'undefined' ? null : window.AudioContext || window.webkitAudioContext || null)
-
 /** Asks the server for the list once; the control appears if there is one or Web Audio is here. */
 function loadTracks() {
   if (asked) return asked
   // The generator is offered at once, the tracks when the list has come.
-  const generator = !!AudioCtx()
+  const generator = hasAudio()
   if (generator) set({ available: true, generator, source: musicSource(prefs.source, { tracks: false, generator }) })
   asked = (location.protocol === 'file:' ? Promise.resolve(null)
     : fetch('./music/tracks.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then(readTracks, () => null))
@@ -55,17 +58,20 @@ function loadTracks() {
 function generator() {
   if (lofi) return true
   try {
-    ctx = new (AudioCtx())()
+    ctx = audioContext()
     master = ctx.createGain()
     master.gain.value = prefs.volume
-    master.connect(ctx.destination)
+    gate = ctx.createGain()
+    gate.gain.value = 0
+    dip = ctx.createGain()
+    gate.connect(dip).connect(master).connect(ctx.destination)
     const seed = (globalThis.crypto?.getRandomValues?.(new Uint32Array(1))[0] ?? Math.floor(Math.random() * 2 ** 32)) >>> 0
-    lofi = createLofi(ctx, { mood: prefs.mood, seed, out: master })
+    lofi = createLofi(ctx, { mood: prefs.mood, seed, out: gate })
     ctx.addEventListener('statechange', syncGenerator)
     return true
   } catch {
-    ctx?.close?.().catch(() => {})
-    ctx = master = lofi = null
+    master?.disconnect()
+    ctx = master = gate = dip = lofi = null
     set({ playing: false, wanted: false, failed: true })
     return false
   }
@@ -74,19 +80,23 @@ function generator() {
 const generatorWanted = () => state.wanted && mode === 'play' && state.source === 'generated'
 
 /**
- * Brings the generator in line with what is wanted: resumed and planning ahead, or suspended
- * (its notes wait, planned in the context's own time) and idle. Run again at each change of the
- * context's state, so a resume that ends after a pause, or a pause after a resume, is undone.
+ * Brings the generator in line with what is wanted: holding the context and planning ahead, or
+ * idle with its gate closed, letting the context go (suspended unless Mito speaks: the notes wait,
+ * planned in the context's own time; while Mito speaks over a paused song, its time runs on and
+ * the song resumes that much later in its course, a few seconds at most). Run again at each change of the context's state, so a resume
+ * that ends after a pause, or a pause after a resume, is undone.
  */
 function syncGenerator() {
-  if (!ctx) return
+  if (!lofi) return
   const want = generatorWanted()
+  gate.gain.cancelScheduledValues(ctx.currentTime)
+  gate.gain.setValueAtTime(want ? 1 : 0, ctx.currentTime)
   if (want) {
     lofi.start()
-    if (ctx.state === 'suspended') ctx.resume().catch(() => { if (generatorWanted()) { lofi.hold(); set({ playing: false, wanted: false, failed: true }) } })
+    holdContext('music', true)?.catch(() => { if (generatorWanted()) { set({ playing: false, wanted: false, failed: true }); syncGenerator() } })
   } else {
     lofi.hold()
-    if (ctx.state === 'running') ctx.suspend().catch(() => {})
+    holdContext('music', false)
   }
   if (state.source === 'generated') set({ playing: want && ctx.state === 'running' })
 }
@@ -184,10 +194,26 @@ export function pause() {
   holdAll()
 }
 
+// Mito speaks: the music dips for that many seconds, then comes back; 0 brings it back now.
+let dipped = false
+const trackVolume = () => prefs.volume * (dipped ? DUCK : 1)
+onDuck((seconds) => {
+  clearTimeout(undip)
+  dipped = seconds > 0
+  if (dip) {
+    const g = dip.gain, now = ctx.currentTime
+    g.cancelScheduledValues(now)
+    if (dipped) g.setTargetAtTime(DUCK, now, 0.05)
+    g.setTargetAtTime(1, now + seconds, 0.3)
+  }
+  if (audio) audio.volume = trackVolume()
+  if (dipped) undip = setTimeout(() => { dipped = false; if (audio) audio.volume = trackVolume() }, seconds * 1000)
+})
+
 export function setVolume(volume) {
   prefs = { ...prefs, volume }
   store()
-  if (audio) audio.volume = volume
+  if (audio) audio.volume = trackVolume()
   if (master) master.gain.setTargetAtTime(volume, ctx.currentTime, 0.05)
   set({ volume })
 }
