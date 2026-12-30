@@ -904,7 +904,7 @@ P Wie viele verschiedene „Wörter“ kann man aus den Buchstaben von ANNA lege
 - Typische Aufgaben: Reihenfolgen von $n$ Personen, Ränge 1 bis 3, Codes mit und ohne doppelte Ziffern, Wörter mit gleichen Buchstaben, „nebeneinander“ und „nicht nebeneinander“
 T Zählprinzip (Produktregel) | Bei mehreren Stufen, die nacheinander entschieden werden und deren Zahl der Möglichkeiten nicht von den vorigen Entscheidungen abhängt, multipliziert man diese Zahlen
 T Permutation | Anordnung von Objekten in einer Reihenfolge; $n$ verschiedene Objekte haben $n!$ Permutationen
-T Fakultät $n!$ | Produkt $1 \cdot 2 \cdot \ldots \cdot n$; $0! = 1$
+T Fakultät n! | Produkt $1 \cdot 2 \cdot \ldots \cdot n$; $0! = 1$
 T Mit Wiederholung (mit Zurücklegen) | ein Objekt darf mehrmals gewählt werden; jede Stufe hat wieder alle $n$ Möglichkeiten
 T Ohne Wiederholung (ohne Zurücklegen) | jedes Objekt höchstens einmal; jede Stufe hat eine Möglichkeit weniger
 > **Beispiel 1 (leicht): Menüs.** Eine Kantine bietet 3 Suppen, 4 Hauptgerichte und 2 Desserts. Wie viele dreigängige Menüs gibt es? Und wie viele, wenn man statt des Desserts auch einen von 3 Säften wählen darf?
