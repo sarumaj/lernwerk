@@ -1,87 +1,145 @@
 #MN1
 Z Du kannst den Aufbau einer Aufgabe zum medizinisch-naturwissenschaftlichen Grundverständnis beschreiben.
-Z Du kannst jede Antwortoption als „steht im Text", „widerspricht dem Text" oder „steht nicht im Text" einordnen.
+Z Du kannst jede Antwortoption als „steht im Text“, „widerspricht dem Text“ oder „steht nicht im Text“ einordnen.
 Z Du kannst Aufgaben im Format „Aussagen I–III“ lösen, indem du jede Aussage einzeln prüfst und Optionen ausschließt.
+Z Du kannst begründen, warum fachlich richtiges Vorwissen eine Option nicht ableitbar macht.
 E Diese Aufgabengruppe gibt dir einen kurzen Text über einen Vorgang im Körper, den du nicht kennen musst. Danach sollst du entscheiden, welche Aussage sich aus dem Text ableiten lässt. Geprüft wird nicht dein Wissen, sondern ob du einen unbekannten Sachverhalt genau liest und richtig schließt. Vorwissen kann sogar stören, wenn der Text etwas vereinfacht darstellt.
 = So sind die Aufgaben gebaut
-- Ein Text von meist 100 bis 250 Wörtern (die Übungstexte dieser App sind noch kürzer) beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
-- Darauf folgt eine Frage wie „Welche Aussage lässt sich aus dem Text ableiten?"
-- Fünf Antwortoptionen, genau eine ist richtig; ein Teil der Aufgaben nennt stattdessen drei Aussagen I, II und III (Format „Aussagen I–III“, unten)
+- Ein kurzer Text (die Länge schwankt; die Übungstexte dieser App haben meist 100 bis 160 Wörter) beschreibt einen Mechanismus, oft mit Fachbegriffen, die im Text erklärt werden
+- Darauf folgt eine Frage wie „Welche Aussage lässt sich aus dem Text ableiten?“ oder, umgekehrt, „Welche Aussage lässt sich NICHT ableiten?“
+- Fünf Antwortoptionen, genau eine ist richtig; bei einem Teil der Aufgaben sind die Optionen Kombinationen dreier Aussagen I, II und III (Format „Aussagen I–III“, unten)
 - Zeit: 50 Minuten für 20 Aufgaben, also 2,5 Minuten pro Aufgabe
 = Die drei Sorten von Aussagen
-- Belegt: Die Aussage steht so im Text oder folgt zwingend aus zwei Textstellen
+- Belegt: Die Aussage steht so im Text oder folgt zwingend aus zwei Textstellen; „zwingend“ heißt: Wer den Text für wahr hält, kann sie nicht bestreiten
 - Widerlegt: Der Text sagt das Gegenteil
-- Offen: Der Text sagt dazu nichts; solche Aussagen sind nie ableitbar, auch wenn sie fachlich stimmen. Fragt die Aufgabe, was sich NICHT ableiten lässt, ist genau eine solche Aussage gesucht
+- Offen: Der Text sagt dazu nichts; solche Aussagen sind nie ableitbar, auch wenn sie fachlich stimmen. Fragt die Aufgabe, was sich NICHT ableiten lässt, ist genau eine solche Aussage gesucht, oder eine widerlegte
+- Schlüsse über zwei Textstellen sind erlaubt und oft gesucht: Steht in Satz 2 „A erhöht B“ und in Satz 4 „B erhöht C“, dann ist „A erhöht über B auch C“ belegt, obwohl der Satz so nirgends steht. Die Gesamtwirkung von A auf C ist nur eindeutig, wenn der Text keinen gegenläufigen Weg nennt
 = Das Format „Aussagen I–III“
 - Unter dem Text stehen drei nummerierte Aussagen; die fünf Optionen nennen Kombinationen davon, etwa „nur I“, „nur I und III“, „I, II und III“ oder „keine der drei“
 - Gefragt ist, welche Aussagen ableitbar sind. Jede Aussage wird für sich geprüft: belegt zählt, widerlegt und offen zählen nicht
-- Eine Aussage aus zwei Teilen ist nur ableitbar, wenn beide Teile belegt sind
+- Eine mit „und“ verknüpfte Aussage ist nur ableitbar, wenn beide Teile belegt sind
 - Mit der Aussage beginnen, die sich am schnellsten entscheiden lässt. Ist sie sicher falsch, fallen alle Optionen weg, die sie enthalten; ist sie sicher richtig, alle, die sie nicht enthalten
 - Nach zwei geprüften Aussagen bleiben meist nur noch eine oder zwei Optionen; die dritte prüfst du gezielt an der Textstelle, die zwischen ihnen entscheidet
 - Jede Kombination kann die richtige sein, auch „I, II und III“ und „keine der drei“. Aus der Häufigkeit einer Kombination lässt sich nichts schließen
 = Arbeitsweise
 - Text einmal vollständig lesen und dabei die Akteure markieren (Organe, Stoffe, Zellen)
 - Beziehungen notieren: A fördert B (A → + B), A hemmt B (A → − B)
-- Jede Option am Text prüfen; die Stelle suchen, die sie belegt oder widerlegt
-- Fachbegriffe nicht übersetzen wollen: Es genügt, sie als Namen zu behandeln
+- Jede Option am Text prüfen; die Stelle suchen, die sie belegt oder widerlegt. Findest du keine Stelle, ist die Option offen
+- Fachbegriffe als Namen behandeln, nicht übersetzen
+= Zusammenhänge und was der TMS fragt
+- Biologie- und Chemiewissen hilft beim Verstehen, ist aber nie die Begründung einer Antwort; die Werkzeuge dafür folgen in MN2 bis MN4
+- Typische Fragen: „Welche Aussage lässt sich ableiten?“, „Welche lässt sich nicht ableiten?“, „Welche der Aussagen I–III treffen nach dem Text zu?“
 T Ableiten | aus den Angaben des Textes zwingend folgern
 T Prämisse | Aussage des Textes, auf die sich ein Schluss stützt
 T Distraktor | falsche Antwortoption, die plausibel klingt
-> Beispiel: Text: „Renin spaltet Angiotensinogen zu Angiotensin I. ACE wandelt Angiotensin I in Angiotensin II um, das die Gefäße verengt." Ableitbar: Ein ACE-Hemmer senkt die Menge an Angiotensin II. Nicht ableitbar: Renin verengt die Gefäße direkt.
+T Offene Aussage | Aussage, zu der der Text weder etwas Bestätigendes noch etwas Widersprechendes sagt
+> **Beispiel 1: Die drei Sorten sortieren.** Text: „Beim Abbau von Aminosäuren entsteht laufend Ammoniak, das für das Gehirn giftig ist. Nur die Leber kann Ammoniak beseitigen: Sie wandelt es in Harnstoff um, und nur dort wird Harnstoff gebildet. Harnstoff wird über die Niere ausgeschieden.“ Ordne ein: (a) Fällt die Leber aus, steigt das Ammoniak im Blut. (b) Harnstoff wird in der Niere gebildet. (c) Harnstoff ist für das Gehirn ungefährlich.
++ 1. Kette: Aminosäuren → Ammoniak → (Leber) → Harnstoff → (Niere) → Urin.
++ 2. (a): Ammoniak entsteht laufend, und nur die Leber beseitigt es. Fällt sie aus, sammelt es sich an: belegt, ein Schluss aus zwei Sätzen.
++ 3. (b): Harnstoff wird laut Text nur in der Leber gebildet, die Niere scheidet ihn aus: widerlegt.
++ 4. (c): Dazu sagt der Text nichts. Fachlich stimmt es weitgehend, ableitbar ist es nicht: offen.
++
++ **Beispiel 2: Aussagen I–III.** Text: „Gelangt saurer Speisebrei in den Zwölffingerdarm, geben Zellen der Darmwand das Hormon Sekretin ins Blut ab. Sekretin regt die Bauchspeicheldrüse an, einen an Hydrogencarbonat reichen Saft abzugeben. Das Hydrogencarbonat neutralisiert die Säure. Ohne diese Neutralisation bleibt der Inhalt so sauer, dass die Verdauungsenzyme der Bauchspeicheldrüse schlechter arbeiten.“ Ableitbar? I: Ohne Sekretin wäre der Inhalt des Zwölffingerdarms saurer. II: Sekretin neutralisiert die Säure direkt im Darminhalt. III: Fehlt Sekretin, arbeiten die Enzyme der Bauchspeicheldrüse schlechter.
++ 1. Kette: Säure → + Sekretin (Blut) → + Hydrogencarbonat → − Säure; saurer Inhalt → − Enzyme.
++ 2. Zuerst II, weil schnell: Laut Text neutralisiert das Hydrogencarbonat; Sekretin wirkt nur über die Bauchspeicheldrüse. II ist nicht belegt; alle Optionen mit II fallen weg.
++ 3. I: Ohne Sekretin fehlt der Antrieb für das Hydrogencarbonat, weniger Säure wird neutralisiert. Belegt.
++ 4. III: Ohne Sekretin fehlt die Neutralisation; dann bleibt der Inhalt laut letztem Satz so sauer, dass die Enzyme schlechter arbeiten. Belegt über drei Sätze.
++ 5. Antwort: „nur I und III“.
++
++ **Beispiel 3: Was lässt sich NICHT ableiten?** Text: „Die Tränenflüssigkeit enthält das Enzym Lysozym. Lysozym zerstört die Zellwand bestimmter Bakterien. Bei einer Form trockener Augen wird weniger Tränenflüssigkeit gebildet; der Lysozymgehalt je Milliliter bleibt dabei gleich.“ Optionen: (A) Bei dieser Form trockener Augen gelangt weniger Lysozym auf das Auge. (B) Lysozym ist ein Enzym. (C) Ein Hemmstoff des Lysozyms kann bestimmte Bakterien schützen. (D) Lysozym wirkt auch gegen Viren. (E) Die Tränenflüssigkeit enthält ein Enzym.
++ 1. (B) und (E) stehen im ersten Satz. (A): weniger Flüssigkeit bei gleichem Gehalt je Milliliter, also weniger Lysozym; belegt.
++ 2. (C): Ist Lysozym gehemmt, wird die Zellwand weniger zerstört. „Kann“ behauptet wenig: belegt.
++ 3. (D): Über Viren sagt der Text nichts. Offen, also die gesuchte Antwort D.
 ! Merke: Richtig ist nur, was der Text hergibt.
-? Falle: Eine Aussage ankreuzen, die du aus der Schule kennst, die der Text aber nicht enthält.
-F Welche Sorte von Aussage ist nie die richtige Antwort, auch wenn sie fachlich stimmt? | Eine Aussage, zu der der Text nichts sagt.
+? - Eine Aussage ankreuzen, die du aus der Schule kennst, die der Text aber nicht enthält.
++ - Eine Aussage aus zwei Teilen gelten lassen, weil der erste Teil belegt ist; der zweite Teil kann offen oder falsch sein.
+F Gefragt ist die ableitbare Aussage. Welche Sorte ist dann nie richtig, auch wenn sie fachlich stimmt? | Eine Aussage, zu der der Text nichts sagt.
 F Wie viel Zeit hast du pro Aufgabe? | 2,5 Minuten.
 F Wie gehst du mit unbekannten Fachbegriffen um? | Als Namen behandeln und nur das verwenden, was der Text über sie sagt.
 F Im Format „Aussagen I–III“ ist Aussage II sicher falsch. Welche Optionen kannst du streichen? | Alle, die II enthalten, etwa „nur II“, „nur I und II“, „nur II und III“ und „I, II und III“.
+F Satz 1: „A erhöht B.“ Satz 3: „B erhöht C.“ Ist ableitbar, dass A über B auch C erhöht? | Ja, als Schluss aus zwei Textstellen, obwohl der Satz nicht wörtlich dasteht; die Gesamtwirkung ist eindeutig, solange der Text keinen gegenläufigen Weg nennt.
 
 #MN2
 Z Du kannst aus einem Text Wirkungsketten mit fördernden und hemmenden Schritten herauslesen.
 Z Du kannst in einem Regelkreis vorhersagen, wie sich eine Störung auswirkt.
-E Fast jeder Text dieser Aufgabengruppe beschreibt eine Kette: Ein Auslöser wirkt auf einen Stoff, dieser auf ein Organ, das Organ auf eine Messgröße. Wer die Kette mit Pfeilen aufschreibt, kann jede Frage beantworten. Besonders häufig sind Regelkreise, in denen das Ergebnis auf den Auslöser zurückwirkt.
+Z Du kannst doppelte Verneinungen wie „hemmt den Abbau“ sicher in eine Richtung übersetzen.
+E Fast jeder Text dieser Aufgabengruppe beschreibt eine Kette: Ein Auslöser wirkt auf einen Stoff, dieser auf ein Organ, das Organ auf eine Messgröße. Wer die Kette mit Pfeilen aufschreibt, beantwortet die meisten Fragen nach Wirkungsrichtungen schnell. Besonders häufig sind Regelkreise, in denen das Ergebnis auf den Auslöser zurückwirkt.
 = Wirkungsketten notieren
 - Jeden Schritt als Pfeil schreiben und mit + (fördert) oder − (hemmt) kennzeichnen
 - Zwei hemmende Schritte hintereinander ergeben eine Förderung: Die Hemmung eines Hemmers wirkt wie ein Antrieb
-- Gesamtwirkung einer Kette: Vorzeichen multiplizieren (+ · − = −, − · − = +)
-- Auf Formulierungen achten: „steigert", „aktiviert", „setzt frei" sind +; „senkt", „blockiert", „unterdrückt" sind −
+- Gesamtwirkung einer Kette: Vorzeichen multiplizieren (+ · − = −, − · − = +): Jeder Schritt gibt eine Änderung weiter (+) oder kehrt sie um (−), zwei Umkehrungen heben sich auf
+- Auf Formulierungen achten: „steigert“, „aktiviert“, „setzt frei“ sind +; „senkt“, „blockiert“, „unterdrückt“ sind −
+- Abbau und Ausscheidung: „fördert den Abbau von X“ ist für die Menge von X ein −, „hemmt den Abbau“ ein +. Schreib die Wirkung immer auf die Menge, nicht auf den Vorgang
+- Die Kette sagt nur etwas über die Richtung, nicht über das Ausmaß, solange der Text keine Zahlen nennt
 = Regelkreise
-- Negative Rückkopplung: Das Ergebnis hemmt seinen eigenen Auslöser; die Größe bleibt stabil
-- Positive Rückkopplung: Das Ergebnis verstärkt seinen Auslöser; die Größe schaukelt sich auf
-- Fällt die Rückkopplung aus, läuft der Auslöser ungebremst weiter
-- Hormonachsen folgen meist dem Muster: Steuerzentrum → Drüse → Hormon → Hemmung des Steuerzentrums
+- Negative Rückkopplung: Das Ergebnis hemmt seinen eigenen Auslöser; sie wirkt jeder Abweichung entgegen und hält die Größe meist stabil
+- Positive Rückkopplung: Das Ergebnis verstärkt seinen Auslöser; die Größe schaukelt sich auf, bis ein Ereignis oder eine Grenze den Kreis beendet (die Geburt, das Aufbrauchen eines Vorrats)
+- Fällt eine negative Rückkopplung aus, entfällt ihre Bremse: Der Auslöser steigt. Was dann mit den übrigen Größen geschieht, ergibt sich aus der Kette; fällt etwa die Drüse selbst aus, steigt das Steuerhormon, das Endhormon sinkt
+- Hormonachsen folgen meist dem Muster: Steuerzentrum → Drüse → Hormon → Hemmung des Steuerzentrums. Beispiel: TSH aus der Hirnanhangsdrüse regt die Schilddrüse zur Bildung ihres Hormons an, und das Schilddrüsenhormon hemmt die TSH-Ausschüttung. Sinkt bei starkem Jodmangel das Hormon, lässt die Hemmung nach: TSH steigt
+- Rückkopplung erkennst du daran, dass ein Stoff vom Ende der Kette weiter vorn wieder auftaucht („… hemmt seinerseits …“); zeichne dann einen Pfeil zurück
 = Störungen durchspielen
 - Frage: Was passiert, wenn ein Glied der Kette fehlt, blockiert oder im Überschuss vorhanden ist?
 - Vorgehen: die Störung in der Skizze eintragen und Schritt für Schritt die Folgen ableiten
-- Stoffe vor der Blockade stauen sich an, Stoffe dahinter fehlen
+- Ohne Ausweichweg und bei gleicher Zufuhr stauen sich Stoffe vor der Blockade an, und hinter ihr entsteht über diesen Weg weniger. Ob ein Stoff ganz fehlt, hängt von anderen Quellen ab
+- Ein Rezeptorblocker wirkt bei vollständiger Blockade wie das Fehlen des Botenstoffs an diesem Ziel, obwohl der Botenstoff selbst vorhanden ist und in einem Regelkreis sogar ansteigen kann
+= Zusammenhänge und was der TMS fragt
+- Die Hormonregelkreise der Biologie (Schilddrüse, Blutzucker, Calcium) sind die Vorlage vieler Texte; im Test sind die Details aber immer im Text angegeben
+- Typische Fragen: „Was folgt, wenn Stoff X blockiert wird?“, „Welcher Wert steigt bei einem Ausfall der Drüse?“, „Welche Kombination aus Ursache und Befund passt zum Text?“
 T Rückkopplung | Rückwirkung des Ergebnisses auf den Vorgang, der es erzeugt
 T Regelkreis | System, das eine Größe durch Rückkopplung konstant hält
 T Sollwert | Wert, auf den ein Regelkreis die Größe einstellt
 T Antagonist | Gegenspieler; Stoff mit entgegengesetzter Wirkung
-> Beispiel: Die Schilddrüse bildet ihr Hormon nur auf ein Signal der Hirnanhangsdrüse (TSH). Das Schilddrüsenhormon hemmt die TSH-Ausschüttung. Fehlt Jod und damit das Hormon, entfällt die Hemmung: TSH steigt.
-! Merke: Kette als Pfeile aufschreiben, Vorzeichen multiplizieren.
-? Falle: Bei doppelter Verneinung das Vorzeichen falsch bestimmen („hemmt den Abbau" bedeutet: Die Menge steigt).
+T Rezeptorblocker | Stoff, der einen Rezeptor besetzt, ohne ihn zu aktivieren, und so den Botenstoff an diesem Ziel unwirksam macht
+> **Beispiel 1: Hemmung des Hemmers.** Text: „Die Hirnanhangsdrüse bildet das Hormon Prolaktin, das die Milchbildung anregt. Nervenzellen des Hypothalamus geben ständig Dopamin ab, das die Prolaktinausschüttung hemmt. Manche Medikamente blockieren die Dopaminrezeptoren der Hirnanhangsdrüse.“ Was ist bei diesen Medikamenten zu erwarten?
++ 1. Kette: Dopamin → − Prolaktin → + Milchbildung.
++ 2. Medikament → − Dopaminwirkung. Neue Kette: Medikament → − (Dopamin → −) Prolaktin, also − · − = +.
++ 3. Folge: Prolaktin steigt, dadurch kann die Milchbildung angeregt werden.
++ 4. Nicht ableitbar: „Das Medikament senkt die Dopaminbildung.“ Blockiert sind nur die Rezeptoren.
++
++ **Beispiel 2: „hemmt die Wiederaufnahme“.** Text: „Nervenzellen geben den Botenstoff Serotonin in den Spalt zur nächsten Zelle ab. Dort wirkt es, bis es über ein Transportprotein in die abgebende Zelle zurückgeholt wird. Bestimmte Medikamente hemmen dieses Transportprotein.“ Wie ändert sich die Serotoninmenge im Spalt?
++ 1. Wirkung auf die Menge schreiben: Transportprotein → − Serotonin im Spalt.
++ 2. Medikament → − Transportprotein. Zusammen: − · − = +.
++ 3. Serotonin bleibt länger und in höherer Menge im Spalt. Über die gebildete Menge sagt der Text nichts.
++
++ **Beispiel 3: Positive Rückkopplung.** Text: „Der Magen gibt die Vorstufe Pepsinogen ab. Salzsäure wandelt Pepsinogen in das eiweißspaltende Enzym Pepsin um. Pepsin selbst wandelt weiteres Pepsinogen in Pepsin um. Pepsin ist nur im sauren Bereich aktiv.“ Was folgt aus dem Text, und was passiert bei einem Medikament, das die Säurebildung so stark senkt, dass der Mageninhalt nicht mehr sauer ist?
++ 1. Kette: Säure → + Pepsin; Pepsin → + Pepsin. Das Produkt verstärkt seine eigene Bildung: positive Rückkopplung.
++ 2. Keine Säure mehr: Weniger Pepsinogen wird umgewandelt, und vorhandenes Pepsin ist laut Text nicht aktiv. Beides senkt die Eiweißspaltung.
++ 3. Nicht ableitbar: „Ohne Säure entsteht kein Pepsinogen.“ Die Säure wirkt laut Text auf die Umwandlung, nicht auf die Bildung der Vorstufe.
++
++ **Beispiel 4: Blockierter Schritt.** Text: „Die Aminosäure Phenylalanin, die mit der Nahrung aufgenommen wird, wird ausschließlich durch ein Enzym abgebaut, und zwar zur Aminosäure Tyrosin. Tyrosin wird außerdem mit der Nahrung aufgenommen; andere Quellen hat der Körper nicht. Bei einer erblichen Erkrankung fehlt das Enzym.“ Welche Befunde passen?
++ 1. Kette: Phenylalanin → (Enzym) → Tyrosin; zusätzlich Nahrung → + Tyrosin.
++ 2. Enzym fehlt: Phenylalanin wird weiter aufgenommen, aber nicht mehr abgebaut; es staut sich an und steigt im Blut.
++ 3. Tyrosin aus dieser Umwandlung fehlt; ob es insgesamt fehlt, hängt von der Nahrung ab. Zwingend ist: Die Betroffenen können Tyrosin nur noch mit der Nahrung bekommen.
+! Merke: Kette als Pfeile aufschreiben, die Wirkung immer auf die Menge eintragen und Vorzeichen multiplizieren.
+? - Bei doppelter Verneinung das Vorzeichen falsch bestimmen („hemmt den Abbau“ bedeutet: Die Menge steigt).
++ - Aus der Richtung einer Kette auf ein Ausmaß schließen („verdoppelt“, „vollständig“), obwohl der Text keine Zahlen nennt.
++ - Aus der Wirkung eines Rezeptorblockers schließen, der Botenstoff selbst sei vermindert.
 F Stoff A hemmt Stoff B, Stoff B hemmt Vorgang C. Wie wirkt mehr A auf C? | C wird gefördert.
-F Was geschieht in einem Regelkreis mit negativer Rückkopplung, wenn die Rückkopplung ausfällt? | Der Auslöser wird nicht mehr gebremst, die Größe steigt ungebremst an.
-F Ein Enzym wandelt X in Y um und wird blockiert. Was passiert mit X und Y? | X staut sich an, Y fehlt.
+F Was geschieht in einem Regelkreis mit negativer Rückkopplung, wenn die Rückkopplung ausfällt? | Die Bremse auf den Auslöser entfällt, er steigt; die Folgen für die übrigen Größen ergeben sich aus der Kette.
+F Ein Enzym wandelt X in Y um und wird blockiert; es gibt keinen anderen Weg. Was passiert mit X und Y? | X staut sich an, über diesen Weg entsteht kein Y mehr.
+F Ein Medikament „hemmt den Abbau“ eines Hormons. Wie ändert sich dessen Menge? | Sie steigt: Hemmung (−) eines senkenden Schritts (−) ergibt +.
+F Woran erkennst du positive Rückkopplung? | Das Ergebnis verstärkt seinen eigenen Auslöser; die Größe schaukelt sich auf, bis ein Ereignis oder eine Grenze den Kreis beendet.
 
 #MN3
 Z Du kannst Wenn-dann-Aussagen richtig umkehren und falsche Umkehrschlüsse erkennen.
 Z Du kannst notwendige und hinreichende Bedingungen unterscheiden.
 Z Du kannst aus einer beschriebenen Nerven- oder Gefäßbahn ableiten, was hinter einer Läsion ausfällt und wo eine Läsion liegen kann.
-E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B" wird „Wenn B, dann A". Das klingt ähnlich, ist aber ein anderer Satz. Ein paar Regeln der Logik genügen, um solche Umkehrungen sicher zu prüfen.
+E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B“ wird „Wenn B, dann A“. Das klingt ähnlich, ist aber ein anderer Satz. Ein paar Regeln der Logik genügen, um solche Umkehrungen sicher zu prüfen. Dieselbe Logik trägt die Aufgaben zu Leitungsbahnen.
 = Wenn-dann-Aussagen
-- „Wenn A, dann B" erlaubt genau einen weiteren Schluss: „Wenn nicht B, dann nicht A"
-- Nicht erlaubt: „Wenn B, dann A" (Umkehrschluss) und „Wenn nicht A, dann nicht B"
+- Von den drei Umkehrungen von „Wenn A, dann B“ ist nur eine immer gültig, die Kontraposition: „Wenn nicht B, dann nicht A“
+- Nicht erlaubt: „Wenn B, dann A“ (Umkehrschluss) und „Wenn nicht A, dann nicht B“
 - Beispiel: Wenn es regnet, ist die Straße nass. Ist die Straße trocken, regnet es nicht. Eine nasse Straße beweist aber keinen Regen
+- Der Umkehrschluss scheitert, weil B andere Ursachen haben kann (die Straße wurde gesprengt)
 = Notwendig und hinreichend
-- Notwendig: Ohne A kein B („nur wenn", „setzt voraus", „erfordert")
-- Hinreichend: A allein genügt für B („immer wenn", „führt zu")
-- Notwendig heißt nicht hinreichend: Sauerstoff ist nötig für Feuer, reicht aber allein nicht
+- Notwendig: Ohne A kein B („nur wenn“, „setzt voraus“, „erfordert“)
+- Hinreichend: A allein genügt für B („immer wenn“, „führt zu“)
+- Notwendig heißt nicht hinreichend: Eine Kerze an der Luft brennt nur mit Sauerstoff, Sauerstoff allein entzündet sie aber nicht
+- Umrechnen: „A ist notwendig für B“ heißt „Wenn B, dann A“; „A ist hinreichend für B“ heißt „Wenn A, dann B“
 = Mengenangaben
-- „Alle" und „kein" sind streng; ein einziges Gegenbeispiel widerlegt sie
-- „Einige", „manche", „kann" behaupten wenig und sind oft ableitbar
-- „Die meisten" heißt mehr als die Hälfte, nicht alle
-- Aus „alle A sind B" folgt nicht „alle B sind A"
+- „Alle“ und „kein“ sind streng; ein einziges Gegenbeispiel widerlegt sie
+- „Einige“, „manche“, „kann“ behaupten wenig und sind oft ableitbar
+- „Die meisten“ heißt mehr als die Hälfte; dass es Ausnahmen gibt, folgt daraus nicht, und dass alle betroffen sind, auch nicht
+- Aus „alle A sind B“ folgt nicht „alle B sind A“
 = Ausfälle
 - Fällt eine notwendige Bedingung aus, bleibt die Folge aus
 - Fällt eine von mehreren hinreichenden Ursachen aus, kann die Folge trotzdem eintreten
@@ -93,21 +151,23 @@ E Viele Antwortoptionen drehen eine Aussage des Textes um. Aus „Wenn A, dann B
 - Bei einem Nerv fällt alles aus, was er jenseits der Läsion versorgt: Muskeln dahinter erhalten keine Befehle mehr, Meldungen aus der Haut dahinter kommen nicht mehr an. Äste, die vor der Läsion abzweigen, arbeiten weiter
 - Bei einer Arterie fehlt das Blut in Flussrichtung hinter dem Verschluss; vor dem Verschluss abgehende Äste bleiben durchblutet. Bei einer Vene staut sich das Blut vor dem Hindernis, also auf der Seite, von der es kommt
 - Rückwärts schließen: Welche Äste fallen aus, welche arbeiten noch? Die Läsion liegt hinter dem letzten intakten und vor dem ersten ausgefallenen Abzweig
-- Beispiel Nerv: Der Speichennerv (Nervus radialis) gibt hoch am Oberarm einen Ast zum Strecker des Ellenbogens ab und zieht dann zu den Streckern von Hand und Fingern. Kann jemand das Handgelenk nicht mehr strecken, den Ellenbogen aber normal, liegt die Läsion hinter den Ästen zum Ellenbogenstrecker und vor den Ästen zu den Handgelenkstreckern
 - Dermatome: Fast jeder Rückenmarksnerv versorgt einen Hautstreifen, sein Dermatom; am Rumpf liegen sie wie Gürtel übereinander (das Dermatom des zehnten Brustnervs, T10, liegt etwa in Höhe des Nabels). Benachbarte Dermatome überlappen sich: Fällt ein einzelner Nerv aus, wird sein Streifen meist nur schwächer empfunden. Ist das ganze Rückenmark in einer Höhe durchtrennt, fallen alle Streifen darunter aus
 = Kreuzungen: Sehbahn und Bewegungsbahn
 - Viele Bahnen wechseln unterwegs die Seite. Verfolge die Bahn vom betroffenen Körperteil bis zur Läsion: Liegt keine Kreuzung dazwischen, ist dieselbe Seite betroffen; liegt eine Kreuzung dazwischen, die Gegenseite. Bei der Sehbahn kreuzt nur ein Teil der Fasern
 - Das Auge bildet seitenverkehrt ab: Die nasale (nasenseitige) Hälfte der Netzhaut sieht die äußere Hälfte des Gesichtsfelds, die temporale (schläfenseitige) Hälfte die innere
 - Sehnerv: Er führt alle Fasern eines Auges. Läsion hier: Dieses Auge erblindet, das andere sieht normal
 - Sehnervenkreuzung (Chiasma): Nur die Fasern der nasalen Netzhauthälften kreuzen zur Gegenseite, und zwar in der Mitte der Kreuzung. Läsion in der Mitte: Auf beiden Augen fällt die äußere Gesichtsfeldhälfte aus („Scheuklappenblick“)
-- Sehtrakt, Sehstrahlung und Sehrinde: Hinter der Kreuzung führt jeder Sehtrakt die Fasern beider Augen für die gegenüberliegende Hälfte der Umwelt. Nach einer Umschaltstelle ziehen neue Fasern als Sehstrahlung zur Sehrinde im Hinterkopf. Läsion rechts hinter der Kreuzung: Auf beiden Augen fehlt die linke Gesichtsfeldhälfte
+- Sehtrakt, Sehstrahlung und Sehrinde: Hinter der Kreuzung führt jeder Sehtrakt die Fasern beider Augen für die gegenüberliegende Hälfte der Umwelt. Nach einer Umschaltstelle ziehen neue Fasern als Sehstrahlung zur Sehrinde im Hinterkopf. Vollständige Läsion rechts hinter der Kreuzung: Auf beiden Augen fehlt die linke Gesichtsfeldhälfte; Teilschäden betreffen nur einen Teil davon
 - Bewegungsbahn: Die Befehle für die Skelettmuskeln kommen aus der Großhirnrinde und kreuzen größtenteils im untersten Teil des Hirnstamms. Unterbricht ein Schlaganfall die Bahn in der linken Hirnhälfte, ist deshalb die rechte Körperseite gelähmt. Im Rückenmark ist die Kreuzung schon vorbei: Eine Unterbrechung in der linken Rückenmarkshälfte lähmt Muskeln der linken Seite unterhalb der Verletzung
 = Umgehungskreisläufe
 - Eine Kollaterale ist eine Verbindung, über die Blut einen Verschluss umgehen und das Gebiet von einer anderen Arterie aus erreichen kann. Ob sie ausreicht, hängt von ihrer Weite ab
-- Endarterien haben keine ausreichenden Verbindungen zu ihren Nachbarn. Wird eine Endarterie plötzlich verschlossen, stirbt ihr Gebiet ab (Infarkt). Die Herzkranzarterien verhalten sich bei plötzlichem Verschluss praktisch so
+- Endarterien haben keine ausreichenden Verbindungen zu ihren Nachbarn. Bleibt eine Endarterie nach plötzlichem Verschluss lange genug verschlossen, stirbt ihr Gebiet ab (Infarkt). Die Herzkranzarterien verhalten sich bei plötzlichem Verschluss praktisch so
 - Der Willis-Ring an der Hirnbasis verbindet die vier großen Zuflüsse des Gehirns (zwei Halsschlagadern, zwei Wirbelarterien). Ein Verschluss vor dem Ring kann über den Ring ausgeglichen werden. Einen Verschluss in einer Hirnarterie hinter dem Ring kann der Ring nicht überbrücken; dort gibt es nur feinere Verbindungen, die oft nicht ausreichen
 - Zeit zählt: Verengt sich ein Gefäß langsam über Jahre, können sich Kollateralen erweitern. Bei einem plötzlichen Verschluss fehlt diese Zeit
 - Vorgehen in der Aufgabe: Bahn als Skizze zeichnen, Kreuzungen und Abzweige eintragen, die Läsion markieren und für jeden Abschnitt prüfen, ob sein Weg durch die Läsion führt und ob es eine Umgehung gibt
+= Zusammenhänge und was der TMS fragt
+- Leitungsbahnen sind angewandte Wenn-dann-Logik; rückwärts gilt nur die Kontraposition: Arbeitet ein Ast, liegt die Läsion nicht vor ihm
+- Typische Fragen: einen Umkehrschluss erkennen; aus einem Ausfallmuster den Ort einer Läsion bestimmen; die betroffene Gesichtsfeldhälfte oder Körperseite vorhersagen
 T Versorgungsgebiet | Gebiet, das ein bestimmter Nerv oder eine bestimmte Arterie versorgt
 T Läsion | Schädigung oder Unterbrechung an einer bestimmten Stelle
 T Dermatom | Hautstreifen, den ein einzelner Rückenmarksnerv mit Gefühl versorgt
@@ -116,17 +176,35 @@ T Sehnervenkreuzung (Chiasma) | Stelle hinter den Augen, an der die Fasern der n
 T Kollaterale | Umgehungsverbindung, über die Blut ein Gebiet trotz Verschluss erreichen kann; nicht immer ausreichend
 T Endarterie | Arterie ohne ausreichende Verbindung zu Nachbararterien; bleibt sie verschlossen, stirbt ihr Gebiet ab (Infarkt)
 T Umkehrschluss | unzulässiger Schluss von der Folge auf die Bedingung
-T Kontraposition | zulässige Umformung: aus „wenn A, dann B" wird „wenn nicht B, dann nicht A"
+T Kontraposition | zulässige Umformung: aus „wenn A, dann B“ wird „wenn nicht B, dann nicht A“
 T Notwendige Bedingung | Bedingung, ohne die die Folge nicht eintritt
 T Hinreichende Bedingung | Bedingung, die allein für die Folge genügt
-> Beispiel: Text: „Die Blutgerinnung setzt Calcium voraus." Ableitbar: Ohne Calcium gerinnt das Blut nicht. Nicht ableitbar: Viel Calcium lässt das Blut gerinnen.
-! Merke: Aus „wenn A, dann B“ folgt nur „wenn nicht B, dann nicht A“. Bei Leitungsbahnen prüfen: Führt der Weg durch die Läsion, und gleicht eine Umgehung den Ausfall aus?
-? Falle: Den Umkehrschluss für richtig halten, weil er in der Wirklichkeit oft stimmt. Bei der Sehbahn Netzhauthälfte und Gesichtsfeldhälfte verwechseln (die nasale Netzhaut sieht das äußere Gesichtsfeld) oder eine Kreuzung vergessen oder doppelt zählen.
-F Text: „Wenn das Enzym fehlt, entsteht der Farbstoff nicht." Folgt daraus, dass der Farbstoff entsteht, wenn das Enzym vorhanden ist? | Nein, das Enzym ist notwendig, aber vielleicht nicht hinreichend.
-F Welcher Schluss folgt aus „Alle Zellen vom Typ X tragen den Marker M"? | Eine Zelle ohne M ist nicht vom Typ X.
-F Was genügt, um eine Aussage mit „alle" zu widerlegen? | Ein einziges Gegenbeispiel.
+> **Beispiel 1: Notwendig, aber nicht hinreichend.** Text: „Die Blutgerinnung setzt Calcium voraus.“ Ableitbar: Ohne Calcium gerinnt das Blut nicht. Nicht ableitbar: Viel Calcium lässt das Blut gerinnen. Warum?
++ 1. „Setzt voraus“ macht Calcium notwendig: „Wenn Gerinnung, dann Calcium“; die Kontraposition „kein Calcium, keine Gerinnung“ ist belegt.
++ 2. „Viel Calcium führt zu Gerinnung“ würde Calcium hinreichend machen; das sagt der Text nicht.
++
++ **Beispiel 2: „Nur dann“.** Text: „Eine Nervenzelle löst nur dann ein Aktionspotenzial aus, wenn ihre Erregung einen Schwellenwert erreicht.“ Ableitbar? I: Bleibt die Erregung unter dem Schwellenwert, entsteht kein Aktionspotenzial. II: Erreicht die Erregung den Schwellenwert, entsteht immer ein Aktionspotenzial. III: Ist ein Aktionspotenzial entstanden, hat die Erregung den Schwellenwert erreicht.
++ 1. „Nur dann, wenn“ macht den Schwellenwert notwendig: „Wenn Aktionspotenzial, dann Schwellenwert erreicht“.
++ 2. III ist genau dieser Satz, I seine Kontraposition: beide belegt.
++ 3. II macht den Schwellenwert hinreichend; das sagt der Text nicht.
++ 4. Antwort: „nur I und III“.
++
++ **Beispiel 3: „Alle“ und ihre Grenzen.** Text: „Alle Säugetiere haben Haare. Vögel sind keine Säugetiere.“ Folgt daraus, dass Vögel keine Haare haben?
++ 1. Satz 1: „Wenn Säugetier, dann Haare.“ Vögel sind „nicht A“, und daraus folgt nichts über B.
++ 2. Nicht ableitbar, obwohl es in der Wirklichkeit stimmt. Ableitbar wäre nur: Ein Tier ohne Haare ist kein Säugetier.
++
++ **Beispiel 4: Wo liegt die Läsion?** Text: „Der Speichennerv (Nervus radialis) gibt hoch am Oberarm einen Ast zum Strecker des Ellenbogens ab und zieht dann zu den Streckern von Hand und Fingern.“ Jemand kann das Handgelenk nicht mehr strecken, den Ellenbogen aber normal. Wo liegt die Läsion?
++ 1. Skizze: Oberarm → Ast zum Ellenbogenstrecker → Äste zu den Streckern von Hand und Fingern.
++ 2. Letzter intakter Abzweig: der Ellenbogenstrecker. Erster ausgefallener: die Handgelenkstrecker.
++ 3. Die Läsion liegt hinter den Ästen zum Ellenbogenstrecker und vor den Ästen zu den Handgelenkstreckern.
+! Merke: Von den Umkehrungen von „wenn A, dann B“ gilt nur „wenn nicht B, dann nicht A“. Bei Leitungsbahnen prüfen: Führt der Weg durch die Läsion, und gleicht eine Umgehung den Ausfall aus?
+? - Den Umkehrschluss für richtig halten, weil er in der Wirklichkeit oft stimmt.
++ - Bei der Sehbahn Netzhauthälfte und Gesichtsfeldhälfte verwechseln (die nasale Netzhaut sieht das äußere Gesichtsfeld) oder eine Kreuzung vergessen oder doppelt zählen.
+F Text: „Wenn das Enzym fehlt, entsteht der Farbstoff nicht.“ Folgt daraus, dass der Farbstoff entsteht, wenn das Enzym vorhanden ist? | Nein, das Enzym ist notwendig, aber vielleicht nicht hinreichend.
+F Welcher Schluss folgt aus „Alle Zellen vom Typ X tragen den Marker M“? | Eine Zelle ohne M ist nicht vom Typ X.
+F Was genügt, um eine Aussage mit „alle“ zu widerlegen? | Ein einziges Gegenbeispiel.
 F Ein Nerv ist an genau einer Stelle vollständig unterbrochen. Er gibt nacheinander die Äste 1, 2 und 3 ab. Ast 1 arbeitet, Ast 2 und 3 fallen aus. Wo liegt die Läsion? | Zwischen dem Abgang von Ast 1 und dem von Ast 2.
-F Ein Tumor unterbricht die kreuzenden Fasern in der Mitte der Sehnervenkreuzung. Was fällt aus? | Auf beiden Augen die äußere Gesichtsfeldhälfte, weil die kreuzenden Fasern aus den nasalen Netzhauthälften stammen.
+F Der linke Sehnerv ist vor der Kreuzung vollständig durchtrennt. Was fällt aus? | Das linke Auge erblindet; das rechte sieht normal, weil seine Fasern nicht durch die Läsion laufen.
 F Auf beiden Augen fehlt die linke Gesichtsfeldhälfte. Auf welcher Seite liegt die Läsion? | Rechts, hinter der Sehnervenkreuzung (Sehtrakt, Sehstrahlung oder Sehrinde).
 F Die Bewegungsbahn in der linken Hälfte des Rückenmarks ist unterbrochen. Welche Körperseite ist unterhalb der Verletzung gelähmt? | Die linke, weil die Bewegungsbahn schon im Hirnstamm gekreuzt hat.
 F Warum führt ein plötzlicher Verschluss eher zum Infarkt als eine langsame Verengung? | Bei langsamer Verengung bleibt Zeit, Kollateralen zu erweitern.
@@ -134,7 +212,8 @@ F Warum führt ein plötzlicher Verschluss eher zum Infarkt als eine langsame Ve
 #MN4
 Z Du kannst die häufigsten Bauarten falscher Antwortoptionen erkennen.
 Z Du kannst eine Aufgabe in einer festen Abfolge in 2,5 Minuten bearbeiten.
-E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern gebaut. Wer die Muster kennt, erkennt Distraktoren schneller und gewinnt Zeit für die Aufgaben, bei denen wirklich nachgedacht werden muss.
+Z Du kannst bei zwei verbliebenen Optionen das entscheidende Wort finden.
+E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern gebaut. Wer die Muster kennt, erkennt Distraktoren schneller und gewinnt Zeit für die Aufgaben, bei denen wirklich nachgedacht werden muss. Ein Distraktor muss plausibel klingen, sonst würde ihn niemand wählen; deshalb ist er fast immer nah am Text gebaut und weicht nur in einem Punkt ab. Genau diesen Punkt suchst du.
 = Die Bauarten der Distraktoren
 - Vertauschte Richtung: Ursache und Wirkung oder Ort und Ziel sind getauscht
 - Vertauschte Zuordnung: Eine Eigenschaft von Stoff A wird Stoff B zugeschrieben
@@ -142,21 +221,47 @@ E Falsche Optionen sind nicht zufällig falsch. Sie werden nach wenigen Mustern 
 - Umkehrschluss: Die Bedingung wird aus der Folge geschlossen
 - Fremdwissen: fachlich richtig, steht aber nicht im Text
 - Richtungsfehler: erhöht statt erniedrigt, vor statt nach, mehr statt weniger
+- Warum diese Liste hilft: Statt jede Option frei zu prüfen, fragst du gezielt „Wo ist hier etwas vertauscht, übertrieben oder hinzugefügt?“. Das geht schneller und ist weniger anfällig für den Eindruck „klingt richtig“
 = Zeitplan pro Aufgabe
 - 60 Sekunden: Text lesen, Skizze mit Pfeilen
 - 75 Sekunden: Optionen prüfen, belegte Stelle im Text suchen
 - 15 Sekunden: Antwort übertragen
 - Nach 3 Minuten ohne Lösung: beste Vermutung ankreuzen, Aufgabe markieren, weiter
+- Innerhalb der Gruppe kommen im Allgemeinen die leichteren Aufgaben zuerst, doch Schwierigkeit empfindet jeder anders. Wer bei einer schweren Aufgabe hängen bleibt, verliert Punkte bei Aufgaben, die ihm leichter fallen; jede Aufgabe zählt gleich
 = Wenn zwei Optionen übrig bleiben
 - Wort für Wort mit dem Text vergleichen; meist steckt der Fehler in einem einzelnen Wort
-- Die Beziehungswörter beider Optionen unterstreichen (fördert, hemmt, erhöht, nur) und mit der Pfeilskizze vergleichen: Richtig ist die Option, deren Pfeile der Text trägt
+- Die Beziehungswörter beider Optionen unterstreichen (fördert, hemmt, erhöht, nur) und mit der Pfeilskizze vergleichen: Wird die ableitbare Aussage gesucht, ist es die Option, deren Pfeile der Text trägt; bei „NICHT ableitbar“ ist es umgekehrt
+- Die vorsichtiger formulierte Option ist häufiger ableitbar: „kann“ ist leichter belegt als „muss“. Das ist eine Faustregel, kein Beweis; entscheidend bleibt die Textstelle
 - Kein Kreuz offen lassen: Falsche Antworten kosten keine Punkte (Satzung zum TMSnat, § 10 Abs. 1)
+= Zusammenhänge und was der TMS fragt
+- Dieselben Bauarten kommen in den Aufgaben zum Textverständnis und zu Diagrammen und Tabellen vor; dort heißt Fremdwissen „steht nicht im Text“ oder „zeigt die Grafik nicht“
+- Die Logik aus MN3 erklärt den Umkehrschluss, die Pfeilskizze aus MN2 entlarvt Richtungs- und Zuordnungsfehler
+- Typische Fragen: dieselbe Grundfrage „Welche Aussage ist ableitbar?“, bei der vier Optionen nach diesen Mustern gebaut sind
 T Übergeneralisierung | Aussage, die mehr behauptet, als der Text hergibt
 T Zuordnungsfehler | Eigenschaft wird dem falschen Akteur zugeschrieben
 T Ausschlussverfahren | falsche Optionen streichen, bis eine übrig bleibt
-> Beispiel: Text: „Insulin senkt den Blutzucker, indem es die Aufnahme von Glucose in Muskel- und Fettzellen fördert." Distraktor mit vertauschter Richtung: „Die Aufnahme von Glucose in Muskelzellen fördert die Ausschüttung von Insulin."
-! Merke: Die meisten falschen Optionen scheitern an einem einzigen Wort.
-? Falle: Zu lange an einer Aufgabe hängen und dafür am Ende leichte Aufgaben nicht mehr erreichen.
-F Woran erkennst du eine Übertreibung? | An absoluten Wörtern wie „immer", „nur", „alle", die im Text nicht stehen.
+> **Beispiel 1: Vertauschte Richtung.** Text: „Insulin senkt den Blutzucker, indem es die Aufnahme von Glucose in Muskel- und Fettzellen fördert.“ Distraktor: „Die Aufnahme von Glucose in Muskelzellen fördert die Ausschüttung von Insulin.“
++ 1. Pfeil im Text: Insulin → + Glucoseaufnahme.
++ 2. Pfeil im Distraktor: Glucoseaufnahme → + Insulin. Ursache und Wirkung sind getauscht.
++
++ **Beispiel 2: Fünf Optionen, vier Bauarten.** Text: „Die Speicheldrüsen bilden das Enzym Amylase und geben es in den Mund ab. Amylase spaltet Stärke in kleinere Zucker, vor allem Malzzucker. Im sauren Magen wird die Speichel-Amylase unwirksam; im Dünndarm übernimmt eine Amylase der Bauchspeicheldrüse die weitere Spaltung.“ Welche Option ist ableitbar? (A) Die Speichel-Amylase wird im Magen gebildet. (B) Im Magen wird die Speichel-Amylase wirksamer. (C) Stärke wird ausschließlich im Mund gespalten. (D) Ohne die Amylase der Bauchspeicheldrüse würde im Dünndarm weniger Stärke gespalten. (E) Amylase ist ein Eiweiß.
++ 1. Skizze: Speicheldrüsen → Amylase (Mund) → + Spaltung; Magensäure → − Speichel-Amylase; Bauchspeicheldrüse → Amylase (Dünndarm) → + Spaltung.
++ 2. (A): Ort vertauscht, gebildet wird sie laut Text in den Speicheldrüsen: Zuordnungsfehler.
++ 3. (B): Richtungsfehler, der Text sagt „unwirksam“.
++ 4. (C): Übertreibung: „ausschließlich“ widerspricht der Spaltung im Dünndarm.
++ 5. (E): fachlich richtig, im Text nicht erwähnt: Fremdwissen.
++ 6. (D): Im Dünndarm spaltet laut Text die Amylase der Bauchspeicheldrüse, die Speichel-Amylase ist dort schon unwirksam. Belegt, Antwort D.
++
++ **Beispiel 3: Den Zeitplan einhalten.** Nach 30 Minuten hast du gerade Aufgabe 10 von 20 abgeschlossen. Wie gehst du weiter vor?
++ 1. Rest: 20 Minuten für 10 Aufgaben, also 2 Minuten pro Aufgabe statt 2,5.
++ 2. Jede Aufgabe nach 2 Minuten beenden: beste Vermutung ankreuzen, markieren.
++ 3. Bleibt am Ende Zeit, zu den markierten Aufgaben zurückkehren. In den letzten Sekunden bei jeder noch unbeantworteten Aufgabe genau eine Option ankreuzen, denn falsche Antworten kosten nichts.
+! Merke: Die meisten falschen Optionen scheitern an einem einzigen Wort; suche gezielt nach Vertauschung, Übertreibung und Fremdwissen.
+? - Zu lange an einer Aufgabe hängen und dafür am Ende leichte Aufgaben nicht mehr erreichen.
++ - Eine fachlich richtige Option (Fremdwissen) wählen, weil sie sich vertraut anfühlt.
++ - Bei zwei verbliebenen Optionen nach Gefühl entscheiden, statt die Beziehungswörter Wort für Wort mit dem Text zu vergleichen.
+F Woran erkennst du eine Übertreibung? | Absolute Wörter wie „immer“, „nur“, „alle“ sind Warnsignale; übertrieben ist die Option, wenn diese Allgemeingültigkeit aus dem Text nicht folgt.
 F Was tust du nach 3 Minuten ohne Lösung? | Die beste Vermutung ankreuzen, markieren und weitergehen.
 F Warum solltest du nie eine Aufgabe unbeantwortet lassen? | Weil falsche Antworten nichts kosten: Jede richtige bringt einen Punkt, abgezogen wird nichts (Satzung zum TMSnat, § 10).
+F Ein Text sagt: „Hormon H wird in der Leber gebildet und wirkt auf den Darm.“ Eine Option sagt: „H wird im Darm gebildet.“ Welche Bauart ist das? | Ein Zuordnungsfehler (Orte vertauscht).
+F Du hast 20 Minuten für die letzten 10 Aufgaben. Wie viel Zeit bleibt pro Aufgabe? | 2 Minuten.
