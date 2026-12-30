@@ -118,7 +118,7 @@ b 1/6 gilt für einen einzelnen Wurf.
 d 1/6 + 1/6 zählt den Fall zweier Sechsen doppelt.
 e 25/36 ist die Wahrscheinlichkeit des Gegenereignisses.
 
-#M4
+#M4S
 I M4-2
 Q Fünf Athleten erreichen im Test folgende Laktatwerte (mmol/l): 2, 3, 3, 5, 12. Welche Aussage trifft zu?
 A Mittelwert 3, Median 5
@@ -133,7 +133,7 @@ b Der Median ist der dritte, nicht der vierte Wert.
 d 3 ist Median und häufigster Wert, aber nicht der Mittelwert.
 e Die Summe 25 wird durch die Anzahl 5 geteilt; das ergibt 5, nicht 6.
 
-#M4
+#M4A
 I M4-3
 Y tag:kombinatorik
 Q Aus 10 Athleten werden 3 für eine Dopingkontrolle ausgelost. Wie viele verschiedene Dreiergruppen sind möglich?
@@ -197,7 +197,7 @@ b 44 % gilt für Flächen (1,2² = 1,44), etwa für die Körperoberfläche.
 c Die Näherung 3 · 20 % = 60 % gilt nur für kleine Änderungen; bei 20 % fehlt ein großer Teil.
 e Die Potenz wurde als Produkt gerechnet: 1,2 · 3 = 3,6 statt 1,2³.
 
-#M4
+#M4A
 I M4-9787cf
 Y tag:kombinatorik source:ai-checked
 Q Ein Trainer stellt aus 5 Stürmerinnen und 4 Verteidigerinnen ein Team aus genau 2 Stürmerinnen und 2 Verteidigerinnen zusammen. Wie viele verschiedene Teams sind möglich?
@@ -213,7 +213,7 @@ c 126 = 9 · 8 · 7 · 6 : 24 wählt 4 aus allen 9 Spielerinnen, ohne die Vorgab
 d Hier wurde die Reihenfolge innerhalb der Paare mitgezählt: (5 · 4) · (4 · 3) = 240.
 e 9 · 8 · 7 · 6 zählt geordnete Vierergruppen aus allen Spielerinnen; weder Positionen noch Reihenfolge stimmen.
 
-#M4
+#M4K
 I M4-ed738c
 Y tag:kombinatorik source:ai-checked
 Q Aus 6 Läufern eines Vereins werden 4 für eine 4 × 400-m-Staffel ausgewählt und auf die Startplätze 1 bis 4 verteilt. Wie viele verschiedene Staffelaufstellungen gibt es?
@@ -229,7 +229,7 @@ b 24 = 4! zählt nur die Reihenfolgen einer festen Vierergruppe.
 c 720 = 6! verteilt alle sechs Läufer, auch auf nicht vorhandene Plätze 5 und 6.
 d 1296 = 6⁴ ließe denselben Läufer mehrfach laufen (mit Zurücklegen).
 
-#M4
+#M4S
 I M4-da6ca0
 Y source:ai-checked
 X 20 Mitglieder eines Sportvereins geben an, wie viele Trainingseinheiten sie pro Woche absolvieren.
@@ -262,3 +262,163 @@ a 6,0 ist die Zunahme (12 % von 50), nicht der Ausgangswert.
 b Hier wurden 12 Einheiten statt 12 % abgezogen.
 c 49,3 ≈ 56 · 0,88: Hier wurden 12 % vom neuen Wert abgezogen; die 12 % beziehen sich aber auf den alten Wert.
 e 62,7 ≈ 56 · 1,12: Hier wurde multipliziert statt geteilt, also nochmals 12 % aufgeschlagen.
+
+#M4K
+I M4K-689dd7
+Y tag:kombinatorik source:ai-checked
+Q Ein Dienstplan für 6 Tage soll 3 Frühdienste, 2 Spätdienste und 1 Nachtdienst enthalten. Wie viele verschiedene Reihenfolgen der Dienste gibt es?
+A* 60
+B 120
+C 720
+D 20
+E 360
+L Wären alle sechs Dienste verschieden, gäbe es 6! = 720 Reihenfolgen. Gleiche Dienste untereinander zu vertauschen ändert den Plan nicht, also wurde jeder Plan 3! · 2! · 1! = 6 · 2 · 1 = 12-mal gezählt: 720 : 12 = 60.
+K 720/(6*2*1) ~ 60
+b 120 = 720 : 3! teilt nur durch die Vertauschungen der Frühdienste; die beiden Spätdienste werden noch als verschieden gezählt.
+c 720 = 6! zählt alle Dienste als verschieden und teilt gar nicht durch die Vertauschungen gleicher Dienste.
+d 20 = 6! : (3! · 3!) behandelt Spät- und Nachtdienst wie eine einzige Sorte.
+e 360 = 720 : 2! teilt nur durch die Vertauschungen der Spätdienste und vergisst die der Frühdienste.
+
+#M4K
+I M4K-0e2723
+Y tag:kombinatorik source:ai-checked
+Q Ein Probenröhrchen erhält einen Code aus 3 verschiedenen Buchstaben von A bis F. Die Reihenfolge zählt: ABC ist ein anderer Code als CBA. Wie viele Codes gibt es?
+A 20
+B* 120
+C 216
+D 18
+E 720
+L Mit Reihenfolge und ohne Wiederholung: Für die erste Stelle gibt es 6 Buchstaben, für die zweite noch 5, für die dritte 4, also 6 · 5 · 4 = 120 Codes.
+K 6*5*4 ~ 120
+a 20 = $\binom{6}{3}$ zählt nur, welche Buchstaben vorkommen, nicht ihre Reihenfolge; hier zählt die Reihenfolge aber.
+c 216 = 6³ erlaubt doppelte Buchstaben (mit Wiederholung), die Buchstaben sollen aber verschieden sein.
+d 18 = 6 · 3 multipliziert die Zahl der Buchstaben mit der Zahl der Stellen, statt pro Stelle die Möglichkeiten zu multiplizieren.
+e 720 = 6! ordnet alle sechs Buchstaben an statt nur drei.
+
+#M4K
+I M4K-3e69cc
+Y tag:kombinatorik source:ai-checked
+Q Sieben Patienten werden nacheinander aufgerufen. Zwei von ihnen, ein Ehepaar, sollen direkt hintereinander an die Reihe kommen, gleich in welcher Reihenfolge. Wie viele Aufrufreihenfolgen gibt es?
+A 720
+B 5040
+C 42
+D 3600
+E* 1440
+L Das Ehepaar wird als ein Block behandelt. Dann sind 6 Einheiten anzuordnen: 6! = 720 Reihenfolgen. Im Block gibt es 2 Reihenfolgen (erst der eine oder erst die andere): 720 · 2 = 1440.
+K 6*5*4*3*2*1*2 ~ 1440
+a 720 = 6! vergisst die zwei Reihenfolgen innerhalb des Blocks.
+b 5040 = 7! beachtet die Bedingung nicht und zählt alle Reihenfolgen.
+c 42 = 7 · 6 zählt nur, auf welche zwei Plätze das Ehepaar kommt, und weder, ob diese Plätze nebeneinander liegen, noch, wie die übrigen fünf Patienten angeordnet werden.
+d 3600 = 5040 − 1440 ist die Zahl der Reihenfolgen, in denen das Ehepaar gerade nicht hintereinander aufgerufen wird.
+
+#M4A
+I M4A-2ae81e
+Y tag:kombinatorik source:ai-checked
+Q Aus 4 Ärztinnen und 5 Pflegekräften wird ein Dreierteam für eine Fortbildung ausgelost. Wie viele verschiedene Teams enthalten mindestens eine Ärztin?
+A* 74
+B 84
+C 10
+D 112
+E 40
+L Alle Dreierteams aus 9 Personen: $\binom{9}{3}$ = 9 · 8 · 7 : 6 = 84. Verboten sind Teams ohne Ärztin, also nur aus Pflegekräften: $\binom{5}{3}$ = 10. Mindestens eine Ärztin: 84 − 10 = 74. Probe über getrennte Fälle: genau eine Ärztin 4 · 10 = 40, genau zwei 6 · 5 = 30, genau drei 4; 40 + 30 + 4 = 74.
+K 9*8*7/6-5*4*3/6 ~ 74
+b 84 = $\binom{9}{3}$ zählt alle Teams, auch die ohne Ärztin.
+c 10 = $\binom{5}{3}$ ist gerade die Zahl der verbotenen Teams ohne Ärztin.
+d 112 = 4 · $\binom{8}{2}$ wählt erst eine Ärztin fest und dann zwei beliebige Personen; Teams mit zwei oder drei Ärztinnen werden so mehrfach gezählt.
+e 40 = 4 · $\binom{5}{2}$ zählt nur die Teams mit genau einer Ärztin.
+
+#M4A
+I M4A-52d4d1
+Y tag:kombinatorik source:ai-checked
+Q Für eine Studie werden aus 15 Freiwilligen 13 ausgewählt; alle Ausgewählten werden gleich behandelt. Wie viele verschiedene Auswahlen sind möglich?
+A 210
+B* 105
+C 15
+D 225
+E 78
+L Die Reihenfolge zählt nicht. Wer 13 von 15 auswählt, legt zugleich fest, welche 2 nicht dabei sind: $\binom{15}{13} = \binom{15}{2}$ = 15 · 14 : 2 = 105.
+K 15*14/2 ~ 105
+a 210 = 15 · 14 zählt die beiden nicht Ausgewählten mit Reihenfolge; jedes Paar ist damit doppelt gezählt.
+c 15 wäre richtig, wenn nur eine einzige Person ausgewählt oder ausgeschlossen würde.
+d 225 = 15² zählt mit Wiederholung und mit Reihenfolge; eine Person kann aber nicht zweimal ausgeschlossen werden.
+e 78 = $\binom{13}{2}$ wählt die beiden Ausgeschlossenen aus den 13 Ausgewählten statt aus allen 15 Freiwilligen.
+
+#M4
+I M4-8d45c0
+Y source:ai-checked
+Q In einer Schachtel liegen 8 gleich aussehende Tabletten, 3 davon sind Placebos. Zwei Tabletten werden zufällig ohne Zurücklegen entnommen. Wie groß ist die Wahrscheinlichkeit, dass beide Placebos sind?
+A 9/64
+B* 3/28
+C 3/14
+D 37/56
+E 3/8
+L Pfadregel ohne Zurücklegen: Der erste Zug ist mit 3/8 ein Placebo; danach liegen noch 2 Placebos unter 7 Tabletten, also 2/7. Zusammen 3/8 · 2/7 = 6/56 = 3/28. Probe durch Zählen: $\binom{3}{2}$ = 3 günstige unter $\binom{8}{2}$ = 28 möglichen Paaren.
+K 3/8*2/7 ~ 3/28
+a 9/64 = (3/8)² rechnet mit Zurücklegen; nach dem ersten Zug liegen aber nur noch 7 Tabletten in der Schachtel, 2 davon Placebos.
+c 3/14 = 6/28 zählt die günstigen Paare mit Reihenfolge (3 · 2 = 6), alle Paare aber ohne (28); Zähler und Nenner müssen gleich gezählt werden.
+d 37/56 = 3/8 + 2/7 addiert die Wahrscheinlichkeiten der beiden Züge, obwohl beide Ereignisse zugleich eintreten müssen („und“: multiplizieren).
+e 3/8 ist nur die Wahrscheinlichkeit für den ersten Zug; der zweite Zug fehlt.
+
+#M4
+I M4-2d2dca
+Y source:ai-checked
+Q Bei einer Untersuchung treten in 20 % der Fälle Nebenwirkungen auf, unabhängig von Patient zu Patient. Drei Patienten werden untersucht. Wie wahrscheinlich treten bei mindestens einem von ihnen Nebenwirkungen auf?
+A 60 %
+B 0,8 %
+C 51,2 %
+D 38,4 %
+E* 48,8 %
+L Über das Gegenereignis: Bei keinem der drei treten Nebenwirkungen auf, jeweils mit 0,8: 0,8³ = 0,512. Mindestens einer: 1 − 0,512 = 0,488 = 48,8 %.
+K 1-0.8**3 ~ 0.488
+a 60 % = 3 · 20 % addiert die Einzelwahrscheinlichkeiten und zählt so die Fälle mit zwei oder drei Betroffenen mehrfach.
+b 0,8 % = 0,2³ ist die Wahrscheinlichkeit, dass bei allen drei Nebenwirkungen auftreten.
+c 51,2 % = 0,8³ ist die Wahrscheinlichkeit des Gegenereignisses (bei keinem); sie muss noch von 1 abgezogen werden.
+d 38,4 % = 3 · 0,2 · 0,8² ist die Wahrscheinlichkeit für genau einen Betroffenen; Fälle mit zwei oder drei fehlen.
+
+#M4A
+I M4A-455c93
+Y tag:kombinatorik source:ai-checked
+Q Beide Eltern sind heterozygot (Aa) für eine autosomal-rezessive Krankheit. Sie bekommen drei Kinder. Wie groß ist die Wahrscheinlichkeit, dass genau zwei der drei Kinder erkrankt sind?
+A* 9/64
+B 3/64
+C 1/16
+D 27/64
+E 1/2
+L Jedes Kind ist unabhängig mit ¼ krank (aa) und mit ¾ gesund. Eine bestimmte Folge mit zwei kranken und einem gesunden Kind hat die Wahrscheinlichkeit ¼ · ¼ · ¾ = 3/64. Das gesunde Kind kann das erste, zweite oder dritte sein: $\binom{3}{2}$ = 3 Folgen. Zusammen 3 · 3/64 = 9/64.
+K 3*(1/4)**2*(3/4) ~ 9/64
+b 3/64 ist die Wahrscheinlichkeit einer bestimmten Folge (etwa krank, krank, gesund); der Faktor 3 für die drei möglichen Stellen des gesunden Kindes fehlt.
+c 1/16 = ¼ · ¼ berücksichtigt nur zwei festgelegte kranke Kinder; es fehlen der Faktor ¾ für das gesunde dritte Kind und der Faktor 3 für die möglichen Stellen des gesunden Kindes.
+d 27/64 = 3 · ¼ · (¾)² ist die Wahrscheinlichkeit für genau ein krankes Kind.
+e 1/2 = ¼ + ¼ addiert die Wahrscheinlichkeiten zweier Kinder, die zugleich krank sein müssen; „und“ verlangt Multiplizieren.
+
+#M4S
+I M4S-f163c0
+Y source:ai-checked
+Q In einer Studie hat Gruppe A (40 Personen) einen mittleren systolischen Blutdruck von 130 mmHg und Gruppe B (60 Personen) einen von 120 mmHg. Wie hoch ist der mittlere Blutdruck aller 100 Personen?
+A 125 mmHg
+B* 124 mmHg
+C 126 mmHg
+D 250 mmHg
+E 12 400 mmHg
+L Die Gruppen sind verschieden groß, also gewichtet mitteln: Summe aller Werte (40 · 130 + 60 · 120) = 5200 + 7200 = 12 400 mmHg, geteilt durch 100 Personen: 124 mmHg.
+K (40*130+60*120)/100 ~ 124
+a 125 mmHg mittelt die beiden Gruppenwerte ungewichtet, als wären die Gruppen gleich groß.
+c 126 mmHg vertauscht die Gewichte: 0,6 · 130 + 0,4 · 120; die größere Gruppe hat aber den Wert 120 mmHg.
+d 250 mmHg ist die Summe der beiden Mittelwerte; sie wurde nicht durch die Zahl der Gruppen geteilt und nicht gewichtet.
+e 12 400 mmHg ist die Summe aller Einzelwerte; sie muss noch durch die 100 Personen geteilt werden.
+
+#M4S
+I M4S-d2a32e
+Y source:ai-checked
+Q Ein Screeningtest hat eine Sensitivität von 80 % und eine Spezifität von 90 %. In der getesteten Gruppe sind 10 % erkrankt. Wie groß ist etwa der Anteil der wirklich Erkrankten unter allen positiv Getesteten?
+A 80 %
+B 90 %
+C* 47 %
+D 8 %
+E 53 %
+L Gedachte Gruppe von 1000 Personen: 100 Kranke, davon 80 % = 80 positiv; 900 Gesunde, davon 10 % = 90 falsch positiv (Spezifität 90 %). Positiv sind 80 + 90 = 170, davon krank 80: 80 : 170 ≈ 0,47, also etwa 47 % (positiver Vorhersagewert).
+K 80/170 ~ 0.4706
+a 80 % ist die Sensitivität, der Anteil der Kranken, die positiv sind; gefragt ist der Anteil der Kranken unter den Positiven.
+b 90 % ist die Spezifität, der Anteil der Gesunden, die negativ sind; sie beantwortet eine andere Frage.
+d 8 % = 0,1 · 0,8 ist der Anteil der richtig Positiven an allen Getesteten, nicht an den Positiven.
+e 53 % ≈ 90 : 170 ist der Anteil der Gesunden (falsch Positiven) unter den Positiven.

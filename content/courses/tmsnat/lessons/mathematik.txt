@@ -187,70 +187,343 @@ F Welches Volumen hat ein Zylinder mit r = 2 cm und h = 10 cm? | 40π ≈ 126 cm
 F Wie viele Liter fasst ein Würfel mit 1 m Kantenlänge? | 1000 l.
 F Wie lang ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Katheten 5 und 12? | 13, denn 25 + 144 = 169.
 
-#M4
-Z Du kannst einfache Wahrscheinlichkeiten und Anzahlen von Möglichkeiten berechnen.
-Z Du kannst Mittelwert, Median und die Kenngrößen eines diagnostischen Tests bestimmen.
-Z Du kannst mehrstufige Zufallsversuche mit einem Baumdiagramm lösen und entscheiden, ob die Reihenfolge zählt.
-E Medizin arbeitet mit Wahrscheinlichkeiten: Wie sicher ist ein Testergebnis, wie stark streuen Messwerte? Die Grundregeln sind wenige. Schwierig wird es nur, wenn man sie verwechselt. Bei jeder Aufgabe helfen drei Fragen: Geht es um „und“ oder um „oder“? Zählt die Reihenfolge? Ist das Gegenereignis einfacher zu berechnen?
-= Wahrscheinlichkeit
-- Wahrscheinlichkeit = günstige / mögliche Fälle
-- Das gilt nur, wenn alle Fälle gleich wahrscheinlich sind (fairer Würfel, zufälliges Ziehen). Bei zwei Würfeln sind die 36 geordneten Paare gleich wahrscheinlich, die Augensummen aber nicht: Die 7 kommt sechsmal vor, die 12 nur einmal
-- „Und" bei unabhängigen Ereignissen: multiplizieren; „oder" bei sich ausschließenden: addieren
-- Schließen sich zwei Ereignisse nicht aus, zählt man sonst die Überschneidung doppelt: P(A oder B) = P(A) + P(B) − P(A und B)
-- Gegenereignis: P(mindestens einmal) = 1 − P(keinmal)
-- Wahrscheinlichkeiten liegen zwischen 0 und 1; alle Möglichkeiten zusammen ergeben 1
-- Baumdiagramm: entlang eines Pfades multiplizieren, mehrere Pfade addieren
-B baumdiagramm.svg | Baumdiagramm für zwei Kinder heterozygoter Eltern: Entlang eines Pfades wird multipliziert, die vier Endwahrscheinlichkeiten ergeben zusammen 1.
-= Kombinatorik
-- Kombinatorik: n! Reihenfolgen; Auswahl von k aus n ohne Reihenfolge und ohne Zurücklegen: n! / (k!·(n−k)!)
-- Mit Reihenfolge: n·(n−1)·…; mit Zurücklegen: nᵏ
-- Warum durch k! geteilt wird: Mit Reihenfolge gezählt kommt jede Gruppe aus k Personen k!-mal vor, einmal für jede Anordnung derselben Personen. Im Kopf rechnet man die Auswahl als Bruch und kürzt vorher: 2 aus 8 = (8 · 7) : (2 · 1) = 28
-- Entscheidungshilfe: Ändert ein Vertauschen der Gewählten das Ergebnis (Startplätze, Ämter, Codes)? Dann zählt die Reihenfolge. Sind alle Gewählten gleichberechtigt (Gruppe, Team, Stichprobe)? Dann nicht
-- Mehrere unabhängige Auswahlen werden multipliziert: 3 Vorspeisen und 4 Hauptgerichte ergeben 12 Menüs
-= Statistik
-- Mittelwert: Summe / Anzahl; Median: mittlerer Wert der geordneten Reihe; Modus: häufigster Wert
-- Bei einer geraden Zahl von Werten ist der Median der Mittelwert der beiden mittleren. Aus einer Häufigkeitstabelle bildet man den Mittelwert mit Gewichten: Summe von (Wert × Anzahl) durch die Gesamtzahl
-- Standardabweichung: Maß für die Streuung um den Mittelwert
-- Testgüte: Sensitivität = Anteil erkannter Kranker; Spezifität = Anteil erkannter Gesunder
-- Normalverteilung: etwa 68 % der Werte liegen innerhalb einer, etwa 95 % innerhalb zweier Standardabweichungen um den Mittelwert
-- Korrelation bedeutet nicht Ursache
+#M4K
+Z Du kannst mit dem Zählprinzip (Produktregel) die Zahl der Möglichkeiten mehrstufiger Entscheidungen bestimmen und weißt, wann man addiert statt multipliziert.
+Z Du kannst Anordnungen zählen: alle n Objekte (n!), nur k Plätze ohne Wiederholung, mit Wiederholung (nᵏ) und mit gleichen Objekten.
+Z Du kannst schwierige Zählaufgaben über Blöcke oder über „alle minus die verbotenen“ lösen.
+E Kombinatorik ist geschicktes Zählen. Fast jede Aufgabe lässt sich auf eine einzige Idee zurückführen: Man trifft nacheinander Entscheidungen und multipliziert die Zahl der Möglichkeiten jeder Stufe. Alle Formeln dieser und der nächsten Lektion folgen daraus. Wer die Idee verstanden hat, muss sie nicht auswendig lernen, sondern kann sie in der Prüfung in einer halben Minute neu herleiten. Im TMS kommt Kombinatorik in Mathematik, in den quantitativen Problemen und in der Genetik vor, immer ohne Taschenrechner und mit kleinen Zahlen.
+= Das Zählprinzip: Möglichkeiten multiplizieren
+P Stell dir vor, du ziehst dich an und hast 3 T-Shirts und 2 Hosen. Zu jedem der 3 T-Shirts passt jede der 2 Hosen, also gibt es 3 · 2 = 6 Kombinationen. Schreibt man sie auf, entsteht ein Baum: 3 Äste für das T-Shirt, an jedem Ast 2 Äste für die Hose, am Ende 6 Blätter. Das ist das **Zählprinzip** (die Produktregel): Besteht eine Auswahl aus mehreren Stufen, die nacheinander entschieden werden, und hat jede Stufe eine feste Zahl von Möglichkeiten, gleich wie man vorher entschieden hat, dann multipliziert man diese Zahlen.
+- Produktregel: Stufe 1 hat n₁ Möglichkeiten, Stufe 2 hat n₂ Möglichkeiten … → insgesamt n₁ · n₂ · … Möglichkeiten
+- Warum multiplizieren und nicht addieren? Jede Wahl der ersten Stufe wird mit jeder Wahl der zweiten kombiniert; die zweite Stufe kommt also n₁-mal vor
+- Addiert wird nur, wenn man zwischen getrennten Fällen wählt, die sich ausschließen: Ein Hauptgang mit Fisch (3 Gerichte) *oder* Fleisch (4 Gerichte) bietet 3 + 4 = 7 Möglichkeiten; Vorspeise (2) *und* Hauptgang (7) ergeben 2 · 7 = 14 Menüs. Merksatz: „und“ (nacheinander) multiplizieren, „oder“ (getrennte Fälle) addieren
+- Welche Möglichkeiten eine Stufe hat, darf von der vorigen Wahl abhängen, solange ihre *Anzahl* gleich bleibt: Beim Ziehen ohne Zurücklegen ist die zweite Person je nach erster eine andere, aber es sind immer n − 1 übrig
+= Alle Objekte anordnen: n!
+P Wie viele Reihenfolgen gibt es für 4 Patienten im Wartezimmer? Für den ersten Platz kommen 4 in Frage, für den zweiten noch 3, für den dritten 2, für den letzten bleibt einer. Nach dem Zählprinzip sind das 4 · 3 · 2 · 1 = 24 Reihenfolgen. Dieses Produkt heißt **Fakultät** und wird n! geschrieben („n Fakultät“).
+- n! = n · (n − 1) · … · 2 · 1. Die Werte bis 7 lohnt es sich zu kennen: 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120, 6! = 720, 7! = 5040
+- 0! = 1: Es gibt genau eine Art, nichts anzuordnen. So stimmen die Formeln auch in Randfällen
+- Fakultäten wachsen sehr schnell: 10! sind schon gut 3,6 Millionen. In Brüchen darum immer zuerst kürzen: 8! : 6! = 8 · 7 = 56, denn 6! steckt in 8! vollständig drin
+- Am runden Tisch gelten Sitzordnungen oft als gleich, wenn alle nur einen Platz weiterrücken (Drehungen), während Spiegelbilder verschieden bleiben. Dann setzt man eine Person fest und ordnet die übrigen an: (n − 1)! Sitzordnungen
+= Nur k Plätze besetzen: mit Reihenfolge, ohne Wiederholung
+P Aus 8 Läuferinnen werden Gold, Silber und Bronze vergeben. Für Gold gibt es 8 Kandidatinnen, für Silber noch 7, für Bronze 6: 8 · 7 · 6 = 336 mögliche Siegerlisten. Man bricht das Produkt der Fakultät nach k Faktoren ab. Als Formel schreibt man n! : (n − k)!, denn das Teilen durch (n − k)! entfernt genau die Faktoren, die nicht gebraucht werden: 8! : 5! = 8 · 7 · 6.
+- Anzahl = n · (n − 1) · … · (n − k + 1), das sind genau k Faktoren, = n! : (n − k)!
+- Signale in der Aufgabe: verschiedene Plätze, Ämter, Ränge oder Startpositionen, also eine Reihenfolge, die etwas bedeutet; und jede Person oder jedes Objekt kommt höchstens einmal vor
+= Mit Wiederholung: nᵏ
+P Ein Zahlenschloss hat 3 Ringe mit den Ziffern 0 bis 9. Jede Ziffer darf mehrmals vorkommen, also hat jede Stelle wieder 10 Möglichkeiten: 10 · 10 · 10 = 10³ = 1000 Codes. Allgemein ergeben k Stellen mit jeweils denselben n Möglichkeiten nᵏ Folgen. Man nennt das „mit Zurücklegen“: als würde man eine Kugel ziehen, notieren und wieder zurücklegen.
+- Anzahl = nᵏ (n Möglichkeiten pro Stelle, k Stellen). Achtung, welche Zahl unten steht: 4 Fragen mit je 5 Antworten ergeben 5⁴ = 625 Antwortbögen, nicht 4⁵
+- Aus der Biologie: 4 Basen ergeben 4³ = 64 Tripletts (Codons); ein Mensch, der für 3 Gene auf verschiedenen Chromosomen heterozygot ist, bildet 2³ = 8 Sorten Keimzellen (allgemein 2ⁿ bei n unabhängig vererbten heterozygoten Genen)
+- Ein Code ohne doppelte Ziffern ist dagegen „mit Reihenfolge, ohne Wiederholung“: 10 · 9 · 8 = 720
+= Gleiche Objekte: durch ihre Vertauschungen teilen
+P Wie viele verschiedene „Wörter“ kann man aus den Buchstaben von ANNA legen? Wären alle vier Buchstaben verschieden (A₁, N₁, N₂, A₂), gäbe es 4! = 24 Reihenfolgen. Vertauscht man aber nur die beiden A oder nur die beiden N, sieht das Wort gleich aus. Jedes sichtbare Wort ist also 2! · 2! = 4-mal gezählt worden, und es gibt 24 : 4 = 6 verschiedene Wörter: AANN, ANAN, ANNA, NAAN, NANA, NNAA.
+- Anzahl = n! : (n₁! · n₂! · …), wobei n₁, n₂ … angeben, wie oft sich jedes Objekt wiederholt
+- Wichtiger Sonderfall mit nur zwei Sorten: k gleiche Objekte der einen und n − k der anderen Sorte ergeben n! : (k! · (n − k)!) Reihenfolgen. Beispiel: Bei 5 Münzwürfen zeigen genau 2 Kopf in 5! : (2! · 3!) = 10 verschiedenen Reihenfolgen. Diese Zahl ist der Binomialkoeffizient der nächsten Lektion
+- Der Gedanke „erst alles als verschieden zählen, dann durch die Zahl der ununterscheidbaren Vertauschungen teilen“ führt auch vom Anordnen zum Auswählen ohne Reihenfolge
+= Zwei Tricks für schwierige Aufgaben
+- **Blöcke:** Sollen zwei Personen nebeneinander stehen, klebt man sie zu einem Block zusammen. Bei 5 Personen ordnet man dann 4 Einheiten an (4! = 24) und multipliziert mit den 2! Reihenfolgen im Block: 48
+- **Alle minus die verbotenen:** Heißt die Bedingung „nicht nebeneinander“ oder „mindestens einer“, zählt man oft leichter das Gegenteil und zieht es ab: nicht nebeneinander = 5! − 48 = 120 − 48 = 72
+- Vor dem Rechnen klären: Was genau wird gezählt (Listen, Gruppen, Codes)? Hat jede Stufe gleich viele Möglichkeiten? Darf sich etwas wiederholen?
+- Kontrolle bei kleinen Zahlen: mit 3 Objekten alle Fälle aufschreiben und die Formel daran prüfen
 = Zusammenhänge und was der TMS fragt
-- Biologie: Erbgänge sind Wahrscheinlichkeitsrechnung; Aa × Aa ergibt ¼ aa, und zwei Kinder sind unabhängige Ereignisse
-- Medizin: Sensitivität, Spezifität und Vorhersagewert (mehr dazu in der Lektion Mischen, Verdünnen, Anteile); Referenzbereiche von Laborwerten beruhen oft auf den mittleren 95 %
-- Diagramme und Tabellen: Mittelwert und Median aus einer Grafik ablesen
-- Typische Aufgaben: „mindestens einmal“, Auswahl mit und ohne Reihenfolge, Teams aus zwei Gruppen, Mittelwert gegen Median bei Ausreißern
+- Genetik: Codons (4³), Keimzellsorten (2ⁿ); Wahrscheinlichkeiten bauen auf dem Zählen günstiger und möglicher Fälle auf (Lektion Wahrscheinlichkeit)
+- Quantitative Probleme: Dienstpläne, Sitzordnungen, PIN und Codes, Startaufstellungen
+- Typische Aufgaben: Reihenfolgen von n Personen, Ränge 1 bis 3, Codes mit und ohne doppelte Ziffern, Wörter mit gleichen Buchstaben, „nebeneinander“ und „nicht nebeneinander“
+T Zählprinzip (Produktregel) | Bei mehreren Stufen, die nacheinander entschieden werden und deren Zahl der Möglichkeiten nicht von den vorigen Entscheidungen abhängt, multipliziert man diese Zahlen
+T Permutation | Anordnung von Objekten in einer Reihenfolge; n verschiedene Objekte haben n! Permutationen
+T Fakultät n! | Produkt 1 · 2 · … · n; 0! = 1
+T Mit Wiederholung (mit Zurücklegen) | ein Objekt darf mehrmals gewählt werden; jede Stufe hat wieder alle n Möglichkeiten
+T Ohne Wiederholung (ohne Zurücklegen) | jedes Objekt höchstens einmal; jede Stufe hat eine Möglichkeit weniger
+> **Beispiel 1 (leicht): Menüs.** Eine Kantine bietet 3 Suppen, 4 Hauptgerichte und 2 Desserts. Wie viele dreigängige Menüs gibt es? Und wie viele, wenn man statt des Desserts auch einen von 3 Säften wählen darf?
++ 1. Drei Stufen, jede unabhängig von den anderen: 3 · 4 · 2 = 24 Menüs.
++ 2. Die letzte Stufe hat jetzt 2 + 3 = 5 Möglichkeiten (Dessert oder Saft sind getrennte Fälle: addieren).
++ 3. 3 · 4 · 5 = 60 Menüs.
++
++ **Beispiel 2 (mittel): Codes.** Eine PIN hat 4 Ziffern (0 bis 9). Wie viele PINs gibt es, wie viele ohne doppelte Ziffer, und wie viele mit mindestens einer doppelten Ziffer?
++ 1. Mit Wiederholung: 10⁴ = 10 000.
++ 2. Ohne Wiederholung: 10 · 9 · 8 · 7 = 5040.
++ 3. „Mindestens eine Ziffer doppelt“ ist das Gegenteil von „alle verschieden“: 10 000 − 5040 = 4960.
++
++ **Beispiel 3 (mittel): Gleiche Einträge.** Eine Pflegekraft hat in einer Woche 3 Frühdienste, 2 Spätdienste und 2 freie Tage. Wie viele verschiedene Wochenpläne gibt es?
++ 1. Wären alle 7 Einträge verschieden: 7! = 5040.
++ 2. Gleiche Einträge untereinander zu vertauschen ändert nichts: durch 3! · 2! · 2! = 6 · 2 · 2 = 24 teilen.
++ 3. 5040 : 24 = 210 Pläne.
++
++ **Beispiel 4 (TMS-Niveau): Nebeneinander.** 6 Personen stellen sich für ein Foto in eine Reihe; Anna und Ben wollen nebeneinander stehen. Wie viele Aufstellungen gibt es? Wie viele, wenn sie *nicht* nebeneinander stehen wollen?
++ 1. Anna und Ben als Block: 5 Einheiten, 5! = 120 Anordnungen.
++ 2. Im Block zwei Reihenfolgen (AB oder BA): 120 · 2 = 240.
++ 3. Alle Aufstellungen: 6! = 720. Nicht nebeneinander: 720 − 240 = 480.
++ 4. Plausibel? Von den 15 Platzpaaren, die die beiden belegen können, sind 5 benachbart; 5/15 = 1/3, und ein Drittel von 720 ist 240.
+! Merke: Stufen, die nacheinander entschieden werden, multiplizieren, wenn jede Stufe stets gleich viele Möglichkeiten hat. Alle n anordnen: n!; k Plätze ohne Wiederholung: n · (n − 1) · … mit k Faktoren; mit Wiederholung: nᵏ; gleiche Objekte: durch die Fakultäten ihrer Anzahlen teilen.
+? - Addieren statt multiplizieren: 3 Hosen und 4 Hemden sind 12 Kombinationen, nicht 7.
++ - Basis und Hochzahl vertauschen: 4 Stellen mit je 10 Ziffern sind 10⁴, nicht 4¹⁰.
++ - Gleiche Objekte wie verschiedene zählen und vergessen, durch ihre Vertauschungen zu teilen.
++ - Bei „nicht nebeneinander“ direkt zählen wollen; einfacher ist „alle minus nebeneinander“.
+U Ein Würfel und eine Münze werden zusammen geworfen. Wie viele verschiedene Ergebnisse gibt es? | Zwei Stufen; jede Augenzahl passt zu jeder Münzseite. | 6 · 2 = 12.
+U Wie viele Möglichkeiten gibt es, 5 verschiedene Bücher nebeneinander ins Regal zu stellen? | Für den ersten Platz gibt es 5 Bücher, für den zweiten noch 4 … | 5! = 5 · 4 · 3 · 2 · 1 = 120.
+U Ein Verein mit 12 Mitgliedern wählt Vorsitz, Stellvertretung und Kasse, jedes Amt mit einer anderen Person. Wie viele Möglichkeiten gibt es? | Die Ämter sind verschieden, also zählt die Reihenfolge; niemand bekommt zwei Ämter. | 12 · 11 · 10 = 1320.
+U Wie viele verschiedene Wörter lassen sich aus den Buchstaben von ANANAS legen? | Erst alle 6 Buchstaben als verschieden zählen, dann durch die Vertauschungen der gleichen Buchstaben teilen. | 6! = 720; A kommt dreimal, N zweimal vor: 720 : (3! · 2!) = 720 : 12 = 60.
+U Warum könnte ein genetischer Code aus Zweier-Codons (Dubletts) nicht alle 20 Aminosäuren verschlüsseln? | Jede Stelle hat 4 Möglichkeiten, Basen dürfen sich wiederholen. | 4² = 16 Dubletts sind weniger als 20; Tripletts ergeben 4³ = 64, das reicht.
+U 4 Personen setzen sich an einen runden Tisch. Sitzordnungen, die durch Weiterrücken aller ineinander übergehen, gelten als gleich. Wie viele Sitzordnungen gibt es? | Eine Person festsetzen und die übrigen anordnen. | (4 − 1)! = 3! = 6.
+F Wie viel ist 5!? | 120.
+F Wie viele dreistellige Codes aus den Ziffern 1 bis 9 gibt es mit Wiederholung, wie viele ohne? | 9³ = 729 mit, 9 · 8 · 7 = 504 ohne Wiederholung.
+F Wie viele Wörter lassen sich aus OTTO legen? | 4! : (2! · 2!) = 6.
+F Wann addiert man Anzahlen von Möglichkeiten, statt sie zu multiplizieren? | Wenn man zwischen getrennten Fällen wählt („oder“), nicht bei Stufen, die nacheinander kommen („und“).
+F Was ist 9! : 7!? | 9 · 8 = 72.
+
+#M4A
+Z Du kannst begründen, warum man beim Auswählen ohne Reihenfolge durch k! teilt, und den Binomialkoeffizienten von Hand berechnen.
+Z Du kannst für jede Zählaufgabe mit der Vier-Felder-Tafel (Reihenfolge ja oder nein, Wiederholung ja oder nein) die passende Formel wählen.
+Z Du kannst Teams aus zwei Gruppen, „mindestens eine“ und „genau k von n“ (Bernoulli-Kette) zählen und daraus Wahrscheinlichkeiten bestimmen.
+E Oft kommt es nicht auf die Reihenfolge an: Wer im Team ist, zählt, nicht in welcher Reihenfolge die Mitglieder aufgerufen wurden. Solche Auswahlen zählt man mit demselben Trick wie gleiche Buchstaben in einem Wort: erst geordnet zählen, dann durch die Zahl der Reihenfolgen teilen, die dasselbe Ergebnis darstellen. Daraus entsteht der Binomialkoeffizient, die wichtigste Zahl der TMS-Kombinatorik. Diese Lektion baut auf der Lektion „Zählen und Anordnen“ auf.
+= Vom Anordnen zum Auswählen: durch k! teilen
+P Aus 5 Studierenden (A, B, C, D, E) werden 2 für ein Praktikum ausgewählt. Geordnet gezählt, erst eine Person und dann eine zweite, gibt es 5 · 4 = 20 Möglichkeiten. Darin kommt das Paar {A, B} aber zweimal vor: als „A, dann B“ und als „B, dann A“. Das gilt für jedes Paar, also gibt es 20 : 2 = 10 Paare. Bei 3 aus 5 kommt jede Dreiergruppe 3! = 6-mal vor, so viele Reihenfolgen haben drei Personen: 5 · 4 · 3 = 60 geordnete Auswahlen, also 60 : 6 = 10 Gruppen.
+- Zahl der Auswahlen von k aus n ohne Reihenfolge und ohne Wiederholung: $\binom{n}{k} = \dfrac{n \cdot (n-1) \cdots (n-k+1)}{k!} = \dfrac{n!}{k! \cdot (n-k)!}$, gesprochen „n über k“
+- Von Hand: oben k Faktoren von n abwärts, unten k!, und vor dem Ausmultiplizieren kürzen: $\binom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1}$; 9 : 3 = 3 und 8 : 2 = 4, bleibt 10 · 3 · 4 = 120
+- Symmetrie: $\binom{n}{k} = \binom{n}{n-k}$. Wer 2 von 10 auswählt, legt zugleich fest, welche 8 nicht ausgewählt sind. Man rechnet darum immer mit dem kleineren k: $\binom{10}{8} = \binom{10}{2} = 45$
+- Randwerte: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = n$, $\binom{n}{2} = n \cdot (n-1) : 2$; das ist auch die Zahl der Händedrücke unter n Personen
+- Werte zum Wiedererkennen: $\binom{4}{2} = 6$, $\binom{5}{2} = 10$, $\binom{6}{2} = 15$, $\binom{6}{3} = 20$, $\binom{8}{2} = 28$, $\binom{10}{2} = 45$, $\binom{10}{3} = 120$; Lotto „6 aus 49“ hat knapp 14 Millionen Möglichkeiten
+= Die Vier-Felder-Tafel: welche Formel wann?
+P Jede Aufgabe, in der k-mal aus n Möglichkeiten gewählt wird, beantwortet zwei Fragen. Erstens: Zählt die Reihenfolge, ist also „A, dann B“ ein anderes Ergebnis als „B, dann A“? Zweitens: Darf dasselbe mehrmals vorkommen (mit Zurücklegen) oder nicht? Das ergibt vier Fälle. Man stellt sie sich als Ziehen von k Kugeln aus einer Urne mit n nummerierten Kugeln vor:
++
++ | k aus n | ohne Zurücklegen (keine Wiederholung) | mit Zurücklegen (Wiederholung erlaubt) |
++ |---|---|---|
++ | **mit Reihenfolge** | $n \cdot (n-1) \cdots (n-k+1)$ (Ränge, Ämter, Startplätze) | $n^k$ (Codes, PIN, Würfelfolgen) |
++ | **ohne Reihenfolge** | $\binom{n}{k}$ (Teams, Gruppen, Lotto) | $\binom{n+k-1}{k}$ (Mengen gleicher Dinge: 3 Kugeln Eis aus 5 Sorten) |
+- Der Grund für jedes Feld: oben links hat jede Stufe eine Möglichkeit weniger (Zählprinzip); oben rechts hat jede Stufe wieder alle n; unten links ist oben links geteilt durch k!, weil jede Gruppe in k! Reihenfolgen vorkommt
+- Unten rechts kann man *nicht* einfach durch k! teilen, weil Auswahlen mit Wiederholungen weniger Reihenfolgen haben: „Vanille, Vanille, Schoko“ kommt nur in 3 Reihenfolgen vor, nicht in 6. Man zählt stattdessen Kugeln und Trennstriche: Die k Kugeln und die n − 1 Striche zwischen den Sorten bilden eine Reihe aus n + k − 1 Zeichen, und man wählt, welche k davon Kugeln sind. 3 Kugeln aus 5 Sorten: $\binom{7}{3} = 35$. Dieser Fall ist im TMS selten
+- Signalwörter: „Rangliste, Reihenfolge, verschiedene Ämter, Code“ → mit Reihenfolge; „Gruppe, Team, Stichprobe, gleichzeitig ziehen“ → ohne Reihenfolge. „Darf mehrfach, mit Zurücklegen, jede Ziffer“ → mit Wiederholung; „verschiedene Personen, ohne Zurücklegen“ → ohne
+- Kontrollfrage: Ergibt das Vertauschen zweier Gewählter ein anderes Ergebnis, das die Aufgabe getrennt zählen will? Dann mit Reihenfolge
+= Auswahlen kombinieren: Teams aus zwei Gruppen
+- Wird aus zwei getrennten Gruppen gewählt, wählt man in jeder Gruppe für sich und multipliziert (Zählprinzip). Aus 6 Ärztinnen und 5 Pflegekräften ein Team aus 2 Ärztinnen und 3 Pflegekräften: $\binom{6}{2} \cdot \binom{5}{3} = 15 \cdot 10 = 150$
+- Auf Räume oder Gruppen verteilen: 5 Patienten auf ein Zweibett- und ein Dreibettzimmer: Man wählt die 2 für das erste Zimmer, die übrigen 3 kommen ins zweite, also $\binom{5}{2} = 10$ Belegungen
+- „Mindestens eine“: entweder in getrennte Fälle zerlegen und addieren („genau 1“ + „genau 2“ + …) oder alle minus die verbotenen. 3 aus 6 Ärztinnen und 4 Pflegekräften mit mindestens einer Pflegekraft: $\binom{10}{3} - \binom{6}{3} = 120 - 20 = 100$
+- Der häufigste Fehler dabei: „erst eine Pflegekraft fest wählen (4), dann 2 beliebige aus den übrigen 9 (36)“ ergibt 144, weil Teams mit zwei oder drei Pflegekräften mehrfach gezählt werden
+= Von der Anzahl zur Wahrscheinlichkeit
+P Sind alle Auswahlen gleich wahrscheinlich, weil zufällig gelost wird, ist die Wahrscheinlichkeit eines Ereignisses die Zahl der günstigen durch die Zahl aller möglichen Auswahlen (Laplace-Regel, Lektion Wahrscheinlichkeit). Beim Ziehen ohne Zurücklegen ist es dann gleich, ob man mit oder ohne Reihenfolge zählt, solange Zähler und Nenner auf dieselbe Weise gezählt werden: Jede Gruppe aus k verschiedenen Personen kommt in genau k! Reihenfolgen vor, der Faktor kürzt sich.
+- Beispiel: Aus 4 Frauen und 3 Männern werden 2 Personen ausgelost. P(beide Frauen) = $\binom{4}{2} : \binom{7}{2}$ = 6/21 = 2/7. Gegenprobe mit Reihenfolge: 4/7 · 3/6 = 12/42 = 2/7
+- **Genau k Treffer in n Versuchen (Bernoulli-Kette):** Wird ein Versuch n-mal unabhängig wiederholt, jedes Mal mit der Trefferwahrscheinlichkeit p, dann hat jede bestimmte Folge mit k Treffern die Wahrscheinlichkeit $p^k \cdot (1-p)^{n-k}$. Solche Folgen gibt es so viele, wie man k Plätze für die Treffer aus n wählen kann, also $\binom{n}{k}$. Damit gilt $P(\text{genau } k) = \binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$
+- Genetik: Eltern Aa × Aa haben 4 Kinder; die Krankheit ist autosomal-rezessiv, krank ist also nur aa. P(genau 2 krank) = $\binom{4}{2} \cdot (\tfrac{1}{4})^2 \cdot (\tfrac{3}{4})^2$ = 6 · 9/256 = 54/256 ≈ 21 %
+- Voraussetzung: in jedem Versuch dieselbe Trefferwahrscheinlichkeit und unabhängige Versuche (Münzwürfe, Kinder, Ziehen mit Zurücklegen). Beim Ziehen ohne Zurücklegen aus einer kleinen Gruppe gilt die Formel nicht; dort zählt man günstige und mögliche Auswahlen wie oben
+= Zusammenhänge und was der TMS fragt
+- Genetik: „Wie wahrscheinlich ist genau eines von drei Kindern krank?“ ist eine Bernoulli-Kette; der Faktor $\binom{n}{k}$ zählt, *welche* Kinder es sind
+- Medizin: Stichproben für Studien, Teams aus Ärztinnen und Pflegekräften, Gruppen für Untersuchungen
+- Typische Aufgaben: Gruppen von k aus n, Teams aus zwei Gruppen, „mindestens eine“, lottoartige Wahrscheinlichkeiten, Rangliste gegen Gruppe
+T Binomialkoeffizient | $\binom{n}{k}$, die Zahl der Auswahlen von k aus n ohne Reihenfolge und ohne Wiederholung, = n! : (k! · (n − k)!)
+T Kombination | Auswahl ohne Reihenfolge; mit Reihenfolge spricht man von Variation
+T Urnenmodell | das Zählen als Ziehen von k Kugeln aus n gedacht: mit oder ohne Zurücklegen, mit oder ohne Reihenfolge
+T Bernoulli-Kette | n unabhängige Wiederholungen eines Versuchs mit zwei Ausgängen (Treffer mit p, Niete mit 1 − p)
+> **Beispiel 1 (leicht): Binomialkoeffizient von Hand.** Berechne $\binom{7}{3}$ und $\binom{12}{10}$.
++ 1. $\binom{7}{3} = \dfrac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1}$; die 6 im Zähler kürzt sich gegen 3 · 2, es bleibt 7 · 5 = 35.
++ 2. $\binom{12}{10} = \binom{12}{2}$ (Symmetrie: 10 auswählen heißt 2 weglassen).
++ 3. $\binom{12}{2} = 12 \cdot 11 : 2 = 66$.
++
++ **Beispiel 2 (mittel): Rangliste oder Gruppe?** Aus 7 Bewerberinnen werden 3 zum Gespräch eingeladen. (a) Wie viele Möglichkeiten gibt es? (b) Wie viele, wenn die drei auf die Plätze 1, 2 und 3 einer Nachrückliste kommen?
++ 1. (a) Gleichberechtigte Einladung, also ohne Reihenfolge: $\binom{7}{3} = 35$.
++ 2. (b) Die Plätze sind verschieden, also mit Reihenfolge: 7 · 6 · 5 = 210.
++ 3. Kontrolle: 210 = 35 · 3!, denn jede Dreiergruppe lässt sich auf 6 Arten auf die Plätze verteilen.
++
++ **Beispiel 3 (TMS-Niveau): Team mit Bedingung.** Eine Station hat 6 Ärztinnen und 4 Pflegekräfte. Für eine Notfallübung werden 3 Personen ausgewählt, darunter mindestens eine Pflegekraft. Wie viele Teams gibt es?
++ 1. Alle Teams aus 10 Personen: $\binom{10}{3} = 120$.
++ 2. Verboten sind Teams ganz ohne Pflegekraft, also nur aus Ärztinnen: $\binom{6}{3} = 20$.
++ 3. 120 − 20 = 100 Teams.
++ 4. Probe über getrennte Fälle: genau 1 Pflegekraft $4 \cdot \binom{6}{2} = 60$, genau 2: $\binom{4}{2} \cdot 6 = 36$, genau 3: $\binom{4}{3} = 4$; 60 + 36 + 4 = 100.
++
++ **Beispiel 4 (TMS-Niveau): Genau k von n.** Beide Eltern sind Überträger (Aa) einer rezessiven Krankheit und bekommen 3 Kinder. Wie wahrscheinlich ist genau ein Kind krank?
++ 1. Pro Kind gilt P(krank) = ¼ und P(gesund) = ¾; die Kinder sind unabhängig.
++ 2. Eine bestimmte Folge, etwa krank–gesund–gesund: ¼ · ¾ · ¾ = 9/64.
++ 3. Das kranke Kind kann das erste, zweite oder dritte sein: $\binom{3}{1} = 3$ Folgen.
++ 4. P = 3 · 9/64 = 27/64 ≈ 42 %.
+! Merke: Gruppe ohne Wiederholung statt Rangliste: geordnet zählen und durch k! teilen, das ist $\binom{n}{k}$. Erst die zwei Fragen stellen: Zählt die Reihenfolge? Darf sich etwas wiederholen? „Mindestens eine“: alle minus keine.
+? - Bei einer Gruppe mit Reihenfolge zählen (10 · 9 · 8 statt $\binom{10}{3}$) oder bei verschiedenen Ämtern ohne.
++ - „Mindestens eine Pflegekraft“ als „eine fest wählen, Rest beliebig“ zählen; Teams mit mehreren Pflegekräften werden dann mehrfach gezählt.
++ - Bei zwei Gruppen die Teilanzahlen addieren statt multiplizieren, oder den Binomialkoeffizienten der ganzen Gruppe nehmen.
++ - In der Bernoulli-Formel den Faktor $\binom{n}{k}$ vergessen: Er zählt, an welchen Stellen die Treffer liegen.
+U Wie viele Händedrücke gibt es, wenn sich 8 Personen gegenseitig je einmal die Hand geben? | Ein Händedruck ist ein Paar ohne Reihenfolge. | $\binom{8}{2} = 8 \cdot 7 : 2 = 28$.
+U Berechne $\binom{9}{3}$ ohne Taschenrechner. | Oben drei Faktoren ab 9, unten 3! = 6; vor dem Multiplizieren kürzen. | 9 · 8 · 7 : 6 = 3 · 4 · 7 = 84.
+U Aus 5 Biologie- und 4 Chemieaufgaben sollen 3 Biologie- und 2 Chemieaufgaben für einen Übungsbogen gewählt werden; die Reihenfolge auf dem Bogen zählt nicht. Wie viele Bögen sind möglich? | In jeder Gruppe für sich wählen, dann multiplizieren. | $\binom{5}{3} \cdot \binom{4}{2} = 10 \cdot 6 = 60$.
+U In einer Urne liegen 5 rote und 3 blaue Kugeln. Man zieht 2 Kugeln gleichzeitig. Wie wahrscheinlich sind beide rot? | Günstige Paare durch alle möglichen Paare. | $\binom{5}{2} : \binom{8}{2}$ = 10 : 28 = 5/14. Probe mit Reihenfolge: 5/8 · 4/7 = 20/56 = 5/14.
+U Eine Münze wird 4-mal geworfen. Wie wahrscheinlich ist genau zweimal Kopf? | Jede Folge hat die Wahrscheinlichkeit (½)⁴; wie viele Folgen haben genau zwei Köpfe? | $\binom{4}{2} \cdot (\tfrac{1}{2})^4$ = 6/16 = 3/8.
+U Ein Eisstand hat 4 Sorten. Wie viele Becher mit 2 Kugeln gibt es, wenn eine Sorte auch doppelt genommen werden darf und die Reihenfolge egal ist? | Ohne Reihenfolge, mit Wiederholung; oder in Fälle zerlegen: zwei verschiedene Sorten oder zweimal dieselbe. | $\binom{4}{2}$ + 4 = 6 + 4 = 10; mit der Formel $\binom{4+2-1}{2} = \binom{5}{2} = 10$.
+F Was ist $\binom{6}{2}$? | 15.
+F Warum ist $\binom{20}{18} = \binom{20}{2}$? | Wer 18 auswählt, legt zugleich die 2 nicht Ausgewählten fest; jede Auswahl der einen Art entspricht genau einer der anderen.
+F Wie viele Dreiergruppen lassen sich aus 6 Personen bilden? | $\binom{6}{3} = 20$.
+F Zählt bei „Wähle 4 Spielerinnen aus 10“ die Reihenfolge? | Nein, wenn alle vier gleichberechtigt sind: $\binom{10}{4} = 210$. Ja, wenn es vier verschiedene Positionen sind: 10 · 9 · 8 · 7 = 5040.
+F Wie groß ist die Wahrscheinlichkeit für genau k Treffer in n unabhängigen Versuchen mit der Trefferwahrscheinlichkeit p? | $\binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$.
+
+#M4
+Z Du kannst Wahrscheinlichkeiten mit der Laplace-Regel bestimmen und weißt, wann sie gilt.
+Z Du kannst „und“, „oder“ und „mindestens einmal“ mit Produktregel, Summenregel und Gegenereignis berechnen und begründen.
+Z Du kannst mehrstufige Versuche, auch ohne Zurücklegen, mit dem Baumdiagramm lösen und bedingte Wahrscheinlichkeiten bestimmen.
+E Eine Wahrscheinlichkeit ist eine Zahl zwischen 0 und 1, die angibt, wie oft ein Ereignis auf lange Sicht eintritt: P = 0,25 heißt, bei sehr vielen Wiederholungen in etwa einem Viertel der Fälle. In der Medizin begegnet sie dir in Erbgängen, Testergebnissen und Risiken. Die Regeln sind wenige, und jede folgt aus einer einfachen Vorstellung: Man zählt gleich wahrscheinliche Fälle, oder man nimmt Anteile von Anteilen. Diese Lektion setzt das Zählen aus den beiden Kombinatorik-Lektionen voraus.
+= Laplace: günstige durch mögliche Fälle
+P Bei einem fairen Würfel ist jede der sechs Augenzahlen gleich wahrscheinlich. Für „gerade Zahl“ sind drei der sechs Fälle günstig (2, 4, 6), also P = 3/6 = ½. Das ist die **Laplace-Regel**: P(E) = Zahl der günstigen Fälle : Zahl aller möglichen Fälle. Sie gilt aber nur, wenn alle Fälle gleich wahrscheinlich sind. Bei zwei Würfeln sind deshalb nicht die 11 Augensummen (2 bis 12) die Fälle, sondern die 36 geordneten Paare (erster Würfel, zweiter Würfel): Die Summe 7 entsteht aus 6 Paaren (1 + 6, 2 + 5, …, 6 + 1), die Summe 12 nur aus einem.
+P Ohne Lücken und ohne Doppelzählung zählt man mit einer Tabelle aller 36 Paare: Zeile = erster Würfel, Spalte = zweiter Würfel, im Feld die Augensumme. Jede Summe steht so oft da, wie es Paare für sie gibt, und gleiche Summen liegen auf einer schrägen Linie. Für „Summe 5 oder 6“ zählt man die Felder mit 5 und 6: 4 + 5 = 9 von 36, also 1/4.
++
++ | 1. ∖ 2. | 1 | 2 | 3 | 4 | 5 | 6 |
++ |---|---|---|---|---|---|---|
++ | **1** | 2 | 3 | 4 | 5 | 6 | 7 |
++ | **2** | 3 | 4 | 5 | 6 | 7 | 8 |
++ | **3** | 4 | 5 | 6 | 7 | 8 | 9 |
++ | **4** | 5 | 6 | 7 | 8 | 9 | 10 |
++ | **5** | 6 | 7 | 8 | 9 | 10 | 11 |
++ | **6** | 7 | 8 | 9 | 10 | 11 | 12 |
+- P liegt zwischen 0 (unmöglich) und 1 (sicher); alle Ausgänge zusammen haben P = 1. Bruch, Dezimalzahl und Prozent sind gleichwertig: ¼ = 0,25 = 25 %
+- Die Fälle so wählen, dass sie gleich wahrscheinlich sind: bei Münzen und Würfeln die geordneten Ergebnisse (Kopf–Zahl und Zahl–Kopf sind zwei Fälle), bei Personen jede Person oder jede mögliche Auswahl
+- Ist eine Wahrscheinlichkeit nicht aus der Symmetrie bekannt, nimmt man die relative Häufigkeit aus vielen Beobachtungen, etwa „8 % der Bevölkerung“
+= Gegenereignis und „mindestens einmal“
+- P(nicht E) = 1 − P(E), denn E und „nicht E“ zusammen sind sicher
+- „Mindestens einmal“ ist das Gegenteil von „keinmal“: P(mindestens einmal) = 1 − P(keinmal). Bei n unabhängigen Versuchen mit der Trefferwahrscheinlichkeit p: 1 − (1 − p)ⁿ
+- Warum Addieren falsch ist: Zwei Kinder von Aa × Aa haben je P = ¼, krank zu sein. ¼ + ¼ = ½ zählt den Fall „beide krank“ (1/16) doppelt; richtig ist 1 − (¾)² = 7/16. Mit mehr Versuchen stiege die Summe sogar über 1
+- Plausibilität: Ist n · p klein, liegt 1 − (1 − p)ⁿ knapp unter n · p; bei großem n · p wird n · p viel zu groß und kann sogar über 1 steigen
+= „Und“: multiplizieren
+P Wie wahrscheinlich ist bei zwei Münzwürfen zweimal Kopf? Beim ersten Wurf kommt in der Hälfte der Fälle Kopf, und von diesen Fällen zeigt der zweite Wurf wieder in der Hälfte Kopf: die Hälfte der Hälfte, also ¼. „Und“ heißt: ein Anteil von einem Anteil. Darum wird multipliziert.
+- **Unabhängig** heißt: Das Eintreten des einen Ereignisses ändert die Wahrscheinlichkeit des anderen nicht (zwei Würfe, zwei Kinder derselben Eltern, Ziehen *mit* Zurücklegen). Dann gilt P(A und B) = P(A) · P(B)
+- Ziehen *ohne* Zurücklegen ist abhängig: Nach dem ersten Zug liegt eine Kugel weniger in der Urne. Man multipliziert dann mit der Wahrscheinlichkeit des zweiten Zugs *unter der Bedingung* des ersten. Zwei Asse aus 32 Karten mit 4 Assen: 4/32 · 3/31 = 12/992 = 3/248
+- P(A und B) ist höchstens so groß wie die kleinere der beiden Einzelwahrscheinlichkeiten: „und“ macht ein Ereignis nie wahrscheinlicher
+= „Oder“: addieren, ohne doppelt zu zählen
+- Schließen sich A und B aus (sie können nicht zugleich eintreten), gilt P(A oder B) = P(A) + P(B): eine 1 oder eine 2 mit einem Würfel: ⅙ + ⅙ = ⅓
+- Sonst wird die Überschneidung doppelt gezählt und muss einmal abgezogen werden: P(A oder B) = P(A) + P(B) − P(A und B). Eine Karte aus 32 ist Herz (8 Karten) oder ein Ass (4 Karten): 8/32 + 4/32 − 1/32 = 11/32, denn das Herz-Ass steckt in beiden Gruppen
+- „Oder“ schließt in der Mathematik „beide“ ein. „Entweder … oder“ (genau eines) ist P(A) + P(B) − 2 · P(A und B)
+= Mehrstufige Versuche: das Baumdiagramm
+- Auf jeder Stufe verzweigt sich jeder bisherige Pfad in die möglichen Ausgänge dieser Stufe. An jedem Ast steht seine Wahrscheinlichkeit, und die Äste, die von einem Punkt ausgehen, ergeben zusammen 1
+- **Pfadregel:** entlang eines Pfades multiplizieren („und“). **Summenregel:** Gehören mehrere Pfade zum Ereignis, ihre Ergebnisse addieren („oder“; verschiedene Pfade schließen sich aus)
+- Ohne Zurücklegen hängen die Wahrscheinlichkeiten der zweiten Stufe vom ersten Ast ab; die Pfadregel bleibt dieselbe
+- Man muss den Baum nicht vollständig zeichnen: Es genügen die Pfade, die zum Ereignis gehören, oder die des Gegenereignisses
+B baumdiagramm.svg | Baumdiagramm für zwei Kinder heterozygoter Eltern: Entlang eines Pfades wird multipliziert, die vier Endwahrscheinlichkeiten ergeben zusammen 1.
+= Bedingte Wahrscheinlichkeit
+P P(B ∣ A), gelesen „B unter der Bedingung A“, ist die Wahrscheinlichkeit von B, wenn man schon weiß, dass A eingetreten ist. Man betrachtet nur noch die Fälle mit A als neues Ganzes: P(B ∣ A) = P(A und B) : P(A), sofern P(A) > 0. Beispiel: In einem Kurs mit 30 Personen sind 12 Frauen, 4 von ihnen tragen eine Brille. Ist eine zufällig gewählte Person eine Frau, trägt sie mit der Wahrscheinlichkeit 4/12 = ⅓ eine Brille, nicht 4/30.
+- Die Bedingung bestimmt den Nenner: P(Brille ∣ Frau) = 4 : (alle Frauen), aber P(Frau ∣ Brille) = 4 : (alle mit Brille). Beides zu verwechseln ist der häufigste Denkfehler bei Testergebnissen (Lektion Statistik und Testgüte)
+- Sicherer Rechenweg: Wahrscheinlichkeiten in eine gedachte Gruppe von 100 oder 1000 Personen übersetzen, die Teilgruppen auszählen, dann teilen
+- Genetik: Ein gesundes Kind von Aa × Aa ist mit P = 2/3 Überträger, nicht mit ½: Unter den gesunden Möglichkeiten AA, Aa und aA sind zwei heterozygot
+= Zusammenhänge und was der TMS fragt
+- Biologie: Erbgänge (Aa × Aa ergibt ¼ aa, Kinder sind unabhängig), Überträger unter gesunden Geschwistern (2/3), Hardy-Weinberg (p², 2pq, q²)
+- Medizin: Risiken, positive Testergebnisse (bedingte Wahrscheinlichkeiten), Komplikationen „bei mindestens einem von n Eingriffen“
+- Typische Aufgaben: „mindestens einmal“, zwei Züge ohne Zurücklegen, Augensummen zweier Würfel, „oder“ mit Überschneidung, Überträger unter gesunden Kindern
+T Laplace-Experiment | Zufallsversuch, bei dem alle Ergebnisse gleich wahrscheinlich sind
 T Gegenereignis | alle Fälle, in denen das Ereignis nicht eintritt
-T Fakultät n! | Produkt aller ganzen Zahlen von 1 bis n
-T Median | Wert, der die geordnete Reihe in zwei gleich große Hälften teilt
+T Unabhängige Ereignisse | das Eintreten des einen ändert die Wahrscheinlichkeit des anderen nicht
+T Unvereinbare Ereignisse | zwei Ereignisse, die nicht zugleich eintreten können
+T Bedingte Wahrscheinlichkeit P(B ∣ A) | Wahrscheinlichkeit von B unter den Fällen, in denen A eingetreten ist
+> **Beispiel 1 (leicht): Augensumme.** Zwei Würfel werden geworfen. Wie wahrscheinlich ist die Augensumme 9?
++ 1. Gleich wahrscheinliche Fälle: 6 · 6 = 36 geordnete Paare.
++ 2. Günstig: (3, 6), (4, 5), (5, 4), (6, 3), also 4 Paare.
++ 3. P = 4/36 = 1/9.
++
++ **Beispiel 2 (mittel): mindestens einmal.** Ein Medikament verursacht bei 10 % der Behandelten Kopfschmerzen. Drei Patienten nehmen es; ob Kopfschmerzen auftreten, ist bei den dreien voneinander unabhängig. Wie wahrscheinlich bekommt mindestens einer Kopfschmerzen?
++ 1. Gegenereignis: keiner bekommt Kopfschmerzen, jeder mit P = 0,9.
++ 2. P(keiner) = 0,9³ = 0,729.
++ 3. P(mindestens einer) = 1 − 0,729 = 0,271, also etwa 27 %.
++ 4. Plausibel: knapp unter 3 · 10 % = 30 %, weil die Summe Fälle mit zwei oder drei Betroffenen mehrfach zählen würde.
++
++ **Beispiel 3 (mittel): ohne Zurücklegen.** In einer Schachtel liegen 3 defekte und 7 einwandfreie Ampullen. Zwei werden ohne Zurücklegen entnommen. Wie wahrscheinlich ist genau eine defekt?
++ 1. Pfad defekt, dann gut: 3/10 · 7/9 = 21/90.
++ 2. Pfad gut, dann defekt: 7/10 · 3/9 = 21/90.
++ 3. Beide Pfade gehören zum Ereignis: 42/90 = 7/15.
++ 4. Probe durch Zählen: 3 · 7 günstige Paare unter $\binom{10}{2} = 45$ Paaren: 21/45 = 7/15.
++
++ **Beispiel 4 (TMS-Niveau): Überträger unter Gesunden.** Die Eltern sind beide Aa (rezessive Krankheit). Ihr erstes Kind ist gesund. Wie wahrscheinlich ist es Überträger? Und wie wahrscheinlich ist ein weiteres Kind dieser Eltern krank?
++ 1. Kreuzungsschema: AA, Aa, aA, aa, jeweils ¼.
++ 2. Bedingung „gesund“: Es bleiben AA, Aa, aA, zusammen ¾.
++ 3. P(Überträger ∣ gesund) = ½ : ¾ = 2/3.
++ 4. Das nächste Kind ist unabhängig vom ersten: P(krank) = ¼; das gesunde erste Kind ändert daran nichts.
+! Merke: Laplace nur bei gleich wahrscheinlichen Fällen. „Und“ multiplizieren (ohne Zurücklegen mit den geänderten Werten), „oder“ addieren und die Überschneidung abziehen, „mindestens einmal“ = 1 − „keinmal“. Die Bedingung bestimmt den Nenner.
+? - Augensummen oder ungeordnete Ergebnisse als gleich wahrscheinliche Fälle zählen; die 7 ist sechsmal so wahrscheinlich wie die 12.
++ - Wahrscheinlichkeiten für „mindestens einmal“ einfach addieren; die Summe zählt Überschneidungen mehrfach und kann über 1 steigen.
++ - Beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit den alten Zahlen rechnen.
++ - P(A ∣ B) und P(B ∣ A) verwechseln: Der Nenner ist immer die Gruppe, über die man schon Bescheid weiß.
+U Wie wahrscheinlich ist bei drei Münzwürfen dreimal Zahl? Wie wahrscheinlich ist mindestens einmal Kopf? | Pfadregel; für die zweite Frage das Gegenereignis. | (½)³ = ⅛; „mindestens einmal Kopf“ ist das Gegenteil von „dreimal Zahl“: 1 − ⅛ = ⅞.
+U Aus einem Spiel mit 32 Karten (8 Herz, 4 Damen) wird eine Karte gezogen. Wie wahrscheinlich ist sie ein Herz oder eine Dame? | Die Herz-Dame gehört zu beiden Gruppen. | 8/32 + 4/32 − 1/32 = 11/32.
+U In einer Gruppe sind 60 % Frauen. 20 % der Frauen und 10 % der Männer rauchen. Wie groß ist der Raucheranteil insgesamt? | Baum: erst das Geschlecht, dann Rauchen; die beiden Raucherpfade addieren. | 0,6 · 0,2 + 0,4 · 0,1 = 0,12 + 0,04 = 0,16 = 16 %.
+U Wie wahrscheinlich ist in der Gruppe der vorigen Übung ein zufällig gewählter Raucher eine Frau? | Bedingung „raucht“: Der Nenner sind alle Raucher. | 0,12 : 0,16 = 3/4 = 75 %.
+U Aus einer Urne mit 4 weißen und 2 schwarzen Kugeln werden zwei ohne Zurücklegen gezogen. Wie wahrscheinlich sind beide schwarz? | Nach dem ersten schwarzen Zug liegt nur noch eine schwarze unter 5 Kugeln. | 2/6 · 1/5 = 2/30 = 1/15.
+F Wie wahrscheinlich ist mit zwei Würfeln die Augensumme 7? | 6/36 = 1/6.
+F Wie wahrscheinlich ist bei vier Würfen eines Würfels mindestens eine Sechs? | 1 − (5/6)⁴ = 1 − 625/1296 = 671/1296, etwa 52 %.
+F Wann darf man Wahrscheinlichkeiten einfach addieren? | Wenn sich die Ereignisse gegenseitig ausschließen.
+F Ein Kind von Aa × Aa ist gesund. Wie wahrscheinlich ist es Überträger? | 2/3.
+F Was unterscheidet P(krank ∣ positiv) von P(positiv ∣ krank)? | Der Nenner: einmal alle Positiven, einmal alle Kranken. Das Zweite ist die Sensitivität.
+
+#M4S
+Z Du kannst Mittelwert, gewichteten Mittelwert, Median und Modus bestimmen und begründen, welches Maß bei Ausreißern besser passt.
+Z Du kannst Spannweite, Quartile und Standardabweichung deuten und die 68-95-Regel der Normalverteilung anwenden.
+Z Du kannst aus einer Vierfeldertafel Sensitivität, Spezifität und Vorhersagewerte berechnen und Korrelation von Ursache unterscheiden.
+E Statistik fasst viele Messwerte in wenigen Zahlen zusammen: Wo liegt die Mitte, und wie stark streuen die Werte? Außerdem bewertet sie Tests: Wie oft erkennt ein Test eine Krankheit, wie oft schlägt er falsch an? Im TMS kommen diese Größen in Mathematik, in Diagrammen und in den quantitativen Problemen vor, meist mit kleinen, gut rechenbaren Zahlen.
+= Lagemaße: Wo liegt die Mitte?
+P Der **Mittelwert** (das arithmetische Mittel) verteilt die Summe gleichmäßig: Summe aller Werte durch ihre Anzahl. Man kann ihn sich als Schwerpunkt vorstellen, an dem sich die Abweichungen nach oben und nach unten genau ausgleichen. Darum zieht ein einzelner extremer Wert, ein Ausreißer, den Mittelwert stark zu sich. Der **Median** ist dagegen der mittlere Wert der *sortierten* Reihe: Er teilt die Reihe in zwei gleich große Hälften: Mindestens die Hälfte der Werte ist kleiner oder gleich dem Median, mindestens die Hälfte größer oder gleich. Wie weit der größte Wert entfernt ist, spielt für ihn keine Rolle.
+- Mittelwert = Summe : Anzahl, und umgekehrt Summe = Mittelwert · Anzahl. Damit löst man „Wie groß war der fehlende Wert?“: fehlender Wert = neue Summe − alte Summe
+- Median: zuerst sortieren! Bei ungerader Anzahl n ist es der Wert auf Platz (n + 1) : 2, bei gerader Anzahl der Mittelwert der beiden mittleren Werte
+- Modus: der häufigste Wert; es kann mehrere geben
+- Gewichteter Mittelwert aus einer Häufigkeitstabelle: Summe von (Wert · Häufigkeit) durch die Gesamtzahl. Zwei Gruppen mit 10 Personen (Mittel 70 kg) und 30 Personen (Mittel 80 kg): (10 · 70 + 30 · 80) : 40 = 77,5 kg, nicht 75 kg
+- Welches Maß wann? Bei schiefen Verteilungen oder Ausreißern (Einkommen, Liegedauern) beschreibt der Median den typischen Fall besser. Liegt der Mittelwert deutlich über dem Median, deutet das auf hohe Ausreißer oder eine nach oben lang auslaufende (rechtsschiefe) Verteilung hin
+= Streumaße: Wie stark weichen die Werte ab?
+- Spannweite = größter − kleinster Wert; einfach, aber von einem einzigen Ausreißer bestimmt
+- Quartile teilen die sortierte Reihe in Viertel: Q1, der Median und Q3 liegen bei etwa 25 %, 50 % und 75 % der sortierten Werte (bei wenigen Werten rechnen Bücher sie leicht verschieden). Der Quartilsabstand Q3 − Q1 umfasst die mittleren 50 %. Ein Boxplot zeigt genau diese Box, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen an einer Ausreißergrenze, und Ausreißer erscheinen als einzelne Punkte
+- Die Standardabweichung (σ oder s) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind; genauer ist sie die Wurzel aus dem Mittel der quadrierten Abweichungen (für eine Stichprobe teilt man meist durch n − 1 statt durch n; für das Deuten macht das keinen Unterschied). Sind alle Werte gleich, ist sie 0; je breiter die Verteilung, desto größer
+- Kleines Rechenbeispiel: Werte 2, 4, 6; Mittelwert 4; Abweichungen −2, 0, 2; Quadrate 4, 0, 4; deren Mittel 8/3; σ = √(8/3) ≈ 1,6. Im TMS muss man σ selten berechnen, aber deuten können
+- Addiert man zu allen Werten denselben Betrag, verschiebt sich der Mittelwert, die Streuung bleibt gleich. Multipliziert man alle Werte mit einem positiven Faktor a, werden Mittelwert und Standardabweichung mit a multipliziert
+= Normalverteilung: die 68-95-Regel
+- Manche biologische Messgrößen, etwa die Körpergröße in einer einheitlichen Gruppe, verteilen sich näherungsweise glockenförmig und symmetrisch um den Mittelwert μ (Normalverteilung); Mittelwert, Median und Modus fallen dann zusammen. Viele Laborwerte sind dagegen schief verteilt
+- Für normalverteilte Werte gilt: Etwa 68 % der Werte liegen in μ ± 1σ, etwa 95 % in μ ± 2σ, etwa 99,7 % in μ ± 3σ
+- Wegen der Symmetrie liegt der Rest je zur Hälfte auf beiden Seiten: über μ + 2σ etwa 2,5 %, über μ + 1σ etwa 16 %, denn (100 % − 68 %) : 2 = 16 %
+- Referenzbereiche von Laborwerten umfassen oft die mittleren 95 % der Gesunden. Darum liegen etwa 5 % der Gesunden definitionsgemäß außerhalb des Referenzbereichs
+= Testgüte: die Vierfeldertafel
+P Ein diagnostischer Test teilt Menschen in positiv und negativ. Ob er recht hat, sieht man erst, wenn man den wahren Zustand kennt. Ordnet man beides in einer Tabelle an, entstehen vier Felder:
++
++ |                  | krank                   | gesund                  |
++ |------------------|-------------------------|-------------------------|
++ | **Test positiv** | richtig positiv (RP)    | falsch positiv (FP)     |
++ | **Test negativ** | falsch negativ (FN)     | richtig negativ (RN)    |
++
++ Jede Kenngröße ist ein Anteil, und der Trick ist immer der richtige Nenner: eine Spalte (alle Kranken oder alle Gesunden) oder eine Zeile (alle Positiven oder alle Negativen).
+- Sensitivität = RP : (RP + FN), der Anteil der Kranken, die der Test erkennt (Spalte „krank“). Ein sehr sensitiver Test übersieht wenige Kranke, ein negatives Ergebnis spricht dann deutlich gegen die Krankheit; wie sicher es sie ausschließt, hängt aber auch von der Spezifität und der Häufigkeit der Krankheit ab
+- Spezifität = RN : (RN + FP), der Anteil der Gesunden, die der Test als gesund erkennt (Spalte „gesund“)
+- Positiver Vorhersagewert = RP : (RP + FP): Wie viele Positive sind wirklich krank? (Zeile „positiv“). Negativer Vorhersagewert = RN : (RN + FN)
+- Die Vorhersagewerte hängen davon ab, wie häufig die Krankheit in der getesteten Gruppe ist (Prävalenz); Sensitivität und Spezifität nicht. Bei einer seltenen Krankheit sind selbst bei einem guten Test viele oder sogar die meisten Positiven gesund, weil schon ein kleiner Anteil der vielen Gesunden viele Falschpositive ergibt
+- Rechenweg: die vier Felder für eine gedachte Gruppe (1000 oder 10 000 Personen) füllen, dann teilen (Beispiel 4)
+= Korrelation und Ursache
+- Zwei Größen korrelieren positiv, wenn große Werte der einen tendenziell mit großen Werten der anderen einhergehen, und negativ, wenn mit kleinen. Das beweist keine Ursache: Eine dritte Größe kann beide beeinflussen (Störgröße), oder die Wirkung läuft umgekehrt
+- Beispiel: An Tagen mit mehr Eisverkauf gibt es mehr Sonnenbrände; die gemeinsame Ursache ist das sonnige Wetter
+= Zusammenhänge und was der TMS fragt
+- Diagramme und Tabellen: Mittelwert und Median aus einer Grafik, Streuung vergleichen, Aussagen über „die meisten“ oder „die Hälfte“ prüfen
+- Medizin: Referenzbereiche, Studien mit Gruppenmittelwerten, Screening und die Frage, wie viele Positive wirklich krank sind (auch in der Lektion Mischen, Verdünnen, Anteile)
+- Typische Aufgaben: Mittelwert gegen Median bei einem Ausreißer, fehlender Wert bei bekanntem Mittelwert, gewichtetes Mittel zweier Gruppen, Anteil außerhalb von ± 2σ, Sensitivität und positiver Vorhersagewert aus Zahlen
+T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
+T Median | mittlerer Wert der sortierten Reihe; teilt sie in zwei gleich große Hälften
+T Modus | häufigster Wert
+T Quartilsabstand | Q3 − Q1, der Bereich der mittleren 50 % der Werte
+T Standardabweichung | typischer Abstand der Werte vom Mittelwert
 T Sensitivität | Anteil der Kranken, die der Test als krank erkennt
 T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt
-T Unabhängige Ereignisse | das Eintreten des einen ändert die Wahrscheinlichkeit des anderen nicht
-> **Beispiel 1: Zwei Kinder, ein Baumdiagramm.** Beide Eltern sind Aa für eine rezessive Krankheit. Wie wahrscheinlich sind beide Kinder gesund, und wie wahrscheinlich ist mindestens eines krank?
-+ 1. Pro Kind: P(aa, krank) = ¼, P(gesund) = ¾. Die Kinder sind unabhängig.
-+ 2. Beide gesund (ein Pfad): ¾ · ¾ = 9/16.
-+ 3. Mindestens eines krank über das Gegenereignis: 1 − 9/16 = 7/16.
-+ 4. Probe über die Pfade: ¼ · ¾ + ¾ · ¼ + ¼ · ¼ = 3/16 + 3/16 + 1/16 = 7/16.
+T Positiver Vorhersagewert | Anteil der wirklich Kranken unter allen Testpositiven
+T Prävalenz | Anteil der Kranken in der untersuchten Gruppe
+> **Beispiel 1 (leicht): Median bei gerader Anzahl.** Sechs Ruhepulswerte: 72, 58, 64, 90, 60, 66. Bestimme Median und Mittelwert.
++ 1. Sortieren: 58, 60, 64, 66, 72, 90.
++ 2. Gerade Anzahl: Median = (64 + 66) : 2 = 65.
++ 3. Mittelwert: Summe 410, 410 : 6 ≈ 68,3. Er liegt über dem Median, weil der hohe Wert 90 ihn nach oben zieht.
 +
-+ **Beispiel 2: Zählt die Reihenfolge?** Aus 8 Studierenden werden 2 für ein Praktikum ausgelost. Wie viele Möglichkeiten gibt es? Und wenn einer Leiter, der andere Vertreter wird?
-+ 1. Ohne Reihenfolge (zwei gleiche Plätze): (8 · 7) : (2 · 1) = 28.
-+ 2. Mit Reihenfolge (zwei verschiedene Ämter): 8 · 7 = 56.
-+ 3. Kontrolle: Jedes Paar kommt mit Ämtern zweimal vor (A leitet oder B leitet), 28 · 2 = 56.
++ **Beispiel 2 (mittel): der fehlende Wert.** Vier Messungen haben den Mittelwert 12. Nach einer fünften Messung ist der Mittelwert 13. Wie groß war die fünfte Messung?
++ 1. Summe vorher: 4 · 12 = 48.
++ 2. Summe nachher: 5 · 13 = 65.
++ 3. Fünfte Messung: 65 − 48 = 17.
 +
-+ **Beispiel 3: Mittelwert und Median.** Fünf Patienten liegen 2, 3, 4, 4 und 17 Tage im Krankenhaus.
-+ 1. Mittelwert: (2 + 3 + 4 + 4 + 17) : 5 = 30 : 5 = 6 Tage.
-+ 2. Median: Die Reihe ist schon geordnet, der mittlere (3.) Wert ist 4 Tage. Modus: 4 Tage.
-+ 3. Der Ausreißer 17 hebt den Mittelwert über vier der fünf Werte; den Median lässt er unberührt.
++ **Beispiel 3 (mittel): Normalverteilung.** Der Nüchternblutzucker Gesunder sei normalverteilt mit μ = 90 mg/dl und σ = 8 mg/dl. Welcher Anteil liegt über 106 mg/dl, welcher zwischen 82 und 98 mg/dl?
++ 1. 106 = 90 + 2 · 8, also μ + 2σ. Innerhalb von ± 2σ liegen 95 %, außerhalb 5 %, je zur Hälfte oben und unten: über 106 mg/dl etwa 2,5 %.
++ 2. 82 bis 98 mg/dl ist μ ± 1σ: etwa 68 %.
 +
-+ **Beispiel 4: Sensitivität und Spezifität aus Zahlen.** Ein Test wird an 200 Kranken und 800 Gesunden geprüft. 180 Kranke sind positiv, 760 Gesunde negativ.
-+ 1. Sensitivität = erkannte Kranke : alle Kranken = 180 : 200 = 90 %.
-+ 2. Spezifität = als gesund erkannte Gesunde : alle Gesunden = 760 : 800 = 95 %.
-+ 3. Falsch positiv sind 800 − 760 = 40 Gesunde; unter allen 220 Positiven sind also 180 wirklich krank.
-! Merke: Ausreißer ziehen den Mittelwert, kaum den Median. „Und“ multiplizieren (bei unabhängigen Ereignissen), „oder“ addieren (bei sich ausschließenden), „mindestens einmal“ über das Gegenereignis.
-? - „Mindestens eine“ immer über das Gegenereignis rechnen; einfaches Addieren (⅙ + ⅙) zählt den Fall „beide“ doppelt.
-+ - Mit Reihenfolge rechnen, obwohl eine Gruppe gleichberechtigter Personen gesucht ist, oder umgekehrt.
-+ - Sensitivität und Spezifität vertauschen: Die Sensitivität bezieht sich nur auf die Kranken, die Spezifität nur auf die Gesunden.
-F Wie wahrscheinlich ist es, mit zwei Würfeln zweimal eine Sechs zu werfen? | 1/6 · 1/6 = 1/36.
-F Wie groß ist der Median von 3, 9, 4, 20, 5? | 5.
-F Wie wahrscheinlich ist bei zwei Münzwürfen mindestens einmal Kopf? | 1 − 1/4 = 3/4.
-F Wie viele Reihenfolgen gibt es für 4 Personen in einer Schlange? | 4! = 24.
++ **Beispiel 4 (TMS-Niveau): Wie viele Positive sind krank?** Eine Krankheit hat eine Prävalenz von 1 %. Ein Test hat 90 % Sensitivität und 95 % Spezifität. Wie wahrscheinlich ist eine positiv getestete Person wirklich krank?
++ 1. Gedachte Gruppe: 10 000 Personen, davon 100 krank und 9900 gesund.
++ 2. Richtig positiv: 90 % von 100 = 90. Falsch positiv: 5 % von 9900 = 495.
++ 3. Alle Positiven: 90 + 495 = 585. Positiver Vorhersagewert = 90 : 585 ≈ 0,15, also etwa 15 %.
++ 4. Deutung: Obwohl der Test gut ist, sind die meisten Positiven gesund, weil es 99-mal so viele Gesunde wie Kranke gibt.
+! Merke: Mittelwert = Summe : Anzahl (zieht zu Ausreißern), Median = Mitte der sortierten Reihe (robust). Bei einer Normalverteilung liegen in μ ± 1σ etwa 68 %, in μ ± 2σ etwa 95 %. Sensitivität und Spezifität teilen durch die Kranken bzw. Gesunden, die Vorhersagewerte durch die Positiven bzw. Negativen.
+? - Den Median aus der unsortierten Reihe ablesen.
++ - Bei Gruppen unterschiedlicher Größe die Mittelwerte einfach mitteln, statt sie zu gewichten.
++ - Die etwa 5 % außerhalb von ± 2σ ganz einer Seite zuschlagen; oberhalb liegen nur etwa 2,5 %.
++ - Sensitivität mit dem positiven Vorhersagewert verwechseln: Die Sensitivität sagt, wie viele Kranke positiv sind, nicht wie viele Positive krank sind.
+U Bestimme Median und Modus von 4, 7, 2, 7, 9, 3, 7. | Erst sortieren; bei sieben Werten steht der Median auf Platz 4. | Sortiert 2, 3, 4, 7, 7, 7, 9: Median 7, Modus 7.
+U Eine Klasse mit 20 Kindern hat im Mittel 1,5 Geschwister pro Kind, eine mit 30 Kindern im Mittel 2. Wie viele Geschwister haben die 50 Kinder im Mittel? | Gewichten: erst die beiden Summen bilden. | (20 · 1,5 + 30 · 2) : 50 = (30 + 60) : 50 = 1,8.
+U Ein Wert ist normalverteilt mit μ = 50 und σ = 5. Etwa welcher Anteil liegt unter 45? | 45 ist μ − 1σ; innerhalb von ± 1σ liegen etwa 68 %. | Außerhalb liegen 32 %, die Hälfte davon unten: etwa 16 %.
+U Ein Test wird an 50 Kranken und 450 Gesunden geprüft: 45 Kranke und 45 Gesunde sind positiv. Bestimme Sensitivität, Spezifität und positiven Vorhersagewert. | Die Vierfeldertafel füllen; für jede Größe den richtigen Nenner wählen. | Sensitivität 45 : 50 = 90 %; Spezifität (450 − 45) : 450 = 405 : 450 = 90 %; positiver Vorhersagewert 45 : (45 + 45) = 50 %.
+F Was ist der Median von 3, 9, 4, 20, 5? | Sortiert 3, 4, 5, 9, 20: Der Median ist 5.
+F Fünf Werte haben den Mittelwert 8. Wie groß ist ihre Summe? | 40.
 F Ein Laborwert ist normalverteilt mit Mittelwert 100 und Standardabweichung 10. In welchem Bereich liegen etwa 95 % der Werte? | Zwischen 80 und 120 (± 2 Standardabweichungen).
+F Was bedeutet eine Spezifität von 98 %? | 98 % der Gesunden werden richtig als negativ erkannt, 2 % der Gesunden sind falsch positiv.
+F Warum sinkt der positive Vorhersagewert, wenn eine Krankheit seltener wird? | Es gibt dann mehr Gesunde und damit mehr Falschpositive im Verhältnis zu den wenigen richtig Positiven.

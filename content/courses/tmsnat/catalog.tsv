@@ -1,7 +1,10 @@
 M1	Mathematik	Mathematik	Potenzrechnung, Logarithmus
 M2	Mathematik	Mathematik	Prozentrechnung, Dreisatz
 M3	Mathematik	Mathematik	Flächen- und Volumenberechnungen
-M4	Mathematik	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik
+M4K	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Kombinatorik: Zählen und Anordnen
+M4A	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Kombinatorik: Auswählen (k aus n)
+M4	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Wahrscheinlichkeit
+M4S	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Statistik und Testgüte
 PE1	Physik	Größen und Einheiten	SI-Einheiten (Basis und abgeleitet)
 PE2	Physik	Größen und Einheiten	Winkelmaße (Grad und Radiant)
 PE3	Physik	Größen und Einheiten	SI-Präfixe

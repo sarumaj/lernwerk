@@ -37,7 +37,7 @@ Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then op
 
 | Part                                                 | Lessons | Questions            |
 |------------------------------------------------------|---------|----------------------|
-| Biologie, Chemie, Physik, Mathematik                 | 103     | 342                  |
+| Biologie, Chemie, Physik, Mathematik                 | 106     | 352                  |
 | Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 95                   |
 | Quantitative und formale Probleme                    | 6       | 85                   |
 | Textverständnis                                      | 3       | 80 (16 texts)        |
@@ -47,10 +47,10 @@ Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then op
 | Hintergrundwissen                                    | 5       | none                 |
 | Strategie und Testtag                                | 4       | none                 |
 
-- 138 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
+- 141 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
   self-test; 90 figures (7 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also
   a PDF study sheet (Lernzettel).
-- 774 questions, each with a worked solution and a note on every wrong option. 402 carry an
+- 784 questions, each with a worked solution and a note on every wrong option. 412 carry an
   arithmetic check that the build evaluates.
 - All 7 task groups can be simulated with their real size and time, and the whole test day runs in
   the order of the test (156 questions, 298 minutes, 1 break).
