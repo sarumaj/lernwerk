@@ -75,7 +75,9 @@ let bypass = false              // the next popstate needs no confirmation (an e
 const guards = []               // { message }: the views that ask before they are left
 const listeners = new Set()
 
-const newId = () => Math.random().toString(36).slice(2, 10)
+// Not from Math.random, which tests pin: the time of this page plus a counter.
+let made = 0
+const newId = () => `${Date.now().toString(36)}.${++made}`
 const entry = () => (window.history.state?.lw ? window.history.state : null)
 
 /** The route on screen: { route, data, id, how } (how: load, push, replace, quiet, pop). */
@@ -191,6 +193,9 @@ export function keepData(data) {
   if (s) write('replaceState', { ...s, data })
   if (now) now = { ...now, data }
 }
+
+/** Marks the run on screen as finished: its entry no longer starts it again (a reload, Back to it). */
+export const markDone = () => keepData({ ...entry()?.data, done: true })
 
 /**
  * Makes leaving the view ask first (Back, Forward, a hash typed in, the header's course list):

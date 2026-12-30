@@ -12,7 +12,7 @@ import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
 import { drawExam } from './exam.js'
 import { MusicControl, MusicCredits, useMusic } from './Music.jsx'
-import { current, exit, format, keepData, mayLeave, navigate, startHistory } from './router.js'
+import { current, exit, format, keepData, markDone, mayLeave, navigate, startHistory } from './router.js'
 import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
@@ -215,6 +215,7 @@ function resolve(now, state, admin, profile) {
   const view = now.route.view, data = now.data?.who === profile ? now.data : null
   if (!canShow(view, admin)) return null
   if (['session', 'recall', 'blitz'].includes(view.name)) {
+    if (data?.done) return null
     const qs = data?.qs ? unpackQs(data.qs) : drawRun(view, state)
     return qs.length ? { ...view, qs, fresh: !data?.qs, title: view.name === 'session' ? sessionTitle(view) : '' } : null
   }
@@ -504,7 +505,7 @@ function Session({ state, setState, qs, title, go }) {
   })
 
   if (!q) {
-    if (!celebrated.current) { celebrated.current = true; setTimeout(() => say('finished', 'party'), 200) }
+    if (!celebrated.current) { celebrated.current = true; markDone(); setTimeout(() => say('finished', 'party'), 200) }
     const firstTries = log.filter((entry, n) => log.findIndex((x) => x.q.id === entry.q.id) === n)
     const traps = firstTries.filter((entry) => !entry.ok && entry.conf === 'sure')
     return (

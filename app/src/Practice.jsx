@@ -6,6 +6,7 @@ import { K, subjectStyle } from './course.js'
 import { LETTERS, Rich } from './Question.jsx'
 import { t } from './i18n.js'
 import { useLeaveGuard } from './navigation.js'
+import { markDone } from './router.js'
 
 /** Free recall: the question without options; answer first, then compare and rate yourself. */
 export function Recall({ qs, setState, go }) {
@@ -13,7 +14,7 @@ export function Recall({ qs, setState, go }) {
   const [i, setI] = useState(0), [revealed, setRevealed] = useState(false), [text, setText] = useState(''), [tally, setTally] = useState([0, 0, 0])
   const q = qs[i]
   // Typing an answer counts as busy; the subject on screen picks Mito's tips; the end gets a line.
-  useEffect(() => { setBusy(!!q && !revealed); setSubject(q ? CAT[q.cat].subject : null); if (!q) say('roundOver', 'party') }, [q, revealed])
+  useEffect(() => { setBusy(!!q && !revealed); setSubject(q ? CAT[q.cat].subject : null); if (!q) { say('roundOver', 'party'); markDone() } }, [q, revealed])
   useEffect(() => () => { setBusy(false); setSubject(null) }, [])
   useLeaveGuard(q && (i > 0 || revealed || text) ? t('run.leave') : null)
   if (!q) return (
@@ -65,7 +66,7 @@ export function Blitz({ qs, setState, go }) {
   }), [qs])
   const [i, setI] = useState(0), [result, setResult] = useState(null), [correct, setCorrect] = useState(0), [run, setRun] = useState(0)
   const item = items[i], misses = useRef(0)
-  useEffect(() => { setBusy(!!item && result === null); setSubject(item ? CAT[item.q.cat].subject : null); if (!item) say('roundOver', 'party') }, [item, result])
+  useEffect(() => { setBusy(!!item && result === null); setSubject(item ? CAT[item.q.cat].subject : null); if (!item) { say('roundOver', 'party'); markDone() } }, [item, result])
   useEffect(() => () => { setBusy(false); setSubject(null) }, [])
   useLeaveGuard(item && (i > 0 || result !== null) ? t('run.leave') : null)
   if (!item) return (
