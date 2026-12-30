@@ -151,7 +151,8 @@ DT4R	Diagramme und Tabellen	Auswerten	Risiken, Inzidenz und Testgüte aus Daten
 DT5	Diagramme und Tabellen	Auswerten	Aussagen prüfen: was die Daten zeigen
 MN1	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Aufbau der Aufgaben, Aussagen prüfen
 MN2	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Ursache, Wirkung und Regelkreise
-MN3	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Wenn-dann-Schlüsse und Ausfälle
+MN3	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Wenn-dann-Schlüsse und Mengenwörter
+MN3B	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Leitungsbahnen, Kreuzungen, Versorgungsgebiete
 MN4	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Typische Fallen
 TV1	Textverständnis	Lesetechnik	Text erschließen und markieren
 TV2	Textverständnis	Lesetechnik	Fragen am Text belegen
@@ -168,3 +169,8 @@ HG2	Hintergrundwissen	Körperfunktionen	Herz und Kreislauf
 HG3	Hintergrundwissen	Körperfunktionen	Niere
 HG4	Hintergrundwissen	Körperfunktionen	Muskel
 HG5	Hintergrundwissen	Körperfunktionen	Synapse
+HG6	Hintergrundwissen	Körperfunktionen	Nervensystem: Aufbau und Reflexe
+HG7	Hintergrundwissen	Körperfunktionen	Atmung und Lunge
+HG8	Hintergrundwissen	Körperfunktionen	Verdauung und Leber
+HG9	Hintergrundwissen	Körperfunktionen	Blut, Gerinnung und Lymphe
+HG10	Hintergrundwissen	Körperfunktionen	Knochen und Haut
