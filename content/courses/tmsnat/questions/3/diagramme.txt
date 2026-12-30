@@ -1538,8 +1538,8 @@ L Links ablesen: 6 Uhr 12 °C, 14 Uhr 24 °C. Diese Temperaturen rechts auf der 
 K 10.8-8.4 ~ 2.4
 a 0,5 mg/l entsteht, wenn man den Ausgangswert richtig bei 12 °C abliest (10,8 mg/l), für 14 Uhr aber die Uhrzeit 14 direkt als 14 °C auf der x-Achse der rechten Teilabbildung sucht (10,3 mg/l) statt 24 °C; dort stehen °C, keine Uhrzeiten.
 c 12 ist der Anstieg der Wassertemperatur in °C (24 − 12), keine Sauerstoffkonzentration; die Kette führt erst über die rechte Teilabbildung zur Antwort.
-d 2,9 mg/l rechnet vom ersten Wert der rechten Teilabbildung (11,3 mg/l bei 10 °C) aus statt von der Temperatur um 6 Uhr (12 °C).
-e 1,7 mg/l verwendet die Temperatur um 18 Uhr (20 °C, 9,1 mg/l) statt der um 14 Uhr (24 °C).
+d Auf 2,9 mg/l kommt man, wenn man vom ersten Wert der rechten Teilabbildung (11,3 mg/l bei 10 °C) ausgeht statt von der Temperatur um 6 Uhr (12 °C).
+e 1,7 mg/l erhält man, wenn man die Temperatur um 18 Uhr (20 °C, 9,1 mg/l) verwendet statt der um 14 Uhr (24 °C).
 
 #DT1B
 I DT1B-dc96bc
@@ -1568,12 +1568,12 @@ B 24 mmHg
 C 6 mmHg
 D 0,375 mmHg
 E 5 mmHg
-L Der Standardfehler ist $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Für Gruppe B: 24 : √64 = 24 : 8 = 3 mmHg. Der Balken reicht also von 123 bis 129 mmHg.
+L Der Standardfehler ist $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Für Gruppe B: $24 : \sqrt{64} = 24 : 8 = 3$ mmHg. Der Balken reicht also von 123 bis 129 mmHg.
 K 24/64**0.5 ~ 3
 b 24 mmHg ist die Standardabweichung; sie beschreibt die Streuung der Personen, nicht die Genauigkeit des Mittelwerts.
-c 6 mmHg teilt die Standardabweichung von B durch √16, die Wurzel aus der Gruppengröße von A.
-d 0,375 mmHg teilt durch n = 64 statt durch √64 = 8.
-e 5 mmHg ist der Standardfehler von Gruppe A (20 : √16 = 20 : 4).
+c 6 mmHg erhält man, wenn man die Standardabweichung von B durch $\sqrt{16}$ teilt, die Wurzel aus der Gruppengröße von A.
+d 0,375 mmHg erhält man, wenn man durch n = 64 teilt statt durch $\sqrt{64} = 8$.
+e 5 mmHg ist der Standardfehler von Gruppe A ($20 : \sqrt{16} = 20 : 4$).
 
 #DT1B
 I DT1B-d8c9cd
@@ -1589,12 +1589,12 @@ B nur III
 C* nur II und III
 D I, II und III
 E keine der drei
-L I ist nicht ableitbar: Die Überlappung der SD-Balken allein erlaubt keine Entscheidung; ob der Unterschied von 8 min statistisch signifikant ist, müsste ein statistischer Test gesondert prüfen. II ist ableitbar: 10 : √25 = 10 : 5 = 2 min. III ist ableitbar: Bei Normalverteilung erwartet man rund 68 % der Werte in Mittelwert ± 1 Standardabweichung, also 60 ± 10 min. Ableitbar sind II und III.
+L I ist nicht ableitbar: Die Überlappung der SD-Balken allein erlaubt keine Entscheidung; ob der Unterschied von 8 min statistisch signifikant ist, müsste ein statistischer Test gesondert prüfen. II ist ableitbar: $10 : \sqrt{25} = 10 : 5 = 2$ min. III ist ableitbar: Bei Normalverteilung erwartet man rund 68 % der Werte in Mittelwert ± 1 Standardabweichung, also 60 ± 10 min. Ableitbar sind II und III.
 K 10/25**0.5 ~ 2
 a III ist ableitbar. Wer III streicht, hält den Balken der Standardabweichung für ein Maß der Messgenauigkeit; er beschreibt aber die Streuung der Personen, und in ± 1 SD erwartet man bei Normalverteilung rund 68 % der Werte.
-b II ist ableitbar. Wer II streicht, teilt die Standardabweichung durch n (10 : 25 = 0,4) statt durch √n.
+b II ist ableitbar. Wer II streicht, teilt die Standardabweichung durch n (10 : 25 = 0,4) statt durch $\sqrt{n}$.
 d I ist nicht ableitbar. Wer I mitzählt, hält überlappende Fehlerbalken für den Nachweis, dass es keinen Unterschied gibt.
-e II und III sind ableitbar: 10 : √25 = 2 min, und rund 68 % der Werte sind in 60 ± 10 min zu erwarten.
+e II und III sind ableitbar: $10 : \sqrt{25} = 2$ min, und rund 68 % der Werte sind in 60 ± 10 min zu erwarten. Wer keine der drei wählt, teilt beim Standardfehler durch n statt durch $\sqrt{n}$ und hält den SD-Balken für ein Maß der Messgenauigkeit statt der Streuung.
 
 #DT1B
 I DT1B-c3a71d
@@ -1624,9 +1624,9 @@ D* 33 mg/l
 E 22 mg/l
 L Quartilsabstand: 20 − 12 = 8 mg/l; 1,5 · 8 = 12 mg/l. Ausreißergrenzen: oben 20 + 12 = 32 mg/l, unten 12 − 12 = 0 mg/l. Nur 33 mg/l liegt außerhalb.
 K 20+1.5*8 ~ 32
-a 31 mg/l liegt unter der Grenze von 32 mg/l. Als Ausreißer erschiene es nur, wenn man die Grenze als 1,5 · 20 = 30 mg/l berechnet, also das obere Quartil statt des Quartilsabstands mit 1,5 multipliziert.
-b Die untere Grenze ist 12 − 12 = 0 mg/l; 1 mg/l liegt darüber. Als Ausreißer erschiene es nur mit einem einfachen Quartilsabstand (12 − 8 = 4 mg/l).
-c 29 mg/l liegt unter 32 mg/l. Ausreißer wäre es nur, wenn man nur einen Quartilsabstand statt des 1,5-Fachen des Quartilsabstands addiert (20 + 8 = 28 mg/l).
+a 31 mg/l liegt unter der Grenze von 32 mg/l. Für einen Ausreißer hielte man es etwa, wenn man die Grenze als 1,5 · 20 = 30 mg/l berechnet, also das obere Quartil statt des Quartilsabstands mit 1,5 multipliziert.
+b Die untere Grenze ist 12 − 12 = 0 mg/l; 1 mg/l liegt darüber. Für einen Ausreißer hielte man es etwa, wenn man einen einfachen Quartilsabstand statt des 1,5-Fachen abzieht (12 − 8 = 4 mg/l).
+c 29 mg/l liegt unter 32 mg/l. Für einen Ausreißer hielte man es etwa, wenn man einen Quartilsabstand statt des 1,5-Fachen addiert (20 + 8 = 28 mg/l).
 e 22 mg/l liegt zwar außerhalb der Box, aber innerhalb der Whisker; außerhalb der Box ist nicht dasselbe wie Ausreißer.
 
 #DT2
@@ -1717,57 +1717,57 @@ d 180 pro Minute gehört zu 16 km/h; dort hat die Läuferin nach der Saison scho
 I DT2-7c1136
 Y source:ai-checked
 G {"t":"table","h":["Tag nach der Spende","Hämoglobin (g/dl)"],"r":[[0,12.0],[1,12.1],[3,12.5],[7,13.1],[14,13.8],[28,14.5]]}
-Q Die Tabelle zeigt den Hämoglobinwert einer Spenderin an verschiedenen Tagen nach einer Blutspende. In welchem Abschnitt steigt der Wert im Mittel pro Tag am stärksten?
-A zwischen Tag 0 und Tag 1
-B* zwischen Tag 1 und Tag 3
-C zwischen Tag 3 und Tag 7
-D zwischen Tag 7 und Tag 14
-E zwischen Tag 14 und Tag 28
-L Die Abschnitte sind verschieden lang (1, 2, 4, 7 und 14 Tage); jede Differenz wird durch ihre eigene Dauer geteilt: 0,1 : 1 = 0,1; 0,4 : 2 = 0,2; 0,6 : 4 = 0,15; 0,7 : 7 = 0,1; 0,7 : 14 = 0,05 g/dl pro Tag. Am stärksten steigt der Wert zwischen Tag 1 und Tag 3.
-K 0.4/2 ~ 0.2
-a Hier steigt der Wert nur um 0,1 g/dl in einem Tag, also 0,1 g/dl pro Tag.
-c Die Differenz ist mit 0,6 g/dl größer, verteilt sich aber auf 4 Tage: 0,15 g/dl pro Tag, weniger als 0,2.
-d Hier liegt eine der größten Differenzen (0,7 g/dl), aber über 7 Tage: nur 0,1 g/dl pro Tag. Wer nur die Differenzen vergleicht, erhält D und E fälschlich als gleichwertige Kandidaten.
-e Die Differenz von 0,7 g/dl verteilt sich auf 14 Tage: 0,05 g/dl pro Tag, der schwächste Anstieg.
+Q Die Tabelle zeigt den Hämoglobinwert einer Spenderin an verschiedenen Tagen nach einer Blutspende. Um wie viel steigt der Wert von Tag 3 bis Tag 28 im Mittel pro Tag?
+A um 0,1 g/dl pro Tag
+B* um 0,08 g/dl pro Tag
+C um etwa 0,67 g/dl pro Tag
+D um 2,0 g/dl pro Tag
+E um 12,5 g/dl pro Tag
+L Die mittlere Änderungsrate über einen Zeitraum ist die gesamte Änderung geteilt durch seine Dauer, egal wie viele Messpunkte dazwischen liegen: (14,5 − 12,5) : (28 − 3) = 2,0 : 25 = 0,08 g/dl pro Tag.
+K (14.5-12.5)/(28-3) ~ 0.08
+a 0,1 ist der Mittelwert der drei Teilraten 0,15 (Tag 3 bis 7), 0,1 (Tag 7 bis 14) und 0,05 g/dl pro Tag (Tag 14 bis 28). Die Abschnitte sind aber verschieden lang (4, 7 und 14 Tage); der lange, langsame Abschnitt zählt stärker. Richtig ist die gesamte Änderung durch die gesamte Dauer.
+c 2,0 : 3 ≈ 0,67 teilt die gesamte Änderung durch die Zahl der Abschnitte (3) statt durch die Zahl der Tage (25).
+d 2,0 g/dl ist die gesamte Änderung von Tag 3 bis Tag 28; sie wurde nicht durch die 25 Tage geteilt.
+e 12,5 ist der Kehrwert: 25 Tage geteilt durch 2,0 g/dl, also Tage je g/dl, nicht g/dl pro Tag.
 
 #DT2
 I DT2-d2ad02
 Y source:ai-checked
-X Außer durch Eingang und Ausgabe ändert sich der Bestand des Blutdepots nicht.
+X Außer durch Eingang und Ausgabe ändert sich der Bestand des Blutdepots nicht. Gezählt wird der Bestand am Ende jeder Woche; dort sollen jeweils mindestens 40 Konserven als Reserve vorrätig sein.
 G {"t":"bar","x":["1","2","3","4","5","6"],"s":{"Eingang":[120,110,90,100,130,140],"Ausgabe":[100,130,140,120,110,100]},"xl":"Woche","yl":"Blutkonserven je Woche"}
-Q Die Abbildung zeigt, wie viele Blutkonserven ein Blutdepot in sechs Wochen erhalten und ausgegeben hat. Am Ende welcher Woche war der Bestand am kleinsten?
-A Woche 3
-B Woche 2
-C Woche 5
-D Woche 6
-E* Woche 4
-L Änderung je Woche = Eingang − Ausgabe: +20, −20, −50, −20, +20, +40. Laufende Summe der Änderungen: +20, 0, −50, −70, −50, −10. Nach dem Anstieg in Woche 1 sinkt der Bestand von Woche 2 bis einschließlich Woche 4, ab Woche 5 steigt er wieder; am kleinsten ist er also am Ende von Woche 4.
-K 20-20-50-20 ~ -70
-a In Woche 3 sinkt der Bestand am stärksten (−50), aber auch in Woche 4 wird mehr ausgegeben als erhalten; der Bestand sinkt also noch weiter.
-b Woche 2 ist die erste Woche mit Abnahme; danach sinkt der Bestand noch zwei Wochen lang.
-c In Woche 5 ist der Eingang größer als die Ausgabe; der Bestand steigt wieder, er liegt am Ende von Woche 5 über dem von Woche 4.
-d In Woche 6 ist die Ausgabe ebenso niedrig wie in Woche 1 und der Zuwachs am größten; der Bestand steigt hier. Wer nur die Säulen der Ausgabe ansieht, verwechselt den kleinsten Abfluss mit dem kleinsten Bestand.
+Q Die Abbildung zeigt, wie viele Blutkonserven ein Blutdepot in sechs Wochen erhalten und ausgegeben hat. Wie viele Konserven muss das Depot zu Beginn von Woche 1 mindestens haben, damit die Reserve am Ende jeder der sechs Wochen erreicht wird?
+A 90 Konserven
+B 130 Konserven
+C 70 Konserven
+D 50 Konserven
+E* 110 Konserven
+L Änderung je Woche = Eingang − Ausgabe: +20, −20, −50, −20, +20, +40. Laufende Summe der Änderungen: +20, 0, −50, −70, −50, −10. Am tiefsten liegt der Bestand am Ende von Woche 4, 70 Konserven unter dem Anfangsbestand. Damit dort noch 40 Konserven vorrätig sind, braucht das Depot zu Beginn mindestens 40 + 70 = 110 Konserven.
+K 40-(20-20-50-20) ~ 110
+a 90 = 40 + 50 berücksichtigt nur den stärksten Rückgang einer einzelnen Woche (Woche 3, −50). Der Bestand sinkt aber auch in den Wochen 2 und 4; maßgeblich ist der tiefste Wert der laufenden Summe (−70).
+b 130 = 40 + 90 addiert alle Rückgänge (20 + 50 + 20) und übersieht, dass der Bestand in Woche 1 zuerst um 20 Konserven steigt.
+c 70 Konserven sind genau das größte Defizit gegenüber dem Anfangsbestand (laufende Summe −70 am Ende von Woche 4); damit stünde das Depot am Ende von Woche 4 bei 0 Konserven, ohne die geforderte Reserve von 40.
+d 50 = 40 + 10 verwendet nur die Änderung über alle sechs Wochen (−10). Zwischendurch liegt der Bestand tiefer, am Ende von Woche 4 um 70 Konserven unter dem Anfangsbestand.
 
 #DT2
 I DT2-dd2938
 Y format:i-iii source:ai-checked
-X Infusion A beginnt bei 0 ml. Vor Beginn von Infusion B wurde einmalig eine Startdosis gegeben, die im verabreichten Volumen mitgezählt ist.
+X Infusion A beginnt bei 0 ml. Vor Beginn von Infusion B wurde einmalig eine Startdosis gegeben, die im verabreichten Volumen mitgezählt ist. Bei 2 h schneiden sich die beiden Geraden.
 G {"t":"line","x":[0,1,2,3,4],"s":{"Infusion A":[0,100,200,300,400],"Infusion B":[100,150,200,250,300]},"xl":"Zeit seit Beginn (h)","yl":"insgesamt verabreichtes Volumen (ml)"}
-K 300/200 ~ 1.5
-Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
-S Bei Infusion A ist das insgesamt verabreichte Volumen der Zeit proportional.
-S Bei Infusion B verdoppelt sich das insgesamt verabreichte Volumen, wenn sich die Zeit von 2 auf 4 Stunden verdoppelt.
-S In jeder dargestellten Stunde wird mit Infusion B halb so viel Volumen verabreicht wie mit Infusion A.
+Q Welche der folgenden Aussagen über den Unterschied der insgesamt verabreichten Volumina lassen sich aus der Abbildung ableiten?
+S Bis 2 h schrumpft der Vorsprung von Infusion B in jeder Stunde um 50 ml.
+S Nach dem Schnittpunkt wächst der Vorsprung von Infusion A in jeder Stunde um 100 ml.
+S Nach 4 Stunden ist der Unterschied der beiden Volumina genauso groß wie zu Beginn.
 A nur I
 B nur II
 C* nur I und III
 D nur II und III
 E I, II und III
-L I ist ableitbar: A ist eine Gerade durch den Ursprung; 100 ml je Stunde, und jede Verdopplung der Zeit (1 → 2 h, 2 → 4 h) verdoppelt das Volumen. II ist nicht ableitbar: B steigt von 200 ml (2 h) auf 300 ml (4 h), also auf das 1,5-Fache; wegen der Startdosis von 100 ml ist B linear, aber nicht proportional. III ist ableitbar: B nimmt in jeder Stunde um 50 ml zu, A um 100 ml. Ableitbar sind also I und III.
-a III ist ableitbar. Wer III streicht, vergleicht die Volumina statt der Zuwächse je Stunde; die Volumina sind wegen der Startdosis nicht halb so groß, die Zuwächse aber schon.
-b I ist ableitbar: A verläuft durch den Ursprung; bei doppelter Zeit verdoppelt sich das verabreichte Volumen. II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml.
-d II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml. I ist ableitbar: A verläuft durch den Ursprung.
-e II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml.
+L Unterschied B − A: 100 ml (0 h), 50 ml (1 h), 0 ml (2 h), −50 ml (3 h), −100 ml (4 h). Er sinkt in jeder Stunde um die Differenz der Steigungen, 100 − 50 = 50 ml, vor und nach dem Schnittpunkt gleich (Änderung −50 ml je Stunde). I ist ableitbar: Der Vorsprung von B schrumpft von 100 über 50 auf 0 ml. II ist nicht ableitbar: Der Vorsprung von A beträgt nach 3 h 300 − 250 = 50 ml und nach 4 h 400 − 300 = 100 ml; er wächst um 50 ml je Stunde. III ist ableitbar: Zu Beginn liegt B um 100 ml vorn (100 gegen 0 ml), nach 4 h A um 100 ml (400 gegen 300 ml). Ableitbar sind also I und III.
+K 400-300 ~ 100
+a III ist ableitbar. Wer III streicht, übersieht die Startdosis: Der Unterschied ist zu Beginn nicht null, sondern 100 ml zugunsten von B, und nach 4 h 100 ml zugunsten von A.
+b I ist ableitbar: Der Vorsprung von B sinkt von 100 über 50 auf 0 ml. III ist ableitbar: Der Unterschied beträgt zu Beginn und nach 4 h je 100 ml. II ist nicht ableitbar. Wer II mitzählt, nimmt die Steigung von A (100 ml je Stunde) als Zuwachs des Unterschieds; der Unterschied wächst nur um die Differenz der Steigungen, 100 − 50 = 50 ml je Stunde.
+d II ist nicht ableitbar. Wer II mitzählt, nimmt die Steigung von A (100 ml je Stunde) als Zuwachs des Unterschieds statt der Differenz der Steigungen (50 ml je Stunde). I ist ableitbar: Der Vorsprung von B sinkt von 100 über 50 auf 0 ml.
+e II ist nicht ableitbar. Wer II mitzählt, nimmt die Steigung von A (100 ml je Stunde) als Zuwachs des Unterschieds; nach 3 h beträgt er 50 ml, nach 4 h 100 ml.
 
 #DT3
 I DT3-0d51b8
@@ -1949,18 +1949,18 @@ e Inzidenz und mittlere Dauer stehen in der Tabelle; mit der Beziehung aus dem T
 I DT4R-5dc1f5
 Y source:ai-checked
 G {"t":"table","h":["","krank","gesund","Summe"],"r":[["Test positiv",36,64,100],["Test negativ",4,896,900],["Summe",40,960,1000]]}
-Q Die Tabelle zeigt die Ergebnisse eines Suchtests bei 1000 Personen. Welcher Anteil der positiv Getesteten ist tatsächlich krank?
-A 90 %
+Q Die Tabelle zeigt die Ergebnisse eines Suchtests bei 1000 Personen. Welcher Anteil der negativ Getesteten ist tatsächlich krank?
+A 10 %
 B 4 %
-C etwa 93 %
-D 10 %
-E* 36 %
-L Positiv getestet sind 36 + 64 = 100 Personen (Zeile „Test positiv“), davon sind 36 krank: 36 : 100 = 36 %. Obwohl der Test 90 % der Kranken erkennt, sind fast zwei Drittel der Positiven gesund, weil es 24-mal so viele Gesunde wie Kranke gibt.
-K 36/100 ~ 0.36
-a 90 % ist die Sensitivität: 36 von 40 Kranken sind positiv. Sie bezieht sich auf die Kranken, nicht auf die Positiven.
-b 4 % ist die Prävalenz: 40 Kranke unter 1000 Getesteten.
-c 896 : 960 ≈ 93 % ist die Spezifität, der Anteil der Gesunden mit negativem Test.
-d 10 % ist der Anteil der Positiven an allen Getesteten (100 von 1000).
+C etwa 99,6 %
+D 36 %
+E* etwa 0,44 %
+L Negativ getestet sind 4 + 896 = 900 Personen (Zeile „Test negativ“), davon sind 4 krank: 4 : 900 ≈ 0,44 %. Das ist der Rest zum negativen Vorhersagewert (896 : 900 ≈ 99,6 %); ein negatives Ergebnis schließt die Krankheit also nicht sicher aus, macht sie aber sehr unwahrscheinlich.
+K 4/900 ~ 0.004444
+a 10 % sind 4 von 40: der Anteil der Kranken, die der Test übersieht. Er bezieht sich auf die Kranken, nicht auf die negativ Getesteten.
+b 4 % ist die Prävalenz: 40 Kranke unter 1000 Getesteten, nicht nur unter den negativ Getesteten.
+c 896 : 900 ≈ 99,6 % ist der negative Vorhersagewert, der Anteil der Gesunden unter den negativ Getesteten; gefragt sind die Kranken.
+d 36 % ist der positive Vorhersagewert: 36 Kranke unter 100 positiv Getesteten. Er bezieht sich auf die Zeile „Test positiv“.
 
 #DT4R
 I DT4R-c37f19
@@ -2128,15 +2128,16 @@ e II ist nicht ableitbar. Wer II zählt, übersieht das Kind mit 4000 g Schätzu
 I DT5-e31d5c
 Y source:ai-checked
 X Bei zehn rechtshändigen Erwachsenen wurde die Griffkraft beider Hände gemessen: die rechte Hand auf der x-Achse, die linke auf der y-Achse. Beide Achsen haben dieselbe Skala; auf der gestrichelten Linie sind beide Werte gleich.
-G {"t":"scatter","s":{"Person":[[30,27],[34,30],[36,36],[40,35],[42,38],[45,48],[48,43],[50,44],[55,50],[58,52]]},"xr":[25,60],"y":[25,60],"ref":[[25,25,60,60]],"xl":"Griffkraft rechts (kg)","yl":"Griffkraft links (kg)"}
-Q Welche Aussage lässt sich aus der Abbildung ableiten?
-A* Bei acht der zehn Personen ist die linke Hand schwächer als die rechte.
-B Bei allen Personen ist die linke Hand schwächer als die rechte.
-C Die linke Hand erreicht im Mittel nur etwa die Hälfte der Kraft der rechten.
-D Wer rechts kräftiger zugreift, greift links tendenziell schwächer zu.
-E Gezieltes Training der linken Hand würde den Unterschied ausgleichen.
-L Punkte unter der gestrichelten Linie bedeuten: links weniger als rechts. Darunter liegen acht Punkte; einer liegt auf der Linie (beide Hände 36 kg), einer darüber (rechts 45, links 48 kg).
-b Ein Punkt liegt auf der Diagonale (beide 36 kg), einer darüber (links 48, rechts 45 kg); „alle“ ist damit widerlegt.
-c Die linken Werte liegen nur wenig unter den rechten (im Mittel etwa 40 gegen 44 kg); die Hälfte wären etwa 22 kg.
-d Die Punktwolke steigt: Wer rechts kräftiger ist, ist auch links meist kräftiger.
-e Ein Training wurde nicht untersucht; die Abbildung zeigt nur eine Messung je Person.
+G {"t":"scatter","s":{"Person":[[30,27],[34,28],[36,36],[40,34],[42,40],[45,51],[48,42],[50,47],[55,48],[58,52]]},"xr":[25,60],"y":[25,60],"ref":[[25,25,60,60]],"xl":"Griffkraft rechts (kg)","yl":"Griffkraft links (kg)"}
+Q Bei wie vielen Personen ist die linke Hand um mindestens 5 kg schwächer als die rechte?
+A* bei 5 Personen
+B bei 6 Personen
+C bei 8 Personen
+D bei 3 Personen
+E bei 2 Personen
+L Der senkrechte Abstand eines Punktes zur Diagonale ist links − rechts. Gesucht sind Punkte mindestens 5 kg unter der Diagonale: (34, 28), (40, 34), (48, 42) und (58, 52) mit je −6 kg sowie (55, 48) mit −7 kg, also 5 Personen. Die übrigen Punkte unter der Diagonale liegen nur 2 bis 3 kg darunter, (36, 36) liegt auf ihr, (45, 51) 6 kg darüber.
+K 52-58 ~ -6
+b 6 zählt auch die Person mit 45 kg rechts und 51 kg links mit. Ihr Punkt liegt 6 kg über der Diagonale: Bei ihr ist die linke Hand stärker, nicht schwächer.
+c 8 Punkte liegen unter der Diagonale; bei 3 davon ist die linke Hand aber nur 2 bis 3 kg schwächer, (30, 27), (42, 40) und (50, 47).
+d 3 sind die Personen, deren linke Hand schwächer ist, aber um weniger als 5 kg; wer so zählt, vertauscht die Schwelle und zählt die Punkte knapp unter der Diagonale statt der weit darunter.
+e 2 sind die Personen, bei denen die linke Hand nicht schwächer ist: (36, 36) auf der Diagonale und (45, 51) darüber.
