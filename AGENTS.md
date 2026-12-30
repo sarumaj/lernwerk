@@ -140,6 +140,7 @@ app/src/progress.js       progress document: version, migration, validation, mer
 docs/REVIEW-technical.md  technical review with ranked findings and proposals
 docs/DESIGN-protected-courses.md  protected courses: threat model, packs, keys, CI, the owner's steps
 docs/ROADMAP.md           what comes next: ranked content growth, pools, watcher
+docs/AUDIT-completeness.md  completeness audit: every concept graded taught/thin/missing, unsolvable questions
 Dockerfile                content -> app -> PDFs -> app server (non-root, /data); compose.yaml (local run),
                           docker-compose.yaml (app platform: image by digest, settings from the environment)
 dist/                     build output, not committed: dist/app (app, sheets/, figures/), dist/pdf

@@ -6,7 +6,7 @@
 <!-- cspell:words Ergebnis Formeln Fristen Geplante Keimzellen Naturwissenschaften Termine -->
 <!-- cspell:words Testregeln Themenkatalog Universität Vererbung Wasserhärte Wichtiges -->
 <!-- cspell:words Zusammensetzung Aktuelles Bewerbung Hinweise Inhalt Kenntnisse Lernplattform -->
-<!-- cspell:words Naturwissenschaftliche Regeln Techniken -->
+<!-- cspell:words Naturwissenschaftliche Regeln Techniken Kombinatorik -->
 
 What is planned for Lernwerk, in order. It builds on the coverage rule (`targets.tsv`, from PR #9).
 The TMSnat items come from the coverage audit of December 2026 (an audit of the course against the
@@ -14,6 +14,14 @@ official structure, the ITB brochure, the Heidelberg *Durchführungssatzung* and
 catalogue of July 2024). `make content` writes `dist/coverage.md`, which shows the gap per target of
 `content/courses/tmsnat/targets.tsv`; this file says in which order the gaps close. When an item is
 done, its targets reach their minimum in the report and the item leaves this file.
+
+## TMSnat: a self-sufficient course
+
+The lessons must teach every concept the TMSnat needs, school basics included, so that every
+question of the bank can be solved from them alone. `docs/AUDIT-completeness.md` grades each
+concept (taught, thin, missing) and each question against that, and ends with the order of the
+work: the lesson format first, then Kombinatorik and probability, the maths basics, physics,
+chemistry, biology and the skill groups, one pull request each.
 
 ## TMSnat: content growth, ranked
 
