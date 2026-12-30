@@ -21,15 +21,38 @@ B zeitplan.svg | Ablauf des Testtags nach der offiziellen Übersicht (tmsnat.org
 = Zwischenzeiten
 - Vor Beginn Zwischenziele festlegen, z. B. bei 40 Aufgaben in 60 Minuten: nach 20 Minuten bei Aufgabe 14, nach 40 Minuten bei Aufgabe 28
 - Armbanduhren sind verboten, einfache Wecker und Stoppuhren ohne Rechnerfunktion (nicht tickend, nicht blinkend) erlaubt, Alarm und andere störende Funktionen ausgeschaltet; im Testraum werden keine Uhren bereitgestellt (tmsnat.org, „Am Testtag“, Stand Dezember 2026). Deshalb mit einer einfachen Stoppuhr üben und die Zwischenziele an ihr ablesen
+= Zusammenhänge und was der TMS fragt
+- Die Richtwerte sind Mittelwerte: Leichte Aufgaben am Anfang einer Gruppe brauchen weniger, schwere am Ende mehr. Wer bei den ersten Aufgaben Zeit gutmacht, hat Puffer für später
+- Die Abbruchregel schützt vor dem teuersten Fehler im Test: Zeit, die in einer einzigen Aufgabe versinkt, fehlt für mehrere andere, die vielleicht leicht gewesen wären
+- Zwischenziele übersetzen den Richtwert in Aufgabennummern; so merkst du schon nach einem Drittel der Zeit, ob du zu langsam bist, und nicht erst kurz vor Schluss
+- Fakten lernen und Arithmetik haben die knappsten Richtwerte (21 und etwa 94 Sekunden); dort lohnt sich Tempotraining am meisten
 T Richtwert | durchschnittlich verfügbare Zeit pro Aufgabe
 T Zwischenziel | Aufgabennummer, die zu einer bestimmten Uhrzeit erreicht sein soll
 T Abbruchregel | vorab festgelegte Grenze, nach der eine Aufgabe verlassen wird
-> Beispiel: Wer in den Naturwissenschaften an drei Aufgaben je 4 Minuten hängt, verliert die Zeit für fünf weitere Aufgaben. Selbst wenn er die drei löst, steht es 3 zu 5.
+> **Beispiel 1: Zwischenziele für eine 50-Minuten-Gruppe.** Für MedNat, Quanti, Textverständnis und Diagramme gilt 20 Aufgaben in 50 Minuten. Welche Zwischenziele legst du fest?
++ 1. Richtwert: 50 min : 20 = 2,5 min pro Aufgabe.
++ 2. Zwei Minuten für den Antwortbogen abziehen: Für die Aufgaben bleiben 48 Minuten.
++ 3. 48 min : 20 = 2,4 min pro Aufgabe: nach 12 Minuten Aufgabe 5, nach 24 Minuten Aufgabe 10, nach 36 Minuten Aufgabe 15.
++ 4. Liegst du beim ersten Ziel deutlich zurück, wendest du die Abbruchregel strenger an.
++
++ **Beispiel 2: Die Abbruchgrenze in der Arithmetik.** 16 Aufgaben in 25 Minuten. Nach welcher Zeit gibst du eine Aufgabe ohne Lösungsweg auf?
++ 1. Richtwert: 25 min = 1500 s, 1500 s : 16 ≈ 94 s.
++ 2. Das Anderthalbfache: 94 s × 1,5 ≈ 140 s, also etwa 2 Minuten 20 Sekunden.
++ 3. Hast du dann noch keinen Ansatz: beste Vermutung ankreuzen, Aufgabe markieren, weiter.
++
++ **Beispiel 3: Was das Festbeißen kostet.** In den Naturwissenschaften hängst du an drei Aufgaben je 4 Minuten. Wie viele Aufgaben hättest du in dieser Zeit bearbeiten können?
++ 1. Verbrauchte Zeit: 3 × 4 min = 12 min.
++ 2. Regulär hätten die drei Aufgaben 3 × 90 s = 4,5 min gebraucht; mehr verbraucht hast du 7,5 min.
++ 3. In 7,5 min schafft man im Mittel 7,5 : 1,5 = 5 weitere Aufgaben.
++ 4. Selbst wenn du alle drei schweren löst, steht es 3 zu 5: Die verlorene Zeit wiegt mehr.
 ! Merke: Eine leichte Aufgabe bringt so viel wie eine schwere. Zeit ist die knappe Größe, nicht Wissen.
-? Falle: Aus Ehrgeiz an einer schweren Aufgabe festhalten.
+? - Aus Ehrgeiz an einer schweren Aufgabe festhalten.
++ - Die Zwischenziele erst während des Tests ausrechnen statt sie vorher festzulegen.
++ - Die Zeit für den Antwortbogen vergessen und am Ende ohne Übertragung dastehen.
 F Wie viel Zeit hast du pro Aufgabe in den Naturwissenschaftlichen Kenntnissen? | 90 Sekunden.
 F Was tust du, wenn du nach dem Anderthalbfachen des Richtwerts keinen Lösungsweg hast? | Raten, markieren, weitergehen.
 F Wofür sind die letzten zwei Minuten jeder Gruppe da? | Für den Antwortbogen: alle Antworten übertragen und Lücken füllen.
+F Welche Aufgabennummer solltest du in einer 50-Minuten-Gruppe nach etwa 24 Minuten erreicht haben? | Etwa Aufgabe 10.
 
 #ST2
 Z Du kannst begründen, warum du jede Aufgabe ankreuzen solltest.
@@ -52,15 +75,38 @@ E Für die Punkte jeder Aufgabengruppe zählt nur die Zahl der richtigen Antwort
 - Am sichersten: nach jeder Aufgabe oder jeder Doppelseite übertragen, nicht erst am Ende
 - Beim Überspringen einer Aufgabe die Zeile im Bogen ebenfalls überspringen und die Nummer prüfen
 - Nur mit Bleistift (HB, B oder 2B) kräftig markieren und Korrekturen ohne Rückstände ausradieren, weil der Bogen maschinell gelesen wird
+= Zusammenhänge und was der TMS fragt
+- Ohne Abzug für falsche Antworten ist Raten nie schlechter als Weglassen; die einzige Frage ist, wie gut du rätst
+- Ausschließen ist die schnellste Form von Wissen: Wer eine Option sicher verwirft, hebt die Chance von 20 auf 25 %, ohne die Aufgabe ganz zu lösen
+- Der Antwortbogen ist die einzige Stelle, an der Punkte entstehen; ein Verrutschen kann viele richtige Lösungen auf einmal entwerten
+- Im Test fragt niemand nach deiner Strategie, aber sie entscheidet über mehrere Punkte pro Gruppe
 T Ratewahrscheinlichkeit | Chance, ohne Wissen richtig zu liegen
 T Ausschlussverfahren | falsche Optionen streichen, um die Chance zu erhöhen
 T Verrutschen | Übertragungsfehler, bei dem alle folgenden Antworten in der falschen Zeile stehen
-> Beispiel: 10 Aufgaben werden nicht mehr erreicht. Leer gelassen: 0 Punkte. Blind geraten: im Mittel 2 Punkte. Mit je zwei ausgeschlossenen Optionen: im Mittel gut 3 Punkte.
+> **Beispiel 1: Leer lassen oder raten?** Am Ende einer Gruppe sind 10 Aufgaben unbearbeitet. Was bringt welches Vorgehen im Mittel?
++ 1. Leer lassen: 0 Punkte.
++ 2. Blind raten, fünf Optionen: 10 × 1/5 = 2 Punkte im Mittel.
++ 3. Bei jeder Aufgabe zwei Optionen ausgeschlossen: 10 × 1/3 ≈ 3,3 Punkte.
++ 4. Ergebnis: Ein paar Sekunden Ausschließen bringen gut einen Punkt mehr als blindes Raten.
++
++ **Beispiel 2: Ausschluss bei einer Rechenaufgabe.** Gesucht ist eine Masse in Gramm, die Optionen sind 0,02 g, 2 g, 20 g, 20 mg und 200 kg. Du überschlägst, dass etwas zwischen 1 und 50 g herauskommen muss.
++ 1. 20 mg = 0,02 g und 0,02 g sind dieselbe Größe: Zwei Optionen, die dasselbe bedeuten, sind beide falsch.
++ 2. 200 kg passt nicht zur Größenordnung.
++ 3. Es bleiben 2 g und 20 g: Die Trefferquote steigt von 20 auf 50 %, auch ohne fertige Rechnung.
++
++ **Beispiel 3: Ein Verrutschen finden.** Bei Aufgabe 12 merkst du, dass du die Zeile von Aufgabe 9 übersprungen hast, die Kreuze von 10 bis 12 also eine Zeile zu hoch stehen.
++ 1. Sofort anhalten: Der Fehler wird mit jeder weiteren Aufgabe teurer.
++ 2. Die Kreuze ab Zeile 9 vollständig ausradieren und neu, jeweils in der richtigen Zeile, setzen.
++ 3. Danach bei jeder Doppelseite Aufgabennummer und Zeilennummer vergleichen.
 ! Merke: Kein Feld bleibt leer.
-? Falle: Im Antwortbogen um eine Zeile verrutschen und es erst am Ende merken.
+? - Im Antwortbogen um eine Zeile verrutschen und es erst am Ende merken.
++ - Bei Zeitnot Felder leer lassen, weil man „nicht raten will“; das verschenkt im Mittel einen Punkt pro fünf Aufgaben.
++ - Zwei Kreuze in einer Zeile stehen lassen, weil man sich nicht entscheiden kann; das wird als falsch gewertet.
 F Wie groß ist die Trefferquote, wenn du drei von fünf Optionen ausschließen kannst? | 50 %.
 F Warum lohnt es sich, auch nicht bearbeitete Aufgaben anzukreuzen? | Falsche Antworten kosten nichts, jede richtige bringt einen Punkt (Satzung zum TMSnat, § 10).
 F Wann überträgst du die Antworten auf den Bogen? | Laufend, nach jeder Aufgabe oder Doppelseite.
+F Wie viele Punkte bringen 10 blind geratene Aufgaben mit je fünf Optionen im Mittel? | 2 Punkte.
+F Warum sind zwei Optionen, die dasselbe bedeuten, beide falsch? | Es gibt genau eine richtige Antwort; wäre eine der beiden richtig, wäre es auch die andere.
 
 #ST3
 Z Du kannst die Vorbereitung in Phasen gliedern und die Zeit auf die Aufgabengruppen verteilen.
@@ -80,15 +126,40 @@ E Der Test lässt sich trainieren, aber nicht in zwei Wochen. Ein Plan mit drei 
 - Wissen fehlte: Lektion wiederholen; falsch gelesen: langsamer lesen, markieren; Zeit fehlte: Abbruchregel üben
 - Der Fehlerstapel in der App legt falsch beantwortete Aufgaben automatisch wieder vor
 - Zusätzlich die offiziellen Lernplattformen nutzen (siehe Quellen): Lernplattform 1 mit echten NaWi-Prüfungsfragen vergangener Durchläufe und Beispielaufgaben zur Arithmetik, Lernplattform 2 mit Beispielaufgaben zu MedNat, Quanti, Textverständnis, Diagrammen und Fakten lernen; dazu die TMS-Originalversionen (Bücher, kostenpflichtig), eine als Einstieg, eine zum Schluss
+= Zusammenhänge und was der TMS fragt
+- Die Reihenfolge der Phasen folgt aus dem Test: Die Aufgabentypen setzen Grundwissen voraus, und Tempo lässt sich erst trainieren, wenn die Technik sitzt
+- Abrufübung und verteiltes Lernen sind die zwei Methoden mit der besten Wirkung auf das Behalten; die Tagessitzung und der Fehlerstapel der App setzen beide um
+- Die Fehleranalyse nach jeder Simulation macht aus einem Ergebnis einen Plan: Jede der drei Fehlersorten hat ein eigenes Gegenmittel
+- Die Simulationen in den letzten Wochen trainieren auch Ausdauer: Der Testtag dauert mit Pause einen ganzen Tag
 T Verteiltes Lernen | Lernstoff über viele kurze Einheiten mit Wiederholung verteilen
 T Abrufübung | sich selbst abfragen statt erneut lesen
 T Simulation | Probedurchlauf unter den Bedingungen des Tests
-> Beispiel: Start im Januar für den Termin im Mai: Januar und Februar Grundlagen, März bis Mitte April Aufgabentypen, die letzten vier Wochen Simulationen an den Wochenenden.
+> **Beispiel 1: Rückwärts planen für November.** Der Test ist am 6. oder 7. November 2027. Wann beginnen die Phasen, wenn du 10, 6 und 4 Wochen einplanst?
++ 1. Phase 3 (4 Wochen) beginnt etwa am 9. Oktober.
++ 2. Phase 2 (6 Wochen) beginnt 6 Wochen davor, etwa am 28. August.
++ 3. Phase 1 (10 Wochen) beginnt 10 Wochen davor, etwa am 19. Juni.
++ 4. Die Anmeldung (3. bis 31. August) fällt in das Ende von Phase 1: rechtzeitig im Kalender eintragen.
++
++ **Beispiel 2: Eine Lernwoche.** Du lernst an sechs Tagen 75 Minuten, ein Tag ist frei. Wie viel Zeit ist das, und wie verteilst du sie in Phase 2?
++ 1. Pro Woche: 6 × 75 min = 450 min = 7,5 Stunden.
++ 2. Jeden Tag 15 Minuten Fakten lernen oder Arithmetik: kurz und häufig.
++ 3. Die übrigen 60 Minuten wechseln zwischen MedNat, Quanti, Text und Diagrammen, mit Zeitvorgabe.
++ 4. Dazu die Tagessitzung der App, damit die Naturwissenschaften nicht wieder verblassen.
++
++ **Beispiel 3: Eine Simulation auswerten.** Nach einer Simulation hast du in Quanti 9 Fehler: 4 Formeln nicht gekonnt, 2 Einheiten übersehen, 3 Aufgaben nur geraten, weil die Zeit fehlte.
++ 1. Wissen fehlte (4): die Lektionen zu den Formeln wiederholen.
++ 2. Falsch gelesen (2): Einheiten in der Frage markieren und am Ende prüfen.
++ 3. Zeit fehlte (3): die Abbruchregel üben und Zwischenziele setzen.
++ 4. Die größte Gruppe zuerst angehen; nach der nächsten Simulation vergleichen.
 ! Merke: Erst Wissen, dann Technik, dann Tempo.
-? Falle: Nur lesen und markieren statt sich abzufragen; das fühlt sich nach Lernen an, hält aber schlecht.
+? - Nur lesen und markieren statt sich abzufragen; das fühlt sich nach Lernen an, hält aber schlecht.
++ - Phase 3 auslassen und den Testtag zum ersten Mal in voller Länge erleben.
++ - Nach einer Simulation nur die Punktzahl ansehen und die Fehler nicht sortieren.
 F Wie viele der 156 Aufgaben gehören zum naturwissenschaftlichen Teil? | 40.
 F In welche drei Gruppen teilst du deine Fehler nach einer Simulation? | Wissen fehlte, falsch gelesen, Zeit fehlte.
 F Was ist wirksamer: täglich eine Stunde oder einmal pro Woche sieben Stunden? | Täglich eine Stunde.
+F Welche Phase kommt zuletzt, und was passiert in ihr? | Die Simulation: jede Woche ein ganzer Testtag unter Prüfungsbedingungen, danach Lücken schließen.
+F Was hilft gegen Fehler der Sorte „falsch gelesen“? | Langsamer lesen und markieren, etwa die Einheiten und Beziehungswörter.
 
 #ST4
 Z Du kannst den Ablauf des Testtags mit Reihenfolge der Aufgabengruppen und Pause beschreiben.
@@ -113,13 +184,35 @@ E Am Testtag soll nichts mehr überraschen. Der Ablauf ist veröffentlicht, die 
 - In der Pause nicht über die Aufgaben sprechen; essen, trinken, kurz an die frische Luft
 - Nur an der aufgerufenen Aufgabengruppe arbeiten: Wer eine Gruppe außerhalb ihrer Zeit bearbeitet, täuscht im Sinne der Satzung und kann mit 0 Punkten gewertet werden (§ 8 Abs. 2)
 - Nach einer schwachen Aufgabengruppe abhaken und in der nächsten neu ansetzen: Die Ergebnisse aller Gruppen gehen, nach ihrer Aufgabenzahl gewichtet, in den Gesamtwert ein (§ 10 Abs. 1); eine schwache Gruppe lässt sich also ausgleichen
+= Zusammenhänge und was der TMS fragt
+- Der Ablauf ist fest und veröffentlicht: Wer ihn kennt, verschwendet am Testtag keine Aufmerksamkeit auf Organisation
+- Die Abfolge von Fakten lernen, Textverständnis und Abfrage prüft, ob du dir etwas über eine Stunde lang merken kannst, während du an etwas anderem arbeitest
+- Die Regeln zu Ausweis, Bleistift und Zeitgrenzen der Gruppen sind kein Formalismus: Ein Verstoß kann die ganze Teilnahme oder eine Gruppe kosten
+- Der Testwert ist kein Prozentsatz richtiger Antworten; er wird aus den Punkten aller Gruppen errechnet und normiert
 T Teilnahmeinformationen | verbindliche Regeln der Testorganisation zu Ablauf und erlaubten Gegenständen
 T Standardwert | das berichtete Ergebnis (in der Satzung „Testwert“): Die Punkte aller Gruppen werden addiert, per Equating zwischen den Terminen vergleichbar gemacht und auf Mittelwert 100 und Standardabweichung 10 umgerechnet (tmsnat.org, „Ergebnis und Bewerbung“; die Satzung nennt dafür ein Rasch-Modell, § 10). Selbst ausrechnen lässt er sich nicht, auch nicht aus einer Simulation
 T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Standardwert, dazu die Hälfte derer mit gleichem Testwert, in Prozent; der Testbericht nennt Testwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12). tmsnat.org beschreibt ihn vereinfacht als Anteil mit niedrigerem oder gleichem Ergebnis
 T Rohpunkte | Zahl der gewerteten und richtig gelösten Aufgaben; sie stehen nicht im Testbericht
-> Beispiel: Fakten lernen rahmt das Textverständnis ein: Die Patientenliste wird direkt nach der Pause gelernt und erst nach dem Textverständnis abgefragt. In der Simulation der App läuft es genauso.
+> **Beispiel 1: Die reine Testzeit nachrechnen.** Woher kommen die 298 Minuten und die 156 Aufgaben?
++ 1. Vormittag: 60 + 50 + 50 = 160 Minuten mit 40 + 20 + 20 = 80 Aufgaben.
++ 2. Nachmittag: 6 + 50 + 7 + 50 + 25 = 138 Minuten.
++ 3. Aufgaben am Nachmittag: 20 Fakten-Fragen, 20 Text, 20 Diagramme, 16 Arithmetik = 76.
++ 4. Zusammen: 160 + 138 = 298 Minuten und 80 + 76 = 156 Aufgaben.
++
++ **Beispiel 2: Die Merkspanne bei Fakten lernen.** Wie lange musst du die Patientenliste mindestens behalten?
++ 1. Eingeprägt wird direkt nach der Pause, 6 Minuten.
++ 2. Danach folgt das Textverständnis mit 50 Minuten, dazu die Erklärungen.
++ 3. Die Abfrage beginnt also frühestens etwa 50 Minuten nach dem Ende des Einprägens.
++ 4. Folge für das Training: Merkbilder nicht sofort abfragen, sondern nach einer Stunde mit anderer Arbeit dazwischen.
++
++ **Beispiel 3: Termine für den Novembertest.** Du willst am 6. oder 7. November 2027 schreiben. Was ist wann zu tun?
++ 1. Anmeldung vom 3. bis 31. August im Benutzerkonto, mit Wahl von Ort und Tag, Gebühr 100 Euro mit der Anmeldung; die Frist ist eine Ausschlussfrist.
++ 2. In der Woche vor dem Test: Anfahrt, Sektor und Ausweis prüfen, die aktuelle Liste der erlaubten Gegenstände lesen.
++ 3. Das Ergebnis kommt am 20. Dezember und gilt 26 Monate nach seiner Bereitstellung.
 ! Merke: Der Ablauf ist bekannt. Übe ihn mindestens dreimal vollständig.
-? Falle: Die organisatorischen Regeln aus einem Forum übernehmen statt aus den aktuellen Teilnahmeinformationen.
+? - Die organisatorischen Regeln aus einem Forum übernehmen statt aus den aktuellen Teilnahmeinformationen.
++ - In einer Gruppe weiterarbeiten, deren Zeit abgelaufen ist; das gilt als Täuschung.
++ - Einen digitalen Ausweis oder eine Armbanduhr mitbringen; zugelassen sind nur ein amtlicher Lichtbildausweis im Original und einfache Stoppuhren.
 F Welche Aufgabengruppe liegt zwischen Einprägen und Abfrage der Fakten? | Das Textverständnis.
 F Wie lang ist die Pause? | 60 Minuten.
 F Wo stehen die verbindlichen Regeln zu erlaubten Gegenständen? | Auf tmsnat.org unter „Am Testtag“, den Teilnahmeinformationen der Testorganisation.
