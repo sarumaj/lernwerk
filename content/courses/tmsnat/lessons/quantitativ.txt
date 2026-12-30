@@ -22,7 +22,7 @@ B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: 
 - Am Ende fragen, ob die Größenordnung stimmt und wie gerundet werden muss: Personen und Geräte rundet man auf, wenn eine Arbeit sicher geschafft werden soll
 - Zeitrichtwert: 2,5 Minuten pro Aufgabe; schwere Aufgaben markieren und später lösen
 = Zusammenhänge und was der TMS fragt
-- Physik: Viele Gesetze sind Proportionalitäten (Ohmsches Gesetz, Hebelgesetz, Boyle-Mariotte als antiproportionaler Fall p · V = konstant)
+- Physik: Viele Gesetze sind Proportionalitäten (Ohmsches Gesetz, Hebelgesetz, Boyle-Mariotte als antiproportionaler Fall $p \cdot V = \text{konstant}$)
 - Medizin: Herzzeitvolumen = Schlagvolumen × Herzfrequenz; Ficksches Prinzip; Dosis nach Körpermasse
 - Typische Aufgaben: Einzeldosis eines Saftes, Rate eines Perfusors, Tropfen pro Minute, Arbeitszeit mit mehr oder weniger Personen, Dreisätze mit zwei veränderten Größen
 T Proportionalitätsfaktor | fester Quotient zweier proportionaler Größen
@@ -57,7 +57,7 @@ U Ein Patient (80 kg) soll 0,1 mg/kg eines Wirkstoffs erhalten; die Lösung enth
 U 1 000 ml Infusion sollen in 8 h einlaufen; 1 ml sind 20 Tropfen. Wie viele Tropfen pro Minute sind einzustellen? | Erst ml/h, dann Tropfen pro Stunde, dann pro Minute. | 125 ml/h · 20 = 2 500 Tropfen/h; 2 500 : 60 ≈ 42 Tropfen/min.
 U Ein Perfusor soll 5 µg/(kg · min) für einen Patienten mit 70 kg liefern. Die Lösung enthält 1 mg/ml. Welche Rate in ml/h? | Erst µg/min, dann µg/h, dann mg/h und ml/h. | 5 · 70 = 350 µg/min = 21 000 µg/h = 21 mg/h, also 21 ml/h.
 U 4 Pflegekräfte brauchen für eine Station 3 h. Wie lange brauchen 6, und wie lange brauchen 6 für zwei solche Stationen? | Arbeitsmenge in Personenstunden; mehr Arbeit verlängert, mehr Personen verkürzen. | 12 Personenstunden : 6 = 2 h; für zwei Stationen 24 : 6 = 4 h.
-U Prüfe an der Tabelle x = 2, 4, 5 und y = 10, 5, 4, ob y proportional oder antiproportional zu x ist. | Quotient oder Produkt für alle drei Paare bilden. | Produkte 20, 20, 20: antiproportional (y = 20/x).
+U Prüfe an der Tabelle $x = 2, 4, 5$ und $y = 10, 5, 4$, ob $y$ proportional oder antiproportional zu $x$ ist. | Quotient oder Produkt für alle drei Paare bilden. | Produkte 20, 20, 20: antiproportional ($y = \tfrac{20}{x}$).
 F Ein Kind (20 kg) erhält 15 mg/kg pro Tag in 3 Gaben. Wie viel mg pro Gabe? | 300 mg pro Tag, also 100 mg pro Gabe.
 F 500 ml sollen in 4 h einlaufen. Welche Rate ist einzustellen? | 125 ml/h.
 F Eine Lösung enthält 50 mg in 2 ml. Wie viel ml enthalten 125 mg? | 5 ml.
@@ -70,10 +70,10 @@ Z Du kannst Ergebnisse an bekannten Größenordnungen des Körpers prüfen.
 Z Du kannst mit einer Einheitengleichung prüfen, ob eine Formel stimmen kann, und die Einheit einer Konstanten bestimmen.
 E Viele Aufgaben sind rechnerisch leicht, aber die Angaben stehen in unterschiedlichen Einheiten. Wer die Umrechnung sauber aufschreibt, löst sie sicher. Wer sie im Kopf macht, liegt oft um den Faktor 10 oder 1000 daneben, und genau diese Fehler stehen als Antwortoptionen da. Einheiten sind dabei nicht nur eine Pflicht, sondern ein Werkzeug: Sie zeigen, welche Größen man multiplizieren oder teilen muss, und sie verraten falsche Formeln, ohne dass man eine Zahl ausrechnet.
 = Umrechnen
-- Volumen: 1 l = 10 dl = 1000 ml = 10⁶ µl
-- Masse: 1 g = 1000 mg = 10⁶ µg; Zeit: 1 h = 60 min = 3600 s
-- Die Vorsilben im Überblick: k = 10³, d = 10⁻¹, c = 10⁻², m = 10⁻³, µ = 10⁻⁶, n = 10⁻⁹. Zwischen benachbarten der Tausenderreihe (k, –, m, µ, n) liegt immer der Faktor 1000
-B q-vorsilben-leiter.svg | Die Vorsilben auf einer Leiter der Zehnerpotenzen: Von k über die Einheit ohne Vorsilbe zu m, µ und n ist jede Stufe ein Faktor 1000; d und c liegen dazwischen. Darunter die Umrechnungen aus der Lektion: 1 l = 10 dl = 1000 ml = $10^6$ µl und 1 g = 1000 mg = $10^6$ µg.
+- Volumen: $1\ \text{l} = 10\ \text{dl} = 1000\ \text{ml} = 10^6\ \mu\text{l}$
+- Masse: $1\ \text{g} = 1000\ \text{mg} = 10^6\ \mu\text{g}$; Zeit: 1 h = 60 min = 3600 s
+- Die Vorsilben im Überblick: $\text{k} = 10^3$, $\text{d} = 10^{-1}$, $\text{c} = 10^{-2}$, $\text{m} = 10^{-3}$, $\mu = 10^{-6}$, $\text{n} = 10^{-9}$. Zwischen benachbarten der Tausenderreihe (k, –, m, µ, n) liegt immer der Faktor 1000
+B q-vorsilben-leiter.svg | Die Vorsilben auf einer Leiter der Zehnerpotenzen: Von k über die Einheit ohne Vorsilbe zu m, µ und n ist jede Stufe ein Faktor 1000; d und c liegen dazwischen. Darunter die Umrechnungen aus der Lektion: $1\ \text{l} = 10\ \text{dl} = 1000\ \text{ml} = 10^6\ \mu\text{l}$ und $1\ \text{g} = 1000\ \text{mg} = 10^6\ \mu\text{g}$.
 - Zusammengesetzte Einheiten Schritt für Schritt umrechnen, Zähler und Nenner getrennt
 - Trick: mit einem Bruch multiplizieren, der den Wert 1 hat, z. B. (1000 mg / 1 g) oder (60 s / 1 min)
 - Steht die umzurechnende Einheit im Nenner, kehrt sich die Richtung um: 1 pro Minute sind 60 pro Stunde, aber 1 Minute sind 1/60 Stunde
@@ -90,10 +90,10 @@ B q-natrium-umrechnung.svg | Beispiel 1 Schritt für Schritt: 322 mg/dl mal 10 e
 - Noch nützlich: Leukozyten einige Tausend pro µl, Natrium im Plasma etwa 140 mmol/l, Glucose nüchtern etwa 5 mmol/l, Harnmenge etwa 1,5 l am Tag
 = Die Einheitengleichung
 - In eine Formel statt der Größen nur ihre Einheiten einsetzen und kürzen wie Zahlen: Beide Seiten müssen dieselbe Einheit ergeben (vorher alle Größen in ein Einheitensystem umrechnen, etwa in SI-Einheiten)
-- Abgeleitete Einheiten in Basiseinheiten zerlegen: N = kg · m/s², J = N · m, W = J/s, Pa = N/m²
+- Abgeleitete Einheiten in Basiseinheiten zerlegen: $\text{N} = \text{kg} \cdot \text{m/s}^2$, $\text{J} = \text{N} \cdot \text{m}$, $\text{W} = \text{J/s}$, $\text{Pa} = \text{N/m}^2$
 - Formeln als Antwortoptionen zuerst über die Einheit prüfen: Jede Option, die nicht die gesuchte Einheit ergibt, fällt weg, ohne dass gerechnet werden muss
 - Einheit einer Konstanten: die Formel nach der Konstanten umstellen, dann die Einheiten einsetzen
-- Exponenten und die Argumente von Funktionen wie eˣ und log x haben keine Einheit: In $e^{-k \cdot t}$ hat $k$ die Einheit 1/Zeit
+- Exponenten und die Argumente von Funktionen wie $e^x$ und $\log x$ haben keine Einheit: In $e^{-k \cdot t}$ hat $k$ die Einheit 1/Zeit
 - Zahlenfaktoren (2, ½, π) haben keine Einheit; die Einheitengleichung findet sie nicht, eine Probe mit passend gewählten Zahlen kann sie aufdecken
 - Addieren und vergleichen kann man nur Größen derselben Art, und vorher bringt man sie auf eine Einheit (1 m + 20 cm = 1,2 m); eine Formel, in der kg zu m addiert wird, ist sicher falsch
 = Zusammenhänge und was der TMS fragt
@@ -104,7 +104,7 @@ T Zusammengesetzte Einheit | Einheit aus mehreren Einheiten, z. B. mg/(kg·h)
 T Größenordnung | Zehnerpotenz, in der ein Wert liegt
 T Plausibilitätsprüfung | Vergleich des Ergebnisses mit einem bekannten Richtwert
 T Einheitengleichung | die Formel mit Einheiten statt Größen; beide Seiten müssen dieselbe Einheit ergeben
-T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. m = 10⁻³, µ = 10⁻⁶
+T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. $\text{m} = 10^{-3}$, $\mu = 10^{-6}$
 > **Beispiel 1: Natrium in mmol/l.** Ein Labor gibt das Serum-Natrium mit 322 mg/dl an. Wie viel mmol/l sind das? (M(Na) = 23 g/mol)
 + 1. mg/dl → mg/l: × 10 = 3220 mg/l.
 + 2. Teilen durch die molare Masse: 3220 mg/l : 23 mg/mmol = 140 mmol/l.
@@ -112,14 +112,14 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. m = 10⁻³
 + 4. Plausibel: 140 mmol/l ist der normale Natriumwert.
 +
 + **Beispiel 2: Leukozyten im ganzen Blut.** Ein µl Blut enthält 6000 Leukozyten. Wie viele sind es in 5 l Blut?
-+ 1. 5 l = 5 · 10⁶ µl.
-+ 2. 6 · 10³ pro µl · 5 · 10⁶ µl = 30 · 10⁹ = 3 · 10¹⁰.
-+ 3. Kontrolle: Pro Liter sind es 6 · 10⁹, das ist der übliche Laborwert „6 · 10⁹/l“.
++ 1. $5\ \text{l} = 5 \cdot 10^6\ \mu\text{l}$.
++ 2. $6 \cdot 10^3\ \text{pro}\ \mu\text{l} \cdot 5 \cdot 10^6\ \mu\text{l} = 30 \cdot 10^9 = 3 \cdot 10^{10}$.
++ 3. Kontrolle: Pro Liter sind es $6 \cdot 10^9$, das ist der übliche Laborwert „$6 \cdot 10^9/\text{l}$“.
 +
-+ **Beispiel 3: Einheit einer Konstanten.** Der Wärmestrom durch eine Schicht ist $P = k \cdot \dfrac{A \cdot \Delta T}{d}$ (P in W, A in m², ΔT in K, d in m). Welche Einheit hat k?
++ **Beispiel 3: Einheit einer Konstanten.** Der Wärmestrom durch eine Schicht ist $P = k \cdot \dfrac{A \cdot \Delta T}{d}$ ($P$ in W, $A$ in $\text{m}^2$, $\Delta T$ in K, $d$ in m). Welche Einheit hat $k$?
 + 1. Nach k umstellen: $k = \dfrac{P \cdot d}{A \cdot \Delta T}$.
-+ 2. Einheiten einsetzen: (W · m) : (m² · K).
-+ 3. Kürzen: W/(m · K).
++ 2. Einheiten einsetzen: $(\text{W} \cdot \text{m}) : (\text{m}^2 \cdot \text{K})$.
++ 3. Kürzen: $\text{W}/(\text{m} \cdot \text{K})$.
 +
 + **Beispiel 4: Tagesmenge pro Minute.** Ein Mensch bildet 1,5 l Harn am Tag. Wie viel ml sind das pro Minute?
 + 1. 1,5 l = 1500 ml; ein Tag hat 24 · 60 = 1440 min.
@@ -130,14 +130,14 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. m = 10⁻³
 + - Vergessen, bei Einheiten im Nenner die Richtung umzukehren: Aus „pro Minute“ wird „pro Stunde“ durch Malnehmen mit 60, nicht durch Teilen.
 + - µl und ml oder µg und mg verwechseln; der Fehler um den Faktor 1000 führt zu einer typischen falschen Option.
 U Rechne 3 mg/min in g/Tag um. | Zähler und Nenner getrennt umrechnen: mg in g, Minute in Tag. | 3 mg/min · 1 440 min/Tag = 4 320 mg/Tag = 4,32 g/Tag.
-U Glucose: 99 mg/dl. Wie viel mmol/l sind das? (M = 180 g/mol) | mg/dl → mg/l (× 10), dann durch die molare Masse (mg/mmol). | 990 mg/l : 180 mg/mmol = 5,5 mmol/l.
-U Ein Erwachsener hat 5 l Blut mit 5 · 10⁶ Erythrozyten pro µl. Wie viele Erythrozyten sind das insgesamt? | Liter in µl umrechnen; Zehnerpotenzen multiplizieren heißt Exponenten addieren. | 5 l = 5 · 10⁶ µl; 5 · 10⁶ · 5 · 10⁶ = 2,5 · 10¹³.
-U Welche Einheit hat die Konstante k in Q = k · A · Δt, wenn Q eine Energie (J), A eine Fläche (m²) und Δt eine Zeit (s) ist? | Nach k umstellen, dann die Einheiten einsetzen. | k = Q : (A · Δt), also J/(m² · s) = W/m².
+U Glucose: 99 mg/dl. Wie viel mmol/l sind das? ($M = 180\ \text{g/mol}$) | mg/dl → mg/l (× 10), dann durch die molare Masse (mg/mmol). | 990 mg/l : 180 mg/mmol = 5,5 mmol/l.
+U Ein Erwachsener hat 5 l Blut mit $5 \cdot 10^6$ Erythrozyten pro µl. Wie viele Erythrozyten sind das insgesamt? | Liter in µl umrechnen; Zehnerpotenzen multiplizieren heißt Exponenten addieren. | $5\ \text{l} = 5 \cdot 10^6\ \mu\text{l}$; $5 \cdot 10^6 \cdot 5 \cdot 10^6 = 2{,}5 \cdot 10^{13}$.
+U Welche Einheit hat die Konstante $k$ in $Q = k \cdot A \cdot \Delta t$, wenn $Q$ eine Energie (J), $A$ eine Fläche ($\text{m}^2$) und $\Delta t$ eine Zeit (s) ist? | Nach $k$ umstellen, dann die Einheiten einsetzen. | $k = Q : (A \cdot \Delta t)$, also $\text{J}/(\text{m}^2 \cdot \text{s}) = \text{W/m}^2$.
 F Rechne 90 mg/dl in g/l um. | 0,9 g/l.
 F Wie viele Sekunden hat ein Tag? | 86 400.
 F Rechne 72 km/h in m/s um. | 20 m/s.
-F Welche Einheit hat $k$ in $F = k \cdot v^2$, wenn $F$ in N und $v$ in m/s gemessen wird? | kg/m, denn (kg · m/s²) : (m²/s²) = kg/m.
-F Wie viele µl hat ein Liter? | 10⁶ µl.
+F Welche Einheit hat $k$ in $F = k \cdot v^2$, wenn $F$ in N und $v$ in m/s gemessen wird? | kg/m, denn $(\text{kg} \cdot \text{m/s}^2) : (\text{m}^2/\text{s}^2) = \text{kg/m}$.
+F Wie viele µl hat ein Liter? | $10^6\ \mu\text{l}$.
 
 #QF3
 Z Du kannst eine im Text gegebene Formel nach jeder Größe umstellen.
@@ -148,17 +148,17 @@ E Viele Aufgaben geben eine Formel vor und fragen, was passiert, wenn eine Grö�
 - Formel aus dem Aufgabentext entnehmen; Vorwissen ist meist nicht nötig
 - Nach der gesuchten Größe umstellen, erst dann einsetzen
 - Umstellen: auf beiden Seiten dasselbe tun; die gesuchte Größe allein auf eine Seite bringen
-- Reihenfolge beim Umstellen: zuerst wegschaffen, was zuletzt gerechnet würde. Bei $B = m / h^2$ nach h: erst mit h² malnehmen und durch B teilen ($h^2 = m/B$), dann die Wurzel ziehen
+- Reihenfolge beim Umstellen: zuerst wegschaffen, was zuletzt gerechnet würde. Bei $B = m / h^2$ nach $h$: erst mit $h^2$ malnehmen und durch $B$ teilen ($h^2 = m/B$), dann die Wurzel ziehen
 = Formelzeichen lesen
 P Formeln im TMS benutzen Zeichen, die im Text oft nicht erklärt werden. Sie sind keine eigene Rechenart, sondern Abkürzungen, und wer sie laut übersetzt, versteht die Formel: Ein **Index** (tiefgestellt) unterscheidet Größen derselben Art, ein **Δ** steht für eine Differenz, ein **Punkt** über dem Buchstaben für eine Rate pro Zeit. Diese Lesart hilft auch beim Umstellen, denn eine Größe mit Index ist eine ganz normale Variable: $c_a$ und $c_v$ sind zwei verschiedene Zahlen, so verschieden wie $a$ und $b$.
 - Index: $c_a$ und $c_v$ (arterielle und venöse Konzentration), $V_S$ (Schlagvolumen), $m_1$ und $m_2$ (zwei Massen). Der Index ist ein Name, keine Hochzahl und kein Faktor
 - Δ (Delta): Differenz zweier Werte, „nachher minus vorher“ oder „hier minus dort“. $\Delta p = p_1 - p_2$ ist ein Druckunterschied, $\Delta T = T_2 - T_1$ eine Temperaturänderung. Eine Temperaturdifferenz ist in Kelvin und Grad Celsius gleich groß
 - Punkt über dem Buchstaben: Menge pro Zeit. $\dot{V}$ ist ein Volumenstrom (l/min), $\dot{Q}$ ein Wärmestrom (W), $\dot{m}$ ein Massenstrom (g/s); bei gleichmäßigem Fluss ist $\dot{V} = V / t$
-- ~ oder ∝: „proportional zu“, also gleich bis auf einen festen Faktor. R ∝ 1/r⁴ heißt R = k/r⁴ mit einer Konstanten k
+- ~ oder ∝: „proportional zu“, also gleich bis auf einen festen Faktor. $R \propto \tfrac{1}{r^4}$ heißt $R = \tfrac{k}{r^4}$ mit einer Konstanten $k$
 - ≈: „ungefähr gleich“; := heißt „ist definiert als“; ≡ steht je nach Zusammenhang für „identisch gleich“ oder ebenfalls für eine Definition
 - Σ (Sigma): Summe; $\sum x_i$ heißt $x_1 + x_2 + \ldots + x_n$. $\bar{x}$ (x mit Strich) ist meist ein Mittelwert
 - Griechische Buchstaben sind gewöhnliche Variablen: λ (Wellenlänge oder Zerfallskonstante), ρ (Dichte), η (Viskosität), τ (Zeitkonstante); ihre Bedeutung steht im Aufgabentext
-- Zwei Buchstaben nebeneinander ohne Zeichen sind ein Produkt (ab = a · b). Ausnahme: Abkürzungen, die als Name erkennbar sind (HZV, SV, HF, BMI). Im Zweifel klärt der Text, ob „HF“ ein Produkt oder eine Größe ist
+- Zwei Buchstaben nebeneinander ohne Zeichen sind ein Produkt ($ab = a \cdot b$). Ausnahme: Abkürzungen, die als Name erkennbar sind (HZV, SV, HF, BMI). Im Zweifel klärt der Text, ob „HF“ ein Produkt oder eine Größe ist
 = Formeln aufstellen
 - Den Text Satz für Satz übersetzen: „je“ und „pro“ heißen geteilt durch, „proportional zu“ heißt mal einer Konstanten, „um p % mehr“ heißt mal $(1 + p/100)$
 - Schrittweise aufbauen: erst die Menge je Einheit (je Kilogramm, je Minute), dann mit der Zahl der Einheiten multiplizieren
@@ -166,66 +166,66 @@ P Formeln im TMS benutzen Zeichen, die im Text oft nicht erklärt werden. Sie si
 - Grenzfälle prüfen: Was muss herauskommen, wenn eine Größe null ist oder zwei Größen gleich sind? Zwei gleich schnelle Pumpen brauchen zusammen die halbe Zeit
 - Mittelwerte von Raten nicht einfach bilden: Bei gleichen Strecken mit verschiedenen Geschwindigkeiten zählt die Zeit, nicht die Zahl der Abschnitte
 = Verhältnisse
-- Potenzabhängigkeit: y ~ xⁿ → Faktor k bei x gibt Faktor kⁿ bei y
-- y ~ 1/x: Faktor k bei x gibt Faktor 1/k bei y
+- Potenzabhängigkeit: $y \sim x^n$ → Faktor $k$ bei $x$ gibt Faktor $k^n$ bei $y$
+- $y \sim \tfrac{1}{x}$: Faktor $k$ bei $x$ gibt Faktor $\tfrac{1}{k}$ bei $y$
 - Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
-- Bleibt ein Produkt konstant (z. B. U · V), als eine Größe behandeln
+- Bleibt ein Produkt konstant (z. B. $U \cdot V$), als eine Größe behandeln
 - Mehrere Änderungen gleichzeitig: Bei Produkten und Quotienten jeden Faktor einzeln bestimmen (Nennergrößen umgekehrt) und alle multiplizieren; bei Summen die Terme neu berechnen
 B q-faktoren-durchfluss.svg | Beispiel 3 mit $Q \sim \Delta p \cdot r^4 / l$: Jede Größe gibt einen eigenen Faktor, $\Delta p$ steigt um 20 % (× 1,2), $r$ bleibt (× 1), die doppelte Länge steht im Nenner (× ½). Zusammen $1{,}2 \cdot 1 \cdot \tfrac{1}{2} = 0{,}6$: $Q$ sinkt um 40 %.
-- Wurzelabhängigkeit: y ~ √x → vierfaches x gibt doppeltes y
-- Potenzen kleiner Faktoren im Kopf: 1,1² = 1,21, 1,1⁴ ≈ 1,46; 0,9² = 0,81; 0,8² = 0,64; 1,2² = 1,44. Faustregel: Ändert sich x um wenige Prozent p, ändert sich xⁿ um ungefähr n · p % (eine Näherung, die für größere p schlechter wird)
+- Wurzelabhängigkeit: $y \sim \sqrt{x}$ → vierfaches $x$ gibt doppeltes $y$
+- Potenzen kleiner Faktoren im Kopf: $1{,}1^2 = 1{,}21$, $1{,}1^4 \approx 1{,}46$; $0{,}9^2 = 0{,}81$; $0{,}8^2 = 0{,}64$; $1{,}2^2 = 1{,}44$. Faustregel: Ändert sich $x$ um wenige Prozent $p$, ändert sich $x^n$ um ungefähr $n \cdot p\,\%$ (eine Näherung, die für größere $p$ schlechter wird)
 = Zusammenhänge und was der TMS fragt
-- Physik: Gasgesetze, Bewegungsenergie ½ m v², Leistung P = U²/R, Pendel und Fallzeit mit Wurzeln
-- Medizin: Gefäßwiderstand ~ 1/r⁴ (Hagen-Poiseuille), Clearance, BMI, Herzzeitvolumen
+- Physik: Gasgesetze, Bewegungsenergie $\tfrac{1}{2} m v^2$, Leistung $P = \tfrac{U^2}{R}$, Pendel und Fallzeit mit Wurzeln
+- Medizin: Gefäßwiderstand $\sim \tfrac{1}{r^4}$ (Hagen-Poiseuille), Clearance, BMI, Herzzeitvolumen
 - Typische Aufgaben: Faktor bei einer Radius- oder Geschwindigkeitsänderung, eine Formel nach einer Größe umstellen, eine Formel zu einem Text auswählen, zwei Änderungen gleichzeitig
 T Proportional zu (~) | ändert sich im gleichen Verhältnis
 T Potenzabhängigkeit | eine Größe geht mit einem Exponenten in die Formel ein
 T Konstante | Größe, die sich in der Aufgabe nicht ändert
 T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe null, zwei gleich)
-> **Beispiel 1: Umstellen.** Das Herzzeitvolumen ist HZV = SV · HF. Ein Patient hat HZV = 6 l/min bei HF = 75/min. Wie groß ist das Schlagvolumen SV?
+> **Beispiel 1: Umstellen.** Das Herzzeitvolumen ist $\text{HZV} = \text{SV} \cdot \text{HF}$. Ein Patient hat $\text{HZV} = 6\ \text{l/min}$ bei $\text{HF} = 75/\text{min}$. Wie groß ist das Schlagvolumen SV?
 + 1. Umstellen: SV = HZV : HF.
 + 2. Einheiten angleichen: 6 l/min = 6000 ml/min.
 + 3. SV = 6000 ml/min : 75/min = 80 ml.
 +
-+ **Beispiel 2: Kleine Änderung, vierte Potenz.** Der Durchfluss eines Gefäßes ist bei gleicher Druckdifferenz, Länge und Viskosität (laminare Strömung) proportional zu r⁴. Ein Medikament weitet das Gefäß um 10 %. Wie ändert sich der Durchfluss?
++ **Beispiel 2: Kleine Änderung, vierte Potenz.** Der Durchfluss eines Gefäßes ist bei gleicher Druckdifferenz, Länge und Viskosität (laminare Strömung) proportional zu $r^4$. Ein Medikament weitet das Gefäß um 10 %. Wie ändert sich der Durchfluss?
 + 1. Faktor beim Radius: 1,1.
-+ 2. 1,1² = 1,21; 1,21² ≈ 1,46.
++ 2. $1{,}1^2 = 1{,}21$; $1{,}21^2 \approx 1{,}46$.
 + 3. Der Durchfluss steigt um etwa 46 %, nicht um 10 % und nicht um 40 %.
 +
-+ **Beispiel 3: Zwei Änderungen auf einmal.** Für den Durchfluss gilt Q ~ Δp · r⁴ / l. Der Druckunterschied steigt um 20 %, die Länge des Gefäßes verdoppelt sich, der Radius bleibt. Was passiert mit Q?
-+ 1. Jeder Faktor für sich: Δp × 1,2; l × 2 steht im Nenner, also × ½; r × 1.
++ **Beispiel 3: Zwei Änderungen auf einmal.** Für den Durchfluss gilt $Q \sim \tfrac{\Delta p \cdot r^4}{l}$. Der Druckunterschied steigt um 20 %, die Länge des Gefäßes verdoppelt sich, der Radius bleibt. Was passiert mit $Q$?
++ 1. Jeder Faktor für sich: $\Delta p \times 1{,}2$; $l \times 2$ steht im Nenner, also $\times \tfrac{1}{2}$; $r \times 1$.
 + 2. Zusammen: 1,2 · ½ = 0,6.
 + 3. Q sinkt um 40 %.
 +
 + **Beispiel 4: Eine Formel aufstellen und prüfen.** Eine Kur dauert w Wochen, täglich sind D mg nötig, eine Tablette enthält T mg. Wie viele Tabletten N braucht man?
-+ 1. Satz für Satz: Tage = 7 · w; Gesamtmenge = 7 · w · D mg; Tabletten = Gesamtmenge : T.
++ 1. Satz für Satz: $\text{Tage} = 7 \cdot w$; $\text{Gesamtmenge} = 7 \cdot w \cdot D\ \text{mg}$; $\text{Tabletten} = \text{Gesamtmenge} : T$.
 + 2. Formel: $N = \dfrac{7 \cdot w \cdot D}{T}$.
 + 3. Einheitenprobe: mg : mg ergibt eine reine Zahl, wie es sein muss.
-+ 4. Zahlenprobe mit w = 2, D = 500 mg, T = 250 mg: 14 Tage · 2 Tabletten = 28; die Formel gibt 7 · 2 · 500 : 250 = 28.
++ 4. Zahlenprobe mit $w = 2$, $D = 500\ \text{mg}$, $T = 250\ \text{mg}$: 14 Tage · 2 Tabletten = 28; die Formel gibt 7 · 2 · 500 : 250 = 28.
 +
-+ **Beispiel 5 (TMS-Niveau): Formelzeichen lesen und umstellen.** Für die Sauerstoffaufnahme gilt $\dot{V}_{O_2} = V_S \cdot f \cdot (c_a - c_v)$ mit dem Schlagvolumen $V_S$, der Herzfrequenz $f$ und dem Sauerstoffgehalt $c_a$ (arteriell) und $c_v$ (venös). Gesucht ist $c_v$, wenn $\dot{V}_{O_2}$ = 0,3 l/min, $V_S$ = 0,075 l, $f$ = 80/min und $c_a$ = 0,2 l O₂ pro l Blut.
-+ 1. Übersetzen: $\dot{V}_{O_2}$ ist eine Rate (l O₂ pro Minute), $c_a - c_v$ eine Differenz; $c_a$ und $c_v$ sind zwei verschiedene Größen.
++ **Beispiel 5 (TMS-Niveau): Formelzeichen lesen und umstellen.** Für die Sauerstoffaufnahme gilt $\dot{V}_{O_2} = V_S \cdot f \cdot (c_a - c_v)$ mit dem Schlagvolumen $V_S$, der Herzfrequenz $f$ und dem Sauerstoffgehalt $c_a$ (arteriell) und $c_v$ (venös). Gesucht ist $c_v$, wenn $\dot{V}_{O_2} = 0{,}3\ \text{l/min}$, $V_S = 0{,}075\ \text{l}$, $f = 80/\text{min}$ und $c_a = 0{,}2$ l $\ce{O2}$ pro l Blut.
++ 1. Übersetzen: $\dot{V}_{O_2}$ ist eine Rate (l $\ce{O2}$ pro Minute), $c_a - c_v$ eine Differenz; $c_a$ und $c_v$ sind zwei verschiedene Größen.
 + 2. Umstellen, zuerst den Faktor vor der Klammer wegschaffen: $c_a - c_v = \dot{V}_{O_2} / (V_S \cdot f)$, dann $c_v = c_a - \dot{V}_{O_2} / (V_S \cdot f)$.
-+ 3. Einsetzen: $V_S \cdot f$ = 0,075 l · 80/min = 6 l/min; 0,3 : 6 = 0,05; $c_v$ = 0,2 − 0,05 = 0,15 l O₂ pro l Blut.
-+ 4. Einheitenprobe: (l/min) : (l/min) ergibt l O₂ pro l Blut, wie bei $c_a$.
++ 3. Einsetzen: $V_S \cdot f = 0{,}075\ \text{l} \cdot 80/\text{min} = 6\ \text{l/min}$; 0,3 : 6 = 0,05; $c_v = 0{,}2 - 0{,}05 = 0{,}15$ l $\ce{O2}$ pro l Blut.
++ 4. Einheitenprobe: (l/min) : (l/min) ergibt l $\ce{O2}$ pro l Blut, wie bei $c_a$.
 ! Merke: Mit Faktoren rechnen, nicht mit Prozenten. Erst umstellen, dann einsetzen; jede Größe für sich betrachten, dann multiplizieren.
-? - Nur die Änderung potenzieren (0,5² statt 1,5²).
+? - Nur die Änderung potenzieren ($0{,}5^2$ statt $1{,}5^2$).
 + - Einen Index wie eine Hochzahl oder einen Faktor behandeln: $c_a$ ist eine eigene Größe, nicht $c \cdot a$.
 + - Bei Δ die Reihenfolge vertauschen und so das Vorzeichen falsch erhalten.
 + - Eine Größe im Nenner wie eine im Zähler behandeln: Doppelte Länge im Nenner halbiert das Ergebnis.
 + - Formeloptionen nur mit Einsen oder gleichen Zahlen prüfen; dann sehen falsche Formeln oft richtig aus.
 U Stelle $s = \frac{1}{2} a t^2$ nach $t$ um. | Was zuletzt gerechnet würde, zuerst wegschaffen: erst mal 2 und durch a, dann die Wurzel. | $t^2 = 2s/a$, also $t = \sqrt{2s/a}$ (t positiv).
 U Stelle $\frac{1}{f} = \frac{1}{g} + \frac{1}{b}$ nach $b$ um. | Erst $\frac{1}{b}$ allein stellen, dann auf einen Nenner bringen, dann den Kehrwert. | $\frac{1}{b} = \frac{1}{f} - \frac{1}{g} = \frac{g - f}{f g}$, also $b = \frac{f g}{g - f}$.
-U Die Leistung ist $P = U^2 / R$. Die Spannung steigt um 10 %, der Widerstand sinkt um 10 %. Um wie viel Prozent ändert sich P ungefähr? | Jeden Faktor für sich: U im Quadrat, R im Nenner. | 1,1² : 0,9 = 1,21 : 0,9 ≈ 1,34, also etwa +34 %.
-U Ein Volumenstrom $\dot{V}$ = 5 l/min fließt 2 Stunden lang. Welches Volumen ist geflossen? | Der Punkt heißt „pro Zeit“: Volumen = Rate · Zeit, Einheiten angleichen. | 5 l/min · 120 min = 600 l.
-U Die Tagesdosis beträgt 2 mg pro kg Körpermasse m und wird auf n gleiche Gaben verteilt. Welche Formel liefert die Einzeldosis E? | Satz für Satz übersetzen, dann mit kleinen Zahlen prüfen. | $E = \frac{2 \cdot m}{n}$ (E in mg, m in kg). Probe: m = 10, n = 2 ergibt 10 mg pro Gabe, und 20 mg am Tag sind 2 mg/kg.
-F y ist proportional zu x². Wie ändert sich y, wenn x verdreifacht wird? | y wird neunmal so groß.
+U Die Leistung ist $P = U^2 / R$. Die Spannung steigt um 10 %, der Widerstand sinkt um 10 %. Um wie viel Prozent ändert sich $P$ ungefähr? | Jeden Faktor für sich: $U$ im Quadrat, $R$ im Nenner. | $1{,}1^2 : 0{,}9 = 1{,}21 : 0{,}9 \approx 1{,}34$, also etwa +34 %.
+U Ein Volumenstrom $\dot{V} = 5\ \text{l/min}$ fließt 2 Stunden lang. Welches Volumen ist geflossen? | Der Punkt heißt „pro Zeit“: Volumen = Rate · Zeit, Einheiten angleichen. | 5 l/min · 120 min = 600 l.
+U Die Tagesdosis beträgt 2 mg pro kg Körpermasse $m$ und wird auf $n$ gleiche Gaben verteilt. Welche Formel liefert die Einzeldosis $E$? | Satz für Satz übersetzen, dann mit kleinen Zahlen prüfen. | $E = \frac{2 \cdot m}{n}$ ($E$ in mg, $m$ in kg). Probe: $m = 10$, $n = 2$ ergibt 10 mg pro Gabe, und 20 mg am Tag sind 2 mg/kg.
+F $y$ ist proportional zu $x^2$. Wie ändert sich $y$, wenn $x$ verdreifacht wird? | $y$ wird neunmal so groß.
 F Was bedeutet der Punkt in $\dot{V}$? | Eine Rate: Volumen pro Zeit (Volumenstrom).
 F Was bedeutet $\Delta p$? | Eine Differenz zweier Drücke, etwa $p_1 - p_2$.
-F Stelle p·V = n·R·T nach T um. | T = p·V / (n·R).
+F Stelle $p \cdot V = n \cdot R \cdot T$ nach $T$ um. | $T = \tfrac{p \cdot V}{n \cdot R}$.
 F Zwei Pumpen leeren einen Beutel allein in je 2 Stunden. Wie lange brauchen sie zusammen? | 1 Stunde: Zusammen schaffen sie je Stunde 1/2 + 1/2 = 1 Beutel.
-F Der Widerstand ist proportional zu 1/r⁴. Was bewirkt eine Verdopplung des Radius? | Der Widerstand sinkt auf 1/16.
-F Die Fallzeit ist proportional zu √h. Auf welches Vielfache muss h steigen, damit die Fallzeit sich verdreifacht? | Auf das Neunfache.
+F Der Widerstand ist proportional zu $\tfrac{1}{r^4}$. Was bewirkt eine Verdopplung des Radius? | Der Widerstand sinkt auf $\tfrac{1}{16}$.
+F Die Fallzeit ist proportional zu $\sqrt{h}$. Auf welches Vielfache muss $h$ steigen, damit die Fallzeit sich verdreifacht? | Auf das Neunfache.
 
 #QF4
 Z Du kannst Misch-, Verdünnungs- und Austauschaufgaben über eine Mengenbilanz lösen und das Mischungskreuz begründen.
@@ -234,13 +234,13 @@ Z Du kannst die kleinste und größte Überschneidung zweier Gruppen bestimmen u
 E Bei Mischungen und Anteilen hilft immer derselbe Gedanke: Die Menge des betrachteten Stoffs geht nicht verloren. Statt für jeden Fall eine eigene Formel zu lernen, schreibt man auf, wie viel Stoff vorher da ist und wie viel nachher, und rechnet den Anteil erst ganz am Schluss. Derselbe Zählgedanke löst auch die Aufgaben zu Überschneidungen und zum ungünstigsten Fall: Man zählt Personen oder Gegenstände, nicht Prozente. Diagnostische Tests (Vierfeldertafel, Vorhersagewerte) haben eine eigene Lektion: „Diagnostische Tests und bedingte Wahrscheinlichkeit“.
 = Die Mengenbilanz
 P Eine Konzentration oder ein Anteil sagt, wie viel gelöster Stoff in einer bestimmten Menge Lösung steckt. Drei Angaben kommen vor: der **Massenanteil** (0,9 % Kochsalz: 0,9 g Salz in 100 g Lösung), der **Volumenanteil** (70 Vol.-% Ethanol: 70 ml Ethanol in 100 ml Lösung) und die **Masse pro Volumen** (eine 5-%-Glucoselösung zur Infusion: 5 g Glucose in 100 ml Lösung). Die **Menge des gelösten Stoffs** ist darum immer Anteil mal Gesamtmenge: In 300 ml einer Glucoselösung mit 5 g pro 100 ml stecken 15 g Glucose, in 300 ml Ethanol-Lösung mit 70 Vol.-% stecken 210 ml Ethanol. Beim Verdünnen kommt nur Lösungsmittel hinzu, beim Mischen kommen zwei Stoffmengen zusammen; verschwinden kann der gelöste Stoff nicht. Daraus folgt die **Bilanz**: Stoff vorher = Stoff nachher. Erst wenn die Stoffmenge feststeht, teilt man durch die neue Gesamtmenge.
-- Verdünnen: c₁ · V₁ = c₂ · V₂. Links steht der Stoff vor dem Verdünnen, rechts nach dem Verdünnen; beide sind gleich, weil nur Wasser hinzukommt. Gesucht ist meist V₂ (das Endvolumen) oder die Wassermenge V₂ − V₁
-- Mischen zweier Lösungen: c = (c₁ · V₁ + c₂ · V₂) : (V₁ + V₂). Das ist ein gewichteter Mittelwert der Konzentrationen, gewichtet mit den Volumina; so rechnet man bei Volumenanteilen und bei Masse pro Volumen. Bei Massenanteilen gewichtet man genauso mit den Massen: w = (w₁ · m₁ + w₂ · m₂) : (m₁ + m₂). Das Volumen der Mischung rechnet man als Summe (bei Ethanol und Wasser stimmt das nur näherungsweise, weil das Gemisch etwas schrumpft; Aufgaben sagen dann, dass man es vernachlässigt)
+- Verdünnen: $c_1 \cdot V_1 = c_2 \cdot V_2$. Links steht der Stoff vor dem Verdünnen, rechts nach dem Verdünnen; beide sind gleich, weil nur Wasser hinzukommt. Gesucht ist meist $V_2$ (das Endvolumen) oder die Wassermenge $V_2 - V_1$
+- Mischen zweier Lösungen: $c = (c_1 \cdot V_1 + c_2 \cdot V_2) : (V_1 + V_2)$. Das ist ein gewichteter Mittelwert der Konzentrationen, gewichtet mit den Volumina; so rechnet man bei Volumenanteilen und bei Masse pro Volumen. Bei Massenanteilen gewichtet man genauso mit den Massen: $w = (w_1 \cdot m_1 + w_2 \cdot m_2) : (m_1 + m_2)$. Das Volumen der Mischung rechnet man als Summe (bei Ethanol und Wasser stimmt das nur näherungsweise, weil das Gemisch etwas schrumpft; Aufgaben sagen dann, dass man es vernachlässigt)
 - Die Mischkonzentration liegt immer zwischen den beiden Ausgangskonzentrationen, und zwar näher bei der Lösung, von der man mehr nimmt. Eine Option außerhalb dieses Bereichs fällt sofort weg
 - Wasser ist eine Lösung mit 0 %; reiner Stoff (etwa reines Ethanol) eine mit 100 %. So wird auch „Wasser zugeben“ oder „reinen Stoff zugeben“ zu einer gewöhnlichen Mischaufgabe
 - Massen- und Volumenanteile nicht vermischen: Jede Prozentangabe bezieht sich auf ein bestimmtes Ganzes (die Masse des fertigen Getränks, das Volumen der Lösung). Steht im Text „Massenanteil des fertigen Getränks“, ist das fertige Getränk der Grundwert, nicht das Wasser
 = Das Mischungskreuz und warum es stimmt
-P Soll aus einer starken Lösung (c₁) und einer schwachen (c₂) eine Lösung mit der Zielkonzentration c entstehen, hat jeder Liter der starken Lösung c₁ − c „zu viel“, jeder Liter der schwachen c − c₂ „zu wenig“. Damit die Mischung genau c hat, muss das Zuviel das Zuwenig ausgleichen: V₁ · (c₁ − c) = V₂ · (c − c₂). Daraus folgt V₁ : V₂ = (c − c₂) : (c₁ − c). Die Volumina verhalten sich also **umgekehrt** wie die Abstände zur Zielkonzentration: Von der Lösung, die weiter vom Ziel entfernt ist, braucht man weniger. Im Mischungskreuz schreibt man die Abstände über Kreuz und liest das Verhältnis ab (der Volumina bei Volumenangaben, der Massen bei Massenanteilen).
+P Soll aus einer starken Lösung ($c_1$) und einer schwachen ($c_2$) eine Lösung mit der Zielkonzentration $c$ entstehen, hat jeder Liter der starken Lösung $c_1 - c$ „zu viel“, jeder Liter der schwachen $c - c_2$ „zu wenig“. Damit die Mischung genau $c$ hat, muss das Zuviel das Zuwenig ausgleichen: $V_1 \cdot (c_1 - c) = V_2 \cdot (c - c_2)$. Daraus folgt $V_1 : V_2 = (c - c_2) : (c_1 - c)$. Die Volumina verhalten sich also **umgekehrt** wie die Abstände zur Zielkonzentration: Von der Lösung, die weiter vom Ziel entfernt ist, braucht man weniger. Im Mischungskreuz schreibt man die Abstände über Kreuz und liest das Verhältnis ab (der Volumina bei Volumenangaben, der Massen bei Massenanteilen).
 B mischungskreuz.svg | Mischungskreuz: Aus 40-%- und 10-%-Lösung soll 20 % entstehen. Die Abstände zum Ziel, über Kreuz gelesen, ergeben das Verhältnis 10 : 20 = 1 : 2.
 - Das Kreuz gilt nur, wenn das Ziel zwischen den beiden Konzentrationen liegt. Liegt es außerhalb, ist die Mischung unmöglich
 - Mit Wasser (0 %) liefert das Kreuz das Verdünnungsverhältnis: 30 % auf 10 % heißt Lösung : Wasser = (10 − 0) : (30 − 10) = 1 : 2
@@ -254,19 +254,19 @@ P Ein Pulver oder eine Tablette besteht selten nur aus dem gewünschten Stoff. H
 - Schritt 2: Pulver = Stoff : Reinheit des Pulvers (eine Reinheit unter 100 % heißt immer: mehr Pulver als Stoff)
 - Schritt 3, falls gefragt: Lösungsmittel = Masse des Endprodukts − Pulver
 = Überschneidungen zweier Gruppen
-P Haben in einer Gruppe von N Personen A eine Eigenschaft und B eine andere, fragt man oft, wie viele **beide** haben müssen oder höchstens haben können. Die Überlegung: Würden sich die Gruppen gar nicht überschneiden, bräuchte man A + B verschiedene Personen. Gibt es weniger Personen, nämlich N, müssen mindestens A + B − N Personen doppelt gezählt sein. Ist A + B ≤ N, kann die Überschneidung auch null sein. Größer als die kleinere Gruppe kann die Überschneidung nie sein, denn wer zu beiden gehört, gehört auch zur kleineren.
-- Mindestens: A + B − N, falls das positiv ist, sonst 0
+P Haben in einer Gruppe von $N$ Personen $A$ eine Eigenschaft und $B$ eine andere, fragt man oft, wie viele **beide** haben müssen oder höchstens haben können. Die Überlegung: Würden sich die Gruppen gar nicht überschneiden, bräuchte man $A + B$ verschiedene Personen. Gibt es weniger Personen, nämlich $N$, müssen mindestens $A + B - N$ Personen doppelt gezählt sein. Ist $A + B \le N$, kann die Überschneidung auch null sein. Größer als die kleinere Gruppe kann die Überschneidung nie sein, denn wer zu beiden gehört, gehört auch zur kleineren.
+- Mindestens: $A + B - N$, falls das positiv ist, sonst 0
 - Höchstens: die kleinere der beiden Gruppen
 - Mit Prozent genauso: 70 % und 60 % einer Gruppe überschneiden sich zu mindestens 30 % und höchstens 60 %
-- Wer „keines von beiden“ hat: höchstens N − (größere Gruppe), mindestens N − A − B (falls positiv, sonst 0)
+- Wer „keines von beiden“ hat: höchstens $N - (\text{größere Gruppe})$, mindestens $N - A - B$ (falls positiv, sonst 0)
 = Der ungünstigste Fall (Schubfachprinzip)
 P Fragen wie „Wie viele muss man mindestens ziehen, damit man **sicher** …?“ beantwortet man, indem man sich das Pech ausmalt: Man nimmt an, dass zuerst alle Gegenstände kommen, die man nicht braucht, und zählt so lange, bis es nicht mehr anders geht. Das nächste gezogene Stück erfüllt dann zwangsläufig die Bedingung. Dahinter steht das **Schubfachprinzip**: Verteilt man mehr Gegenstände auf Schubfächer, als es Schubfächer gibt, liegen in mindestens einem Fach zwei.
-- „Sicher zwei derselben Sorte“ bei k Sorten: k + 1 Stück (im ungünstigsten Fall zuerst eins von jeder Sorte)
+- „Sicher zwei derselben Sorte“ bei $k$ Sorten: $k + 1$ Stück (im ungünstigsten Fall zuerst eins von jeder Sorte)
 - „Sicher eines einer bestimmten Sorte“: alle anderen + 1
 - „Sicher eines von jeder Sorte“: alle Gruppen außer der kleinsten zusammen + 1; im ungünstigsten Fall fehlt am längsten die kleinste Sorte
 - Nicht mit Wahrscheinlichkeit verwechseln: Gefragt ist keine wahrscheinliche, sondern eine garantierte Zahl
 = Zusammenhänge und was der TMS fragt
-- Chemie: Verdünnungsreihen und Konzentrationen in mol/l folgen derselben Bilanz (c₁ · V₁ = c₂ · V₂)
+- Chemie: Verdünnungsreihen und Konzentrationen in mol/l folgen derselben Bilanz ($c_1 \cdot V_1 = c_2 \cdot V_2$)
 - Medizin: Hämatokrit nach Blutverlust und Ersatz, Desinfektionsmittel aus Ethanol, Glucose- und Kochsalzlösungen, Sportgetränke aus Pulver, Körperfettanteil
 - Typische Aufgaben: Konzentration einer Mischung, Volumen eines Konzentrats, Wasser zum Verdünnen, Anteil nach Austausch, Pulver mit Reinheit, kleinste und größte Überschneidung zweier Gruppen, „wie viele sicher“
 T Mengenbilanz | Gleichung: Menge des Stoffs vorher = Menge des Stoffs nachher
@@ -277,7 +277,7 @@ T Schubfachprinzip | Sind mehr Gegenstände als Fächer da, liegen in einem Fach
 T Ungünstigster Fall | die Reihenfolge, in der die gesuchte Bedingung so spät wie möglich erfüllt wird
 > **Beispiel 1 (leicht): Verdünnen.** Wie viel Wasser muss man zu 50 ml einer 12-%-Lösung geben, damit eine 4-%-Lösung entsteht?
 + 1. Stoff vorher: 0,12 · 50 ml = 6 ml.
-+ 2. Diese 6 ml sollen 4 % der neuen Lösung sein: Endvolumen = 6 ml : 0,04 = 150 ml (oder c₁ · V₁ = c₂ · V₂: 12 · 50 = 4 · V₂).
++ 2. Diese 6 ml sollen 4 % der neuen Lösung sein: Endvolumen = 6 ml : 0,04 = 150 ml (oder $c_1 \cdot V_1 = c_2 \cdot V_2$: $12 \cdot 50 = 4 \cdot V_2$).
 + 3. Wasser: 150 ml − 50 ml = 100 ml. Das Endvolumen ist nicht die Wassermenge.
 +
 + **Beispiel 2 (mittel): Mischungskreuz.** Aus einer 40-%- und einer 10-%-Lösung sollen 300 ml einer 20-%-Lösung entstehen. Wie viel nimmt man von jeder?
@@ -329,7 +329,7 @@ F Wie viele Kugeln muss man aus einem Beutel mit 4 Farben ziehen, um sicher zwei
 #QF4T
 Z Du kannst für einen diagnostischen Test eine Vierfeldertafel mit natürlichen Häufigkeiten aufstellen und daraus Sensitivität, Spezifität und beide Vorhersagewerte berechnen.
 Z Du kannst erklären, warum die Vorhersagewerte von der Häufigkeit der Krankheit abhängen, und P(krank ∣ positiv) von P(positiv ∣ krank) unterscheiden.
-Z Du kannst erwartete Anzahlen (n · p) bestimmen und einen zweiten Test an den Positiven des ersten durchrechnen.
+Z Du kannst erwartete Anzahlen ($n \cdot p$) bestimmen und einen zweiten Test an den Positiven des ersten durchrechnen.
 E „Der Test ist zu 95 % sicher, also ist ein positives Ergebnis zu 95 % richtig“: Dieser Schluss ist fast immer falsch, und der TMS prüft genau ihn. Wie gut ein Test ist, beschreiben zwei Zahlen, die sich auf die Kranken bzw. die Gesunden beziehen. Wie sehr man einem Ergebnis trauen kann, hängt zusätzlich davon ab, wie viele Kranke unter den Getesteten sind. Statt mit Formeln rechnet man am sichersten mit einer gedachten Gruppe von 1000 oder 10 000 Personen: Man verteilt sie auf vier Felder und zählt. Das ist dieselbe bedingte Wahrscheinlichkeit wie in der Lektion „Wahrscheinlichkeit“, nur in Personen statt in Brüchen.
 = Die Vierfeldertafel
 P Ein diagnostischer Test teilt Menschen in positiv und negativ. Ob er recht hat, sieht man erst, wenn man den wahren Zustand kennt. Ordnet man beides in einer Tabelle an, entstehen vier Felder:
@@ -354,7 +354,7 @@ P Die Angaben stehen fast immer als Prozente: Prävalenz, Sensitivität, Spezifi
 - 3. RN = Gesunde · Spezifität; FP = Gesunde − RN
 - 4. Positive = RP + FP; Negative = FN + RN; dann die gesuchte Größe als Anteil der passenden Zeile oder Spalte
 = Erwartete Anzahlen
-P Was „20 % von 1000 Personen“ bedeutet, wenn es um Zufall geht: Man **erwartet** 200, wird aber in einer echten Gruppe mal 190, mal 213 finden. Die Zahl n · p heißt **erwartete Anzahl** (der Erwartungswert der Anzahl): Bei n unabhängigen Fällen, von denen jeder mit der Wahrscheinlichkeit p eintritt, kommen im Mittel n · p Treffer heraus. Darum darf man in der Vierfeldertafel mit Anzahlen statt mit Wahrscheinlichkeiten rechnen: Die Felder sind erwartete Anzahlen, und ihre Verhältnisse sind die Wahrscheinlichkeiten.
+P Was „20 % von 1000 Personen“ bedeutet, wenn es um Zufall geht: Man **erwartet** 200, wird aber in einer echten Gruppe mal 190, mal 213 finden. Die Zahl $n \cdot p$ heißt **erwartete Anzahl** (der Erwartungswert der Anzahl): Bei $n$ unabhängigen Fällen, von denen jeder mit der Wahrscheinlichkeit $p$ eintritt, kommen im Mittel $n \cdot p$ Treffer heraus. Darum darf man in der Vierfeldertafel mit Anzahlen statt mit Wahrscheinlichkeiten rechnen: Die Felder sind erwartete Anzahlen, und ihre Verhältnisse sind die Wahrscheinlichkeiten.
 - Erwartete Anzahl = Anzahl der Fälle · Wahrscheinlichkeit pro Fall (5000 Getestete, 2 % Fehlalarm bei den 4900 Gesunden: 98 falsch Positive erwartet)
 - Die erwartete Anzahl darf eine Kommazahl sein (im Mittel 2,5 Fehlalarme pro Tag); bei einer echten Zählung kommt immer eine ganze Zahl heraus
 - Eine erwartete Anzahl ist keine Garantie: „Mindestens einer“ oder „genau k“ rechnet man mit Wahrscheinlichkeiten (Lektion „Wahrscheinlichkeit“)
@@ -363,7 +363,7 @@ P Sensitivität und Spezifität sind Eigenschaften des Tests: Sie beziehen sich 
 - Bei gleichen Testwerten gilt: Je seltener die Krankheit, desto niedriger der positive und desto höher der negative Vorhersagewert; je häufiger, desto höher der positive und desto niedriger der negative
 - Hohe Sensitivität heißt wenige falsch Negative: Ist auch die Spezifität brauchbar, spricht ein negatives Ergebnis dann deutlich gegen die Krankheit. Hohe Spezifität heißt wenige Fehlalarme: Ist auch die Sensitivität brauchbar, spricht ein positives Ergebnis deutlich für sie. Wie deutlich, hängt jeweils auch von der Prävalenz ab
 = Bedingte Wahrscheinlichkeit: die Richtung zählt
-P Die Sensitivität ist eine bedingte Wahrscheinlichkeit: P(positiv ∣ krank), „positiv unter der Bedingung krank“. Der positive Vorhersagewert ist die umgekehrte Frage: P(krank ∣ positiv). In der Tafel ist der Unterschied sichtbar: Bei der Sensitivität ist das neue Ganze die Spalte der Kranken, beim Vorhersagewert die Zeile der Positiven. Beide Zahlen teilen sich den Zähler RP, aber nicht den Nenner, und darum können sie weit auseinanderliegen (90 % und 8 %). Wer die Bedingung vertauscht, macht den häufigsten Fehler dieser Aufgaben. Hilfreich ist, jede Frage in die Form „Von allen …, wie viele …?“ zu bringen: „Von allen Positiven, wie viele sind krank?“ ist der Vorhersagewert.
+P Die Sensitivität ist eine bedingte Wahrscheinlichkeit: $P(\text{positiv} \mid \text{krank})$, „positiv unter der Bedingung krank“. Der positive Vorhersagewert ist die umgekehrte Frage: $P(\text{krank} \mid \text{positiv})$. In der Tafel ist der Unterschied sichtbar: Bei der Sensitivität ist das neue Ganze die Spalte der Kranken, beim Vorhersagewert die Zeile der Positiven. Beide Zahlen teilen sich den Zähler RP, aber nicht den Nenner, und darum können sie weit auseinanderliegen (90 % und 8 %). Wer die Bedingung vertauscht, macht den häufigsten Fehler dieser Aufgaben. Hilfreich ist, jede Frage in die Form „Von allen …, wie viele …?“ zu bringen: „Von allen Positiven, wie viele sind krank?“ ist der Vorhersagewert.
 - „Wie viele der Kranken werden erkannt?“: Nenner Kranke (Sensitivität)
 - „Wie viele der Positiven sind krank?“: Nenner Positive (positiver Vorhersagewert)
 - „Wie viele der Gesunden sind positiv?“: Nenner Gesunde (1 − Spezifität)
@@ -378,13 +378,13 @@ P Die Sensitivität ist eine bedingte Wahrscheinlichkeit: P(positiv ∣ krank), 
 - Diagramme und Tabellen: Vierfeldertafeln als Tabelle mit Zeilen- und Spaltensummen
 - Typische Aufgaben: positiver Vorhersagewert aus drei Prozentangaben, negativer Vorhersagewert, Zahl der Fehlalarme, Wirkung einer höheren Prävalenz, zweiter Test bei den Positiven, Aussagen über Sensitivität und Vorhersagewert prüfen
 T Prävalenz | Anteil der Kranken in der untersuchten Gruppe
-T Sensitivität | Anteil der Kranken, die der Test als krank erkennt: P(positiv ∣ krank)
-T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt: P(negativ ∣ gesund)
-T Positiver Vorhersagewert | Anteil der wirklich Kranken unter allen Testpositiven: P(krank ∣ positiv)
-T Negativer Vorhersagewert | Anteil der wirklich Gesunden unter allen Testnegativen: P(gesund ∣ negativ)
+T Sensitivität | Anteil der Kranken, die der Test als krank erkennt: $P(\text{positiv} \mid \text{krank})$
+T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt: $P(\text{negativ} \mid \text{gesund})$
+T Positiver Vorhersagewert | Anteil der wirklich Kranken unter allen Testpositiven: $P(\text{krank} \mid \text{positiv})$
+T Negativer Vorhersagewert | Anteil der wirklich Gesunden unter allen Testnegativen: $P(\text{gesund} \mid \text{negativ})$
 T Falsch positiv | gesund, aber Test positiv (Fehlalarm)
 T Falsch negativ | krank, aber Test negativ (übersehen)
-T Erwartete Anzahl | n · p: die Zahl der Treffer, die man bei n Fällen mit der Wahrscheinlichkeit p im Mittel erhält
+T Erwartete Anzahl | $n \cdot p$: die Zahl der Treffer, die man bei $n$ Fällen mit der Wahrscheinlichkeit $p$ im Mittel erhält
 > **Beispiel 1 (leicht): Kenngrößen aus Anzahlen.** Ein Test wird an 60 Kranken und 240 Gesunden geprüft: 54 Kranke und 12 Gesunde sind positiv. Bestimme Sensitivität, Spezifität und beide Vorhersagewerte.
 + 1. Tafel: RP = 54, FN = 60 − 54 = 6, FP = 12, RN = 240 − 12 = 228. Positive 66, Negative 234.
 + 2. Sensitivität = 54 : 60 = 90 %; Spezifität = 228 : 240 = 95 %.
@@ -424,7 +424,7 @@ U Wie hoch ist im selben Beispiel der negative Vorhersagewert? | Die Zeile der N
 U Ein Test hat 99 % Spezifität. Wie viele Fehlalarme erwartet man, wenn 5 000 Gesunde getestet werden? | Erwartete Anzahl = Zahl der Fälle · Wahrscheinlichkeit pro Fall. | 5 000 · 0,01 = 50.
 U Von 200 Positiven eines Tests sind 50 krank. Ein zweiter Test (Sensitivität 90 %, Spezifität 90 %), der bei Kranken wie bei Gesunden unabhängig vom ersten ausfällt, wird an allen 200 gemacht. Welcher Anteil der doppelt Positiven ist krank? | Die 200 Positiven sind die neue Gruppe: 50 Kranke, 150 Gesunde. | 45 richtig positiv, 15 falsch positiv; 45 : 60 = 75 %.
 U Was ändert sich an Sensitivität und positivem Vorhersagewert, wenn derselbe Test statt in der Allgemeinbevölkerung (1 %) in einer Risikogruppe (20 %) eingesetzt wird? | Sensitivität: Spalte der Kranken. Vorhersagewert: Zeile der Positiven, in der die Gesunden mitzählen. | Im Rechenmodell bleibt die Sensitivität gleich. Der positive Vorhersagewert steigt, weil auf jeden Kranken viel weniger Gesunde kommen, also auch weniger Fehlalarme.
-U Übersetze: „Wie groß ist die Wahrscheinlichkeit, dass ein Kranker negativ getestet wird?“ Welcher Nenner, welcher Wert bei 85 % Sensitivität? | Von allen …, wie viele …? | Von allen Kranken, wie viele sind negativ: P(negativ ∣ krank) = 1 − Sensitivität = 15 %.
+U Übersetze: „Wie groß ist die Wahrscheinlichkeit, dass ein Kranker negativ getestet wird?“ Welcher Nenner, welcher Wert bei 85 % Sensitivität? | Von allen …, wie viele …? | Von allen Kranken, wie viele sind negativ: $P(\text{negativ} \mid \text{krank}) = 1 - \text{Sensitivität} = 15\,\%$.
 F Was bedeutet eine Spezifität von 98 %? | 98 % der Gesunden werden richtig als negativ erkannt, 2 % der Gesunden sind falsch positiv.
 F Ändert sich die Sensitivität eines Tests, wenn nur die Krankheit häufiger wird? | Im Rechenmodell nein: Sie bezieht sich nur auf die Kranken. Der positive Vorhersagewert steigt.
 F Warum ist der positive Vorhersagewert bei seltenen Krankheiten meist niedrig? | Weil die vielen Gesunden schon bei kleiner Fehlerquote viele falsch positive Ergebnisse liefern, oft mehr als die richtig positiven.
@@ -442,13 +442,13 @@ E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Da
 - Exponentiell: pro Zeitschritt gleicher Faktor (nicht gleicher Betrag). Bei linearer Abnahme verschwindet in jeder Stunde dieselbe Menge, bei exponentieller derselbe Anteil des jeweiligen Restes. Deshalb wird eine exponentiell abnehmende Größe nie ganz null, sie wird nur immer kleiner
 - Warum das so oft vorkommt: Wenn die Änderung proportional zur vorhandenen Menge ist, entsteht ein konstanter Faktor pro Zeitschritt. Jede Bakterienzelle teilt sich, jeder Atomkern kann zerfallen, und bei vielen Medikamenten scheidet die Niere pro Stunde einen festen Anteil des Wirkstoffs aus, der im Plasma ist (Kinetik erster Ordnung; manche Stoffe wie Alkohol werden dagegen mit fester Menge pro Stunde abgebaut)
 - Halbwertszeit: Zahl der Halbierungen zählen (80 → 40 → 20 → 10 = 3)
-- Verdopplung: 2¹⁰ ≈ 10³, 2²⁰ ≈ 10⁶
+- Verdopplung: $2^{10} \approx 10^3$, $2^{20} \approx 10^6$
 B zerfall.svg | Exponentielle Abnahme: In gleichen Zeitabständen halbiert sich der jeweilige Rest.
 - Rechenweg: erst die Zahl der Schritte (Zeit : Schrittdauer), dann den Faktor hoch Schrittzahl. Rückwärts geht es genauso: Wer wissen will, wie viel am Anfang da gewesen sein muss, verdoppelt für jede Halbwertszeit
-- Zinseszins-Muster: Wachstum um p % pro Schritt bedeutet Faktor (1 + p/100) hoch Zahl der Schritte
+- Zinseszins-Muster: Wachstum um $p$ % pro Schritt bedeutet Faktor $(1 + \tfrac{p}{100})$ hoch Zahl der Schritte
 = Verdünnungsreihen und Kolonien zählen
-P Eine Verdünnungsreihe ist ein exponentieller Vorgang in Schritten: Man nimmt einen Teil der Lösung, verdünnt ihn mit einem festen Faktor, nimmt davon wieder einen Teil und so weiter. Bei jedem Schritt 1 : 10 (1 Teil Probe + 9 Teile Verdünnungsmittel) sinkt die Konzentration auf ein Zehntel; nach n Schritten ist sie auf das 10⁻ⁿ-Fache gesunken. In der Mikrobiologie zählt man am Ende die Kolonien auf einer Nährbodenplatte. Man nimmt vereinfachend an, dass jede Kolonie aus einer einzelnen lebenden Zelle wächst (genau genommen zählt man koloniebildende Einheiten, denn auch ein Zellhaufen ergibt eine Kolonie); dann ist die Zahl der Kolonien die Zahl der Zellen im ausgestrichenen Volumen. Rückwärts rechnet man in zwei Schritten: erst auf 1 ml der letzten Stufe, dann für jeden Verdünnungsschritt mal den Faktor zurück.
-- Gesamtfaktor: Faktoren aller Schritte multiplizieren. Fünfmal 1 : 10 ergibt 1 : 10⁵; zweimal 1 : 10 und einmal 1 : 2 ergibt 1 : 200
+P Eine Verdünnungsreihe ist ein exponentieller Vorgang in Schritten: Man nimmt einen Teil der Lösung, verdünnt ihn mit einem festen Faktor, nimmt davon wieder einen Teil und so weiter. Bei jedem Schritt 1 : 10 (1 Teil Probe + 9 Teile Verdünnungsmittel) sinkt die Konzentration auf ein Zehntel; nach $n$ Schritten ist sie auf das $10^{-n}$-Fache gesunken. In der Mikrobiologie zählt man am Ende die Kolonien auf einer Nährbodenplatte. Man nimmt vereinfachend an, dass jede Kolonie aus einer einzelnen lebenden Zelle wächst (genau genommen zählt man koloniebildende Einheiten, denn auch ein Zellhaufen ergibt eine Kolonie); dann ist die Zahl der Kolonien die Zahl der Zellen im ausgestrichenen Volumen. Rückwärts rechnet man in zwei Schritten: erst auf 1 ml der letzten Stufe, dann für jeden Verdünnungsschritt mal den Faktor zurück.
+- Gesamtfaktor: Faktoren aller Schritte multiplizieren. Fünfmal 1 : 10 ergibt $1 : 10^5$; zweimal 1 : 10 und einmal 1 : 2 ergibt 1 : 200
 - „1 : 10 verdünnt“ heißt: 1 Teil Probe in insgesamt 10 Teilen (1 + 9), nicht 1 + 10. Wer 1 ml mit 10 ml Wasser mischt, verdünnt 1 : 11
 - Zellen pro ml der letzten Stufe = Kolonien : ausgestrichenes Volumen in ml (42 Kolonien aus 0,1 ml → 420 pro ml)
 - Ausgangskonzentration = Zellen pro ml der letzten Stufe · Gesamtverdünnungsfaktor
@@ -459,12 +459,12 @@ P Nimmt jemand ein Medikament regelmäßig ein, das sofort vollständig aufgenom
 - Ist das Intervall kürzer als die Halbwertszeit, bleibt von jeder Gabe mehr übrig, und die Menge steigt höher (bei einem Rest von ¾ pro Intervall bis zum Vierfachen einer Gabe, denn im Gleichgewicht muss pro Intervall eine ganze Gabe abgebaut werden: ¼ der Menge = 1 Gabe)
 - Faustregel: Nach etwa 4 bis 5 Halbwertszeiten ist das Gleichgewicht praktisch erreicht (über 90 %)
 = Logarithmische Skalen
-- Ein Logarithmus beantwortet die Frage: Mit welcher Hochzahl erhält man die Zahl? lg 1000 = 3, weil 10³ = 1000. Logarithmische Skalen machen aus Faktoren Abstände und fassen so riesige Bereiche auf eine handliche Skala
+- Ein Logarithmus beantwortet die Frage: Mit welcher Hochzahl erhält man die Zahl? $\lg 1000 = 3$, weil $10^3 = 1000$. Logarithmische Skalen machen aus Faktoren Abstände und fassen so riesige Bereiche auf eine handliche Skala
 - Logarithmische Größen: pH und Extinktion je Einheit eine Zehnerpotenz; beim Dezibel je 10 dB eine Zehnerpotenz der Intensität oder Leistung (bei Schalldruck oder Spannung je 20 dB)
 - lg 2 ≈ 0,3: Verdopplung = +0,3 auf der Logarithmus-Skala
 - Daraus folgen weitere Werte: lg 4 ≈ 0,6, lg 5 = lg 10 − lg 2 ≈ 0,7, lg 8 ≈ 0,9. Ein Unterschied von 1,3 bedeutet also Faktor 20, ein Unterschied von 0,7 Faktor 5
-- Beim pH ist die Richtung umgekehrt: Sinkt der pH um 1, steigt die H⁺-Konzentration auf das Zehnfache
-- Lambert-Beer: Extinktion E = lg (I₀/I) ist proportional zu Konzentration und Schichtdicke
+- Beim pH ist die Richtung umgekehrt: Sinkt der pH um 1, steigt die $\ce{H+}$-Konzentration auf das Zehnfache
+- Lambert-Beer: Extinktion $E = \lg \tfrac{I_0}{I}$ ist proportional zu Konzentration und Schichtdicke
 = Abschätzen
 - Nach etwa 5 Halbwertszeiten sind noch rund 3 % übrig
 - Nach 7 Halbwertszeiten ist weniger als 1 % übrig (1/128); 10 Halbwertszeiten ergeben etwa ein Tausendstel
@@ -482,29 +482,29 @@ T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu
 > **Beispiel 1: Restmenge eines Medikaments.** Ein Wirkstoff hat eine Halbwertszeit von 6 Stunden. Ein Patient erhält 240 mg. Wie viel ist nach einem Tag noch vorhanden?
 + 1. Schritte zählen: 24 h : 6 h = 4 Halbwertszeiten.
 + 2. Halbieren: 240 → 120 → 60 → 30 → 15 mg.
-+ 3. Kontrolle mit dem Faktor: 2⁴ = 16, 240 : 16 = 15 mg.
++ 3. Kontrolle mit dem Faktor: $2^4 = 16$, 240 : 16 = 15 mg.
 +
 + **Beispiel 2: Wie lange bis zum Tausendfachen?** Eine Kultur aus 500 Bakterien verdoppelt sich alle 20 Minuten. Wann sind es etwa 500 000?
 + 1. Gesuchter Faktor: 500 000 : 500 = 1000.
-+ 2. 1000 ≈ 2¹⁰, also 10 Verdopplungen.
++ 2. $1000 \approx 2^{10}$, also 10 Verdopplungen.
 + 3. Zeit: 10 · 20 min = 200 min = 3 h 20 min.
 + 4. Linear gedacht („pro 20 min kommen 500 dazu“) käme man auf fast 14 Tage: der typische Fehler.
 +
-+ **Beispiel 3: Aus Logarithmen Faktoren machen.** Eine Lösung hat die Extinktion 1,3. Welcher Anteil des Lichts geht hindurch? Und um welchen Faktor ändert sich [H⁺], wenn der Blut-pH von 7,4 auf 7,1 fällt?
-+ 1. E = 1,3 = 1 + 0,3, also $I_0/I = 10 \cdot 10^{0{,}3} \approx 10 \cdot 2 = 20$.
++ **Beispiel 3: Aus Logarithmen Faktoren machen.** Eine Lösung hat die Extinktion 1,3. Welcher Anteil des Lichts geht hindurch? Und um welchen Faktor ändert sich $[\ce{H+}]$, wenn der Blut-pH von 7,4 auf 7,1 fällt?
++ 1. $E = 1{,}3 = 1 + 0{,}3$, also $I_0/I = 10 \cdot 10^{0{,}3} \approx 10 \cdot 2 = 20$.
 + 2. Durchgelassen wird 1/20 = 5 % des Lichts.
-+ 3. pH-Differenz 0,3 entspricht dem Faktor 2. Weil der pH sinkt, steigt [H⁺]: Sie verdoppelt sich ungefähr.
++ 3. pH-Differenz 0,3 entspricht dem Faktor 2. Weil der pH sinkt, steigt $[\ce{H+}]$: Sie verdoppelt sich ungefähr.
 +
 + **Beispiel 4: Prozentuales Wachstum.** Eine Größe wächst jedes Jahr um 7 %. Nach wie vielen Jahren hat sie sich etwa verdoppelt?
 + 1. 70er-Regel: 70 : 7 = 10 Jahre.
 + 2. Grobe Kontrolle: Linear wären es 10 · 7 % = 70 %; durch den Zinseszins kommt deutlich mehr dazu, also plausibel etwa 100 %.
-+ 3. Genauer: 1,07¹⁰ ≈ 1,97. Die Regel liefert eine gute Schätzung, keine exakte Zahl.
++ 3. Genauer: $1{,}07^{10} \approx 1{,}97$. Die Regel liefert eine gute Schätzung, keine exakte Zahl.
 +
 + **Beispiel 5 (TMS-Niveau): Kolonien zurückrechnen.** Eine Wasserprobe wird viermal nacheinander 1 : 10 verdünnt. Von der letzten Stufe werden 0,2 ml ausplattiert; es wachsen 36 Kolonien, jede aus einer Zelle. Wie viele Bakterien enthielt 1 ml der unverdünnten Probe?
 + 1. Letzte Stufe: 36 Zellen in 0,2 ml, also 36 : 0,2 = 180 Zellen pro ml.
-+ 2. Gesamtverdünnung: 10⁴.
-+ 3. Ausgangsprobe: 180 · 10⁴ = 1,8 · 10⁶ Bakterien pro ml.
-+ 4. Typische Fehler: das ausplattierte Volumen vergessen (36 · 10⁴) oder mit 10⁻⁴ statt 10⁴ multiplizieren (rückwärts heißt: mal 10 pro Schritt).
++ 2. Gesamtverdünnung: $10^4$.
++ 3. Ausgangsprobe: $180 \cdot 10^4 = 1{,}8 \cdot 10^6$ Bakterien pro ml.
++ 4. Typische Fehler: das ausplattierte Volumen vergessen ($36 \cdot 10^4$) oder mit $10^{-4}$ statt $10^4$ multiplizieren (rückwärts heißt: mal 10 pro Schritt).
 +
 + **Beispiel 6 (TMS-Niveau): Drei Gaben.** Ein Wirkstoff mit einer Halbwertszeit von 12 h wird alle 12 h zu 80 mg gegeben und sofort vollständig aufgenommen. Wie viel ist direkt nach der dritten Gabe im Körper, und wie viel direkt vor der vierten?
 + 1. Nach der dritten Gabe: dritte Gabe 80 mg, zweite (eine Halbwertszeit alt) 40 mg, erste (zwei Halbwertszeiten) 20 mg. Zusammen 140 mg.
@@ -513,21 +513,21 @@ T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu
 ! Merke: Erst die Zahl der Schritte bestimmen. Ist eine Menge gesucht, den Faktor hoch Schrittzahl nehmen; ist eine Zeit gesucht, Schrittzahl mal Schrittdauer.
 ? - Linear statt exponentiell rechnen: Nach zwei Halbwertszeiten ist ein Viertel übrig, nicht null.
 + - Die Zahl der Halbierungen mit der Zahl der Werte verwechseln: 80 → 40 → 20 → 10 sind vier Werte, aber drei Schritte.
-+ - Beim pH die Richtung vertauschen: Ein kleinerer pH bedeutet mehr H⁺, und eine Einheit ist ein Faktor 10, nicht 2.
++ - Beim pH die Richtung vertauschen: Ein kleinerer pH bedeutet mehr $\ce{H+}$, und eine Einheit ist ein Faktor 10, nicht 2.
 + - Bei einer Verdünnungsreihe das ausplattierte Volumen vergessen oder beim Zurückrechnen durch den Faktor teilen statt mit ihm zu multiplizieren.
 + - Bei wiederholten Gaben die Gaben einfach addieren, ohne den Abbau der früheren Gaben abzuziehen.
-U Ein Medikament hat eine Halbwertszeit von 4 h. Wie viel bleibt von 320 mg nach 20 h? | Erst die Zahl der Halbwertszeiten, dann so oft halbieren (oder durch 2ⁿ teilen). | 20 : 4 = 5 Halbwertszeiten; 320 : 2⁵ = 320 : 32 = 10 mg.
-U Von einem Radionuklid ist nach 18 h noch ein Achtel übrig. Wie groß ist die Halbwertszeit? | Ein Achtel ist (½)³: Wie viele Halbierungen sind das? | 3 Halbierungen in 18 h, also 6 h.
-U Eine Kultur verdoppelt sich alle 25 min. Nach welcher Zeit ist sie etwa 1000-mal so groß? | 1000 ≈ 2¹⁰. | 10 Verdopplungen · 25 min = 250 min, gut 4 Stunden.
-U Der pH-Wert im Magen sinkt von 3 auf 1,3. Um welchen Faktor steigt die H⁺-Konzentration? | Differenz 1,7 = 1 + 0,7; lg 5 ≈ 0,7. | 10 · 5 = 50-fach.
-U Eine Probe wird dreimal 1 : 10 verdünnt; aus 0,1 ml der letzten Stufe wachsen 25 Kolonien, jede aus einer Zelle. Wie viele Zellen enthält 1 ml der Probe? | Erst Zellen pro ml der letzten Stufe, dann mal den Gesamtfaktor. | 25 : 0,1 = 250 pro ml; 250 · 10³ = 2,5 · 10⁵ pro ml.
+U Ein Medikament hat eine Halbwertszeit von 4 h. Wie viel bleibt von 320 mg nach 20 h? | Erst die Zahl der Halbwertszeiten, dann so oft halbieren (oder durch $2^n$ teilen). | 20 : 4 = 5 Halbwertszeiten; $320 : 2^5 = 320 : 32 = 10\ \text{mg}$.
+U Von einem Radionuklid ist nach 18 h noch ein Achtel übrig. Wie groß ist die Halbwertszeit? | Ein Achtel ist $(\tfrac{1}{2})^3$: Wie viele Halbierungen sind das? | 3 Halbierungen in 18 h, also 6 h.
+U Eine Kultur verdoppelt sich alle 25 min. Nach welcher Zeit ist sie etwa 1000-mal so groß? | $1000 \approx 2^{10}$. | 10 Verdopplungen · 25 min = 250 min, gut 4 Stunden.
+U Der pH-Wert im Magen sinkt von 3 auf 1,3. Um welchen Faktor steigt die $\ce{H+}$-Konzentration? | Differenz 1,7 = 1 + 0,7; $\lg 5 \approx 0{,}7$. | 10 · 5 = 50-fach.
+U Eine Probe wird dreimal 1 : 10 verdünnt; aus 0,1 ml der letzten Stufe wachsen 25 Kolonien, jede aus einer Zelle. Wie viele Zellen enthält 1 ml der Probe? | Erst Zellen pro ml der letzten Stufe, dann mal den Gesamtfaktor. | 25 : 0,1 = 250 pro ml; $250 \cdot 10^3 = 2{,}5 \cdot 10^5$ pro ml.
 U Jeden Tag werden 60 mg eines Wirkstoffs mit einer Halbwertszeit von einem Tag gegeben und sofort vollständig aufgenommen. Wie viel ist direkt nach der dritten Gabe im Körper? | Für jede Gabe zählen, wie viele Halbwertszeiten sie alt ist. | 60 + 30 + 15 = 105 mg.
-F Eine Bakterienkultur verdoppelt sich alle 20 min. Wie viele Bakterien entstehen aus einem in 2 h? | 2⁶ = 64.
+F Eine Bakterienkultur verdoppelt sich alle 20 min. Wie viele Bakterien entstehen aus einem in 2 h? | $2^6 = 64$.
 F Nach wie vielen Halbwertszeiten sind von 160 mg noch 5 mg übrig? | Nach fünf.
-F Um welchen Faktor unterscheidet sich die H⁺-Konzentration bei pH 5 und pH 7? | Um den Faktor 100.
+F Um welchen Faktor unterscheidet sich die $\ce{H+}$-Konzentration bei pH 5 und pH 7? | Um den Faktor 100.
 F Welcher Faktor gehört zu einem Unterschied von 0,6 auf einer Logarithmus-Skala? | Etwa 4, denn 0,6 = 2 · 0,3 und lg 2 ≈ 0,3.
 F Welcher Anteil ist nach 5 Halbwertszeiten noch übrig? | 1/32, rund 3 %.
-F Eine Probe wird sechsmal 1 : 10 verdünnt. Um welchen Faktor ist sie verdünnt? | 10⁶.
+F Eine Probe wird sechsmal 1 : 10 verdünnt. Um welchen Faktor ist sie verdünnt? | $10^6$.
 F Was bedeutet „1 : 10 verdünnen“? | 1 Teil Probe in insgesamt 10 Teilen, also 1 Teil Probe und 9 Teile Verdünnungsmittel.
 
 #QF6
@@ -578,7 +578,7 @@ T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen
 + 2. Änderung: 50 ml/h · 8 h = 400 ml.
 + 3. Ergebnis: Das Körperwasser nimmt um 0,4 l zu.
 +
-+ **Beispiel 3: Fick-Prinzip in Ruhe und bei Belastung.** In Ruhe beträgt das Herzzeitvolumen 5 l/min; arterielles Blut enthält 200 ml O₂ pro Liter, venöses 150 ml/l. Bei Belastung steigt das Herzzeitvolumen auf 15 l/min und der venöse Gehalt sinkt auf 100 ml/l. Wie viel Sauerstoff wird jeweils aufgenommen?
++ **Beispiel 3: Fick-Prinzip in Ruhe und bei Belastung.** In Ruhe beträgt das Herzzeitvolumen 5 l/min; arterielles Blut enthält 200 ml $\ce{O2}$ pro Liter, venöses 150 ml/l. Bei Belastung steigt das Herzzeitvolumen auf 15 l/min und der venöse Gehalt sinkt auf 100 ml/l. Wie viel Sauerstoff wird jeweils aufgenommen?
 + 1. Ruhe: Differenz 200 − 150 = 50 ml/l; 5 l/min · 50 ml/l = 250 ml/min.
 + 2. Belastung: Differenz 200 − 100 = 100 ml/l; 15 l/min · 100 ml/l = 1500 ml/min.
 + 3. Die Aufnahme steigt auf das Sechsfache: dreimal mehr Blut, das jeweils doppelt so viel Sauerstoff abgibt.

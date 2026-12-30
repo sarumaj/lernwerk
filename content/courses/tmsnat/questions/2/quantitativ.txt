@@ -45,7 +45,7 @@ e Hier wurde die Differenz der Personenzahl zur Zeit addiert.
 
 #QF1
 I QF1-4
-Q Nach dem Fickschen Prinzip gilt: Herzzeitvolumen = Sauerstoffaufnahme : arteriovenöse Sauerstoffdifferenz. In Ruhe nimmt ein Sportler 250 ml O₂/min auf, bei einer Differenz von 50 ml O₂ pro Liter Blut. Unter Belastung nimmt er 3000 ml O₂/min auf, bei einer Differenz von 150 ml/l. Auf das Wievielfache steigt das Herzzeitvolumen?
+Q Nach dem Fickschen Prinzip gilt: Herzzeitvolumen = Sauerstoffaufnahme : arteriovenöse Sauerstoffdifferenz. In Ruhe nimmt ein Sportler 250 ml $\ce{O2}$/min auf, bei einer Differenz von 50 ml $\ce{O2}$ pro Liter Blut. Unter Belastung nimmt er 3000 ml $\ce{O2}$/min auf, bei einer Differenz von 150 ml/l. Auf das Wievielfache steigt das Herzzeitvolumen?
 A 2-fach
 B 3-fach
 C* 4-fach
@@ -60,18 +60,18 @@ e 12 ist der Faktor der Sauerstoffaufnahme.
 
 #QF2
 I QF2-1
-Q Ein Mikroliter Blut enthält etwa 5 · 10⁶ Erythrozyten. Wie viele Erythrozyten enthalten 5 Liter Blut?
-A 2,5 · 10⁷
-B 2,5 · 10⁹
-C 2,5 · 10¹⁰
-D 2,5 · 10¹²
-E* 2,5 · 10¹³
-L 5 l = 5 · 10⁶ µl. Anzahl: 5 · 10⁶ pro µl × 5 · 10⁶ µl = 25 · 10¹² = 2,5 · 10¹³.
+Q Ein Mikroliter Blut enthält etwa $5 \cdot 10^6$ Erythrozyten. Wie viele Erythrozyten enthalten 5 Liter Blut?
+A $2{,}5 \cdot 10^7$
+B $2{,}5 \cdot 10^9$
+C $2{,}5 \cdot 10^{10}$
+D $2{,}5 \cdot 10^{12}$
+E* $2{,}5 \cdot 10^{13}$
+L $5\ \text{l} = 5 \cdot 10^6\ \text{µl}$. Anzahl: $5 \cdot 10^6\ \text{pro µl} \times 5 \cdot 10^6\ \text{µl} = 25 \cdot 10^{12} = 2{,}5 \cdot 10^{13}$.
 K 5e6*5e6 ~ 2.5e13
 a Hier wurden die Liter gar nicht umgerechnet.
 b Hier wurde mit 1 l = 100 µl gerechnet.
-c Hier wurde mit Millilitern gerechnet (1 l = 10³ ml) statt mit Mikrolitern.
-d Hier fehlt eine Zehnerpotenz: 25 · 10¹² = 2,5 · 10¹³.
+c Hier wurde mit Millilitern gerechnet ($1\ \text{l} = 10^3\ \text{ml}$) statt mit Mikrolitern.
+d Hier fehlt eine Zehnerpotenz: $25 \cdot 10^{12} = 2{,}5 \cdot 10^{13}$.
 
 #QF2
 I QF2-2
@@ -105,13 +105,13 @@ e Hier wurde mit 1 l = 100 dl gerechnet.
 
 #QF3
 I QF3-1
-Q Der Strömungswiderstand eines Gefäßes ist umgekehrt proportional zur vierten Potenz seines Radius. Durch eine Engstelle sinkt der Radius um 20 %. Um etwa wie viel Prozent nimmt die Durchblutung bei gleichem Druck ab? (0,8⁴ ≈ 0,41)
+Q Der Strömungswiderstand eines Gefäßes ist umgekehrt proportional zur vierten Potenz seines Radius. Durch eine Engstelle sinkt der Radius um 20 %. Um etwa wie viel Prozent nimmt die Durchblutung bei gleichem Druck ab? ($0{,}8^4 \approx 0{,}41$)
 A 20 %
 B 36 %
 C 49 %
 D* 59 %
 E 80 %
-L Der Fluss ist proportional zu r⁴. Neuer Radius: 0,8 r. Neuer Fluss: 0,8⁴ ≈ 0,41 des alten. Abnahme: 1 − 0,41 = 0,59 = 59 %.
+L Der Fluss ist proportional zu $r^4$. Neuer Radius: $0{,}8\,r$. Neuer Fluss: $0{,}8^4 \approx 0{,}41$ des alten. Abnahme: $1 - 0{,}41 = 0{,}59 = 59\,\%$.
 K (1-0.8**4)*100 ~ 59
 a 20 % gälte bei linearer Abhängigkeit vom Radius.
 b 36 % gälte bei quadratischer Abhängigkeit (1 − 0,64).
@@ -126,7 +126,7 @@ B 9 kg
 C* 16,2 kg
 D 25 kg
 E 32,4 kg
-L m = BMI × h². h² = 1,8² = 3,24 m². Differenz: (30 − 25) × 3,24 = 5 × 3,24 = 16,2 kg.
+L $m = \text{BMI} \times h^2$. $h^2 = 1{,}8^2 = 3{,}24\ \text{m}^2$. Differenz: $(30 - 25) \times 3{,}24 = 5 \times 3{,}24 = 16{,}2\ \text{kg}$.
 K 5*1.8**2 ~ 16.2
 a 5 ist die BMI-Differenz, noch nicht die Masse.
 b Hier wurde mit der Größe statt mit ihrem Quadrat multipliziert (5 × 1,8).
@@ -135,13 +135,13 @@ e Hier wurde mit 10 BMI-Punkten gerechnet.
 
 #QF3
 I QF3-3
-Q Die Kreatinin-Clearance berechnet sich als C = U · V : P (U Urinkonzentration, V Urinfluss, P Plasmakonzentration). Bei P = 1,0 mg/dl beträgt sie 120 ml/min. Welche Clearance ergibt sich, wenn P auf 1,5 mg/dl steigt und die ausgeschiedene Menge U · V gleich bleibt?
+Q Die Kreatinin-Clearance berechnet sich als $C = U \cdot V : P$ ($U$ Urinkonzentration, $V$ Urinfluss, $P$ Plasmakonzentration). Bei $P = 1{,}0\ \text{mg/dl}$ beträgt sie 120 ml/min. Welche Clearance ergibt sich, wenn $P$ auf 1,5 mg/dl steigt und die ausgeschiedene Menge $U \cdot V$ gleich bleibt?
 A 60 ml/min
 B* 80 ml/min
 C 90 ml/min
 D 120 ml/min
 E 180 ml/min
-L Bei P = 1,0 ist U · V = 120. Mit P = 1,5: C = 120 : 1,5 = 80 ml/min. Die Clearance ist umgekehrt proportional zu P.
+L Bei $P = 1{,}0$ ist $U \cdot V = 120$. Mit $P = 1{,}5$: $C = 120 : 1{,}5 = 80\ \text{ml/min}$. Die Clearance ist umgekehrt proportional zu $P$.
 K 120/1.5 ~ 80
 a 60 ml/min ergäbe sich bei einer Verdopplung von P.
 c Hier wurde 120 um ein Viertel statt um ein Drittel verringert.
@@ -156,11 +156,11 @@ B 50 %
 C 100 %
 D 112,5 %
 E* 125 %
-L Faktor der Geschwindigkeit: 1,5. Faktor des Bremswegs: 1,5² = 2,25. Zunahme: 2,25 − 1 = 1,25 = 125 %.
+L Faktor der Geschwindigkeit: 1,5. Faktor des Bremswegs: $1{,}5^2 = 2{,}25$. Zunahme: $2{,}25 - 1 = 1{,}25 = 125\,\%$.
 K (1.5**2-1)*100 ~ 125
-a 25 % ist 0,5²; quadriert wird der gesamte Faktor 1,5.
+a 25 % ist $0{,}5^2$; quadriert wird der gesamte Faktor 1,5.
 b 50 % gälte bei linearer Abhängigkeit.
-c 100 % entspräche einer Verdopplung, also dem Faktor √2 ≈ 1,41 bei der Geschwindigkeit.
+c 100 % entspräche einer Verdopplung, also dem Faktor $\sqrt{2} \approx 1{,}41$ bei der Geschwindigkeit.
 d Hier wurde das Ergebnis halbiert.
 
 #QF4
@@ -225,13 +225,13 @@ e Bei 3 h wären es zwei Halbierungen, also 20 mg/l.
 
 #QF5
 I QF5-2
-Q Eine Bakterienkultur verdoppelt ihre Zellzahl alle 30 Minuten. Nach welcher Zeit ist sie von 10³ auf etwa 10⁶ Zellen angewachsen? (2¹⁰ ≈ 10³)
+Q Eine Bakterienkultur verdoppelt ihre Zellzahl alle 30 Minuten. Nach welcher Zeit ist sie von $10^3$ auf etwa $10^6$ Zellen angewachsen? ($2^{10} \approx 10^3$)
 A* 5 h
 B 10 h
 C 15 h
 D 25 h
 E 500 h
-L Gesuchter Faktor: 10⁶ : 10³ = 10³ ≈ 2¹⁰, also 10 Verdopplungen. 10 × 30 min = 300 min = 5 h.
+L Gesuchter Faktor: $10^6 : 10^3 = 10^3 \approx 2^{10}$, also 10 Verdopplungen. 10 × 30 min = 300 min = 5 h.
 K 10*30/60 ~ 5
 b Hier wurde mit einer Verdopplungszeit von 1 h gerechnet.
 c Hier wurde mit 30 Verdopplungen gerechnet.
@@ -240,15 +240,15 @@ e Hier wurde linear gerechnet (1000 × 0,5 h).
 
 #QF5
 I QF5-3
-Q Die Extinktion einer Lösung ist definiert als E = lg (I₀ / I), wobei I₀ die eingestrahlte und I die durchgelassene Lichtintensität ist. Welcher Anteil des Lichts wird bei E = 2 durchgelassen?
+Q Die Extinktion einer Lösung ist definiert als $E = \lg \left(\tfrac{I_0}{I}\right)$, wobei $I_0$ die eingestrahlte und $I$ die durchgelassene Lichtintensität ist. Welcher Anteil des Lichts wird bei $E = 2$ durchgelassen?
 A 0,01 %
 B 0,2 %
 C 0,5 %
 D* 1 %
 E 2 %
-L E = 2 bedeutet I₀ / I = 10² = 100. Also I = I₀ / 100 = 1 % der eingestrahlten Intensität.
+L $E = 2$ bedeutet $\tfrac{I_0}{I} = 10^2 = 100$. Also $I = \tfrac{I_0}{100} = 1\,\%$ der eingestrahlten Intensität.
 K 100/10**2 ~ 1
-a 0,01 % entspräche E = 4.
+a 0,01 % entspräche $E = 4$.
 b Dieser Wert ergibt sich aus keiner Zehnerpotenz.
 c Hier wurde 1 durch 2 geteilt; die Extinktion ist aber ein Logarithmus.
 e Die Extinktion ist kein Prozentwert.
@@ -261,7 +261,7 @@ B 2,5 mg/l
 C 4 mg/l
 D* 5 mg/l
 E 80 mg/l
-L Zufuhr = Clearance × Konzentration, also c = 20 mg/h : 4 l/h = 5 mg/l.
+L Zufuhr = Clearance × Konzentration, also $c = 20\ \text{mg/h} : 4\ \text{l/h} = 5\ \text{mg/l}$.
 K 20/4 ~ 5
 a Hier wurde 4 : 20 gerechnet, Clearance durch Zufuhr statt umgekehrt.
 b Hier wurde mit der doppelten Clearance gerechnet: 20 : 8 = 2,5.
@@ -366,7 +366,7 @@ B* etwa 100 W
 C 23 W
 D 350 W
 E 8400 W
-L 2000 kcal ≈ 8400 kJ = 8,4 · 10⁶ J. Ein Tag hat 86 400 s. 8,4 · 10⁶ : 86 400 ≈ 97 W.
+L $2000\ \text{kcal} \approx 8400\ \text{kJ} = 8{,}4 \cdot 10^6\ \text{J}$. Ein Tag hat 86 400 s. $8{,}4 \cdot 10^6 : 86\,400 \approx 97\ \text{W}$.
 K 2000*4200/86400 ~ 97.2
 a 2,3 W ist um den Faktor 40 zu klein.
 c 23 W ergibt sich, wenn die Umrechnung von kcal in kJ vergessen wird.
@@ -381,10 +381,10 @@ B um 44 %
 C um 100 %
 D um 173 %
 E* um etwa 73 %
-L Faktor der Geschwindigkeit: 36 : 30 = 1,2. Dritte Potenz: 1,2³ = 1,728. Das sind etwa 73 % mehr.
+L Faktor der Geschwindigkeit: 36 : 30 = 1,2. Dritte Potenz: $1{,}2^3 = 1{,}728$. Das sind etwa 73 % mehr.
 K 1.2**3 ~ 1.728
 a 20 % ist nur die Zunahme der Geschwindigkeit.
-b 44 % gehört zur zweiten Potenz (1,2² = 1,44).
+b 44 % gehört zur zweiten Potenz ($1{,}2^2 = 1{,}44$).
 c 100 % wäre eine Verdopplung; dafür müsste der Faktor 1,26 betragen.
 d 173 % verwechselt den Faktor 1,73 mit der Zunahme.
 
@@ -396,12 +396,12 @@ B 10 Sekunden
 C 100 Sekunden
 D* etwa 17 Minuten
 E etwa 28 Stunden
-L 1 mm ist das 1000-Fache von 1 µm. Die Zeit wächst mit dem Quadrat: 1000² = 10⁶. 10⁶ ms = 1000 s ≈ 17 min.
+L 1 mm ist das 1000-Fache von 1 µm. Die Zeit wächst mit dem Quadrat: $1000^2 = 10^6$. $10^6\ \text{ms} = 1000\ \text{s} \approx 17\ \text{min}$.
 K 1000**2/1000/60 ~ 16.67
 a 1 Sekunde ergibt sich bei linearer Abhängigkeit (1000 · 1 ms).
-b 10 Sekunden wären das 10⁴-Fache.
-c 100 Sekunden wären das 10⁵-Fache.
-e 28 Stunden wären das 10⁸-Fache.
+b 10 Sekunden wären das $10^4$-Fache.
+c 100 Sekunden wären das $10^5$-Fache.
+e 28 Stunden wären das $10^8$-Fache.
 
 #QF3
 I QF3-7
@@ -471,7 +471,7 @@ B auf 1/100
 C auf 1/1000
 D* auf 1/10 000
 E auf 1/20
-L Weg hin und zurück: 8 cm. Dämpfung: 1 dB · 8 · 5 = 40 dB. Je 10 dB eine Zehnerpotenz: 10⁻⁴.
+L Weg hin und zurück: 8 cm. Dämpfung: 1 dB · 8 · 5 = 40 dB. Je 10 dB eine Zehnerpotenz: $10^{-4}$.
 K 10**(-(1*8*5)/10) ~ 1e-4
 a 40 ist die Dämpfung in Dezibel, kein Intensitätsverhältnis.
 b 1/100 entspricht 20 dB, also nur dem Hinweg.
@@ -597,7 +597,7 @@ B $W = V \cdot \dfrac{c'}{c}$
 C $W = V \cdot (c - c')$
 D $W = V \cdot \left(1 - \dfrac{c'}{c}\right)$
 E* $W = V \cdot \left(\dfrac{c}{c'} - 1\right)$
-L Die Stoffmenge bleibt gleich: $c \cdot V = c' \cdot (V + W)$. Also $V + W = V \cdot \dfrac{c}{c'}$ und $W = V \cdot \left(\dfrac{c}{c'} - 1\right)$. Probe: 100 ml einer Lösung mit 5 mmol/l auf 2 mmol/l verdünnen: $W = 100 \cdot (2{,}5 - 1) = 150$ ml.
+L Die Stoffmenge bleibt gleich: $c \cdot V = c' \cdot (V + W)$. Also $V + W = V \cdot \dfrac{c}{c'}$ und $W = V \cdot \left(\dfrac{c}{c'} - 1\right)$. Probe: 100 ml einer Lösung mit 5 mmol/l auf 2 mmol/l verdünnen: $W = 100 \cdot (2{,}5 - 1) = 150\ \text{ml}$.
 K 100*(5/2-1) ~ 150
 a Das ist das Volumen der fertigen Lösung, nicht die Menge des zugegebenen Wassers; das Ausgangsvolumen muss noch abgezogen werden.
 b Der Bruch steht falsch herum: Da $c' < c$, ergäbe er weniger Wasser als Ausgangslösung, egal wie stark verdünnt werden soll.
@@ -661,7 +661,7 @@ B $e = \dfrac{a + b \cdot v}{60 \cdot v}$
 C $e = 60 \cdot (a + b \cdot v) \cdot v$
 D $e = \dfrac{v}{60 \cdot (a + b \cdot v)}$
 E* $e = \dfrac{60 \cdot (a + b \cdot v)}{v}$
-L Für einen Kilometer braucht er $\dfrac{1}{v}$ Stunden, also $\dfrac{60}{v}$ Minuten. Energie = Umsatz je Minute · Minuten $= (a + b v) \cdot \dfrac{60}{v}$. Probe: $P = 12$ kcal/min bei 10 km/h ergibt 6 min je km und 72 kcal.
+L Für einen Kilometer braucht er $\dfrac{1}{v}$ Stunden, also $\dfrac{60}{v}$ Minuten. Energie = Umsatz je Minute · Minuten $= (a + b v) \cdot \dfrac{60}{v}$. Probe: $P = 12\ \text{kcal/min}$ bei 10 km/h ergibt 6 min je km und 72 kcal.
 K 60*12/10 ~ 72
 a Hier fehlt die Umrechnung von Stunden in Minuten: $1/v$ ist die Zeit für einen Kilometer in Stunden, der Umsatz gilt aber je Minute.
 b Hier wurde durch 60 geteilt statt mit 60 multipliziert; eine Stunde hat 60 Minuten, die Zeit in Minuten ist also größer als die in Stunden.
@@ -757,45 +757,45 @@ C $P = \dfrac{m \cdot v}{t}$
 D $P = m \cdot v^2 \cdot t$
 E $P = \dfrac{m \cdot v^2}{t^2}$
 L Einheitengleichung: $\dfrac{\mathrm{kg} \cdot (\mathrm{m/s})^2}{\mathrm{s}} = \dfrac{\mathrm{kg \cdot m^2}}{\mathrm{s^3}}$, genau die Einheit Watt. Inhaltlich: Energie ($m v^2$ bis auf einen Zahlenfaktor) je Zeit.
-a kg · m/s · s = kg · m: Die Sekunden kürzen sich weg, es bleibt keine Leistung.
-c kg · m/s²: Das ist die Einheit einer Kraft (Newton), nicht einer Leistung.
-d kg · m²/s: Mit $t$ multipliziert statt geteilt; die Einheit ist die eines Drehimpulses, nicht einer Leistung.
-e kg · m²/s⁴: Hier wurde einmal zu oft durch die Zeit geteilt.
+a $\text{kg} \cdot \text{m/s} \cdot \text{s} = \text{kg} \cdot \text{m}$: Die Sekunden kürzen sich weg, es bleibt keine Leistung.
+c $\text{kg} \cdot \text{m/s}^2$: Das ist die Einheit einer Kraft (Newton), nicht einer Leistung.
+d $\text{kg} \cdot \text{m}^2/\text{s}$: Mit $t$ multipliziert statt geteilt; die Einheit ist die eines Drehimpulses, nicht einer Leistung.
+e $\text{kg} \cdot \text{m}^2/\text{s}^4$: Hier wurde einmal zu oft durch die Zeit geteilt.
 
 #QF2
 I QF2-986937
 Y source:ai-checked
-Q Der Strömungswiderstand $R$ eines Gefäßes (Einheit Pa · s/m³) hängt von seiner Länge $l$ (in m) und seinem Radius $r$ (in m) ab: $R = k \cdot \dfrac{l}{r^4}$. Welche Einheit hat die Konstante $k$?
-A* Pa · s
-B Pa · s/m⁸
-C Pa · s · m
-D Pa/s
-E Pa · s/m²
-L Nach $k$ umstellen: $k = \dfrac{R \cdot r^4}{l}$. Einheiten einsetzen: Pa · s/m³ · m⁴ : m = Pa · s. (Die Konstante enthält die Zähigkeit des Blutes, deren Einheit tatsächlich Pa · s ist.)
+Q Der Strömungswiderstand $R$ eines Gefäßes (Einheit $\text{Pa} \cdot \text{s/m}^3$) hängt von seiner Länge $l$ (in m) und seinem Radius $r$ (in m) ab: $R = k \cdot \dfrac{l}{r^4}$. Welche Einheit hat die Konstante $k$?
+A* $\text{Pa} \cdot \text{s}$
+B $\text{Pa} \cdot \text{s/m}^8$
+C $\text{Pa} \cdot \text{s} \cdot \text{m}$
+D $\text{Pa/s}$
+E $\text{Pa} \cdot \text{s/m}^2$
+L Nach $k$ umstellen: $k = \dfrac{R \cdot r^4}{l}$. Einheiten einsetzen: $\text{Pa} \cdot \text{s/m}^3 \cdot \text{m}^4 : \text{m} = \text{Pa} \cdot \text{s}$. (Die Konstante enthält die Zähigkeit des Blutes, deren Einheit tatsächlich $\text{Pa} \cdot \text{s}$ ist.)
 b Hier wurde $r^4$ im Nenner gelassen statt beim Umstellen auf die andere Seite in den Zähler gebracht.
-c Beim Umstellen wurde die Division durch die Länge vergessen: Pa · s/m³ · m⁴ = Pa · s · m.
+c Beim Umstellen wurde die Division durch die Länge vergessen: $\text{Pa} \cdot \text{s/m}^3 \cdot \text{m}^4 = \text{Pa} \cdot \text{s} \cdot \text{m}$.
 d Die Sekunde wurde in den Nenner gesetzt; in der Einheit von $R$ steht sie im Zähler, und die Längen kürzen sich ganz.
-e Hier wurde mit $r^2$ statt mit $r^4$ gerechnet: m⁻³ · m² : m ergibt m⁻²; richtig ist m⁻³ · m⁴ : m = m⁰.
+e Hier wurde mit $r^2$ statt mit $r^4$ gerechnet: $\text{m}^{-3} \cdot \text{m}^2 : \text{m}$ ergibt $\text{m}^{-2}$; richtig ist $\text{m}^{-3} \cdot \text{m}^4 : \text{m} = \text{m}^0$.
 
 #QF2
 I QF2-abdf3c
 Y source:ai-checked
 Q Der Luftwiderstand $F$ eines Radfahrers (in N) wächst mit dem Quadrat seiner Geschwindigkeit $v$ (in m/s): $F = k \cdot v^2$. Welche Einheit hat $k$? ($1\ \mathrm{N} = 1\ \mathrm{kg \cdot m/s^2}$)
-A kg · m
-B kg/s
-C* kg/m
-D kg
-E kg/m²
-L $k = \dfrac{F}{v^2}$. Einheiten: (kg · m/s²) : (m²/s²) = kg/m. Die Sekunden kürzen sich, von den Metern bleibt einer im Nenner.
-a Beim Kürzen wurde der verbleibende Meter in den Zähler statt in den Nenner gesetzt: m : m² ergibt 1/m.
+A $\text{kg} \cdot \text{m}$
+B $\text{kg/s}$
+C* $\text{kg/m}$
+D $\text{kg}$
+E $\text{kg/m}^2$
+L $k = \dfrac{F}{v^2}$. Einheiten: $(\text{kg} \cdot \text{m/s}^2) : (\text{m}^2/\text{s}^2) = \text{kg/m}$. Die Sekunden kürzen sich, von den Metern bleibt einer im Nenner.
+a Beim Kürzen wurde der verbleibende Meter in den Zähler statt in den Nenner gesetzt: $\text{m} : \text{m}^2$ ergibt $1/\text{m}$.
 b Das wäre die Einheit bei $F = k \cdot v$ (linear), nicht bei $v^2$.
-d Hier wurde übersehen, dass im Nenner m² steht und im Zähler nur m.
-e Hier wurde der Meter im Newton übersehen: kg/s² : (m²/s²) = kg/m².
+d Hier wurde übersehen, dass im Nenner $\text{m}^2$ steht und im Zähler nur $\text{m}$.
+e Hier wurde der Meter im Newton übersehen: $\text{kg/s}^2 : (\text{m}^2/\text{s}^2) = \text{kg/m}^2$.
 
 #QF2
 I QF2-4ac6cc
 Y format:symbolisch source:ai-checked
-Q Gegeben sind eine Länge $L$ (in m), eine Beschleunigung $g$ (in m/s²) und eine Geschwindigkeit $v$ (in m/s). Welcher Ausdruck hat die Einheit einer Zeit?
+Q Gegeben sind eine Länge $L$ (in m), eine Beschleunigung $g$ (in $\text{m/s}^2$) und eine Geschwindigkeit $v$ (in m/s). Welcher Ausdruck hat die Einheit einer Zeit?
 A $\sqrt{\dfrac{g}{L}}$
 B $\dfrac{L}{g}$
 C $\dfrac{L \cdot g}{v}$
@@ -803,9 +803,9 @@ D* $\sqrt{\dfrac{L}{g}}$
 E $\dfrac{v^2}{g}$
 L $\dfrac{L}{g}$ hat die Einheit $\mathrm{m} : \mathrm{m/s^2} = \mathrm{s^2}$; die Wurzel daraus ist s.
 a $\sqrt{g/L}$ hat die Einheit $\sqrt{1/\mathrm{s^2}} = 1/\mathrm{s}$, das ist eine Frequenz, der Kehrwert einer Zeit.
-b m : (m/s²) = s², eine Zeit zum Quadrat: Die Wurzel fehlt.
-c m · m/s² : (m/s) = m/s, eine Geschwindigkeit.
-e (m²/s²) : (m/s²) = m, eine Länge.
+b $\text{m} : (\text{m/s}^2) = \text{s}^2$, eine Zeit zum Quadrat: Die Wurzel fehlt.
+c $\text{m} \cdot \text{m/s}^2 : (\text{m/s}) = \text{m/s}$, eine Geschwindigkeit.
+e $(\text{m}^2/\text{s}^2) : (\text{m/s}^2) = \text{m}$, eine Länge.
 
 #QF2
 I QF2-45e546
@@ -842,17 +842,17 @@ e 480 ist die Dosis in µg pro Stunde; die Umrechnung in ml über die Konzentrat
 #QF2
 I QF2-a8ac8b
 Y source:ai-checked
-Q Welche Einheit hat das Produkt aus einem Druck (in Pa) und einem Volumenstrom (in m³/s)? ($1\ \mathrm{Pa} = 1\ \mathrm{N/m^2}$, $1\ \mathrm{J} = 1\ \mathrm{N \cdot m}$)
-A* W
-B J
-C N/s
-D Pa/s
-E N · m²/s
-L Pa · m³/s = N/m² · m³/s = N · m/s = J/s = W. Druck mal Volumenstrom ist eine Leistung; so lässt sich etwa die Pumpleistung des Herzens abschätzen (mittlerer Druck mal Herzzeitvolumen).
+Q Welche Einheit hat das Produkt aus einem Druck (in Pa) und einem Volumenstrom (in $\text{m}^3/\text{s}$)? ($1\ \mathrm{Pa} = 1\ \mathrm{N/m^2}$, $1\ \mathrm{J} = 1\ \mathrm{N \cdot m}$)
+A* $\text{W}$
+B $\text{J}$
+C $\text{N/s}$
+D $\text{Pa/s}$
+E $\text{N} \cdot \text{m}^2/\text{s}$
+L $\text{Pa} \cdot \text{m}^3/\text{s} = \text{N/m}^2 \cdot \text{m}^3/\text{s} = \text{N} \cdot \text{m/s} = \text{J/s} = \text{W}$. Druck mal Volumenstrom ist eine Leistung; so lässt sich etwa die Pumpleistung des Herzens abschätzen (mittlerer Druck mal Herzzeitvolumen).
 b Joule ist die Einheit von Druck mal Volumen; der Volumenstrom enthält zusätzlich „je Sekunde“, aus J wird J/s.
-c Hier wurde nur m² gekürzt und der dritte Meter übersehen: N/m² · m³/s ergibt N · m/s, nicht N/s.
+c Hier wurde nur $\text{m}^2$ gekürzt und der dritte Meter übersehen: $\text{N/m}^2 \cdot \text{m}^3/\text{s}$ ergibt $\text{N} \cdot \text{m/s}$, nicht $\text{N/s}$.
 d Hier wurde das Volumen übersehen und nur die Sekunde aus dem Volumenstrom berücksichtigt.
-e Hier wurde Pa als N/m statt N/m² gelesen: N/m · m³/s = N · m²/s.
+e Hier wurde $\text{Pa}$ als $\text{N/m}$ statt $\text{N/m}^2$ gelesen: $\text{N/m} \cdot \text{m}^3/\text{s} = \text{N} \cdot \text{m}^2/\text{s}$.
 
 #QF2
 I QF2-0a0c11
@@ -863,11 +863,11 @@ B $m \cdot v$
 C $\dfrac{F \cdot t}{m}$
 D $\dfrac{F}{t}$
 E* $F \cdot v$
-L $F \cdot v$: kg · m/s² · m/s = kg · m²/s³ = W. Bei gleichgerichteter Kraft und Geschwindigkeit ist die Leistung $P = F \cdot v$.
-a N : (m/s) = N · s/m = kg/s, keine Leistung.
-b kg · m/s ist die Einheit eines Impulses.
-c N · s : kg = kg · m/s² · s : kg = m/s, eine Geschwindigkeit.
-d N/s = kg · m/s³, eine Kraftänderung je Zeit.
+L $F \cdot v$: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{kg} \cdot \text{m}^2/\text{s}^3 = \text{W}$. Bei gleichgerichteter Kraft und Geschwindigkeit ist die Leistung $P = F \cdot v$.
+a $\text{N} : (\text{m/s}) = \text{N} \cdot \text{s/m} = \text{kg/s}$, keine Leistung.
+b $\text{kg} \cdot \text{m/s}$ ist die Einheit eines Impulses.
+c $\text{N} \cdot \text{s} : \text{kg} = \text{kg} \cdot \text{m/s}^2 \cdot \text{s} : \text{kg} = \text{m/s}$, eine Geschwindigkeit.
+d $\text{N/s} = \text{kg} \cdot \text{m/s}^3$, eine Kraftänderung je Zeit.
 
 #QF2
 I QF2-6cc056
@@ -879,7 +879,7 @@ C l/(mg · h)
 D* 1/h
 E keine, $k$ ist eine reine Zahl
 L Der Exponent einer e-Funktion muss eine reine Zahl sein. Damit $k \cdot t$ keine Einheit hat, muss $k$ die Einheit 1/h haben. Die Konzentrationen tragen ihre Einheit beide selbst ($c$ und $c_0$ in mg/l), $k$ bekommt davon nichts.
-a Dann hätte $k \cdot t$ die Einheit h², der Exponent wäre keine reine Zahl.
+a Dann hätte $k \cdot t$ die Einheit $\text{h}^2$, der Exponent wäre keine reine Zahl.
 b Das wäre die Einheit einer Abnahme um einen festen Betrag je Stunde (linear); im Exponenten hat eine Konzentration nichts zu suchen.
 c Diese Einheit hat die Konstante einer Reaktion zweiter Ordnung; im Exponenten wäre $k \cdot t$ dann nicht einheitenlos.
 e Eine reine Zahl wäre $k$ nur, wenn auch $t$ keine Einheit hätte; $t$ wird aber in Stunden gemessen.
@@ -941,7 +941,7 @@ B auf das 1,5-Fache
 C auf das 3-Fache
 D auf das 1,22-Fache
 E auf das 0,44-Fache
-L Die Dauer soll auf das 1,5-Fache steigen. Wegen $T \sim \sqrt{l}$ muss die Länge auf das Quadrat davon steigen: 1,5² = 2,25.
+L Die Dauer soll auf das 1,5-Fache steigen. Wegen $T \sim \sqrt{l}$ muss die Länge auf das Quadrat davon steigen: $1{,}5^2 = 2{,}25$.
 K 1.5**2 ~ 2.25
 b Das gälte bei direkter Proportionalität; die Wurzel verlangt das Quadrat des Faktors.
 c Hier wurde der Faktor verdoppelt statt quadriert.
@@ -957,7 +957,7 @@ B* $c = \dfrac{D}{V} \cdot (1 - k)^t$
 C $c = D \cdot V \cdot (1 - k)^t$
 D $c = \dfrac{D}{V} \cdot k^t$
 E $c = \dfrac{D}{V \cdot (1 - k)^t}$
-L Die Anfangskonzentration ist $\frac{D}{V}$. Jede Stunde bleibt der Anteil $1 - k$ übrig, nach $t$ Stunden also das $(1-k)^t$-Fache. Probe: $D = 100$ mg, $V = 50$ l, $k = 0{,}2$, $t = 2$: 2 mg/l · 0,8² = 1,28 mg/l.
+L Die Anfangskonzentration ist $\frac{D}{V}$. Jede Stunde bleibt der Anteil $1 - k$ übrig, nach $t$ Stunden also das $(1-k)^t$-Fache. Probe: $D = 100$ mg, $V = 50$ l, $k = 0{,}2$, $t = 2$: $2\ \text{mg/l} \cdot 0{,}8^2 = 1{,}28\ \text{mg/l}$.
 K 100/50*0.8**2 ~ 1.28
 a Das ist eine lineare Abnahme um stets dieselbe Menge; ausgeschieden wird aber ein Anteil der jeweils vorhandenen Menge.
 c Dosis und Volumen müssen geteilt werden: Mehr Volumen verdünnt das Medikament.
@@ -973,7 +973,7 @@ B 2,84 l
 C 3,00 l
 D 3,41 l
 E* 3,17 l
-L Absolute Temperaturen: 293 K und 310 K. V = 3,0 l · 310 : 293 ≈ 3,17 l.
+L Absolute Temperaturen: 293 K und 310 K. $V = 3{,}0\ \text{l} \cdot 310 : 293 \approx 3{,}17\ \text{l}$.
 K 3*310/293 ~ 3.174
 a Hier wurde mit Celsius-Temperaturen gerechnet (37 : 20); die Proportionalität gilt nur für die absolute Temperatur.
 b Das Verhältnis ist umgedreht: Erwärmtes Gas dehnt sich aus, das Volumen muss größer werden.
@@ -989,7 +989,7 @@ B $P = \dfrac{m \cdot g \cdot h \cdot t}{\eta}$
 C* $P = \dfrac{m \cdot g \cdot h}{\eta \cdot t}$
 D $P = \dfrac{m \cdot g \cdot h}{t}$
 E $P = \dfrac{m \cdot g}{\eta \cdot h \cdot t}$
-L Hubarbeit $m \cdot g \cdot h$; nur der Anteil $\eta$ des Umsatzes wird zu Arbeit, der Umsatz ist also $\frac{m g h}{\eta}$. Pro Zeit: $P = \dfrac{m \cdot g \cdot h}{\eta \cdot t}$. Probe: 60 kg, 10 m/s², 15 m, $\eta = 0{,}25$, 60 s ergeben 9000 J : 0,25 : 60 s = 600 W.
+L Hubarbeit $m \cdot g \cdot h$; nur der Anteil $\eta$ des Umsatzes wird zu Arbeit, der Umsatz ist also $\frac{m g h}{\eta}$. Pro Zeit: $P = \dfrac{m \cdot g \cdot h}{\eta \cdot t}$. Probe: 60 kg, $10\ \text{m/s}^2$, 15 m, $\eta = 0{,}25$, 60 s ergeben 9000 J : 0,25 : 60 s = 600 W.
 K 60*10*15/(0.25*60) ~ 600
 a Mit dem Wirkungsgrad wurde multipliziert: Das ergibt weniger als die Hubleistung, der Körper muss aber mehr umsetzen.
 b Die Zeit steht im Zähler: Wer schneller klettert, bräuchte dann weniger Leistung.
@@ -1010,7 +1010,7 @@ K (44/32)**0.5 ~ 1.1726
 a 37,5 % folgt aus 44 : 32 ohne Wurzel, also aus einfacher statt wurzelförmiger Abhängigkeit.
 b 1 − 32 : 44 ≈ 27 %: ohne Wurzel und auf die falsche Größe bezogen.
 c 12 ist die Differenz der molaren Massen in g/mol, kein Prozentwert.
-e 1 − √(32 : 44) ≈ 15 %: CO₂ ist dann um 15 % langsamer als O₂; gefragt ist, um wie viel O₂ schneller ist, bezogen auf CO₂.
+e $1 - \sqrt{32 : 44} \approx 15\,\%$: $\ce{CO2}$ ist dann um 15 % langsamer als $\ce{O2}$; gefragt ist, um wie viel $\ce{O2}$ schneller ist, bezogen auf $\ce{CO2}$.
 
 #QF1
 I QF1-f13797
@@ -1087,7 +1087,7 @@ D 120 ml/h
 E 200 ml/h
 L Bisheriges Volumen: 60 ml/h · 5 h = 300 ml. Bei doppelter Konzentration genügt für dieselbe Wirkstoffmenge die Hälfte, also 150 ml. In 3 Stunden: 150 ml : 3 h = 50 ml/h.
 K 60*5/2/3 ~ 50
-b 60 ml/h ist die bisherige Rate; die Halbierung des Volumens und die kürzere Laufzeit heben sich nicht auf (Faktor 1/2 · 5/3 = 5/6).
+b 60 ml/h ist die bisherige Rate; die Halbierung des Volumens und die kürzere Laufzeit heben sich nicht auf (Faktor $\tfrac{1}{2} \cdot \tfrac{5}{3} = \tfrac{5}{6}$).
 c 100 ml/h = 300 ml : 3 h: Die doppelte Konzentration wurde nicht berücksichtigt.
 d 120 ml/h = 60 ml/h · 2: Die doppelte Konzentration wurde fälschlich als doppelte Rate gedeutet, die Laufzeit vergessen.
 e 200 ml/h = 300 ml · 2 : 3 h: Das Volumen wurde verdoppelt statt halbiert.
@@ -1143,13 +1143,13 @@ e 700 g ist die Wassermenge, nicht die Pulvermenge.
 #QF5
 I QF5-d84427
 Y source:ai-checked
-Q Ein Trainingsplan steigert den wöchentlichen Laufumfang jede Woche um 10 % gegenüber der Vorwoche. In der ersten Woche läuft eine Sportlerin 20 km. Nach wie vielen Steigerungen läuft sie erstmals mindestens 40 km pro Woche? (1,1⁷ ≈ 1,95)
+Q Ein Trainingsplan steigert den wöchentlichen Laufumfang jede Woche um 10 % gegenüber der Vorwoche. In der ersten Woche läuft eine Sportlerin 20 km. Nach wie vielen Steigerungen läuft sie erstmals mindestens 40 km pro Woche? ($1{,}1^7 \approx 1{,}95$)
 A 7
 B* 8
 C 9
 D 10
 E 20
-L Nach n Steigerungen beträgt der Umfang 20 km · 1,1ⁿ. Gesucht ist der Faktor 2: Nach 7 Steigerungen sind es erst etwa 39 km (1,95), nach 8 Steigerungen 1,95 · 1,1 ≈ 2,14, also etwa 43 km. Also nach 8 Steigerungen.
+L Nach $n$ Steigerungen beträgt der Umfang $20\ \text{km} \cdot 1{,}1^n$. Gesucht ist der Faktor 2: Nach 7 Steigerungen sind es erst etwa 39 km (1,95), nach 8 Steigerungen $1{,}95 \cdot 1{,}1 \approx 2{,}14$, also etwa 43 km. Also nach 8 Steigerungen.
 K 20*1.1**8 ~ 42.87
 a Nach 7 Steigerungen sind es erst etwa 39 km; die 70er-Regel (70 : 10 = 7) ist nur eine Schätzung.
 c 9 ist die Nummer der Woche, in der 40 km erstmals erreicht werden (Startwoche mitgezählt), nicht die Zahl der Steigerungen.
@@ -1175,15 +1175,15 @@ d 300 MBq entsteht, wenn pro Halbwertszeit 100 MBq addiert werden (linear statt 
 #QF5
 I QF5-dd019c
 Y source:ai-checked
-Q Vereinfachend ist der pH-Wert der negative dekadische Logarithmus der H⁺-Konzentration (in mol/l). Bei einem intensiven Sprint sinkt der pH-Wert in der Muskelzelle von 7,0 auf 6,4. Auf das Wievielfache steigt dabei die H⁺-Konzentration? (lg 2 ≈ 0,3)
+Q Vereinfachend ist der pH-Wert der negative dekadische Logarithmus der $\ce{H+}$-Konzentration (in mol/l). Bei einem intensiven Sprint sinkt der pH-Wert in der Muskelzelle von 7,0 auf 6,4. Auf das Wievielfache steigt dabei die $\ce{H+}$-Konzentration? ($\lg 2 \approx 0{,}3$)
 A auf das 0,25-Fache
 B auf das 1,1-Fache
 C auf das 2-Fache
 D* auf das 4-Fache
 E auf das 6-Fache
-L Der pH-Wert sinkt um 0,6. Das entspricht einem Faktor $10^{0{,}6}$ für die H⁺-Konzentration. Mit lg 2 ≈ 0,3 ist 0,6 = 2 · 0,3, also $10^{0{,}6} \approx 2 \cdot 2 = 4$.
+L Der pH-Wert sinkt um 0,6. Das entspricht einem Faktor $10^{0{,}6}$ für die $\ce{H+}$-Konzentration. Mit $\lg 2 \approx 0{,}3$ ist $0{,}6 = 2 \cdot 0{,}3$, also $10^{0{,}6} \approx 2 \cdot 2 = 4$.
 K 10**0.6 ~ 3.98
-a Das 0,25-Fache wäre ein Anstieg des pH-Werts um 0,6; ein sinkender pH-Wert bedeutet mehr H⁺.
+a Das 0,25-Fache wäre ein Anstieg des pH-Werts um 0,6; ein sinkender pH-Wert bedeutet mehr $\ce{H+}$.
 b 1,1 ≈ 7,0 : 6,4 ist das Verhältnis der pH-Werte; der pH-Wert ist aber ein Logarithmus.
 c Das 2-Fache entspräche einer pH-Änderung von nur 0,3.
 e 6 = 0,6 · 10: Die pH-Differenz wurde linear in einen Faktor umgerechnet.
@@ -1192,17 +1192,17 @@ e 6 = 0,6 · 10: Die pH-Differenz wurde linear in einen Faktor umgerechnet.
 I QF5-37a81e
 Y source:ai-checked
 Q Eine Bakteriensuspension wird in fünf Schritten nacheinander jeweils 1 : 10 verdünnt. Von der letzten Verdünnungsstufe werden 0,1 ml auf eine Nährbodenplatte ausgestrichen; es wachsen 42 Kolonien, jede aus einem einzelnen Bakterium. Wie viele Bakterien pro ml enthielt die unverdünnte Suspension?
-A 4,2 · 10⁻³
-B 2,1 · 10⁴
-C 4,2 · 10⁶
-D* 4,2 · 10⁷
-E 4,2 · 10⁸
-L Die letzte Stufe enthält 42 Bakterien in 0,1 ml, also 420 pro ml. Fünf Verdünnungen 1 : 10 ergeben den Faktor 10⁵. Ausgangssuspension: 420 · 10⁵ = 4,2 · 10⁷ pro ml.
+A $4{,}2 \cdot 10^{-3}$
+B $2{,}1 \cdot 10^4$
+C $4{,}2 \cdot 10^6$
+D* $4{,}2 \cdot 10^7$
+E $4{,}2 \cdot 10^8$
+L Die letzte Stufe enthält 42 Bakterien in 0,1 ml, also 420 pro ml. Fünf Verdünnungen 1 : 10 ergeben den Faktor $10^5$. Ausgangssuspension: $420 \cdot 10^5 = 4{,}2 \cdot 10^7$ pro ml.
 K 42/0.1*10**5 ~ 4.2e7
-a 4,2 · 10⁻³ = 420 · 10⁻⁵: Die Verdünnung wurde in die falsche Richtung angewandt.
-b 2,1 · 10⁴ = 420 · 50: Die fünf Verdünnungen wurden addiert (5 · 10) statt multipliziert (10⁵).
-c 4,2 · 10⁶ bezieht die 42 Kolonien auf 1 ml statt auf 0,1 ml.
-e 4,2 · 10⁸ entsteht, wenn die unverdünnte Suspension als sechste Stufe mitgezählt wird (10⁶ statt 10⁵).
+a $4{,}2 \cdot 10^{-3} = 420 \cdot 10^{-5}$: Die Verdünnung wurde in die falsche Richtung angewandt.
+b $2{,}1 \cdot 10^4 = 420 \cdot 50$: Die fünf Verdünnungen wurden addiert ($5 \cdot 10$) statt multipliziert ($10^5$).
+c $4{,}2 \cdot 10^6$ bezieht die 42 Kolonien auf 1 ml statt auf 0,1 ml.
+e $4{,}2 \cdot 10^8$ entsteht, wenn die unverdünnte Suspension als sechste Stufe mitgezählt wird ($10^6$ statt $10^5$).
 
 #QF6
 I QF6-c4d9f9
@@ -1245,12 +1245,12 @@ B 15 µSv
 C 30 µSv
 D 60 µSv
 E 120 µSv
-L Doppelter Abstand: Dosisleistung 40 : 2² = 10 µSv/h. Aufenthalt 45 min = 0,75 h. Dosis: 10 µSv/h · 0,75 h = 7,5 µSv.
+L Doppelter Abstand: Dosisleistung $40 : 2^2 = 10\ \text{µSv/h}$. Aufenthalt 45 min = 0,75 h. Dosis: 10 µSv/h · 0,75 h = 7,5 µSv.
 K 40/2**2*0.75 ~ 7.5
 b 15 µSv = 20 · 0,75: Die Dosisleistung wurde nur halbiert (umgekehrt proportional zum Abstand statt zu seinem Quadrat).
 c 30 µSv = 40 · 0,75: Der größere Abstand wurde nicht berücksichtigt.
 d 60 µSv = 40 · 2 · 0,75: Die Dosisleistung wurde proportional zum Abstand gerechnet, als nähme sie mit der Entfernung zu.
-e 120 µSv = 40 · 4 · 0,75: Die Dosisleistung wurde mit dem Faktor 2² multipliziert statt durch ihn geteilt.
+e 120 µSv = 40 · 4 · 0,75: Die Dosisleistung wurde mit dem Faktor $2^2$ multipliziert statt durch ihn geteilt.
 
 #QF1
 I QF1-6b8086
@@ -1400,17 +1400,17 @@ e 50 sind nur die falsch positiven Befunde; die 20 richtig positiven fehlen.
 I QF5-8f35b6
 Y source:ai-checked
 Q Eine Bakteriensuspension wird zweimal nacheinander 1 : 10 und danach einmal 1 : 5 verdünnt. Von der letzten Stufe werden 0,05 ml ausplattiert; es wachsen 30 Kolonien, jede aus einer Zelle. Wie viele Bakterien pro ml enthielt die unverdünnte Suspension?
-A 1,2
-B 6 · 10²
-C 1,5 · 10⁴
-D* 3 · 10⁵
-E 6 · 10⁵
-L Letzte Stufe: 30 Zellen in 0,05 ml, also 30 : 0,05 = 600 pro ml. Gesamtverdünnung: 10 · 10 · 5 = 500. Ausgangssuspension: 600 · 500 = 3 · 10⁵ pro ml.
+A $1{,}2$
+B $6 \cdot 10^2$
+C $1{,}5 \cdot 10^4$
+D* $3 \cdot 10^5$
+E $6 \cdot 10^5$
+L Letzte Stufe: 30 Zellen in 0,05 ml, also 30 : 0,05 = 600 pro ml. Gesamtverdünnung: 10 · 10 · 5 = 500. Ausgangssuspension: $600 \cdot 500 = 3 \cdot 10^5$ pro ml.
 K 30/0.05*10*10*5 ~ 3e5
 a 1,2 = 600 : 500: Beim Zurückrechnen wurde durch den Verdünnungsfaktor geteilt statt mit ihm multipliziert.
 b 600 pro ml gilt für die letzte Verdünnungsstufe; der Verdünnungsfaktor 500 fehlt.
-c 1,5 · 10⁴ = 30 · 500: Das ausplattierte Volumen von 0,05 ml wurde vergessen; 30 Kolonien sind 600 pro ml, nicht 30.
-e 6 · 10⁵ = 600 · 1 000: Die dritte Stufe wurde wie die anderen als 1 : 10 gerechnet statt 1 : 5.
+c $1{,}5 \cdot 10^4 = 30 \cdot 500$: Das ausplattierte Volumen von 0,05 ml wurde vergessen; 30 Kolonien sind 600 pro ml, nicht 30.
+e $6 \cdot 10^5 = 600 \cdot 1\,000$: Die dritte Stufe wurde wie die anderen als 1 : 10 gerechnet statt 1 : 5.
 
 #QF5
 I QF5-508cf9

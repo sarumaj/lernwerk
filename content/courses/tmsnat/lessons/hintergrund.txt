@@ -168,9 +168,9 @@ B nephron.svg | Ein Nephron, vereinfacht: Im Nierenkörperchen wird filtriert, i
 - Glomeruläre Filtrationsrate (GFR) etwa 120 ml/min, das sind etwa 180 l Primärharn am Tag
 - Ausgeschieden werden nur etwa 1,5 l Harn am Tag: Rund 99 % des Wassers werden zurückgeholt
 = Rückresorption und Sekretion
-- Im proximalen Tubulus werden etwa zwei Drittel von Wasser und Na⁺ und normalerweise die ganze Glucose und alle Aminosäuren zurückgeholt (Na⁺-Glucose-Symporter, siehe Lektion „Membranen“)
+- Im proximalen Tubulus werden etwa zwei Drittel von Wasser und $\ce{Na+}$ und normalerweise die ganze Glucose und alle Aminosäuren zurückgeholt ($\ce{Na+}$-Glucose-Symporter, siehe Lektion „Membranen“)
 - Die Transporter haben eine Höchstleistung: Liegt der Blutzucker über etwa 10 mmol/l (180 mg/dl), erscheint Glucose im Harn, wie bei unbehandeltem Diabetes
-- Sekretion ist der Gegenweg: Stoffe gelangen aus dem Blut über die Tubuluszellen in den Harn, etwa H⁺, K⁺ und viele Medikamente; je nach Stoff über aktive Transporter oder Ionenkanäle
+- Sekretion ist der Gegenweg: Stoffe gelangen aus dem Blut über die Tubuluszellen in den Harn, etwa $\ce{H+}$, $\ce{K+}$ und viele Medikamente; je nach Stoff über aktive Transporter oder Ionenkanäle
 = Harn konzentrieren
 - Die Henle-Schleife baut im Nierenmark eine hohe Salzkonzentration auf: Ihr dicker aufsteigender Teil pumpt NaCl aktiv hinaus, lässt aber kein Wasser durch
 - Das Sammelrohr zieht durch dieses salzige Mark; ob Wasser hinausströmt, entscheidet ADH
@@ -179,16 +179,16 @@ B nephron.svg | Ein Nephron, vereinfacht: Im Nierenkörperchen wird filtriert, i
 = Hormone: ADH, RAAS und EPO
 - ADH kommt aus dem Hypothalamus und wird von der Hypophyse freigesetzt, wenn das Blut zu konzentriert ist oder Volumen fehlt; es hält Wasser zurück
 - RAAS: Bei niedrigem Blutdruck gibt die Niere Renin ab → aus Angiotensinogen wird Angiotensin I → das Enzym ACE macht daraus Angiotensin II
-- Angiotensin II verengt die Gefäße und lässt die Nebennierenrinde Aldosteron abgeben; Aldosteron holt Na⁺ zurück (Wasser folgt) und lässt K⁺ ausscheiden
+- Angiotensin II verengt die Gefäße und lässt die Nebennierenrinde Aldosteron abgeben; Aldosteron holt $\ce{Na+}$ zurück (Wasser folgt) und lässt $\ce{K+}$ ausscheiden
 - ACE-Hemmer gegen Bluthochdruck blockieren das Enzym ACE, sodass weniger Angiotensin II entsteht
 - Bei Sauerstoffmangel bildet die Niere Erythropoetin (EPO), das die Bildung roter Blutkörperchen anregt; deshalb ist EPO als Dopingmittel bekannt
 = Säure-Basen-Haushalt und Medikamente
-- Die Niere scheidet H⁺ aus und gewinnt Hydrogencarbonat (HCO₃⁻) zurück oder bildet es neu; sie regelt langsam (Tage), die Lunge über CO₂ schnell (siehe Lektion „Henderson-Hasselbalch, Puffer“)
+- Die Niere scheidet $\ce{H+}$ aus und gewinnt Hydrogencarbonat ($\ce{HCO3-}$) zurück oder bildet es neu; sie regelt langsam (Tage), die Lunge über $\ce{CO2}$ schnell (siehe Lektion „Henderson-Hasselbalch, Puffer“)
 - Viele wasserlösliche Medikamente verlassen den Körper über die Niere; lässt die Nierenfunktion nach (Alter, Krankheit, Flüssigkeitsmangel), reichern sie sich im Blut an; dann braucht es eine kleinere Dosis oder längere Abstände
 - Die Clearance gibt an, wie viel Plasma pro Minute rechnerisch ganz von einem Stoff befreit wird (siehe Lektion „Raten und Bilanzen“); Kreatinin im Blut dient als einfacher Hinweis auf die GFR
 = Zusammenhänge und was der TMS fragt
 - MedNat-Texte zur Niere arbeiten mit Orten und Richtungen: Wird ein Transport an einer Stelle gehemmt, bleibt der Stoff im Tubulus, und das Wasser folgt ihm oft
-- Hormone, die an der Niere wirken, setzen an verschiedenen Stellen an: ADH am Sammelrohr (Wasser), Aldosteron vor allem am distalen Tubulus und Sammelrohr (Na⁺)
+- Hormone, die an der Niere wirken, setzen an verschiedenen Stellen an: ADH am Sammelrohr (Wasser), Aldosteron vor allem am distalen Tubulus und Sammelrohr ($\ce{Na+}$)
 - Alles, was den Salzgehalt im Mark senkt, schwächt die Konzentrierung des Harns, auch bei viel ADH
 T Nephron | Funktionseinheit der Niere aus Nierenkörperchen und Tubulus
 T Glomerulus | Kapillarknäuel, in dem das Blut gefiltert wird
@@ -197,7 +197,7 @@ T GFR | Plasmavolumen, das pro Minute in allen Glomeruli filtriert wird
 T Rückresorption | Rückholen von Stoffen aus dem Tubulus ins Blut
 T Sekretion | Abgabe von Stoffen aus dem Blut in den Tubulus, meist durch aktiven Transport
 T ADH | antidiuretisches Hormon, hält über Wasserkanäle im Sammelrohr Wasser zurück
-T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von Na⁺
+T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von $\ce{Na+}$
 > **Beispiel 1: Eine Läuferin bei Hitze.** Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß und nimmt Ibuprofen gegen Schmerzen. Was geschieht in ihrer Niere?
 + 1. Mit dem Schweiß verliert sie Wasser und Salz: Das Blut wird konzentrierter, das Volumen sinkt.
 + 2. ADH holt Wasser zurück, das RAAS Salz und Wasser: Sie scheidet wenig dunklen Harn aus.
@@ -214,7 +214,7 @@ T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von Na�
 + 2. Bei 240 mg liegt der Transport unter seiner Höchstleistung: Alles wird zurückgeholt, im Harn erscheint nichts.
 + 3. Bei 360 mg werden nur 300 mg zurückgeholt: 60 mg pro Minute erscheinen im Harn. Ausgeschieden = filtriert − zurückgeholt (+ sezerniert, hier null).
 ! Merke: Die Niere filtert sehr viel und holt fast alles zurück; was im Harn landet, entscheiden Rückresorption und Sekretion.
-? - ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt Na⁺; wie viel Wasser im Sammelrohr folgt, hängt von ADH ab.
+? - ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt $\ce{Na+}$; wie viel Wasser im Sammelrohr folgt, hängt von ADH ab.
 + - Filtration mit Ausscheidung gleichsetzen: Filtriert wird fast alles außer Zellen und Proteinen, ausgeschieden wird, was nicht zurückgeholt wird, plus was sezerniert wird.
 F Wie viel Primärharn entsteht am Tag und wie viel Harn wird ausgeschieden? | Etwa 180 l Primärharn, etwa 1,5 l Harn.
 F Warum erscheint bei sehr hohem Blutzucker Glucose im Harn? | Die Transporter im proximalen Tubulus sind ausgelastet und holen nicht mehr alles zurück.
@@ -225,9 +225,9 @@ F Warum muss man bei schwacher Nierenfunktion manche Medikamente niedriger dosie
 #HG4
 Z Du kannst den Aufbau eines Skelettmuskels vom ganzen Muskel bis zum Sarkomer beschreiben.
 Z Du kannst die Kontraktion mit dem Gleitfilamentmodell und dem Querbrückenzyklus erklären.
-Z Du kannst die elektromechanische Kopplung von der Endplatte bis zur Freisetzung von Ca²⁺ ordnen.
+Z Du kannst die elektromechanische Kopplung von der Endplatte bis zur Freisetzung von $\ce{Ca^2+}$ ordnen.
 Z Du kannst Fasertypen unterscheiden und Trainingseffekte auf den Muskel begründen.
-E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Muskelthemen tauchen dort aber oft auf, und für die Sportmedizin ist der Muskel ohnehin zentral. Das Grundprinzip: Viele kleine Motoren (Myosinköpfe) ziehen an Fäden (Aktin), eingeschaltet durch Ca²⁺ und angetrieben durch ATP.
+E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in den Aufgaben zum medizinisch-naturwissenschaftlichen Grundverständnis und zum Textverständnis kein Vorwissen voraus. Muskelthemen tauchen dort aber oft auf, und für die Sportmedizin ist der Muskel ohnehin zentral. Das Grundprinzip: Viele kleine Motoren (Myosinköpfe) ziehen an Fäden (Aktin), eingeschaltet durch $\ce{Ca^2+}$ und angetrieben durch ATP.
 = Vom Muskel zum Sarkomer
 - Muskel → Faserbündel → Muskelfaser → Myofibrillen → Sarkomere
 - Eine Muskelfaser ist eine einzige Zelle mit vielen Zellkernen; sie kann mehrere Zentimeter lang sein
@@ -243,9 +243,9 @@ B h-sarkomer.svg | Ein Sarkomer erschlafft und kontrahiert: Aktin und Myosin ble
 = Elektromechanische Kopplung
 - Eine Nervenzelle, die Muskelfasern ansteuert (Motoneuron), setzt an ihrer Kontaktstelle mit der Faser (motorische Endplatte) den Botenstoff Acetylcholin frei (siehe Lektion „Synapse“)
 - Auf der Muskelfaser entsteht ein Aktionspotenzial (siehe Lektion „Nerven, Aktionspotenzial“), das über Einstülpungen der Membran (T-Tubuli) ins Innere läuft
-- Das sarkoplasmatische Retikulum, ein Ca²⁺-Speicher der Zelle, gibt daraufhin Ca²⁺ frei
-- Ca²⁺ bindet an Troponin; dadurch verschiebt sich Tropomyosin und gibt die Bindungsstellen am Aktin frei: Die Querbrücken können arbeiten
-- Zum Erschlaffen pumpt das Retikulum Ca²⁺ unter ATP-Verbrauch zurück
+- Das sarkoplasmatische Retikulum, ein $\ce{Ca^2+}$-Speicher der Zelle, gibt daraufhin $\ce{Ca^2+}$ frei
+- $\ce{Ca^2+}$ bindet an Troponin; dadurch verschiebt sich Tropomyosin und gibt die Bindungsstellen am Aktin frei: Die Querbrücken können arbeiten
+- Zum Erschlaffen pumpt das Retikulum $\ce{Ca^2+}$ unter ATP-Verbrauch zurück
 - Die Kraft wird abgestuft über die Zahl der aktivierten motorischen Einheiten und die Frequenz der Impulse
 = Energie und Fasertypen
 - Die Wege der ATP-Nachlieferung (Kreatinphosphat, anaerobe Glykolyse, aerober Abbau) stehen in der Lektion „Energieübertragung durch ATP“
@@ -258,36 +258,36 @@ B h-sarkomer.svg | Ein Sarkomer erschlafft und kontrahiert: Aktin und Myosin ble
 - Ausdauertraining vermehrt Mitochondrien, Kapillaren und die Enzyme des aeroben Stoffwechsels; die Fasern ermüden später
 - Muskelkater geht nach heutigem Wissen auf winzige Schäden in den Fasern und die folgende Entzündung zurück, besonders nach ungewohnter bremsender (exzentrischer) Arbeit, nicht auf Laktat
 = Zusammenhänge und was der TMS fragt
-- MedNat-Texte zum Muskel folgen fast immer der Kette Nerv → Acetylcholin → Aktionspotenzial → Ca²⁺ → Querbrücken; ein Gift oder Medikament greift an einer Stelle an, und du verfolgst die Kette weiter
-- ATP braucht der Muskel unter anderem, um Querbrücken zu lösen und den Myosinkopf neu zu spannen, um Ca²⁺ zurückzupumpen und um die Ionengradienten zu erhalten. Fehlt es, bleibt der Muskel starr, nicht schlaff
+- MedNat-Texte zum Muskel folgen fast immer der Kette Nerv → Acetylcholin → Aktionspotenzial → $\ce{Ca^2+}$ → Querbrücken; ein Gift oder Medikament greift an einer Stelle an, und du verfolgst die Kette weiter
+- ATP braucht der Muskel unter anderem, um Querbrücken zu lösen und den Myosinkopf neu zu spannen, um $\ce{Ca^2+}$ zurückzupumpen und um die Ionengradienten zu erhalten. Fehlt es, bleibt der Muskel starr, nicht schlaff
 - Fragen zu Fasertypen und Training lassen sich aus der Ausstattung der Zelle ableiten: viele Mitochondrien heißt aerob und ausdauernd
 - Die Verkürzung eines Muskels ist die Summe vieler kleiner Verkürzungen von Sarkomeren, die hintereinander liegen
 T Muskelfaser | eine Muskelzelle, lang und mit vielen Kernen
 T Sarkomer | kleinste verkürzbare Einheit zwischen zwei Z-Scheiben
 T Querbrücke | Bindung eines Myosinkopfs an Aktin
-T Sarkoplasmatisches Retikulum | Membransystem der Muskelfaser, das Ca²⁺ speichert und freigibt
-T Troponin und Tropomyosin | Proteine am Aktin: Tropomyosin deckt die Bindungsstellen für Myosin ab, bis Ca²⁺ an Troponin bindet und es verschiebt
+T Sarkoplasmatisches Retikulum | Membransystem der Muskelfaser, das $\ce{Ca^2+}$ speichert und freigibt
+T Troponin und Tropomyosin | Proteine am Aktin: Tropomyosin deckt die Bindungsstellen für Myosin ab, bis $\ce{Ca^2+}$ an Troponin bindet und es verschiebt
 T Motorische Einheit | ein Motoneuron mit allen Muskelfasern, die es versorgt
 > **Beispiel 1: Muskelkater nach dem Bergablauf.** Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Woran liegt das?
 + 1. Beim Bergablaufen bremsen die Muskeln die Bewegung ab: Sie arbeiten exzentrisch.
 + 2. Dabei entstehen feine Schäden an den Sarkomeren; die folgende Entzündung macht die Schmerzfühler empfindlicher.
 + 3. Laktat ist zu diesem Zeitpunkt längst abgebaut; es erklärt den Schmerz nicht.
 +
-+ **Beispiel 2: Troponin wird unempfindlicher.** Text: „Ein Stoff bewirkt, dass Troponin bei gleicher Ca²⁺-Konzentration weniger Ca²⁺ bindet. Nur Troponin mit gebundenem Ca²⁺ lässt Tropomyosin die Bindungsstellen am Aktin freigeben.“ Was folgt für die Kraft bei gleicher Erregung?
-+ 1. Die Erregung setzt so viel Ca²⁺ frei wie sonst, aber weniger Troponin bindet es.
++ **Beispiel 2: Troponin wird unempfindlicher.** Text: „Ein Stoff bewirkt, dass Troponin bei gleicher $\ce{Ca^2+}$-Konzentration weniger $\ce{Ca^2+}$ bindet. Nur Troponin mit gebundenem $\ce{Ca^2+}$ lässt Tropomyosin die Bindungsstellen am Aktin freigeben.“ Was folgt für die Kraft bei gleicher Erregung?
++ 1. Die Erregung setzt so viel $\ce{Ca^2+}$ frei wie sonst, aber weniger Troponin bindet es.
 + 2. Damit werden weniger Bindungsstellen am Aktin frei, weniger Myosinköpfe greifen an.
-+ 3. Weniger Querbrücken arbeiten gleichzeitig: Die Faser entwickelt weniger Kraft. Erst eine höhere Ca²⁺-Konzentration gleicht das aus.
++ 3. Weniger Querbrücken arbeiten gleichzeitig: Die Faser entwickelt weniger Kraft. Erst eine höhere $\ce{Ca^2+}$-Konzentration gleicht das aus.
 +
 + **Beispiel 3: Wie viel kürzer wird eine Myofibrille?** Eine Myofibrille besteht aus 10 000 Sarkomeren von je 2,5 µm; jedes verkürzt sich auf 2,0 µm.
 + 1. Verkürzung je Sarkomer: 2,5 µm − 2,0 µm = 0,5 µm.
 + 2. Insgesamt: 10 000 × 0,5 µm = 5000 µm = 5 mm.
 + 3. Die Myofibrille wird von 25 mm auf 20 mm kürzer, um 20 %, obwohl kein einziges Filament kürzer geworden ist.
-! Merke: Ca²⁺ schaltet die Kontraktion ein; ATP löst die Querbrücke und liefert die Energie, um das Ca²⁺ zurückzupumpen.
+! Merke: $\ce{Ca^2+}$ schaltet die Kontraktion ein; ATP löst die Querbrücke und liefert die Energie, um das $\ce{Ca^2+}$ zurückzupumpen.
 ? - Bei der Kontraktion werden Aktin und Myosin nicht kürzer; sie gleiten aneinander vorbei.
-+ - Ca²⁺ und ATP vertauschen: Ca²⁺ schaltet die Kontraktion ein, ATP löst den Myosinkopf und treibt die Rückpumpe an.
++ - $\ce{Ca^2+}$ und ATP vertauschen: $\ce{Ca^2+}$ schaltet die Kontraktion ein, ATP löst den Myosinkopf und treibt die Rückpumpe an.
 F Wo ist das Aktin im Sarkomer verankert? | An den Z-Scheiben.
 F Wozu braucht der Querbrückenzyklus ATP? | Um den Myosinkopf vom Aktin zu lösen und ihn für den nächsten Kraftschlag zu spannen.
-F Was macht Ca²⁺ im Muskel? | Es bindet an Troponin; Tropomyosin gibt die Bindungsstellen am Aktin frei.
+F Was macht $\ce{Ca^2+}$ im Muskel? | Es bindet an Troponin; Tropomyosin gibt die Bindungsstellen am Aktin frei.
 F Welcher Fasertyp ermüdet langsam und warum? | Typ I: viele Mitochondrien und viel Myoglobin, aerober Stoffwechsel.
 F Warum wird man in den ersten Wochen Krafttraining stärker, ohne dass der Muskel dicker wird? | Das Nervensystem aktiviert mehr motorische Einheiten gleichzeitig und besser abgestimmt.
 
@@ -304,20 +304,20 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Elektrische Synapsen (direkte Verbindungen zwischen Zellen) gibt es auch, etwa im Herzmuskel; sie sind die Ausnahme
 = Ablauf Schritt für Schritt
 - Ein Aktionspotenzial erreicht das Endknöpfchen
-- Spannungsgesteuerte Ca²⁺-Kanäle öffnen sich, Ca²⁺ strömt ein
+- Spannungsgesteuerte $\ce{Ca^2+}$-Kanäle öffnen sich, $\ce{Ca^2+}$ strömt ein
 - Die Vesikel verschmelzen mit der Membran und geben den Transmitter in den Spalt ab (Exozytose)
 - Der Transmitter diffundiert durch den Spalt und bindet an Rezeptoren; dadurch öffnen oder schließen sich Ionenkanäle in der Postsynapse, direkt oder über Signalwege in der Zelle
 - Das Signal wird beendet: Ein Enzym spaltet den Transmitter (Acetylcholinesterase spaltet Acetylcholin), oder Transporter nehmen ihn wieder in die Präsynapse oder in benachbarte Stützzellen auf (Wiederaufnahme)
 - Weil nur die Präsynapse Transmitter abgibt, läuft das Signal nur in eine Richtung; bis die Antwort der Postsynapse beginnt, vergeht etwa eine halbe bis eine Millisekunde
-B synapse.svg | Ablauf an einer chemischen Synapse: Ca²⁺-Einstrom, Ausschüttung, Bindung am Rezeptor, Ende durch Abbau oder Wiederaufnahme.
+B synapse.svg | Ablauf an einer chemischen Synapse: $\ce{Ca^2+}$-Einstrom, Ausschüttung, Bindung am Rezeptor, Ende durch Abbau oder Wiederaufnahme.
 = Wichtige Transmitter
 - Acetylcholin: motorische Endplatte (Muskel, siehe Lektion „Muskel“) und Parasympathikus
 - Glutamat: wichtigster erregender Transmitter im Gehirn
 - GABA (im Gehirn) und Glycin (im Rückenmark): wichtigste hemmende Transmitter
 - Noradrenalin: Sympathikus; Dopamin: Antrieb und Bewegungssteuerung; Serotonin: Stimmung und Schlaf
 = Erregend und hemmend
-- Erregend: Kationen, vor allem Na⁺, strömen ein, das Zellinnere wird weniger negativ (Depolarisation); ein Aktionspotenzial wird wahrscheinlicher (EPSP)
-- Hemmend: Cl⁻ strömt ein oder K⁺ aus, das Zellinnere wird negativer (Hyperpolarisation) oder bleibt nahe dem Ruhepotenzial; ein Aktionspotenzial wird unwahrscheinlicher (IPSP)
+- Erregend: Kationen, vor allem $\ce{Na+}$, strömen ein, das Zellinnere wird weniger negativ (Depolarisation); ein Aktionspotenzial wird wahrscheinlicher (EPSP)
+- Hemmend: $\ce{Cl-}$ strömt ein oder $\ce{K+}$ aus, das Zellinnere wird negativer (Hyperpolarisation) oder bleibt nahe dem Ruhepotenzial; ein Aktionspotenzial wird unwahrscheinlicher (IPSP)
 - Ob ein Transmitter erregt oder hemmt, hängt vom Rezeptor ab: Acetylcholin erregt den Skelettmuskel, verlangsamt aber das Herz
 = Verrechnung: Summation
 - Postsynaptische Potenziale sind abgestuft, nicht alles oder nichts, und werden auf dem Weg schwächer
@@ -347,21 +347,21 @@ T Wiederaufnahme | Rücktransport des Transmitters in die Präsynapse oder in St
 + 2. Auch das Zwerchfell erschlafft, der Patient muss beatmet werden.
 + 3. Das Relaxans wirkt an der Endplatte, nicht im Gehirn: Es macht weder bewusstlos noch schmerzfrei und wird deshalb nur zusammen mit einem Narkosemittel gegeben.
 +
-+ **Beispiel 2: Ein Gift am Ca²⁺-Kanal.** Text: „Ein Gift blockiert die spannungsgesteuerten Ca²⁺-Kanäle im Endknöpfchen.“ Was geschieht, wenn ein Aktionspotenzial ankommt?
++ **Beispiel 2: Ein Gift am $\ce{Ca^2+}$-Kanal.** Text: „Ein Gift blockiert die spannungsgesteuerten $\ce{Ca^2+}$-Kanäle im Endknöpfchen.“ Was geschieht, wenn ein Aktionspotenzial ankommt?
 + 1. Das Aktionspotenzial erreicht das Endknöpfchen wie sonst.
-+ 2. Durch die blockierten Kanäle strömt kein Ca²⁺ ein.
-+ 3. Ohne Ca²⁺ verschmelzen die Vesikel nicht mit der Membran: Die durch das Aktionspotenzial ausgelöste Ausschüttung bleibt aus, die Postsynapse antwortet nicht.
++ 2. Durch die blockierten Kanäle strömt kein $\ce{Ca^2+}$ ein.
++ 3. Ohne $\ce{Ca^2+}$ verschmelzen die Vesikel nicht mit der Membran: Die durch das Aktionspotenzial ausgelöste Ausschüttung bleibt aus, die Postsynapse antwortet nicht.
 +
 + **Beispiel 3: Reicht es für ein Aktionspotenzial?** Ruhepotenzial −70 mV, Schwelle −50 mV. Vereinfacht addieren sich die Potenziale: jedes EPSP +5 mV, jedes IPSP −4 mV. Zwei getrennte Fälle, jeweils vom Ruhepotenzial aus: Im ersten treffen gleichzeitig 3 EPSP und 1 IPSP verschiedener Synapsen ein, im zweiten gleichzeitig 5 EPSP verschiedener Synapsen.
 + 1. Erster Fall: −70 + 3 × 5 − 4 = −59 mV; die Schwelle wird nicht erreicht.
 + 2. Zweiter Fall: −70 + 5 × 5 = −45 mV; die Schwelle ist überschritten, ein Aktionspotenzial entsteht.
 + 3. Mehrere Synapsen zugleich: Das ist räumliche Summation.
-! Merke: Ca²⁺ rein → Transmitter raus → Rezeptor → Kanal; ob erregt oder gehemmt wird, entscheidet der Rezeptor.
+! Merke: $\ce{Ca^2+}$ rein → Transmitter raus → Rezeptor → Kanal; ob erregt oder gehemmt wird, entscheidet der Rezeptor.
 ? - Ein einzelnes EPSP löst meist kein Aktionspotenzial aus; erst die Summe am Axonhügel entscheidet.
 + - Erregend oder hemmend dem Transmitter selbst zuschreiben: Dasselbe Acetylcholin erregt den Skelettmuskel und verlangsamt das Herz.
-F Was löst die Ausschüttung des Transmitters aus? | Der Einstrom von Ca²⁺ in das Endknöpfchen.
+F Was löst die Ausschüttung des Transmitters aus? | Der Einstrom von $\ce{Ca^2+}$ in das Endknöpfchen.
 F Wie wird die Wirkung von Acetylcholin beendet? | Die Acetylcholinesterase spaltet es im Spalt.
-F Welche Ionenbewegung erzeugt ein IPSP? | Einstrom von Cl⁻ oder Ausstrom von K⁺.
+F Welche Ionenbewegung erzeugt ein IPSP? | Einstrom von $\ce{Cl-}$ oder Ausstrom von $\ce{K+}$.
 F Was ist der Unterschied zwischen räumlicher und zeitlicher Summation? | Räumlich: mehrere Synapsen zugleich; zeitlich: eine Synapse rasch hintereinander.
 F Warum führt Botulinumtoxin zu einer schlaffen, Tetanustoxin zu einer verkrampften Muskulatur? | Botulinumtoxin blockiert die Ausschüttung von Acetylcholin an der Endplatte; Tetanustoxin verhindert im Rückenmark die Ausschüttung der hemmenden Transmitter GABA und Glycin, sodass die Motoneurone ungebremst feuern.
 

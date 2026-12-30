@@ -1,12 +1,12 @@
 #PE1
 I PE1-1
 Q Wie lässt sich die Einheit Watt durch SI-Basiseinheiten ausdrücken?
-A kg·m·s⁻²
-B kg·m²·s⁻²
-C kg·m²·s⁻¹
-D kg·m⁻¹·s⁻²
-E* kg·m²·s⁻³
-L Leistung = Arbeit : Zeit. 1 J = 1 N·m = 1 kg·m²·s⁻², also 1 W = 1 J/s = 1 kg·m²·s⁻³.
+A $\text{kg} \cdot \text{m} \cdot \text{s}^{-2}$
+B $\text{kg} \cdot \text{m}^2 \cdot \text{s}^{-2}$
+C $\text{kg} \cdot \text{m}^2 \cdot \text{s}^{-1}$
+D $\text{kg} \cdot \text{m}^{-1} \cdot \text{s}^{-2}$
+E* $\text{kg} \cdot \text{m}^2 \cdot \text{s}^{-3}$
+L Leistung = Arbeit : Zeit. $1\ \text{J} = 1\ \text{N} \cdot \text{m} = 1\ \text{kg} \cdot \text{m}^2 \cdot \text{s}^{-2}$, also $1\ \text{W} = 1\ \text{J/s} = 1\ \text{kg} \cdot \text{m}^2 \cdot \text{s}^{-3}$.
 a Das ist das Newton (Kraft).
 b Das ist das Joule (Arbeit, Energie).
 c Das ist die Einheit des Drehimpulses.
@@ -15,17 +15,17 @@ d Das ist das Pascal (Druck).
 #PE2
 I PE2-1
 Q Im Kniegelenk wird ein Beugewinkel von 60° gemessen. Wie groß ist dieser Winkel im Bogenmaß?
-A π/6
-B π/4
-C* π/3
-D π/2
-E 2π/3
+A $\pi/6$
+B $\pi/4$
+C* $\pi/3$
+D $\pi/2$
+E $2\pi/3$
 L 180° entsprechen π rad. 60° = 60/180 · π = π/3 rad.
 K 60/180 ~ 1/3
 a π/6 entspricht 30°.
 b π/4 entspricht 45°.
 d π/2 entspricht 90°.
-e 2π/3 entspricht 120°.
+e $2\pi/3$ entspricht $120^\circ$.
 
 #PE3
 I PE3-1
@@ -40,11 +40,11 @@ K 0.3*1000/1000 ~ 0.3
 a Hier wurde nur der Nenner umgerechnet (ml → µl), der Zähler blieb in mg: 0,3 mg / 1000 µl = 0,0003 mg/µl.
 c Ein Faktor 10 tritt bei den Präfixen Milli und Mikro nicht auf.
 d 300 ist der Wert in µg/ml.
-e Hier wurde mit 10⁴ multipliziert.
+e Hier wurde mit $10^4$ multipliziert.
 
 #PM1A
 I PM1-1
-Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit 4 m/s². Welche Strecke legt er in dieser Zeit zurück?
+Q Ein Sprinter beschleunigt aus dem Startblock 2 s lang gleichmäßig mit $4\ \text{m/s}^2$. Welche Strecke legt er in dieser Zeit zurück?
 A 0,5 m
 B 2 m
 C 4 m
@@ -52,7 +52,7 @@ D* 8 m
 E 16 m
 L Gleichmäßig beschleunigte Bewegung aus der Ruhe: $s = \tfrac{1}{2} \cdot a \cdot t^2 = \tfrac{1}{2} \times 4\ \text{m/s}^2 \times (2\ \text{s})^2 = 8\ \text{m}$.
 K 0.5*4*2**2 ~ 8
-a Hier wurde durch $t^2$ geteilt, statt mit $t^2$ zu multiplizieren: ½ × 4 : 2² = 0,5.
+a Hier wurde durch $t^2$ geteilt, statt mit $t^2$ zu multiplizieren: $\tfrac{1}{2} \times 4 : 2^2 = 0{,}5$.
 b Hier wurde $s = \tfrac{1}{2} \cdot t^2$ ohne die Beschleunigung gerechnet.
 c Hier wurde t nicht quadriert: ½ × 4 × 2.
 e Hier fehlt der Faktor ½; $16\ \text{m} = v \cdot t$ mit der Endgeschwindigkeit 8 m/s.
@@ -75,17 +75,17 @@ e Hier wurde durch 0,001 s geteilt.
 #PM2
 I PM2-1
 Q Eine Radsportlerin tritt mit einer Frequenz von 90 Kurbelumdrehungen pro Minute. Wie groß ist die Winkelgeschwindigkeit der Kurbel?
-A 1,5 rad/s
-B 1,5π rad/s
-C* 3π rad/s
-D 90π rad/s
-E 180π rad/s
+A $1{,}5\ \text{rad/s}$
+B $1{,}5\pi\ \text{rad/s}$
+C* $3\pi\ \text{rad/s}$
+D $90\pi\ \text{rad/s}$
+E $180\pi\ \text{rad/s}$
 L $f = 90 : 60\ \text{s} = 1{,}5\ \text{Hz}$. $\omega = 2\pi \cdot f = 2\pi \times 1{,}5\ \text{s}^{-1} = 3\pi\ \text{rad/s} \approx 9{,}4\ \text{rad/s}$.
 K 2*90/60 ~ 3
-a 1,5 s⁻¹ ist die Frequenz, nicht die Winkelgeschwindigkeit.
-b Hier fehlt der Faktor 2 (eine Umdrehung = 2π).
+a $1{,}5\ \text{s}^{-1}$ ist die Frequenz, nicht die Winkelgeschwindigkeit.
+b Hier fehlt der Faktor 2 (eine Umdrehung = $2\pi$).
 d Hier wurde nicht von Minuten in Sekunden umgerechnet und der Faktor 2 fehlt.
-e 180π ist der Winkel pro Minute, nicht pro Sekunde.
+e $180\pi$ ist der Winkel pro Minute, nicht pro Sekunde.
 
 #PM3L
 I PM3-1
@@ -112,14 +112,14 @@ D 0,90 m
 E 4,5 m
 L Energieerhaltung: $\tfrac{1}{2} \cdot m \cdot v^2 = m \cdot g \cdot h$, also $h = v^2 : (2g) = 9\ \text{m}^2/\text{s}^2 : 20\ \text{m/s}^2 = 0{,}45\ \text{m}$.
 K 3**2/(2*10) ~ 0.45
-a Hier wurde v : (2g) gerechnet, ohne zu quadrieren.
+a Hier wurde $v : (2g)$ gerechnet, ohne zu quadrieren.
 b Hier wurde v : g gerechnet.
 d Hier fehlt der Faktor ½: $v^2 : g$.
 e Hier wurde nicht durch g geteilt.
 
 #PM4
 I PM4-1
-Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers 1000 kg/m³, $g = 10\ \text{m/s}^2$)
+Q Welcher Gesamtdruck wirkt auf einen Apnoetaucher in 20 m Wassertiefe? (Luftdruck 1 bar, Dichte des Wassers $1000\ \text{kg/m}^3$, $g = 10\ \text{m/s}^2$)
 A* 3 bar
 B 2 bar
 C 1 bar
@@ -318,7 +318,7 @@ B Sie bleibt gleich.
 C* Sie verdoppelt sich.
 D Sie vervierfacht sich.
 E Sie versechzehnfacht sich.
-L $T = 2\pi \cdot \sqrt{l/g}$. Die Schwingungsdauer ist proportional zur Wurzel aus der Länge: √4 = 2.
+L $T = 2\pi \cdot \sqrt{l/g}$. Die Schwingungsdauer ist proportional zur Wurzel aus der Länge: $\sqrt{4} = 2$.
 K 4**0.5 ~ 2
 a Halbiert wird die Frequenz, nicht die Schwingungsdauer.
 b Unabhängig ist T von der Masse, nicht von der Länge.
@@ -379,7 +379,7 @@ D* 400 J
 E 800 J
 L $W = \tfrac{1}{2} \cdot C \cdot U^2 = \tfrac{1}{2} \times 50 \cdot 10^{-6}\ \text{F} \times (4000\ \text{V})^2 = \tfrac{1}{2} \times 50 \cdot 10^{-6} \times 16 \cdot 10^6\ \text{J} = 400\ \text{J}$.
 K 0.5*50e-6*4000**2 ~ 400
-a Hier wurde U nicht quadriert: ½ × 50 · 10⁻⁶ × 4000.
+a Hier wurde $U$ nicht quadriert: $\tfrac{1}{2} \times 50 \cdot 10^{-6} \times 4000$.
 b Dieser Wert ergäbe sich bei halber Spannung (2000 V).
 c 200 J ergäbe sich bei halber Kapazität (25 µF).
 e Hier fehlt der Faktor ½.
@@ -392,7 +392,7 @@ B F/2
 C* F
 D 2F
 E 4F
-L Coulombsches Gesetz: $F \sim Q_1 \cdot Q_2 / r^2$. Der Zähler wächst um 2 × 2 = 4, der Nenner um 2² = 4. Die Kraft bleibt unverändert.
+L Coulombsches Gesetz: $F \sim Q_1 \cdot Q_2 / r^2$. Der Zähler wächst um $2 \times 2 = 4$, der Nenner um $2^2 = 4$. Die Kraft bleibt unverändert.
 K 2*2/2**2 ~ 1
 a F/4 ergäbe sich, wenn nur der Abstand verdoppelt würde.
 b Hier wurde nur eine Ladung verdoppelt und der Abstand quadratisch berücksichtigt.
@@ -461,7 +461,7 @@ e Hier wurde mit 30 statt 0,5 Stunden gerechnet (0,46 × 30).
 
 #PL6
 I PL6-1
-Q Die Netzspannung hat einen Effektivwert von 230 V bei 50 Hz. Wie groß ist ungefähr ihr Scheitelwert (Amplitude)? (√2 ≈ 1,41)
+Q Die Netzspannung hat einen Effektivwert von 230 V bei 50 Hz. Wie groß ist ungefähr ihr Scheitelwert (Amplitude)? ($\sqrt{2} \approx 1{,}41$)
 A 115 V
 B 163 V
 C 230 V
@@ -470,23 +470,23 @@ E 460 V
 L Für sinusförmige Wechselspannung gilt $\hat{U} = U_{\text{eff}} \cdot \sqrt{2} = 230\ \text{V} \times 1{,}41 \approx 325\ \text{V}$. Die Periodendauer beträgt 1 : 50 Hz = 20 ms.
 K 230*2**0.5 ~ 325
 a Hier wurde halbiert.
-b Hier wurde durch √2 geteilt statt multipliziert.
-c 230 V ist schon der Effektivwert; bei einer sinusförmigen Spannung liegt der Scheitelwert um den Faktor √2 darüber.
-e Hier wurde mit 2 statt mit √2 multipliziert.
+b Hier wurde durch $\sqrt{2}$ geteilt statt multipliziert.
+c 230 V ist schon der Effektivwert; bei einer sinusförmigen Spannung liegt der Scheitelwert um den Faktor $\sqrt{2}$ darüber.
+e Hier wurde mit 2 statt mit $\sqrt{2}$ multipliziert.
 
 #PM1A
 I PM1-3
-Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? ($g = 10\ \text{m/s}^2$, ohne Luftwiderstand, √2 ≈ 1,4)
+Q Ein Ball wird aus 5 m Höhe waagerecht mit 10 m/s abgeworfen. Mit welcher Geschwindigkeit trifft er auf den Boden? ($g = 10\ \text{m/s}^2$, ohne Luftwiderstand, $\sqrt{2} \approx 1{,}4$)
 A 5 m/s
 B 10 m/s
 C 12 m/s
 D* 14 m/s
 E 20 m/s
-L Fallzeit: $h = \tfrac{1}{2} \cdot g \cdot t^2 \Rightarrow t = \sqrt{2 \times 5 : 10}\ \text{s} = 1\ \text{s}$. Vertikal: $v = g \cdot t = 10\ \text{m/s}$. Horizontal bleibt 10 m/s. Betrag: √(10² + 10²) m/s = 10·√2 m/s ≈ 14 m/s.
+L Fallzeit: $h = \tfrac{1}{2} \cdot g \cdot t^2 \Rightarrow t = \sqrt{2 \times 5 : 10}\ \text{s} = 1\ \text{s}$. Vertikal: $v = g \cdot t = 10\ \text{m/s}$. Horizontal bleibt 10 m/s. Betrag: $\sqrt{10^2 + 10^2}\ \text{m/s} = 10 \cdot \sqrt{2}\ \text{m/s} \approx 14\ \text{m/s}$.
 K (10**2+10**2)**0.5 ~ 14.1
 a Dieser Wert ist kleiner als die Abwurfgeschwindigkeit; der Ball wird aber schneller.
 b 10 m/s ist nur die horizontale (oder nur die vertikale) Komponente.
-c Hier fehlt in der Fallzeit der Faktor 2: $t = \sqrt{5 : 10}\ \text{s} \approx 0{,}7\ \text{s}$ ergibt nur etwa 7 m/s senkrecht und √(100 + 50) m/s ≈ 12 m/s.
+c Hier fehlt in der Fallzeit der Faktor 2: $t = \sqrt{5 : 10}\ \text{s} \approx 0{,}7\ \text{s}$ ergibt nur etwa 7 m/s senkrecht und $\sqrt{100 + 50}\ \text{m/s} \approx 12\ \text{m/s}$.
 e Hier wurden die Komponenten einfach addiert.
 
 #PM3
@@ -497,7 +497,7 @@ B 10 240 J
 C 15 360 J
 D 16 000 J
 E 26 240 J
-L Potenzielle Energie oben: 80 × 10 × 20 = 16 000 J. Kinetische Energie unten: ½ × 80 × 16² = 40 × 256 = 10 240 J. Differenz: 16 000 − 10 240 = 5760 J.
+L Potenzielle Energie oben: $80 \times 10 \times 20 = 16\,000\ \text{J}$. Kinetische Energie unten: $\tfrac{1}{2} \times 80 \times 16^2 = 40 \times 256 = 10\,240\ \text{J}$. Differenz: $16\,000 - 10\,240 = 5760\ \text{J}$.
 K 80*10*20-0.5*80*16**2 ~ 5760
 b 10 240 J ist die kinetische Energie unten, nicht der Verlust.
 c Hier wurde v nicht quadriert: ½ × 80 × 16 = 640 J und 16 000 − 640 = 15 360 J.
@@ -602,43 +602,43 @@ B 1/8
 C 1/30
 D 1/100
 E* 1/1000
-L Je 10 dB ändert sich die Intensität um den Faktor 10. 30 dB entsprechen 10³ = 1000, die Intensität sinkt auf 1/1000.
+L Je 10 dB ändert sich die Intensität um den Faktor 10. 30 dB entsprechen $10^3 = 1000$, die Intensität sinkt auf $1/1000$.
 K 10**(30/10) ~ 1000
-a Hier wurde 30 : 10 = 3 direkt als Faktor genommen, statt 10³ zu rechnen.
+a Hier wurde 30 : 10 = 3 direkt als Faktor genommen, statt $10^3$ zu rechnen.
 b Hier wurde jede 10-dB-Stufe als Halbierung gezählt (drei Halbierungen); eine Halbierung entspricht aber nur etwa 3 dB.
 c Der Pegelwert ist nicht der Intensitätsfaktor.
-d Hier wurden nur zwei statt drei 10-dB-Stufen gezählt: 1/10² = 1/100 entspricht 20 dB.
+d Hier wurden nur zwei statt drei 10-dB-Stufen gezählt: $1/10^2 = 1/100$ entspricht 20 dB.
 
 #PL1
 I PL1-2
 Q Über einer 7 nm dicken Zellmembran liegt eine Spannung von 70 mV. Wie groß ist die elektrische Feldstärke in der Membran (Näherung: Plattenkondensator)?
-A 10 V/m
-B 10³ V/m
-C 10⁵ V/m
-D* 10⁷ V/m
-E 10¹⁰ V/m
+A $10\ \text{V/m}$
+B $10^3\ \text{V/m}$
+C $10^5\ \text{V/m}$
+D* $10^7\ \text{V/m}$
+E $10^{10}\ \text{V/m}$
 L $E = U : d = 70 \cdot 10^{-3}\ \text{V} : (7 \cdot 10^{-9}\ \text{m}) = 10 \cdot 10^6\ \text{V/m} = 10^7\ \text{V/m}$.
 K 70e-3/7e-9 ~ 1e7
 a Hier wurden die Präfixe nicht berücksichtigt (70 : 7).
-b Hier wurde der Abstand als 7 · 10⁻⁵ m statt 7 · 10⁻⁹ m eingesetzt: 0,07 V : (7 · 10⁻⁵ m) = 10³ V/m.
-c Hier wurde mit 7 · 10⁻⁷ m gerechnet.
+b Hier wurde der Abstand als $7 \cdot 10^{-5}\ \text{m}$ statt $7 \cdot 10^{-9}\ \text{m}$ eingesetzt: $0{,}07\ \text{V} : (7 \cdot 10^{-5}\ \text{m}) = 10^3\ \text{V/m}$.
+c Hier wurde mit $7 \cdot 10^{-7}\ \text{m}$ gerechnet.
 e Hier wurden 70 mV als 70 V eingesetzt (Präfix Milli vergessen).
 
 #PE3
 I PE3-0fcce7
 Y source:ai-checked
 Q Die Durchmesser von fünf Muskelfaserbündeln sind in verschiedenen Einheiten notiert. Welcher Durchmesser ist der größte?
-A 4,5 · 10⁵ nm
-B 3 · 10² µm
-C 0,05 cm
-D 6 · 10⁸ pm
-E* 7 · 10⁻³ dm
-L Alles in Millimeter: 4,5 · 10⁵ nm = 0,45 mm; 3 · 10² µm = 0,3 mm; 0,05 cm = 0,5 mm; 6 · 10⁸ pm = 6 · 10⁻⁴ m = 0,6 mm; 7 · 10⁻³ dm = 7 · 10⁻⁴ m = 0,7 mm.
+A $4{,}5 \cdot 10^5\ \text{nm}$
+B $3 \cdot 10^2\ \mu\text{m}$
+C $0{,}05\ \text{cm}$
+D $6 \cdot 10^8\ \text{pm}$
+E* $7 \cdot 10^{-3}\ \text{dm}$
+L Alles in Millimeter: $4{,}5 \cdot 10^5\ \text{nm} = 0{,}45\ \text{mm}$; $3 \cdot 10^2\ \mu\text{m} = 0{,}3\ \text{mm}$; $0{,}05\ \text{cm} = 0{,}5\ \text{mm}$; $6 \cdot 10^8\ \text{pm} = 6 \cdot 10^{-4}\ \text{m} = 0{,}6\ \text{mm}$; $7 \cdot 10^{-3}\ \text{dm} = 7 \cdot 10^{-4}\ \text{m} = 0{,}7\ \text{mm}$.
 K 7e-3*0.1*1000 ~ 0.7
-a Die große Hochzahl täuscht: 1 nm = 10⁻⁹ m, also 4,5 · 10⁵ nm = 4,5 · 10⁻⁴ m = 0,45 mm.
-b Mikro mit Milli verwechselt (300 mm); richtig sind 3 · 10² µm = 0,3 mm.
+a Die große Hochzahl täuscht: $1\ \text{nm} = 10^{-9}\ \text{m}$, also $4{,}5 \cdot 10^5\ \text{nm} = 4{,}5 \cdot 10^{-4}\ \text{m} = 0{,}45\ \text{mm}$.
+b Mikro mit Milli verwechselt (300 mm); richtig sind $3 \cdot 10^2\ \mu\text{m} = 0{,}3\ \text{mm}$.
 c Wer Zentimeter mit Dezimetern verwechselt, erhält fälschlich 5 mm; tatsächlich sind 0,05 cm = 0,5 mm.
-d Piko ist 10⁻¹²: 6 · 10⁸ pm = 0,6 mm, knapp unter 0,7 mm; wer Piko mit Nano verwechselt, kommt auf 0,6 m.
+d Piko ist $10^{-12}$: $6 \cdot 10^8\ \text{pm} = 0{,}6\ \text{mm}$, knapp unter 0,7 mm; wer Piko mit Nano verwechselt, kommt auf 0,6 m.
 
 #PL2
 I PL2-bc1f5c
@@ -649,7 +649,7 @@ B F/3
 C F
 D 3F
 E* 9F
-L Coulombsches Gesetz: $F \sim \lvert Q_1 \cdot Q_2 \rvert / r^2$. Der Abstand sinkt auf ein Drittel, die Kraft steigt also auf das 3² = 9-Fache.
+L Coulombsches Gesetz: $F \sim \lvert Q_1 \cdot Q_2 \rvert / r^2$. Der Abstand sinkt auf ein Drittel, die Kraft steigt also auf das $3^2 = 9$-Fache.
 K (6/2)**2 ~ 9
 a Der Abstand wurde in den Zähler gesetzt: Ein kleinerer Abstand bedeutet eine größere, nicht kleinere Kraft.
 b Hier wurde der Abstand nur linear und zudem in der falschen Richtung berücksichtigt.
@@ -811,13 +811,13 @@ Y format:i-iii source:ai-checked
 Q Welche der folgenden Aussagen über das internationale Einheitensystem (SI) treffen zu?
 S Das Mol ist die SI-Basiseinheit der Stoffmenge.
 S Die SI-Basiseinheit der Masse ist das Gramm; das Kilogramm ist daraus abgeleitet.
-S Das Volt lässt sich vollständig durch Basiseinheiten ausdrücken: 1 V = 1 kg·m²/(A·s³).
+S Das Volt lässt sich vollständig durch Basiseinheiten ausdrücken: $1\ \text{V} = 1\ \text{kg} \cdot \text{m}^2/(\text{A} \cdot \text{s}^3)$.
 A nur I
 B nur III
 C nur I und II
 D* nur I und III
 E I, II und III
-L I trifft zu: Das Mol gehört zu den sieben Basiseinheiten (m, kg, s, A, K, mol, cd). II ist falsch: Basiseinheit der Masse ist das Kilogramm, die einzige Basiseinheit mit einem Präfix im Namen. III trifft zu: 1 V = 1 J/C = 1 kg·m²·s⁻² : (1 A·s) = 1 kg·m²/(A·s³). Zutreffend sind also I und III.
+L I trifft zu: Das Mol gehört zu den sieben Basiseinheiten (m, kg, s, A, K, mol, cd). II ist falsch: Basiseinheit der Masse ist das Kilogramm, die einzige Basiseinheit mit einem Präfix im Namen. III trifft zu: $1\ \text{V} = 1\ \text{J/C} = 1\ \text{kg} \cdot \text{m}^2 \cdot \text{s}^{-2} : (1\ \text{A} \cdot \text{s}) = 1\ \text{kg} \cdot \text{m}^2/(\text{A} \cdot \text{s}^3)$. Zutreffend sind also I und III.
 a III trifft ebenfalls zu: Jede abgeleitete Einheit, auch das Volt, lässt sich als Produkt von Basiseinheiten schreiben.
 b I trifft ebenfalls zu: Das Mol ist eine Basiseinheit und wird nicht aus anderen Einheiten abgeleitet.
 c II ist falsch: Das Präfix „Kilo“ täuscht, die Basiseinheit ist trotzdem das Kilogramm. Außerdem fehlt die zutreffende Aussage III.
@@ -826,16 +826,16 @@ e II ist falsch: Wer II mitzählt, hält wegen des Präfixes das Gramm für die 
 #PE1
 I PE1-59c8e5
 Y source:ai-checked
-Q Der Strömungswiderstand eines Blutgefäßes ist definiert als $R = \Delta p / Q$ (Druckdifferenz durch Volumenstrom, Q in m³/s). Welche Einheit hat R, ausgedrückt in SI-Basiseinheiten?
-A kg·m⁻²·s⁻¹
-B kg·m²·s⁻³
-C kg·m⁻⁴·s⁻³
-D kg·m⁻¹·s⁻²
-E* kg·m⁻⁴·s⁻¹
-L 1 Pa = 1 N/m² = 1 kg·m⁻¹·s⁻². Durch m³·s⁻¹ teilen heißt mit m⁻³·s multiplizieren: kg·m⁻¹·s⁻² · m⁻³·s = kg·m⁻⁴·s⁻¹.
-a Hier wurde für den Druck das Newton (kg·m·s⁻²) eingesetzt; die Division durch die Fläche fehlt.
+Q Der Strömungswiderstand eines Blutgefäßes ist definiert als $R = \Delta p / Q$ (Druckdifferenz durch Volumenstrom, $Q$ in $\text{m}^3/\text{s}$). Welche Einheit hat $R$, ausgedrückt in SI-Basiseinheiten?
+A $\text{kg} \cdot \text{m}^{-2} \cdot \text{s}^{-1}$
+B $\text{kg} \cdot \text{m}^2 \cdot \text{s}^{-3}$
+C $\text{kg} \cdot \text{m}^{-4} \cdot \text{s}^{-3}$
+D $\text{kg} \cdot \text{m}^{-1} \cdot \text{s}^{-2}$
+E* $\text{kg} \cdot \text{m}^{-4} \cdot \text{s}^{-1}$
+L $1\ \text{Pa} = 1\ \text{N/m}^2 = 1\ \text{kg} \cdot \text{m}^{-1} \cdot \text{s}^{-2}$. Durch $\text{m}^3 \cdot \text{s}^{-1}$ teilen heißt mit $\text{m}^{-3} \cdot \text{s}$ multiplizieren: $\text{kg} \cdot \text{m}^{-1} \cdot \text{s}^{-2} \cdot \text{m}^{-3} \cdot \text{s} = \text{kg} \cdot \text{m}^{-4} \cdot \text{s}^{-1}$.
+a Hier wurde für den Druck das Newton ($\text{kg} \cdot \text{m} \cdot \text{s}^{-2}$) eingesetzt; die Division durch die Fläche fehlt.
 b Das ist die Einheit des Produkts $\Delta p \cdot Q$, also der Leistung (Watt), nicht des Quotienten.
-c Hier wurde beim Teilen durch s⁻¹ der Exponent falsch behandelt: s⁻² : s⁻¹ = s⁻¹, nicht s⁻³.
+c Hier wurde beim Teilen durch $\text{s}^{-1}$ der Exponent falsch behandelt: $\text{s}^{-2} : \text{s}^{-1} = \text{s}^{-1}$, nicht $\text{s}^{-3}$.
 d Das ist das Pascal; die Division durch den Volumenstrom fehlt.
 
 #PE2
@@ -866,9 +866,9 @@ E 180°
 L Grad = rad · 180°/π. 1 rad ≈ 57°, also 0,5 rad ≈ 0,5 × 57° ≈ 29°.
 K 0.5*180/3.1416 ~ 28.6
 b 57° entsprechen ungefähr 1 rad, nicht 0,5 rad.
-c Hier wurde 0,5 rad mit 0,5π rad verwechselt; π/2 sind 90°.
+c Hier wurde $0{,}5\ \text{rad}$ mit $0{,}5\pi\ \text{rad}$ verwechselt; $\pi/2$ sind $90^\circ$.
 d Hier wurde durch 0,5 geteilt, statt mit 0,5 zu multiplizieren (180° : π : 0,5 ≈ 115°).
-e Hier wurde 1 rad mit 360° gleichgesetzt; 360° sind 2π rad.
+e Hier wurde $1\ \text{rad}$ mit $360^\circ$ gleichgesetzt; $360^\circ$ sind $2\pi\ \text{rad}$.
 
 #PE3
 I PE3-f2ad2b
@@ -897,7 +897,7 @@ D 4 ms
 E 40 ms
 L $t = s : v = 2 \cdot 10^{-3}\ \text{m} : (5 \cdot 10^1\ \text{m/s}) = 0{,}4 \cdot 10^{-4}\ \text{s} = 4 \cdot 10^{-5}\ \text{s} = 40\ \mu\text{s}$.
 K 2e-3/50*1e6 ~ 40
-a Beim Teilen der Zehnerpotenzen wurde eine Zehnerpotenz zu viel abgezogen: 10⁻³ : 10¹ = 10⁻⁴, nicht 10⁻⁵.
+a Beim Teilen der Zehnerpotenzen wurde eine Zehnerpotenz zu viel abgezogen: $10^{-3} : 10^1 = 10^{-4}$, nicht $10^{-5}$.
 c Hier wurden 2 mm als 2 cm (0,02 m) eingesetzt.
 d Hier wurden 2 mm als 2 dm (0,2 m) eingesetzt.
 e Hier wurde das Präfix Milli vergessen und mit 2 m gerechnet.
@@ -916,7 +916,7 @@ K (6**2+2.5**2)**0.5 ~ 6.5
 a 3,5 m/s = 6 − 2,5: Subtrahieren gilt nur, wenn die Strömung dem Boot genau entgegenkommt; hier steht sie senkrecht.
 b 6,0 m/s lässt die Strömung weg; sie ändert nicht die Querungszeit, wohl aber die Geschwindigkeit gegenüber dem Ufer.
 c 8,5 m/s = 6 + 2,5: Beträge addieren gilt nur für gleichgerichtete Geschwindigkeiten.
-e 42 entsteht, wenn man die Quadrate addiert (36 + 6,25 = 42,25 m²/s²), die Wurzel vergisst und auf 42 rundet; dabei passt auch die Einheit m²/s² nicht mehr zu einer Geschwindigkeit.
+e 42 entsteht, wenn man die Quadrate addiert ($36 + 6{,}25 = 42{,}25\ \text{m}^2/\text{s}^2$), die Wurzel vergisst und auf 42 rundet; dabei passt auch die Einheit $\text{m}^2/\text{s}^2$ nicht mehr zu einer Geschwindigkeit.
 
 #PE4
 I PE4-535712
@@ -947,7 +947,7 @@ L Geschwindigkeiten sind Vektoren. Zählt man die Richtung zur Wand positiv, ist
 K 12+8 ~ 20
 a 4 m/s = 12 − 8 behandelt beide Geschwindigkeiten, als zeigten sie in dieselbe Richtung; die Richtung kehrt sich aber um.
 b 8 m/s ist nur die Geschwindigkeit nach dem Abprall, nicht ihre Änderung.
-d 14,4 m/s ≈ √(12² + 8²) m/s: Pythagoras gilt nur für senkrecht aufeinander stehende Vektoren; hier liegen sie auf einer Linie, entgegengesetzt.
+d $14{,}4\ \text{m/s} \approx \sqrt{12^2 + 8^2}\ \text{m/s}$: Pythagoras gilt nur für senkrecht aufeinander stehende Vektoren; hier liegen sie auf einer Linie, entgegengesetzt.
 e 10 m/s ist der Mittelwert der beiden Beträge und keine Änderung.
 
 #PM1
@@ -1010,7 +1010,7 @@ E 0,3
 L In der Luft wirkt kein äußeres Drehmoment, also bleibt der Drehimpuls $J \cdot \omega$ erhalten: $J_1 \cdot f_1 = J_2 \cdot f_2$. Mit $J_2 = J_1/4$ folgt $f_2 = 4 \cdot f_1 = 4 \cdot 1{,}2 = 4{,}8$ Umdrehungen pro Sekunde.
 K 4*1.2 ~ 4.8
 a Hier wurde mit dem Quadrat des Faktors gerechnet (16 · 1,2); die Drehzahl wächst aber nur im selben Verhältnis, wie das Trägheitsmoment sinkt.
-c 2,4 = √4 · 1,2 erhält man, wenn man die Drehenergie $\tfrac{1}{2} \cdot J \cdot \omega^2$ statt des Drehimpulses gleichsetzt; die Energie nimmt aber durch die Muskelarbeit zu.
+c $2{,}4 = \sqrt{4} \cdot 1{,}2$ erhält man, wenn man die Drehenergie $\tfrac{1}{2} \cdot J \cdot \omega^2$ statt des Drehimpulses gleichsetzt; die Energie nimmt aber durch die Muskelarbeit zu.
 d Die Drehzahl bleibt nicht gleich: Mit kleinerem Trägheitsmoment muss ω größer werden, damit $J \cdot \omega$ erhalten bleibt.
 e Hier wurde durch 4 geteilt statt mit 4 multipliziert; ein kleineres Trägheitsmoment bedeutet eine schnellere Drehung.
 
@@ -1071,17 +1071,17 @@ B 300 W
 C 450 W
 D* 675 W
 E 1013 W
-L Bei 10 m/s: $F = P : v = 200\ \text{W} : 10\ \text{m/s} = 20\ \text{N}$. Bei 15 m/s: $F = 20\ \text{N} \times 1{,}5^2 = 45\ \text{N}$. $P = F \cdot v = 45\ \text{N} \times 15\ \text{m/s} = 675\ \text{W}$. Die Leistung wächst also mit der dritten Potenz der Geschwindigkeit (200 W × 1,5³).
+L Bei 10 m/s: $F = P : v = 200\ \text{W} : 10\ \text{m/s} = 20\ \text{N}$. Bei 15 m/s: $F = 20\ \text{N} \times 1{,}5^2 = 45\ \text{N}$. $P = F \cdot v = 45\ \text{N} \times 15\ \text{m/s} = 675\ \text{W}$. Die Leistung wächst also mit der dritten Potenz der Geschwindigkeit ($200\ \text{W} \times 1{,}5^3$).
 K 200*1.5**3 ~ 675
 a 45 N ist die Luftwiderstandskraft bei 15 m/s, keine Leistung.
 b Hier wurde die Leistung proportional zur Geschwindigkeit angenommen (200 W × 1,5).
 c Hier wurde nur die quadratisch wachsende Kraft berücksichtigt; in $P = F \cdot v$ steckt die Geschwindigkeit ein weiteres Mal.
-e Hier wurde mit der vierten Potenz gerechnet (200 W × 1,5⁴).
+e Hier wurde mit der vierten Potenz gerechnet ($200\ \text{W} \times 1{,}5^4$).
 
 #PM4
 I PM4-8955c7
 Y source:ai-checked
-Q Eine Infusionslösung (Dichte 1000 kg/m³) aus einer zur Luft hin offenen Flasche soll in eine Vene einlaufen, in der ein Überdruck von 15 mmHg herrscht. Wie hoch muss der Flüssigkeitsspiegel über der Einstichstelle stehen, damit der Druck der Flüssigkeitssäule den Venendruck gerade ausgleicht? (1 mmHg ≈ 133 Pa, $g = 10\ \text{m/s}^2$)
+Q Eine Infusionslösung (Dichte $1000\ \text{kg/m}^3$) aus einer zur Luft hin offenen Flasche soll in eine Vene einlaufen, in der ein Überdruck von 15 mmHg herrscht. Wie hoch muss der Flüssigkeitsspiegel über der Einstichstelle stehen, damit der Druck der Flüssigkeitssäule den Venendruck gerade ausgleicht? (1 mmHg ≈ 133 Pa, $g = 10\ \text{m/s}^2$)
 A 2 m
 B* 20 cm
 C 15 cm
@@ -1091,7 +1091,7 @@ L Der hydrostatische Druck der Flüssigkeitssäule muss den Venendruck ausgleich
 K 15*133/(1000*10) ~ 0.2
 a Hier wurde g vergessen (2000 : 1000).
 c Hier wurde die Zahl der mmHg direkt als Zentimeter Wassersäule gelesen; die Lösung ist viel leichter als Quecksilber, ihre Säule muss höher sein.
-d Hier wurde mit der Dichte von Quecksilber (13 600 kg/m³) statt mit der der Lösung gerechnet: Das sind die 15 mm der Quecksilbersäule.
+d Hier wurde mit der Dichte von Quecksilber ($13\,600\ \text{kg/m}^3$) statt mit der der Lösung gerechnet: Das sind die 15 mm der Quecksilbersäule.
 e Hier wurden 0,2 m fälschlich als 0,2 cm angegeben.
 
 #PM4
@@ -1103,11 +1103,11 @@ B 16 000 N
 C 31 N
 D* 250 N
 E 128 000 N
-L An beiden Kolben herrscht derselbe Druck, also $F_1/A_1 = F_2/A_2$. Der Durchmesser des großen Kolbens ist 24 : 3 = 8-mal so groß, seine Fläche 8² = 64-mal so groß. $F_1 = 16\,000\ \text{N} : 64 = 250\ \text{N}$.
+L An beiden Kolben herrscht derselbe Druck, also $F_1/A_1 = F_2/A_2$. Der Durchmesser des großen Kolbens ist 24 : 3 = 8-mal so groß, seine Fläche $8^2 = 64$-mal so groß. $F_1 = 16\,000\ \text{N} : 64 = 250\ \text{N}$.
 K 16000/(24/3)**2 ~ 250
 a Hier wurde mit dem Verhältnis der Durchmesser (8) statt mit dem der Flächen (64) gerechnet.
 b Gleich ist an beiden Kolben der Druck, nicht die Kraft.
-c Hier wurde mit der dritten Potenz des Durchmesserverhältnisses (8³ = 512) gerechnet: 16 000 N : 512 = 31,25 N ≈ 31 N. Hier wurde wie bei einem Volumen mit der dritten Potenz gerechnet; für die Fläche gilt jedoch die zweite Potenz.
+c Hier wurde mit der dritten Potenz des Durchmesserverhältnisses ($8^3 = 512$) gerechnet: $16\,000\ \text{N} : 512 = 31{,}25\ \text{N} \approx 31\ \text{N}$. Hier wurde wie bei einem Volumen mit der dritten Potenz gerechnet; für die Fläche gilt jedoch die zweite Potenz.
 e Hier wurde mit dem Durchmesserverhältnis 8 multipliziert (16 000 N · 8 = 128 000 N), statt durch das Flächenverhältnis 64 zu teilen; am kleinen Kolben ist die Kraft kleiner, nicht größer.
 
 #PM4A
@@ -1119,7 +1119,7 @@ B* 35 N
 C 25 N
 D 85 N
 E 57,5 N
-L Gewichtskraft: 6 kg · 10 m/s² = 60 N. Der Stein verdrängt 2,5 l Wasser, also 2,5 kg; Auftrieb 2,5 kg · 10 m/s² = 25 N. Das Seil trägt das scheinbare Gewicht: 60 N − 25 N = 35 N.
+L Gewichtskraft: $6\ \text{kg} \cdot 10\ \text{m/s}^2 = 60\ \text{N}$. Der Stein verdrängt 2,5 l Wasser, also 2,5 kg; Auftrieb $2{,}5\ \text{kg} \cdot 10\ \text{m/s}^2 = 25\ \text{N}$. Das Seil trägt das scheinbare Gewicht: $60\ \text{N} - 25\ \text{N} = 35\ \text{N}$.
 K 6*10-2.5*1*10 ~ 35
 a 60 N ist die Gewichtskraft des Steins, auch unter Wasser; für die Seilkraft muss aber der Auftrieb abgezogen werden.
 c 25 N ist nur der Auftrieb, nicht die Seilkraft.
@@ -1129,16 +1129,16 @@ e Hier wurde das verdrängte Volumen direkt als 2,5 N Auftrieb gelesen; g wurde 
 #PM4S
 I PM4S-f93a07
 Y source:ai-checked
-Q In einer Arterie mit 0,8 cm² Querschnitt fließt das Blut mit 30 cm/s. Die Arterie teilt sich in 4 gleiche Äste mit je 0,15 cm² Querschnitt; der Volumenstrom verteilt sich gleichmäßig auf die vier Äste. Wie schnell fließt das Blut in jedem Ast?
+Q In einer Arterie mit $0{,}8\ \text{cm}^2$ Querschnitt fließt das Blut mit 30 cm/s. Die Arterie teilt sich in 4 gleiche Äste mit je $0{,}15\ \text{cm}^2$ Querschnitt; der Volumenstrom verteilt sich gleichmäßig auf die vier Äste. Wie schnell fließt das Blut in jedem Ast?
 A 7,5 cm/s
 B 10 cm/s
 C 160 cm/s
 D 22,5 cm/s
 E* 40 cm/s
-L Volumenstrom in der Arterie: $Q = A \cdot v = 0{,}8\ \text{cm}^2 \cdot 30\ \text{cm/s} = 24\ \text{cm}^3/\text{s}$. Er verteilt sich gleichmäßig auf die Äste, je 6 cm³/s; jeder Ast hat 0,15 cm². Geschwindigkeit: 6 cm³/s : 0,15 cm² = 40 cm/s, dasselbe wie 24 cm³/s : Gesamtquerschnitt 0,6 cm².
+L Volumenstrom in der Arterie: $Q = A \cdot v = 0{,}8\ \text{cm}^2 \cdot 30\ \text{cm/s} = 24\ \text{cm}^3/\text{s}$. Er verteilt sich gleichmäßig auf die Äste, je $6\ \text{cm}^3/\text{s}$; jeder Ast hat $0{,}15\ \text{cm}^2$. Geschwindigkeit: $6\ \text{cm}^3/\text{s} : 0{,}15\ \text{cm}^2 = 40\ \text{cm/s}$, dasselbe wie $24\ \text{cm}^3/\text{s} : \text{Gesamtquerschnitt}\ 0{,}6\ \text{cm}^2$.
 K 0.8*30/(4*0.15) ~ 40
 a Hier wurde die Geschwindigkeit einfach durch die Zahl der Äste geteilt; geteilt wird der Volumenstrom, und die Äste sind zusammen enger als die Arterie.
-b Hier wurde der Volumenstrom eines Asts (6 cm³/s) durch den Gesamtquerschnitt aller Äste geteilt statt durch den eines Asts.
+b Hier wurde der Volumenstrom eines Asts ($6\ \text{cm}^3/\text{s}$) durch den Gesamtquerschnitt aller Äste geteilt statt durch den eines Asts.
 c Hier wurde der ganze Volumenstrom durch den Querschnitt eines einzigen Asts geteilt.
 d Hier wurde das Verhältnis der Querschnitte umgekehrt (30 · 0,6 : 0,8); im engeren Gesamtquerschnitt muss das Blut schneller fließen.
 
@@ -1151,7 +1151,7 @@ B auf 1/16
 C er bleibt gleich
 D auf 1/2
 E auf 1/32
-L Nach Hagen-Poiseuille gilt bei gleicher Druckdifferenz und Länge $Q \propto r^4$. Ein Gefäß mit halbem Radius führt (1/2)⁴ = 1/16 des ursprünglichen Volumenstroms. Parallel addieren sich die Volumenströme: 2 · 1/16 = 1/8.
+L Nach Hagen-Poiseuille gilt bei gleicher Druckdifferenz und Länge $Q \propto r^4$. Ein Gefäß mit halbem Radius führt $(1/2)^4 = 1/16$ des ursprünglichen Volumenstroms. Parallel addieren sich die Volumenströme: $2 \cdot 1/16 = 1/8$.
 K 2*(1/2)**4 ~ 0.125
 b 1/16 fließt nur durch eines der beiden Gefäße; die Ströme der parallelen Gefäße addieren sich.
 c Hier wurde linear mit dem Radius gerechnet (zweimal die Hälfte ergibt ein Ganzes); der Volumenstrom hängt aber von $r^4$ ab.
@@ -1195,7 +1195,7 @@ e 108 % ist das Verhältnis 40 : 37, also der neue Celsius-Wert in Prozent des a
 #PW1
 I PW1-88aa6e
 Y source:ai-checked
-Q Eine Stahlschiene ist bei −10 °C genau 500 m lang. Die Schiene kann sich frei ausdehnen. Um wie viel ist sie bei 30 °C länger? (Längenausdehnungskoeffizient von Stahl 1,2 · 10⁻⁵ K⁻¹)
+Q Eine Stahlschiene ist bei −10 °C genau 500 m lang. Die Schiene kann sich frei ausdehnen. Um wie viel ist sie bei 30 °C länger? (Längenausdehnungskoeffizient von Stahl $1{,}2 \cdot 10^{-5}\ \text{K}^{-1}$)
 A 6 mm
 B 12 cm
 C* 24 cm
@@ -1286,7 +1286,7 @@ L Gasgleichung nach n umgestellt, alle Größen in SI-Einheiten: $p = 10^5\ \tex
 K 100000*0.0005/(8.3*310) ~ 0.0194
 a 0,022 mol ergibt sich mit dem Molvolumen 22,4 l/mol; das gilt bei 0 °C und 1013 hPa, nicht bei 37 °C (bei 100 kPa und 0 °C wären es schon etwa 22,7 l/mol).
 b Hier wurde die Temperatur in Celsius eingesetzt (8,3 × 37 statt 8,3 × 310).
-c Hier wurde das Volumen falsch umgerechnet (0,5 l = 5 × 10⁻³ m³ statt 5 × 10⁻⁴ m³).
+c Hier wurde das Volumen falsch umgerechnet ($0{,}5\ \text{l} = 5 \times 10^{-3}\ \text{m}^3$ statt $5 \times 10^{-4}\ \text{m}^3$).
 e Hier wurde das Volumen in Litern statt in Kubikmetern eingesetzt.
 
 #PO1
@@ -1428,7 +1428,7 @@ K 2000*1500/(2*5e6) ~ 0.3
 a Hier fehlt der Faktor 2 ($v = \Delta f \cdot c / f$); beim Echo vom bewegten Blut wird die Frequenz zweimal verschoben, erst beim Empfang, dann beim Zurückwerfen.
 c Der Betrag stimmt, die Richtung nicht: Ein höheres Echo bedeutet Annäherung, ein tieferes Entfernung.
 d Hier wurde durch 4 · f geteilt, der Faktor 2 also doppelt berücksichtigt.
-e Hier wurde mit 0,5 MHz = 5 · 10⁵ Hz statt mit 5 · 10⁶ Hz gerechnet; das Ergebnis ist um eine Zehnerpotenz zu groß.
+e Hier wurde mit $0{,}5\ \text{MHz} = 5 \cdot 10^5\ \text{Hz}$ statt mit $5 \cdot 10^6\ \text{Hz}$ gerechnet; das Ergebnis ist um eine Zehnerpotenz zu groß.
 
 #PO6
 I PO6-0a496d
@@ -1473,7 +1473,7 @@ B 70 dB
 C* 74 dB
 D 80 dB
 E 83 dB
-L Der Abstand vervierfacht sich, die Intensität sinkt also auf 1/4² = 1/16. Jede Halbierung der Intensität bedeutet etwa −3 dB, 1/16 sind vier Halbierungen: 86 dB − 12 dB = 74 dB. (Gleichwertig: Jede Verdopplung des Abstands kostet 6 dB, hier zwei Verdopplungen.)
+L Der Abstand vervierfacht sich, die Intensität sinkt also auf $1/4^2 = 1/16$. Jede Halbierung der Intensität bedeutet etwa −3 dB, 1/16 sind vier Halbierungen: 86 dB − 12 dB = 74 dB. (Gleichwertig: Jede Verdopplung des Abstands kostet 6 dB, hier zwei Verdopplungen.)
 K 86-4*3 ~ 74
 a Hier wurden 6 dB pro zusätzlichem Meter abgezogen (6 m × 6 dB = 36 dB).
 b Hier wurde der Faktor 16 direkt als 16 dB abgezogen; Dezibel sind ein logarithmisches Maß.
@@ -1484,17 +1484,17 @@ e Hier wurden nur 3 dB abgezogen, als ob sich die Intensität bloß halbierte.
 I PL1-0190ad
 Y source:ai-checked
 Q Ein $\ce{Ca^2+}$-Ion strömt durch einen Kanal in der Zellmembran und durchläuft dabei eine Spannung von 90 mV. Wie groß ist der Betrag der elektrischen Arbeit, die das Feld dabei am Ion verrichtet? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
-A 1,44 · 10⁻²⁰ J
-B 3,6 · 10⁻¹⁸ J
-C 2,88 · 10⁻¹⁷ J
-D* 2,88 · 10⁻²⁰ J
-E 0,18 J
+A $1{,}44 \cdot 10^{-20}\ \text{J}$
+B $3{,}6 \cdot 10^{-18}\ \text{J}$
+C $2{,}88 \cdot 10^{-17}\ \text{J}$
+D* $2{,}88 \cdot 10^{-20}\ \text{J}$
+E $0{,}18\ \text{J}$
 L Spannung ist Energie pro Ladung, also $W = Q \cdot U$. $\ce{Ca^2+}$ trägt zwei Elementarladungen: $Q = 2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 3{,}2 \cdot 10^{-19}\ \text{C}$. Mit $U = 90\ \text{mV} = 9 \cdot 10^{-2}\ \text{V}$ folgt $W = 3{,}2 \cdot 10^{-19}\ \text{C} \cdot 9 \cdot 10^{-2}\ \text{V} = 28{,}8 \cdot 10^{-21}\ \text{J} = 2{,}88 \cdot 10^{-20}\ \text{J}$ (das sind 2 · 0,09 eV = 0,18 eV).
 K 2*1.6e-19*0.09 ~ 2.88e-20
 a Hier wurde mit nur einer Elementarladung gerechnet; $\ce{Ca^2+}$ trägt aber zwei, die Energie ist doppelt so groß.
-b Hier wurde die Ladung durch die Spannung geteilt (3,2 · 10⁻¹⁹ : 0,09 ≈ 3,6 · 10⁻¹⁸) statt mit ihr multipliziert; dieser Quotient hat die Einheit C/V und ist gar keine Energie.
-c Hier wurden die 90 mV als 90 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
-e Hier wurde die Energie in Elektronenvolt (0,18 eV) als Joule gelesen; 1 eV sind nur 1,6 · 10⁻¹⁹ J.
+b Hier wurde die Ladung durch die Spannung geteilt ($3{,}2 \cdot 10^{-19} : 0{,}09 \approx 3{,}6 \cdot 10^{-18}$) statt mit ihr multipliziert; dieser Quotient hat die Einheit C/V und ist gar keine Energie.
+c Hier wurden die 90 mV als 90 V eingesetzt; mV muss erst mit $10^{-3}$ in V umgerechnet werden.
+e Hier wurde die Energie in Elektronenvolt (0,18 eV) als Joule gelesen; 1 eV sind nur $1{,}6 \cdot 10^{-19}\ \text{J}$.
 
 #PL1K
 I PL1-6536d1
@@ -1514,34 +1514,34 @@ d Die Kapazität hängt von der Geometrie ab und ändert sich mit dem Plattenabs
 #PL1K
 I PL1K-545a00
 Y source:ai-checked
-Q Die Zellmembran hat eine Kapazität von etwa 1 µF pro cm². Beim Aufstrich eines Aktionspotenzials ändert sich die Membranspannung um 100 mV. Wie viele einfach positiv geladene Ionen müssen dafür im Kondensatormodell je µm² Membran netto die Seite wechseln, wenn nur diese Ionen die Membran passieren? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
-A 3 125
-B* 6 250
-C 6,25 · 10⁶
-D 6,25 · 10⁷
-E 6,25 · 10¹¹
-L Im Kondensatormodell zählt nur die netto verschobene Ladung: $\Delta Q/A = (C/A) \cdot \Delta U = 10^{-6}\ \text{F/cm}^2 \cdot 0{,}1\ \text{V} = 10^{-7}\ \text{C/cm}^2$. Pro cm² sind das 10⁻⁷ C : (1,6 · 10⁻¹⁹ C) = 6,25 · 10¹¹ Ionen. Wegen 1 cm² = (10⁴ µm)² = 10⁸ µm² kommen auf 1 µm² davon 6,25 · 10¹¹ : 10⁸ = 6 250 Ionen.
+Q Die Zellmembran hat eine Kapazität von etwa 1 µF pro $\text{cm}^2$. Beim Aufstrich eines Aktionspotenzials ändert sich die Membranspannung um 100 mV. Wie viele einfach positiv geladene Ionen müssen dafür im Kondensatormodell je $\mu\text{m}^2$ Membran netto die Seite wechseln, wenn nur diese Ionen die Membran passieren? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+A $3\,125$
+B* $6\,250$
+C $6{,}25 \cdot 10^6$
+D $6{,}25 \cdot 10^7$
+E $6{,}25 \cdot 10^{11}$
+L Im Kondensatormodell zählt nur die netto verschobene Ladung: $\Delta Q/A = (C/A) \cdot \Delta U = 10^{-6}\ \text{F/cm}^2 \cdot 0{,}1\ \text{V} = 10^{-7}\ \text{C/cm}^2$. Pro $\text{cm}^2$ sind das $10^{-7}\ \text{C} : (1{,}6 \cdot 10^{-19}\ \text{C}) = 6{,}25 \cdot 10^{11}$ Ionen. Wegen $1\ \text{cm}^2 = (10^4\ \mu\text{m})^2 = 10^8\ \mu\text{m}^2$ kommen auf $1\ \mu\text{m}^2$ davon $6{,}25 \cdot 10^{11} : 10^8 = 6\,250$ Ionen.
 K 1e-6*0.1/1.6e-19/1e8 ~ 6250
 a Hier wurde der Faktor ½ aus der Energieformel $W = \tfrac{1}{2} \cdot C \cdot U^2$ übernommen; für die Ladung gilt $Q = C \cdot U$ ohne ½.
-c Hier wurden die 100 mV als 100 V eingesetzt; mV muss erst mit 10⁻³ in V umgerechnet werden.
-d Hier wurde 1 cm² = 10⁴ µm² gesetzt; bei Flächen wird der Faktor quadriert, 1 cm² = 10⁸ µm².
-e Das ist die Zahl pro cm²; die Umrechnung auf µm² fehlt.
+c Hier wurden die 100 mV als 100 V eingesetzt; mV muss erst mit $10^{-3}$ in V umgerechnet werden.
+d Hier wurde $1\ \text{cm}^2 = 10^4\ \mu\text{m}^2$ gesetzt; bei Flächen wird der Faktor quadriert, $1\ \text{cm}^2 = 10^8\ \mu\text{m}^2$.
+e Das ist die Zahl pro $\text{cm}^2$; die Umrechnung auf $\mu\text{m}^2$ fehlt.
 
 #PL2
 I PL2-3fa433
 Y source:ai-checked
 Q Zwei kleine Kugeln (Punktladungen) tragen je +1 µC und sind 3 cm voneinander entfernt. Mit welcher Kraft stoßen sie sich ab? ($k = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2$)
-A 10⁻⁵ N
-B 10⁻³ N
-C 0,3 N
-D* 10 N
-E 10⁷ N
+A $10^{-5}\ \text{N}$
+B $10^{-3}\ \text{N}$
+C $0{,}3\ \text{N}$
+D* $10\ \text{N}$
+E $10^7\ \text{N}$
 L $F = k \cdot Q_1 \cdot Q_2/r^2 = 9 \cdot 10^9\ \text{N} \cdot \text{m}^2/\text{C}^2 \times 10^{-6}\ \text{C} \times 10^{-6}\ \text{C} : (3 \cdot 10^{-2}\ \text{m})^2 = 9 \cdot 10^{-3}\ \text{N} \cdot \text{m}^2 : (9 \cdot 10^{-4}\ \text{m}^2) = 10\ \text{N}$.
 K 9e9*1e-6*1e-6/0.03**2 ~ 10
-a Hier wurde µC mit nC (10⁻⁹ C) verwechselt.
+a Hier wurde µC mit nC ($10^{-9}\ \text{C}$) verwechselt.
 b Hier wurde der Abstand in Zentimetern statt in Metern eingesetzt ($r^2 = 9$).
-c Hier wurde der Abstand nicht quadriert (9 · 10⁻³ : 0,03).
-e Hier wurde µC wie mC (10⁻³ C) behandelt.
+c Hier wurde der Abstand nicht quadriert ($9 \cdot 10^{-3} : 0{,}03$).
+e Hier wurde µC wie mC ($10^{-3}\ \text{C}$) behandelt.
 
 #PL4
 I PL4-6a1a19
@@ -1583,7 +1583,7 @@ B* 11,5 W
 C 23 W
 D 46 W
 E 92 W
-L $P = U^2/R$. Bei gleichem Widerstand und halber Spannung sinkt die Leistung auf (½)² = ¼: 46 W : 4 = 11,5 W. Anschaulich: Mit der Spannung halbiert sich auch der Strom, und $P = U \cdot I$.
+L $P = U^2/R$. Bei gleichem Widerstand und halber Spannung sinkt die Leistung auf $(\tfrac{1}{2})^2 = \tfrac{1}{4}$: 46 W : 4 = 11,5 W. Anschaulich: Mit der Spannung halbiert sich auch der Strom, und $P = U \cdot I$.
 K 46/4 ~ 11.5
 a Hier wurde durch 8 geteilt, als ginge die Spannung mit der dritten Potenz ein.
 c Hier wurde die Leistung proportional zur Spannung angenommen; mit der Spannung halbiert sich aber auch der Strom.
@@ -1625,7 +1625,7 @@ e Hier wurde das Windungsverhältnis falsch herum angewendet (1,15 A × 2300 : 6
 #PL6
 I PL6-de67a9
 Y source:ai-checked
-Q Ein Reizstromgerät für die Physiotherapie liefert eine sinusförmige Wechselspannung mit der Periodendauer 2,5 ms und dem Scheitelwert 14,1 V. Wie groß sind Frequenz und Effektivwert? (√2 ≈ 1,41)
+Q Ein Reizstromgerät für die Physiotherapie liefert eine sinusförmige Wechselspannung mit der Periodendauer 2,5 ms und dem Scheitelwert 14,1 V. Wie groß sind Frequenz und Effektivwert? ($\sqrt{2} \approx 1{,}41$)
 A* 400 Hz; 10 V
 B 400 Hz; 20 V
 C 40 Hz; 10 V
@@ -1633,7 +1633,7 @@ D 0,4 Hz; 10 V
 E 400 Hz; 7,1 V
 L $f = 1/T = 1 : 0{,}0025\ \text{s} = 400\ \text{Hz}$. $U_{\text{eff}} = \hat{U} : \sqrt{2} = 14{,}1\ \text{V} : 1{,}41 = 10\ \text{V}$.
 K 1/0.0025 ~ 400
-b Hier wurde mit √2 multipliziert statt geteilt; der Effektivwert ist kleiner als der Scheitelwert.
-c Hier wurden Millisekunden mit 10⁻² s statt 10⁻³ s umgerechnet.
+b Hier wurde mit $\sqrt{2}$ multipliziert statt geteilt; der Effektivwert ist kleiner als der Scheitelwert.
+c Hier wurden Millisekunden mit $10^{-2}\ \text{s}$ statt $10^{-3}\ \text{s}$ umgerechnet.
 d Hier wurde der Kehrwert von 2,5 gebildet, ohne die Millisekunden umzurechnen.
-e Hier wurde der Scheitelwert halbiert statt durch √2 geteilt.
+e Hier wurde der Scheitelwert halbiert statt durch $\sqrt{2}$ geteilt.

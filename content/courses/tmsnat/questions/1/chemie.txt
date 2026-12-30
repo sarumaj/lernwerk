@@ -1,6 +1,6 @@
 #CA1
 I CA1-1
-Q Calcium hat die Ordnungszahl 20. Wie viele Protonen, Neutronen und Elektronen enthält das Ion ⁴⁰Ca²⁺?
+Q Calcium hat die Ordnungszahl 20. Wie viele Protonen, Neutronen und Elektronen enthält das Ion $\ce{^{40}Ca^2+}$?
 A 20 Protonen, 20 Neutronen, 20 Elektronen
 B 20 Protonen, 20 Neutronen, 22 Elektronen
 C* 20 Protonen, 20 Neutronen, 18 Elektronen
@@ -9,13 +9,13 @@ E 22 Protonen, 18 Neutronen, 20 Elektronen
 L Ordnungszahl = Protonenzahl = 20. Neutronen = Massenzahl − Protonen = 40 − 20 = 20. Die Ladung 2+ bedeutet zwei Elektronen weniger als Protonen: 18.
 K 40-20 ~ 20
 a Das beschreibt das neutrale Atom.
-b Zwei zusätzliche Elektronen ergäben ein Anion Ca²⁻.
+b Zwei zusätzliche Elektronen ergäben ein Anion $\ce{Ca^2-}$.
 d Die Protonenzahl ändert sich bei der Ionenbildung nicht.
 e Mit 22 Protonen läge Titan vor, nicht Calcium.
 
 #CA2
 I CA2-1
-Q Natürliches Chlor besteht zu etwa 75 % aus ³⁵Cl und zu 25 % aus ³⁷Cl. Welche mittlere Atommasse ergibt sich?
+Q Natürliches Chlor besteht zu etwa 75 % aus $\ce{^{35}Cl}$ und zu 25 % aus $\ce{^{37}Cl}$. Welche mittlere Atommasse ergibt sich?
 A* 35,5 u
 B 35,25 u
 C 35,0 u
@@ -67,20 +67,20 @@ D* $\ce{^{222}_{86}Rn}$
 E $\ce{^{222}_{84}Po}$
 L Ein α-Teilchen ist ein Heliumkern (2 Protonen, 2 Neutronen). Massenzahl: 226 − 4 = 222; Ordnungszahl: 88 − 2 = 86 (Radon): $$\ce{^{226}_{88}Ra -> ^{222}_{86}Rn + ^{4}_{2}He}$$
 K 226-4 ~ 222
-a Das wäre das Produkt eines β⁻-Zerfalls (Z + 1, Massenzahl gleich).
+a Das wäre das Produkt eines $\beta^-$-Zerfalls (Z + 1, Massenzahl gleich).
 b Die Ordnungszahl muss um 2 sinken.
 c Die Massenzahl sinkt um 4, nicht um 2.
 e Die Ordnungszahl sinkt um 2, nicht um 4.
 
 #CA5
 I CA5-2
-Q Für eine Skelettszintigrafie erhält ein Sportler ⁹⁹ᵐTc mit einer Halbwertszeit von 6 Stunden. Welcher Anteil der Ausgangsaktivität ist nach 24 Stunden allein durch radioaktiven Zerfall noch vorhanden?
+Q Für eine Skelettszintigrafie erhält ein Sportler $\ce{^{99m}Tc}$ mit einer Halbwertszeit von 6 Stunden. Welcher Anteil der Ausgangsaktivität ist nach 24 Stunden allein durch radioaktiven Zerfall noch vorhanden?
 A 1/4
 B 1/8
 C* 1/16
 D 1/24
 E 1/32
-L 24 h entsprechen 4 Halbwertszeiten: (1/2)⁴ = 1/16 ≈ 6 %.
+L 24 h entsprechen 4 Halbwertszeiten: $(1/2)^4 = 1/16 \approx 6\ \%$.
 K 0.5**4 ~ 1/16
 a 1/4 liegt nach 2 Halbwertszeiten (12 h) vor.
 b 1/8 liegt nach 3 Halbwertszeiten (18 h) vor.
@@ -90,20 +90,20 @@ e 1/32 liegt erst nach 5 Halbwertszeiten (30 h) vor.
 #CB1
 I CB1-1
 Q In welcher der folgenden Verbindungen liegt eine Ionenbindung vor?
-A HCl
-B* MgO
-C CH₄
-D NH₃
-E CO₂
-L Ionenbindungen entstehen zwischen einem Metall und einem Nichtmetall mit großer Elektronegativitätsdifferenz. Magnesium gibt zwei Elektronen an Sauerstoff ab: Mg²⁺ und O²⁻ bilden ein Ionengitter.
+A $\ce{HCl}$
+B* $\ce{MgO}$
+C $\ce{CH4}$
+D $\ce{NH3}$
+E $\ce{CO2}$
+L Ionenbindungen entstehen zwischen einem Metall und einem Nichtmetall mit großer Elektronegativitätsdifferenz. Magnesium gibt zwei Elektronen an Sauerstoff ab: $\ce{Mg^2+}$ und $\ce{O^2-}$ bilden ein Ionengitter.
 a HCl ist ein Molekül mit polarer Atombindung.
 c Methan enthält nahezu unpolare Atombindungen.
 d Ammoniak enthält polare Atombindungen.
-e CO₂ besteht aus zwei Nichtmetallen mit Atombindungen.
+e $\ce{CO2}$ besteht aus zwei Nichtmetallen mit Atombindungen.
 
 #CB2
 I CB2-1
-Q Warum ist das CO₂-Molekül insgesamt unpolar, obwohl jede C=O-Bindung polar ist?
+Q Warum ist das $\ce{CO2}$-Molekül insgesamt unpolar, obwohl jede C=O-Bindung polar ist?
 A Kohlenstoff und Sauerstoff haben die gleiche Elektronegativität.
 B Das Molekül ist gewinkelt gebaut.
 C Doppelbindungen sind grundsätzlich unpolar.
@@ -111,18 +111,18 @@ D Das Molekül enthält freie Elektronenpaare am Kohlenstoff.
 E* Das Molekül ist linear gebaut, die Bindungsdipole heben sich gegenseitig auf.
 L Im linearen O=C=O sind die beiden gleich großen Bindungsdipole entgegengesetzt gerichtet. Ihre Vektorsumme ist null, das Molekül hat kein Dipolmoment.
 a Sauerstoff (3,5) ist deutlich elektronegativer als Kohlenstoff (2,5).
-b Gewinkelt ist H₂O; dort addieren sich die Dipole, Wasser ist ein Dipol.
+b Gewinkelt ist $\ce{H2O}$; dort addieren sich die Dipole, Wasser ist ein Dipol.
 c Die Polarität hängt von der Elektronegativitätsdifferenz ab, nicht von der Bindungsordnung.
-d Der Kohlenstoff im CO₂ trägt keine freien Elektronenpaare.
+d Der Kohlenstoff im $\ce{CO2}$ trägt keine freien Elektronenpaare.
 
 #CB3
 I CB3-1
 Q Welche der folgenden Verbindungen hat den höchsten Siedepunkt?
-A* Ethanol (CH₃–CH₂–OH)
-B Ethen (C₂H₄)
-C Propan (C₃H₈)
-D Dimethylether (CH₃–O–CH₃)
-E Ethan (C₂H₆)
+A* Ethanol ($\ce{CH3-CH2-OH}$)
+B Ethen ($\ce{C2H4}$)
+C Propan ($\ce{C3H8}$)
+D Dimethylether ($\ce{CH3-O-CH3}$)
+E Ethan ($\ce{C2H6}$)
 L Nur Ethanol besitzt ein an Sauerstoff gebundenes H-Atom und kann Wasserstoffbrücken zwischen den Molekülen bilden. Es siedet bei 78 °C, die anderen Stoffe sind bei Raumtemperatur gasförmig.
 b Auch Ethen ist unpolar und siedet sehr tief.
 c Propan ist unpolar; es siedet bei etwa −42 °C.
@@ -131,7 +131,7 @@ e Zwischen Ethanmolekülen wirken nur schwache Van-der-Waals-Kräfte.
 
 #CB4
 I CB4-1
-Q Pentan (C₅H₁₂) siedet bei 36 °C, Methan (CH₄) bei −162 °C. Worauf beruht dieser Unterschied?
+Q Pentan ($\ce{C5H12}$) siedet bei 36 °C, Methan ($\ce{CH4}$) bei −162 °C. Worauf beruht dieser Unterschied?
 A* Zwischen den größeren Pentanmolekülen wirken stärkere Van-der-Waals-Kräfte.
 B Pentan ist ein starker Dipol.
 C Die C–H-Bindungen im Pentan sind stabiler.
@@ -187,17 +187,17 @@ e Benzol ist unpolar und mischt sich kaum mit Wasser.
 
 #CR1S
 I CR1-1
-Q Wie viel Gramm CO₂ entstehen bei der vollständigen Oxidation von 90 g Glucose (C₆H₁₂O₆, M = 180 g/mol)? M(CO₂) = 44 g/mol.
+Q Wie viel Gramm $\ce{CO2}$ entstehen bei der vollständigen Oxidation von 90 g Glucose ($\ce{C6H12O6}$, $M = 180\ \text{g/mol}$)? $M(\ce{CO2}) = 44\ \text{g/mol}$.
 A 44 g
 B 66 g
 C 88 g
 D* 132 g
 E 264 g
-L $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$. n(Glucose) = 90 g : 180 g/mol = 0,5 mol. n(CO₂) = 6 × 0,5 mol = 3 mol. m = 3 mol × 44 g/mol = 132 g.
+L $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$. $n(\text{Glucose}) = 90\ \text{g} : 180\ \text{g/mol} = 0{,}5\ \text{mol}$. $n(\ce{CO2}) = 6 \times 0{,}5\ \text{mol} = 3\ \text{mol}$. $m = 3\ \text{mol} \times 44\ \text{g/mol} = 132\ \text{g}$.
 K 90/180*6*44 ~ 132
-a 44 g entspricht nur 1 mol CO₂.
-b 66 g entspricht 1,5 mol CO₂; hier wurde mit dem Faktor 3 statt 6 gerechnet.
-c 88 g entspricht 2 mol CO₂.
+a 44 g entspricht nur 1 mol $\ce{CO2}$.
+b 66 g entspricht 1,5 mol $\ce{CO2}$; hier wurde mit dem Faktor 3 statt 6 gerechnet.
+c 88 g entspricht 2 mol $\ce{CO2}$.
 e 264 g entstünden aus 1 mol (180 g) Glucose.
 
 #CR2
@@ -231,16 +231,16 @@ e 10 ergibt sich aus 1 : ([A]·[B]); der Zähler [C] fehlt.
 
 #CR3
 I CR3-2
-Q Im Blut gilt: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Ein Sportler hyperventiliert vor dem Start und atmet vermehrt CO₂ ab. Welche Folge ergibt sich nach dem Prinzip von Le Chatelier?
+Q Im Blut gilt: $\ce{CO2 + H2O <=> H2CO3 <=> H+ + HCO3-}$. Ein Sportler hyperventiliert vor dem Start und atmet vermehrt $\ce{CO2}$ ab. Welche Folge ergibt sich nach dem Prinzip von Le Chatelier?
 A Das Gleichgewicht verschiebt sich nach rechts, der pH-Wert sinkt.
 B Das Gleichgewicht verschiebt sich nach rechts, der pH-Wert steigt.
 C Das Gleichgewicht verschiebt sich nach links, der pH-Wert sinkt.
 D Das Gleichgewicht bleibt unverändert.
 E* Das Gleichgewicht verschiebt sich nach links, der pH-Wert steigt.
-L Wird CO₂ entzogen, weicht das System aus und bildet CO₂ nach: H⁺ und HCO₃⁻ werden verbraucht. Die H⁺-Konzentration sinkt, der pH-Wert steigt (respiratorische Alkalose).
-a Nach rechts verschiebt es sich bei CO₂-Zunahme, z. B. beim Luftanhalten.
-b Verschiebung nach rechts würde H⁺ bilden und den pH senken.
-c Bei Verschiebung nach links wird H⁺ verbraucht; der pH kann nicht sinken.
+L Wird $\ce{CO2}$ entzogen, weicht das System aus und bildet $\ce{CO2}$ nach: $\ce{H+}$ und $\ce{HCO3-}$ werden verbraucht. Die $\ce{H+}$-Konzentration sinkt, der pH-Wert steigt (respiratorische Alkalose).
+a Nach rechts verschiebt es sich bei $\ce{CO2}$-Zunahme, z. B. beim Luftanhalten.
+b Verschiebung nach rechts würde $\ce{H+}$ bilden und den pH senken.
+c Bei Verschiebung nach links wird $\ce{H+}$ verbraucht; der pH kann nicht sinken.
 d Der Entzug von Kohlenstoffdioxid verändert hier den Reaktionsquotienten; das Gleichgewicht muss sich neu einstellen.
 
 #CR4
@@ -265,16 +265,16 @@ B 6
 C* 8
 D 9
 E 30
-L 30 K Unterschied entsprechen drei Schritten von je 10 K: 2 × 2 × 2 = 2³ = 8.
+L 30 K Unterschied entsprechen drei Schritten von je 10 K: $2 \times 2 \times 2 = 2^3 = 8$.
 K 2**3 ~ 8
 a 3 ist die Zahl der 10-K-Schritte, nicht der Faktor.
 b 6 = 2 × 3; die Faktoren multiplizieren sich, sie addieren sich nicht.
-d 9 = 3²; Basis und Exponent sind vertauscht.
+d $9 = 3^2$; Basis und Exponent sind vertauscht.
 e 30 ist die Temperaturdifferenz in Kelvin.
 
 #CC1
 I CC1-1
-Q Welche Masse haben 0,25 mol Glucose (C₆H₁₂O₆)? Atommassen: C = 12 u, H = 1 u, O = 16 u.
+Q Welche Masse haben 0,25 mol Glucose ($\ce{C6H12O6}$)? Atommassen: C = 12 u, H = 1 u, O = 16 u.
 A* 45 g
 B 36 g
 C 18 g
@@ -295,11 +295,11 @@ B 154 mosmol/l
 C* 308 mosmol/l
 D 462 mosmol/l
 E 900 mosmol/l
-L c = 9 g/l : 58,5 g/mol ≈ 0,154 mol/l = 154 mmol/l. Jede Formeleinheit liefert zwei Teilchen (Na⁺ und Cl⁻): 2 × 154 = 308 mosmol/l, was etwa der Osmolarität des Blutplasmas entspricht.
+L $c = 9\ \text{g/l} : 58{,}5\ \text{g/mol} \approx 0{,}154\ \text{mol/l} = 154\ \text{mmol/l}$. Jede Formeleinheit liefert zwei Teilchen ($\ce{Na+}$ und $\ce{Cl-}$): 2 × 154 = 308 mosmol/l, was etwa der Osmolarität des Blutplasmas entspricht.
 K 9/58.5*2*1000 ~ 308
 a Hier wurde halbiert statt verdoppelt.
 b 154 mmol/l ist die Stoffmengenkonzentration von NaCl, nicht die Teilchenkonzentration.
-d Der Faktor 3 gälte für ein Salz mit drei Ionen, z. B. CaCl₂.
+d Der Faktor 3 gälte für ein Salz mit drei Ionen, z. B. $\ce{CaCl2}$.
 e 0,9 % bedeutet 9 g/l; das ist eine Massen-, keine Teilchenkonzentration.
 
 #CC3
@@ -310,7 +310,7 @@ B 300 ml
 C* 350 ml
 D 400 ml
 E 450 ml
-L c₁·V₁ = c₂·V₂, also V₂ = 2 mol/l × 50 ml : 0,25 mol/l = 400 ml Endvolumen. Zuzugeben sind 400 ml − 50 ml = 350 ml.
+L $c_1 \cdot V_1 = c_2 \cdot V_2$, also $V_2 = 2\ \text{mol/l} \times 50\ \text{ml} : 0{,}25\ \text{mol/l} = 400\ \text{ml}$ Endvolumen. Zuzugeben sind 400 ml − 50 ml = 350 ml.
 K 2*50/0.25-50 ~ 350
 a 200 ml Zugabe ergäbe 250 ml und damit 0,4 mol/l.
 b 300 ml Zugabe ergäbe 350 ml und damit etwa 0,29 mol/l.
@@ -319,21 +319,21 @@ e Hier wurden die 50 ml addiert statt abgezogen.
 
 #CO1
 I CO1-1
-Q Ein Zinkblech taucht in eine Kupfersulfatlösung: Zn + Cu²⁺ → Zn²⁺ + Cu. Welches Teilchen ist das Oxidationsmittel?
-A Zn
-B* Cu²⁺
-C Cu
-D Zn²⁺
-E SO₄²⁻
-L Das Oxidationsmittel nimmt Elektronen auf und wird selbst reduziert: Cu²⁺ + 2 e⁻ → Cu. Zink gibt die Elektronen ab und ist das Reduktionsmittel.
+Q Ein Zinkblech taucht in eine Kupfersulfatlösung: $\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$. Welches Teilchen ist das Oxidationsmittel?
+A $\ce{Zn}$
+B* $\ce{Cu^2+}$
+C $\ce{Cu}$
+D $\ce{Zn^2+}$
+E $\ce{SO4^2-}$
+L Das Oxidationsmittel nimmt Elektronen auf und wird selbst reduziert: $\ce{Cu^2+ + 2 e- -> Cu}$. Zink gibt die Elektronen ab und ist das Reduktionsmittel.
 a Zn gibt Elektronen ab; es ist das Reduktionsmittel.
 c Cu ist das Produkt der Reduktion.
-d Zn²⁺ ist das Produkt der Oxidation.
+d $\ce{Zn^2+}$ ist das Produkt der Oxidation.
 e Sulfat nimmt an der Redoxreaktion nicht teil.
 
 #CO2
 I CO2-1
-Q Welche Oxidationszahl hat Mangan in Kaliumpermanganat (KMnO₄)?
+Q Welche Oxidationszahl hat Mangan in Kaliumpermanganat ($\ce{KMnO4}$)?
 A +2
 B +4
 C +5
@@ -341,20 +341,20 @@ D +6
 E* +7
 L Die Summe der Oxidationszahlen ist null: K (+1) + Mn (x) + 4 × O (−2) = 0, also x = +7.
 K 4*2-1 ~ 7
-a +2 hat Mangan im Mn²⁺-Ion.
-b +4 hat Mangan im Braunstein MnO₂.
+a +2 hat Mangan im $\ce{Mn^2+}$-Ion.
+b +4 hat Mangan im Braunstein $\ce{MnO2}$.
 c Hier wurde mit nur drei Sauerstoffatomen gerechnet.
-d +6 hat Mangan im Manganat MnO₄²⁻.
+d +6 hat Mangan im Manganat $\ce{MnO4^2-}$.
 
 #CO3
 I CO3-1
-Q In einem Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) fließt Strom. Welche Aussage trifft zu?
+Q In einem Daniell-Element ($\ce{Zn/Zn^2+}$ // $\ce{Cu^2+/Cu}$) fließt Strom. Welche Aussage trifft zu?
 A* An der Zinkelektrode (Anode, Minuspol) wird Zink oxidiert.
 B An der Zinkelektrode findet die Reduktion statt.
 C Die Elektronen fließen im äußeren Draht vom Kupfer zum Zink.
 D Die Kupferelektrode ist der Minuspol.
 E Die Masse der Kupferelektrode nimmt ab.
-L Das unedlere Zink geht als Zn²⁺ in Lösung und gibt Elektronen ab (Oxidation an der Anode). Die Elektronen fließen zum Kupfer, wo Cu²⁺ zu metallischem Kupfer reduziert wird, das sich abscheidet (Reduktion an der Kathode).
+L Das unedlere Zink geht als $\ce{Zn^2+}$ in Lösung und gibt Elektronen ab (Oxidation an der Anode). Die Elektronen fließen zum Kupfer, wo $\ce{Cu^2+}$ zu metallischem Kupfer reduziert wird, das sich abscheidet (Reduktion an der Kathode).
 b Am Zink findet die Oxidation statt.
 c Die Elektronen fließen vom Zink zum Kupfer.
 d Kupfer ist im galvanischen Element der Pluspol.
@@ -362,7 +362,7 @@ e An der Kupferelektrode scheidet sich Kupfer ab, sie wird schwerer.
 
 #CO4
 I CO4-1
-Q Standardpotenziale: E°(Zn²⁺/Zn) = −0,76 V, E°(Ag⁺/Ag) = +0,80 V. Welche Spannung liefert ein galvanisches Element aus diesen beiden Halbzellen unter Standardbedingungen?
+Q Standardpotenziale: $E^\circ(\ce{Zn^2+/Zn}) = -0{,}76\ \text{V}$, $E^\circ(\ce{Ag+/Ag}) = +0{,}80\ \text{V}$. Welche Spannung liefert ein galvanisches Element aus diesen beiden Halbzellen unter Standardbedingungen?
 A 0,04 V
 B 0,76 V
 C 0,80 V
@@ -373,7 +373,7 @@ K 0.80-(-0.76) ~ 1.56
 a Hier wurden die Beträge voneinander abgezogen.
 b Das ist nur der Betrag des Zinkpotenzials.
 c Das ist nur das Silberpotenzial.
-e Das Silberpotenzial wird nicht verdoppelt, auch wenn 2 Ag⁺ pro Zn reagieren.
+e Das Silberpotenzial wird nicht verdoppelt, auch wenn $\ce{2 Ag+}$ pro Zn reagieren.
 
 #CG1
 I CG1-1
@@ -383,7 +383,7 @@ B Keto- und Carboxygruppe
 C Aldehyd- und Hydroxygruppe
 D Amino- und Carboxygruppe
 E Ester- und Hydroxygruppe
-L CH₃–CH(OH)–COOH trägt am C2 eine Hydroxygruppe (–OH) und am C1 eine Carboxygruppe (–COOH).
+L $\ce{CH3-CH(OH)-COOH}$ trägt am C2 eine Hydroxygruppe (–OH) und am C1 eine Carboxygruppe (–COOH).
 b Keto- und Carboxygruppe hat Brenztraubensäure (deren Anion Pyruvat heißt), das Oxidationsprodukt.
 c Aldehyd- und Hydroxygruppen kennzeichnen z. B. Glycerinaldehyd.
 d Amino- und Carboxygruppe kennzeichnen Aminosäuren wie Alanin.
@@ -392,16 +392,16 @@ e Eine Estergruppe liegt nicht vor.
 #CG2
 I CG2-1
 Q Welche Summenformel gehört zu einem offenkettigen Alken mit genau einer Doppelbindung?
-A C₄H₁₀
-B* C₄H₈
-C C₄H₆
-D C₆H₆
-E C₄H₁₀O
-L Allgemeine Formeln: Alkane CₙH₂ₙ₊₂, Alkene mit einer Doppelbindung CₙH₂ₙ, Alkine CₙH₂ₙ₋₂. Für n = 4 ergibt sich C₄H₈ (Buten).
-a C₄H₁₀ ist Butan, ein Alkan.
-c C₄H₆ passt zu einem Alkin (Butin) oder einem Dien.
-d C₆H₆ ist zum Beispiel die Summenformel von Benzol, einem Aromaten.
-e C₄H₁₀O ist ein Alkohol oder Ether.
+A $\ce{C4H10}$
+B* $\ce{C4H8}$
+C $\ce{C4H6}$
+D $\ce{C6H6}$
+E $\ce{C4H10O}$
+L Allgemeine Formeln: Alkane $\ce{C_nH_{2n+2}}$, Alkene mit einer Doppelbindung $\ce{C_nH_{2n}}$, Alkine $\ce{C_nH_{2n-2}}$. Für $n = 4$ ergibt sich $\ce{C4H8}$ (Buten).
+a $\ce{C4H10}$ ist Butan, ein Alkan.
+c $\ce{C4H6}$ passt zu einem Alkin (Butin) oder einem Dien.
+d $\ce{C6H6}$ ist zum Beispiel die Summenformel von Benzol, einem Aromaten.
+e $\ce{C4H10O}$ ist ein Alkohol oder Ether.
 
 #CG3
 I CG3-1
@@ -411,7 +411,7 @@ B Propan-1-ol
 C Propansäure
 D Propen
 E* Propanon (Aceton)
-L Sekundäre Alkohole werden zu Ketonen oxidiert: CH₃–CH(OH)–CH₃ → CH₃–CO–CH₃. Eine Weiteroxidation ist ohne Bruch von C–C-Bindungen nicht möglich.
+L Sekundäre Alkohole werden zu Ketonen oxidiert: $\ce{CH3-CH(OH)-CH3 -> CH3-CO-CH3}$. Eine Weiteroxidation ist ohne Bruch von C–C-Bindungen nicht möglich.
 a Aldehyde entstehen aus primären Alkoholen (hier: aus Propan-1-ol).
 b Das ist ein Konstitutionsisomer, kein Oxidationsprodukt.
 c Carbonsäuren entstehen durch Weiteroxidation von Aldehyden.
@@ -425,7 +425,7 @@ B* Ethansäureethylester und Wasser
 C Ethanal und Wasser
 D Butansäure und Wasserstoff
 E Ethansäureethylester und Wasserstoff
-L Carbonsäure + Alkohol ⇌ Ester + Wasser (Veresterung, eine Kondensationsreaktion): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+L Carbonsäure + Alkohol ⇌ Ester + Wasser (Veresterung, eine Kondensationsreaktion): $\ce{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}$.
 a Ether entstehen aus zwei Alkoholmolekülen.
 c Ethanal entsteht durch Oxidation von Ethanol.
 d Es wird keine C–C-Bindung geknüpft.
@@ -434,7 +434,7 @@ e Abgespalten wird Wasser, nicht Wasserstoff.
 #CG5
 I CG5-1
 Y tag:mesomerie
-Q Welche Aussage über Benzol (C₆H₆) trifft zu?
+Q Welche Aussage über Benzol ($\ce{C6H6}$) trifft zu?
 A Im Ring wechseln sich kurze Doppel- und lange Einfachbindungen ab.
 B Jedes C-Atom trägt zwei H-Atome.
 C Benzol addiert leicht Brom wie ein Alken.
@@ -490,7 +490,7 @@ d Fette enthalten keine Glucose.
 
 #CG9
 I CG9-1
-Q Glucose und Fructose haben beide die Summenformel C₆H₁₂O₆. In welchem Verhältnis stehen sie zueinander?
+Q Glucose und Fructose haben beide die Summenformel $\ce{C6H12O6}$. In welchem Verhältnis stehen sie zueinander?
 A Enantiomere
 B* Konstitutionsisomere
 C cis-trans-Isomere
@@ -526,12 +526,12 @@ B 4
 C 8
 D* 16
 E 32
-L Jedes chirale C-Atom kann zwei Konfigurationen haben: 2⁴ = 16 Stereoisomere, 8 D- und 8 L-Zucker, darunter Glucose, Galactose und Mannose.
+L Jedes chirale C-Atom kann zwei Konfigurationen haben: $2^4 = 16$ Stereoisomere, 8 D- und 8 L-Zucker, darunter Glucose, Galactose und Mannose.
 K 2**4 ~ 16
 a Nur die D- und die L-Form zu zählen, lässt die drei übrigen chiralen C-Atome außer Acht.
 b 4 ist die Zahl der chiralen C-Atome, nicht die Zahl der Isomere.
-c Hier wurde mit 2³ gerechnet, als hätte der Zucker nur drei chirale C-Atome wie eine Ketohexose.
-e Hier wurde mit 2⁵ gerechnet; C1 (Aldehydgruppe) und C6 (CH₂OH) sind in der offenen Kette nicht chiral.
+c Hier wurde mit $2^3$ gerechnet, als hätte der Zucker nur drei chirale C-Atome wie eine Ketohexose.
+e Hier wurde mit $2^5$ gerechnet; C1 (Aldehydgruppe) und C6 ($\ce{CH2OH}$) sind in der offenen Kette nicht chiral.
 
 #CG9S
 I CG9-86182a
@@ -592,7 +592,7 @@ K 4+1 ~ 5
 a Hier wurden nur C1 und C5 gezählt, die am Ringschluss beteiligt sind; C2 bis C4 bleiben aber chiral.
 b 3 chirale C-Atome hat eine Ketohexose wie Fructose in der offenen Kette, nicht der Glucosering.
 c 4 hat die offene Kette; beim Ringschluss kommt C1 hinzu.
-e Der Sechsring besteht aus fünf C-Atomen und einem O-Atom; C6 liegt außerhalb des Rings, trägt zwei H-Atome (CH₂OH) und ist nicht chiral.
+e Der Sechsring besteht aus fünf C-Atomen und einem O-Atom; C6 liegt außerhalb des Rings, trägt zwei H-Atome ($\ce{CH2OH}$) und ist nicht chiral.
 
 #CS1
 I CS1-1
@@ -602,7 +602,7 @@ B 7
 C 10
 D* 12
 E 14
-L NaOH dissoziiert vollständig: [OH⁻] = 10⁻² mol/l, pOH = 2. pH = 14 − pOH = 12.
+L NaOH dissoziiert vollständig: $[\ce{OH-}] = 10^{-2}\ \text{mol/l}$, $\text{pOH} = 2$. $\text{pH} = 14 - \text{pOH} = 12$.
 K 14-2 ~ 12
 a 2 ist der pOH-Wert bzw. der pH einer gleich konzentrierten starken Säure.
 b pH 7 hat reines Wasser.
@@ -611,13 +611,13 @@ e pH 14 entspräche 1 mol/l.
 
 #CS1
 I CS1-2
-Q Bei erschöpfender Belastung kann der pH-Wert im arbeitenden Muskel von 7,1 auf 6,8 fallen. Um welchen Faktor steigt dabei die H⁺-Konzentration? (lg 2 ≈ 0,3)
+Q Bei erschöpfender Belastung kann der pH-Wert im arbeitenden Muskel von 7,1 auf 6,8 fallen. Um welchen Faktor steigt dabei die $\ce{H+}$-Konzentration? ($\lg 2 \approx 0{,}3$)
 A 0,3
 B 1,3
 C* 2
 D 3
 E 10
-L pH = −lg [H⁺]. Ein Abfall um 0,3 Einheiten bedeutet [H⁺] × $10^{0{,}3}$, mit $10^{0{,}3} \approx 2$: Die Konzentration verdoppelt sich.
+L $\text{pH} = -\lg [\ce{H+}]$. Ein Abfall um 0,3 Einheiten bedeutet $[\ce{H+}] \times 10^{0{,}3}$, mit $10^{0{,}3} \approx 2$: Die Konzentration verdoppelt sich.
 K 10**0.3 ~ 2
 a 0,3 ist die pH-Differenz, kein Faktor.
 b Die Skala ist logarithmisch; 0,3 Einheiten entsprechen nicht 30 %.
@@ -632,7 +632,7 @@ B 4,75
 C 3,75
 D 6,75
 E 14,75
-L Henderson-Hasselbalch: pH = pKs + lg ([A⁻]/[HA]) = 4,75 + lg 10 = 4,75 + 1 = 5,75.
+L Henderson-Hasselbalch: $\text{pH} = \text{pKs} + \lg ([\ce{A-}]/[\ce{HA}]) = 4{,}75 + \lg 10 = 4{,}75 + 1 = 5{,}75$.
 K 4.75+1 ~ 5.75
 b pH = pKs gilt beim Verhältnis 1 : 1.
 c 3,75 ergäbe sich beim Verhältnis 1 : 10.
@@ -642,31 +642,31 @@ e Hier wurde das Verhältnis 10 addiert statt sein Logarithmus.
 #CS3
 I CS3-1
 Q Welches der folgenden Teilchen kann nach Brönsted sowohl als Säure als auch als Base reagieren (Ampholyt)?
-A* HCO₃⁻
-B NH₄⁺
-C CH₄
-D Cl⁻
-E Na⁺
-L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen (→ H₂CO₃). Im Blut puffert es vor allem als Base: Es nimmt Protonen auf, die entstehende Kohlensäure zerfällt in CO₂ und Wasser.
+A* $\ce{HCO3-}$
+B $\ce{NH4+}$
+C $\ce{CH4}$
+D $\ce{Cl-}$
+E $\ce{Na+}$
+L Hydrogencarbonat kann ein Proton abgeben (→ $\ce{CO3^2-}$) oder eines aufnehmen (→ $\ce{H2CO3}$). Im Blut puffert es vor allem als Base: Es nimmt Protonen auf, die entstehende Kohlensäure zerfällt in $\ce{CO2}$ und Wasser.
 b Ammonium kann nur ein Proton abgeben.
 c Methan gibt in Wasser weder Protonen ab noch nimmt es welche auf.
 d Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
-e Na⁺ besitzt kein abgebbares Proton (kein H-Atom) und nimmt keines auf.
+e $\ce{Na+}$ besitzt kein abgebbares Proton (kein H-Atom) und nimmt keines auf.
 
 #CS4
 I CS4-1
-Q Eine wässrige Lösung hat bei 25 °C den pH-Wert 3. Wie groß ist die Konzentration der OH⁻-Ionen?
-A 10⁻³ mol/l
-B 10⁻⁷ mol/l
-C* 10⁻¹¹ mol/l
-D 10⁻¹⁴ mol/l
-E 0 mol/l
-L Ionenprodukt des Wassers: [H⁺]·[OH⁻] = 10⁻¹⁴ mol²/l². Mit [H⁺] = 10⁻³ mol/l folgt [OH⁻] = 10⁻¹¹ mol/l.
+Q Eine wässrige Lösung hat bei 25 °C den pH-Wert 3. Wie groß ist die Konzentration der $\ce{OH-}$-Ionen?
+A $10^{-3}\ \text{mol/l}$
+B $10^{-7}\ \text{mol/l}$
+C* $10^{-11}\ \text{mol/l}$
+D $10^{-14}\ \text{mol/l}$
+E $0\ \text{mol/l}$
+L Ionenprodukt des Wassers: $[\ce{H+}] \cdot [\ce{OH-}] = 10^{-14}\ \text{mol}^2/\text{l}^2$. Mit $[\ce{H+}] = 10^{-3}\ \text{mol/l}$ folgt $[\ce{OH-}] = 10^{-11}\ \text{mol/l}$.
 K 1e-14/1e-3 ~ 1e-11
-a Das ist die H⁺-Konzentration.
-b 10⁻⁷ mol/l gilt nur in neutraler Lösung.
+a Das ist die $\ce{H+}$-Konzentration.
+b $10^{-7}\ \text{mol/l}$ gilt nur in neutraler Lösung.
 d Das ist der Zahlenwert des Ionenprodukts.
-e Auch in saurer Lösung sind stets OH⁻-Ionen vorhanden.
+e Auch in saurer Lösung sind stets $\ce{OH-}$-Ionen vorhanden.
 
 #CS5
 I CS5-1
@@ -676,7 +676,7 @@ B Essigsäure (pKs = 4,75)
 C Kohlensäure (pKs = 6,4)
 D Ammonium-Ion (pKs = 9,25)
 E Phenol (pKs = 10)
-L Je kleiner der pKs-Wert, desto stärker die Säure und desto mehr H⁺ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten pKs.
+L Je kleiner der pKs-Wert, desto stärker die Säure und desto mehr $\ce{H+}$ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten pKs.
 b Essigsäure ist knapp eine Zehnerpotenz schwächer als Milchsäure.
 c Kohlensäure ist deutlich schwächer.
 d Das Ammonium-Ion ist eine sehr schwache Säure.
@@ -685,12 +685,12 @@ e Phenol ist die schwächste Säure der Auswahl.
 #CS6
 I CS6-1
 Q Welches der folgenden Salze ergibt beim Lösen in Wasser eine basische Lösung?
-A* CH₃COONa
-B NH₄Cl
-C KNO₃
-D NaCl
-E CaCl₂
-L Natriumacetat ist das Salz einer schwachen Säure und einer starken Base. Das Acetat-Ion nimmt von Wasser Protonen auf: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
+A* $\ce{CH3COONa}$
+B $\ce{NH4Cl}$
+C $\ce{KNO3}$
+D $\ce{NaCl}$
+E $\ce{CaCl2}$
+L Natriumacetat ist das Salz einer schwachen Säure und einer starken Base. Das Acetat-Ion nimmt von Wasser Protonen auf: $\ce{CH3COO- + H2O <=> CH3COOH + OH-}$.
 b Das Ammonium-Ion gibt Protonen ab: die Lösung reagiert sauer.
 c Salz aus starker Säure und starker Base: neutral.
 d Salz aus starker Säure und starker Base: neutral.
@@ -698,13 +698,13 @@ e Chlorid ist das Anion einer starken Säure und reagiert nicht basisch.
 
 #CS7
 I CS7-1
-Q Das Löslichkeitsprodukt von Silberchlorid beträgt KL = 10⁻¹⁰ mol²/l². Wie groß ist die Sättigungskonzentration von AgCl in reinem Wasser?
-A 10⁻²⁰ mol/l
-B 10⁻¹⁰ mol/l
-C* 10⁻⁵ mol/l
-D 5 · 10⁻¹¹ mol/l
-E 10⁻² mol/l
-L AgCl ⇌ Ag⁺ + Cl⁻ mit [Ag⁺] = [Cl⁻] = x. KL = x², also x = √(10⁻¹⁰) mol/l = 10⁻⁵ mol/l.
+Q Das Löslichkeitsprodukt von Silberchlorid beträgt $K_L = 10^{-10}\ \text{mol}^2/\text{l}^2$. Wie groß ist die Sättigungskonzentration von $\ce{AgCl}$ in reinem Wasser?
+A $10^{-20}\ \text{mol/l}$
+B $10^{-10}\ \text{mol/l}$
+C* $10^{-5}\ \text{mol/l}$
+D $5 \cdot 10^{-11}\ \text{mol/l}$
+E $10^{-2}\ \text{mol/l}$
+L $\ce{AgCl <=> Ag+ + Cl-}$ mit $[\ce{Ag+}] = [\ce{Cl-}] = x$. $K_L = x^2$, also $x = \sqrt{10^{-10}}\ \text{mol/l} = 10^{-5}\ \text{mol/l}$.
 K (1e-10)**0.5 ~ 1e-5
 a Hier wurde quadriert statt die Wurzel gezogen.
 b Das ist der Zahlenwert von KL selbst.
@@ -713,30 +713,30 @@ e Beim Wurzelziehen wird der Exponent halbiert, nicht durch 5 geteilt.
 
 #CR1S
 I CR1-2
-Q 4 g Wasserstoff (H₂, M = 2 g/mol) und 16 g Sauerstoff (O₂, M = 32 g/mol) reagieren nach 2 H₂ + O₂ → 2 H₂O. Wie viel Wasser (M = 18 g/mol) kann höchstens entstehen?
+Q 4 g Wasserstoff ($\ce{H2}$, $M = 2\ \text{g/mol}$) und 16 g Sauerstoff ($\ce{O2}$, $M = 32\ \text{g/mol}$) reagieren nach $\ce{2 H2 + O2 -> 2 H2O}$. Wie viel Wasser ($M = 18\ \text{g/mol}$) kann höchstens entstehen?
 A* 18 g
 B 20 g
 C 27 g
 D 36 g
 E 72 g
-L n(H₂) = 4 : 2 = 2 mol, n(O₂) = 16 : 32 = 0,5 mol. Für 2 mol H₂ wäre 1 mol O₂ nötig; Sauerstoff begrenzt. Aus 0,5 mol O₂ entstehen 2 × 0,5 = 1 mol H₂O = 18 g. Es bleibt 1 mol H₂ übrig.
+L $n(\ce{H2}) = 4 : 2 = 2\ \text{mol}$, $n(\ce{O2}) = 16 : 32 = 0{,}5\ \text{mol}$. Für 2 mol $\ce{H2}$ wäre 1 mol $\ce{O2}$ nötig; Sauerstoff begrenzt. Aus 0,5 mol $\ce{O2}$ entstehen $2 \times 0{,}5 = 1\ \text{mol}\ \ce{H2O} = 18\ \text{g}$. Es bleibt 1 mol $\ce{H2}$ übrig.
 K 16/32*2*18 ~ 18
 b 20 g wäre die Summe der Massen; ein Teil des Wasserstoffs reagiert aber nicht.
 c 27 g entspräche 1,5 mol Wasser; dafür reicht der Sauerstoff nicht.
-d 36 g ergäbe sich, wenn der Wasserstoff vollständig reagierte (2 mol H₂O).
+d 36 g ergäbe sich, wenn der Wasserstoff vollständig reagierte (2 mol $\ce{H2O}$).
 e Hier wurde der Sauerstoffmangel übersehen (2 mol Wasser aus dem Wasserstoff) und zusätzlich noch einmal mit dem Koeffizienten 2 multipliziert: 4 mol, also 72 g.
 
 #CR1S
 I CR1-3
-Q 5 g Calciumcarbonat (CaCO₃, M = 100 g/mol) reagieren vollständig mit Salzsäure: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. Welches CO₂-Volumen entsteht bei Normbedingungen (22,4 l/mol)?
+Q 5 g Calciumcarbonat ($\ce{CaCO3}$, $M = 100\ \text{g/mol}$) reagieren vollständig mit Salzsäure: $\ce{CaCO3 + 2 HCl -> CaCl2 + H2O + CO2}$. Welches $\ce{CO2}$-Volumen entsteht bei Normbedingungen (22,4 l/mol)?
 A 0,56 l
 B* 1,12 l
 C 2,24 l
 D 11,2 l
 E 22,4 l
-L n(CaCO₃) = 5 g : 100 g/mol = 0,05 mol. Pro Formeleinheit entsteht 1 CO₂: n(CO₂) = 0,05 mol. V = 0,05 mol × 22,4 l/mol = 1,12 l.
+L $n(\ce{CaCO3}) = 5\ \text{g} : 100\ \text{g/mol} = 0{,}05\ \text{mol}$. Pro Formeleinheit entsteht 1 $\ce{CO2}$: $n(\ce{CO2}) = 0{,}05\ \text{mol}$. $V = 0{,}05\ \text{mol} \times 22{,}4\ \text{l/mol} = 1{,}12\ \text{l}$.
 K 5/100*22.4 ~ 1.12
-a Hier wurde die Stoffmenge halbiert; das Verhältnis CaCO₃ : CO₂ ist 1 : 1.
+a Hier wurde die Stoffmenge halbiert; das Verhältnis $\ce{CaCO3}$ : $\ce{CO2}$ ist 1 : 1.
 c Hier wurde mit dem Koeffizienten 2 der Salzsäure multipliziert.
 d 11,2 l entspräche 0,5 mol, also 50 g Calciumcarbonat.
 e 22,4 l entsteht aus 1 mol, also 100 g.
@@ -779,7 +779,7 @@ B 0,133 mol/l
 C 0,075 mol/l
 D 0,30 mol/l
 E 0,60 mol/l
-L n(NaOH) = 0,2 mol/l × 0,030 l = 6 mmol. H₂SO₄ gibt zwei Protonen ab: n(H₂SO₄) = 6 mmol : 2 = 3 mmol. c = 3 mmol : 20 ml = 0,15 mol/l.
+L $n(\ce{NaOH}) = 0{,}2\ \text{mol/l} \times 0{,}030\ \text{l} = 6\ \text{mmol}$. $\ce{H2SO4}$ gibt zwei Protonen ab: $n(\ce{H2SO4}) = 6\ \text{mmol} : 2 = 3\ \text{mmol}$. $c = 3\ \text{mmol} : 20\ \text{ml} = 0{,}15\ \text{mol/l}$.
 K 0.2*30/2/20 ~ 0.15
 b Hier wurden die Volumina vertauscht (0,2 × 20 : 30) und die zwei Protonen der Schwefelsäure vergessen.
 c Hier wurde zweimal durch 2 geteilt.
@@ -788,28 +788,28 @@ e Hier wurde mit 2 multipliziert statt geteilt.
 
 #CO1
 I CO1-2
-Q In saurer Lösung gilt: MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O. Welche Stoffmenge Fe²⁺ wird von 0,02 mol Permanganat oxidiert?
+Q In saurer Lösung gilt: $\ce{MnO4- + 5 Fe^2+ + 8 H+ -> Mn^2+ + 5 Fe^3+ + 4 H2O}$. Welche Stoffmenge $\ce{Fe^2+}$ wird von 0,02 mol Permanganat oxidiert?
 A 0,004 mol
 B 0,02 mol
 C 0,04 mol
 D 0,06 mol
 E* 0,1 mol
-L Mangan geht von +7 auf +2 und nimmt 5 Elektronen auf; jedes Fe²⁺ gibt 1 Elektron ab. Verhältnis 1 : 5, also 0,02 mol × 5 = 0,1 mol.
+L Mangan geht von +7 auf +2 und nimmt 5 Elektronen auf; jedes $\ce{Fe^2+}$ gibt 1 Elektron ab. Verhältnis 1 : 5, also 0,02 mol × 5 = 0,1 mol.
 K 0.02*5 ~ 0.1
 a Hier wurde durch 5 geteilt statt multipliziert.
 b Ein Verhältnis 1 : 1 würde die Elektronenbilanz nicht ausgleichen.
 c Faktor 2 gälte bei einer Aufnahme von nur 2 Elektronen.
-d Faktor 3 gälte für die Reduktion bis MnO₂ (+7 → +4).
+d Faktor 3 gälte für die Reduktion bis $\ce{MnO2}$ (+7 → +4).
 
 #CC2O
 I CC2-2
 Q Welche der folgenden Lösungen hat die höchste Osmolarität (vollständige Dissoziation der Salze)?
-A* 0,1 mol/l CaCl₂
-B 0,1 mol/l NaCl
-C 0,12 mol/l KCl
+A* 0,1 mol/l $\ce{CaCl2}$
+B 0,1 mol/l $\ce{NaCl}$
+C 0,12 mol/l $\ce{KCl}$
 D 0,15 mol/l Harnstoff
 E 0,25 mol/l Glucose
-L Osmolarität = Konzentration × Teilchenzahl. CaCl₂: 0,1 × 3 = 0,30; NaCl: 0,1 × 2 = 0,20; KCl: 0,12 × 2 = 0,24; Harnstoff: 0,15; Glucose: 0,25 osmol/l.
+L Osmolarität = Konzentration × Teilchenzahl. $\ce{CaCl2}$: 0,1 × 3 = 0,30; $\ce{NaCl}$: 0,1 × 2 = 0,20; $\ce{KCl}$: 0,12 × 2 = 0,24; Harnstoff: 0,15; Glucose: 0,25 osmol/l.
 K 0.1*3 ~ 0.3
 b NaCl zerfällt in 2 Ionen: 0,20 osmol/l.
 c KCl zerfällt in 2 Ionen: 0,24 osmol/l.
@@ -824,12 +824,12 @@ B 6
 C 8
 D* 16
 E 32
-L Jedes Chiralitätszentrum kann in zwei Konfigurationen vorliegen: 2⁴ = 16 Stereoisomere (8 D- und 8 L-Formen).
+L Jedes Chiralitätszentrum kann in zwei Konfigurationen vorliegen: $2^4 = 16$ Stereoisomere (8 D- und 8 L-Formen).
 K 2**4 ~ 16
 a 4 ist die Zahl der Chiralitätszentren.
 b 6 ist die Zahl der C-Atome.
-c 8 = 2³ ist nur die Zahl der D-Aldohexosen.
-e 32 = 2⁵ gälte bei fünf Chiralitätszentren.
+c $8 = 2^3$ ist nur die Zahl der D-Aldohexosen.
+e $32 = 2^5$ gälte bei fünf Chiralitätszentren.
 
 #CR5
 I CR5-2
@@ -839,7 +839,7 @@ B 33 %
 C 67 %
 D 75 %
 E* 87,5 %
-L 60 min sind 3 Halbwertszeiten. Es verbleiben (1/2)³ = 1/8 = 12,5 %; umgesetzt sind 100 % − 12,5 % = 87,5 %.
+L 60 min sind 3 Halbwertszeiten. Es verbleiben $(1/2)^3 = 1/8 = 12{,}5\ \%$; umgesetzt sind 100 % − 12,5 % = 87,5 %.
 K 100-100*0.5**3 ~ 87.5
 a 12,5 % ist der verbleibende, nicht der umgesetzte Anteil.
 b Der Abbau verläuft exponentiell, nicht in gleichen Dritteln.
@@ -859,28 +859,28 @@ L Faustregel: ΔEN unter 0,5 unpolar, 0,5 bis 1,7 polare Atombindung, über 1,7 
 K 3.0-2.2 ~ 0.8
 a N und Cl haben hier dieselbe Elektronegativität (ΔEN = 0); die Bindung ist unpolar.
 b ΔEN = 3,5 − 2,5 = 1,0; die C–O-Bindung ist polar.
-c ΔEN = 3,5 − 1,2 = 2,3 liegt über 1,7; Mg und O bilden eine Ionenbindung (Mg²⁺, O²⁻).
+c $\Delta\text{EN} = 3{,}5 - 1{,}2 = 2{,}3$ liegt über 1,7; Mg und O bilden eine Ionenbindung ($\ce{Mg^2+}$, $\ce{O^2-}$).
 e ΔEN = 0,5, die Bindung ist polar, aber die Teilladungen sind vertauscht: Das elektronegativere Cl trägt δ−, C trägt δ+.
 
 #CB3
 I CB3-61700a
 Y source:ai-checked
 Q Welche der folgenden Verbindungen kann in reinem Zustand Wasserstoffbrücken im klassischen Sinn (H an N, O oder F gebunden, Akzeptor N, O oder F) zwischen ihren eigenen Molekülen ausbilden?
-A Dimethylether (CH₃–O–CH₃)
-B Fluormethan (CH₃F)
-C Methanal (H₂C=O)
-D* Methylamin (CH₃–NH₂)
-E Schwefelwasserstoff (H₂S)
+A Dimethylether ($\ce{CH3-O-CH3}$)
+B Fluormethan ($\ce{CH3F}$)
+C Methanal ($\ce{H2C=O}$)
+D* Methylamin ($\ce{CH3-NH2}$)
+E Schwefelwasserstoff ($\ce{H2S}$)
 L Eine Wasserstoffbrücke braucht ein H-Atom, das direkt an N, O oder F gebunden ist, und ein freies Elektronenpaar an N, O oder F eines Nachbarmoleküls. Nur Methylamin hat beides: die N–H-Gruppen und das freie Elektronenpaar am N.
 a Der Sauerstoff hat freie Elektronenpaare, aber alle H-Atome sitzen an C. Dimethylether kann Wasserstoffbrücken nur annehmen (etwa von Wasser), nicht untereinander bilden.
 b Fluor ist stark elektronegativ, doch die H-Atome sind an C gebunden, nicht an F.
 c Der Carbonyl-Sauerstoff kann eine Brücke annehmen, die H-Atome hängen aber am C; C–H-Gruppen bilden keine klassischen Wasserstoffbrücken.
-e Schwefel zählt nicht zu N, O, F und ist kaum elektronegativer als Wasserstoff (EN etwa 2,6). H₂S bildet allenfalls sehr schwache Wasserstoffbrücken, keine klassischen; es siedet deshalb weit unter 0 °C, anders als Wasser.
+e Schwefel zählt nicht zu N, O, F und ist kaum elektronegativer als Wasserstoff (EN etwa 2,6). $\ce{H2S}$ bildet allenfalls sehr schwache Wasserstoffbrücken, keine klassischen; es siedet deshalb weit unter 0 °C, anders als Wasser.
 
 #CC1
 I CC1-e8a3e8
 Y source:ai-checked
-Q Eine Elektrolyt-Trinklösung für Ausdauersportler enthält 1,15 g Natrium (als Na⁺-Ionen) pro Liter. Welcher Stoffmengenkonzentration an Na⁺ entspricht das? Atommassen: Na = 23 u, Cl = 35,5 u.
+Q Eine Elektrolyt-Trinklösung für Ausdauersportler enthält 1,15 g Natrium (als $\ce{Na+}$-Ionen) pro Liter. Welcher Stoffmengenkonzentration an $\ce{Na+}$ entspricht das? Atommassen: Na = 23 u, Cl = 35,5 u.
 A 5 mmol/l
 B 20 mmol/l
 C 26 mmol/l
@@ -896,15 +896,15 @@ e Beim Umrechnen wurde das Komma eine Stelle zu weit verschoben: 0,05 mol entspr
 #CC1
 I CC1-0e5827
 Y source:ai-checked
-Q Wie viel Mol Sauerstoffatome enthalten 37 g Calciumhydroxid, Ca(OH)₂? Atommassen: Ca = 40 u, O = 16 u, H = 1 u.
+Q Wie viel Mol Sauerstoffatome enthalten 37 g Calciumhydroxid, $\ce{Ca(OH)2}$? Atommassen: Ca = 40 u, O = 16 u, H = 1 u.
 A 0,5 mol
 B* 1,0 mol
 C 1,3 mol
 D 2,0 mol
 E 2,3 mol
-L M(Ca(OH)₂) = 40 + 2 · (16 + 1) = 74 g/mol. n = 37 g : 74 g/mol = 0,5 mol. Jede Formeleinheit enthält 2 O-Atome: 2 · 0,5 mol = 1,0 mol.
+L $M(\ce{Ca(OH)2}) = 40 + 2 \cdot (16 + 1) = 74\ \text{g/mol}$. $n = 37\ \text{g} : 74\ \text{g/mol} = 0{,}5\ \text{mol}$. Jede Formeleinheit enthält 2 O-Atome: 2 · 0,5 mol = 1,0 mol.
 K 37/(40+2*17)*2 ~ 1
-a 0,5 mol ist die Stoffmenge an Ca(OH)₂; die zwei O-Atome pro Formeleinheit fehlen.
+a 0,5 mol ist die Stoffmenge an $\ce{Ca(OH)2}$; die zwei O-Atome pro Formeleinheit fehlen.
 c Die Klammer wurde bei der molaren Masse übersehen: M = 40 + 16 + 1 = 57 g/mol, 37 : 57 · 2 ≈ 1,3.
 d Hier wurden O- und H-Atome zusammen gezählt (4 · 0,5 mol) statt nur der O-Atome.
 e Die Masse wurde durch die Atommasse von Sauerstoff geteilt (37 : 16 ≈ 2,3), als bestünde die Verbindung nur aus Sauerstoff.
@@ -950,25 +950,25 @@ B $\ce{Ca^2+ + SO4^2- -> CaSO4}$
 C $\ce{CaCO3 + H2O + CO2 -> Ca(HCO3)2}$
 D* $\ce{Ca(HCO3)2 -> CaCO3 + H2O + CO2}$
 E $\ce{Ca(HCO3)2 -> Ca(OH)2 + 2 CO2}$
-L Die temporäre Härte (Carbonathärte) beruht auf gelöstem Calciumhydrogencarbonat. Beim Erhitzen entweicht CO₂, das Gleichgewicht verschiebt sich, und schwer lösliches Calciumcarbonat (Kalk) fällt aus.
+L Die temporäre Härte (Carbonathärte) beruht auf gelöstem Calciumhydrogencarbonat. Beim Erhitzen entweicht $\ce{CO2}$, das Gleichgewicht verschiebt sich, und schwer lösliches Calciumcarbonat (Kalk) fällt aus.
 a Das ist das Kalkbrennen; es braucht Temperaturen um 900 °C, nicht kochendes Wasser.
 b Hier entsteht Calciumsulfat, nicht Calciumcarbonat; Sulfat gehört zur bleibenden Härte.
-c Das ist die Rückreaktion: So löst CO₂-haltiges Wasser Kalk im Gestein, so entsteht die Härte erst.
+c Das ist die Rückreaktion: So löst $\ce{CO2}$-haltiges Wasser Kalk im Gestein, so entsteht die Härte erst.
 e Die Gleichung ist formal ausgeglichen, nennt aber das falsche Produkt: Aus Hydrogencarbonat entsteht beim Erhitzen Carbonat, kein Hydroxid.
 
 #CS7H
 I CS7-aab702
 Y tag:wasserhaerte source:ai-checked
-Q Ein Mineralwasser enthält 80 mg/l Ca²⁺ und 24,3 mg/l Mg²⁺ (Atommassen: Ca 40 u, Mg 24,3 u). Wie groß ist seine Gesamthärte, angegeben als Stoffmengenkonzentration der Erdalkali-Ionen?
+Q Ein Mineralwasser enthält 80 mg/l $\ce{Ca^2+}$ und 24,3 mg/l $\ce{Mg^2+}$ (Atommassen: Ca 40 u, Mg 24,3 u). Wie groß ist seine Gesamthärte, angegeben als Stoffmengenkonzentration der Erdalkali-Ionen?
 A 1,5 mmol/l
 B 2,0 mmol/l
 C* 3,0 mmol/l
 D 6,0 mmol/l
 E 104 mmol/l
-L Die Gesamthärte ist die Summe der Stoffmengenkonzentrationen von Ca²⁺ und Mg²⁺. In einem Liter: n(Ca²⁺) = 80 mg : 40 mg/mmol = 2,0 mmol, n(Mg²⁺) = 24,3 mg : 24,3 mg/mmol = 1,0 mmol. Zusammen 3,0 mmol/l.
+L Die Gesamthärte ist die Summe der Stoffmengenkonzentrationen von $\ce{Ca^2+}$ und $\ce{Mg^2+}$. In einem Liter: $n(\ce{Ca^2+}) = 80\ \text{mg} : 40\ \text{mg/mmol} = 2{,}0\ \text{mmol}$, $n(\ce{Mg^2+}) = 24{,}3\ \text{mg} : 24{,}3\ \text{mg/mmol} = 1{,}0\ \text{mmol}$. Zusammen 3,0 mmol/l.
 K 80/40+24.3/24.3 ~ 3
 a Hier wurde durch die Ladung 2 geteilt; die Härte zählt die Ionen selbst, nicht ihre halbe Stoffmenge.
-b Das ist nur der Calciumanteil; auch Mg²⁺ trägt zur Härte bei.
+b Das ist nur der Calciumanteil; auch $\ce{Mg^2+}$ trägt zur Härte bei.
 d Hier wurde mit der Ladung 2 multipliziert (Stoffmenge der Ladungen statt der Ionen).
 e Hier wurden die Massen addiert, ohne durch die Atommassen zu teilen.
 
@@ -980,13 +980,13 @@ A Die bleibende Härte des Wassers betrug 2,0 mmol/l.
 B* Die Carbonathärte des Wassers betrug 2,0 mmol/l.
 C Beim Kochen fiel vor allem Calciumsulfat aus.
 D Das Wasser enthielt 2,0 mmol/l Hydrogencarbonat.
-E Nach dem Kochen enthält es keine Ca²⁺-Ionen mehr.
-L Was beim Kochen ausfällt, ist die Carbonathärte: 3,0 − 1,0 = 2,0 mmol/l Erdalkali-Ionen. Die verbleibenden 1,0 mmol/l sind die bleibende Härte (Ca²⁺ und Mg²⁺ mit Sulfat oder Chlorid).
+E Nach dem Kochen enthält es keine $\ce{Ca^2+}$-Ionen mehr.
+L Was beim Kochen ausfällt, ist die Carbonathärte: 3,0 − 1,0 = 2,0 mmol/l Erdalkali-Ionen. Die verbleibenden 1,0 mmol/l sind die bleibende Härte ($\ce{Ca^2+}$ und $\ce{Mg^2+}$ mit Sulfat oder Chlorid).
 K 3.0-1.0 ~ 2.0
 a Vertauscht: Die bleibende Härte ist der Rest nach dem Kochen, 1,0 mmol/l.
 c Calciumsulfat gehört zur bleibenden Härte und bleibt im angenommenen Modell gelöst; aus fällt Calciumcarbonat.
-d Zu jedem Ca²⁺ (oder Mg²⁺) der Carbonathärte gehören zwei Hydrogencarbonat-Ionen: 2 · 2,0 = 4,0 mmol/l.
-e Die Resthärte von 1,0 mmol/l besteht aus Ca²⁺ und/oder Mg²⁺; dass kein Ca²⁺ mehr gelöst ist, folgt aus den Angaben nicht.
+d Zu jedem $\ce{Ca^2+}$ (oder $\ce{Mg^2+}$) der Carbonathärte gehören zwei Hydrogencarbonat-Ionen: 2 · 2,0 = 4,0 mmol/l.
+e Die Resthärte von 1,0 mmol/l besteht aus $\ce{Ca^2+}$ und/oder $\ce{Mg^2+}$; dass kein $\ce{Ca^2+}$ mehr gelöst ist, folgt aus den Angaben nicht.
 
 #CR1
 I CR1-5e072d
@@ -997,42 +997,42 @@ B x = 5, y = 4
 C x = 7, y = 8
 D* x = 5, y = 8
 E x = 5, y = 16
-L Mn wird von +VII auf +II reduziert und nimmt 5 Elektronen auf; jedes Fe²⁺ gibt 1 Elektron ab, also x = 5. Die 4 O-Atome des Permanganats landen in 4 H₂O, die 8 H-Atome brauchen: y = 8. Probe Ladung: links −1 + 10 + 8 = +17, rechts +2 + 15 = +17.
+L Mn wird von +VII auf +II reduziert und nimmt 5 Elektronen auf; jedes $\ce{Fe^2+}$ gibt 1 Elektron ab, also $x = 5$. Die 4 O-Atome des Permanganats landen in $\ce{4 H2O}$, die 8 H-Atome brauchen: $y = 8$. Probe Ladung: links −1 + 10 + 8 = +17, rechts +2 + 15 = +17.
 K -1+5*2+8 ~ 2+5*3
 a Hier wurde die Elektronenbilanz ausgelassen; die Ladung ginge nicht auf (links +9, rechts +5).
-b Hier wurde für jedes H₂O nur ein H⁺ angesetzt; 4 H₂O enthalten aber 8 H-Atome.
+b Hier wurde für jedes $\ce{H2O}$ nur ein $\ce{H+}$ angesetzt; $\ce{4 H2O}$ enthalten aber 8 H-Atome.
 c Die Oxidationszahl +VII wurde als Zahl der aufgenommenen Elektronen genommen; es zählt die Änderung von +VII auf +II, also 5.
-e Die H-Atome wurden doppelt gezählt; 4 H₂O enthalten 8 H, nicht 16.
+e Die H-Atome wurden doppelt gezählt; $\ce{4 H2O}$ enthalten 8 H, nicht 16.
 
 #CR1
 I CR1-5fa3a4
 Y tag:redoxgleichung source:ai-checked
-Q Kupfer löst sich in konzentrierter Salpetersäure; dabei entstehen Cu²⁺-Ionen und Stickstoffdioxid (NO₂). Wie viele NO₂-Moleküle entstehen pro umgesetztem Cu-Atom?
+Q Kupfer löst sich in konzentrierter Salpetersäure; dabei entstehen $\ce{Cu^2+}$-Ionen und Stickstoffdioxid ($\ce{NO2}$). Wie viele $\ce{NO2}$-Moleküle entstehen pro umgesetztem Cu-Atom?
 A 2/3
 B 1
 C* 2
 D 4
 E 2/5
-L Cu gibt 2 Elektronen ab (0 → +II). Stickstoff wird von +V (in HNO₃) auf +IV (in NO₂) reduziert und nimmt je 1 Elektron auf. Für 2 Elektronen braucht es 2 NO₂: $\ce{Cu + 4 H+ + 2 NO3- -> Cu^2+ + 2 NO2 + 2 H2O}$.
+L Cu gibt 2 Elektronen ab (0 → +II). Stickstoff wird von +V (in $\ce{HNO3}$) auf +IV (in $\ce{NO2}$) reduziert und nimmt je 1 Elektron auf. Für 2 Elektronen braucht es $\ce{2 NO2}$: $\ce{Cu + 4 H+ + 2 NO3- -> Cu^2+ + 2 NO2 + 2 H2O}$.
 K 2/1 ~ 2
-a 2/3 gälte für die Bildung von NO (N von +V auf +II, 3 Elektronen), wie bei verdünnter Säure; gefragt ist NO₂.
+a 2/3 gälte für die Bildung von NO (N von +V auf +II, 3 Elektronen), wie bei verdünnter Säure; gefragt ist $\ce{NO2}$.
 b Hier wurde 1 : 1 angenommen, ohne die Elektronen zu zählen; Cu gibt aber 2 Elektronen ab.
-d 4 ist der Koeffizient der Salpetersäure (bzw. der H⁺) in der Gesamtgleichung, nicht der von NO₂.
+d 4 ist der Koeffizient der Salpetersäure (bzw. der $\ce{H+}$) in der Gesamtgleichung, nicht der von $\ce{NO2}$.
 e Hier wurde die Oxidationszahl +V als Zahl der aufgenommenen Elektronen genommen (2 : 5); jedes N-Atom nimmt aber nur 1 Elektron auf (+V → +IV).
 
 #CR1
 I CR1-a2b1ef
 Y tag:redoxgleichung source:ai-checked
-Q In alkalischer Lösung wird Permanganat zu Braunstein (MnO₂) reduziert. Welche Teilgleichung ist für alkalische Lösung richtig ausgeglichen?
+Q In alkalischer Lösung wird Permanganat zu Braunstein ($\ce{MnO2}$) reduziert. Welche Teilgleichung ist für alkalische Lösung richtig ausgeglichen?
 A $\ce{MnO4- + 4 H+ + 3 e- -> MnO2 + 2 H2O}$
 B $\ce{MnO4- + 2 H2O + 5 e- -> MnO2 + 4 OH-}$
 C $\ce{MnO4- + H2O + 3 e- -> MnO2 + 2 OH-}$
 D $\ce{MnO4- + 2 H2O -> MnO2 + 4 OH- + 3 e-}$
 E* $\ce{MnO4- + 2 H2O + 3 e- -> MnO2 + 4 OH-}$
-L Mn geht von +VII auf +IV und nimmt 3 Elektronen auf (links). In alkalischer Lösung gleicht man die Ladung mit OH⁻ aus: links −1 − 3 = −4, also rechts 4 OH⁻. Wasserstoff und Sauerstoff mit H₂O: links 2 H₂O. Probe: O 4 + 2 = 2 + 4, H 4 = 4.
+L Mn geht von +VII auf +IV und nimmt 3 Elektronen auf (links). In alkalischer Lösung gleicht man die Ladung mit $\ce{OH-}$ aus: links −1 − 3 = −4, also rechts $\ce{4 OH-}$. Wasserstoff und Sauerstoff mit $\ce{H2O}$: links $\ce{2 H2O}$. Probe: O 4 + 2 = 2 + 4, H 4 = 4.
 K -1-3 ~ -4
-a Atome und Ladung stimmen, aber das ist die Form für saure Lösung; in alkalischer Lösung liegen kaum H⁺ vor, ausgeglichen wird mit OH⁻.
-b 5 Elektronen gehören zur Reduktion bis Mn²⁺ (+VII → +II); bis MnO₂ sind es 3. Die Ladung stimmt nicht (−6 links, −4 rechts).
+a Atome und Ladung stimmen, aber das ist die Form für saure Lösung; in alkalischer Lösung liegen kaum $\ce{H+}$ vor, ausgeglichen wird mit $\ce{OH-}$.
+b 5 Elektronen gehören zur Reduktion bis $\ce{Mn^2+}$ (+VII → +II); bis $\ce{MnO2}$ sind es 3. Die Ladung stimmt nicht (−6 links, −4 rechts).
 c Sauerstoff und Ladung gehen nicht auf: links 5 O und −4, rechts 4 O und −2.
 d Die Elektronen stehen auf der falschen Seite; das wäre eine Oxidation, die Ladung stimmt nicht (−1 links, −7 rechts).
 
@@ -1040,7 +1040,7 @@ d Die Elektronen stehen auf der falschen Seite; das wäre eine Oxidation, die La
 I CG5-ae69dc
 Y tag:mesomerie source:ai-checked
 Q Welches Formelpaar stellt zwei mesomere Grenzformeln desselben Teilchens dar?
-A Ethanol und Dimethylether (beide C₂H₆O)
+A Ethanol und Dimethylether (beide $\ce{C2H6O}$)
 B cis- und trans-But-2-en (gleiche Verknüpfung)
 C Keto- und Enolform von Aceton im Gleichgewicht
 D* Carbonat-Ion mit C=O an je einem anderen O-Atom
@@ -1056,13 +1056,13 @@ I CG5-adef3f
 Y tag:mesomerie source:ai-checked
 Q Die C–N-Bindung der Peptidbindung ist kürzer als eine gewöhnliche C–N-Einfachbindung, und die Peptidgruppe ist eben gebaut. Welche Erklärung trifft zu?
 A Zwischen N–H und C=O derselben Peptidgruppe besteht eine Wasserstoffbrücke.
-B Der Stickstoff ist sp³-hybridisiert und zieht den Carbonyl-Kohlenstoff an.
+B Der Stickstoff ist $\text{sp}^3$-hybridisiert und zieht den Carbonyl-Kohlenstoff an.
 C* Das freie Elektronenpaar am N ist mit der C=O-Gruppe mesomer delokalisiert.
 D Peptid- und Iminform wandeln sich ständig ineinander um, wie Tautomere.
 E Die C–N-Bindung ist eine echte Doppelbindung und die C=O-Bindung eine Einfachbindung.
-L Eine zweite Grenzformel verschiebt das freie Elektronenpaar des N in eine C=N-Bindung und ein π-Elektronenpaar der C=O-Bindung zum O (O⁻, N⁺). Der wahre Zustand liegt dazwischen: Die C–N-Bindung hat partiellen Doppelbindungscharakter, ist kürzer, kaum drehbar, und die beteiligten Atome liegen in einer Ebene.
+L Eine zweite Grenzformel verschiebt das freie Elektronenpaar des N in eine C=N-Bindung und ein π-Elektronenpaar der C=O-Bindung zum O ($\ce{O-}$, $\ce{N+}$). Der wahre Zustand liegt dazwischen: Die C–N-Bindung hat partiellen Doppelbindungscharakter, ist kürzer, kaum drehbar, und die beteiligten Atome liegen in einer Ebene.
 a Wasserstoffbrücken bilden sich zwischen verschiedenen Peptidgruppen (etwa in α-Helix und β-Faltblatt), nicht innerhalb einer; sie erklären die kurze C–N-Bindung nicht.
-b Ein sp³-N wäre pyramidal, nicht eben; gerade die Delokalisierung macht den N planar.
+b Ein $\text{sp}^3$-N wäre pyramidal, nicht eben; gerade die Delokalisierung macht den N planar.
 d Grenzformeln sind keine Stoffe im Gleichgewicht; es wandert kein Atom, nur Elektronen sind verteilt.
 e Das ist nur eine der beiden Grenzformeln; real liegt die Bindung zwischen Einfach- und Doppelbindung.
 
@@ -1072,16 +1072,16 @@ Y source:ai-checked
 X Die Tabelle zeigt die ersten fünf Ionisierungsenergien eines Hauptgruppenelements X der dritten Periode.
 G {"t":"table","h":["Ionisierung","1.","2.","3.","4.","5."],"r":[["Energie (kJ/mol)",580,1820,2750,11600,14800]]}
 Q Welche Formel hat das Oxid von X am wahrscheinlichsten?
-A XO
-B X₂O
-C* X₂O₃
-D XO₂
-E X₂O₅
-L Der große Sprung liegt zwischen der 3. (2750 kJ/mol) und der 4. Ionisierungsenergie (11600 kJ/mol): Die ersten drei Elektronen sind Valenzelektronen, das vierte käme aus der abgeschlossenen inneren Schale. X steht also in der 3. Hauptgruppe und bildet X³⁺-Ionen. Mit O²⁻ verlangt die Ladungsbilanz 2 · (+3) = 3 · 2, also X₂O₃.
-a XO gälte für ein Element mit dem Sprung nach der 2. Ionisierung (2. Hauptgruppe, X²⁺).
-b X₂O gälte für ein Element mit dem Sprung schon nach der 1. Ionisierung (1. Hauptgruppe, X⁺).
-d XO₂ entspräche vier Valenzelektronen; der Sprung liegt aber schon nach dem dritten Elektron.
-e X₂O₅ zählt die fünf Werte der Tabelle als Valenzelektronen; entscheidend ist die Lage des Sprungs, nicht die Zahl der angegebenen Werte.
+A $\ce{XO}$
+B $\ce{X2O}$
+C* $\ce{X2O3}$
+D $\ce{XO2}$
+E $\ce{X2O5}$
+L Der große Sprung liegt zwischen der 3. (2750 kJ/mol) und der 4. Ionisierungsenergie (11600 kJ/mol): Die ersten drei Elektronen sind Valenzelektronen, das vierte käme aus der abgeschlossenen inneren Schale. X steht also in der 3. Hauptgruppe und bildet $\ce{X^3+}$-Ionen. Mit $\ce{O^2-}$ verlangt die Ladungsbilanz 2 · (+3) = 3 · 2, also $\ce{X2O3}$.
+a $\ce{XO}$ gälte für ein Element mit dem Sprung nach der 2. Ionisierung (2. Hauptgruppe, $\ce{X^2+}$).
+b $\ce{X2O}$ gälte für ein Element mit dem Sprung schon nach der 1. Ionisierung (1. Hauptgruppe, $\ce{X+}$).
+d $\ce{XO2}$ entspräche vier Valenzelektronen; der Sprung liegt aber schon nach dem dritten Elektron.
+e $\ce{X2O5}$ zählt die fünf Werte der Tabelle als Valenzelektronen; entscheidend ist die Lage des Sprungs, nicht die Zahl der angegebenen Werte.
 
 #CZ1
 I CZ1-01e8ec
@@ -1112,11 +1112,11 @@ B 5,3
 C 7,0
 D 8,7
 E* 4,8
-L Weil Säure und Lauge gleich konzentriert sind, liegt der Äquivalenzpunkt bei 20 ml (steilster Anstieg); dort ist die Säure vollständig neutralisiert. Nach der Henderson-Hasselbalch-Gleichung pH = pKs + lg(c(A⁻)/c(HA)) gilt bei halber Neutralisation (10 ml), wo c(A⁻) = c(HA) ist: pH = pKs. Abgelesen: pH 4,8 bei 10 ml.
+L Weil Säure und Lauge gleich konzentriert sind, liegt der Äquivalenzpunkt bei 20 ml (steilster Anstieg); dort ist die Säure vollständig neutralisiert. Nach der Henderson-Hasselbalch-Gleichung $\text{pH} = \text{pKs} + \lg(c(\ce{A-})/c(\ce{HA}))$ gilt bei halber Neutralisation (10 ml), wo $c(\ce{A-}) = c(\ce{HA})$ ist: $\text{pH} = \text{pKs}$. Abgelesen: pH 4,8 bei 10 ml.
 a 2,9 ist der Anfangs-pH der Säurelösung vor jeder Laugenzugabe, nicht der pKs-Wert.
 b 5,3 ist der pH bei 15 ml, der Hälfte der dargestellten Gesamtzugabe (30 ml) statt der Hälfte des Äquivalenzvolumens (20 ml).
 c pH 7 hätte (bei 25 °C) der Äquivalenzpunkt einer starken Säure; gesucht ist aber der pH am Halbäquivalenzpunkt der schwachen Säure.
-d 8,7 ist der pH am Äquivalenzpunkt; er liegt über 7, weil die korrespondierende Base A⁻ schwach basisch reagiert.
+d 8,7 ist der pH am Äquivalenzpunkt; er liegt über 7, weil die korrespondierende Base $\ce{A-}$ schwach basisch reagiert.
 
 #CA1
 I CA1-14b3f1
@@ -1131,14 +1131,14 @@ L Die Protonenzahl 17 legt das Element fest: Chlor. Massenzahl = Protonen + Neut
 K 17+18 ~ 35
 a Das neutrale Chloratom hätte 17 Elektronen; die Ladung aus dem Elektronenüberschuss fehlt.
 c Hier wurde die Elektronenzahl als Ordnungszahl gelesen (18 + 18 = 36). Das Element bestimmen allein die 17 Protonen.
-d Protonen- und Neutronenzahl wurden vertauscht. Außerdem hätte ein Ar⁺-Ion weniger Elektronen als Protonen, nicht mehr.
+d Protonen- und Neutronenzahl wurden vertauscht. Außerdem hätte ein $\ce{Ar+}$-Ion weniger Elektronen als Protonen, nicht mehr.
 e Als Massenzahl wurde die Neutronenzahl eingesetzt; die Massenzahl zählt Protonen und Neutronen zusammen (35).
 
 #CA1
 I CA1-2ab5f6
 Y format:i-iii source:ai-checked
 Q Welche der folgenden Aussagen über den Aufbau von Atomen und Ionen treffen zu?
-S Ein Na⁺-Ion (Z = 11) und ein Neon-Atom (Z = 10) haben gleich viele Elektronen.
+S Ein $\ce{Na+}$-Ion ($Z = 11$) und ein Neon-Atom ($Z = 10$) haben gleich viele Elektronen.
 S Fast die gesamte Masse eines Atoms ist im Kern vereinigt, obwohl der Kern nur einen winzigen Teil des Atomvolumens einnimmt.
 S Die Massenzahl legt fest, um welches Element es sich handelt.
 A* nur I und II
@@ -1146,42 +1146,42 @@ B nur I und III
 C nur II und III
 D I, II und III
 E keine der drei
-L I trifft zu: Na⁺ hat 11 − 1 = 10 Elektronen, Neon als neutrales Atom ebenfalls 10; beide haben die Edelgaskonfiguration 2, 8. II trifft zu: Protonen und Neutronen tragen fast die ganze Masse (ein Elektron wiegt etwa 1/1836 eines Protons), der Kerndurchmesser beträgt aber nur etwa ein Hunderttausendstel des Atomdurchmessers. III trifft nicht zu: Das Element legt allein die Ordnungszahl (Protonenzahl) fest; Atome mit gleicher Massenzahl können verschiedene Elemente sein (¹⁴C und ¹⁴N). Zutreffend sind also I und II.
+L I trifft zu: $\ce{Na+}$ hat 11 − 1 = 10 Elektronen, Neon als neutrales Atom ebenfalls 10; beide haben die Edelgaskonfiguration 2, 8. II trifft zu: Protonen und Neutronen tragen fast die ganze Masse (ein Elektron wiegt etwa 1/1836 eines Protons), der Kerndurchmesser beträgt aber nur etwa ein Hunderttausendstel des Atomdurchmessers. III trifft nicht zu: Das Element legt allein die Ordnungszahl (Protonenzahl) fest; Atome mit gleicher Massenzahl können verschiedene Elemente sein ($\ce{^{14}C}$ und $\ce{^{14}N}$). Zutreffend sind also I und II.
 b II trifft zu. Wer II verwirft, verwechselt Masse und Raumbedarf: Das Volumen des Atoms bestimmt die Elektronenhülle, die Masse der Kern. III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
-c I trifft zu. Wer I verwirft, hat bei Na⁺ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
+c I trifft zu. Wer I verwirft, hat bei $\ce{Na+}$ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
 d III trifft nicht zu. Wer III zählt, verwechselt Massenzahl und Ordnungszahl.
-e I trifft zu. Wer I verwirft, hat bei Na⁺ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. II trifft zu. Wer II verwirft, verwechselt Masse und Raumbedarf: Das Volumen des Atoms bestimmt die Elektronenhülle, die Masse der Kern.
+e I trifft zu. Wer I verwirft, hat bei $\ce{Na+}$ die Ladung nicht abgezogen und mit 11 Elektronen gerechnet. II trifft zu. Wer II verwirft, verwechselt Masse und Raumbedarf: Das Volumen des Atoms bestimmt die Elektronenhülle, die Masse der Kern.
 
 #CA2
 I CA2-0b5714
 Y source:ai-checked
-Q Für einen Atemtest auf Helicobacter pylori wird im Harnstoff das häufige ¹²C durch das stabile ¹³C ersetzt. Welches der folgenden Paare besteht wie ¹²C und ¹³C aus zwei Isotopen desselben Elements?
+Q Für einen Atemtest auf Helicobacter pylori wird im Harnstoff das häufige $\ce{^{12}C}$ durch das stabile $\ce{^{13}C}$ ersetzt. Welches der folgenden Paare besteht wie $\ce{^{12}C}$ und $\ce{^{13}C}$ aus zwei Isotopen desselben Elements?
 A $\ce{^{14}_{6}C}$ und $\ce{^{14}_{7}N}$
 B $\ce{^{23}_{11}Na}$ und $\ce{^{23}_{11}Na^+}$
 C* $\ce{^{16}_{8}O}$ und $\ce{^{18}_{8}O}$
 D $\ce{O2}$ und $\ce{O3}$
 E $\ce{^{3}_{1}H}$ und $\ce{^{4}_{2}He}$
-L Isotope haben dieselbe Protonenzahl (Ordnungszahl), aber verschiedene Neutronenzahlen. ¹⁶O und ¹⁸O haben je 8 Protonen und 8 bzw. 10 Neutronen, so wie ¹²C und ¹³C je 6 Protonen und 6 bzw. 7 Neutronen haben.
+L Isotope haben dieselbe Protonenzahl (Ordnungszahl), aber verschiedene Neutronenzahlen. $\ce{^{16}O}$ und $\ce{^{18}O}$ haben je 8 Protonen und 8 bzw. 10 Neutronen, so wie $\ce{^{12}C}$ und $\ce{^{13}C}$ je 6 Protonen und 6 bzw. 7 Neutronen haben.
 a Gleiche Massenzahl, aber verschiedene Ordnungszahlen: Das sind zwei verschiedene Elemente.
 b Atom und Ion unterscheiden sich in der Elektronenzahl, nicht in der Neutronenzahl; beide gehören zum selben Nuklid. Isotope und Ionen wurden verwechselt.
-d O₂ und O₃ sind zwei Molekülformen (Modifikationen) desselben Elements; ihre Atome können dasselbe Nuklid sein.
+d $\ce{O2}$ und $\ce{O3}$ sind zwei Molekülformen (Modifikationen) desselben Elements; ihre Atome können dasselbe Nuklid sein.
 e Beide Kerne haben 2 Neutronen, aber verschiedene Protonenzahlen. Gleiche Neutronenzahl macht keine Isotope.
 
 #CA2
 I CA2-882cc5
 Y source:ai-checked
-Q Natürliches Bor besteht aus den Isotopen ¹⁰B und ¹¹B; seine mittlere Atommasse beträgt 10,8 u. Wie groß ist der Anteil von ¹⁰B, wenn man mit den Massenzahlen als Isotopenmassen rechnet?
+Q Natürliches Bor besteht aus den Isotopen $\ce{^{10}B}$ und $\ce{^{11}B}$; seine mittlere Atommasse beträgt 10,8 u. Wie groß ist der Anteil von $\ce{^{10}B}$, wenn man mit den Massenzahlen als Isotopenmassen rechnet?
 A 8 %
 B 25 %
 C 50 %
 D* 20 %
 E 80 %
-L Ansatz mit dem Anteil x von ¹⁰B: 10 · x + 11 · (1 − x) = 10,8, also 11 − x = 10,8 und x = 0,2 = 20 %. Probe: 0,2 · 10 u + 0,8 · 11 u = 2 u + 8,8 u = 10,8 u.
+L Ansatz mit dem Anteil $x$ von $\ce{^{10}B}$: $10 \cdot x + 11 \cdot (1 - x) = 10{,}8$, also $11 - x = 10{,}8$ und $x = 0{,}2 = 20\ \%$. Probe: 0,2 · 10 u + 0,8 · 11 u = 2 u + 8,8 u = 10,8 u.
 K 11-10.8 ~ 0.2
 a Die Nachkommastelle von 10,8 u wurde als Prozentangabe gelesen.
-b 25 % ist das Mengenverhältnis ¹⁰B : ¹¹B = 1 : 4 (0,25), nicht der Anteil an der Gesamtmenge (1 von 5 = 20 %).
+b 25 % ist das Mengenverhältnis $\ce{^{10}B}$ : $\ce{^{11}B}$ = 1 : 4 (0,25), nicht der Anteil an der Gesamtmenge (1 von 5 = 20 %).
 c Gleiche Anteile ergäben den einfachen Mittelwert 10,5 u, nicht 10,8 u.
-e 80 % ist der Anteil von ¹¹B; die Anteile wurden vertauscht. Die mittlere Masse liegt näher an 11 u, also überwiegt ¹¹B.
+e 80 % ist der Anteil von $\ce{^{11}B}$; die Anteile wurden vertauscht. Die mittlere Masse liegt näher an 11 u, also überwiegt $\ce{^{11}B}$.
 
 #CA3
 I CA3-f722a1
@@ -1232,18 +1232,18 @@ e Einfach positive Ionen bilden Elemente mit einem Valenzelektron (1. Hauptgrupp
 #CA5
 I CA5-558e5e
 Y source:ai-checked
-Q Für die PET wird $\ce{^{18}_{9}F}$ eingesetzt, ein β⁺-Strahler. Welches Nuklid entsteht bei seinem Zerfall?
+Q Für die PET wird $\ce{^{18}_{9}F}$ eingesetzt, ein $\beta^+$-Strahler. Welches Nuklid entsteht bei seinem Zerfall?
 A $\ce{^{18}_{10}Ne}$
 B $\ce{^{14}_{7}N}$
 C $\ce{^{17}_{8}O}$
 D* $\ce{^{18}_{8}O}$
 E $\ce{^{18}_{9}F}$
-L Beim β⁺-Zerfall wandelt sich im Kern ein Proton in ein Neutron um, ein Positron und ein Neutrino werden ausgesandt. Die Massenzahl bleibt 18, die Ordnungszahl sinkt um 1 auf 8 (Sauerstoff): $$\ce{^{18}_{9}F -> ^{18}_{8}O + e^+ + \nu_{e}}$$
+L Beim $\beta^+$-Zerfall wandelt sich im Kern ein Proton in ein Neutron um, ein Positron und ein Neutrino werden ausgesandt. Die Massenzahl bleibt 18, die Ordnungszahl sinkt um 1 auf 8 (Sauerstoff): $$\ce{^{18}_{9}F -> ^{18}_{8}O + e^+ + \nu_{e}}$$
 K 9-1 ~ 8
-a Das wäre das Produkt eines β⁻-Zerfalls (Ordnungszahl + 1).
+a Das wäre das Produkt eines $\beta^-$-Zerfalls (Ordnungszahl + 1).
 b Das wäre das Produkt eines α-Zerfalls (Massenzahl − 4, Ordnungszahl − 2).
-c Hier wurde angenommen, ein Proton verlasse den Kern; beim β⁺-Zerfall bleibt die Massenzahl gleich, weil das Proton im Kern zum Neutron wird.
-e Unverändert bleibt das Nuklid nur bei reiner γ-Strahlung; β⁺-Zerfall ändert die Ordnungszahl.
+c Hier wurde angenommen, ein Proton verlasse den Kern; beim $\beta^+$-Zerfall bleibt die Massenzahl gleich, weil das Proton im Kern zum Neutron wird.
+e Unverändert bleibt das Nuklid nur bei reiner γ-Strahlung; $\beta^+$-Zerfall ändert die Ordnungszahl.
 
 #CA5
 I CA5-990e52
@@ -1254,7 +1254,7 @@ B 6,4 h
 C* 8 h
 D 10,7 h
 E 16 h
-L 800 → 400 → 200 → 100 → 50 MBq: Die Aktivität hat sich viermal halbiert (800 : 50 = 16 = 2⁴). Halbwertszeit = 32 h : 4 = 8 h.
+L 800 → 400 → 200 → 100 → 50 MBq: Die Aktivität hat sich viermal halbiert ($800 : 50 = 16 = 2^4$). Halbwertszeit = 32 h : 4 = 8 h.
 K 32/4 ~ 8
 a Der Faktor 16 wurde als Zahl der Halbwertszeiten genommen (32 h : 16 = 2 h).
 b Gezählt wurden die fünf Werte der Reihe 800, 400, 200, 100, 50 statt der vier Halbierungsschritte (32 h : 5).
@@ -1296,18 +1296,18 @@ e Der Faktor 8 wurde als Zahl der Halbwertszeiten genommen (8 · 6 h); tatsächl
 #CB1
 I CB1-2e12f6
 Y source:ai-checked
-Q Das Knochenmineral lässt sich vereinfacht als Calciumphosphat aus Ca²⁺- und PO₄³⁻-Ionen beschreiben. Welche Verhältnisformel hat dieses Salz?
-A CaPO₄
-B* Ca₃(PO₄)₂
-C Ca₂(PO₄)₃
-D Ca₃PO₄
-E Ca₃P₂
+Q Das Knochenmineral lässt sich vereinfacht als Calciumphosphat aus $\ce{Ca^2+}$- und $\ce{PO4^3-}$-Ionen beschreiben. Welche Verhältnisformel hat dieses Salz?
+A $\ce{CaPO4}$
+B* $\ce{Ca3(PO4)2}$
+C $\ce{Ca2(PO4)3}$
+D $\ce{Ca3PO4}$
+E $\ce{Ca3P2}$
 L Ladungsausgleich: 3 · (+2) = +6 und 2 · (−3) = −6. Nach der Kreuzregel wird die Ladungszahl 3 des Phosphats zum Index des Calciums und die Ladungszahl 2 des Calciums zum Index des Phosphats; das mehratomige Ion steht in Klammern.
 K 3*2-2*3 ~ 0
 a Bei 1 : 1 bliebe die Ladung +2 − 3 = −1; die Ladungen gleichen sich nicht aus.
 c Die Indizes wurden vertauscht: 2 · (+2) + 3 · (−3) = −5.
-d Klammer und Index 2 am Phosphat fehlen: Drei Ca²⁺ und nur ein PO₄³⁻ ergeben die Gesamtladung +6 − 3 = +3.
-e Das wäre Calciumphosphid aus P³⁻-Ionen; Phosphat ist das mehratomige Ion PO₄³⁻ und bleibt als Einheit erhalten.
+d Klammer und Index 2 am Phosphat fehlen: Drei $\ce{Ca^2+}$ und nur ein $\ce{PO4^3-}$ ergeben die Gesamtladung +6 − 3 = +3.
+e Das wäre Calciumphosphid aus $\ce{P^3-}$-Ionen; Phosphat ist das mehratomige Ion $\ce{PO4^3-}$ und bleibt als Einheit erhalten.
 
 #CB1
 I CB1-bdf272
@@ -1318,11 +1318,11 @@ B KBr
 C NaF
 D* MgO
 E CsI
-L Die Gitterenergie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen. In MgO tragen beide Ionen die doppelte Ladung (Mg²⁺, O²⁻), und beide sind klein; die Anziehung ist viel stärker als zwischen einfach geladenen Ionen. MgO schmilzt erst bei etwa 2800 °C, NaCl bei 801 °C.
-a Wer Kochsalz als Muster eines hochschmelzenden Salzes nimmt, übersieht die Ladungen: Na⁺ und Cl⁻ sind nur einfach geladen, die Ionen in MgO doppelt.
-b K⁺ und Br⁻ sind einfach geladen und größer als Na⁺ und Cl⁻; die Gitterenergie ist sogar kleiner als bei NaCl.
+L Die Gitterenergie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen. In MgO tragen beide Ionen die doppelte Ladung ($\ce{Mg^2+}$, $\ce{O^2-}$), und beide sind klein; die Anziehung ist viel stärker als zwischen einfach geladenen Ionen. MgO schmilzt erst bei etwa 2800 °C, NaCl bei 801 °C.
+a Wer Kochsalz als Muster eines hochschmelzenden Salzes nimmt, übersieht die Ladungen: $\ce{Na+}$ und $\ce{Cl-}$ sind nur einfach geladen, die Ionen in MgO doppelt.
+b $\ce{K+}$ und $\ce{Br-}$ sind einfach geladen und größer als $\ce{Na+}$ und $\ce{Cl-}$; die Gitterenergie ist sogar kleiner als bei NaCl.
 c NaF hat kleine Ionen und schmilzt höher als NaCl, doch die Ionen sind nur einfach geladen. Die Ladung wiegt schwerer als der kleine Abstand.
-e Wer nach der Masse der Ionen urteilt, wählt CsI. Entscheidend sind Ladung und Abstand: Cs⁺ und I⁻ sind große, einfach geladene Ionen.
+e Wer nach der Masse der Ionen urteilt, wählt CsI. Entscheidend sind Ladung und Abstand: $\ce{Cs+}$ und $\ce{I-}$ sind große, einfach geladene Ionen.
 
 #CB1
 I CB1-d50760
@@ -1342,7 +1342,7 @@ e Ein starres Netz aus Atombindungen (wie im Diamanten) ist hart und spröde; di
 #CB2
 I CB2-c926cb
 Y source:ai-checked
-Q Wie viele bindende und wie viele freie Elektronenpaare enthält die Lewis-Formel von Methanal (H₂C=O)?
+Q Wie viele bindende und wie viele freie Elektronenpaare enthält die Lewis-Formel von Methanal ($\ce{H2C=O}$)?
 A 3 bindende, 2 freie
 B 4 bindende, 0 freie
 C* 4 bindende, 2 freie
@@ -1358,17 +1358,17 @@ e Mit einer Doppelbindung und drei freien Paaren hätte der Sauerstoff 10 Elektr
 #CB2
 I CB2-822ab7
 Y source:ai-checked
-Q Welche Kombination aus räumlichem Bau und Polarität trifft auf das Ammoniakmolekül (NH₃) zu?
+Q Welche Kombination aus räumlichem Bau und Polarität trifft auf das Ammoniakmolekül ($\ce{NH3}$) zu?
 A Trigonal-planar, kein Dipol
 B Tetraedrisch, kein Dipol
 C Pyramidal, kein Dipol
 D Gewinkelt, Dipol
 E* Pyramidal, Dipol
-L Stickstoff bildet drei Bindungen und trägt ein freies Elektronenpaar. Die vier Elektronenpaare ordnen sich etwa tetraedrisch an; da nur drei zu H-Atomen führen, ist das Molekül pyramidal (Winkel etwa 107°). Die drei polaren N–H-Bindungen heben sich in der Pyramide nicht auf: NH₃ ist ein Dipol.
+L Stickstoff bildet drei Bindungen und trägt ein freies Elektronenpaar. Die vier Elektronenpaare ordnen sich etwa tetraedrisch an; da nur drei zu H-Atomen führen, ist das Molekül pyramidal (Winkel etwa 107°). Die drei polaren N–H-Bindungen heben sich in der Pyramide nicht auf: $\ce{NH3}$ ist ein Dipol.
 a Trigonal-planar wäre das Molekül ohne das freie Paar; es zählt bei der Abstoßung mit.
-b Tetraedrisch sind die Elektronenpaare angeordnet; benannt wird der Bau nach der Lage der Atome. Zudem ist NH₃ ein Dipol.
-c Der Bau stimmt, aber in der Pyramide heben sich die Bindungsdipole nicht auf, anders als im symmetrischen CH₄ oder CO₂.
-d Gewinkelt ist H₂O mit zwei Bindungen und zwei freien Paaren.
+b Tetraedrisch sind die Elektronenpaare angeordnet; benannt wird der Bau nach der Lage der Atome. Zudem ist $\ce{NH3}$ ein Dipol.
+c Der Bau stimmt, aber in der Pyramide heben sich die Bindungsdipole nicht auf, anders als im symmetrischen $\ce{CH4}$ oder $\ce{CO2}$.
+d Gewinkelt ist $\ce{H2O}$ mit zwei Bindungen und zwei freien Paaren.
 
 #CB2
 I CB2-ed167b
@@ -1419,13 +1419,13 @@ e Die N-glykosidische Bindung verbindet Base und Zucker innerhalb eines Nucleoti
 #CB4
 I CB4-6ae8ef
 Y source:ai-checked
-Q n-Pentan (CH₃–CH₂–CH₂–CH₂–CH₃) siedet bei 36 °C, sein Isomer 2,2-Dimethylpropan (C(CH₃)₄) schon bei etwa 10 °C. Worauf beruht der Unterschied?
+Q n-Pentan ($\ce{CH3-CH2-CH2-CH2-CH3}$) siedet bei 36 °C, sein Isomer 2,2-Dimethylpropan ($\ce{C(CH3)4}$) schon bei etwa 10 °C. Worauf beruht der Unterschied?
 A Das verzweigte Molekül hat weniger Elektronen.
 B n-Pentan bildet Wasserstoffbrücken aus.
 C Im verzweigten Molekül sind die C–C-Bindungen schwächer.
 D 2,2-Dimethylpropan hat die kleinere molare Masse.
 E* Das kugelige Molekül hat weniger Kontaktfläche.
-L Beide Stoffe haben die Summenformel C₅H₁₂, also gleich viele Elektronen und dieselbe molare Masse. Das gestreckte n-Pentan berührt seine Nachbarn auf großer Fläche, das fast kugelförmige 2,2-Dimethylpropan nur an wenigen Stellen. Die Van-der-Waals-Kräfte sind schwächer, der Siedepunkt liegt tiefer.
+L Beide Stoffe haben die Summenformel $\ce{C5H12}$, also gleich viele Elektronen und dieselbe molare Masse. Das gestreckte n-Pentan berührt seine Nachbarn auf großer Fläche, das fast kugelförmige 2,2-Dimethylpropan nur an wenigen Stellen. Die Van-der-Waals-Kräfte sind schwächer, der Siedepunkt liegt tiefer.
 a Isomere haben dieselbe Summenformel und damit gleich viele Elektronen.
 b Alkane haben keine an N, O oder F gebundenen H-Atome.
 c Beim Sieden werden keine Bindungen im Molekül gebrochen, nur Kräfte zwischen den Molekülen überwunden.
@@ -1436,7 +1436,7 @@ I CB4-2d9be8
 Y format:i-iii source:ai-checked
 Q Welche der folgenden Aussagen über Van-der-Waals-Kräfte treffen zu?
 S Zwischen Argonatomen wirken Van-der-Waals-Kräfte; deshalb lässt sich Argon bei tiefer Temperatur verflüssigen.
-S Hexan (C₆H₁₄) siedet höher als Butan (C₄H₁₀).
+S Hexan ($\ce{C6H14}$) siedet höher als Butan ($\ce{C4H10}$).
 S Eine einzelne Van-der-Waals-Wechselwirkung ist stärker als eine einzelne Wasserstoffbrücke.
 A* nur I und II
 B nur I und III
@@ -1505,7 +1505,7 @@ B* Isotone Kochsalzlösung
 C Chemisch reines Wasser
 D Nebel
 E Orangensaft mit Fruchtfleisch
-L Eine echte Lösung ist homogen: Na⁺- und Cl⁻-Ionen sind einzeln im Wasser verteilt, die Lösung ist klar und überall gleich zusammengesetzt.
+L Eine echte Lösung ist homogen: $\ce{Na+}$- und $\ce{Cl-}$-Ionen sind einzeln im Wasser verteilt, die Lösung ist klar und überall gleich zusammengesetzt.
 a Blut ist eine Suspension von Zellen im Plasma und damit heterogen; beim Zentrifugieren setzen sich die Zellen ab.
 c Chemisch reines Wasser ist ein Reinstoff, kein Gemisch.
 d Nebel ist ein Aerosol aus Wassertröpfchen in Luft und damit heterogen.
@@ -1555,18 +1555,18 @@ L Nach dem Henry-Gesetz ist die gelöste Gasmenge bei gleicher Temperatur propor
 a Umgekehrt: Gase lösen sich unter höherem Druck besser, bei sinkendem Druck schlechter.
 c Die Körpertemperatur bleibt beim Auftauchen praktisch gleich; entscheidend ist der Druckabfall.
 d Der Körper bildet keinen Stickstoff; er stammt aus der Atemluft.
-e N₂ ist unpolar und löst sich in Wasser nur wenig; entscheidend ist die Druckabhängigkeit der Löslichkeit.
+e $\ce{N2}$ ist unpolar und löst sich in Wasser nur wenig; entscheidend ist die Druckabhängigkeit der Löslichkeit.
 
 #CZ3
 I CZ3-4dbd8a
 Y source:ai-checked
 Q Welcher der folgenden Stoffe ist amphiphil und kann in Wasser Mizellen bilden?
-A Glucose (C₆H₁₂O₆)
-B Hexadecan (C₁₆H₃₄)
-C Natriumchlorid (NaCl)
+A Glucose ($\ce{C6H12O6}$)
+B Hexadecan ($\ce{C16H34}$)
+C Natriumchlorid ($\ce{NaCl}$)
 D Tristearin (Triglycerid der Stearinsäure)
-E* Natriumpalmitat (C₁₅H₃₁COONa)
-L Natriumpalmitat (C₁₅H₃₁COO⁻ Na⁺) ist eine Seife: Der Carboxylatkopf ist geladen und hydrophil, die Kette aus 15 C-Atomen hydrophob. Oberhalb einer Mindestkonzentration lagern sich die Anionen in Wasser zu Mizellen zusammen: Köpfe außen zum Wasser, Ketten innen, wo Fett eingeschlossen werden kann.
+E* Natriumpalmitat ($\ce{C15H31COONa}$)
+L Natriumpalmitat ($\ce{C15H31COO-}$ $\ce{Na+}$) ist eine Seife: Der Carboxylatkopf ist geladen und hydrophil, die Kette aus 15 C-Atomen hydrophob. Oberhalb einer Mindestkonzentration lagern sich die Anionen in Wasser zu Mizellen zusammen: Köpfe außen zum Wasser, Ketten innen, wo Fett eingeschlossen werden kann.
 a Glucose ist mit ihren OH-Gruppen durchgehend hydrophil; ihr fehlt ein unpolarer Teil.
 b Hexadecan ist durchgehend unpolar; ihm fehlt ein polarer Kopf.
 c NaCl dissoziiert vollständig in Ionen; es hat keinen unpolaren Teil.
@@ -1646,7 +1646,7 @@ C $K = \frac{[\ce{NH3}]}{[\ce{N2}] \cdot [\ce{H2}]}$
 D $K = \frac{2\,[\ce{NH3}]}{[\ce{N2}] \cdot 3\,[\ce{H2}]}$
 E $K = \frac{[\ce{NH3}]^2}{[\ce{N2}] + [\ce{H2}]^3}$
 L Produkte in den Zähler, Edukte in den Nenner; die Koeffizienten werden zu Exponenten, und die Konzentrationen werden multipliziert.
-b Das ist der Kehrwert, also die Konstante der Rückreaktion 2 NH₃ ⇌ N₂ + 3 H₂.
+b Das ist der Kehrwert, also die Konstante der Rückreaktion $\ce{2 NH3 <=> N2 + 3 H2}$.
 c Die Koeffizienten fehlen; sie gehen als Exponenten ein.
 d Die Koeffizienten wurden als Faktoren statt als Exponenten eingesetzt.
 e Im Nenner werden die Konzentrationen multipliziert, nicht addiert.
@@ -1693,7 +1693,7 @@ B Y wird jede Stunde um dieselbe Menge abgebaut.
 C Die Halbwertszeit von X beträgt konstant 2 h.
 D* Y liegt nach 4 h bei 1/16 des Anfangswerts.
 E Y ist nach 5 h vollständig abgebaut.
-L X sinkt jede Stunde um 20 mg/l: konstante Menge pro Zeit, Kinetik 0. Ordnung. Y halbiert sich jede Stunde: Kinetik 1. Ordnung mit der Halbwertszeit 1 h. Nach 4 h sind (1/2)⁴ = 1/16 übrig: 80 mg/l : 16 = 5 mg/l.
+L X sinkt jede Stunde um 20 mg/l: konstante Menge pro Zeit, Kinetik 0. Ordnung. Y halbiert sich jede Stunde: Kinetik 1. Ordnung mit der Halbwertszeit 1 h. Nach 4 h sind $(1/2)^4 = 1/16$ übrig: 80 mg/l : 16 = 5 mg/l.
 K 80*0.5**4 ~ 5
 a Die gleiche Abnahme pro Stunde (−20 mg/l) kennzeichnet die Kinetik 0. Ordnung, wie beim Alkoholabbau.
 b Y verliert erst 40, dann 20, 10 und 5 mg/l: Es fällt ein konstanter Anteil weg, nicht dieselbe Menge.
@@ -1720,18 +1720,18 @@ d Eine Verdopplung von v gälte für 1. Ordnung; bei 2. Ordnung vervierfacht sic
 #CC1
 I CC1-ed522b
 Y source:ai-checked
-Q Wie viele Wassermoleküle enthalten 9 g Wasser? (M(H₂O) = 18 g/mol, Avogadro-Konstante 6,0 · 10²³ pro mol)
-A* 3,0 · 10²³
-B 6,0 · 10²³
-C 9,0 · 10²³
-D 1,2 · 10²⁴
-E 5,4 · 10²⁴
-L n = m : M = 9 g : 18 g/mol = 0,5 mol. N = n · $N_\mathrm{A}$ = 0,5 mol · 6,0 · 10²³ pro mol = 3,0 · 10²³ Moleküle.
+Q Wie viele Wassermoleküle enthalten 9 g Wasser? ($M(\ce{H2O}) = 18\ \text{g/mol}$, Avogadro-Konstante $6{,}0 \cdot 10^{23}$ pro mol)
+A* $3{,}0 \cdot 10^{23}$
+B $6{,}0 \cdot 10^{23}$
+C $9{,}0 \cdot 10^{23}$
+D $1{,}2 \cdot 10^{24}$
+E $5{,}4 \cdot 10^{24}$
+L $n = m : M = 9\ \text{g} : 18\ \text{g/mol} = 0{,}5\ \text{mol}$. $N = n \cdot N_\mathrm{A} = 0{,}5\ \text{mol} \cdot 6{,}0 \cdot 10^{23}\ \text{pro mol} = 3{,}0 \cdot 10^{23}$ Moleküle.
 K 9/18*6.0*10**23 ~ 3.0*10**23
-b 6,0 · 10²³ Moleküle enthält 1 mol, also 18 g Wasser.
-c 9,0 · 10²³ ist die Zahl der Atome (3 je Molekül), nicht die der Moleküle.
+b $6{,}0 \cdot 10^{23}$ Moleküle enthält 1 mol, also 18 g Wasser.
+c $9{,}0 \cdot 10^{23}$ ist die Zahl der Atome (3 je Molekül), nicht die der Moleküle.
 d Der Bruch wurde umgekehrt (18 : 9 = 2 mol statt 9 : 18 = 0,5 mol).
-e Die Masse wurde wie eine Stoffmenge behandelt (9 · 6,0 · 10²³); die Division durch die molare Masse fehlt.
+e Die Masse wurde wie eine Stoffmenge behandelt ($9 \cdot 6{,}0 \cdot 10^{23}$); die Division durch die molare Masse fehlt.
 
 #CC2
 I CC2-ed1724
@@ -1823,7 +1823,7 @@ B 12,5 ml
 C* 31,25 ml
 D 218,75 ml
 E 2000 ml
-L c₁·V₁ = c₂·V₂: V₁ = 5 % · 250 ml : 40 % = 31,25 ml. Probe: 31,25 ml enthalten 0,4 g/ml · 31,25 ml = 12,5 g Glucose, in 250 ml sind das 5 g pro 100 ml. Anschließend wird mit Wasser auf ein Gesamtvolumen von 250 ml aufgefüllt.
+L $c_1 \cdot V_1 = c_2 \cdot V_2$: $V_1 = 5\ \% \cdot 250\ \text{ml} : 40\ \% = 31{,}25\ \text{ml}$. Probe: 31,25 ml enthalten 0,4 g/ml · 31,25 ml = 12,5 g Glucose, in 250 ml sind das 5 g pro 100 ml. Anschließend wird mit Wasser auf ein Gesamtvolumen von 250 ml aufgefüllt.
 K 5*250/40 ~ 31.25
 a Gerechnet wurde 250 : 40; die Zielkonzentration von 5 % fehlt.
 b 12,5 g ist die benötigte Masse an Glucose; sie wurde mit dem Volumen der Stammlösung gleichgesetzt.
@@ -1833,16 +1833,16 @@ e Das Verhältnis wurde umgekehrt (40 · 250 : 5); mehr Stammlösung als Endvolu
 #CO1
 I CO1-ef3151
 Y source:ai-checked
-Q Bei intensiver Belastung setzt die Lactatdehydrogenase im Muskel um: Pyruvat + NADH + H⁺ → Lactat + NAD⁺. Dabei wird die Ketogruppe des Pyruvats zur Hydroxygruppe des Lactats. Welche Aussage trifft zu?
+Q Bei intensiver Belastung setzt die Lactatdehydrogenase im Muskel um: $\text{Pyruvat} + \ce{NADH + H+} \to \text{Lactat} + \ce{NAD+}$. Dabei wird die Ketogruppe des Pyruvats zur Hydroxygruppe des Lactats. Welche Aussage trifft zu?
 A Pyruvat wird oxidiert, NADH ist das Oxidationsmittel.
-B Pyruvat wird reduziert, NAD⁺ ist das Reduktionsmittel.
+B Pyruvat wird reduziert, $\ce{NAD+}$ ist das Reduktionsmittel.
 C* Pyruvat wird reduziert, NADH ist das Reduktionsmittel.
-D Pyruvat wird oxidiert, NAD⁺ ist das Oxidationsmittel.
-E Keine Redoxreaktion, nur eine Übertragung von H⁺.
-L Pyruvat nimmt zwei Elektronen (zusammen mit zwei Protonen) auf: Das C-Atom der Ketogruppe geht von der Oxidationszahl +2 (zwei Bindungen zu O, zwei zu C) auf 0 (eine Bindung zu O, eine zu H). Pyruvat wird also reduziert. NADH gibt die Elektronen ab, wird selbst zu NAD⁺ oxidiert und ist damit das Reduktionsmittel.
-a Aufnahme von Wasserstoff (H⁺ + e⁻) bedeutet Reduktion; hier wurde die Richtung vertauscht. NADH gibt Elektronen ab und kann deshalb kein Oxidationsmittel sein.
-b Die Reduktion stimmt, aber NAD⁺ ist das Produkt, die oxidierte Form; das Reduktionsmittel ist das Teilchen, das die Elektronen abgibt, also NADH.
-d Pyruvat nimmt hier Elektronen auf und wird nicht oxidiert. NAD⁺ ist nur in der Rückreaktion (Lactat → Pyruvat) das Oxidationsmittel.
+D Pyruvat wird oxidiert, $\ce{NAD+}$ ist das Oxidationsmittel.
+E Keine Redoxreaktion, nur eine Übertragung von $\ce{H+}$.
+L Pyruvat nimmt zwei Elektronen (zusammen mit zwei Protonen) auf: Das C-Atom der Ketogruppe geht von der Oxidationszahl +2 (zwei Bindungen zu O, zwei zu C) auf 0 (eine Bindung zu O, eine zu H). Pyruvat wird also reduziert. NADH gibt die Elektronen ab, wird selbst zu $\ce{NAD+}$ oxidiert und ist damit das Reduktionsmittel.
+a Aufnahme von Wasserstoff ($\ce{H+ + e-}$) bedeutet Reduktion; hier wurde die Richtung vertauscht. NADH gibt Elektronen ab und kann deshalb kein Oxidationsmittel sein.
+b Die Reduktion stimmt, aber $\ce{NAD+}$ ist das Produkt, die oxidierte Form; das Reduktionsmittel ist das Teilchen, das die Elektronen abgibt, also NADH.
+d Pyruvat nimmt hier Elektronen auf und wird nicht oxidiert. $\ce{NAD+}$ ist nur in der Rückreaktion (Lactat → Pyruvat) das Oxidationsmittel.
 e Mit dem Wasserstoff wandern Elektronen, und die Oxidationszahl des Carbonyl-C sinkt von +2 auf 0: Es ist eine Redoxreaktion, keine reine Protonenübertragung.
 
 #CO1
@@ -1864,44 +1864,44 @@ e Hier wurde mit 1 Elektron pro $\ce{H2O2}$ gerechnet, wie bei $\ce{Fe^2+}$. Ein
 #CO2
 I CO2-f0238b
 Y source:ai-checked
-Q In der Leber wird Ethanol (CH₃–CH₂OH) über Ethanal (CH₃–CHO) zu Essigsäure (CH₃–COOH) oxidiert. Um wie viele Einheiten steigt dabei insgesamt die Oxidationszahl des C-Atoms, das die funktionelle Gruppe trägt?
+Q In der Leber wird Ethanol ($\ce{CH3-CH2OH}$) über Ethanal ($\ce{CH3-CHO}$) zu Essigsäure ($\ce{CH3-COOH}$) oxidiert. Um wie viele Einheiten steigt dabei insgesamt die Oxidationszahl des C-Atoms, das die funktionelle Gruppe trägt?
 A 1
 B 2
 C 3
 D* 4
 E 6
-L Regel für organische Moleküle: Jede Bindung des C-Atoms zu O zählt +1, zu H −1, zu C 0. Ethanol (–CH₂OH): 2 · (−1) + 1 = −1. Ethanal (–CHO): −1 + 2 = +1. Essigsäure (–COOH): 3 · (+1) = +3. Die Oxidationszahl steigt von −1 auf +3, also um 4 Einheiten.
+L Regel für organische Moleküle: Jede Bindung des C-Atoms zu O zählt +1, zu H −1, zu C 0. Ethanol (–$\ce{CH2OH}$): 2 · (−1) + 1 = −1. Ethanal (–CHO): −1 + 2 = +1. Essigsäure (–COOH): 3 · (+1) = +3. Die Oxidationszahl steigt von −1 auf +3, also um 4 Einheiten.
 K 3-(-1) ~ 4
 a Gezählt wurde nur das eine zusätzliche O-Atom. Dass zwei C–H-Bindungen wegfallen und die C=O-Doppelbindung doppelt zählt, fehlt.
 b 2 ist nur der erste Schritt, Ethanol → Ethanal (−1 → +1); die Oxidation zur Säure fehlt.
 c Das C-Atom in Ethanol wurde mit 0 angesetzt, als glichen sich die Bindungen zu O und H aus; richtig ist 2 · (−1) + 1 = −1.
-e Ausgangswert −3 ist die Oxidationszahl des CH₃-Kohlenstoffs; dieses C-Atom ändert sich bei der Reaktion nicht.
+e Ausgangswert −3 ist die Oxidationszahl des $\ce{CH3}$-Kohlenstoffs; dieses C-Atom ändert sich bei der Reaktion nicht.
 
 #CO2
 I CO2-0c3a10
 Y source:ai-checked
-Q In Leberzellen zerlegt das Enzym Katalase Wasserstoffperoxid: 2 H₂O₂ → 2 H₂O + O₂. Welche Aussage über die Oxidationszahlen trifft zu?
+Q In Leberzellen zerlegt das Enzym Katalase Wasserstoffperoxid: $\ce{2 H2O2 -> 2 H2O + O2}$. Welche Aussage über die Oxidationszahlen trifft zu?
 A* Sauerstoff wird oxidiert (−1 → 0) und reduziert (−1 → −2).
 B Sauerstoff wird nur oxidiert, und zwar von −2 auf 0.
 C Wasserstoff wird reduziert (+1 → 0), Sauerstoff oxidiert.
 D Keine Redoxreaktion: Alle Oxidationszahlen bleiben unverändert.
 E Sauerstoff wird nur reduziert, und zwar von −1 auf −2.
-L Im Peroxid H₂O₂ hat Sauerstoff die Oxidationszahl −1, im Wasser −2, im elementaren O₂ 0. Von den vier O-Atomen werden zwei zu O₂ oxidiert und zwei zu H₂O reduziert: eine Disproportionierung. Wasserstoff bleibt durchgehend bei +1.
-b In H₂O₂ hat O nicht −2: Die Peroxidregel (−1) wurde übersehen. Außerdem fehlt die gleichzeitige Reduktion zu Wasser.
-c Wasserstoff hat in H₂O₂ und in H₂O die Oxidationszahl +1; es entsteht kein H₂.
-d Aus gebundenem Sauerstoff entsteht elementares O₂ mit der Oxidationszahl 0; schon daran zeigt sich eine Änderung.
-e Nur die Hälfte gesehen: Das O₂ (Oxidationszahl 0) entsteht durch Oxidation von −1 auf 0.
+L Im Peroxid $\ce{H2O2}$ hat Sauerstoff die Oxidationszahl −1, im Wasser −2, im elementaren $\ce{O2}$ 0. Von den vier O-Atomen werden zwei zu $\ce{O2}$ oxidiert und zwei zu $\ce{H2O}$ reduziert: eine Disproportionierung. Wasserstoff bleibt durchgehend bei +1.
+b In $\ce{H2O2}$ hat O nicht −2: Die Peroxidregel (−1) wurde übersehen. Außerdem fehlt die gleichzeitige Reduktion zu Wasser.
+c Wasserstoff hat in $\ce{H2O2}$ und in $\ce{H2O}$ die Oxidationszahl +1; es entsteht kein $\ce{H2}$.
+d Aus gebundenem Sauerstoff entsteht elementares $\ce{O2}$ mit der Oxidationszahl 0; schon daran zeigt sich eine Änderung.
+e Nur die Hälfte gesehen: Das $\ce{O2}$ (Oxidationszahl 0) entsteht durch Oxidation von −1 auf 0.
 
 #CO3
 I CO3-536be3
 Y source:ai-checked
-Q Im Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) enthält die Salzbrücke Kaliumnitratlösung (K⁺, NO₃⁻). Was geschieht in der Salzbrücke, solange Strom fließt?
-A NO₃⁻ wandert zur Kupfer-, K⁺ zur Zink-Halbzelle.
-B* NO₃⁻ wandert zur Zink-, K⁺ zur Kupfer-Halbzelle.
+Q Im Daniell-Element ($\ce{Zn/Zn^2+ // Cu^2+/Cu}$) enthält die Salzbrücke Kaliumnitratlösung ($\ce{K+}$, $\ce{NO3-}$). Was geschieht in der Salzbrücke, solange Strom fließt?
+A $\ce{NO3-}$ wandert zur Kupfer-, $\ce{K+}$ zur Zink-Halbzelle.
+B* $\ce{NO3-}$ wandert zur Zink-, $\ce{K+}$ zur Kupfer-Halbzelle.
 C Beide Ionensorten wandern zur Zink-Halbzelle.
 D Elektronen wandern durch die Brücke zum Kupfer.
 E Nichts; sie trennt nur die beiden Lösungen.
-L In der Zink-Halbzelle (Anode) entstehen Zn²⁺-Ionen, dort bildet sich ein Überschuss positiver Ladung; die Anionen NO₃⁻ wandern dorthin. In der Kupfer-Halbzelle (Kathode) werden Cu²⁺-Ionen verbraucht, deren Gegenionen bleiben zurück; die Kationen K⁺ gleichen dort aus. Elektronen fließen nur im Draht.
+L In der Zink-Halbzelle (Anode) entstehen $\ce{Zn^2+}$-Ionen, dort bildet sich ein Überschuss positiver Ladung; die Anionen $\ce{NO3-}$ wandern dorthin. In der Kupfer-Halbzelle (Kathode) werden $\ce{Cu^2+}$-Ionen verbraucht, deren Gegenionen bleiben zurück; die Kationen $\ce{K+}$ gleichen dort aus. Elektronen fließen nur im Draht.
 a Richtung vertauscht: Anionen wandern zur Anode, an der positive Ionen entstehen, nicht zur Kathode.
 c Kationen wandern nicht in die Halbzelle, die ohnehin positive Ladung gewinnt; das würde den Ladungsüberschuss vergrößern.
 d Elektronen fließen im Draht von Zink zu Kupfer; in Lösung und Salzbrücke tragen nur Ionen den Strom.
@@ -1910,18 +1910,18 @@ e Ohne Ionenwanderung staute sich in den Halbzellen sofort Ladung auf, und der S
 #CO3
 I CO3-9316d9
 Y source:ai-checked
-Q Ein Daniell-Element (Zn/Zn²⁺ // Cu²⁺/Cu) liefert Strom, bis 0,2 mol Elektronen durch den Draht geflossen sind. Wie ändert sich die Masse der Kupferelektrode? (M(Cu) = 63,5 g/mol, M(Zn) = 65,4 g/mol)
+Q Ein Daniell-Element ($\ce{Zn/Zn^2+ // Cu^2+/Cu}$) liefert Strom, bis 0,2 mol Elektronen durch den Draht geflossen sind. Wie ändert sich die Masse der Kupferelektrode? ($M(\ce{Cu}) = 63{,}5\ \text{g/mol}$, $M(\ce{Zn}) = 65{,}4\ \text{g/mol}$)
 A −12,7 g
 B −6,35 g
 C* +6,35 g
 D +6,54 g
 E +12,7 g
-L An der Kathode gilt Cu²⁺ + 2 e⁻ → Cu. 0,2 mol Elektronen scheiden 0,1 mol Kupfer ab: 0,1 mol · 63,5 g/mol = 6,35 g. Die Kupferelektrode wird um 6,35 g schwerer; die Zinkelektrode verliert 6,54 g.
+L An der Kathode gilt $\ce{Cu^2+ + 2 e- -> Cu}$. 0,2 mol Elektronen scheiden 0,1 mol Kupfer ab: 0,1 mol · 63,5 g/mol = 6,35 g. Die Kupferelektrode wird um 6,35 g schwerer; die Zinkelektrode verliert 6,54 g.
 K 0.2/2*63.5 ~ 6.35
 a Zwei Fehler: Die Kupferelektrode wurde als Anode behandelt, und es wurde mit einem Elektron je Kupferatom gerechnet.
 b Richtung vertauscht: Kupfer ist die Kathode, an ihr scheidet sich Kupfer ab. Leichter wird die Zinkelektrode.
 d 6,54 g ist die Masse des gelösten Zinks (0,1 mol · 65,4 g/mol); gefragt war die Kupferelektrode.
-e Mit einem Elektron je Kupferatom gerechnet; für Cu²⁺ werden zwei Elektronen gebraucht.
+e Mit einem Elektron je Kupferatom gerechnet; für $\ce{Cu^2+}$ werden zwei Elektronen gebraucht.
 
 #CO3
 I CO3-848e69
@@ -1942,7 +1942,7 @@ e Mit 3 multipliziert statt durch 3 geteilt: Ein Aluminiumion verbraucht drei El
 #CO4
 I CO4-b394e3
 Y source:ai-checked
-Q Standardpotenziale: Zn²⁺/Zn −0,76 V, Fe²⁺/Fe −0,44 V, 2 H⁺/H₂ 0 V, Cu²⁺/Cu +0,34 V, Ag⁺/Ag +0,80 V. Welche Reaktion läuft unter Standardbedingungen freiwillig ab?
+Q Standardpotenziale: $\ce{Zn^2+/Zn}$ −0,76 V, $\ce{Fe^2+/Fe}$ −0,44 V, $\ce{2 H+/H2}$ 0 V, $\ce{Cu^2+/Cu}$ +0,34 V, $\ce{Ag+/Ag}$ +0,80 V. Welche Reaktion läuft unter Standardbedingungen freiwillig ab?
 A $\ce{Cu + Zn^2+ -> Cu^2+ + Zn}$
 B $\ce{2 Ag + Cu^2+ -> 2 Ag+ + Cu}$
 C $\ce{Cu + 2 H+ -> Cu^2+ + H2}$
@@ -1950,15 +1950,15 @@ D $\ce{Cu + Fe^2+ -> Cu^2+ + Fe}$
 E* $\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$
 L Das unedlere Metall gibt Elektronen an die Ionen des edleren ab. Eisen (−0,44 V) ist unedler als Kupfer (+0,34 V): U = 0,34 V − (−0,44 V) = 0,78 V > 0. Ein Eisennagel in Kupfersulfatlösung überzieht sich deshalb mit Kupfer.
 K 0.34-(-0.44) ~ 0.78
-a Kupfer ist edler als Zink und kann Zn²⁺ nicht reduzieren; die Spannung wäre −1,10 V.
-b Silber ist edler als Kupfer; freiwillig läuft die Umkehrung ab: Kupfer reduziert Ag⁺.
-c Kupfer steht in der Spannungsreihe über Wasserstoff; es löst sich nicht unter H₂-Bildung in Säure.
+a Kupfer ist edler als Zink und kann $\ce{Zn^2+}$ nicht reduzieren; die Spannung wäre −1,10 V.
+b Silber ist edler als Kupfer; freiwillig läuft die Umkehrung ab: Kupfer reduziert $\ce{Ag+}$.
+c Kupfer steht in der Spannungsreihe über Wasserstoff; es löst sich nicht unter $\ce{H2}$-Bildung in Säure.
 d Das ist die Umkehrung der freiwilligen Reaktion; ihre Spannung wäre −0,78 V.
 
 #CO4
 I CO4-9b5218
 Y source:ai-checked
-Q Je ein verzinktes und ein verzinntes Eisenblech werden bis aufs Eisen zerkratzt und liegen in feuchter Luft. Standardpotenziale: Zn²⁺/Zn −0,76 V, Fe²⁺/Fe −0,44 V, Sn²⁺/Sn −0,14 V. Was ist an der Kratzstelle zu erwarten?
+Q Je ein verzinktes und ein verzinntes Eisenblech werden bis aufs Eisen zerkratzt und liegen in feuchter Luft. Standardpotenziale: $\ce{Zn^2+/Zn}$ −0,76 V, $\ce{Fe^2+/Fe}$ −0,44 V, $\ce{Sn^2+/Sn}$ −0,14 V. Was ist an der Kratzstelle zu erwarten?
 A Zink löst sich am verzinkten, Zinn am verzinnten Blech.
 B* Zink löst sich am verzinkten, Eisen am verzinnten Blech.
 C Eisen löst sich am verzinkten, Zinn am verzinnten Blech.
@@ -1989,7 +1989,7 @@ e Das Standardpotenzial gilt für eine Halbzelle gegen die Wasserstoffelektrode;
 #CG1
 I CG1-aa4c79
 Y source:ai-checked
-Q Der Schmerzwirkstoff Paracetamol hat die Struktur HO–C₆H₄–NH–CO–CH₃. Welche funktionellen Gruppen trägt er neben dem Benzolring?
+Q Der Schmerzwirkstoff Paracetamol hat die Struktur $\ce{HO-C6H4-NH-CO-CH3}$. Welche funktionellen Gruppen trägt er neben dem Benzolring?
 A* Hydroxy- und Amidgruppe
 B Hydroxy- und Aminogruppe
 C Carboxy- und Aminogruppe
@@ -2010,10 +2010,10 @@ B Essigsäureethylester
 C Harnstoff
 D Aceton
 E* Diethylether
-L Diethylether (C₂H₅–O–C₂H₅) trägt ein O-Atom zwischen zwei C-Atomen, ohne Doppelbindung zum Sauerstoff. Ethanal (CH₃–CHO) ist ein Aldehyd, Essigsäureethylester (CH₃–COO–C₂H₅) ein Ester, Harnstoff (H₂N–CO–NH₂) ein Diamid der Kohlensäure und Aceton (CH₃–CO–CH₃) ein Keton: Alle vier enthalten eine Carbonylgruppe.
+L Diethylether ($\ce{C2H5-O-C2H5}$) trägt ein O-Atom zwischen zwei C-Atomen, ohne Doppelbindung zum Sauerstoff. Ethanal ($\ce{CH3-CHO}$) ist ein Aldehyd, Essigsäureethylester ($\ce{CH3-COO-C2H5}$) ein Ester, Harnstoff ($\ce{H2N-CO-NH2}$) ein Diamid der Kohlensäure und Aceton ($\ce{CH3-CO-CH3}$) ein Keton: Alle vier enthalten eine Carbonylgruppe.
 a Ethanal ist ein Aldehyd: Die Carbonylgruppe sitzt am Kettenende und trägt ein H-Atom.
 b Im Ester –COO– wurde nur das Brücken-O gesehen wie beim Ether; das C=O daneben wurde übersehen.
-c Die beiden –NH₂-Gruppen des Harnstoffs sind an dasselbe Carbonyl-C gebunden. Wer nur auf die Stickstoffatome achtet, übersieht die C=O-Gruppe.
+c Die beiden $\ce{-NH2}$-Gruppen des Harnstoffs sind an dasselbe Carbonyl-C gebunden. Wer nur auf die Stickstoffatome achtet, übersieht die C=O-Gruppe.
 d Aceton ist ein Keton und damit gerade durch die Carbonylgruppe in der Kette gekennzeichnet.
 
 #CG1
@@ -2036,32 +2036,32 @@ e Die H-Zahl wurde nach der Alkanregel $2n + 2$ bestimmt. Die C=O-Doppelbindung 
 I CG2-f1e9e4
 Y source:ai-checked
 Q Fünf farblose Flüssigkeiten werden jeweils bei Raumtemperatur im Dunkeln mit wenig Bromwasser geschüttelt. Bei welcher Probe verschwindet die Bromfarbe sofort vollständig?
-A Hexan (C₆H₁₄)
-B Cyclohexan (C₆H₁₂)
-C* Hex-1-en (C₆H₁₂)
-D Benzol (C₆H₆)
-E Ethanol (C₂H₅OH)
+A Hexan ($\ce{C6H14}$)
+B Cyclohexan ($\ce{C6H12}$)
+C* Hex-1-en ($\ce{C6H12}$)
+D Benzol ($\ce{C6H6}$)
+E Ethanol ($\ce{C2H5OH}$)
 L Bromwasser wird durch Addition von Brom an eine C=C-Doppelbindung entfärbt. Nur Hex-1-en ist ein Alken. Hexan und Cyclohexan reagieren unter diesen Bedingungen nicht merklich mit Brom (eine Substitution braucht Licht oder Wärme); das Brom löst sich höchstens in ihnen und färbt sie braun. Benzol addiert nicht, Ethanol hat keine Mehrfachbindung.
 a Hexan ist gesättigt; im Dunkeln reagiert es nicht merklich mit Brom, eine Substitution bräuchte Licht oder Wärme.
-b Cyclohexan hat dieselbe Summenformel wie Hex-1-en (CₙH₂ₙ), ist aber gesättigt: Wer aus der Formel auf eine Doppelbindung schließt, übersieht den Ring.
+b Cyclohexan hat dieselbe Summenformel wie Hex-1-en ($\ce{C_{n}H_{2n}}$), ist aber gesättigt: Wer aus der Formel auf eine Doppelbindung schließt, übersieht den Ring.
 d Benzol wird mit drei Doppelbindungen gezeichnet, seine π-Elektronen sind aber delokalisiert; eine Addition würde das stabile aromatische System zerstören.
 e Ethanol ist gesättigt; die OH-Gruppe addiert kein Brom.
 
 #CG2
 I CG2-5dc929
 Y source:ai-checked
-Q Ein Campingkocher verbrennt Propan (C₃H₈) vollständig zu Kohlenstoffdioxid und Wasser. Wie viel mol O₂ werden je mol Propan verbraucht?
+Q Ein Campingkocher verbrennt Propan ($\ce{C3H8}$) vollständig zu Kohlenstoffdioxid und Wasser. Wie viel mol $\ce{O2}$ werden je mol Propan verbraucht?
 A 3
 B 4
 C* 5
 D 7
 E 10
-L $\ce{C3H8 + 5 O2 -> 3 CO2 + 4 H2O}$. Bilanz am Sauerstoff: 3 · 2 + 4 · 1 = 10 O-Atome, also 5 O₂-Moleküle.
+L $\ce{C3H8 + 5 O2 -> 3 CO2 + 4 H2O}$. Bilanz am Sauerstoff: 3 · 2 + 4 · 1 = 10 O-Atome, also 5 $\ce{O2}$-Moleküle.
 K (3*2+4*1)/2 ~ 5
-a 3 O₂ reichen nur, um die drei C-Atome zu CO₂ zu verbrennen; der Sauerstoff für das Wasser fehlt.
-b 4 ist die Zahl der Wassermoleküle, nicht der O₂-Moleküle.
-d 7 ist die Zahl der Produktmoleküle (3 CO₂ + 4 H₂O).
-e 10 ist die Zahl der O-Atome; jedes O₂-Molekül bringt zwei davon mit.
+a $\ce{3 O2}$ reichen nur, um die drei C-Atome zu $\ce{CO2}$ zu verbrennen; der Sauerstoff für das Wasser fehlt.
+b 4 ist die Zahl der Wassermoleküle, nicht der $\ce{O2}$-Moleküle.
+d 7 ist die Zahl der Produktmoleküle ($\ce{3 CO2 + 4 H2O}$).
+e 10 ist die Zahl der O-Atome; jedes $\ce{O2}$-Molekül bringt zwei davon mit.
 
 #CG2
 I CG2-7db5bc
@@ -2132,7 +2132,7 @@ B* Propanal
 C Propan-1-ol
 D Butan-2-ol
 E Propansäure
-L Die Fehling-Probe weist reduzierende Stoffe nach. Propanal wird in der alkalischen Lösung zu Propanoat oxidiert, Cu²⁺ wird dabei zu ziegelrotem Kupfer(I)-oxid reduziert.
+L Die Fehling-Probe weist reduzierende Stoffe nach. Propanal wird in der alkalischen Lösung zu Propanoat oxidiert, $\ce{Cu^2+}$ wird dabei zu ziegelrotem Kupfer(I)-oxid reduziert.
 a Propanon ist ein Keton; einfache Ketone wirken nicht reduzierend. Hier wurden Aldehyd und Keton verwechselt, weil beide eine Carbonylgruppe tragen.
 c Propan-1-ol reduziert Fehling-Lösung unter den üblichen Prüfbedingungen nicht; hier wurde der Alkohol mit seinem Oxidationsprodukt Propanal verwechselt.
 d Dass ein sekundärer Alkohol oxidierbar ist, genügt nicht: Butan-2-ol reduziert Fehling-Lösung nicht und würde bei Oxidation ohnehin ein Keton bilden, keinen Aldehyd.
@@ -2143,33 +2143,33 @@ I CG4-cf1d43
 Y format:i-iii source:ai-checked
 Q Welche der folgenden Aussagen über Carbonsäuren und ihre Derivate treffen zu?
 S Milchsäure (pKs 3,9) liegt im Blut (pH 7,4) überwiegend als Lactat-Anion vor.
-S Bei der Veresterung von Essigsäure mit Ethanol wird Wasserstoff (H₂) abgespalten.
+S Bei der Veresterung von Essigsäure mit Ethanol wird Wasserstoff ($\ce{H2}$) abgespalten.
 S Die Peptidbindung in Proteinen ist eine Amidbindung aus Carboxy- und Aminogruppe.
 A nur I
 B nur III
 C nur I und II
 D* nur I und III
 E I, II und III
-L I trifft zu: Der pH des Blutes liegt 3,5 Einheiten über dem pKs; die Säure hat ihr Proton fast vollständig abgegeben. II trifft nicht zu: Die Veresterung ist eine Kondensation, abgespalten wird Wasser (die OH-Gruppe der Säure und das H der Alkoholgruppe). III trifft zu: –CO–NH– entsteht unter Wasserabspaltung aus –COOH und –NH₂. Zutreffend sind also I und III.
+L I trifft zu: Der pH des Blutes liegt 3,5 Einheiten über dem pKs; die Säure hat ihr Proton fast vollständig abgegeben. II trifft nicht zu: Die Veresterung ist eine Kondensation, abgespalten wird Wasser (die OH-Gruppe der Säure und das H der Alkoholgruppe). III trifft zu: $\ce{-CO-NH\bond{-}}$ entsteht unter Wasserabspaltung aus $\ce{-COOH}$ und $\ce{-NH2}$. Zutreffend sind also I und III.
 a III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart; chemisch ist sie ein Amid.
 b I trifft zu. Wer I verwirft, vergisst, dass bei pH > pKs die Base (Lactat) überwiegt.
 c II trifft nicht zu. Wer II zählt, verwechselt Wasserabspaltung mit Wasserstoffabspaltung. III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart.
-e II trifft nicht zu. Wer II zählt, verwechselt die Kondensation (Abspaltung von H₂O) mit einer Abspaltung von H₂.
+e II trifft nicht zu. Wer II zählt, verwechselt die Kondensation (Abspaltung von $\ce{H2O}$) mit einer Abspaltung von $\ce{H2}$.
 
 #CG4
 I CG4-bb93ec
 Y source:ai-checked
-Q Acetylsalicylsäure hat die Struktur CH₃–CO–O–C₆H₄–COOH. Welche Stoffe entstehen bei der vollständigen Hydrolyse ihrer Estergruppe (beide Produkte in protonierter Form angegeben)?
+Q Acetylsalicylsäure hat die Struktur $\ce{CH3-CO-O-C6H4-COOH}$. Welche Stoffe entstehen bei der vollständigen Hydrolyse ihrer Estergruppe (beide Produkte in protonierter Form angegeben)?
 A* Salicylsäure und Essigsäure
 B Salicylsäure und Ethanol
 C Phenol und Essigsäure
 D Benzoesäure und Essigsäure
 E Salicylalkohol und Essigsäure
-L Die Hydrolyse kehrt die Veresterung um: Ester + Wasser → Säure + Alkohol. Die Alkoholkomponente ist hier die phenolische OH-Gruppe am Ring; sie wird zurückgebildet, es entsteht Salicylsäure (HO–C₆H₄–COOH). Aus der Acetylgruppe (CH₃–CO–) entsteht Essigsäure.
-b „Acetyl“ wurde mit „Ethyl“ verwechselt: Die Acetylgruppe CH₃–CO– wird zu Essigsäure, nicht zu Ethanol.
+L Die Hydrolyse kehrt die Veresterung um: Ester + Wasser → Säure + Alkohol. Die Alkoholkomponente ist hier die phenolische OH-Gruppe am Ring; sie wird zurückgebildet, es entsteht Salicylsäure ($\ce{HO-C6H4-COOH}$). Aus der Acetylgruppe ($\ce{CH3-CO\bond{-}}$) entsteht Essigsäure.
+b „Acetyl“ wurde mit „Ethyl“ verwechselt: Die Acetylgruppe $\ce{CH3-CO\bond{-}}$ wird zu Essigsäure, nicht zu Ethanol.
 c Die Carboxygruppe der Salicylsäure wird bei der Hydrolyse nicht abgespalten; Phenol entstünde erst durch eine zusätzliche Decarboxylierung.
 d Der Benzoesäure fehlt die phenolische OH-Gruppe am Ring; diese wird bei der Esterhydrolyse aber zurückgebildet, nicht entfernt.
-e Die Carboxygruppe der Salicylsäure bleibt erhalten; Salicylalkohol (–CH₂OH statt –COOH) setzte eine Reduktion voraus.
+e Die Carboxygruppe der Salicylsäure bleibt erhalten; Salicylalkohol ($\ce{-CH2OH}$ statt $\ce{-COOH}$) setzte eine Reduktion voraus.
 
 #CG4
 I CG4-235cd3
@@ -2249,7 +2249,7 @@ d Zeigt die $\ce{CH2OH}$-Gruppe in dieser Lage des Rings nach oben, ist es ein D
 #CG7
 I CG7-28076a
 Y source:ai-checked
-Q Zehn Aminosäuren mit zusammen 1200 g/mol (Summe der molaren Massen der freien Aminosäuren) werden zu einem linearen Peptid verknüpft. Welche molare Masse hat das Peptid? (M(H₂O) = 18 g/mol)
+Q Zehn Aminosäuren mit zusammen 1200 g/mol (Summe der molaren Massen der freien Aminosäuren) werden zu einem linearen Peptid verknüpft. Welche molare Masse hat das Peptid? ($M(\ce{H2O}) = 18\ \text{g/mol}$)
 A 1020 g/mol
 B* 1038 g/mol
 C 1182 g/mol
@@ -2266,16 +2266,16 @@ e Zwei Fehler: Nur ein Wassermolekül wurde berücksichtigt, und seine Masse wur
 I CG7-d3c2b5
 Y source:ai-checked
 Q In welcher Form liegt die Aminosäure Glycin in wässriger Lösung bei pH 7 überwiegend vor?
-A H₂N–CH₂–COOH
-B* H₃N⁺–CH₂–COO⁻
-C H₃N⁺–CH₂–COOH
-D H₂N–CH₂–COO⁻
-E H₃N⁺–CH₂–COO⁻ und H₂N–CH₂–COO⁻ zu gleichen Teilen
-L Bei pH 7 ist die Carboxygruppe (pKs ≈ 2) deprotoniert und die Aminogruppe (pKs von –NH₃⁺ ≈ 9,6) protoniert. Glycin liegt als Zwitterion vor, mit –COO⁻ und –NH₃⁺ im selben Molekül.
+A $\ce{H2N-CH2-COOH}$
+B* $\ce{H3N^+-CH2-COO^-}$
+C $\ce{H3N^+-CH2-COOH}$
+D $\ce{H2N-CH2-COO^-}$
+E $\ce{H3N^+-CH2-COO^-}$ und $\ce{H2N-CH2-COO^-}$ zu gleichen Teilen
+L Bei pH 7 ist die Carboxygruppe ($\text{pKs} \approx 2$) deprotoniert und die Aminogruppe ($\text{pKs}$ von $\ce{-NH3^+} \approx 9{,}6$) protoniert. Glycin liegt als Zwitterion vor, mit $\ce{-COO^-}$ und $\ce{-NH3^+}$ im selben Molekül.
 a Die ungeladene Form ist in Wasser viel ungünstiger als das Zwitterion. Eine Gesamtladung von null bedeutet nicht, dass beide Gruppen ungeladen sind.
 c Diese Form überwiegt nur im stark Sauren (pH unter etwa 2), wo auch die Carboxygruppe protoniert ist.
 d Diese Form überwiegt nur im stark Basischen (pH über etwa 10), wo auch die Aminogruppe ihr Proton abgegeben hat.
-e Gleiche Anteile dieser beiden Formen liegen erst bei pH ≈ 9,6 vor, dem pKs der –NH₃⁺-Gruppe; hier wurde dieser pKs mit dem Neutralpunkt verwechselt.
+e Gleiche Anteile dieser beiden Formen liegen erst bei $\text{pH} \approx 9{,}6$ vor, dem $\text{pKs}$ der $\ce{-NH3^+}$-Gruppe; hier wurde dieser $\text{pKs}$ mit dem Neutralpunkt verwechselt.
 
 #CG8
 I CG8-c747b7
@@ -2343,16 +2343,16 @@ e Bei gleicher Summenformel ist auch die molare Masse gleich (74 g/mol).
 I CG9-6243ed
 Y source:ai-checked
 Q Welches der folgenden Moleküle besitzt ein Chiralitätszentrum?
-A Glycin (H₂N–CH₂–COOH)
-B Propan-2-ol (CH₃–CHOH–CH₃)
-C Glycerin (HOCH₂–CHOH–CH₂OH)
-D Aceton (CH₃–CO–CH₃)
-E* Alanin (CH₃–CH(NH₂)–COOH)
-L Am zentralen C-Atom von Alanin sitzen vier verschiedene Reste: H, CH₃, NH₂ und COOH. Es ist ein Chiralitätszentrum; in Proteinen kommt L-Alanin vor.
+A Glycin ($\ce{H2N-CH2-COOH}$)
+B Propan-2-ol ($\ce{CH3-CHOH-CH3}$)
+C Glycerin ($\ce{HOCH2-CHOH-CH2OH}$)
+D Aceton ($\ce{CH3-CO-CH3}$)
+E* Alanin ($\ce{CH3-CH(NH2)-COOH}$)
+L Am zentralen C-Atom von Alanin sitzen vier verschiedene Reste: H, $\ce{CH3}$, $\ce{NH2}$ und COOH. Es ist ein Chiralitätszentrum; in Proteinen kommt L-Alanin vor.
 a Das zentrale C von Glycin trägt zwei H-Atome, also nicht vier verschiedene Reste.
-b Das C-Atom mit der OH-Gruppe trägt zwei gleiche CH₃-Reste.
-c Das mittlere C trägt zwei gleiche CH₂OH-Gruppen. Dass sie in der Strukturformel links und rechts stehen, macht sie nicht zu verschiedenen Resten.
-d Das Carbonyl-C hat wegen der Doppelbindung nur drei Bindungspartner, darunter zwei gleiche CH₃-Gruppen.
+b Das C-Atom mit der OH-Gruppe trägt zwei gleiche $\ce{CH3}$-Reste.
+c Das mittlere C trägt zwei gleiche $\ce{CH2OH}$-Gruppen. Dass sie in der Strukturformel links und rechts stehen, macht sie nicht zu verschiedenen Resten.
+d Das Carbonyl-C hat wegen der Doppelbindung nur drei Bindungspartner, darunter zwei gleiche $\ce{CH3}$-Gruppen.
 
 #CG9S
 I CG9S-3101e1
@@ -2379,12 +2379,12 @@ B 2
 C* 3
 D 4
 E 7
-L 10 ml auf 1000 ml ist eine Verdünnung 1 : 100. Die H⁺-Konzentration sinkt von 10⁻¹ auf 10⁻³ mol/l, der pH steigt auf 3. In diesem Konzentrationsbereich erhöht jede zehnfache Verdünnung einer starken Säure den pH um 1.
+L 10 ml auf 1000 ml ist eine Verdünnung 1 : 100. Die $\ce{H+}$-Konzentration sinkt von $10^{-1}$ auf $10^{-3}\ \text{mol/l}$, der pH steigt auf 3. In diesem Konzentrationsbereich erhöht jede zehnfache Verdünnung einer starken Säure den pH um 1.
 K 0.1*10/1000 ~ 0.001
-a Angenommen wurde, der pH einer starken Säure ändere sich beim Verdünnen nicht; die Stoffmenge H⁺ bleibt zwar gleich, ihre Konzentration sinkt aber.
+a Angenommen wurde, der pH einer starken Säure ändere sich beim Verdünnen nicht; die Stoffmenge $\ce{H+}$ bleibt zwar gleich, ihre Konzentration sinkt aber.
 b Die Verdünnung wurde nur als Faktor 10 gewertet; 10 ml auf 1 l sind aber Faktor 100.
 d Gerechnet wurde mit Faktor 1000 (1 l = 1000 ml); die 10 ml Ausgangsvolumen wurden übersehen.
-e Verdünnen nähert die Lösung pH 7 an, erreicht ihn aber nicht: Bei 10⁻³ mol/l H⁺ ist sie noch deutlich sauer.
+e Verdünnen nähert die Lösung pH 7 an, erreicht ihn aber nicht: Bei $10^{-3}\ \text{mol/l}\ \ce{H+}$ ist sie noch deutlich sauer.
 
 #CS1
 I CS1-9811d2
@@ -2405,13 +2405,13 @@ e Das Vorzeichen von $\lg c_0$ wurde übersehen: $\frac{1}{2} \cdot (5 - 3) = 1$
 #CS2
 I CS2-721d43
 Y source:ai-checked
-Q Vereinfachtes Rechenbeispiel: Nach erschöpfender Muskelarbeit beträgt bei einem Sportler das Plasma-Hydrogencarbonat 12 mmol/l, der pCO₂ 40 mmHg. Welchen pH hat das Plasma? (pH = 6,1 + lg ([HCO₃⁻] / (0,03 · pCO₂)), [HCO₃⁻] in mmol/l, pCO₂ in mmHg)
+Q Vereinfachtes Rechenbeispiel: Nach erschöpfender Muskelarbeit beträgt bei einem Sportler das Plasma-Hydrogencarbonat 12 mmol/l, der $\ce{pCO2}$ 40 mmHg. Welchen pH hat das Plasma? ($\text{pH} = 6{,}1 + \lg ([\ce{HCO3-}] / (0{,}03 \cdot \ce{pCO2}))$, $[\ce{HCO3-}]$ in mmol/l, $\ce{pCO2}$ in mmHg)
 A 5,1
 B 5,6
 C 6,1
 D* 7,1
 E 7,4
-L Gelöstes CO₂: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, lg 10 = 1. pH = 6,1 + 1 = 7,1: deutlich unter 7,35 (Azidämie), hier durch eine metabolische Azidose.
+L Gelöstes $\ce{CO2}$: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, $\lg 10 = 1$. $\text{pH} = 6{,}1 + 1 = 7{,}1$: deutlich unter 7,35 (Azidämie), hier durch eine metabolische Azidose.
 K 12/(0.03*40) ~ 10
 a Der Bruch wurde umgekehrt: lg (1,2 : 12) = −1.
 b Der Faktor 0,03 fehlt: 6,1 + lg (12 : 40) ≈ 6,1 − 0,5 = 5,6.
@@ -2438,31 +2438,31 @@ e 13,3 wäre der pH von 0,2 mol/l Natronlauge ohne Essigsäure; die Lauge wird a
 I CS3-60ad42
 Y source:ai-checked
 Q Für die Reaktion von Milchsäure (HLac) mit Hydrogencarbonat gilt vereinfacht: $\ce{HLac + HCO3- <=> Lac- + H2CO3}$. Welche zwei Teilchen bilden ein konjugiertes Säure-Base-Paar?
-A HLac und HCO₃⁻
-B* H₂CO₃ und HCO₃⁻
-C HLac und H₂CO₃
-D Lac⁻ und HCO₃⁻
-E H₂CO₃ und CO₃²⁻
-L Ein konjugiertes Paar unterscheidet sich um genau ein H⁺. HCO₃⁻ nimmt das Proton auf (Base) und wird zu H₂CO₃ (konjugierte Säure). Das zweite Paar der Reaktion ist HLac/Lac⁻.
+A $\ce{HLac}$ und $\ce{HCO3-}$
+B* $\ce{H2CO3}$ und $\ce{HCO3-}$
+C $\ce{HLac}$ und $\ce{H2CO3}$
+D $\ce{Lac-}$ und $\ce{HCO3-}$
+E $\ce{H2CO3}$ und $\ce{CO3^2-}$
+L Ein konjugiertes Paar unterscheidet sich um genau ein $\ce{H+}$. $\ce{HCO3-}$ nimmt das Proton auf (Base) und wird zu $\ce{H2CO3}$ (konjugierte Säure). Das zweite Paar der Reaktion ist $\ce{HLac/Lac-}$.
 a Beide sind Edukte: die Säure des einen und die Base des anderen Paares.
 c Beide sind Säuren (Protonendonatoren), aber aus verschiedenen Paaren.
 d Beide sind Basen (Protonenakzeptoren), aber aus verschiedenen Paaren.
-e H₂CO₃ und CO₃²⁻ unterscheiden sich um zwei H⁺, und CO₃²⁻ kommt in der Reaktion nicht vor.
+e $\ce{H2CO3}$ und $\ce{CO3^2-}$ unterscheiden sich um zwei $\ce{H+}$, und $\ce{CO3^2-}$ kommt in der Reaktion nicht vor.
 
 #CS3
 I CS3-36f191
 Y source:ai-checked
-Q Dihydrogenphosphat (H₂PO₄⁻) trägt in Zellen zur Pufferung bei. Welche Aussage trifft zu?
-A* Seine konjugierte Base ist HPO₄²⁻.
-B Seine konjugierte Base ist H₃PO₄.
-C Seine konjugierte Base ist PO₄³⁻.
+Q Dihydrogenphosphat ($\ce{H2PO4-}$) trägt in Zellen zur Pufferung bei. Welche Aussage trifft zu?
+A* Seine konjugierte Base ist $\ce{HPO4^2-}$.
+B Seine konjugierte Base ist $\ce{H3PO4}$.
+C Seine konjugierte Base ist $\ce{PO4^3-}$.
 D Es kann nur als Säure reagieren, nicht als Base.
-E Seine konjugierte Säure ist HPO₄²⁻.
-L Gibt H₂PO₄⁻ ein H⁺ ab, entsteht HPO₄²⁻ (konjugierte Base); nimmt es eines auf, entsteht H₃PO₄ (konjugierte Säure). H₂PO₄⁻ ist also ein Ampholyt.
-b H₃PO₄ entsteht durch Aufnahme eines H⁺; es ist die konjugierte Säure. Die Richtung wurde vertauscht.
-c PO₄³⁻ entsteht erst nach Abgabe von zwei H⁺; ein konjugiertes Paar unterscheidet sich um genau eines.
-d H₂PO₄⁻ kann auch ein H⁺ aufnehmen (zu H₃PO₄); es ist wie HCO₃⁻ ein Ampholyt.
-e Säure und Base vertauscht: HPO₄²⁻ hat ein H⁺ weniger und ist daher die Base.
+E Seine konjugierte Säure ist $\ce{HPO4^2-}$.
+L Gibt $\ce{H2PO4-}$ ein $\ce{H+}$ ab, entsteht $\ce{HPO4^2-}$ (konjugierte Base); nimmt es eines auf, entsteht $\ce{H3PO4}$ (konjugierte Säure). $\ce{H2PO4-}$ ist also ein Ampholyt.
+b $\ce{H3PO4}$ entsteht durch Aufnahme eines $\ce{H+}$; es ist die konjugierte Säure. Die Richtung wurde vertauscht.
+c $\ce{PO4^3-}$ entsteht erst nach Abgabe von zwei $\ce{H+}$; ein konjugiertes Paar unterscheidet sich um genau eines.
+d $\ce{H2PO4-}$ kann auch ein $\ce{H+}$ aufnehmen (zu $\ce{H3PO4}$); es ist wie $\ce{HCO3-}$ ein Ampholyt.
+e Säure und Base vertauscht: $\ce{HPO4^2-}$ hat ein $\ce{H+}$ weniger und ist daher die Base.
 
 #CS3
 I CS3-415c56
@@ -2484,34 +2484,34 @@ e $\ce{NH4+}$ (9,25) müsste ein Proton abgeben, damit die stärkere Säure Kohl
 #CS4
 I CS4-7716f2
 Y source:ai-checked
-Q Bei 37 °C beträgt das Ionenprodukt des Wassers etwa 2,5 · 10⁻¹⁴ mol²/l² (pKw ≈ 13,6). Welche Aussage trifft auf reines Wasser bei 37 °C zu?
+Q Bei 37 °C beträgt das Ionenprodukt des Wassers etwa $2{,}5 \cdot 10^{-14}\ \text{mol}^2/\text{l}^2$ ($\text{pKw} \approx 13{,}6$). Welche Aussage trifft auf reines Wasser bei 37 °C zu?
 A pH 7,0; das Wasser ist neutral.
 B pH 6,8; das Wasser ist schwach sauer.
 C pH 7,2; das Wasser ist schwach basisch.
 D* pH 6,8; das Wasser ist neutral.
 E pH 13,6; das Wasser ist neutral.
-L In reinem Wasser entstehen H⁺ und OH⁻ immer paarweise, also gilt [H⁺] = [OH⁻] und pH = pOH = ½ · pKw ≈ 6,8. Neutral bedeutet gleiche Konzentrationen, nicht pH 7; pH 7 ist nur bei 25 °C der Neutralpunkt.
+L In reinem Wasser entstehen $\ce{H+}$ und $\ce{OH-}$ immer paarweise, also gilt $[\ce{H+}] = [\ce{OH-}]$ und $\text{pH} = \text{pOH} = \tfrac{1}{2} \cdot \text{pKw} \approx 6{,}8$. Neutral bedeutet gleiche Konzentrationen, nicht pH 7; pH 7 ist nur bei 25 °C der Neutralpunkt.
 K 13.6/2 ~ 6.8
-a pH 7 gilt nur bei 25 °C (Kw = 10⁻¹⁴ mol²/l²); bei 37 °C ist das Ionenprodukt größer.
-b Der pH stimmt, aber sauer heißt [H⁺] > [OH⁻]; in reinem Wasser sind beide gleich. Hier wurde „pH unter 7 = sauer“ angewendet.
-c Die Autoprotolyse nimmt mit der Temperatur zu, [H⁺] steigt; der pH sinkt also, statt zu steigen.
-e Der pKw wurde direkt als pH übernommen. Bei gleichen Konzentrationen von H⁺ und OH⁻ gilt pH = pKw : 2.
+a pH 7 gilt nur bei 25 °C ($K_w = 10^{-14}\ \text{mol}^2/\text{l}^2$); bei 37 °C ist das Ionenprodukt größer.
+b Der pH stimmt, aber sauer heißt $[\ce{H+}] > [\ce{OH-}]$; in reinem Wasser sind beide gleich. Hier wurde „pH unter 7 = sauer“ angewendet.
+c Die Autoprotolyse nimmt mit der Temperatur zu, $[\ce{H+}]$ steigt; der pH sinkt also, statt zu steigen.
+e Der $\text{pKw}$ wurde direkt als pH übernommen. Bei gleichen Konzentrationen von $\ce{H+}$ und $\ce{OH-}$ gilt $\text{pH} = \text{pKw} : 2$.
 
 #CS4
 I CS4-5b345e
 Y source:ai-checked
-Q In einer wässrigen Lösung ist bei 25 °C die OH⁻-Konzentration 100-mal so groß wie die H⁺-Konzentration. Welchen pH-Wert hat die Lösung?
+Q In einer wässrigen Lösung ist bei 25 °C die $\ce{OH-}$-Konzentration 100-mal so groß wie die $\ce{H+}$-Konzentration. Welchen pH-Wert hat die Lösung?
 A 2
 B 6
 C 7
 D* 8
 E 16
-L [H⁺] · [OH⁻] = 10⁻¹⁴ mol²/l² und [OH⁻] = 100 · [H⁺]. Also 100 · [H⁺]² = 10⁻¹⁴, [H⁺]² = 10⁻¹⁶, [H⁺] = 10⁻⁸ mol/l: pH 8 (und pOH 6).
+L $[\ce{H+}] \cdot [\ce{OH-}] = 10^{-14}\ \text{mol}^2/\text{l}^2$ und $[\ce{OH-}] = 100 \cdot [\ce{H+}]$. Also $100 \cdot [\ce{H+}]^2 = 10^{-14}$, $[\ce{H+}]^2 = 10^{-16}$, $[\ce{H+}] = 10^{-8}\ \text{mol/l}$: pH 8 (und pOH 6).
 K 10**-8*(100*10**-8) ~ 10**-14
 a 2 = lg 100: Das Verhältnis wurde direkt als pH-Wert genommen.
-b 6 ist der pOH; mehr OH⁻ als H⁺ bedeutet eine basische Lösung, pH über 7.
+b 6 ist der pOH; mehr $\ce{OH-}$ als $\ce{H+}$ bedeutet eine basische Lösung, pH über 7.
 c Bei pH 7 sind beide Konzentrationen gleich, nicht im Verhältnis 100 : 1.
-e Die Wurzel wurde vergessen: 16 ist der Betrag des Exponenten von [H⁺]², nicht von [H⁺].
+e Die Wurzel wurde vergessen: 16 ist der Betrag des Exponenten von $[\ce{H+}]^2$, nicht von $[\ce{H+}]$.
 
 #CS5
 I CS5-a9ecab
@@ -2522,39 +2522,39 @@ B 1 : 2
 C 1 : 1
 D 2 : 1
 E* 100 : 1
-L Der pH liegt 2 Einheiten unter dem pKs, also überwiegt die Säure: lg ([A⁻] : [HA]) = 1,5 − 3,5 = −2, [A⁻] : [HA] = 1 : 100. Säure : Anion = 100 : 1. Die ungeladene Form durchquert Membranen leicht.
+L Der pH liegt 2 Einheiten unter dem pKs, also überwiegt die Säure: $\lg ([\ce{A-}] : [\ce{HA}]) = 1{,}5 - 3{,}5 = -2$, $[\ce{A-}] : [\ce{HA}] = 1 : 100$. Säure : Anion = 100 : 1. Die ungeladene Form durchquert Membranen leicht.
 K 10**(3.5-1.5) ~ 100
 a Das Verhältnis wurde umgekehrt: Bei pH < pKs überwiegt die Säure, nicht das Anion.
 b Zwei Fehler: Die Differenz von 2 Einheiten wurde als Faktor 2 gelesen, und das Verhältnis wurde umgekehrt.
 c 1 : 1 gilt nur bei pH = pKs.
-d Die Differenz von 2 pH-Einheiten wurde als Faktor 2 gelesen; sie bedeutet den Faktor 10² = 100.
+d Die Differenz von 2 pH-Einheiten wurde als Faktor 2 gelesen; sie bedeutet den Faktor $10^2 = 100$.
 
 #CS5
 I CS5-281cd6
 Y source:ai-checked
-Q Gegeben sind pKs-Werte in Wasser bei 25 °C: HCl ≈ −6, Milchsäure 3,9, Essigsäure 4,75, CO₂/H₂CO₃ (scheinbarer erster pKs) 6,4, NH₄⁺ 9,25. Welche der folgenden Basen ist am stärksten?
-A Cl⁻
+Q Gegeben sind pKs-Werte in Wasser bei 25 °C: HCl ≈ −6, Milchsäure 3,9, Essigsäure 4,75, $\ce{CO2/H2CO3}$ (scheinbarer erster pKs) 6,4, $\ce{NH4+}$ 9,25. Welche der folgenden Basen ist am stärksten?
+A $\ce{Cl-}$
 B Lactat
 C Acetat
-D HCO₃⁻
-E* NH₃
-L Je schwächer eine Säure, desto stärker ihre konjugierte Base (pKs + pKb = 14). NH₄⁺ ist mit pKs 9,25 die schwächste der Säuren, NH₃ (pKb = 14 − 9,25 = 4,75) deshalb die stärkste Base.
+D $\ce{HCO3-}$
+E* $\ce{NH3}$
+L Je schwächer eine Säure, desto stärker ihre konjugierte Base ($\text{pKs} + \text{pKb} = 14$). $\ce{NH4+}$ ist mit $\text{pKs}$ 9,25 die schwächste der Säuren, $\ce{NH3}$ ($\text{pKb} = 14 - 9{,}25 = 4{,}75$) deshalb die stärkste Base.
 K 14-9.25 ~ 4.75
-a HCl ist die stärkste Säure, Cl⁻ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
+a HCl ist die stärkste Säure, $\ce{Cl-}$ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
 b Lactat hat pKb = 14 − 3,9 = 10,1 und ist eine schwache Base; hier wurde die relative Säurestärke der Milchsäure (stärker als Essigsäure) auf ihre Base übertragen.
-c Acetat hat pKb = 14 − 4,75 = 9,25, Ammoniak dagegen 4,75: Hier wurde die Zahl 9,25 (pKs von NH₄⁺, zugleich pKb von Acetat) der falschen Base zugeordnet; der kleinere pKb kennzeichnet die stärkere Base.
-d Für das angegebene CO₂/H₂CO₃-System ergibt sich ein scheinbarer pKb von 14 − 6,4 = 7,6; HCO₃⁻ ist stärker als Acetat, aber schwächer basisch als NH₃.
+c Acetat hat $\text{pKb} = 14 - 4{,}75 = 9{,}25$, Ammoniak dagegen 4,75: Hier wurde die Zahl 9,25 (pKs von $\ce{NH4+}$, zugleich pKb von Acetat) der falschen Base zugeordnet; der kleinere pKb kennzeichnet die stärkere Base.
+d Für das angegebene $\ce{CO2/H2CO3}$-System ergibt sich ein scheinbarer pKb von 14 − 6,4 = 7,6; $\ce{HCO3-}$ ist stärker als Acetat, aber schwächer basisch als $\ce{NH3}$.
 
 #CS6
 I CS6-a67e10
 Y source:ai-checked
-Q Der Mineralanteil der Knochen besteht vereinfacht aus Calciumphosphat. Welche Verhältnisformel hat das neutrale Salz aus Ca²⁺- und Phosphat-Ionen?
-A* Ca₃(PO₄)₂
-B CaPO₄
-C Ca₂(PO₄)₃
-D Ca₃PO₄
-E Ca(PO₄)₂
-L Phosphat ist PO₄³⁻, die Phosphorsäure ohne alle drei H⁺. Ladungsausgleich: 3 · (+2) = +6 und 2 · (−3) = −6, also Ca₃(PO₄)₂.
+Q Der Mineralanteil der Knochen besteht vereinfacht aus Calciumphosphat. Welche Verhältnisformel hat das neutrale Salz aus $\ce{Ca^2+}$- und Phosphat-Ionen?
+A* $\ce{Ca3(PO4)2}$
+B $\ce{CaPO4}$
+C $\ce{Ca2(PO4)3}$
+D $\ce{Ca3PO4}$
+E $\ce{Ca(PO4)2}$
+L Phosphat ist $\ce{PO4^3-}$, die Phosphorsäure ohne alle drei $\ce{H+}$. Ladungsausgleich: 3 · (+2) = +6 und 2 · (−3) = −6, also $\ce{Ca3(PO4)2}$.
 b Die Ladungen wurden als gleich groß behandelt (+2 und −2); Phosphat trägt aber −3.
 c Die Indizes wurden vertauscht: 2 · (+2) + 3 · (−3) = −5, nicht 0.
 d Die Ladung ist nicht ausgeglichen (+6 − 3 = +3): Die Klammer mit dem Index 2 fehlt.
