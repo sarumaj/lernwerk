@@ -1171,7 +1171,7 @@ L Das Temperaturzentrum vergleicht die gemessene Körpertemperatur mit dem Sollw
 a „Fast eingestellt“ gilt, solange die Körpertemperatur nicht unter dem Sollwert liegt. Wer A wählt, übersieht, dass der Regelkreis im Winterschlaf weiterarbeitet, nur mit einem anderen Sollwert.
 c Geheizt wird bis zum gültigen Sollwert, und der liegt bei etwa 5 °C. Auf 37 °C wärmt sich das Tier laut Text nur auf, wenn das Gehirn den Sollwert verstellt. Wer C wählt, verwechselt die Gegenwirkung des Kreises mit dem Aufwachen.
 d Der Körper folgt dem Bau laut Text nur, solange dieser nicht unter 5 °C liegt; darunter wirkt die negative Rückkopplung gegen die Abkühlung. Wer D wählt, überträgt eine Aussage über einen Bereich auf einen anderen.
-e Der Text nennt nur das Gehirn als Ursache für das Verstellen des Sollwerts, im Abstand von etwa zwei Wochen; dass Kälte es auslöst, steht nirgends. Wer E wählt, verwechselt die Regelgröße mit dem Sollwert.
+e Der Text nennt nur das Gehirn als Ursache für das Verstellen des Sollwerts, im Abstand von etwa zwei Wochen; dass Kälte es auslöst, steht nirgends. Wer E wählt, unterstellt, dass die Außentemperatur den Sollwert verändert.
 
 #MN2
 I MN2-280168
@@ -1186,16 +1186,16 @@ B nur III
 C* nur I und III
 D nur II und III
 E keine der drei
-L Skizze: Säure im Zwölffingerdarm → + Sekretin → + Hydrogencarbonat → − Säure (negative Rückkopplung). I ist ableitbar: Das zerstörte Gewebe bildet wenig Saft, die Säure wird kaum neutralisiert, und die Bremse der Sekretinabgabe fehlt; Sekretin steigt. II ist nicht ableitbar: Laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab; das hohe Sekretin treibt vergeblich an. III ist ableitbar: Medikament → − Säure → + Sekretin ergibt − · + = −; weniger Säure, weniger Sekretin. Ableitbar sind also I und III.
+L Skizze: Säure im Zwölffingerdarm → + Sekretin → + Hydrogencarbonat → − Säure (negative Rückkopplung). I ist ableitbar: Das verbliebene Gewebe bildet nur wenig Saft, die Säure wird kaum neutralisiert, und die Bremse der Sekretinabgabe fehlt; Sekretin steigt. II ist nicht ableitbar: Laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab; das hohe Sekretin treibt vergeblich an. III ist ableitbar: Medikament → − Säure → + Sekretin ergibt − · + = −; weniger Säure, weniger Sekretin. Ableitbar sind also I und III.
 a III ist ableitbar. Wer III streicht, bestimmt das Vorzeichen der Kette falsch oder übersieht, dass die Säure der Auslöser der Sekretinabgabe ist.
-b I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt: Bleibt die Säure, steigt das Sekretin.
-d I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt. II ist nicht ableitbar. Wer II mitzählt, glaubt, ein hohes Steuersignal gleiche zerstörtes Gewebe aus; laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab.
-e I ist ableitbar. Wer I streicht, übersieht, dass der zerstörten Drüse die Bremse fehlt: Bleibt die Säure, steigt das Sekretin. III ist ableitbar. Wer III streicht, bestimmt das Vorzeichen der Kette falsch.
+b I ist ableitbar. Wer I streicht, übersieht, dass die Säure länger im Zwölffingerdarm bleibt und dadurch die Sekretinabgabe länger angeregt wird: Bleibt die Säure, steigt das Sekretin.
+d I ist ableitbar. Wer I streicht, übersieht, dass die Säure länger im Zwölffingerdarm bleibt und dadurch die Sekretinabgabe länger angeregt wird. II ist nicht ableitbar. Wer II mitzählt, glaubt, ein hohes Steuersignal gleiche zerstörtes Gewebe aus; laut Text gibt das verbliebene Gewebe auch bei starker Anregung nur wenig Saft ab.
+e I ist ableitbar. Wer I streicht, übersieht, dass die Säure länger im Zwölffingerdarm bleibt und dadurch die Sekretinabgabe länger angeregt wird: Bleibt die Säure, steigt das Sekretin. III ist ableitbar. Wer III streicht, bestimmt das Vorzeichen der Kette falsch.
 
 #MN2
 I MN2-4ab72d
 Y source:ai-checked
-X Wird ein Blutgefäß verletzt, setzt an der Wunde eine Kette von Gerinnungsfaktoren ein. Am Ende der Kette steht das Enzym Thrombin. Thrombin wandelt das im Blut gelöste Eiweiß Fibrinogen in Fibrinfäden um, die die Wunde verschließen. Thrombin aktiviert außerdem mehrere Gerinnungsfaktoren weiter vorn in der Kette, sodass immer mehr Thrombin entsteht. Dass sich die Gerinnung nicht über die Wunde hinaus ausbreitet, verhindert vor allem das Bluteiweiß Antithrombin, das ständig im Blut vorhanden ist: Es bindet Thrombin und macht es unwirksam. Der Arzneistoff Heparin wirkt nur über Antithrombin; er beschleunigt dessen Bindung an Thrombin um ein Vielfaches. Die Leber braucht Vitamin K, um mehrere Gerinnungsfaktoren in eine aktivierbare Form zu bringen, und bestimmte Arzneistoffe hemmen diesen Schritt. Bei einer erblichen Störung bildet die Leber nur etwa halb so viel Antithrombin wie üblich.
+X Wird ein Blutgefäß verletzt, setzt an der Wunde eine Kette von Gerinnungsfaktoren ein. Am Ende der Kette steht das Enzym Thrombin. Thrombin wandelt das im Blut gelöste Eiweiß Fibrinogen in Fibrinfäden um, die die Wunde verschließen. Thrombin aktiviert außerdem mehrere Gerinnungsfaktoren weiter vorn in der Kette, sodass immer mehr Thrombin entsteht. Dass sich die Gerinnung über die Wunde hinaus ausbreitet, verhindert vor allem das Bluteiweiß Antithrombin, das ständig im Blut vorhanden ist: Es bindet Thrombin und macht es unwirksam. Der Arzneistoff Heparin wirkt nur über Antithrombin; er beschleunigt dessen Bindung an Thrombin um ein Vielfaches. Die Leber braucht Vitamin K, um mehrere Gerinnungsfaktoren in eine aktivierbare Form zu bringen, und bestimmte Arzneistoffe hemmen diesen Schritt. Bei einer erblichen Störung bildet die Leber nur etwa halb so viel Antithrombin wie üblich.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Heparin hemmt die Gerinnung, indem es die Bildung von Fibrinogen in der Leber senkt.
 B Bei der erblichen Störung entsteht an einer Wunde weniger wirksames Thrombin.
@@ -1218,11 +1218,11 @@ B Östrogen höher, FSH und LH niedriger.
 C Östrogen niedriger, FSH und LH ebenfalls niedriger.
 D Östrogen etwa gleich, FSH und LH höher.
 E Östrogen niedriger, FSH und LH etwa gleich.
-L Ohne Follikelvorrat bilden die Eierstöcke laut Text auch bei starker Anregung nur wenig Östrogen. Damit fehlt die Hemmung von GnRH, FSH und LH, und diese steigen. Das höhere FSH und LH gleicht den Mangel nicht aus, weil das Östrogen bildende Gewebe fehlt; das Fettgewebe liefert nur einen kleinen Teil.
-b Die Eierstöcke bilden laut Text nur noch wenig Östrogen, und mit dem Östrogen fällt die Bremse für FSH und LH weg. Beide Richtungen sind vertauscht.
-c Gleichläufig niedrige Werte passen zu einem Ausfall der Steuerung. Hier ist die Drüse selbst betroffen; mit dem Östrogen fällt die Hemmung weg, und FSH und LH steigen.
-d Die stärkere Anregung kann fehlendes Gewebe nicht ersetzen, und das Fettgewebe liefert laut Text nur einen kleinen Teil. Wer D wählt, nimmt an, das hohe FSH und LH gleiche den Mangel aus.
-e Sinkt das Östrogen, entfällt seine Hemmung, und FSH und LH steigen. Wer E wählt, übersieht die Rückkopplung.
+L Bei stark vermindertem Follikelvorrat bilden die Eierstöcke laut Text auch bei starker Anregung nur wenig Östrogen. Damit lässt die Hemmung von GnRH, FSH und LH nach, und diese steigen. Die erhöhten FSH- und LH-Spiegel gleichen den Mangel nicht aus, weil kaum noch Östrogen bildendes Gewebe übrig ist; das Fettgewebe liefert nur einen kleinen Teil.
+b Die Eierstöcke bilden laut Text nur noch wenig Östrogen, und mit dem Östrogen lässt die Bremse für FSH und LH nach. Beide Richtungen sind vertauscht.
+c Gleichläufig niedrige Werte passen zu einem Ausfall der Steuerung. Hier ist die Drüse selbst betroffen; mit dem Östrogen lässt die Hemmung nach, und FSH und LH steigen.
+d Die stärkere Anregung kann fehlendes Gewebe nicht ersetzen, und das Fettgewebe liefert laut Text nur einen kleinen Teil. Wer D wählt, nimmt an, die erhöhten FSH- und LH-Spiegel glichen den Mangel aus.
+e Sinkt das Östrogen, lässt seine Hemmung nach, und FSH und LH steigen. Wer E wählt, übersieht die Rückkopplung.
 
 #MN2
 I MN2-d17d10
@@ -1237,7 +1237,7 @@ B nur II
 C nur III
 D* nur I und III
 E I, II und III
-L I ist ableitbar: Bei der Patientin fehlen die TSH bildenden Zellen, also ist TSH niedrig, und ohne Anregung bildet die Schilddrüse wenig T3 und T4. Beim Patienten bildet das zerstörte Gewebe wenig T3 und T4; damit fehlt die Hemmung, und TSH steigt. II ist nicht ableitbar: Wenig T3 und T4 lässt TSH steigen, nicht sinken. III ist ableitbar: Ihre Schilddrüse ist unversehrt und kann laut Text auch nach längerem TSH-Mangel wieder auf TSH antworten. Ableitbar sind also I und III.
+L I ist ableitbar: Bei der Patientin fehlen die TSH bildenden Zellen, also ist TSH niedrig, und ohne Anregung bildet die Schilddrüse wenig T3 und T4. Beim Patienten bildet das verbliebene Schilddrüsengewebe zu wenig T3 und T4; damit fehlt die Hemmung, und TSH steigt. II ist nicht ableitbar: Wenig T3 und T4 lässt TSH steigen, nicht sinken. III ist ableitbar: Ihre Schilddrüse ist unversehrt und kann laut Text auch nach längerem TSH-Mangel wieder auf TSH antworten. Ableitbar sind also I und III.
 a III ist ableitbar. Wer III streicht, hält eine Drüse, die lange kein TSH bekam, für nicht mehr ansprechbar; der Text sagt, sie bleibe funktionsfähig.
 b I ist ableitbar. Wer I streicht, unterscheidet nicht, wo der Schaden sitzt: bei der Patientin in der Steuerung, beim Patienten in der Drüse. II ist nicht ableitbar. Wer II mitzählt, dreht die Rückkopplung um: Fehlen T3 und T4, entfällt die Bremse, und TSH steigt. III ist ableitbar. Wer III streicht, hält eine Drüse, die lange kein TSH bekam, für nicht mehr ansprechbar; der Text sagt, sie bleibe funktionsfähig.
 c I ist ableitbar. Wer I streicht, unterscheidet nicht, wo der Schaden sitzt: bei der Patientin in der Steuerung, beim Patienten in der Drüse.
@@ -1247,17 +1247,17 @@ e II ist nicht ableitbar. Wer II mitzählt, dreht die Rückkopplung um: Fehlen T
 I MN2-ae91b3
 Y source:ai-checked
 X Das Hormon LH aus der Hirnanhangsdrüse regt bestimmte Zellen des Hodens, die Leydig-Zellen, an, Testosteron zu bilden. Testosteron im Blut hemmt die Ausschüttung von LH. Bei einem jungen Mann hat eine Strahlenbehandlung der Hoden den größten Teil seiner Leydig-Zellen zerstört. Die verbliebenen Zellen bilden bereits so viel Testosteron, wie sie können, und lassen sich durch noch mehr LH kaum weiter anregen. Sein Testosteronspiegel ist deutlich zu niedrig. Seine Hirnanhangsdrüse ist gesund. Ein Arzt erwägt zwei Behandlungen: Spritzen mit LH, die die Leydig-Zellen anregen sollen, oder ein Testosteron-Gel, aus dem das Hormon über die Haut ins Blut gelangt. Testosteron von außen wirkt im Körper wie das eigene. Testosteron fördert unter anderem den Aufbau von Muskeleiweiß und die Bildung roter Blutkörperchen.
-Q Welche Aussage lässt sich aus dem Text ableiten?
-A Vor der Behandlung ist sein LH-Spiegel niedriger als bei einem gesunden Mann.
-B* LH-Spritzen würden seinen Testosteronspiegel kaum anheben.
-C Unter dem Testosteron-Gel steigt sein LH-Spiegel weiter an.
-D Vor der Behandlung ist sein Testosteronspiegel normal, weil sein hoher LH-Spiegel den Verlust an Zellen ausgleicht.
-E Das Gel hebt seinen Testosteronspiegel nur, wenn zugleich LH gespritzt wird.
-L Die verbliebenen Leydig-Zellen bilden laut Text schon so viel Testosteron, wie sie können, und lassen sich durch mehr LH kaum weiter anregen. Zusätzliches LH hebt das Testosteron deshalb kaum, zumal sein eigenes LH schon hoch ist: Mit dem Testosteron fehlt die Hemmung.
-a Weniger Testosteron bedeutet weniger Hemmung, LH steigt. Wer A wählt, verwechselt das Muster eines zerstörten Hodens mit dem einer ausgefallenen Steuerung.
-c Testosteron von außen wirkt wie das eigene und hemmt die Ausschüttung von LH; LH sinkt eher. Die Richtung ist vertauscht.
-d Die verbliebenen Zellen arbeiten laut Text schon an ihrer Grenze; ein hoher LH-Spiegel kann fehlendes Gewebe nicht ersetzen. Die Begründung ist erfunden, und die Folge widerspricht dem Text.
-e Das Testosteron des Gels gelangt laut Text direkt ins Blut und wirkt wie das eigene; dafür braucht es weder Leydig-Zellen noch LH. Wer E wählt, ergänzt eine Bedingung, die der Text nicht nennt.
+Q Wie verändern sich nach dem Text sein Testosteronspiegel und sein LH-Spiegel, wenn er das Testosteron-Gel in ausreichender Dosis erhält, verglichen mit dem Zustand vor der Behandlung?
+A Testosteron höher, LH höher.
+B* Testosteron höher, LH niedriger.
+C Testosteron etwa gleich, LH niedriger.
+D Testosteron niedriger, LH niedriger.
+E Testosteron höher, LH etwa gleich.
+L Vor der Behandlung ist wenig Testosteron im Blut, die Hemmung lässt nach, und seine gesunde Hirnanhangsdrüse schüttet viel LH aus. Das Gel bringt Testosteron, das wie das eigene wirkt, direkt ins Blut; der Testosteronspiegel steigt. Mehr Testosteron hemmt die Ausschüttung von LH stärker, LH sinkt. Dass die verbliebenen Leydig-Zellen bei weniger LH eher etwas weniger bilden, kehrt das nicht um: LH kann nur sinken, wenn insgesamt mehr Testosteron hemmt. Also Testosteron höher, LH niedriger.
+a Testosteron von außen wirkt laut Text wie das eigene und hemmt die Ausschüttung von LH; steigt das Testosteron, sinkt LH. Wer A wählt, hält den hohen LH-Spiegel vor der Behandlung für unveränderlich und übersieht die Rückkopplung.
+c Das Gel liefert Testosteron unabhängig von den Leydig-Zellen. LH sinkt nur, wenn mehr Testosteron hemmt; bei unverändertem Testosteron gäbe es keinen Grund für weniger LH. Wer C wählt, nimmt an, das Gel ersetze nur, was der Hoden wegen des sinkenden LH weniger bildet.
+d Weniger Testosteron bedeutet weniger Hemmung; LH müsste dann steigen, nicht sinken. Wer D wählt, lässt beide Werte gleichläufig fallen wie bei einer ausgefallenen Steuerung, obwohl seine Hirnanhangsdrüse gesund ist.
+e Mehr Testosteron hemmt die Ausschüttung von LH, und seine gesunde Hirnanhangsdrüse antwortet darauf. Wer E wählt, übersieht, dass Testosteron von außen auf die Rückkopplung wirkt wie das eigene.
 
 #MN3
 I MN3-1f987f
@@ -1759,14 +1759,14 @@ e III ist nicht ableitbar. Wer III mitzählt, setzt die Läsion an die bekanntes
 #MN3B
 I MN3B-ae4ec0
 Y tag:leitungsbahnen source:ai-checked
-X Die vordere Herzkranzarterie zieht an der Vorderseite des Herzens zur Herzspitze. Auf ihrem Weg gibt sie nacheinander drei Äste ab, A1, A2 und A3, die jeweils ein Stück der Vorderwand versorgen; A1 geht nahe am Ursprung ab, A3 kurz vor der Herzspitze. Die Gebiete der Äste sind nur durch feine Verbindungen verknüpft, die einen plötzlichen Verschluss nicht ausgleichen. Bei einer Patientin ist die Arterie zwischen dem Abgang von A1 und dem von A2 stark verengt; die Engstelle ist über Jahre gewachsen. Bei Belastung bekommt sie Brustschmerzen, weil der Herzmuskel hinter der Engstelle dann mehr Blut braucht, als durch die Engstelle fließt. Bei einer Bypassoperation wird ein Stück Vene so eingenäht, dass Blut aus der Hauptschlagader über diese Vene direkt in die Herzkranzarterie fließt. Von der Mündungsstelle aus fließt das Blut in der Arterie nur in Richtung Herzspitze weiter und gelangt in alle Äste, die dahinter abgehen.
-Q An welcher Stelle muss die Vene in die Herzkranzarterie münden, damit nach der Operation die Gebiete aller drei Äste ausreichend versorgt sind?
+X Die vordere Herzkranzarterie zieht an der Vorderseite des Herzens zur Herzspitze. Auf ihrem Weg gibt sie nacheinander drei Äste ab, A1, A2 und A3, die jeweils ein Stück der Vorderwand versorgen; A1 geht nahe am Ursprung ab, A3 kurz vor der Herzspitze. Die Gebiete der Äste sind nur durch feine Verbindungen verknüpft, die einen plötzlichen Verschluss nicht ausgleichen. Bei einer Patientin ist die Arterie zwischen dem Abgang von A1 und dem von A2 stark verengt; die Engstelle ist über Jahre gewachsen. Bei Belastung bekommt sie Brustschmerzen, weil der Herzmuskel hinter der Engstelle dann mehr Blut braucht, als durch die Engstelle fließt. Bei einer Bypassoperation wird ein Stück Vene so eingenäht, dass Blut aus der Hauptschlagader über diese Vene direkt in die Herzkranzarterie fließt. Für diese Aufgabe gilt (vereinfachtes Modell): Von der Mündungsstelle aus fließt das Blut in der Arterie ausschließlich in Richtung Herzspitze weiter und gelangt in alle Äste, die dahinter abgehen.
+Q An welcher Stelle muss die Vene in die Herzkranzarterie münden, damit nach der Operation auch bei Belastung die Gebiete aller drei Äste ausreichend versorgt sind?
 A vor dem Abgang von A1, nahe am Ursprung der Arterie
 B zwischen dem Abgang von A1 und der Engstelle
 C* zwischen der Engstelle und dem Abgang von A2
 D zwischen dem Abgang von A2 und dem von A3
 E hinter dem Abgang von A3, kurz vor der Herzspitze
-L A1 geht vor der Engstelle ab und ist ohnehin versorgt. A2 und A3 liegen hinter der Engstelle. Das Blut aus der Vene fließt von der Mündung nur in Richtung Herzspitze; damit es A2 und A3 erreicht, ohne durch die Engstelle zu müssen, muss die Vene hinter der Engstelle und vor dem Abgang von A2 münden.
+L A1 geht vor der Engstelle ab und ist ohnehin versorgt. A2 und A3 liegen hinter der Engstelle. Das Blut aus der Vene fließt im Modell von der Mündung nur in Richtung Herzspitze; damit es A2 und A3 erreicht, ohne durch die Engstelle zu müssen, muss die Vene hinter der Engstelle und vor dem Abgang von A2 münden.
 a Von dort müsste das Blut weiter durch die Engstelle fließen, um A2 und A3 zu erreichen. Wer A wählt, bringt nur mehr Blut vor das Hindernis, statt es zu umgehen.
 b Auch diese Mündung liegt vor der Engstelle; das Blut für A2 und A3 müsste weiter durch sie hindurch. Wer B wählt, beachtet die Flussrichtung nicht.
 d Von dort fließt das Blut nur noch zu A3; das Gebiet von A2 bliebe hinter der Engstelle unterversorgt. Wer D wählt, übersieht, dass die Umgehung vor dem ersten bedrohten Ast münden muss.
@@ -1775,7 +1775,7 @@ e Hinter dem Abgang von A3 erreicht das Blut keinen der bedrohten Äste mehr. We
 #MN3B
 I MN3B-ccdf2b
 Y format:i-iii tag:leitungsbahnen source:ai-checked
-X Der Dünndarm erhält sein Blut aus einer großen Darmarterie. Sie gibt viele Äste ab, die im Gekröse, dem Aufhängeband des Darms, zum Darm ziehen. Benachbarte Äste sind dort durch weite Gefäßbögen miteinander verbunden; oft liegen zwei oder drei Reihen solcher Bögen hintereinander. Aus der letzten Bogenreihe gehen kurze, gerade Gefäße ab, von denen jedes ein schmales Stück der Darmwand versorgt. Diese geraden Gefäße sind Endarterien: Zwischen ihnen gibt es keine Verbindungen. Verschließt sich ein einzelner Ast der Darmarterie vor den Bögen, erhält sein Darmabschnitt über die Bögen Blut aus den Nachbarästen. Verschließt sich ein gerades Gefäß, stirbt das schmale Wandstück ab, das es versorgt. Verschließt sich die große Darmarterie selbst nahe an ihrem Ursprung, erhalten alle ihre Äste und damit auch die Bögen kein Blut mehr, und ein großer Teil des Dünndarms ist bedroht. Abgestorbene Darmwand wird undicht, sodass Darminhalt in die Bauchhöhle gelangen kann.
+X Der Dünndarm erhält sein Blut aus einer großen Darmarterie. Sie gibt viele Äste ab, die im Gekröse, dem Aufhängeband des Darms, zum Darm ziehen. Benachbarte Äste sind dort durch weite Gefäßbögen miteinander verbunden; oft liegen zwei oder drei Reihen solcher Bögen hintereinander. Aus der letzten Bogenreihe gehen kurze, gerade Gefäße ab, von denen jedes ein schmales Stück der Darmwand versorgt. Diese geraden Gefäße sind Endarterien: Zwischen ihnen gibt es keine Verbindungen. Für diese Aufgabe gilt (vereinfachtes Modell): Die große Darmarterie ist die einzige Blutquelle des Dünndarms, durch die weiten Bögen fließt genug Blut, um auch einen plötzlichen Verschluss auszugleichen, jeder Verschluss bleibt bestehen, und Darmwand, die auf keinem Weg mehr Blut erhält, stirbt ab. Abgestorbene Darmwand wird undicht, sodass Darminhalt in die Bauchhöhle gelangen kann.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Der plötzliche Verschluss eines einzelnen Astes vor den Bögen muss nicht zum Absterben von Darmwand führen.
 S Weil benachbarte Äste über Bögen verbunden sind, übersteht die Darmwand auch den Verschluss eines geraden Gefäßes.
@@ -1785,7 +1785,7 @@ B nur II
 C nur III
 D nur I und III
 E I, II und III
-L I ist ableitbar: Laut Text erhält der Abschnitt eines verschlossenen Astes über die Bögen Blut aus den Nachbarästen; die Bögen münden hinter dem Verschluss. II ist nicht ableitbar: Die geraden Gefäße gehen erst aus der letzten Bogenreihe ab und sind Endarterien; hinter ihnen gibt es keine Verbindung, das Wandstück stirbt laut Text ab. III ist nicht ableitbar: Die Bögen verbinden nur Äste derselben Arterie und liegen alle hinter dem Verschluss am Ursprung; laut Text erhalten dann auch sie kein Blut. Ableitbar ist also nur I.
+L I ist ableitbar: Ein Ast, der sich vor den Bögen verschließt, hat seinen Verschluss vor der Verbindung; die Bögen münden hinter dem Verschluss in sein Gebiet und bringen Blut aus den Nachbarästen, im Modell genug. II ist nicht ableitbar: Die geraden Gefäße gehen erst aus der letzten Bogenreihe ab und sind Endarterien; ein Verschluss dort liegt hinter allen Bögen, es gibt keine Umgehung, und das Wandstück stirbt ab. III ist nicht ableitbar: Die Bögen verbinden nur Äste derselben Arterie und liegen alle hinter dem Verschluss am Ursprung; eine andere Blutquelle gibt es im Modell nicht, also erhalten auch die Bögen kein Blut. Ableitbar ist also nur I.
 b I ist ableitbar. Wer I streicht, hält jeden plötzlichen Verschluss für einen Infarkt und übersieht die weiten Bögen. II ist nicht ableitbar. Wer II mitzählt, überträgt die Umgehung auf Gefäße, die hinter den Bögen liegen.
 c I ist ableitbar. Wer I streicht, hält jeden plötzlichen Verschluss für einen Infarkt und übersieht die weiten Bögen. III ist nicht ableitbar. Wer III mitzählt, übersieht, dass eine Umgehung hinter dem Verschluss Blut aus einer anderen Quelle braucht.
 d III ist nicht ableitbar. Wer III mitzählt, übersieht, dass eine Umgehung hinter dem Verschluss Blut aus einer anderen Quelle braucht.
@@ -1794,7 +1794,7 @@ e II ist nicht ableitbar. Wer II mitzählt, überträgt die Umgehung auf Gefäß
 #MN3B
 I MN3B-27bbc7
 Y format:i-iii tag:leitungsbahnen source:ai-checked
-X Die Leber erhält Blut aus zwei Quellen. Etwa drei Viertel fließen über die Pfortader zu, die Blut aus Magen, Darm und Milz bringt; dieses Blut hat seinen Sauerstoff zum Teil schon abgegeben. Etwa ein Viertel kommt über die Leberarterie, die sauerstoffreiches Blut aus der Hauptschlagader führt. Beide Ströme vermischen sich in den feinen Gefäßen zwischen den Leberzellen, und Pfortader und Leberarterie liefern der Leber je etwa die Hälfte ihres Sauerstoffs. Verschließt sich die Leberarterie oder einer ihrer Äste, erhalten die Leberzellen in dem betroffenen Gebiet weiter Blut aus der Pfortader und bleiben meist am Leben; ein Absterben von Lebergewebe ist deshalb selten. Die Gallengänge, die die Galle aus der Leber ableiten, werden dagegen nur aus Ästen der Leberarterie versorgt. Bleibt die Leberarterie verschlossen, können die Wände der Gallengänge absterben und undicht werden.
+X Die Leber erhält Blut aus zwei Quellen. Etwa drei Viertel fließen über die Pfortader zu, die Blut aus Magen, Darm und Milz bringt; dieses Blut hat seinen Sauerstoff zum Teil schon abgegeben. Etwa ein Viertel kommt über die Leberarterie, die sauerstoffreiches Blut aus der Hauptschlagader führt. Beide Ströme vermischen sich in den feinen Gefäßen zwischen den Leberzellen, und Pfortader und Leberarterie liefern der Leber je etwa die Hälfte ihres Sauerstoffs. Das Pfortaderblut allein liefert meist genug Sauerstoff, damit Leberzellen am Leben bleiben. Die Gallengänge, die die Galle aus der Leber ableiten, werden dagegen nur aus Ästen der Leberarterie versorgt. Für diese Aufgabe gilt (vereinfachtes Modell): Gewebe, das auf keinem Weg mehr Blut erhält, stirbt ab, wenn der Verschluss anhält. Abgestorbene Gallengangswände werden undicht.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Der Verschluss eines Astes der Leberarterie lässt die Leberzellen in seinem Gebiet meist nicht absterben.
 S Bei einem anhaltenden Verschluss der Leberarterie sind die Gallengänge stärker gefährdet als die Leberzellen.
@@ -1804,7 +1804,7 @@ B nur II
 C nur III
 D* nur I und II
 E I, II und III
-L I ist ableitbar: Die Leberzellen erhalten laut Text Blut aus zwei Quellen und bleiben bei einem Verschluss eines Astes der Leberarterie über die Pfortader meist am Leben. II ist ableitbar: Die Gallengänge hängen laut Text nur an der Leberarterie und können absterben, während die Leberzellen meist überleben. III ist nicht ableitbar: Die Gallengänge werden laut Text nur aus der Leberarterie versorgt; die Menge des Pfortaderbluts ändert nichts daran, dass es sie nicht erreicht. Ableitbar sind also I und II.
+L I ist ableitbar: Die Leberzellen erhalten laut Text Blut aus zwei Quellen, und schon das Pfortaderblut allein hält sie meist am Leben; der Verschluss eines Astes der Leberarterie lässt diese Quelle unberührt (doppelte Versorgung). II ist ableitbar: Die Gallengänge hängen laut Text nur an der Leberarterie; bleibt sie verschlossen, erhalten sie auf keinem Weg mehr Blut und sterben im Modell ab, während die Leberzellen über die Pfortader meist überleben. III ist nicht ableitbar: Die Gallengänge werden laut Text nur aus der Leberarterie versorgt; die Menge des Pfortaderbluts ändert nichts daran, dass es sie nicht erreicht. Ableitbar sind also I und II.
 a II ist ableitbar. Wer II streicht, behandelt Leber und Gallengänge als ein einziges Versorgungsgebiet.
 b I ist ableitbar. Wer I streicht, hält jeden Arterienverschluss für einen Infarkt und übersieht die zweite Blutquelle.
 c I ist ableitbar. Wer I streicht, hält jeden Arterienverschluss für einen Infarkt und übersieht die zweite Blutquelle. II ist ableitbar. Wer II streicht, behandelt Leber und Gallengänge als ein einziges Versorgungsgebiet. III ist nicht ableitbar. Wer III mitzählt, schließt von der Menge des Blutes auf seinen Weg.
