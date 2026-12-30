@@ -111,6 +111,7 @@
       "name": "Textverständnis",
       "icon": "📚",
       "color": "#a61e4d",
+      "figures": "required",
       "tips": [
         "Wörter wie „alle“, „nur“ und „nie“ machen aus einer richtigen Aussage oft eine falsche.",
         "Ein Stichwort pro Absatz am Rand hilft, Stellen schnell wiederzufinden."

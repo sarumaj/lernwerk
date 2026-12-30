@@ -9,7 +9,7 @@ Bei langer Belastung in der Hitze, etwa einem Marathonlauf im Sommer, verliert d
 #TV1
 I TV1-1
 P T1
-Q In welcher Reihenfolge durchläuft die filtrierte Flüssigkeit nach dem Text die Abschnitte?
+Q In welcher Reihenfolge liegen die Abschnitte nach dem Text auf dem Weg der filtrierten Flüssigkeit?
 A Glomerulus, Sammelrohr, Henle-Schleife, Tubulus, Kapsel
 B Kapsel, Glomerulus, Henle-Schleife, erster Tubulusabschnitt, Sammelrohr
 C* Glomerulus, Kapsel, erster Tubulusabschnitt, Henle-Schleife, letzter Tubulusabschnitt, Sammelrohr
@@ -117,7 +117,7 @@ L Herzfrequenz = Herzzeitvolumen : Schlagvolumen = 5000 ml/min : 125 ml = 40 pro
 K 5000/125 ~ 40
 a 30 pro Minute ergäben nur 3,75 Liter pro Minute.
 b 50 pro Minute gehören zu einem Schlagvolumen von 100 Millilitern.
-d 63 ergibt sich, wenn man 125 durch 2 teilt, statt 5000 durch 125 zu teilen.
+d 63 pro Minute ergäben bei 125 Millilitern fast 7,9 Liter pro Minute statt 5 Liter.
 e 70 pro Minute gehören zum Schlagvolumen von 70 Millilitern des Untrainierten.
 
 #TV2
@@ -149,7 +149,7 @@ K 36000/180 ~ 200
 a 100 Milliliter ergäben bei 180 Schlägen nur 18 Liter pro Minute.
 b 150 Milliliter ergäben 27 Liter pro Minute.
 c 250 Milliliter ergäben 45 Liter pro Minute.
-d 360 ergibt sich, wenn nur das Komma verschoben wird.
+d 360 ergibt sich, wenn man 36 000 durch 100 statt durch 180 teilt.
 
 #TV2
 I TV2-4
@@ -275,7 +275,7 @@ e Eine Zerstörung der B-Zellen durch das Immunsystem beschreibt der Text nur f�
 #TV2
 I TV2-7
 P T4
-Q Wie verhält sich nach dem Text die Insulinbildung in den ersten Jahren eines Diabetes Typ 2?
+Q Wie verhält sich nach dem Text die Insulinbildung zu Beginn eines Typ-2-Diabetes, solange die B-Zellen die Insulinresistenz noch ausgleichen?
 A Sie ist erloschen.
 B Sie ist von Beginn an vermindert.
 C Sie ist unverändert.
@@ -351,7 +351,7 @@ D Weil sie mehr Energie für das Zurückpumpen von Ionen aufwenden.
 E Weil sie immer dicker sind als marklose Fasern.
 L Absatz 3: Die Myelinscheide isoliert das Axon; die Erregung springt von Schnürring zu Schnürring.
 a Das gilt für marklose Fasern; in markhaltigen sitzen die Kanäle fast nur an den Schnürringen.
-b Die Refraktärzeit beschreibt der Text für die Natriumkanäle allgemein.
+b Laut Absatz 5 sind die Natriumkanäle nach jedem Aktionspotenzial kurz nicht erregbar; eine Ausnahme für markhaltige Fasern nennt der Text nicht.
 d Markhaltige Fasern sparen nach dem Text Energie.
 e Über den Durchmesser markhaltiger Fasern im Vergleich sagt der Text nichts.
 
@@ -381,7 +381,7 @@ D alle Nervenfasern des Körpers gleichermaßen
 E ausschließlich Fasern, die Schmerz leiten
 L Absatz 4: Angegriffen werden die Myelinscheiden in Gehirn und Rückenmark. Absatz 3: Dort stammt das Myelin von Oligodendrozyten.
 a Marklose Fasern haben kein Myelin; die Krankheit betrifft Gehirn und Rückenmark.
-c Schwann-Zellen bilden das Myelin der Nerven des Körpers, die nach dem Text nicht angegriffen werden.
+c Schwann-Zellen bilden das Myelin der Nerven des Körpers; als angegriffen nennt der Text bei der Multiplen Sklerose nur die Myelinscheiden in Gehirn und Rückenmark.
 d Betroffen sind die Myelinscheiden in Gehirn und Rückenmark.
 e Der Text nennt Sehstörungen, Taubheitsgefühle und Lähmungen, also verschiedene Fasern.
 
@@ -765,7 +765,7 @@ P T9
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Muskelkater entsteht vor allem, weil sich Laktat im Muskel ansammelt.
 S Wer zum ersten Mal lange bergab läuft, kann zwei Tage später Muskelkater haben.
-S Wer eine Woche nach einem ersten langen Bergablauf dieselbe Strecke mit vergleichbarem Tempo wieder läuft, hat danach meist schwächeren Muskelkater als beim ersten Mal.
+S Wer einige Tage nach einem ersten langen Bergablauf dieselbe Strecke mit vergleichbarem Tempo wieder läuft, hat danach meist schwächeren Muskelkater als beim ersten Mal.
 A nur I
 B nur II
 C nur III
@@ -954,7 +954,7 @@ E Trommelfell → Gehörknöchelchen → ovales Fenster → Auslenkung der Stere
 L Absatz 2: Der Schall bringt das Trommelfell in Schwingung, die Gehörknöchelchen übertragen sie auf das ovale Fenster. Absatz 3: Drückt der Steigbügel das ovale Fenster nach innen, läuft die Wanderwelle über die Basilarmembran. Absatz 4: Ihre Bewegung lenkt die Stereozilien aus, und die Haarzelle wird erregt.
 a Laut Absatz 2 gerät zuerst das Trommelfell in Schwingung, die Knöchelchen geben sie danach weiter; die Reihenfolge der ersten beiden Stationen ist vertauscht.
 c Die Knöchelchen liegen laut Absatz 2 zwischen Trommelfell und ovalem Fenster; wer das ovale Fenster vorzieht, übersieht, dass der Steigbügel es nach innen drückt.
-d Das runde Fenster wölbt sich laut Absatz 3 nur nach außen, damit die Flüssigkeit ausweichen kann; der Schall gelangt über das ovale Fenster in die Schnecke.
+d Das runde Fenster wölbt sich laut Absatz 3 nach außen, wenn das ovale nach innen gedrückt wird, damit die Flüssigkeit ausweichen kann; der Schall gelangt über das ovale Fenster in die Schnecke.
 e Laut Absatz 4 lenkt die Bewegung der Membran die Stereozilien aus; die Wanderwelle ist also die Ursache, nicht die Folge.
 
 #TV2
@@ -1205,7 +1205,7 @@ L Absatz 3: Strahlung, Leitung und Konvektion funktionieren nur, solange die Umg
 a Strahlung ist laut Absatz 3 einer der drei Wege, die nur bei kälterer Umgebung funktionieren; sind auch die umgebenden Flächen wärmer als die Haut, nimmt der Körper auf diesem Weg sogar Wärme auf.
 b Leitung gehört laut Absatz 3 zu den Wegen, die bei wärmerer Umgebung versagen; wer sie wählt, übersieht die Bedingung „kälter als die Haut“.
 c Auch Konvektion setzt laut Absatz 3 eine kältere Umgebung voraus; wer an kühlenden Wind denkt, übersieht, dass die bewegte Luft hier wärmer ist als die Haut.
-e Die Weitstellung der Gefäße ist laut Absatz 4 eine Gegenmaßnahme, die mehr Wärme in die Haut bringt, aber kein eigener Weg der Abgabe; bei wärmerer Luft hilft sie nach Absatz 3 nicht.
+e Die Weitstellung der Gefäße ist laut Absatz 4 eine Gegenmaßnahme, die mehr Wärme in die Haut bringt, aber kein eigener Weg der Abgabe.
 
 #TV3
 I TV3-465786
@@ -1345,7 +1345,7 @@ D Schlafspindeln → langsames Augenrollen → überwiegend langsame, hohe Welle
 E langsames Augenrollen → Schlafspindeln → ruckartige Augenbewegungen → überwiegend langsame, hohe Wellen
 L Absatz 2: Im ersten Stadium N1 rollen die Augen langsam, im folgenden N2 treten Schlafspindeln auf, im Tiefschlaf N3 bestehen die Hirnströme überwiegend aus langsamen, hohen Wellen. Absatz 3: Nach dem Tiefschlaf folgt die erste REM-Phase mit ruckartigen Augenbewegungen.
 a Überwiegend langsame, hohe Wellen kennzeichnen laut Absatz 2 den Tiefschlaf N3, die Spindeln das vorausgehende N2; die beiden Stadien sind vertauscht.
-c Die erste REM-Phase folgt laut Absatz 3 erst nach dem Tiefschlaf; wer die ruckartigen Augenbewegungen vorzieht, verwechselt sie mit dem langsamen Augenrollen in N1.
+c Die erste REM-Phase folgt laut Absatz 3 erst „nach dem Tiefschlaf“; C setzt die ruckartigen Augenbewegungen vor Schlafspindeln (N2) und Tiefschlaf (N3).
 d Laut Absatz 2 geht der Mensch zuerst in N1 mit dem Augenrollen über, erst danach folgt N2 mit den Spindeln.
 e Laut Absatz 3 folgt die REM-Phase auf den Tiefschlaf; wer sie davorsetzt, übersieht „Nach dem Tiefschlaf“.
 
@@ -1400,7 +1400,7 @@ E Die Ausschüttung von Wachstumshormon ist in dieser Nacht fast ganz ausgefalle
 L Absatz 4: Wer nach vier Stunden geweckt wird, hat den größten Teil seines Tiefschlafs bereits hinter sich, aber erst einen kleineren Teil seines REM-Schlafs. Von ihrem üblichen REM-Schlaf fehlt ihr also ein größerer Anteil als von ihrem Tiefschlaf.
 a Laut Absatz 4 hat sie erst einen kleineren Teil ihres REM-Schlafs hinter sich; die Option kehrt die Aussage um.
 b Laut Absatz 4 ist der Tiefschlaf in den ersten Zyklen lang und verschwindet gegen Morgen; wer ihn für den Morgen erwartet, vertauscht Tiefschlaf und REM-Schlaf.
-c Ein Zyklus dauert laut Absatz 4 typischerweise etwa 90 Minuten; nach vier Stunden sind also bereits mehrere vollständige Zyklen zu erwarten.
+c Ein Zyklus dauert laut Absatz 4 typischerweise etwa 90 Minuten; nach vier Stunden sind also bereits zwei vollständige Zyklen zu erwarten.
 e Wachstumshormon wird laut Absatz 7 vor allem im Tiefschlaf ausgeschüttet, und den hat sie nach Absatz 4 weitgehend schon gehabt; die Ausschüttung ist also nicht fast ganz ausgefallen.
 
 #TV3
@@ -1447,6 +1447,54 @@ b Die Blutstillung durch die Plättchen kommt laut Absatz 2 zuerst; die Plättch
 d Die Makrophagen locken laut Absatz 3 die Bindegewebszellen an; die Myofibroblasten aus der Proliferationsphase kommen also danach.
 e Die Makrophagen gehören laut Absatz 3 zur Entzündungsphase und kommen nach den Granulozyten; wer sie an den Anfang stellt, übersieht die Blutstillung.
 
+#TV1
+I TV1-2dd2b2
+Y source:ai-checked
+P T6
+Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. In welcher Reihenfolge füllen die folgenden Gewebe nach dem Text den Bruchbereich?
+A* Bluterguss → lockeres Bindegewebe → Knorpel → Geflechtknochen → Lamellenknochen
+B Bluterguss → Knorpel → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
+C Bluterguss → lockeres Bindegewebe → Knorpel → Lamellenknochen → Geflechtknochen
+D Bluterguss → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
+E lockeres Bindegewebe → Bluterguss → Knorpel → Geflechtknochen → Lamellenknochen
+L Absatz 1: Zwischen den Bruchenden sammelt sich Blut, der Bluterguss (Frakturhämatom). Absatz 2: Das Hämatom wird durch lockeres Bindegewebe ersetzt; wo die Versorgung schlechter ist und sich die Bruchenden ein wenig bewegen, entsteht anschließend zunächst Knorpel (weicher Kallus). Absatz 3: Der Knorpel wird abgebaut und durch Geflechtknochen ersetzt (harter Kallus). Absatz 4: Beim Umbau ersetzen Osteoblasten den Geflechtknochen durch Lamellenknochen.
+b Laut Absatz 2 wird zuerst das Hämatom durch lockeres Bindegewebe ersetzt; erst anschließend entwickeln sich die Vorläuferzellen zu Knorpel- oder Knochenzellen. Wer den Knorpel vorzieht, übersieht diese Reihenfolge.
+c Lamellenknochen entsteht laut Absatz 4 erst beim Umbau, wenn der Geflechtknochen des harten Kallus abgebaut wird; wer ihn davorsetzt, verwechselt die dritte mit der vierten Phase.
+d Direkt Knochenzellen bilden sich laut Absatz 2 dort, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
+e Laut Absatz 1 bildet sich zuerst der Bluterguss; erst in der zweiten Phase wird er durch Bindegewebe ersetzt. Die ersten beiden Gewebe sind vertauscht.
+
+#TV1
+I TV1-c12bf9
+Y source:ai-checked
+P T7
+Q In welcher Reihenfolge durchläuft der Sauerstoff nach dem Text die folgenden Stationen auf seinem Weg von der Außenluft bis zu den Mitochondrien einer Muskelzelle?
+A Bronchien → Lungenbläschen → Myoglobin → Hämoglobin → Mitochondrien
+B Lungenbläschen → Bronchien → Hämoglobin → Myoglobin → Mitochondrien
+C Bronchien → Hämoglobin → Lungenbläschen → Myoglobin → Mitochondrien
+D* Bronchien → Lungenbläschen → Hämoglobin → Myoglobin → Mitochondrien
+E Bronchien → Lungenbläschen → Hämoglobin → Mitochondrien → Myoglobin
+L Absatz 2: Die Luft gelangt über Luftröhre und Bronchien in die Lungenbläschen. Absatz 3: Aus den Lungenbläschen tritt der Sauerstoff ins Blut über. Absatz 4: Im Blut ist er fast vollständig an das Hämoglobin gebunden. Absatz 6: In der Muskelzelle übernimmt Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter.
+a Myoglobin übernimmt den Sauerstoff laut Absatz 6 erst in der Muskelzelle; im Blut trägt ihn laut Absatz 4 das Hämoglobin. Die beiden Farbstoffe sind vertauscht.
+b Laut Absatz 2 gelangt die Luft über die Bronchien in die Lungenbläschen; wer die Bläschen davorsetzt, kehrt den Weg der Atemluft um.
+c Ins Blut und damit an das Hämoglobin gelangt der Sauerstoff laut Absatz 3 erst aus den Lungenbläschen; wer das Hämoglobin davorsetzt, übersieht die zweite Station.
+e Laut Absatz 6 gibt Myoglobin den Sauerstoff an die Mitochondrien weiter; die Mitochondrien sind das Ziel, keine Zwischenstation vor dem Myoglobin.
+
+#TV1
+I TV1-7d2f0e
+Y source:ai-checked
+P T8
+Q Ein Schnitt in die Fingerkuppe erregt Nozizeptoren. Welchen Weg nimmt die Meldung nach dem Text bis zur Großhirnrinde?
+A Nozizeptor → Hinterhorn → Thalamus → Kreuzung auf die andere Seite → Großhirnrinde
+B* Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Thalamus → Großhirnrinde
+C Nozizeptor → Kreuzung auf die andere Seite → Hinterhorn → Thalamus → Großhirnrinde
+D Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Großhirnrinde → Thalamus
+E Nozizeptor → Hirnstamm → Hinterhorn → Thalamus → Großhirnrinde
+L Absatz 2: Von den Nozizeptoren führen Nervenfasern zum Rückenmark. Absatz 3: Im Hinterhorn geben sie die Meldung an eine zweite Nervenzelle weiter, deren Fortsatz auf die andere Seite des Rückenmarks kreuzt und dort zum Thalamus zieht; im Thalamus wird auf Nervenzellen umgeschaltet, deren Fortsätze in die Großhirnrinde ziehen.
+a Laut Absatz 3 kreuzt der Fortsatz der zweiten Nervenzelle schon im Rückenmark und zieht dort zum Thalamus; die Kreuzung liegt also vor dem Thalamus, nicht danach.
+c Laut Absatz 3 kreuzt erst der Fortsatz der zweiten Nervenzelle, die im Hinterhorn erregt wird; die Kreuzung kann nicht vor dem Hinterhorn liegen.
+d Laut Absatz 3 wird die Meldung im Thalamus umgeschaltet, und erst von dort ziehen Fortsätze in die Großhirnrinde; wer den Thalamus ans Ende setzt, vertauscht Umschaltstelle und Ziel.
+e Bahnen vom Hirnstamm ziehen laut Absatz 4 abwärts zum Hinterhorn und hemmen dort die Weiterleitung; sie gehören nicht zum Weg der Meldung nach oben.
+
 #TV3
 I TV3-b805a8
 Y format:i-iii source:ai-checked
@@ -1480,9 +1528,9 @@ C* nur I und II
 D nur I und III
 E I, II und III
 L I ist ableitbar: Laut Text kommen die Zellen der Oberhaut auf feuchtem Grund schneller voran als unter einem trockenen, harten Schorf. II ist ableitbar: Laut Text werden Haarfollikel, Schweißdrüsen und Talgdrüsen im Narbengewebe nicht neu gebildet. III ist nicht ableitbar: Laut Text nähern die Myofibroblasten die Wundränder einander; die Oberfläche verschließen Zellen der Oberhaut. Ableitbar sind also I und II.
-a II ist ableitbar. Wer II streicht, übersieht die Angabe am Ende des fünften Absatzes.
+a II ist ableitbar. Wer II streicht, übersieht die Angabe im fünften Absatz (Umbauphase).
 b I ist ableitbar. Wer I streicht, hält den Schorf wegen seiner Schutzwirkung für in jeder Hinsicht günstig.
-d II ist ableitbar. Wer II streicht, übersieht die Angabe am Ende des fünften Absatzes. III ist nicht ableitbar. Wer III mitzählt, verwechselt das Zusammenziehen der Ränder mit dem Verschluss der Oberfläche.
+d II ist ableitbar. Wer II streicht, übersieht die Angabe im fünften Absatz (Umbauphase). III ist nicht ableitbar. Wer III mitzählt, verwechselt das Zusammenziehen der Ränder mit dem Verschluss der Oberfläche.
 e III ist nicht ableitbar. Wer III mitzählt, verwechselt das Zusammenziehen der Ränder mit dem Verschluss der Oberfläche.
 
 #TV2
@@ -1490,7 +1538,7 @@ I TV2-e2336b
 Y source:ai-checked
 P T16
 Q Welchen Vorteil hat es nach dem Text, eine infizierte Wunde zunächst offen zu lassen?
-A* Wundsekret und darin enthaltene Keime können abfließen.
+A* Wundsekret kann abfließen, und Keime werden nicht in der Wunde eingeschlossen.
 B Das Granulationsgewebe bildet sich schneller als nach einer Naht.
 C Die Wunde heilt schneller als eine vernähte saubere Schnittwunde.
 D Makrophagen können ungehindert durch die offene Oberfläche einwandern.
@@ -1498,7 +1546,7 @@ E Die Narbe erreicht später eine höhere Reißfestigkeit.
 L Absatz 6: Eine infizierte Wunde lässt man häufig zunächst offen, damit Wundsekret abfließen kann und die Keime nicht in der verschlossenen Wunde eingeschlossen werden.
 b Dass Granulationsgewebe sich in einer offenen Wunde schneller bildet, steht nicht im Text; laut Absatz 6 muss eine offene Wunde sogar von Grund auf damit gefüllt werden.
 c Laut Absatz 6 ist eine vernähte saubere Wunde nach wenigen Tagen verschlossen, die sekundäre Heilung dauert Wochen; die Option kehrt das um.
-d Über einen Weg der Makrophagen durch die offene Oberfläche sagt der Text nichts; laut Absatz 3 wandern sie aus den Gefäßen am Wundrand ein. Die Option ergänzt eine Begründung, die nicht im Text steht.
+d Über einen Weg der Makrophagen durch die offene Oberfläche sagt der Text nichts; laut Absatz 3 wandern sie in die Wunde ein, ohne dass ein Weg genannt wird. Die Option ergänzt eine Begründung, die nicht im Text steht.
 e Über eine höhere Reißfestigkeit nach offener Heilung sagt der Text nichts; laut Absatz 6 wird die Narbe dabei sogar breiter.
 
 #TV3
