@@ -8,6 +8,16 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-30
+
+### Added
+
+- **watch:** weekly watcher of the official TMSnat pages
+
+### Fixed
+
+- **content:** TMSnat fee and registration steps from the fee statute
+
 ## 0.2.0 - 2026-12-30
 
 - Protected courses: a course's `visibility` (`public`, `signed-in`, `{"groups": […]}`); only public courses reach the bundle, protected ones are age-encrypted packs (`content/packs/`, `scripts/packs.mjs`) that the server decrypts at runtime and serves through the API (`/api/courses`) to whom may see them, with their study sheets and a per-person offline copy (`/api/offline`, named and dated). CI checks without a key that no protected plaintext reaches `dist/` or the image (`scripts/check_packs.py`). Design: `docs/DESIGN-protected-courses.md`.
