@@ -36,15 +36,37 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Aktive Impfung: Ein harmloses Antigen (abgetötete Erreger, Bruchstücke oder eine Bauanleitung als mRNA) erzeugt eigene Gedächtniszellen; Schutz nach einigen Tagen bis Wochen, hält oft Jahre
 - Passive Impfung: fertige Antikörper werden gespritzt; Schutz sofort, aber nur für Wochen bis wenige Monate und ohne Gedächtnis
 - Viren selbst und wie sie sich vermehren: siehe Lektion „Viren“
+= Zusammenhänge und was der TMS fragt
+- MedNat-Texte zur Abwehr beschreiben meist eine Kette: Erreger → Erkennung → Aktivierung → Wirkung. Fällt ein Glied aus, fehlen alle Wirkungen danach, die davor bleiben erhalten
+- Die Zeitachse ordnet vieles: Barrieren sofort, angeborene Abwehr in Minuten bis Stunden, erworbene beim ersten Kontakt nach ein bis zwei Wochen, beim zweiten schneller
+- Ob ein Schutz Gedächtnis hat, hängt daran, wer die Antikörper bildet: der eigene Körper (aktiv) oder ein Spender (passiv)
+- Achte auf Wörter wie „spezifisch“ und „unspezifisch“: Sie trennen in Texten die beiden Abwehrsysteme
 T Antigen | Merkmal, meist ein Molekülteil, das die erworbene Abwehr erkennt
 T Phagozytose | Aufnahme und Verdauung von Partikeln durch eine Fresszelle
 T Plasmazelle | aus einer B-Zelle entstandene Zelle, die Antikörper bildet
 T Gedächtniszelle | langlebiger Lymphozyt, der bei erneutem Kontakt rasch reagiert
 T Komplementsystem | Plasmaproteine, die Erreger markieren und zerstören
 T Opsonierung | Markieren eines Erregers, damit Fresszellen ihn leichter aufnehmen
-> Beispiel: Ein Fußballer schürft sich das Knie auf einem verschmutzten Platz tief auf; ob er je gegen Tetanus geimpft wurde, weiß er nicht. Er bekommt beides zugleich: Antikörper gegen das Tetanusgift (passiv, sofortiger Schutz) und eine Impfung (aktiv, damit sein Körper eigene Antikörper und Gedächtniszellen bildet). Ist jemand vollständig geimpft, reicht je nach Abstand eine Auffrischung allein.
+> **Beispiel 1: Tetanus nach einer Schürfwunde.** Ein Fußballer schürft sich das Knie auf einem verschmutzten Platz tief auf; ob er je gegen Tetanus geimpft wurde, weiß er nicht. Was bekommt er, und warum?
++ 1. Das Tetanusgift wirkt schneller, als eine erste eigene Antwort entsteht (ein bis zwei Wochen): Er braucht sofortigen Schutz.
++ 2. Sofortigen Schutz geben fertige Antikörper gegen das Gift (passive Impfung); sie halten aber nur Wochen bis wenige Monate.
++ 3. Zugleich bekommt er eine aktive Impfung, damit sein Körper eigene Antikörper und Gedächtniszellen bildet.
++ 4. Ist jemand vollständig geimpft, reicht je nach Abstand eine Auffrischung allein: Seine Gedächtniszellen antworten schnell genug.
++
++ **Beispiel 2: Ein Text zu fehlenden T-Helferzellen.** Text: „Bei einer Erkrankung gehen die T-Helferzellen zugrunde. B-Zellen brauchen für die Antwort auf die meisten Antigene Signale von T-Helferzellen.“ Welche Aussagen lassen sich ableiten? I. Gegen die meisten Antigene werden weniger Antikörper gebildet. II. Fresszellen können keine Erreger mehr aufnehmen. III. Die Haut schützt schlechter vor Erregern.
++ 1. I: Ohne T-Helferzellen fehlen die Signale, B-Zellen werden seltener zu Plasmazellen: ableitbar.
++ 2. II: Über Fresszellen sagt der Text nichts; dass sie T-Helferzellen brauchen, steht nicht da: nicht ableitbar.
++ 3. III: Barrieren kommen im Text nicht vor: nicht ableitbar.
++ 4. Richtig ist also nur I.
++
++ **Beispiel 3: Welche Antikörper sprechen für eine frische Infektion?** Im Blut einer Patientin findet man viele IgM-Antikörper gegen einen Erreger, aber kaum IgG.
++ 1. Beim ersten Kontakt entsteht zuerst IgM, IgG erst später.
++ 2. Viel IgM und wenig IgG passen also zu einer frischen Erstinfektion.
++ 3. Wäre die Infektion schon lange her, fände man vor allem IgG; Gedächtniszellen würden bei erneutem Kontakt rasch IgG liefern.
 ! Merke: Angeboren = schnell und allgemein; erworben = genau, beim ersten Kontakt langsam und mit Gedächtnis.
-? Falle: Antikörper töten Erreger meist nicht selbst; sie blockieren und markieren, die Arbeit erledigen Fresszellen und Komplement.
+? - Antikörper töten Erreger meist nicht selbst; sie blockieren und markieren, die Arbeit erledigen Fresszellen und Komplement.
++ - Angeboren und erworben verwechseln: Fresszellen und Komplement wirken gegen viele Erreger zugleich, Lymphozyten gegen genau ein Antigen.
++ - Passive Impfung für dauerhaft halten: Die fremden Antikörper werden abgebaut, ein Gedächtnis entsteht nicht.
 F Welche Abwehr reagiert beim ersten Kontakt mit einem Erreger zuerst? | Die angeborene Abwehr (Fresszellen, Komplement), innerhalb von Minuten bis Stunden; die Barrieren rechnet man oft schon zu ihr.
 F Welche Zellen bilden Antikörper? | Plasmazellen, die aus aktivierten B-Zellen entstehen.
 F Warum ist ein Gewebe bei einer Entzündung geschwollen? | Die Gefäße werden durchlässiger, Flüssigkeit tritt ins Gewebe aus.
@@ -90,6 +112,10 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat verlangt
 - Ausdauertraining vergrößert die Herzkammern und das Schlagvolumen („Sportherz“); der Ruhepuls sinkt
 - Die maximale Herzfrequenz ändert sich durch Training kaum, sie hängt vor allem vom Alter ab
 - In den Muskeln entstehen mehr Kapillaren, der Sauerstoff wird besser ausgeschöpft
+= Zusammenhänge und was der TMS fragt
+- MedNat-Texte zum Kreislauf beschreiben oft eine Störung an einer Stelle, etwa eine undichte oder verengte Klappe. Wer den Weg des Blutes kennt, findet sofort, welche Kammer stärker arbeiten muss und wohin sich Blut staut
+- Viele Fragen sind Rechnungen mit Herzzeitvolumen = Schlagvolumen × Frequenz: Bleibt das Volumen gleich, muss sich eine der beiden Größen ändern, wenn sich die andere ändert
+- Klappen und Druck hängen eng zusammen: Jede Klappe öffnet, wenn der Druck vor ihr größer ist als hinter ihr
 T Systole | Phase, in der sich die Kammern zusammenziehen und Blut auswerfen
 T Diastole | Phase, in der die Kammern erschlaffen und sich füllen
 T Schlagvolumen | Blutmenge, die eine Kammer pro Herzschlag auswirft
@@ -97,9 +123,24 @@ T Herzzeitvolumen | Blutmenge, die eine Kammer pro Minute auswirft
 T Sinusknoten | Schrittmacher des Herzens im rechten Vorhof
 T AV-Knoten | Verbindung zwischen Vorhöfen und Kammern, verzögert die Erregung
 T Barorezeptor | Fühler in der Gefäßwand, der den Blutdruck misst
-> Beispiel: Ein Triathlet hat in Ruhe einen Puls von 45/min und ein Schlagvolumen von 110 ml. Sein Herzzeitvolumen ist mit etwa 5 l/min genauso groß wie bei einem Untrainierten mit 70 ml × 70/min; er schafft es nur mit weniger Schlägen.
+> **Beispiel 1: Herzzeitvolumen eines Triathleten.** Ein Triathlet hat in Ruhe einen Puls von 45/min und ein Schlagvolumen von 110 ml. Wie groß ist sein Herzzeitvolumen im Vergleich mit einem Untrainierten (70 ml, 70/min)?
++ 1. Triathlet: 110 ml × 45/min = 4950 ml/min ≈ 5 l/min.
++ 2. Untrainierter: 70 ml × 70/min = 4900 ml/min ≈ 5 l/min.
++ 3. In Ruhe brauchen beide etwa gleich viel Blut pro Minute; der Trainierte schafft es mit weniger Schlägen, weil sein Schlagvolumen größer ist.
++
++ **Beispiel 2: Eine verengte Aortenklappe.** Eine Aortenklappe öffnet sich nicht mehr vollständig. Welche Herzkammer muss mehr Druck aufbauen, und welche Folge ist zu erwarten?
++ 1. Die Aortenklappe liegt am Ausgang der linken Kammer zur Aorta.
++ 2. Damit dasselbe Volumen durch die engere Öffnung fließt, muss die linke Kammer einen höheren Druck aufbauen.
++ 3. Die linke Kammer hat schon die dickste Wand, weil sie gegen hohen Druck pumpt; dauerhaft höherer Druck lässt ihre Wand weiter dicker werden.
++
++ **Beispiel 3: Die Füllungszeit bei schnellem Puls.** Ein Herzschlag dauert bei 60/min 1 s, bei 150/min 0,4 s. Nimm vereinfacht an, die Systole dauere in beiden Fällen etwa 0,3 s. Wie lang bleibt die Diastole?
++ 1. Bei 60/min: 1 s − 0,3 s = 0,7 s Diastole.
++ 2. Bei 150/min: 0,4 s − 0,3 s = 0,1 s Diastole.
++ 3. Die Systole bleibt fast gleich, die Diastole schrumpft auf einen Bruchteil: Bei sehr hohem Puls bleibt wenig Zeit zum Füllen.
 ! Merke: Arterien führen vom Herzen weg, Venen zum Herzen hin, egal wie viel Sauerstoff das Blut trägt.
-? Falle: Die Herzklappen werden nicht von Muskeln bewegt; sie öffnen und schließen allein durch den Druckunterschied auf ihren beiden Seiten.
+? - Die Herzklappen werden nicht von Muskeln bewegt; sie öffnen und schließen allein durch den Druckunterschied auf ihren beiden Seiten.
++ - Die Lungenvenen für sauerstoffarm halten, weil sie Venen sind; sie führen sauerstoffreiches Blut zum linken Vorhof.
++ - Den ersten und zweiten Herzton vertauschen: Der erste entsteht beim Schluss der Segelklappen, der zweite beim Schluss der Taschenklappen.
 F Welches Gefäß führt sauerstoffarmes Blut vom Herzen weg? | Die Lungenarterie.
 F In welchen beiden Phasen des Herzzyklus sind alle vier Klappen geschlossen? | In der Anspannungsphase und in der Entspannungsphase.
 F Warum verzögert der AV-Knoten die Erregung? | Damit sich die Kammern füllen können, bevor sie sich zusammenziehen.
@@ -118,6 +159,7 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Ein Nephron beginnt mit dem Nierenkörperchen: einem Knäuel aus Kapillaren (Glomerulus) in einer Kapsel (Bowman-Kapsel)
 - Daran schließt ein Nierenkanälchen (Tubulus) an: proximaler Tubulus (nah am Körperchen), Henle-Schleife, distaler Tubulus (fern davon); mehrere Nephrone münden in ein gemeinsames Sammelrohr
 - Der fertige Harn fließt über Nierenbecken und Harnleiter in die Blase
+B nephron.svg | Ein Nephron, vereinfacht: Im Nierenkörperchen wird filtriert, im Tubulus zurückgeholt und abgegeben, im Sammelrohr unter ADH Wasser entzogen.
 = Filtration
 - Der Blutdruck presst Plasma durch den Filter des Glomerulus in die Kapsel
 - Wasser, Ionen, Glucose, Aminosäuren und Harnstoff gelangen hindurch; Blutzellen und die meisten Proteine bleiben im Blut
@@ -142,6 +184,10 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Die Niere scheidet H⁺ aus und gewinnt Hydrogencarbonat (HCO₃⁻) zurück oder bildet es neu; sie regelt langsam (Tage), die Lunge über CO₂ schnell (siehe Lektion „Henderson-Hasselbalch, Puffer“)
 - Viele wasserlösliche Medikamente verlassen den Körper über die Niere; lässt die Nierenfunktion nach (Alter, Krankheit, Flüssigkeitsmangel), reichern sie sich im Blut an; dann braucht es eine kleinere Dosis oder längere Abstände
 - Die Clearance gibt an, wie viel Plasma pro Minute rechnerisch ganz von einem Stoff befreit wird (siehe Lektion „Raten und Bilanzen“); Kreatinin im Blut dient als einfacher Hinweis auf die GFR
+= Zusammenhänge und was der TMS fragt
+- MedNat-Texte zur Niere arbeiten mit Orten und Richtungen: Wird ein Transport an einer Stelle gehemmt, bleibt der Stoff im Tubulus, und das Wasser folgt ihm oft
+- Hormone der Niere setzen an verschiedenen Stellen an: ADH am Sammelrohr (Wasser), Aldosteron vor allem am distalen Tubulus und Sammelrohr (Na⁺)
+- Alles, was den Salzgehalt im Mark senkt, schwächt die Konzentrierung des Harns, auch bei viel ADH
 T Nephron | Funktionseinheit der Niere aus Nierenkörperchen und Tubulus
 T Glomerulus | Kapillarknäuel, in dem das Blut gefiltert wird
 T Primärharn | Filtrat im Nierenkörperchen, etwa 180 l am Tag
@@ -150,9 +196,24 @@ T Rückresorption | Rückholen von Stoffen aus dem Tubulus ins Blut
 T Sekretion | Abgabe von Stoffen aus dem Blut in den Tubulus, meist durch aktiven Transport
 T ADH | antidiuretisches Hormon, hält über Wasserkanäle im Sammelrohr Wasser zurück
 T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von Na⁺
-> Beispiel: Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß. ADH und RAAS halten Wasser und Salz zurück, sie scheidet nur wenig dunklen Harn aus. Nimmt sie dazu Ibuprofen gegen Schmerzen, kann die Durchblutung der Niere zusätzlich sinken; bei Flüssigkeitsmangel erhöht das das Risiko eines akuten Nierenschadens.
+> **Beispiel 1: Eine Läuferin bei Hitze.** Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß und nimmt Ibuprofen gegen Schmerzen. Was geschieht in ihrer Niere?
++ 1. Mit dem Schweiß verliert sie Wasser und Salz: Das Blut wird konzentrierter, das Volumen sinkt.
++ 2. ADH holt Wasser zurück, das RAAS Salz und Wasser: Sie scheidet wenig dunklen Harn aus.
++ 3. Ibuprofen kann die Durchblutung der Niere zusätzlich senken; bei Flüssigkeitsmangel erhöht das das Risiko eines akuten Nierenschadens.
++
++ **Beispiel 2: Ein Medikament an der Henle-Schleife.** Text: „Ein Medikament hemmt den NaCl-Transport im dicken aufsteigenden Teil der Henle-Schleife.“ Wie ändert sich der Harn?
++ 1. Ohne diesen Transport wird weniger NaCl ins Mark gepumpt; das Mark wird weniger salzig.
++ 2. Das Sammelrohr kann dann auch mit viel ADH weniger Wasser abgeben, weil das Gefälle ins Mark fehlt.
++ 3. Dazu bleibt das NaCl im Tubulus; es wird mit Wasser ausgeschieden.
++ 4. Folge: viel, weniger konzentrierter Harn. So wirken stark harntreibende Medikamente (Schleifendiuretika).
++
++ **Beispiel 3: Zucker im Harn.** Ein unbehandelter Diabetiker hat einen Blutzucker von 250 mg/dl. Was erwartest du im Harn?
++ 1. Ab einem Blutzucker von etwa 180 mg/dl (10 mmol/l) sind die Transporter im proximalen Tubulus ausgelastet; 250 mg/dl liegen darüber.
++ 2. Ein Teil der filtrierten Glucose bleibt im Tubulus und erscheint im Harn.
++ 3. Die Glucose hält osmotisch Wasser im Tubulus: Die Harnmenge steigt, der Betroffene hat viel Durst.
 ! Merke: Die Niere filtert sehr viel und holt fast alles zurück; was im Harn landet, entscheiden Rückresorption und Sekretion.
-? Falle: ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt Na⁺, und das Wasser folgt.
+? - ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt Na⁺, und das Wasser folgt.
++ - Filtration mit Ausscheidung gleichsetzen: Filtriert wird fast alles außer Zellen und Proteinen, ausgeschieden nur, was nicht zurückgeholt wird.
 F Wie viel Primärharn entsteht am Tag und wie viel Harn wird ausgeschieden? | Etwa 180 l Primärharn, etwa 1,5 l Harn.
 F Warum erscheint bei sehr hohem Blutzucker Glucose im Harn? | Die Transporter im proximalen Tubulus sind ausgelastet und holen nicht mehr alles zurück.
 F Wie wirkt ADH im Sammelrohr? | Es lässt die Zellen Wasserkanäle einbauen, Wasser strömt ins salzige Mark, der Harn wird konzentrierter.
@@ -193,15 +254,34 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Danach werden die Fasern dicker, weil sie mehr Myofibrillen bilden (Hypertrophie)
 - Ausdauertraining vermehrt Mitochondrien, Kapillaren und die Enzyme des aeroben Stoffwechsels; die Fasern ermüden später
 - Muskelkater geht nach heutigem Wissen auf winzige Schäden in den Fasern und die folgende Entzündung zurück, besonders nach ungewohnter bremsender (exzentrischer) Arbeit, nicht auf Laktat
+= Zusammenhänge und was der TMS fragt
+- MedNat-Texte zum Muskel folgen fast immer der Kette Nerv → Acetylcholin → Aktionspotenzial → Ca²⁺ → Querbrücken; ein Gift oder Medikament greift an einer Stelle an, und du verfolgst die Kette weiter
+- ATP hat im Muskel zwei Aufgaben: Querbrücken lösen und Ca²⁺ zurückpumpen. Fehlt es, bleibt der Muskel starr, nicht schlaff
+- Fragen zu Fasertypen und Training lassen sich aus der Ausstattung der Zelle ableiten: viele Mitochondrien heißt aerob und ausdauernd
+- Die Verkürzung eines Muskels ist die Summe vieler kleiner Verkürzungen von Sarkomeren, die hintereinander liegen
 T Muskelfaser | eine Muskelzelle, lang und mit vielen Kernen
 T Sarkomer | kleinste verkürzbare Einheit zwischen zwei Z-Scheiben
 T Querbrücke | Bindung eines Myosinkopfs an Aktin
 T Sarkoplasmatisches Retikulum | Membransystem der Muskelfaser, das Ca²⁺ speichert und freigibt
 T Troponin und Tropomyosin | Proteine am Aktin: Tropomyosin deckt die Bindungsstellen für Myosin ab, bis Ca²⁺ an Troponin bindet und es verschiebt
 T Motorische Einheit | ein Motoneuron mit allen Muskelfasern, die es versorgt
-> Beispiel: Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Beim Bergablaufen bremsen die Muskeln die Bewegung ab (exzentrische Arbeit); dabei entstehen feine Schäden an den Sarkomeren, die anschließende Entzündung macht die Schmerzfühler empfindlicher. Laktat ist zu diesem Zeitpunkt längst abgebaut.
+> **Beispiel 1: Muskelkater nach dem Bergablauf.** Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Woran liegt das?
++ 1. Beim Bergablaufen bremsen die Muskeln die Bewegung ab: Sie arbeiten exzentrisch.
++ 2. Dabei entstehen feine Schäden an den Sarkomeren; die folgende Entzündung macht die Schmerzfühler empfindlicher.
++ 3. Laktat ist zu diesem Zeitpunkt längst abgebaut; es erklärt den Schmerz nicht.
++
++ **Beispiel 2: Die Ca²⁺-Pumpe wird gehemmt.** Text: „Ein Stoff hemmt die Pumpe, die Ca²⁺ in das sarkoplasmatische Retikulum zurückbringt.“ Was folgt für die Muskelfaser?
++ 1. Ca²⁺ bleibt nach einer Erregung im Zellplasma.
++ 2. Es bleibt an Troponin gebunden, Tropomyosin gibt die Bindungsstellen am Aktin weiter frei.
++ 3. Die Querbrücken arbeiten weiter, solange ATP da ist: Der Muskel erschlafft nicht oder nur langsam.
++
++ **Beispiel 3: Wie viel kürzer wird eine Myofibrille?** Eine Myofibrille besteht aus 10 000 Sarkomeren von je 2,5 µm; jedes verkürzt sich auf 2,0 µm.
++ 1. Verkürzung je Sarkomer: 2,5 µm − 2,0 µm = 0,5 µm.
++ 2. Insgesamt: 10 000 × 0,5 µm = 5000 µm = 5 mm.
++ 3. Die Myofibrille wird von 25 mm auf 20 mm kürzer, um 20 %, obwohl kein einziges Filament kürzer geworden ist.
 ! Merke: Ca²⁺ schaltet die Kontraktion ein; ATP löst die Querbrücke und liefert die Energie, um das Ca²⁺ zurückzupumpen.
-? Falle: Bei der Kontraktion werden Aktin und Myosin nicht kürzer; sie gleiten aneinander vorbei.
+? - Bei der Kontraktion werden Aktin und Myosin nicht kürzer; sie gleiten aneinander vorbei.
++ - Ca²⁺ und ATP vertauschen: Ca²⁺ schaltet die Kontraktion ein, ATP löst den Myosinkopf und treibt die Rückpumpe an.
 F Wo ist das Aktin im Sarkomer verankert? | An den Z-Scheiben.
 F Wozu braucht der Querbrückenzyklus ATP? | Um den Myosinkopf vom Aktin zu lösen und ihn für den nächsten Kraftschlag zu spannen.
 F Was macht Ca²⁺ im Muskel? | Es bindet an Troponin; Tropomyosin gibt die Bindungsstellen am Aktin frei.
@@ -226,6 +306,7 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Der Transmitter diffundiert durch den Spalt und bindet an Rezeptoren; dadurch öffnen sich Ionenkanäle in der Postsynapse, direkt oder über Zwischenschritte in der Zelle
 - Das Signal wird beendet: Ein Enzym spaltet den Transmitter (Acetylcholinesterase spaltet Acetylcholin), oder Transporter nehmen ihn wieder in die Präsynapse oder in benachbarte Stützzellen auf (Wiederaufnahme)
 - Weil nur die Präsynapse Transmitter abgibt, läuft das Signal nur in eine Richtung; bis die Antwort der Postsynapse beginnt, vergeht etwa eine halbe bis eine Millisekunde
+B synapse.svg | Ablauf an einer chemischen Synapse: Ca²⁺-Einstrom, Ausschüttung, Bindung am Rezeptor, Ende durch Abbau oder Wiederaufnahme.
 = Wichtige Transmitter
 - Acetylcholin: motorische Endplatte (Muskel, siehe Lektion „Muskel“) und Parasympathikus
 - Glutamat: wichtigster erregender Transmitter im Gehirn
@@ -246,6 +327,11 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 - Nervenkampfstoffe und manche Insektizide hemmen die Acetylcholinesterase; Acetylcholin häuft sich an: erst Krämpfe, dann Lähmung. Gezielte Arzneistoffe dieser Art (etwa Pyridostigmin) verbessern dagegen bei der Muskelschwäche Myasthenia gravis die Übertragung
 - Tetanustoxin verhindert die Ausschüttung der hemmenden Transmitter GABA und Glycin im Rückenmark: Die Muskeln verkrampfen
 - Antidepressiva vom Typ SSRI hemmen die Wiederaufnahme von Serotonin; Kokain die von Dopamin, Noradrenalin und Serotonin; Benzodiazepine verstärken die Wirkung von GABA
+= Zusammenhänge und was der TMS fragt
+- MedNat-Texte zu Synapsen beschreiben fast immer, an welchem Schritt ein Stoff angreift. Die Folge ergibt sich, wenn du die Kette ab dort weiterliest: Alles davor läuft normal, alles danach ändert sich
+- Hemmungen lassen sich doppelt verneinen: Wer die Ausschüttung eines hemmenden Transmitters verhindert, erregt (Tetanustoxin); wer den Abbau eines Transmitters hemmt, verstärkt dessen Wirkung (Acetylcholinesterase-Hemmer)
+- Mehr Transmitter im Spalt, länger im Spalt oder ein blockierter Rezeptor: Jede Wirkung lässt sich einer dieser Möglichkeiten zuordnen
+- Ob am Ende ein Aktionspotenzial entsteht, entscheidet die Summe am Axonhügel, nicht eine einzelne Synapse
 T Synaptischer Spalt | schmaler Raum zwischen Prä- und Postsynapse
 T Neurotransmitter | Botenstoff, der an der Synapse ausgeschüttet wird
 T Exozytose | Verschmelzen von Vesikeln mit der Membran und Abgabe ihres Inhalts
@@ -253,9 +339,23 @@ T EPSP | erregendes postsynaptisches Potenzial, eine Depolarisation
 T IPSP | hemmendes postsynaptisches Potenzial, meist eine Hyperpolarisation
 T Summation | Zusammenzählen mehrerer postsynaptischer Potenziale am Axonhügel
 T Wiederaufnahme | Rücktransport des Transmitters in die Präsynapse oder in Stützzellen
-> Beispiel: Für eine Operation bekommt ein Patient ein Muskelrelaxans, das die Acetylcholinrezeptoren der Endplatte blockiert. Auch das Zwerchfell erschlafft, er muss beatmet werden. Am Ende kann man einen Acetylcholinesterase-Hemmer geben: Mehr Acetylcholin bleibt im Spalt und verdrängt das Relaxans von den Rezeptoren.
+> **Beispiel 1: Muskelrelaxans in der Narkose.** Für eine Operation bekommt ein Patient ein Muskelrelaxans, das die Acetylcholinrezeptoren der Endplatte blockiert. Was folgt, und wie hebt man es am Ende auf?
++ 1. Acetylcholin wird weiter ausgeschüttet, findet aber keine freien Rezeptoren: Die Muskelfasern werden nicht erregt.
++ 2. Auch das Zwerchfell erschlafft, der Patient muss beatmet werden.
++ 3. Am Ende gibt man einen Acetylcholinesterase-Hemmer: Mehr Acetylcholin bleibt im Spalt und verdrängt das Relaxans von den Rezeptoren.
++
++ **Beispiel 2: Ein Gift am Ca²⁺-Kanal.** Text: „Ein Gift blockiert die spannungsgesteuerten Ca²⁺-Kanäle im Endknöpfchen.“ Was geschieht, wenn ein Aktionspotenzial ankommt?
++ 1. Das Aktionspotenzial erreicht das Endknöpfchen wie sonst.
++ 2. Die Ca²⁺-Kanäle öffnen sich nicht, Ca²⁺ strömt nicht ein.
++ 3. Ohne Ca²⁺ verschmelzen die Vesikel nicht mit der Membran: Es wird kein Transmitter ausgeschüttet, die Postsynapse bleibt stumm.
++
++ **Beispiel 3: Reicht es für ein Aktionspotenzial?** Ruhepotenzial −70 mV, Schwelle −50 mV. Vereinfacht addieren sich die Potenziale: jedes EPSP +5 mV, jedes IPSP −4 mV. Gleichzeitig kommen erst 3 EPSP und 1 IPSP, später 5 EPSP.
++ 1. Erster Fall: −70 + 3 × 5 − 4 = −59 mV; die Schwelle wird nicht erreicht.
++ 2. Zweiter Fall: −70 + 5 × 5 = −45 mV; die Schwelle ist überschritten, ein Aktionspotenzial entsteht.
++ 3. Mehrere Synapsen zugleich: Das ist räumliche Summation.
 ! Merke: Ca²⁺ rein → Transmitter raus → Rezeptor → Kanal; ob erregt oder gehemmt wird, entscheidet der Rezeptor.
-? Falle: Ein einzelnes EPSP löst meist kein Aktionspotenzial aus; erst die Summe am Axonhügel entscheidet.
+? - Ein einzelnes EPSP löst meist kein Aktionspotenzial aus; erst die Summe am Axonhügel entscheidet.
++ - Erregend oder hemmend dem Transmitter selbst zuschreiben: Dasselbe Acetylcholin erregt den Skelettmuskel und verlangsamt das Herz.
 F Was löst die Ausschüttung des Transmitters aus? | Der Einstrom von Ca²⁺ in das Endknöpfchen.
 F Wie wird die Wirkung von Acetylcholin beendet? | Die Acetylcholinesterase spaltet es im Spalt.
 F Welche Ionenbewegung erzeugt ein IPSP? | Einstrom von Cl⁻ oder Ausstrom von K⁺.
