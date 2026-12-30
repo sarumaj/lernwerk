@@ -287,6 +287,34 @@ Figures are the project's own drawings (`scripts/figures_tmsnat.py`), except tho
 CC0, CC BY or CC BY-SA, each shown with author, licence and source below the figure, in the app and
 in the PDFs (`content/courses/tmsnat/figures/external/credits.json`).
 
+### Watching the official pages
+
+Dates, rules, the fee and the scoring come from the test's official pages, which change. The
+workflow `.forgejo/workflows/watch.yml` runs every Monday and on demand (Actions, "Run workflow"):
+`scripts/watch_official.py` fetches each page listed in `content/courses/tmsnat/watch/pages.json`,
+reduces it to its text (a PDF to its SHA-256 and size) and compares it with its snapshot in
+`watch/snapshots/`. When something differs it opens one issue, "tmsnat.org changed", with the
+diff and the lessons and facts the page backs, and updates that issue on later runs; the run that
+finds every page equal to its snapshot again closes it. It never changes the course.
+
+To resolve the issue, update the course where needed, then rewrite the snapshots and commit them
+in the same pull request:
+
+```sh
+python3 scripts/watch_official.py --dry-run   # what the issue would say, without touching it
+python3 scripts/watch_official.py --update    # take the pages as they are now as the snapshots
+```
+
+The watcher reads robots.txt once per host and obeys it, requests each page once with a timeout
+and a generic User-Agent, and sends nothing else. A page it cannot fetch (timeout, server error,
+robots.txt) is no change and does not fail the run; it is listed under "Could not check" in the
+issue when one is open. A page that is gone (HTTP 404 or 410) counts as a change.
+
+The workflow writes the issue with its own token. If the forge does not let that token write
+issues (the run fails with HTTP 401 or 403 and says so), create a token with the scope
+`write:issue` for an account that may open issues in the repository and add it as the Actions
+secret `WATCH_TOKEN`; the workflow then uses it instead.
+
 ## Third-party software
 
 The built app and the server include:

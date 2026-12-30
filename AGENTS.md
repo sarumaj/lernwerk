@@ -112,7 +112,8 @@ app/                      React 19 + Vite, bundled into one HTML file (vite-plug
   public/                 copied into the bundle's folder: favicon.ico, the icon PNGs (Git LFS),
                           manifest.webmanifest; icon-512.png is a stable name other pages may link to
 content/courses/tmsnat/   course.json, catalog.tsv, videos.tsv, lessons/, questions/<module>/, figures/,
-                          targets.tsv + sources.tsv (the coverage rule), cues.tsv (the length cue)
+                          targets.tsv + sources.tsv (the coverage rule), cues.tsv (the length cue),
+                          watch/ (the official pages the watcher compares, and their snapshots)
 scripts/build_content.py  validates content, writes app/src/data.json and dist/coverage.md (public
                           courses only); --pack builds one protected course for packs.mjs
 scripts/packs.mjs         protected courses: keygen, pack (encrypt to content/packs/recipients.txt),
@@ -125,6 +126,8 @@ scripts/coverage_rule.py  the coverage rule: targets.tsv against catalogue, less
 scripts/cue_rule.py       the answer-length cue: the correct option the longest no more often than chance
 scripts/i_iii.py          writes "Aussagen I–III" questions from a compact spec; splices fixed ones back
 scripts/assign_ids.py     gives new questions a stable id
+scripts/watch_official.py the weekly watcher of the official pages (.forgejo/workflows/watch.yml):
+                          content/courses/<id>/watch/pages.json against watch/snapshots/, one issue
 tests/                    unit tests (unittest)
 e2e/                      browser tests (Playwright) of the built app; e2e/fixtures/ holds the
                           protected test course, its pack and its TEST-ONLY key (public on purpose)
@@ -153,6 +156,8 @@ make e2e        # browser tests (e2e/) in a container, after building the app
 make offline    # the app as one self-contained HTML file (dist/offline/index.html)
 docker compose up --build  # the production image locally (compose.yaml, guest mode)
 python3 scripts/assign_ids.py            # give new questions their id
+python3 scripts/watch_official.py --dry-run  # compare the official pages with their snapshots
+python3 scripts/watch_official.py --update   # rewrite the snapshots (with the course update)
 python3 scripts/figures_tmsnat.py        # regenerate own SVG figures
 python3 scripts/fetch_figures.py tmsnat  # fetch external figures listed in figures/external.tsv
 make icons      # render the icons after changing app/icons/*.svg (needs libvips: vips)
@@ -400,8 +405,12 @@ The plan for closing them, in order, is `docs/ROADMAP.md`.
   come from the official site tmsnat.org (service.tmsnat.org, live since December 2026; tms-info.org
   now only points there) and the Heidelberg statute, and may change. The lesson ST4 and the sources
   point to tmsnat.org as the binding reference; each source in `course.json` records the date its
-  link was last checked (`checked`). An agent watches the site on a schedule and opens an issue on
-  changes; the course is updated from that issue and reviewed by the owner.
+  link was last checked (`checked`). The weekly workflow `watch.yml` compares the official pages
+  with their snapshots (`content/courses/tmsnat/watch/`) and opens one issue on changes; the course
+  is updated from that issue, in a pull request that also commits the new snapshots
+  (`python3 scripts/watch_official.py --update`), and reviewed by the owner. The watcher never
+  edits content. When the course starts relying on another official page, add it to
+  `watch/pages.json` with the facts and lessons it backs.
 - No standard score is shown for simulations, because no norm values exist for TMSnat yet.
 
 ## Working agreements
