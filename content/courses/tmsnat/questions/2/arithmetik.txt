@@ -6,7 +6,7 @@ B 18
 C 25
 D* 32
 E 36
-L x + y = 50 und x − y = 14. Addieren: 2x = 64, also x = 32 (und y = 18).
+L $x + y = 50$ und $x - y = 14$. Addieren: $2x = 64$, also $x = 32$ (und $y = 18$).
 K (50+14)/2 ~ 32
 a 14 ist die Differenz.
 b 18 ist die kleinere Zahl.
@@ -21,7 +21,7 @@ B 30
 C* 36
 D 42
 E 48
-L Sohn heute x, Vater 3x. In 12 Jahren: 3x + 12 = 2 · (x + 12) → 3x + 12 = 2x + 24 → x = 12. Vater: 36.
+L Sohn heute $x$, Vater $3x$. In 12 Jahren: $3x + 12 = 2 \cdot (x + 12) \Rightarrow 3x + 12 = 2x + 24 \Rightarrow x = 12$. Vater: 36.
 K 3*12 ~ 36
 a Mit 24 und 8 Jahren wäre der Vater in 12 Jahren 36 und der Sohn 20.
 b Mit 30 und 10 Jahren wären es 42 und 22.
@@ -51,7 +51,7 @@ B 4
 C 6
 D 8
 E* 12
-L 3x − 7 = 2x + 5 → x = 12. Probe: 36 − 7 = 29 und 24 + 5 = 29.
+L $3x - 7 = 2x + 5 \Rightarrow x = 12$. Probe: 36 − 7 = 29 und 24 + 5 = 29.
 K 5+7 ~ 12
 a Probe: 6 − 7 = −1, aber 4 + 5 = 9.
 b Probe: 12 − 7 = 5, aber 8 + 5 = 13.
@@ -81,7 +81,7 @@ B 24
 C 25
 D 30
 E 40
-L Mädchen 3k, Jungen 2k. 3k − 4 = 2k → k = 4. Anfangs: 12 Mädchen + 8 Jungen = 20 Kinder.
+L Mädchen $3k$, Jungen $2k$. $3k - 4 = 2k \Rightarrow k = 4$. Anfangs: 12 Mädchen + 8 Jungen = 20 Kinder.
 K 5*4 ~ 20
 b Bei 24 Kindern wäre das Verhältnis 3 : 2 nicht ganzzahlig.
 c Bei 25 Kindern (15 und 10) blieben 11 Mädchen und 10 Jungen.
@@ -156,7 +156,7 @@ B 15 min
 C* 20 min
 D 30 min
 E 50 min
-L Vorsprung des Läufers: 10 km/h × 0,5 h = 5 km. Der Radfahrer holt pro Stunde 25 − 10 = 15 km auf. 5 km : 15 km/h = 1/3 h = 20 min.
+L Vorsprung des Läufers: 10 km/h × 0,5 h = 5 km. Der Radfahrer holt pro Stunde 25 − 10 = 15 km auf. $5\ \text{km} : 15\ \text{km/h} = \tfrac{1}{3}\ \text{h} = 20\ \text{min}$.
 K 5/(25-10)*60 ~ 20
 a 12 min ergäbe sich, wenn der Läufer stehen bliebe (5 km : 25 km/h).
 b Hier wurde durch 20 km/h geteilt.
@@ -171,7 +171,7 @@ B 40
 C* 42
 D 44
 E 56
-L Die Abstände wachsen jeweils um 2: +4, +6, +8, +10, also als Nächstes +12: 30 + 12 = 42. (Bildungsgesetz: n · (n + 1).)
+L Die Abstände wachsen jeweils um 2: +4, +6, +8, +10, also als Nächstes +12: 30 + 12 = 42. (Bildungsgesetz: $n \cdot (n + 1)$.)
 K 6*7 ~ 42
 a Hier wurde nur +6 gerechnet.
 b Hier wurde der letzte Abstand +10 wiederholt.
@@ -201,7 +201,7 @@ B* 36
 C 45
 D 54
 E 63
-L Zehnerziffer a, Einerziffer b: a + b = 9 und (10b + a) − (10a + b) = 9 · (b − a) = 27, also b − a = 3. Daraus a = 3, b = 6: die Zahl 36 (63 − 36 = 27).
+L Zehnerziffer $a$, Einerziffer $b$: $a + b = 9$ und $(10b + a) - (10a + b) = 9 \cdot (b - a) = 27$, also $b - a = 3$. Daraus $a = 3$, $b = 6$: die Zahl 36 (63 − 36 = 27).
 K 63-36 ~ 27
 a 72 − 27 = 45, nicht 27.
 c 54 − 45 = 9, nicht 27.
@@ -246,7 +246,7 @@ B 0,10 €
 C 0,15 €
 D 0,50 €
 E 1,00 €
-L Korken x, Flasche x + 1. Zusammen 2x + 1 = 1,10, also x = 0,05 €.
+L Korken $x$, Flasche $x + 1$. Zusammen $2x + 1 = 1{,}10$, also $x = 0{,}05$ €.
 K (1.10-1.00)/2 ~ 0.05
 b Bei 0,10 € würde die Flasche 1,10 € kosten und beides zusammen 1,20 €.
 c Bei 0,15 € ergäbe sich eine Summe von 1,30 €.
@@ -261,7 +261,7 @@ B 45 €
 C 75 €
 D 90 €
 E* 60 €
-L Ben x, Anna 2x. Nach der Übergabe: 2x − 15 = x + 15, also x = 30. Anna hatte 60 €.
+L Ben $x$, Anna $2x$. Nach der Übergabe: $2x - 15 = x + 15$, also $x = 30$. Anna hatte 60 €.
 K 2*30-15 ~ 30+15
 a 30 € ist der Betrag von Ben.
 b 45 € ist der Betrag, den beide nach der Übergabe haben.
@@ -452,17 +452,17 @@ e 4000 enthält einen Kommafehler in die andere Richtung.
 I AP1-c8f635
 Y tag:geometrie source:ai-checked
 Q Ein rechteckiges Kräuterbeet im Therapiegarten einer Reha-Klinik ist 3 m länger als breit, sein Umfang beträgt 26 m. Wie groß ist seine Fläche?
-A* 40 m²
-B 42,25 m²
-C 65 m²
-D 88 m²
-E 166,75 m²
-L Breite b, Länge b + 3: 2 · (b + b + 3) = 26 → 2b + 3 = 13 → b = 5 m, Länge 8 m. Fläche: 5 m · 8 m = 40 m².
+A* $40\ \text{m}^2$
+B $42{,}25\ \text{m}^2$
+C $65\ \text{m}^2$
+D $88\ \text{m}^2$
+E $166{,}75\ \text{m}^2$
+L Breite $b$, Länge $b + 3$: $2 \cdot (b + b + 3) = 26 \Rightarrow 2b + 3 = 13 \Rightarrow b = 5\ \text{m}$, Länge 8 m. Fläche: $5\ \text{m} \cdot 8\ \text{m} = 40\ \text{m}^2$.
 K 5*8 ~ 40
-b 42,25 m² wäre die Fläche eines Quadrats mit 26 m Umfang (6,5 m · 6,5 m); die Seiten unterscheiden sich aber um 3 m.
-c 65 m² multipliziert die Breite mit dem halben Umfang (5 m · 13 m) statt mit der Länge.
-d 88 m² nimmt 8 m als Breite statt als Länge (8 m · 11 m); dann betrüge der Umfang 38 m.
-e 166,75 m² setzt den ganzen Umfang als Länge plus Breite an (b + b + 3 = 26, also b = 11,5 m); im Umfang kommen Länge und Breite aber jeweils zweimal vor.
+b $42{,}25\ \text{m}^2$ wäre die Fläche eines Quadrats mit 26 m Umfang ($6{,}5\ \text{m} \cdot 6{,}5\ \text{m}$); die Seiten unterscheiden sich aber um 3 m.
+c $65\ \text{m}^2$ multipliziert die Breite mit dem halben Umfang ($5\ \text{m} \cdot 13\ \text{m}$) statt mit der Länge.
+d $88\ \text{m}^2$ nimmt 8 m als Breite statt als Länge ($8\ \text{m} \cdot 11\ \text{m}$); dann betrüge der Umfang 38 m.
+e $166{,}75\ \text{m}^2$ setzt den ganzen Umfang als Länge plus Breite an ($b + b + 3 = 26$, also $b = 11{,}5\ \text{m}$); im Umfang kommen Länge und Breite aber jeweils zweimal vor.
 
 #AP1
 I AP1-3cb9c3
@@ -473,7 +473,7 @@ B 7
 C 10
 D* 14
 E 18
-L Fußbälle f, Volleybälle 20 − f: 18f + 12 · (20 − f) = 324 → 6f + 240 = 324 → f = 14. Probe: 14 · 18 € + 6 · 12 € = 252 € + 72 € = 324 €.
+L Fußbälle $f$, Volleybälle $20 - f$: $18f + 12 \cdot (20 - f) = 324 \Rightarrow 6f + 240 = 324 \Rightarrow f = 14$. Probe: 14 · 18 € + 6 · 12 € = 252 € + 72 € = 324 €.
 K (324-12*20)/(18-12) ~ 14
 a 6 ist die Zahl der Volleybälle, nicht der Fußbälle.
 b 7 teilt den Mehrbetrag von 84 € (324 € − 20 · 12 €) durch den Volleyballpreis 12 € statt durch den Preisunterschied von 6 € pro Ball.
@@ -489,7 +489,7 @@ B 30 km
 C 34 km
 D 42 km
 E* 36 km
-L Erste Woche x: x + (x + 4) + (x + 8) + (x + 12) = 4x + 24 = 120 → x = 24. Vierte Woche: 24 + 12 = 36 km.
+L Erste Woche $x$: $x + (x + 4) + (x + 8) + (x + 12) = 4x + 24 = 120 \Rightarrow x = 24$. Vierte Woche: 24 + 12 = 36 km.
 K (120-24)/4+12 ~ 36
 a 24 km läuft er in der ersten Woche.
 b 30 km ist der Durchschnitt der vier Wochen.
@@ -505,7 +505,7 @@ B 10
 C* 12
 D 13
 E 16
-L Siege s, Unentschieden u: s + u = 16 und 3s + u = 40. Subtrahieren: 2s = 24 → s = 12 (und u = 4). Probe: 12 · 3 + 4 · 1 = 40.
+L Siege $s$, Unentschieden $u$: $s + u = 16$ und $3s + u = 40$. Subtrahieren: $2s = 24 \Rightarrow s = 12$ (und $u = 4$). Probe: 12 · 3 + 4 · 1 = 40.
 K (40-16)/2 ~ 12
 a 4 ist die Zahl der Unentschieden.
 b 10 = 40 : (3 + 1) nimmt gleich viele Siege wie Unentschieden an; das wären 20 Spiele ohne Niederlage statt 16.
@@ -524,7 +524,7 @@ E 2 580 €
 L Zinsen pro Jahr: 2,5 % von 2 400 € = 2 400 € : 40 = 60 €. Ohne Zinseszins kommen in drei Jahren 3 · 60 € = 180 € zusammen.
 K 2400*0.025*3 ~ 180
 a 60 € sind die Zinsen eines einzigen Jahres.
-c 184,54 € ergibt sich mit Zinseszins (2 400 € · 1,025³ − 2 400 €); die Zinsen werden hier aber ausgezahlt.
+c 184,54 € ergibt sich mit Zinseszins ($2\,400\ \text{€} \cdot 1{,}025^3 - 2\,400\ \text{€}$); die Zinsen werden hier aber ausgezahlt.
 d 1 800 € entsteht, wenn 2,5 % als 25 % gerechnet werden.
 e 2 580 € ist der gesamte Betrag nach drei Jahren, nicht die Zinsen.
 
@@ -580,17 +580,17 @@ e 720 € entsteht, wenn die 3 % für jeden einzelnen Monat angesetzt werden (8 
 I AP2-d139da
 Y tag:geometrie source:ai-checked
 Q Auf einem Lageplan im Maßstab 1 : 500 ist ein rechteckiges Kleinspielfeld 8 cm lang und 4 cm breit. Wie groß ist seine Fläche in Wirklichkeit?
-A 1,6 m²
-B 80 m²
-C 120 m²
-D* 800 m²
-E 8 000 m²
-L 8 cm entsprechen 8 · 500 cm = 4 000 cm = 40 m, 4 cm entsprechen 20 m. Fläche: 40 m · 20 m = 800 m². (Flächen wachsen mit dem Quadrat des Maßstabs: 32 cm² · 500² = 8 000 000 cm² = 800 m².)
+A $1{,}6\ \text{m}^2$
+B $80\ \text{m}^2$
+C $120\ \text{m}^2$
+D* $800\ \text{m}^2$
+E $8\,000\ \text{m}^2$
+L 8 cm entsprechen 8 · 500 cm = 4 000 cm = 40 m, 4 cm entsprechen 20 m. Fläche: $40\ \text{m} \cdot 20\ \text{m} = 800\ \text{m}^2$. (Flächen wachsen mit dem Quadrat des Maßstabs: $32\ \text{cm}^2 \cdot 500^2 = 8\,000\,000\ \text{cm}^2 = 800\ \text{m}^2$.)
 K 8*5*4*5 ~ 800
-a 1,6 m² entsteht, wenn die Planfläche (32 cm²) nur einmal mit 500 multipliziert wird (16 000 cm²); für Flächen gilt aber 500².
-b 80 m² rechnet eine Seite mit 4 m statt 40 m (Fehler bei cm in m).
-c 120 m² ist der Zahlenwert des Umfangs (2 · (40 m + 20 m) = 120 m), nicht die Fläche.
-e 8 000 m² entsteht durch einen Fehler beim Umrechnen von cm² in m²: 1 m² = 10 000 cm², nicht 1 000 cm².
+a $1{,}6\ \text{m}^2$ entsteht, wenn die Planfläche ($32\ \text{cm}^2$) nur einmal mit 500 multipliziert wird ($16\,000\ \text{cm}^2$); für Flächen gilt aber $500^2$.
+b $80\ \text{m}^2$ rechnet eine Seite mit 4 m statt 40 m (Fehler bei cm in m).
+c $120\ \text{m}^2$ ist der Zahlenwert des Umfangs (2 · (40 m + 20 m) = 120 m), nicht die Fläche.
+e $8\,000\ \text{m}^2$ entsteht durch einen Fehler beim Umrechnen von $\text{cm}^2$ in $\text{m}^2$: $1\ \text{m}^2 = 10\,000\ \text{cm}^2$, nicht $1\,000\ \text{cm}^2$.
 
 #AP2
 I AP2-538ae3
@@ -601,11 +601,11 @@ B* 24 m
 C 31,4 m
 D 42,7 m
 E 57,6 m
-L Die Dreiecke aus Höhe und Schatten sind ähnlich: Höhe : Schatten = 1,8 : 2,4 = 3 : 4. Mast: 32 m · 3/4 = 24 m.
+L Die Dreiecke aus Höhe und Schatten sind ähnlich: Höhe : Schatten = 1,8 : 2,4 = 3 : 4. Mast: $32\ \text{m} \cdot \tfrac{3}{4} = 24\ \text{m}$.
 K 32*1.8/2.4 ~ 24
 a 13,3 m teilt 32 m nur durch 2,4, ohne mit 1,8 zu multiplizieren.
 c 31,4 m überträgt die Differenz (2,40 m − 1,80 m = 0,60 m) statt des Verhältnisses.
-d 42,7 m nimmt das Verhältnis falsch herum (32 m · 4/3).
+d 42,7 m nimmt das Verhältnis falsch herum ($32\ \text{m} \cdot \tfrac{4}{3}$).
 e 57,6 m multipliziert 32 m mit 1,8, ohne durch die Schattenlänge der Läuferin zu teilen.
 
 #AP2D
@@ -740,13 +740,13 @@ e 225 min = 150 · 6/4 nimmt die Zahl der Pflegekräfte falsch herum: Mehr Perso
 #AP4
 I AP4-82d210
 Y tag:geometrie source:ai-checked
-Q Ein quadratisches Kleinspielfeld mit 900 m² Fläche wird ringsum eingezäunt. Alle 3 m steht ein Zaunpfosten, auch an den vier Ecken. Wie viele Pfosten werden gebraucht?
+Q Ein quadratisches Kleinspielfeld mit $900\ \text{m}^2$ Fläche wird ringsum eingezäunt. Alle 3 m steht ein Zaunpfosten, auch an den vier Ecken. Wie viele Pfosten werden gebraucht?
 A* 40
 B 41
 C 44
 D 120
 E 300
-L Seitenlänge √(900 m²) = 30 m, Umfang 4 · 30 m = 120 m. Bei einem geschlossenen Zaun gibt es so viele Pfosten wie Abstände: 120 m : 3 m = 40.
+L Seitenlänge $\sqrt{900\ \text{m}^2} = 30\ \text{m}$, Umfang 4 · 30 m = 120 m. Bei einem geschlossenen Zaun gibt es so viele Pfosten wie Abstände: 120 m : 3 m = 40.
 K (900**0.5*4)/3 ~ 40
 b 41 zählt wie bei einem offenen Zaun einen Pfosten mehr als Abstände; beim geschlossenen Zaun fallen Anfang und Ende zusammen.
 c 44 zählt für jede Seite 11 Pfosten und damit die vier Eckpfosten doppelt.
@@ -799,7 +799,7 @@ K 5*9*8 ~ 360
 b 405 = 5 · 9 · 9 schließt bei der dritten Ziffer nur eine statt zwei schon benutzte Ziffern aus.
 c 500 = 5 · 10 · 10 lässt doppelte Ziffern zu.
 d 720 = 10 · 9 · 8 übersieht, dass die erste Ziffer gerade sein muss.
-e 1 000 = 10³ beachtet keine der beiden Bedingungen.
+e $1\,000 = 10^3$ beachtet keine der beiden Bedingungen.
 
 #AP4W
 I AP4-64b178
@@ -858,7 +858,7 @@ B 9
 C* 10
 D 11
 E 12
-L Die Gruppengröße muss 72 teilen. 72 = 2³ · 3² hat (3 + 1) · (2 + 1) = 12 Teiler: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72. Ausgeschlossen sind 1 (Gruppen aus einer Person) und 72 (nur eine Gruppe): 10 Möglichkeiten.
+L Die Gruppengröße muss 72 teilen. $72 = 2^3 \cdot 3^2$ hat $(3 + 1) \cdot (2 + 1) = 12$ Teiler: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72. Ausgeschlossen sind 1 (Gruppen aus einer Person) und 72 (nur eine Gruppe): 10 Möglichkeiten.
 K (3+1)*(2+1)-2 ~ 10
 a 6 = 3 · 2 multipliziert die Exponenten, ohne zu jedem 1 zu addieren.
 b 9 zählt nur die geraden Teiler (einschließlich 72) und übersieht die ungeraden Gruppengrößen 3 und 9.
@@ -890,10 +890,10 @@ B 4 900,50 €
 C* 5 000 €
 D 5 041,67 €
 E 5 500 €
-L Mit Zinseszins wächst das Guthaben in zwei Jahren um den Faktor 1,1² = 1,21. Anfangsguthaben: 6 050 € : 1,21 = 5 000 €. Probe: 5 000 € → 5 500 € → 6 050 €.
+L Mit Zinseszins wächst das Guthaben in zwei Jahren um den Faktor $1{,}1^2 = 1{,}21$. Anfangsguthaben: 6 050 € : 1,21 = 5 000 €. Probe: 5 000 € → 5 500 € → 6 050 €.
 K 6050/1.21 ~ 5000
 a 4 840 € entsteht, wenn zweimal 10 % des Endbetrags (je 605 €) abgezogen werden; die Zinsen jedes Jahres beziehen sich aber auf das Guthaben zu Beginn dieses Jahres.
-b 4 900,50 € verringert den Endbetrag zweimal um 10 % (6 050 € · 0,9²); ein Rückgang um 10 % macht eine Zunahme um 10 % aber nicht rückgängig.
+b 4 900,50 € verringert den Endbetrag zweimal um 10 % ($6\,050\ \text{€} \cdot 0{,}9^2$); ein Rückgang um 10 % macht eine Zunahme um 10 % aber nicht rückgängig.
 d 5 041,67 € rechnet mit einfachen Zinsen (6 050 € : 1,2); die Zinsen werden aber mitverzinst.
 e 5 500 € ist das Guthaben nach dem ersten Jahr.
 
@@ -906,7 +906,7 @@ B* 8 %
 C 8,32 %
 D 8,64 %
 E 16,64 %
-L Der Betrag wächst um den Faktor 9 331,20 : 8 000 = 1,1664. Das ist 1,08² (1,08 · 1,08 = 1,1664), also 8 % pro Jahr.
+L Der Betrag wächst um den Faktor 9 331,20 : 8 000 = 1,1664. Das ist $1{,}08^2$ ($1{,}08 \cdot 1{,}08 = 1{,}1664$), also 8 % pro Jahr.
 K 8000*1.08**2 ~ 9331.2
 a 7,13 % bezieht den durchschnittlichen Jahreszins (1 331,20 € : 2 = 665,60 €) auf den Rückzahlungsbetrag 9 331,20 € statt auf den geliehenen Betrag.
 c 8,32 % rechnet mit einfachen Zinsen (1 331,20 € : 2 : 8 000 €); beim Zinseszins werden die Zinsen des ersten Jahres aber mitverzinst, der Satz ist also kleiner.
@@ -922,10 +922,10 @@ B* 40 m
 C 87 m
 D 100 m
 E 140 m
-L Diagonale nach Pythagoras: √(80² + 60²) = √(6 400 + 3 600) = √10 000 = 100 m (das Dreieck 3 : 4 : 5, mal 20). Außen herum sind es 80 m + 60 m = 140 m. Ersparnis: 140 m − 100 m = 40 m.
+L Diagonale nach Pythagoras: $\sqrt{80^2 + 60^2} = \sqrt{6\,400 + 3\,600} = \sqrt{10\,000} = 100\ \text{m}$ (das Dreieck 3 : 4 : 5, mal 20). Außen herum sind es 80 m + 60 m = 140 m. Ersparnis: 140 m − 100 m = 40 m.
 K (80+60)-(80**2+60**2)**0.5 ~ 40
 a 20 m ist der Unterschied der beiden Seitenlängen.
-c 87 m subtrahiert die Quadrate, statt sie zu addieren: √(6 400 − 3 600) ≈ 53 m, Ersparnis ≈ 87 m.
+c 87 m subtrahiert die Quadrate, statt sie zu addieren: $\sqrt{6\,400 - 3\,600} \approx 53\ \text{m}$, Ersparnis ≈ 87 m.
 d 100 m ist die Länge der Diagonale selbst, nicht die Ersparnis.
 e 140 m ist der Weg außen herum, nicht die Ersparnis.
 
@@ -938,12 +938,12 @@ B 7 700 l
 C 10 000 l
 D* 12 000 l
 E 120 000 l
-L Volumen: 4 m · 2,5 m · 1,2 m = 10 m² · 1,2 m = 12 m³. Weil 1 m³ = 1 000 l, sind das 12 000 l.
+L Volumen: $4\ \text{m} \cdot 2{,}5\ \text{m} \cdot 1{,}2\ \text{m} = 10\ \text{m}^2 \cdot 1{,}2\ \text{m} = 12\ \text{m}^3$. Weil $1\ \text{m}^3 = 1\,000\ \text{l}$, sind das 12 000 l.
 K 4*2.5*1.2*1000 ~ 12000
-a 1 200 l rechnet mit 1 m³ = 100 l.
+a 1 200 l rechnet mit $1\ \text{m}^3 = 100\ \text{l}$.
 b 7 700 l addiert die drei Maße (4 + 2,5 + 1,2 = 7,7), statt sie zu multiplizieren.
-c 10 000 l berücksichtigt nur die Grundfläche (10 m²), nicht die Wassertiefe.
-e 120 000 l rechnet mit 1 m³ = 10 000 l.
+c 10 000 l berücksichtigt nur die Grundfläche ($10\ \text{m}^2$), nicht die Wassertiefe.
+e 120 000 l rechnet mit $1\ \text{m}^3 = 10\,000\ \text{l}$.
 
 #AP5
 I AP5-996a9d
@@ -1034,11 +1034,11 @@ B 9
 C 12
 D* 18
 E 24
-L Primfaktorzerlegung: 360 = 2³ · 3² · 5. Ein Teiler ist gerade, wenn er die 2 mindestens einmal enthält: für die 2 also ein-, zwei- oder dreimal (3 Möglichkeiten), für die 3 null- bis zweimal (3), für die 5 null- oder einmal (2). Gerade Teiler: 3 · 3 · 2 = 18 (von insgesamt 4 · 3 · 2 = 24 Teilern).
+L Primfaktorzerlegung: $360 = 2^3 \cdot 3^2 \cdot 5$. Ein Teiler ist gerade, wenn er die 2 mindestens einmal enthält: für die 2 also ein-, zwei- oder dreimal (3 Möglichkeiten), für die 3 null- bis zweimal (3), für die 5 null- oder einmal (2). Gerade Teiler: 3 · 3 · 2 = 18 (von insgesamt 4 · 3 · 2 = 24 Teilern).
 K 3*3*2 ~ 18
 a 6 = (2 + 1) · (1 + 1) ist die Zahl der ungeraden Teiler (die 2 gar nicht genommen), nicht der geraden.
 b 9 = 3 · 3: Der Faktor 5 wurde vergessen; er kann in jedem Teiler fehlen oder einmal vorkommen (2 Möglichkeiten).
-c 12 = 24 : 2: Angenommen, die Hälfte der Teiler sei gerade. Für die 2 gibt es aber vier Möglichkeiten (2⁰ bis 2³), und drei davon machen den Teiler gerade.
+c 12 = 24 : 2: Angenommen, die Hälfte der Teiler sei gerade. Für die 2 gibt es aber vier Möglichkeiten ($2^0$ bis $2^3$), und drei davon machen den Teiler gerade.
 e 24 = (3 + 1) · (2 + 1) · (1 + 1) ist die Zahl aller Teiler, die ungeraden eingeschlossen.
 
 #AP4
@@ -1066,9 +1066,9 @@ B das 29.
 C das 28.
 D das 31.
 E das 50.
-L Die Differenz ist 7; das n-te Glied ist 4 + (n − 1) · 7. Größer als 200 heißt (n − 1) · 7 > 196, also n − 1 > 28 und n − 1 mindestens 29: n = 30. Probe: Das 29. Glied ist 4 + 28 · 7 = 200 (nicht größer), das 30. ist 207.
+L Die Differenz ist 7; das $n$-te Glied ist $4 + (n - 1) \cdot 7$. Größer als 200 heißt $(n - 1) \cdot 7 > 196$, also $n - 1 > 28$ und $n - 1$ mindestens 29: $n = 30$. Probe: Das 29. Glied ist 4 + 28 · 7 = 200 (nicht größer), das 30. ist 207.
 K 4+29*7 ~ 207
 b Das 29. Glied ist genau 200 und damit nicht größer als 200; gefragt ist das erste Glied über 200.
-c 28 = 196 : 7 ist die Zahl der Schritte bis zum Glied 200, nicht die Nummer eines Glieds; vom 1. Glied aus sind es n − 1 Schritte.
+c 28 = 196 : 7 ist die Zahl der Schritte bis zum Glied 200, nicht die Nummer eines Glieds; vom 1. Glied aus sind es $n - 1$ Schritte.
 d Das 31. Glied (214) ist größer als 200, aber nicht das erste; schon das 30. ist 207.
 e 50 = 200 : 4: Das erste Glied 4 wurde als Schrittweite genommen und dazu die Grenze 200 selbst mitgezählt; die Schrittweite ist die Differenz 7, und gesucht ist das erste Glied über 200.

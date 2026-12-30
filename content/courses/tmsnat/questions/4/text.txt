@@ -526,7 +526,7 @@ Die zweite Station ist der Übertritt aus den Lungenbläschen ins Blut. Sauersto
 Die dritte Station ist der Transport im Blut. Fast der gesamte Sauerstoff ist an das Hämoglobin der roten Blutkörperchen gebunden; nur ein sehr kleiner Teil ist im Blutplasma gelöst. Wie viel Sauerstoff ein Liter Blut tragen kann, hängt deshalb vor allem von seiner Hämoglobinkonzentration ab. Wie viel Sauerstoff pro Minute zu den Organen gelangt, ergibt sich aus diesem Gehalt und dem Herzzeitvolumen, also der Blutmenge, die das Herz pro Minute auswirft. Das Herzzeitvolumen ist das Produkt aus Herzfrequenz und Schlagvolumen. Bei Belastung steigen beide; das Schlagvolumen erreicht aber schon bei mittlerer Belastung fast seinen Höchstwert, während die Frequenz bis zur Erschöpfung weiter zunimmt. Beim gesunden, trainierten Menschen gilt das Herzzeitvolumen als der wichtigste begrenzende Schritt der maximalen Sauerstoffaufnahme.
 Die vierte Station ist die Verteilung. Das Blut wird bei Belastung umgeleitet: Die Gefäße der arbeitenden Muskeln weiten sich, die von Darm und Nieren werden enger. In Ruhe erhalten die Skelettmuskeln etwa ein Fünftel des Herzzeitvolumens, bei maximaler Belastung bis zu vier Fünftel.
 Die fünfte Station ist die Abgabe an die Muskelzelle. Im Muskel ist der Sauerstoffdruck niedrig, sodass das Hämoglobin Sauerstoff abgibt. Je dichter die Haargefäße einen Muskel durchziehen, desto kürzer ist der Weg, den der Sauerstoff bis zur nächsten Zelle zurücklegen muss, und desto länger verweilt das Blut im Muskel. Ausdauertraining vermehrt die Haargefäße im Muskel. In der Muskelzelle übernimmt der Farbstoff Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter. Ausdauertraining vermehrt auch die Mitochondrien. Wie viel Sauerstoff der Muskel jedem Liter Blut entzieht, lässt sich am Unterschied zwischen dem Sauerstoffgehalt des Blutes, das in den Muskel hineinfließt, und dem des Blutes, das ihn verlässt, ablesen.
-Die maximale Sauerstoffaufnahme, kurz VO₂max, ist die größte Menge Sauerstoff, die ein Mensch pro Minute aufnehmen und verwerten kann. Sie ist das Produkt aus dem maximalen Herzzeitvolumen und dem größten Unterschied im Sauerstoffgehalt zwischen dem Blut der Arterien und dem der Venen. Sie wird meist auf das Körpergewicht bezogen und in Millilitern pro Minute und Kilogramm angegeben. Untrainierte junge Männer erreichen etwa 45, sehr gut trainierte Ausdauersportler über 80 Milliliter pro Minute und Kilogramm. Ein Teil der Unterschiede zwischen Menschen ist angeboren; durch Training lässt sich die VO₂max meist um 10 bis 25 Prozent steigern.
+Die maximale Sauerstoffaufnahme, kurz $\text{VO}_2\text{max}$, ist die größte Menge Sauerstoff, die ein Mensch pro Minute aufnehmen und verwerten kann. Sie ist das Produkt aus dem maximalen Herzzeitvolumen und dem größten Unterschied im Sauerstoffgehalt zwischen dem Blut der Arterien und dem der Venen. Sie wird meist auf das Körpergewicht bezogen und in Millilitern pro Minute und Kilogramm angegeben. Untrainierte junge Männer erreichen etwa 45, sehr gut trainierte Ausdauersportler über 80 Milliliter pro Minute und Kilogramm. Ein Teil der Unterschiede zwischen Menschen ist angeboren; durch Training lässt sich die $\text{VO}_2\text{max}$ meist um 10 bis 25 Prozent steigern.
 
 #TV2
 I TV2-0d5e52
@@ -571,15 +571,15 @@ I TV3-bbc6a1
 Y format:i-iii source:ai-checked
 P T7
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
-S Ein Ausdauersportler mit 70 kg Körpergewicht und einer VO₂max von 80 Millilitern pro Minute und Kilogramm nimmt bei maximaler Belastung etwa 5,6 Liter Sauerstoff pro Minute auf.
+S Ein Ausdauersportler mit 70 kg Körpergewicht und einer $\text{VO}_2\text{max}$ von 80 Millilitern pro Minute und Kilogramm nimmt bei maximaler Belastung etwa 5,6 Liter Sauerstoff pro Minute auf.
 S Bei harter Ausdauerbelastung kann ein Mensch mehr als zehnmal so viel Sauerstoff aufnehmen wie in Ruhe.
-S Durch Training lässt sich die VO₂max eines Untrainierten in der Regel verdoppeln.
+S Durch Training lässt sich die $\text{VO}_2\text{max}$ eines Untrainierten in der Regel verdoppeln.
 A nur I
 B nur II
 C* nur I und II
 D nur I und III
 E I, II und III
-L I ist ableitbar: Die VO₂max ist laut Text auf das Körpergewicht bezogen: 80 ml/(min · kg) · 70 kg = 5 600 ml/min = 5,6 l/min. II ist ableitbar: Der Text nennt in Ruhe etwa 0,25 Liter pro Minute und bei harter Ausdauerbelastung mehr als das Zehnfache. III ist nicht ableitbar: Laut Text steigert Training sie meist um 10 bis 25 Prozent. Ableitbar sind also I und II.
+L I ist ableitbar: Die $\text{VO}_2\text{max}$ ist laut Text auf das Körpergewicht bezogen: $80\ \text{ml/(min} \cdot \text{kg)} \cdot 70\ \text{kg} = 5\,600\ \text{ml/min} = 5{,}6\ \text{l/min}$. II ist ableitbar: Der Text nennt in Ruhe etwa 0,25 Liter pro Minute und bei harter Ausdauerbelastung mehr als das Zehnfache. III ist nicht ableitbar: Laut Text steigert Training sie meist um 10 bis 25 Prozent. Ableitbar sind also I und II.
 K 80 * 70 / 1000 ~ 5.6
 a II ist ableitbar. Wer II streicht, überliest die Angabe im ersten Absatz.
 b I ist ableitbar. Wer I streicht, rechnet nicht auf das ganze Körpergewicht hoch oder verwechselt Milliliter und Liter.
@@ -612,15 +612,15 @@ P T7
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S Sinkt die Hämoglobinkonzentration bei gleichem Herzzeitvolumen und sonst gleichen Bedingungen, gelangt weniger Sauerstoff pro Minute zu den Organen.
 S Bei Spitzensportlern kann das Blut die Lunge schon auf Meereshöhe nicht ganz gesättigt verlassen.
-S Eine hohe VO₂max kann auf einem großen maximalen Herzzeitvolumen, auf einem großen Unterschied im Sauerstoffgehalt zwischen Arterien und Venen oder auf beidem beruhen.
+S Eine hohe $\text{VO}_2\text{max}$ kann auf einem großen maximalen Herzzeitvolumen, auf einem großen Unterschied im Sauerstoffgehalt zwischen Arterien und Venen oder auf beidem beruhen.
 A nur I
 B nur I und II
 C nur I und III
 D nur II und III
 E* I, II und III
-L I ist ableitbar: Laut Text ergibt sich die Sauerstoffmenge pro Minute aus dem Sauerstoffgehalt des Blutes, der vor allem von der Hämoglobinkonzentration abhängt, und dem Herzzeitvolumen. II ist ableitbar: Der Text nennt das für Spitzensportler mit sehr großer Herzleistung, weil das Blut die Haargefäße der Lunge dann sehr schnell durchfließt. III ist ableitbar: Die VO₂max ist laut Text das Produkt dieser beiden Größen; ein großes Produkt kann von jedem der beiden Faktoren herrühren. Ableitbar sind also alle drei Aussagen.
-a II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe. III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die VO₂max als Produkt zweier Größen beschreibt.
-b III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die VO₂max als Produkt zweier Größen beschreibt.
+L I ist ableitbar: Laut Text ergibt sich die Sauerstoffmenge pro Minute aus dem Sauerstoffgehalt des Blutes, der vor allem von der Hämoglobinkonzentration abhängt, und dem Herzzeitvolumen. II ist ableitbar: Der Text nennt das für Spitzensportler mit sehr großer Herzleistung, weil das Blut die Haargefäße der Lunge dann sehr schnell durchfließt. III ist ableitbar: Die $\text{VO}_2\text{max}$ ist laut Text das Produkt dieser beiden Größen; ein großes Produkt kann von jedem der beiden Faktoren herrühren. Ableitbar sind also alle drei Aussagen.
+a II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe. III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die $\text{VO}_2\text{max}$ als Produkt zweier Größen beschreibt.
+b III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die $\text{VO}_2\text{max}$ als Produkt zweier Größen beschreibt.
 c II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe.
 d I ist ableitbar. Wer I streicht, übersieht, dass beide Faktoren die Menge bestimmen.
 

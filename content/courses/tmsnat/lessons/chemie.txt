@@ -34,14 +34,14 @@ P Die Edelgase (He, Ne, Ar …) gehen kaum Verbindungen ein. Ihre äußere Schal
 - Teilchen mit gleicher Elektronenzahl heißen isoelektronisch: $\ce{O^2-}$, $\ce{F-}$, Ne, $\ce{Na+}$ und $\ce{Mg^2+}$ haben alle 10 Elektronen (2, 8), unterscheiden sich aber in der Protonenzahl. Ebenso $\ce{S^2-}$, $\ce{Cl-}$, Ar, $\ce{K+}$ und $\ce{Ca^2+}$ mit je 18 Elektronen (2, 8, 8)
 - In einer isoelektronischen Reihe zieht der Kern mit den meisten Protonen die gleiche Hülle am stärksten an: $\ce{Mg^2+}$ ist kleiner als $\ce{Na+}$, dieses kleiner als $\ce{F-}$ und $\ce{O^2-}$
 = Über den Themenkatalog hinaus: das Orbitalmodell
-P Der Themenkatalog nennt nur die Elektronenhülle; für fast alle Aufgaben reicht das Schalenmodell. Das Orbitalmodell kommt aber in Lehrbüchern ständig vor und erklärt zwei Rätsel des Schalenmodells: warum das Oktett gerade 8 Elektronen hat und warum Kalium schon die vierte Schale beginnt. Ein **Orbital** ist ein Raumbereich um den Kern, in dem sich ein Elektron mit hoher Wahrscheinlichkeit aufhält; eine feste Bahn gibt es nicht. Jedes Orbital fasst höchstens 2 Elektronen, und zwar mit entgegengesetztem Spin (Pauli-Prinzip). Jede Schale n besteht aus $n^2$ Orbitalen: die erste aus einem kugelförmigen s-Orbital, die zweite aus einem s- und drei hantelförmigen p-Orbitalen, die dritte zusätzlich aus fünf d-Orbitalen. Daher kommt die Regel $2n^2$: $n^2$ Orbitale mal 2 Elektronen. Innerhalb einer Schale liegen die s-Orbitale energetisch tiefer als die p-Orbitale, weil ein s-Elektron sich öfter nahe am Kern aufhält und weniger von den inneren Elektronen abgeschirmt wird. Für die Oktettregel zählen bei einem Hauptgruppenelement in der Valenzschale ein s- und drei p-Orbitale (die d-Orbitale ab der dritten Schale bleiben bei ihnen leer), also 4 Orbitale mit Platz für 4 · 2 = 8 Elektronen: Das ist das Oktett. Gefüllt wird in der Reihenfolge der Energie: 1s, 2s, 2p, 3s, 3p, 4s, 3d. Weil 4s etwas tiefer liegt als 3d, erhalten Kalium und Calcium ihre Außenelektronen in der vierten Schale; erst danach füllen die Übergangsmetalle die 3d-Orbitale nach. Gleichwertige p-Orbitale werden zuerst einzeln besetzt, dann gepaart (Hundsche Regel).
+P Der Themenkatalog nennt nur die Elektronenhülle; für fast alle Aufgaben reicht das Schalenmodell. Das Orbitalmodell kommt aber in Lehrbüchern ständig vor und erklärt zwei Rätsel des Schalenmodells: warum das Oktett gerade 8 Elektronen hat und warum Kalium schon die vierte Schale beginnt. Ein **Orbital** ist ein Raumbereich um den Kern, in dem sich ein Elektron mit hoher Wahrscheinlichkeit aufhält; eine feste Bahn gibt es nicht. Jedes Orbital fasst höchstens 2 Elektronen, und zwar mit entgegengesetztem Spin (Pauli-Prinzip). Jede Schale n besteht aus $n^2$ Orbitalen: die erste aus einem kugelförmigen s-Orbital, die zweite aus einem s- und drei hantelförmigen p-Orbitalen, die dritte zusätzlich aus fünf d-Orbitalen. Daher kommt die Regel $2n^2$: $n^2$ Orbitale mal 2 Elektronen. Innerhalb einer Schale liegen die s-Orbitale energetisch tiefer als die p-Orbitale, weil ein s-Elektron sich öfter nahe am Kern aufhält und weniger von den inneren Elektronen abgeschirmt wird. Für die Oktettregel zählen bei einem Hauptgruppenelement in der Valenzschale ein s- und drei p-Orbitale (die d-Orbitale ab der dritten Schale bleiben bei ihnen leer), also 4 Orbitale mit Platz für 4 · 2 = 8 Elektronen: Das ist das Oktett. Gefüllt wird in der Reihenfolge der Energie: $1\text{s}$, $2\text{s}$, $2\text{p}$, $3\text{s}$, $3\text{p}$, $4\text{s}$, $3\text{d}$. Weil $4\text{s}$ etwas tiefer liegt als $3\text{d}$, erhalten Kalium und Calcium ihre Außenelektronen in der vierten Schale; erst danach füllen die Übergangsmetalle die 3d-Orbitale nach. Gleichwertige p-Orbitale werden zuerst einzeln besetzt, dann gepaart (Hundsche Regel).
 - Schreibweise: Schale, Orbitaltyp, hochgestellt die Elektronenzahl; Natrium: $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{1}$, kurz [Ne] $3\text{s}^{1}$
 - Plätze: s-Orbital 2 Elektronen, die drei p-Orbitale zusammen 6, die fünf d-Orbitale zusammen 10
-- Reihenfolge bis Calcium: 1s 2s 2p 3s 3p 4s; Argon (Z = 18): $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{6}$; Kalium: [Ar] $4\text{s}^{1}$
+- Reihenfolge bis Calcium: $1\text{s}\ 2\text{s}\ 2\text{p}\ 3\text{s}\ 3\text{p}\ 4\text{s}$; Argon (Z = 18): $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{6}$; Kalium: [Ar] $4\text{s}^{1}$
 - Valenzelektronen eines Hauptgruppenelements = s- und p-Elektronen der äußersten Schale; Edelgaskonfiguration = $n\text{s}^2\,n\text{p}^6$ (bei Helium $1\text{s}^{2}$)
 - Hundsche Regel: Sauerstoff ($2\text{p}^{4}$) hat zwei einzeln besetzte p-Orbitale, also zwei ungepaarte Elektronen; dazu passt, dass er zwei Bindungen eingeht
 - Übersetzung ins Schalenmodell: alle Elektronen mit derselben Zahl vorn zusammenzählen. $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{4}$ ergibt 2, 8, 6 (Schwefel)
-B c-orbitale.svg | Energieleiter der Orbitale bis 4s am Beispiel Phosphor ($1\text{s}^2\,2\text{s}^2\,2\text{p}^6\,3\text{s}^2\,3\text{p}^3$): Jedes Kästchen ist ein Orbital mit höchstens zwei Elektronen; die drei 3p-Elektronen sitzen einzeln.
+B c-orbitale.svg | Energieleiter der Orbitale bis $4\text{s}$ am Beispiel Phosphor ($1\text{s}^2\,2\text{s}^2\,2\text{p}^6\,3\text{s}^2\,3\text{p}^3$): Jedes Kästchen ist ein Orbital mit höchstens zwei Elektronen; die drei 3p-Elektronen sitzen einzeln.
 = Zusammenhänge und was der TMS fragt
 - Die Valenzelektronen erklären das Periodensystem (Hauptgruppe = Zahl der Außenelektronen, Lektion „Periodensystem“), die Ionenladungen in Salzen (Lektion „Ionische Bindung“) und die Bindigkeit in Molekülen (Lektion „Kovalente Bindung“)
 - Massenzahl und Ordnungszahl kommen in den Isotopen (Lektion „Atommasse, Isotope“) und in den Kerngleichungen (Lektion „Radioaktivität“) wieder
@@ -77,7 +77,7 @@ T Isoelektronisch | gleiche Zahl und Verteilung der Elektronen bei verschiedenen
 + 4. Falle: Die Ladung zeigt nicht direkt die Elektronenzahl; man muss sie immer von Z aus rechnen.
 +
 + **Beispiel 5 (mittel): Orbitalschreibweise.** Schreibe die Elektronenkonfiguration von Phosphor (Z = 15) im Orbitalmodell und übersetze sie ins Schalenmodell.
-+ 1. Der Reihe nach füllen: $1\text{s}^{2}$ (2), $2\text{s}^{2}$ (4), $2\text{p}^{6}$ (10), $3\text{s}^{2}$ (12), es bleiben 3 Elektronen für 3p.
++ 1. Der Reihe nach füllen: $1\text{s}^{2}$ (2), $2\text{s}^{2}$ (4), $2\text{p}^{6}$ (10), $3\text{s}^{2}$ (12), es bleiben 3 Elektronen für $3\text{p}$.
 + 2. Ergebnis: $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{3}$, kurz [Ne] $3\text{s}^{2}\,3\text{p}^{3}$.
 + 3. Schalen: 2 (Schale 1), 2 + 6 = 8 (Schale 2), 2 + 3 = 5 (Schale 3): 2, 8, 5, also 5 Valenzelektronen.
 + 4. Nach der Hundschen Regel sitzen die drei 3p-Elektronen einzeln in den drei p-Orbitalen: drei ungepaarte Elektronen, passend zu den drei Bindungen im $\ce{PH3}$.
@@ -97,7 +97,7 @@ U Wie viele Protonen, Neutronen und Elektronen hat $\ce{^{32}S^2-}$ (Z = 16)? | 
 U Ein Teilchen hat 12 Protonen, 13 Neutronen und 10 Elektronen. Wie lautet sein Symbol? | Das Element folgt aus den Protonen. | Magnesium (Z = 12), A = 12 + 13 = 25, Ladung 12 − 10 = +2: $\ce{^{25}Mg^2+}$.
 U Verteile die Elektronen von Calcium (Z = 20) auf die Schalen. Welches Ion bildet Calcium? | Ab Kalium beginnt die vierte Schale vor der vollen dritten. | 2, 8, 8, 2; zwei Valenzelektronen werden abgegeben, also $\ce{Ca^2+}$ (isoelektronisch mit Argon).
 U Nenne drei Teilchen, die isoelektronisch mit Neon (Z = 10) sind. | Rechne für Ionen der Nachbarelemente Z − Ladung. | Zum Beispiel $\ce{N^3-}$ (7 + 3), $\ce{O^2-}$ (8 + 2), $\ce{F-}$ (9 + 1), $\ce{Na+}$ (11 − 1), $\ce{Mg^2+}$ (12 − 2), $\ce{Al^3+}$ (13 − 3); alle 10 Elektronen.
-U Schreibe die Elektronenkonfiguration von Chlor (Z = 17) im Orbitalmodell und gib die Valenzelektronen an. | Reihenfolge 1s, 2s, 2p, 3s, 3p. | $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{5}$; Schalen 2, 8, 7, also 7 Valenzelektronen ($3\text{s}^{2}\,3\text{p}^{5}$); mit einem Elektron mehr wird daraus $\ce{Cl-}$ mit $3\text{s}^{2}\,3\text{p}^{6}$.
+U Schreibe die Elektronenkonfiguration von Chlor (Z = 17) im Orbitalmodell und gib die Valenzelektronen an. | Reihenfolge $1\text{s}$, $2\text{s}$, $2\text{p}$, $3\text{s}$, $3\text{p}$. | $1\text{s}^{2}\,2\text{s}^{2}\,2\text{p}^{6}\,3\text{s}^{2}\,3\text{p}^{5}$; Schalen 2, 8, 7, also 7 Valenzelektronen ($3\text{s}^{2}\,3\text{p}^{5}$); mit einem Elektron mehr wird daraus $\ce{Cl-}$ mit $3\text{s}^{2}\,3\text{p}^{6}$.
 F Wie viele Neutronen hat $\ce{^{23}Na}$ (Z = 11)? | 23 − 11 = 12 Neutronen.
 F Was ändert sich, wenn aus einem Atom ein Ion wird? | Nur die Zahl der Elektronen; Protonen und Neutronen bleiben gleich.
 F Wie verteilen sich die 19 Elektronen von Kalium auf die Schalen? | 2, 8, 8, 1; ein Valenzelektron, Kalium bildet $\ce{K+}$.
@@ -154,8 +154,8 @@ T Gewichteter Mittelwert | Mittelwert, bei dem jeder Wert mit seinem Anteil mult
 +
 + **Beispiel 2 (mittel): Gallium rückwärts.** Gallium besteht aus $\ce{^{69}Ga}$ und $\ce{^{71}Ga}$, die mittlere Atommasse ist hier vereinfacht 69,8 u (Tabellenwert etwa 69,72 u). Welcher Anteil ist $\ce{^{69}Ga}$?
 + 1. Anteil von $\ce{^{69}Ga}$ = x, Anteil von $\ce{^{71}Ga}$ = 1 − x.
-+ 2. Ansatz: 69 · x + 71 · (1 − x) = 69,8, also 71 − 2x = 69,8.
-+ 3. 2x = 1,2, also x = 0,6: 60 % $\ce{^{69}Ga}$ und 40 % $\ce{^{71}Ga}$.
++ 2. Ansatz: $69 \cdot x + 71 \cdot (1 - x) = 69{,}8$, also $71 - 2x = 69{,}8$.
++ 3. $2x = 1{,}2$, also $x = 0{,}6$: 60 % $\ce{^{69}Ga}$ und 40 % $\ce{^{71}Ga}$.
 + 4. Kurzweg zur Kontrolle: (69,8 − 69) : 2 = 0,4 ist der Anteil des schweren Isotops. Probe: 0,6 · 69 + 0,4 · 71 = 41,4 + 28,4 = 69,8.
 + 5. Falle: Der Massenunterschied ist hier 2, nicht 1. Wer 69,8 − 69 = 0,8 direkt als Anteil liest, erhält 80 % $\ce{^{71}Ga}$, und das ist falsch.
 +
@@ -191,7 +191,7 @@ T Gewichteter Mittelwert | Mittelwert, bei dem jeder Wert mit seinem Anteil mult
 + - Bei einem Massenunterschied von 2 den Abstand direkt als Anteil lesen; man muss durch den Massenunterschied teilen.
 + - Ein Mengenverhältnis (1 : 4) für einen Anteil halten; der Anteil des ersten ist 1 von 5 = 20 %.
 U Silber besteht zu etwa 52 % aus $\ce{^{107}Ag}$ und zu 48 % aus $\ce{^{109}Ag}$. Welche mittlere Atommasse ergibt sich? | Leichteste Masse plus Anteil des schweren Isotops mal Massenunterschied. | 107 + 0,48 · 2 = 107,96 u, also etwa 108 u.
-U Eine Rubidiumprobe besteht aus $\ce{^{85}Rb}$ und $\ce{^{87}Rb}$; die mittlere Atommasse ist (gerundet) 85,5 u. Rechne mit den Massenzahlen: Welcher Anteil ist $\ce{^{85}Rb}$? | Ansatz mit x und 1 − x; der Massenunterschied ist 2. | 85x + 87(1 − x) = 85,5, also 87 − 2x = 85,5 und x = 0,75: 75 % $\ce{^{85}Rb}$.
+U Eine Rubidiumprobe besteht aus $\ce{^{85}Rb}$ und $\ce{^{87}Rb}$; die mittlere Atommasse ist (gerundet) 85,5 u. Rechne mit den Massenzahlen: Welcher Anteil ist $\ce{^{85}Rb}$? | Ansatz mit $x$ und $1 - x$; der Massenunterschied ist 2. | $85x + 87(1 - x) = 85{,}5$, also $87 - 2x = 85{,}5$ und $x = 0{,}75$: 75 % $\ce{^{85}Rb}$.
 U Wie viele Protonen und Neutronen haben $\ce{^{127}I}$ und $\ce{^{131}I}$ (Z = 53)? Wie nennt man die beiden zueinander? | Neutronen = A − Z. | Je 53 Protonen; 74 und 78 Neutronen. Es sind Isotope des Iods ($\ce{^{131}I}$ ist radioaktiv).
 U Neon besteht zu 90 % aus $\ce{^{20}Ne}$, zu 1 % aus $\ce{^{21}Ne}$ und zu 9 % aus $\ce{^{22}Ne}$. Wie groß ist die mittlere Atommasse? | Start bei 20, dann Anteil mal Massenunterschied für jedes schwerere Isotop. | 20 + 0,01 · 1 + 0,09 · 2 = 20,19 u.
 U Wie viele Atome enthalten 6 g $\ce{^{12}C}$? ($N_\text{A} \approx 6 \cdot 10^{23}\,\text{mol}^{-1}$) | Erst die Stoffmenge über die molare Masse. | 6 g : 12 g/mol = 0,5 mol; 0,5 · $6 \cdot 10^{23}$ = $3 \cdot 10^{23}$ Atome.
@@ -1369,7 +1369,7 @@ T Zuschauerion | Ion, das gelöst bleibt und sich bei der Reaktion nicht veränd
 + 4. Ergebnis: $\ce{3 Ca(OH)2 + 2 H3PO4 -> Ca3(PO4)2 + 6 H2O}$. Probe O: links 6 + 8 = 14, rechts 8 + 6 = 14.
 +
 + **Beispiel 4 (TMS-Niveau): Dichromat in saurer Lösung.** Dichromat oxidiert Eisen(II)-Ionen zu Eisen(III), dabei entsteht $\ce{Cr^3+}$. Gleiche aus: $\ce{Cr2O7^2- + Fe^2+ + H+ -> Cr^3+ + Fe^3+ + H2O}$.
-+ 1. Oxidationszahl von Cr im Dichromat: 2x + 7 · (−2) = −2, also x = +VI. Jedes Cr geht auf +III und nimmt 3 Elektronen auf; zwei Cr-Atome: 6 Elektronen.
++ 1. Oxidationszahl von Cr im Dichromat: $2x + 7 \cdot (-2) = -2$, also $x = +\text{VI}$. Jedes Cr geht auf +III und nimmt 3 Elektronen auf; zwei Cr-Atome: 6 Elektronen.
 + 2. Jedes $\ce{Fe^2+}$ gibt 1 Elektron ab: Für 6 Elektronen braucht man $\ce{6 Fe^2+}$, es entstehen $\ce{6 Fe^3+}$ und $\ce{2 Cr^3+}$.
 + 3. Sauerstoff: 7 O-Atome im Dichromat werden zu $\ce{7 H2O}$; dafür braucht man 14 H, also $\ce{14 H+}$.
 + 4. Ergebnis: $\ce{Cr2O7^2- + 6 Fe^2+ + 14 H+ -> 2 Cr^3+ + 6 Fe^3+ + 7 H2O}$.
@@ -2408,7 +2408,7 @@ P In der Biochemie sieht man selten freie Ionen, und trotzdem sind viele Stoffwe
 = Zusammenhänge und was der TMS fragt
 - Oxidationszahlen als Werkzeug zum Erkennen und Zählen: Lektion „Oxidationszahlen“; Ausgleichen in saurer und alkalischer Lösung ausführlich: Lektion „Reaktionsgleichungen aufstellen und ausgleichen“; Mengen berechnen: Lektion „Stöchiometrisch rechnen“
 - Wer welchen Partner oxidieren kann: Lektion „Spannungsreihe“; räumlich getrennte Halbreaktionen und Strom: Lektion „Galvanisches Element“
-- Stoffwechsel: Lektion „Elektronenübertragung durch NAD⁺“ und Lektion „Atmungskette“; die Elektronen der Nährstoffe laufen über NADH bis zum Sauerstoff
+- Stoffwechsel: Lektion „Elektronenübertragung durch $\ce{NAD+}$“ und Lektion „Atmungskette“; die Elektronen der Nährstoffe laufen über NADH bis zum Sauerstoff
 - Rosten: Eisen gibt Elektronen an Sauerstoff ab (vereinfacht $\ce{4 Fe + 3 O2 -> 2 Fe2O3}$, Fe von 0 auf +3; echter Rost enthält zusätzlich Wasser, als wasserhaltige Eisenoxide und Eisenoxidhydroxide)
 - Desinfektion: $\ce{H2O2}$ und Chlor töten Keime, weil sie als starke Oxidationsmittel deren Moleküle oxidieren
 - Typische Aufgaben: das Oxidationsmittel oder Reduktionsmittel benennen; die Zahl der übertragenen Elektronen angeben; eine Gleichung über die Elektronenbilanz ausgleichen; aus einer Redoxgleichung ausrechnen, wie viel von einem Stoff mit einer gegebenen Menge des anderen reagiert; eine Stoffwechselreaktion mit NADH als Oxidation oder Reduktion einordnen
@@ -2449,7 +2449,7 @@ T Halbgleichung | Teilgleichung, die nur die Oxidation oder nur die Reduktion mi
 + 4. Kurzprüfung mit der Faustregel: Ethanal nimmt Wasserstoff auf (aus C=O wird CH–OH), also Reduktion.
 +
 + **Beispiel 6 (TMS-Niveau): Elektronen der Zellatmung.** Glucose wird vollständig oxidiert: $\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$. Wie viele Elektronen wechseln pro Glucosemolekül den Besitzer?
-+ 1. Kohlenstoff: im Mittel 0 in der Glucose (12 · (+1) + 6 · (−2) + 6x = 0, also x = 0), +4 im $\ce{CO2}$. Die sechs C-Atome geben im Mittel je 4, zusammen 24 Elektronen ab (die einzelnen C-Atome haben unterschiedliche Oxidationszahlen, die Summe zählt).
++ 1. Kohlenstoff: im Mittel 0 in der Glucose ($12 \cdot (+1) + 6 \cdot (-2) + 6x = 0$, also $x = 0$), +4 im $\ce{CO2}$. Die sechs C-Atome geben im Mittel je 4, zusammen 24 Elektronen ab (die einzelnen C-Atome haben unterschiedliche Oxidationszahlen, die Summe zählt).
 + 2. Sauerstoff im $\ce{O2}$: 0 → −2 im Wasser. Ein $\ce{O2}$ nimmt 2 · 2 = 4 Elektronen auf; sechs $\ce{O2}$ nehmen 24 auf.
 + 3. Bilanz 24 = 24: Pro Glucose werden 24 Elektronen übertragen. In der Zelle laufen sie paarweise über NADH und $\ce{FADH2}$ zur Atmungskette (12 Elektronenpaare).
 ! Merke: Oxidation ist Elektronenabgabe, Reduktion Elektronenaufnahme; beide laufen immer gemeinsam ab. Das Oxidationsmittel wird reduziert, das Reduktionsmittel oxidiert. Beim Ausgleichen gilt: abgegebene Elektronen = aufgenommene Elektronen; Atom- und Ladungsprobe zeigen, ob es stimmt.
@@ -2535,8 +2535,8 @@ T Mittlere Oxidationszahl | Durchschnitt über gleiche Atome in verschiedenen Bi
 + 3. $\ce{SO4^2-}$: x + 4 · (−2) = −2, also x = +6 (die obere Grenze). Die Summe ist hier die Ladung −2, nicht 0.
 +
 + **Beispiel 2 (mittel): Zwei Atome derselben Sorte.** Welche Oxidationszahl hat Chrom im Dichromat $\ce{Cr2O7^2-}$ und im Kaliumchromat $\ce{K2CrO4}$?
-+ 1. Dichromat, Ansatz mit beiden Cr-Atomen: 2x + 7 · (−2) = −2.
-+ 2. 2x − 14 = −2, also 2x = 12 und x = +6.
++ 1. Dichromat, Ansatz mit beiden Cr-Atomen: $2x + 7 \cdot (-2) = -2$.
++ 2. $2x - 14 = -2$, also $2x = 12$ und $x = +6$.
 + 3. Kontrolle: 2 · (+6) + 7 · (−2) = 12 − 14 = −2, das ist die Ladung des Ions.
 + 4. Kaliumchromat ist neutral, Kalium zählt +1: 2 · (+1) + x + 4 · (−2) = 0, also x = +6. Chromat und Dichromat haben dieselbe Oxidationsstufe; ihre Umwandlung ineinander ist keine Redoxreaktion.
 +
@@ -2563,7 +2563,7 @@ T Mittlere Oxidationszahl | Durchschnitt über gleiche Atome in verschiedenen Bi
 + 4. Bilanz: 2 Cl nehmen 2 · 6 = 12 Elektronen auf, 6 O-Atome geben 6 · 2 = 12 ab. (b) ist eine Redoxreaktion, bei der Oxidation und Reduktion im selben Teilchen stattfinden, aber an verschiedenen Elementen; eine Disproportionierung ist es nicht.
 ! Merke: Regeln von oben nach unten anwenden (F, Metalle, H, O), dann das gesuchte Atom als $x$ ansetzen: Summe aller Oxidationszahlen = Ladung des Teilchens. Organisch zählt jede Bindung zu O +1, zu H −1, zu C 0.
 ? - Ladung des Ions nicht vergessen ($\ce{MnO4-}$: Summe = −1, nicht 0).
-+ - Die Anzahl der Atome gehört in den Ansatz: In $\ce{Cr2O7^2-}$ stehen 2x und 7 · (−2), nicht x und −2.
++ - Die Anzahl der Atome gehört in den Ansatz: In $\ce{Cr2O7^2-}$ stehen $2x$ und $7 \cdot (-2)$, nicht $x$ und $-2$.
 + - Bei organischen Molekülen hat jedes C-Atom seine eigene Oxidationszahl; eine Bindung zwischen zwei C-Atomen zählt 0, und eine C=O-Doppelbindung zählt +2.
 + - Peroxide übersehen: In $\ce{H2O2}$ hat Sauerstoff −1, nicht −2; sonst sieht man die Disproportionierung zu $\ce{H2O}$ und $\ce{O2}$ nicht.
 + - Oxidationszahl mit Ionenladung verwechseln: $\ce{MnO4-}$ ist einfach negativ geladen, Mangan darin hat trotzdem +7.
@@ -2575,7 +2575,7 @@ U Ist $\ce{3 NO2 + H2O -> 2 HNO3 + NO}$ eine Disproportionierung? | Oxidationsza
 F Welche Oxidationszahl hat Schwefel in $\ce{H2SO4}$? | +6, denn 2 · (+1) + x + 4 · (−2) = 0.
 F Welche Oxidationszahl hat Stickstoff in $\ce{NH4+}$? | −3, denn x + 4 · (+1) = +1.
 F Welche Oxidationszahl hat Sauerstoff in $\ce{H2O2}$? | −1, weil die O–O-Bindung zwischen gleichen Atomen geteilt wird (Peroxid).
-F Welche Oxidationszahl hat Chrom in $\ce{Cr2O7^2-}$? | +6, denn 2x + 7 · (−2) = −2.
+F Welche Oxidationszahl hat Chrom in $\ce{Cr2O7^2-}$? | +6, denn $2x + 7 \cdot (-2) = -2$.
 F Welche Oxidationszahl hat Kohlenstoff in Methanol und in $\ce{CO2}$? | −2 in Methanol, +4 in $\ce{CO2}$.
 
 #CO3
@@ -3171,7 +3171,7 @@ P Wird ein Alkohol oxidiert, entsteht eine C=O-Gruppe. Dafür müssen zwei H-Ato
 - Sekundärer Alkohol → Keton, nicht weiter (Propan-2-ol → Propanon)
 - Tertiärer Alkohol: keine Oxidation ohne Spaltung einer C–C-Bindung
 - Oxidationszahl des C-Atoms mit der Gruppe: primärer Alkohol −1, Aldehyd +1, Carbonsäure +3; sekundärer Alkohol 0, Keton +2; Methanol −2, Methanal 0, Methansäure +2, $\ce{CO2}$ +4 (Lektion „Oxidationszahlen“)
-- Im Labor oxidieren Kaliumdichromat (orange $\ce{Cr2O7^2-}$ wird grün, $\ce{Cr^3+}$), Kaliumpermanganat oder heißes Kupfer(II)-oxid; im Körper Dehydrogenasen mit $\ce{NAD+}$ (Lektion „Elektronenübertragung durch NAD⁺“)
+- Im Labor oxidieren Kaliumdichromat (orange $\ce{Cr2O7^2-}$ wird grün, $\ce{Cr^3+}$), Kaliumpermanganat oder heißes Kupfer(II)-oxid; im Körper Dehydrogenasen mit $\ce{NAD+}$ (Lektion „Elektronenübertragung durch $\ce{NAD+}$“)
 - Die Umkehrung ist die Reduktion: Aldehyd → primärer Alkohol, Keton → sekundärer Alkohol (mit $\ce{H2}$ und Katalysator oder im Körper mit NADH)
 - Wasserabspaltung aus einem Alkohol ist keine Oxidation, sondern eine Eliminierung; sie liefert ein Alken (Lektion „Alkane, Alkene, Alkine“)
 B c-oxidationsreihe.svg | Die Oxidationsreihe: Primäre Alkohole werden zum Aldehyd und weiter zur Carbonsäure oxidiert, sekundäre zum Keton, tertiäre gar nicht. Die Oxidationszahl des C-Atoms steigt bei jedem Schritt um 2.
@@ -3191,7 +3191,7 @@ P Das C-Atom der Carbonylgruppe ist positiv teilgeladen. Das O-Atom einer Hydrox
 - Ein Halbacetal kann sich wieder öffnen; darum zeigen Glucose und andere Zucker mit freier Halbacetal-Gruppe die Fehling-Probe
 B c-halbacetal.svg | Ein Alkohol addiert an eine Aldehydgruppe: Es entsteht ein Halbacetal mit OH und O–R am selben C-Atom. Liegen beide Gruppen im selben Molekül, schließt sich ein Ring.
 = Zusammenhänge und was der TMS fragt
-- Alkoholabbau in der Leber: Die Alkoholdehydrogenase oxidiert Ethanol mit $\ce{NAD+}$ zu Ethanal, die Aldehyddehydrogenase Ethanal zu Essigsäure (Acetat); in beiden Schritten wird $\ce{NAD+}$ zu NADH reduziert (Lektion „Elektronenübertragung durch NAD⁺“)
+- Alkoholabbau in der Leber: Die Alkoholdehydrogenase oxidiert Ethanol mit $\ce{NAD+}$ zu Ethanal, die Aldehyddehydrogenase Ethanal zu Essigsäure (Acetat); in beiden Schritten wird $\ce{NAD+}$ zu NADH reduziert (Lektion „Elektronenübertragung durch $\ce{NAD+}$“)
 - Methanol ist so giftig, weil daraus auf demselben Weg Formaldehyd (Methanal) und Ameisensäure (Methansäure) entstehen; sie schädigen unter anderem den Sehnerv und säuern das Blut an
 - Aceton entsteht im Hungerstoffwechsel und bei entgleistem Diabetes durch Decarboxylierung des Ketonkörpers Acetoacetat (es zählt selbst zu den Ketonkörpern); man riecht es dann im Atem
 - Ringbildung der Zucker und reduzierende Zucker: Lektion „Kohlenhydrate“; Carbonsäuren als Ende der Reihe: Lektion „Carbonsäuren, Ester“; Redox und Oxidationszahlen: Lektionen „Redoxreaktionen“ und „Oxidationszahlen“
@@ -3387,8 +3387,8 @@ P Wie viel die Delokalisierung wert ist, lässt sich messen. Lagert man Wasserst
 - Warum stabilisiert Delokalisierung? Elektronen, die sich über einen größeren Raum verteilen können, haben eine niedrigere Energie; eine Ladung, die auf mehrere Atome verteilt ist, ist schwächer konzentriert. Faustregel für vergleichbare Teilchen: Je mehr gleichwertige Grenzformeln, desto größer der Effekt
 B c-benzol-hydrierwaerme.svg | Hydrierwärmen: Drei getrennte Doppelbindungen ließen 360 kJ/mol erwarten, Benzol liefert nur etwa 208 kJ/mol. Die Differenz von rund 150 kJ/mol ist die Mesomerieenergie.
 = Aromatisch oder nicht?
-P Nicht jeder Ring mit Doppelbindungen ist aromatisch. Die besondere Stabilität entsteht nur, wenn sich die π-Elektronen wirklich über den ganzen Ring verteilen können. Dazu muss der Ring eben sein, und jedes Ringatom muss ein p-Orbital beitragen, meist über eine Doppelbindung oder ein freies Elektronenpaar, das sich beteiligen kann (in manchen Ionen auch ein leeres p-Orbital). Außerdem muss die Zahl der π-Elektronen 2, 6, 10, ... sein, allgemein 4n + 2 (Hückel-Regel); typisch sind sechs. Die Hückel-Regel ist ein Ergebnis der Quantenmechanik, das du für den Test nicht herleiten musst; es genügt, die Sechs zu erkennen. Auch Ringe mit N-Atomen können aromatisch sein. Im Pyridin ersetzt ein N-Atom eine CH-Gruppe; die DNA-Basen und der Imidazolring des Histidins sind ebenfalls aromatisch. Kein Aromat ist dagegen Cyclohexan: Es hat keine Doppelbindungen, seine C-Atome haben vier Einfachbindungen mit Tetraederwinkeln ($\text{sp}^3$), und der Ring ist gewellt (Sesselform). Auch Cyclohexen mit einer einzigen Doppelbindung ist nicht aromatisch; es reagiert wie ein gewöhnliches Alken.
-- Aromatisch ist ein ebenes Ringsystem, in dem sich die π-Elektronen über den ganzen Ring verteilen (Seitenketten am Ring dürfen aus der Ebene ragen); ihre Zahl muss 4n + 2 sein (Hückel-Regel), typisch sind sechs
+P Nicht jeder Ring mit Doppelbindungen ist aromatisch. Die besondere Stabilität entsteht nur, wenn sich die π-Elektronen wirklich über den ganzen Ring verteilen können. Dazu muss der Ring eben sein, und jedes Ringatom muss ein p-Orbital beitragen, meist über eine Doppelbindung oder ein freies Elektronenpaar, das sich beteiligen kann (in manchen Ionen auch ein leeres p-Orbital). Außerdem muss die Zahl der π-Elektronen 2, 6, 10, ... sein, allgemein $4n + 2$ (Hückel-Regel); typisch sind sechs. Die Hückel-Regel ist ein Ergebnis der Quantenmechanik, das du für den Test nicht herleiten musst; es genügt, die Sechs zu erkennen. Auch Ringe mit N-Atomen können aromatisch sein. Im Pyridin ersetzt ein N-Atom eine CH-Gruppe; die DNA-Basen und der Imidazolring des Histidins sind ebenfalls aromatisch. Kein Aromat ist dagegen Cyclohexan: Es hat keine Doppelbindungen, seine C-Atome haben vier Einfachbindungen mit Tetraederwinkeln ($\text{sp}^3$), und der Ring ist gewellt (Sesselform). Auch Cyclohexen mit einer einzigen Doppelbindung ist nicht aromatisch; es reagiert wie ein gewöhnliches Alken.
+- Aromatisch ist ein ebenes Ringsystem, in dem sich die π-Elektronen über den ganzen Ring verteilen (Seitenketten am Ring dürfen aus der Ebene ragen); ihre Zahl muss $4n + 2$ sein (Hückel-Regel), typisch sind sechs
 - Auch Ringe mit N-Atomen können aromatisch sein: Pyridin, die DNA-Basen, der Imidazolring des Histidins, der Indolring des Tryptophans
 - Aminosäuren mit aromatischem Ring: Phenylalanin, Tyrosin (Phenol-Gruppe), Tryptophan, Histidin
 - Nicht aromatisch: Cyclohexan $\ce{C6H12}$ (keine Doppelbindung, nicht eben, Sesselform), Cyclohexen (nur eine Doppelbindung)
@@ -3436,7 +3436,7 @@ B c-aromaten-namen.svg | Sechs einfache Aromaten: Benzol, Toluol, Phenol, Anilin
 - Proteine: Die ebene, starre Peptidbindung bestimmt, wie sich eine Kette falten kann; aromatische Aminosäuren (Lektion „Proteine“); aromatische DNA-Basen (Lektion „Aufbau von DNA, Genen und Genom“)
 - Unterschied zur Isomerie: Lektion „Konstitutions- und cis-trans-Isomerie“
 - Typische Aufgaben: entscheiden, ob zwei Formeln Grenzformeln, Isomere oder Tautomere sind; Bindungslängen im Benzol beurteilen; begründen, warum Benzol nicht addiert; die Mesomerieenergie aus Hydrierwärmen berechnen; Säuren nach Stärke ordnen; die Produkte einer Esterhydrolyse an einem Aromaten benennen; die Peptidbindung erklären
-T Aromat | ebener Ring mit delokalisierten π-Elektronen (4n + 2, meist sechs), besonders stabil
+T Aromat | ebener Ring mit delokalisierten π-Elektronen ($4n + 2$, meist sechs), besonders stabil
 T Delokalisiert | Elektronen sind über mehrere Atome verteilt und keinem einzelnen zugeordnet
 T Grenzformel | eine der gedachten Strukturformeln, zwischen denen der wahre Zustand liegt; Atome an denselben Plätzen, nur Elektronen verschoben
 T Mesomerieenergie | Energiebetrag, um den das wirkliche Teilchen stabiler ist als jede einzelne Grenzformel; beim Benzol rund 150 kJ/mol

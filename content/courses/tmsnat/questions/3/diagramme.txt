@@ -854,7 +854,7 @@ B* nur I und II
 C nur I und III
 D nur II und III
 E I, II und III
-L I ist ableitbar: Von 6 bis 15 Uhr steigt der Wert in jedem Dreistundenabschnitt um 40 µg/m³ (40, 80, 120, 160). II ist ableitbar: Von 15 bis 18 Uhr sinkt der Wert um 20, von 18 bis 21 Uhr um 60 µg/m³. III ist nicht ableitbar: 160 : 80 = 2; viermal so hoch ist er nur wie der Wert um 6 Uhr (40 µg/m³). Ableitbar sind also I und II.
+L I ist ableitbar: Von 6 bis 15 Uhr steigt der Wert in jedem Dreistundenabschnitt um $40\ \text{µg/m}^3$ (40, 80, 120, 160). II ist ableitbar: Von 15 bis 18 Uhr sinkt der Wert um 20, von 18 bis 21 Uhr um $60\ \text{µg/m}^3$. III ist nicht ableitbar: 160 : 80 = 2; viermal so hoch ist er nur wie der Wert um 6 Uhr ($40\ \text{µg/m}^3$). Ableitbar sind also I und II.
 a II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Punkte statt der Abnahmen.
 c II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Punkte statt der Abnahmen. III ist nicht ableitbar. Wer III zählt, verwechselt den Wert um 21 Uhr mit dem um 6 Uhr.
 d I ist ableitbar. Wer I verwirft, liest die Punkte ungenau ab oder hält den gleichmäßigen Anstieg für beschleunigt. III ist nicht ableitbar. Wer III zählt, verwechselt den Wert um 21 Uhr mit dem um 6 Uhr.
@@ -888,12 +888,12 @@ B Mai
 C* Juni
 D Juli
 E September
-L Monatliche Änderung in Mio. m³: April +6, Mai +3, Juni +1, Juli −2, August −3, September 0. Bis Ende Juni wächst das Volumen, danach sinkt es oder bleibt gleich.
+L Monatliche Änderung in Mio. $\text{m}^3$: April +6, Mai +3, Juni +1, Juli −2, August −3, September 0. Bis Ende Juni wächst das Volumen, danach sinkt es oder bleibt gleich.
 K 6+3+1 ~ 10
 a Im April ist der Überschuss am größten, das Volumen wächst aber auch im Mai und Juni weiter.
 b Auch im Juni fließt noch mehr zu (6), als verdunstet (5).
 d Im Juli verdunstet mehr (7), als zufließt (5); das Volumen sinkt.
-e Im September bleibt das Volumen gleich, nachdem es im Juli und August um 5 Mio. m³ gesunken ist.
+e Im September bleibt das Volumen gleich, nachdem es im Juli und August um $5\ \text{Mio. m}^3$ gesunken ist.
 
 #DT2
 I DT2-a04c69
@@ -1010,7 +1010,7 @@ B an zwei Tagen
 C* an drei Tagen
 D an vier Tagen
 E an fünf Tagen
-L Über 50 µg/m³ liegen: Dienstag (Mitte 55), Mittwoch (Nord 51, Mitte 62) und Freitag (Süd 52). Am Donnerstag erreicht Mitte genau 50; das ist keine Überschreitung.
+L Über $50\ \text{µg/m}^3$ liegen: Dienstag (Mitte 55), Mittwoch (Nord 51, Mitte 62) und Freitag (Süd 52). Am Donnerstag erreicht Mitte genau 50; das ist keine Überschreitung.
 a Ein Tag ergibt sich, wenn man nur Tage zählt, an denen mehr als eine Station über dem Grenzwert liegt (Mittwoch).
 b Wer nur die Station Mitte betrachtet, zählt Dienstag und Mittwoch und übersieht die Überschreitung am Freitag an der Station Süd.
 d Vier zählt entweder den Donnerstag mit genau 50 mit oder zählt Überschreitungen statt Tage (Mittwoch doppelt).
@@ -1244,13 +1244,13 @@ G {"t":"bar","x":["Station A","Station B","Station C","Station D"],"s":{"Winter"
 Q Die Abbildung zeigt die mittlere Stickstoffdioxidkonzentration an vier Messstationen im Winter und im Sommer. Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
 S An jeder Station ist der Wert im Winter höher als im Sommer.
 S Der größte Unterschied zwischen Winter und Sommer tritt an der Station mit dem höchsten Winterwert auf.
-S Der Mittelwert der vier Winterwerte liegt bei 40 µg/m³.
+S Der Mittelwert der vier Winterwerte liegt bei $40\ \text{µg/m}^3$.
 A nur I
 B* nur II
 C nur I und II
 D nur II und III
 E keine der drei
-L I ist nicht ableitbar: An Station B und D sind Winter- und Sommerwert gleich; schon ein Gegenbeispiel widerlegt die Aussage. II ist ableitbar: Station C hat den höchsten Winterwert (50) und mit 20 µg/m³ den größten Unterschied (A 10, B und D 0). III ist nicht ableitbar: (40 + 30 + 50 + 20) : 4 = 35 µg/m³; 40 µg/m³ ist nur der Wert von Station A. Ableitbar ist also nur II.
+L I ist nicht ableitbar: An Station B und D sind Winter- und Sommerwert gleich; schon ein Gegenbeispiel widerlegt die Aussage. II ist ableitbar: Station C hat den höchsten Winterwert (50) und mit $20\ \text{µg/m}^3$ den größten Unterschied (A 10, B und D 0). III ist nicht ableitbar: $(40 + 30 + 50 + 20) : 4 = 35\ \text{µg/m}^3$; $40\ \text{µg/m}^3$ ist nur der Wert von Station A. Ableitbar ist also nur II.
 a I ist nicht ableitbar. Wer I zählt, schließt von den Stationen A und C auf alle. II ist ableitbar. Wer II verwirft, vergleicht die Höhe der Säulen statt ihrer Differenzen.
 c I ist nicht ableitbar. Wer I zählt, schließt von den Stationen A und C auf alle.
 d III ist nicht ableitbar. Wer III zählt, nimmt den Wert einer einzelnen Station statt des Mittelwerts aller vier.
@@ -1511,10 +1511,10 @@ e Bei 1 bar und −15 °C liegt W unterhalb der Grenze fest/gasförmig, also in 
 I DT1-167b88
 Y source:ai-checked
 G {"t":"multi","p":[{"t":"line","ti":"Trainingsgruppe","x":[0,4,8,12],"s":{"VO₂max":[42,44,46,48]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,50]},{"t":"line","ti":"Kontrollgruppe","x":[0,4,8,12],"s":{"VO₂max":[41,41.5,42.5,43.5]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,44]}]}
-Q Die Abbildung zeigt die mittlere maximale Sauerstoffaufnahme (VO₂max) einer Trainings- und einer Kontrollgruppe über zwölf Wochen. Welche Aussage lässt sich aus der Abbildung ableiten?
+Q Die Abbildung zeigt die mittlere maximale Sauerstoffaufnahme ($\text{VO}_2\text{max}$) einer Trainings- und einer Kontrollgruppe über zwölf Wochen. Welche Aussage lässt sich aus der Abbildung ableiten?
 A Beide Gruppen nahmen etwa gleich viel zu, denn beide Kurven sind gleich steil.
 B In Woche 0 lag die Kontrollgruppe um 3 ml/(kg·min) unter der Trainingsgruppe.
-C Die Trainingsgruppe steigerte ihre VO₂max in den zwölf Wochen um mehr als 20 %.
+C Die Trainingsgruppe steigerte ihre $\text{VO}_2\text{max}$ in den zwölf Wochen um mehr als 20 %.
 D Von Woche 8 bis 12 stieg der Wert der Kontrollgruppe stärker als der der Trainingsgruppe.
 E* Die Trainingsgruppe legte mehr als doppelt so viel zu wie die Kontrollgruppe.
 L Die beiden Teilabbildungen haben verschiedene y-Achsen. Trainingsgruppe: 42 auf 48, also plus 6 ml/(kg·min); Kontrollgruppe: 41 auf 43,5, also plus 2,5. 6 : 2,5 = 2,4.
@@ -1568,11 +1568,11 @@ B 24 mmHg
 C 6 mmHg
 D 0,375 mmHg
 E 5 mmHg
-L Der Standardfehler ist $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Für Gruppe B: $24 : \sqrt{64} = 24 : 8 = 3$ mmHg. Der Balken reicht also von 123 bis 129 mmHg.
+L Der Standardfehler ist $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Für Gruppe B: $24 : \sqrt{64} = 24 : 8 = 3\ \text{mmHg}$. Der Balken reicht also von 123 bis 129 mmHg.
 K 24/64**0.5 ~ 3
 b 24 mmHg ist die Standardabweichung; sie beschreibt die Streuung der Personen, nicht die Genauigkeit des Mittelwerts.
 c 6 mmHg erhält man, wenn man die Standardabweichung von B durch $\sqrt{16}$ teilt, die Wurzel aus der Gruppengröße von A.
-d 0,375 mmHg erhält man, wenn man durch n = 64 teilt statt durch $\sqrt{64} = 8$.
+d 0,375 mmHg erhält man, wenn man durch $n = 64$ teilt statt durch $\sqrt{64} = 8$.
 e 5 mmHg ist der Standardfehler von Gruppe A ($20 : \sqrt{16} = 20 : 4$).
 
 #DT1B
@@ -1589,12 +1589,12 @@ B nur III
 C* nur II und III
 D I, II und III
 E keine der drei
-L I ist nicht ableitbar: Die Überlappung der SD-Balken allein erlaubt keine Entscheidung; ob der Unterschied von 8 min statistisch signifikant ist, müsste ein statistischer Test gesondert prüfen. II ist ableitbar: $10 : \sqrt{25} = 10 : 5 = 2$ min. III ist ableitbar: Bei Normalverteilung erwartet man rund 68 % der Werte in Mittelwert ± 1 Standardabweichung, also 60 ± 10 min. Ableitbar sind II und III.
+L I ist nicht ableitbar: Die Überlappung der SD-Balken allein erlaubt keine Entscheidung; ob der Unterschied von 8 min statistisch signifikant ist, müsste ein statistischer Test gesondert prüfen. II ist ableitbar: $10 : \sqrt{25} = 10 : 5 = 2\ \text{min}$. III ist ableitbar: Bei Normalverteilung erwartet man rund 68 % der Werte in Mittelwert ± 1 Standardabweichung, also 60 ± 10 min. Ableitbar sind II und III.
 K 10/25**0.5 ~ 2
 a III ist ableitbar. Wer III streicht, hält den Balken der Standardabweichung für ein Maß der Messgenauigkeit; er beschreibt aber die Streuung der Personen, und in ± 1 SD erwartet man bei Normalverteilung rund 68 % der Werte.
-b II ist ableitbar. Wer II streicht, teilt die Standardabweichung durch n (10 : 25 = 0,4) statt durch $\sqrt{n}$.
+b II ist ableitbar. Wer II streicht, teilt die Standardabweichung durch $n$ ($10 : 25 = 0{,}4$) statt durch $\sqrt{n}$.
 d I ist nicht ableitbar. Wer I mitzählt, hält überlappende Fehlerbalken für den Nachweis, dass es keinen Unterschied gibt.
-e II und III sind ableitbar: $10 : \sqrt{25} = 2$ min, und rund 68 % der Werte sind in 60 ± 10 min zu erwarten. Wer keine der drei wählt, teilt beim Standardfehler durch n statt durch $\sqrt{n}$ und hält den SD-Balken für ein Maß der Messgenauigkeit statt der Streuung.
+e II und III sind ableitbar: $10 : \sqrt{25} = 2\ \text{min}$, und rund 68 % der Werte sind in 60 ± 10 min zu erwarten. Wer keine der drei wählt, teilt beim Standardfehler durch $n$ statt durch $\sqrt{n}$ und hält den SD-Balken für ein Maß der Messgenauigkeit statt der Streuung.
 
 #DT1B
 I DT1B-c3a71d

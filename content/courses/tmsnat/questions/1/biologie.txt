@@ -309,7 +309,7 @@ B* 1 : 50
 C 1 : 100
 D 1 : 200
 E 1 : 5 000
-L q² = 1/10 000, also q = 1/100 und p = 0,99. Heterozygote: 2pq = 2 × 0,99 × 0,01 ≈ 0,02 = 1 : 50.
+L $q^2 = 1/10\,000$, also $q = 1/100$ und $p = 0{,}99$. Heterozygote: $2pq = 2 \times 0{,}99 \times 0{,}01 \approx 0{,}02 = 1 : 50$.
 K 2*0.99*0.01 ~ 0.02
 a 1 : 25 ergäbe sich bei q = 1/50, also einer Krankheitshäufigkeit von 1 : 2 500.
 c 1 : 100 ist die Allelfrequenz q, der Faktor 2 fehlt.
@@ -551,16 +551,16 @@ e Der Symporter ist nicht primär aktiv. Die Aufnahme sinkt allmählich mit dem 
 I BZ4-066615
 Y source:ai-checked
 Q Eine menschliche Körperzelle enthält in der G1-Phase die DNA-Menge m. Welche DNA-Menge enthält sie in der Metaphase der Mitose, und welche hat jede Tochterzelle nach der Zytokinese?
-A m bzw. m/2
-B 2m bzw. 2m
-C m bzw. m
-D* 2m bzw. m
-E 4m bzw. 2m
-L In der S-Phase wird die DNA verdoppelt; von da an bis zum Abschluss der Zytokinese enthält die Zelle 2m; bis zur Anaphase besteht jedes Chromosom aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder m und gleicht genetisch der Ausgangszelle.
+A $m$ bzw. $m/2$
+B $2m$ bzw. $2m$
+C $m$ bzw. $m$
+D* $2m$ bzw. $m$
+E $4m$ bzw. $2m$
+L In der S-Phase wird die DNA verdoppelt; von da an bis zum Abschluss der Zytokinese enthält die Zelle $2m$; bis zur Anaphase besteht jedes Chromosom aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder $m$ und gleicht genetisch der Ausgangszelle.
 a Die DNA ist in der Metaphase bereits verdoppelt; eine Halbierung auf m/2 bringt erst die Meiose.
-b Die Mitose verteilt die Schwesterchromatiden auf zwei Tochterkerne, die Zytokinese teilt die Zelle; jede Tochterzelle hat daher wieder m, nicht 2m.
+b Die Mitose verteilt die Schwesterchromatiden auf zwei Tochterkerne, die Zytokinese teilt die Zelle; jede Tochterzelle hat daher wieder $m$, nicht $2m$.
 c Die Verdopplung in der S-Phase wurde übersehen: In der Metaphase besteht jedes Chromosom aus zwei Chromatiden.
-e Die DNA wird pro Zellzyklus nur einmal verdoppelt; 4m setzte eine zweite Replikation ohne Teilung voraus.
+e Die DNA wird pro Zellzyklus nur einmal verdoppelt; $4m$ setzte eine zweite Replikation ohne Teilung voraus.
 
 #BN2
 I BN2-ad18cd
@@ -618,7 +618,7 @@ B Die primäre Oozyte
 C* Die sekundäre Oozyte
 D Die Zygote nach der Befruchtung
 E Das zweite Polkörperchen
-L Die primäre Oozyte (2n) hat ihre DNA vor der Meiose I verdoppelt. Die Meiose I trennt die homologen Chromosomen: Es entstehen die sekundäre Oozyte und das erste Polkörperchen, beide haploid (23 Chromosomen), jedes Chromosom noch aus zwei Chromatiden (46 Chromatiden). Erst die Meiose II trennt die Chromatiden.
+L Die primäre Oozyte ($2n$) hat ihre DNA vor der Meiose I verdoppelt. Die Meiose I trennt die homologen Chromosomen: Es entstehen die sekundäre Oozyte und das erste Polkörperchen, beide haploid (23 Chromosomen), jedes Chromosom noch aus zwei Chromatiden (46 Chromatiden). Erst die Meiose II trennt die Chromatiden.
 a Die Oogonie ist eine diploide Stammzelle, die sich durch Mitose vermehrt.
 b Die primäre Oozyte ist diploid, weil sie die erste Reifeteilung noch nicht abgeschlossen hat.
 d Die Zygote ist diploid: Sie trägt einen Satz der Eizelle und einen des Spermiums.
@@ -748,12 +748,12 @@ B* Population 2
 C Population 3
 D Population 4
 E in keiner der vier Populationen
-L Im Gleichgewicht gilt AA : Aa : aa = p² : 2pq : q². Population 2: p = (2 · 36 + 48)/200 = 0,6, q = 0,4; erwartet werden 36 : 48 : 16, genau die beobachteten Zahlen. Populationen 1 und 3 haben ebenfalls p = 0,6, aber zu wenige Heterozygote (40 bzw. 20 statt 48). Population 4 hat p = 0,5; erwartet wären 25 : 50 : 25, beobachtet sind 30 : 40 : 30.
+L Im Gleichgewicht gilt $\text{AA} : \text{Aa} : \text{aa} = p^2 : 2pq : q^2$. Population 2: $p = (2 \cdot 36 + 48)/200 = 0{,}6$, $q = 0{,}4$; erwartet werden 36 : 48 : 16, genau die beobachteten Zahlen. Populationen 1 und 3 haben ebenfalls $p = 0{,}6$, aber zu wenige Heterozygote (40 bzw. 20 statt 48). Population 4 hat $p = 0{,}5$; erwartet wären 25 : 50 : 25, beobachtet sind 30 : 40 : 30.
 K (2*36+48)/200 ~ 0.6
 a Population 1 hat dieselbe Allelfrequenz p = 0,6, aber 40 statt 48 Heterozygote; gleiche Allelfrequenzen allein bedeuten noch kein Gleichgewicht.
 c Population 3 hat zwar p = 0,6, aber mit 20 statt 48 viel zu wenige Heterozygote, wie man es etwa bei Inzucht erwartet.
 d Die symmetrische Verteilung täuscht: Bei p = 0,5 erwartet man 25 : 50 : 25, nicht 30 : 40 : 30.
-e Wer für das Gleichgewicht gleiche Allelhäufigkeiten (p = q) voraussetzt, übersieht Population 2: Auch mit p = 0,6 und q = 0,4 passen 36 : 48 : 16 genau zu p² : 2pq : q².
+e Wer für das Gleichgewicht gleiche Allelhäufigkeiten ($p = q$) voraussetzt, übersieht Population 2: Auch mit $p = 0{,}6$ und $q = 0{,}4$ passen 36 : 48 : 16 genau zu $p^2 : 2pq : q^2$.
 
 #BZ1
 I BZ1-1686ee
@@ -1563,12 +1563,12 @@ B 36 %
 C* 48 %
 D 60 %
 E 84 %
-L XX ist q² = 0,16, also q = 0,4 und p = 1 − 0,4 = 0,6. Heterozygote: 2pq = 2 · 0,6 · 0,4 = 0,48 = 48 %.
+L XX ist $q^2 = 0{,}16$, also $q = 0{,}4$ und $p = 1 - 0{,}4 = 0{,}6$. Heterozygote: $2pq = 2 \cdot 0{,}6 \cdot 0{,}4 = 0{,}48 = 48\,\%$.
 K 2*0.6*0.4 ~ 0.48
 a 24 % ist pq; der Faktor 2 fehlt, der die beiden Wege (R von der Mutter oder vom Vater) zählt.
-b 36 % ist p², der Anteil der homozygoten RR.
+b 36 % ist $p^2$, der Anteil der homozygoten RR.
 d 60 % ist die Allelfrequenz p, keine Genotyphäufigkeit.
-e 84 % ist 1 − q², der Anteil aller Menschen mit mindestens einem R-Allel (RR und RX zusammen).
+e 84 % ist $1 - q^2$, der Anteil aller Menschen mit mindestens einem R-Allel (RR und RX zusammen).
 
 #BG2
 I BG2-dfd311

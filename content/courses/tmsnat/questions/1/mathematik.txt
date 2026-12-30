@@ -1,34 +1,34 @@
 #MG1
 I MG1-6cebe6
 Y source:ai-checked
-Q Berechne 12 − 3 · (−2)² + (−6) : 3.
+Q Berechne $12 - 3 \cdot (-2)^2 + (-6) : 3$.
 A* −2
 B 34
 C 22
 D 2
 E −6
-L Klammer und Potenz zuerst: (−2)² = 4. Dann Punktrechnung: 3 · 4 = 12 und (−6) : 3 = −2. Zuletzt Strichrechnung: 12 − 12 + (−2) = −2.
+L Klammer und Potenz zuerst: $(-2)^2 = 4$. Dann Punktrechnung: $3 \cdot 4 = 12$ und $(-6) : 3 = -2$. Zuletzt Strichrechnung: $12 - 12 + (-2) = -2$.
 K 12-3*(-2)**2+(-6)/3 ~ -2
 b 34 = (12 − 3) · 4 − 2 rechnet Strich vor Punkt: Die Subtraktion 12 − 3 wurde vor der Multiplikation ausgeführt.
-c 22 = 12 + 12 − 2 nimmt (−2)² als −4; eine negative Zahl hoch zwei ist aber positiv.
+c $22 = 12 + 12 - 2$ nimmt $(-2)^2$ als $-4$; eine negative Zahl hoch zwei ist aber positiv.
 d 2 = 12 − 12 + 2 dreht das Vorzeichen der Division um; (−6) : 3 ist negativ, weil die Vorzeichen verschieden sind.
-e −6 = 12 − 12 − 6 vergisst, die −6 noch durch 3 zu teilen.
+e $-6 = 12 - 12 - 6$ vergisst, die −6 noch durch 3 zu teilen.
 
 #MG1
 I MG1-1063ef
 Y source:ai-checked
-Q Welcher Term ist gleich 3 · (2x − 5) − (x − 4)?
-A 5x − 19
-B* 5x − 11
-C 7x − 11
-D 5x − 1
-E 6x − 11
-L Ausmultiplizieren: 3 · (2x − 5) = 6x − 15. Das Minus vor der zweiten Klammer dreht beide Vorzeichen um: −(x − 4) = −x + 4. Zusammen 6x − 15 − x + 4 = 5x − 11. Probe mit x = 2: 3 · (−1) − (−2) = −1 und 5 · 2 − 11 = −1.
+Q Welcher Term ist gleich $3 \cdot (2x - 5) - (x - 4)$?
+A $5x - 19$
+B* $5x - 11$
+C $7x - 11$
+D $5x - 1$
+E $6x - 11$
+L Ausmultiplizieren: $3 \cdot (2x - 5) = 6x - 15$. Das Minus vor der zweiten Klammer dreht beide Vorzeichen um: $-(x - 4) = -x + 4$. Zusammen $6x - 15 - x + 4 = 5x - 11$. Probe mit $x = 2$: $3 \cdot (-1) - (-2) = -1$ und $5 \cdot 2 - 11 = -1$.
 K 3*(2*2-5)-(2-4) ~ -1
-a 5x − 19 dreht beim Minus vor der Klammer nur das erste Vorzeichen um und rechnet −x − 4 statt −x + 4.
-c 7x − 11 nimmt das Minus vor der Klammer beim x nicht mit (+x statt −x), bei der 4 aber schon.
-d 5x − 1 multipliziert nur das erste Glied der Klammer mit 3 (6x − 5 statt 6x − 15).
-e 6x − 11 lässt das x der zweiten Klammer weg und verrechnet nur die 4.
+a $5x - 19$ dreht beim Minus vor der Klammer nur das erste Vorzeichen um und rechnet $-x - 4$ statt $-x + 4$.
+c $7x - 11$ nimmt das Minus vor der Klammer beim $x$ nicht mit ($+x$ statt $-x$), bei der 4 aber schon.
+d $5x - 1$ multipliziert nur das erste Glied der Klammer mit 3 ($6x - 5$ statt $6x - 15$).
+e $6x - 11$ lässt das $x$ der zweiten Klammer weg und verrechnet nur die 4.
 
 #MG1
 I MG1-e2bafd
@@ -55,10 +55,10 @@ B 4 h
 C 6 h
 D 9 h
 E 3 h 20 min
-L In den ersten 2 Stunden schafft A allein 2 · 1/12 = 1/6 Becken; es fehlen 5/6. Gemeinsam schaffen beide 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4 Becken pro Stunde. Für 5/6 Becken brauchen sie 5/6 : 1/4 = 5/6 · 4 = 20/6 = 3 1/3 h = 3 h 20 min. Insgesamt 2 h + 3 h 20 min = 5 h 20 min.
+L In den ersten 2 Stunden schafft A allein $2 \cdot \tfrac{1}{12} = \tfrac{1}{6}$ Becken; es fehlen $\tfrac{5}{6}$. Gemeinsam schaffen beide $\tfrac{1}{12} + \tfrac{1}{6} = \tfrac{1}{12} + \tfrac{2}{12} = \tfrac{3}{12} = \tfrac{1}{4}$ Becken pro Stunde. Für $\tfrac{5}{6}$ Becken brauchen sie $\tfrac{5}{6} : \tfrac{1}{4} = \tfrac{5}{6} \cdot 4 = \tfrac{20}{6} = 3\tfrac{1}{3}\ \text{h} = 3\ \text{h}\ 20\ \text{min}$. Insgesamt 2 h + 3 h 20 min = 5 h 20 min.
 K 2+(1-2/12)/(1/12+1/6) ~ 5.3333
-b 4 h = 1 : (1/4) ist die Zeit, wenn beide Zuläufe von Anfang an offen wären; die 2 Stunden mit A allein fehlen.
-c 6 h = 4 h + 2 h addiert die Verzögerung zur Zeit mit beiden Zuläufen; dabei wird vergessen, dass A in den ersten 2 Stunden schon 1/6 gefüllt hat.
+b $4\ \text{h} = 1 : (\tfrac{1}{4})$ ist die Zeit, wenn beide Zuläufe von Anfang an offen wären; die 2 Stunden mit A allein fehlen.
+c 6 h = 4 h + 2 h addiert die Verzögerung zur Zeit mit beiden Zuläufen; dabei wird vergessen, dass A in den ersten 2 Stunden schon $\tfrac{1}{6}$ gefüllt hat.
 d 9 h ist der Mittelwert der beiden Einzelzeiten; gemeinsam geht es aber schneller als mit dem schnelleren Zulauf allein.
 e 3 h 20 min ist nur die Zeit, nachdem B geöffnet wurde; die ersten 2 Stunden fehlen.
 
@@ -87,26 +87,26 @@ B 50 km/h
 C 12 km/h
 D 10 km/h
 E* 24 km/h
-L Durchschnittsgeschwindigkeit = Gesamtstrecke : Gesamtzeit. Für eine Strecke s: Zeit s/20 + s/30 = 3s/60 + 2s/60 = 5s/60 = s/12. Gesamtstrecke 2s, also 2s : (s/12) = 24 km/h. Mit der Formel 2 · 20 · 30 : (20 + 30) = 1200 : 50 = 24 km/h.
+L Durchschnittsgeschwindigkeit = Gesamtstrecke : Gesamtzeit. Für eine Strecke $s$: Zeit $\tfrac{s}{20} + \tfrac{s}{30} = \tfrac{3s}{60} + \tfrac{2s}{60} = \tfrac{5s}{60} = \tfrac{s}{12}$. Gesamtstrecke $2s$, also $2s : (\tfrac{s}{12}) = 24\ \text{km/h}$. Mit der Formel $2 \cdot 20 \cdot 30 : (20 + 30) = 1200 : 50 = 24\ \text{km/h}$.
 K 2*20*30/(20+30) ~ 24
 a 25 km/h ist das arithmetische Mittel der Geschwindigkeiten; auf dem langsameren Hinweg ist sie aber länger unterwegs, deshalb zählt dessen Geschwindigkeit stärker.
 b 50 km/h addiert die beiden Geschwindigkeiten.
-c 12 km/h ist s geteilt durch die Gesamtzeit; die Gesamtstrecke ist aber 2s, der Faktor 2 fehlt.
+c 12 km/h ist $s$ geteilt durch die Gesamtzeit; die Gesamtstrecke ist aber $2s$, der Faktor 2 fehlt.
 d 10 km/h ist die Differenz der Geschwindigkeiten und hat mit dem Durchschnitt nichts zu tun.
 
 #MG3
 I MG3-1ac1dd
 Y source:ai-checked
-Q Die kinetische Energie ist $E = \dfrac{1}{2} m v^2$; dabei ist v der Betrag der Geschwindigkeit und m > 0. Welche Gleichung erhält man, wenn man nach v umstellt?
+Q Die kinetische Energie ist $E = \dfrac{1}{2} m v^2$; dabei ist $v$ der Betrag der Geschwindigkeit und $m > 0$. Welche Gleichung erhält man, wenn man nach $v$ umstellt?
 A* $v = \sqrt{\dfrac{2E}{m}}$
 B $v = \sqrt{\dfrac{E}{2m}}$
 C $v = \dfrac{2E}{m}$
 D $v = \sqrt{2E \cdot m}$
 E $v = \dfrac{\sqrt{2E}}{m}$
-L Mit v ist nacheinander geschehen: quadrieren, mal m, mal ½. Rückwärts: mal 2 (2E = m v²), durch m (v² = 2E/m), Wurzel ziehen: v = √(2E/m). Probe mit Zahlen: E = 50 J, m = 4 kg ergibt v = √25 = 5 m/s, und ½ · 4 · 25 = 50.
+L Mit $v$ ist nacheinander geschehen: quadrieren, mal $m$, mal $\tfrac{1}{2}$. Rückwärts: mal 2 ($2E = m v^2$), durch $m$ ($v^2 = \tfrac{2E}{m}$), Wurzel ziehen: $v = \sqrt{\dfrac{2E}{m}}$. Probe mit Zahlen: $E = 50\ \text{J}$, $m = 4\ \text{kg}$ ergibt $v = \sqrt{25} = 5\ \text{m/s}$, und $\tfrac{1}{2} \cdot 4 \cdot 25 = 50$.
 K (2*50/4)**0.5 ~ 5
 b Das ½ wurde falsch rückgängig gemacht: durch 2 geteilt statt mit 2 multipliziert.
-c Die Wurzel fehlt; so erhält man v², nicht v.
+c Die Wurzel fehlt; so erhält man $v^2$, nicht $v$.
 d Mit m multipliziert statt durch m geteilt; m stand auf der rechten Seite als Faktor und muss durch Teilen weg.
 e Die Wurzel wurde nur aus 2E gezogen, m steht aber auch unter ihr, weil zuerst durch m geteilt und dann die Wurzel gezogen wird.
 
@@ -119,7 +119,7 @@ B* 100 ml
 C 400 ml
 D 300 ml
 E 200 ml
-L Mit x ml von A und y ml von B: x + y = 500 und 0,1 · x + 0,05 · y = 30. Einsetzen von y = 500 − x: 0,1x + 25 − 0,05x = 30, also 0,05x = 5 und x = 100 ml (y = 400 ml). Probe: 10 g + 20 g = 30 g.
+L Mit $x$ ml von A und $y$ ml von B: $x + y = 500$ und $0{,}1 \cdot x + 0{,}05 \cdot y = 30$. Einsetzen von $y = 500 - x$: $0{,}1x + 25 - 0{,}05x = 30$, also $0{,}05x = 5$ und $x = 100\ \text{ml}$ ($y = 400\ \text{ml}$). Probe: 10 g + 20 g = 30 g.
 K (30-0.05*500)/(0.1-0.05) ~ 100
 a 250 ml nimmt beide Lösungen zu gleichen Teilen; das ergäbe 25 g + 12,5 g = 37,5 g, nicht 30 g.
 c 400 ml ist die Menge von Lösung B; die beiden Unbekannten wurden vertauscht.
@@ -129,50 +129,50 @@ e 200 ml = 30 : 0,15 addiert die beiden Konzentrationen, statt sie mit ihren Men
 #MG3
 I MG3-1c9b4f
 Y source:ai-checked
-Q In einer Messreihe gehören zu x = 1, 4, 9 und 16 die Werte y = 12, 6, 4 und 3. Welcher Zusammenhang beschreibt die Werte?
-A y ∝ 1/x
-B y ∝ √x
-C* y ∝ 1/√x
-D y ∝ 1/x²
-E y ∝ x²
-L Wird x vervierfacht (1 → 4), halbiert sich y (12 → 6): Das passt zu y ∝ 1/√x. Prüfen: y · √x = 12 · 1 = 6 · 2 = 4 · 3 = 3 · 4 = 12 ist in allen Zeilen gleich.
+Q In einer Messreihe gehören zu $x = 1, 4, 9$ und $16$ die Werte $y = 12, 6, 4$ und $3$. Welcher Zusammenhang beschreibt die Werte?
+A $y \propto \tfrac{1}{x}$
+B $y \propto \sqrt{x}$
+C* $y \propto \tfrac{1}{\sqrt{x}}$
+D $y \propto \tfrac{1}{x^2}$
+E $y \propto x^2$
+L Wird $x$ vervierfacht ($1 \to 4$), halbiert sich $y$ ($12 \to 6$): Das passt zu $y \propto \tfrac{1}{\sqrt{x}}$. Prüfen: $y \cdot \sqrt{x} = 12 \cdot 1 = 6 \cdot 2 = 4 \cdot 3 = 3 \cdot 4 = 12$ ist in allen Zeilen gleich.
 K 6*4**0.5 ~ 12
-a Bei y ∝ 1/x müsste x · y konstant sein; es ist aber 12, 24, 36, 48.
-b y nimmt ab, während x wächst; √x würde mit x wachsen.
-d Bei y ∝ 1/x² müsste y bei vierfachem x auf ein Sechzehntel fallen, nicht auf die Hälfte.
-e x² wächst mit x; y fällt aber.
+a Bei $y \propto \tfrac{1}{x}$ müsste $x \cdot y$ konstant sein; es ist aber 12, 24, 36, 48.
+b $y$ nimmt ab, während $x$ wächst; $\sqrt{x}$ würde mit $x$ wachsen.
+d Bei $y \propto \tfrac{1}{x^2}$ müsste $y$ bei vierfachem $x$ auf ein Sechzehntel fallen, nicht auf die Hälfte.
+e $x^2$ wächst mit $x$; $y$ fällt aber.
 
 #MG4
 I MG4-abf319
 Y source:ai-checked
 Q Wie groß ist $\sqrt{2{,}5 \cdot 10^{-5}}$?
-A* 5 · 10⁻³
-B 5 · 10⁻⁶
-C 1,6 · 10⁻³
-D 1,25 · 10⁻⁵
-E 3,2 · 10⁻³
-L Die Hochzahl erst gerade machen: 2,5 · 10⁻⁵ = 25 · 10⁻⁶. Dann Vorzahl und Zehnerpotenz getrennt: √25 = 5 und √(10⁻⁶) = 10⁻³. Ergebnis 5 · 10⁻³. Probe: (5 · 10⁻³)² = 25 · 10⁻⁶.
+A* $5 \cdot 10^{-3}$
+B $5 \cdot 10^{-6}$
+C $1{,}6 \cdot 10^{-3}$
+D $1{,}25 \cdot 10^{-5}$
+E $3{,}2 \cdot 10^{-3}$
+L Die Hochzahl erst gerade machen: $2{,}5 \cdot 10^{-5} = 25 \cdot 10^{-6}$. Dann Vorzahl und Zehnerpotenz getrennt: $\sqrt{25} = 5$ und $\sqrt{10^{-6}} = 10^{-3}$. Ergebnis $5 \cdot 10^{-3}$. Probe: $(5 \cdot 10^{-3})^2 = 25 \cdot 10^{-6}$.
 K (2.5*10**-5)**0.5 ~ 0.005
-b Die Hochzahl wurde nach dem Umschreiben nicht halbiert; √(10⁻⁶) ist 10⁻³.
+b Die Hochzahl wurde nach dem Umschreiben nicht halbiert; $\sqrt{10^{-6}}$ ist $10^{-3}$.
 c Die Vorzahl 2,5 wurde gewurzelt (≈ 1,6), die ungerade Hochzahl aber einfach als −6 behandelt; dabei fehlt der Faktor 10, um den man umschreiben muss.
-d 1,25 · 10⁻⁵ halbiert die Zahl, statt die Wurzel zu ziehen.
-e 3,2 · 10⁻³ ist näherungsweise √(10⁻⁵) allein; die Vorzahl 2,5 wurde vergessen.
+d $1{,}25 \cdot 10^{-5}$ halbiert die Zahl, statt die Wurzel zu ziehen.
+e $3{,}2 \cdot 10^{-3}$ ist näherungsweise $\sqrt{10^{-5}}$ allein; die Vorzahl 2,5 wurde vergessen.
 
 #MG4
 I MG4-c7a272
 Y source:ai-checked
-Q Welcher Wert liegt am nächsten an √150?
+Q Welcher Wert liegt am nächsten an $\sqrt{150}$?
 A 12,0
 B* 12,2
 C 12,5
 D 75
 E 17,1
-L 150 liegt zwischen 144 = 12² und 169 = 13², 6 der 25 Schritte über 144, also etwa 0,24 des Weges: √150 ≈ 12,24 (genau 12,247…). Probe: 12,2² = 148,84, 12,3² = 151,29. Am nächsten liegt 12,2.
+L 150 liegt zwischen $144 = 12^2$ und $169 = 13^2$, 6 der 25 Schritte über 144, also etwa 0,24 des Weges: $\sqrt{150} \approx 12{,}24$ (genau 12,247…). Probe: $12{,}2^2 = 148{,}84$, $12{,}3^2 = 151{,}29$. Am nächsten liegt 12,2.
 K 150**0.5 ~ 12.2
 a 12,0 ist die Wurzel der nächstkleineren Quadratzahl 144; 150 liegt merklich darüber.
-c 12,5 schätzt die Mitte zwischen 12 und 13, obwohl 150 viel näher an 144 als an 169 liegt (12,5² = 156,25).
+c 12,5 schätzt die Mitte zwischen 12 und 13, obwohl 150 viel näher an 144 als an 169 liegt ($12{,}5^2 = 156{,}25$).
 d 75 halbiert die Zahl, statt die Wurzel zu ziehen.
-e 17,1 = √100 + √50 ≈ 10 + 7,1 zerlegt die Summe 100 + 50 und zieht die Wurzeln gliedweise; die Wurzel einer Summe ist aber nicht die Summe der Wurzeln.
+e $17{,}1 = \sqrt{100} + \sqrt{50} \approx 10 + 7{,}1$ zerlegt die Summe 100 + 50 und zieht die Wurzeln gliedweise; die Wurzel einer Summe ist aber nicht die Summe der Wurzeln.
 
 #MG4
 I MG4-9ca4f6
@@ -183,12 +183,12 @@ B 40 %
 C 19 %
 D 66 %
 E* 34 %
-L Faktor des Radius 0,9; Durchfluss ∝ r⁴: 0,9² = 0,81 und 0,81² ≈ 0,656. Der Durchfluss sinkt auf etwa 66 %, also um etwa 34 %. Die Näherung 1 − 4 · 0,1 = 0,6 läge 6 Prozentpunkte daneben, weil der Betrag |n · x| = 0,4 nicht mehr klein ist.
+L Faktor des Radius 0,9; Durchfluss $\propto r^4$: $0{,}9^2 = 0{,}81$ und $0{,}81^2 \approx 0{,}656$. Der Durchfluss sinkt auf etwa 66 %, also um etwa 34 %. Die Näherung $1 - 4 \cdot 0{,}1 = 0{,}6$ läge 6 Prozentpunkte daneben, weil der Betrag $\lvert n \cdot x \rvert = 0{,}4$ nicht mehr klein ist.
 K 1-0.9**4 ~ 0.3439
 a 10 % überträgt die Änderung des Radius unverändert auf den Durchfluss und vergisst die vierte Potenz.
-b 40 % = 4 · 10 % nutzt die Näherung 1 + n · x bei einer zu großen Änderung; genau gerechnet sind es etwa 34 %.
-c 19 % = 1 − 0,9² rechnet nur mit dem Quadrat des Radius, das gilt für die Querschnittsfläche, nicht für den Durchfluss.
-d 66 % ist der verbleibende Anteil (0,9⁴ ≈ 0,66), nicht die Abnahme.
+b 40 % = 4 · 10 % nutzt die Näherung $1 + n \cdot x$ bei einer zu großen Änderung; genau gerechnet sind es etwa 34 %.
+c $19\ \% = 1 - 0{,}9^2$ rechnet nur mit dem Quadrat des Radius, das gilt für die Querschnittsfläche, nicht für den Durchfluss.
+d 66 % ist der verbleibende Anteil ($0{,}9^4 \approx 0{,}66$), nicht die Abnahme.
 
 #MG5
 I MG5-c284fc
@@ -233,7 +233,7 @@ B 50 ml/h
 C 45 ml/h
 D* 60 ml/h
 E 180 ml/h
-L Die Rate ist die Steigung der Geraden im Volumen-Zeit-Diagramm: Δy = 330 ml − 150 ml = 180 ml, Δx = 10:30 Uhr − 7:30 Uhr = 3 h. Steigung = 180 ml : 3 h = 60 ml/h.
+L Die Rate ist die Steigung der Geraden im Volumen-Zeit-Diagramm: $\Delta y = 330\ \text{ml} - 150\ \text{ml} = 180\ \text{ml}$, $\Delta x = 10{:}30\ \text{Uhr} - 7{:}30\ \text{Uhr} = 3\ \text{h}$. Steigung = 180 ml : 3 h = 60 ml/h.
 K (330-150)/3 ~ 60
 a 110 ml/h teilt den Endwert 330 ml durch die Zeit; die 150 ml waren aber schon vorher im Beutel.
 b Hier wurde der Anfangswert (150 ml) statt der Zunahme durch die verstrichene Zeit (3 h) geteilt.
@@ -252,8 +252,8 @@ L Zahlen und Zehnerpotenzen getrennt rechnen: $2 \cdot 6 : 4 = 3$. Exponenten: $
 K 2e-3*6e5/4e-2 ~ 3e4
 a Hier wurden die Vorzeichen aller Exponenten vertauscht: 3 − 5 − 2 = −4 statt −3 + 5 + 2 = 4.
 b Hier wurden die Exponenten falsch zusammengefasst; richtig ist −3 + 5 + 2 = 4.
-c 10² ergibt sich aus −3 + 5; der Exponent −2 des Nenners fehlt.
-e 10⁶ ergibt sich, wenn −(−2) doppelt addiert wird.
+c $10^2$ ergibt sich aus $-3 + 5$; der Exponent $-2$ des Nenners fehlt.
+e $10^6$ ergibt sich, wenn $-(-2)$ doppelt addiert wird.
 
 #M1L
 I M1-2
@@ -263,7 +263,7 @@ B −5
 C* −1
 D 1
 E 5
-L lg 0,001 = lg 10⁻³ = −3 und lg 100 = lg 10² = 2. Summe: −3 + 2 = −1. Kontrolle: lg (0,001 × 100) = lg 0,1 = −1.
+L $\lg 0{,}001 = \lg 10^{-3} = -3$ und $\lg 100 = \lg 10^2 = 2$. Summe: $-3 + 2 = -1$. Kontrolle: $\lg (0{,}001 \times 100) = \lg 0{,}1 = -1$.
 K -3+2 ~ -1
 a Hier wurden die Logarithmen multipliziert: (−3) × 2.
 b Hier wurde 2 abgezogen statt addiert.
@@ -323,7 +323,7 @@ B Es bleibt gleich.
 C* Es halbiert sich.
 D Es sinkt auf ein Viertel.
 E Es sinkt auf ein Achtel.
-L Oberfläche O = 4πr² wächst um den Faktor 4, Volumen V = 4/3·πr³ um den Faktor 8. O/V = 3/r wird halb so groß. Große Zellen haben daher relativ weniger Austauschfläche.
+L Oberfläche $O = 4\pi r^2$ wächst um den Faktor 4, Volumen $V = \tfrac{4}{3} \cdot \pi r^3$ um den Faktor 8. $\tfrac{O}{V} = \tfrac{3}{r}$ wird halb so groß. Große Zellen haben daher relativ weniger Austauschfläche.
 K 4/8 ~ 0.5
 a Das Verhältnis ist umgekehrt proportional zum Radius.
 b Oberfläche und Volumen wachsen mit unterschiedlichen Potenzen des Radius.
@@ -332,18 +332,18 @@ e Ein Achtel wäre der Kehrwert des Volumenfaktors allein.
 
 #M3
 I M3-2
-Q Der Kolben einer Spritze hat einen Innenradius von 1 cm und wird 5 cm weit zurückgezogen. Welches Volumen wird aufgezogen? (π ≈ 3,14)
+Q Der Kolben einer Spritze hat einen Innenradius von 1 cm und wird 5 cm weit zurückgezogen. Welches Volumen wird aufgezogen? ($\pi \approx 3{,}14$)
 A 5,0 ml
 B 10,0 ml
 C* 15,7 ml
 D 31,4 ml
 E 78,5 ml
-L Zylindervolumen: V = π·r²·h = 3,14 × (1 cm)² × 5 cm = 15,7 cm³ = 15,7 ml.
+L Zylindervolumen: $V = \pi \cdot r^2 \cdot h = 3{,}14 \times (1\ \text{cm})^2 \times 5\ \text{cm} = 15{,}7\ \text{cm}^3 = 15{,}7\ \text{ml}$.
 K 3.14*1**2*5 ~ 15.7
 a Hier fehlt der Faktor π.
-b Hier wurde 2·r·h gerechnet.
-d Hier wurde mit dem Mantel 2π·r·h gerechnet.
-e Hier wurden Radius und Höhe vertauscht (π × 5² × 1).
+b Hier wurde $2 \cdot r \cdot h$ gerechnet.
+d Hier wurde mit dem Mantel $2\pi \cdot r \cdot h$ gerechnet.
+e Hier wurden Radius und Höhe vertauscht ($\pi \times 5^2 \times 1$).
 
 #M4
 I M4-1
@@ -353,7 +353,7 @@ B 1/6
 C* 11/36
 D 1/3
 E 25/36
-L Über das Gegenereignis: P(keine Sechs) = 5/6 × 5/6 = 25/36. P(mindestens eine Sechs) = 1 − 25/36 = 11/36.
+L Über das Gegenereignis: $P(\text{keine Sechs}) = \tfrac{5}{6} \times \tfrac{5}{6} = \tfrac{25}{36}$. $P(\text{mindestens eine Sechs}) = 1 - \tfrac{25}{36} = \tfrac{11}{36}$.
 K 1-(5/6)**2 ~ 11/36
 a 1/36 ist die Wahrscheinlichkeit für zwei Sechsen.
 b 1/6 gilt für einen einzelnen Wurf.
@@ -389,7 +389,7 @@ K 10*9*8/6 ~ 120
 a 30 = 10 × 3; so wird keine Auswahl gezählt.
 c Hier wurde nur durch 3 statt durch 3! = 6 geteilt.
 d 720 zählt jede Gruppe in allen 6 Reihenfolgen.
-e 1000 = 10³ gälte bei Auslosung mit Zurücklegen und Beachtung der Reihenfolge.
+e $1000 = 10^3$ gälte bei Auslosung mit Zurücklegen und Beachtung der Reihenfolge.
 
 #M1
 I M1-89ae87
@@ -419,8 +419,8 @@ E (lg 100) : 2
 L 50 = 100 : 2, also lg 50 = lg 100 − lg 2 = 2 − lg 2 ≈ 2 − 0,3 = 1,7.
 K 100/2 ~ 50
 b Die Produktregel lautet lg (5 · 10) = lg 5 + lg 10; das Produkt der Logarithmen ist etwa 0,7.
-c lg (a + b) ist nicht lg a + lg b: lg 40 + lg 10 = lg 400 ≈ 2,6.
-d 5 · lg 10 = lg 10⁵ = 5; 50 ist 5 · 10, nicht 10⁵.
+c $\lg (a + b)$ ist nicht $\lg a + \lg b$: $\lg 40 + \lg 10 = \lg 400 \approx 2{,}6$.
+d $5 \cdot \lg 10 = \lg 10^5 = 5$; 50 ist $5 \cdot 10$, nicht $10^5$.
 e Die Quotientenregel lautet lg (100 : 2) = lg 100 − lg 2, nicht lg 100 : 2 (das ergäbe 1).
 
 #M3
@@ -432,12 +432,12 @@ B um 44 %
 C um 60 %
 D* um 73 %
 E um 260 %
-L Die Masse wächst mit dem Volumen, also mit der dritten Potenz der Länge: 1,2³ = 1,44 · 1,2 = 1,728, rund 73 % mehr.
+L Die Masse wächst mit dem Volumen, also mit der dritten Potenz der Länge: $1{,}2^3 = 1{,}44 \cdot 1{,}2 = 1{,}728$, rund 73 % mehr.
 K (1.2**3-1)*100 ~ 72.8
 a Linear gedacht: Die Masse folgt dem Volumen, also der dritten Potenz der Länge.
-b 44 % gilt für Flächen (1,2² = 1,44), etwa für die Körperoberfläche.
+b 44 % gilt für Flächen ($1{,}2^2 = 1{,}44$), etwa für die Körperoberfläche.
 c Die Näherung 3 · 20 % = 60 % gilt nur für kleine Änderungen; bei 20 % fehlt ein großer Teil.
-e Die Potenz wurde als Produkt gerechnet: 1,2 · 3 = 3,6 statt 1,2³.
+e Die Potenz wurde als Produkt gerechnet: $1{,}2 \cdot 3 = 3{,}6$ statt $1{,}2^3$.
 
 #M4A
 I M4-9787cf
@@ -469,7 +469,7 @@ K 6*5*4*3 ~ 360
 a 15 ist die Zahl der Auswahlen von 4 aus 6 ohne Reihenfolge; die Startplätze werden aber verteilt.
 b 24 = 4! zählt nur die Reihenfolgen einer festen Vierergruppe.
 c 720 = 6! verteilt alle sechs Läufer, auch auf nicht vorhandene Plätze 5 und 6.
-d 1296 = 6⁴ ließe denselben Läufer mehrfach laufen (mit Zurücklegen).
+d $1296 = 6^4$ ließe denselben Läufer mehrfach laufen (mit Zurücklegen).
 
 #M4S
 I M4-da6ca0
@@ -533,7 +533,7 @@ E 720
 L Mit Reihenfolge und ohne Wiederholung: Für die erste Stelle gibt es 6 Buchstaben, für die zweite noch 5, für die dritte 4, also 6 · 5 · 4 = 120 Codes.
 K 6*5*4 ~ 120
 a 20 = $\binom{6}{3}$ zählt nur, welche Buchstaben vorkommen, nicht ihre Reihenfolge; hier zählt die Reihenfolge aber.
-c 216 = 6³ erlaubt doppelte Buchstaben (mit Wiederholung), die Buchstaben sollen aber verschieden sein.
+c $216 = 6^3$ erlaubt doppelte Buchstaben (mit Wiederholung), die Buchstaben sollen aber verschieden sein.
 d 18 = 6 · 3 multipliziert die Zahl der Buchstaben mit der Zahl der Stellen, statt pro Stelle die Möglichkeiten zu multiplizieren.
 e 720 = 6! ordnet alle sechs Buchstaben an statt nur drei.
 
@@ -582,7 +582,7 @@ L Die Reihenfolge zählt nicht. Wer 13 von 15 auswählt, legt zugleich fest, wel
 K 15*14/2 ~ 105
 a 210 = 15 · 14 zählt die beiden nicht Ausgewählten mit Reihenfolge; jedes Paar ist damit doppelt gezählt.
 c 15 wäre richtig, wenn nur eine einzige Person ausgewählt oder ausgeschlossen würde.
-d 225 = 15² zählt mit Wiederholung und mit Reihenfolge; eine Person kann aber nicht zweimal ausgeschlossen werden.
+d $225 = 15^2$ zählt mit Wiederholung und mit Reihenfolge; eine Person kann aber nicht zweimal ausgeschlossen werden.
 e 78 = $\binom{13}{2}$ wählt die beiden Ausgeschlossenen aus den 13 Ausgewählten statt aus allen 15 Freiwilligen.
 
 #M4
@@ -596,7 +596,7 @@ D 37/56
 E 3/8
 L Pfadregel ohne Zurücklegen: Der erste Zug ist mit 3/8 ein Placebo; danach liegen noch 2 Placebos unter 7 Tabletten, also 2/7. Zusammen 3/8 · 2/7 = 6/56 = 3/28. Probe durch Zählen: $\binom{3}{2}$ = 3 günstige unter $\binom{8}{2}$ = 28 möglichen Paaren.
 K 3/8*2/7 ~ 3/28
-a 9/64 = (3/8)² rechnet mit Zurücklegen; nach dem ersten Zug liegen aber nur noch 7 Tabletten in der Schachtel, 2 davon Placebos.
+a $\tfrac{9}{64} = \left(\tfrac{3}{8}\right)^2$ rechnet mit Zurücklegen; nach dem ersten Zug liegen aber nur noch 7 Tabletten in der Schachtel, 2 davon Placebos.
 c 3/14 = 6/28 zählt die günstigen Paare mit Reihenfolge (3 · 2 = 6), alle Paare aber ohne (28); Zähler und Nenner müssen gleich gezählt werden.
 d 37/56 = 3/8 + 2/7 addiert die Wahrscheinlichkeiten der beiden Züge, obwohl beide Ereignisse zugleich eintreten müssen („und“: multiplizieren).
 e 3/8 ist nur die Wahrscheinlichkeit für den ersten Zug; der zweite Zug fehlt.
@@ -610,12 +610,12 @@ B 0,8 %
 C 51,2 %
 D 38,4 %
 E* 48,8 %
-L Über das Gegenereignis: Bei keinem der drei treten Nebenwirkungen auf, jeweils mit 0,8: 0,8³ = 0,512. Mindestens einer: 1 − 0,512 = 0,488 = 48,8 %.
+L Über das Gegenereignis: Bei keinem der drei treten Nebenwirkungen auf, jeweils mit 0,8: $0{,}8^3 = 0{,}512$. Mindestens einer: $1 - 0{,}512 = 0{,}488 = 48{,}8\ \%$.
 K 1-0.8**3 ~ 0.488
 a 60 % = 3 · 20 % addiert die Einzelwahrscheinlichkeiten und zählt so die Fälle mit zwei oder drei Betroffenen mehrfach.
-b 0,8 % = 0,2³ ist die Wahrscheinlichkeit, dass bei allen drei Nebenwirkungen auftreten.
-c 51,2 % = 0,8³ ist die Wahrscheinlichkeit des Gegenereignisses (bei keinem); sie muss noch von 1 abgezogen werden.
-d 38,4 % = 3 · 0,2 · 0,8² ist die Wahrscheinlichkeit für genau einen Betroffenen; Fälle mit zwei oder drei fehlen.
+b $0{,}8\ \% = 0{,}2^3$ ist die Wahrscheinlichkeit, dass bei allen drei Nebenwirkungen auftreten.
+c $51{,}2\ \% = 0{,}8^3$ ist die Wahrscheinlichkeit des Gegenereignisses (bei keinem); sie muss noch von 1 abgezogen werden.
+d $38{,}4\ \% = 3 \cdot 0{,}2 \cdot 0{,}8^2$ ist die Wahrscheinlichkeit für genau einen Betroffenen; Fälle mit zwei oder drei fehlen.
 
 #M4A
 I M4A-455c93
@@ -630,7 +630,7 @@ L Jedes Kind ist unabhängig mit ¼ krank (aa) und mit ¾ gesund. Eine bestimmte
 K 3*(1/4)**2*(3/4) ~ 9/64
 b 3/64 ist die Wahrscheinlichkeit einer bestimmten Folge (etwa krank, krank, gesund); der Faktor 3 für die drei möglichen Stellen des gesunden Kindes fehlt.
 c 1/16 = ¼ · ¼ berücksichtigt nur zwei festgelegte kranke Kinder; es fehlen der Faktor ¾ für das gesunde dritte Kind und der Faktor 3 für die möglichen Stellen des gesunden Kindes.
-d 27/64 = 3 · ¼ · (¾)² ist die Wahrscheinlichkeit für genau ein krankes Kind.
+d $\tfrac{27}{64} = 3 \cdot \tfrac{1}{4} \cdot \left(\tfrac{3}{4}\right)^2$ ist die Wahrscheinlichkeit für genau ein krankes Kind.
 e 1/2 = ¼ + ¼ addiert die Wahrscheinlichkeiten zweier Kinder, die zugleich krank sein müssen; „und“ verlangt Multiplizieren.
 
 #M4S
@@ -668,34 +668,34 @@ e 53 % ≈ 90 : 170 ist der Anteil der Gesunden (falsch Positiven) unter den Pos
 #M1
 I M1-3fd0a1
 Y source:ai-checked
-Q Welchen Wert hat 2⁻³ · 4² + 5⁰?
+Q Welchen Wert hat $2^{-3} \cdot 4^2 + 5^0$?
 A −127
 B 1,125
 C 2
 D* 3
 E 7
-L Eine negative Hochzahl bildet den Kehrwert: 2⁻³ = 1/8. Mit 4² = 16 ist 2⁻³ · 4² = 16 : 8 = 2 (oder mit gleicher Basis: 4² = 2⁴, also 2⁻³ · 2⁴ = 2¹ = 2). Jede Zahl ungleich null hoch 0 ist 1, also 5⁰ = 1. Summe: 2 + 1 = 3.
+L Eine negative Hochzahl bildet den Kehrwert: $2^{-3} = \tfrac{1}{8}$. Mit $4^2 = 16$ ist $2^{-3} \cdot 4^2 = 16 : 8 = 2$ (oder mit gleicher Basis: $4^2 = 2^4$, also $2^{-3} \cdot 2^4 = 2^1 = 2$). Jede Zahl ungleich null hoch 0 ist 1, also $5^0 = 1$. Summe: $2 + 1 = 3$.
 K 2**-3*4**2+5**0 ~ 3
-a −127 = −8 · 16 + 1: 2⁻³ wurde als −8 gelesen. Eine negative Hochzahl macht die Zahl nicht negativ, sondern bildet den Kehrwert: 2⁻³ = 1/8.
-b 1,125 = 8⁻¹ + 1: Die Basen 2 und 4 wurden multipliziert und die Hochzahlen addiert, $(2 \cdot 4)^{-3+2}$. Zusammenfassen darf man nur bei gleicher Basis (4² = 2⁴) oder gleicher Hochzahl.
-c 2 entsteht, wenn 5⁰ als 0 gerechnet wird; jede Zahl ungleich null hoch 0 ergibt 1.
-e 7 = 2 + 5: 5⁰ wurde als 5 gerechnet; a⁰ ist 1, nicht a.
+a $-127 = -8 \cdot 16 + 1$: $2^{-3}$ wurde als $-8$ gelesen. Eine negative Hochzahl macht die Zahl nicht negativ, sondern bildet den Kehrwert: $2^{-3} = \tfrac{1}{8}$.
+b $1{,}125 = 8^{-1} + 1$: Die Basen 2 und 4 wurden multipliziert und die Hochzahlen addiert, $(2 \cdot 4)^{-3+2}$. Zusammenfassen darf man nur bei gleicher Basis ($4^2 = 2^4$) oder gleicher Hochzahl.
+c 2 entsteht, wenn $5^0$ als 0 gerechnet wird; jede Zahl ungleich null hoch 0 ergibt 1.
+e $7 = 2 + 5$: $5^0$ wurde als 5 gerechnet; $a^0$ ist 1, nicht $a$.
 
 #M1
 I M1-fa4733
 Y source:ai-checked
-Q In einer Wasserprobe sind 3,2 · 10⁻⁴ mol Ca²⁺ und 8 · 10⁻⁵ mol Mg²⁺ gelöst. Wie groß ist die Stoffmenge beider Ionen zusammen?
-A 1,12 · 10⁻³ mol
-B* 4,0 · 10⁻⁴ mol
-C 3,28 · 10⁻⁴ mol
-D 2,56 · 10⁻⁸ mol
-E 1,12 · 10⁻⁸ mol
-L Addieren geht nur bei gleicher Hochzahl: 3,2 · 10⁻⁴ = 32 · 10⁻⁵. Dann 32 · 10⁻⁵ + 8 · 10⁻⁵ = 40 · 10⁻⁵ = 4,0 · 10⁻⁴ mol. (Ebenso: 8 · 10⁻⁵ = 0,8 · 10⁻⁴, und 3,2 + 0,8 = 4,0.)
+Q In einer Wasserprobe sind $3{,}2 \cdot 10^{-4}\ \text{mol}$ $\ce{Ca^2+}$ und $8 \cdot 10^{-5}\ \text{mol}$ $\ce{Mg^2+}$ gelöst. Wie groß ist die Stoffmenge beider Ionen zusammen?
+A $1{,}12 \cdot 10^{-3}\ \text{mol}$
+B* $4{,}0 \cdot 10^{-4}\ \text{mol}$
+C $3{,}28 \cdot 10^{-4}\ \text{mol}$
+D $2{,}56 \cdot 10^{-8}\ \text{mol}$
+E $1{,}12 \cdot 10^{-8}\ \text{mol}$
+L Addieren geht nur bei gleicher Hochzahl: $3{,}2 \cdot 10^{-4} = 32 \cdot 10^{-5}$. Dann $32 \cdot 10^{-5} + 8 \cdot 10^{-5} = 40 \cdot 10^{-5} = 4{,}0 \cdot 10^{-4}\ \text{mol}$. (Ebenso: $8 \cdot 10^{-5} = 0{,}8 \cdot 10^{-4}$, und $3{,}2 + 0{,}8 = 4{,}0$.)
 K 3.2e-4+8e-5 ~ 4e-4
-a 1,12 · 10⁻³ = 11,2 · 10⁻⁴: Die Vorzahlen 3,2 und 8 wurden addiert, als hätten beide die Hochzahl −4; 8 · 10⁻⁵ ist aber 0,8 · 10⁻⁴.
-c 3,28 · 10⁻⁴: 8 · 10⁻⁵ wurde als 0,08 · 10⁻⁴ umgeschrieben, das Komma also eine Stelle zu weit geschoben; richtig ist 0,8 · 10⁻⁴.
-d 2,56 · 10⁻⁸ = 3,2 · 8 · 10⁻⁹: Die beiden Stoffmengen wurden multipliziert statt addiert.
-e 1,12 · 10⁻⁸ = 11,2 · 10⁻⁹: Vorzahlen addiert und dazu die Hochzahlen addiert. Hochzahlen werden nur beim Multiplizieren addiert; beim Addieren bleibt die gemeinsame Hochzahl stehen.
+a $1{,}12 \cdot 10^{-3} = 11{,}2 \cdot 10^{-4}$: Die Vorzahlen 3,2 und 8 wurden addiert, als hätten beide die Hochzahl $-4$; $8 \cdot 10^{-5}$ ist aber $0{,}8 \cdot 10^{-4}$.
+c $3{,}28 \cdot 10^{-4}$: $8 \cdot 10^{-5}$ wurde als $0{,}08 \cdot 10^{-4}$ umgeschrieben, das Komma also eine Stelle zu weit geschoben; richtig ist $0{,}8 \cdot 10^{-4}$.
+d $2{,}56 \cdot 10^{-8} = 3{,}2 \cdot 8 \cdot 10^{-9}$: Die beiden Stoffmengen wurden multipliziert statt addiert.
+e $1{,}12 \cdot 10^{-8} = 11{,}2 \cdot 10^{-9}$: Vorzahlen addiert und dazu die Hochzahlen addiert. Hochzahlen werden nur beim Multiplizieren addiert; beim Addieren bleibt die gemeinsame Hochzahl stehen.
 
 #M1
 I M1-60cacc
@@ -710,39 +710,39 @@ L Die Hochzahl −5 ist ungerade, also erst einen Faktor 10 in die Vorzahl schie
 K (6.4e-5)**0.5 ~ 8e-3
 a $8 \cdot 10^{-6}$: Nach dem Umschreiben auf $64 \cdot 10^{-6}$ wurde nur die Vorzahl gewurzelt; die Hochzahl muss ebenfalls halbiert werden.
 b $3{,}2 \cdot 10^{-5}$: Die Vorzahl wurde halbiert statt gewurzelt, und die Hochzahl blieb unverändert.
-c $2{,}5 \cdot 10^{-3}$: √6,4 ≈ 2,5 gezogen, dann die Hochzahl −5 halbiert und das Ergebnis −2,5 fälschlich zu −3 gerundet. Dadurch fehlt der Faktor √10 ≈ 3,16 (2,5 · 3,16 ≈ 8).
+c $2{,}5 \cdot 10^{-3}$: $\sqrt{6{,}4} \approx 2{,}5$ gezogen, dann die Hochzahl $-5$ halbiert und das Ergebnis $-2{,}5$ fälschlich zu $-3$ gerundet. Dadurch fehlt der Faktor $\sqrt{10} \approx 3{,}16$ ($2{,}5 \cdot 3{,}16 \approx 8$).
 e $8 \cdot 10^{-2}$: Das Komma wurde in die falsche Richtung verschoben: $6{,}4 \cdot 10^{-5}$ ist $64 \cdot 10^{-6}$, nicht $64 \cdot 10^{-4}$. Wird die Vorzahl größer, muss die Hochzahl kleiner werden.
 
 #M1L
 I M1L-41ce90
 Y source:ai-checked
-Q Ein Sportgetränk hat den pH-Wert 3,7. Wie groß ist seine H⁺-Konzentration ungefähr? (pH = −lg [H⁺] mit [H⁺] in mol/l; lg 2 ≈ 0,3)
-A* 2 · 10⁻⁴ mol/l
-B 3,7 · 10⁻⁴ mol/l
-C 5 · 10⁻⁴ mol/l
-D 2 · 10⁻³ mol/l
-E 5 · 10³ mol/l
-L lg [H⁺] = −3,7. Zerlegen mit einem Nachkommateil zwischen 0 und 1: −3,7 = 0,3 − 4. Also [H⁺] = $10^{0{,}3}$ · 10⁻⁴ ≈ 2 · 10⁻⁴ mol/l, weil lg 2 ≈ 0,3. Kontrolle: −3,7 liegt zwischen −4 und −3, die Konzentration also zwischen 10⁻⁴ und 10⁻³ mol/l.
+Q Ein Sportgetränk hat den pH-Wert 3,7. Wie groß ist seine $\ce{H+}$-Konzentration ungefähr? ($\text{pH} = -\lg [\ce{H+}]$ mit $[\ce{H+}]$ in mol/l; $\lg 2 \approx 0{,}3$)
+A* $2 \cdot 10^{-4}\ \text{mol/l}$
+B $3{,}7 \cdot 10^{-4}\ \text{mol/l}$
+C $5 \cdot 10^{-4}\ \text{mol/l}$
+D $2 \cdot 10^{-3}\ \text{mol/l}$
+E $5 \cdot 10^3\ \text{mol/l}$
+L $\lg [\ce{H+}] = -3{,}7$. Zerlegen mit einem Nachkommateil zwischen 0 und 1: $-3{,}7 = 0{,}3 - 4$. Also $[\ce{H+}] = 10^{0{,}3} \cdot 10^{-4} \approx 2 \cdot 10^{-4}\ \text{mol/l}$, weil $\lg 2 \approx 0{,}3$. Kontrolle: $-3{,}7$ liegt zwischen $-4$ und $-3$, die Konzentration also zwischen $10^{-4}$ und $10^{-3}\ \text{mol/l}$.
 K 10**-3.7 ~ 2e-4
-b 3,7 · 10⁻⁴ übernimmt die Ziffern des pH-Werts als Vorzahl. Die Vorzahl ist 10 hoch den Nachkommateil, nicht der Nachkommateil selbst.
-c 5 · 10⁻⁴: Hier wurde die 0,7 aus „−3,7“ als Nachkommateil genommen ($10^{0{,}7}$ ≈ 5) und dazu die Hochzahl −4. Nach der Zerlegung −3,7 = 0,3 − 4 ist der Nachkommateil aber 0,3.
-d 2 · 10⁻³: Der Nachkommateil 0,3 stimmt, aber 0,3 − 3 ergibt −2,7, nicht −3,7; die ganze Zahl muss −4 sein.
-e 5 · 10³: Das Minuszeichen der pH-Definition wurde vergessen: $10^{3{,}7}$ = $10^{0{,}7}$ · 10³ ≈ 5 · 10³. Bei pH 3,7 muss die Konzentration im verwendeten Modell zwischen 10⁻⁴ und 10⁻³ mol/l liegen.
+b $3{,}7 \cdot 10^{-4}$ übernimmt die Ziffern des pH-Werts als Vorzahl. Die Vorzahl ist 10 hoch den Nachkommateil, nicht der Nachkommateil selbst.
+c $5 \cdot 10^{-4}$: Hier wurde die 0,7 aus „−3,7“ als Nachkommateil genommen ($10^{0{,}7} \approx 5$) und dazu die Hochzahl $-4$. Nach der Zerlegung $-3{,}7 = 0{,}3 - 4$ ist der Nachkommateil aber 0,3.
+d $2 \cdot 10^{-3}$: Der Nachkommateil 0,3 stimmt, aber $0{,}3 - 3$ ergibt $-2{,}7$, nicht $-3{,}7$; die ganze Zahl muss $-4$ sein.
+e $5 \cdot 10^3$: Das Minuszeichen der pH-Definition wurde vergessen: $10^{3{,}7} = 10^{0{,}7} \cdot 10^3 \approx 5 \cdot 10^3$. Bei pH 3,7 muss die Konzentration im verwendeten Modell zwischen $10^{-4}$ und $10^{-3}\ \text{mol/l}$ liegen.
 
 #M1L
 I M1L-574a25
 Y source:ai-checked
-Q Eine Bakterienkultur verdoppelt sich unter Laborbedingungen alle 20 min. Nach etwa welcher Zeit ist die Zahl der Bakterien auf das 10⁵-Fache gestiegen? (lg 2 ≈ 0,3)
+Q Eine Bakterienkultur verdoppelt sich unter Laborbedingungen alle 20 min. Nach etwa welcher Zeit ist die Zahl der Bakterien auf das $10^5$-Fache gestiegen? ($\lg 2 \approx 0{,}3$)
 A 0,5 h
 B 1,6 h
 C* 5,5 h
 D 8,3 h
 E 17 h
-L Gesucht ist die Zahl n der Verdopplungen mit 2ⁿ = 10⁵. Logarithmus auf beiden Seiten: n · lg 2 = 5, also n ≈ 5 : 0,3 ≈ 16,7 (Kontrolle: 2¹⁰ ≈ 10³ und 2⁷ = 128, also 2¹⁷ ≈ 1,3 · 10⁵). Zeit: (5 : 0,3) · 20 min ≈ 333 min ≈ 5,5 h (mit dem genaueren lg 2 ≈ 0,301 sind es etwa 332 min, ebenfalls 5,5 h).
+L Gesucht ist die Zahl $n$ der Verdopplungen mit $2^n = 10^5$. Logarithmus auf beiden Seiten: $n \cdot \lg 2 = 5$, also $n \approx 5 : 0{,}3 \approx 16{,}7$ (Kontrolle: $2^{10} \approx 10^3$ und $2^7 = 128$, also $2^{17} \approx 1{,}3 \cdot 10^5$). Zeit: $(5 : 0{,}3) \cdot 20\ \text{min} \approx 333\ \text{min} \approx 5{,}5\ \text{h}$ (mit dem genaueren $\lg 2 \approx 0{,}301$ sind es etwa 332 min, ebenfalls 5,5 h).
 K 5/0.30103*20/60 ~ 5.5
-a 0,5 h: Hier wurde n = 5 · 0,3 = 1,5 gerechnet, also mit lg 2 multipliziert statt durch lg 2 geteilt.
-b 1,6 h: Hier wurde n = lg (10⁵ : 2) ≈ 4,7 gerechnet, der Logarithmus des Quotienten statt des Quotienten der Logarithmen (lg 10⁵ : lg 2).
-d 8,3 h: 25 Verdopplungen (500 min), als ob zehn Verdopplungen einen Faktor 100 brächten; richtig ist 2¹⁰ ≈ 10³.
+a 0,5 h: Hier wurde $n = 5 \cdot 0{,}3 = 1{,}5$ gerechnet, also mit lg 2 multipliziert statt durch lg 2 geteilt.
+b 1,6 h: Hier wurde $n = \lg (10^5 : 2) \approx 4{,}7$ gerechnet, der Logarithmus des Quotienten statt des Quotienten der Logarithmen ($\lg 10^5 : \lg 2$).
+d 8,3 h: 25 Verdopplungen (500 min), als ob zehn Verdopplungen einen Faktor 100 brächten; richtig ist $2^{10} \approx 10^3$.
 e 17 h: Die 16,7 Verdopplungen wurden als Stunden gelesen; jede Verdopplung dauert aber nur 20 min.
 
 #M1L
@@ -754,23 +754,23 @@ B 5,0 h
 C* 6,9 h
 D 10 h
 E 23 h
-L Nach einer Halbwertszeit gilt $e^{-0{,}1 \cdot t_{1/2}} = \tfrac{1}{2}$, also 0,1 · t½ = ln 2. Mit ln x ≈ 2,3 · lg x ist ln 2 ≈ 2,3 · 0,3 = 0,69. Damit t½ ≈ 0,69 : 0,1 = 6,9 h.
+L Nach einer Halbwertszeit gilt $e^{-0{,}1 \cdot t_{1/2}} = \tfrac{1}{2}$, also $0{,}1 \cdot t_{1/2} = \ln 2$. Mit $\ln x \approx 2{,}3 \cdot \lg x$ ist $\ln 2 \approx 2{,}3 \cdot 0{,}3 = 0{,}69$. Damit $t_{1/2} \approx 0{,}69 : 0{,}1 = 6{,}9\ \text{h}$.
 K 2.3*0.3/0.1 ~ 6.9
-a 3,0 h = lg 2 : 0,1: Hier wurde der Zehnerlogarithmus genommen. Zur Basis e gehört der natürliche Logarithmus, ln 2 ≈ 2,3 · lg 2 ≈ 0,69.
-b 5,0 h = 0,5 : 0,1: Hier wurde so gerechnet, als nähme die Konzentration linear um 10 % des Anfangswerts pro Stunde ab. Exponentiell nimmt sie um einen Anteil des jeweils noch vorhandenen Rests ab und braucht für die Hälfte länger.
-d 10 h = 1 : 0,1: Nach dieser Zeit ist c auf c₀/e ≈ 37 % gesunken, nicht auf die Hälfte.
-e 23 h = ln 10 : 0,1: Nach dieser Zeit ist nur noch ein Zehntel übrig, nicht die Hälfte.
+a $3{,}0\ \text{h} = \lg 2 : 0{,}1$: Hier wurde der Zehnerlogarithmus genommen. Zur Basis $e$ gehört der natürliche Logarithmus, $\ln 2 \approx 2{,}3 \cdot \lg 2 \approx 0{,}69$.
+b $5{,}0\ \text{h} = 0{,}5 : 0{,}1$: Hier wurde so gerechnet, als nähme die Konzentration linear um 10 % des Anfangswerts pro Stunde ab. Exponentiell nimmt sie um einen Anteil des jeweils noch vorhandenen Rests ab und braucht für die Hälfte länger.
+d $10\ \text{h} = 1 : 0{,}1$: Nach dieser Zeit ist $c$ auf $\tfrac{c_0}{e} \approx 37\ \%$ gesunken, nicht auf die Hälfte.
+e $23\ \text{h} = \ln 10 : 0{,}1$: Nach dieser Zeit ist nur noch ein Zehntel übrig, nicht die Hälfte.
 
 #M1L
 I M1L-f050a7
 Y source:ai-checked
-Q Bei einem Hallenturnier misst man zu Beginn einen Schallpegel von 72 dB, in der Schlussphase 78 dB. Auf das Wievielfache ist die Schallintensität gestiegen? (L = 10 · lg (I/I₀) in dB; lg 2 ≈ 0,3)
+Q Bei einem Hallenturnier misst man zu Beginn einen Schallpegel von 72 dB, in der Schlussphase 78 dB. Auf das Wievielfache ist die Schallintensität gestiegen? ($L = 10 \cdot \lg (\tfrac{I}{I_0})$ in dB; $\lg 2 \approx 0{,}3$)
 A das 1,08-Fache
 B das 1,6-Fache
 C das 2-Fache
 D* das 4-Fache
 E das 6-Fache
-L Der Pegel steigt um 6 dB. Aus 10 · lg (I₂/I₁) = 6 folgt lg (I₂/I₁) = 0,6, also I₂/I₁ = $10^{0{,}6}$. Weil 0,6 = 2 · 0,3 und $10^{0{,}3}$ ≈ 2, ist $10^{0{,}6}$ ≈ 2 · 2 = 4.
+L Der Pegel steigt um 6 dB. Aus $10 \cdot \lg (\tfrac{I_2}{I_1}) = 6$ folgt $\lg (\tfrac{I_2}{I_1}) = 0{,}6$, also $\tfrac{I_2}{I_1} = 10^{0{,}6}$. Weil $0{,}6 = 2 \cdot 0{,}3$ und $10^{0{,}3} \approx 2$, ist $10^{0{,}6} \approx 2 \cdot 2 = 4$.
 K 10**0.6 ~ 4
 a 78 : 72 ≈ 1,08 vergleicht die Pegel direkt. Dezibel sind logarithmisch: Eine Differenz der Pegel entspricht einem Faktor der Intensitäten.
 b Hier wurde die Hochzahl 0,6 als Zuwachs um 60 % gelesen. $10^{0{,}6}$ ist aber etwa 4, nicht 1,6.
@@ -802,7 +802,7 @@ B 18 %
 C* 25 %
 D 28 %
 E 72 %
-L Erst den Grundwert bestimmen: G = W : (p/100) = 63 : 0,18 = 350 Teilnehmende (Dreisatz: 18 % sind 63, 1 % sind 3,5, 100 % sind 350). Dann ändert sich das Ganze: Es bleiben 350 − 98 = 252 Teilnehmende. Neuer Anteil: 63 : 252 = 1 : 4 = 0,25, also 25 %.
+L Erst den Grundwert bestimmen: $G = W : (\tfrac{p}{100}) = 63 : 0{,}18 = 350$ Teilnehmende (Dreisatz: 18 % sind 63, 1 % sind 3,5, 100 % sind 350). Dann ändert sich das Ganze: Es bleiben 350 − 98 = 252 Teilnehmende. Neuer Anteil: 63 : 252 = 1 : 4 = 0,25, also 25 %.
 K 63/(63/0.18-98)*100 ~ 25
 a 1,9 % ≈ 63 : 3402 entsteht aus einem Kommafehler beim Grundwert: 63 : 0,018 = 3500 statt 63 : 0,18 = 350, dann 3500 − 98 = 3402.
 b 18 % übernimmt den alten Anteil. Das Ganze ist aber kleiner geworden, die Zahl mit Muskelkater gleich geblieben; der Anteil muss neu berechnet werden.
@@ -829,17 +829,17 @@ e 330 g = 5500 g · 0,06: 0,6 ‰ wurden richtig in 0,06 % umgerechnet, dann abe
 I M3-e3696b
 Y source:ai-checked
 Q Ein Lärmschutzwall neben einem Sportplatz hat einen trapezförmigen Querschnitt: oben 4 m breit, unten 16 m breit, 8 m hoch; die beiden schrägen Böschungen sind je 10 m lang. Wie viel Erde steckt in 100 m dieses Walls?
-A* 8 000 m³
-B 10 000 m³
-C 12 800 m³
-D 16 000 m³
-E 20 000 m³
-L Querschnitt (Trapez): A = ½ · (4 m + 16 m) · 8 m = 10 m · 8 m = 80 m². Der Wall ist ein Prisma: V = 80 m² · 100 m = 8 000 m³. Die Böschungslänge braucht man nicht, denn die Höhe steht senkrecht auf den parallelen Seiten.
+A* $8\,000\ \text{m}^3$
+B $10\,000\ \text{m}^3$
+C $12\,800\ \text{m}^3$
+D $16\,000\ \text{m}^3$
+E $20\,000\ \text{m}^3$
+L Querschnitt (Trapez): $A = \tfrac{1}{2} \cdot (4\ \text{m} + 16\ \text{m}) \cdot 8\ \text{m} = 10\ \text{m} \cdot 8\ \text{m} = 80\ \text{m}^2$. Der Wall ist ein Prisma: $V = 80\ \text{m}^2 \cdot 100\ \text{m} = 8\,000\ \text{m}^3$. Die Böschungslänge braucht man nicht, denn die Höhe steht senkrecht auf den parallelen Seiten.
 K 0.5*(4+16)*8*100 ~ 8000
-b 10 000 m³ = ½ · 20 m · 10 m · 100 m: Hier wurde die schräge Böschung als Höhe genommen; die Höhe muss senkrecht stehen.
-c 12 800 m³ = 16 m · 8 m · 100 m rechnet mit der unteren Breite wie bei einem Rechteck; beim Trapez zählt die mittlere Breite (4 + 16) : 2 = 10 m.
-d 16 000 m³: Das ½ der Trapezformel fehlt, gerechnet wurde (4 + 16) · 8 · 100.
-e 20 000 m³ = (4 + 16) · 10 · 100: Das ½ fehlt, und die Böschung wurde als Höhe genommen.
+b $10\,000\ \text{m}^3 = \tfrac{1}{2} \cdot 20\ \text{m} \cdot 10\ \text{m} \cdot 100\ \text{m}$: Hier wurde die schräge Böschung als Höhe genommen; die Höhe muss senkrecht stehen.
+c $12\,800\ \text{m}^3 = 16\ \text{m} \cdot 8\ \text{m} \cdot 100\ \text{m}$ rechnet mit der unteren Breite wie bei einem Rechteck; beim Trapez zählt die mittlere Breite (4 + 16) : 2 = 10 m.
+d $16\,000\ \text{m}^3$: Das $\tfrac{1}{2}$ der Trapezformel fehlt, gerechnet wurde (4 + 16) · 8 · 100.
+e $20\,000\ \text{m}^3 = (4 + 16) \cdot 10 \cdot 100$: Das $\tfrac{1}{2}$ fehlt, und die Böschung wurde als Höhe genommen.
 
 #M3
 I M3-cd297d
@@ -850,28 +850,28 @@ B 6,3 m
 C 7,0 m
 D 9,0 m
 E 36 m
-L Mast und Boden bilden einen rechten Winkel; das Seil liegt ihm gegenüber und ist die Hypotenuse. Gesucht ist eine Kathete: h = √(6,5² − 2,5²) = √(42,25 − 6,25) = √36 = 6,0 m (das Dreieck 5–12–13 mal 0,5).
+L Mast und Boden bilden einen rechten Winkel; das Seil liegt ihm gegenüber und ist die Hypotenuse. Gesucht ist eine Kathete: $h = \sqrt{6{,}5^2 - 2{,}5^2} = \sqrt{42{,}25 - 6{,}25} = \sqrt{36} = 6{,}0\ \text{m}$ (das Dreieck 5–12–13 mal 0,5).
 K (6.5**2-2.5**2)**0.5 ~ 6
-b 6,3 m ≈ √(42,25 − 2,5): Hier wurde 2,5 abgezogen, ohne es zu quadrieren.
-c 7,0 m ≈ √(42,25 + 6,25) = √48,5: Die Quadrate wurden addiert; bei gesuchter Kathete wird subtrahiert, sonst wäre die Kathete länger als die Hypotenuse.
+b $6{,}3\ \text{m} \approx \sqrt{42{,}25 - 2{,}5}$: Hier wurde 2,5 abgezogen, ohne es zu quadrieren.
+c $7{,}0\ \text{m} \approx \sqrt{42{,}25 + 6{,}25} = \sqrt{48{,}5}$: Die Quadrate wurden addiert; bei gesuchter Kathete wird subtrahiert, sonst wäre die Kathete länger als die Hypotenuse.
 d 9,0 m = 6,5 m + 2,5 m: Die Längen wurden addiert; Pythagoras verbindet die Quadrate der Seiten.
-e 36 ist h² in m²; die Wurzel wurde vergessen.
+e 36 ist $h^2$ in $\text{m}^2$; die Wurzel wurde vergessen.
 
 #M3
 I M3-fe125e
 Y source:ai-checked
-Q Ein Lungenbläschen wird vereinfacht als Kugel mit dem Radius 0,1 mm betrachtet. Wie groß ist die gesamte Oberfläche von 3 · 10⁸ solchen Bläschen ungefähr? (π ≈ 3)
-A 0,036 m²
-B 1,2 m²
-C 9 m²
-D 12 m²
-E* 36 m²
-L Oberfläche einer Kugel: O = 4 · π · r² ≈ 4 · 3 · (0,1 mm)² = 0,12 mm². Alle Bläschen: 0,12 mm² · 3 · 10⁸ = 3,6 · 10⁷ mm². Umrechnen mit 1 m² = (1000 mm)² = 10⁶ mm²: 3,6 · 10⁷ : 10⁶ = 36 m².
+Q Ein Lungenbläschen wird vereinfacht als Kugel mit dem Radius 0,1 mm betrachtet. Wie groß ist die gesamte Oberfläche von $3 \cdot 10^8$ solchen Bläschen ungefähr? ($\pi \approx 3$)
+A $0{,}036\ \text{m}^2$
+B $1{,}2\ \text{m}^2$
+C $9\ \text{m}^2$
+D $12\ \text{m}^2$
+E* $36\ \text{m}^2$
+L Oberfläche einer Kugel: $O = 4 \cdot \pi \cdot r^2 \approx 4 \cdot 3 \cdot (0{,}1\ \text{mm})^2 = 0{,}12\ \text{mm}^2$. Alle Bläschen: $0{,}12\ \text{mm}^2 \cdot 3 \cdot 10^8 = 3{,}6 \cdot 10^7\ \text{mm}^2$. Umrechnen mit $1\ \text{m}^2 = (1000\ \text{mm})^2 = 10^6\ \text{mm}^2$: $3{,}6 \cdot 10^7 : 10^6 = 36\ \text{m}^2$.
 K 4*3*0.1**2*3e8/1e6 ~ 36
-a 0,036 m²: Hier wurde mit 1 m² = 10⁹ mm² umgerechnet, dem Faktor für Volumen; für Flächen gilt (10³)² = 10⁶.
-b 1,2 m²: Hier wurde die Volumenformel 4/3 · π · r³ ≈ 0,004 mm³ eingesetzt und das Ergebnis als Fläche gelesen.
-c 9 m²: Hier wurde nur die Kreisfläche π · r² ≈ 0,03 mm² genommen; die Kugeloberfläche ist viermal so groß.
-d 12 m²: Hier wurde der Vorfaktor 4/3 aus der Volumenformel mit r² kombiniert; die Oberfläche ist 4 · π · r².
+a $0{,}036\ \text{m}^2$: Hier wurde mit $1\ \text{m}^2 = 10^9\ \text{mm}^2$ umgerechnet, dem Faktor für Volumen; für Flächen gilt $(10^3)^2 = 10^6$.
+b $1{,}2\ \text{m}^2$: Hier wurde die Volumenformel $\tfrac{4}{3} \cdot \pi \cdot r^3 \approx 0{,}004\ \text{mm}^3$ eingesetzt und das Ergebnis als Fläche gelesen.
+c $9\ \text{m}^2$: Hier wurde nur die Kreisfläche $\pi \cdot r^2 \approx 0{,}03\ \text{mm}^2$ genommen; die Kugeloberfläche ist viermal so groß.
+d $12\ \text{m}^2$: Hier wurde der Vorfaktor $\tfrac{4}{3}$ aus der Volumenformel mit $r^2$ kombiniert; die Oberfläche ist $4 \cdot \pi \cdot r^2$.
 
 #M3
 I M3-7ea343
@@ -882,12 +882,12 @@ B 5 000 l
 C 25 000 l
 D 125 000 l
 E* 250 000 l
-L Beim Maßstab 1 : 50 sind alle Längen 50-mal so groß, das Volumen also 50³ = 125 000-mal. 2 l · 125 000 = 250 000 l = 250 m³.
+L Beim Maßstab 1 : 50 sind alle Längen 50-mal so groß, das Volumen also $50^3 = 125\,000$-mal. $2\ \text{l} \cdot 125\,000 = 250\,000\ \text{l} = 250\ \text{m}^3$.
 K 2*50**3 ~ 250000
 a 100 l = 2 l · 50: Hier wurde nur der Längenfaktor genommen; Volumen wachsen mit der dritten Potenz.
-b 5 000 l = 2 l · 50²: Das ist der Faktor für Flächen; für Volumen gilt 50³.
-c 25 000 l: Hier wurde 50³ als 12 500 gerechnet; richtig ist 50 · 50 · 50 = 2500 · 50 = 125 000.
-d 125 000 l ist nur der Faktor 50³; die 2 l des Modells wurden nicht mitmultipliziert.
+b $5\,000\ \text{l} = 2\ \text{l} \cdot 50^2$: Das ist der Faktor für Flächen; für Volumen gilt $50^3$.
+c 25 000 l: Hier wurde $50^3$ als 12 500 gerechnet; richtig ist 50 · 50 · 50 = 2500 · 50 = 125 000.
+d 125 000 l ist nur der Faktor $50^3$; die 2 l des Modells wurden nicht mitmultipliziert.
 
 #M4S
 I M4S-ebe91e
@@ -898,9 +898,9 @@ B 2,4
 C* 2,8
 D 0
 E 3,2
-L Mittelwert: 35 : 5 = 7. Abweichungen: −4, −2, 0, 2, 4. Quadrate: 16, 4, 0, 4, 16; Summe 40. Mittel der Quadrate (Varianz): 40 : 5 = 8. Standardabweichung: √8 ≈ 2,8 (2,8² = 7,84 < 8 < 8,41 = 2,9², also liegt √8 zwischen 2,8 und 2,9; wegen 2,85² ≈ 8,12 > 8 gerundet 2,8).
+L Mittelwert: 35 : 5 = 7. Abweichungen: −4, −2, 0, 2, 4. Quadrate: 16, 4, 0, 4, 16; Summe 40. Mittel der Quadrate (Varianz): 40 : 5 = 8. Standardabweichung: $\sqrt{8} \approx 2{,}8$ ($2{,}8^2 = 7{,}84 < 8 < 8{,}41 = 2{,}9^2$, also liegt $\sqrt{8}$ zwischen 2,8 und 2,9; wegen $2{,}85^2 \approx 8{,}12 > 8$ gerundet 2,8).
 K (40/5)**0.5 ~ 2.83
 a 8 ist die Varianz, das Mittel der quadrierten Abweichungen; die Wurzel wurde nicht gezogen.
 b 2,4 = 12 : 5 ist der Mittelwert der Beträge der Abweichungen; die Standardabweichung quadriert die Abweichungen erst, mittelt dann und zieht die Wurzel.
 d 0 entsteht, wenn man die Abweichungen ohne Quadrieren addiert: Ihre Summe ist immer null.
-e 3,2 ≈ √10 = √(40 : 4): Es wurde durch n − 1 = 4 geteilt (Stichprobenformel); verlangt ist die Teilung durch n = 5.
+e $3{,}2 \approx \sqrt{10} = \sqrt{40 : 4}$: Es wurde durch $n - 1 = 4$ geteilt (Stichprobenformel); verlangt ist die Teilung durch $n = 5$.

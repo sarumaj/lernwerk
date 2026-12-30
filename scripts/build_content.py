@@ -39,9 +39,10 @@ scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
     Markdown        **bold**, *italic*, `code`; raw HTML is shown as text, not interpreted
     + text          a line starting with "+ " continues the field above on a new line, so a field
                     can hold block Markdown: lists, tables, fenced code (```python … ```, highlighted)
-Plain Unicode (H₂O, 10⁻³, →) stays allowed and is the better choice for short inline symbols.
-A formula KaTeX cannot parse fails the build with its file and line. So does a plain-text sub- or
-superscript outside math (m_s, x^2, 10^-3: write $m_s$; scripts/notation_rule.py).
+Formulas, exponents, indices, roots and chemical formulas are always math: a formula KaTeX cannot
+parse fails the build with its file and line. So does, outside math, a plain-text or Unicode sub-
+or superscript (m_s, x^2, x², 10⁻³, m², H₂O: write $m_s$, $x^2$, $\\text{m}^2$, $\\ce{H2O}$), a root
+sign (√2: $\\sqrt{2}$) or a number glued to a variable (3x: $3x$); see scripts/notation_rule.py.
 Figures: every lesson of a subject with "figures": "required" in course.json needs at least one B line;
 in the other subjects a lesson without one is listed as a warning.
 

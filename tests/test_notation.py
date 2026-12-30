@@ -27,9 +27,25 @@ class Notation(unittest.TestCase):
         self.assertEqual(found('P Code:\n+ ```python\n+ x_1 = y**2 ^ z_2\n+ ```\n+ danach'), [])
         self.assertEqual(len(found('P Code:\n+ ```\n+ ok_1\n+ ```\n+ aber v_0')), 1)
 
-    def test_hidden_lines_and_unicode_are_fine(self):
+    def test_hidden_lines_are_fine(self):
         self.assertEqual(found('#PM4A\nI PM4A-1x2y3z\nY tag:auf_trieb\nG {"x_label": 1}\nK 2^3 ~ 8'), [])
-        self.assertEqual(found('- H₂O, m², 10⁻³ m/s², v₀ und R₁'), [])
+
+    def test_unicode_sub_superscripts_and_roots_are_errors(self):
+        out = found('- H₂O und Na⁺\nP Fläche 12 m², Wert 10⁻³ m/s², v₀, R₁, √2 und ∛8, 2ⁿ')
+        self.assertEqual([e.split(': ')[0] for e in out], ['f.txt:1'] * 2 + ['f.txt:2'] * 8)
+        self.assertIn("'⁻³'", out[3])
+        self.assertIn('Unicode sub/superscript or root', out[0])
+
+    def test_unicode_inside_math_or_code_is_exempt(self):
+        self.assertEqual(found('P $12\\ \\text{m}^2$ und `x²` und $$\\sqrt{2}$$'), [])
+
+    def test_number_glued_to_a_variable_is_an_error(self):
+        out = found('- Ausmultiplizieren: 3 · (x + 4) = 3x + 12, Umfang 2π · r, Anteil 0,5a')
+        self.assertEqual([e.split("'")[1] for e in out], ['3x', '2π', '0,5a'])
+        self.assertIn('number times a variable', out[0])
+
+    def test_words_units_and_plain_arithmetic_are_not_coefficients(self):
+        self.assertEqual(found('- die 3d-Orbitale, 80S-Ribosomen, 5 m, 3 + 4 · 2 = 11, H2O, Vitamin B12, 10 %'), [])
 
     def test_ordinary_text_is_not_flagged(self):
         self.assertEqual(found('- Kurs-Nr. 5, „x“ und A_ allein, ^ allein, ein Gruß _hervorgehoben_'), [])
