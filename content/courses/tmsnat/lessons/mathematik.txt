@@ -176,6 +176,7 @@ P Beim Umstellen einer Formel behandelt man alle anderen Buchstaben wie Zahlen. 
 - Gesuchte Größe im Nenner: zuerst mit ihr multiplizieren, damit sie in den Zähler kommt: c = n/V nach V: c · V = n, V = n/c
 - Kehrwerte: $\dfrac{1}{f} = \dfrac{1}{g} + \dfrac{1}{b}$ nach b: erst $\dfrac{1}{b} = \dfrac{1}{f} - \dfrac{1}{g} = \dfrac{g - f}{f g}$, dann den Kehrwert beider Seiten: $b = \dfrac{f g}{g - f}$
 - Unter einer Wurzel: beide Seiten quadrieren. $T = 2\pi\sqrt{\dfrac{l}{g}}$ nach l: durch 2π, quadrieren, mal g: $l = g \cdot \left(\dfrac{T}{2\pi}\right)^2$
+- Kommt die gesuchte Größe zweimal vor, etwa im Zähler und im Nenner, erst den Nenner wegmultiplizieren, dann alle Glieder mit ihr auf eine Seite bringen und sie ausklammern: $y = \dfrac{a x}{b + x}$ → y · (b + x) = a · x → y · b = a · x − y · x = x · (a − y) → $x = \dfrac{y b}{a - y}$ (für y ≠ a)
 - Steht die Wurzel in einer Summe, zuerst die Wurzel isolieren, dann quadrieren: a = 2 + √x → a − 2 = √x → x = (a − 2)², das gilt für a ≥ 2; für a < 2 gibt es keine Lösung, denn √x ist nie negativ. Quadrieren kann Scheinlösungen erzeugen, darum am Ende einsetzen und prüfen. Falsch wäre x = a² − 4
 = Binomische Formeln
 - (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b². Alle drei folgen aus dem Distributivgesetz: Jedes Glied der ersten Klammer mal jedes der zweiten
@@ -232,6 +233,7 @@ T Antiproportional | x · y bleibt konstant
 U Löse x/4 − 2 = x/6. | Mit dem Hauptnenner 12 multiplizieren. | 3x − 24 = 2x, also x = 24. Probe: 6 − 2 = 4 = 24/6.
 U Stelle s = ½ · a · t² nach t um (t ≥ 0, a > 0). | Rückwärts: mal 2, durch a, Wurzel. | t² = 2s/a, also $t = \sqrt{\dfrac{2s}{a}}$.
 U Stelle c = n/V nach V um und berechne V für n = 0,5 mol und c = 2 mol/l. | V steht im Nenner: erst mit V multiplizieren. | V = n/c = 0,5 : 2 = 0,25 l.
+U Löse $\dfrac{60 \cdot (x + 100)}{x + 50} = 80$ nach x auf (x > 0). | x steht oben und unten: erst mit dem Nenner multiplizieren, dann alle Glieder mit x auf eine Seite. | 80 · (x + 50) = 60 · (x + 100) → 80x + 4000 = 60x + 6000 → 20x = 2000 → x = 100. Probe: 60 · 200 : 150 = 80.
 U Berechne 1,05 · 0,95 und 102² im Kopf. | Binomische Formeln: (1 + a)(1 − a) und (a + b)². | 1,05 · 0,95 = 1 − 0,05² = 0,9975. 102² = 10 000 + 400 + 4 = 10 404.
 U Drei Äpfel und zwei Birnen kosten 2,60 €, ein Apfel und zwei Birnen 1,80 €. Was kostet ein Apfel? | Die zweite Gleichung von der ersten abziehen: Die Birnen fallen weg. | 2 Äpfel = 0,80 €, ein Apfel 0,40 €; Birne (1,80 − 0,40) : 2 = 0,70 €.
 U Die Schwingungsdauer eines Pendels ist proportional zu √l. Um welchen Faktor muss man die Länge ändern, damit die Schwingungsdauer dreimal so groß wird? | Verhältnis: T₂/T₁ = √(l₂/l₁). | 3 = √(l₂/l₁), also l₂/l₁ = 9: neunmal so lang.
