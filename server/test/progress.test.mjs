@@ -1,7 +1,7 @@
 // The progress document (app/src/progress.js, shared by app and server) and the proxy address check.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { empty, envelope, merge, migrate, normalize, peopleBackup, readPeople, same, takeIn, unwrap } from '../../app/src/progress.js'
+import { empty, envelope, merge, migrate, normalize, peopleBackup, readPeople, same, storable, takeIn, unwrap } from '../../app/src/progress.js'
 import { isTrusted, parseTrusted } from '../auth.mjs'
 
 const card = (seen, t) => ({ box: 1, due: t, seen, right: 0, log: [{ t, ok: false, conf: 'unsure', ms: 1000 }] })
@@ -96,4 +96,21 @@ test('takeIn joins a backup at the current epoch; readPeople validates an admin 
   assert.deepEqual(readPeople(peopleBackup([{ id, courses: { tmsnat: { cards: 1 } } }])), { error: 'format' })
   assert.deepEqual(readPeople(peopleBackup([{ id, courses: { '../x': old } }])), { error: 'format' })
   assert.deepEqual(readPeople([]), { error: 'format' })
+  // The same person twice: which entry would count is unclear, so the file is refused.
+  assert.deepEqual(readPeople(peopleBackup([{ id, courses: { tmsnat: old } }, { id, courses: { tmsnat: now } }])), { error: 'format' })
+})
+
+test('takeIn never replaces an answer given since the backup, and a merged copy must stay storable', () => {
+  // After a reset, one new answer (seen 1, at 900) against the backup's four older ones (at 100).
+  const current = { ...empty(), epoch: 500, cards: { q: card(1, 900) } }
+  const backup = { ...empty(), cards: { q: card(4, 100), r: card(2, 50) } }
+  const joined = takeIn(current, backup)
+  assert.deepEqual(joined.cards.q, card(1, 900)); assert.deepEqual(joined.cards.r, card(2, 50))
+  // An answer in the backup newer than the copy's is taken.
+  assert.deepEqual(takeIn({ ...empty(), cards: { q: card(1, 100) } }, { ...empty(), cards: { q: card(1, 900) } }).cards.q, card(1, 900))
+  assert.ok(storable(joined))
+  assert.ok(!storable({ ...empty(), cards: 1 }))
+  const read = {}
+  for (let i = 0; i < 40_000; i++) read[`K${i}`] = true
+  assert.ok(!storable({ ...empty(), read }))
 })

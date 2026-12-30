@@ -23,8 +23,8 @@ bundle, image and repository never hold their plaintext.
 Users: learners and admins; an admin sees everyone's progress read-only, downloads it as a backup
 (one person's or everyone's), restores it from one (merged into the stored copy, or replacing it)
 and can delete a person's data. Learners and guests download their own backup and load it
-(merged), also to move a guest's progress to another browser. Sign-in comes from a single sign-on in front of the app; progress
-is stored per person.
+(merged), also to move a guest's progress to another browser. Sign-in comes from a single sign-on
+in front of the app; progress is stored per person.
 
 ## Requirements that were set and must keep holding
 

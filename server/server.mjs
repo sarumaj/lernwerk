@@ -43,7 +43,7 @@ import { AuthError, fromEnv } from './auth.mjs'
 import { loadPacks, mayRead, packKey, served, summary } from './packs.mjs'
 import { storage } from './storage.mjs'
 import { staticApp } from './static.mjs'
-import { normalize, takeIn } from '../app/src/progress.js'
+import { normalize, storable, takeIn } from '../app/src/progress.js'
 
 const MAX_BYTES = 1_000_000
 const COURSE = /^[a-z0-9][a-z0-9-]{0,39}$/
@@ -165,8 +165,12 @@ export function createApi({ auth, store, courses, packs = new Map(), appDir = ''
           // Written since the admin's preview: refused, so nothing newer is dropped unseen.
           if (body.base !== rev) return send(409, { error: 'changed', rev })
           const now = Date.now()
-          const next = body.mode === 'replace' ? { ...state, epoch: now, updated: now }
+          // A replacement's epoch beats the stored one's, even one a device set ahead of the clock,
+          // so no device brings the old copy back.
+          const next = body.mode === 'replace' ? { ...state, epoch: Math.max(now, (doc?.state?.epoch || 0) + 1), updated: now }
             : doc?.state ? { ...takeIn(doc.state, state), updated: now } : state
+          // The merge of two valid copies can exceed what a document may hold.
+          if (!storable(next)) return send(422, { error: 'result too large' })
           const result = await store.put(who.key, course, rev, next)
           if (result.conflict) return send(409, { error: 'changed', rev: result.conflict.rev })
           log.info(`restore: admin ${person.id} ${body.mode === 'replace' ? 'replaced' : 'merged into'} the progress of ${who.id} in ${course} (revision ${rev} -> ${result.rev})`)

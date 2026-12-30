@@ -22,9 +22,9 @@ async function device(browser, user, groups) {
   return { context, page, violations }
 }
 
-/** Answers n questions of one subject in a practice session and ends it. */
-async function practise(page, n) {
-  await page.locator('.subjects .subject').filter({ hasText: 'Mathematik' }).click()
+/** Answers n questions of one subject (Mathematik by default) in a practice session and ends it. */
+async function practise(page, n, subject = 'Mathematik') {
+  await page.locator('.subjects .subject').filter({ hasText: subject }).click()
   for (let i = 0; i < n; i++) {
     await page.locator('.opts .opt').first().click()
     await page.getByRole('button', { name: 'Sure', exact: true }).click()
@@ -129,8 +129,10 @@ test('the admin restores a backup: merged by default, replaced when chosen, from
   expect(Object.keys(all.people.find((p) => p.id === me.id).courses[course.id].cards)).toHaveLength(2)
   // She goes on learning after the backup.
   await todayTab(l.page)
-  await practise(l.page, 2)
-  await uploaded(l.context, 4)
+  // Another subject, so the questions are new (a session brings due ones again); all sent.
+  await practise(l.page, 2, 'Physik')
+  await expect.poll(async () => !(await unsent(l.page)) && (await stored(l.context)) > 2, { timeout: 20_000 }).toBe(true)
+  const after = await stored(l.context)
   const restore = async (mode) => {
     await o.page.getByLabel('Choose backup file').setInputFiles({ name: 'backup.json', mimeType: 'application/json', buffer: Buffer.from(one) })
     const plan = o.page.locator('.restore-plan tbody tr')
@@ -148,7 +150,7 @@ test('the admin restores a backup: merged by default, replaced when chosen, from
   }
   // Merge: nothing newer on the server is lost.
   await restore('merge')
-  expect(await stored(l.context)).toBe(4)
+  expect(await stored(l.context)).toBe(after)
   // Replace: the backup alone, on every device too.
   await restore('replace')
   expect(await stored(l.context)).toBe(2)

@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COURSES, K, OFFLINE, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
 import { api, canSignIn, initAuth, login, logout } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
-import { envelope, normalize, peopleBackup, readPeople, same, takeIn, unwrap } from './progress.js'
+import { envelope, normalize, peopleBackup, readPeople, same, storable, takeIn, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
 import Mascot, { say, setBusy, setSubject, getPrefs, setPrefs, onPrefs } from './Mascot.jsx'
 import { TALK, DAY_MILESTONES, answerEvent, greetingEvent, isPersonalBest } from './mito.js'
@@ -687,7 +687,9 @@ function Settings({ state, setState, profile }) {
       if (r.error === 'course') setMsg(t('set.backup.wrongCourse', { c: r.course }))
       else if (r.error) setMsg(t('set.invalid'))
       // A backup's answers join this copy (and, signed in, the server's): nothing here is lost.
-      else if (window.confirm(t('set.import.confirm'))) { setState(takeIn(state, r.state)); setMsg(t('set.loaded')) }
+      // Merged with the copy as it is then (a sync may have changed it meanwhile).
+      else if (!storable(takeIn(state, r.state))) setMsg(t('set.invalid'))
+      else if (window.confirm(t('set.import.confirm'))) { setState((s) => (storable(takeIn(s, r.state)) ? takeIn(s, r.state) : s)); setMsg(t('set.loaded')) }
     } catch { setMsg(t('set.invalid')) }
     e.target.value = ''
   }

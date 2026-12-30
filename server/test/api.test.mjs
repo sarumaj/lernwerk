@@ -191,6 +191,17 @@ test('admin restore: merge or replace, only at the previewed revision, with an a
   assert.equal(lines.length, 2)
   assert.match(lines[0], new RegExp(`^restore: admin ${me.id} merged into the progress of ${learner.id} in tmsnat \\(revision 1 -> 2\\)$`))
   assert.match(lines[1], /replaced .* \(revision 2 -> 3\)$/)
+  // A device whose clock ran ahead set an epoch in the future: a replacement still beats it.
+  const ahead = Date.now() + 3_600_000
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: lea, body: { rev: 3, state: { ...doc(9), epoch: ahead } } })).status, 200)
+  assert.deepEqual((await call('PUT', url, { headers: admin, body: { mode: 'replace', base: 4, state: backup } })).body, { rev: 5 })
+  assert.ok((await call('GET', url, { headers: admin })).body.state.epoch > ahead)
+  // A merge whose result could not be stored is refused, nothing written.
+  const read = Object.fromEntries(Array.from({ length: 2900 }, (_, i) => [`A${i}`.padEnd(40, 'x'), true]))
+  const more = Object.fromEntries(Array.from({ length: 2900 }, (_, i) => [`B${i}`.padEnd(40, 'x'), true]))
+  assert.equal((await call('PUT', '/api/progress/tmsnat', { headers: lea, body: { rev: 5, state: { ...doc(10), read } } })).status, 200)
+  const big = await call('PUT', url, { headers: admin, body: { mode: 'merge', base: 6, state: { ...backup, read: more } } })
+  assert.deepEqual(big, { status: 422, body: { error: 'result too large' } })
   // A person the server does not know.
   assert.equal((await call('PUT', `/api/admin/people/${'0'.repeat(32)}/progress/tmsnat`, { headers: admin, body: { mode: 'merge', base: 0, state: backup } })).status, 404)
 })

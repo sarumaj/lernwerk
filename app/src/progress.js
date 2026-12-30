@@ -129,8 +129,20 @@ export const envelope = (course, state, extra = {}) => ({ app: 'lernwerk', cours
 /**
  * Takes a backup's answers into the current copy with the merge: at the current copy's epoch, so
  * they join it instead of losing to a reset made since, and a reset in the backup wipes nothing.
+ * A question answered in both keeps the copy answered last, not the one with more answers: an
+ * old backup never replaces an answer given since (after a reset the current copy has fewer).
  */
-export const takeIn = (current, backup) => merge(current, { ...backup, epoch: current.epoch || 0 })
+export function takeIn(current, backup) {
+  const merged = merge(current, { ...backup, epoch: current.epoch || 0 })
+  for (const [id, c] of Object.entries(current.cards)) {
+    const b = backup.cards[id]
+    if (b && lastAnswer(c) >= lastAnswer(b)) merged.cards[id] = c
+  }
+  return merged
+}
+
+/** Whether a document may be stored: valid, and within the size the server accepts (1 MB). */
+export const storable = (doc) => Boolean(normalize(doc)) && JSON.stringify({ rev: 0, state: doc }).length < 1_000_000
 
 /** An admin's backup of everyone: [{ id, name, courses: { <course>: document } }]. */
 export const peopleBackup = (people, created = Date.now()) => ({ app: 'lernwerk', kind: 'people', v: VERSION, created, people })
@@ -155,9 +167,10 @@ export function readPeople(data) {
     list = [{ ...data.person, courses: { [data.course]: data.state } }]
   } else return { error: 'format' }
   if (!Array.isArray(list) || list.length > 10_000) return { error: 'format' }
-  const people = []
+  const people = [], ids = new Set()
   for (const p of list) {
-    if (!isObject(p) || typeof p.id !== 'string' || !PERSON_ID.test(p.id) || !isObject(p.courses)) return { error: 'format' }
+    if (!isObject(p) || typeof p.id !== 'string' || !PERSON_ID.test(p.id) || !isObject(p.courses) || ids.has(p.id)) return { error: 'format' }
+    ids.add(p.id)
     const name = typeof p.name === 'string' ? p.name.slice(0, MAX.nameLength) : ''
     const courses = {}
     for (const [course, doc] of own(p.courses)) {
