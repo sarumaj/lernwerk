@@ -51,7 +51,7 @@ import { fileURLToPath } from 'node:url'
 import { AuthError, fromEnv } from './auth.mjs'
 import { musicFiles } from './music.mjs'
 import { loadPacks, mayRead, packKey, served, summary } from './packs.mjs'
-import { checkRequest, cookieCode, CODE, dropSharesOf, limitKey, endedPage, listed, live, lookup, MAX_ACTIVE, newShare, scopedCourse, scopedFiles, shareCookie, shareStore, validId } from './shares.mjs'
+import { checkRequest, cookieCode, CODE, creatorMayRead, dropSharesOf, noteAccess, limitKey, endedPage, listed, live, lookup, MAX_ACTIVE, newShare, scopedCourse, scopedFiles, shareCookie, shareStore, validId } from './shares.mjs'
 import { storage } from './storage.mjs'
 import { staticApp } from './static.mjs'
 import { normalize, storable, takeIn } from '../app/src/progress.js'
@@ -98,6 +98,7 @@ export function createApi({ auth, store, courses, packs = new Map(), shares = nu
         return send(err.status, { error: err.message })
       }
       if (!perPerson(person.key)) return send(429, { error: 'too many requests' })
+      if (shares) await noteAccess(shares, person)
       const parts = url.pathname.split('/').slice(2)      // after /api/
       const at = (method, ...pattern) => req.method === method && parts.length === pattern.length && pattern.every((p, i) => p === '*' || p === parts[i])
       // A course progress may be stored for: a public one of the build, or a protected one the
@@ -263,11 +264,13 @@ function shareLinks({ auth, packs, shares, log }) {
     const name = url.pathname.slice(3)
     // Every request per client; code lookups also overall, so many addresses cannot guess faster.
     if (!perAddress(limitKey(address(req))) || (CODE.test(name.toLowerCase()) && !overall('lookups'))) return json(429, { error: 'too many requests' })
-    // The share of this browser's cookie, its pack, and whether the scope still exists in it.
+    // The share of this browser's cookie, its pack, whether its creator may still see the course
+    // and whether the scope still exists in it.
     const current = async (code) => {
       const s = shares && lookup(await shares.all(), code)
       const pack = s && live(s) && packs.get(s.course)
-      if (!pack || (s.module && !pack.course.subjects.some((x) => x.name === s.module))) return null
+      if (!pack || !creatorMayRead(s, pack, mayRead)) return null
+      if (s.module && !pack.course.subjects.some((x) => x.name === s.module)) return null
       return { share: s, pack }
     }
     try {

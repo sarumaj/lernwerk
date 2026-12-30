@@ -156,5 +156,12 @@ days. Built in `server/shares.mjs` and `app/src/share.js`.
   exception for `/s/`.
 - **Backups:** the links live in `DATA_DIR` with the progress, so a backup of the data volume
   covers them; the progress backups of the app (one person's, everyone's) do not hold them.
-- **Limits of the design:** a link lasts until it expires or is revoked, even if its creator later
-  loses access to the course (a group changed); admins see every link and revoke such ones.
+- **The creator's access:** a link works only while its creator may see the course. Each link keeps
+  the creator's groups and admin flag as the server last saw them, updated with every signed-in
+  request of theirs; every visitor request checks them against the course's visibility (the same
+  check as the code's hash), and a creator without access gets the same "expired" page for their
+  links. Access that returns before the expiry brings the links back; only revoking ends them for
+  good. Deleting one's data (or an admin deleting it) deletes the links. Limit: the server learns
+  of a change in the identity provider (a group removed, an account disabled) only with the
+  person's next request to the API; until then their links keep working. Admins see every link
+  and revoke such ones at once.

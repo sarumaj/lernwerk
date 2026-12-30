@@ -225,8 +225,8 @@ nothing else. Without `AUTH_OPTIONAL` the proxy protects everything, as before.
 
 **Share links** of protected courses (`docs/DESIGN-protected-courses.md`): a person who may see a
 protected course can share it, or one module of it, with someone without an account, for 1 to 90
-days; the visitor's link lies under `/s/`, which the proxy must let through without a sign-in
-(with `AUTH_OPTIONAL=true` it does already).
+days, and only while they may see it themselves; the visitor's link lies under `/s/`, which the
+proxy must let through without a sign-in (with `AUTH_OPTIONAL=true` it does already).
 
 How sync works: every document has a revision on the server. A device pulls, merges its own
 answers into the server's copy (per question the copy with more answers, per day the higher

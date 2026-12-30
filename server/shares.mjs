@@ -90,6 +90,25 @@ export function limitKey(address = '') {
   return `${groups.slice(0, 4).map((g) => g.replace(/^0+(?=.)/, '')).join(':')}::/64`
 }
 
+/** What decides a person's access to a protected course (packs.mjs mayRead): their groups and admin flag. */
+export const accessOf = (person) => ({ groups: [...(person.groups || [])].sort(), admin: Boolean(person.admin) })
+
+/**
+ * Keeps the creator's access of their shares current: called with every signed-in request, it
+ * stores their groups when they changed (a write only then). A visitor's request checks the share
+ * against the access its creator had when last seen, so a creator who lost the course takes their
+ * links with them, and gets them back if the access returns before the links expire.
+ */
+export async function noteAccess(store, person) {
+  const now = accessOf(person)
+  const stale = (s) => s.creator === person.key && JSON.stringify(s.access) !== JSON.stringify(now)
+  if (!(await store.all()).some(stale)) return
+  await store.change((list) => { for (const s of list) if (stale(s)) s.access = now })
+}
+
+/** Whether the share's creator may (still) see its course, as far as the server last saw them. */
+export const creatorMayRead = (s, pack, mayRead) => Boolean(s.access) && mayRead(pack.visibility, { groups: s.access.groups, admin: s.access.admin })
+
 /** Whether a share is valid now: neither revoked nor expired. */
 export const live = (s, now = Date.now()) => !s.revoked && s.expires > now
 
@@ -169,7 +188,7 @@ export function newShare({ course, module, days }, person, now = Date.now()) {
     code,
     share: {
       id: randomBytes(8).toString('hex'), hash: hashCode(code), course, module,
-      creator: person.key, creatorId: person.id, creatorName: person.name,
+      creator: person.key, creatorId: person.id, creatorName: person.name, access: accessOf(person),
       created: now, expires: now + days * DAY, revoked: null, uses: 0, lastUse: null,
     },
   }

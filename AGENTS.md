@@ -385,7 +385,8 @@ lessons, terms, sections and questions, opens a result at its place and comes Ba
 results, also by keyboard and in German. `share.spec.js` (on the header-mode server) shares one
 module of the protected test course from its card and from the Learn view; a fresh browser
 without an account opens the link and sees that module alone, as a guest; the creator sees the use
-and revokes it, which ends the visitor's copy and shows the expired page. `loading.spec.js` checks the
+and revokes it, which ends the visitor's copy and shows the expired page. `loading.spec.js`
+checks the
 loading indicator of `index.html`: in the served page before the bundle's script, visible while
 `config.json` is held back and gone once the app mounted, static under reduced motion, and the
 note instead of it without JavaScript.

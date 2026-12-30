@@ -10,7 +10,7 @@ import path from 'node:path'
 import { createApi } from '../server.mjs'
 import { headerAuth } from '../auth.mjs'
 import { storage } from '../storage.mjs'
-import { CODE, checkRequest, endedPage, hashCode, limitKey, lookup, MAX_DAYS, scopedCourse, scopedFiles, shareCookie, shareStore } from '../shares.mjs'
+import { CODE, checkRequest, creatorMayRead, endedPage, hashCode, limitKey, lookup, MAX_DAYS, scopedCourse, scopedFiles, shareCookie, shareStore } from '../shares.mjs'
 import { mayRead } from '../packs.mjs'
 
 const quiet = { error() {}, info() {} }
@@ -182,6 +182,40 @@ test('expiry: valid until the moment it was set for, then gone', async (t) => {
   Date.now = () => expires
   assert.equal((await call('GET', '/s/course', { headers: cookie })).status, 404)
   assert.equal((await raw(`/s/${code}`)).status, 404)
+})
+
+test('a link works only while its creator may see the course: lost access ends it, restored access brings it back', async (t) => {
+  const { call, raw } = await serve(t)
+  const proxy = (groups) => ({ 'X-Auth-Proxy-Secret': SECRET, 'Remote-User': 'tess', 'Remote-Groups': groups })
+  const me = (await call('GET', '/api/me', { headers: proxy('testers') })).body
+  const tess = (groups) => ({ ...proxy(groups), 'X-Lernwerk-Profile': me.id })
+  const { code } = (await call('POST', '/api/shares', { headers: tess('testers'), body: { course: 'course-b', days: 30 } })).body
+  const open = await raw(`/s/${code}`)
+  const cookie = { Cookie: cookieOf(open) }
+  assert.equal((await call('GET', '/s/course', { headers: cookie })).status, 200)
+  // The creator left the group: their next request tells the server, and the link is dead at once,
+  // with the page any unknown link gets.
+  await call('GET', '/api/me', { headers: tess('others') })
+  assert.equal((await call('GET', '/s/course', { headers: cookie })).status, 404)
+  const dead = await call('GET', `/s/${code}`)
+  assert.equal(dead.status, 404)
+  assert.equal(dead.body, (await call('GET', `/s/${crypto.randomUUID()}`)).body)
+  // Back in the group before the link expires: it works again (only revoking ends it for good).
+  await call('GET', '/api/me', { headers: tess('testers') })
+  assert.equal((await call('GET', '/s/course', { headers: cookie })).status, 200)
+  // An admin's links follow the admin flag the same way.
+  const boss = { 'X-Auth-Proxy-Secret': SECRET, 'Remote-User': 'boss', 'Remote-Groups': 'admins' }
+  const bossId = (await call('GET', '/api/me', { headers: boss })).body.id
+  const b = (await call('POST', '/api/shares', { headers: { ...boss, 'X-Lernwerk-Profile': bossId }, body: { course: 'course-b', days: 7 } })).body
+  assert.equal((await raw(`/s/${b.code}`)).status, 303)
+  await call('GET', '/api/me', { headers: { ...boss, 'Remote-Groups': '' } })
+  assert.equal((await raw(`/s/${b.code}`)).status, 404)
+})
+
+test('a share without a recorded access (an older file) does not open', () => {
+  assert.equal(creatorMayRead({}, pack, mayRead), false)
+  assert.equal(creatorMayRead({ access: { groups: ['testers'], admin: false } }, pack, mayRead), true)
+  assert.equal(creatorMayRead({ access: { groups: [], admin: true } }, pack, mayRead), true)
 })
 
 test('admins see and revoke every share; deleting one\'s data removes one\'s shares', async (t) => {
