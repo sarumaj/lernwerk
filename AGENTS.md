@@ -312,11 +312,18 @@ still points at the same questions.
   a raised ceiling. `dist/coverage.md` shows the counts per subject.
 - Use sport and exercise-physiology contexts where they fit naturally. Do not lower the level for it.
 - German typography in content: decimal comma, „…“ quotes, real minus sign in formulas.
-- Formulas: plain Unicode (H₂O, Na⁺, 10⁻³, →) for short symbols in running text; LaTeX (`$…$`,
-  `$$…$$`) where Unicode gets awkward: fractions, nested exponents, roots, sums, nuclides
-  (`$\ce{^{226}_{88}Ra}$`) and reaction equations (`$\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$`). In
-  LaTeX the decimal comma is `{,}` (`$6{,}02 \cdot 10^{23}$`), multiplication `\cdot`. A dollar
-  sign in text is `\$`. Options of one question use one style (all LaTeX or all Unicode).
+- Formulas (owner's rule, 2026-12-30): every formula, exponent, index, root and chemical formula
+  is KaTeX math, never plain-text notation: `$x^2$`, `$v_0$`, `$\sqrt{2}$`, `$3x + 12$`, `$2\pi r$`,
+  `$\ce{H2O}$`, `$\ce{Na+}$`, nuclides (`$\ce{^{226}_{88}Ra}$`) and reaction equations
+  (`$\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}$`). Units are no exception: a value whose unit has an
+  exponent goes whole into math (`$12\ \text{m}^2$`, `$9{,}81\ \text{m/s}^2$`,
+  `$3 \cdot 10^8\ \text{m/s}$`). A whole formula is one `$…$`, never piecewise. Plain stays: prose,
+  number-only arithmetic without powers or roots (3 + 4 · 2 = 11), values with simple units
+  (5 m/s), arrows in running text. In math the decimal comma is `{,}` (`$6{,}02 \cdot 10^{23}$`),
+  multiplication `\cdot`, minus `-`, words `\text{}`, never `|` (use `\lvert … \rvert`). A dollar
+  sign in text is `\$`. Options of one question use one style. `scripts/notation_rule.py` fails the
+  build on Unicode sub-/superscripts and roots, plain `x_1`/`x^2`, and numbers glued to a variable
+  (3x) outside math; figures (SVG) keep Unicode indices.
 - Markdown in content only where structure helps (a table or code in a lesson, a list in a
   solution); a field spans several lines with continuation lines (starting with a plus and a space).
 
