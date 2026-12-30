@@ -25,9 +25,11 @@ Question files (questions/<module>/*.txt), blocks separated by a blank line:
     @id Title       starts a passage block instead of a question; every following line is a paragraph
 
 Lesson files (lessons/*.txt):
-    #KEY, Z goal, E introduction, = section title, - bullet, B file | caption, T term | definition,
-    > example, ! key point, ? pitfall, F self-test question | answer
-    (Z, -, B, T and F repeat; E, >, ! and ? hold one text each, like a question's Q, L, K, P, Y and
+    #KEY, Z goal, E introduction, = section title, - bullet, P paragraph (connected text in a section,
+    shown as prose between its bullets), B file | caption, T term | definition, > example,
+    ! key point, ? pitfall, U exercise | hint | worked solution (practice with a hint to reveal first;
+    the hint holds no " | "), F self-test question | answer
+    (Z, -, P, B, T, U and F repeat; E, >, ! and ? hold one text each, like a question's Q, L, K, P, Y and
     a..e: a second such line in a block fails the build with its file and line.)
 
 Markup in every text field of questions, passages and lessons (rendered at build time by
@@ -415,6 +417,7 @@ def render_markup(course_dir, questions, passages, lessons, errors):
         for figure in lesson['figures']:
             figure['alt'] = re.sub(r'[$*`]|\\[a-z]+', '', figure['caption'].replace(LINE_BREAK, ' ')); add(figure, 'caption')
         for pair in lesson['terms'] + lesson['quiz']: add(pair, 0, 1)
+        for exercise in lesson['exercises']: add(exercise, 0, 1, 2)
     if not (MARKUP/'node_modules').exists():
         errors.append('markup: scripts/markup has no node_modules (run: npm ci --prefix scripts/markup)')
         return
@@ -498,14 +501,17 @@ def read_lessons(course_dir, course_id, catalog, errors):
             src = (path.relative_to(course_dir).as_posix(), start, block.split('\n'))
             key = lines[0][1:].strip()
             errors += repeated_fields(src[0], start, block, LESSON_SINGLE)
-            lesson = dict(goals=[], intro='', sections=[], figures=[], terms=[], example='', remember='', pitfall='', quiz=[])
+            lesson = dict(goals=[], intro='', sections=[], figures=[], terms=[], example='', remember='', pitfall='', exercises=[], quiz=[])
             for line in lines[1:]:
                 tag, _, text = line.partition(' ')
                 parts = [x.strip() for x in text.split(' | ', 1)]  # once: the second part may hold a Markdown table
-                if tag == '=': lesson['sections'].append(dict(title=text, points=[]))
-                elif tag == '-':
-                    if not lesson['sections']: lesson['sections'].append(dict(title='Das Wichtigste', points=[]))
-                    lesson['sections'][-1]['points'].append(text)
+                if tag == '=': lesson['sections'].append(dict(title=text, points=[], prose=[]))
+                elif tag in ('-', 'P'):
+                    if not lesson['sections']: lesson['sections'].append(dict(title='Das Wichtigste', points=[], prose=[]))
+                    section = lesson['sections'][-1]
+                    # A paragraph is a point shown as prose: prose lists the indices of those points.
+                    if tag == 'P': section['prose'].append(len(section['points']))
+                    section['points'].append(text)
                 elif tag == 'Z': lesson['goals'].append(text)
                 elif tag == 'E': lesson['intro'] = text
                 elif tag == 'B':
@@ -532,6 +538,10 @@ def read_lessons(course_dir, course_id, catalog, errors):
                     elif name not in planned: errors.append(f'lesson {key}: figure {name} missing')
                 elif tag == 'T' and len(parts) == 2: lesson['terms'].append(parts)
                 elif tag == 'F' and len(parts) == 2: lesson['quiz'].append(parts)
+                elif tag == 'U':
+                    exercise = [x.strip() for x in text.split(' | ', 2)]
+                    if len(exercise) == 3 and all(exercise): lesson['exercises'].append(exercise)
+                    else: errors.append(f'lesson {key}: exercise {text[:30]!r} needs task | hint | solution')
                 elif tag == '>': lesson['example'] = text.removeprefix('Beispiel: ')
                 elif tag == '!': lesson['remember'] = text.removeprefix('Merke: ')
                 elif tag == '?': lesson['pitfall'] = text.removeprefix('Falle: ')
