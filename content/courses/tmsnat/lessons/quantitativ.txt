@@ -73,6 +73,7 @@ E Viele Aufgaben sind rechnerisch leicht, aber die Angaben stehen in unterschied
 - Volumen: 1 l = 10 dl = 1000 ml = 10⁶ µl
 - Masse: 1 g = 1000 mg = 10⁶ µg; Zeit: 1 h = 60 min = 3600 s
 - Die Vorsilben im Überblick: k = 10³, d = 10⁻¹, c = 10⁻², m = 10⁻³, µ = 10⁻⁶, n = 10⁻⁹. Zwischen benachbarten der Tausenderreihe (k, –, m, µ, n) liegt immer der Faktor 1000
+B q-vorsilben-leiter.svg | Die Vorsilben auf einer Leiter der Zehnerpotenzen: Von k über die Einheit ohne Vorsilbe zu m, µ und n ist jede Stufe ein Faktor 1000; d und c liegen dazwischen. Darunter die Umrechnungen aus der Lektion: 1 l = 10 dl = 1000 ml = $10^6$ µl und 1 g = 1000 mg = $10^6$ µg.
 - Zusammengesetzte Einheiten Schritt für Schritt umrechnen, Zähler und Nenner getrennt
 - Trick: mit einem Bruch multiplizieren, der den Wert 1 hat, z. B. (1000 mg / 1 g) oder (60 s / 1 min)
 - Steht die umzurechnende Einheit im Nenner, kehrt sich die Richtung um: 1 pro Minute sind 60 pro Stunde, aber 1 Minute sind 1/60 Stunde
@@ -81,6 +82,7 @@ E Viele Aufgaben sind rechnerisch leicht, aber die Angaben stehen in unterschied
 - mg/dl → g/l: × 10 und : 1000, dann durch die molare Masse → mol/l
 - mmol/l × molare Masse (g/mol) = mg/l
 - Der Grund für das „× 10“: Ein Liter hat zehn Deziliter, also steckt in einem Liter zehnmal so viel wie in einem Deziliter
+B q-natrium-umrechnung.svg | Beispiel 1 Schritt für Schritt: 322 mg/dl mal 10 ergibt 3220 mg/l, weil ein Liter zehn Deziliter mit je 322 mg enthält. Durch die molare Masse 23 mg/mmol geteilt ergibt sich $3220 : 23 = 140$ mmol/l, der normale Natriumwert.
 = Zehnerpotenzen und Plausibilität
 - Zehnerpotenzen: Vorfaktoren multiplizieren, Exponenten addieren
 - Plausibilität: Größenordnung am Ende prüfen (5 l Blut, 5 Millionen Erythrozyten pro µl, Herzzeitvolumen 5 l/min)
@@ -169,6 +171,7 @@ P Formeln im TMS benutzen Zeichen, die im Text oft nicht erklärt werden. Sie si
 - Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
 - Bleibt ein Produkt konstant (z. B. U · V), als eine Größe behandeln
 - Mehrere Änderungen gleichzeitig: Bei Produkten und Quotienten jeden Faktor einzeln bestimmen (Nennergrößen umgekehrt) und alle multiplizieren; bei Summen die Terme neu berechnen
+B q-faktoren-durchfluss.svg | Beispiel 3 mit $Q \sim \Delta p \cdot r^4 / l$: Jede Größe gibt einen eigenen Faktor, $\Delta p$ steigt um 20 % (× 1,2), $r$ bleibt (× 1), die doppelte Länge steht im Nenner (× ½). Zusammen $1{,}2 \cdot 1 \cdot \tfrac{1}{2} = 0{,}6$: $Q$ sinkt um 40 %.
 - Wurzelabhängigkeit: y ~ √x → vierfaches x gibt doppeltes y
 - Potenzen kleiner Faktoren im Kopf: 1,1² = 1,21, 1,1⁴ ≈ 1,46; 0,9² = 0,81; 0,8² = 0,64; 1,2² = 1,44. Faustregel: Ändert sich x um wenige Prozent p, ändert sich xⁿ um ungefähr n · p % (eine Näherung, die für größere p schlechter wird)
 = Zusammenhänge und was der TMS fragt

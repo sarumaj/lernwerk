@@ -63,6 +63,7 @@ E Für die Punkte jeder Aufgabengruppe zählt nur die Zahl der richtigen Antwort
 - Eine Option sicher ausgeschlossen: 25 %; zwei: 33 %; drei: 50 %
 - Deshalb auch bei Zeitnot erst kurz ausschließen, dann raten
 - Für alle nicht mehr erreichten Aufgaben denselben Buchstaben wählen; das ist nicht besser als Zufall, aber schneller
+B s-raten-ausschluss.svg | Trefferquote beim Raten unter fünf Optionen: ohne Ausschluss 20 %, mit einer, zwei oder drei sicher gestrichenen Optionen 25 %, 33 % und 50 %. Für zehn offene Aufgaben (Beispiel 1) heißt das im Mittel 0 Punkte beim Leerlassen, $10 \cdot \tfrac{1}{5} = 2$ beim blinden Raten und $10 \cdot \tfrac{1}{3} \approx 3{,}3$ mit zwei Ausschlüssen.
 = Ausschließen
 - Absolute Wörter („immer“, „nie“, „ausschließlich“) genau prüfen: Sie stimmen nur, wenn der Text oder dein Wissen sie trägt
 - Bei Rechenaufgaben: Größenordnung und Einheit prüfen; oft bleiben nur zwei Optionen
@@ -74,6 +75,7 @@ E Für die Punkte jeder Aufgabengruppe zählt nur die Zahl der richtigen Antwort
 - Notizen und Skizzen im Testheft sind in der gerade aufgerufenen Gruppe erlaubt; Notizen zu „Fakten lernen“ aber ausschließlich in dessen Reproduktionsphase
 - Am sichersten: nach jeder Aufgabe oder jeder Doppelseite übertragen, nicht erst am Ende
 - Beim Überspringen einer Aufgabe die Zeile im Bogen ebenfalls überspringen und die Nummer prüfen
+B s-antwortbogen-verrutschen.svg | Beispiel 3 auf dem Antwortbogen: Zeile 9 ist leer geblieben, deshalb stehen die Antworten zu den Aufgaben 9 bis 12 in den Zeilen 10 bis 13 (links). Rechts nach dem Korrigieren: jede Antwort in der Zeile mit ihrer Aufgabennummer.
 - Nur mit Bleistift (HB, B oder 2B) kräftig markieren und Korrekturen ohne Rückstände ausradieren, weil der Bogen maschinell gelesen wird
 = Zusammenhänge und was der TMS fragt
 - Ohne Abzug für falsche Antworten ist Raten nie schlechter als Weglassen; die einzige Frage ist, wie gut du rätst
@@ -116,10 +118,12 @@ E Der Test lässt sich trainieren; zwei Wochen reichen für gezielte Verbesserun
 - Phase 1, Grundlagen (etwa 8 bis 10 Wochen): Lektionen in Biologie, Chemie, Physik und Mathematik durcharbeiten, jeweils mit Mini-Check
 - Phase 2, Aufgabentypen (etwa 6 Wochen): MedNat, Quanti, Textverständnis, Diagramme, Arithmetik und Fakten lernen mit Zeitvorgabe üben; Naturwissenschaften über die Tagessitzung wiederholen
 - Phase 3, Simulation (letzte 4 Wochen): jede Woche ein ganzer Testtag unter Prüfungsbedingungen, danach gezielt die Lücken schließen
+B s-phasen-rueckwaerts.svg | Beispiel 1 rückwärts geplant: Vom Test am 6. oder 7. November 2027 aus beginnt Phase 3 (4 Wochen) etwa am 9. Oktober, Phase 2 (6 Wochen) etwa am 28. August und Phase 1 (10 Wochen) etwa am 19. Juni. Die Anmeldung vom 3. bis 31. August fällt an das Ende von Phase 1 und in die ersten Tage von Phase 2.
 = Zeit verteilen
 - Der naturwissenschaftliche Teil hat 40 der 156 Aufgaben und prüft Fachwissen und seine Anwendung: Hier wirkt Lernzeit am direktesten
 - Fakten lernen und Arithmetik lassen sich gut in kurzen, häufigen Einheiten üben
 - Bei gleicher Gesamtzeit hält verteiltes Üben meist besser als ein langer Tag pro Woche: lieber täglich 60 bis 90 Minuten
+B s-lernwoche.svg | Die Lernwoche aus Beispiel 2: sechs Tage mit je 75 Minuten, aufgeteilt in 15 Minuten Fakten lernen oder Arithmetik, 45 Minuten Aufgabentypen und 15 Minuten Tagessitzung, ein Tag frei. Zusammen $6 \cdot 75 = 450$ Minuten, also 7,5 Stunden.
 - Jede Woche einen freien Tag einplanen
 = Aus Fehlern lernen
 - Nach jeder Simulation die Fehler in drei Gruppen teilen: Wissen fehlte, falsch gelesen, Zeit fehlte
@@ -172,6 +176,7 @@ E Am Testtag soll nichts mehr überraschen. Der Ablauf ist als Planungsstand ver
 - Zusammen 156 Aufgaben in 298 Minuten reiner Testzeit; mit Einlass, Erklärungen und Pause dauert der Tag deutlich länger
 - Einlass 8:30 bis 10:00 Uhr, danach kein Zutritt mehr; Mittagspause etwa 13 bis 14 Uhr, Ende gegen 17 Uhr (tmsnat.org, „Am Testtag“)
 - Termine 2027 (tmsnat.org, „Termine und Fristen“): Mai: Anmeldung 2. 2. bis 2. 3., Test 8. oder 9. 5., Ergebnis 30. 6.; November: Anmeldung 3. 8. bis 31. 8., Test 6. oder 7. 11., Ergebnis 20. 12. Angemeldet wird über ein eigenes Benutzerkonto; die Fristen sind Ausschlussfristen (§ 4 Abs. 1). Im Portal reservierst du einen freien Testort und Testtag und bezahlst direkt danach die Teilnahmegebühr von 100 Euro (PayPal oder Kreditkarte), sonst verfällt die Reservierung nach wenigen Minuten (tmsnat.org, „Ablauf der Anmeldung“). Gültig ist die Anmeldung erst, wenn die Gebühr innerhalb der Anmeldefrist eingegangen ist (Gebührensatzung der Universität Heidelberg zum TMSnat vom 03.02.2026, §§ 2–3; Satzung § 4 Abs. 3); wer keinen Ort wählt, bekommt einen zugeteilt. Wer nicht erscheint, bekommt die Gebühr nicht zurück; erstattet wird nur, wer die Anmeldung noch innerhalb der Anmeldefrist zurückzieht (Gebührensatzung § 4; tmsnat.org). In Härtefällen kann die Gebühr auf Antrag ganz oder teilweise erlassen werden (Gebührensatzung § 5)
+B s-termine-november.svg | Die Termine für den Novembertest 2027 (Beispiel 3) auf einer Zeitleiste: Anmeldung vom 3. bis 31. August mit sofortiger Zahlung der Gebühr, in der Woche vor dem Test Anfahrt, Sektor, Ausweis und erlaubte Gegenstände prüfen, Test am 6. oder 7. November, Ergebnis am 20. Dezember, gültig 26 Monate.
 - Der Test darf beliebig oft wiederholt werden, jedes Mal mit neuer Anmeldung (§ 6 Abs. 2). Ein Ergebnis gilt 26 Monate nach seiner Bereitstellung (tmsnat.org, „Der TMSnat“) und lässt sich für höchstens vier Bewerbungstermine nutzen (tmsnat.org, „Ergebnis und Bewerbung“); wie stark es zählt, legt jede Hochschule fest
 = Die Woche davor
 - Keine neuen Themen mehr; nur wiederholen und eine letzte Simulation spätestens vier Tage vorher

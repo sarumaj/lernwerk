@@ -8128,4 +8128,856 @@ for d_risk_px, d_risk_py in ((60, 56), (64, 60), (68, 66), (70, 72), (72, 65), (
 save('d-diagonale-streu', 520, 520, d_risk_b)
 # ---- end Diagramme (d-*) ----
 
+# ---- Übrige Fächer: own figures of the lessons ----
+
+# fig, math
+# Figures for the Mathematik lessons MG1-MG4, M1, M2, M4K, M4A, M4S (slug prefix m-).
+fig_math_P, fig_math_O, fig_math_G, fig_math_B, fig_math_R = '#7048e8', '#f76707', '#0ca678', '#1c7ed6', '#e03131'
+fig_math_LP, fig_math_LO, fig_math_LG, fig_math_LB, fig_math_LR = '#e5dbff', '#ffe8cc', '#d3f9d8', '#d0ebff', '#ffe3e3'
+
+
+def fig_math_brace(x1, x2, y, text, up=True, size=14, bold=True, col=INK):
+    """Square bracket from x1 to x2 at height y with its label above (up) or below."""
+    d = -8 if up else 8
+    return (f'<path d="M{x1} {y - d} V{y} H{x2} V{y - d}" fill="none" stroke="{col}" stroke-width="2"/>'
+            + txt((x1 + x2) / 2, y - 8 if up else y + 20, text, 'middle', size, bold, col))
+
+
+# m-zahlenstrahl-temperatur: MG1 Beispiel 1, 4 °C and −18 °C on the number line, difference 22, −18 + 5 = −13
+fig_math_X = lambda v: 50 + (v + 20) * 23
+b = [txt(350, 30, 'Temperaturen auf dem Zahlenstrahl', size=15, bold=True),
+     arrow(fig_math_X(-21), 150, fig_math_X(7.2), 150, 2.2)]
+for v in range(-20, 7):
+    t = 9 if v % 5 == 0 else 5
+    b.append(line(fig_math_X(v), 150 - t, fig_math_X(v), 150 + t, INK, 2 if v % 5 == 0 else 1.2))
+for v in (-20, -18, -15, -13, -10, -5, 0, 4):
+    b.append(txt(fig_math_X(v), 180, str(v).replace('-', '−'), size=14, bold=v in (-18, -13, 4, 0)))
+b += [fig_math_brace(fig_math_X(-18), fig_math_X(4), 76, 'Unterschied: 4 − (−18) = 4 + 18 = 22 Grad', True, 14),
+      ring(fig_math_X(-18), 150, 7, INK, 2, fig_math_B), ring(fig_math_X(4), 150, 7, INK, 2, fig_math_R),
+      txt(fig_math_X(-18), 122, 'Gefrierfach −18 °C', size=14), txt(fig_math_X(4), 122, 'Kühlschrank 4 °C', size=14),
+      f'<path d="M{fig_math_X(-18)} 196 Q{(fig_math_X(-18) + fig_math_X(-13)) / 2} 222 {fig_math_X(-13) - 4} 200" fill="none" stroke="{fig_math_O}" stroke-width="2.5"/>',
+      f'<polygon points="{fig_math_X(-13)},193 {fig_math_X(-13) - 11},199 {fig_math_X(-13) - 3},207" fill="{fig_math_O}"/>',
+      ring(fig_math_X(-13), 150, 7, INK, 2, fig_math_O),
+      txt(fig_math_X(-13) + 18, 232, '5 Grad wärmer heißt nach rechts: −18 + 5 = −13 °C', 'start', 14, True, fig_math_O)]
+save('m-zahlenstrahl-temperatur', 700, 256, b)
+
+# m-distributiv-rechteck: MG1 Beispiel 3, rectangle 17 high, 36 + 64 wide: 17 · 36 + 17 · 64 = 17 · 100
+b = [txt(320, 32, 'Distributivgesetz als Rechteck: a · (b + c) = a · b + a · c', size=15, bold=True),
+     rect(80, 80, 180, 85, fig_math_LP, INK, 2.2, 0), rect(260, 80, 320, 85, fig_math_LO, INK, 2.2, 0),
+     txt(170, 128, '17 · 36', size=16, bold=True), txt(420, 128, '17 · 64', size=16, bold=True),
+     txt(170, 70, '36', size=15, bold=True), txt(420, 70, '64', size=15, bold=True), txt(62, 128, '17', 'end', 15, True),
+     fig_math_brace(80, 580, 180, '36 + 64 = 100', False, 15),
+     txt(330, 240, '17 · 36 + 17 · 64 = 17 · (36 + 64) = 17 · 100 = 1700', size=15, bold=True),
+     txt(330, 266, 'zwei Teilflächen = Höhe mal ganze Breite', size=14)]
+save('m-distributiv-rechteck', 640, 290, b)
+
+# m-bruch-hauptnenner: MG2, 1/2 + 1/3: both into sixths, 3/6 + 2/6 = 5/6
+def fig_math_bar(y, parts, fills, sixths=True, x0=210, w=360, h=40):
+    out = []
+    for i in range(parts):
+        out.append(rect(x0 + i * w / parts, y, w / parts, h, fills[i] if i < len(fills) else '#ffffff', INK, 2.2, 0))
+    if sixths:
+        for k in range(1, 6):
+            out.append(line(x0 + k * w / 6, y + 3, x0 + k * w / 6, y + h - 3, '#868e96', 1.4, '4 3'))
+    return ''.join(out)
+b = [txt(340, 30, 'Erst gleich große Stücke, dann zusammenzählen', size=15, bold=True),
+     txt(190, 86, '½', 'end', 22, True), fig_math_bar(60, 2, [fig_math_LP]), txt(590, 86, '= 3/6', 'start', 16, True, fig_math_P),
+     txt(190, 156, '⅓', 'end', 22, True), fig_math_bar(130, 3, [fig_math_LO]), txt(590, 156, '= 2/6', 'start', 16, True, fig_math_O),
+     line(150, 192, 660, 192, INK, 1.5),
+     txt(190, 236, '½ + ⅓', 'end', 18, True), fig_math_bar(210, 6, [fig_math_LP] * 3 + [fig_math_LO] * 2, False),
+     txt(590, 236, '= 5/6', 'start', 16, True),
+     txt(340, 286, 'Sechstel passen in Halbe und Drittel: 3/6 + 2/6 = 5/6, nicht 2/5', size=14)]
+save('m-bruch-hauptnenner', 680, 306, b)
+
+# m-bruch-teilen: MG2 Beispiel 2, 3/4 l filled into portions of 3/20 l: 5 portions
+fig_math_u = 28
+b = [txt(340, 30, 'Wie oft passt 3/20 Liter in 3/4 Liter?', size=15, bold=True)]
+for k in range(20):
+    b.append(rect(60 + k * fig_math_u, 90, fig_math_u, 50, fig_math_LB if k < 15 else '#ffffff', INK, 1.4, 0))
+for p in range(5):
+    x = 60 + p * 3 * fig_math_u
+    b += [rect(x, 90, 3 * fig_math_u, 50, 'none', fig_math_B, 3.5, 0), txt(x + 1.5 * fig_math_u, 121, str(p + 1), size=17, bold=True, fill=fig_math_B)]
+b += [fig_math_brace(60, 620, 76, '1 Liter = 20/20 Liter', True, 14),
+      fig_math_brace(60, 480, 156, '3/4 Liter = 15/20 Liter', False, 14),
+      fig_math_brace(60, 144, 196, 'eine Portion 3/20 Liter', False, 14),
+      txt(340, 250, '3/4 : 3/20 = 3/4 · 20/3 = 5 Portionen', size=15, bold=True)]
+save('m-bruch-teilen', 680, 272, b)
+
+# m-waage-gleichung: MG3, 3x + 5 = 20: take 5 from both pans, then 3x = 15, x = 5
+def fig_math_units(cx, y, n, per=8):
+    out = []
+    for k in range(n):
+        r, c = divmod(k, per)
+        m = min(per, n - r * per)
+        out.append(ring(cx - (m - 1) * 7.5 + c * 15, y - r * 15, 6.5, INK, 1.6, fig_math_LO))
+    return ''.join(out)
+def fig_math_xbox(x, y):
+    return rect(x, y, 28, 28, fig_math_LP, INK, 2, 4) + txt(x + 14, y + 20, 'x', size=16, bold=True)
+def fig_math_waage(cx, xs, left_units, right_units):
+    out = [line(cx - 95, 110, cx + 95, 110, INK, 5), line(cx, 110, cx, 262, INK, 4),
+           f'<polygon points="{cx},96 {cx - 9},110 {cx + 9},110" fill="{INK}"/>', rect(cx - 40, 258, 80, 10, '#adb5bd', INK, 2, 3)]
+    for px in (cx - 95, cx + 95):
+        out += [line(px, 110, px - 60, 210, INK, 1.4), line(px, 110, px + 60, 210, INK, 1.4),
+                f'<path d="M{px - 66} 210 H{px + 66} l-10 10 H{px - 56} z" fill="#ced4da" stroke="{INK}" stroke-width="2"/>']
+    lx = cx - 95
+    for i in range(xs):
+        out.append(fig_math_xbox(lx - xs * 17 + i * 34 + 3, 180))
+    if left_units:
+        out.append(fig_math_units(lx, 168, left_units))
+    out.append(fig_math_units(cx + 95, 202, right_units))
+    return ''.join(out)
+b = [txt(360, 30, 'Eine Gleichung ist eine Waage: auf beiden Seiten dasselbe tun', size=15, bold=True),
+     fig_math_waage(185, 3, 5, 20), fig_math_waage(535, 3, 0, 15),
+     arrow(322, 76, 398, 76, 2.5), txt(360, 62, '−5 auf beiden Seiten', size=14, bold=True, fill=fig_math_R),
+     txt(185, 296, '3x + 5 = 20', size=16, bold=True), txt(535, 296, '3x = 15', size=16, bold=True),
+     txt(360, 330, 'dann durch 3: x = 5 · Probe: 3 · 5 + 5 = 20', size=15, bold=True),
+     ring(30, 362, 6.5, INK, 1.6, fig_math_LO), txt(44, 367, '= 1', 'start', 14), fig_math_xbox(96, 349), txt(132, 367, '= x (unbekannt)', 'start', 14)]
+save('m-waage-gleichung', 720, 386, b)
+
+# m-binom-quadrat: MG3, square of side a + b = a² + 2ab + b²
+fig_math_a, fig_math_b = 180, 80
+b = [rect(70, 60, fig_math_a, fig_math_a, fig_math_LP, INK, 2.2, 0), rect(70 + fig_math_a, 60, fig_math_b, fig_math_a, fig_math_LO, INK, 2.2, 0),
+     rect(70, 60 + fig_math_a, fig_math_a, fig_math_b, fig_math_LO, INK, 2.2, 0), rect(70 + fig_math_a, 60 + fig_math_a, fig_math_b, fig_math_b, fig_math_LG, INK, 2.2, 0),
+     txt(160, 156, 'a²', size=22, bold=True), txt(290, 156, 'a · b', size=16, bold=True), txt(160, 286, 'a · b', size=16, bold=True), txt(290, 286, 'b²', size=18, bold=True),
+     txt(160, 48, 'a', size=16, bold=True), txt(290, 48, 'b', size=16, bold=True), txt(52, 156, 'a', 'end', 16, True), txt(52, 286, 'b', 'end', 16, True),
+     txt(370, 110, '(a + b)² = a² + 2ab + b²', 'start', 16, True),
+     txt(370, 140, 'zwei Rechtecke a · b, nicht nur a² + b²', 'start', 14),
+     txt(370, 200, 'Beispiel 31² mit a = 30, b = 1:', 'start', 14, True),
+     txt(370, 226, '900 + 60 + 1 = 961', 'start', 14)]
+save('m-binom-quadrat', 680, 340, b)
+
+# m-wurzel-einschachteln: MG4, √55 between 7 and 8: 55 is 6 of the 15 steps from 49 to 64, so about 7,4
+fig_math_A = lambda a: 130 + (a - 49) * 32
+fig_math_W = lambda v: 130 + (v - 7) * 480
+b = [txt(340, 30, '√55 einschachteln zwischen √49 = 7 und √64 = 8', size=15, bold=True),
+     txt(20, 105, 'Zahl', 'start', 15, True), line(fig_math_A(49), 100, fig_math_A(64), 100, INK, 3),
+     txt(20, 225, 'Wurzel', 'start', 15, True), line(fig_math_W(7), 220, fig_math_W(8), 220, INK, 3)]
+for a, v, s, sv in ((49, 7, '49 = 7²', '7'), (55, 7.4, '55', '≈ 7,4'), (64, 8, '64 = 8²', '8')):
+    col = fig_math_O if a == 55 else INK
+    b += [line(fig_math_A(a), 92, fig_math_A(a), 108, col, 3), line(fig_math_W(v), 212, fig_math_W(v), 228, col, 3),
+          line(fig_math_A(a), 112, fig_math_W(v), 208, '#868e96', 1.4, '5 4'),
+          txt(fig_math_A(a), 82, s, size=15, bold=True, fill=col), txt(fig_math_W(v), 250, sv, size=15, bold=True, fill=col)]
+b += [fig_math_brace(fig_math_A(49), fig_math_A(55), 122, '6', False, 14, True, fig_math_O),
+      fig_math_brace(fig_math_A(49), fig_math_A(64), 150, '15', False, 14, True),
+      txt(fig_math_A(55) + 20, 198, 'Anteil des Weges: 6/15 = 0,4', 'start', 14, True),
+      txt(340, 286, 'Probe: 7,4² = 54,76, sehr nah an 55', size=14)]
+save('m-wurzel-einschachteln', 680, 306, b)
+
+# m-kleine-aenderung: MG4, 1,03² = 1 + 2 · 0,03 + 0,0009 as a square (strip width drawn enlarged)
+fig_math_s, fig_math_e = 220, 26
+b = [rect(60, 60, fig_math_s, fig_math_s, fig_math_LB, INK, 2.2, 0), rect(60 + fig_math_s, 60, fig_math_e, fig_math_s, fig_math_LO, INK, 2, 0),
+     rect(60, 60 + fig_math_s, fig_math_s, fig_math_e, fig_math_LO, INK, 2, 0), rect(60 + fig_math_s, 60 + fig_math_s, fig_math_e, fig_math_e, fig_math_R, INK, 2, 0),
+     txt(170, 176, '1 · 1 = 1', size=17, bold=True),
+     txt(170, 48, '1', size=15, bold=True), txt(293, 48, '0,03', size=14, bold=True),
+     txt(360, 100, '1,03² = 1 + 0,03 + 0,03 + 0,0009', 'start', 15, True),
+     txt(360, 126, '= 1,0609, also +6,09 %', 'start', 14),
+     rect(360, 150, 18, 18, fig_math_LO, INK, 1.6, 0), txt(386, 165, 'zwei Streifen: 2 · 0,03 = 0,06', 'start', 14),
+     rect(360, 184, 18, 18, fig_math_R, INK, 1.6, 0), txt(386, 199, 'Ecke: 0,03² = 0,0009, winzig', 'start', 14),
+     txt(360, 246, 'Näherung: 1,03² ≈ 1 + 2 · 0,03 = 1,06', 'start', 15, True, fig_math_B),
+     txt(360, 272, '(Streifen breiter gezeichnet als 0,03)', 'start', 13, False, '#495057')]
+save('m-kleine-aenderung', 690, 330, b)
+
+# m-zehnerpotenz-treppe: M1, pattern 10³ = 1000 down to 10⁻² = 0,01: each step down in the exponent divides by 10
+b = [txt(300, 30, 'Jeder Schritt nach unten in der Hochzahl teilt durch 10', size=15, bold=True),
+     rect(60, 182, 480, 132, fig_math_LO, 'none', 0, 10), txt(530, 300, 'Muster fortgesetzt', 'end', 14, True, fig_math_O)]
+for i, (p, v) in enumerate((('10³', '1000'), ('10²', '100'), ('10¹', '10'), ('10⁰', '1'), ('10⁻¹', '1/10 = 0,1'), ('10⁻²', '1/100 = 0,01'))):
+    y = 76 + i * 44
+    b += [txt(170, y, p, 'end', 18, True), txt(190, y, '=', 'middle', 16), txt(210, y, v, 'start', 16, i == 3)]
+    if i < 5:
+        b += [f'<path d="M346 {y - 2} q24 16 6 30" fill="none" stroke="{fig_math_P}" stroke-width="2.2"/>',
+              f'<polygon points="346,{y + 33} 352,{y + 23} 357,{y + 31}" fill="{fig_math_P}"/>', txt(374, y + 19, ': 10', 'start', 14, True, fig_math_P)]
+b += [txt(300, 342, 'Eine negative Hochzahl ergibt den Kehrwert, keine negative Zahl.', size=14)]
+save('m-zehnerpotenz-treppe', 600, 360, b)
+
+# m-vorzahl-hochzahl: M1 Beispiel 4, (2 · 10⁻³)² · 5 · 10⁴ : (8 · 10⁻⁶): Vorzahlen and Hochzahlen separately
+b = [txt(340, 34, '(2 · 10⁻³)² · 5 · 10⁴ : (8 · 10⁻⁶)', size=17, bold=True),
+     txt(340, 58, 'Klammer zuerst: (2 · 10⁻³)² = 4 · 10⁻⁶', size=14),
+     arrow(290, 70, 190, 106), arrow(390, 70, 490, 106),
+     rect(40, 110, 280, 96, fig_math_LP, INK, 2.2, 12), txt(180, 136, 'Vorzahlen für sich', size=15, bold=True),
+     txt(180, 164, '4 · 5 : 8', size=15), txt(180, 190, '= 20 : 8 = 2,5', size=15, bold=True),
+     rect(360, 110, 280, 96, fig_math_LO, INK, 2.2, 12), txt(500, 136, 'Hochzahlen für sich', size=15, bold=True),
+     txt(500, 164, '−6 + 4 − (−6)', size=15), txt(500, 190, '= −2 + 6 = +4', size=15, bold=True),
+     arrow(180, 210, 290, 244), arrow(500, 210, 390, 244),
+     rect(220, 248, 240, 44, fig_math_LG, INK, 2.2, 12), txt(340, 276, '2,5 · 10⁴ = 25 000', size=16, bold=True)]
+save('m-vorzahl-hochzahl', 680, 306, b)
+
+# m-prozent-grundwert: M2 Beispiel 1b, 9 h are 18 % of the training time: 1 % = 0,5 h, 100 % = 50 h
+fig_math_x0, fig_math_w = 60, 560
+b = [txt(340, 30, '9 Stunden sind 18 % der Trainingszeit: wie lang ist das Ganze?', size=15, bold=True),
+     rect(fig_math_x0, 90, fig_math_w, 50, '#ffffff', INK, 2.2, 0), rect(fig_math_x0, 90, fig_math_w * 0.18, 50, fig_math_LO, INK, 2.2, 0),
+     txt(fig_math_x0 + fig_math_w * 0.18 / 2, 121, '9 h', size=16, bold=True), txt(fig_math_x0 + fig_math_w * 0.59, 121, '82 %', size=15, fill='#495057')]
+for f, top, bot in ((0, '0 %', '0 h'), (0.18, '18 %', '9 h'), (1, '100 %', '50 h')):
+    x = fig_math_x0 + fig_math_w * f
+    b += [line(x, 80, x, 150, INK, 2), txt(x, 72, top, size=15, bold=True, fill=fig_math_O if f == 0.18 else INK), txt(x, 170, bot, size=15, bold=True, fill=fig_math_B if f == 1 else INK)]
+b += [fig_math_brace(fig_math_x0, fig_math_x0 + fig_math_w, 184, 'Grundwert G = ? (der ganze Streifen, 100 %)', False, 15, True, fig_math_B),
+      txt(340, 240, '18 % ≙ 9 h  →  1 % ≙ 0,5 h  →  100 % ≙ 50 h', size=15, bold=True),
+      txt(340, 268, 'in einem Schritt: G = 9 h : 0,18 = 50 h', size=14)]
+save('m-prozent-grundwert', 680, 290, b)
+
+# m-faktor-rueckrechnen: M2 Beispiel 3, Hb falls by 15 %: old · 0,85 = 11,9, back: 11,9 : 0,85 = 14
+b = [txt(320, 30, 'Änderung als Faktor, Rückrechnen mit demselben Faktor', size=15, bold=True),
+     rect(40, 90, 170, 70, fig_math_LB, INK, 2.2, 12), txt(125, 120, '14 g/dl', size=17, bold=True), txt(125, 144, 'vorher (gesucht)', size=13),
+     rect(430, 90, 170, 70, fig_math_LO, INK, 2.2, 12), txt(515, 120, '11,9 g/dl', size=17, bold=True), txt(515, 144, 'nach der Blutung', size=13),
+     arrow(214, 108, 426, 108, 2.5), txt(320, 96, '· 0,85 (−15 %)', size=15, bold=True),
+     f'<path d="M426 144 H220" fill="none" stroke="{fig_math_P}" stroke-width="2.5" stroke-dasharray="7 4"/>',
+     f'<polygon points="214,144 225,138 225,150" fill="{fig_math_P}"/>', txt(320, 172, ': 0,85', size=15, bold=True, fill=fig_math_P),
+     txt(320, 216, '11,9 : 0,85 = 1190 : 85 = 14', size=15, bold=True),
+     txt(320, 242, 'Die 15 % beziehen sich auf den alten Wert, darum durch 0,85 teilen.', size=14),
+     txt(320, 266, 'Probe: 15 % von 14 sind 2,1; 14 − 2,1 = 11,9', size=14)]
+save('m-faktor-rueckrechnen', 640, 286, b)
+
+# m-baum-zaehlprinzip: M4K, 3 T-Shirts and 2 Hosen: tree with 3 · 2 = 6 leaves
+b = [txt(320, 30, 'Zählprinzip: 3 T-Shirts und 2 Hosen', size=15, bold=True),
+     ring(60, 200, 27, INK, 2.2, '#f1f3f5'), txt(60, 205, 'Start', size=13, bold=True)]
+fig_math_shirts = ((90, fig_math_LP), (200, fig_math_LO), (310, fig_math_LG))
+for i, (y, col) in enumerate(fig_math_shirts):
+    b += [line(87, 200 + (y - 200) * 0.12, 196, y, INK, 2), rect(200, y - 18, 110, 36, col, INK, 2, 8), txt(255, y + 5, f'T-Shirt {i + 1}', size=14, bold=True)]
+    for j, dy in enumerate((-27, 27)):
+        yy = y + dy
+        b += [line(310, y, 386, yy, INK, 1.8), rect(390, yy - 15, 90, 30, '#ffffff', INK, 1.8, 8), txt(435, yy + 5, f'Hose {j + 1}', size=14),
+              txt(500, yy + 5, f'T{i + 1} + H{j + 1}', 'start', 14, True)]
+b += [txt(255, 372, '3 Äste', size=14, bold=True, fill=fig_math_P), txt(435, 372, 'je 2 Äste', size=14, bold=True, fill=fig_math_P),
+      txt(320, 404, '3 · 2 = 6 Kombinationen', size=16, bold=True)]
+save('m-baum-zaehlprinzip', 640, 424, b)
+
+# m-paare-durch-k: M4A, 2 of 5 (A–E): 20 ordered choices, each pair twice: 20 : 2 = 10 pairs
+fig_math_names = 'ABCDE'
+fig_math_pc = ['#e5dbff', '#ffe8cc', '#d3f9d8', '#d0ebff', '#ffe3e3', '#fff3bf', '#c5f6fa', '#f3d9fa', '#e9fac8', '#ffdeeb']
+b = [txt(340, 30, '2 aus 5: geordnet zählen, dann durch 2! teilen', size=15, bold=True),
+     txt(185, 62, 'zweite Person', size=14, bold=True),
+     f'<text x="38" y="185" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 38 185)">erste Person</text>']
+fig_math_k = 0; fig_math_pid = {}
+for r in range(5):
+    for c in range(r + 1, 5):
+        fig_math_pid[(r, c)] = fig_math_pid[(c, r)] = fig_math_k; fig_math_k += 1
+for i in range(5):
+    b += [txt(97 + i * 44 + 22, 86, fig_math_names[i], size=15, bold=True), txt(84, 92 + i * 44 + 27, fig_math_names[i], 'end', 15, True)]
+for r in range(5):
+    for c in range(5):
+        x, y = 97 + c * 44, 92 + r * 44
+        if r == c:
+            b.append(rect(x, y, 44, 44, '#dee2e6', INK, 1.5, 0) + line(x + 8, y + 8, x + 36, y + 36, '#868e96', 1.5))
+        else:
+            b += [rect(x, y, 44, 44, fig_math_pc[fig_math_pid[(r, c)]], INK, 1.5, 0), txt(x + 22, y + 27, fig_math_names[r] + fig_math_names[c], size=14, bold=(r, c) in ((0, 1), (1, 0)))]
+b += [rect(97 + 44, 92, 44, 44, 'none', fig_math_R, 3.5, 0), rect(97, 92 + 44, 44, 44, 'none', fig_math_R, 3.5, 0),
+      txt(360, 120, '5 · 4 = 20 geordnete Auswahlen', 'start', 15, True),
+      txt(360, 146, '(Diagonale: dieselbe Person, entfällt)', 'start', 13),
+      txt(360, 190, 'Jedes Paar steht zweimal da:', 'start', 15, True), txt(360, 214, 'AB und BA (rot) sind dasselbe Paar.', 'start', 14, False, fig_math_R),
+      txt(360, 262, '20 : 2! = 10 Paare', 'start', 16, True)]
+save('m-paare-durch-k', 680, 330, b)
+
+# m-bernoulli-drei-kinder: M4A Beispiel 4, Aa × Aa, 3 children, exactly one ill: 3 sequences of 9/64 each
+def fig_math_kid(x, y, ill):
+    return rect(x - 35, y - 20, 70, 40, fig_math_LR if ill else fig_math_LG, INK, 2.2, 12) + txt(x, y + 5, 'krank' if ill else 'gesund', size=13, bold=True)
+b = [txt(330, 30, 'Genau ein Kind von dreien krank (Eltern Aa × Aa)', size=15, bold=True),
+     txt(80, 62, "Kind 1", size=14, bold=True), txt(158, 62, "Kind 2", size=14, bold=True), txt(236, 62, "Kind 3", size=14, bold=True)]
+for r in range(3):
+    y = 100 + r * 62
+    b += [fig_math_kid(80 + c * 78, y, c == r) for c in range(3)]
+    f = ['¾'] * 3; f[r] = '¼'
+    b.append(txt(304, y + 6, f'{f[0]} · {f[1]} · {f[2]} = 9/64', 'start', 16, True))
+b += [fig_math_brace(530, 530, 0, '', True) if False else '',
+      f'<path d="M520 76 h12 V248 h-12" fill="none" stroke="{INK}" stroke-width="2"/>', txt(546, 168, '3 Folgen', 'start', 15, True, fig_math_P),
+      txt(330, 296, 'P(genau 1 krank) = 3 · 9/64 = 27/64 ≈ 42 %', size=16, bold=True),
+      txt(330, 322, 'Der Faktor 3 ist die Zahl der Plätze für das kranke Kind.', size=14)]
+save('m-bernoulli-drei-kinder', 660, 342, b)
+
+# m-boxplot-sprint: M4S Beispiel 4, eleven sprint times, Q1 12,1, Median 12,6, Q3 13,2, fence 14,85, outlier 15,0
+fig_math_S = lambda v: 60 + (v - 11.5) * 150
+fig_math_times = (11.8, 12.0, 12.1, 12.3, 12.4, 12.6, 12.7, 12.9, 13.2, 13.5, 15.0)
+fig_math_c = lambda v: f'{v:.2f}'.rstrip('0').replace('.', ',') if v != int(v) else str(int(v))
+b = [txt(350, 30, 'Elf Sprintzeiten als Boxplot', size=15, bold=True),
+     arrow(fig_math_S(11.5), 250, fig_math_S(15.45) + 14, 250, 2), txt(fig_math_S(15.45) + 20, 276, 's', 'end', 14, True)]
+for v in (12, 13, 14, 15):
+    b += [line(fig_math_S(v), 244, fig_math_S(v), 256, INK, 2), txt(fig_math_S(v), 276, str(v), size=14)]
+b += [ring(fig_math_S(v), 226, 6, INK, 1.6, fig_math_LR if v == 15.0 else fig_math_LB) for v in fig_math_times]
+b += [line(fig_math_S(11.8), 140, fig_math_S(12.1), 140, INK, 2.2), line(fig_math_S(11.8), 128, fig_math_S(11.8), 152, INK, 2.2),
+      rect(fig_math_S(12.1), 116, fig_math_S(13.2) - fig_math_S(12.1), 48, fig_math_LP, INK, 2.2, 0),
+      line(fig_math_S(12.6), 116, fig_math_S(12.6), 164, INK, 3.5),
+      line(fig_math_S(13.2), 140, fig_math_S(13.5), 140, INK, 2.2), line(fig_math_S(13.5), 128, fig_math_S(13.5), 152, INK, 2.2),
+      ring(fig_math_S(15.0), 140, 7, fig_math_R, 2.5, fig_math_LR),
+      line(fig_math_S(14.85), 90, fig_math_S(14.85), 200, '#868e96', 1.6, '6 4'),
+      txt(fig_math_S(14.85) - 8, 84, 'Grenze 13,2 + 1,5 · 1,1 = 14,85', 'end', 13, False, '#495057'),
+      txt(fig_math_S(15.0) + 2, 186, 'Ausreißer', 'end', 14, True, fig_math_R),
+      txt(fig_math_S(12.1), 108, 'Q1 12,1', size=14, bold=True), txt(fig_math_S(13.2), 108, 'Q3 13,2', size=14, bold=True),
+      txt(fig_math_S(12.6), 184, 'Median 12,6', size=14, bold=True),
+      txt(fig_math_S(11.8), 174, '11,8', size=13), txt(fig_math_S(13.5), 174, '13,5', size=13),
+      fig_math_brace(fig_math_S(12.1), fig_math_S(13.2), 74, 'Quartilsabstand 1,1 s', True, 14),
+      txt(350, 314, 'Die Box umfasst die mittleren 50 %; der Ausreißer 15,0 ändert sie nicht.', size=14)]
+save('m-boxplot-sprint', 700, 334, b)
+
+# m-normalverteilung-blutzucker: M4S Beispiel 3, μ = 90, σ = 8: 68 % in 82–98, 95 % in 74–106, 2,5 % above 106
+fig_math_N = lambda v: 70 + (v - 62) * 10
+fig_math_Y = lambda v: 250 - 190 * math.exp(-((v - 90) / 8) ** 2 / 2)
+def fig_math_area(a, c):
+    pts = [(fig_math_N(a + (c - a) * k / 60), fig_math_Y(a + (c - a) * k / 60)) for k in range(61)]
+    return 'M' + f'{fig_math_N(a)} 250 ' + ' '.join(f'L{x:.1f} {y:.1f}' for x, y in pts) + f' L{fig_math_N(c)} 250 z'
+b = [txt(350, 28, 'Nüchternblutzucker: μ = 90 mg/dl, σ = 8 mg/dl', size=15, bold=True),
+     f'<path d="{fig_math_area(74, 106)}" fill="{fig_math_LB}"/>', f'<path d="{fig_math_area(82, 98)}" fill="#a5d8ff"/>',
+     f'<path d="{fig_math_area(106, 118)}" fill="{fig_math_LR}"/>',
+     curve([(fig_math_N(v / 4), fig_math_Y(v / 4)) for v in range(62 * 4, 118 * 4 + 1)], INK, 3),
+     arrow(fig_math_N(62), 250, fig_math_N(118) + 10, 250, 2), txt(fig_math_N(118) + 10, 300, 'mg/dl', 'end', 14, True)]
+for v in (74, 82, 90, 98, 106):
+    b += [line(fig_math_N(v), 244, fig_math_N(v), 256, INK, 2), txt(fig_math_N(v), 276, str(v), size=14, bold=v in (90, 106))]
+b += [txt(fig_math_N(74), 296, 'μ − 2σ', size=13), txt(fig_math_N(82), 296, 'μ − σ', size=13), txt(fig_math_N(90), 296, 'μ', size=13),
+      txt(fig_math_N(98), 296, 'μ + σ', size=13), txt(fig_math_N(106), 296, 'μ + 2σ', size=13),
+      txt(fig_math_N(90), 190, '68 %', size=16, bold=True), txt(fig_math_N(90), 210, '82 bis 98', size=13),
+      fig_math_brace(fig_math_N(74), fig_math_N(106), 326, '95 % zwischen 74 und 106', False, 14),
+      line(fig_math_N(108), 242, 558, 196, INK, 1.4), ring(fig_math_N(108), 242, 3.2, INK, 0, INK),
+      txt(562, 174, 'über 106:', 'start', 14, True), txt(562, 194, 'etwa 2,5 %', 'start', 14, True)]
+save('m-normalverteilung-blutzucker', 700, 360, b)
+
+# fig, arith
+# ---------------------------------------------------------------- Arithmetisches Problemlösen, group arith (AP1, AP2, AP2D, AP2Z, AP4F, AP4, AP5)
+fig_arith_BLU, fig_arith_ORA, fig_arith_GRN, fig_arith_PUR, fig_arith_GRY = '#a5d8ff', '#ffc078', '#b2f2bb', '#d0bfff', '#e9ecef'
+fig_arith_DBLU, fig_arith_DORA, fig_arith_DGR = '#1971c2', '#e8590c', '#495057'
+def fig_arith_seg(x, y, w, h, fill, text='', size=15, bold=True, col=INK):
+    """A bar segment with its label centred inside."""
+    return rect(x, y, w, h, fill, INK, 2, 4) + (txt(x + w / 2, y + h / 2 + size * 0.35, text, 'middle', size, bold, col) if text else '')
+def fig_arith_brace(x1, x2, y, text, size=14, col=INK, up=False):
+    """Horizontal bracket from x1 to x2 at y with a label below (or above if up)."""
+    d = -8 if up else 8
+    return (f'<path d="M{x1} {y} v{d} H{x2} v{-d}" fill="none" stroke="{col}" stroke-width="1.8"/>'
+            + txt((x1 + x2) / 2, y + (d - 8 if up else d + 18), text, 'middle', size, True, col))
+
+# a-altersaufgabe-balken: AP1 Beispiel 1 as bar model; x = 80 px, 6 Jahre = 40 px; the 4th x of the mother lines up with two 6-blocks
+fig_arith_U, fig_arith_S, fig_arith_X0 = 70, 35, 230
+fig_arith_b = [txt(20, 30, 'Heute', 'start', 15, True), txt(20, 168, 'In 6 Jahren', 'start', 15, True)]
+fig_arith_rows = [(44, 'Tochter', 'x'), (88, 'Mutter', 'xxxx'), (182, 'Tochter', 'x6'), (226, 'Mutter', 'xxxx6'),
+                  (270, '3 · Tochter (sortiert)', 'xxx666')]
+for fig_arith_y, fig_arith_name, fig_arith_parts in fig_arith_rows:
+    fig_arith_b.append(txt(fig_arith_X0 - 12, fig_arith_y + 22, fig_arith_name, 'end', 14, True))
+    fig_arith_x = fig_arith_X0
+    for fig_arith_k, fig_arith_p in enumerate(fig_arith_parts):
+        fig_arith_w = fig_arith_U if fig_arith_p == 'x' else fig_arith_S
+        fig_arith_hi = (fig_arith_y == 226 and fig_arith_k == 3) or (fig_arith_y == 270 and fig_arith_k in (3, 4))
+        fig_arith_fill = (fig_arith_ORA if fig_arith_hi else fig_arith_BLU) if fig_arith_p == 'x' else (fig_arith_ORA if fig_arith_hi else fig_arith_GRN)
+        fig_arith_b.append(fig_arith_seg(fig_arith_x, fig_arith_y, fig_arith_w, 32, fig_arith_fill, fig_arith_p, 15))
+        fig_arith_x += fig_arith_w
+fig_arith_E = fig_arith_X0 + 4 * fig_arith_U + fig_arith_S
+fig_arith_b += [line(fig_arith_E, 214, fig_arith_E, 314, INK, 1.6, '5 4'),
+                txt(fig_arith_E + 12, 254, 'gleich lang:', 'start', 14, True),
+                txt(fig_arith_E + 12, 272, '4x + 6 = 3x + 18', 'start', 14),
+                fig_arith_brace(fig_arith_X0 + 3 * fig_arith_U, fig_arith_X0 + 4 * fig_arith_U, 306, 'x = 6 + 6 = 12', 14, fig_arith_DORA),
+                txt(20, 366, 'Tochter 12, Mutter 4 · 12 = 48. Probe: 54 = 3 · 18.', 'start', 15, True)]
+save('a-altersaufgabe-balken', 700, 384, fig_arith_b)
+
+# a-koepfe-beine: AP1 Beispiel 4, "alles von einer Sorte": 20 Tiere als Hühner (40 Beine), 8 bekommen je 2 Beine dazu (56)
+def fig_arith_animal(cx, cy, legs, extra):
+    """A head (circle) with 2 legs; extra adds two orange legs."""
+    o = [ring(cx, cy, 9, INK, 2, '#fff3bf')]
+    for dx in (-4, 4):
+        o.append(line(cx + dx * 0.6, cy + 9, cx + dx, cy + 30, INK, 2.5))
+    if extra:
+        for dx in (-12, 12):
+            o.append(line(cx + dx * 0.45, cy + 7, cx + dx, cy + 30, fig_arith_DORA, 3.5))
+    return ''.join(o)
+fig_arith_b = [txt(20, 30, 'Annahme: alle 20 sind Hühner', 'start', 15, True), txt(620, 30, '20 · 2 = 40 Beine', 'end', 15, True)]
+fig_arith_b += [fig_arith_animal(44 + 29 * k, 56, 2, False) for k in range(20)]
+fig_arith_b += [txt(20, 136, 'Es fehlen 56 − 40 = 16 Beine; jedes Kaninchen hat 2 mehr', 'start', 15, True),
+                rect(30, 154, 8 * 29 + 2, 52, '#fff4e6', fig_arith_DORA, 2, 8)]
+fig_arith_b += [fig_arith_animal(44 + 29 * k, 162, 4, k < 8) for k in range(20)]
+fig_arith_b += [fig_arith_brace(30, 30 + 8 * 29 + 2, 214, '16 : 2 = 8 Kaninchen', 14, fig_arith_DORA),
+                fig_arith_brace(44 + 29 * 8 - 12, 44 + 29 * 19 + 12, 214, '12 Hühner', 14),
+                txt(320, 278, 'Probe: 8 · 4 + 12 · 2 = 32 + 24 = 56 Beine', 'middle', 15, True)]
+save('a-koepfe-beine', 640, 300, fig_arith_b)
+
+# a-verhaeltnis-aufteilen: AP2 Beispiel 1, 360 € im Verhältnis 4 : 3 : 2 = 9 Teile zu je 40 €
+fig_arith_b = [txt(320, 28, '360 € im Verhältnis 4 : 3 : 2', 'middle', 16, True),
+               fig_arith_brace(50, 590, 82, '9 Teile, ein Teil = 360 € : 9 = 40 €', 14, INK, True)]
+for fig_arith_k in range(9):
+    fig_arith_fill = fig_arith_BLU if fig_arith_k < 4 else fig_arith_GRN if fig_arith_k < 7 else fig_arith_ORA
+    fig_arith_b.append(fig_arith_seg(50 + 60 * fig_arith_k, 90, 60, 44, fig_arith_fill, '40 €', 14))
+fig_arith_b += [fig_arith_brace(50, 290, 144, 'Platz 1: 4 · 40 = 160 €'),
+                fig_arith_brace(290, 470, 144, 'Platz 2: 120 €'),
+                fig_arith_brace(470, 590, 144, 'Platz 3: 80 €'),
+                txt(320, 220, 'Anteile am Ganzen: 4/9, 3/9 und 2/9', 'middle', 15, False, fig_arith_DGR)]
+save('a-verhaeltnis-aufteilen', 640, 244, fig_arith_b)
+
+# a-verhaeltnis-verketten: AP2 Beispiel 2, A : F = 3 : 2 erweitert zu 6 : 4, F : P = 4 : 5, zusammen 6 : 4 : 5 = 15 Teile zu je 5
+fig_arith_U, fig_arith_X0 = 34, 180
+fig_arith_x = lambda k: fig_arith_X0 + fig_arith_U * k
+fig_arith_b = [txt(20, 44, 'Anfänger :', 'start', 14, True), txt(20, 62, 'Fortgeschrittene', 'start', 14, True), txt(20, 80, '3 : 2 = 6 : 4', 'start', 14),
+               txt(20, 142, 'Fortgeschrittene :', 'start', 14, True), txt(20, 160, 'Profis', 'start', 14, True), txt(20, 178, '4 : 5', 'start', 14)]
+for fig_arith_k in range(3):
+    fig_arith_b.append(fig_arith_seg(fig_arith_x(2 * fig_arith_k), 36, 2 * fig_arith_U, 40, fig_arith_BLU))
+for fig_arith_k in range(2):
+    fig_arith_b.append(fig_arith_seg(fig_arith_x(6 + 2 * fig_arith_k), 36, 2 * fig_arith_U, 40, fig_arith_GRN))
+fig_arith_b += [line(fig_arith_x(k), 40, fig_arith_x(k), 72, INK, 1.4, '4 3') for k in (1, 3, 5, 7, 9)]
+fig_arith_b += [txt(fig_arith_x(3), 30, '3 Teile, je geteilt: 6', 'middle', 14, False, INK),
+                txt(fig_arith_x(10) + 10, 61, '2 Teile, je geteilt: 4', 'start', 14, False, INK)]
+fig_arith_b += [fig_arith_seg(fig_arith_x(6 + k), 134, fig_arith_U, 40, fig_arith_GRN) for k in range(4)]
+fig_arith_b += [fig_arith_seg(fig_arith_x(10 + k), 134, fig_arith_U, 40, fig_arith_ORA) for k in range(5)]
+fig_arith_b += [line(fig_arith_x(6), 80, fig_arith_x(6), 130, fig_arith_DBLU, 1.6, '5 4'), line(fig_arith_x(10), 80, fig_arith_x(10), 130, fig_arith_DBLU, 1.6, '5 4'),
+                txt(fig_arith_x(8), 110, 'je 4 Teile', 'middle', 13, True, fig_arith_DBLU),
+                txt(20, 246, 'zusammen', 'start', 14, True), txt(20, 264, '6 : 4 : 5', 'start', 14)]
+for fig_arith_k in range(15):
+    fig_arith_fill = fig_arith_BLU if fig_arith_k < 6 else fig_arith_GRN if fig_arith_k < 10 else fig_arith_ORA
+    fig_arith_b.append(fig_arith_seg(fig_arith_x(fig_arith_k), 232, fig_arith_U, 40, fig_arith_fill, '5', 14))
+fig_arith_b += [fig_arith_brace(fig_arith_x(0), fig_arith_x(15), 224, '15 Teile, ein Teil = 75 : 15 = 5', 14, INK, True),
+                fig_arith_brace(fig_arith_x(0), fig_arith_x(6), 282, '30 Anfänger'),
+                fig_arith_brace(fig_arith_x(6), fig_arith_x(10), 282, '20 Fortgeschrittene'),
+                fig_arith_brace(fig_arith_x(10), fig_arith_x(15), 282, '25 Profis')]
+save('a-verhaeltnis-verketten', 700, 330, fig_arith_b)
+
+# a-durchschnitt-ausgleich: AP2D Beispiel 1, acht Werte 15, ein neunter 24; er gibt jedem der 9 Werte 1 ab, alle stehen dann auf 16
+fig_arith_P, fig_arith_B0 = 9, 340
+fig_arith_y = lambda v: fig_arith_B0 - v * fig_arith_P
+fig_arith_b = [line(40, fig_arith_B0, 600, fig_arith_B0, INK, 2.5)]
+for fig_arith_k in range(9):
+    fig_arith_x = 56 + 52 * fig_arith_k
+    if fig_arith_k < 8:
+        fig_arith_b += [rect(fig_arith_x, fig_arith_y(15), 38, 15 * fig_arith_P, fig_arith_BLU, INK, 2, 2),
+                        rect(fig_arith_x, fig_arith_y(16), 38, fig_arith_P, fig_arith_ORA, INK, 1.5, 0),
+                        txt(fig_arith_x + 19, fig_arith_y(15) + 26, '15', 'middle', 14, True)]
+    else:
+        fig_arith_b += [rect(fig_arith_x, fig_arith_y(16), 38, 16 * fig_arith_P, fig_arith_PUR, INK, 2, 2),
+                        rect(fig_arith_x, fig_arith_y(24), 38, 8 * fig_arith_P, '#fff4e6', fig_arith_DORA, 2, 0),
+                        txt(fig_arith_x + 19, fig_arith_y(24) - 8, '24', 'middle', 14, True),
+                        txt(fig_arith_x + 19, fig_arith_y(16) + 26, '16', 'middle', 14, True)]
+    fig_arith_b.append(txt(fig_arith_x + 19, fig_arith_B0 + 22, str(fig_arith_k + 1), 'middle', 13, False, fig_arith_DGR))
+fig_arith_b += [line(40, fig_arith_y(16), 600, fig_arith_y(16), fig_arith_DORA, 1.8, '6 4'),
+                txt(600, fig_arith_y(16) - 8, 'Schnitt 16', 'end', 14, True, fig_arith_DORA),
+                txt(20, fig_arith_y(24) - 32, 'Der neunte Wert hat 8 Punkte über 16; die gibt er ab, je 1 an die acht anderen.', 'start', 14, False, fig_arith_DGR),
+                arrow(472, fig_arith_y(21), 432, fig_arith_y(16) - 26, 2),
+                txt(20, 30, 'Alte Summe 8 · 15 = 120, neue Summe 9 · 16 = 144', 'start', 14, True), txt(20, 52, 'Neunter Wert: 144 − 120 = 24', 'start', 14, True),
+                txt(20, fig_arith_B0 + 50, 'Abgabe-Regel: 15 + 9 · 1 = 24 (Schnitt 15, steigt um 1, 9 Werte)', 'start', 14, True)]
+save('a-durchschnitt-ausgleich', 640, 410, fig_arith_b)
+
+# a-gewichtet-hebel: AP2D Beispiel 2, Kurs A (18 Personen, 12 Punkte) und B (12 Personen, 17 Punkte) auf einem Hebel; Drehpunkt bei 14
+fig_arith_X = lambda v: 80 + (v - 10) * 60
+fig_arith_L = 150
+fig_arith_b = [txt(20, 30, 'Punkte (Durchschnitt)', 'start', 14, True), line(fig_arith_X(10), fig_arith_L, fig_arith_X(19), fig_arith_L, INK, 3)]
+for fig_arith_v in range(10, 20):
+    fig_arith_b += [line(fig_arith_X(fig_arith_v), fig_arith_L - 5, fig_arith_X(fig_arith_v), fig_arith_L + 5, INK, 2),
+                    txt(fig_arith_X(fig_arith_v), fig_arith_L + 50, str(fig_arith_v), 'middle', 14, fig_arith_v in (12, 14, 17))]
+for fig_arith_v, fig_arith_n, fig_arith_t, fig_arith_c in ((12, 18, 'Kurs A: 18 Personen', fig_arith_BLU), (17, 12, 'Kurs B: 12 Personen', fig_arith_GRN)):
+    fig_arith_r = 34 * math.sqrt(fig_arith_n / 18)
+    fig_arith_b += [ring(fig_arith_X(fig_arith_v), fig_arith_L - 2 - fig_arith_r, fig_arith_r, INK, 2, fig_arith_c),
+                    txt(fig_arith_X(fig_arith_v), fig_arith_L - 2 - fig_arith_r + 6, f'×{fig_arith_n}', 'middle', 16, True),
+                    txt(fig_arith_X(fig_arith_v), fig_arith_L - 2 - 2 * fig_arith_r - 10, fig_arith_t, 'middle', 14, True)]
+fig_arith_b += [f'<polygon points="{fig_arith_X(14)},{fig_arith_L + 2} {fig_arith_X(14) - 13},{fig_arith_L + 26} {fig_arith_X(14) + 13},{fig_arith_L + 26}" fill="{fig_arith_DORA}"/>',
+                fig_arith_brace(fig_arith_X(12), fig_arith_X(14), fig_arith_L + 62, 'Abstand 2', 14, fig_arith_DBLU),
+                fig_arith_brace(fig_arith_X(14), fig_arith_X(17), fig_arith_L + 62, 'Abstand 3', 14, fig_arith_DBLU),
+                txt(fig_arith_X(14), 34, 'Gesamtschnitt 14', 'middle', 15, True, fig_arith_DORA),
+                line(fig_arith_X(14), 44, fig_arith_X(14), fig_arith_L - 4, fig_arith_DORA, 1.8, '5 4'),
+                txt(320, 268, '(18 · 12 + 12 · 17) : 30 = 420 : 30 = 14;   Abstände 2 : 3 = 12 : 18', 'middle', 14, True)]
+save('a-gewichtet-hebel', 640, 290, fig_arith_b)
+
+# a-steuer-faktor: AP2Z Beispiel 2, Nettopreis 140 € = 100 %, Steuer 7 % = 9,80 €, Bruttopreis 149,80 € = 107 %; Fehler: 7 % vom Brutto
+fig_arith_K = 3.2
+fig_arith_b = [txt(20, 30, 'Die 7 % beziehen sich auf den Nettopreis', 'start', 15, True),
+               fig_arith_seg(40, 64, 100 * fig_arith_K, 46, fig_arith_BLU, 'Nettopreis 140 € = 100 %', 15),
+               fig_arith_seg(40 + 100 * fig_arith_K, 64, 7 * fig_arith_K, 46, fig_arith_ORA),
+               lab(40 + 103.5 * fig_arith_K, 64, 40 + 112 * fig_arith_K, 52, 'Steuer 7 % = 9,80 €', 'start', True),
+               fig_arith_brace(40, 40 + 107 * fig_arith_K, 120, 'Bruttopreis 149,80 € = 107 %'),
+               txt(40, 196, 'Rückwärts durch den Faktor teilen:', 'start', 14, True),
+               txt(40, 218, '149,80 : 1,07 = 140 €;  Steuer 149,80 − 140 = 9,80 € (= 7/107 des Bruttopreises)', 'start', 14),
+               txt(40, 250, 'Falsch: 7 % von 149,80 € ≈ 10,49 € (Grundwert verwechselt)', 'start', 14, True, '#c92a2a')]
+save('a-steuer-faktor', 640, 274, fig_arith_b)
+
+# a-zinseszins-einfach: AP2Z Beispiel 4, Zinsen pro Jahr bei 10 % auf 2 000 €: einfach 200 jedes Jahr, Zinseszins 200, 220, 242 (Zinsen auf Zinsen orange, zusammen 62 €)
+fig_arith_B0, fig_arith_K = 330, 0.8
+fig_arith_b = [txt(20, 30, 'Zinseszins: 2 000 → 2 200 → 2 420 → 2 662 € (jedes Jahr · 1,1)', 'start', 14, True),
+               txt(20, 52, 'Einfache Zinsen: 2 000 → 2 200 → 2 400 → 2 600 €', 'start', 14, True, fig_arith_DGR),
+               line(80, fig_arith_B0, 620, fig_arith_B0, INK, 2.5), line(80, fig_arith_B0, 80, fig_arith_B0 - 250 * fig_arith_K, INK, 2)]
+for fig_arith_v in (0, 100, 200):
+    fig_arith_b += [line(74, fig_arith_B0 - fig_arith_v * fig_arith_K, 80, fig_arith_B0 - fig_arith_v * fig_arith_K, INK, 2),
+                    txt(68, fig_arith_B0 - fig_arith_v * fig_arith_K + 5, str(fig_arith_v), 'end', 13)]
+fig_arith_b.append(f'<text x="24" y="{fig_arith_B0 - 100 * fig_arith_K}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 24 {fig_arith_B0 - 100 * fig_arith_K})">Zinsen im Jahr (€)</text>')
+for fig_arith_j, fig_arith_extra in enumerate((0, 20, 42)):
+    fig_arith_x = 130 + 160 * fig_arith_j
+    fig_arith_b += [rect(fig_arith_x, fig_arith_B0 - 200 * fig_arith_K, 50, 200 * fig_arith_K, fig_arith_GRY, INK, 2, 2),
+                    txt(fig_arith_x + 25, fig_arith_B0 - 200 * fig_arith_K - 10, '200', 'middle', 14, True, fig_arith_DGR),
+                    rect(fig_arith_x + 60, fig_arith_B0 - 200 * fig_arith_K, 50, 200 * fig_arith_K, fig_arith_BLU, INK, 2, 2),
+                    txt(fig_arith_x + 55, fig_arith_B0 + 22, f'Jahr {fig_arith_j + 1}', 'middle', 14, True)]
+    if fig_arith_extra:
+        fig_arith_b += [rect(fig_arith_x + 60, fig_arith_B0 - (200 + fig_arith_extra) * fig_arith_K, 50, fig_arith_extra * fig_arith_K, fig_arith_ORA, INK, 2, 0),
+                        txt(fig_arith_x + 85, fig_arith_B0 - (200 + fig_arith_extra) * fig_arith_K - 10, f'{200 + fig_arith_extra} (+{fig_arith_extra})', 'middle', 14, True, fig_arith_DORA)]
+    else:
+        fig_arith_b.append(txt(fig_arith_x + 85, fig_arith_B0 - 200 * fig_arith_K - 10, '200', 'middle', 14, True))
+fig_arith_b += [rect(90, 76, 16, 16, fig_arith_GRY, INK, 1.5, 2), txt(112, 89, 'einfach', 'start', 14),
+                rect(190, 76, 16, 16, fig_arith_BLU, INK, 1.5, 2), txt(212, 89, 'Zinseszins', 'start', 14),
+                rect(310, 76, 16, 16, fig_arith_ORA, INK, 1.5, 2), txt(332, 89, 'Zinsen auf Zinsen: 20 + 42 = 62 €', 'start', 14, True)]
+save('a-zinseszins-einfach', 640, 364, fig_arith_b)
+
+# a-differenzen-tabelle: AP4F Beispiel 2, 1, 4, 10, 19, 31 mit Differenzen 3, 6, 9, 12 und zweiten Differenzen 3; von unten fortgesetzt: 15, 46
+fig_arith_X = lambda k: 200 + 76 * k
+fig_arith_rows = [(60, 'Folge', [1, 4, 10, 19, 31, 46], 0), (130, '1. Differenzen', [3, 6, 9, 12, 15], 0.5), (200, '2. Differenzen', [3, 3, 3, 3], 1)]
+fig_arith_b = []
+for fig_arith_r, (fig_arith_y, fig_arith_name, fig_arith_vals, fig_arith_off) in enumerate(fig_arith_rows):
+    fig_arith_b.append(txt(20, fig_arith_y + 5, fig_arith_name, 'start', 14, True))
+    for fig_arith_k, fig_arith_v in enumerate(fig_arith_vals):
+        fig_arith_new = fig_arith_k == len(fig_arith_vals) - 1
+        fig_arith_cx = fig_arith_X(fig_arith_k + fig_arith_off)
+        fig_arith_b += [ring(fig_arith_cx, fig_arith_y, 21, fig_arith_DORA if fig_arith_new else INK, 2.5 if fig_arith_new else 2, '#fff4e6' if fig_arith_new else (fig_arith_BLU, fig_arith_GRN, fig_arith_PUR)[fig_arith_r]),
+                        txt(fig_arith_cx, fig_arith_y + 6, str(fig_arith_v), 'middle', 16, True, fig_arith_DORA if fig_arith_new else INK)]
+        if fig_arith_r:
+            fig_arith_up = fig_arith_rows[fig_arith_r - 1]
+            for fig_arith_s in (0, 1):
+                fig_arith_px = fig_arith_X(fig_arith_k + fig_arith_s + fig_arith_up[3])
+                fig_arith_b.append(line(fig_arith_px + (8 if fig_arith_s == 0 else -8), fig_arith_up[0] + 21, fig_arith_cx + (-8 if fig_arith_s == 0 else 8), fig_arith_y - 21,
+                                        fig_arith_DORA if fig_arith_new else '#adb5bd', 2 if fig_arith_new else 1.5, '4 3' if fig_arith_new else ''))
+fig_arith_b += [txt(20, 262, 'Zweite Differenzen gleich (3): quadratisches Muster. Von unten nach oben', 'start', 14, True, fig_arith_DORA),
+                txt(20, 282, 'fortsetzen: 12 + 3 = 15, dann 31 + 15 = 46.', 'start', 14, True, fig_arith_DORA)]
+save('a-differenzen-tabelle', 640, 300, fig_arith_b)
+
+# a-teiler-gitter: AP4, 72 = 2³ · 3²: jeder Teiler ist 2 hoch 0 bis 3 mal 3 hoch 0 bis 2, also 4 · 3 = 12 Teiler in einem Gitter
+fig_arith_C, fig_arith_R, fig_arith_x0, fig_arith_y0 = 84, 52, 140, 74
+fig_arith_b = [txt(20, 30, '72 = 2³ · 3²: 12 Teiler = 3 Zeilen · 4 Spalten', 'start', 16, True)]
+for fig_arith_i, fig_arith_h in enumerate(('1 = 2⁰', '2 = 2¹', '4 = 2²', '8 = 2³')):
+    fig_arith_b.append(txt(fig_arith_x0 + fig_arith_C * fig_arith_i + fig_arith_C / 2, fig_arith_y0 - 12, fig_arith_h, 'middle', 14, True, fig_arith_DBLU))
+for fig_arith_j, fig_arith_h in enumerate(('1', '3', '9')):
+    fig_arith_b.append(txt(fig_arith_x0 - 14, fig_arith_y0 + fig_arith_R * fig_arith_j + fig_arith_R / 2 + 5, fig_arith_h + ' = 3' + '⁰¹²'[fig_arith_j], 'end', 14, True, fig_arith_DORA))
+    for fig_arith_i, fig_arith_p in enumerate((1, 2, 4, 8)):
+        fig_arith_b.append(fig_arith_seg(fig_arith_x0 + fig_arith_C * fig_arith_i, fig_arith_y0 + fig_arith_R * fig_arith_j, fig_arith_C, fig_arith_R,
+                                         (fig_arith_BLU, fig_arith_GRN, fig_arith_PUR)[fig_arith_j], str(int(fig_arith_h) * fig_arith_p), 16))
+fig_arith_b += [txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 20, '4 Spalten:', 'start', 14, True, fig_arith_DBLU),
+                txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 40, 'die 2 null- bis', 'start', 14, False, fig_arith_DBLU),
+                txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 58, 'dreimal', 'start', 14, False, fig_arith_DBLU),
+                txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 96, '3 Zeilen:', 'start', 14, True, fig_arith_DORA),
+                txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 116, 'die 3 null- bis', 'start', 14, False, fig_arith_DORA),
+                txt(fig_arith_x0 + 4 * fig_arith_C + 18, fig_arith_y0 + 134, 'zweimal', 'start', 14, False, fig_arith_DORA),
+                txt(320, fig_arith_y0 + 3 * fig_arith_R + 40, '(3 + 1) · (2 + 1) = 4 · 3 = 12 Teiler, 1 und 72 mitgezählt', 'middle', 15, True)]
+save('a-teiler-gitter', 640, 280, fig_arith_b)
+
+# a-wochentag-rest: AP4 Beispiel 4, 30. Training alle 4 Tage ab Montag: 29 Abstände · 4 = 116 Tage = 16 · 7 + 4, auf dem Wochenring Montag + 4 = Freitag
+fig_arith_cx, fig_arith_cy, fig_arith_r = 470, 168, 104
+fig_arith_days = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
+fig_arith_pts = on_ring(fig_arith_cx, fig_arith_cy, fig_arith_r, 7)
+fig_arith_b = [ring(fig_arith_cx, fig_arith_cy, fig_arith_r, '#adb5bd', 2)]
+for fig_arith_k in range(1, 5):
+    fig_arith_a0, fig_arith_a1 = -90 + 360 * (fig_arith_k - 1) / 7 + 9, -90 + 360 * fig_arith_k / 7 - 9
+    fig_arith_rr = fig_arith_r + 34
+    fig_arith_p0 = (fig_arith_cx + fig_arith_rr * math.cos(math.radians(fig_arith_a0)), fig_arith_cy + fig_arith_rr * math.sin(math.radians(fig_arith_a0)))
+    fig_arith_p1 = (fig_arith_cx + fig_arith_rr * math.cos(math.radians(fig_arith_a1)), fig_arith_cy + fig_arith_rr * math.sin(math.radians(fig_arith_a1)))
+    fig_arith_b.append(f'<path d="M{fig_arith_p0[0]:.1f} {fig_arith_p0[1]:.1f} A{fig_arith_rr} {fig_arith_rr} 0 0 1 {fig_arith_p1[0]:.1f} {fig_arith_p1[1]:.1f}" fill="none" stroke="{fig_arith_DORA}" stroke-width="3"/>')
+    fig_arith_ang = math.radians(fig_arith_a1); fig_arith_t = (-math.sin(fig_arith_ang), math.cos(fig_arith_ang))
+    fig_arith_b.append(arrow(fig_arith_p1[0] - 6 * fig_arith_t[0], fig_arith_p1[1] - 6 * fig_arith_t[1], fig_arith_p1[0] + 4 * fig_arith_t[0], fig_arith_p1[1] + 4 * fig_arith_t[1], 3)
+                       .replace(f'fill="{INK}"', f'fill="{fig_arith_DORA}"').replace(f'stroke="{INK}"', f'stroke="{fig_arith_DORA}"'))
+    fig_arith_am = math.radians(-90 + 360 * (fig_arith_k - 0.5) / 7)
+    fig_arith_b.append(txt(fig_arith_cx + (fig_arith_rr + 16) * math.cos(fig_arith_am), fig_arith_cy + (fig_arith_rr + 16) * math.sin(fig_arith_am) + 5, f'+{fig_arith_k}', 'middle', 14, True, fig_arith_DORA))
+for fig_arith_k, ((fig_arith_x, fig_arith_y), fig_arith_d) in enumerate(zip(fig_arith_pts, fig_arith_days)):
+    fig_arith_fill = fig_arith_BLU if fig_arith_k == 0 else fig_arith_ORA if fig_arith_k == 4 else '#f8f9fa'
+    fig_arith_b += [ring(fig_arith_x, fig_arith_y, 22, INK, 2, fig_arith_fill), txt(fig_arith_x, fig_arith_y + 5, fig_arith_d, 'middle', 15, True)]
+fig_arith_b += [txt(fig_arith_cx, fig_arith_cy - 4, '16 Wochen = 112 Tage', 'middle', 14, False, fig_arith_DGR),
+                txt(fig_arith_cx, fig_arith_cy + 16, 'wieder Montag', 'middle', 14, False, fig_arith_DGR),
+                txt(20, 60, '30. Training, alle 4 Tage:', 'start', 15, True),
+                txt(20, 90, '30 − 1 = 29 Abstände', 'start', 14),
+                txt(20, 114, '29 · 4 = 116 Tage', 'start', 14),
+                txt(20, 138, '116 = 16 · 7 + 4', 'start', 14, True),
+                txt(20, 170, 'Es zählt nur der Rest 4:', 'start', 14),
+                txt(20, 194, 'Montag + 4 = Freitag', 'start', 15, True, fig_arith_DORA),
+                txt(20, 250, 'Falsch: 30 · 4 = 120 Tage', 'start', 14, False, '#c92a2a'),
+                txt(20, 272, '(ein Abstand zu viel) → Dienstag', 'start', 14, False, '#c92a2a')]
+save('a-wochentag-rest', 640, 340, fig_arith_b)
+
+# a-zerlegen-flaeche: AP5 Zerlegen als Flächenmodell, 17 · 6 = 10 · 6 + 7 · 6 = 60 + 42 und 49 · 8 = 50 · 8 − 1 · 8 = 400 − 8
+fig_arith_u = 18
+fig_arith_b = [txt(20, 30, 'Zerlegen: 17 · 6 = (10 + 7) · 6', 'start', 15, True),
+               fig_arith_seg(60, 74, 10 * fig_arith_u, 6 * fig_arith_u, fig_arith_BLU, '10 · 6 = 60', 15),
+               fig_arith_seg(60 + 10 * fig_arith_u, 74, 7 * fig_arith_u, 6 * fig_arith_u, fig_arith_GRN, '7 · 6 = 42', 15),
+               fig_arith_brace(60, 60 + 10 * fig_arith_u, 74, '10', 14, INK, True), fig_arith_brace(60 + 10 * fig_arith_u, 60 + 17 * fig_arith_u, 74, '7', 14, INK, True),
+               txt(48, 74 + 3 * fig_arith_u + 5, '6', 'end', 14, True),
+               txt(60 + 17 * fig_arith_u + 22, 74 + 3 * fig_arith_u + 5, '= 60 + 42 = 102', 'start', 15, True)]
+fig_arith_u2, fig_arith_Y2 = 9, 262
+fig_arith_SW = 20; fig_arith_SX = 60 + 50 * fig_arith_u2 - fig_arith_SW  # strip drawn wider than 1 unit
+fig_arith_b += [txt(20, 214, 'Ergänzen: 49 · 8 = (50 − 1) · 8   (anderer Maßstab, Streifen breiter)', 'start', 15, True),
+                fig_arith_seg(60, fig_arith_Y2, 50 * fig_arith_u2, 8 * fig_arith_u2, fig_arith_BLU, '50 · 8 = 400', 15),
+                rect(fig_arith_SX, fig_arith_Y2, fig_arith_SW, 8 * fig_arith_u2, '#fff4e6', fig_arith_DORA, 2, 0),
+                line(fig_arith_SX, fig_arith_Y2, fig_arith_SX + fig_arith_SW, fig_arith_Y2 + 8 * fig_arith_u2, fig_arith_DORA, 2),
+                line(fig_arith_SX + fig_arith_SW, fig_arith_Y2, fig_arith_SX, fig_arith_Y2 + 8 * fig_arith_u2, fig_arith_DORA, 2),
+                lab(fig_arith_SX + fig_arith_SW / 2, fig_arith_Y2 + 8 * fig_arith_u2, fig_arith_SX + fig_arith_SW + 14, fig_arith_Y2 + 8 * fig_arith_u2 + 28, '− 1 · 8 = −8', 'start', True),
+                fig_arith_brace(60, fig_arith_SX, fig_arith_Y2 + 8 * fig_arith_u2, '49', 14),
+                fig_arith_brace(60, 60 + 50 * fig_arith_u2, fig_arith_Y2, '50', 14, INK, True),
+                txt(48, fig_arith_Y2 + 4 * fig_arith_u2 + 5, '8', 'end', 14, True),
+                txt(60 + 50 * fig_arith_u2 + 14, fig_arith_Y2 + 4 * fig_arith_u2 + 5, '= 400 − 8 = 392', 'start', 15, True)]
+save('a-zerlegen-flaeche', 680, 384, fig_arith_b)
+
+# fig, rest
+# ---------------------------------------------------------------- Quanti, Fakten lernen, Strategie, group rest (QF2, QF3, FL1, FL2, FL3, ST2, ST3, ST4)
+fig_rest_BLU, fig_rest_ORA, fig_rest_GRN, fig_rest_PUR, fig_rest_GRY = '#a5d8ff', '#ffc078', '#b2f2bb', '#d0bfff', '#e9ecef'
+fig_rest_RED, fig_rest_DORA, fig_rest_DGRN, fig_rest_DRED = '#ffc9c9', '#e8590c', '#2b8a3e', '#c92a2a'
+def fig_rest_card(x, y, w, h, lines, fill='#f3f0ff', sw=2.2):
+    """A rounded box with lines (text, size, bold) centred in it, top to bottom."""
+    tot = sum(s * 1.35 for _, s, _ in lines)
+    o = [rect(x, y, w, h, fill, INK, sw, 12)]
+    ty = y + (h - tot) / 2
+    for t, s, bo in lines:
+        ty += s * 1.35
+        o.append(txt(x + w / 2, ty - s * 0.32, t, 'middle', s, bo))
+    return ''.join(o)
+def fig_rest_brace(x1, x2, y, text, size=14, col=INK, up=False):
+    """Horizontal bracket from x1 to x2 at y with a label below (or above if up)."""
+    d = -8 if up else 8
+    return (f'<path d="M{x1} {y} v{d} H{x2} v{-d}" fill="none" stroke="{col}" stroke-width="1.8"/>'
+            + txt((x1 + x2) / 2, y + (d - 8 if up else d + 18), text, 'middle', size, True, col))
+def fig_rest_arc(x1, x2, y, lift, text, col=INK):
+    """Curved arrow from x1 to x2 at height y, bulging up by lift, with a label over its top."""
+    cx, cy = (x1 + x2) / 2, y - 2 * lift
+    ex, ey = x2, y
+    px, py = ex - 0.12 * (ex - cx), ey - 0.12 * (ey - cy)
+    return (f'<path d="M{x1} {y} Q{cx} {cy} {px:.1f} {py:.1f}" fill="none" stroke="{col}" stroke-width="2"/>'
+            + arrow(px, py, ex, ey, 2) + txt(cx, y - lift - 8, text, 'middle', 14, True, col))
+
+# q-vorsilben-leiter: QF2 Vorsilben on an exponent line; Tausenderreihe k, –, m, µ, n one step × 1000 apart; d, c in between; Volumen and Masse rows
+def fig_rest_ex(e): return 60 + (3 - e) * 48
+fig_rest_b = [txt(350, 28, 'Vorsilben: zwischen zwei Stufen der Tausenderreihe liegt der Faktor 1000', 'middle', 15, True)]
+fig_rest_tau = [(3, 'k'), (0, '–'), (-3, 'm'), (-6, 'µ'), (-9, 'n')]
+for (fig_rest_e1, _), (fig_rest_e2, _) in zip(fig_rest_tau, fig_rest_tau[1:]):
+    fig_rest_b.append(fig_rest_arc(fig_rest_ex(fig_rest_e1) + 6, fig_rest_ex(fig_rest_e2) - 6, 100, 16, '× 1000', fig_rest_DORA))
+fig_rest_b.append(txt(350, 52, 'Bögen: Zahlenwert × 1000 je Stufe; der Wert der Vorsilbe sinkt je Stufe : 1000', 'middle', 14, True, fig_rest_DORA))
+fig_rest_b.append(line(fig_rest_ex(3) - 20, 160, fig_rest_ex(-9) + 20, 160, INK, 2.2))
+for fig_rest_e in range(3, -10, -1):
+    fig_rest_x = fig_rest_ex(fig_rest_e)
+    fig_rest_b.append(line(fig_rest_x, 154, fig_rest_x, 166, INK, 2))
+    fig_rest_sup = str(fig_rest_e).translate(str.maketrans('-0123456789', '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'))
+    fig_rest_b.append(txt(fig_rest_x, 186, '10' + fig_rest_sup, 'middle', 14))
+for fig_rest_e, fig_rest_p in fig_rest_tau + [(-1, 'd'), (-2, 'c')]:
+    fig_rest_big = fig_rest_e % 3 == 0
+    fig_rest_x = fig_rest_ex(fig_rest_e)
+    fig_rest_b.append(ring(fig_rest_x, 128, 19 if fig_rest_big else 14, INK, 2, fig_rest_ORA if fig_rest_big else fig_rest_GRY))
+    fig_rest_b.append(txt(fig_rest_x, 135, fig_rest_p, 'middle', 19 if fig_rest_big else 15, True))
+fig_rest_b += [txt(16, 230, 'Volumen', 'start', 15, True), txt(16, 266, 'Masse', 'start', 15, True)]
+for fig_rest_e, fig_rest_v in [(0, '1 l'), (-1, '10 dl'), (-3, '1000 ml'), (-6, '10⁶ µl')]:
+    fig_rest_b.append(txt(fig_rest_ex(fig_rest_e), 230, fig_rest_v, 'middle', 15, True, '#1971c2'))
+for fig_rest_e, fig_rest_v in [(0, '1 g'), (-3, '1000 mg'), (-6, '10⁶ µg')]:
+    fig_rest_b.append(txt(fig_rest_ex(fig_rest_e), 266, fig_rest_v, 'middle', 15, True, fig_rest_DGRN))
+fig_rest_b += [txt(350, 310, 'Nach rechts zur kleineren Einheit: je Stufe Zahlenwert mal 1000; nach links durch 1000.', 'middle', 14)]
+save('q-vorsilben-leiter', 700, 330, fig_rest_b)
+
+# q-natrium-umrechnung: QF2 Beispiel 1, 322 mg/dl × 10 = 3220 mg/l, : 23 mg/mmol = 140 mmol/l
+fig_rest_b = [txt(350, 28, 'Serum-Natrium von mg/dl in mmol/l (Beispiel 1)', 'middle', 16, True),
+              fig_rest_card(20, 50, 170, 56, [('322 mg/dl', 18, True)], fig_rest_BLU),
+              fig_rest_card(265, 50, 170, 56, [('3220 mg/l', 18, True)], fig_rest_BLU),
+              fig_rest_card(510, 50, 170, 56, [('140 mmol/l', 18, True)], fig_rest_GRN),
+              arrow(194, 78, 261, 78), txt(228, 68, '× 10', 'middle', 15, True, fig_rest_DORA),
+              arrow(439, 78, 506, 78), txt(473, 68, ': 23', 'middle', 15, True, fig_rest_DORA),
+              txt(20, 150, '1 l = 10 dl, in jedem Deziliter 322 mg:', 'start', 14, True)]
+for fig_rest_k in range(10):
+    fig_rest_b.append(rect(20 + 40 * fig_rest_k, 162, 40, 40, fig_rest_BLU if fig_rest_k % 2 == 0 else '#d0ebff', INK, 1.6, 3))
+    fig_rest_b.append(txt(40 + 40 * fig_rest_k, 187, '322', 'middle', 14, True))
+fig_rest_b += [fig_rest_brace(20, 420, 210, '10 · 322 mg = 3220 mg in einem Liter', 14),
+               txt(470, 150, 'durch die molare Masse:', 'start', 14, True),
+               txt(470, 176, 'M(Na) = 23 g/mol', 'start', 15),
+               txt(470, 200, '= 23 mg/mmol', 'start', 15),
+               txt(470, 232, '3220 : 23 = 140', 'start', 15, True),
+               txt(350, 286, 'Probe: 140 mmol/l ist der normale Natriumwert im Plasma.', 'middle', 15, True, fig_rest_DGRN)]
+save('q-natrium-umrechnung', 700, 310, fig_rest_b)
+
+# q-faktoren-durchfluss: QF3 Beispiel 3, Q ~ Δp · r⁴ / l; Δp × 1,2, r × 1, l × 2 im Nenner → × ½; zusammen 0,6
+fig_rest_b = [txt(350, 30, 'Q ~ Δp · r⁴ / l: jeden Faktor für sich, dann multiplizieren', 'middle', 16, True)]
+for fig_rest_x, fig_rest_hd, fig_rest_ch, fig_rest_f, fig_rest_fill in [
+        (20, 'Δp (im Zähler)', 'steigt um 20 %', '× 1,2', fig_rest_ORA),
+        (245, 'r (im Zähler, hoch 4)', 'bleibt gleich', '× 1⁴ = × 1', fig_rest_GRY),
+        (470, 'l (im Nenner)', 'verdoppelt sich', '× ½', fig_rest_BLU)]:
+    fig_rest_b.append(fig_rest_card(fig_rest_x, 52, 210, 112, [(fig_rest_hd, 15, True), (fig_rest_ch, 14, False), (fig_rest_f, 22, True)], fig_rest_fill))
+fig_rest_b += [arrow(125, 166, 260, 222), arrow(350, 166, 350, 222), arrow(575, 166, 440, 222),
+               fig_rest_card(200, 224, 300, 72, [('Q: 1,2 · 1 · ½ = 0,6', 18, True), ('Q sinkt um 40 %', 15, True)], fig_rest_GRN),
+               line(530, 310, 690, 310, INK, 2),
+               rect(550, 210, 46, 100, fig_rest_GRY, INK, 2, 3), rect(625, 250, 46, 60, fig_rest_GRN, INK, 2, 3),
+               txt(573, 202, '1', 'middle', 15, True), txt(648, 242, '0,6', 'middle', 15, True),
+               txt(573, 332, 'vorher', 'middle', 14), txt(648, 332, 'nachher', 'middle', 14),
+               txt(20, 330, 'Nennergröße umgekehrt: doppelte Länge halbiert Q.', 'start', 14)]
+save('q-faktoren-durchfluss', 700, 350, fig_rest_b)
+
+# f-ablauf-merkspanne: FL1 Ablauf, 6 min Einprägen, 50 min Textverständnis, 7 min Abfrage; 10 px pro Minute from x 30
+fig_rest_b = [txt(350, 30, 'Fakten lernen am Testtag: 6 min einprägen, 50 min anderes, 7 min Abfrage', 'middle', 15, True),
+              rect(30, 100, 60, 44, fig_rest_ORA, INK, 2, 4), rect(90, 100, 500, 44, fig_rest_GRY, INK, 2, 4), rect(590, 100, 70, 44, fig_rest_GRN, INK, 2, 4),
+              txt(60, 128, '6 min', 'middle', 14, True), txt(340, 128, 'Textverständnis, 50 min', 'middle', 15, True), txt(625, 128, '7 min', 'middle', 14, True),
+              txt(60, 86, 'Einprägen', 'middle', 15, True), txt(625, 86, 'Abfrage', 'middle', 15, True),
+              txt(60, 168, '15 Patienten', 'middle', 14), txt(60, 186, 'je 24 s', 'middle', 14),
+              txt(625, 168, '20 Fragen', 'middle', 14), txt(625, 186, 'gut 20 s je Frage', 'middle', 14),
+              txt(340, 168, 'volle Aufmerksamkeit auf den Text,', 'middle', 14), txt(340, 186, 'die Liste nicht im Kopf wiederholen', 'middle', 14),
+              fig_rest_brace(90, 590, 206, 'Die Merkbilder müssen die ganze Aufgabengruppe überstehen', 14, fig_rest_DORA),
+              rect(30, 254, 560, 30, '#fff5f5', fig_rest_DRED, 1.8, 4), rect(590, 254, 70, 30, '#ebfbee', fig_rest_DGRN, 1.8, 4),
+              txt(310, 274, 'Notizen zur Liste verboten', 'middle', 14, True, fig_rest_DRED), txt(625, 274, 'erlaubt', 'middle', 14, True, fig_rest_DGRN)]
+save('f-ablauf-merkspanne', 700, 300, fig_rest_b)
+
+# f-eintrag-fragen: FL1 Beispiel 1, five Angaben around one Merkbild; each can be the given one or the asked one
+fig_rest_b = [txt(350, 30, 'Ein Eintrag, fünf Angaben: jede kann Einstieg oder Antwort sein', 'middle', 16, True)]
+fig_rest_cx, fig_rest_cy = 350, 200
+fig_rest_items = [(350, 82, 'Name', 'Bergmann'), (575, 165, 'Alter', 'ca. 25 Jahre'), (500, 318, 'Diagnose', 'Schlüsselbeinbruch'),
+                  (200, 318, 'Merkmal', 'lebt allein'), (125, 165, 'Beruf', 'Dachdeckerin (Frau)')]
+for fig_rest_x, fig_rest_y, _, _ in fig_rest_items:
+    fig_rest_d = math.hypot(fig_rest_x - fig_rest_cx, fig_rest_y - fig_rest_cy)
+    fig_rest_ux, fig_rest_uy = (fig_rest_x - fig_rest_cx) / fig_rest_d, (fig_rest_y - fig_rest_cy) / fig_rest_d
+    fig_rest_b.append(line(fig_rest_cx + 52 * fig_rest_ux, fig_rest_cy + 52 * fig_rest_uy, fig_rest_x - 40 * fig_rest_ux, fig_rest_y - 34 * fig_rest_uy, INK, 2.5))
+fig_rest_b += [ring(fig_rest_cx, fig_rest_cy, 52, INK, 2.5, fig_rest_ORA), txt(fig_rest_cx, fig_rest_cy - 4, 'ein', 'middle', 15, True), txt(fig_rest_cx, fig_rest_cy + 16, 'Merkbild', 'middle', 15, True)]
+for fig_rest_x, fig_rest_y, fig_rest_k, fig_rest_v in fig_rest_items:
+    fig_rest_b.append(fig_rest_card(fig_rest_x - 100, fig_rest_y - 28, 200, 56, [(fig_rest_k, 13, False), (fig_rest_v, 15, True)], fig_rest_BLU))
+fig_rest_b.append(txt(350, 378, 'Gefragt wird in vielen Richtungen, z. B. Diagnose → Alter oder Merkmal → Name.', 'middle', 14))
+save('f-eintrag-fragen', 700, 396, fig_rest_b)
+
+# f-orte-altersgruppen: FL2 five fixed places for the age groups; Beispiel 1 (Sommer, ca. 50, Kapitän, Hund, Gicht) in the Schrebergarten
+def fig_rest_icon(k, cx, cy):
+    """Small line icon for place k (0 Universität, 1 erste Wohnung, 2 Büro, 3 Einfamilienhaus, 4 Schrebergarten)."""
+    s = f'stroke="{INK}" stroke-width="2" stroke-linejoin="round"'
+    if k == 0:
+        return (f'<path d="M{cx-34} {cy-8} L{cx} {cy-26} L{cx+34} {cy-8} Z" fill="#fff" {s}/>'
+                + ''.join(f'<rect x="{cx-28+14*i}" y="{cy-6}" width="6" height="26" fill="#fff" {s}/>' for i in range(5))
+                + f'<rect x="{cx-36}" y="{cy+20}" width="72" height="6" fill="#fff" {s}/>')
+    if k == 1:
+        return (f'<rect x="{cx-30}" y="{cy-26}" width="60" height="52" fill="#fff" {s}/>'
+                + ''.join(f'<rect x="{cx-22+(i%2)*28}" y="{cy-20+(i//2)*18}" width="16" height="12" fill="{fig_rest_BLU}" {s}/>' for i in range(4))
+                + f'<circle cx="{cx+16}" cy="{cy-14}" r="4" fill="{fig_rest_DORA}"/>')
+    if k == 2:
+        return (f'<rect x="{cx-34}" y="{cy}" width="68" height="6" fill="#fff" {s}/><line x1="{cx-28}" y1="{cy+6}" x2="{cx-28}" y2="{cy+26}" {s}/><line x1="{cx+28}" y1="{cy+6}" x2="{cx+28}" y2="{cy+26}" {s}/>'
+                + f'<rect x="{cx-14}" y="{cy-26}" width="28" height="20" fill="{fig_rest_BLU}" {s}/><line x1="{cx}" y1="{cy-6}" x2="{cx}" y2="{cy}" {s}/>')
+    if k == 3:
+        return (f'<path d="M{cx-32} {cy-4} L{cx} {cy-28} L{cx+32} {cy-4}" fill="none" {s}/><rect x="{cx-26}" y="{cy-6}" width="52" height="32" fill="#fff" {s}/>'
+                + f'<rect x="{cx-6}" y="{cy+8}" width="12" height="18" fill="{fig_rest_ORA}" {s}/><rect x="{cx-20}" y="{cy}" width="10" height="10" fill="{fig_rest_BLU}" {s}/>')
+    return (''.join(f'<line x1="{cx-32+i*12}" y1="{cy+2}" x2="{cx-32+i*12}" y2="{cy+26}" {s}/>' for i in range(6))
+            + f'<line x1="{cx-36}" y1="{cy+10}" x2="{cx+32}" y2="{cy+10}" {s}/>'
+            + f'<path d="M{cx+2} {cy-6} q 16 -26 30 0 z" fill="{fig_rest_ORA}" {s}/><line x1="{cx+17}" y1="{cy-12}" x2="{cx+17}" y2="{cy+26}" {s}/>'
+            + f'<circle cx="{cx-14}" cy="{cy-14}" r="7" fill="#ffd43b" {s}/>')
+fig_rest_b = [txt(350, 30, 'Jede Altersgruppe hat einen festen Ort, und das Merkbild spielt dort', 'middle', 16, True)]
+for fig_rest_k, (fig_rest_a, fig_rest_o) in enumerate([('ca. 20', 'Universität'), ('ca. 25', 'erste Wohnung'), ('ca. 35', 'Büro'), ('ca. 45', 'Einfamilienhaus'), ('ca. 50', 'Schrebergarten')]):
+    fig_rest_x = 16 + fig_rest_k * 136
+    fig_rest_b.append(rect(fig_rest_x, 48, 124, 128, fig_rest_ORA if fig_rest_k == 4 else '#f8f9fa', INK, 2.5 if fig_rest_k == 4 else 2, 12))
+    fig_rest_b += [txt(fig_rest_x + 62, 74, fig_rest_a, 'middle', 16, True), fig_rest_icon(fig_rest_k, fig_rest_x + 62, 114), txt(fig_rest_x + 62, 164, fig_rest_o, 'middle', 13)]
+fig_rest_b += [arrow(622, 178, 622, 214),
+               rect(16, 216, 668, 192, '#fff4e6', INK, 2, 12),
+               txt(32, 244, 'Beispiel: „Sommer, ca. 50 Jahre, Kapitän, hat einen Hund, Gicht“', 'start', 15, True)]
+for fig_rest_k, (fig_rest_l, fig_rest_v) in enumerate([('Alter → Ort', 'ca. 50 → Schrebergarten'),
+                                                         ('Name', 'Sommer → Sonnenschirm'),
+                                                         ('Beruf, Geschlecht', 'ein Kapitän in Uniform unter dem Schirm im Beet (ein Mann)'),
+                                                         ('Merkmal, Diagnose', 'sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht)')]):
+    fig_rest_y = 276 + 28 * fig_rest_k
+    fig_rest_b += [txt(32, fig_rest_y, fig_rest_l, 'start', 13, True), txt(184, fig_rest_y, fig_rest_v, 'start', 14)]
+fig_rest_b.append(txt(350, 394, 'Ein Bild, eine Bewegung, alle fünf Angaben, in etwa 20 Sekunden', 'middle', 15, True, fig_rest_DORA))
+save('f-orte-altersgruppen', 700, 424, fig_rest_b)
+
+# f-abruf-ausschluss: FL3 Abfrage, first the picture, then the options; Beispiel 2 (Dietz): strike three sure ones, 1 zu 2 statt 1 zu 5
+fig_rest_b = [txt(350, 30, 'In der Abfrage: erst das Bild, dann die Optionen', 'middle', 16, True),
+              fig_rest_card(16, 50, 210, 60, [('gegebene Angabe', 15, True), ('als Hinweisreiz: Bild abrufen', 13, False)], fig_rest_BLU),
+              fig_rest_card(276, 56, 140, 48, [('Bild kommt?', 15, True)], '#fff3bf'),
+              fig_rest_card(484, 50, 200, 60, [('Antwort aus dem Bild', 15, True), ('ankreuzen', 13, False)], fig_rest_GRN),
+              arrow(226, 80, 274, 80), arrow(416, 80, 482, 80), txt(449, 70, 'ja', 'middle', 14, True, fig_rest_DGRN),
+              arrow(346, 104, 346, 150), txt(357, 132, 'nein', 'start', 14, True, fig_rest_DRED),
+              fig_rest_card(226, 152, 240, 60, [('Optionen ansehen,', 15, True), ('sicher fremde streichen', 13, False)], fig_rest_ORA),
+              fig_rest_card(504, 152, 180, 60, [('aus dem Rest wählen,', 13, True), ('markieren', 13, False)], fig_rest_GRY),
+              arrow(466, 182, 502, 182),
+              rect(16, 236, 668, 232, '#f8f9fa', INK, 2, 12),
+              txt(32, 262, 'Beispiel 2: „Welche Diagnose wurde bei Dietz gestellt?“', 'start', 15, True),
+              txt(32, 282, 'Zu Dietz kommt kein Bild.', 'start', 14)]
+for fig_rest_k, (fig_rest_o, fig_rest_why, fig_rest_out) in enumerate([
+        ('A Gicht', 'gehört zum Kapitän Sommer, nur einmal', True),
+        ('B Asthma', 'gehört zur Richterin Kessler, nur einmal', True),
+        ('C Grauer Star', 'bleibt: ankreuzen und markieren', False),
+        ('D Tennisarm', 'gehört zur Notarin Keil, nur einmal', True),
+        ('E Gürtelrose', 'bleibt, aber eher nicht: Bild an anderem Ort, anderer Name', False)]):
+    fig_rest_y = 314 + 28 * fig_rest_k
+    fig_rest_col = '#868e96' if fig_rest_out else INK
+    fig_rest_b.append(txt(40, fig_rest_y, fig_rest_o, 'start', 15, True, fig_rest_col))
+    if fig_rest_out:
+        fig_rest_b.append(line(36, fig_rest_y - 5, 168, fig_rest_y - 5, fig_rest_DRED, 2.5))
+    if fig_rest_k == 2:
+        fig_rest_b.append(rect(30, fig_rest_y - 20, 146, 27, 'none', fig_rest_DGRN, 2.5, 6))
+    fig_rest_b.append(txt(192, fig_rest_y, ('gestrichen: ' if fig_rest_out else '') + fig_rest_why, 'start', 14, False, '#495057' if fig_rest_out else INK))
+fig_rest_b.append(txt(350, 454, 'Nach dem Streichen: Trefferchance 1 zu 2 statt 1 zu 5', 'middle', 15, True, fig_rest_DGRN))
+save('f-abruf-ausschluss', 700, 482, fig_rest_b)
+
+# s-raten-ausschluss: ST2 Raten mit System, 5 Optionen, 0 to 3 excluded: 20, 25, 33, 50 %; Beispiel 1 (10 offene Aufgaben)
+fig_rest_b = [txt(20, 30, 'Optionen (✕ = gestrichen)', 'start', 14, True), txt(260, 30, 'Trefferquote beim Raten', 'start', 14, True)]
+for fig_rest_k, (fig_rest_n, fig_rest_p) in enumerate([(5, '20 %'), (4, '25 %'), (3, '33 %'), (2, '50 %')]):
+    fig_rest_y = 48 + 52 * fig_rest_k
+    for fig_rest_j, fig_rest_l in enumerate('ABCDE'):
+        fig_rest_x = 20 + 40 * fig_rest_j
+        fig_rest_out = fig_rest_j >= fig_rest_n
+        fig_rest_b.append(rect(fig_rest_x, fig_rest_y, 32, 32, fig_rest_GRY if fig_rest_out else fig_rest_BLU, INK, 2, 5))
+        fig_rest_b.append(txt(fig_rest_x + 16, fig_rest_y + 22, fig_rest_l, 'middle', 15, True, '#868e96' if fig_rest_out else INK))
+        if fig_rest_out:
+            fig_rest_b.append(f'<path d="M{fig_rest_x+5} {fig_rest_y+5} L{fig_rest_x+27} {fig_rest_y+27} M{fig_rest_x+27} {fig_rest_y+5} L{fig_rest_x+5} {fig_rest_y+27}" stroke="{fig_rest_DRED}" stroke-width="2.5"/>')
+    fig_rest_w = 560 / fig_rest_n
+    fig_rest_b.append(rect(260, fig_rest_y + 2, fig_rest_w, 28, fig_rest_GRN if fig_rest_n < 5 else fig_rest_ORA, INK, 2, 4))
+    fig_rest_b.append(txt(260 + fig_rest_w + 10, fig_rest_y + 22, f'1 von {fig_rest_n} = {fig_rest_p}', 'start', 15, True))
+fig_rest_b += [line(260, 40, 260, 260, INK, 2),
+               txt(20, 290, 'Beispiel 1, zehn offene Aufgaben: leer lassen 0 Punkte, blind raten 10 · 1/5 = 2,', 'start', 14),
+               txt(20, 310, 'mit je zwei ausgeschlossenen Optionen 10 · 1/3 ≈ 3,3 Punkte im Mittel.', 'start', 14)]
+save('s-raten-ausschluss', 700, 330, fig_rest_b)
+
+# s-antwortbogen-verrutschen: ST2 Beispiel 3, Zeile 9 übersprungen, Antworten 9 bis 12 in den Zeilen 10 bis 13; korrigiert
+fig_rest_ans = {8: 4, 9: 1, 10: 3, 11: 0, 12: 2}
+def fig_rest_sheet(x0, shift):
+    """Answer sheet rows 8 to 13 with bubbles A to E; shift=1 puts each answer of task 9..12 one row lower."""
+    o = [txt(x0 + 18, 82, 'Zeile', 'middle', 13, True)] + [txt(x0 + 58 + 30 * j, 82, c, 'middle', 14, True) for j, c in enumerate('ABCDE')]
+    for i, row in enumerate(range(8, 14)):
+        y = 106 + 36 * i
+        task = row if row == 8 or not shift else row - 1
+        mark = fig_rest_ans.get(task) if not (shift and row == 9) else None
+        o.append(txt(x0 + 18, y + 5, str(row), 'middle', 15, True))
+        for j in range(5):
+            o.append(f'<ellipse cx="{x0 + 58 + 30 * j}" cy="{y}" rx="11" ry="8.5" fill="{INK if mark == j else "#fff"}" stroke="{INK}" stroke-width="1.6"/>')
+        if shift and row == 9:
+            o.append(txt(x0 + 196, y + 5, 'leer', 'start', 14, True, fig_rest_DRED))
+        elif shift and row >= 10:
+            o.append(txt(x0 + 196, y + 5, f'Antwort zu {row - 1}', 'start', 14, True, fig_rest_DRED))
+        elif not shift and 9 <= row <= 12:
+            o.append(txt(x0 + 196, y + 5, f'Aufgabe {row}', 'start', 14, False, fig_rest_DGRN))
+    return ''.join(o)
+fig_rest_b = [txt(173, 34, 'Verrutscht: eine Zeile zu tief', 'middle', 15, True, fig_rest_DRED),
+              txt(518, 34, 'Korrigiert: Nummer = Zeile', 'middle', 15, True, fig_rest_DGRN),
+              rect(10, 60, 326, 240, '#fff5f5', fig_rest_DRED, 1.8, 10), rect(356, 60, 324, 240, '#ebfbee', fig_rest_DGRN, 1.8, 10),
+              fig_rest_sheet(16, True), fig_rest_sheet(362, False),
+              txt(345, 330, 'Sofort ausradieren und neu setzen; danach je Doppelseite Nummer und Zeile vergleichen.', 'middle', 14)]
+save('s-antwortbogen-verrutschen', 700, 350, fig_rest_b)
+
+# s-phasen-rueckwaerts: ST3 Beispiel 1, from the test (6./7. 11. 2027) back 4, 6 and 10 weeks; 30 px per week from 19. 6.; Anmeldung 3.-31. 8.
+def fig_rest_wk(days): return 50 + 28 * days / 7
+fig_rest_b = [txt(350, 28, 'Rückwärts planen vom Testtermin im November 2027', 'middle', 16, True),
+              fig_rest_arc(fig_rest_wk(140) - 4, fig_rest_wk(112) + 4, 96, 12, '4 Wochen', fig_rest_DORA),
+              fig_rest_arc(fig_rest_wk(112) - 4, fig_rest_wk(70) + 4, 96, 12, '6 Wochen', fig_rest_DORA),
+              fig_rest_arc(fig_rest_wk(70) - 4, fig_rest_wk(0) + 4, 96, 12, '10 Wochen', fig_rest_DORA)]
+for fig_rest_a, fig_rest_e, fig_rest_n, fig_rest_t, fig_rest_fill in [(0, 70, 'Phase 1', 'Grundlagen', fig_rest_BLU), (70, 112, 'Phase 2', 'Aufgabentypen', fig_rest_GRN), (112, 140, 'Phase 3', 'Simulation', fig_rest_ORA)]:
+    fig_rest_b.append(fig_rest_card(fig_rest_wk(fig_rest_a), 104, fig_rest_wk(fig_rest_e) - fig_rest_wk(fig_rest_a), 52, [(fig_rest_n, 15, True), (fig_rest_t, 14, False)], fig_rest_fill, 2))
+for fig_rest_d, fig_rest_l in [(0, '19. 6.'), (70, '28. 8.'), (112, '9. 10.'), (140, '6./7. 11.')]:
+    fig_rest_b += [line(fig_rest_wk(fig_rest_d), 156, fig_rest_wk(fig_rest_d), 168, INK, 2), txt(fig_rest_wk(fig_rest_d), 186, fig_rest_l, 'middle', 14, True)]
+fig_rest_b += [txt(fig_rest_wk(140) + 2, 206, 'Test', 'middle', 14, True, fig_rest_DRED),
+               rect(fig_rest_wk(45), 216, fig_rest_wk(73) - fig_rest_wk(45), 26, '#fff3bf', INK, 2, 4),
+               txt(fig_rest_wk(59), 234, '3.–31. 8.', 'middle', 13, True),
+               txt(fig_rest_wk(73) + 12, 226, 'Anmeldung: am Ende von Phase 1', 'start', 14), txt(fig_rest_wk(73) + 12, 244, 'bis in die ersten Tage von Phase 2', 'start', 14)]
+save('s-phasen-rueckwaerts', 700, 262, fig_rest_b)
+
+# s-lernwoche: ST3 Beispiel 2, six days of 75 min (15 Fakten/Arithmetik + 45 Aufgabentypen + 15 Tagessitzung), one day free; 2,4 px per minute
+fig_rest_b = [txt(350, 30, 'Eine Lernwoche in Phase 2: 6 × 75 min = 450 min = 7,5 Stunden', 'middle', 16, True),
+              f'<path d="M48 70 h-8 V250 h8" fill="none" stroke="{INK}" stroke-width="1.8"/>',
+              f'<text x="28" y="160" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 28 160)">75 min</text>']
+for fig_rest_k in range(7):
+    fig_rest_x = 60 + 58 * fig_rest_k
+    if fig_rest_k == 6:
+        fig_rest_b += [rect(fig_rest_x, 70, 46, 180, '#fff', '#868e96', 2, 4).replace('/>', ' stroke-dasharray="6 4"/>'), txt(fig_rest_x + 23, 165, 'frei', 'middle', 15, True, '#868e96')]
+    else:
+        fig_rest_y = 70
+        for fig_rest_m, fig_rest_fill in [(15, fig_rest_ORA), (45, fig_rest_BLU), (15, fig_rest_GRN)]:
+            fig_rest_b.append(rect(fig_rest_x, fig_rest_y, 46, fig_rest_m * 2.4, fig_rest_fill, INK, 1.8, 3))
+            fig_rest_b.append(txt(fig_rest_x + 23, fig_rest_y + fig_rest_m * 1.2 + 5, str(fig_rest_m), 'middle', 14, True))
+            fig_rest_y += fig_rest_m * 2.4
+    fig_rest_b.append(txt(fig_rest_x + 23, 274, f'Tag {fig_rest_k + 1}', 'middle', 13, True))
+for fig_rest_k, (fig_rest_fill, fig_rest_l1, fig_rest_l2) in enumerate([(fig_rest_ORA, '15 min Fakten lernen', 'oder Arithmetik'),
+                                                                         (fig_rest_BLU, '45 min MedNat,', 'Quanti, Text, Diagramme'),
+                                                                         (fig_rest_GRN, '15 min Tagessitzung', 'der App')]):
+    fig_rest_y = 84 + 62 * fig_rest_k
+    fig_rest_b += [rect(476, fig_rest_y, 24, 24, fig_rest_fill, INK, 1.8, 3), txt(508, fig_rest_y + 10, fig_rest_l1, 'start', 14, True), txt(508, fig_rest_y + 28, fig_rest_l2, 'start', 14)]
+save('s-lernwoche', 700, 296, fig_rest_b)
+
+# s-termine-november: ST4 Beispiel 3, Aug-Dec 2027 at 4 px per day from 1. 8.: Anmeldung 3.-31. 8., Woche davor, Test 6./7. 11., Ergebnis 20. 12.
+def fig_rest_dx(d): return 24 + 4 * d
+fig_rest_b = [txt(350, 28, 'Termine für den Novembertest 2027', 'middle', 16, True)]
+for fig_rest_k, (fig_rest_m, fig_rest_a, fig_rest_e) in enumerate([('August', 0, 31), ('September', 31, 61), ('Oktober', 61, 92), ('November', 92, 122), ('Dezember', 122, 153)]):
+    fig_rest_b += [rect(fig_rest_dx(fig_rest_a), 48, 4 * (fig_rest_e - fig_rest_a), 30, '#f1f3f5' if fig_rest_k % 2 else '#e9ecef', INK, 1.4, 0),
+                   txt(fig_rest_dx((fig_rest_a + fig_rest_e) / 2), 69, fig_rest_m, 'middle', 14, True)]
+fig_rest_b += [line(fig_rest_dx(0), 130, fig_rest_dx(153), 130, '#adb5bd', 2),
+               rect(fig_rest_dx(2), 114, fig_rest_dx(31) - fig_rest_dx(2), 32, fig_rest_ORA, INK, 2, 4), txt(fig_rest_dx(16.5), 135, 'Anmeldung', 'middle', 14, True),
+               txt(fig_rest_dx(2), 168, '3.–31. 8.: Ort und Tag reservieren,', 'start', 14), txt(fig_rest_dx(2), 186, 'gleich 100 € zahlen (Ausschlussfrist)', 'start', 14),
+               rect(fig_rest_dx(90), 114, fig_rest_dx(97) - fig_rest_dx(90), 32, fig_rest_BLU, INK, 2, 3),
+               line(fig_rest_dx(93.5), 146, fig_rest_dx(93.5), 206, INK, 1.4),
+               txt(fig_rest_dx(93.5) - 6, 222, 'Woche davor: Anfahrt, Sektor,', 'end', 14), txt(fig_rest_dx(93.5) - 6, 240, 'Ausweis, erlaubte Gegenstände', 'end', 14),
+               rect(fig_rest_dx(97), 108, 8, 44, fig_rest_DRED, INK, 1.4, 2), txt(fig_rest_dx(99), 168, 'Test 6. oder 7. 11.', 'start', 14, True, fig_rest_DRED),
+               ring(fig_rest_dx(141), 130, 10, INK, 2, fig_rest_GRN), txt(fig_rest_dx(141), 222, 'Ergebnis 20. 12.', 'middle', 14, True, fig_rest_DGRN),
+               line(fig_rest_dx(141), 140, fig_rest_dx(141), 206, INK, 1.4),
+               arrow(fig_rest_dx(141) + 12, 130, 690, 130, 2), txt(688, 112, 'gilt 26 Monate', 'end', 14, True)]
+save('s-termine-november', 700, 262, fig_rest_b)
+# ---- end Übrige Fächer ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
