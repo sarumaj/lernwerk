@@ -1,44 +1,85 @@
 #AP1
 Z Du kannst Textaussagen in Gleichungen übersetzen und diese lösen.
 Z Du kannst bei Zeitdruck die Antwortoptionen zum Rückwärtsrechnen nutzen.
-E Im arithmetischen Problemlösen sind die Rechnungen einfach, die Zeit ist knapp: etwa anderthalb Minuten pro Aufgabe. Entscheidend ist, einen Text schnell in eine Gleichung zu verwandeln. Dafür gibt es feste Übersetzungen.
+Z Du kannst Gleichungssysteme mit zwei Unbekannten durch Addieren, Subtrahieren oder Einsetzen lösen.
+E Im arithmetischen Problemlösen sind die Rechnungen einfach, die Zeit ist knapp: etwa anderthalb Minuten pro Aufgabe. Entscheidend ist, einen Text schnell in eine Gleichung zu verwandeln. Dafür gibt es feste Übersetzungen. Die Schwierigkeit liegt fast nie in der Algebra, sondern im Lesen: Wer genau aufschreibt, wofür x steht und was gefragt ist, macht die meisten Fehler gar nicht erst.
 = Vom Text zur Gleichung
 - Unbekannte benennen (x), jede Textaussage in eine Gleichung übersetzen
-- „Das Dreifache vermindert um 7" = 3x − 7; „um 5 größer als" = + 5
-- „Halb so viel wie" = x/2; „20 % mehr als" = 1,2·x; „zusammen" = Summe
+- „Das Dreifache vermindert um 7“ = 3x − 7; „um 5 größer als“ = + 5
+- „Halb so viel wie“ = x/2; „20 % mehr als“ = 1,2·x; „zusammen“ = Summe
+- Am besten wählt man als x die kleinste oder die gesuchte Größe und drückt alle anderen durch x aus („Anna hat doppelt so viel wie Ben“: Ben x, Anna 2x). So bleiben die Zahlen klein und die Brüche verschwinden
+- Eine Gleichung ist eine Waage: Was man auf einer Seite tut, muss man auf der anderen auch tun. Darum darf man auf beiden Seiten dasselbe addieren, abziehen oder durch dieselbe Zahl (außer null) teilen
+- Bei Umfang und Fläche hilft eine Skizze: Länge = Breite + 3 ist schneller gezeichnet als gelesen
 = Zwei Unbekannte
 - Zwei Unbekannte: Gleichungen addieren oder subtrahieren
 - Summe und Differenz gegeben: größere Zahl = (Summe + Differenz) : 2
 - Einsetzen: eine Gleichung nach einer Unbekannten auflösen und in die andere einsetzen
+- Symmetrische Aufgaben (3 A + 2 B und 2 A + 3 B) löst man am schnellsten durch Addieren und Subtrahieren beider Gleichungen: Das ergibt Summe und Differenz von A und B
+- „Alles von einer Sorte“: Bei Mischungen aus zwei Sorten (Köpfe und Beine, Münzen, Bälle zu zwei Preisen) nimmt man an, alles wäre die billigere Sorte; der Überschuss geteilt durch den Unterschied pro Stück ergibt die Zahl der teureren
 = Typische Aufgaben und Kontrolle
 - Altersaufgaben: Tabelle heute / später anlegen; alle werden gleich viel älter
 - Am Ende die Probe im Text machen
+- Rückwärtsrechnen mit den Optionen: Die Antworten sind meist der Größe nach geordnet. Mit der mittleren beginnen; ist sie zu groß, kommen nur die kleineren in Frage (das geht, wenn das Ergebnis mit dem eingesetzten Wert stetig wächst oder fällt). So genügen meist höchstens zwei Proben
+- Plausibilität: Eine Anzahl ist eine ganze Zahl ab null, ein Alter in vollen Jahren ebenfalls ganzzahlig; ein Ergebnis wie 7,5 Kinder zeigt einen Fehler in der Gleichung
+= Zusammenhänge und was der TMS fragt
+- Dieselben Übersetzungen braucht man in den Quantitativen Problemen und bei Mischungs- und Konzentrationsaufgaben in der Chemie
+- Typische Aufgaben: Alter heute und später, Preise zweier Waren, Summe und Differenz, Umfang eines Rechtecks, Punkte aus Siegen und Unentschieden, Geld, das zwischen zwei Personen wechselt
 T Variable | Platzhalter für die gesuchte Zahl
 T Gleichungssystem | mehrere Gleichungen, die gleichzeitig gelten
 T Probe | Einsetzen des Ergebnisses in den Ausgangstext
-> Beispiel: 3x + 12 = 2 · (x + 12) → x = 12 → Vater 36.
+T Äquivalenzumformung | Umformung, die auf beiden Seiten einer Gleichung dasselbe tut und die Lösung nicht ändert
+> **Beispiel 1: Altersaufgabe.** Eine Mutter ist heute viermal so alt wie ihre Tochter. In 6 Jahren ist sie nur noch dreimal so alt. Wie alt ist die Mutter heute?
++ 1. Tochter heute x, Mutter 4x. In 6 Jahren: Tochter x + 6, Mutter 4x + 6.
++ 2. Gleichung: 4x + 6 = 3 · (x + 6) = 3x + 18.
++ 3. x = 12: Die Tochter ist 12, die Mutter 48.
++ 4. Probe: In 6 Jahren 54 und 18, und 54 = 3 · 18. Gefragt war die Mutter: 48.
++
++ **Beispiel 2: Zwei Preise.** 2 Äpfel und 3 Birnen kosten 3,10 €, 3 Äpfel und 2 Birnen 2,90 €. Was kostet eine Birne?
++ 1. Addieren: 5 Äpfel + 5 Birnen = 6,00 €, also Apfel + Birne = 1,20 €.
++ 2. Subtrahieren (erste minus zweite): Birne − Apfel = 0,20 €.
++ 3. Summe plus Differenz, durch 2: Birne = (1,20 + 0,20) : 2 = 0,70 €, Apfel 0,50 €.
++ 4. Probe: 2 · 0,50 + 3 · 0,70 = 1,00 + 2,10 = 3,10 €.
++
++ **Beispiel 3: Rückwärts mit den Optionen.** Ein Drittel einer Zahl, vermehrt um 8, ist gleich der Hälfte der Zahl. Optionen: 24, 36, 48, 60, 72.
++ 1. Mittlere Option 48 einsetzen: 48 : 3 + 8 = 16 + 8 = 24, und 48 : 2 = 24. Passt.
++ 2. Zur Kontrolle algebraisch: x/2 − x/3 = x/6 = 8, also x = 48.
++
++ **Beispiel 4: Köpfe und Beine.** Auf einem Hof leben Hühner und Kaninchen, zusammen 20 Köpfe und 56 Beine. Wie viele Kaninchen sind es?
++ 1. Annahme: alles Hühner. Dann wären es 20 · 2 = 40 Beine.
++ 2. Es fehlen 56 − 40 = 16 Beine; jedes Kaninchen bringt 2 Beine mehr als ein Huhn.
++ 3. 16 : 2 = 8 Kaninchen, also 12 Hühner. Probe: 8 · 4 + 12 · 2 = 32 + 24 = 56.
 ! Merke: Bei Zeitdruck die Antwortoptionen einsetzen, beginnend mit der mittleren.
-? Falle: Die Frage genau lesen: gesucht ist oft die andere Größe (Vater statt Sohn).
+? - Die Frage genau lesen: gesucht ist oft die andere Größe (Vater statt Sohn).
++ - Bei Altersaufgaben nur eine Person älter werden lassen: In 6 Jahren sind beide 6 Jahre älter.
++ - „Um 5 mehr“ und „fünfmal so viel“ verwechseln: Das eine ist x + 5, das andere 5x.
 F Das Doppelte einer Zahl, vermehrt um 6, ergibt 20. Wie heißt die Zahl? | 7.
 F Zwei Zahlen haben die Summe 30 und die Differenz 4. Wie heißen sie? | 17 und 13.
 F Anna ist heute dreimal so alt wie Ben. In 10 Jahren ist sie doppelt so alt. Wie alt ist Ben? | 10 Jahre (Anna 30).
+F Wie übersetzt man „ein Viertel weniger als x“? | x − x/4 = 0,75 · x.
+F In einem Kurs sind 30 Personen, 6 mehr Frauen als Männer. Wie viele Frauen? | (30 + 6) : 2 = 18.
 
 #AP2
 Z Du kannst Mengen nach einem Verhältnis aufteilen.
 Z Du kannst mit Durchschnitten über die zugehörigen Summen rechnen.
-E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehlerquelle. Zwei Gewohnheiten helfen: bei Verhältnissen zuerst die Gesamtzahl der Teile bilden, bei Durchschnitten immer auf die Summe zurückgehen.
+Z Du kannst Prozentänderungen als Faktoren verketten und rückwärts rechnen.
+Z Du kannst mit erwarteten Anzahlen bestimmen, wie viele positiv Getestete wirklich krank sind.
+E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehlerquelle. Zwei Gewohnheiten helfen: bei Verhältnissen zuerst die Gesamtzahl der Teile bilden, bei Durchschnitten immer auf die Summe zurückgehen. Dazu kommen Prozente, Zinsen, Maßstäbe und Anteile in Gruppen. Allen gemeinsam ist: Man rechnet mit Faktoren und mit absoluten Zahlen, nicht mit Prozentpunkten, die man addiert.
 = Verhältnisse
 - Verhältnis a : b : c → Gesamtzahl der Teile bilden, Wert eines Teils berechnen
 - Verhältnis mit Vielfachem ansetzen: 3 : 2 → 3k und 2k
 - Verhältnisse verketten: a : b = 2 : 3 und b : c = 3 : 4 → a : b : c = 2 : 3 : 4; bei ungleichem b erst erweitern
+- Warum das Erweitern nötig ist: In beiden Verhältnissen muss b dieselbe Zahl von Teilen haben, sonst misst man mit zwei verschiedenen Einheiten. Man erweitert auf das kgV der beiden b-Werte
+- Mischungen: Die Konzentration einer Mischung ist der gewichtete Durchschnitt der Konzentrationen; man rechnet über die Menge des gelösten Stoffs (Menge = Volumen · Konzentration)
 = Durchschnitte
 - Durchschnitt × Anzahl = Summe; mit Summen rechnen, nicht mit Durchschnitten
 - Neuer Wert = neue Summe − alte Summe
 - Gewichteter Durchschnitt: jede Gruppe mit ihrer Größe gewichten
-- Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt, sonst fällt er
+- Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt; liegt er darunter, fällt er; genau auf dem Durchschnitt bleibt er gleich
+- Der Gesamtdurchschnitt zweier Gruppen liegt immer zwischen den beiden Gruppendurchschnitten, und zwar näher bei der größeren Gruppe
 = Prozente und Zinsen
 - Prozentänderung als Faktor: +20 % = · 1,2; −20 % = · 0,8; mehrere Änderungen nacheinander multiplizieren, nicht addieren
-- Rückwärts rechnen: Preis mit 19 % Steuer : 1,19 = Nettopreis; ein Rabatt von 20 % wird durch · 0,8 rückgängig gemacht, nicht durch + 20 %
+- Rückwärts rechnen: Preis mit 19 % Steuer : 1,19 = Nettopreis; ein Rabatt von 20 % wird durch : 0,8 (also · 1,25) rückgängig gemacht, nicht durch + 20 %
+- Warum +20 % und −20 % nicht null ergeben: Die 20 % beziehen sich jedes Mal auf einen anderen Grundwert. 1,2 · 0,8 = 0,96, es bleibt ein Verlust von 4 %
 - Einfache Zinsen: Zinsen = Kapital · Zinssatz · Zeit in Jahren; für Monate · Monate/12
 - Zinseszins: Kapital · (1 + p)ⁿ; die Zinsen werden mitverzinst, darum wächst der Betrag schneller als bei einfachen Zinsen
 = Maßstab und ähnliche Figuren
@@ -47,55 +88,125 @@ E Verhältnisse und Durchschnitte wirken harmlos, sind aber eine häufige Fehler
 = Erwartete Anzahlen
 - Mit absoluten Zahlen rechnen: eine bequeme Gesamtzahl annehmen (z. B. 1 000 Personen) und Anteile in Anzahlen umsetzen
 - Anteil der Kranken unter den positiv Getesteten = richtig Positive : alle Positiven; bei seltener Krankheit klein, auch wenn der Test gut ist
+- Der Grund: Die wenigen Fehler bei den vielen Gesunden können mehr falsch Positive ergeben, als es richtig Positive gibt; wie viele, hängt von Häufigkeit, Sensitivität und Spezifität ab
+= Zusammenhänge und was der TMS fragt
+- Chemie: Verdünnen und Mischen von Lösungen sind Verhältnis- und Durchschnittsaufgaben
+- Medizin: Liegedauern, Testergebnisse, Dosierungen nach Körpergewicht und Preise mit Steuer folgen denselben Regeln
+- Typische Aufgaben: Verteilen nach Verhältnis, verkettete Verhältnisse, fehlender Wert aus zwei Durchschnitten, Preis vor einem Rabatt, Zinsen über Monate, Fläche aus einem Plan, positiver Vorhersagewert eines Tests
 T Verhältnis | Vergleich zweier Größen durch Division
 T Zinseszins | Zinsen, die im nächsten Jahr selbst mitverzinst werden
 T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
 T Gewichtetes Mittel | Mittelwert, bei dem jeder Wert mit seiner Häufigkeit zählt
-> Beispiel: Erst +10 %, dann −20 %, dann +25 %: 1,1 · 0,8 · 1,25 = 1,1, also insgesamt +10 %. Und ein Schnitt von 70 nach 4 Tests, 72 nach 5 Tests: Der fünfte Test brachte 360 − 280 = 80 Punkte.
+T Wachstumsfaktor | Zahl, mit der man einen Wert für eine Prozentänderung multipliziert (+5 % → 1,05)
+> **Beispiel 1: Verkettetes Verhältnis.** In einem Kurs verhalten sich Anfänger zu Fortgeschrittenen wie 3 : 2 und Fortgeschrittene zu Profis wie 4 : 5. Es sind 75 Teilnehmende. Wie viele sind es in jeder Gruppe?
++ 1. Die Fortgeschrittenen haben 2 bzw. 4 Teile; das erste Verhältnis mit 2 erweitern: 6 : 4.
++ 2. Zusammen: 6 : 4 : 5, das sind 15 Teile; ein Teil = 75 : 15 = 5.
++ 3. Anfänger 30, Fortgeschrittene 20, Profis 25. Probe: 30 : 20 = 3 : 2 und 20 : 25 = 4 : 5.
++
++ **Beispiel 2: Der fehlende Wert.** Acht Schülerinnen haben im Schnitt 15 Punkte. Mit einer neunten steigt der Schnitt auf 16. Wie viele Punkte hat die neunte?
++ 1. Alte Summe: 8 · 15 = 120. Neue Summe: 9 · 16 = 144.
++ 2. Neunte Schülerin: 144 − 120 = 24 Punkte.
++ 3. Plausibel: Sie liegt über dem alten Schnitt, also steigt er.
++
++ **Beispiel 3: Prozente als Faktoren.** Ein Preis steigt um 25 % und sinkt dann um 20 %. Wie hat er sich insgesamt verändert? Und wie hoch war ein Nettopreis, wenn der Preis mit 7 % Steuer 53,50 € beträgt?
++ 1. Faktoren: 1,25 · 0,8 = 1. Der Preis ist wieder derselbe, nicht 5 % höher.
++ 2. 53,50 € sind 107 % des Nettopreises: 53,50 : 1,07 = 50 €.
++ 3. Probe: 7 % von 50 € sind 3,50 €, zusammen 53,50 €.
++
++ **Beispiel 4: Wie viele Positive sind krank?** Eine Krankheit betrifft 1 % der Bevölkerung. Ein Test erkennt 90 % der Kranken und ist bei 5 % der Gesunden falsch positiv. Welcher Anteil der positiv Getesteten ist krank?
++ 1. Bequeme Gesamtzahl: 10 000 Personen. Krank: 100, davon positiv 90.
++ 2. Gesund: 9 900, davon falsch positiv 5 % = 495.
++ 3. Positiv insgesamt: 90 + 495 = 585. Anteil der Kranken: 90 : 585 ≈ 0,15, also etwa 15 %.
++ 4. Obwohl der Test gut ist, sind die meisten Positiven gesund, weil es so viel mehr Gesunde gibt.
 ! Merke: Durchschnitte lassen sich nicht einfach mitteln, Summen schon addieren.
-? Falle: Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
+? - Einen Teil des Verhältnisses mit dem Ganzen verwechseln (2 : 3 heißt 2/5 und 3/5).
++ - Prozentänderungen addieren statt multiplizieren: +10 % und −10 % ergeben 0,99, also −1 %.
++ - Einen Rabatt mit dem gleichen Prozentsatz rückgängig machen wollen: Von 80 € auf 100 € sind es +25 %, nicht +20 %.
 F 60 Bonbons werden im Verhältnis 2 : 3 geteilt. Wie viele bekommt der Erste? | 24.
 F Der Durchschnitt von fünf Zahlen ist 8. Wie groß ist ihre Summe? | 40.
 F 1 000 € werden zwei Jahre mit 5 % Zinseszins angelegt. Wie hoch ist das Guthaben? | 1 000 € · 1,05² = 1 102,50 €.
 F Zehn Personen wiegen im Schnitt 70 kg, zwanzig im Schnitt 76 kg. Wie groß ist der Gesamtdurchschnitt? | (700 + 1520) : 30 = 74 kg.
+F Man mischt 200 ml einer 20-prozentigen und 300 ml einer 10-prozentigen Lösung. Welche Konzentration hat die Mischung? | (40 ml + 30 ml) : 500 ml = 14 % (Volumenänderung beim Mischen vernachlässigt).
 
 #AP3
 Z Du kannst Bewegungsaufgaben mit Begegnen, Einholen und Durchschnittsgeschwindigkeit lösen.
 Z Du kannst Aufgaben zur gemeinsamen Arbeit über Leistungen pro Zeit lösen.
-E Bewegungs- und Arbeitsaufgaben folgen demselben Muster: Eine Menge (Weg oder Arbeit) ist Rate mal Zeit. Wer die Raten richtig addiert oder subtrahiert, hat die Aufgabe im Griff.
+Z Du kannst Geschwindigkeiten und Raten zwischen Einheiten umrechnen (km/h und m/s, Tropfen und Milliliter).
+E Bewegungs- und Arbeitsaufgaben folgen demselben Muster: Eine Menge (Weg oder Arbeit) ist Rate mal Zeit. Wer die Raten richtig addiert oder subtrahiert, hat die Aufgabe im Griff. Hilfreich ist die Vorstellung, sich mit einem der beiden Beteiligten mitzubewegen: Dann zählt nur noch, wie schnell der Abstand schrumpft. Genauso bei der Arbeit: Man fragt nicht, wie lange jeder braucht, sondern welchen Anteil jeder pro Stunde schafft.
 = Bewegung
 - Grundformel: Weg = Geschwindigkeit × Zeit
 - Aufeinander zu: Geschwindigkeiten addieren; Einholen: Geschwindigkeiten subtrahieren
 - Vorsprung = Geschwindigkeit des Ersten × Zeitvorsprung
+- Warum man addiert oder subtrahiert: Laufen zwei aufeinander zu, verkürzen beide den Abstand, er schrumpft mit der Summe der Geschwindigkeiten. Läuft einer hinter dem anderen her, holt er pro Stunde nur den Unterschied auf
 - Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit (nicht der Mittelwert der Geschwindigkeiten)
+- Bei zwei gleich langen Abschnitten mit verschiedenen Geschwindigkeiten liegt sie unter dem Mittelwert, weil man auf dem langsamen Abschnitt länger unterwegs ist. Mit einer bequemen Strecke (dem kgV der Geschwindigkeiten) rechnet man ohne Brüche
 - Strömung und Rückenwind: mit der Strömung addieren, gegen die Strömung subtrahieren
+- Einheiten: 36 km/h = 10 m/s (durch 3,6 teilen). Ein Zug, der einen Tunnel ganz durchfährt, legt Tunnellänge plus eigene Länge zurück
+B einholen.svg | Weg-Zeit-Diagramm des Einholens: Der Radfahrer startet eine Stunde später, holt pro Stunde 10 km auf und trifft den Wanderer am Schnittpunkt der Geraden.
 = Arbeit
-- Gemeinsame Arbeit: Leistungen pro Zeit addieren (1/a + 1/b), dann Kehrwert
+- Gemeinsame Arbeit: Arbeitsraten (Anteil der Arbeit pro Stunde) addieren (1/a + 1/b), dann Kehrwert
 - Zwei Arbeiter mit Zeiten a und b: gemeinsam a·b : (a + b)
 - Füllen und Leeren gleichzeitig: Raten subtrahieren
+- Arbeitseinheiten zählen: 3 Maschinen in 8 Stunden sind 24 Maschinenstunden. Was davon erledigt ist, zieht man ab; den Rest teilt man durch die Zahl der verbleibenden Maschinen
+- Dreisatz mit zwei Einflüssen: Mehr Arbeitende verkürzen die Zeit (umgekehrt proportional), mehr Arbeit verlängert sie (proportional). Am sichersten über die Leistung einer Person pro Minute
+= Zusammenhänge und was der TMS fragt
+- Physik: Geschwindigkeit, Relativbewegung und Leistung sind dieselben Begriffe wie in der Mechanik
+- Medizin: Infusionsraten (Tropfen pro Minute), Füllen und Entleeren (Blase, Becken) und Arbeit im Team auf Station
+- Typische Aufgaben: Begegnen auf einer Strecke, Einholen nach einem Vorsprung, Hin- und Rückweg mit verschiedenen Geschwindigkeiten, Boot mit Strömung, zwei Pumpen, Zu- und Abfluss, Maschinen, die ausfallen, Überrunden auf der Bahn
 T Relativgeschwindigkeit | Geschwindigkeit, mit der sich der Abstand zweier Körper ändert
 T Durchschnittsgeschwindigkeit | Gesamtweg geteilt durch Gesamtzeit
 T Arbeitsrate | Anteil der Arbeit, der pro Zeiteinheit erledigt wird
-> Beispiel: 6 h und 3 h → 18 : 9 = 2 h.
+T Vorsprung | Strecke, die der Erste vor dem Start des Zweiten zurückgelegt hat
+> **Beispiel 1: Begegnen.** Zwei Radfahrer starten gleichzeitig an den Enden einer 45 km langen Straße und fahren aufeinander zu, mit 20 und 25 km/h. Wann und wo treffen sie sich?
++ 1. Der Abstand schrumpft mit 20 + 25 = 45 km/h.
++ 2. Zeit: 45 km : 45 km/h = 1 h.
++ 3. Ort: Der Langsamere ist 20 km weit gekommen, der Schnellere 25 km. Probe: 20 + 25 = 45.
++
++ **Beispiel 2: Einholen (die Abbildung).** Ein Wanderer geht mit 5 km/h los. Eine Stunde später folgt ihm ein Radfahrer mit 15 km/h. Wann holt er ihn ein?
++ 1. Vorsprung: 5 km/h · 1 h = 5 km.
++ 2. Aufholen pro Stunde: 15 − 5 = 10 km/h.
++ 3. Zeit: 5 km : 10 km/h = 0,5 h = 30 min nach dem Start des Radfahrers.
++ 4. Probe: Der Wanderer ist dann 1,5 h unterwegs, 7,5 km; der Radfahrer 0,5 h · 15 km/h = 7,5 km.
++
++ **Beispiel 3: Bergauf und bergab.** Eine Radfahrerin fährt eine Strecke bergauf mit 20 km/h und dieselbe Strecke bergab mit 60 km/h. Wie groß ist ihre Durchschnittsgeschwindigkeit?
++ 1. Bequeme Strecke: 60 km je Richtung.
++ 2. Bergauf 3 h, bergab 1 h; zusammen 120 km in 4 h.
++ 3. Durchschnitt: 30 km/h, nicht 40 km/h.
++
++ **Beispiel 4: Zwei Zuläufe und ein Abfluss.** Zulauf A füllt ein Becken in 10 h, Zulauf B in 15 h. Wie lange brauchen beide zusammen? Und wie lange, wenn zugleich ein Abfluss offen ist, der das volle Becken in 30 h leert?
++ 1. Raten: A 1/10, B 1/15 des Beckens pro Stunde. Hauptnenner 30: 3/30 + 2/30 = 5/30 = 1/6.
++ 2. Zusammen: 6 h (Kontrolle: 10 · 15 : 25 = 6).
++ 3. Mit Abfluss: 5/30 − 1/30 = 4/30 pro Stunde, also 30 : 4 = 7,5 h.
 ! Merke: Für die Durchschnittsgeschwindigkeit eine bequeme Strecke annehmen (kleinstes gemeinsames Vielfaches).
-? Falle: Gemeinsam dauert es immer kürzer als beim Schnellsten allein.
+? - Gemeinsam dauert es immer kürzer als beim Schnellsten allein; ein Ergebnis zwischen den beiden Einzelzeiten ist falsch.
++ - Die Durchschnittsgeschwindigkeit als Mittelwert der Geschwindigkeiten nehmen.
++ - Beim Einholen den Vorsprung vergessen oder die Zeit ab dem falschen Start angeben: Genau lesen, wessen Start gemeint ist.
 F Zwei Züge fahren aus 300 km Entfernung mit 60 und 90 km/h aufeinander zu. Wann treffen sie sich? | Nach 2 Stunden.
 F Hin mit 60 km/h, dieselbe Strecke zurück mit 30 km/h. Wie groß ist die Durchschnittsgeschwindigkeit? | 40 km/h.
 F A braucht für eine Arbeit 4 h, B 12 h. Wie lange brauchen beide zusammen? | 3 h.
+F Wie viele m/s sind 54 km/h? | 54 : 3,6 = 15 m/s.
+F Fünf Helfer brauchen für eine Arbeit 6 Stunden. Wie lange brauchen drei? | 30 Helferstunden : 3 = 10 Stunden.
 
 #AP4
 Z Du kannst das Bildungsgesetz einer Zahlenfolge finden.
 Z Du kannst Teilbarkeitsregeln, ggT und kgV anwenden.
-E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. Es gibt nur eine Handvoll Muster. Wer sie in fester Reihenfolge prüft, findet die Regel schnell.
+Z Du kannst Möglichkeiten abzählen und einfache Wahrscheinlichkeiten berechnen.
+E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. Es gibt nur eine Handvoll Muster. Wer sie in fester Reihenfolge prüft, findet die Regel schnell. Dazu kommen Abzählaufgaben und Wahrscheinlichkeiten: Auch sie folgen wenigen Regeln, nämlich multiplizieren, wenn Schritte nacheinander kommen, und über das Gegenereignis gehen, wenn „mindestens“ gefragt ist.
 = Folgen
 - Folgen: zuerst die Differenzen bilden, dann die Differenzen der Differenzen; sonst Quotienten prüfen
 - Typische Muster: +n, ×n, Quadratzahlen, n·(n+1), abwechselnde Regeln
 - Auch möglich: zwei ineinander verschachtelte Folgen (jedes zweite Glied getrennt betrachten) oder Fibonacci-Muster (Summe der beiden Vorgänger)
+- Warum Differenzen zuerst: Wächst eine Folge gleichmäßig, sind die Differenzen konstant; wachsen die Differenzen selbst gleichmäßig, steckt ein Quadrat dahinter. Verdoppeln sich die Differenzen, ist ein Faktor 2 im Spiel
+- Springt eine Folge auf und ab, sind meist zwei Folgen verschachtelt oder zwei Rechenschritte wechseln sich ab
 = Teilbarkeit
-- Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die letzten zwei Ziffern teilbar sind
-- Kleinstes gemeinsames Vielfaches für „wann wieder gleichzeitig"; größter gemeinsamer Teiler für „größte gleiche Portion"
+- Teilbarkeit: durch 3 bzw. 9, wenn die Quersumme teilbar ist; durch 4, wenn die Zahl aus den letzten zwei Ziffern durch 4 teilbar ist
+- Kleinstes gemeinsames Vielfaches für „wann wieder gleichzeitig“; größter gemeinsamer Teiler für „größte gleiche Portion“
 - Durch 2: letzte Ziffer gerade; durch 5: letzte Ziffer 0 oder 5; durch 6: durch 2 und 3 teilbar
+- Durch 8: wenn die letzten drei Ziffern eine durch 8 teilbare Zahl bilden
 - Primzahlen bis 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+- ggT und kgV über die Primfaktoren: 12 = 2² · 3, 18 = 2 · 3². Der ggT nimmt jeden gemeinsamen Faktor mit der kleineren Hochzahl (2 · 3 = 6), das kgV jeden Faktor mit der größeren (2² · 3² = 36). Es gilt ggT · kgV = Produkt der beiden Zahlen
+- Zahl der Teiler: aus der Zerlegung n = pᵃ · qᵇ (p, q verschiedene Primzahlen) folgen (a + 1) · (b + 1) Teiler
+- Wochentage und Uhrzeiten wiederholen sich: Es zählt nur der Rest beim Teilen durch 7 bzw. 24
 = Ziffernaufgaben
 - Zweistellige Zahl: 10a + b; Ziffern vertauschen ändert die Zahl um 9 · (b − a)
 = Abzählen und Wahrscheinlichkeit
@@ -104,49 +215,108 @@ E Zahlenaufgaben prüfen, ob du Muster erkennst und sicher mit Teilern umgehst. 
 - Laplace-Wahrscheinlichkeit: günstige : mögliche Ergebnisse, nur wenn alle Ergebnisse gleich wahrscheinlich sind (zwei Würfel: 36 Paare, nicht 11 Augensummen)
 - Nacheinander (und): Wahrscheinlichkeiten multiplizieren; ohne Zurücklegen ändert sich der zweite Bruch (4/10 · 3/9)
 - „Mindestens einer“: über das Gegenereignis, 1 − P(keiner)
+- Ein Baumdiagramm ordnet mehrstufige Versuche: Entlang eines Pfades multipliziert man, verschiedene Pfade zum selben Ereignis addiert man
+B ziehen.svg | Baumdiagramm für zweimal Ziehen ohne Zurücklegen (3 rote, 5 blaue Kugeln): Entlang der Pfade multiplizieren, die vier Pfade ergeben zusammen 1.
 - Zaun und Abstände: geschlossener Zaun so viele Pfosten wie Abstände, offene Strecke einen Pfosten mehr
+= Zusammenhänge und was der TMS fragt
+- Biologie: Kreuzungsschemata und Stammbäume sind Wahrscheinlichkeitsrechnung (Pfadregel, Gegenereignis)
+- Medizin: Gaben im festen Takt treffen sich beim kgV; Wochentage einer Therapie folgen dem Rest beim Teilen durch 7
+- Typische Aufgaben: nächstes Glied einer Folge, gemeinsamer Termin zweier Takte, größte gleiche Portion, Ziffern vertauschen, Zahlenschlösser, Ämter verteilen, Würfelsummen, Ziehen ohne Zurücklegen, mindestens ein Treffer
 T Arithmetische Folge | Folge mit gleicher Differenz zwischen den Gliedern
 T Geometrische Folge | Folge mit gleichem Quotienten zwischen den Gliedern
 T Gegenereignis | alle Ergebnisse, bei denen das Ereignis nicht eintritt; P(A) = 1 − P(nicht A)
 T ggT | größter gemeinsamer Teiler
 T kgV | kleinstes gemeinsames Vielfaches
-> Beispiel: 2, 6, 12, 20, 30 → Differenzen 4, 6, 8, 10 → nächste 12 → 42.
+T Primzahl | natürliche Zahl größer als 1, die nur durch 1 und sich selbst teilbar ist
+> **Beispiel 1: Zwei Folgen.** Wie gehen 1, 4, 10, 19, 31, … und 1, 10, 3, 20, 5, 30, … weiter?
++ 1. Erste Folge, Differenzen: 3, 6, 9, 12. Sie wachsen um 3, die nächste ist 15: 31 + 15 = 46.
++ 2. Zweite Folge springt auf und ab: jedes zweite Glied getrennt. 1, 3, 5 (+2) und 10, 20, 30 (+10).
++ 3. Als Nächstes kommt ein Glied der ersten Teilfolge: 7.
++
++ **Beispiel 2: kgV und ggT.** Zwei Läufer brauchen für eine Runde 6 und 10 Minuten. Wann sind sie wieder gleichzeitig am Start? Zwei Bretter von 48 cm und 36 cm sollen in gleich lange, möglichst lange Stücke zersägt werden. Wie lang wird ein Stück?
++ 1. Wieder gleichzeitig: kgV(6, 10). 6 = 2 · 3, 10 = 2 · 5, kgV = 2 · 3 · 5 = 30 min (nicht 60).
++ 2. Größte gleiche Länge: ggT(48, 36). 48 = 2⁴ · 3, 36 = 2² · 3², ggT = 2² · 3 = 12 cm.
++ 3. Das ergibt 4 + 3 = 7 Stücke.
++
++ **Beispiel 3: Abzählen.** Wie viele vierstellige PINs aus den Ziffern 0 bis 9 gibt es, wenn keine Ziffer doppelt vorkommt? Und wie viele Zweierteams lassen sich aus 5 Personen bilden?
++ 1. PIN: 10 · 9 · 8 · 7 = 90 · 56 = 5040.
++ 2. Teams: 5 · 4 = 20 geordnete Paare; ein Team ist gleichberechtigt, (A, B) und (B, A) sind dasselbe: 20 : 2 = 10.
++
++ **Beispiel 4: Mindestens eine rote (die Abbildung).** In einem Beutel liegen 3 rote und 5 blaue Kugeln. Man zieht zwei ohne Zurücklegen. Wie wahrscheinlich ist mindestens eine rote?
++ 1. Gegenereignis: beide blau. Erste blau 5/8, danach noch 4 blaue unter 7: 4/7.
++ 2. P(beide blau) = 5/8 · 4/7 = 20/56 = 5/14.
++ 3. P(mindestens eine rote) = 1 − 5/14 = 9/14.
++ 4. Kontrolle über die drei anderen Pfade: rot-rot 6/56, rot-blau 15/56, blau-rot 15/56, zusammen 36/56 = 9/14.
 ! Merke: kgV(6, 8) = 24, nicht 48.
-? Falle: Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber selten das kleinste.
+? - Das Produkt zweier Zahlen ist ein gemeinsames Vielfaches, aber nur dann das kleinste, wenn ihr ggT 1 ist (bei 12 und 18: Produkt 216, kgV 36).
++ - Ohne Zurücklegen den zweiten Bruch unverändert lassen: Nach dem ersten Zug ist der Nenner um eins kleiner; der Zähler nur, wenn wieder dieselbe Farbe gefragt ist.
++ - Bei gleichberechtigten Paaren nicht durch 2 teilen, oder bei verschiedenen Ämtern doch durch 2 teilen.
 F Wie geht die Folge 3, 6, 12, 24 weiter? | 48 (jeweils mal 2).
 F Ist 738 durch 9 teilbar? | Ja, die Quersumme 18 ist durch 9 teilbar.
 F Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln einen Pasch zu werfen? | 6/36 = 1/6.
 F Zwei Busse fahren alle 12 und alle 18 Minuten. Nach wie vielen Minuten fahren sie wieder gleichzeitig? | Nach 36 Minuten.
+F Wie groß ist die Wahrscheinlichkeit, mit drei Münzwürfen mindestens einmal Kopf zu werfen? | 1 − (1/2)³ = 7/8.
 
 #AP5
 Z Du kannst mit Brüchen, Dezimalzahlen und Prozenten schnell im Kopf rechnen.
 Z Du kannst Ergebnisse überschlagen und so falsche Optionen ausschließen.
-E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegenständen (tmsnat.org, „Am Testtag“). Schnelles, sicheres Kopfrechnen spart in jeder Aufgabengruppe Zeit. Es beruht weniger auf Begabung als auf ein paar Tricks und auswendig gelernten Werten.
+Z Du kannst Flächen, Volumen und Einheiten sicher umrechnen.
+E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegenständen (tmsnat.org, „Am Testtag“). Schnelles, sicheres Kopfrechnen spart in jeder Aufgabengruppe Zeit. Es beruht weniger auf Begabung als auf ein paar Tricks und auswendig gelernten Werten. Die Grundidee ist immer dieselbe: Eine Rechnung erst so umformen, dass sie leicht wird, und erst dann rechnen. Und am Ende mit einem Überschlag prüfen, ob die Größenordnung stimmt, denn die falschen Optionen unterscheiden sich oft genau um einen Faktor 10.
 = Geschicktes Umformen
 - Dezimalzahlen als Brüche sehen: 0,25 = 1/4 · 0,125 = 1/8 · 0,2 = 1/5 · 0,75 = 3/4
 - × 5 = × 10 : 2 · × 25 = × 100 : 4 · : 0,5 = × 2
 - Kommas erst weglassen, am Ende die Größenordnung per Überschlag setzen
 - Zerlegen: 17 · 6 = 10 · 6 + 7 · 6; 49 · 8 = 50 · 8 − 8
+- Durch eine Dezimalzahl teilen: Komma in beiden Zahlen gleich weit verschieben. 4,8 : 0,06 = 480 : 6 = 80. Der Quotient ändert sich nicht, wenn man Zähler und Nenner mit derselben Zahl multipliziert
+- Paare suchen, die runde Zahlen ergeben: 4 · 25 = 100, 8 · 125 = 1000, 2 · 5 = 10
 = Brüche und feste Werte
 - Brüche: Hauptnenner über das kleinste gemeinsame Vielfache; vor dem Multiplizieren kürzen
+- Durch einen Bruch teilen heißt mit dem Kehrwert multiplizieren
 - Quadratzahlen bis 20² und 2er-Potenzen bis 2¹⁰ auswendig
 - Bruch in Prozent: 1/3 ≈ 33 %, 1/6 ≈ 17 %, 1/7 ≈ 14 %, 1/8 = 12,5 %, 1/9 ≈ 11 %
+- Brüche vergleichen: über Kreuz multiplizieren. 3/7 gegen 4/9: 3 · 9 = 27 < 28 = 4 · 7, also ist 4/9 größer
 = Überschlagen
 - Prozent tauschen: 16 % von 25 = 25 % von 16 = 4
 - Überschlag reicht oft: Die Optionen liegen meist weit auseinander
-- Zähler und Nenner in dieselbe Richtung runden, damit sich die Fehler aufheben
+- Zähler und Nenner möglichst um denselben Prozentsatz in dieselbe Richtung runden, damit sich die Fehler weitgehend aufheben
+- Bei Produkten gegenläufig runden: 48 · 52 ≈ 50 · 50 = 2500 (genau 2496)
 = Geometrie im Kopf
 - Pythagoras: a² + b² = c²; die Zahlen sind meist Vielfache von 3 : 4 : 5 oder 5 : 12 : 13
 - Rechteck: Fläche a · b, Umfang 2 · (a + b); Quader: Volumen a · b · c
+- Kreis: Fläche π · r², Umfang 2 · π · r, mit π ≈ 3 für den Überschlag
 - Einheiten: 1 m² = 10 000 cm²; 1 m³ = 1 000 l; 1 dm³ = 1 l
+- Warum 10 000 und nicht 100: Ein Quadratmeter ist 100 cm mal 100 cm. Bei Flächen quadriert sich der Umrechnungsfaktor, bei Volumen wird er hoch drei genommen
 - Zinsfaktoren kennen: 1,1² = 1,21; 1,05² = 1,1025; 1,08² = 1,1664; 1,1³ = 1,331
+= Zusammenhänge und was der TMS fragt
+- Jede Rechenaufgabe in Chemie, Physik und den Quantitativen Problemen profitiert davon: Stoffmengen, Verdünnungen, Dosierungen und Einheitenumrechnungen
+- Typische Aufgaben: Terme mit Dezimalzahlen, Bruchrechnung, Überschlag mit weit auseinanderliegenden Optionen, Pythagoras mit 3 : 4 : 5, Volumen in Litern, Zinseszins rückwärts, Brüche zwischen zwei Werten
 T Überschlag | Rechnung mit gerundeten Zahlen zur Kontrolle der Größenordnung
 T Kürzen | Zähler und Nenner durch dieselbe Zahl teilen
 T Hauptnenner | gemeinsamer Nenner mehrerer Brüche
-> Beispiel: 0,48 × 0,25 : 0,06 = 0,12 : 0,06 = 2.
+T Kehrwert | der umgedrehte Bruch; a/b hat den Kehrwert b/a (a, b ≠ 0; null hat keinen Kehrwert)
+> **Beispiel 1: Dezimalzahlen als Brüche.** Berechne 0,375 · 32 : 0,25.
++ 1. 0,375 = 3/8, also 32 · 3/8 = 4 · 3 = 12.
++ 2. Durch 0,25 teilen heißt mal 4: 12 · 4 = 48.
++
++ **Beispiel 2: Geschickt rechnen.** Berechne 36 % von 75, 24 · 25 und 99 · 7.
++ 1. Prozent tauschen: 36 % von 75 = 75 % von 36 = 3/4 · 36 = 27.
++ 2. 24 · 25 = 24 · 100 : 4 = 2400 : 4 = 600.
++ 3. 99 · 7 = 100 · 7 − 7 = 693.
++
++ **Beispiel 3: Brüche.** Berechne 5/6 − 3/8 + 1/4 und 3/4 : 9/8.
++ 1. Hauptnenner von 6, 8 und 4 ist 24: 20/24 − 9/24 + 6/24 = 17/24.
++ 2. Teilen durch 9/8 heißt mal 8/9: 3/4 · 8/9 = 24/36 = 2/3; schneller vorher kürzen: 3 gegen 9 und 4 gegen 8 ergibt 1/1 · 2/3.
++
++ **Beispiel 4: Überschlag gegen die Optionen.** Welcher Wert liegt am nächsten bei 3,02 · 39,8 : 0,2? Optionen: 6, 60, 600, 6 000, 60 000.
++ 1. Runden: 3 · 40 = 120.
++ 2. Durch 0,2 teilen heißt mal 5: 120 · 5 = 600.
++ 3. Die Optionen unterscheiden sich um Faktoren 10, die Rundung ändert das Ergebnis nur um weniger als 1 %: 600.
 ! Merke: Erst vereinfachen, dann rechnen.
-? Falle: Kommafehler: Am Ende mit gerundeten Zahlen gegenprüfen.
+? - Kommafehler: Am Ende mit gerundeten Zahlen gegenprüfen.
++ - Beim Teilen durch eine Zahl unter 1 ein kleineres Ergebnis erwarten: Durch 0,25 teilen vervierfacht.
++ - Flächen und Volumen mit dem einfachen Faktor umrechnen: 1 m² sind 10 000 cm², nicht 100 cm².
 F Ein rechtwinkliges Dreieck hat die Katheten 9 cm und 12 cm. Wie lang ist die Hypotenuse? | 15 cm (3 : 4 : 5, mal 3).
 F Was ist 25 % von 48? | 12.
 F Was ergibt 3/4 + 5/6? | 9/12 + 10/12 = 19/12.
 F Schätze 198 · 51. | Etwa 200 · 50 = 10 000 (genau 10 098).
+F Wie viele Liter fasst ein Würfel mit 50 cm Kantenlänge? | 5 dm · 5 dm · 5 dm = 125 dm³ = 125 l.
