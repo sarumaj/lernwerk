@@ -1,83 +1,166 @@
 #FL1
-Z Du kannst den Ablauf der Aufgabengruppe „Fakten lernen" mit Einprägephase und späterer Abfrage beschreiben.
+Z Du kannst den Ablauf der Aufgabengruppe „Fakten lernen“ mit Einprägephase und späterer Abfrage beschreiben.
 Z Du kannst angeben, welche Merkmale der Patientenliste abgefragt werden.
-E „Fakten lernen" prüft das Gedächtnis für Einzelheiten, die keinen inneren Zusammenhang haben. Du bekommst eine Liste erfundener Patienten und hast wenige Minuten, sie dir einzuprägen. Erst nach einer anderen Aufgabengruppe wirst du dazu befragt. Ohne Technik behält man davon wenig, mit Technik ist es eine der am besten trainierbaren Gruppen.
+E „Fakten lernen“ prüft das Gedächtnis für Einzelheiten, die keinen inneren Zusammenhang haben. Du bekommst eine Liste erfundener Patienten und hast wenige Minuten, sie dir einzuprägen. Am Testtag wirst du erst nach einer anderen Aufgabengruppe dazu befragt (im Einzeltraining der App folgt die Abfrage gleich). Ohne Technik behält man davon meist wenig, mit Technik gilt sie als gut trainierbare Gruppe. Der Grund: Die Liste ist sinnlos, aber ihr Aufbau ist immer gleich. Wer den Aufbau kennt, muss in den 6 Minuten nichts mehr verstehen, sondern kann sofort mit dem Einprägen beginnen und weiß, welche Verbindungen später gefragt werden.
 = Der Ablauf
 - Einprägephase: 6 Minuten für 15 Patientenbeschreibungen, wie im bisherigen TMS (tmsnat.org, „Inhalt“, Stand Dezember 2026). Die App übt mit 15 und bietet 20 als schwerere Stufe
 - Dazwischen liegt eine andere Aufgabengruppe (Textverständnis, 50 Minuten)
 - Reproduktionsphase: 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage
 - Notizen zur Patientenliste sind erst in der Reproduktionsphase erlaubt: Beim Einprägen und während des Textverständnisses sind sie verboten, und wer in der Abfrage aus solchen Notizen abschreibt, begeht einen schweren Verstoß (tmsnat.org, „Testregeln“). In 7 Minuten für 20 Fragen hilft eine Notiz ohnehin kaum
+- Was die Wartezeit bedeutet: Abgefragt wird nicht das Kurzzeitgedächtnis, das nach Sekunden bis Minuten verblasst, sondern was nach fast einer Stunde voller anderer Inhalte noch abrufbar ist. Eine Technik muss also Spuren legen, die eine ganze Aufgabengruppe überstehen
 = Die Liste
 - Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose; das Geschlecht steckt in der Berufsbezeichnung (Lehrerin, Lehrer) und wird mit abgefragt
 - Die Patienten stehen in Altersgruppen (im Beispiel der Broschüre etwa 20, 25, 35, 45 und 50 Jahre), bei 15 Patienten zu je 3, bei 20 zu je 4 Personen
 - Manche Merkmale kommen zweimal vor, etwa dieselbe Diagnose bei zwei Patienten (ITB-Broschüre, S. 19–20): Eine Diagnose allein nennt dann nicht immer eine Person
 - Innerhalb einer Gruppe klingen die Namen ähnlich und die Berufe sind verwandt; das macht die Zuordnung schwer und zugleich lernbar
+- Die Merkmale sind bunt gemischt: Familienstand, Gewohnheiten, ein Haustier, wie jemand ins Krankenhaus kam. Sie haben mit der Diagnose nichts zu tun; eine Logik wie „der Raucher hat die Lungenentzündung“ gibt es nicht, und wer sie sucht, rät falsch
 = Die Fragen
-- Ein Merkmal ist gegeben, ein anderes gesucht: „Welche Diagnose hat die Lehrerin?"
+- Ein Merkmal ist gegeben, ein anderes gesucht: „Welche Diagnose hat die Lehrerin?“
 - Die falschen Optionen stammen von den anderen Patienten der Liste
-- Gefragt wird in jede Richtung: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter, und über Alter und Geschlecht: „Welche Diagnose hat die Frau der Altersgruppe ca. 35 Jahre?“
+- Gefragt wird in verschiedenen Richtungen: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter, und über Alter und Geschlecht: „Welche Diagnose hat die Frau der Altersgruppe ca. 35 Jahre?“
+- Weil viele Richtungen vorkommen, reicht es nicht, Name → Diagnose zu lernen wie eine Vokabel. Fast jedes Merkmal muss als Einstieg taugen; das gelingt am ehesten, wenn alle fünf Angaben einer Person in einem einzigen Gedächtnisbild stecken
+- Weil die Distraktoren aus der Liste stammen, kommen dir alle Optionen bekannt vor. „Habe ich schon gesehen“ hilft deshalb nicht; entscheidend ist, zu wem eine Angabe gehört
+= Zusammenhänge und was der TMS fragt
+- Die nächste Lektion zeigt die Technik (Merkbild und Orte für die Altersgruppen), die übernächste die Abfrage und das Training
+- Am Testtag liegt das Textverständnis zwischen Einprägen und Abfrage. Diese Reihenfolge wirkt doppelt: Die Liste muss 50 Minuten halten, und das Textverständnis braucht in dieser Zeit die volle Aufmerksamkeit
+- Lernpsychologisch ist das Interferenz: Ähnliche Inhalte (ähnliche Namen, verwandte Berufe) stören sich gegenseitig, und zwar umso stärker, je weniger unterscheidbar sie gespeichert sind
 T Einprägephase | Zeit, in der die Liste gelernt wird
 T Reproduktionsphase | Zeit, in der die Fragen zur Liste beantwortet werden
 T Interferenz | gegenseitige Störung ähnlicher Gedächtnisinhalte
-> Beispiel: „Bergmann, ca. 25 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch." Mögliche Frage: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?"
-! Merke: Fünf Merkmale pro Person, 15 Personen, 6 Minuten: Das geht nur mit Technik.
-? Falle: Die Liste nur wiederholt durchlesen; reines Lesen hält nicht über 50 Minuten.
+T Distraktor | falsche Antwortoption; hier eine Angabe, die zu einem anderen Patienten der Liste gehört
+> **Beispiel 1: Ein Eintrag und seine Fragen.** „Bergmann, ca. 25 Jahre, Dachdeckerin, lebt allein, Schlüsselbeinbruch.“ Welche Fragen sind dazu möglich?
++ 1. Fünf Angaben: Name, Alter, Beruf (und damit das Geschlecht: weiblich), Merkmal, Diagnose.
++ 2. Fast jede Angabe kann der Einstieg sein: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?“, „Welches Merkmal gehört zu Bergmann?“, „Wie heißt die Person mit dem Merkmal ‚lebt allein‘?“
++ 3. Auch Alter und Geschlecht zusammen sind ein Einstieg: „Welche Diagnose hat die Frau der Altersgruppe ca. 25 Jahre?“ Das funktioniert nur, wenn sie die einzige Frau dieser Gruppe ist.
++ 4. Folgerung: Wer nur „Bergmann – Schlüsselbeinbruch“ lernt, kann von diesen Fragen höchstens eine sicher beantworten.
++
++ **Beispiel 2: Die Zeit pro Person.** Wie viel Zeit hast du bei 15 Patienten für jeden, und was heißt das für die Technik?
++ 1. 6 Minuten = 360 Sekunden; 360 : 15 = 24 Sekunden pro Person.
++ 2. Behält man eine Minute für einen zweiten Durchgang zurück: 300 : 15 = 20 Sekunden.
++ 3. 20 Sekunden sind wenig für fünf Angaben. Am meisten bringt eine schnelle Verknüpfung, die alle fünf Angaben auf einmal fasst.
++
++ **Beispiel 3: Eine Diagnose kommt zweimal vor.** In der Liste haben zwei Personen Migräne: der Musiker Sonntag (ca. 35 Jahre) und die Floristin Falk (ca. 50 Jahre). Was bedeutet das?
++ 1. Eine Frage „Welchen Beruf hat die Person mit der Diagnose Migräne?“ wäre nicht eindeutig. Gefragt wird dann über ein anderes Merkmal, etwa „Welche Diagnose hat Sonntag?“.
++ 2. Beim Einprägen also die Migräne in beide Bilder einbauen, deutlich verschieden, damit du die beiden später nicht verwechselst.
++ 3. In der Abfrage hilft das Wissen über die Doppelung: Kommt „Migräne“ als Option zu Sonntag oder zu Falk, ist sie möglich; zu einer dritten Person gehört sie nicht.
+! Merke: Fünf Merkmale pro Person, 15 Personen, 6 Minuten: Eine Merktechnik macht das deutlich leichter.
+? - Die Liste nur wiederholt durchlesen; bloßes Wiederlesen hält über 50 Minuten meist schlechter als Bilder und aktives Abrufen.
++ - Nur Name und Diagnose verbinden; gefragt wird aber in verschiedenen Richtungen, auch nach Alter, Beruf und Merkmal.
++ - Nach einer inhaltlichen Logik zwischen Merkmal und Diagnose suchen; die Angaben sind zufällig kombiniert.
 F Wie lang ist die Einprägephase? | 6 Minuten.
 F Was liegt zwischen Einprägen und Abfrage? | Eine andere Aufgabengruppe von 50 Minuten.
 F Warum sind die Namen innerhalb einer Altersgruppe ähnlich? | Damit sie leicht verwechselt werden; zugleich hilft die Ähnlichkeit, die Gruppe zu erkennen.
+F Woher stammen die falschen Antwortoptionen? | Von den anderen Patienten der Liste; deshalb kommen alle Optionen bekannt vor.
+F Wie viele Fragen hat die Reproduktionsphase, und wie viel Zeit bleibt pro Frage? | 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage.
 
 #FL2
 Z Du kannst zu einem Patienten in Sekunden ein Merkbild aus Name, Beruf, Merkmal und Diagnose bilden.
 Z Du kannst die Altersgruppen über feste Orte oder Symbole verankern.
-E Das Gedächtnis behält Bilder und Geschichten viel besser als Listen. Die bewährte Technik für diese Aufgabengruppe macht deshalb aus jedem Patienten ein kleines, möglichst merkwürdiges Bild. Je übertriebener, bewegter und komischer das Bild, desto besser hält es.
+E Bilder und Geschichten helfen, Angaben ohne inneren Zusammenhang zu verbinden. Die bewährte Technik für diese Aufgabengruppe macht deshalb aus jedem Patienten ein kleines, möglichst merkwürdiges Bild. Ein übertriebenes, bewegtes Bild bleibt meist besser hängen als ein blasses, vor allem wenn es sich von den anderen Bildern deutlich abhebt. Dahinter stehen zwei Gründe. Ein Bild verbindet alle Angaben zu einer Einheit, sodass eine einzelne Angabe die anderen leichter mit hervorruft. Und ein ungewöhnliches Bild hebt sich von den anderen ab, sodass ähnliche Patienten sich weniger stören.
 = Das Merkbild
 - Name: in ein Bild übersetzen, das ähnlich klingt (Bergmann → Mann auf einem Berg, Sommer → Sonnenschirm)
 - Beruf: als handelnde Figur (die Dachdeckerin balanciert auf dem First)
 - Merkmal und Diagnose: als Ereignis in der Szene (sie ist allein dort oben und bricht sich das Schlüsselbein)
 - Alles in einem einzigen Bild verbinden, nicht in vier einzelnen
+- Das Geschlecht steckt in der Figur: Eine Frau in der Szene steht für „Dachdeckerin“, ein Mann für „Dachdecker“. So ist es mitgelernt, ohne eigene Angabe
+- Bewegung und Übertreibung sind kein Beiwerk: Ein Mann, der still auf einem Berg steht, verblasst leicht; ein Mann, der einen Berg hinunterkugelt, bleibt eher hängen
 = Altersgruppen verankern
 - Jeder Altersgruppe einen festen Ort oder ein Symbol geben, das du schon vor dem Test festlegst
 - Vorschlag: 20 Jahre → Universität, 25 → erste Wohnung, 35 → Büro, 45 → Einfamilienhaus, 50 → Schrebergarten; ändern sich die Altersgruppen, die Orte nach der Reihenfolge vergeben
 - Das Merkbild spielt an diesem Ort; so ist das Alter mitgelernt, ohne eigene Mühe
+- Die Orte sind Loci im Sinne der Loci-Methode: gut bekannte, unterscheidbare Plätze, an denen die Bilder abgelegt werden. Weil es nur fünf Altersgruppen sind, genügen fünf Orte, die du im Training immer wieder benutzt
+- Innerhalb eines Ortes können die drei oder vier Personen an verschiedenen Stellen stehen (im Büro am Schreibtisch, am Fenster, an der Tür). Das trennt sie und hilft bei ähnlichen Namen
 = Zeit einteilen
 - Etwa 15 Sekunden pro Patient bei 20 Patienten (5 Minuten), 20 Sekunden bei 15
 - Die letzte Minute für einen schnellen zweiten Durchgang nutzen: Name ansehen, Bild abrufen
-- Gruppenweise vorgehen; die drei verwandten Berufe einer Gruppe gleich gegeneinander abgrenzen
+- Gruppenweise vorgehen; die drei oder vier verwandten Berufe einer Gruppe gleich gegeneinander abgrenzen
 - Bilder für häufige Diagnosen und Berufe vorher festlegen (fester Bilderkatalog)
+- Der Katalog spart im Test Zeit, weil das Bild für „Gicht“ oder „Kapitän“ nicht erst erfunden werden muss. Er muss aber klar sein: Ähnliche Diagnosen wie Meniskusriss und Kreuzbandriss (beide am Knie) brauchen deutlich verschiedene Bilder
+= Zusammenhänge und was der TMS fragt
+- Die Technik beantwortet die Bauweise der Liste aus der ersten Lektion: Ein Bild pro Person, weil in verschiedenen Richtungen gefragt wird; Orte für das Alter, weil die Liste nach Altersgruppen geordnet ist
+- In der Abfrage (nächste Lektion) ist jede gegebene Angabe ein Hinweisreiz, der helfen kann, das ganze Bild zurückzuholen
+- Gefragt wird oft genau dort, wo die Liste verwechseln will: zwischen ähnlichen Namen und verwandten Berufen derselben Gruppe
 T Mnemotechnik | Merktechnik, die Inhalte mit Bildern, Orten oder Geschichten verknüpft
 T Loci-Methode | Merktechnik, bei der Inhalte an bekannten Orten abgelegt werden
 T Bilderkatalog | vorab festgelegte Bilder für häufige Namen, Berufe und Diagnosen
-> Beispiel: „Sommer, ca. 50 Jahre, Kapitän, hat einen Hund, Gicht": Im Schrebergarten (50) steht der Kapitän unter einem Sonnenschirm (Sommer), sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht).
+> **Beispiel 1: Ein Merkbild in vier Schritten.** „Sommer, ca. 50 Jahre, Kapitän, hat einen Hund, Gicht“. Wie entsteht das Bild?
++ 1. Ort für 50: der Schrebergarten.
++ 2. Name: Sommer → Sonnenschirm. Beruf: Der Kapitän steht in Uniform unter dem Sonnenschirm im Beet (ein Mann, also „Kapitän“, nicht „Kapitänin“).
++ 3. Merkmal und Diagnose als Ereignis: Sein Hund beißt ihn in den dick geschwollenen großen Zeh (Gicht).
++ 4. Ein Bild, eine Bewegung, alle fünf Angaben, in etwa 20 Sekunden.
++
++ **Beispiel 2: Drei ähnliche Namen in einer Gruppe.** Altersgruppe ca. 35 Jahre (Büro): „Kessler, Richterin, verheiratet, Asthma“, „Kemper, Anwalt, raucht, Heuschnupfen“, „Keil, Notarin, schwerhörig, Tennisarm“. Wie trennst du sie?
++ 1. Namen in verschiedene Bilder übersetzen: Kessler → Kessel, Kemper → Kämpfer, Keil → Holzkeil.
++ 2. Drei Stellen im Büro: Die Richterin rührt am Schreibtisch in einem Kessel und keucht im Dampf (Asthma); ihr Ehering glänzt (verheiratet).
++ 3. Am Fenster boxt ein Kämpfer in Anwaltsrobe, mit Zigarette im Mund, und niest unablässig (raucht, Heuschnupfen).
++ 4. An der Tür schlägt die Notarin einen Holzkeil mit dem Tennisschläger ein, hört aber den Lärm nicht (schwerhörig, Tennisarm).
++ 5. Kontrolle: Jedes Bild hat einen eigenen Platz und eine eigene Handlung; „Ke…“ allein führt nicht mehr zur Verwechslung.
++
++ **Beispiel 3: Die Zeit für 20 Patienten.** Du übst die schwerere Stufe mit 20 Patienten. Wie teilst du die 6 Minuten ein?
++ 1. Einen zweiten Durchgang von einer Minute einplanen; für das Einprägen bleiben 300 Sekunden.
++ 2. 300 : 20 = 15 Sekunden pro Patient, bei vier Personen je Altersgruppe also eine Minute pro Ort.
++ 3. Nach jeder Minute auf die Uhr sehen: Liegst du nach zwei Gruppen schon bei drei Minuten, die nächsten Bilder gröber machen statt feiner.
 ! Merke: Ein Bild pro Person, an einem festen Ort für die Altersgruppe.
-? Falle: Zu lange an einem perfekten Bild feilen; ein schnelles, grobes Bild für jeden ist besser als fünf gute und zehn fehlende.
+? - Zu lange an einem perfekten Bild feilen; ein schnelles, grobes Bild für jeden ist besser als fünf gute und zehn fehlende.
++ - Vier getrennte Bilder für Name, Beruf, Merkmal und Diagnose bilden; in der Abfrage fehlt dann die Verbindung zwischen ihnen.
++ - Die Orte für die Altersgruppen erst im Test erfinden; sie müssen vorher feststehen und geübt sein.
 F Womit verankerst du die Altersgruppe? | Mit einem festen Ort oder Symbol, an dem das Merkbild spielt.
-F Wie viel Zeit hast du etwa pro Patient? | Rund 20 Sekunden.
-F Warum sollen die Bilder übertrieben sein? | Ungewöhnliche, bewegte Bilder werden besser behalten als gewöhnliche.
+F Wie viel Zeit hast du etwa pro Patient, wenn du eine Minute für den zweiten Durchgang behältst? | Rund 20 Sekunden bei 15 Patienten, 15 Sekunden bei 20.
+F Warum sollen die Bilder übertrieben sein? | Ungewöhnliche, bewegte Bilder werden meist besser behalten, vor allem wenn sie sich voneinander abheben.
+F Wie lernst du das Geschlecht mit? | Über die Figur im Bild: Eine Frau steht für die weibliche Berufsbezeichnung, ein Mann für die männliche.
+F Wie trennst du drei ähnliche Namen derselben Altersgruppe? | Mit deutlich verschiedenen Bildern für die Namen und verschiedenen Plätzen am selben Ort.
 
 #FL3
 Z Du kannst die Fragen der Reproduktionsphase zügig beantworten und Lücken durch Ausschluss schließen.
 Z Du kannst einen Trainingsplan für diese Aufgabengruppe aufstellen.
-E In der Abfrage hast du rund 20 Sekunden pro Frage. Das reicht, wenn das Bild sofort kommt, und es reicht auch für einen klugen Ausschluss, wenn es nicht kommt. Wie gut die Bilder halten, ist fast nur eine Frage der Übung.
+E In der Abfrage hast du rund 20 Sekunden pro Frage. Das reicht, wenn das Bild sofort kommt, und es reicht auch für einen klugen Ausschluss, wenn es nicht kommt. Wie gut die Bilder halten, lässt sich durch Übung deutlich verbessern. Zwei Dinge entscheiden über die Punkte: die Reihenfolge im Kopf (erst das Bild, dann die Optionen) und ein Training, das die echte Wartezeit nachbildet. Direkt nach dem Einprägen abzufragen ist gute Abrufübung, überschätzt aber die Leistung nach der Wartezeit am Testtag.
 = In der Abfrage
 - Das gegebene Merkmal als Einstieg nehmen und das Bild abrufen
 - Kommt nichts: Optionen ansehen; oft löst eine Option die Erinnerung aus
-- Ausschließen: Optionen streichen, die sicher zu anderen Personen gehören
+- Ausschließen: Optionen streichen, die sicher zu anderen Personen gehören; eine Diagnose nur, wenn du sicher weißt, dass sie nicht doppelt vorkam
 - Altersfragen über den Ort des Bildes lösen
 - Keine Frage offen lassen und nicht hängen bleiben; unsichere Fragen markieren und am Ende noch einmal ansehen
+- Warum erst das Bild und dann die Optionen: Alle Optionen stammen aus der Liste und wirken vertraut. Wer zuerst liest, lässt sich von der vertrautesten Option leiten statt vom eigenen Bild
+- Ausschluss ist echtes Wissen: Wer sicher weiß, dass „Gicht“ zum Kapitän gehört und nur einmal vorkam, kann sie bei einer Frage zur Floristin streichen. Diagnosen können zweimal vorkommen (erste Lektion). Mit zwei bis drei sicher gestrichenen Optionen steigt die Trefferchance beim Raten deutlich
 = Die Wartezeit überstehen
-- Zwischen Einprägen und Abfrage liegt das Textverständnis; währenddessen nicht an die Liste denken, die Bilder halten von selbst
+- Zwischen Einprägen und Abfrage liegt das Textverständnis; währenddessen nicht an die Liste denken, sondern dem Text die volle Aufmerksamkeit geben
 - Direkt vor der Abfrage kurz die fünf Orte im Kopf durchgehen
+- Die Liste während des Textverständnisses im Kopf zu wiederholen lenkt vom Text ab und kann dort Punkte kosten
 = Training
 - Zwei- bis dreimal pro Woche einen Durchgang mit Uhr: 6 Minuten einprägen, dann mindestens 30 Minuten etwas anderes tun, dann abfragen
 - Fehler auswerten: Fehlte das Bild, oder war es mit einem ähnlichen verwechselt?
 - Den Bilderkatalog erweitern, bis für die häufigsten Berufe und Diagnosen feste Bilder vorhanden sind
 - Erfahrungswert aus dem bisherigen TMS: Mit regelmäßigem Training sind sehr hohe Trefferquoten erreichbar
+- Am meisten bringt die Wartezeit mit einer echten Aufgabe: eine Übungseinheit Textverständnis zwischen Einprägen und Abfrage, wie am Testtag. Mehrere kurze Einheiten über Wochen (verteiltes Üben) helfen mehr als ein langer Übungstag
+- Die Fehler nach Art zählen: Fehlen viele Bilder ganz, war das Einprägen oft zu langsam oder zu blass; werden Personen verwechselt, sind die Bilder einer Gruppe meist zu ähnlich
+= Zusammenhänge und was der TMS fragt
+- Die Abfrage nutzt den Hinweisreiz: Die gegebene Angabe holt das ganze Bild am ehesten zurück, wenn alle Angaben darin verbunden sind (Lektion zur Technik)
+- Strategie für den ganzen Test: In der Reproduktionsphase jede Frage ankreuzen; falsche Antworten kosten nichts
 T Abruf | das Hervorholen gelernter Inhalte aus dem Gedächtnis
 T Hinweisreiz | Angabe, die eine Erinnerung auslöst
 T Verteiltes Üben | Lernen in mehreren kurzen Einheiten statt in einer langen
-> Beispiel: Frage: „Welchen Beruf hat die Person mit der Diagnose Gicht?" Das Bild mit dem geschwollenen Zeh spielt auf dem Schiff, dort stand der Kapitän.
+> **Beispiel 1: Vom Hinweisreiz zum Bild.** Frage: „Welchen Beruf hat die Person mit der Diagnose Gicht?“ Gelernt war: „Sommer, ca. 50 Jahre, Kapitän, hat einen Hund, Gicht“.
++ 1. Hinweisreiz „Gicht“: der dick geschwollene große Zeh.
++ 2. Das Bild kommt zurück: Im Schrebergarten beißt der Hund den Kapitän unter dem Sonnenschirm in den Zeh.
++ 3. Antwort: Kapitän. Mit demselben Bild wären auch Alter (Schrebergarten, ca. 50), Name (Sonnenschirm, Sommer) und Merkmal (Hund) zu beantworten.
++
++ **Beispiel 2: Kein Bild, aber Ausschluss.** Frage: „Welche Diagnose wurde bei Dietz gestellt?“ Optionen: A Gicht, B Asthma, C Grauer Star, D Tennisarm, E Gürtelrose. Zu Dietz kommt kein Bild. Du weißt aber sicher, dass Gicht, Asthma und Tennisarm in der Liste je nur einmal vorkamen.
++ 1. Die Optionen ansehen: Gicht gehört sicher zum Kapitän Sommer, Asthma zur Richterin Kessler, Tennisarm zur Notarin Keil, und alle drei kamen nur einmal vor. Streichen.
++ 2. Übrig bleiben Grauer Star und Gürtelrose. Bei „Gürtelrose“ taucht ein Bild auf, aber an einem anderen Ort und mit einem anderen Namen; also eher nicht Dietz.
++ 3. Grauer Star ankreuzen, die Frage markieren und am Ende noch einmal ansehen, falls das Bild doch noch kommt.
++ 4. Selbst ohne die Erinnerung in Schritt 2 lag die Trefferchance nach dem Streichen bei 1 zu 2 statt 1 zu 5.
++
++ **Beispiel 3: Ein Trainingsdurchgang wird ausgewertet.** In einem Durchgang mit 15 Patienten und 20 Fragen gab es 6 Fehler: 4 Fragen ohne jedes Bild, 2 Verwechslungen zwischen der Lehrerin und der Dozentin derselben Altersgruppe. Was folgt daraus?
++ 1. Trefferquote: 14 von 20 = 70 %.
++ 2. Die 4 fehlenden Bilder sind das größere Problem, vermutlich beim Einprägen: Beim nächsten Mal schneller zum ersten groben Bild kommen und den zweiten Durchgang wirklich nutzen.
++ 3. Die 2 Verwechslungen deuten auf zu ähnliche Bilder in der Gruppe: verschiedene Plätze am Ort und deutlich verschiedene Namensbilder wählen.
++ 4. Den nächsten Durchgang wieder mit Wartezeit üben, sonst wirkt das Ergebnis besser, als es am Testtag wäre.
 ! Merke: Erst das Bild abrufen, dann die Optionen lesen.
-? Falle: Im Training direkt nach dem Einprägen abfragen; das überschätzt die Leistung, weil die Wartezeit fehlt.
-F Was tust du, wenn zu einer Frage kein Bild kommt? | Die Optionen ansehen und alle streichen, die sicher zu anderen Personen gehören.
+? - Im Training nur direkt nach dem Einprägen abfragen; das ist gute Übung, überschätzt aber die Leistung, weil die Wartezeit fehlt.
++ - Zuerst die Optionen lesen und die vertrauteste ankreuzen; vertraut sind alle, denn alle stammen aus der Liste.
++ - Bei einer schweren Frage hängen bleiben; 20 Sekunden pro Frage erlauben kein langes Suchen.
+F Was tust du, wenn zu einer Frage kein Bild kommt? | Die Optionen ansehen und alle streichen, die sicher und nur einmal zu anderen Personen gehören.
 F Wie lange sollte im Training zwischen Einprägen und Abfrage liegen? | Mindestens 30 Minuten, besser 50 wie im Test.
 F Wie löst du Fragen nach dem Alter? | Über den Ort, an dem das Merkbild spielt.
+F Warum rufst du das Bild ab, bevor du die Optionen liest? | Alle Optionen stammen aus der Liste und wirken vertraut; das eigene Bild ist der verlässlichere Hinweis.
+F Im Training verwechselst du oft Personen derselben Altersgruppe. Was änderst du? | Deutlich verschiedene Namensbilder und verschiedene Plätze am Ort wählen.
