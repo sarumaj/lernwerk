@@ -143,9 +143,11 @@ AP4	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Teiler, Reste, Zif
 AP4W	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Abzählen und Wahrscheinlichkeit in Textaufgaben
 AP5	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Kopfrechnen und Überschlagen
 DT1	Diagramme und Tabellen	Diagramme lesen	Achsen, Skalen, Einheiten
+DT1B	Diagramme und Tabellen	Diagramme lesen	Besondere und mehrteilige Abbildungen
 DT2	Diagramme und Tabellen	Diagramme lesen	Kurvenverläufe und Steigungen
 DT3	Diagramme und Tabellen	Tabellen	Tabellen lesen und vergleichen
 DT4	Diagramme und Tabellen	Auswerten	Anteile, Raten und Verhältnisse aus Daten
+DT4R	Diagramme und Tabellen	Auswerten	Risiken, Inzidenz und Testgüte aus Daten
 DT5	Diagramme und Tabellen	Auswerten	Aussagen prüfen: was die Daten zeigen
 MN1	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Aufbau der Aufgaben, Aussagen prüfen
 MN2	Medizinisch-naturwissenschaftliches Grundverständnis	Texte auswerten	Ursache, Wirkung und Regelkreise

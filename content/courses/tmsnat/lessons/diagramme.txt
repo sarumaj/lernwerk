@@ -1,189 +1,517 @@
 #DT1
-Z Du kannst an einem Diagramm in fester Reihenfolge Titel, Achsen, Einheiten, Skala und Legende erfassen.
-Z Du kannst lineare und logarithmische Achsen unterscheiden und Werte richtig ablesen.
-Z Du kannst erkennen, wann die Form eines Diagramms (abgeschnittene Achse, zwei y-Achsen, verschiedene Skalen) einen falschen Eindruck erzeugt.
-E In der Aufgabengruppe „Diagramme und Tabellen“ bekommst du eine Grafik oder Tabelle und sollst entscheiden, welche Aussage sich daraus ableiten lässt. Fachwissen brauchst du kaum. Viele Fehler entstehen, weil Achsen, Einheiten oder die Legende übersehen werden. Deshalb gibt es eine feste Lesereihenfolge. Sie kostet beim ersten Diagramm 20 bis 30 Sekunden und spart danach Zeit, weil du jede Option nur noch an der richtigen Stelle nachschlagen musst.
+Z Du kannst ein Diagramm in fester Reihenfolge lesen (Titel, Achsen, Einheiten, Skala, Legende) und Werte über die Teilstriche genau ablesen.
+Z Du kannst Einheiten umrechnen, bevor du vergleichst, und Prozentwerte mit ihrer Bezugsgröße in Mengen zurückrechnen.
+Z Du kannst lineare und logarithmische Achsen unterscheiden und auf der log-Achse Werte, Faktoren und Zwischenwerte ablesen.
+Z Du kannst erkennen, wann die Form eines Diagramms (abgeschnittene Achse, ungleiche Abstände, zwei y-Achsen) einen falschen Eindruck erzeugt, und rechnest dann mit den abgelesenen Werten.
+E In der Aufgabengruppe „Diagramme und Tabellen“ bekommst du eine Grafik oder Tabelle und sollst entscheiden, welche Aussage sich daraus ableiten lässt. Fachwissen brauchst du kaum. Die meisten Fehler entstehen beim Lesen, nicht beim Rechnen: Die Achse beginnt nicht bei null, die Zeit steht in Stunden statt Minuten, ein Prozentwert hat eine andere Bezugsgröße. Dieselben Grafiken begegnen dir später in Lehrbüchern, Studien und Befunden (Laborverläufe, Viruslast auf log-Achsen). Darum lernst du hier eine feste Lesereihenfolge. Sie kostet beim ersten Diagramm 20 bis 30 Sekunden und spart danach Zeit, weil du jede Option nur noch an der richtigen Stelle nachschlagen musst.
 = Die Lesereihenfolge
+P Eine Grafik ist eine verdichtete Tabelle: Jeder Punkt, jede Säule steht für eine Zahl mit einer Einheit und einer Bezugsgröße. Wer sofort die Frage liest, sucht nur noch nach der passenden Form („die höchste Säule“, „die steilste Linie“) und übersieht, was diese Form bedeutet. Deshalb liest du zuerst, was die Grafik überhaupt misst, und erst dann, was gefragt ist. Die Reihenfolge unten ist unsere Empfehlung.
 - 1. Was wird gezeigt? Titel und Bildunterschrift lesen; oft steht dort die wichtigste Einschränkung („Mittelwerte“, „nur Frauen“, „je 100 000 Einwohner“)
 - 2. Achsen: Welche Größe steht waagerecht (x), welche senkrecht (y)? Meist steht die Größe, die man einstellt (Zeit, Dosis), auf der x-Achse und die gemessene auf der y-Achse
-- 3. Einheiten: Prozent oder absolute Zahl? Pro Tag, pro Jahr, pro 100 000? Wer hier falsch liest, rechnet danach richtig mit den falschen Zahlen
-- 4. Skala: Wo beginnt die Achse, wie groß ist ein Teilstrich? Die Differenz zweier Beschriftungen durch die Zahl der Zwischenräume dazwischen teilen
-- 5. Legende: Welche Linie oder Säule steht für welche Gruppe?
-- Erst danach die Frage lesen und die Optionen einzeln prüfen
-= Skalen
-- Lineare Achse: gleiche Abstände bedeuten gleiche Differenzen
-- Logarithmische Achse: gleiche Abstände bedeuten gleiche Faktoren (1, 10, 100, 1000); bei linearer x-Achse bedeutet eine steigende Gerade dort exponentielles Wachstum, eine fallende exponentiellen Zerfall
-- Abgeschnittene Achse: Beginnt die y-Achse nicht bei null, wirken kleine Unterschiede groß. Höhen von Säulen darf man dann nicht als Verhältnis vergleichen, nur die abgelesenen Werte
-- Zwei y-Achsen: Jede Kurve gehört zu einer Achse; die Zuordnung steht in der Legende. Ein Schnittpunkt zweier Kurven mit verschiedenen Achsen bedeutet nicht, dass die Werte gleich sind
-B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläufe, Säulendiagramm für Vergleiche, Streudiagramm für Zusammenhänge.
+- 3. Einheiten: Prozent oder absolute Zahl? Pro Tag, pro Jahr, pro 100 000? Stunden oder Minuten? Wer hier falsch liest, rechnet danach richtig mit den falschen Zahlen
+- 4. Skala: Wo beginnt die Achse, wie groß ist ein Teilstrich, sind die Abstände gleich groß, ist die Achse linear oder logarithmisch?
+- 5. Legende: Welche Linie oder Säule steht für welche Gruppe, und bei zwei y-Achsen: welche Kurve gehört zu welcher Achse?
+- Erst danach die Frage lesen und die Optionen einzeln prüfen. Jede Option nennt einen Wert oder einen Vergleich; schlage ihn an genau der Stelle nach, die er betrifft
+= Werte ablesen und vergleichen
+P Beschriftet sind meist nur einige Linien einer Achse; dazwischen liegen unbeschriftete Teilstriche oder Hilfslinien. Auf einer linearen Achse mit gleichmäßig verteilten Teilstrichen bestimmst du ihren Wert, indem du die Differenz zweier benachbarter Beschriftungen durch die Zahl der **Zwischenräume** teilst, nicht durch die Zahl der Striche: Zwischen 50 und 100 mit vier Hilfslinien liegen fünf Zwischenräume, also ist jeder 10 wert. Zwischen zwei Teilstrichen schätzt du auf einer linearen Achse den Bruchteil des Abstands (halb, ein Viertel). Dann folgt in fast jeder Option ein Vergleich zweier Werte, und es gibt drei Arten. „Um wie viel“ fragt nach der Differenz, „wievielmal“ nach dem Quotienten, „um wie viel Prozent“ nach der Differenz geteilt durch den Ausgangswert. Der Ausgangswert ist immer der Wert, mit dem verglichen wird, also der alte oder der nach „als“ genannte.
+- Lineare Achse, gleichmäßig eingeteilt: $\text{Teilstrich} = \frac{\text{Differenz zweier Beschriftungen}}{\text{Zahl der Zwischenräume}}$; Zwischenräume = Hilfslinien + 1
+- Ablesen: vom Punkt waagerecht zur y-Achse und senkrecht zur x-Achse gehen, nicht nach Augenmaß von der Nachbarsäule aus
+- Differenz: $\text{neu} - \text{alt}$, in der Einheit der Achse (Schläge pro Minute, mg)
+- Faktor: $\frac{\text{neu}}{\text{alt}}$, ohne Einheit („1,5-mal so groß“)
+- Prozentuale Änderung: $\frac{\text{neu} - \text{alt}}{\text{alt}} \cdot 100\,\%$. Von 80 auf 68 sind −12, also 12 : 80 = 15 % weniger. Die Prozentrechnung selbst steht in der Lektion „Prozentrechnung, Dreisatz“, Prozentpunkte in der Lektion „Anteile, Raten und Verhältnisse aus Daten“
+- Die Richtung ändert den Prozentwert: 120 liegt 50 % über 80, aber 80 liegt nur etwa 33 % unter 120, weil der Ausgangswert ein anderer ist
+- Bei zwei Kurven über derselben x-Achse liest du beide beim selben x-Wert ab; ihr Abstand ist die Differenz der beiden Werte, nicht die Länge einer Linie im Bild
+= Einheiten umrechnen, bevor du vergleichst
+P Werte derselben Art darf man nur dann direkt vergleichen, addieren oder subtrahieren, wenn sie in derselben Einheit stehen (beim Teilen, etwa Strecke durch Zeit, entsteht dagegen eine neue Einheit wie km/h). Tabellen mischen gern Einheiten (eine Zeit in Minuten, eine in Stunden), und die Optionen stehen oft in einer anderen Einheit als die Achse. Der Grund für die meisten Umrechnungsfehler ist die Dezimalzahl bei der Zeit: 0,4 h sind nicht 40 Minuten, sondern 0,4 · 60 = 24 Minuten, denn eine Stunde hat 60 und nicht 100 Minuten. Rechne deshalb zuerst alles in eine Einheit um, dann vergleiche. Ein Wert „je 100 ml“ ist ein Wert je Einheit: Die Menge erhältst du erst durch Malnehmen mit der Größe.
+- Zeit: 1 h = 60 min; 0,5 h = 30 min, 0,4 h = 24 min, 0,7 h = 42 min, 1,2 h = 72 min; umgekehrt 45 min = 0,75 h
+- Geschwindigkeit: 1 m/s = 3,6 km/h, weil 1 m/s in einer Stunde (3600 s) 3600 m = 3,6 km ergibt. Von m/s nach km/h mal 3,6, zurück durch 3,6
+- Masse und Konzentration: 1 g = 1000 mg, also 0,02 g/l = 20 mg/l und 250 mg = 0,25 g (Lektion „SI-Präfixe“). Erst umrechnen, dann mit dem Grenzwert vergleichen; „überschreiten“ heißt „größer als“, genau auf dem Grenzwert überschreitet nicht
+- Wert je Einheit mal Größe = Menge: 8 g Zucker je 100 ml in einer 250-ml-Flasche sind 8 · 250 : 100 = 20 g
+- Tempo und Geschwindigkeit: Zeit je Kilometer (min/km) ist umso kleiner, je schneller jemand ist; km/h umso größer. Wer die schnellste Person sucht, vergleicht entweder die kleinste Zeit je km oder die größte Geschwindigkeit
+- Prozent des Anfangswerts: Fragt die Aufgabe nach „50 % des Anfangswerts“, rechne ihn zuerst in die Achseneinheit um (50 % von 120 MBq = 60 MBq) und lies dann den zugehörigen x-Wert ab. Zeitspannen sind Differenzen zweier x-Werte; zuletzt in die gefragte Einheit umrechnen
+= Prozentwerte brauchen ihre Bezugsgröße
+P Ein Prozentwert ist ein Anteil von etwas. Steht auf der y-Achse „% der Körpermasse“ oder „% des eigenen Maximums“, hat jede Säule ihre eigene Bezugsgröße. Dann bedeutet die höhere Säule nur den größeren Anteil, nicht die größere Menge: 4 % von 50 kg (2 kg) sind weniger als 3 % von 80 kg (2,4 kg). Fragt die Aufgabe nach einer Menge (kg, ml, Personen), rechnest du jeden Prozentwert mit seiner eigenen Bezugsgröße zurück und vergleichst erst die Mengen. Nur bei gleicher Bezugsgröße darf man Prozentwerte direkt als Mengen vergleichen.
+- $\text{Menge} = \text{Anteil} \cdot \text{Bezugsgröße}$ (12 % von 75 kg = 0,12 · 75 kg = 9 kg)
+- Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Gruppe größer ist
+- Die Differenz zweier Prozentwerte mit verschiedener Bezugsgröße (80 % von A gegen 60 % von B) ist keine Menge; erst beide umrechnen, dann subtrahieren
+- Fehlt die Bezugsgröße, lässt sich keine Menge ausrechnen; nur wenn die Aufgabe sagt, dass die Bezugsgrößen gleich sind, darf man die Mengen nach den Prozentwerten ordnen (Lektion „Aussagen prüfen: was die Daten zeigen“)
+= Skalen und ihre Tücken
+P Auf einer linearen Achse bedeuten gleiche Abstände gleiche Differenzen. Drei Darstellungen brechen mit dieser Erwartung und täuschen, wenn man nur auf die Form schaut. Erstens die **abgeschnittene Achse**: Beginnt die y-Achse nicht bei null, ist die Höhe einer Säule nicht ihr Wert, sondern Wert minus Achsenbeginn. Darum wirken kleine Unterschiede groß, und das Verhältnis der Höhen ist nicht das Verhältnis der Werte. Zweitens **ungleiche Abstände**: Stehen auf der x-Achse 0, 1, 2, 4, 8 in gleichen Abständen, ist die Achse nicht maßstäblich; eine gerade Linie heißt dann nicht „gleich schnell“. Drittens **zwei y-Achsen**: Jede Kurve wird an ihrer eigenen Achse abgelesen, und ein Schnittpunkt der Linien zeigt nicht, dass die Werte gleich sind. In allen drei Fällen gilt: Werte ablesen und mit Zahlen rechnen, nie Längen im Bild vergleichen.
+B d-abgeschnittene-achse.svg | Dieselben Werte 50 und 55, links auf einer Achse ab 0, rechts ab 48 (Achsenbruch). Rechts wirkt die zweite Säule 3,5-mal so hoch, der Wert ist nur 10 % größer.
+- Achsenbruch: Zwei schräge Striche auf der Achse zeigen, dass ein Stück ausgelassen ist. Fehlt das Zeichen, verrät es die erste Beschriftung (etwa 48 statt 0)
+- Abgeschnittene Achse: sichtbare Höhe = Wert − Achsenbeginn. Ein Wert steigt von 50 auf 55: Auf einer Achse ab 0 wächst die Säule um 10 %, kaum zu sehen; auf einer Achse ab 48 sind die sichtbaren Säulen 2 und 7 Einheiten hoch und wirken 7 : 2 = 3,5-mal so hoch
+- Höhen von Säulen darf man dann nicht als Verhältnis vergleichen; „mehr als verdoppelt“ prüfst du mit den Werten
+- Ungleiche Abstände: Prüfe, ob die beschrifteten Werte gleich weit auseinanderliegen (0, 2, 4, 6) oder nicht (0, 1, 2, 4, 8). Im zweiten Fall teilst du jede Änderung durch die Länge ihres eigenen Abschnitts: $\text{mittlere Rate} = \frac{\Delta y}{\Delta x}$ (Lektion „Kurvenverläufe und Steigungen“)
+- Zwei y-Achsen: Die Zuordnung steht in der Legende oder an der Achsenbeschriftung (oft in der Farbe der Kurve). Ein Schnittpunkt zweier Kurven mit verschiedenen Achsen bedeutet nicht, dass die Werte gleich sind; Größen verschiedener Art (eine Fallzahl und eine Temperatur) lassen sich gar nicht gleichsetzen
+- Zwei y-Achsen an einem Beispiel: Die Zahl der Grippefälle (linke Achse, 0 bis 2000) und die mittlere Tagestemperatur (rechte Achse, −5 bis 25 °C) kreuzen sich im Oktober auf einem Viertel der Höhe. Dort gilt links 2000 : 4 = 500 Fälle, rechts −5 + 30 : 4 = 2,5 °C. „Fälle gleich Temperatur“ ist sinnlos; ableitbar sind nur Aussagen über die getrennt abgelesenen Verläufe, etwa dass die Fallzahl in den Monaten stieg, in denen die Temperatur sank. Ob die Kälte die Ursache ist, zeigt das Diagramm nicht
+B d-zwei-y-achsen.svg | Fallzahl (linke Achse) und Temperatur (rechte Achse) über ein Jahr. Am Schnittpunkt im Oktober gilt links 500 Fälle, rechts 2,5 °C: Jede Kurve wird an ihrer eigenen Achse abgelesen.
 = Diagrammtypen
+P Welche Form eine Grafik hat, sagt dir, welche Art Aussage sie trägt. Eine Linie verbindet Messungen in einer Reihenfolge (Zeit, Dosis), Säulen stellen getrennte Gruppen nebeneinander, ein Streudiagramm zeigt einzelne Messungen zweier Größen. Bei gestapelten Säulen steckt die Information in den Abschnitten: Jeder Abschnitt beginnt dort, wo der darunter endet, darum ist sein Wert seine Höhe und nicht seine Oberkante.
+B diagrammtypen.svg | Die häufigsten Darstellungen: Liniendiagramm für Verläufe, Säulendiagramm für Vergleiche, Streudiagramm für Zusammenhänge.
 - Liniendiagramm: Verlauf über die Zeit oder über eine Dosis; die Linie zwischen zwei Messpunkten ist nur eine Verbindung, gemessen wurde dort nichts
 - Säulen- oder Balkendiagramm: Vergleich von Gruppen
-- Gestapelte Säulen: Die Teile ergeben zusammen das Ganze; abzulesen ist die Höhe des Abschnitts, nicht seine Oberkante
-- Streudiagramm: Jeder Punkt ist eine Messung; zeigt Zusammenhänge zwischen zwei Größen
-= Logarithmische Achsen ablesen
-- Meist sind die beschrifteten Linien Zehnerpotenzen (1, 10, 100 …); der Abschnitt zwischen zwei davon heißt Dekade
-- Die Hilfslinien einer Dekade stehen für das 2-, 3- … 9-Fache des unteren Werts und rücken nach oben zusammen
-- Die Mitte der Dekade zwischen 100 und 1000 liegt bei etwa 316, nicht bei 550; drei Zehntel der Dekade über 100 liegen bei 200 (lg 2 ≈ 0,3)
-- Gleich steile Linien bedeuten gleiche Faktoren; wie viel absolut hinzukommt, zeigen erst die abgelesenen Werte
-- Warum man so etwas zeichnet: Werte über mehrere Zehnerpotenzen (Bakterienzahlen, Viruslast, Konzentrationen) würden auf einer linearen Achse am Anfang alle auf der Null kleben
+- Gestapelte Säulen: Die Teile ergeben zusammen das Ganze; abzulesen ist die Höhe des Abschnitts, nicht seine Oberkante. Ein mittlerer Abschnitt von 25 bis 60 steht für 60 − 25 = 35. Nur beim untersten Abschnitt ist die Oberkante der Wert, wenn die Achse bei null beginnt; welche Farbe unten liegt, sagt die Legende
+- Größter Abschnitt einer Sorte: für jede Säule Oberkante minus Unterkante rechnen; die höchste Säule oder Oberkante ist es nicht automatisch. Gestapelte Säulen in Prozent (100-%-Säulen) zeigen Anteile, keine Mengen (Lektion „Anteile, Raten und Verhältnisse aus Daten“)
+- Streudiagramm: Jeder Punkt ist eine Messung; zeigt Zusammenhänge zwischen zwei Größen (Lektion „Aussagen prüfen: was die Daten zeigen“)
+- Tabelle: Die Arbeit liegt in den Einheiten der Spaltenköpfe und im Verrechnen der richtigen Zellen (Lektion „Tabellen lesen und vergleichen“)
+= Logarithmische Achsen
+P Auf einer logarithmischen Achse bedeuten gleiche Abstände gleiche **Faktoren**, nicht gleiche Differenzen: Von 1 nach 10, von 10 nach 100 und von 100 nach 1000 ist es jedes Mal gleich weit, denn jedes Mal kommt der Faktor 10 hinzu. Man zeichnet so, wenn Werte über mehrere Zehnerpotenzen reichen (Bakterienzahlen, Viruslast, Konzentrationen, Antikörper): Auf einer linearen Achse würden am Anfang alle Werte auf der Null kleben. Die Position eines Werts ist sein Logarithmus $\lg x$, darum liegt die Mitte zwischen 100 und 1000 bei $10^{2{,}5} \approx 316$. Wächst eine Größe in gleichen Zeitschritten um denselben Faktor (exponentiell), wird ihre Kurve auf der log-Achse zur Geraden, und gleich steile Linien im selben Diagramm bedeuten über gleich lange x-Abschnitte gleiche Faktoren. Wie viel absolut hinzukommt, zeigt die Steilheit nicht: Dafür liest du die Werte ab und subtrahierst.
 B logachse.svg | Dieselben Werte (je Stunde zehnmal so viele Zellen) auf einer linearen und auf einer logarithmischen Achse. Links scheint am Anfang nichts zu geschehen, rechts liegt alles auf einer Geraden.
-= Mehrteilige Abbildungen
-- Titel, Achsen und Legende jeder Teilabbildung getrennt lesen, bevor man vergleicht
-- Die Achsen der Teilabbildungen können verschieden skaliert sein; gleich steile Kurven bedeuten dann keine gleichen Änderungen
-- Werte verbinden: in der einen Teilabbildung den x-Wert suchen, in der anderen beim selben x-Wert ablesen
-= Besondere Diagramme
-- Phasendiagramme, Bereichsdiagramme oder Druck-Volumen-Schleifen werden in der Aufgabe erklärt; die Erklärung zuerst genau lesen
-- Im Phasendiagramm steht jede Fläche für einen Zustand; steht die Temperatur auf der x- und der Druck auf der y-Achse, ist konstanter Druck ein waagerechter, konstante Temperatur ein senkrechter Weg
-- Jedes Überschreiten einer Grenzlinie ist ein Wechsel; welche Linien der Weg kreuzt und in welcher Reihenfolge, entscheidet die Antwort
+- Meist sind die beschrifteten Linien Zehnerpotenzen (1, 10, 100 …, auch als $10^{2}$, $10^{3}$ geschrieben); der Abschnitt zwischen zwei benachbarten davon heißt Dekade
+- Bei der üblichen vollständigen Einteilung (acht Hilfslinien je Dekade) stehen die Hilfslinien einer Dekade für das 2-, 3- … 9-Fache des unteren Werts und rücken nach oben zusammen. Die erste Hilfslinie über 100 ist 200, die zweite 300, die vierte 500: Die k-te Hilfslinie über $10^{n}$ ist $(k + 1) \cdot 10^{n}$
+- Die Mitte der Dekade zwischen 100 und 1000 liegt bei etwa 316, nicht bei 550; drei Zehntel der Dekade über 100 liegen bei 200 ($\lg 2 \approx 0{,}3$), knapp die Hälfte bei 300 ($\lg 3 \approx 0{,}48$), sieben Zehntel bei 500 ($\lg 5 \approx 0{,}7$)
+- Faktor zwischen zwei Punkten: eine Dekade = Faktor 10, zwei Dekaden = $10 \cdot 10 = 100$, eine halbe Dekade = $\sqrt{10} \approx 3{,}16$. Oder einfacher: beide Werte ablesen und teilen (3000 : 200 = 15)
+- Gleich steile Linien im selben Diagramm bedeuten über gleich lange x-Abschnitte gleiche Faktoren; wie viel absolut hinzukommt, zeigen erst die abgelesenen Werte. Eine flache Linie weit oben kann mehr absoluten Zuwachs bedeuten als eine steile Linie weit unten (von 20 000 auf 50 000 sind 30 000 mehr, von 10 auf 1000 nur 990)
+- Logarithmische y-Achse und lineare x-Achse: Eine steigende Gerade bedeutet exponentielles Wachstum, eine fallende exponentiellen Zerfall (Lektion „Exponentielle Vorgänge und Logarithmus“)
+- Null und negative Werte gibt es auf einer log-Achse nicht; die Achse beginnt bei einem positiven Wert, meist bei einer Zehnerpotenz wie 1 oder 0,01
 = Zusammenhänge und was der TMS fragt
-- Die Lesereihenfolge ist die Grundlage aller anderen Lektionen dieses Moduls: Steigungen (DT2), Tabellen (DT3), Anteile und Risiken (DT4) und die Frage, was ableitbar ist (DT5)
-- Logarithmische Achsen kennst du aus Mathematik (Exponentialfunktion, Logarithmus) und Chemie (pH-Wert, eine Einheit = Faktor 10)
-- Typische Aufgaben: einen Wert richtig ablesen, zwei Werte vergleichen (Differenz oder Faktor), einen Faktor auf einer log-Achse bestimmen, einen Abschnitt einer gestapelten Säule ablesen, die richtige Kurve über die Legende zuordnen
+P Die Lesereihenfolge ist die Grundlage aller anderen Lektionen des Moduls: Wer Achsen, Einheiten und Skala sicher liest, braucht danach meist nur eine Subtraktion, eine Division oder einen Dreisatz.
+- Lektion „Besondere und mehrteilige Abbildungen“: Teilabbildungen mit eigenen Achsen, Phasen- und Bereichsdiagramme, Fehlerbalken und Boxplots
+- Lektion „Kurvenverläufe und Steigungen“: Steigungen und Raten, auch über ungleich lange Abschnitte; Lektion „Tabellen lesen und vergleichen“: Zeilen, Spalten und normierte Werte
+- Lektion „Anteile, Raten und Verhältnisse aus Daten“ und Lektion „Aussagen prüfen: was die Daten zeigen“: Anteile, Prozentpunkte und was aus den Daten folgt
+- Mathematik und Chemie: Zehnerpotenzen und Logarithmus (Lektion „Logarithmus und Exponentialgleichungen“), der pH-Wert, bei dem eine Einheit einen Faktor 10 bedeutet (Lektion „pH-Wert“), Einheiten (Lektion „SI-Präfixe“, Lektion „Einheiten und Größenordnungen“)
+- Typische Aufgaben: einen Wert richtig ablesen, zwei Werte vergleichen (Differenz, Faktor oder Prozent), eine Einheit umrechnen, Prozentwerte mit verschiedener Bezugsgröße in Mengen umrechnen, eine abgeschnittene Achse durchschauen, einen Faktor auf einer log-Achse bestimmen, einen Abschnitt einer gestapelten Säule ablesen, die richtige Kurve über die Legende zuordnen
 T Abszisse | waagerechte Achse (x-Achse)
 T Ordinate | senkrechte Achse (y-Achse)
 T Legende | Erklärung der Linien, Farben und Symbole
-T Logarithmische Skala | Achse, auf der jeder Schritt eine Vervielfachung bedeutet
-T Dekade | Abschnitt einer logarithmischen Achse zwischen zwei Zehnerpotenzen, also ein Faktor 10
-> **Beispiel 1: Die abgeschnittene Achse.** Ein Wert steigt von 50 auf 55. Wie verändert sich der Eindruck, wenn die y-Achse statt bei 0 bei 48 beginnt?
-+ 1. Auf einer Achse von 0 bis 100 wächst die Säule von 50 auf 55 Einheiten, also um 10 %: kaum zu sehen.
-+ 2. Auf einer Achse von 48 bis 56 ist die sichtbare Säule erst 2, dann 7 Einheiten hoch.
-+ 3. 7 : 2 = 3,5: Die Säule wirkt 3,5-mal so hoch, obwohl der Wert nur um 10 % gestiegen ist.
-+ 4. Folgerung: Bei abgeschnittener Achse immer die Werte ablesen und mit ihnen rechnen, nie die Höhen vergleichen.
+T Logarithmische Skala | Achse, auf der jeder gleich lange Schritt eine Vervielfachung um denselben Faktor bedeutet
+T Dekade | Abschnitt einer logarithmischen Achse zwischen zwei aufeinanderfolgenden Zehnerpotenzen, also ein Faktor 10
+T Achsenbruch | Zeichen aus zwei schrägen Strichen: Die Achse beginnt nicht bei null oder ein Stück ist ausgelassen
+> **Beispiel 1 (leicht): Teilstriche und drei Arten zu vergleichen.** Die y-Achse eines Liniendiagramms ist bei 0, 50, 100 und 150 beschriftet; zwischen zwei Beschriftungen liegen vier Hilfslinien. Punkt A liegt auf der dritten Hilfslinie über 50, Punkt B auf der zweiten Hilfslinie über 100. Um wie viel ist B größer als A, wievielmal so groß wie A ist B, und um wie viel Prozent ist B größer als A?
++ 1. Vier Hilfslinien ergeben fünf Zwischenräume; ein Teilstrich ist 50 : 5 = 10 wert (nicht 50 : 4 = 12,5).
++ 2. A = 50 + 3 · 10 = 80; B = 100 + 2 · 10 = 120.
++ 3. Differenz: 120 − 80 = 40. Faktor: 120 : 80 = 1,5. Prozent: 40 : 80 = 0,5, also 50 % mehr.
++ 4. Umgekehrt liegt A nur 40 : 120 ≈ 33 % unter B: Der Ausgangswert ist dann B. Welcher Wert der Ausgangswert ist, sagt das Wort nach „als“.
 +
-+ **Beispiel 2: Ein Faktor auf der log-Achse.** Ein Diagramm mit logarithmischer y-Achse zeigt die Keimzahl in einer Nährlösung. Um 8 Uhr liegt der Punkt auf der Linie 10³, um 11 Uhr eine halbe Dekade über 10⁵. Um welchen Faktor ist die Keimzahl gestiegen, und wie groß ist sie um 11 Uhr?
-+ 1. Von 10³ bis 10⁵ sind es zwei Dekaden, also Faktor 10 · 10 = 100.
-+ 2. Eine halbe Dekade ist der Faktor √10 ≈ 3,16.
-+ 3. Insgesamt: 100 · 3,16 ≈ 316, die Keimzahl ist um etwa das 300-Fache gestiegen.
-+ 4. Wert um 11 Uhr: 10³ · 316 ≈ 3,2 · 10⁵. Wer die halbe Dekade linear liest, käme auf 5,5 · 10⁵ und läge fast um den Faktor 2 daneben.
++ **Beispiel 2 (mittel): Einheiten in einer Tabelle.** Eine Tabelle nennt für drei Radfahrerinnen Strecke und Zeit: A 30 km in 1,2 h, B 24 km in 50 min, C 45 km in 1 h 45 min. Wer fuhr im Mittel am schnellsten, und wie viel ist das in m/s?
++ 1. Alle Zeiten in Minuten: A 1,2 h = 1,2 · 60 = 72 min (nicht 1 h 20 min); B 50 min; C 60 + 45 = 105 min.
++ 2. Zeit je Kilometer: A 72 : 30 = 2,4 min/km; B 50 : 24 ≈ 2,08 min/km; C 105 : 45 ≈ 2,33 min/km. B braucht am wenigsten Zeit je Kilometer, ist also am schnellsten.
++ 3. Geschwindigkeit von B: 50 min = 5/6 h, also 24 : (5/6) = 24 · 6 : 5 = 28,8 km/h.
++ 4. In m/s: 28,8 : 3,6 = 8 m/s.
++ 5. Falle: Wer 1,2 h als 1 h 20 min liest, erhält für A 22,5 statt 25 km/h. Wer nur auf die längste Strecke schaut, wählt C.
 +
-+ **Beispiel 3: Zwei y-Achsen.** Ein Diagramm zeigt über 12 Monate die Zahl der Grippefälle einer Region (linke Achse, 0 bis 2000 Fälle) und die mittlere Tagestemperatur (rechte Achse, −5 bis 25 °C). Im Oktober kreuzen sich die beiden Kurven. Prüfe die Aussage „Im Oktober war die Zahl der Fälle gleich der Temperatur.“
-+ 1. Legende lesen: Die Fallzahl gehört zur linken, die Temperatur zur rechten Achse.
-+ 2. Der Schnittpunkt ist nur ein Ort auf dem Papier; dort gilt etwa „500 Fälle“ auf der linken Achse (ein Viertel der Höhe) und „2,5 °C“ auf der rechten (−5 + 30 : 4).
-+ 3. Fälle und Grad Celsius haben verschiedene Einheiten und lassen sich nicht gleichsetzen. Die Aussage ist sinnlos und damit nicht ableitbar.
-+ 4. Ableitbar sind nur Aussagen über die getrennt abgelesenen Verläufe, etwa ob die Fallzahl in den Monaten stieg, in denen die Temperatur sank. Ob die Kälte die Ursache ist, zeigt das Diagramm nicht.
-! Merke: Erst Achsen, Einheiten und Legende, dann die Frage. Auf der log-Achse bedeuten gleiche Abstände gleiche Faktoren.
-? - Prozentwerte und absolute Zahlen verwechseln: Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Gruppe größer ist.
++ **Beispiel 3 (mittel): Prozentwerte mit eigener Bezugsgröße.** Ein Säulendiagramm zeigt die Bettenauslastung dreier Stationen in Prozent: Station A 90 %, B 75 %, C 60 %. Darunter steht die Zahl der Betten: A 20, B 32, C 45. Auf welcher Station lagen die meisten Patientinnen und Patienten?
++ 1. Jede Säule ist ein Anteil an den eigenen Betten; die Bezugsgrößen sind verschieden.
++ 2. Belegte Betten: A 0,9 · 20 = 18; B 0,75 · 32 = 24; C 0,6 · 45 = 27.
++ 3. Die meisten liegen auf Station C, obwohl ihre Säule die niedrigste ist.
++ 4. Falsch wäre, die Säulenhöhen als Anzahl zu lesen (dann A) oder die Differenz 90 % − 60 % = 30 Prozentpunkte für eine Zahl von Betten zu halten.
++
++ **Beispiel 4 (TMS-Niveau): Die abgeschnittene Achse.** Ein Säulendiagramm zeigt die mittlere Gehstrecke in sechs Minuten vor und nach einer Reha, die y-Achse beginnt bei 300 m. Gruppe A: vorher 320 m, nachher 400 m. Gruppe B: vorher 360 m, nachher 420 m. Welche Aussagen lassen sich ableiten? I. In Gruppe A hat sich die Gehstrecke mehr als vervierfacht. II. Gruppe A steigerte sich um 25 %. III. Gruppe B hatte den größeren Zuwachs in Prozent.
++ 1. Achse prüfen: Sie beginnt bei 300 m. Die sichtbaren Säulen von A sind 20 und 100 Einheiten hoch und wirken fünfmal so hoch.
++ 2. I mit den Werten: 400 : 320 = 1,25. Nicht einmal verdoppelt, I ist falsch; der Eindruck kommt nur von der abgeschnittenen Achse.
++ 3. II: Zuwachs 80 m, 80 : 320 = 0,25, also 25 %. II ist ableitbar.
++ 4. III: Gruppe B gewann 60 m, 60 : 360 ≈ 0,17, also etwa 17 %, weniger als 25 %. III ist falsch.
++ 5. Ergebnis: nur II. Wer den Zuwachs von A auf den Endwert bezieht (80 : 400 = 20 %), streicht II zu Unrecht.
++
++ **Beispiel 5 (TMS-Niveau): Werte und Faktoren auf der log-Achse.** Ein Diagramm zeigt die Viruslast einer Patientin unter Therapie, die y-Achse ist logarithmisch von 10 bis $10^{6}$ Kopien/ml, jede Dekade mit den üblichen acht Hilfslinien. An Tag 0 liegt der Punkt auf der vierten Hilfslinie über $10^{5}$, an Tag 14 auf der Linie $10^{3}$, an Tag 28 eine halbe Dekade über $10^{1}$. Um welchen Faktor fiel die Viruslast von Tag 0 bis Tag 14, und in welchem der beiden Abschnitte war der Rückgang in Kopien/ml größer?
++ 1. Tag 0: Die Hilfslinien über $10^{5}$ stehen für 2, 3, 4, 5 … mal $10^{5}$; die vierte ist $5 \cdot 10^{5}$ = 500 000 (nicht 400 000).
++ 2. Tag 14: 1000. Faktor: 500 000 : 1000 = 500.
++ 3. Tag 28: Eine halbe Dekade ist der Faktor $\sqrt{10} \approx 3{,}16$, also etwa 10 · 3,16 ≈ 32 Kopien/ml. Wer die halbe Dekade linear liest, käme auf 55 und läge fast um den Faktor 2 daneben.
++ 4. Rückgang in Kopien/ml: Tag 0 bis 14 etwa 499 000, Tag 14 bis 28 nur etwa 1000 − 32 ≈ 970. Der erste Abschnitt ist weit größer.
++ 5. Die Steilheit auf der log-Achse vergleicht nur Faktoren (500 gegen etwa 32); den absoluten Rückgang liefern erst die Werte.
++
++ **Beispiel 6 (TMS-Niveau): Ungleiche Abstände auf der x-Achse.** Ein Liniendiagramm zeigt, wie viel Wirkstoff sich insgesamt aus einer Tablette gelöst hat. Die x-Achse ist in gleichen Abständen mit 0, 1, 3, 6 und 12 h beschriftet; die Werte sind 0, 30, 60, 90 und 120 mg, die Linie ist gerade. Welche Aussage lässt sich ableiten? (A) Der Wirkstoff löst sich gleichmäßig schnell. (B) Zwischen 6 und 12 h lösen sich 30 mg pro Stunde. (C) Zwischen 6 und 12 h ist die mittlere Rate ein Sechstel derjenigen zwischen 0 und 1 h.
++ 1. Skala prüfen: Die Abschnitte sind 1, 2, 3 und 6 h lang, aber gleich breit gezeichnet. Die Achse ist nicht maßstäblich.
++ 2. Jeder Abschnitt bringt 30 mg. Mittlere Raten: 30 : 1 = 30 mg/h; 30 : 2 = 15 mg/h; 30 : 3 = 10 mg/h; 30 : 6 = 5 mg/h.
++ 3. (C) stimmt: 5 : 30 = 1/6.
++ 4. (A) ist falsch: Die gerade Linie entsteht nur durch die Zeichnung; die Rate sinkt von 30 auf 5 mg/h. (B) ist falsch: 30 mg in 6 h sind 5 mg pro Stunde.
+! Merke: Erst Titel, Achsen, Einheiten, Skala und Legende, dann die Frage. Auf einer gleichmäßig eingeteilten linearen Achse ist ein Teilstrich die Differenz zweier Beschriftungen durch die Zahl der Zwischenräume. Einheiten vor dem Vergleich angleichen, Prozentwerte mit ihrer eigenen Bezugsgröße in Mengen umrechnen. Bei abgeschnittener Achse, ungleichen Abständen und zwei y-Achsen mit abgelesenen Werten rechnen, nie mit Längen im Bild. Auf der log-Achse bedeuten gleiche Abstände gleiche Faktoren.
+? - Prozentwerte und absolute Zahlen verwechseln: Ein kleinerer Anteil kann zu einer größeren Anzahl gehören, wenn die Bezugsgröße größer ist.
 + - Bei abgeschnittener Achse die Säulenhöhen als Verhältnis lesen statt die Werte abzulesen.
-+ - Auf einer logarithmischen Achse zwischen zwei Hilfslinien linear schätzen: Die Mitte zwischen 10 und 100 ist etwa 32, nicht 55.
-F Was bedeutet eine Gerade in einem Diagramm mit logarithmischer y-Achse und linearer x-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.
++ - Dezimale Stunden als Minuten lesen: 0,4 h sind 24 min, nicht 40 min; 1,2 h sind 72 min, nicht 1 h 20 min.
++ - Auf einer logarithmischen Achse zwischen zwei Hilfslinien linear schätzen: Die Mitte zwischen 10 und 100 ist etwa 32, nicht 55. Oder die Hilfslinien falsch zählen: Die erste Hilfslinie über 100 ist 200, nicht 100.
++ - Eine gerade Linie für eine gleichbleibende Rate halten, obwohl die x-Achse ungleich lange Abschnitte gleich breit zeigt.
+U Zwischen den Beschriftungen 200 und 300 einer y-Achse liegen vier Hilfslinien. Ein Punkt liegt auf der dritten Hilfslinie über 200. Welchen Wert hat er? | Zähle die Zwischenräume, nicht die Striche. | Vier Hilfslinien, fünf Zwischenräume: 100 : 5 = 20 je Teilstrich. Wert 200 + 3 · 20 = 260.
+U In einer gestapelten Säule endet der untere Abschnitt bei 35, der mittlere bei 80, die ganze Säule bei 95. Wie groß sind der mittlere und der obere Abschnitt? | Jeder Abschnitt ist Oberkante minus Unterkante. | Mittlerer Abschnitt 80 − 35 = 45, oberer 95 − 80 = 15 (der untere 35).
+U Welche Geschwindigkeit ist größer, 5 m/s oder 20 km/h? Und wie viele Minuten sind 0,35 h? | Von m/s nach km/h mal 3,6; eine Stunde hat 60 Minuten. | 5 · 3,6 = 18 km/h, also sind 20 km/h schneller. 0,35 · 60 = 21 min.
+U Auf einer logarithmischen y-Achse mit den üblichen acht Hilfslinien je Dekade liegt Punkt A auf der ersten Hilfslinie über 10, Punkt B auf der vierten Hilfslinie über 1000. Welche Werte haben sie, und um welchen Faktor ist B größer? | Die k-te Hilfslinie über einer Zehnerpotenz ist das (k + 1)-Fache. | A = 20, B = 5000; Faktor 5000 : 20 = 250.
+U Die y-Achse eines Säulendiagramms beginnt bei 90. Die Säulen stehen für 95 und 110. Wievielmal so hoch wirkt die zweite Säule, und wievielmal so groß ist ihr Wert? | Sichtbare Höhe ist Wert minus Achsenbeginn. | Sichtbar 5 und 20 Einheiten: Sie wirkt 4-mal so hoch. Der Wert ist nur 110 : 95 ≈ 1,16-mal so groß, also etwa 16 % größer.
+U Die Aktivität eines Präparats beträgt zu Beginn 120 MBq. Die Kurve zeigt 60 MBq nach 3 h, 30 MBq nach 6 h und 15 MBq nach 9 h. Wie viele Minuten vergehen, bis die Aktivität von 50 % auf 12,5 % des Anfangswerts gefallen ist? | Erst die Prozentwerte in MBq umrechnen, dann die x-Werte ablesen. | 50 % = 60 MBq nach 3 h, 12,5 % = 15 MBq nach 9 h. Dazwischen 6 h = 360 min.
+F Was bedeutet eine steigende oder fallende Gerade in einem Diagramm mit logarithmischer y-Achse und linearer x-Achse? | Die Größe wächst oder fällt exponentiell, also pro Schritt um denselben Faktor.
 F Worauf musst du achten, wenn die y-Achse bei 80 statt bei 0 beginnt? | Die Unterschiede zwischen den Säulen wirken größer, als sie sind; man muss die Werte ablesen statt die Höhen vergleichen.
 F Wie liest man in einer gestapelten Säule den Wert des oberen Abschnitts ab? | Oberkante minus Unterkante des Abschnitts.
 F Ein Punkt liegt auf einer log-Achse zwei Dekaden über einem anderen. Wievielmal so groß ist sein Wert? | 100-mal (10 · 10).
 F Zwei Kurven mit verschiedenen y-Achsen kreuzen sich. Sind ihre Werte dort gleich? | Das zeigt der Schnittpunkt nicht; jede Kurve wird an ihrer eigenen Achse abgelesen.
 
+#DT1B
+Z Du kannst mehrteilige Abbildungen Teil für Teil lesen und Werte über eine gemeinsame Achse von einer Teilabbildung in die nächste übertragen.
+Z Du kannst Phasen- und Bereichsdiagramme mit der Erklärung aus der Aufgabe lesen und einen Weg durch ihre Flächen verfolgen.
+Z Du kannst Fehlerbalken (Standardabweichung, Standardfehler, Spannweite) und Boxplots (Median, Quartile, Quartilsabstand, Whisker, Ausreißer) lesen und weißt, was sie nicht zeigen.
+Z Du kannst in einem Streudiagramm mit der Diagonale $y = x$ entscheiden, welcher der beiden Werte größer ist.
+E Nicht jede Grafik im Untertest „Diagramme und Tabellen“ ist ein einfaches Linien- oder Säulendiagramm. Manche bestehen aus zwei bis vier Teilabbildungen mit eigenen Achsen, andere sind besondere Diagramme (Phasendiagramme, Bereichsdiagramme, Schleifen), die die Aufgabe in einem Satz erklärt. In Studien und Fachbüchern tragen Säulen außerdem fast immer Fehlerbalken, und Messwerte vieler Personen werden als Boxplot gezeigt. All das liest du mit derselben Lesereihenfolge wie in der Lektion „Achsen, Skalen, Einheiten“, aber mit einem Zusatzschritt: zuerst klären, was ein Element des Bildes bedeutet (eine Fläche, eine Linie, ein Balken, eine Box), und erst dann ablesen.
+= Mehrteilige Abbildungen
+P Eine mehrteilige Abbildung stellt mehrere Diagramme nebeneinander, weil sie zusammengehören: dieselbe Messung in zwei Gruppen, oder zwei Größen, die voneinander abhängen. Jede Teilabbildung hat ihren eigenen Titel, ihre eigenen Achsen und oft eine eigene Skala. Darum ist der häufigste Fehler, die Kurven zweier Teile nach ihrer Form zu vergleichen: Gleich steile Linien bedeuten nur dann gleiche Änderungen, wenn beide Teile gleich skalierte Achsen haben (x und y) und dieselben Abschnitte verglichen werden. Die Teile hängen über eine **gemeinsame Größe** zusammen. Entweder haben sie dieselbe x-Achse (etwa die Zeit), dann liest du in beiden Teilen beim selben x-Wert ab. Oder die y-Größe des einen Teils ist die x-Größe des anderen (Zeit → Konzentration, Konzentration → Wirkung), dann trägst du einen abgelesenen Wert hinüber und liest im zweiten Teil weiter. Das nennen wir „verketten“.
+- Titel, Achsen und Legende jeder Teilabbildung getrennt lesen, bevor man vergleicht
+- Die x- und y-Achsen der Teilabbildungen können verschieden skaliert sein; gleich steile Kurven bedeuten dann keine gleichen Änderungen. Vergleiche abgelesene Werte und Differenzen, nicht Steilheiten
+- Werte verbinden: in der einen Teilabbildung den x-Wert suchen, in der anderen beim selben x-Wert ablesen
+- Verketten: Wert im ersten Teil ablesen, mit derselben Einheit auf der x-Achse des zweiten Teils suchen, dort ablesen. Vorher prüfen, dass die Einheit passt (mg/l hier wie dort)
+- Rückwärts verketten („Wann ist die Wirkung mindestens 70 %?“): erst im zweiten Teil den nötigen x-Wert bestimmen, dann im ersten Teil, wann dieser Wert erreicht ist
+- Werte zwischen zwei Messpunkten sind Schätzungen entlang der Verbindungslinie; die Aufgabe fragt dann „etwa“
+B d-mehrteilig-verketten.svg | Zwei Teilabbildungen, verkettet: Links nach 8 h eine Konzentration von 6 mg/l ablesen, rechts bei 6 mg/l eine Hemmung von 60 % ablesen.
+= Phasendiagramme
+P Phasendiagramme, Bereichsdiagramme oder Druck-Volumen-Schleifen werden in der Aufgabe erklärt; die Erklärung zuerst genau lesen, sie ist wichtiger als jedes Vorwissen. In einem Phasendiagramm ist jeder Punkt eine Kombination aus zwei Größen, meist Temperatur (x) und Druck (y), und jede Fläche steht für einen Zustand (fest, flüssig, gasförmig). Auf einer Grenzlinie liegen zwei Zustände nebeneinander vor; im **Tripelpunkt**, wo sich die drei Linien treffen, alle drei. Ein Vorgang ist ein Weg durch das Diagramm. Wird nur die Temperatur geändert, bleibt der Druck gleich, also verläuft der Weg waagerecht; wird nur der Druck geändert, verläuft er senkrecht. Jedes Mal, wenn der Weg eine Grenzlinie kreuzt, wechselt der Zustand. Darum entscheidet die Reihenfolge der gekreuzten Linien die Antwort, nicht die Lage der Flächennamen.
+- Im Phasendiagramm steht jede Fläche für einen Zustand; steht die Temperatur auf der x- und der Druck auf der y-Achse, ist konstanter Druck ein waagerechter, konstante Temperatur ein senkrechter Weg
+- Jedes Überschreiten einer Grenzlinie ist ein Wechsel; welche Linien der Weg kreuzt und in welcher Reihenfolge, entscheidet die Antwort
+- Richtung: Erwärmen führt nach rechts, Abkühlen nach links, Druckerhöhung bei gleicher Temperatur nach oben, Drucksenkung bei gleicher Temperatur nach unten. Derselbe Weg rückwärts ergibt die umgekehrten Wechsel (schmelzen ↔ erstarren, verdampfen ↔ kondensieren, sublimieren ↔ resublimieren)
+- Liegt der Druck unter dem des Tripelpunkts, trifft ein waagerechter Weg die Fläche „flüssig“ nicht: Der Stoff geht beim Erwärmen direkt von fest in gasförmig über (Sublimation)
+- Den Übergang abschätzen: Wo schneidet der Weg die Linie? Liegt die Stelle auf einem geraden (oder fast geraden) Stück der Linie zwischen zwei bekannten Punkten, linear dazwischen schätzen; bei deutlich gekrümmten Linien nur grob
+- Ist eine Grenzlinie geneigt (etwa die Linie fest/flüssig), kann auch ein senkrechter Weg sie kreuzen. Dann genau prüfen, auf welcher Seite der Linie der Weg bei welchem Druck liegt
+- Mehr zu Zuständen und Übergängen: Lektion „Phasen und Phasenübergänge“
+B d-phasendiagramm-wege.svg | Phasendiagramm eines erfundenen Stoffs X mit Tripelpunkt T (20 °C, 4 bar) und drei Wegen: bei 2 bar Sublimation bei 0 °C, bei 6 bar Schmelzen bei 22 °C und Sieden bei 40 °C, bei 30 °C Kondensieren bei 5 bar.
+= Bereichsdiagramme und Schleifen
+P Ein **Bereichsdiagramm** funktioniert wie ein Phasendiagramm, nur mit anderen Größen und anderen Flächennamen: Zwei Größen bestimmen einen Punkt, Grenzlinien teilen die Ebene in Bereiche, und die Aufgabe erklärt, was jeder Bereich bedeutet. Um einen Punkt einzuordnen, suchst du seinen x-Wert, gehst senkrecht nach oben und prüfst, ob er über oder unter jeder Grenzlinie liegt. Eine Linie „über“ oder „unter“ einem Punkt liest du immer beim x-Wert des Punktes ab, nicht dort, wo ihr Name steht. Eine **Schleife** (etwa Druck gegen Volumen einer Herzkammer) ist ein geschlossener Weg, der immer in derselben Richtung durchlaufen wird; jeder Abschnitt ist ein Abschnitt des Vorgangs, und die Ecken sind die Zeitpunkte, an denen sich etwas ändert.
+- Bereich eines Punktes: beim x-Wert des Punktes die y-Werte der Grenzlinien bestimmen und mit dem y-Wert des Punktes vergleichen
+- Grenze bei festem x („Bis zu welcher Zeit …?“): beim gegebenen x die Grenzlinie ablesen. Grenze bei festem y („Bis zu welcher Temperatur …?“): waagerecht bis zur Linie gehen, dann senkrecht nach unten
+- Ist eine Grenzlinie gerade, ist ihre Steigung überall gleich: Ändert sich x um einen Schritt, ändert sich der Grenzwert immer um denselben Betrag (Lektion „Kurvenverläufe und Steigungen“)
+- Schleife: In einem senkrechten Abschnitt ändert sich nur die y-Größe (bei Druck gegen Volumen: das Volumen bleibt gleich), in einem waagerechten nur die x-Größe. Die Reihenfolge der Ecken ergibt sich aus der Pfeilrichtung oder der Nummerierung in der Aufgabe
+= Bezugslinien: die Diagonale $y = x$
+P Manche Streudiagramme tragen eine gestrichelte Diagonale. Auf ihr ist der y-Wert gleich dem x-Wert, etwa „zweite Messung = erste Messung“. Liegt ein Punkt oberhalb, ist sein y-Wert größer als sein x-Wert; liegt er unterhalb, ist er kleiner. Das folgt daraus, dass man vom Punkt senkrecht (parallel zur y-Achse) bis zur Diagonale geht: Dort ist y = x, und der Punkt liegt höher oder tiefer. Ein Punkt mit x = 130 und y = 140 liegt 10 über der Diagonale: Die zweite Messung war um 10 größer. Die Diagonale ist keine waagerechte Grenze: Ein Punkt kann einen hohen y-Wert haben und trotzdem unter ihr liegen, wenn sein x-Wert noch höher ist.
+- Oberhalb der Diagonale: $y > x$; unterhalb: $y < x$; auf ihr: $y = x$
+- Die senkrechte Abweichung von der Diagonale beim selben x ist $y - x$: positiv oberhalb, negativ unterhalb
+- Gefragt „bei wie vielen ist der zweite Wert höher?“: Punkte oberhalb der Diagonale zählen, nicht Punkte über einer bestimmten Höhe
+- Mehr zu Streudiagrammen und dem, was aus ihnen folgt: Lektion „Aussagen prüfen: was die Daten zeigen“
+= Fehlerbalken: Mittelwert und Streuung
+P Eine Säule oder ein Punkt zeigt oft einen **Mittelwert** vieler Messungen. Der senkrechte Strich darüber, der Fehlerbalken, zeigt, wie unsicher oder wie gestreut diese Werte sind, und zwar je nach Legende etwas ganz anderes. Die **Standardabweichung** (SD) beschreibt, wie weit die einzelnen Personen typischerweise vom Mittelwert abweichen; sie wird mit mehr Personen nicht systematisch kleiner, weil die Menschen nicht ähnlicher werden. Der **Standardfehler des Mittelwerts** (SEM) beschreibt, wie genau der Mittelwert selbst bestimmt ist: $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Er wird bei gleicher SD mit mehr Personen kleiner, weil sich Zufallsabweichungen im Mittel ausgleichen. Ein Balken vom Minimum bis zum Maximum umfasst alle Werte, seine Länge ist die Spannweite; ein 95-%-Konfidenzintervall gibt einen Bereich für den wahren Mittelwert an. Darum gilt: Erst in der Legende nachsehen, was der Balken zeigt, dann deuten. Ob sich zwei Gruppen „wirklich“ unterscheiden, kann man an überlappenden Balken nicht ablesen; ob ein Unterschied statistisch signifikant ist, muss ein statistischer Test gesondert prüfen, und den zeigt die Abbildung nicht.
+B d-fehlerbalken-boxplot.svg | Links dieselben Daten (Mittelwert 300 ms, SD 40 ms, n = 16) mit SD-Balken (260 bis 340 ms) und mit SEM-Balken (290 bis 310 ms). Rechts ein Boxplot mit beschrifteten Teilen: Whisker, $Q_1$, Median, $Q_3$, Ausreißer.
+- Schreibweise $\bar{x} \pm \text{SD}$: „50 ± 8“ heißt Mittelwert 50, der Balken reicht von 42 bis 58
+- SD: Streuung der Einzelwerte. Bei etwa normalverteilten Werten liegen rund 68 % der Personen in Mittelwert ± 1 SD und rund 95 % in Mittelwert ± 2 SD (Lektion „Statistik: Lage und Streuung“)
+- SEM: Genauigkeit des Mittelwerts. SD 12 bei n = 36 ergibt SEM = 12 : 6 = 2; mit viermal so vielen Personen halbiert sich der SEM, wenn die SD gleich bleibt. Ein kurzer SEM-Balken heißt nicht, dass die Personen nah beieinanderliegen
+- Min-Max-Balken (vom Minimum bis zum Maximum, seine Länge ist die Spannweite): Alle Werte liegen im Balken; ein einzelner Ausreißer kann ihn sehr lang machen
+- Überlappen ist kein Test: Überlappende Balken beweisen nicht, dass es keinen Unterschied gibt, und getrennte Balken beweisen nicht, dass ein Unterschied mehr als Zufall ist. Eine solche Aussage ist aus der Abbildung allein nicht ableitbar
+- Faustregel (vereinfacht, nur wenn die Legende 95-%-Konfidenzintervalle der Mittelwerte zweier unabhängiger Gruppen nennt): Überlappen sie sich nicht, ist der Unterschied auf dem üblichen 5-%-Niveau statistisch auffällig; überlappen sie sich, ist damit noch nichts entschieden
+= Boxplots
+P Ein **Boxplot** fasst viele Werte in fünf Zahlen zusammen. Der Strich in der Box ist der **Median**: Mindestens die Hälfte der Werte ist kleiner oder gleich dem Median, mindestens die Hälfte größer oder gleich; bei vielen verschiedenen Werten liegt also etwa die Hälfte darunter und die Hälfte darüber. Die Box reicht vom unteren Quartil $Q_1$ bis zum oberen Quartil $Q_3$; unter $Q_1$ liegt etwa ein Viertel der Werte, über $Q_3$ ebenfalls, in der Box also die mittlere Hälfte. Ihre Länge ist der **Quartilsabstand** $\text{IQR} = Q_3 - Q_1$. Bis wohin die Whisker (Antennen) reichen, sagt die Legende oder die Aufgabe. Meist reichen sie bis zum kleinsten und größten Wert, der nicht als Ausreißer gilt, mit der Grenze 1,5 Quartilsabstände außerhalb der Box; Werte jenseits davon erscheinen als einzelne Punkte. Manche Boxplots ziehen die Whisker auch bis zum Minimum und Maximum. Wichtig für das Lesen: Jedes der vier Rangviertel (unter $Q_1$, von $Q_1$ bis zum Median, vom Median bis $Q_3$, über $Q_3$ samt Ausreißern) enthält etwa ein Viertel der Werte. Diese Anteile sind Näherungen: Sie stimmen gut bei vielen Werten, unter denen kaum gleiche sind; fallen viele Werte auf dieselbe Zahl (etwa ganze Tage), können sie deutlich abweichen. Ein langer Abschnitt heißt also, dass die Werte dort weit auseinanderliegen, nicht, dass dort mehr Werte liegen. Den Mittelwert und die Zahl der Personen zeigt ein Boxplot nicht.
+- Anteile (näherungsweise, bei vielen und kaum gleichen Werten): unter $Q_1$ etwa 25 %, unter dem Median 50 %, unter $Q_3$ etwa 75 %; zwischen $Q_1$ und $Q_3$ die mittleren 50 %
+- Anzahlen nur, wenn n gegeben ist: Bei 80 Personen liegen etwa 20 unter $Q_1$
+- Ausreißergrenzen: oben $Q_3 + 1{,}5 \cdot \text{IQR}$, unten $Q_1 - 1{,}5 \cdot \text{IQR}$
+- Form: Liegt der Median nahe $Q_1$ und ist der obere Whisker lang, gibt es einige hohe Werte (rechtsschief); der Mittelwert liegt dann meist über dem Median, ablesen kann man ihn aber nicht
+- Gruppen vergleichen: Liegt der Median von B über dem Median von A, liegt mindestens die Hälfte von B über dem Median von A. Liegt sogar $Q_1$ von B über dem Median von A, gilt das für etwa drei Viertel von B oder mehr
+- Quartile aus einer Zahlenreihe bestimmen: Lektion „Statistik: Lage und Streuung“
+= Zusammenhänge und was der TMS fragt
+P Bei besonderen Diagrammen prüft die Aufgabe, ob du eine neue Darstellung nach ihrer Erklärung lesen kannst; Vorwissen hilft kaum und schadet, wenn es der Erklärung widerspricht. Fehlerbalken und Boxplots sind in Studien überall; in einer Aufgabe stehen ihre Werte meist in einer Tabelle oder im Text.
+- Grundlage: Lektion „Achsen, Skalen, Einheiten“ (Lesereihenfolge, Skalen, Einheiten)
+- Chemie: Lektion „Phasen und Phasenübergänge“ (Phasendiagramme von Wasser und Kohlenstoffdioxid)
+- Mathematik: Lektion „Statistik: Lage und Streuung“ (Median, Quartile, Standardabweichung, 68-95-Regel)
+- Auswerten: Lektion „Aussagen prüfen: was die Daten zeigen“ (Streudiagramm, ableitbar oder nicht)
+- Typische Aufgaben: in einer Teilabbildung ablesen und in der anderen weiterlesen; Werte zweier Teilabbildungen mit verschiedenen Skalen vergleichen; einen Weg durch ein Phasendiagramm verfolgen und die Zustände der Reihe nach nennen; einen Punkt einem Bereich zuordnen; Punkte über der Diagonale zählen; aus einem Boxplot Anteile ablesen; SD und SEM unterscheiden; prüfen, ob aus überlappenden Balken etwas folgt
+T Tripelpunkt | Punkt im Phasendiagramm, in dem sich die drei Grenzlinien treffen; dort liegen fest, flüssig und gasförmig nebeneinander vor
+T Standardabweichung (SD) | typischer Abstand der Einzelwerte vom Mittelwert; wird mit mehr Personen nicht systematisch kleiner
+T Standardfehler (SEM) | Genauigkeit des Mittelwerts: $\frac{\text{SD}}{\sqrt{n}}$; wird bei gleicher SD mit mehr Personen kleiner
+T Quartilsabstand | $Q_3 - Q_1$, die Länge der Box: Bereich der mittleren 50 % der Werte
+T Whisker | Antenne eines Boxplots, meist bis zum äußersten Wert, der noch nicht als Ausreißer gilt (die Legende sagt es)
+T Ausreißer | Wert weit außerhalb der übrigen, im Boxplot als einzelner Punkt jenseits der Whisker
+> **Beispiel 1 (leicht): Einen Boxplot ablesen.** Ein Boxplot zeigt die Liegedauer von 80 Patientinnen und Patienten einer Station: unterer Whisker bei 2 Tagen, $Q_1$ = 4, Median 6, $Q_3$ = 10, oberer Whisker bei 16 Tagen, ein einzelner Punkt bei 25 Tagen. Die Liegedauer ist auf Stunden genau erfasst, gleiche Werte kommen kaum vor. Wie groß ist der Quartilsabstand, wie viele lagen etwa kürzer als 4 Tage, und kann man die mittlere Liegedauer (den Mittelwert) ablesen?
++ 1. Quartilsabstand: 10 − 4 = 6 Tage.
++ 2. Unter $Q_1$ liegt etwa ein Viertel: 80 : 4 = 20 Personen. Zwischen 4 und 10 Tagen liegen etwa 40.
++ 3. Ausreißergrenze oben: 10 + 1,5 · 6 = 19 Tage. Der größte Wert darunter ist 16 (Ende des Whiskers); 25 liegt darüber und ist ein Ausreißer.
++ 4. Den Mittelwert zeigt der Boxplot nicht. Weil der Median nahe $Q_1$ liegt und es hohe Werte gibt, liegt er vermutlich über 6 Tagen, mehr folgt nicht.
++ 5. Falle: Der obere Whisker (10 bis 16) ist länger als der untere (2 bis 4), steht aber nicht für mehr Personen: Über $Q_3$ liegt etwa ein Viertel (Whisker und Ausreißer zusammen), unter $Q_1$ ebenfalls.
++
++ **Beispiel 2 (mittel): SD oder SEM?** Zwei Abbildungen zeigen dieselbe Messung der Reaktionszeit von 16 Personen: Mittelwert 300 ms. In Abbildung 1 reicht der Balken von 260 bis 340 ms, in Abbildung 2 von 290 bis 310 ms. Laut Legende zeigt eine SD, die andere SEM. Welche ist welche, und wo liegen etwa zwei Drittel der Personen, wenn die Werte etwa normalverteilt sind?
++ 1. Die SD ist immer der größere Balken, weil $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$ und $\sqrt{16} = 4$. Abbildung 1: SD = 40 ms; Abbildung 2: SEM = 40 : 4 = 10 ms.
++ 2. Rund 68 % (etwa zwei Drittel) der Personen liegen in 300 ± 40 ms, also zwischen 260 und 340 ms.
++ 3. Falsch wäre: „Die meisten Personen reagieren zwischen 290 und 310 ms.“ Der SEM-Balken beschreibt die Genauigkeit des Mittelwerts, nicht die Personen.
++ 4. Bei unveränderter SD von 40 ms sänke der SEM mit 64 statt 16 Personen auf 40 : 8 = 5 ms.
++
++ **Beispiel 3 (mittel): Zwei Teilabbildungen, verschiedene Skalen.** Links zeigt eine Teilabbildung den mittleren Nüchternblutzucker einer Diätgruppe über 12 Monate (y-Achse 90 bis 130 mg/dl): 126, 120, 114, 108, 102. Rechts dieselbe Messung in einer Kontrollgruppe (y-Achse 120 bis 130 mg/dl): 128; 126,5; 125; 123,5; 122. Beide Linien fallen gleich steil. Was lässt sich ableiten?
++ 1. Achsen beider Teile lesen: links 40 mg/dl auf der ganzen Höhe, rechts nur 10 mg/dl.
++ 2. Änderungen: Diät 126 − 102 = 24 mg/dl, Kontrolle 128 − 122 = 6 mg/dl. Der mittlere Blutzucker sank in der Diätgruppe viermal so stark wie in der Kontrollgruppe.
++ 3. Warum die Linien gleich aussehen: Je Abschnitt fallen sie um 6 von 40 und 1,5 von 10, beide Male 15 % der Achsenhöhe; insgesamt 24 von 40 und 6 von 10, je 60 %.
++ 4. Zu Beginn lag die Kontrollgruppe mit 128 mg/dl um 2 mg/dl höher, obwohl ihre Linie im Bild weiter unten beginnt. Werte über Teilabbildungen hinweg immer an den Achsen ablesen.
++
++ **Beispiel 4 (TMS-Niveau): Teilabbildungen verketten.** Teil A zeigt die Konzentration eines Wirkstoffs im Blut nach der Einnahme: 0 h: 0, 1 h: 8, 2 h: 12, 4 h: 10, 8 h: 6 mg/l. Teil B zeigt die Hemmung eines Enzyms in Abhängigkeit von der Konzentration: 0: 0 %, 2: 30 %, 4: 50 %, 6: 60 %, 8: 70 %, 10: 75 %, 12: 80 % (Konzentration in mg/l). Wie stark ist die Hemmung 8 h nach der Einnahme, und etwa wie lange beträgt sie mindestens 70 %?
++ 1. Vorwärts: Teil A bei 8 h ergibt 6 mg/l; Teil B bei 6 mg/l ergibt 60 % Hemmung.
++ 2. Falle: Wer die 8 (Stunden) direkt auf der x-Achse von Teil B sucht, liest 70 % ab; dort stehen aber mg/l, keine Stunden.
++ 3. Rückwärts: 70 % Hemmung braucht laut Teil B mindestens 8 mg/l.
++ 4. In Teil A ist 8 mg/l nach 1 h erreicht. Danach steigt die Kurve auf 12 und fällt auf 10 (4 h) und 6 (8 h); auf der Verbindungslinie liegt 8 mg/l bei etwa 6 h (von 4 h bis 8 h sinkt sie um 1 mg/l pro Stunde).
++ 5. Die Hemmung beträgt also etwa von 1 h bis 6 h, rund 5 Stunden lang, mindestens 70 %. Ihr Höchstwert ist 80 % nach 2 h (12 mg/l).
++
++ **Beispiel 5 (TMS-Niveau): Wege durch ein Phasendiagramm.** Die Aufgabe erklärt: Jede Fläche ist ein Zustand, auf den Linien liegen zwei Zustände vor, im Tripelpunkt T (20 °C, 4 bar) alle drei. Die Linie fest/gasförmig verläuft durch (−40 °C; 0,5 bar), (−20 °C; 1 bar), (0 °C; 2 bar) bis T. Die Linie flüssig/gasförmig steigt von T gerade bis (80 °C; 10 bar). Die Linie fest/flüssig steigt von T steil bis (26 °C; 10 bar). Welche Aussage ist ableitbar? (A) Bei 2 bar schmilzt X beim Erwärmen bei 0 °C. (B) Bei 6 bar schmilzt X beim Erwärmen bei etwa 22 °C und siedet bei 40 °C. (C) Bei 30 °C wird gasförmiges X durch Druckerhöhung von 1 bar auf 10 bar fest.
++ 1. (A): 2 bar liegt unter dem Druck von T (4 bar). Der waagerechte Weg kreuzt nur die Linie fest/gasförmig, und zwar bei 0 °C. X sublimiert, es schmilzt nicht. Falsch.
++ 2. (B): Bei 6 bar liegt der Weg über T. Die Linie fest/flüssig steigt von 4 auf 10 bar um 6 °C, also um 1 °C je 1 bar; bei 6 bar liegt sie bei 20 + 2 = 22 °C. Die Linie flüssig/gasförmig steigt von 4 auf 10 bar über 60 °C, also 1 bar je 10 °C; 6 bar erreicht sie bei 20 + 20 = 40 °C. Richtig.
++ 3. (C): Der senkrechte Weg bei 30 °C kreuzt die Linie flüssig/gasförmig bei 4 + 10 : 10 = 5 bar; danach ist X flüssig. Die Linie fest/flüssig liegt selbst bei 10 bar erst bei 26 °C, also links des Weges: Bis 10 bar wird X nicht fest. Über höhere Drücke sagt das Diagramm nichts. Falsch.
++ 4. Ergebnis: nur (B). Ableitbar sind die Wechsel aus den gekreuzten Linien, nicht aus den Flächennamen in der Nähe.
++
++ **Beispiel 6 (TMS-Niveau): Ein Bereichsdiagramm.** Ein erfundenes Diagramm zeigt für einen Impfstoff die Lagertemperatur (x, 0 bis 45 °C) und die Lagerzeit (y, 0 bis 90 Tage). Eine gerade Linie von (0 °C; 60 Tage) bis (30 °C; 0 Tage) trennt „wirksam“ (auf und unter der Linie) von „eingeschränkt“; eine zweite von (0 °C; 90 Tage) bis (45 °C; 0 Tage) trennt „eingeschränkt“ von „unbrauchbar“ (darüber). Drei Packungen lagerten je 45 Tage: P bei 5 °C, Q bei 15 °C, R bei 25 °C. Welche Aussage ist ableitbar? (A) Gleich lange gelagert, also im selben Bereich. (B) Bei 10 °C bleibt der Impfstoff bis zu 40 Tage wirksam. (C) 10 °C mehr verkürzen die wirksame Lagerzeit um 10 Tage.
++ 1. Steigungen: Die erste Linie fällt um 60 Tage auf 30 °C, also 2 Tage je °C; die zweite um 90 Tage auf 45 °C, ebenfalls 2 Tage je °C.
++ 2. Punkte einordnen, jeweils beim x-Wert des Punktes: P (5 °C): erste Linie bei 60 − 10 = 50 Tagen, 45 liegt darunter: wirksam. Q (15 °C): erste Linie bei 30, zweite bei 60 Tagen; 45 liegt dazwischen: eingeschränkt. R (25 °C): zweite Linie bei 90 − 50 = 40 Tagen; 45 liegt darüber: unbrauchbar. (A) ist falsch.
++ 3. (B): Bei 10 °C liegt die erste Linie bei 60 − 20 = 40 Tagen; bis einschließlich 40 Tage liegt der Punkt auf oder unter ihr. Richtig.
++ 4. (C): 10 °C mehr bedeuten 2 · 10 = 20 Tage weniger, nicht 10. Falsch.
+! Merke: Bei mehrteiligen Abbildungen jede Teilabbildung mit ihren eigenen Achsen lesen und Werte über die gemeinsame Größe übertragen, nie Steilheiten vergleichen. In Phasen- und Bereichsdiagrammen zählt, welche Grenzlinien ein Weg in welcher Reihenfolge kreuzt. Fehlerbalken: erst die Legende (SD = Streuung der Personen, $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$ = Genauigkeit des Mittelwerts); überlappende Balken sind kein Test. Boxplot: Box = mittlere 50 %, jedes der vier Rangviertel (die äußeren samt Ausreißern) etwa ein Viertel der Werte.
+? - Gleich steile Kurven in zwei Teilabbildungen für gleiche Änderungen halten, obwohl die Achsen verschieden skaliert sind.
++ - Beim Verketten die Einheit wechseln: einen Zeitwert auf der Konzentrationsachse der zweiten Teilabbildung suchen.
++ - Im Phasendiagramm nach dem nächstgelegenen Flächennamen urteilen statt nach den gekreuzten Grenzlinien.
++ - Einen SEM-Balken für die Streuung der Personen halten oder aus überlappenden Fehlerbalken schließen, dass kein Unterschied besteht.
++ - Im Boxplot einen langen Whisker oder eine lange Boxhälfte für „mehr Werte“ halten oder den Median für den Mittelwert.
+U Zwei Boxplots: Gruppe A mit $Q_1$ = 20, Median 28, $Q_3$ = 34; Gruppe B mit $Q_1$ = 30, Median 36, $Q_3$ = 44. Liegen etwa drei Viertel von B oder mehr über dem Median von A? Wie groß sind die beiden Quartilsabstände? | Unter $Q_1$ liegt etwa ein Viertel der Werte. | Ja: $Q_1$ von B (30) liegt über dem Median von A (28); etwa drei Viertel von B liegen bei 30 oder darüber und damit über 28. Quartilsabstände: A 34 − 20 = 14, B 44 − 30 = 14.
+U Eine Gruppe von 9 Personen hat die Standardabweichung 18 mmHg. Wie groß ist der Standardfehler des Mittelwerts, und wie groß wäre er bei 36 Personen mit derselben Standardabweichung? | SD durch die Wurzel aus n. | 18 : 3 = 6 mmHg; bei 36 Personen 18 : 6 = 3 mmHg.
+U Gruppe A: 52 ± 10, Gruppe B: 60 ± 10 (Mittelwert ± SD). Die Balken überlappen sich von 50 bis 62. Folgt daraus, dass sich die Gruppen nicht unterscheiden? | Was zeigt ein SD-Balken, und was entscheidet über einen echten Unterschied? | Nein. Die Mittelwerte unterscheiden sich um 8; ob der Unterschied statistisch signifikant ist, muss ein statistischer Test gesondert prüfen, den die Abbildung nicht zeigt. Die Aussage ist nicht ableitbar.
+U In einem Streudiagramm mit der Diagonale $y = x$ (x: erste Messung, y: zweite Messung) liegt ein Punkt bei x = 150 und y = 135. Welche Messung war höher, und um wie viel? | Liegt der Punkt über oder unter der Diagonale? | Unterhalb, denn 135 < 150: Die erste Messung war um 15 höher.
+U Im Phasendiagramm aus Beispiel 5 wird X bei 6 bar von 60 °C auf 0 °C abgekühlt. Welche Zustände durchläuft es in welcher Reihenfolge? | Abkühlen ist der Weg nach links; die Linien liegen bei 6 bar bei 40 °C und bei 22 °C. | Bei 60 °C gasförmig; bei 40 °C kondensiert X, danach ist es flüssig; bei 22 °C erstarrt es, danach ist es fest.
+U In Beispiel 4: Wie stark ist die Hemmung 2 h nach der Einnahme, und wie stark nach 1 h? | Erst in Teil A die Konzentration, dann in Teil B die Hemmung. | Nach 2 h: 12 mg/l, also 80 %. Nach 1 h: 8 mg/l, also 70 %.
+F Was zeigt ein Fehlerbalken mit der Standardabweichung, was einer mit dem Standardfehler? | SD: wie stark die einzelnen Werte streuen. SEM: wie genau der Mittelwert bestimmt ist; bei gleicher SD schrumpft er mit wachsendem n.
+F Welcher Anteil der Werte liegt in der Box eines Boxplots? | Etwa die Hälfte, die mittleren 50 % zwischen $Q_1$ und $Q_3$.
+F Wie verläuft im Phasendiagramm (Temperatur auf x, Druck auf y) ein Weg bei konstanter Temperatur? | Senkrecht; Druckerhöhung nach oben.
+F Zwei Teilabbildungen zeigen gleich steile Kurven. Haben sich die Größen gleich stark geändert? | Nicht unbedingt: Erst die Skalen beider Achsen (x und y) prüfen und die Werte ablesen.
+F Ein Punkt liegt oberhalb der Diagonale $y = x$. Was gilt für seine Werte? | Sein y-Wert ist größer als sein x-Wert.
+
 #DT2
-Z Du kannst Steigung, Maximum, Plateau und Schnittpunkt einer Kurve bestimmen und deuten.
-Z Du kannst Änderungsraten aus zwei abgelesenen Punkten berechnen.
-Z Du kannst aus einem Diagramm einer Rate (pro Zeit) die Gesamtmenge bestimmen.
-E Kurven erzählen einen Verlauf: Etwas steigt, erreicht einen Höchstwert, fällt ab. Viele Aufgaben fragen nicht nach einem einzelnen Wert, sondern nach diesem Verlauf: Wann ist der Anstieg am steilsten? Wo kreuzen sich zwei Kurven? Ab wann ändert sich nichts mehr? Wer die Form einer Kurve in Worte fassen kann, beantwortet solche Fragen oft ohne eine einzige Rechnung.
+Z Du kannst die Form einer Kurve beschreiben (Steigung, Maximum, Plateau, Schnittpunkt, Wendepunkt) und „hoch“ von „steil“ unterscheiden.
+Z Du kannst Änderungsraten aus abgelesenen Punkten berechnen, auch wenn die Abschnitte verschieden lang sind, und absolute von prozentualen Änderungen trennen.
+Z Du kannst aus einer Rate eine Menge (Fläche unter der Kurve) und aus Zuwächsen einen Bestand (laufende Summe) bestimmen.
+Z Du kannst proportional von linear mit Achsenabschnitt unterscheiden und typische Kurven der Medizin (Sättigung, S-Kurve, Abklingkurve) deuten.
+E Kurven erzählen einen Verlauf: Etwas steigt, erreicht einen Höchstwert, fällt ab. Im TMS-Untertest „Diagramme und Tabellen“ fragen viele Aufgaben nach diesem Verlauf: Wann ist der Anstieg am steilsten? Wo kreuzen sich zwei Kurven? Wann ist ein Vorrat am größten? Dieselben Fragen stellt die Medizin an Fieberkurven, Wirkstoffspiegel und Belastungstests. Wer die Form einer Kurve in Worte fassen kann und drei Grundrechnungen beherrscht (Rate aus zwei Punkten, Menge aus einer Rate, Bestand aus Zuwächsen), löst die meisten solcher Aufgaben mit wenigen Zahlen.
 = Die Form einer Kurve
+P Eine Kurve beantwortet zwei verschiedene Fragen: Wie groß ist die Größe (die Höhe), und wie schnell ändert sie sich (die Steigung)? Aus der Höhe allein lässt sich die Steigung nicht ablesen: Ein Fieber kann um 14 Uhr am höchsten sein und dort kaum noch steigen, während es am Vormittag am schnellsten stieg. Darum klärt man bei jeder Frage zuerst, ob sie nach dem Wert („am höchsten“, „über 39 °C“) oder nach der Änderung („am stärksten“, „gleichmäßig“) fragt. Die Steilheit im Bild zeigt die Steigung nur, wenn beide Achsen gleichmäßig (linear) eingeteilt sind; sonst muss man rechnen.
 - Steigung: Änderung von y geteilt durch Änderung von x; steil bedeutet schnelle Änderung. Die Steigung hat eine Einheit, zum Beispiel mmol/l pro Minute
+- Steigend heißt positive Steigung, fallend negative, waagerecht null; eine Kurve, die nur steigt (oder nur fällt), heißt monoton
 - Maximum und Minimum: höchster und tiefster Punkt; liegt er innerhalb einer glatten Kurve, ist die Steigung dort null (am Rand des Diagramms nicht unbedingt)
 - Plateau: Die Kurve verläuft waagerecht, die Größe ändert sich nicht mehr (Sättigung)
-- Schnittpunkt zweier Kurven: Beide Größen sind dort gleich groß (wenn beide an derselben Achse abgelesen werden)
+- Schnittpunkt zweier Kurven: Beide Größen sind dort gleich groß (wenn beide an derselben Achse abgelesen werden). Kreuzen sie sich dort, liegt links und rechts davon jeweils die andere Kurve oben; berühren sie sich nur, bleibt die Reihenfolge gleich
 - Wendepunkt: Die Krümmung wechselt; bei einer steigenden S-Kurve ist der Anstieg dort am steilsten und flacht danach ab
-- Hoch ist nicht dasselbe wie steil: Am Maximum ist der Wert am größten, die Steigung aber null oder klein
-= Rechnen mit abgelesenen Werten
-- Änderungsrate = (y₂ − y₁) : (x₂ − x₁), Einheit beachten (z. B. mmol/l pro Minute)
-- Prozentuale Änderung = (neu − alt) : alt × 100 %
+- Hoch ist nicht dasselbe wie steil: Am Maximum ist der Wert am größten, die Steigung aber (bei einem Maximum innerhalb einer glatten Kurve) null
+- Eine Gerade ändert sich in jedem gleich langen Abschnitt um denselben Betrag (mit Vorzeichen: gleicher Anstieg, gleicher Abfall oder null); „steigt gleichmäßig“ heißt also: gleiche Zuwächse je gleichem x-Schritt. Wird die Kurve immer steiler, wachsen die Zuwächse; flacht sie ab, werden sie kleiner
+= Steigung und Änderungsrate
+P Die Änderungsrate sagt, wie viel y im Mittel je Einheit von x dazukommt: $\text{Änderungsrate} = \frac{y_2 - y_1}{x_2 - x_1}$. Das Teilen ist der entscheidende Schritt. Ein Abschnitt von 4 Jahren bringt meist mehr Zuwachs als einer von 1 Jahr, einfach weil er länger ist; erst die Division macht Abschnitte vergleichbar. Sind alle Abschnitte gleich lang, darf man die Differenzen direkt vergleichen. Sind sie verschieden lang (Messungen nach 0, 2, 5 und 10 Tagen), muss man **jede Differenz durch die Länge ihres eigenen Abschnitts teilen**. Tückisch sind Liniendiagramme, deren Punkte gleich weit auseinander gezeichnet sind, obwohl die Zeitabstände verschieden sind: Dann täuscht die Steilheit, nur die Zahlen an der Achse zählen. Zwischen zwei Messpunkten erhält man eine mittlere Rate; was dazwischen geschah, zeigt das Diagramm nicht.
+- Änderungsrate: $\frac{y_2 - y_1}{x_2 - x_1}$ mit Einheit „y-Einheit pro x-Einheit“ (z. B. mmol/l pro Minute, cm pro Jahr, °C pro Meter)
+- Ein großer Zuwachs in einem langen Abschnitt kann eine kleine Rate sein: 18 cm in 3 Jahren sind 18 cm : 3 = 6 cm pro Jahr, weniger als 8 cm in einem einzigen Jahr
+- Bei einer eingezeichneten Geraden (etwa der Ausgleichsgeraden in einem Streudiagramm) zwei gut ablesbare Punkte auf der Geraden nehmen, nicht die Messpunkte daneben; fällt die Gerade, ist die Steigung negativ: von 90 auf 60 in 6 Schritten ist $\frac{60 - 90}{6} = -5$ je Schritt
+- Absolute Änderung: $\text{neu} - \text{alt}$ (in der Einheit der y-Achse)
+- Prozentuale Änderung: $\frac{\text{neu} - \text{alt}}{\text{alt}} \cdot 100\,\%$; die Bezugsgröße ist immer der Ausgangswert („alt“); ist er null, gibt es keine prozentuale Änderung
+- Steht auf der y-Achse schon ein Prozentwert (Sättigung in %, Anteil in %), ist die Differenz zweier Werte eine Änderung in Prozentpunkten: Von 95 % auf 88 % sinkt die Sättigung um 7 Prozentpunkte
+- Zeigt eine Kurve einen Anteil am Ganzen (etwa „Anteil am Energieumsatz in %“), ist $\text{Menge} = \text{Anteil} \cdot \text{Gesamtmenge}$: 40 % von 50 kJ pro Minute sind 20 kJ pro Minute
+- Eine Frage „um wie viel“ ohne „Prozent“ meint die absolute Änderung. „Wievielmal“ meint den Faktor $\frac{\text{neu}}{\text{alt}}$, „um wie viel Prozent“ die prozentuale Änderung: Von 40 auf 60 ist das 1,5-Fache, also ein Anstieg um 50 %
+B d-steigung-ungleiche-abschnitte.svg | Gehstrecke in der Reha nach 0, 1, 3, 6 und 10 Wochen: Zweimal kommen 90 m dazu, aber in 2 und in 3 Wochen. Die Rate $\frac{\Delta y}{\Delta x}$ sinkt von 60 über 45 und 30 auf 15 m pro Woche.
+= Proportional oder nur linear?
+P Zwei Arten von Geraden sehen ähnlich aus und verhalten sich verschieden. Eine Gerade durch den Ursprung ist **proportional**: $y = m \cdot x$. Doppeltes x ergibt doppeltes y, und $\frac{y}{x}$ ist für alle $x \neq 0$ gleich m. Schneidet die Gerade die y-Achse nicht bei null, ist sie nur **linear**: $y = m \cdot x + b$ mit dem Achsenabschnitt b (dem y-Wert bei x = 0). Auch sie steigt je gleichem x-Schritt um denselben Betrag, aber der feste Sockel b wird nicht mitverdoppelt. Darum gibt doppeltes x hier nicht doppeltes y, und $\frac{y}{x}$ ändert sich mit x. Einen Sockel haben zum Beispiel ein Messgerät mit Grundsignal (Blindwert), ein Energieumsatz mit Ruheanteil oder eine Startdosis vor einer gleichmäßigen Infusion. Zwei Tests trennen die Fälle: Der Verdopplungstest prüft Proportionalität, der Differenzentest Linearität. Eine proportionale Gerade besteht beide, eine Gerade mit Sockel nur den zweiten, eine gekrümmte Kurve keinen. Dabei gilt: Ein einziges Gegenbeispiel widerlegt eine Eigenschaft; passende Messwerte belegen sie nur für die geprüften Punkte.
+- Proportional: $y = m \cdot x$, Gerade durch den Ursprung (bei x = 0 ist y = 0); doppeltes x gibt doppeltes y; $\frac{y}{x}$ ist konstant (für $x \neq 0$)
+- Linear mit Achsenabschnitt: $y = m \cdot x + b$ mit $b \neq 0$; gleiche Zuwächse je gleichem x-Schritt, aber doppeltes x gibt nicht doppeltes y
+- Verdopplungstest: zwei Punkte suchen, bei denen x sich verdoppelt (2 und 4, 4 und 8), und prüfen, ob sich y genau verdoppelt. Ein einziges Paar, bei dem es nicht klappt, widerlegt die Proportionalität
+- Differenzentest für „linear“: bei gleich langen Abschnitten gleiche Zuwächse; bei verschieden langen gleiche Zuwächse je x-Einheit
+- Achsenabschnitt bestimmen: $b = y - m \cdot x$ an einem beliebigen Punkt (Steigung 2, Punkt x = 4, y = 11: b = 11 − 2 · 4 = 3)
+- Eine lineare Größe mit positivem Sockel wächst prozentual langsamer als x: bei $y = 5 \cdot x + 50$ steigt y von x = 2 auf x = 4 nur von 60 auf 70, also um 10 : 60 ≈ 17 %, obwohl x sich verdoppelt hat. Bei gleichen x-Schritten (und positiver Steigung) wird ihr prozentualer Zuwachs von Schritt zu Schritt kleiner
+- Achtung bei abgeschnittener y-Achse: Beginnt die Achse nicht bei null, kann eine Gerade nur scheinbar durch den Ursprung gehen; die Zahlen prüfen (Lektion „Achsen, Skalen, Einheiten“)
+B d-proportional-achsenabschnitt.svg | Proportional gegen linear mit Achsenabschnitt: Schema A ($y = 2 \cdot x$) geht durch den Ursprung, doppelte Masse gibt doppelte Dosis. Schema B ($y = x + 10$) beginnt bei 10 mg, von 20 auf 40 kg steigt die Dosis nur von 30 auf 50 mg.
+= Menge aus einer Rate: die Fläche unter der Kurve
+P Steht auf der y-Achse eine Rate (ml pro Stunde, kcal pro Minute) und auf der x-Achse die Zeit, dann ist die Menge, die in einem Zeitraum zusammenkommt, die Fläche unter der Kurve. Der Grund ist $\text{Menge} = \text{Rate} \cdot \text{Zeit}$: Bei konstanter Rate ist das genau die Fläche eines Rechtecks aus Höhe (Rate) und Breite (Dauer). Bei Säulen nimmt man jede Säule mal ihre Dauer und addiert; ist jede Säule genau eine Zeiteinheit breit, addiert man einfach die Säulenhöhen. Die Einheiten müssen zusammenpassen: ml/h mal Stunden ergibt ml, Minuten muss man vorher in Stunden umrechnen. Flächen aus Dreiecken und Trapezen zeigt die Lektion „Steigung und Fläche in Diagrammen“.
 - Fläche unter einer Kurve: Rate über die Zeit ergibt eine Menge (z. B. l/min über Minuten ergibt Liter). Zeigt jede Säule die Menge pro Stunde für genau eine Stunde, addiert man die Säulen; sonst jede Rate mit ihrer Dauer malnehmen
+- $\text{Menge} = \text{Rate} \cdot \text{Dauer}$, je Abschnitt mit konstanter Rate (ändert sich die Rate im Abschnitt, mit ihrem Mittelwert in diesem Abschnitt); dann alle Abschnitte addieren (3 h mit 2 l/h und 1 h mit 4 l/h: 3 · 2 + 1 · 4 = 10 l)
+- $\text{mittlere Rate} = \frac{\text{Gesamtmenge}}{\text{Gesamtdauer}}$; sie liegt immer zwischen der kleinsten und der größten Rate
+- Zeiteinheiten vorher angleichen: 30 min mit 120 ml/h sind 0,5 h · 120 ml/h = 60 ml
+= Bestand aus Zuwächsen: die laufende Summe
+P Manche Diagramme zeigen nicht, wie viel von etwas da ist (den **Bestand**), sondern wie viel in jedem Abschnitt dazukam oder wegging (die **Änderung**). Eine Säule „Gewichtszunahme eines Säuglings in der 3. Woche: 150 g“ sagt nichts über sein Gewicht selbst. Den Bestand erhält man, indem man die Änderungen der Reihe nach zum Anfangsbestand addiert: die **laufende Summe**. Daraus folgt die wichtigste Regel: Solange die Änderung positiv ist, wächst der Bestand, auch wenn der Zuwachs kleiner wird. Am größten ist der Bestand darum nicht beim größten Zuwachs, sondern am Ende eines Abschnitts mit positiver Änderung, auf den eine negative folgt (oder am Ende des letzten Abschnitts). Wechseln die Vorzeichen nur einmal, ist das die gesuchte Stelle; wechseln sie mehrmals, vergleicht man die laufenden Summen an allen diesen Stellen und den Anfangsbestand (bei +10, −20, +5, −1 ist der Bestand nach dem ersten Abschnitt am größten). Zeigt ein Diagramm Zufluss und Abfluss getrennt (Aufnahmen und Entlassungen, Zufluss und Verdunstung), bildet man zuerst je Abschnitt Zufluss − Abfluss. Den Anfangsbestand braucht man nur für absolute Werte; für „wann am größten“ genügen die Änderungen.
 - Zeigt das Diagramm die Änderung pro Zeitabschnitt (Zuwachs je Monat), dann die Änderungen fortlaufend zum Anfangsbestand addieren: Der höchste Bestand ist der größte Wert dieser laufenden Summe; er liegt am Ende eines Abschnitts mit Zuwachs, nicht beim höchsten Zuwachs
-- Zwischen zwei Messpunkten ist der Verlauf nicht gemessen; Aussagen über Zwischenwerte sind nur Näherungen
+- $\text{Änderung je Abschnitt} = \text{Zufluss} - \text{Abfluss}$; positiv heißt, der Bestand steigt, negativ heißt, er sinkt, null heißt, er bleibt gleich
+- Kleiner werdende, aber positive Zuwächse (1,0; 0,7; 0,3 kg …) bedeuten: Der Bestand steigt weiter, nur langsamer. Er sinkt erst bei einer negativen Änderung
+- Gesamtänderung über alle Abschnitte = Summe aller Änderungen; $\text{Endbestand} = \text{Anfangsbestand} + \text{Summe der Änderungen}$
+- Der Bestand ist am kleinsten am Ende eines Abschnitts mit negativer Änderung, auf den eine positive folgt (oder am Ende des letzten Abschnitts); bei mehreren Vorzeichenwechseln alle diese laufenden Summen und den Anfangsbestand vergleichen
+B d-bestand-aus-zuwaechsen.svg | Säulen: Änderung der Belegung je Tag (Aufnahmen minus Entlassungen). Linie: Belegung am Tagesende als laufende Summe ab 20 Betten. Die Belegung ist am Mittwoch am höchsten, obwohl der größte Zuwachs am Montag war.
+= Kurven vergleichen und Abbildungen verbinden
+P Zeigt eine Aufgabe zwei Kurven (zwei Gruppen, vorher und nachher) oder zwei Diagramme übereinander, prüft man jede Aussage genau an den Stellen, die sie nennt. „An jedem Messpunkt höher“ verlangt, jeden Punkt zu prüfen; ein einziger Punkt mit gleichem oder kleinerem Wert widerlegt die Aussage. „Fällt stärker“ zwischen zwei x-Werten heißt: für jede Kurve getrennt die Abnahme bilden und dann die Abnahmen vergleichen, nicht die Endwerte. Bei einer mehrteiligen Abbildung verbindet die gemeinsame x-Achse die Teile: Im ersten Teil sucht man den x-Wert, bei dem die Bedingung erfüllt ist, im zweiten liest man beim selben x-Wert an der richtigen Kurve ab (mehr in der Lektion „Besondere und mehrteilige Abbildungen“).
+- Unterschied zweier Kurven an einer Stelle: beide Werte beim selben x ablesen und subtrahieren
+- Vergleich von Änderungen: je Kurve die Differenz zwischen denselben zwei x-Werten bilden, dann vergleichen (Kurve A fällt von 90 auf 70 %, also um 20 Prozentpunkte; Kurve B von 85 auf 45 %, um 40 Prozentpunkte: doppelt so stark)
+- Höchsten Wert und Zeitpunkt des Maximums jeder Kurve getrennt bestimmen; zwei Kurven können ihr Maximum zu verschiedenen Zeiten haben
+- Mehrteilige Abbildung: Bedingung im ersten Teil suchen (z. B. „Laktat erreicht 4 mmol/l“), den x-Wert notieren, im zweiten Teil beim selben x-Wert und derselben Gruppe ablesen
+- Logarithmische y-Achse: Gleiche Abstände bedeuten gleiche Faktoren; bei linearer Zeitachse bedeutet eine Gerade, dass sich die Größe in gleichen Zeiten um denselben Faktor ändert (konstante Verdopplungs- oder Halbwertszeit). Eine Dekade höher ist das Zehnfache, nicht „10 mehr“ (Lektion „Achsen, Skalen, Einheiten“)
+= Was eine Kurve nicht zeigt
+P Ein Diagramm zeigt die gemessenen Werte und sonst nichts. Werte außerhalb des Messbereichs sind Extrapolation: oft plausibel, aber nicht ableitbar, denn Sättigung, Umkippen oder ein neuer Anstieg sind immer möglich. Werte zwischen zwei Messpunkten sind nur genähert; ob dazwischen ein Gipfel liegt, weiß man nicht. Ursachen zeigt eine Kurve gar nicht: Dass sie nach einer Belastung verschoben ist, sagt nicht, wodurch. Eine Aussage ist nur ableitbar, wenn die gezeigten Zahlen sie belegen.
+- Extrapolation (Verlängerung über den gemessenen Bereich hinaus) ist nicht ableitbar, auch wenn die Kurve klar in eine Richtung zeigt
+- „Vollständig verschwunden“ oder „null“ ist nicht ableitbar, solange der letzte Messwert über null liegt
+- Ein Gegenbeispiel genügt, um eine Aussage mit „immer“, „jede“ oder „in jedem Abschnitt“ zu widerlegen
 = Typische Kurven in der Medizin
+P Einige Kurvenformen kehren in der Medizin immer wieder, und ihre Form verrät den Vorgang. Eine **Sättigungskurve** steigt erst steil und wird dann flach, weil etwas Begrenztes ausgelastet wird (alle Enzyme oder Transporter arbeiten schon); bei gleichen x-Schritten bringt jeder Schritt weniger Zuwachs, sie ist also weder linear noch proportional. Eine **S-Kurve** beginnt flach, wird steil und flacht wieder ab; am Wendepunkt ist sie am steilsten. Eine **exponentielle Abklingkurve** fällt in gleichen Zeiten auf denselben Bruchteil, etwa alle 2 Stunden auf die Hälfte (8, 4, 2): exponentieller Abfall mit konstanter Halbwertszeit, auf einer logarithmischen Achse eine Gerade. Nicht jedes Abklingen ist exponentiell: Wird je Stunde dieselbe Menge abgebaut (Elimination nullter Ordnung, etwa bei Alkohol), fällt die Kurve auf linearer Achse als Gerade, und es gibt keine feste Halbwertszeit. Die Halbwertszeit findet man, indem man zu einem Wert die Hälfte sucht und die Zeitdifferenz bildet.
 - Sättigungskurve: steigt erst steil, dann flach (Enzymkinetik, Sauerstoffbindung am Myoglobin); die Sauerstoffbindungskurve des Hämoglobins ist dagegen S-förmig
 - Dosis-Wirkungs-Kurve: bei logarithmischer Dosisachse meist S-förmig; die Dosis mit halbmaximaler Wirkung kennzeichnet die Wirkstärke
-- Abklingkurve: exponentieller Abfall mit konstanter Halbwertszeit
+- Exponentielle Abklingkurve: Abfall mit konstanter Halbwertszeit; nach n Halbwertszeiten ist noch der Anteil $\left(\frac{1}{2}\right)^{n}$ übrig
 - Laktatkurve: bleibt bei steigender Belastung zunächst flach und steigt dann steil an
-- Konzentrations-Zeit-Kurve eines Medikaments: steigt nach der Einnahme an (Aufnahme überwiegt), erreicht ein Maximum (Aufnahme und Elimination gleich schnell) und fällt dann ab (Elimination überwiegt)
+- Konzentrations-Zeit-Kurve eines Medikaments: steigt nach der Einnahme an (Aufnahme überwiegt), erreicht ein Maximum (im einfachen Modell vereinfacht: Aufnahme und Elimination gleich schnell) und fällt dann ab (Elimination überwiegt)
+- Im flachen Teil einer S-Kurve ändert sich y bei großer Änderung von x kaum, im steilen Teil stark (Hämoglobin: oberhalb von etwa 60 mmHg ändert sich die Sättigung kaum, im mittleren Bereich von etwa 10 bis 40 mmHg stark; ganz unten flacht die Kurve wieder ab)
 = Zusammenhänge und was der TMS fragt
-- Steigung und Fläche sind die beiden Grundideen der Analysis; in der Physik sind sie Geschwindigkeit (Steigung im Weg-Zeit-Diagramm) und Weg (Fläche im Geschwindigkeit-Zeit-Diagramm, bei positiver Geschwindigkeit)
-- In der Biologie begegnen dir Sättigungskurven bei Enzymen und beim Hämoglobin (dort S-förmig), in der Chemie die Reaktionsgeschwindigkeit
-- Typische Aufgaben: den Abschnitt mit dem stärksten Anstieg finden, eine Rate aus zwei Punkten berechnen, eine Gesamtmenge aus einer Rate bestimmen, eine Aussage über das Plateau oder das Maximum prüfen
+- Steigung und Fläche sind die beiden Grundideen der Analysis; in der Physik sind sie Geschwindigkeit (Steigung im Weg-Zeit-Diagramm) und Weg (Fläche im Geschwindigkeit-Zeit-Diagramm, bei positiver Geschwindigkeit); ausführlich in Lektion „Steigung und Fläche in Diagrammen“
+- Proportionalität und Dreisatz: Lektion „Proportionen und Dreisatz“; Halbwertszeit und exponentielles Wachstum: Lektion „Exponentielle Vorgänge und Logarithmus“
+- In der Biologie begegnen dir Sättigungskurven bei Enzymen (Lektion „Enzymatische Reaktionen“) und beim Hämoglobin (dort S-förmig), in der Chemie die Reaktionsgeschwindigkeit
+- Achsen, logarithmische Skalen und abgeschnittene Achsen: Lektion „Achsen, Skalen, Einheiten“; mehrteilige und besondere Abbildungen: Lektion „Besondere und mehrteilige Abbildungen“; Aussagen I–III sicher prüfen: Lektion „Aussagen prüfen: was die Daten zeigen“
+- Typische Aufgaben: den Abschnitt mit dem stärksten Anstieg finden (auch bei ungleich langen Abschnitten), eine Rate aus zwei Punkten berechnen, eine Gesamtmenge aus einer Rate bestimmen, den größten Bestand aus Zu- und Abflüssen finden, proportional gegen linear prüfen, eine Aussage über Plateau, Maximum oder einen Wert außerhalb des Messbereichs prüfen
 T Steigung | Maß dafür, wie stark sich y ändert, wenn x um eine Einheit wächst
+T Änderungsrate | Änderung einer Größe geteilt durch die Änderung der anderen, etwa pro Minute; bei zwei Messpunkten eine mittlere Rate
 T Plateau | Bereich, in dem die Kurve waagerecht verläuft
-T Sättigung | Zustand, in dem eine weitere Erhöhung der Eingangsgröße nichts mehr bewirkt
+T Sättigung | Zustand, in dem eine weitere Erhöhung der Eingangsgröße keinen oder nur noch einen sehr kleinen Zuwachs bewirkt
 T Extrapolation | Verlängerung einer Kurve über den gemessenen Bereich hinaus
-T Änderungsrate | Änderung einer Größe geteilt durch die Änderung der anderen, etwa pro Minute
-> **Beispiel 1: Wo ist der Anstieg am stärksten?** Eine Kurve zeigt die Körpertemperatur eines Patienten mit Fieber. Messwerte: 6 Uhr 37,0 °C, 8 Uhr 37,4 °C, 10 Uhr 38,6 °C, 12 Uhr 39,2 °C, 14 Uhr 39,4 °C. In welchem Abschnitt steigt die Temperatur am schnellsten, und wann ist sie am höchsten?
+T Laufende Summe | Bestand, der entsteht, wenn man die Änderungen der Abschnitte der Reihe nach zum Anfangsbestand addiert
+> **Beispiel 1 (leicht): Wo ist der Anstieg am stärksten?** Eine Kurve zeigt die Körpertemperatur eines Patienten mit Fieber. Messwerte: 6 Uhr 37,0 °C, 8 Uhr 37,4 °C, 10 Uhr 38,6 °C, 12 Uhr 39,2 °C, 14 Uhr 39,4 °C. In welchem Abschnitt steigt die Temperatur am schnellsten, und wann ist sie am höchsten?
 + 1. Alle Abschnitte sind 2 Stunden lang, daher genügt es, die Differenzen zu vergleichen.
 + 2. 6–8 Uhr: +0,4; 8–10 Uhr: +1,2; 10–12 Uhr: +0,6; 12–14 Uhr: +0,2 °C.
-+ 3. Am schnellsten steigt sie zwischen 8 und 10 Uhr, mit 0,6 °C pro Stunde.
++ 3. Am schnellsten steigt sie zwischen 8 und 10 Uhr, mit 1,2 °C : 2 h = 0,6 °C pro Stunde.
 + 4. Am höchsten ist sie um 14 Uhr, wo sie kaum noch steigt: Höchster Wert und stärkster Anstieg liegen an verschiedenen Stellen.
 +
-+ **Beispiel 2: Menge aus einer Rate.** Ein Säulendiagramm zeigt die Harnmenge eines Patienten je Stunde nach einer Infusion: 1. Stunde 40 ml, 2. Stunde 120 ml, 3. Stunde 90 ml, 4. Stunde 50 ml. Wie viel Harn wurde in den vier Stunden ausgeschieden, und wie groß war die mittlere Rate?
++ **Beispiel 2 (mittel): Menge aus einer Rate.** Ein Säulendiagramm zeigt die Harnmenge eines Patienten je Stunde nach einer Infusion: 1. Stunde 40 ml, 2. Stunde 120 ml, 3. Stunde 90 ml, 4. Stunde 50 ml. Wie viel Harn wurde in den vier Stunden ausgeschieden, und wie groß war die mittlere Rate?
 + 1. Jede Säule ist eine Menge pro Stunde; über eine Stunde ergibt sie die Menge dieser Stunde.
 + 2. Summe: 40 + 120 + 90 + 50 = 300 ml.
 + 3. Mittlere Rate: 300 ml : 4 h = 75 ml/h.
 + 4. Probe: Die höchste Säule (120) liegt über, die niedrigste (40) unter dem Mittelwert, das passt.
 +
-+ **Beispiel 3: Aussagen I–III zu einer Sättigungskurve.** Ein Diagramm zeigt die Aufnahmerate eines Stoffes in Zellen bei steigender Konzentration außen: bei 1 mmol/l 20, bei 2 mmol/l 35, bei 4 mmol/l 50, bei 8 mmol/l 58, bei 16 mmol/l 60 (in nmol pro Minute). Welche Aussagen sind ableitbar? I: Eine Verdopplung der Konzentration verdoppelt immer die Rate. II: Zwischen 8 und 16 mmol/l ändert sich die Rate kaum. III: Bei 32 mmol/l beträgt die Rate 60.
++ **Beispiel 3 (mittel): Ungleich lange Abschnitte.** Ein Patient macht in der Reha regelmäßig einen Gehtest. Die Gehstrecke beträgt in Woche 0: 200 m, Woche 1: 260 m, Woche 3: 350 m, Woche 6: 440 m, Woche 10: 500 m. In welchem Abschnitt nimmt die Strecke pro Woche am stärksten zu, und in welchem am wenigsten?
++ 1. Die Abschnitte sind 1, 2, 3 und 4 Wochen lang, also verschieden: Differenzen allein reichen nicht.
++ 2. Differenzen: 60 m, 90 m, 90 m, 60 m.
++ 3. Jede Differenz durch ihre eigene Dauer teilen: 60 : 1 = 60; 90 : 2 = 45; 90 : 3 = 30; 60 : 4 = 15 m pro Woche.
++ 4. Am stärksten nimmt die Strecke in der ersten Woche zu (60 m pro Woche), am wenigsten zwischen Woche 6 und 10 (15 m pro Woche).
++ 5. Die Falle: Nach den Differenzen allein lägen die beiden 90-m-Abschnitte vorn. Tatsächlich wird der mittlere Fortschritt pro Woche von Abschnitt zu Abschnitt kleiner: eine abflachende Kurve. Einzelne Wochen innerhalb eines Abschnitts kennt man nicht.
++
++ **Beispiel 4 (TMS-Niveau): Bestand aus Zu- und Abgängen.** Ein Säulendiagramm zeigt für eine Station die Aufnahmen und Entlassungen an sechs Tagen. Aufnahmen: Montag 9, Dienstag 8, Mittwoch 7, Donnerstag 5, Freitag 3, Samstag 4. Entlassungen: Montag 4, Dienstag 5, Mittwoch 6, Donnerstag 8, Freitag 7, Samstag 4. Am Montagmorgen sind 20 Betten belegt; sonst ändert sich nichts. Am Ende welches Tages ist die Belegung am höchsten, und wie hoch ist sie am Samstagabend?
++ 1. Das Diagramm zeigt Zu- und Abgänge, keinen Bestand. Änderung je Tag = Aufnahmen − Entlassungen: +5, +3, +1, −3, −4, 0.
++ 2. Laufende Summe ab 20: Montag 25, Dienstag 28, Mittwoch 29, Donnerstag 26, Freitag 22, Samstag 22.
++ 3. Am höchsten ist die Belegung am Mittwochabend (29 Betten): Bis Mittwoch sind alle Änderungen positiv, am Donnerstag und Freitag negativ, am Samstag null.
++ 4. Am Samstagabend sind 22 Betten belegt. Probe: Summe der Änderungen 5 + 3 + 1 − 3 − 4 + 0 = 2, und 20 + 2 = 22.
++ 5. Die Verlockungen: Montag hat die meisten Aufnahmen und den größten Zuwachs, aber die Belegung steigt danach noch zwei Tage. Donnerstag hat die meisten Entlassungen; dort beginnt erst der Abstieg.
++
++ **Beispiel 5 (TMS-Niveau): Proportional oder linear?** Ein Diagramm zeigt zwei Dosierschemata eines Medikaments in Abhängigkeit von der Körpermasse. Schema A: 10 kg 20 mg, 20 kg 40 mg, 40 kg 80 mg, 80 kg 160 mg. Schema B: 10 kg 20 mg, 20 kg 30 mg, 40 kg 50 mg, 80 kg 90 mg. Welche Aussagen sind ableitbar? I: Bei Schema A führt doppelte Körpermasse zu doppelter Dosis. II: Bei Schema B steigt die Dosis in allen gezeigten Abschnitten im Mittel um denselben Betrag je Kilogramm. III: Bei Schema B ist die Dosis je kg Körpermasse bei allen gezeigten Massen gleich.
++ 1. I: 20 → 40 kg: 40 → 80 mg; 40 → 80 kg: 80 → 160 mg. Jede gezeigte Verdopplung verdoppelt die Dosis; $\frac{y}{x}$ ist immer 2 mg/kg: ableitbar.
++ 2. II: Die Abschnitte sind 10, 20 und 40 kg lang, also teilen: (30 − 20) : 10 = 1; (50 − 30) : 20 = 1; (90 − 50) : 40 = 1 mg je kg. In jedem Abschnitt derselbe Zuwachs je kg: ableitbar. Die Punkte von B liegen auf einer Geraden.
++ 3. III: Dosis je kg bei B: 20 : 10 = 2; 30 : 20 = 1,5; 50 : 40 = 1,25; 90 : 80 ≈ 1,1 mg/kg. Nicht gleich: nicht ableitbar.
++ 4. Ergebnis: nur I und II. Schema B ist $y = x + 10$: linear, aber wegen des Sockels von 10 mg nicht proportional. Der Verdopplungstest (20 → 40 kg gibt 30 → 50 mg, nicht 60 mg) zeigt das sofort.
++ 5. Die Fallen: linear (II) mit proportional (III) gleichsetzen, oder bei II nur die Differenzen 10, 20, 40 vergleichen und B für ungleichmäßig halten.
++
++ **Beispiel 6 (TMS-Niveau): Aussagen I–III zu einer Sättigungskurve.** Ein Diagramm zeigt die Aufnahmerate eines Stoffes in Zellen bei steigender Konzentration außen: bei 1 mmol/l 20, bei 2 mmol/l 35, bei 4 mmol/l 50, bei 8 mmol/l 58, bei 16 mmol/l 60 (in nmol pro Minute). Welche Aussagen sind ableitbar? I: Eine Verdopplung der Konzentration verdoppelt immer die Rate. II: Zwischen 8 und 16 mmol/l ändert sich die Rate kaum. III: Bei 32 mmol/l beträgt die Rate 60.
 + 1. I: Von 1 auf 2 mmol/l steigt die Rate von 20 auf 35, also nicht auf das Doppelte. Ein Gegenbeispiel genügt: widerlegt.
-+ 2. II: 58 → 60, nur 2 nmol/min mehr bei doppelter Konzentration: ableitbar (die Kurve flacht stark ab und nähert sich einer Sättigung).
++ 2. II: 58 → 60, nur 2 nmol/min mehr bei doppelter Konzentration, das sind 2 : 58 ≈ 3 %: ableitbar (die Kurve flacht stark ab und nähert sich einer Sättigung).
 + 3. III: 32 mmol/l liegt außerhalb des gemessenen Bereichs. Plausibel, aber eine Extrapolation: nicht ableitbar.
-+ 4. Ergebnis: nur II.
-! Merke: Fragen nach „am schnellsten“ meinen die größte Steigung, nicht den höchsten Wert. Rate mal Zeit ergibt eine Menge.
-? - Den höchsten Wert für den stärksten Anstieg halten; an einem Maximum innerhalb der Kurve ist die Steigung null.
-+ - Über den gemessenen Bereich hinaus Aussagen treffen, auch wenn die Kurve klar in eine Richtung zeigt.
++ 4. Ergebnis: nur II. Die Zuwächse je Verdopplung (15, 15, 8, 2) bleiben zunächst gleich und werden dann kleiner. Für „linear“ zählt der Zuwachs je mmol/l: 15 : 1 = 15; 15 : 2 = 7,5; 8 : 4 = 2; 2 : 8 = 0,25 nmol/min je mmol/l. Er sinkt: Die Kurve ist weder proportional noch linear.
+! Merke: „Steigt am schnellsten“ meint die größte Steigung (nicht den höchsten Wert), „fällt am schnellsten“ die negative Steigung mit dem größten Betrag; bei ungleich langen Abschnitten jede Differenz durch ihre eigene Länge teilen. Rate mal Zeit ergibt eine Menge, die laufende Summe der Zuwächse den Bestand. Linear heißt gleiche Änderungen bei gleichen x-Schritten, proportional heißt zusätzlich: doppeltes x, doppeltes y.
+? - Den höchsten Wert für den stärksten Anstieg halten; an einem Maximum innerhalb einer glatten Kurve ist die Steigung null.
 + - Abschnitte verschiedener Länge nur nach ihrer Differenz vergleichen; erst durch die Länge des Abschnitts teilen.
++ - Zuwachs mit Bestand verwechseln: Sinkende, aber positive Zuwächse bedeuten einen weiter steigenden Bestand.
++ - Eine Gerade mit Achsenabschnitt für proportional halten und „doppeltes x gibt doppeltes y“ ankreuzen.
++ - Über den gemessenen Bereich hinaus Aussagen treffen, auch wenn die Kurve klar in eine Richtung zeigt.
+U Eine Konzentration beträgt nach 0 h 10 mg/l, nach 2 h 30 mg/l, nach 3 h 42 mg/l und nach 7 h 62 mg/l. In welchem Abschnitt steigt sie pro Stunde am stärksten? | Die Abschnitte sind 2, 1 und 4 Stunden lang. | 20 : 2 = 10; 12 : 1 = 12; 20 : 4 = 5 mg/l pro Stunde. Am stärksten zwischen 2 und 3 h, obwohl dort die kleinste Differenz liegt.
+U Ein Verein beginnt mit 200 Mitgliedern. Die monatlichen Änderungen sind +40, +25, −10, −30, +5. Am Ende welches Monats hat er die meisten Mitglieder, und wie viele sind es nach fünf Monaten? | Laufende Summe ab 200 bilden. | 240, 265, 255, 225, 230. Am meisten Ende Monat 2 (265); nach fünf Monaten 230.
+U Eine Messreihe ergibt bei x = 2, 4 und 8 die Werte y = 7, 11 und 19. Ist der Zusammenhang proportional, linear oder keins von beiden? | Erst den Verdopplungstest, dann die Zuwächse je x-Einheit. | 2 → 4 gibt 7 → 11, nicht 14: nicht proportional. Zuwachs je Einheit: 4 : 2 = 2 und 8 : 4 = 2, also linear; b = 7 − 2 · 2 = 3.
+U Eine Abbildung hat zwei Teile mit gemeinsamer Zeitachse. Oben: Körpertemperatur 0 h 37,0 °C, 2 h 38,0 °C, 4 h 39,0 °C, 6 h 39,5 °C. Unten: Herzfrequenz 0 h 70, 2 h 80, 4 h 90, 6 h 95 pro Minute. Wie hoch ist die Herzfrequenz, wenn die Temperatur 39 °C erreicht? | Im oberen Teil den Zeitpunkt suchen, im unteren Teil beim selben Zeitpunkt ablesen. | 39,0 °C nach 4 h; nach 4 h zeigt der untere Teil 90 pro Minute.
+U Auf einer logarithmischen y-Achse fällt die Konzentration eines Wirkstoffs als Gerade von 64 mg/l bei 0 h auf 8 mg/l bei 9 h. Wie groß ist die Halbwertszeit? | Wie oft muss man 64 halbieren, um 8 zu erhalten? | 64 → 32 → 16 → 8: drei Halbierungen in 9 h, also 3 h.
+U Eine Infusion läuft 30 Minuten mit 120 ml/h und danach 2 Stunden mit 60 ml/h. Wie viel Volumen wurde infundiert, und wie groß ist die mittlere Rate? | Zeiten in Stunden umrechnen, je Abschnitt Rate mal Dauer. | 0,5 · 120 = 60 ml und 2 · 60 = 120 ml, zusammen 180 ml in 2,5 h; mittlere Rate 180 : 2,5 = 72 ml/h.
 F Wo steigt eine Größe am schnellsten? | Wo die Änderung pro x-Einheit am größten ist; bei gleichmäßig eingeteilten Achsen dort, wo die Kurve am steilsten ist.
 F Eine Kurve steigt in 4 Minuten von 60 auf 100. Wie groß ist die mittlere Änderungsrate? | 10 pro Minute.
 F Was bedeutet der Schnittpunkt der Kurven zweier Gruppen? | Bei diesem x-Wert haben beide Gruppen denselben y-Wert.
 F Eine Pumpe fördert 3 Stunden lang 2 l/h und dann 1 Stunde lang 4 l/h. Wie viel hat sie gefördert? | 3 · 2 + 1 · 4 = 10 l.
-F Was zeigt ein Plateau in einer Sättigungskurve? | Dass eine weitere Erhöhung der Eingangsgröße die Ausgangsgröße nicht mehr steigert.
+F Was zeigt ein Plateau in einer Sättigungskurve? | Dass eine weitere Erhöhung der Eingangsgröße die Ausgangsgröße kaum oder gar nicht mehr steigert.
 
 #DT3
-Z Du kannst eine Tabelle über Kopfzeile, Vorspalte und Fußnoten erschließen.
-Z Du kannst Zeilen und Spalten gezielt vergleichen, ohne die ganze Tabelle durchzurechnen.
-Z Du kannst Werte einer Tabelle auf eine gemeinsame Bezugsgröße bringen, bevor du sie vergleichst.
-E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur die Zellen zu lesen, die eine Aussage betrifft. Wer jede Option der Reihe nach an der Tabelle prüft, ist schneller als jemand, der erst die ganze Tabelle verstehen will. Anders als ein Diagramm zeigt eine Tabelle die Zahlenwerte direkt, wenn auch oft gerundet; dafür sieht man Trends nicht auf einen Blick und muss sie sich aus wenigen Zellen erschließen.
+Z Du kannst eine Tabelle über Kopfzeile, Vorspalte, Einheiten und Fußnoten erschließen und Bedingungen aus dem Text genau anwenden.
+Z Du kannst Zeilen und Spalten gezielt vergleichen und Werte vorher auf eine gemeinsame Bezugsgröße bringen.
+Z Du kannst Mittelwert, Median und Spannweite aus Tabellenwerten bestimmen und den gewichteten Mittelwert verschieden großer Gruppen berechnen.
+Z Du kannst in einer Vierfeldertafel Zeilen- und Spaltenanteile unterscheiden.
+E Tabellen enthalten mehr Zahlen, als man braucht. Die Kunst besteht darin, nur die Zellen zu lesen, die eine Aussage betrifft. Im TMS-Untertest „Diagramme und Tabellen“ ist ein großer Teil der Aufgaben eine Tabelle, und in Studium und Klinik begegnen sie dir als Laborbefunde, Studienergebnisse und Dosierungstabellen. Anders als ein Diagramm zeigt eine Tabelle die Zahlenwerte direkt, wenn auch oft gerundet; dafür sieht man Trends nicht auf einen Blick. Wer jede Option der Reihe nach an genau den nötigen Zellen prüft und vor jedem Vergleich auf dieselbe Bezugsgröße umrechnet, ist schneller und sicherer als jemand, der erst die ganze Tabelle verstehen will.
 = Aufbau erfassen
+P Bevor man irgendeine Zahl vergleicht, klärt man, was eine Zelle bedeutet. Eine Zelle ist immer der Schnitt aus einer Zeile (wer oder wann: Gruppe, Person, Zeitpunkt) und einer Spalte (was: Merkmal mit Einheit). Eine „120“ kann 120 Personen, 120 Prozent eines Ausgangswerts oder 120 mg je 100 g sein, und je nachdem ist ein anderer Vergleich erlaubt. Darum liest man zuerst Kopfzeile, Vorspalte, Einheiten und die Zeile unter der Tabelle (Fußnote, Grenzwert, Umrechnungsfaktor). Diese Angaben gehören zur Tabelle wie die Zahlen selbst: Ein Grenzwert in g/l unter einer Tabelle in mg/l entscheidet über die Antwort.
 - Kopfzeile: Was steht in den Spalten, in welcher Einheit?
 - Vorspalte: Welche Gruppen oder Zeitpunkte stehen in den Zeilen?
 - Summenzeilen und Summenspalten erkennen; Fußnoten und Sternchen lesen
 - Prüfen, ob die Werte absolute Zahlen, Prozent oder Mittelwerte sind
+- Einheiten von Tabelle und Fragestellung angleichen, bevor man vergleicht (0,02 g/l = 20 mg/l; 1,5 l = 1500 ml; 0,4 h = 24 min)
+- Klassengrenzen genau lesen: „60 bis unter 70“ enthält 60, aber nicht 70; ein Wert von genau 70 gehört in die nächste Klasse
+= Bedingungen und Regeln aus dem Text
+P Viele Tabellenaufgaben enthalten eine Regel im Text: wann ein Befund vorliegt, was gewertet wird, wie ein Wert berechnet wird. Diese Regel ist Teil der Tabelle; sie entscheidet, welche Zellen zählen. Die Wörter sind dabei wörtlich gemeint. „Und zugleich“ verlangt, dass beide Bedingungen in derselben Zeile erfüllt sind; bei „oder“ und „mindestens eine“ genügt eine erfüllte Bedingung. „Über 50“ und „überschritten“ schließen genau 50 aus, „mindestens 50“ und „ab 50“ schließen sie ein. Steht im Text eine Rechenvorschrift (etwa $\text{Tagesdosis} = \text{Einzeldosis} \cdot \text{Einnahmen pro Tag}$ oder $\text{Energie} = \text{Gramm} \cdot \text{kcal je Gramm}$), berechnet man zuerst für jede betroffene Zeile diese neue Spalte und vergleicht erst dann. Der sichere Weg ist, pro Zeile kurz „ja“ oder „nein“ zu notieren, statt im Kopf zu zählen.
 - Eine Bedingung im Text („gewertet wird …“, „ein Mangel liegt vor, wenn … und zugleich …“) ist Teil der Tabelle: Sie entscheidet, welche Zellen zählen
+- „und“: beide Bedingungen in derselben Zeile; „oder“, „mindestens eine“: eine genügt
+- „über“, „unter“, „überschritten“: Grenzwert selbst zählt nicht mit; „mindestens“, „höchstens“, „ab“, „bis“: Grenzwert zählt mit
+- Rechenvorschrift aus dem Text zuerst als neue Spalte ausrechnen, dann vergleichen
+- Fehlende oder ungültige Einträge („ungültig“, „–“) nicht eigenmächtig als null zählen und nicht eigenmächtig aus der Bezugsgruppe streichen: Legende und Regel im Text sagen, was dann gilt (z. B. die beiden besten gültigen Versuche)
+- Energie aus Nährstoffen: Gramm mal Energie je Gramm (Kohlenhydrate und Eiweiß etwa 4 kcal, Fett etwa 9 kcal); der Anteil einer Quelle = ihre kcal : alle kcal der Zeile
 = Gezielt vergleichen
+P Eine Aussage nennt fast immer, welche Zeile, welche Spalte und welche Art von Vergleich sie meint. Wer nur diese Zellen aufsucht, spart Zeit und vermeidet Lesefehler. Zeilenweise vergleicht man eine Gruppe über mehrere Bedingungen, spaltenweise mehrere Gruppen unter einer Bedingung. Wörter wie „höchste“, „in jeder Woche“ oder „alle“ verlangen, dass man die ganze Zeile oder Spalte prüft; ein einziges Gegenbeispiel widerlegt eine Aussage mit „jede“ oder „immer“. Eine Aussage über Ursachen („führt zu“, „verursacht“) kann eine Tabelle dagegen nicht belegen: Sie zeigt, wie häufig etwas in Gruppen ist, nicht warum.
 - Pro Aussage nur die nötigen Zellen aufsuchen und mit dem Finger oder Stift markieren
 - Zeilenweise vergleichen: eine Gruppe über mehrere Bedingungen
 - Spaltenweise vergleichen: mehrere Gruppen unter einer Bedingung
 - Bei „höchste“ und „niedrigste“ alle Werte der Zeile oder Spalte ansehen, nicht nur die ersten
+- „In jeder Zeile mehr“: jede Zeile prüfen; ein Gegenbeispiel genügt zum Widerlegen
+- Gleicher Anteil heißt nicht gleiche Anzahl: 4 von 20 und 9 von 45 sind beide 20 %
+- Ein Zusammenhang in der Tabelle ist kein Beleg für eine Ursache; „verursacht“ oder „führt zu“ ist nicht ableitbar
+= Auf eine Bezugsgröße bringen
+P Absolute Zahlen sagen nur, wie viele es sind. Für Häufigkeit, Risiko oder Leistung muss man verschieden große Gruppen erst auf dieselbe Bezugsgröße bringen. Eine große Station kann allein wegen ihrer Größe mehr Stürze haben als eine kleine, ein schwerer Mensch mehr Sauerstoffaufnahme als ein leichter, und das sagt noch nichts darüber, wo das Risiko oder die Leistung höher ist. Darum teilt man vorher durch die passende Bezugsgröße: Stürze je 1000 Pflegetage, Verletzungen je Aktivem, Eiweiß je 100 kcal, Sauerstoffaufnahme je kg Körpermasse. Die Frage verrät die Bezugsgröße meist mit dem Wort „je“ oder „pro“ oder „bezogen auf“. Umgekehrt muss man einen Tabellenwert, der sich auf eine feste Menge bezieht („je 100 g Wasser“), auf die Menge in der Aufgabe umrechnen: für 50 g Wasser die Hälfte, für 300 g das Dreifache. Zum Vergleichen genügt oft ein Überschlag; nur wenn zwei Werte eng beieinanderliegen, rechnet man genau.
 - Fragt die Aufgabe nach einem Wert „je“ etwas (je Person, je 100 kcal, je Stunde), muss man zuerst dividieren: Die größte absolute Zahl ist dann oft nicht die Antwort
-= Rechnen mit Tabellenwerten
-- Differenzen und Verhältnisse überschlagen; meist genügt die Größenordnung
+- $\text{Wert je Einheit} = \frac{\text{Zähler}}{\text{Bezugsgröße}}$; bei „je 1000“ die Bezugsgröße vorher durch 1000 teilen (12 Stürze bei 3000 Pflegetagen: 12 : 3 = 4 je 1000)
+- Einheiten beim Teilen angleichen: 2,4 l/min bei 60 kg sind 2400 ml/min : 60 kg = 40 ml pro kg und Minute
+- Tabellenwerte „je 100 g“ oder „je 100 ml“ auf die Menge der Aufgabe umrechnen (Dreisatz): 8 g je 100 g Wasser sind 2 g für 25 g Wasser
+- $\text{Anteil am Höchstwert} = \frac{\text{Messwert}}{\text{Höchstwert}}$ (171 von 190 sind 0,9 = 90 %)
 - Prozentangaben beziehen sich auf eine Zeilen-, Spalten- oder Gesamtsumme oder einen anderen Ausgangswert: vorher klären, auf welche
+- Differenzen und Verhältnisse überschlagen; meist genügt die Größenordnung
+B d-tabelle-je-einheit.svg | Absolut gegen je Einheit: Station 3 hat die meisten Stürze (grau markiert), Station 2 aber die höchste Rate je 1000 Pflegetage (farbig markiert).
+= Mittelwert, Median und Streuung aus Tabellen
+P Fragt eine Aufgabe nach dem Mittelwert einer Zeile oder Spalte, rechnet man über die Summe: Summe aller Werte durch ihre Anzahl. Haben zwei Personen dieselbe Summe bei gleicher Anzahl, haben sie denselben Mittelwert, ohne dass man teilen muss. Der Mittelwert sagt aber nichts über die Streuung: 9, 10, 11, 10 und 5, 15, 8, 12 haben beide den Mittelwert 10, die zweite Reihe schwankt aber stärker (Spannweite 10 statt 2). Der **Median** ist der mittlere Wert der sortierten Reihe; bei gerader Anzahl der Mittelwert der beiden mittleren. Ausführlich behandelt das die Lektion „Statistik: Lage und Streuung“. Besonders wichtig ist der **gewichtete Mittelwert**: Stehen in einer Tabelle Mittelwerte von Gruppen verschiedener Größe, darf man diese Mittelwerte nicht einfach mitteln, denn jede Person soll einmal zählen, nicht jede Gruppe. Man rechnet jeden Gruppenmittelwert in eine Summe zurück (Anzahl · Mittelwert), addiert die Summen und teilt durch die Gesamtzahl. Der Gesamtmittelwert liegt immer zwischen dem kleinsten und dem größten Gruppenwert; bei zwei Gruppen liegt er näher beim Wert der größeren.
+- $\text{Mittelwert} = \frac{\text{Summe}}{\text{Anzahl}}$; gleiche Summe bei gleicher Anzahl heißt gleicher Mittelwert
+- $\text{Spannweite} = \text{größter Wert} - \text{kleinster Wert}$; sie beschreibt, wie stark die Werte schwanken
+- Median: sortieren, dann der mittlere Wert; bei gerader Anzahl der Mittelwert der beiden mittleren (3, 6, 10, 15 ergibt (6 + 10) : 2 = 8)
 - Mittelwerte verschieden großer Gruppen nicht einfach mitteln; über die Summen rechnen
+- Gewichteter Mittelwert: $\bar{x} = \frac{n_1 \cdot \bar{x}_1 + n_2 \cdot \bar{x}_2}{n_1 + n_2}$, bei drei Gruppen entsprechend mit drei Summanden
+- Kontrolle: Der Gesamtmittelwert liegt zwischen dem kleinsten und dem größten Gruppenwert; bei zwei Gruppen liegt er näher beim Wert der größeren Gruppe
+B d-gewichtetes-mittel.svg | Wartezeiten dreier Schichten auf einer Zahlengeraden: Die große Frühschicht (30 Patienten, 40 min) zieht den Gesamtmittelwert auf 60 min, das einfache Mittel der drei Schichtwerte (70 min) liegt zu hoch.
+= Vierfeldertafel: Zeilen- und Spaltenanteile
+P Eine Vierfeldertafel ordnet Personen nach zwei Merkmalen mit je zwei Ausprägungen, etwa „raucht ja/nein“ und „Husten ja/nein“. Dazu kommen die Randsummen jeder Zeile und Spalte. Jede Anteilsfrage hat die Form „Von allen …, wie viele …?“, und das „von allen“ bestimmt den Nenner: Ist es eine Zeile (alle Raucher), teilt man durch die Zeilensumme; ist es eine Spalte (alle mit Husten), durch die Spaltensumme. Beide Anteile haben denselben Zähler, aber verschiedene Nenner, und können darum weit auseinanderliegen. Fehlt eine Randsumme, rechnet man sie zuerst aus. Dieselbe Regel gilt in jeder größeren Tabelle: Für den Anteil der Geimpften in einer von vier Altersgruppen teilt man durch alle Personen dieser Altersgruppe, also die Summe ihrer Zeile, die man oft erst selbst bildet.
 - Vierfeldertafel: zwei Merkmale mit je zwei Ausprägungen, dazu die Randsummen. Jede Frage „Anteil der A unter den B“ teilt eine Zelle durch die Randsumme von B
+- $\text{Zeilenanteil} = \frac{\text{Zelle}}{\text{Zeilensumme}}$, $\text{Spaltenanteil} = \frac{\text{Zelle}}{\text{Spaltensumme}}$
+- „30 % der Erkrankten sind Raucher“ (Nenner: Erkrankte) ist etwas anderes als „30 % der Raucher sind erkrankt“ (Nenner: Raucher)
+- Fehlende Randsummen zuerst ausrechnen; Probe: Zeilensummen und Spaltensummen ergeben dieselbe Gesamtzahl
+- Diagnostische Tests: Sensitivität = richtig Positive unter allen Erkrankten, Spezifität = richtig Negative unter allen Gesunden; die Vorhersagewerte beziehen sich auf alle positiv beziehungsweise alle negativ Getesteten. Ob das Zeilen- oder Spaltenanteile sind, hängt davon ab, wie die Tafel angeordnet ist (Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“)
+B d-zeilen-spaltenanteil.svg | Dieselbe Zelle (64), zwei Nenner: Von den 160 Schichtarbeitenden haben 40 % Schlafstörungen (Zeile), von den 112 Personen mit Schlafstörungen arbeiten rund 57 % im Schichtdienst (Spalte).
 = Zusammenhänge und was der TMS fragt
-- Die Vierfeldertafel kennst du aus Mathematik (bedingte Wahrscheinlichkeit) und aus der Beurteilung von Tests (Sensitivität, Spezifität)
-- Gewichtete Mittelwerte kommen in der Statistik-Lektion vor, Bezugsgrößen in DT4
-- Typische Aufgaben: den größten Wert „je“ einer Einheit finden, Personen herausfiltern, die zwei Bedingungen zugleich erfüllen, einen Zeilen- oder Spaltenanteil berechnen, eine Rangfolge nach einer Regel aus dem Text bilden
+- Die Vierfeldertafel kennst du aus Mathematik (bedingte Wahrscheinlichkeit, Lektion „Wahrscheinlichkeit“) und aus der Beurteilung von Tests (Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“)
+- Gewichtete Mittelwerte und Median: Lektion „Statistik: Lage und Streuung“ und Lektion „Durchschnitte und erwartete Anzahlen“; Bezugsgrößen, Raten und Prozentpunkte: Lektion „Anteile, Raten und Verhältnisse aus Daten“; Umrechnen auf eine andere Menge: Lektion „Proportionen und Dreisatz“
+- Aussagen I–III und Gegenbeispiele: Lektion „Aussagen prüfen: was die Daten zeigen“
+- Typische Aufgaben: den größten Wert „je“ einer Einheit finden, Personen herausfiltern, die zwei Bedingungen zugleich erfüllen, an wie vielen Tagen ein Grenzwert überschritten ist, einen Zeilen- oder Spaltenanteil berechnen, eine Rangfolge nach einer Regel aus dem Text bilden, Mittelwerte und Streuung zweier Reihen vergleichen, einen Gesamtmittelwert verschieden großer Gruppen bestimmen
 T Kopfzeile | oberste Zeile mit den Spaltenüberschriften
 T Vorspalte | erste Spalte mit den Zeilenbezeichnungen
 T Randsumme | Summe einer Zeile oder Spalte
-T Bezugsgröße | Wert, auf den sich ein Prozentsatz bezieht
+T Bezugsgröße | Wert, auf den sich ein Prozentsatz oder ein Wert „je …“ bezieht
 T Vierfeldertafel | Tabelle für zwei Merkmale mit je zwei Ausprägungen und ihren Randsummen
-> **Beispiel 1: Absolut gegen anteilig.** In einer Tabelle haben 30 von 120 Frauen und 40 von 200 Männern einen Befund. Wer ist häufiger betroffen?
+T Gewichteter Mittelwert | Mittelwert, bei dem jede Gruppe mit ihrer Größe zählt: Summe aller Werte durch die Gesamtzahl
+> **Beispiel 1 (leicht): Absolut gegen anteilig.** In einer Tabelle haben 30 von 120 Frauen und 40 von 200 Männern einen Befund. Welche Gruppe hat mehr Betroffene, und in welcher Gruppe ist der Anteil der Betroffenen höher?
 + 1. Absolut: 40 Männer gegen 30 Frauen.
 + 2. Anteilig: 30 : 120 = 1/4 = 25 %; 40 : 200 = 1/5 = 20 %.
-+ 3. Absolut sind es mehr Männer, anteilig mehr Frauen. Welche Antwort richtig ist, hängt davon ab, ob die Frage nach der Zahl oder nach dem Anteil fragt.
++ 3. Absolut sind es mehr Männer, anteilig mehr Frauen. Fragt eine Aufgabe nur „häufiger betroffen“, klärt man zuerst, ob die Zahl oder der Anteil gemeint ist.
 +
-+ **Beispiel 2: Wert je Einheit.** Eine Tabelle nennt für drei Stationen eines Krankenhauses im Monat die Zahl der Stürze und die Zahl der Pflegetage: Station 1: 12 Stürze, 3000 Pflegetage; Station 2: 9 Stürze, 1500 Pflegetage; Station 3: 15 Stürze, 5000 Pflegetage. Wo ist die Sturzrate je 1000 Pflegetage am höchsten?
-+ 1. Bezugsgröße festlegen: je 1000 Pflegetage.
++ **Beispiel 2 (mittel): Wert je Einheit.** Eine Tabelle nennt für drei Stationen eines Krankenhauses im Monat die Zahl der Stürze und die Zahl der Pflegetage: Station 1: 12 Stürze, 3000 Pflegetage; Station 2: 9 Stürze, 1500 Pflegetage; Station 3: 15 Stürze, 5000 Pflegetage. Wo ist die Sturzrate je 1000 Pflegetage am höchsten?
++ 1. Bezugsgröße festlegen: je 1000 Pflegetage, also die Pflegetage in Tausend: 3; 1,5; 5.
 + 2. Station 1: 12 : 3 = 4; Station 2: 9 : 1,5 = 6; Station 3: 15 : 5 = 3.
-+ 3. Am höchsten ist es auf Station 2, obwohl sie die wenigsten Stürze hat.
++ 3. Am höchsten ist sie auf Station 2, obwohl sie die wenigsten Stürze hat.
 + 4. Die Station mit den meisten Stürzen (Station 3) hat sogar die niedrigste Rate.
 +
-+ **Beispiel 3: Aussagen I–III zu einer Vierfeldertafel.** Von 400 Beschäftigten einer Firma arbeiten 160 im Schichtdienst. Von diesen klagen 64 über Schlafstörungen, von den 240 anderen 48. Welche Aussagen sind ableitbar? I: Die Mehrheit der Personen mit Schlafstörungen arbeitet im Schichtdienst. II: 40 % der Schichtarbeitenden haben Schlafstörungen. III: Schichtdienst verursacht Schlafstörungen.
++ **Beispiel 3 (mittel): Gewichteter Mittelwert.** Eine Tabelle zeigt für die drei Schichten einer Notaufnahme die Zahl der Patienten und ihre mittlere Wartezeit: Frühschicht 30 Patienten, 40 min; Spätschicht 20 Patienten, 70 min; Nachtschicht 10 Patienten, 100 min. Wie lange haben alle 60 Patienten im Mittel gewartet?
++ 1. Jeden Mittelwert in eine Summe zurückrechnen: 30 · 40 = 1200; 20 · 70 = 1400; 10 · 100 = 1000 min.
++ 2. Gesamtsumme 3600 min, Gesamtzahl 60: 3600 : 60 = 60 min.
++ 3. Falsch wäre das einfache Mittel (40 + 70 + 100) : 3 = 70 min: Es zählt die 10 Nachtpatienten so stark wie die 30 der Frühschicht.
++ 4. Kontrolle: 60 min liegt zwischen 40 und 100 und unter 70, also zur großen Frühschicht hin verschoben.
++
++ **Beispiel 4 (TMS-Niveau): Aussagen I–III zu einer Vierfeldertafel.** Von 400 Beschäftigten einer Firma arbeiten 160 im Schichtdienst. Von diesen klagen 64 über Schlafstörungen, von den 240 anderen 48. Welche Aussagen sind ableitbar? I: Die Mehrheit der Personen mit Schlafstörungen arbeitet im Schichtdienst. II: 40 % der Schichtarbeitenden haben Schlafstörungen. III: Schichtdienst verursacht Schlafstörungen.
 + 1. Randsumme der Personen mit Schlafstörungen: 64 + 48 = 112.
-+ 2. I: 64 von 112 sind Schichtarbeitende, mehr als die Hälfte (56): ableitbar.
-+ 3. II: 64 : 160 = 0,4 = 40 %: ableitbar. Zum Vergleich: bei den anderen 48 : 240 = 20 %.
++ 2. I: Nenner ist die Spalte „Schlafstörungen“. 64 von 112 sind Schichtarbeitende, mehr als die Hälfte (56): ableitbar.
++ 3. II: Nenner ist die Zeile „Schichtdienst“. 64 : 160 = 0,4 = 40 %: ableitbar. Zum Vergleich: bei den anderen 48 : 240 = 20 %.
 + 4. III: Die Tabelle zeigt einen Zusammenhang. Wer schlechter schläft, könnte auch aus anderen Gründen Schichtdienst angenommen haben, und andere Unterschiede der Gruppen sind nicht erfasst: nicht ableitbar.
 + 5. Ergebnis: nur I und II.
-! Merke: Optionen einzeln an der Tabelle prüfen und nur die nötigen Zellen lesen. Vor jedem Vergleich auf dieselbe Bezugsgröße bringen.
++
++ **Beispiel 5 (TMS-Niveau): Regel aus dem Text und Bezugsgröße.** Ein Saft für Kinder darf mit höchstens 15 mg je kg Körpermasse und Tag dosiert werden. Eine Tabelle nennt für fünf Kinder Körpermasse, Einzeldosis und Einnahmen pro Tag: K1: 20 kg, 100 mg, 3-mal; K2: 12 kg, 50 mg, 4-mal; K3: 30 kg, 150 mg, 2-mal; K4: 16 kg, 125 mg, 2-mal; K5: 25 kg, 200 mg, 2-mal. Bei wie vielen Kindern ist die Höchstdosis überschritten?
++ 1. Rechenvorschrift als neue Spalte: $\text{Tagesdosis} = \text{Einzeldosis} \cdot \text{Einnahmen}$: 300, 200, 300, 250, 400 mg.
++ 2. Bezugsgröße kg: 300 : 20 = 15; 200 : 12 ≈ 16,7; 300 : 30 = 10; 250 : 16 ≈ 15,6; 400 : 25 = 16 mg je kg.
++ 3. „Überschritten“ heißt mehr als 15: K2, K4 und K5. K1 liegt genau auf der Grenze und überschreitet sie nicht.
++ 4. Antwort: bei drei Kindern.
++ 5. Die Verlockungen: „vier“ (K1 mitgezählt), „keins“ (die Einzeldosis statt der Tagesdosis durch die Masse geteilt), „zwei“ (K4 übersehen: 250 : 16 = 15,625 liegt knapp über 15).
++
++ **Beispiel 6 (TMS-Niveau): Mittelwert, Median, Streuung.** Eine Tabelle nennt die Schritte (in Tausend) dreier Personen an vier Tagen. Tag 1: P 8, Q 4, R 9. Tag 2: P 6, Q 12, R 9. Tag 3: P 7, Q 5, R 3. Tag 4: P 7, Q 7, R 5. Welche Aussagen sind ableitbar? I: P und Q haben denselben Mittelwert, aber die Werte von Q schwanken stärker. II: Der Median von Q ist gleich seinem Mittelwert. III: Der Median von R ist größer als sein Mittelwert.
++ 1. Summen: P 28, Q 28, R 26; Mittelwerte 7; 7; 6,5.
++ 2. I: gleicher Mittelwert; Spannweite P 8 − 6 = 2, Q 12 − 4 = 8: ableitbar.
++ 3. II: Q sortiert 4, 5, 7, 12; Median (5 + 7) : 2 = 6, Mittelwert 7: nicht ableitbar. Der eine hohe Wert 12 zieht den Mittelwert nach oben, den Median nicht.
++ 4. III: R sortiert 3, 5, 9, 9; Median (5 + 9) : 2 = 7, Mittelwert 6,5: ableitbar.
++ 5. Ergebnis: nur I und III. Typischer Fehler: den Median ohne Sortieren als Mittel der Werte von Tag 2 und 3 nehmen (für Q wäre das 8,5).
+! Merke: Erst Kopfzeile, Vorspalte, Einheiten und Fußnoten lesen, dann jede Option einzeln an den nötigen Zellen prüfen. Vor jedem Vergleich auf dieselbe Bezugsgröße bringen. Mittelwerte verschieden großer Gruppen über die Summen verrechnen. Der Nenner eines Anteils ist die Gruppe hinter „von allen …“.
 ? - Zeilenprozente und Spaltenprozente verwechseln: „30 % der Erkrankten sind Raucher“ ist etwas anderes als „30 % der Raucher sind erkrankt“.
 + - Bei „je Person“ oder „je Stunde“ die größte absolute Zahl wählen, ohne vorher zu dividieren.
 + - Die Mittelwerte zweier verschieden großer Gruppen einfach mitteln, statt über die Summen zu rechnen.
++ - Grenzen ungenau lesen: Genau 50 ist nicht „über 50“, und genau 80 % gehört nicht mehr zu „70 bis unter 80“.
++ - Den Median ohne vorheriges Sortieren bestimmen.
+U Gruppe A hat 15 Personen mit einem mittleren Wert von 8, Gruppe B 5 Personen mit einem mittleren Wert von 12. Wie groß ist der Mittelwert aller 20? | Erst die beiden Summen bilden. | 15 · 8 = 120 und 5 · 12 = 60; 180 : 20 = 9. Näher bei A, der größeren Gruppe.
+U Von 300 Geimpften erkranken 15, von 100 Ungeimpften 20. Welcher Anteil der Geimpften erkrankt, und welcher Anteil der Erkrankten ist geimpft? | Erst die Randsumme der Erkrankten bilden; dann zweimal „von allen …“. | Geimpfte: 15 : 300 = 5 % (Ungeimpfte 20 %). Erkrankte: 15 + 20 = 35, davon geimpft 15 : 35 ≈ 43 %.
+U Eine Tabelle nennt die Löslichkeit eines Salzes: 45 g je 100 g Wasser bei 60 °C, 30 g je 100 g Wasser bei 20 °C. Eine bei 60 °C gesättigte Lösung mit 200 g Wasser kühlt ohne Wasserverlust auf 20 °C ab. Wie viel Salz kristallisiert nach Einstellung des Lösungsgleichgewichts aus? | Erst für 100 g Wasser rechnen, dann auf 200 g umrechnen. | Je 100 g fallen 45 − 30 = 15 g aus; für 200 g das Doppelte: 30 g.
+U Eine Mahlzeit enthält 50 g Kohlenhydrate, 20 g Fett und 25 g Eiweiß. Welcher Anteil der Energie stammt aus Fett (Kohlenhydrate und Eiweiß 4 kcal je g, Fett 9 kcal je g)? | Erst jede Quelle in kcal umrechnen. | 200 + 180 + 100 = 480 kcal; Fett 180 : 480 = 37,5 %.
+U Trainingsbereiche: „60 bis unter 75 %“ und „75 bis unter 90 %“ der maximalen Herzfrequenz. Eine Person mit einem Maximum von 200 pro Minute hat eine Frequenz von 150 pro Minute. In welchem Bereich liegt sie? | Messwert durch Höchstwert teilen und die Klassengrenze genau lesen. | 150 : 200 = 75 %; genau 75 % gehört zu „75 bis unter 90 %“.
+U Bestimme Mittelwert und Median der Werte 4, 9, 6, 13. | Für den Median zuerst sortieren. | Mittelwert 32 : 4 = 8. Sortiert 4, 6, 9, 13; Median (6 + 9) : 2 = 7,5.
 F Was liest du in einer Tabelle zuerst? | Kopfzeile, Vorspalte, Einheiten und Fußnoten.
 F 45 von 150 Personen einer Gruppe sind betroffen. Welcher Anteil ist das? | 30 %.
 F Warum darf man zwei Gruppenmittelwerte nicht einfach mitteln? | Weil die Gruppen verschieden groß sein können; man muss mit der Gruppengröße gewichten.
@@ -191,140 +519,361 @@ F Gruppe A (10 Personen) hat im Mittel 70 kg, Gruppe B (30 Personen) 80 kg. Wie 
 F Worauf bezieht sich „Anteil der Raucher unter den Erkrankten“? | Auf die Randsumme der Erkrankten; die Zahl der erkrankten Raucher wird durch alle Erkrankten geteilt.
 
 #DT4
-Z Du kannst aus Daten Anteile, Raten und Verhältnisse berechnen.
-Z Du kannst absolutes und relatives Risiko unterscheiden.
-Z Du kannst Prozent und Prozentpunkte sowie Anteile und Anzahlen sicher auseinanderhalten.
-E Die meisten Rechenfragen zu Diagrammen und Tabellen laufen auf dasselbe hinaus: Eine Zahl wird auf eine andere bezogen. Entscheidend ist, die richtige Bezugsgröße zu wählen. In der Medizin betrifft das vor allem Häufigkeiten und Risiken. Dieselben Daten lassen sich eindrucksvoll („halbiert das Risiko“) oder nüchtern („2 von 100 statt 4 von 100“) darstellen; der TMS prüft, ob du beides ineinander umrechnen kannst.
-= Anteile und Raten
-- Anteil = Teil : Ganzes; in Prozent mal 100
-- Rate = Ereignisse pro Personenzahl und Zeit, z. B. Fälle pro 100 000 Einwohner pro Jahr
-- Inzidenz: Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung; Prävalenz: Anteil der Erkrankten zu einem Zeitpunkt
-- Vergleichbar sind nur Werte mit derselben Bezugsgröße
-- Aus einer Rate wird eine erwartete Anzahl, indem man mit der Bezugsgröße malnimmt: 3 Verletzungen je 1000 Stunden bei 2000 Stunden ergeben 6 Verletzungen
-= Risiken vergleichen
-- Absolutes Risiko: Anteil einer Gruppe, bei dem das Ereignis in einem festgelegten Zeitraum eintritt
-- Absolute Risikodifferenz: Risiko der einen minus Risiko der anderen Gruppe (in Prozentpunkten)
-- Relatives Risiko: Risiko der einen geteilt durch Risiko der anderen Gruppe
-- Relative Risikosenkung: Differenz geteilt durch das Ausgangsrisiko
-- Zahl der nötigen Behandlungen = 1 : absolute Risikosenkung (als Dezimalzahl, Risiko ohne minus Risiko mit Behandlung), auf eine ganze Zahl aufgerundet
-- Warum beides wichtig ist: Die relative Angabe sagt, wie stark eine Maßnahme wirkt, die absolute, wie viele Menschen tatsächlich etwas davon haben
-= Veränderungen
-- Zunahme in Prozent = (neu − alt) : alt × 100 %; in Prozentpunkten = neuer minus alter Prozentwert
-- Index: Ein Ausgangswert wird gleich 100 gesetzt, alle anderen Werte werden darauf bezogen. Ein Index von 130 bedeutet +30 % gegenüber dem Ausgangsjahr; von 120 auf 150 sind es aber +25 %, nicht +30 %
-- Verdopplung entspricht +100 %, Halbierung −50 %
-- Ein Plus und ein gleich großes Minus heben sich nicht auf: +50 % und dann −50 % ergeben 100 → 150 → 75
+Z Du kannst einen Anteil mit dem richtigen Ganzen bilden, auch wenn du das Ganze erst aus den Teilen einer Abbildung zusammensetzen musst.
+Z Du kannst Anteile mehrerer Gruppen gewichtet zusammenfassen und aus einer Rate eine erwartete Anzahl berechnen.
+Z Du kannst Prozent und Prozentpunkte, „um x % höher“ und „x % von“, Indexwerte und Veränderungsfaktoren sicher unterscheiden und ineinander umrechnen.
+Z Du kannst aus gestapelten Säulen und 100-%-Säulen Abschnitte, Anteile und, mit einer Gesamtzahl, Anzahlen bestimmen.
+E Die meisten Rechenfragen im Untertest „Diagramme und Tabellen“ laufen auf denselben Schritt hinaus: Eine Zahl wird auf eine andere bezogen. Entscheidend ist fast nie die Rechnung, sondern die Wahl der Bezugsgröße: Prozent wovon, je wie viele Personen, in welcher Zeit, gegenüber welchem Jahr? Dieselben Daten lassen sich als Anzahl, als Anteil, als Differenz in Prozentpunkten oder als relative Änderung in Prozent beschreiben, und die falschen Antwortoptionen sind meist genau diese anderen Zahlen. In der Medizin und im Studium begegnen dir Anteile und Raten in jeder Statistik, von der Komplikationsrate einer Klinik bis zur Verteilung der Schlafphasen. Diese Lektion zeigt, wie du für jede Frage die richtige Bezugsgröße findest; Risiken und Testgüte folgen in der Lektion „Risiken, Inzidenz und Testgüte aus Daten“.
+= Anteil: Teil durch das richtige Ganze
+P Ein Anteil beantwortet die Frage „Wie viel vom Ganzen ist das?“ und ist darum immer Teil geteilt durch Ganzes: $\text{Anteil} = \frac{\text{Teil}}{\text{Ganzes}}$, in Prozent mal 100. Der Teil ist im Ganzen enthalten, deshalb liegt ein Anteil zwischen 0 und 100 %. Die häufigste Falle ist ein Ganzes, das den Teil nicht enthält: 14 g Salz in 56 g Wasser ergeben eine Lösung von 70 g, der Salzanteil ist 14 : 70 = 20 %, nicht 14 : 56 = 25 %. Die zweite Zahl ist ein Verhältnis zweier Teile (Salz zu Wasser), kein Anteil. Oft steht das Ganze gar nicht in der Abbildung, sondern nur seine Teile: Fettmasse und fettfreie Masse ergeben zusammen die Körpermasse, Urin, Schweiß und Atmung zusammen die gesamte Flüssigkeitsabgabe. Dann addierst du zuerst die Teile und teilst erst danach. Erklärt die Aufgabe selbst, wie ein Anteil gebildet wird (etwa „Auswurffraktion = Schlagvolumen geteilt durch das Volumen in Punkt 1“), gilt genau diese Definition, auch wenn du die Größe nicht kennst: Du liest die genannten Werte ab und setzt sie ein.
+- $\text{Anteil} = \frac{\text{Teil}}{\text{Ganzes}}$; in Prozent mal 100. Bruch, Dezimalzahl und Prozent sind gleichwertig: 0,25 = 25 %
+- Das Ganze enthält den Teil: Massenanteil Salz = Salz : (Salz + Wasser); Körperfettanteil = Fett : (Fett + fettfreie Masse)
+- Ein Verhältnis zweier Teile (Salz : Wasser = 14 : 56) ist kein Anteil; aus dem Verhältnis 1 : 4 wird der Anteil 1 : 5 = 20 %
+- Ein größerer Teil bedeutet keinen größeren Anteil, wenn das Ganze stärker wächst: 40 g Salz in 400 g Lösung sind nur 10 %
+- Ändern sich Teil und Ganzes zugleich, beide neu berechnen: Sinkt das Altglas von 12 auf 6 kg und der gesamte Abfall von 60 auf 40 kg, sinkt sein Anteil von 20 % auf 15 %, also um 5 Prozentpunkte
+- Definiert die Aufgabe eine Größe (Auswurffraktion, Quote, Index), genau diese Definition verwenden und die genannten Punkte der Abbildung ablesen
+= Anteile mehrerer Gruppen zusammenfassen
+P Kennt man für mehrere Gruppen je einen Anteil, ist der Anteil in allen Gruppen zusammen nicht einfach der Mittelwert der Prozentwerte. Jede Gruppe zählt so oft, wie sie Mitglieder hat: Man rechnet jeden Anteil in eine Anzahl um (Anteil · Gruppengröße), addiert die Anzahlen und teilt durch die Summe der Gruppengrößen. Das ist ein gewichteter Durchschnitt, wie in der Lektion „Durchschnitte und erwartete Anzahlen“. Daraus folgen zwei Kontrollen: Der Gesamtanteil liegt immer zwischen dem kleinsten und dem größten Gruppenanteil, und zwar bei zwei Gruppen näher beim Anteil der größeren; allgemein zieht jede Gruppe den Gesamtanteil umso stärker zu sich, je größer sie ist. Nur wenn alle Gruppen gleich groß sind, ist der einfache Mittelwert richtig. Sind die Gruppengrößen gar nicht angegeben, lässt sich der Gesamtanteil nicht bestimmen: Eine Aussage wie „25 % aller Befragten“ aus 30 % der Frauen und 20 % der Männer ist dann nicht ableitbar, weil sie stillschweigend gleich viele Frauen und Männer annimmt.
+- $\text{Gesamtanteil} = \frac{\text{Summe der Anzahlen}}{\text{Summe der Gruppengrößen}}$; jede Anzahl ist Anteil · Gruppengröße
+- Der Gesamtanteil liegt zwischen den Gruppenanteilen, bei zwei Gruppen näher beim Anteil der größeren; der einfache Mittelwert stimmt nur bei gleich großen Gruppen
+- Fehlen die Gruppengrößen, ist der Gesamtanteil nicht ableitbar
+- Ein Anteil bezieht sich auf seine eigene Gruppe: „30 % der Älteren“ und „30 % aller Befragten“ sind verschiedene Aussagen
+= Raten und erwartete Anzahlen
+P Eine Rate ist ein Anteil, der zusätzlich an eine Zeit oder an einen Umfang gebunden ist: Fälle je 100 000 Einwohner und Jahr, Verletzungen je 1000 Trainingsstunden, Infektionen je 1000 Kathetertage. Man bildet Raten, weil reine Fallzahlen unfair vergleichen: Eine große Stadt hat mehr Fälle als ein Dorf, auch wenn das Risiko gleich ist. Darum gilt: Vergleichbar sind nur Werte mit derselben Bezugsgröße, und Fallzahlen verschieden großer Gruppen rechnest du zuerst auf dieselbe Bezugsgröße um. Umgekehrt wird aus einer Rate eine erwartete Anzahl, indem du mit der tatsächlichen Bezugsgröße malnimmst: Die Rate sagt, wie viele Ereignisse auf eine Einheit kommen, die Bezugsgröße, wie viele Einheiten es gibt. Die erwartete Anzahl ist ein Mittelwert und darf eine Kommazahl sein (1,4 Infektionen im Monat). Die meisten Ereignisse erwartet man deshalb nicht unbedingt dort, wo die Rate am höchsten ist, sondern dort, wo Rate mal Umfang am größten ist.
+- Rate = Ereignisse je Bezugsgröße (und je Zeit), z. B. 20 Fälle je 100 000 Einwohner und Jahr
+- Umrechnen auf eine gemeinsame Bezugsgröße: 50 Fälle bei 200 000 Einwohnern = 50 : 2 = 25 je 100 000
+- Erwartete Anzahl = Rate · Bezugsgröße: 3 Verletzungen je 1000 Stunden bei 2000 Stunden ergeben 3 · 2 = 6 Verletzungen
+- Für einen kürzeren Zeitraum anteilig rechnen, wenn die Ereignisse gleichmäßig verteilt sind: 60 Fälle im Jahr, also 30 im halben Jahr
+- Die höchste Rate ist nicht die höchste Anzahl: entscheidend ist das Produkt aus Rate und Umfang
+- Neuerkrankungen je 100 000 und Jahr heißen Inzidenz; wie sie sich von der Prävalenz unterscheidet, zeigt die Lektion „Risiken, Inzidenz und Testgüte aus Daten“
+= Prozent und Prozentpunkte
+P Zwei Prozentwerte kann man auf zwei Arten vergleichen, und beide sind richtig, nur antworten sie auf verschiedene Fragen. Die Differenz in **Prozentpunkten** ist die einfache Subtraktion: Von 10 % auf 15 % sind es 5 Prozentpunkte. Die Änderung in **Prozent** bezieht diese Differenz auf den Ausgangswert: 5 : 10 = 50 % mehr. Der Grund für die Unterscheidung: Prozentpunkte messen den Abstand auf der Skala, Prozent messen ihn im Verhältnis zum Ausgangswert. Darum bedeutet derselbe Anstieg um 4 Prozentpunkte von 8 % aus 50 % mehr, von 20 % aus nur 20 % mehr. Eine zweite Falle sind die Formulierungen „x % von“ und „um x % höher“: 150 % von 6 sind 9 (das 1,5-Fache), um 150 % höher als 6 ist 6 + 9 = 15 (das 2,5-Fache). „Um“ beschreibt die Änderung, „von“ oder „so hoch wie“ das Verhältnis. Steigerungen über 100 % sind darum ganz normal: Um 100 % höher ist doppelt so hoch.
+B d-prozentpunkte-prozent.svg | Ein Anteil steigt von 10 % auf 15 %: Der Abstand beträgt 5 Prozentpunkte, bezogen auf den Ausgangswert sind das 50 % mehr.
+- Differenz in Prozentpunkten = neuer Prozentwert − alter Prozentwert
+- $\text{Änderung in \%} = \frac{\text{neu} - \text{alt}}{\text{alt}} \cdot 100\,\%$; der Nenner ist immer der Ausgangswert, nicht der neue Wert
+- Gleicher Anstieg in Prozentpunkten ergibt bei kleinerem Ausgangswert den größeren prozentualen Anstieg
+- „Um x % höher“ heißt mal $(1 + \frac{x}{100})$; „x % von“ oder „x % so hoch wie“ heißt mal $\frac{x}{100}$: um 150 % höher ist das 2,5-Fache, 150 % so hoch das 1,5-Fache
+- „Um x % niedriger“ heißt mal $(1 - \frac{x}{100})$: 16 % auf 12 % ist um 4 : 16 = 25 % niedriger (nicht 4 : 12 ≈ 33 %, das wäre der Bezug auf den neuen Wert)
+- Prozentualen Abfall verschiedener Gruppen vergleichen: jeden Abfall auf den eigenen Ausgangswert beziehen; der größte Abfall in Einheiten muss nicht der größte in Prozent sein
+- „Auf weniger als ein Drittel gesunken“ prüft das Verhältnis der Werte (8 % ist weniger als ein Drittel von 27 %, denn ein Drittel wären 9 %), nicht die Differenz
+- Der Abstand zweier Kurven, die Prozentwerte zeigen, ist eine Differenz in Prozentpunkten; ob er wächst, prüfst du an jeder Stelle einzeln
+- Beginnt die y-Achse nicht bei 0, sind die sichtbaren Säulen- oder Linienhöhen keine Verhältnisse der Werte: immer die Werte ablesen und mit ihnen rechnen (Lektion „Achsen, Skalen, Einheiten“)
+= Veränderungsfaktoren, Index und Verdopplung
+P Jede prozentuale Änderung ist eine Multiplikation mit einem Faktor: +30 % heißt mal 1,3, −20 % heißt mal 0,8. Der Faktor ist $\frac{\text{neu}}{\text{alt}}$, und die Änderung in Prozent ist der Faktor minus 1. Darum heben sich ein Plus und ein gleich großes Minus nicht auf: +50 % und danach −50 % ergeben 1,5 · 0,5 = 0,75, also 100 → 150 → 75. Ein **Index** setzt einen Ausgangswert gleich 100 und gibt alle anderen Werte im Verhältnis dazu an; ein Index von 130 heißt 30 % mehr als im Basisjahr. Fragt die Aufgabe nach der Änderung zwischen zwei anderen Jahren, ist das neue Bezugsjahr der Ausgangswert: von 120 auf 150 sind es 30 Indexpunkte, aber 30 : 120 = 25 %. Bei exponentiellem Wachstum ist der Faktor in gleichen Zeitabschnitten gleich (etwa das Zehnfache alle 3 Stunden). Dann hängen Verzehnfachungszeit und Verdopplungszeit fest zusammen: Weil $10 \approx 2^{3{,}3}$ ist, enthält jede Verzehnfachung etwa 3,3 Verdopplungen, und die Verdopplungszeit ist etwa 0,3-mal die Verzehnfachungszeit. Genauer gilt $T_2 = T_{10} \cdot \lg 2$ mit $\lg 2 \approx 0{,}3$ (Lektion „Exponentielle Vorgänge und Logarithmus“).
+- $\text{Faktor} = \frac{\text{neu}}{\text{alt}}$; $\text{Änderung in \%} = (\text{Faktor} - 1) \cdot 100\,\%$; Verdopplung = +100 %, Halbierung = −50 %
+- Mehrere Änderungen nacheinander: Faktoren multiplizieren, nicht Prozente addieren
+- Index: Basiswert = 100; ein Index von 130 bedeutet +30 % gegenüber dem Basisjahr, nicht gegenüber dem Vorjahr
+- Änderung zwischen zwei Indexwerten: $\frac{I_\text{neu} - I_\text{alt}}{I_\text{alt}} \cdot 100\,\%$; Indexpunkte sind nur gegenüber dem Basisjahr zugleich Prozent
+- Exponentielles Wachstum erkennst du in einer Tabelle an gleichen Faktoren in gleichen Zeitabständen (500, 5000, 50 000 alle 3 Stunden)
+- $T_2 = T_{10} \cdot \lg 2 \approx 0{,}3 \cdot T_{10}$: Verzehnfachung in 50 Minuten bedeutet eine Verdopplungszeit von etwa 15 Minuten (Probe: 50 : 15 ≈ 3,3 Verdopplungen, und 2 hoch 3,3 ≈ 10)
 = Gestapelte Säulen und 100-%-Säulen
-- Ein Abschnitt ist so groß wie seine Höhe: Oberkante minus Unterkante; die ganze Säule ist die Summe
-- 100-%-Säulen sind alle gleich hoch; sie zeigen nur Anteile, keine Anzahlen
-- Absolute Werte daraus: Anteil × Gesamtmenge, die dann an anderer Stelle angegeben sein muss
-- Ein größerer Anteil kann eine kleinere Menge sein, wenn das Ganze kleiner ist
+P In einer gestapelten Säule liegen die Teile übereinander, die ganze Säule ist ihre Summe. Ein Abschnitt ist so groß wie seine Höhe, also Oberkante minus Unterkante; seine Oberkante abzulesen ist der typische Fehler, denn sie enthält alle Abschnitte darunter. In einer **100-%-Säule** ist jede Säule gleich hoch, weil jede ihr eigenes Ganzes auf 100 % streckt. Sie zeigt nur Anteile, keine Mengen: Ein dicker Abschnitt in einer Säule, deren Ganzes klein ist, kann weniger Personen oder Stunden bedeuten als ein dünner Abschnitt in einer großen Säule. Die Menge erhältst du erst, wenn die Gesamtmenge jeder Säule angegeben ist (im Text, in einer zweiten Teilabbildung oder in Klammern an der Achse): $\text{Menge} = \text{Anteil} \cdot \text{Gesamtmenge}$. Umgekehrt gilt bei gewöhnlichen gestapelten Säulen: Gleich hohe Abschnitte in verschieden hohen Säulen sind gleiche Mengen, aber verschiedene Anteile.
 B anteilanzahl.svg | Klinik A hat den größeren Anteil an Behandelten mit Komplikation, Klinik B die größere Zahl Betroffener, weil sie mehr Patientinnen und Patienten behandelt.
+B d-gestapelt-hundert.svg | Dieselben Daten zweimal: links gestapelte Säulen mit Anzahlen (Säule = Summe), rechts 100-%-Säulen mit Anteilen. Rechts sind alle Säulen gleich hoch, die Gruppengrößen sind verschwunden.
+- Abschnitt = Oberkante − Unterkante; ganze Säule = Summe aller Abschnitte; Anteil eines Abschnitts = Abschnitt : ganze Säule
+- 100-%-Säulen sind alle gleich hoch; sie zeigen nur Anteile, keine Anzahlen
+- Menge aus einer 100-%-Säule = Anteil · Gesamtmenge, die an anderer Stelle angegeben sein muss; fehlt sie, ist kein Mengenvergleich zwischen den Säulen ableitbar
+- Ein größerer Anteil kann eine kleinere Menge sein, wenn das Ganze kleiner ist (30 % von 4 h = 1,2 h, 20 % von 8 h = 1,6 h)
+- Gleich hohe Abschnitte in gestapelten Säulen sind gleiche Mengen, bei verschieden hohen Säulen aber verschiedene Anteile
+- Zwei Teilabbildungen (Anzahl je Gruppe und Anteil je Gruppe): für jede Gruppe Anzahl · Anteil bilden, dann vergleichen; danach Einheiten umrechnen, wenn gefragt (Energie aus Eiweiß in kcal, geteilt durch 4 kcal je g)
 = Zusammenhänge und was der TMS fragt
-- Prozentrechnung und Dreisatz aus der Mathematik sind das Werkzeug; neu ist hier nur die Frage „Prozent wovon?“
-- Relative und absolute Risiken begegnen dir auch in medizinischen Texten (Modul Medizinisch-naturwissenschaftliches Grundverständnis)
-- Typische Aufgaben: relative Risikosenkung und Zahl der nötigen Behandlungen berechnen, die höchste Rate je 100 000 finden, eine erwartete Anzahl aus einer Rate bestimmen, eine Indexänderung in Prozent umrechnen, Prozentpunkte von Prozent unterscheiden
-T Inzidenz | Zahl der Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung
-T Prävalenz | Anteil der Erkrankten zu einem Zeitpunkt
-T Relatives Risiko | Verhältnis zweier Risiken
-T Prozentpunkt | Differenz zweier Prozentwerte
-T Index | auf einen Ausgangswert von 100 bezogene Zahl
-> **Beispiel 1: Relative und absolute Senkung.** Ohne Behandlung erkranken 4 von 100, mit Behandlung 2 von 100. Wie groß sind relative Risikosenkung, absolute Risikodifferenz und die Zahl der nötigen Behandlungen?
-+ 1. Absolute Risikodifferenz: 4 % − 2 % = 2 Prozentpunkte.
-+ 2. Relative Risikosenkung: 2 : 4 = 50 %.
-+ 3. Zahl der nötigen Behandlungen: 1 : 0,02 = 50. Rechnerisch muss man im Mittel 50 Personen behandeln, um eine Erkrankung zu verhindern.
-+ 4. Läge das Ausgangsrisiko nur bei 4 von 10 000 und sänke auf 2 von 10 000, bliebe die relative Senkung 50 %, die Zahl der nötigen Behandlungen wäre aber 5000.
+- Mathematik: Prozentrechnung und Dreisatz sind das Werkzeug (Lektion „Prozentrechnung, Dreisatz“); neu ist hier nur die Frage „Prozent wovon?“
+- Gewichtete Anteile und Durchschnitte: Lektion „Durchschnitte und erwartete Anzahlen“ und Lektion „Tabellen lesen und vergleichen“; Massenanteile: Lektion „Mischen, Verdünnen, Anteile“
+- Exponentielles Wachstum und Verdopplungszeit: Lektion „Exponentielle Vorgänge und Logarithmus“; Achsen, die nicht bei 0 beginnen: Lektion „Achsen, Skalen, Einheiten“; mehrteilige und erklärte Abbildungen: Lektion „Besondere und mehrteilige Abbildungen“
+- Risiken (absolut und relativ), Inzidenz und Prävalenz, Vorhersagewerte: Lektion „Risiken, Inzidenz und Testgüte aus Daten“
+- Typische Aufgaben: den höchsten Anteil finden, wenn das Ganze erst zu bilden ist; eine Änderung in Prozent und in Prozentpunkten angeben; eine Indexänderung zwischen zwei Jahren umrechnen; die meisten erwarteten Ereignisse aus Rate und Umfang bestimmen; aus 100-%-Säulen und Gesamtzahlen Anzahlen vergleichen; einen Gesamtanteil mehrerer verschieden großer Gruppen bestimmen
+T Anteil | Teil geteilt durch das Ganze, das den Teil enthält; zwischen 0 und 100 %
+T Rate | Zahl der Ereignisse je Bezugsgröße und meist je Zeit, z. B. Fälle je 100 000 Einwohner und Jahr
+T Prozentpunkt | Differenz zweier Prozentwerte (von 10 % auf 15 %: 5 Prozentpunkte)
+T Index | Zahl, die einen Wert im Verhältnis zu einem Basiswert angibt, der gleich 100 gesetzt ist
+T Veränderungsfaktor | neuer Wert geteilt durch alten Wert; +30 % entspricht dem Faktor 1,3
+> **Beispiel 1 (leicht): Das richtige Ganze.** In 48 g Wasser werden 12 g Zucker gelöst. Wie groß ist der Massenanteil an Zucker?
++ 1. Das Ganze ist die Lösung, nicht das Wasser: 12 g + 48 g = 60 g.
++ 2. Anteil: 12 : 60 = 0,2 = 20 %.
++ 3. Falsch wäre 12 : 48 = 25 %: Das ist das Verhältnis Zucker zu Wasser (1 : 4), aus dem der Anteil 1 von 1 + 4 = 5 Teilen wird.
 +
-+ **Beispiel 2: Index umrechnen.** Ein Diagramm zeigt die Zahl der Arztbesuche einer Praxis als Index (2020 = 100): 2021: 110, 2022: 120, 2023: 138. Um wie viel Prozent stiegen die Besuche von 2022 bis 2023?
-+ 1. Der Index bezieht sich auf 2020, die Frage aber auf 2022.
-+ 2. (138 − 120) : 120 = 18 : 120 = 0,15 = 15 %.
-+ 3. Die Differenz von 18 Indexpunkten bedeutet nur gegenüber 2020 18 %; gegenüber 2022 sind es 15 %.
++ **Beispiel 2 (mittel): Prozent, Prozentpunkte und „um … höher“.** In einer Region hatten 8 % der Kinder einer Altersgruppe Karies an bleibenden Zähnen, fünf Jahre später 14 %. Beschreibe die Änderung auf drei Arten.
++ 1. Differenz: 14 % − 8 % = 6 Prozentpunkte.
++ 2. Relativ zum Ausgangswert: 6 : 8 = 0,75, der Anteil ist um 75 % gestiegen.
++ 3. Als Faktor: 14 : 8 = 1,75; der neue Anteil ist 175 % des alten, also um 75 % höher. „Um 175 % höher“ wäre falsch: das wäre das 2,75-Fache, 22 %.
++ 4. Falsch wäre auch 6 : 14 ≈ 43 %: Dieser Bezug auf den neuen Wert beantwortet die Frage „um wie viel Prozent ist der alte Wert niedriger?“.
 +
-+ **Beispiel 3: Anteil und Anzahl (die Abbildung).** In Klinik A hatten 20 % von 400 Behandelten eine Komplikation, in Klinik B 12 % von 1000. Wo hatten mehr Behandelte eine Komplikation, und um wie viel Prozent ist der Anteil in B niedriger als in A?
++ **Beispiel 3 (mittel): Index umrechnen.** Ein Diagramm zeigt die Zahl der Arztbesuche einer Praxis als Index (2020 = 100): 2021: 110, 2022: 120, 2023: 138. Um wie viel Prozent stiegen die Besuche von 2022 bis 2023, und um wie viel von 2020 bis 2023?
++ 1. Der Index bezieht sich auf 2020, die erste Frage aber auf 2022.
++ 2. 2022 bis 2023: (138 − 120) : 120 = 18 : 120 = 0,15 = 15 %.
++ 3. 2020 bis 2023: (138 − 100) : 100 = 38 %; nur gegenüber dem Basisjahr sind Indexpunkte zugleich Prozent.
++ 4. Probe mit Faktoren: 1,2 · 1,15 = 1,38. Die Differenz von 18 Indexpunkten bedeutet nur gegenüber 2020 18 %; gegenüber 2022 sind es 15 %.
++
++ **Beispiel 4 (mittel): Anteil und Anzahl (die Abbildung).** In Klinik A hatten 20 % von 400 Behandelten eine Komplikation, in Klinik B 12 % von 1000. Wo hatten mehr Behandelte eine Komplikation, und um wie viel Prozent ist der Anteil in B niedriger als in A?
 + 1. Anzahlen: A: 0,2 · 400 = 80; B: 0,12 · 1000 = 120. In B waren mehr Behandelte betroffen.
 + 2. Differenz der Anteile: 20 % − 12 % = 8 Prozentpunkte.
 + 3. Relativ: 8 : 20 = 0,4, der Anteil ist in B um 40 % niedriger.
 + 4. Die drei Antworten (120 gegen 80, 8 Prozentpunkte, 40 %) beschreiben dieselben Daten; die Frage entscheidet, welche gemeint ist.
 +
-+ **Beispiel 4: Erwartete Anzahl aus einer Rate.** In einem Landkreis mit 300 000 Einwohnern beträgt die Inzidenz einer Infektion 20 pro 100 000 pro Jahr. Wie viele neue Fälle sind in einem halben Jahr zu erwarten?
++ **Beispiel 5 (TMS-Niveau): Die meisten erwarteten Ereignisse.** Ein Säulendiagramm zeigt für drei Stationen die Rate an Katheterinfektionen je 1000 Kathetertage; unter jeder Säule steht in Klammern die Zahl der Kathetertage im Monat. Station 1 (400 Tage): 5; Station 2 (900 Tage): 3; Station 3 (1200 Tage): 2. Auf welcher Station sind im Monat die meisten Infektionen zu erwarten? (A) Station 1 (B) Station 2 (C) Station 3 (D) auf allen gleich viele (E) nicht bestimmbar
++ 1. Erwartete Anzahl = Rate · Bezugsgröße. Die Bezugsgröße der Rate sind 1000 Tage, also Kathetertage : 1000 als Zahl der „Einheiten“.
++ 2. Station 1: 5 · 0,4 = 2,0; Station 2: 3 · 0,9 = 2,7; Station 3: 2 · 1,2 = 2,4.
++ 3. Antwort B. Erwartete Anzahlen dürfen Kommazahlen sein; es sind Mittelwerte.
++ 4. A verlockt, weil Station 1 die höchste Säule hat: Die Rate ist hoch, der Umfang klein. C verlockt, weil Station 3 die meisten Kathetertage hat: Dort ist die Rate am niedrigsten. E ist falsch, weil Rate und Umfang beide gegeben sind.
++
++ **Beispiel 6 (TMS-Niveau): 100-%-Säulen mit Gesamtzahlen.** Zwei 100-%-Säulen zeigen die Schweregrade der Fälle zweier Notaufnahmen. Notaufnahme P (300 Fälle): leicht 60 %, mittel 30 %, schwer 10 %. Notaufnahme Q (900 Fälle): leicht 70 %, mittel 22 %, schwer 8 %. Welche Aussage lässt sich ableiten? (A) In P gab es mehr schwere Fälle als in Q. (B) Von allen Fällen beider Notaufnahmen waren 9 % schwer. (C) In Q gab es mehr als doppelt so viele schwere Fälle wie in P. (D) In P und Q gab es gleich viele mittelschwere Fälle. (E) Die Säulen zeigen, dass Q die größere Notaufnahme ist.
++ 1. Anzahlen aus Anteil · Gesamtzahl: schwer in P 0,1 · 300 = 30, in Q 0,08 · 900 = 72. 72 ist mehr als 2 · 30 = 60: C ist ableitbar.
++ 2. A verwechselt den größeren Anteil (10 % gegen 8 %) mit der größeren Anzahl.
++ 3. B mittelt die beiden Anteile. Richtig gewichtet: (30 + 72) : 1200 = 102 : 1200 = 8,5 %; der Gesamtanteil liegt näher bei Q, der größeren Gruppe.
++ 4. D: mittel in P 0,3 · 300 = 90, in Q 0,22 · 900 = 198, nicht gleich viele.
++ 5. E: Die 100-%-Säulen sind gleich hoch und zeigen keine Größen; dass Q mehr Fälle hat, steht nur in den Klammerangaben, nicht in den Säulen. Antwort C.
+! Merke: Bei jeder Zahl fragen: bezogen worauf? Anteil = Teil durch das Ganze, das den Teil enthält. Prozentpunkte sind Differenzen, Prozent sind Verhältnisse zum Ausgangswert. Anteile werden erst mit ihrer Gesamtzahl zu Mengen, und Anteile verschieden großer Gruppen fasst man über die Anzahlen zusammen.
+? - Prozentpunkte und Prozent verwechseln: Von 10 % auf 15 % sind es 5 Prozentpunkte, aber 50 % mehr.
++ - Eine Änderung auf den neuen statt auf den alten Wert beziehen, oder „um 150 % höher“ mit „150 % so hoch“ verwechseln.
++ - Durch ein Ganzes teilen, das den Teil nicht enthält (Salz durch Wasser statt durch die Lösung), oder in gestapelten Säulen die Oberkante statt der Abschnittshöhe ablesen.
++ - Aus 100-%-Säulen Anzahlen ablesen wollen oder die Anteile verschieden großer Gruppen einfach mitteln.
++ - Die höchste Rate mit der höchsten erwarteten Anzahl verwechseln, oder Indexpunkte zwischen zwei beliebigen Jahren für Prozent halten.
+U 9 g Salz werden in 51 g Wasser gelöst. Wie groß ist der Massenanteil an Salz? | Das Ganze ist die Lösung. | 9 + 51 = 60 g Lösung; 9 : 60 = 0,15 = 15 %.
+U Unter einem Wirkstoff haben 9 % der Behandelten Kopfschmerzen, unter Placebo 3 %. Um wie viel Prozent ist der Anteil unter dem Wirkstoff höher? | Erst den Faktor bilden, dann 1 abziehen. | 9 : 3 = 3, das Dreifache; um (3 − 1) · 100 % = 200 % höher. Die Differenz beträgt 6 Prozentpunkte.
+U Eine Zellkultur wächst exponentiell und verzehnfacht sich alle 50 Minuten. Wie groß ist ungefähr ihre Verdopplungszeit? (lg 2 ≈ 0,3) | Eine Verzehnfachung enthält etwa 3,3 Verdopplungen. | $T_2 \approx 0{,}3 \cdot T_{10}$ = 0,3 · 50 min = 15 min.
+U Auf einer Station gibt es 5 Stürze je 1000 Pflegetage. Wie viele Stürze sind bei 600 Pflegetagen zu erwarten? | Erwartete Anzahl = Rate · Bezugsgröße. | 5 · 600 : 1000 = 3 Stürze.
+U In Kurs 1 bestehen 50 % von 20 Teilnehmenden, in Kurs 2 20 % von 30 Teilnehmenden. Welcher Anteil aller Teilnehmenden besteht? | Erst Anzahlen bilden, dann durch alle teilen. | 10 + 6 = 16 von 50 = 32 %; nicht 35 %, der Mittelwert, weil Kurs 2 größer ist.
+U Eine 100-%-Säule zeigt für Gruppe X (400 Personen) 30 % Raucher, für Gruppe Y (600 Personen) 25 %. In welcher Gruppe gibt es mehr Raucher? | Anteil · Gesamtzahl. | X: 0,3 · 400 = 120; Y: 0,25 · 600 = 150. In Y gibt es mehr, obwohl der Anteil kleiner ist.
+F In einer Stadt mit 200 000 Einwohnern gibt es 50 neue Fälle im Jahr. Wie groß ist die Rate pro 100 000? | 25 pro 100 000 pro Jahr.
+F Ein Anteil steigt von 10 % auf 15 %. Wie groß ist die Zunahme? | 5 Prozentpunkte oder 50 %.
+F Ein Wert steigt um 50 % und fällt dann um 50 %. Wo liegt er am Ende? | Bei 75 % des Ausgangswerts (100 → 150 → 75).
+F Was bedeutet „um 100 % höher“? | Doppelt so hoch (Faktor 2).
+F Was zeigt eine 100-%-Säule nicht? | Die Anzahlen: Dafür braucht man die Gesamtzahl jeder Säule.
+
+#DT4R
+Z Du kannst aus einer Tabelle oder Grafik absolute Risiken bilden und daraus absolute Risikodifferenz, relatives Risiko, relative Risikosenkung und die Zahl der nötigen Behandlungen berechnen.
+Z Du kannst erklären, warum eine große relative Senkung einen kleinen absoluten Nutzen bedeuten kann.
+Z Du kannst Inzidenz und Prävalenz unterscheiden, Inzidenzen vergleichen und mit der vereinfachten Beziehung $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{Dauer}$ rechnen.
+Z Du kannst aus einer Vierfeldertafel mit Anzahlen Sensitivität, Spezifität und beide Vorhersagewerte ablesen, auch wenn Zeilen und Spalten vertauscht sind.
+E Studien, Leitlinien und Gesundheitsberichte sprechen in Risiken: „halbiert das Risiko“, „30 Neuerkrankungen je 100 000“, „jeder dritte positive Befund ist richtig“. Im Untertest „Diagramme und Tabellen“ stehen solche Zahlen als Tabelle oder Säulendiagramm, und die Antwortoptionen enthalten meist dieselben Daten in verschiedenen Formen: als Differenz in Prozentpunkten, als relative Senkung, als Kehrwert oder als bloße Fallzahl. Wer weiß, wofür jede Kennzahl steht und welchen Nenner sie hat, findet die eine richtige Option schnell. Diese Lektion baut auf „Anteile, Raten und Verhältnisse aus Daten“ auf; die Rechnung mit Sensitivität und Spezifität aus Prozentangaben steht ausführlich in der Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“.
+= Absolutes Risiko: ein Anteil mit Zeitraum
+P Das absolute Risiko einer Gruppe ist der Anteil ihrer Mitglieder, bei denen ein Ereignis in einem festgelegten Zeitraum eintritt: 30 Herzinfarkte unter 1500 Teilnehmenden in 5 Jahren sind ein Risiko von 2 % in 5 Jahren. Es braucht immer zwei Angaben, die Zahl der Ereignisse und die Zahl der Personen, und dazu den Zeitraum. Eine Fallzahl allein ist kein Risiko: 18 Erkrankte unter 1500 Personen sind ein viel höheres Risiko als 12 Erkrankte unter 4000. Darum rechnest du bei verschieden großen Gruppen zuerst jedes Risiko als Anteil aus und vergleichst erst dann. Eine Abbildung, die nur zeigt, wie sich Verletzungen auf Schweregrade verteilen, enthält kein Risiko, weil die Zahl der Personen oder die Zeit fehlt, auf die sich die Verletzungen beziehen.
+- $\text{Absolutes Risiko} = \frac{\text{Personen mit Ereignis}}{\text{alle Personen der Gruppe}}$, immer für einen festgelegten Zeitraum
+- Verschieden große Gruppen: erst Risiken als Anteile bilden, dann vergleichen; Fallzahlen allein vergleichen nur bei gleich großen Gruppen
+- Risiken verschiedener Zeiträume sind nicht direkt vergleichbar (2 % in 5 Jahren ist nicht 2 % pro Jahr)
+- Ohne Nenner (Personen oder Zeit) ist kein Risiko ableitbar, auch wenn Anteile an den Ereignissen gezeigt werden
+= Risiken vergleichen: Differenz und Verhältnis
+P Zwei Risiken lassen sich auf zwei Arten vergleichen, genau wie zwei Prozentwerte. Die **absolute Risikodifferenz** ist die Subtraktion: Sinkt das Risiko von 5 % (Kontrollgruppe) auf 4 % (Behandlung), ist sie 1 Prozentpunkt. Sie sagt, wie viele von 100 Behandelten tatsächlich etwas davon haben, hier einer. Das **relative Risiko** ist der Quotient: 4 % : 5 % = 0,8; mit Behandlung bleiben vier Fünftel des Risikos. Die **relative Risikosenkung** ist die Differenz bezogen auf das Ausgangsrisiko der Kontrollgruppe: 1 : 5 = 20 %, oder gleichwertig $1 - \text{RR}$. Warum man beides braucht: Die relative Angabe beschreibt, wie stark eine Maßnahme wirkt, und bleibt oft über viele Gruppen hinweg ähnlich. Die absolute Angabe hängt zusätzlich vom Ausgangsrisiko ab. Bei einem seltenen Ereignis kann eine eindrucksvolle Senkung um 50 % bedeuten, dass nur 2 von 10 000 Personen profitieren. Die typischen falschen Optionen entstehen, wenn man auf das Risiko der Behandelten statt auf das der Kontrollgruppe bezieht (1 : 4 = 25 %), das verbleibende Risiko (80 %) für die Senkung hält oder die Differenz der Fallzahlen nimmt.
+B d-risiko-absolut-relativ.svg | Je 100 Personen ohne und mit Behandlung: 4 gegen 2 Erkrankte. Relativ halbiert sich das Risiko (−50 %), absolut erkranken 2 von 100 weniger (2 Prozentpunkte).
+- Absolute Risikodifferenz (absolute Risikoreduktion): $\text{ARR} = p_\text{K} - p_\text{B}$, in Prozentpunkten; $p_\text{K}$ ist das Risiko der Kontrollgruppe, $p_\text{B}$ das der Behandelten
+- Relatives Risiko: $\text{RR} = \frac{p_\text{B}}{p_\text{K}}$; RR = 1 heißt kein Unterschied, RR unter 1 ein kleineres, über 1 ein größeres Risiko unter Behandlung
+- Relative Risikosenkung: $\text{RRR} = \frac{p_\text{K} - p_\text{B}}{p_\text{K}} = 1 - \text{RR}$; Nenner ist das Ausgangsrisiko der Kontrollgruppe
+- Steigt ein Risiko (Nebenwirkungen), gilt dasselbe mit umgekehrtem Vorzeichen: 5 % unter Placebo, 8 % unter Wirkstoff sind 3 Prozentpunkte mehr, relativ das 1,6-Fache, also um 60 % höher
+- Die relative Angabe sagt, wie stark eine Maßnahme wirkt; die absolute, wie viele Menschen tatsächlich etwas davon haben
+= Die Zahl der nötigen Behandlungen
+P Senkt eine Behandlung das Risiko absolut um 2 Prozentpunkte, verhindert sie rechnerisch bei jeder behandelten Person zwei Hundertstel, also ein Fünfzigstel eines Ereignisses. Um ein ganzes Ereignis zu verhindern, muss man also 50 Personen behandeln. Allgemein ist die Zahl der nötigen Behandlungen (englisch number needed to treat, NNT) der Kehrwert der absoluten Risikodifferenz, als Dezimalzahl eingesetzt. Sie gilt für denselben Zeitraum wie die Risiken: „50 Personen fünf Jahre lang behandeln“. Weil man keine Bruchteile von Personen behandelt, rundet man auf eine ganze Zahl auf. Die NNT macht den absoluten Nutzen anschaulich: Bei kleinem Ausgangsrisiko wird sie groß, auch wenn die relative Senkung beeindruckt. Mit derselben Rechnung erhält man aus einer Risikozunahme bei Nebenwirkungen, wie viele Personen behandelt werden, bis rechnerisch eine zusätzliche Nebenwirkung auftritt.
+- $\text{NNT} = \frac{1}{\text{ARR}}$ mit ARR als Dezimalzahl (1 Prozentpunkt = 0,01), auf eine ganze Zahl aufgerundet
+- 2 Prozentpunkte ergeben 1 : 0,02 = 50; 5 Prozentpunkte 1 : 0,05 = 20; 0,02 Prozentpunkte 1 : 0,0002 = 5000
+- Verhinderte Ereignisse in einer Gruppe = Gruppengröße · ARR: 3000 Behandelte bei 2 Prozentpunkten ergeben 60 verhinderte Ereignisse
+- Die NNT ist eine rechnerische Durchschnittszahl für eine Gruppe; welche Person profitiert, sagt sie nicht
+= Inzidenz und Prävalenz
+P Die beiden Wörter beschreiben verschiedene Dinge, und der Unterschied wird am Bild einer Badewanne klar. Die **Inzidenz** ist der Zufluss: die Zahl der Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung, etwa 30 je 100 000 Einwohner und Jahr. Die **Prävalenz** ist der Wasserstand: der Anteil der Menschen, die zu einem Zeitpunkt erkrankt sind, egal wann sie erkrankt sind. Der Abfluss sind Heilung und Tod. Daraus folgt eine vereinfachte, aber sehr nützliche Beziehung: Bleiben Zufluss und Abfluss lange gleich und ist die Krankheit selten, gilt $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Krankheitsdauer}$. Eine kurze Infektion kann deshalb eine hohe Inzidenz und trotzdem eine niedrige Prävalenz haben, eine chronische Krankheit eine niedrige Inzidenz und eine hohe Prävalenz. Und eine Behandlung, die das Leben verlängert, aber nicht heilt, lässt die Prävalenz steigen, ohne dass mehr Menschen neu erkranken: Der Abfluss wird kleiner, der Wasserstand steigt. Inzidenzen verschiedener Gruppen vergleicht man immer je gleicher Bevölkerungszahl, also je 100 000; die Gruppe mit den meisten Fällen hat nicht unbedingt die höchste Inzidenz.
+B d-badewanne-inzidenz.svg | Badewannenbild: Die Inzidenz ist der Zufluss neuer Fälle, die Prävalenz der Wasserstand, Heilung und Tod sind der Abfluss. Vereinfacht gilt $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$.
+- Inzidenz: Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung (meist je 100 000 Einwohner und Jahr)
+- Prävalenz: Anteil der Erkrankten zu einem Zeitpunkt (alte und neue Fälle zusammen)
+- Inzidenz je 100 000 = Neuerkrankungen : Einwohner · 100 000; 70 Fälle bei 350 000 Einwohnern sind 20 je 100 000
+- Erwartete Neuerkrankungen = Inzidenz · Bevölkerung: 20 je 100 000 und Jahr bei 300 000 Einwohnern ergeben 60 im Jahr
+- Vereinfacht, bei stabiler Lage und seltener Krankheit: $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$ (Inzidenz und Dauer in derselben Zeiteinheit)
+- Längere Krankheitsdauer (bessere Behandlung ohne Heilung) erhöht die Prävalenz bei gleicher Inzidenz; mehr Heilungen oder schnellere Heilung senken sie
+- Steigt die Prävalenz, folgt daraus allein kein Anstieg der Inzidenz
+= Testgüte aus einer Vierfeldertafel
+P Ein Test teilt Menschen in positiv und negativ; ob er recht hatte, zeigt der wahre Zustand (krank oder gesund). Stehen die Ergebnisse als Anzahlen in einer Vierfeldertafel, musst du nichts umrechnen, sondern nur den richtigen Nenner wählen. Jede Kenngröße beantwortet eine Frage der Form „Von allen …, wie viele …?“. Sensitivität und Spezifität beziehen sich auf den wahren Zustand („von allen Kranken“, „von allen Gesunden“), die Vorhersagewerte auf das Testergebnis („von allen Positiven“, „von allen Negativen“). Welche Linie der Tafel das ist, Zeile oder Spalte, hängt nur davon ab, wie die Tafel gezeichnet ist: Manche Tafeln haben krank und gesund als Zeilen, andere als Spalten. Darum suchst du die Summe mit der passenden Beschriftung, nicht eine Position. Der positive Vorhersagewert kann weit unter der Sensitivität liegen, wenn es viele Gesunde gibt, denn schon wenige Prozent Fehlalarme unter vielen Gesunden ergeben viele falsch Positive. Warum das so ist und wie man aus Prozentangaben eine Tafel baut, erklärt die Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“.
+- Sensitivität = richtig Positive : alle Kranken („Wie viele der Kranken erkennt der Test?“)
+- Spezifität = richtig Negative : alle Gesunden („Wie viele der Gesunden stuft er als gesund ein?“)
+- Positiver Vorhersagewert = richtig Positive : alle Positiven („Wie viele der Positiven sind krank?“)
+- Negativer Vorhersagewert = richtig Negative : alle Negativen („Wie viele der Negativen sind gesund?“)
+- Prävalenz in der Tafel = alle Kranken : alle Getesteten
+- Erst an den Beschriftungen prüfen, ob krank und gesund in den Zeilen oder in den Spalten stehen; Probe: die vier Felder ergeben zusammen alle Getesteten
+- Ein negatives Ergebnis schließt eine Krankheit nur aus, wenn es kein falsch negatives Feld gibt; sonst ist der negative Vorhersagewert kleiner als 100 %
+= Zusammenhänge und was der TMS fragt
+- Grundlagen: Anteile, Raten, Prozent und Prozentpunkte in der Lektion „Anteile, Raten und Verhältnisse aus Daten“
+- Tests aus Prozentangaben, zweiter Test, bedingte Wahrscheinlichkeit: Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“
+- Ob ein Unterschied zwischen Gruppen eine Wirkung der Behandlung ist, ist eine eigene Frage: Lektion „Aussagen prüfen: was die Daten zeigen“
+- Relative und absolute Risiken begegnen dir auch in medizinischen Texten (Lektion „Aufbau der Aufgaben, Aussagen prüfen“ im Modul Medizinisch-naturwissenschaftliches Grundverständnis)
+- Typische Aufgaben: relative Risikosenkung und Zahl der nötigen Behandlungen aus einer Studientabelle berechnen, die höchste Inzidenz je 100 000 finden, eine erwartete Zahl von Neuerkrankungen bestimmen, Inzidenz und Prävalenz auseinanderhalten, den positiven Vorhersagewert aus einer Vierfeldertafel ablesen
+T Absolutes Risiko | Anteil einer Gruppe, bei dem das Ereignis in einem festgelegten Zeitraum eintritt
+T Relatives Risiko | Risiko der Behandelten geteilt durch das Risiko der Kontrollgruppe
+T Absolute Risikodifferenz | Risiko der Kontrollgruppe minus Risiko der Behandelten, in Prozentpunkten
+T Zahl der nötigen Behandlungen | Kehrwert der absoluten Risikodifferenz: so viele Personen muss man behandeln, damit rechnerisch ein Ereignis verhindert wird
+T Inzidenz | Zahl der Neuerkrankungen in einem Zeitraum, bezogen auf die Bevölkerung
+T Prävalenz | Anteil der Erkrankten zu einem Zeitpunkt
+> **Beispiel 1 (leicht): Relative und absolute Senkung.** Ohne Behandlung erkranken 4 von 100, mit Behandlung 2 von 100. Wie groß sind relative Risikosenkung, absolute Risikodifferenz und die Zahl der nötigen Behandlungen?
++ 1. Absolute Risikodifferenz: 4 % − 2 % = 2 Prozentpunkte.
++ 2. Relative Risikosenkung: 2 : 4 = 50 %. Das relative Risiko ist 2 : 4 = 0,5.
++ 3. Zahl der nötigen Behandlungen: 1 : 0,02 = 50. Rechnerisch muss man im Mittel 50 Personen behandeln, um eine Erkrankung zu verhindern.
++ 4. Läge das Ausgangsrisiko nur bei 4 von 10 000 und sänke auf 2 von 10 000, bliebe die relative Senkung 50 %, die Zahl der nötigen Behandlungen wäre aber 1 : 0,0002 = 5000.
++
++ **Beispiel 2 (mittel): Hohe Inzidenz, niedrige Prävalenz.** Eine kurze Infektion hat eine Inzidenz von 5200 je 100 000 Einwohner und Jahr und dauert im Mittel eine Woche. Eine chronische Krankheit hat eine Inzidenz von 300 je 100 000 und Jahr und dauert im Mittel 20 Jahre. Welche Krankheit hat die höhere Prävalenz? (Vereinfacht: stabile Lage, Fälle gleichmäßig über das Jahr verteilt.)
++ 1. Beziehung: $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$, beides in Jahren.
++ 2. Infektion: 1 Woche = 1/52 Jahr; 5200 : 52 = 100 je 100 000, also etwa 0,1 % zu einem beliebigen Zeitpunkt.
++ 3. Chronische Krankheit: 300 · 20 = 6000 je 100 000, also knapp 6 % (bei so vielen Erkrankten ist die Näherung schon etwas zu hoch; für den Vergleich reicht sie).
++ 4. Die chronische Krankheit hat die höhere Prävalenz, obwohl jedes Jahr über 17-mal so viele Menschen an der Infektion neu erkranken. Wer Inzidenz und Prävalenz verwechselt, kommt zum umgekehrten Schluss.
++
++ **Beispiel 3 (mittel): Erwartete Anzahl aus einer Inzidenz.** In einem Landkreis mit 300 000 Einwohnern beträgt die Inzidenz einer Infektion 20 pro 100 000 pro Jahr. Ein Nachbarkreis mit 80 000 Einwohnern meldet 24 Fälle im Jahr. Wie viele neue Fälle sind im ersten Kreis in einem halben Jahr zu erwarten, und welcher Kreis hat die höhere Inzidenz?
 + 1. Pro Jahr: 20 · 3 = 60 Fälle (300 000 sind dreimal 100 000).
 + 2. Halbes Jahr: 60 : 2 = 30 Fälle, wenn die Fälle gleichmäßig über das Jahr verteilt sind.
-! Merke: Bei jedem Prozentwert fragen: Prozent wovon? Prozentpunkte sind Differenzen, Prozent sind Verhältnisse.
-? - Eine große relative Senkung für einen großen absoluten Nutzen halten; bei kleinem Ausgangsrisiko ist der absolute Unterschied klein.
-+ - Prozentpunkte und Prozent verwechseln: Von 10 % auf 15 % sind es 5 Prozentpunkte, aber 50 % mehr.
-+ - Aus 100-%-Säulen Anzahlen ablesen wollen; sie zeigen nur Anteile, die Gesamtzahl muss getrennt gegeben sein.
-F In einer Stadt mit 200 000 Einwohnern gibt es 50 neue Fälle im Jahr. Wie groß ist die Inzidenz pro 100 000? | 25 pro 100 000 pro Jahr.
-F Ein Anteil steigt von 10 % auf 15 %. Wie groß ist die Zunahme? | 5 Prozentpunkte oder 50 %.
-F Risiko 6 % gegen 2 %. Wie groß ist das relative Risiko? | 3.
++ 3. Nachbarkreis: 24 : 80 000 · 100 000 = 30 je 100 000 und Jahr.
++ 4. Der Nachbarkreis hat die höhere Inzidenz (30 gegen 20), obwohl er weniger Fälle hat (24 gegen 60).
++
++ **Beispiel 4 (TMS-Niveau): Verschieden große Gruppen.** Eine Tabelle zeigt für eine Wintersaison: geimpft 4000 Personen, davon 12 erkrankt; ungeimpft 1500 Personen, davon 18 erkrankt. Um wie viel Prozent war das Erkrankungsrisiko der Geimpften niedriger als das der Ungeimpften? (A) um etwa 33 % (B) um 75 % (C) um 0,9 % (D) um 25 % (E) um 300 %
++ 1. Risiken als Anteile: geimpft 12 : 4000 = 0,3 %; ungeimpft 18 : 1500 = 1,2 %.
++ 2. Relatives Risiko: 0,3 : 1,2 = 0,25. Relative Senkung: 1 − 0,25 = 0,75, also um 75 %. Antwort B.
++ 3. A bezieht die Differenz der Fallzahlen auf die Fallzahl der Ungeimpften ((18 − 12) : 18 ≈ 33 %) und übersieht die verschiedenen Gruppengrößen. C ist die absolute Differenz (0,9 Prozentpunkte), keine relative Angabe. D ist das verbleibende Risiko (das relative Risiko 0,25), nicht die Senkung. E dreht die Richtung um: Das Risiko der Ungeimpften ist das Vierfache, also um 300 % höher.
++ 4. Zusatz: Zahl der nötigen Impfungen für einen verhinderten Fall in dieser Saison: 1 : 0,009 ≈ 111,1, aufgerundet 112. Ob die Impfung die Ursache des Unterschieds ist, zeigt eine solche Beobachtung allein nicht.
++
++ **Beispiel 5 (TMS-Niveau): Vierfeldertafel: krank und gesund in den Zeilen.** Eine Tabelle zeigt einen Test an 1000 Personen. Zeile „krank“: Test positiv 72, Test negativ 8, Summe 80. Zeile „gesund“: Test positiv 48, Test negativ 872, Summe 920. Summen der Spalten: positiv 120, negativ 880. Welche Aussage trifft zu? (A) 90 % der positiv Getesteten sind krank. (B) 60 % der positiv Getesteten sind krank. (C) 8 % der Getesteten haben ein positives Ergebnis. (D) Wer negativ getestet ist, ist sicher gesund. (E) Der Test erkennt 72 % der Kranken.
++ 1. Hier stehen krank und gesund in den Zeilen; die Positiven sind die Spalte „Test positiv“ mit 120 Personen.
++ 2. Positiver Vorhersagewert: 72 : 120 = 0,6 = 60 %. Antwort B.
++ 3. A ist die Sensitivität (72 : 80 = 90 %), bezogen auf die Kranken statt auf die Positiven. C ist die Prävalenz (80 : 1000); positiv sind 120 : 1000 = 12 %. D ist widerlegt: 8 Kranke sind negativ, der negative Vorhersagewert ist 872 : 880 ≈ 99 %, nicht 100 %. E nimmt die Anzahl 72 als Prozentwert; erkannt werden 72 von 80, also 90 %.
++
++ **Beispiel 6 (TMS-Niveau): Prävalenz steigt, Inzidenz nicht.** Ein Liniendiagramm zeigt für eine chronische Krankheit je 100 000 Einwohner: Inzidenz pro Jahr 2010: 50, 2015: 50, 2020: 50; Prävalenz 2010: 250, 2015: 250, 2020: 400. Seit 2015 gibt es eine neue Behandlung. Welche Deutung passt zu den Daten, wenn man vereinfacht $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$ annimmt? (A) Die Krankheit tritt seit 2015 häufiger neu auf. (B) Die mittlere Krankheitsdauer ist von etwa 5 auf etwa 8 Jahre gestiegen. (C) Seit 2015 werden mehr Erkrankte geheilt. (D) 2020 erkrankten 400 je 100 000 Einwohner neu. (E) Das Risiko, an der Krankheit zu erkranken, ist gestiegen.
++ 1. Die Inzidenz bleibt 50; A und E widersprechen den Daten.
++ 2. $\text{mittlere Dauer} \approx \frac{\text{Prävalenz}}{\text{Inzidenz}}$: 2010 250 : 50 = 5 Jahre; 2020 400 : 50 = 8 Jahre, unter der vereinfachenden Annahme, dass sich 2020 wieder ein stabiler Zustand eingestellt hat (sonst ist es nur eine Schätzung). Antwort B; passend zu einer Behandlung, die das Leben verlängert, aber nicht heilt.
++ 3. C würde die Dauer verkürzen und die Prävalenz senken. D verwechselt Prävalenz (alle Erkrankten) mit Inzidenz (Neuerkrankungen).
++ 4. Dass gerade die neue Behandlung die Dauer verlängert hat, ist naheliegend, aber aus den Zahlen allein nicht bewiesen; B ist die einzige Deutung, die mit ihnen vereinbar ist.
+! Merke: Erst jedes Risiko als Anteil seiner Gruppe bilden. Absolut = Differenz (Prozentpunkte), relativ = Verhältnis zum Risiko der Kontrollgruppe; $\text{NNT} = \frac{1}{\text{ARR}}$. Inzidenz ist der Zufluss neuer Fälle, Prävalenz der Bestand. Bei Tests teilt man durch die Linie mit der passenden Beschriftung: Kranke für die Sensitivität, Positive für den positiven Vorhersagewert.
+? - Eine große relative Senkung für einen großen absoluten Nutzen halten; bei kleinem Ausgangsrisiko ist der absolute Unterschied klein und die NNT groß.
++ - Die relative Senkung auf das Risiko der Behandelten statt auf das der Kontrollgruppe beziehen, oder das verbleibende Risiko für die Senkung halten.
++ - Fallzahlen verschieden großer Gruppen vergleichen, ohne vorher Anteile zu bilden.
++ - Inzidenz und Prävalenz verwechseln: Eine steigende Prävalenz heißt nicht, dass mehr Menschen neu erkranken.
++ - Sensitivität und positiven Vorhersagewert verwechseln, oder die Tafel nach der Position statt nach den Beschriftungen lesen.
+U Ohne Behandlung erleiden 8 % einen Rückfall, mit Behandlung 6 %. Bestimme absolute Risikodifferenz, relative Risikosenkung und Zahl der nötigen Behandlungen. | Die relative Senkung bezieht sich auf die 8 %. | Differenz 2 Prozentpunkte; 2 : 8 = 25 %; 1 : 0,02 = 50.
+U In einer Studie haben von 600 Behandelten 6 einen Schlaganfall, von 400 Personen der Kontrollgruppe 14. Wie groß ist die Zahl der nötigen Behandlungen? | Erst beide Risiken als Anteile bilden. | 6 : 600 = 1 %, 14 : 400 = 3,5 %; Differenz 2,5 Prozentpunkte = 0,025; 1 : 0,025 = 40.
+U In einer Stadt mit 120 000 Einwohnern erkranken in einem Jahr 36 Menschen neu. Wie groß ist die Inzidenz je 100 000? | Fälle durch Einwohner, mal 100 000. | 36 : 120 000 · 100 000 = 30 je 100 000 und Jahr.
+U Eine Krankheit hat eine Inzidenz von 20 je 100 000 und Jahr und dauert im Mittel 3 Jahre. Wie hoch ist die Prävalenz ungefähr (vereinfacht, stabile Lage)? | $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$. | 20 · 3 = 60 je 100 000, also 0,06 %.
+U Eine Vierfeldertafel: positiv und krank 30, positiv und gesund 90, negativ und krank 10, negativ und gesund 870. Bestimme Sensitivität und positiven Vorhersagewert. | Sensitivität: alle Kranken. Vorhersagewert: alle Positiven. | Kranke 30 + 10 = 40, Sensitivität 30 : 40 = 75 %. Positive 30 + 90 = 120, positiver Vorhersagewert 30 : 120 = 25 %.
+F Risiko unter Behandlung 6 %, in der Kontrollgruppe 2 %. Wie groß ist das relative Risiko? | 3 (6 : 2); die Differenz beträgt 4 Prozentpunkte.
 F Die absolute Risikodifferenz beträgt 5 Prozentpunkte. Wie viele müssen behandelt werden, damit rechnerisch eine Person profitiert? | 1 : 0,05 = 20.
-F Ein Wert steigt um 50 % und fällt dann um 50 %. Wo liegt er am Ende? | Bei 75 % des Ausgangswerts (100 → 150 → 75).
+F Was ist der Unterschied zwischen Inzidenz und Prävalenz? | Inzidenz: Neuerkrankungen in einem Zeitraum; Prävalenz: alle Erkrankten zu einem Zeitpunkt.
+F Eine Behandlung verlängert das Leben der Erkrankten, heilt aber nicht. Was geschieht mit der Prävalenz? | Sie steigt (längere Dauer), auch wenn die Inzidenz gleich bleibt.
+F Durch welche Zahl teilt man beim positiven Vorhersagewert? | Durch alle Positiven (richtig und falsch Positive).
 
 #DT5
 Z Du kannst entscheiden, ob eine Aussage aus den Daten folgt, ihnen widerspricht oder nicht ableitbar ist.
-Z Du kannst Zusammenhang und Ursache unterscheiden.
-Z Du kannst Aussagen erkennen, die verallgemeinern, extrapolieren oder von der Gruppe auf Einzelne schließen.
-E Die Aufgaben fragen fast immer: „Welche Aussage lässt sich ableiten?“ Gemeint ist: allein aus der Grafik oder Tabelle, ohne eigenes Wissen. Viele falsche Optionen klingen fachlich richtig, stehen aber nicht in den Daten. Andere gehen einen Schritt zu weit. Die Aufgabe prüft also weniger das Rechnen als die Disziplin, nur das zu behaupten, was gezeigt ist; genau diese Haltung braucht man später beim Lesen von Studien.
+Z Du kannst Zusammenhang und Ursache unterscheiden und erkennst Aussagen, die verallgemeinern, extrapolieren oder von der Gruppe auf Einzelne schließen.
+Z Du kannst Rechenaussagen mit der richtigen Bezugsgröße prüfen und erkennst, wann Teilgruppen und Gesamtgruppe verschiedene Ergebnisse zeigen.
+Z Du kannst Streudiagramme lesen, auch mit der Diagonale $y = x$, und Aussagen I–III zu Daten systematisch bewerten.
+E Die Aufgaben im Untertest „Diagramme und Tabellen“ fragen meist: „Welche Aussage lässt sich ableiten?“ Gemeint ist: allein aus der Grafik oder Tabelle, ohne eigenes Wissen. Viele falsche Optionen klingen fachlich richtig, stehen aber nicht in den Daten. Andere gehen einen Schritt zu weit, rechnen mit der falschen Bezugsgröße oder übertragen einen Trend auf jede einzelne Person. Die Aufgabe prüft also weniger das Rechnen als die Disziplin, nur das zu behaupten, was gezeigt ist; genau diese Haltung braucht man später beim Lesen von Studien. Diese Lektion fasst die Prüfschritte zusammen und nutzt dafür die Rechenwerkzeuge der Lektionen „Anteile, Raten und Verhältnisse aus Daten“ und „Risiken, Inzidenz und Testgüte aus Daten“.
 = Drei Sorten von Aussagen
+P Jede Antwortoption ist eine Behauptung über die Daten, und es gibt genau drei Möglichkeiten, wie sie zu den Daten steht. Ableitbar ist sie, wenn du sie an den gezeigten Werten belegen kannst, notfalls mit einer Rechnung. Widerlegt ist sie, wenn die gezeigten Werte das Gegenteil sagen. Nicht ableitbar ist sie, wenn die Daten dazu nichts sagen, etwa weil sie eine Ursache, eine Person, einen anderen Ort oder einen nicht gemessenen Wert betrifft. Die dritte Sorte ist die tückischste: Eine solche Aussage kann in Wirklichkeit stimmen und wird trotzdem nicht angekreuzt, weil die Abbildung sie nicht belegt. Darum hilft es, eigenes Fachwissen beim Prüfen bewusst beiseitezulassen. Welche Sorte gesucht ist, steht in der Frage; lies das Verb genau („ableiten“, „widerlegt“, „nicht ableitbar“).
 - Ableitbar: Die Aussage lässt sich an den gezeigten Werten direkt belegen
 - Widerlegt: Die gezeigten Werte sagen das Gegenteil
 - Nicht ableitbar: Die Daten sagen dazu nichts, auch wenn die Aussage in Wirklichkeit stimmen mag
 - Welche Sorte gesucht ist, sagt die Frage: meist die ableitbare, manchmal die widerlegte oder die nicht ableitbare Aussage
+- Wird nach der widerlegten Aussage gefragt, reicht für die richtige Option ein einziger Wert, der ihr widerspricht; eine Aussage wie „nie weniger“ ist bei gleichen Werten nicht widerlegt, denn gleich ist nicht weniger
 = Wo Aussagen zu weit gehen
+P Die meisten nicht ableitbaren Optionen folgen wenigen Mustern. Sie behaupten eine Ursache, wo nur ein gemeinsamer Verlauf gezeigt ist. Sie sprechen von allen Menschen, Städten oder Sportarten, wo nur einige untersucht wurden. Sie verlängern eine Kurve über den gemessenen Bereich hinaus, obwohl niemand weiß, ob sie dort abflacht oder umknickt. Oder sie übertragen Gruppenmittelwerte auf jede einzelne Person, obwohl die Einzelwerte streuen. Ein verwandter Fall: Die Abbildung vergleicht verschiedene Personen (Gruppen mit wenig und viel Bewegung), die Aussage spricht aber davon, was geschieht, wenn eine Person sich mehr bewegt. Das ist eine Aussage über eine Veränderung, die nie gemessen wurde.
 - Ursache statt Zusammenhang: Zwei Größen verlaufen parallel, daraus folgt keine Verursachung
 - Verallgemeinerung: Die Daten zeigen eine Gruppe, die Aussage spricht von allen
-- Extrapolation: Die Aussage betrifft Werte außerhalb des gemessenen Bereichs
+- Extrapolation: Die Aussage betrifft Werte außerhalb des gemessenen Bereichs (ein späteres Jahr, eine höhere Dosis, ein höheres Alter)
 - Einzelperson statt Gruppe: Mittelwerte sagen nichts über jede einzelne Person
-- Absolute Wörter wie „immer“, „nie“, „alle“, „ausschließlich“ sind selten durch Daten gedeckt
+- Vergleich verschiedener Personen ist keine Messung einer Veränderung: „Wer mehr Obst isst, wird seltener krank“ folgt nicht aus Gruppen, die verschieden viel Obst essen
+- Absolute Wörter wie „immer“, „nie“, „alle“, „jede“, „ausschließlich“ sind selten durch Daten gedeckt; prüfe sie an jedem einzelnen Wert
 - Vorher-nachher ohne Vergleichsgruppe: Ändert sich etwas nach einer Maßnahme, kann die Änderung auch ohne sie eingetreten sein (etwa weil sich ein Trend fortsetzt)
 = Warum ein Zusammenhang keine Ursache beweist
+P Dass zwei Größen gemeinsam steigen oder fallen, kann drei Gründe haben, und nur einer davon ist „A bewirkt B“. Es kann umgekehrt sein (B bewirkt A), oder eine dritte Größe beeinflusst beide. Die Daten allein unterscheiden diese Möglichkeiten nicht, darum ist eine Kausalaussage aus einer Beobachtung nie ableitbar. Auch eine fachlich naheliegende Erklärung („weil die Muskeln schneller ermüden“, „weil Salz die Gefäße verengt“) ist nicht ableitbar, wenn die erklärende Größe in der Abbildung gar nicht vorkommt.
 - Eine Störgröße kann beide Größen beeinflussen: Im Sommer steigen Eisverkauf und Badeunfälle, beide wegen der Hitze
 - Die Richtung kann umgekehrt sein: Wer krank ist, bewegt sich weniger, nicht unbedingt umgekehrt
 - Auswahl: Wer an einem Programm bis zum Ende teilnimmt, unterscheidet sich oft von denen, die abbrechen
 - Starke Hinweise auf eine Ursache geben vor allem Versuche, in denen die Gruppen zufällig eingeteilt wurden, und auch das nur, wenn die Aufgabe es so beschreibt
+- Eine Erklärung mit einer Größe, die nicht in der Abbildung steht (Ernährung, Erbanlagen, Wetter), ist nicht ableitbar
+= Teilgruppen und Gesamtgruppe
+P Ein Vergleich kann in jeder Teilgruppe in die eine Richtung zeigen und in der Gesamtgruppe in die andere. Das klingt unmöglich, folgt aber direkt aus gewichteten Anteilen: Der Gesamtanteil einer Gruppe liegt näher beim Anteil ihrer größeren Teilgruppe. Hat Klinik B in beiden Teilgruppen (leichte und schwere Fälle) die niedrigere Sterberate, behandelt aber vor allem schwere Fälle, die überall häufiger tödlich enden, kann ihre Gesamtrate trotzdem höher sein. Dieses Muster heißt Simpson-Paradox. Für die Aufgaben folgt daraus zweierlei: Eine Aussage über Teilgruppen prüfst du an den Teilgruppen, eine Aussage über die Gesamtzahl an den Summen; und keine der beiden Richtungen beweist eine Wirkung, weil sich die Gruppen schon in ihrer Zusammensetzung unterscheiden.
+B d-teilgruppen-gesamt.svg | Klinik B hat in beiden Teilgruppen (leichte und schwere Fälle) die niedrigere Sterberate, insgesamt aber die höhere, weil sie viel mehr schwere Fälle behandelt.
+- Gesamtquote = Summe der Erfolge : Summe aller; jede Teilgruppe zählt mit ihrer Größe
+- Teilgruppen und Gesamtgruppe getrennt prüfen; ein Ergebnis der Teilgruppen gilt nicht automatisch für die Gesamtgruppe und umgekehrt
+- Unterscheidet sich die Zusammensetzung der Gruppen, ist ein Unterschied der Gesamtquoten keine Wirkung der Gruppenzugehörigkeit
+= Rechenaussagen prüfen
+P Viele Optionen enthalten eine Zahl, und die Daten belegen sie nur, wenn sie mit der richtigen Bezugsgröße gerechnet ist. Sinkt nach einer Maßnahme die Zahl der Fälle, aber zugleich die Zahl der Menschen, die überhaupt betroffen sein könnten, sagt erst die Rate je 1000 etwas über das Risiko. Fragt eine Aussage nach „den meisten“ Betroffenen, ist die Anzahl gemeint, nicht der höchste Anteil. Ein Anstieg ist etwas anderes als ein Wert: Steigt die Temperatur der einen Gruppe um 1,0 °C und die der anderen um 0,5 °C, ist der Anstieg doppelt so groß, die Temperatur selbst aber nicht. Und „doppelt so viel“ prüfst du an den Werten, nie an den sichtbaren Säulen, wenn die Achse nicht bei 0 beginnt. Darum rechnest du jede Zahlenaussage mit den abgelesenen Werten nach, zuerst mit einem Überschlag und genau, wenn der Überschlag nicht entscheidet.
+- Fallzahlen vor und nach einer Maßnahme: zuerst auf dieselbe Bezugsgröße umrechnen (je 1000 Behandlungen, je 1000 Pflegetage), dann vergleichen (Lektion „Anteile, Raten und Verhältnisse aus Daten“)
+- „Die meisten“ heißt die größte Anzahl; ein Anteil wird mit Anteil · Gruppengröße zur Anzahl
+- Anstieg (Differenz zum Ausgangswert) und Wert auseinanderhalten; „doppelt so stark gestiegen“ ist nicht „doppelt so hoch“
+- Abstände zwischen zwei Gruppen an jeder Stelle bilden, um „der Unterschied wird größer“ oder „ist doppelt so groß“ zu prüfen
+- Proportional heißt: doppelte Ursache, doppelter Wert, Gerade durch den Nullpunkt; linear heißt: gleiche Schritte, gleiche Änderung. Eine Kurve, die abflacht, ist beides nicht (Lektion „Kurvenverläufe und Steigungen“)
+- Mittelwert mehrerer Werte: alle Werte addieren und durch ihre Anzahl teilen, nicht einen einzelnen Wert nehmen
+- Bei Säulen und Linien, deren Achse nicht bei 0 beginnt, Verhältnisse nur mit den abgelesenen Werten bilden (Lektion „Achsen, Skalen, Einheiten“)
+- Aussagen über Tests in einer Vierfeldertafel: Für „wie viele der Positiven sind krank“ durch alle Positiven teilen, für „wie viele der Kranken erkennt der Test“ durch alle Kranken (Lektion „Risiken, Inzidenz und Testgüte aus Daten“)
 = Arbeitsweise
+P Eine feste Reihenfolge spart Zeit und verhindert die häufigsten Fehler. Zuerst liest du die Abbildung vollständig: Titel, Achsen, Einheiten, Legende, erklärender Text. Dann prüfst du jede Option einzeln und markierst sie als ableitbar, widerlegt oder nicht ableitbar, statt die erste plausible zu nehmen. Optionen, die sich mit einem Blick entscheiden lassen (eine Ursache, ein Wert außerhalb des Bereichs, ein „alle“ mit sichtbarem Gegenbeispiel), streichst du zuerst; Rechenoptionen kommen zuletzt.
 - Jede Option einzeln prüfen und als ableitbar, widerlegt oder nicht ableitbar markieren
 - Bei Rechenoptionen überschlagen; genau rechnen, wenn der Überschlag nicht entscheidet (knappe Unterschiede, Grenzwerte)
+- Mehrteilige Abbildungen: Die Reihen an ihren Namen den Teilabbildungen zuordnen (Gruppe A im linken Teil ist Gruppe A im rechten) und für jede Aussage die richtige Teilabbildung wählen (Lektion „Besondere und mehrteilige Abbildungen“)
+- Diagramme mit Bereichen und Grenzlinien: Für einen Punkt bei einem x-Wert den y-Wert der Grenzlinie an genau diesem x-Wert ablesen und vergleichen; liegt der Punkt darüber, gehört er zum oberen Bereich
 - Bleibt keine Option übrig, die Lesereihenfolge wiederholen: Meist wurde eine Einheit oder die Legende übersehen
-- Zeit: Bei zweieinhalb Minuten pro Aufgabe (20 in 50 Minuten) lohnt es, eine hängende Aufgabe zu markieren und später zurückzukehren
+- Zeit (unsere Empfehlung): Bei 20 Aufgaben in 50 Minuten sind es zweieinhalb Minuten pro Aufgabe; eine hängende Aufgabe markieren und später zurückkehren
 = Aussagen I–III zu Daten
+P In diesem Format stehen drei nummerierte Aussagen über dieselbe Grafik oder Tabelle, und die Optionen nennen Kombinationen („nur I“, „nur II und III“, „keine der drei“). Du bewertest jede Aussage für sich und suchst dann die Option, die genau die ableitbaren enthält. Weil eine falsche Bewertung genügt, um daneben zu liegen, lohnt es sich, mit der Aussage zu beginnen, die sich am schnellsten entscheiden lässt: Oft fallen damit schon mehrere Optionen weg.
 - Drei nummerierte Aussagen über die Grafik oder Tabelle; die Optionen nennen, welche davon ableitbar sind („nur I“, „nur II und III“, „keine der drei“ …)
 - Jede Aussage an den Werten prüfen; eine allgemeine Aussage („in jeder Gruppe“) ist schon durch ein einziges Gegenbeispiel widerlegt
 - Mit der Aussage beginnen, die sich mit einem Blick entscheiden lässt, Rechenaussagen zuletzt: Oft entscheidet sich die Aufgabe, bevor gerechnet werden muss
-= Streudiagramme
+= Streudiagramme und die Diagonale
+P In einem Streudiagramm ist jeder Punkt eine Person oder Messung mit zwei Werten, einem auf jeder Achse. Die Form der Punktwolke zeigt einen Zusammenhang: Steigt sie von links unten nach rechts oben, gehören zu hohen x-Werten meist hohe y-Werte; fällt sie, meist niedrige. Das Wort „meist“ ist wichtig, denn ein Trend gilt nicht für jeden Punkt, und ein einziger Punkt gegen den Trend widerlegt jede Aussage über „alle“. Manche Streudiagramme zeigen zweimal dieselbe Größe, etwa einen Wert vorher auf der x-Achse und nachher auf der y-Achse, und dazu die **Diagonale** $y = x$. Auf ihr liegen alle Punkte, deren beide Werte gleich sind. Darum gilt: Ein Punkt über der Diagonale hat einen größeren y-Wert als x-Wert (der Wert ist gestiegen), ein Punkt darunter einen kleineren (gesunken), und der senkrechte Abstand zur Diagonale ist die Änderung $y - x$. Wichtig: Beide Achsen müssen dabei dieselbe Skala haben; die Diagonale ist dann die Linie durch Punkte wie (60, 60) und (80, 80), nicht einfach die Ecke-zu-Ecke-Linie des Kastens. Zeigt ein Streudiagramm zwei Gruppen, prüfst du „jeder aus A liegt höher als jeder aus B“ an nur zwei Punkten: am niedrigsten Wert von A und am höchsten Wert von B.
+B d-diagonale-streu.svg | Ruhepuls vor (x-Achse) und nach (y-Achse) einem Programm mit der Diagonale $y = x$: Punkte unter der Diagonale haben nachher einen niedrigeren Wert, Punkte darüber einen höheren; der senkrechte Abstand ist die Änderung.
 - Jeder Punkt ist eine Person oder Messung mit zwei Werten
 - Fällt die Punktwolke von links oben nach rechts unten, gehören zu hohen x-Werten meist niedrige y-Werte; steigt sie, meist hohe
 - Ein Trend gilt nicht für jeden Punkt: Ein einzelner abweichender Punkt widerlegt eine Aussage über „alle“
-- Über einer eingezeichneten Diagonale y = x ist der y-Wert größer als der x-Wert, darunter kleiner
+- Über einer eingezeichneten Diagonale $y = x$ ist der y-Wert größer als der x-Wert, darunter kleiner, auf ihr gleich; der senkrechte Abstand ist $y - x$
+- Die Diagonale gilt nur bei gleichen Skalen auf beiden Achsen; sie läuft durch die Punkte mit gleichen Koordinaten
+- Zwei Gruppen ohne Überlappung: Liegt der niedrigste Wert der einen Gruppe über dem höchsten der anderen, liegt jeder Punkt der ersten höher
+- Steigung grob schätzen: Änderung des y-Werts über den ganzen Bereich geteilt durch die Änderung des x-Werts (30 Punkte über 15 Jahre sind etwa 2 pro Jahr)
 - Außerhalb der gemessenen Werte ist nichts ableitbar, und ein Zusammenhang ist noch keine Ursache
 = Zusammenhänge und was der TMS fragt
-- Dieselbe Prüfung („steht das im Text?“) verlangt das Modul Medizinisch-naturwissenschaftliches Grundverständnis und das Textverständnis; dort sind Aussagen, die in Wirklichkeit stimmen, aber nicht im Text stehen, ebenso falsch
-- Typische Aufgaben: die einzige ableitbare Aussage unter fachlich klingenden finden, eine Kausalaussage als nicht ableitbar erkennen, eine „alle“-Aussage mit einem Gegenbeispiel widerlegen, in diesem Kurs zusätzlich Aussagen I–III zu einer Tabelle oder einem Streudiagramm bewerten (die offiziellen Beispielaufgaben zeigen dieses Format hier nicht)
+- Dieselbe Prüfung („steht das im Text?“) verlangt das Modul Medizinisch-naturwissenschaftliches Grundverständnis (Lektion „Aufbau der Aufgaben, Aussagen prüfen“) und das Textverständnis (Lektion „Fragen am Text belegen“); dort sind Aussagen, die in Wirklichkeit stimmen, aber nicht im Text stehen, ebenso falsch
+- Rechenwerkzeuge: Lektion „Anteile, Raten und Verhältnisse aus Daten“ (Bezugsgröße, Prozent und Prozentpunkte), Lektion „Risiken, Inzidenz und Testgüte aus Daten“ (Risiken, Vierfeldertafel), Lektion „Tabellen lesen und vergleichen“ (gewichtete Mittel)
+- Lesewerkzeuge: Lektion „Achsen, Skalen, Einheiten“, Lektion „Kurvenverläufe und Steigungen“, Lektion „Besondere und mehrteilige Abbildungen“
+- Typische Aufgaben: die einzige ableitbare Aussage unter fachlich klingenden finden, eine Kausalaussage als nicht ableitbar erkennen, eine „alle“-Aussage mit einem Gegenbeispiel widerlegen, eine Rechenaussage mit der richtigen Bezugsgröße prüfen; in diesem Kurs zusätzlich Aussagen I–III zu einer Tabelle oder einem Streudiagramm bewerten (die offiziellen Beispielaufgaben zeigen dieses Format hier nicht)
 T Korrelation | zwei Größen ändern sich gemeinsam
 T Kausalität | eine Größe verursacht die Änderung der anderen
 T Störgröße | dritte Größe, die beide betrachteten Größen beeinflusst
-T Streuung | wie weit die Einzelwerte auseinanderliegen; die Standardabweichung misst sie um den Mittelwert
 T Extrapolation | Aussage über Werte außerhalb des gemessenen Bereichs
-> **Beispiel 1: Zusammenhang, keine Ursache.** Eine Grafik zeigt, dass Menschen mit mehr Sport seltener Bluthochdruck haben. Welche Aussage ist ableitbar?
+T Streuung | wie weit die Einzelwerte auseinanderliegen; die Standardabweichung misst sie um den Mittelwert
+T Simpson-Paradox | ein Vergleich zeigt in jeder Teilgruppe die eine Richtung, in der Gesamtgruppe die andere, weil die Gruppen verschieden zusammengesetzt sind
+> **Beispiel 1 (leicht): Zusammenhang, keine Ursache.** Eine Grafik zeigt, dass Menschen mit mehr Sport seltener Bluthochdruck haben. Welche Aussage ist ableitbar?
 + 1. Ableitbar ist der Zusammenhang: In der Gruppe mit mehr Sport ist Bluthochdruck seltener.
 + 2. Nicht ableitbar ist, dass Sport den Blutdruck senkt: Es könnten auch gesündere Menschen häufiger Sport treiben (umgekehrte Richtung), oder eine Störgröße wie das Alter beeinflusst beides.
 + 3. Nicht ableitbar ist auch „Wer Sport treibt, bekommt keinen Bluthochdruck“: Die Grafik zeigt Häufigkeiten in Gruppen, keine Einzelpersonen, und „keinen“ ist ein absolutes Wort.
 +
-+ **Beispiel 2: Vorher-nachher.** Eine Tabelle zeigt die Zahl der Wundinfektionen einer chirurgischen Abteilung: 2021: 48, 2022: 42, 2023: 36, 2024: 30. Anfang 2023 wurde ein neues Händedesinfektionsmittel eingeführt. Prüfe: „Das neue Mittel hat die Infektionen gesenkt.“
++ **Beispiel 2 (mittel): Vorher-nachher.** Eine Tabelle zeigt die Zahl der Wundinfektionen einer chirurgischen Abteilung: 2021: 48, 2022: 42, 2023: 36, 2024: 30. Anfang 2023 wurde ein neues Händedesinfektionsmittel eingeführt. Prüfe: „Das neue Mittel hat die Infektionen gesenkt.“
 + 1. Der Rückgang beträgt in jedem Jahr 6 Fälle, auch schon von 2021 auf 2022, vor der Einführung.
 + 2. Nach der Einführung setzt sich derselbe Trend fort; einen zusätzlichen Knick zeigt die Tabelle nicht.
 + 3. Es fehlen eine Vergleichsabteilung und die Zahl der Operationen je Jahr (die Bezugsgröße).
 + 4. Die Aussage ist nicht ableitbar. Ableitbar ist nur: „Die Zahl der Infektionen sank von 2021 bis 2024 jedes Jahr um 6.“
 +
-+ **Beispiel 3: Aussagen I–III zu einem Streudiagramm.** Ein Streudiagramm zeigt für 20 Kinder das Alter (6 bis 12 Jahre, x-Achse) und die Zahl der Liegestütze (y-Achse). Die Punktwolke steigt; das älteste Kind schafft 14, ein Kind von 7 Jahren schafft 18, kein anderes Kind mehr als 15. I: In diesem Diagramm schaffen ältere Kinder tendenziell mehr Liegestütze. II: Jedes ältere Kind schafft mehr als jedes jüngere. III: Mit 16 Jahren schaffen die Kinder etwa 25.
++ **Beispiel 3 (mittel): Aussagen I–III zu einem Streudiagramm.** Ein Streudiagramm zeigt für 20 Kinder das Alter (6 bis 12 Jahre, x-Achse) und die Zahl der Liegestütze (y-Achse). Die Punktwolke steigt; das älteste Kind schafft 14, ein Kind von 7 Jahren schafft 18, kein anderes Kind mehr als 15. I: In diesem Diagramm schaffen ältere Kinder tendenziell mehr Liegestütze. II: Jedes ältere Kind schafft mehr als jedes jüngere. III: Mit 16 Jahren schaffen die Kinder etwa 25.
 + 1. II zuerst, weil ein Gegenbeispiel reicht: Das 7-jährige Kind mit 18 schafft mehr als das älteste mit 14. Widerlegt.
 + 2. I: Die Punktwolke steigt, das ist ein positiver Zusammenhang in der Gruppe: ableitbar.
 + 3. III: 16 Jahre liegen außerhalb des gemessenen Bereichs (6 bis 12): eine Extrapolation, nicht ableitbar.
 + 4. Ergebnis: nur I.
-! Merke: Gefragt ist, was die Daten zeigen, nicht, was stimmt. Ein Gegenbeispiel widerlegt jede „alle“-Aussage.
++
++ **Beispiel 4 (TMS-Niveau): Die Diagonale im Streudiagramm.** Ein Streudiagramm zeigt für acht Personen den Ruhepuls vor einem Ausdauerprogramm (x-Achse, 55 bis 90 Schläge pro Minute) und nach drei Monaten (y-Achse, gleiche Skala) mit der Diagonale $y = x$. Die Punkte (vorher, nachher): (60, 56), (64, 60), (68, 66), (70, 72), (72, 65), (76, 70), (80, 74), (84, 78). I: Bei sieben der acht Personen war der Ruhepuls nachher niedriger. II: Bei allen Personen sank der Ruhepuls. III: Das Ausdauerprogramm senkt den Ruhepuls. Welche Aussagen sind ableitbar? (A) nur I (B) nur II (C) nur I und II (D) nur I und III (E) I, II und III
++ 1. Unter der Diagonale heißt: nachher kleiner als vorher. Sieben Punkte liegen darunter; nur (70, 72) liegt darüber. I ist ableitbar.
++ 2. II zuerst hätte gereicht: Der Punkt (70, 72) liegt über der Diagonale, bei dieser Person stieg der Puls um 2. Widerlegt.
++ 3. III ist nicht ableitbar: Es fehlt eine Vergleichsgruppe ohne Programm; der Puls könnte auch aus anderen Gründen gesunken sein (Jahreszeit, Gewöhnung an die Messung).
++ 4. Antwort A. C verlockt, wer nur auf den Trend der Wolke schaut; D, wer aus vorher-nachher eine Wirkung liest. Achtung: Ohne Diagonale würde man an der steigenden Punktwolke nur sehen, dass ein hoher Puls vorher mit einem hohen Puls nachher einhergeht, nicht, dass er gesunken ist.
++
++ **Beispiel 5 (TMS-Niveau): Teilgruppen und Gesamtgruppe.** Eine Tabelle zeigt zwei Kliniken. Klinik A: leichte Fälle 400, davon 8 verstorben; schwere Fälle 100, davon 20 verstorben. Klinik B: leichte Fälle 100, davon 1 verstorben; schwere Fälle 400, davon 60 verstorben. I: In beiden Teilgruppen ist die Sterberate in B niedriger als in A. II: Insgesamt ist die Sterberate in A niedriger als in B. III: Wer in Klinik A behandelt wird, hat deshalb bessere Überlebenschancen. Welche Aussagen sind ableitbar?
++ 1. Teilgruppen: leicht A 8 : 400 = 2 %, B 1 : 100 = 1 %; schwer A 20 : 100 = 20 %, B 60 : 400 = 15 %. B ist in beiden niedriger: I ist ableitbar.
++ 2. Gesamt: A 28 : 500 = 5,6 %; B 61 : 500 = 12,2 %. II ist ableitbar: B hat viel mehr schwere Fälle, und deren hohe Rate zieht seine Gesamtrate nach oben.
++ 3. III ist nicht ableitbar: Die Kliniken behandeln verschieden schwere Fälle; für jede Teilgruppe für sich spricht die Tabelle sogar für B. Eine Ursache zeigt sie in keiner Richtung.
++ 4. Ergebnis: nur I und II. Wer nur die Gesamtzahlen anschaut, hält I für falsch; wer nur die Teilgruppen anschaut, verwirft II.
++
++ **Beispiel 6 (TMS-Niveau): Die Fallzahl sinkt, das Risiko nicht.** Eine Tabelle zeigt für eine Station: 2022: 60 Stürze bei 20 000 Pflegetagen; 2023, nach einem neuen Sturzprogramm: 45 Stürze bei 12 500 Pflegetagen. Welche Aussage lässt sich ableiten? (A) Das Programm hat die Stürze um 25 % gesenkt. (B) Die Zahl der Stürze je 1000 Pflegetage stieg um 20 %. (C) Die Zahl der Stürze je 1000 Pflegetage sank um 25 %. (D) Ohne das Programm hätte es 2023 mehr als 60 Stürze gegeben. (E) Die Zahl der Pflegetage sank um 60 %.
++ 1. Rate je 1000 Pflegetage: 2022: 60 : 20 = 3,0; 2023: 45 : 12,5 = 3,6.
++ 2. Änderung: (3,6 − 3,0) : 3,0 = 0,2, also um 20 % gestiegen. Antwort B.
++ 3. A nimmt den Rückgang der Fallzahl (60 → 45, −25 %) und behauptet zusätzlich eine Ursache. C überträgt den Rückgang der Fallzahl auf die Rate. D betrifft etwas, das nicht gemessen wurde. E: Die Pflegetage sanken um 7 500 : 20 000 = 37,5 %, nicht um 60 %.
+! Merke: Gefragt ist, was die Daten zeigen, nicht, was stimmt. Ein Gegenbeispiel widerlegt jede „alle“-Aussage. Zahlen erst mit der richtigen Bezugsgröße vergleichen, Teilgruppen und Gesamtgruppe getrennt prüfen, und über der Diagonale $y = x$ ist der y-Wert größer.
 ? - Eine fachlich richtige Aussage ankreuzen, die in der Grafik gar nicht gezeigt wird.
 + - Aus einem gemeinsamen Verlauf oder einer zeitlichen Abfolge auf eine Ursache schließen.
 + - Einen Trend der Gruppe auf jede einzelne Person übertragen oder über den gemessenen Bereich hinaus verlängern.
++ - Fallzahlen vergleichen, obwohl sich die Bezugsgröße geändert hat, oder einen Anteil für eine Anzahl halten.
++ - Vom Ergebnis der Gesamtgruppe auf die Teilgruppen schließen oder umgekehrt.
+U Eine Messreihe zeigt die Lungenfunktion von Personen zwischen 20 und 60 Jahren. Bewerte: „Mit 75 Jahren ist die Lungenfunktion um ein Drittel geringer als mit 20.“ | Liegt 75 im gemessenen Bereich? | Nicht ableitbar: 75 Jahre liegen außerhalb des Bereichs (Extrapolation), egal wie gut der Trend aussieht.
+U In einem Streudiagramm mit gleichen Achsen zeigt x den Blutdruck am linken Arm, y den am rechten Arm, dazu die Diagonale $y = x$. Ein Punkt liegt bei x = 120, y = 128 mmHg. Was bedeutet seine Lage? | Vergleiche y mit x. | Der Punkt liegt über der Diagonale: rechts ist der Wert um 128 − 120 = 8 mmHg höher als links.
+U Ein Streudiagramm zeigt Gruppe A mit y-Werten von 40 bis 52 und Gruppe B mit y-Werten von 55 bis 63. Ist „jedes Mitglied von B hat einen höheren Wert als jedes Mitglied von A“ ableitbar? | Vergleiche nur zwei Werte. | Ja: Der niedrigste Wert von B (55) liegt über dem höchsten von A (52), also liegt jeder Punkt von B höher.
+U Kurs X: Anfänger 10 von 25 bestanden, Fortgeschrittene 66 von 75. Kurs Y: Anfänger 36 von 75, Fortgeschrittene 23 von 25. In welchem Kurs ist die Bestehensquote in den Teilgruppen höher, in welchem insgesamt? | Erst die vier Teilquoten, dann die zwei Summen. | Teilgruppen: Anfänger X 40 %, Y 48 %; Fortgeschrittene X 88 %, Y 92 %: Y jeweils höher. Insgesamt: X 76 von 100 = 76 %, Y 59 von 100 = 59 %: X höher, weil Y vor allem Anfänger hat.
+U Eine Klinik meldet 2019 50 Infektionen bei 25 000 Behandlungen, 2020 40 Infektionen bei 16 000 Behandlungen. Prüfe: „Das Infektionsrisiko ist gesunken.“ | Rate je 1000 Behandlungen bilden. | 2019: 50 : 25 = 2,0 je 1000; 2020: 40 : 16 = 2,5 je 1000. Das Risiko ist um 25 % gestiegen; die Aussage ist widerlegt.
 F Zwei Kurven steigen gemeinsam. Darf man schließen, dass die eine Größe die andere verursacht? | Nein, gezeigt ist nur ein Zusammenhang.
 F Eine Messreihe reicht von 20 bis 60 Jahren. Lässt sich eine Aussage über 80-Jährige ableiten? | Nein, das wäre eine Extrapolation.
 F Der Mittelwert einer Gruppe steigt. Gilt das für jede Person der Gruppe? | Nein, einzelne Werte können gleich bleiben oder fallen.
-F Was ist eine Störgröße? | Eine dritte Größe, die beide betrachteten Größen beeinflusst und so einen Zusammenhang ohne Ursache erzeugen kann.
 F Nach einer Maßnahme sinkt ein Wert. Warum ist die Wirkung der Maßnahme damit noch nicht gezeigt? | Der Wert könnte auch ohne sie gesunken sein; es fehlt eine Vergleichsgruppe oder der Verlauf davor.
+F Ein Punkt liegt unter der Diagonale $y = x$. Was gilt für seine Werte? | Der y-Wert ist kleiner als der x-Wert.
