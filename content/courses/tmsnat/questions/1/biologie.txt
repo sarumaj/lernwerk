@@ -152,7 +152,7 @@ D Es wirkt als Enzym im Zytosol.
 E* Es diffundiert durch die Membran, bindet an einen intrazellulären Rezeptor und verändert die Genexpression.
 L Steroidhormone sind lipophil und passieren die Membran. Der Hormon-Rezeptor-Komplex wirkt im Zellkern als Transkriptionsfaktor. Die Wirkung setzt daher langsam ein und hält lange an.
 a Das ist der typische Weg hydrophiler Hormone (z. B. Adrenalin, Glukagon).
-b So wirken Neurotransmitter wie Acetylcholin am nikotinischen Rezeptor.
+b So wirken Neurotransmitter wie Acetylcholin an der motorischen Endplatte (ligandengesteuerter Ionenkanal).
 c Endozytose und lysosomale Aktivierung sind kein Wirkprinzip von Steroidhormonen.
 d Hormone sind Signalstoffe, sie katalysieren selbst keine Reaktion.
 
@@ -190,16 +190,16 @@ e Chemisch übertragen wird an Synapsen, nicht entlang des Axons.
 I BM1-1
 Y source:ai-checked
 Q Wie verändert ein kompetitiver Hemmstoff die Kenngrößen eines Enzyms nach Michaelis-Menten?
-A Km sinkt, Vmax bleibt gleich.
-B Km bleibt gleich, Vmax sinkt.
-C Km und Vmax sinken.
-D Km steigt, Vmax steigt ebenfalls.
-E* Km steigt, Vmax bleibt gleich.
-L Der kompetitive Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Mit sehr viel Substrat lässt er sich verdrängen (Vmax unverändert), aber für halbmaximale Geschwindigkeit wird mehr Substrat gebraucht (Km steigt).
-a Ein sinkendes Km hieße höhere scheinbare Affinität; das Gegenteil ist der Fall.
+A $K_\text{m}$ sinkt, $V_\text{max}$ bleibt gleich.
+B $K_\text{m}$ bleibt gleich, $V_\text{max}$ sinkt.
+C $K_\text{m}$ und $V_\text{max}$ sinken.
+D $K_\text{m}$ steigt, $V_\text{max}$ steigt ebenfalls.
+E* $K_\text{m}$ steigt, $V_\text{max}$ bleibt gleich.
+L Der kompetitive Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Mit sehr viel Substrat lässt er sich verdrängen ($V_\text{max}$ unverändert), aber für halbmaximale Geschwindigkeit wird mehr Substrat gebraucht ($K_\text{m}$ steigt).
+a Ein sinkendes $K_\text{m}$ hieße höhere scheinbare Affinität; das Gegenteil ist der Fall.
 b Das beschreibt die nichtkompetitive Hemmung.
-c Km und Vmax sinken beide bei der unkompetitiven Hemmung, bei der der Hemmstoff nur an den Enzym-Substrat-Komplex bindet; ein kompetitiver Hemmstoff lässt Vmax unverändert.
-d Hier wurden Km und Vmax als gekoppelt angenommen; der kompetitive Hemmstoff lässt Vmax unverändert, weil ein Substratüberschuss ihn verdrängt.
+c $K_\text{m}$ und $V_\text{max}$ sinken beide bei der unkompetitiven Hemmung, bei der der Hemmstoff nur an den Enzym-Substrat-Komplex bindet; ein kompetitiver Hemmstoff lässt $V_\text{max}$ unverändert.
+d Hier wurden $K_\text{m}$ und $V_\text{max}$ als gekoppelt angenommen; der kompetitive Hemmstoff lässt $V_\text{max}$ unverändert, weil ein Substratüberschuss ihn verdrängt.
 
 #BM2
 I BM2-1
@@ -220,12 +220,12 @@ I BM3-1
 Q Welches System regeneriert im Muskel in den ersten Sekunden eines 100-m-Sprints ATP am schnellsten?
 A* Übertragung der Phosphatgruppe von Kreatinphosphat auf ADP
 B β-Oxidation von Fettsäuren
-C Glukoneogenese
+C Gluconeogenese
 D Aerobe Oxidation von Glucose
 E Abbau von Aminosäuren
-L Die Kreatinkinase überträgt in einem einzigen Schritt Phosphat von Kreatinphosphat auf ADP. Der Speicher reicht nur für wenige Sekunden; danach dominiert die anaerobe Glykolyse, bei längerer Belastung die oxidative Phosphorylierung.
+L Die Kreatinkinase überträgt in einem einzigen Schritt Phosphat von Kreatinphosphat auf ADP. Der Speicher reicht nur für etwa 10 Sekunden; danach dominiert die anaerobe Glykolyse, bei längerer Belastung die oxidative Phosphorylierung.
 b Die Fettsäureoxidation ist der langsamste Weg und dominiert bei langer, moderater Belastung.
-c Die Glukoneogenese verbraucht ATP und findet vor allem in der Leber statt.
+c Die Gluconeogenese verbraucht ATP und findet vor allem in der Leber statt.
 d Die aerobe Oxidation liefert viel ATP, läuft aber deutlich langsamer an.
 e Aminosäuren tragen nur wenig und langsam zur Energiegewinnung bei.
 
@@ -249,13 +249,13 @@ Q Wie viel ATP gewinnt eine Zelle netto, wenn sie ein Molekül Glucose anaerob z
 A 1 ATP
 B* 2 ATP
 C 4 ATP
-D 12 ATP
+D 3 ATP
 E etwa 30 ATP
 L In der Glykolyse werden 2 ATP investiert und 4 ATP durch Substratkettenphosphorylierung gebildet: netto 4 − 2 = 2 ATP. Die Lactatbildung selbst liefert kein weiteres ATP.
 K 4-2 ~ 2
 a Pro Glucose entstehen zwei Triosen; 1 ATP ergibt sich nur rechnerisch pro Glucosehälfte, wenn man die 2 investierten ATP anteilig abzieht.
 c 4 ATP ist der Bruttowert, vor Abzug der 2 investierten ATP.
-d Dieser Wert kommt in der Bilanz der Glykolyse nicht vor.
+d 3 ATP gelten pro Glucoseeinheit aus Glykogen (der erste ATP-verbrauchende Schritt entfällt); bei freier Glucose sind es 2.
 e Etwa 30 ATP entstehen nur bei vollständiger aerober Oxidation.
 
 #BM6
@@ -268,7 +268,7 @@ D 4 NADH, 1 $\ce{FADH2}$, 2 GTP, 2 $\ce{CO2}$
 E* 3 NADH, 1 $\ce{FADH2}$, 1 GTP, 2 $\ce{CO2}$
 L Mit der Acetylgruppe kommen zwei C-Atome in den Zyklus, und in jeder Runde verlassen ihn zwei C-Atome als 2 $\ce{CO2}$ (bei der Isocitrat- und der α-Ketoglutarat-Dehydrogenase). In der Bilanz geht also so viel Kohlenstoff, wie kommt; die beiden in einer Runde abgegebenen C-Atome stammen aber aus dem Oxalacetat-Teil des Citrats, die C-Atome der Acetylgruppe werden erst in späteren Runden frei. Die Elektronen werden auf 3 $\ce{NAD+}$ und 1 FAD übertragen, dazu entsteht 1 GTP (bzw. ATP). Der Zyklus läuft in der Mitochondrienmatrix ab.
 a NADH und $\ce{FADH2}$ sind vertauscht.
-b Es entstehen 2 $\ce{CO2}$, 3 NADH und nur 1 GTP.
+b Es entstehen 3 NADH, 1 $\ce{FADH2}$, 1 GTP und 2 $\ce{CO2}$: Hier sind NADH und $\ce{CO2}$ zu niedrig, $\ce{FADH2}$ und GTP zu hoch angesetzt.
 c Mit einer Acetylgruppe kommen nur zwei C-Atome in den Zyklus; in der Bilanz entstehen je Runde also nur 2 $\ce{CO2}$, nicht 3.
 d Es entstehen 3 NADH und 1 GTP.
 
@@ -294,7 +294,7 @@ B 3/16
 C 1/4
 D* 9/16
 E 3/4
-L Pro Gen zeigen 3/4 der Nachkommen den dominanten Phänotyp. Bei unabhängiger Vererbung: 3/4 × 3/4 = 9/16 (Verhältnis 9:3:3:1).
+L Pro Gen zeigen 3/4 der Nachkommen den dominanten Phänotyp. Bei unabhängiger Vererbung: 3/4 · 3/4 = 9/16 (Verhältnis 9:3:3:1).
 K 3/4*3/4 ~ 9/16
 a 1/16 ist der Anteil doppelt rezessiver Phänotypen (aabb).
 b 3/16 zeigen genau ein bestimmtes dominantes und das andere rezessive Merkmal.
@@ -309,11 +309,11 @@ B* 1 : 50
 C 1 : 100
 D 1 : 200
 E 1 : 5 000
-L $q^2 = 1/10\,000$, also $q = 1/100$ und $p = 0{,}99$. Heterozygote: $2pq = 2 \times 0{,}99 \times 0{,}01 \approx 0{,}02 = 1 : 50$.
+L $q^2 = 1/10\,000$, also $q = 1/100$ und $p = 0{,}99$. Heterozygote: $2pq = 2 \cdot 0{,}99 \cdot 0{,}01 \approx 0{,}02 = 1 : 50$.
 K 2*0.99*0.01 ~ 0.02
-a 1 : 25 ergäbe sich bei q = 1/50, also einer Krankheitshäufigkeit von 1 : 2 500.
-c 1 : 100 ist die Allelfrequenz q, der Faktor 2 fehlt.
-d Hier wurde q halbiert statt verdoppelt.
+a 1 : 25 ergäbe sich bei $q = \tfrac{1}{50}$, also einer Krankheitshäufigkeit von 1 : 2 500.
+c 1 : 100 ist die Allelfrequenz $q$, der Faktor 2 fehlt.
+d Hier wurde $q$ halbiert statt verdoppelt.
 e Hier wurde die Krankheitshäufigkeit verdoppelt, statt die Wurzel zu ziehen.
 
 #BG3
@@ -454,10 +454,10 @@ B $4 \cdot 10^{3}$
 C $10^{5}$
 D* $10^{7}$
 E $10^{21}$
-L Pro Zyklus verdoppelt sich die Kopienzahl: 10 × $2^{20}$. Mit $2^{10}$ ≈ $10^{3}$ gilt $2^{20}$ ≈ $10^{6}$, also etwa $10^{7}$ Kopien.
+L Pro Zyklus verdoppelt sich die Kopienzahl: $10 \cdot 2^{20}$. Mit $2^{10} \approx 10^{3}$ gilt $2^{20} \approx 10^{6}$, also etwa $10^{7}$ Kopien.
 K 10*2**20 ~ 1.05e7
-a 200 = 10 × 20; das Wachstum ist exponentiell, nicht linear.
-b 4000 = 10 × $20^{2}$; richtig ist $2^{20}$, nicht $20^{2}$.
+a 200 = 10 · 20; das Wachstum ist exponentiell, nicht linear.
+b $4000 = 10 \cdot 20^{2}$; richtig ist $2^{20}$, nicht $20^{2}$.
 c Hier wurde $2^{20}$ um zwei Größenordnungen zu klein geschätzt.
 e Hier wurde $10^{20}$ statt $2^{20}$ gerechnet.
 
@@ -550,14 +550,14 @@ e Der Symporter ist nicht primär aktiv. Die Aufnahme sinkt allmählich mit dem 
 #BZ4
 I BZ4-066615
 Y source:ai-checked
-Q Eine menschliche Körperzelle enthält in der G1-Phase die DNA-Menge m. Welche DNA-Menge enthält sie in der Metaphase der Mitose, und welche hat jede Tochterzelle nach der Zytokinese?
+Q Eine menschliche Körperzelle enthält in der G1-Phase die DNA-Menge $m$. Welche DNA-Menge enthält sie in der Metaphase der Mitose, und welche hat jede Tochterzelle nach der Zytokinese?
 A $m$ bzw. $m/2$
 B $2m$ bzw. $2m$
 C $m$ bzw. $m$
 D* $2m$ bzw. $m$
 E $4m$ bzw. $2m$
 L In der S-Phase wird die DNA verdoppelt; von da an bis zum Abschluss der Zytokinese enthält die Zelle $2m$; bis zur Anaphase besteht jedes Chromosom aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder $m$ und gleicht genetisch der Ausgangszelle.
-a Die DNA ist in der Metaphase bereits verdoppelt; eine Halbierung auf m/2 bringt erst die Meiose.
+a Die DNA ist in der Metaphase bereits verdoppelt; eine Halbierung auf $m/2$ bringt erst die Meiose.
 b Die Mitose verteilt die Schwesterchromatiden auf zwei Tochterkerne, die Zytokinese teilt die Zelle; jede Tochterzelle hat daher wieder $m$, nicht $2m$.
 c Die Verdopplung in der S-Phase wurde übersehen: In der Metaphase besteht jedes Chromosom aus zwei Chromatiden.
 e Die DNA wird pro Zellzyklus nur einmal verdoppelt; $4m$ setzte eine zweite Replikation ohne Teilung voraus.
@@ -580,34 +580,34 @@ e Leit- und Folgestrang sind vertauscht: In Stücken entsteht der Folgestrang.
 #BM1
 I BM1-715522
 Y source:ai-checked
-Q Ein Enzym folgt der Michaelis-Menten-Gleichung $v = \dfrac{V_{max} \cdot [S]}{K_m + [S]}$ mit $K_m = 2$ mmol/l und $V_{max} = 60$ µmol/min. Bei welcher Substratkonzentration erreicht die Reaktionsgeschwindigkeit 45 µmol/min?
+Q Ein Enzym folgt der Michaelis-Menten-Gleichung $v = \dfrac{V_\text{max} \cdot [S]}{K_\text{m} + [S]}$ mit $K_\text{m} = 2$ mmol/l und $V_\text{max} = 60$ µmol/min. Bei welcher Substratkonzentration erreicht die Reaktionsgeschwindigkeit 45 µmol/min?
 A 0,67 mmol/l
 B 1,5 mmol/l
 C* 6 mmol/l
 D 8 mmol/l
 E 90 mmol/l
-L Umstellen: v · (Km + [S]) = Vmax · [S], also [S] = v · Km : (Vmax − v) = 45 · 2 : 15 mmol/l = 6 mmol/l. Probe: 60 · 6 : (2 + 6) = 45. Für drei Viertel der Höchstgeschwindigkeit braucht das Enzym das Dreifache seines Km.
+L Umstellen: $v \cdot (K_\text{m} + [S]) = V_\text{max} \cdot [S]$, also $[S] = \frac{v \cdot K_\text{m}}{V_\text{max} - v}$ = 45 · 2 : 15 mmol/l = 6 mmol/l. Probe: 60 · 6 : (2 + 6) = 45. Für drei Viertel der Höchstgeschwindigkeit braucht das Enzym das Dreifache seines $K_\text{m}$.
 K 45*2/(60-45) ~ 6
-a Der Bruch wurde umgekehrt: Km · (Vmax − v) : v = 2 · 15 : 45 ≈ 0,67.
-b Linear gedacht: 45/60 = 0,75 mal Km ergibt 1,5; die Kurve ist aber keine Gerade.
-d Im Zähler wurde Vmax statt v eingesetzt: 60 · 2 : 15 = 8.
-e Die Division durch (Vmax − v) = 15 wurde vergessen: 45 · 2 = 90.
+a Der Bruch wurde umgekehrt: $K_\text{m} \cdot (V_\text{max} - v) : v = 2 \cdot 15 : 45 \approx 0{,}67$.
+b Linear gedacht: 45/60 = 0,75 mal $K_\text{m}$ ergibt 1,5; die Kurve ist aber keine Gerade.
+d Im Zähler wurde $V_\text{max}$ statt $v$ eingesetzt: 60 · 2 : 15 = 8.
+e Die Division durch $V_\text{max} - v = 15$ wurde vergessen: 45 · 2 = 90.
 
 #BM1
 I BM1-9761df
 Y source:ai-checked
-Q Hexokinase (Km für Glucose etwa 0,1 mmol/l) und die Glucokinase der Leber (Km etwa 8 mmol/l) phosphorylieren beide Glucose; vereinfacht folgen beide der Michaelis-Menten-Kinetik. In den Zellen liege Glucose nüchtern mit etwa 5 mmol/l vor (Annahme). Welche Aussage trifft zu?
+Q Hexokinase ($K_\text{m}$ für Glucose etwa 0,1 mmol/l) und die Glucokinase der Leber ($K_\text{m}$ etwa 8 mmol/l) phosphorylieren beide Glucose; vereinfacht folgen beide der Michaelis-Menten-Kinetik. In den Zellen liege Glucose nüchtern mit etwa 5 mmol/l vor (Annahme). Welche Aussage trifft zu?
 A Die Hexokinase hat die geringere Affinität zu Glucose.
-B* Die Glucokinase arbeitet bei 5 mmol/l unterhalb ihrer halben Vmax.
+B* Die Glucokinase arbeitet bei 5 mmol/l unterhalb ihrer halben $V_\text{max}$.
 C Bei 5 mmol/l arbeiten beide Enzyme nahe ihrer Höchstgeschwindigkeit.
 D Steigt die Glucose auf 10 mmol/l, verdoppelt sich die Aktivität der Hexokinase.
-E Das Enzym mit dem größeren Km setzt bei jeder Glucosekonzentration mehr um.
-L Km ist die Substratkonzentration, bei der ein Enzym mit halber Vmax arbeitet. Für die Glucokinase liegen 5 mmol/l unter ihrem Km von 8 mmol/l; sie arbeitet also unterhalb der halben Vmax (nach Michaelis-Menten bei etwa 5 : 13 ≈ 40 %) und reagiert deutlich auf Schwankungen der Glucose. Die Hexokinase ist bei 5 mmol/l, dem 50-Fachen ihres Km, praktisch gesättigt.
+E Das Enzym mit dem größeren $K_\text{m}$ setzt bei jeder Glucosekonzentration mehr um.
+L $K_\text{m}$ ist die Substratkonzentration, bei der ein Enzym mit halber $V_\text{max}$ arbeitet. Für die Glucokinase liegen 5 mmol/l unter ihrem $K_\text{m}$ von 8 mmol/l; sie arbeitet also unterhalb der halben $V_\text{max}$ (nach Michaelis-Menten bei etwa 5 : 13 ≈ 40 %) und reagiert deutlich auf Schwankungen der Glucose. Die Hexokinase ist bei 5 mmol/l, dem 50-Fachen ihres $K_\text{m}$, praktisch gesättigt.
 K 5/(8+5) ~ 0.385
-a Ein kleines Km spricht (vereinfacht) für eine hohe scheinbare Affinität; die Hexokinase hat die höhere.
-c Nur die Hexokinase ist nahezu gesättigt; für die Glucokinase liegen 5 mmol/l unter dem Km.
-d Linear gedacht, Sättigung übersehen: Die Hexokinase arbeitet schon bei 5 mmol/l mit etwa 98 % ihrer Vmax; mehr Glucose steigert ihre Geschwindigkeit kaum.
-e Km sagt nichts über die Höchstgeschwindigkeit; der Umsatz pro Zeit hängt auch von Vmax und Enzymmenge ab, die hier nicht angegeben sind. Bei 5 mmol/l ist zudem gerade die Hexokinase näher an ihrer Vmax.
+a Ein kleines $K_\text{m}$ spricht (vereinfacht) für eine hohe scheinbare Affinität; die Hexokinase hat die höhere.
+c Nur die Hexokinase ist nahezu gesättigt; für die Glucokinase liegen 5 mmol/l unter dem $K_\text{m}$.
+d Linear gedacht, Sättigung übersehen: Die Hexokinase arbeitet schon bei 5 mmol/l mit etwa 98 % ihrer $V_\text{max}$; mehr Glucose steigert ihre Geschwindigkeit kaum.
+e $K_\text{m}$ sagt nichts über die Höchstgeschwindigkeit; der Umsatz pro Zeit hängt auch von $V_\text{max}$ und Enzymmenge ab, die hier nicht angegeben sind. Bei 5 mmol/l ist zudem gerade die Hexokinase näher an ihrer $V_\text{max}$.
 
 #BZ5
 I BZ5-f1f0be
@@ -730,12 +730,12 @@ B $160 \cdot 10^{6}$
 C $240 \cdot 10^{6}$
 D* $320 \cdot 10^{6}$
 E $640 \cdot 10^{6}$
-L Zwischen 2 und 5 h verdoppelt sich die Zellzahl jede Stunde (10 → 20 → 40 → $80 \cdot 10^{6}$): Generationszeit 1 h, exponentielle Phase. Zwei weitere Stunden wären zwei weitere Verdopplungen: $80 \cdot 10^{6}$ · $2^{2}$ = $320 \cdot 10^{6}$ je ml. Gemessen werden nur $96 \cdot 10^{6}$: Die Messwerte deuten auf den Übergang in die stationäre Phase hin, etwa weil Nährstoffe knapp werden.
+L Zwischen 2 und 5 h verdoppelt sich die Zellzahl jede Stunde (10 → 20 → 40 → $80 \cdot 10^{6}$): Generationszeit 1 h, exponentielle Phase. Zwei weitere Stunden wären zwei weitere Verdopplungen: $80 \cdot 10^{6} \cdot 2^{2} = 320 \cdot 10^{6}$ je ml. Gemessen werden nur $96 \cdot 10^{6}$: Die Messwerte deuten auf den Übergang in die stationäre Phase hin, etwa weil Nährstoffe knapp werden.
 K 80*2**2 ~ 320
 a $96 \cdot 10^{6}$ ist der gemessene Wert; gefragt ist der Wert bei ungebremstem exponentiellem Wachstum.
 b Hier wurde nur eine Verdopplung gerechnet; bei einer Generationszeit von 1 h verdoppelt sich die Zahl in zwei Stunden zweimal.
 c Hier wurden pro Stunde $80 \cdot 10^{6}$ Zellen addiert statt die jeweils aktuelle Zahl zu verdoppeln: lineares statt exponentielles Wachstum.
-e $640 \cdot 10^{6}$ = $80 \cdot 10^{6}$ · $2^{3}$ wären drei Verdopplungen; zwischen 5 und 7 h liegen nur zwei Generationszeiten.
+e $640 \cdot 10^{6} = 80 \cdot 10^{6} \cdot 2^{3}$ wären drei Verdopplungen; zwischen 5 und 7 h liegen nur zwei Generationszeiten.
 
 #BG2
 I BG2-d7f34d
@@ -750,9 +750,9 @@ D Population 4
 E in keiner der vier Populationen
 L Im Gleichgewicht gilt $\text{AA} : \text{Aa} : \text{aa} = p^2 : 2pq : q^2$. Population 2: $p = (2 \cdot 36 + 48)/200 = 0{,}6$, $q = 0{,}4$; erwartet werden 36 : 48 : 16, genau die beobachteten Zahlen. Populationen 1 und 3 haben ebenfalls $p = 0{,}6$, aber zu wenige Heterozygote (40 bzw. 20 statt 48). Population 4 hat $p = 0{,}5$; erwartet wären 25 : 50 : 25, beobachtet sind 30 : 40 : 30.
 K (2*36+48)/200 ~ 0.6
-a Population 1 hat dieselbe Allelfrequenz p = 0,6, aber 40 statt 48 Heterozygote; gleiche Allelfrequenzen allein bedeuten noch kein Gleichgewicht.
-c Population 3 hat zwar p = 0,6, aber mit 20 statt 48 viel zu wenige Heterozygote, wie man es etwa bei Inzucht erwartet.
-d Die symmetrische Verteilung täuscht: Bei p = 0,5 erwartet man 25 : 50 : 25, nicht 30 : 40 : 30.
+a Population 1 hat dieselbe Allelfrequenz $p = 0{,}6$, aber 40 statt 48 Heterozygote; gleiche Allelfrequenzen allein bedeuten noch kein Gleichgewicht.
+c Population 3 hat zwar $p = 0{,}6$, aber mit 20 statt 48 viel zu wenige Heterozygote, wie man es etwa bei Inzucht erwartet.
+d Die symmetrische Verteilung täuscht: Bei $p = 0{,}5$ erwartet man 25 : 50 : 25, nicht 30 : 40 : 30.
 e Wer für das Gleichgewicht gleiche Allelhäufigkeiten ($p = q$) voraussetzt, übersieht Population 2: Auch mit $p = 0{,}6$ und $q = 0{,}4$ passen 36 : 48 : 16 genau zu $p^2 : 2pq : q^2$.
 
 #BZ1
@@ -1253,7 +1253,7 @@ B Es steigt auf etwa +79 mV, weil innen mehr Natrium ist; die Spitze wird höher
 C* Es sinkt auf etwa +43 mV; die Spitze des Aktionspotenzials fällt niedriger aus.
 D Es bleibt bei etwa +61 mV, weil es nur von der Zahl offener Natriumkanäle abhängt.
 E Es sinkt auf etwa 0 mV, weil sich die Konzentration innen um eine Zehnerpotenz geändert hat.
-L Vorher ist das Verhältnis außen : innen = 150 : 15 = 10, eine Zehnerpotenz: $E_\text{Na}$ ≈ +61 mV. Nachher ist es 150 : 30 = 5, also halb so groß. Eine Halbierung entspricht lg 2 ≈ 0,3 Zehnerpotenzen weniger, das sind 0,3 · 61 ≈ 18 mV. $E_\text{Na}$ sinkt also auf etwa 61 − 18 = 43 mV (genauer 61 · lg 5 = 61 · 0,7 ≈ 42,7 mV). Weil das Membranpotenzial beim Aufstrich auf $E_\text{Na}$ zuläuft, erreicht die Spitze einen niedrigeren Wert; die Triebkraft für den $\ce{Na+}$-Einstrom ist kleiner.
+L Vorher ist das Verhältnis außen : innen = 150 : 15 = 10, eine Zehnerpotenz: $E_\text{Na}$ ≈ +61 mV. Nachher ist es 150 : 30 = 5, also halb so groß. Eine Halbierung entspricht $\lg 2 \approx 0{,}3$ Zehnerpotenzen weniger, das sind 0,3 · 61 ≈ 18 mV. $E_\text{Na}$ sinkt also auf etwa 61 − 18 = 43 mV (genauer $61\ \text{mV} \cdot \lg 5 \approx 61\ \text{mV} \cdot 0{,}7 \approx 42{,}7\ \text{mV}$). Weil das Membranpotenzial beim Aufstrich auf $E_\text{Na}$ zuläuft, erreicht die Spitze einen niedrigeren Wert; die Triebkraft für den $\ce{Na+}$-Einstrom ist kleiner.
 K 61*0.7 ~ 42.7
 a Linear gerechnet: Das Potenzial hängt vom Logarithmus des Verhältnisses ab; ein halbiertes Verhältnis kostet nur etwa 18 mV, nicht die Hälfte. Zudem ändert sich die Spitze sehr wohl.
 b Richtung vertauscht: Mehr Natrium innen verkleinert das Gefälle von außen nach innen, das Gleichgewichtspotenzial wird kleiner, nicht größer.
@@ -1565,9 +1565,9 @@ D 60 %
 E 84 %
 L XX ist $q^2 = 0{,}16$, also $q = 0{,}4$ und $p = 1 - 0{,}4 = 0{,}6$. Heterozygote: $2pq = 2 \cdot 0{,}6 \cdot 0{,}4 = 0{,}48 = 48\,\%$.
 K 2*0.6*0.4 ~ 0.48
-a 24 % ist pq; der Faktor 2 fehlt, der die beiden Wege (R von der Mutter oder vom Vater) zählt.
+a 24 % ist $pq$; der Faktor 2 fehlt, der die beiden Wege (R von der Mutter oder vom Vater) zählt.
 b 36 % ist $p^2$, der Anteil der homozygoten RR.
-d 60 % ist die Allelfrequenz p, keine Genotyphäufigkeit.
+d 60 % ist die Allelfrequenz $p$, keine Genotyphäufigkeit.
 e 84 % ist $1 - q^2$, der Anteil aller Menschen mit mindestens einem R-Allel (RR und RX zusammen).
 
 #BG2
@@ -1581,7 +1581,7 @@ D* 0,81 %
 E 4,5 %
 L Männer haben nur ein X-Chromosom und damit nur ein Allel dieses Gens; der Anteil betroffener Männer ist deshalb direkt die Allelfrequenz: $q = 0{,}09$. Frauen zeigen das rezessive Merkmal nur mit zwei Allelen a: $q^2 = 0{,}09 \cdot 0{,}09 = 0{,}0081$ = 0,81 %.
 K 0.09*0.09 ~ 0.0081
-a 9 % ergibt sich, wenn man aus den 9 % der Männer die Wurzel zieht ($q = 0{,}3$) und dann $q^2$ bildet; Männer haben für X-chromosomale Gene aber nur ein Allel, ihr Anteil ist $q$ selbst.
+a 9 % ergibt sich, wenn man Frauen wie Männer behandelt; Frauen brauchen aber zwei Allele a, ihr Anteil ist $q^2$, nicht $q$.
 b 0,09 % entsteht, wenn man die Dezimalzahl $q = 0{,}09$ ohne Quadrieren als Prozentangabe liest; richtig ist $q^2 = 0{,}09 \cdot 0{,}09 = 0{,}0081$, also 0,81 %.
 c 16,4 % ist gerundet $2pq = 2 \cdot 0{,}91 \cdot 0{,}09 = 0{,}1638$, der Anteil der Überträgerinnen, nicht der betroffenen Frauen.
 e 4,5 % ist die Hälfte des Männeranteils; Frauen brauchen zwei Allele a, die Wahrscheinlichkeit ist ein Produkt, kein halber Wert.
@@ -1756,13 +1756,13 @@ A 120 000
 B 1200
 C 120
 D* 1,2
-E 12
+E 0,12
 L Ohne Korrektur: $1{,}2 \cdot 10^{10} : 10^5 = 1{,}2 \cdot 10^5 = 120\,000$ Fehler. Korrekturlesen: 120 000 : 100 = 1200. Fehlpaarungsreparatur: 1200 : 1000 = 1,2. Im Mittel bleibt also etwa ein Fehler pro Replikation des ganzen Genoms, das entspricht einem Fehler auf $10^{10}$ eingebaute Nukleotide.
 K 1.2e10/1e5/100/1000 ~ 1.2
 a 120 000 ist die Fehlerzahl ohne jede Korrektur; Korrekturlesen und Fehlpaarungsreparatur fehlen.
 b 1200 bleiben nach dem Korrekturlesen allein; die Fehlpaarungsreparatur wurde vergessen.
 c 120 ergibt sich, wenn nur die Fehlpaarungsreparatur angewendet und das Korrekturlesen vergessen wird.
-e Hier ist eine Zehnerpotenz verloren gegangen, etwa durch Teilen durch $10^4$ statt $10^5$ beim ersten Schritt.
+e Hier wurde eine Zehnerpotenz zu viel geteilt, etwa durch $10^6$ statt $10^5$ beim ersten Schritt oder durch 10 000 statt 1000 bei der Fehlpaarungsreparatur.
 
 #BN3
 I BN3-bddf73
@@ -1947,12 +1947,12 @@ B 9
 C 10
 D* 20
 E 30
-L Benötigt wird der Faktor $10^{9}$ : $10^{3}$ = $10^{6}$. Jeder Zyklus verdoppelt: $2^{20}$ ≈ $1{,}05 \cdot 10^{6}$, $2^{19}$ ≈ $5{,}2 \cdot 10^{5}$ reicht nicht. Also 20 Zyklen.
+L Benötigt wird der Faktor $10^{9} : 10^{3} = 10^{6}$. Jeder Zyklus verdoppelt: $2^{20} \approx 1{,}05 \cdot 10^{6}$, $2^{19} \approx 5{,}2 \cdot 10^{5}$ reicht nicht. Also 20 Zyklen.
 K 1000*2**20 ~ 1.05e9
 a 6 ist der Exponent des nötigen Faktors $10^{6}$; ein Zyklus verdoppelt aber nur, er verzehnfacht nicht.
 b 9 ist der Exponent der Zielmenge $10^{9}$; weder die Startmenge noch die Verdopplung wurden berücksichtigt.
-c Nach 10 Zyklen ($2^{10}$ ≈ $10^{3}$) liegen erst etwa $10^{6}$ Kopien vor.
-e $2^{30}$ ≈ $10^{9}$ wäre der Faktor ab einer einzigen Kopie; die 1000 Ausgangskopien wurden vergessen.
+c Nach 10 Zyklen ($2^{10} \approx 10^{3}$) liegen erst etwa $10^{6}$ Kopien vor.
+e $2^{30} \approx 10^{9}$ wäre der Faktor ab einer einzigen Kopie; die 1000 Ausgangskopien wurden vergessen.
 
 #BT1
 I BT1-d119f2

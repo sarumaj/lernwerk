@@ -48,19 +48,19 @@ T Plasmazelle | aus einer B-Zelle entstandene Zelle, die Antikörper bildet
 T Gedächtniszelle | langlebiger Lymphozyt, der bei erneutem Kontakt rasch reagiert
 T Komplementsystem | Plasmaproteine, die Erreger markieren und zerstören
 T Opsonierung | Markieren eines Erregers, damit Fresszellen ihn leichter aufnehmen
-> **Beispiel 1: Tetanus nach einer Schürfwunde.** Ein Fußballer schürft sich das Knie auf einem verschmutzten Platz tief auf; ob er je gegen Tetanus geimpft wurde, weiß er nicht. Was bekommt er, und warum?
+> **Beispiel 1 (mittel): Tetanus nach einer Schürfwunde.** Ein Fußballer schürft sich das Knie auf einem verschmutzten Platz tief auf; ob er je gegen Tetanus geimpft wurde, weiß er nicht. Was bekommt er, und warum?
 + 1. Das Tetanusgift wirkt schneller, als eine erste eigene Antwort entsteht (ein bis zwei Wochen): Er braucht sofortigen Schutz.
 + 2. Sofortigen Schutz geben fertige Antikörper gegen das Gift (passive Impfung); sie halten aber nur Wochen bis wenige Monate.
 + 3. Zugleich bekommt er eine aktive Impfung, damit sein Körper eigene Antikörper und Gedächtniszellen bildet.
 + 4. Ist jemand vollständig geimpft, braucht er je nach Abstand zur letzten Impfung höchstens eine Auffrischung: Vorhandene Antikörper und Gedächtniszellen schützen ihn.
 +
-+ **Beispiel 2: Ein Text zu fehlenden T-Helferzellen.** Text: „Bei einer Erkrankung gehen die T-Helferzellen zugrunde. B-Zellen brauchen für die Antwort auf die meisten Antigene Signale von T-Helferzellen. Bei dieser Antwort werden B-Zellen zu Plasmazellen, die Antikörper bilden.“ Welche Aussagen lassen sich ableiten? I. Gegen die meisten Antigene werden weniger Antikörper gebildet. II. Fresszellen können keine Erreger mehr aufnehmen. III. Die Haut schützt schlechter vor Erregern.
++ **Beispiel 2 (TMS-Niveau): Ein Text zu fehlenden T-Helferzellen.** Text: „Bei einer Erkrankung gehen die T-Helferzellen zugrunde. B-Zellen brauchen für die Antwort auf die meisten Antigene Signale von T-Helferzellen. Bei dieser Antwort werden B-Zellen zu Plasmazellen, die Antikörper bilden.“ Welche Aussagen lassen sich ableiten? I. Gegen die meisten Antigene werden weniger Antikörper gebildet. II. Fresszellen können keine Erreger mehr aufnehmen. III. Die Haut schützt schlechter vor Erregern.
 + 1. I: Ohne T-Helferzellen fehlen die Signale, B-Zellen werden seltener zu Plasmazellen: ableitbar.
 + 2. II: Über Fresszellen sagt der Text nichts; dass sie T-Helferzellen brauchen, steht nicht da: nicht ableitbar.
 + 3. III: Barrieren kommen im Text nicht vor: nicht ableitbar.
 + 4. Richtig ist also nur I.
 +
-+ **Beispiel 3: Welche Antikörper sprechen für eine frische Infektion?** Im Blut einer Patientin findet man viele IgM-Antikörper gegen einen Erreger, aber kaum IgG.
++ **Beispiel 3 (mittel): Welche Antikörper sprechen für eine frische Infektion?** Im Blut einer Patientin findet man viele IgM-Antikörper gegen einen Erreger, aber kaum IgG.
 + 1. Beim ersten Kontakt entsteht zuerst IgM, IgG erst später.
 + 2. Viel IgM und wenig IgG passen also zu einer frischen Erstinfektion.
 + 3. Wäre die Infektion schon lange her, fände man vor allem IgG; bei erneutem Kontakt würden Gedächtnis-B-Zellen rasch zu Plasmazellen, die vor allem IgG bilden.
@@ -68,6 +68,8 @@ T Opsonierung | Markieren eines Erregers, damit Fresszellen ihn leichter aufnehm
 ? - Antikörper töten Erreger meist nicht selbst; sie blockieren und markieren, die Arbeit erledigen Fresszellen und Komplement.
 + - Angeboren und erworben verwechseln: Fresszellen und Komplement wirken gegen viele Erreger zugleich, B- und T-Zellen jeweils gegen eine bestimmte Struktur.
 + - Passive Impfung für dauerhaft halten: Die fremden Antikörper werden abgebaut, ein Gedächtnis entsteht nicht.
+U Eine Schnittwunde ist nach einem Tag gerötet, warm und geschwollen. Welche Abwehr arbeitet hier, und woher kommen Rötung, Wärme und Schwellung? | Was tun die Gefäße bei einer Entzündung? | Die angeborene Abwehr mit einer Entzündung: Die Gefäße erweitern sich, mehr Blut fließt durch (Rötung, Wärme), und sie werden durchlässiger, Plasma tritt ins Gewebe aus (Schwellung).
+U Text: „Ein Medikament verhindert, dass sich B-Zellen nach dem Kontakt mit ihrem Antigen vermehren.“ Welche Abwehr bleibt erhalten, welche wird schwächer? | Ordne die Abwehr in Barrieren, angeborene und erworbene. | Barrieren und angeborene Abwehr (Fresszellen, Komplement) bleiben erhalten. Schwächer wird die Antikörperbildung gegen neue Erreger, weil weniger B-Zellen zu Plasmazellen werden.
 F Welche Abwehr reagiert beim ersten Kontakt mit einem Erreger zuerst? | Die angeborene Abwehr (Fresszellen, Komplement), innerhalb von Minuten bis Stunden; die Barrieren rechnet man oft schon zu ihr.
 F Welche Zellen bilden Antikörper? | Plasmazellen, die aus aktivierten B-Zellen entstehen.
 F Warum ist ein Gewebe bei einer Entzündung geschwollen? | Die Gefäße werden durchlässiger, Flüssigkeit tritt ins Gewebe aus.
@@ -105,8 +107,8 @@ B h-herz-kreislauf.svg | Das Herz mit vier Räumen und die beiden Kreisläufe hi
 - Das Elektrokardiogramm (EKG) zeichnet diese Erregung von der Haut aus auf: Die P-Welle zeigt die Vorhöfe, der QRS-Komplex die Kammern, die T-Welle die Rückbildung der Kammererregung
 = Blutdruck
 - Angabe als systolisch/diastolisch, etwa 120/80 mmHg: höchster und niedrigster Druck in den großen Arterien während eines Herzschlags
-- Herzzeitvolumen = Schlagvolumen × Herzfrequenz, in Ruhe etwa 70 ml × 70/min ≈ 5 l/min (siehe Lektion „Raten und Bilanzen“)
-- Mittlerer Blutdruck ≈ Herzzeitvolumen × Gefäßwiderstand; den größten Widerstand bilden die Arteriolen, die sich verengen oder weiten können
+- $\text{Herzzeitvolumen} = \text{Schlagvolumen} \cdot \text{Herzfrequenz}$, in Ruhe etwa 70 ml · 70/min ≈ 5 l/min (siehe Lektion „Raten und Bilanzen“)
+- $\text{mittlerer Blutdruck} \approx \text{Herzzeitvolumen} \cdot \text{Gefäßwiderstand}$; den größten Widerstand bilden die Arteriolen, die sich verengen oder weiten können
 - Schnelle Regelung: Druckfühler (Barorezeptoren) in Aortenbogen und Halsschlagader melden ans Gehirn, das Herz und Gefäße nachstellt; langfristig regelt die Niere über das Blutvolumen (siehe Lektion „Niere“)
 = Anpassung an Belastung und Training
 - Bei maximaler Belastung steigt das Herzzeitvolumen von etwa 5 auf 20 bis 25 l/min, bei Ausdauersportlern auf über 30 l/min; Blut wird zu den Muskeln umverteilt
@@ -116,7 +118,7 @@ B h-herz-kreislauf.svg | Das Herz mit vier Räumen und die beiden Kreisläufe hi
 - In den Muskeln entstehen mehr Kapillaren, der Sauerstoff wird besser ausgeschöpft
 = Zusammenhänge und was der TMS fragt
 - MedNat-Texte zum Kreislauf beschreiben oft eine Störung an einer Stelle, etwa eine undichte oder verengte Klappe. Wer den Weg des Blutes kennt, findet sofort, welche Kammer stärker arbeiten muss und wohin sich Blut staut
-- Viele Fragen sind Rechnungen mit Herzzeitvolumen = Schlagvolumen × Frequenz: Bleibt das Volumen gleich, muss sich eine der beiden Größen ändern, wenn sich die andere ändert
+- Viele Fragen sind Rechnungen mit $\text{Herzzeitvolumen} = \text{Schlagvolumen} \cdot \text{Frequenz}$: Bleibt das Volumen gleich, muss sich eine der beiden Größen ändern, wenn sich die andere ändert
 - Klappen und Druck hängen eng zusammen: Jede Klappe öffnet, wenn der Druck vor ihr größer ist als hinter ihr
 T Systole | Phase, in der sich die Kammern zusammenziehen und Blut auswerfen
 T Diastole | Phase, in der die Kammern erschlaffen und sich füllen
@@ -125,24 +127,33 @@ T Herzzeitvolumen | Blutmenge, die eine Kammer pro Minute auswirft
 T Sinusknoten | Schrittmacher des Herzens im rechten Vorhof
 T AV-Knoten | Verbindung zwischen Vorhöfen und Kammern, verzögert die Erregung
 T Barorezeptor | Fühler in der Gefäßwand, der den Blutdruck misst
-> **Beispiel 1: Herzzeitvolumen in Ruhe und unter Belastung.** In Ruhe schlägt ein Herz 70-mal pro Minute mit 70 ml Schlagvolumen, beim Radfahren 150-mal mit 100 ml. Um welchen Faktor steigt das Herzzeitvolumen?
-+ 1. Ruhe: 70 ml × 70/min = 4900 ml/min ≈ 5 l/min.
-+ 2. Belastung: 100 ml × 150/min = 15 000 ml/min = 15 l/min.
+> **Beispiel 1 (leicht): Herzzeitvolumen in Ruhe und unter Belastung.** In Ruhe schlägt ein Herz 70-mal pro Minute mit 70 ml Schlagvolumen, beim Radfahren 150-mal mit 100 ml. Um welchen Faktor steigt das Herzzeitvolumen?
++ 1. Ruhe: 70 ml · 70/min = 4900 ml/min ≈ 5 l/min.
++ 2. Belastung: 100 ml · 150/min = 15 000 ml/min = 15 l/min.
 + 3. 15 : 5 = 3: Das Herzzeitvolumen verdreifacht sich, vor allem über die Frequenz, zum kleineren Teil über das Schlagvolumen.
 +
-+ **Beispiel 2: Eine verengte Aortenklappe.** Eine Aortenklappe öffnet sich nicht mehr vollständig. Welche Herzkammer muss mehr Druck aufbauen, und welche Folge ist zu erwarten?
++ **Beispiel 2 (mittel): Eine verengte Aortenklappe.** Eine Aortenklappe öffnet sich nicht mehr vollständig. Welche Herzkammer muss mehr Druck aufbauen, und welche Folge ist zu erwarten?
 + 1. Die Aortenklappe liegt am Ausgang der linken Kammer zur Aorta.
 + 2. Damit dasselbe Volumen durch die engere Öffnung fließt, muss die linke Kammer einen höheren Druck aufbauen.
 + 3. Die linke Kammer hat schon die dickste Wand, weil sie gegen hohen Druck pumpt; dauerhaft höherer Druck lässt ihre Wand noch dicker werden.
 +
-+ **Beispiel 3: Die Füllungszeit bei schnellem Puls.** Ein Herzschlag dauert bei 60/min 1 s, bei 150/min 0,4 s. Nimm vereinfacht an, die Systole dauere in beiden Fällen etwa 0,3 s. Wie lang bleibt die Diastole?
++ **Beispiel 3 (mittel): Die Füllungszeit bei schnellem Puls.** Ein Herzschlag dauert bei 60/min 1 s, bei 150/min 0,4 s. Nimm vereinfacht an, die Systole dauere in beiden Fällen etwa 0,3 s. Wie lang bleibt die Diastole?
 + 1. Bei 60/min: 1 s − 0,3 s = 0,7 s Diastole.
 + 2. Bei 150/min: 0,4 s − 0,3 s = 0,1 s Diastole.
 + 3. In diesem vereinfachten Modell sinkt die Diastole von 0,7 auf 0,1 s; tatsächlich verkürzen sich beide Phasen, die Diastole aber stärker. Bei sehr hohem Puls bleibt wenig Zeit zum Füllen.
++
++ **Beispiel 4 (TMS-Niveau): Eine undichte Mitralklappe.** Text: „Bei einer undichten Mitralklappe fließt in der Systole ein Teil des ausgeworfenen Blutes aus der linken Kammer zurück in den linken Vorhof. Dadurch steigt der Druck im linken Vorhof, und dieser Druck setzt sich in die Lungenvenen fort. Der Körper hält das Blutvolumen, das pro Minute in die Aorta fließt, bei gleicher Herzfrequenz konstant.“ Welche Aussagen lassen sich ableiten? I. Die linke Kammer muss pro Schlag mehr Blut auswerfen als bei dichter Klappe. II. Der Druck in den Lungenvenen steigt. III. Die rechte Kammer muss pro Schlag mehr Blut auswerfen. (A) nur I (B) nur II (C) nur I und II (D) nur II und III (E) I, II und III
++ 1. Skizze: linker Vorhof → Mitralklappe → linke Kammer → Aorta; in der Systole ein Teil zurück in den Vorhof.
++ 2. I: Pro Schlag gilt ausgeworfen = in die Aorta + zurück in den Vorhof. Der Anteil in die Aorta bleibt bei gleicher Frequenz gleich, der Rückfluss kommt hinzu: ableitbar.
++ 3. II: Der Text sagt es ausdrücklich: ableitbar.
++ 4. III: Über die rechte Kammer sagt der Text nichts. Nach dem Grundwissen fördern beide Hälften pro Minute dasselbe Volumen, der Rückfluss bleibt in der linken Hälfte; die rechte Kammer pumpt höchstens gegen einen höheren Druck: nicht ableitbar.
++ 5. Antwort: (C) nur I und II. Verlockend ist (E), wer „mehr Druck“ mit „mehr Volumen“ gleichsetzt.
 ! Merke: Arterien führen vom Herzen weg, Venen zum Herzen hin, egal wie viel Sauerstoff das Blut trägt.
 ? - Die Herzklappen werden nicht von Muskeln bewegt; sie öffnen und schließen allein durch den Druckunterschied auf ihren beiden Seiten.
 + - Die Lungenvenen für sauerstoffarm halten, weil sie Venen sind; sie führen sauerstoffreiches Blut zum linken Vorhof.
 + - Den ersten und zweiten Herzton vertauschen: Der erste entsteht beim Schluss der Segelklappen, der zweite beim Schluss der Taschenklappen.
+U Ein Ausdauersportler hat in Ruhe ein Herzzeitvolumen von 5 l/min und eine Herzfrequenz von 40 pro Minute. Wie groß ist sein Schlagvolumen? | Stelle $\text{Herzzeitvolumen} = \text{Schlagvolumen} \cdot \text{Herzfrequenz}$ nach dem Schlagvolumen um. | 5000 ml/min : 40/min = 125 ml pro Schlag, deutlich mehr als die etwa 70 ml eines Untrainierten.
+U Welche Klappen sind in der Austreibungsphase offen, welche geschlossen, und warum? | Jede Klappe öffnet, wenn der Druck vor ihr größer ist als hinter ihr. | Die Taschenklappen (Aorten- und Pulmonalklappe) sind offen, weil der Druck in den Kammern über dem in Aorta und Lungenarterie liegt. Die Segelklappen sind zu, weil der Druck in den Kammern über dem in den Vorhöfen liegt.
 F Welches Gefäß führt sauerstoffarmes Blut vom Herzen weg? | Die Lungenarterie.
 F In welchen beiden Phasen des Herzzyklus sind alle vier Klappen geschlossen? | In der Anspannungsphase und in der Entspannungsphase.
 F Warum verzögert der AV-Knoten die Erregung? | Damit sich die Kammern füllen können, bevor sie sich zusammenziehen.
@@ -198,24 +209,27 @@ T Rückresorption | Rückholen von Stoffen aus dem Tubulus ins Blut
 T Sekretion | Abgabe von Stoffen aus dem Blut in den Tubulus, meist durch aktiven Transport
 T ADH | antidiuretisches Hormon, hält über Wasserkanäle im Sammelrohr Wasser zurück
 T Aldosteron | Hormon der Nebennierenrinde, steigert die Rückresorption von $\ce{Na+}$
-> **Beispiel 1: Eine Läuferin bei Hitze.** Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß und nimmt Ibuprofen gegen Schmerzen. Was geschieht in ihrer Niere?
+> **Beispiel 1 (leicht): Eine Läuferin bei Hitze.** Eine Läuferin verliert bei einem Hitzemarathon viel Schweiß und nimmt Ibuprofen gegen Schmerzen. Was geschieht in ihrer Niere?
 + 1. Mit dem Schweiß verliert sie Wasser und Salz: Das Blut wird konzentrierter, das Volumen sinkt.
 + 2. ADH holt Wasser zurück, das RAAS Salz und Wasser: Sie scheidet wenig dunklen Harn aus.
 + 3. Ibuprofen kann die Durchblutung der Niere zusätzlich senken; bei Flüssigkeitsmangel erhöht das das Risiko eines akuten Nierenschadens.
 +
-+ **Beispiel 2: Ein Medikament an der Henle-Schleife.** Text: „Ein Medikament hemmt den NaCl-Transport im dicken aufsteigenden Teil der Henle-Schleife.“ Wie ändert sich der Harn?
++ **Beispiel 2 (mittel): Ein Medikament an der Henle-Schleife.** Text: „Ein Medikament hemmt den NaCl-Transport im dicken aufsteigenden Teil der Henle-Schleife.“ Wie ändert sich der Harn?
 + 1. Ohne diesen Transport wird weniger NaCl ins Mark gepumpt; das Mark wird weniger salzig.
 + 2. Das Sammelrohr kann dann auch mit viel ADH weniger Wasser abgeben, weil das Gefälle ins Mark schwächer ist.
 + 3. Dazu bleibt das NaCl im Tubulus; es wird mit Wasser ausgeschieden.
 + 4. Folge: mehr Harn mit mehr NaCl, der bei viel ADH weniger stark konzentriert werden kann. So wirken stark harntreibende Medikamente (Schleifendiuretika).
 +
-+ **Beispiel 3: Ein Transport mit Höchstleistung.** Text: „Stoff X wird frei filtriert und nicht sezerniert. Der proximale Tubulus kann höchstens 300 mg X pro Minute zurückholen. Die Filtrationsrate beträgt 120 ml/min.“ Wie viel X erscheint bei 2 mg/ml und bei 3 mg/ml im Plasma im Harn?
-+ 1. Filtriert pro Minute: 120 ml × 2 mg/ml = 240 mg; 120 ml × 3 mg/ml = 360 mg.
++ **Beispiel 3 (TMS-Niveau): Ein Transport mit Höchstleistung.** Text: „Stoff X wird frei filtriert und nicht sezerniert. Der proximale Tubulus kann höchstens 300 mg X pro Minute zurückholen. Die Filtrationsrate beträgt 120 ml/min.“ Wie viel X erscheint bei 2 mg/ml und bei 3 mg/ml im Plasma im Harn?
++ 1. Filtriert pro Minute: 120 ml · 2 mg/ml = 240 mg; 120 ml · 3 mg/ml = 360 mg.
 + 2. Bei 240 mg liegt der Transport unter seiner Höchstleistung: Alles wird zurückgeholt, im Harn erscheint nichts.
-+ 3. Bei 360 mg werden nur 300 mg zurückgeholt: 60 mg pro Minute erscheinen im Harn. Ausgeschieden = filtriert − zurückgeholt (+ sezerniert, hier null).
++ 3. Bei 360 mg werden nur 300 mg zurückgeholt: 60 mg pro Minute erscheinen im Harn: $\text{ausgeschieden} = \text{filtriert} - \text{zurückgeholt} + \text{sezerniert}$, die Sekretion ist hier null.
 ! Merke: Die Niere filtert sehr viel und holt fast alles zurück; was im Harn landet, entscheiden Rückresorption und Sekretion.
 ? - ADH und Aldosteron halten beide Wasser zurück, aber verschieden: ADH holt nur Wasser (der Harn wird konzentrierter), Aldosteron holt $\ce{Na+}$; wie viel Wasser im Sammelrohr folgt, hängt von ADH ab.
 + - Filtration mit Ausscheidung gleichsetzen: Filtriert wird fast alles außer Zellen und Proteinen, ausgeschieden wird, was nicht zurückgeholt wird, plus was sezerniert wird.
+U Bei einem Menschen wird kein ADH mehr ausgeschüttet. Wie ändern sich Harnmenge und Harnkonzentration? | Was baut das Sammelrohr unter ADH ein? | Ohne ADH baut das Sammelrohr kaum Wasserkanäle ein, das Wasser bleibt im Harn: sehr viel und sehr verdünnter Harn.
+U Stoff Y wird frei filtriert, nicht zurückgeholt und nicht sezerniert. Die Filtrationsrate beträgt 120 ml/min, die Plasmakonzentration 0,5 mg/ml. Wie viel Y wird pro Minute ausgeschieden? | Ausgeschieden = filtriert − zurückgeholt + sezerniert. | Filtriert 120 ml · 0,5 mg/ml = 60 mg pro Minute; nichts wird zurückgeholt oder hinzugefügt: 60 mg pro Minute im Harn.
+U Warum haben Menschen mit schwerem Nierenversagen oft eine Blutarmut? | Welches Hormon bildet die Niere für die Blutbildung? | Die geschädigte Niere bildet zu wenig Erythropoetin (EPO); ohne diese Anregung bildet das Knochenmark weniger rote Blutkörperchen.
 F Wie viel Primärharn entsteht am Tag und wie viel Harn wird ausgeschieden? | Etwa 180 l Primärharn, etwa 1,5 l Harn.
 F Warum erscheint bei sehr hohem Blutzucker Glucose im Harn? | Die Transporter im proximalen Tubulus sind ausgelastet und holen nicht mehr alles zurück.
 F Wie wirkt ADH im Sammelrohr? | Es lässt die Zellen Wasserkanäle einbauen, Wasser strömt ins salzige Mark, der Harn wird konzentrierter.
@@ -268,23 +282,26 @@ T Querbrücke | Bindung eines Myosinkopfs an Aktin
 T Sarkoplasmatisches Retikulum | Membransystem der Muskelfaser, das $\ce{Ca^2+}$ speichert und freigibt
 T Troponin und Tropomyosin | Proteine am Aktin: Tropomyosin deckt die Bindungsstellen für Myosin ab, bis $\ce{Ca^2+}$ an Troponin bindet und es verschiebt
 T Motorische Einheit | ein Motoneuron mit allen Muskelfasern, die es versorgt
-> **Beispiel 1: Muskelkater nach dem Bergablauf.** Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Woran liegt das?
+> **Beispiel 1 (leicht): Muskelkater nach dem Bergablauf.** Nach einem langen Bergablauf schmerzen die Oberschenkel zwei Tage lang. Woran liegt das?
 + 1. Beim Bergablaufen bremsen die Muskeln die Bewegung ab: Sie arbeiten exzentrisch.
 + 2. Dabei entstehen feine Schäden an den Sarkomeren; die folgende Entzündung macht die Schmerzfühler empfindlicher.
 + 3. Laktat ist zu diesem Zeitpunkt längst abgebaut; es erklärt den Schmerz nicht.
 +
-+ **Beispiel 2: Troponin wird unempfindlicher.** Text: „Ein Stoff bewirkt, dass Troponin bei gleicher $\ce{Ca^2+}$-Konzentration weniger $\ce{Ca^2+}$ bindet. Nur Troponin mit gebundenem $\ce{Ca^2+}$ lässt Tropomyosin die Bindungsstellen am Aktin freigeben.“ Was folgt für die Kraft bei gleicher Erregung?
++ **Beispiel 2 (TMS-Niveau): Troponin wird unempfindlicher.** Text: „Ein Stoff bewirkt, dass Troponin bei gleicher $\ce{Ca^2+}$-Konzentration weniger $\ce{Ca^2+}$ bindet. Nur Troponin mit gebundenem $\ce{Ca^2+}$ lässt Tropomyosin die Bindungsstellen am Aktin freigeben.“ Was folgt für die Kraft bei gleicher Erregung?
 + 1. Die Erregung setzt so viel $\ce{Ca^2+}$ frei wie sonst, aber weniger Troponin bindet es.
 + 2. Damit werden weniger Bindungsstellen am Aktin frei, weniger Myosinköpfe greifen an.
 + 3. Weniger Querbrücken arbeiten gleichzeitig: Die Faser entwickelt weniger Kraft. Erst eine höhere $\ce{Ca^2+}$-Konzentration gleicht das aus.
 +
-+ **Beispiel 3: Wie viel kürzer wird eine Myofibrille?** Eine Myofibrille besteht aus 10 000 Sarkomeren von je 2,5 µm; jedes verkürzt sich auf 2,0 µm.
++ **Beispiel 3 (mittel): Wie viel kürzer wird eine Myofibrille?** Eine Myofibrille besteht aus 10 000 Sarkomeren von je 2,5 µm; jedes verkürzt sich auf 2,0 µm.
 + 1. Verkürzung je Sarkomer: 2,5 µm − 2,0 µm = 0,5 µm.
-+ 2. Insgesamt: 10 000 × 0,5 µm = 5000 µm = 5 mm.
++ 2. Insgesamt: 10 000 · 0,5 µm = 5000 µm = 5 mm.
 + 3. Die Myofibrille wird von 25 mm auf 20 mm kürzer, um 20 %, obwohl kein einziges Filament kürzer geworden ist.
 ! Merke: $\ce{Ca^2+}$ schaltet die Kontraktion ein; ATP löst die Querbrücke und liefert die Energie, um das $\ce{Ca^2+}$ zurückzupumpen.
 ? - Bei der Kontraktion werden Aktin und Myosin nicht kürzer; sie gleiten aneinander vorbei.
 + - $\ce{Ca^2+}$ und ATP vertauschen: $\ce{Ca^2+}$ schaltet die Kontraktion ein, ATP löst den Myosinkopf und treibt die Rückpumpe an.
+U Einige Stunden nach dem Tod werden die Muskeln steif (Totenstarre). Erkläre das mit dem Querbrückenzyklus. | Wozu braucht der Myosinkopf ATP? | Ohne ATP lösen sich die Myosinköpfe nicht mehr vom Aktin: Die Querbrücken bleiben fest verbunden, der Muskel lässt sich kaum dehnen.
+U Eine Myofibrille besteht aus 20 000 Sarkomeren von je 2,4 µm und verkürzt sich um 10 %. Wie lang ist jedes Sarkomer danach, und um wie viel Millimeter wird die Myofibrille kürzer? | Alle Sarkomere verkürzen sich um denselben Anteil. | Jedes Sarkomer: 2,4 µm · 0,9 = 2,16 µm. Die Myofibrille ist 20 000 · 2,4 µm = 48 000 µm = 48 mm lang und wird um 10 %, also 4,8 mm, kürzer.
+U Ein Marathonläufer und ein Sprinter lassen eine Muskelprobe untersuchen. Welcher Fasertyp überwiegt jeweils, und warum passt er zur Disziplin? | Ermüdung, Mitochondrien, Geschwindigkeit. | Marathonläufer: meist viele Typ-I-Fasern, die mit vielen Mitochondrien aerob arbeiten und spät ermüden. Sprinter: meist viele Typ-II-Fasern, die schnell und kräftig kontrahieren, aber rasch ermüden. Das Verhältnis ist weitgehend angeboren.
 F Wo ist das Aktin im Sarkomer verankert? | An den Z-Scheiben.
 F Wozu braucht der Querbrückenzyklus ATP? | Um den Myosinkopf vom Aktin zu lösen und ihn für den nächsten Kraftschlag zu spannen.
 F Was macht $\ce{Ca^2+}$ im Muskel? | Es bindet an Troponin; Tropomyosin gibt die Bindungsstellen am Aktin frei.
@@ -342,23 +359,26 @@ T EPSP | erregendes postsynaptisches Potenzial, eine Depolarisation
 T IPSP | hemmendes postsynaptisches Potenzial, meist eine Hyperpolarisation
 T Summation | Überlagerung mehrerer postsynaptischer Potenziale, die am Axonhügel über ein Aktionspotenzial entscheidet
 T Wiederaufnahme | Rücktransport des Transmitters in die Präsynapse oder in Stützzellen
-> **Beispiel 1: Muskelrelaxans in der Narkose.** Für eine Operation bekommt ein Patient ein Muskelrelaxans, das die Acetylcholinrezeptoren der Endplatte blockiert. Was folgt daraus?
+> **Beispiel 1 (leicht): Muskelrelaxans in der Narkose.** Für eine Operation bekommt ein Patient ein Muskelrelaxans, das die Acetylcholinrezeptoren der Endplatte blockiert. Was folgt daraus?
 + 1. Acetylcholin wird weiter ausgeschüttet, findet aber keine freien Rezeptoren: Die Muskelfasern werden nicht erregt.
 + 2. Auch das Zwerchfell erschlafft, der Patient muss beatmet werden.
 + 3. Das Relaxans wirkt an der Endplatte, nicht im Gehirn: Es macht weder bewusstlos noch schmerzfrei und wird deshalb nur zusammen mit einem Narkosemittel gegeben.
 +
-+ **Beispiel 2: Ein Gift am $\ce{Ca^2+}$-Kanal.** Text: „Ein Gift blockiert die spannungsgesteuerten $\ce{Ca^2+}$-Kanäle im Endknöpfchen.“ Was geschieht, wenn ein Aktionspotenzial ankommt?
++ **Beispiel 2 (mittel): Ein Gift am $\ce{Ca^2+}$-Kanal.** Text: „Ein Gift blockiert die spannungsgesteuerten $\ce{Ca^2+}$-Kanäle im Endknöpfchen.“ Was geschieht, wenn ein Aktionspotenzial ankommt?
 + 1. Das Aktionspotenzial erreicht das Endknöpfchen wie sonst.
 + 2. Durch die blockierten Kanäle strömt kein $\ce{Ca^2+}$ ein.
 + 3. Ohne $\ce{Ca^2+}$ verschmelzen die Vesikel nicht mit der Membran: Die durch das Aktionspotenzial ausgelöste Ausschüttung bleibt aus, die Postsynapse antwortet nicht.
 +
-+ **Beispiel 3: Reicht es für ein Aktionspotenzial?** Ruhepotenzial −70 mV, Schwelle −50 mV. Vereinfacht addieren sich die Potenziale: jedes EPSP +5 mV, jedes IPSP −4 mV. Zwei getrennte Fälle, jeweils vom Ruhepotenzial aus: Im ersten treffen gleichzeitig 3 EPSP und 1 IPSP verschiedener Synapsen ein, im zweiten gleichzeitig 5 EPSP verschiedener Synapsen.
-+ 1. Erster Fall: −70 + 3 × 5 − 4 = −59 mV; die Schwelle wird nicht erreicht.
-+ 2. Zweiter Fall: −70 + 5 × 5 = −45 mV; die Schwelle ist überschritten, ein Aktionspotenzial entsteht.
++ **Beispiel 3 (mittel): Reicht es für ein Aktionspotenzial?** Ruhepotenzial −70 mV, Schwelle −50 mV. Vereinfacht addieren sich die Potenziale: jedes EPSP +5 mV, jedes IPSP −4 mV. Zwei getrennte Fälle, jeweils vom Ruhepotenzial aus: Im ersten treffen gleichzeitig 3 EPSP und 1 IPSP verschiedener Synapsen ein, im zweiten gleichzeitig 5 EPSP verschiedener Synapsen.
++ 1. Erster Fall: −70 + 3 · 5 − 4 = −59 mV; die Schwelle wird nicht erreicht.
++ 2. Zweiter Fall: −70 + 5 · 5 = −45 mV; die Schwelle ist überschritten, ein Aktionspotenzial entsteht.
 + 3. Mehrere Synapsen zugleich: Das ist räumliche Summation.
 ! Merke: $\ce{Ca^2+}$ rein → Transmitter raus → Rezeptor → Kanal; ob erregt oder gehemmt wird, entscheidet der Rezeptor.
 ? - Ein einzelnes EPSP löst meist kein Aktionspotenzial aus; erst die Summe am Axonhügel entscheidet.
 + - Erregend oder hemmend dem Transmitter selbst zuschreiben: Dasselbe Acetylcholin erregt den Skelettmuskel und verlangsamt das Herz.
+U Ein Insektizid hemmt die Acetylcholinesterase. Was geschieht an der Endplatte? | Wie endet die Wirkung von Acetylcholin normalerweise? | Acetylcholin wird im Spalt nicht mehr gespalten, bleibt länger und erregt die Rezeptoren immer wieder: Die Muskeln zucken und verkrampfen.
+U Ruhepotenzial −70 mV, Schwelle −50 mV, jedes EPSP +6 mV (vereinfacht addiert). Wie viele EPSP müssen gleichzeitig eintreffen, damit ein Aktionspotenzial entsteht? | Wie viele Millivolt fehlen bis zur Schwelle? | Es fehlen 20 mV. Drei EPSP ergeben −70 + 18 = −52 mV, zu wenig; vier ergeben −70 + 24 = −46 mV: Mindestens vier sind nötig.
+U Ein Antidepressivum hemmt die Wiederaufnahme von Serotonin. Wie ändern sich Menge und Wirkdauer von Serotonin im synaptischen Spalt? | Wodurch wird das Signal beendet? | Serotonin wird langsamer aus dem Spalt entfernt: Es bleibt mehr davon länger dort und wirkt länger an den Rezeptoren.
 F Was löst die Ausschüttung des Transmitters aus? | Der Einstrom von $\ce{Ca^2+}$ in das Endknöpfchen.
 F Wie wird die Wirkung von Acetylcholin beendet? | Die Acetylcholinesterase spaltet es im Spalt.
 F Welche Ionenbewegung erzeugt ein IPSP? | Einstrom von $\ce{Cl-}$ oder Ausstrom von $\ce{K+}$.
@@ -412,10 +432,10 @@ P Ein **Reflex** ist eine schnelle, unwillkürliche und immer gleich ablaufende 
 - Polysynaptisch: längere und mit der Reizstärke wechselnde Dauer, Ausbreitung bei starkem Reiz, Gewöhnung bei Wiederholung
 - Reflexe des Hirnstamms: Pupillenreflex, Husten, Schlucken; auch viele vegetative Regelungen laufen als Reflex, etwa die Blutdruckregelung über Druckfühler (Lektion „Ursache, Wirkung und Regelkreise“)
 = Das vegetative Nervensystem: Sympathikus und Parasympathikus
-P Das vegetative Nervensystem hat zwei Teile, die an den meisten Organen als Gegenspieler arbeiten. Den Sinn erkennt man an der Lage, für die sie gemacht sind. Der **Sympathikus** bereitet den Körper auf Leistung nach außen vor, auf Kampf oder Flucht: Das Herz schlägt schneller und kräftiger, die Bronchien weiten sich, die Pupillen werden weit, die Leber gibt Glucose ab, und alles, was gerade nicht gebraucht wird, wird gedrosselt, vor allem Verdauung und Durchblutung des Darms. Der **Parasympathikus** ist für Ruhe, Erholung und Verdauung zuständig: Das Herz schlägt langsamer, der Darm bewegt sich, Drüsen bilden Speichel und Verdauungssäfte, die Blase wird entleert. Beide sind ständig ein wenig aktiv; ein Organ wird verstellt, indem der eine mehr und der andere weniger arbeitet. Bei beiden liegen zwischen ZNS und Organ **zwei Nervenzellen hintereinander**, umgeschaltet in einem Ganglion. Der Sympathikus entspringt im Seitenhorn des Brust- und oberen Lendenmarks (T1 bis L2) und schaltet meist im **Grenzstrang** neben der Wirbelsäule um; der Parasympathikus entspringt im Hirnstamm (vor allem über den **Vagusnerv**) und im Kreuzbeinmark (S2 bis S4) und schaltet nahe am oder im Organ um. Die Botenstoffe merkt man sich so: In allen Ganglien wird mit **Acetylcholin** umgeschaltet; am Organ setzt der Parasympathikus wieder Acetylcholin frei, der Sympathikus meist **Noradrenalin**. Eine Ausnahme sind die Schweißdrüsen, die zwar vom Sympathikus versorgt werden, aber über Acetylcholin. Das **Nebennierenmark** ist eine Art umgebautes sympathisches Ganglion: Es gibt Adrenalin (rund 80 %) und Noradrenalin ins Blut ab und verstärkt so die Wirkung im ganzen Körper. Welche Wirkung ein Botenstoff hat, entscheidet der **Rezeptor** am Organ: Noradrenalin und Adrenalin wirken über α- und β-Rezeptoren, etwa β1 am Herzen (schneller, kräftiger), β2 an Bronchien (weiter) und α1 an vielen Gefäßen (enger). Darauf zielen Medikamente: **Sympathomimetika** ahmen den Sympathikus nach, **Betablocker** besetzen β-Rezeptoren, **Parasympatholytika** wie Atropin blockieren die Acetylcholin-Rezeptoren an den Organen.
+P Das vegetative Nervensystem hat zwei Teile, die an den meisten Organen als Gegenspieler arbeiten. Den Sinn erkennt man an der Lage, für die sie gemacht sind. Der **Sympathikus** bereitet den Körper auf Leistung nach außen vor, auf Kampf oder Flucht: Das Herz schlägt schneller und kräftiger, die Bronchien weiten sich, die Pupillen werden weit, die Leber gibt Glucose ab, und alles, was gerade nicht gebraucht wird, wird gedrosselt, vor allem Verdauung und Durchblutung des Darms. Der **Parasympathikus** ist für Ruhe, Erholung und Verdauung zuständig: Das Herz schlägt langsamer, der Darm bewegt sich, Drüsen bilden Speichel und Verdauungssäfte, die Blase wird entleert. Beide sind ständig ein wenig aktiv; ein Organ wird verstellt, indem der eine mehr und der andere weniger arbeitet. Bei beiden liegen zwischen ZNS und Organ **zwei Nervenzellen hintereinander**, umgeschaltet in einem Ganglion. Der Sympathikus entspringt im Seitenhorn des Brust- und oberen Lendenmarks (T1 bis L2) und schaltet meist im **Grenzstrang** neben der Wirbelsäule um; der Parasympathikus entspringt im Hirnstamm (vor allem über den **Vagusnerv**) und im Kreuzbeinmark (S2 bis S4) und schaltet nahe am oder im Organ um. Die Botenstoffe merkt man sich so: In allen Ganglien wird mit **Acetylcholin** umgeschaltet; am Organ setzt der Parasympathikus wieder Acetylcholin frei, der Sympathikus meist **Noradrenalin**. Eine Ausnahme sind die Schweißdrüsen, die zwar vom Sympathikus versorgt werden, aber über Acetylcholin. Das **Nebennierenmark** ist eine Art umgebautes sympathisches Ganglion: Es gibt Adrenalin (rund 80 %) und Noradrenalin ins Blut ab und verstärkt so die Wirkung im ganzen Körper. Welche Wirkung ein Botenstoff hat, entscheidet der **Rezeptor** am Organ: Noradrenalin und Adrenalin wirken über α- und β-Rezeptoren, etwa $\beta_1$ am Herzen (schneller, kräftiger), $\beta_2$ an Bronchien (weiter) und $\alpha_1$ an vielen Gefäßen (enger). Darauf zielen Medikamente: **Sympathomimetika** ahmen den Sympathikus nach, **Betablocker** besetzen β-Rezeptoren, **Parasympatholytika** wie Atropin blockieren die Acetylcholin-Rezeptoren an den Organen.
 - Sympathikus: Leistung, Kampf und Flucht; Parasympathikus: Ruhe, Verdauung, Erholung
 - Herz: Sympathikus Frequenz und Kraft hoch; Parasympathikus (Vagus) Frequenz runter. In Ruhe überwiegt der Vagus, deshalb liegt der Ruhepuls unter der Eigenfrequenz des Sinusknotens
-- Bronchien: Sympathikus weit (β2); Parasympathikus eng, mehr Schleim
+- Bronchien: Sympathikus weit ($\beta_2$); Parasympathikus eng, mehr Schleim
 - Pupille: Sympathikus weit; Parasympathikus eng (Ringmuskel der Iris)
 - Magen und Darm: Sympathikus Bewegung, Säfte und Durchblutung runter; Parasympathikus Bewegung und Drüsen hoch
 - Speicheldrüsen: Parasympathikus viel, dünnflüssiger Speichel; Sympathikus wenig, zäher Speichel (trockener Mund bei Aufregung)
@@ -464,10 +484,10 @@ T Sympathikus und Parasympathikus | die beiden Teile des vegetativen Nervensyste
 + 4. III: Der Nerv selbst ist heil, aber der willkürliche Befehl kommt aus dem Gehirn und muss an T6 vorbei. Das geht nicht: Folgt nicht. Wer nur denkt „der Nerv ist doch intakt“, verwechselt das zweite Motoneuron mit dem Befehl von oben.
 + 5. Richtig sind I und II. Das Hintergrundwissen (Segmente, Parasympathikus im Kreuzbeinmark, willkürlich heißt vom Gehirn) spart Lesezeit; die Antwort selbst steht im Text.
 +
-+ **Beispiel 5 (TMS-Niveau): Betablocker und Asthma.** Text: „Noradrenalin und Adrenalin wirken am Herzen über β1-Rezeptoren und steigern Frequenz und Kraft. An der Muskulatur der Bronchien wirken sie über β2-Rezeptoren und lassen sie erschlaffen, sodass die Atemwege weiter werden. Betablocker besetzen β-Rezeptoren, ohne sie zu aktivieren. Nicht selektive Betablocker besetzen β1- und β2-Rezeptoren gleich stark, selektive Betablocker vor allem β1-Rezeptoren.“ Welche Aussagen lassen sich ableiten? I. Ein nicht selektiver Betablocker kann die Bronchien enger werden lassen. II. Betablocker senken die Herzfrequenz bei Belastung stärker als in Ruhe. III. Ein selektiver Betablocker beeinflusst die Bronchien weniger als ein nicht selektiver.
-+ 1. I: Wird β2 besetzt, fehlt die erweiternde Wirkung des Sympathikus an den Bronchien. Folgt; bei Asthma ist das gefährlich (Lektion „Atmung und Lunge“).
++ **Beispiel 5 (TMS-Niveau): Betablocker und Asthma.** Text: „Noradrenalin und Adrenalin wirken am Herzen über $\beta_1$-Rezeptoren und steigern Frequenz und Kraft. An der Muskulatur der Bronchien wirken sie über $\beta_2$-Rezeptoren und lassen sie erschlaffen, sodass die Atemwege weiter werden. Betablocker besetzen β-Rezeptoren, ohne sie zu aktivieren. Nicht selektive Betablocker besetzen $\beta_1$- und $\beta_2$-Rezeptoren gleich stark, selektive Betablocker vor allem $\beta_1$-Rezeptoren.“ Welche Aussagen lassen sich ableiten? I. Ein nicht selektiver Betablocker kann die Bronchien enger werden lassen. II. Betablocker senken die Herzfrequenz bei Belastung stärker als in Ruhe. III. Ein selektiver Betablocker beeinflusst die Bronchien weniger als ein nicht selektiver.
++ 1. I: Wird $\beta_2$ besetzt, fehlt die erweiternde Wirkung des Sympathikus an den Bronchien. Folgt; bei Asthma ist das gefährlich (Lektion „Atmung und Lunge“).
 + 2. II: Physiologisch ist der Effekt unter Belastung, wenn viel Noradrenalin wirkt, tatsächlich größer; das steht aber nicht im Text. Nicht ableitbar. Hier lockt das Hintergrundwissen in die Falle.
-+ 3. III: Selektiv heißt vor allem β1; an den Bronchien sitzen β2-Rezeptoren. Folgt.
++ 3. III: Selektiv heißt vor allem $\beta_1$; an den Bronchien sitzen $\beta_2$-Rezeptoren. Folgt.
 + 4. Richtig sind I und III.
 ! Merke: Hinten hinein, vorn hinaus: Hinterwurzel sensibel, Vorderwurzel motorisch. Ein Querschnitt nimmt alles, was unterhalb austritt. Ein Reflex braucht alle fünf Glieder seines Bogens, aber nicht das Großhirn. Sympathikus = Leistung nach außen (Herz schnell, Bronchien und Pupillen weit, Darm gebremst); Parasympathikus = Ruhe und Verdauung.
 ? - Die Lage der grauen Substanz verwechseln: Im Rückenmark liegt sie innen, im Großhirn außen als Rinde.
@@ -510,7 +530,7 @@ P Die Lunge hat keine eigenen Muskeln; sie folgt dem Brustkorb. Das gelingt, wei
 - Luft strömt immer vom höheren zum niedrigeren Druck; die Volumenänderung des Brustkorbs erzeugt den Druckunterschied (Lektion „Allgemeine Gasgleichung“)
 - Atemzugvolumen in Ruhe etwa 0,5 l, Atemfrequenz 12 bis 16 pro Minute
 - Atemminutenvolumen $\text{AMV} = \text{AZV} \cdot \text{AF}$, in Ruhe etwa 0,5 l · 14/min = 7 l/min; bei harter Belastung über 100 l/min
-- Für den Gasaustausch zählt nur die **alveoläre Ventilation** $= (\text{AZV} - \text{Totraum}) \cdot \text{AF}$, in Ruhe etwa (0,5 − 0,15) l · 14/min ≈ 4,9 l/min; flaches, schnelles Atmen verliert einen größeren Anteil an den Totraum
+- Für den Gasaustausch zählt nur die **alveoläre Ventilation** $\text{AV} = (\text{AZV} - \text{Totraum}) \cdot \text{AF}$, in Ruhe etwa (0,5 − 0,15) l · 14/min ≈ 4,9 l/min; flaches, schnelles Atmen verliert einen größeren Anteil an den Totraum
 - Vitalkapazität (größtes ausatembares Volumen nach tiefster Einatmung) etwa 3 bis 5 l; nach voller Ausatmung bleiben etwa 1,2 l in der Lunge (Residualvolumen)
 - **Einsekundenkapazität**: Luftmenge, die man nach tiefster Einatmung in der ersten Sekunde ausatmen kann, normal über etwa 70 % der Vitalkapazität
 = Gasaustausch: Partialdrücke und Diffusion
@@ -532,7 +552,7 @@ P Sauerstoff löst sich schlecht in Wasser: Bei normalem Partialdruck sind nur e
 - Rechtsverschiebung (leichtere Abgabe): mehr $\ce{CO2}$, niedrigerer pH, höhere Temperatur; fetales Hämoglobin und Myoglobin binden fester
 - Kohlenmonoxid bindet etwa 200- bis 300-mal fester an dieselbe Stelle wie $\ce{O2}$ und blockiert so Hämoglobin
 - $\ce{CO2}$-Transport: rund 70 bis 80 % als $\ce{HCO3-}$, rund 10 bis 20 % am Hämoglobin gebunden, rund 10 % gelöst
-- Sauerstoffaufnahme = Herzzeitvolumen mal Unterschied im Sauerstoffgehalt zwischen arteriellem und venösem Blut (Lektion „Raten und Bilanzen“)
+- $\text{Sauerstoffaufnahme} = \text{Herzzeitvolumen} \cdot (\text{arterieller} - \text{venöser Sauerstoffgehalt})$ (Lektion „Raten und Bilanzen“)
 = Regulation der Atmung
 P Den Takt der Atmung erzeugt das **Atemzentrum** im Hirnstamm (verlängertes Mark und Brücke) von selbst; willkürlich kann man ihn nur eine Zeit lang verstellen. Die wichtigste Regelgröße ist nicht der Sauerstoff, sondern das **Kohlendioxid** und mit ihm der pH-Wert. Fühler (Chemorezeptoren) im verlängerten Mark messen den pH-Wert der Hirnflüssigkeit, der dem $\ce{CO2}$ im Blut sehr rasch folgt, und schon ein kleiner Anstieg von $p_{\ce{CO2}}$ steigert die Atmung deutlich. Fühler an der Halsschlagader und am Aortenbogen messen zusätzlich den Sauerstoff, reagieren aber erst kräftig, wenn $p_{\ce{O2}}$ unter etwa 60 mmHg fällt. Warum diese Arbeitsteilung? Wegen der flachen Bindungskurve ändert ein Abfall von 100 auf 70 mmHg die Beladung des Hämoglobins kaum; eine starke Reaktion wäre unnötig. Kohlendioxid dagegen entsteht ständig im Stoffwechsel und bestimmt über die Gleichung oben direkt den pH-Wert; es muss genau so schnell abgeatmet werden, wie es entsteht. Die Folgen kann man vorhersagen. Wer absichtlich schnell und tief atmet (**Hyperventilation**), atmet mehr $\ce{CO2}$ ab, als entsteht: Das Blut wird basischer, der Atemantrieb verschwindet, und es kribbelt in Händen und um den Mund. Taucht er danach, setzt der Drang zum Atmen später ein, während der Sauerstoff weiter verbraucht wird; er kann ohne Vorwarnung bewusstlos werden. Bildet der Stoffwechsel viel Säure (harte Belastung, entgleister Diabetes), atmet der Körper tiefer und schneller und gleicht so innerhalb von Minuten teilweise aus; die Niere regelt langsamer über Tage (Lektion „Niere“).
 - Atemzentrum im Hirnstamm: erzeugt den Rhythmus, willkürlich begrenzt verstellbar
@@ -542,11 +562,11 @@ P Den Takt der Atmung erzeugt das **Atemzentrum** im Hirnstamm (verlängertes Ma
 - Lunge regelt den Säure-Basen-Haushalt über $\ce{CO2}$ in Minuten, die Niere über $\ce{H+}$ und $\ce{HCO3-}$ in Tagen (Lektion „Henderson-Hasselbalch, Puffer“)
 - In großer Höhe: weniger $\ce{O2}$ → mehr Atmung → weniger $\ce{CO2}$ → basischeres Blut; über Tage scheidet die Niere $\ce{HCO3-}$ aus, und die Niere bildet mehr Erythropoetin (EPO)
 = Störungen: Asthma und andere Verengungen
-P Der Widerstand, den die Luft in einem Rohr überwinden muss, hängt sehr stark vom Radius ab: Nach Hagen-Poiseuille gilt $R \sim \frac{1}{r^4}$, eine Halbierung des Radius erhöht den Widerstand also auf das 16-Fache (Lektion „Strömung: Kontinuität und Hagen-Poiseuille“). Schon eine leichte Verengung vieler kleiner Atemwege macht das Atmen deshalb schwer. Eine solche Verengung heißt **Obstruktion**. Beim **Asthma** sind die Atemwege dauerhaft entzündet und überempfindlich. Auslöser wie Allergene, kalte trockene Luft, Anstrengung oder Infekte lassen die glatte Muskulatur der Bronchien krampfen, die Schleimhaut anschwellen und zähen Schleim entstehen. Vor allem das **Ausatmen** fällt schwer: Beim kräftigen Ausatmen drückt der steigende Druck im Brustkorb auch von außen auf die kleinen Atemwege ohne Knorpel und engt sie zusätzlich ein, Luft bleibt gefangen, und man hört ein Pfeifen. Gemessen wird die Obstruktion an der **Einsekundenkapazität**: Sie sinkt im Verhältnis zur Vitalkapazität. Typisch für Asthma ist, dass die Verengung sich zurückbildet. Daraus ergeben sich zwei Wirkprinzipien. **β2-Sympathomimetika** ahmen den Sympathikus an den β2-Rezeptoren der Bronchialmuskeln nach und erweitern die Bronchien innerhalb von Minuten (Lektion „Nervensystem: Aufbau und Reflexe“); gegen die Entzündung tun sie nichts. **Kortison zum Inhalieren** hemmt die Entzündung, wirkt aber erst über Tage. Von der Obstruktion unterscheidet man die **Restriktion**: Die Lunge kann sich nicht weit genug ausdehnen, etwa bei vernarbtem Lungengewebe; dann sinkt die Vitalkapazität, das Verhältnis der Einsekundenkapazität zu ihr bleibt aber normal.
+P Der Widerstand, den die Luft in einem Rohr überwinden muss, hängt sehr stark vom Radius ab: Nach Hagen-Poiseuille gilt $R \sim \frac{1}{r^4}$, eine Halbierung des Radius erhöht den Widerstand also auf das 16-Fache (Lektion „Strömung: Kontinuität und Hagen-Poiseuille“). Schon eine leichte Verengung vieler kleiner Atemwege macht das Atmen deshalb schwer. Eine solche Verengung heißt **Obstruktion**. Beim **Asthma** sind die Atemwege dauerhaft entzündet und überempfindlich. Auslöser wie Allergene, kalte trockene Luft, Anstrengung oder Infekte lassen die glatte Muskulatur der Bronchien krampfen, die Schleimhaut anschwellen und zähen Schleim entstehen. Vor allem das **Ausatmen** fällt schwer: Beim kräftigen Ausatmen drückt der steigende Druck im Brustkorb auch von außen auf die kleinen Atemwege ohne Knorpel und engt sie zusätzlich ein, Luft bleibt gefangen, und man hört ein Pfeifen. Gemessen wird die Obstruktion an der **Einsekundenkapazität**: Sie sinkt im Verhältnis zur Vitalkapazität. Typisch für Asthma ist, dass die Verengung sich zurückbildet. Daraus ergeben sich zwei Wirkprinzipien. **$\beta_2$-Sympathomimetika** ahmen den Sympathikus an den $\beta_2$-Rezeptoren der Bronchialmuskeln nach und erweitern die Bronchien innerhalb von Minuten (Lektion „Nervensystem: Aufbau und Reflexe“); gegen die Entzündung tun sie nichts. **Kortison zum Inhalieren** hemmt die Entzündung, wirkt aber erst über Tage. Von der Obstruktion unterscheidet man die **Restriktion**: Die Lunge kann sich nicht weit genug ausdehnen, etwa bei vernarbtem Lungengewebe; dann sinkt die Vitalkapazität, das Verhältnis der Einsekundenkapazität zu ihr bleibt aber normal.
 - Obstruktion: Atemwege verengt, Widerstand hoch, Einsekundenkapazität im Verhältnis zur Vitalkapazität erniedrigt (unter etwa 70 %)
 - Restriktion: Lunge dehnt sich zu wenig aus, Vitalkapazität erniedrigt, das Verhältnis bleibt normal
 - Asthma: Entzündung, Bronchialmuskelkrampf, Schleimhautschwellung, zäher Schleim; anfallsweise und rückbildungsfähig; Ausatmen besonders erschwert
-- β2-Sympathomimetika: erweitern die Bronchien in Minuten, ohne Wirkung auf die Entzündung; inhaliertes Kortison: hemmt die Entzündung, Wirkung über Tage
+- $\beta_2$-Sympathomimetika: erweitern die Bronchien in Minuten, ohne Wirkung auf die Entzündung; inhaliertes Kortison: hemmt die Entzündung, Wirkung über Tage
 - Der Parasympathikus verengt die Bronchien; nicht selektive Betablocker können bei Asthma einen Anfall auslösen
 - Chronisch obstruktive Lungenerkrankung (COPD), meist durch Rauchen: Verengung bildet sich nicht ganz zurück; beim Lungenemphysem gehen Wände der Bläschen zugrunde, die Austauschfläche und die elastische Rückstellkraft schwinden
 = Zusammenhänge und was der TMS fragt
@@ -743,7 +763,7 @@ E Diese Lektion ist Hintergrundwissen über den Test hinaus: Der TMSnat setzt in
 = Bestandteile des Blutes und Hämatokrit
 P Blut ist eine Flüssigkeit, in der Zellen schwimmen. Ein Erwachsener hat etwa 7 bis 8 % seiner Körpermasse an Blut, bei 70 kg also rund 5 l. Lässt man eine Blutprobe, die man vorher ungerinnbar gemacht hat, in einem Röhrchen schnell schleudern (zentrifugieren), trennt sie sich nach der Dichte: Unten sammeln sich die schweren roten Blutkörperchen, darüber liegt eine dünne weißliche Schicht aus weißen Blutkörperchen und Blutplättchen, und oben steht das gelbliche **Blutplasma**. Der Anteil der Zellen am ganzen Blutvolumen heißt **Hämatokrit**; praktisch sind das die roten Blutkörperchen, weil die anderen Zellen kaum Volumen haben. Er liegt bei Männern bei etwa 40 bis 50 %, bei Frauen bei etwa 37 bis 45 % (die Grenzen unterscheiden sich je nach Buch und Labor ein wenig). Wichtig ist, dass der Hämatokrit ein **Anteil** ist, kein Gehalt: Er steigt, wenn mehr Zellen da sind (etwa nach Wochen in großer Höhe, weil die Niere dann mehr Erythropoetin bildet, Lektion „Ursache, Wirkung und Regelkreise“), aber ebenso, wenn bei gleicher Zellzahl Plasma fehlt (starkes Schwitzen, Durchfall, zu wenig Trinken). Er sinkt, wenn Zellen fehlen (Blutarmut, Anämie) oder wenn das Plasma zunimmt; Ausdauertraining und Hitzeanpassung vergrößern das Plasmavolumen und senken den Hämatokrit darum leicht, obwohl der Körper eher mehr rote Blutkörperchen hat. Nach einer plötzlichen Blutung ist er zunächst unverändert, denn es geht vollständiges Blut verloren, Zellen und Plasma im selben Verhältnis. Erst in den folgenden Stunden strömt Flüssigkeit aus dem Gewebe nach und verdünnt das Blut; jetzt sinkt er.
 - Blut = Blutplasma (etwa 55 %) + Blutzellen (etwa 45 %); Blutvolumen etwa 7 bis 8 % der Körpermasse, rund 5 l
-- Hämatokrit = Volumen der Blutzellen : Volumen des Blutes; Männer etwa 40 bis 50 %, Frauen etwa 37 bis 45 %
+- $\text{Hämatokrit} = V_\text{Blutzellen} : V_\text{Blut}$; Männer etwa 40 bis 50 %, Frauen etwa 37 bis 45 %
 - Hämatokrit höher: mehr rote Blutkörperchen (Höhe, Erythropoetin) oder weniger Plasma (Wasserverlust); viele Zellen machen das Blut zähflüssiger. Niedriger: Blutarmut oder mehr Plasma (Training, Infusion, Flüssigkeit nach einer Blutung)
 - Direkt nach einer akuten Blutung ist der Hämatokrit unverändert; er fällt erst, wenn Flüssigkeit aus dem Gewebe nachströmt
 - Alle Blutzellen entstehen aus Stammzellen im **roten Knochenmark** (beim Erwachsenen vor allem in Becken, Wirbelkörpern, Brustbein, Rippen und Schädel; Lektion „Knochen und Haut“)
@@ -817,7 +837,7 @@ T Gerinnungskaskade | Kette von Gerinnungsfaktoren, in der die meisten aktiviert
 T Fibrinolyse | Auflösung des Fibrinnetzes durch Plasmin, nachdem die Wunde verheilt ist
 T Lymphe | Flüssigkeit in den Lymphgefäßen: Gewebeflüssigkeit, die nicht direkt ins Blut zurückkehrt, mit Eiweißen und Zellen
 > **Beispiel 1 (leicht): Was steckt in 5 Litern Blut?** Ein Mann hat 5 l Blut und einen Hämatokrit von 45 %. Wie viel Plasma und wie viel Zellvolumen hat er?
-+ 1. Zellvolumen = Hämatokrit · Blutvolumen = 0,45 · 5 l = 2,25 l.
++ 1. $\text{Zellvolumen} = \text{Hämatokrit} \cdot \text{Blutvolumen} = 0{,}45 \cdot 5\ \text{l} = 2{,}25\ \text{l}$.
 + 2. Plasma = 5 l − 2,25 l = 2,75 l.
 + 3. Kontrolle: Plasma ist etwa 55 %, wie erwartet.
 +

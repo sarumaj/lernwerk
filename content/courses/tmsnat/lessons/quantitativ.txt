@@ -11,9 +11,9 @@ E Die Aufgabengruppe „Quantitative und formale Probleme“ prüft, ob du mit G
 - Bei mehreren Einflussgrößen jede einzeln behandeln: Doppelt so viele Geräte und die halbe Zeit ergeben dieselbe Menge. Man multipliziert die einzelnen Faktoren
 B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: Hyperbel, das Produkt bleibt gleich.
 = Dosierung und Infusion
-- Dosierungen: Tagesdosis in mg/kg × Körpermasse → Tagesmenge → durch Zahl der Gaben → durch die Konzentration (mg/ml) teilen, das ergibt das Volumen in ml
-- Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (× 60)
-- Tropfgeschwindigkeit: ml/h × Tropfen pro ml : 60 = Tropfen pro Minute
+- Dosierungen: Tagesdosis in mg/kg · Körpermasse → Tagesmenge → durch Zahl der Gaben → durch die Konzentration (mg/ml) teilen, das ergibt das Volumen in ml
+- Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (· 60)
+- Tropfgeschwindigkeit: ml/h · Tropfen pro ml : 60 = Tropfen pro Minute
 - Die Konzentration einer Lösung ist ein Dreisatz für sich: 100 mg in 5 ml sind 20 mg/ml. Gesucht ist meist das Volumen: Menge : Konzentration
 - Mikrogramm nicht übersehen: 1 mg = 1000 µg. Dosen für Perfusoren stehen oft in µg/(kg · min)
 = Arbeitsweise
@@ -22,8 +22,8 @@ B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: 
 - Am Ende fragen, ob die Größenordnung stimmt und wie gerundet werden muss: Personen und Geräte rundet man auf, wenn eine Arbeit sicher geschafft werden soll
 - Zeitrichtwert: 2,5 Minuten pro Aufgabe; schwere Aufgaben markieren und später lösen
 = Zusammenhänge und was der TMS fragt
-- Physik: Viele Gesetze sind Proportionalitäten (Ohmsches Gesetz, Hebelgesetz, Boyle-Mariotte als antiproportionaler Fall $p \cdot V = \text{konstant}$)
-- Medizin: Herzzeitvolumen = Schlagvolumen × Herzfrequenz; Ficksches Prinzip; Dosis nach Körpermasse
+- Physik: Viele Gesetze sind Proportionalitäten (Ohmsches Gesetz, Hebelgesetz, Boyle-Mariotte als antiproportionaler Fall $p \cdot V = \text{konstant}$: Bei gleicher Temperatur bleibt Druck mal Volumen gleich, Lektion „Allgemeine Gasgleichung“)
+- Medizin: Herzzeitvolumen = Schlagvolumen · Herzfrequenz; Ficksches Prinzip; Dosis nach Körpermasse
 - Typische Aufgaben: Einzeldosis eines Saftes, Rate eines Perfusors, Tropfen pro Minute, Arbeitszeit mit mehr oder weniger Personen, Dreisätze mit zwei veränderten Größen
 T Proportionalitätsfaktor | fester Quotient zweier proportionaler Größen
 T Dosis | Wirkstoffmenge, oft pro kg Körpermasse angegeben
@@ -49,6 +49,13 @@ T Perfusor | Spritzenpumpe, die eine kleine Menge Lösung sehr gleichmäßig zuf
 + 1. Satzprobe: weniger Zeit, mehr Kräfte, also antiproportional; das Produkt (30 Stunden) bleibt.
 + 2. Kräfte = 30 : 4 = 7,5.
 + 3. Halbe Kräfte gibt es nicht; damit es sicher reicht, braucht man 8.
++
++ **Beispiel 5 (TMS-Niveau): Zwei Größen ändern sich.** 2 Analysegeräte messen in 3 h zusammen 180 Proben. Wie viele Proben messen 5 Geräte in 4 h?
++ 1. Auf eine Einheit herunterrechnen: pro Gerät und Stunde 180 : 2 : 3 = 30 Proben.
++ 2. Jede Größe einzeln prüfen: mehr Geräte, mehr Proben (proportional); mehr Zeit, mehr Proben (proportional).
++ 3. Hochrechnen: 30 · 5 · 4 = 600 Proben. Mit Faktoren dasselbe: $180 \cdot \tfrac{5}{2} \cdot \tfrac{4}{3} = 600$.
++ 4. Ist eine Zeit gesucht, wirkt die Gerätezahl antiproportional: 600 Proben mit 4 Geräten dauern 600 : (30 · 4) = 5 h.
++ 5. Typischer Fehler: nur eine der beiden Größen ändern (180 · 5 : 2 = 450 oder 180 · 4 : 3 = 240).
 ! Merke: Vor dem Rechnen entscheiden: Quotient konstant oder Produkt konstant? Jeden Schritt mit Einheit aufschreiben.
 ? - Antiproportionale Aufgaben proportional rechnen (mehr Personen, mehr Zeit).
 + - µg und mg oder Minuten und Stunden nicht umrechnen; der Fehler um den Faktor 60 oder 1000 steht fast immer als Antwortoption da.
@@ -79,9 +86,9 @@ B q-vorsilben-leiter.svg | Die Vorsilben auf einer Leiter der Zehnerpotenzen: Vo
 - Steht die umzurechnende Einheit im Nenner, kehrt sich die Richtung um: 1 pro Minute sind 60 pro Stunde, aber 1 Minute sind 1/60 Stunde
 - Geschwindigkeit: 1 m/s = 3,6 km/h, denn 1 m/s sind 3600 m in einer Stunde, also 3,6 km/h
 = Konzentrationen
-- mg/dl → g/l: × 10 und : 1000, dann durch die molare Masse → mol/l
-- mmol/l × molare Masse (g/mol) = mg/l
-- Der Grund für das „× 10“: Ein Liter hat zehn Deziliter, also steckt in einem Liter zehnmal so viel wie in einem Deziliter
+- mg/dl → g/l: · 10 und : 1000, dann durch die molare Masse → mol/l
+- mmol/l · molare Masse (g/mol) = mg/l
+- Der Grund für das „· 10“: Ein Liter hat zehn Deziliter, also steckt in einem Liter zehnmal so viel wie in einem Deziliter
 B q-natrium-umrechnung.svg | Beispiel 1 Schritt für Schritt: 322 mg/dl mal 10 ergibt 3220 mg/l, weil ein Liter zehn Deziliter mit je 322 mg enthält. Durch die molare Masse 23 mg/mmol geteilt ergibt sich $3220 : 23 = 140$ mmol/l, der normale Natriumwert.
 = Zehnerpotenzen und Plausibilität
 - Zehnerpotenzen: Vorfaktoren multiplizieren, Exponenten addieren
@@ -93,7 +100,7 @@ B q-natrium-umrechnung.svg | Beispiel 1 Schritt für Schritt: 322 mg/dl mal 10 e
 - Abgeleitete Einheiten in Basiseinheiten zerlegen: $\text{N} = \text{kg} \cdot \text{m/s}^2$, $\text{J} = \text{N} \cdot \text{m}$, $\text{W} = \text{J/s}$, $\text{Pa} = \text{N/m}^2$
 - Formeln als Antwortoptionen zuerst über die Einheit prüfen: Jede Option, die nicht die gesuchte Einheit ergibt, fällt weg, ohne dass gerechnet werden muss
 - Einheit einer Konstanten: die Formel nach der Konstanten umstellen, dann die Einheiten einsetzen
-- Exponenten und die Argumente von Funktionen wie $e^x$ und $\log x$ haben keine Einheit: In $e^{-k \cdot t}$ hat $k$ die Einheit 1/Zeit
+- Exponenten und die Argumente von Funktionen wie $e^x$ und $\log x$ haben keine Einheit, weil $e^x$, $10^x$ und $\log x$ nur für reine Zahlen definiert sind (man kann nicht „e hoch 3 Stunden“ rechnen). In $e^{-k \cdot t}$ muss deshalb $k \cdot t$ eine reine Zahl sein: $k$ hat die Einheit 1/Zeit, bei $t$ in Stunden also 1/h
 - Zahlenfaktoren (2, ½, π) haben keine Einheit; die Einheitengleichung findet sie nicht, eine Probe mit passend gewählten Zahlen kann sie aufdecken
 - Addieren und vergleichen kann man nur Größen derselben Art, und vorher bringt man sie auf eine Einheit (1 m + 20 cm = 1,2 m); eine Formel, in der kg zu m addiert wird, ist sicher falsch
 = Zusammenhänge und was der TMS fragt
@@ -105,8 +112,8 @@ T Größenordnung | Zehnerpotenz, in der ein Wert liegt
 T Plausibilitätsprüfung | Vergleich des Ergebnisses mit einem bekannten Richtwert
 T Einheitengleichung | die Formel mit Einheiten statt Größen; beide Seiten müssen dieselbe Einheit ergeben
 T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. $\text{m} = 10^{-3}$, $\mu = 10^{-6}$
-> **Beispiel 1: Natrium in mmol/l.** Ein Labor gibt das Serum-Natrium mit 322 mg/dl an. Wie viel mmol/l sind das? (M(Na) = 23 g/mol)
-+ 1. mg/dl → mg/l: × 10 = 3220 mg/l.
+> **Beispiel 1: Natrium in mmol/l.** Ein Labor gibt das Serum-Natrium mit 322 mg/dl an. Wie viel mmol/l sind das? ($M(\ce{Na}) = 23\ \text{g/mol}$)
++ 1. mg/dl → mg/l: · 10 = 3220 mg/l.
 + 2. Teilen durch die molare Masse: 3220 mg/l : 23 mg/mmol = 140 mmol/l.
 + 3. Einheitenprobe: mg/mmol ist dasselbe wie g/mol, deshalb darf man direkt teilen.
 + 4. Plausibel: 140 mmol/l ist der normale Natriumwert.
@@ -117,7 +124,7 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. $\text{m} =
 + 3. Kontrolle: Pro Liter sind es $6 \cdot 10^9$, das ist der übliche Laborwert „$6 \cdot 10^9/\text{l}$“.
 +
 + **Beispiel 3: Einheit einer Konstanten.** Der Wärmestrom durch eine Schicht ist $P = k \cdot \dfrac{A \cdot \Delta T}{d}$ ($P$ in W, $A$ in $\text{m}^2$, $\Delta T$ in K, $d$ in m). Welche Einheit hat $k$?
-+ 1. Nach k umstellen: $k = \dfrac{P \cdot d}{A \cdot \Delta T}$.
++ 1. Nach $k$ umstellen: $k = \dfrac{P \cdot d}{A \cdot \Delta T}$.
 + 2. Einheiten einsetzen: $(\text{W} \cdot \text{m}) : (\text{m}^2 \cdot \text{K})$.
 + 3. Kürzen: $\text{W}/(\text{m} \cdot \text{K})$.
 +
@@ -130,7 +137,7 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. $\text{m} =
 + - Vergessen, bei Einheiten im Nenner die Richtung umzukehren: Aus „pro Minute“ wird „pro Stunde“ durch Malnehmen mit 60, nicht durch Teilen.
 + - µl und ml oder µg und mg verwechseln; der Fehler um den Faktor 1000 führt zu einer typischen falschen Option.
 U Rechne 3 mg/min in g/Tag um. | Zähler und Nenner getrennt umrechnen: mg in g, Minute in Tag. | 3 mg/min · 1 440 min/Tag = 4 320 mg/Tag = 4,32 g/Tag.
-U Glucose: 99 mg/dl. Wie viel mmol/l sind das? ($M = 180\ \text{g/mol}$) | mg/dl → mg/l (× 10), dann durch die molare Masse (mg/mmol). | 990 mg/l : 180 mg/mmol = 5,5 mmol/l.
+U Glucose: 99 mg/dl. Wie viel mmol/l sind das? ($M = 180\ \text{g/mol}$) | mg/dl → mg/l (· 10), dann durch die molare Masse (mg/mmol). | 990 mg/l : 180 mg/mmol = 5,5 mmol/l.
 U Ein Erwachsener hat 5 l Blut mit $5 \cdot 10^6$ Erythrozyten pro µl. Wie viele Erythrozyten sind das insgesamt? | Liter in µl umrechnen; Zehnerpotenzen multiplizieren heißt Exponenten addieren. | $5\ \text{l} = 5 \cdot 10^6\ \mu\text{l}$; $5 \cdot 10^6 \cdot 5 \cdot 10^6 = 2{,}5 \cdot 10^{13}$.
 U Welche Einheit hat die Konstante $k$ in $Q = k \cdot A \cdot \Delta t$, wenn $Q$ eine Energie (J), $A$ eine Fläche ($\text{m}^2$) und $\Delta t$ eine Zeit (s) ist? | Nach $k$ umstellen, dann die Einheiten einsetzen. | $k = Q : (A \cdot \Delta t)$, also $\text{J}/(\text{m}^2 \cdot \text{s}) = \text{W/m}^2$.
 F Rechne 90 mg/dl in g/l um. | 0,9 g/l.
@@ -138,6 +145,7 @@ F Wie viele Sekunden hat ein Tag? | 86 400.
 F Rechne 72 km/h in m/s um. | 20 m/s.
 F Welche Einheit hat $k$ in $F = k \cdot v^2$, wenn $F$ in N und $v$ in m/s gemessen wird? | kg/m, denn $(\text{kg} \cdot \text{m/s}^2) : (\text{m}^2/\text{s}^2) = \text{kg/m}$.
 F Wie viele µl hat ein Liter? | $10^6\ \mu\text{l}$.
+F In $c = c_0 \cdot e^{-k \cdot t}$ wird $t$ in Minuten gemessen. Welche Einheit hat $k$? | 1/min, denn $k \cdot t$ muss eine reine Zahl sein.
 
 #QF3
 Z Du kannst eine im Text gegebene Formel nach jeder Größe umstellen.
@@ -171,8 +179,9 @@ P Formeln im TMS benutzen Zeichen, die im Text oft nicht erklärt werden. Sie si
 - Prozentuale Änderung: erst den Faktor bilden (z. B. +50 % → 1,5), potenzieren, dann zurück in Prozent
 - Bleibt ein Produkt konstant (z. B. $U \cdot V$), als eine Größe behandeln
 - Mehrere Änderungen gleichzeitig: Bei Produkten und Quotienten jeden Faktor einzeln bestimmen (Nennergrößen umgekehrt) und alle multiplizieren; bei Summen die Terme neu berechnen
-B q-faktoren-durchfluss.svg | Beispiel 3 mit $Q \sim \Delta p \cdot r^4 / l$: Jede Größe gibt einen eigenen Faktor, $\Delta p$ steigt um 20 % (× 1,2), $r$ bleibt (× 1), die doppelte Länge steht im Nenner (× ½). Zusammen $1{,}2 \cdot 1 \cdot \tfrac{1}{2} = 0{,}6$: $Q$ sinkt um 40 %.
+B q-faktoren-durchfluss.svg | Beispiel 3 mit $Q \sim \Delta p \cdot r^4 / l$: Jede Größe gibt einen eigenen Faktor, $\Delta p$ steigt um 20 % (· 1,2), $r$ bleibt (· 1), die doppelte Länge steht im Nenner (· ½). Zusammen $1{,}2 \cdot 1 \cdot \tfrac{1}{2} = 0{,}6$: $Q$ sinkt um 40 %.
 - Wurzelabhängigkeit: $y \sim \sqrt{x}$ → vierfaches $x$ gibt doppeltes $y$
+- Gesetz aus einer Wertetabelle: zwei Wertepaare wählen, bei denen sich $x$ um einen bekannten Faktor ändert, und den Faktor bei $y$ als Potenz dieses Faktors deuten. Vervierfacht sich $x$ und halbiert sich $y$, gilt $\tfrac{1}{2} = 4^{-1/2}$, also $y \sim \tfrac{1}{\sqrt{x}}$. Danach an allen Paaren prüfen, ob das passende Produkt (hier $y \cdot \sqrt{x}$) gleich bleibt; zwei Paare allein beweisen es nicht
 - Potenzen kleiner Faktoren im Kopf: $1{,}1^2 = 1{,}21$, $1{,}1^4 \approx 1{,}46$; $0{,}9^2 = 0{,}81$; $0{,}8^2 = 0{,}64$; $1{,}2^2 = 1{,}44$. Faustregel: Ändert sich $x$ um wenige Prozent $p$, ändert sich $x^n$ um ungefähr $n \cdot p\,\%$ (eine Näherung, die für größere $p$ schlechter wird)
 = Zusammenhänge und was der TMS fragt
 - Physik: Gasgesetze, Bewegungsenergie $\tfrac{1}{2} m v^2$, Leistung $P = \tfrac{U^2}{R}$, Pendel und Fallzeit mit Wurzeln
@@ -183,7 +192,7 @@ T Potenzabhängigkeit | eine Größe geht mit einem Exponenten in die Formel ein
 T Konstante | Größe, die sich in der Aufgabe nicht ändert
 T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe null, zwei gleich)
 > **Beispiel 1: Umstellen.** Das Herzzeitvolumen ist $\text{HZV} = \text{SV} \cdot \text{HF}$. Ein Patient hat $\text{HZV} = 6\ \text{l/min}$ bei $\text{HF} = 75/\text{min}$. Wie groß ist das Schlagvolumen SV?
-+ 1. Umstellen: SV = HZV : HF.
++ 1. Umstellen: $\text{SV} = \text{HZV} : \text{HF}$.
 + 2. Einheiten angleichen: 6 l/min = 6000 ml/min.
 + 3. SV = 6000 ml/min : 75/min = 80 ml.
 +
@@ -193,11 +202,11 @@ T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe 
 + 3. Der Durchfluss steigt um etwa 46 %, nicht um 10 % und nicht um 40 %.
 +
 + **Beispiel 3: Zwei Änderungen auf einmal.** Für den Durchfluss gilt $Q \sim \tfrac{\Delta p \cdot r^4}{l}$. Der Druckunterschied steigt um 20 %, die Länge des Gefäßes verdoppelt sich, der Radius bleibt. Was passiert mit $Q$?
-+ 1. Jeder Faktor für sich: $\Delta p \times 1{,}2$; $l \times 2$ steht im Nenner, also $\times \tfrac{1}{2}$; $r \times 1$.
++ 1. Jeder Faktor für sich: $\Delta p \cdot 1{,}2$; $l \cdot 2$ steht im Nenner, also $\cdot \tfrac{1}{2}$; $r \cdot 1$.
 + 2. Zusammen: 1,2 · ½ = 0,6.
-+ 3. Q sinkt um 40 %.
++ 3. $Q$ sinkt um 40 %.
 +
-+ **Beispiel 4: Eine Formel aufstellen und prüfen.** Eine Kur dauert w Wochen, täglich sind D mg nötig, eine Tablette enthält T mg. Wie viele Tabletten N braucht man?
++ **Beispiel 4: Eine Formel aufstellen und prüfen.** Eine Kur dauert $w$ Wochen, täglich sind $D$ mg nötig, eine Tablette enthält $T$ mg. Wie viele Tabletten $N$ braucht man?
 + 1. Satz für Satz: $\text{Tage} = 7 \cdot w$; $\text{Gesamtmenge} = 7 \cdot w \cdot D\ \text{mg}$; $\text{Tabletten} = \text{Gesamtmenge} : T$.
 + 2. Formel: $N = \dfrac{7 \cdot w \cdot D}{T}$.
 + 3. Einheitenprobe: mg : mg ergibt eine reine Zahl, wie es sein muss.
@@ -214,11 +223,12 @@ T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe 
 + - Bei Δ die Reihenfolge vertauschen und so das Vorzeichen falsch erhalten.
 + - Eine Größe im Nenner wie eine im Zähler behandeln: Doppelte Länge im Nenner halbiert das Ergebnis.
 + - Formeloptionen nur mit Einsen oder gleichen Zahlen prüfen; dann sehen falsche Formeln oft richtig aus.
-U Stelle $s = \frac{1}{2} a t^2$ nach $t$ um. | Was zuletzt gerechnet würde, zuerst wegschaffen: erst mal 2 und durch a, dann die Wurzel. | $t^2 = 2s/a$, also $t = \sqrt{2s/a}$ (t positiv).
+U Stelle $s = \frac{1}{2} a t^2$ nach $t$ um. | Was zuletzt gerechnet würde, zuerst wegschaffen: erst mal 2 und durch $a$, dann die Wurzel. | $t^2 = 2s/a$, also $t = \sqrt{2s/a}$ ($t$ positiv).
 U Stelle $\frac{1}{f} = \frac{1}{g} + \frac{1}{b}$ nach $b$ um. | Erst $\frac{1}{b}$ allein stellen, dann auf einen Nenner bringen, dann den Kehrwert. | $\frac{1}{b} = \frac{1}{f} - \frac{1}{g} = \frac{g - f}{f g}$, also $b = \frac{f g}{g - f}$.
 U Die Leistung ist $P = U^2 / R$. Die Spannung steigt um 10 %, der Widerstand sinkt um 10 %. Um wie viel Prozent ändert sich $P$ ungefähr? | Jeden Faktor für sich: $U$ im Quadrat, $R$ im Nenner. | $1{,}1^2 : 0{,}9 = 1{,}21 : 0{,}9 \approx 1{,}34$, also etwa +34 %.
 U Ein Volumenstrom $\dot{V} = 5\ \text{l/min}$ fließt 2 Stunden lang. Welches Volumen ist geflossen? | Der Punkt heißt „pro Zeit“: Volumen = Rate · Zeit, Einheiten angleichen. | 5 l/min · 120 min = 600 l.
 U Die Tagesdosis beträgt 2 mg pro kg Körpermasse $m$ und wird auf $n$ gleiche Gaben verteilt. Welche Formel liefert die Einzeldosis $E$? | Satz für Satz übersetzen, dann mit kleinen Zahlen prüfen. | $E = \frac{2 \cdot m}{n}$ ($E$ in mg, $m$ in kg). Probe: $m = 10$, $n = 2$ ergibt 10 mg pro Gabe, und 20 mg am Tag sind 2 mg/kg.
+U Welches Gesetz gilt für die Wertepaare $x = 1, 2, 4$ und $y = 32, 8, 2$? | Wie ändert sich $y$, wenn sich $x$ verdoppelt? | Doppeltes $x$ gibt ein Viertel von $y$: $\tfrac{1}{4} = 2^{-2}$, also $y \sim \tfrac{1}{x^2}$. Probe an allen Paaren: $y \cdot x^2 = 32 \cdot 1 = 8 \cdot 4 = 2 \cdot 16 = 32$.
 F $y$ ist proportional zu $x^2$. Wie ändert sich $y$, wenn $x$ verdreifacht wird? | $y$ wird neunmal so groß.
 F Was bedeutet der Punkt in $\dot{V}$? | Eine Rate: Volumen pro Zeit (Volumenstrom).
 F Was bedeutet $\Delta p$? | Eine Differenz zweier Drücke, etwa $p_1 - p_2$.
@@ -249,8 +259,8 @@ B mischungskreuz.svg | Mischungskreuz: Aus 40-%- und 10-%-Lösung soll 20 % ents
 - Der Grund: Mit dem entnommenen Teil geht derselbe Bruchteil des gelösten Stoffs verloren; das ersetzte Wasser bringt keinen Stoff mit, das Volumen bleibt gleich
 - Wiederholter Austausch: Der Faktor wird jedes Mal angewendet, weil sich jeder Austausch auf die schon verdünnte Lösung bezieht. Zweimal ein Viertel ergibt 0,75 · 0,75 ≈ 0,56, nicht 0,5
 = Massenanteil und Reinheit
-P Ein Pulver oder eine Tablette besteht selten nur aus dem gewünschten Stoff. Hat ein Pulver eine Reinheit von 90 %, sind in 100 g Pulver nur 90 g Wirkstoff. Braucht man eine bestimmte Menge Wirkstoff, ist das eine Grundwert-Aufgabe (Lektion Prozentrechnung): Pulver = benötigter Wirkstoff : Anteil. Man rechnet also in zwei Schritten: zuerst, wie viel reiner Stoff im fertigen Produkt stecken soll, dann, wie viel Pulver diesen Stoff liefert. Das Wasser ist der Rest bis zur Gesamtmasse.
-- Schritt 1: Stoff im Endprodukt = Anteil im Endprodukt × Masse des Endprodukts
+P Ein Pulver oder eine Tablette besteht selten nur aus dem gewünschten Stoff. Hat ein Pulver eine Reinheit von 90 %, sind in 100 g Pulver nur 90 g Wirkstoff. Braucht man eine bestimmte Menge Wirkstoff, ist das eine Grundwert-Aufgabe (Lektion „Prozentrechnung, Dreisatz“): Pulver = benötigter Wirkstoff : Anteil. Man rechnet also in zwei Schritten: zuerst, wie viel reiner Stoff im fertigen Produkt stecken soll, dann, wie viel Pulver diesen Stoff liefert. Das Wasser ist der Rest bis zur Gesamtmasse.
+- Schritt 1: Stoff im Endprodukt = Anteil im Endprodukt · Masse des Endprodukts
 - Schritt 2: Pulver = Stoff : Reinheit des Pulvers (eine Reinheit unter 100 % heißt immer: mehr Pulver als Stoff)
 - Schritt 3, falls gefragt: Lösungsmittel = Masse des Endprodukts − Pulver
 = Überschneidungen zweier Gruppen
@@ -328,7 +338,7 @@ F Wie viele Kugeln muss man aus einem Beutel mit 4 Farben ziehen, um sicher zwei
 
 #QF4T
 Z Du kannst für einen diagnostischen Test eine Vierfeldertafel mit natürlichen Häufigkeiten aufstellen und daraus Sensitivität, Spezifität und beide Vorhersagewerte berechnen.
-Z Du kannst erklären, warum die Vorhersagewerte von der Häufigkeit der Krankheit abhängen, und P(krank ∣ positiv) von P(positiv ∣ krank) unterscheiden.
+Z Du kannst erklären, warum die Vorhersagewerte von der Häufigkeit der Krankheit abhängen, und $P(\text{krank} \mid \text{positiv})$ von $P(\text{positiv} \mid \text{krank})$ unterscheiden.
 Z Du kannst erwartete Anzahlen ($n \cdot p$) bestimmen und einen zweiten Test an den Positiven des ersten durchrechnen.
 E „Der Test ist zu 95 % sicher, also ist ein positives Ergebnis zu 95 % richtig“: Dieser Schluss ist fast immer falsch, und der TMS prüft genau ihn. Wie gut ein Test ist, beschreiben zwei Zahlen, die sich auf die Kranken bzw. die Gesunden beziehen. Wie sehr man einem Ergebnis trauen kann, hängt zusätzlich davon ab, wie viele Kranke unter den Getesteten sind. Statt mit Formeln rechnet man am sichersten mit einer gedachten Gruppe von 1000 oder 10 000 Personen: Man verteilt sie auf vier Felder und zählt. Das ist dieselbe bedingte Wahrscheinlichkeit wie in der Lektion „Wahrscheinlichkeit“, nur in Personen statt in Brüchen.
 = Die Vierfeldertafel
@@ -428,7 +438,7 @@ U Übersetze: „Wie groß ist die Wahrscheinlichkeit, dass ein Kranker negativ 
 F Was bedeutet eine Spezifität von 98 %? | 98 % der Gesunden werden richtig als negativ erkannt, 2 % der Gesunden sind falsch positiv.
 F Ändert sich die Sensitivität eines Tests, wenn nur die Krankheit häufiger wird? | Im Rechenmodell nein: Sie bezieht sich nur auf die Kranken. Der positive Vorhersagewert steigt.
 F Warum ist der positive Vorhersagewert bei seltenen Krankheiten meist niedrig? | Weil die vielen Gesunden schon bei kleiner Fehlerquote viele falsch positive Ergebnisse liefern, oft mehr als die richtig positiven.
-F Welche Zahl ist P(krank ∣ positiv)? | Der positive Vorhersagewert: richtig Positive durch alle Positiven.
+F Welche Zahl ist $P(\text{krank} \mid \text{positiv})$? | Der positive Vorhersagewert: richtig Positive durch alle Positiven.
 F Welcher Vorhersagewert ist bei einer seltenen Krankheit meist fast 100 %? | Der negative: Unter den Negativen sind fast nur Gesunde.
 F Wie viele Treffer erwartet man bei 400 Würfen mit einer Trefferwahrscheinlichkeit von 0,3? | 400 · 0,3 = 120.
 
@@ -454,15 +464,15 @@ P Eine Verdünnungsreihe ist ein exponentieller Vorgang in Schritten: Man nimmt 
 - Ausgangskonzentration = Zellen pro ml der letzten Stufe · Gesamtverdünnungsfaktor
 - Ausgestrichen wird oft nur 0,1 ml: Das ist ein weiterer Faktor 10, den man leicht vergisst
 = Wiederholte Gaben
-P Nimmt jemand ein Medikament regelmäßig ein, das sofort vollständig aufgenommen und exponentiell abgebaut wird (Kinetik erster Ordnung), nimmt jede einzelne Gabe für sich exponentiell ab, und die Reste aller Gaben addieren sich. Man rechnet darum am sichersten mit einer kleinen Tabelle: für jede Gabe, wie viele Halbwertszeiten sie schon im Körper ist, und was davon übrig ist. Wird genau nach einer Halbwertszeit nachdosiert, sind direkt nach der n-ten Gabe 1 + ½ + ¼ + … (n Summanden) Einzelgaben im Körper. Die Summe nähert sich 2, erreicht sie aber nie: Der Körper kumuliert (häuft an) bis zu einem Gleichgewicht, in dem pro Intervall so viel abgebaut wird, wie eine Gabe zuführt.
+P Nimmt jemand ein Medikament regelmäßig ein, das sofort vollständig aufgenommen und exponentiell abgebaut wird (Kinetik erster Ordnung), nimmt jede einzelne Gabe für sich exponentiell ab, und die Reste aller Gaben addieren sich. Man rechnet darum am sichersten mit einer kleinen Tabelle: für jede Gabe, wie viele Halbwertszeiten sie schon im Körper ist, und was davon übrig ist. Wird genau nach einer Halbwertszeit nachdosiert, sind direkt nach der $n$-ten Gabe 1 + ½ + ¼ + … ($n$ Summanden) Einzelgaben im Körper. Die Summe nähert sich 2, erreicht sie aber nie: Der Körper kumuliert (häuft an) bis zu einem Gleichgewicht, in dem pro Intervall so viel abgebaut wird, wie eine Gabe zuführt.
 - Direkt nach jeder Gabe nähert sich die Menge dem Doppelten einer Einzelgabe, direkt vor der nächsten Gabe dem Einfachen (wenn das Intervall eine Halbwertszeit ist)
 - Ist das Intervall kürzer als die Halbwertszeit, bleibt von jeder Gabe mehr übrig, und die Menge steigt höher (bei einem Rest von ¾ pro Intervall bis zum Vierfachen einer Gabe, denn im Gleichgewicht muss pro Intervall eine ganze Gabe abgebaut werden: ¼ der Menge = 1 Gabe)
 - Faustregel: Nach etwa 4 bis 5 Halbwertszeiten ist das Gleichgewicht praktisch erreicht (über 90 %)
 = Logarithmische Skalen
 - Ein Logarithmus beantwortet die Frage: Mit welcher Hochzahl erhält man die Zahl? $\lg 1000 = 3$, weil $10^3 = 1000$. Logarithmische Skalen machen aus Faktoren Abstände und fassen so riesige Bereiche auf eine handliche Skala
 - Logarithmische Größen: pH und Extinktion je Einheit eine Zehnerpotenz; beim Dezibel je 10 dB eine Zehnerpotenz der Intensität oder Leistung (bei Schalldruck oder Spannung je 20 dB)
-- lg 2 ≈ 0,3: Verdopplung = +0,3 auf der Logarithmus-Skala
-- Daraus folgen weitere Werte: lg 4 ≈ 0,6, lg 5 = lg 10 − lg 2 ≈ 0,7, lg 8 ≈ 0,9. Ein Unterschied von 1,3 bedeutet also Faktor 20, ein Unterschied von 0,7 Faktor 5
+- $\lg 2 \approx 0{,}3$: Verdopplung = +0,3 auf der Logarithmus-Skala
+- Daraus folgen weitere Werte: $\lg 4 \approx 0{,}6$, $\lg 5 = \lg 10 - \lg 2 \approx 0{,}7$, $\lg 8 \approx 0{,}9$. Ein Unterschied von 1,3 bedeutet also Faktor 20, ein Unterschied von 0,7 Faktor 5
 - Beim pH ist die Richtung umgekehrt: Sinkt der pH um 1, steigt die $\ce{H+}$-Konzentration auf das Zehnfache
 - Lambert-Beer: Extinktion $E = \lg \tfrac{I_0}{I}$ ist proportional zu Konzentration und Schichtdicke
 = Abschätzen
@@ -478,7 +488,7 @@ T Exponentielles Wachstum | Zunahme um einen festen Faktor pro Zeitschritt
 T Verdopplungszeit | Zeit, in der sich eine Größe verdoppelt
 T Extinktion | logarithmisches Maß für die Abschwächung von Licht in einer Lösung
 T Halbwertszeit | Zeit, in der eine exponentiell abnehmende Größe auf die Hälfte sinkt
-T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten (lg 100 = 2)
+T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten ($\lg 100 = 2$)
 > **Beispiel 1: Restmenge eines Medikaments.** Ein Wirkstoff hat eine Halbwertszeit von 6 Stunden. Ein Patient erhält 240 mg. Wie viel ist nach einem Tag noch vorhanden?
 + 1. Schritte zählen: 24 h : 6 h = 4 Halbwertszeiten.
 + 2. Halbieren: 240 → 120 → 60 → 30 → 15 mg.
@@ -525,7 +535,7 @@ U Jeden Tag werden 60 mg eines Wirkstoffs mit einer Halbwertszeit von einem Tag 
 F Eine Bakterienkultur verdoppelt sich alle 20 min. Wie viele Bakterien entstehen aus einem in 2 h? | $2^6 = 64$.
 F Nach wie vielen Halbwertszeiten sind von 160 mg noch 5 mg übrig? | Nach fünf.
 F Um welchen Faktor unterscheidet sich die $\ce{H+}$-Konzentration bei pH 5 und pH 7? | Um den Faktor 100.
-F Welcher Faktor gehört zu einem Unterschied von 0,6 auf einer Logarithmus-Skala? | Etwa 4, denn 0,6 = 2 · 0,3 und lg 2 ≈ 0,3.
+F Welcher Faktor gehört zu einem Unterschied von 0,6 auf einer Logarithmus-Skala? | Etwa 4, denn 0,6 = 2 · 0,3 und $\lg 2 \approx 0{,}3$.
 F Welcher Anteil ist nach 5 Halbwertszeiten noch übrig? | 1/32, rund 3 %.
 F Eine Probe wird sechsmal 1 : 10 verdünnt. Um welchen Faktor ist sie verdünnt? | $10^6$.
 F Was bedeutet „1 : 10 verdünnen“? | 1 Teil Probe in insgesamt 10 Teilen, also 1 Teil Probe und 9 Teile Verdünnungsmittel.
@@ -540,7 +550,7 @@ E Der Körper ist ein System im Fließgleichgewicht: Ständig kommt etwas hinzu 
 - Rate = Menge pro Zeit; Bilanz: Zufuhrrate − Abgaberate = Änderungsrate
 - Fließgleichgewicht: Zufuhr = Abgabe, die Menge bleibt konstant
 B bilanz.svg | Bilanz wie bei einer Badewanne: Die Menge ändert sich um die Differenz aus Zufluss und Abfluss.
-- Bei konstanten Raten: Änderung der Menge = (Zufuhrrate − Abgaberate) × Zeit
+- Bei konstanten Raten: Änderung der Menge = (Zufuhrrate − Abgaberate) · Zeit
 - Warum das so einfach ist: Was hineinkommt und nicht hinausgeht, muss im System bleiben. Diese Erhaltung gilt für Wasser, Energie, Sauerstoff und jeden Wirkstoff; wird ein Stoff im System gebildet oder verbraucht (Sauerstoff in der Zelle, ein Wirkstoff in der Leber), zählt das als weitere Zufuhr oder Abgabe
 - Gesucht ist meist die Zeit, bis ein Vorrat erschöpft ist: verfügbare Menge geteilt durch den Netto-Verbrauch (Abgabe minus Zufuhr, wenn die Abgabe größer ist). Netto heißt: Zufuhr und Verbrauch erst verrechnen, dann teilen
 - Einheiten angleichen, bevor man rechnet: 2,5 g/min sind 150 g/h, 1 l/min sind 60 l/h und 1440 l am Tag
@@ -552,13 +562,13 @@ P Oft sind Zufuhr und Abgabe nicht genau bekannt, sondern nur als Bereich („0,
 - Lassen sich die Grenzen der Posten unabhängig voneinander kombinieren, ist die Breite des Ergebnisbereichs die Summe der Breiten aller Posten: Unsicherheiten addieren sich, auch wenn man subtrahiert
 - Bei Quotienten mit positivem Zähler und Nenner gilt dasselbe Prinzip: Der kleinste Wert entsteht aus dem kleinsten Zähler und dem größten Nenner
 = Anwendungen
-- Clearance: Plasmavolumen, das pro Zeit vom Stoff befreit wird; Ausscheidung = Clearance × Konzentration
-- Im Fließgleichgewicht einer Dauerinfusion gilt deshalb: Wirkstoffzufuhr pro Zeit (Dosisrate, etwa mg/h) = Clearance × Konzentration, also Konzentration = Dosisrate : Clearance. Eine doppelte Rate ergibt die doppelte Konzentration, eine halbierte Clearance (etwa bei Nierenschwäche) ebenfalls
-- In der Niere wird die Clearance aus Urin und Plasma bestimmt: Clearance = Urinkonzentration × Urinvolumen pro Zeit : Plasmakonzentration. Ein Stoff, der nur filtriert und weder resorbiert noch sezerniert wird (Inulin), zeigt so die glomeruläre Filtrationsrate, beim Gesunden etwa 120 ml/min
+- Clearance: Plasmavolumen, das pro Zeit vom Stoff befreit wird; Ausscheidung = Clearance · Konzentration
+- Im Fließgleichgewicht einer Dauerinfusion gilt deshalb: Wirkstoffzufuhr pro Zeit (Dosisrate, etwa mg/h) = Clearance · Konzentration, also Konzentration = Dosisrate : Clearance. Eine doppelte Rate ergibt die doppelte Konzentration, eine halbierte Clearance (etwa bei Nierenschwäche) ebenfalls
+- In der Niere wird die Clearance aus Urin und Plasma bestimmt: Clearance = Urinkonzentration · Urinvolumen pro Zeit : Plasmakonzentration. Ein Stoff, der nur filtriert und weder resorbiert noch sezerniert wird (Inulin), zeigt so die glomeruläre Filtrationsrate, beim Gesunden etwa 120 ml/min
 - Energieumsatz: Gesamtenergie → Anteil eines Brennstoffs → durch den Brennwert (Fett 9, Kohlenhydrate 4 kcal/g)
-- Atmung: Atemminutenvolumen = Atemzugvolumen × Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
-- Herzzeitvolumen = Schlagvolumen × Herzfrequenz (in Ruhe etwa 70 ml × 70/min ≈ 5 l/min)
-- Fick-Prinzip: Sauerstoffaufnahme = Herzzeitvolumen × Differenz des Sauerstoffgehalts zwischen arteriellem und gemischtvenösem Blut
+- Atmung: Atemminutenvolumen = Atemzugvolumen · Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
+- Herzzeitvolumen = Schlagvolumen · Herzfrequenz (in Ruhe etwa 70 ml · 70/min ≈ 5 l/min)
+- Fick-Prinzip: Sauerstoffaufnahme = Herzzeitvolumen · Differenz des Sauerstoffgehalts zwischen arteriellem und gemischtvenösem Blut
 = Zusammenhänge und was der TMS fragt
 - Biologie: Atmung, Kreislauf und Niere sind Bilanzen; Hormonspiegel sind Fließgleichgewichte aus Ausschüttung und Abbau
 - Chemie: Nicht verwechseln: Im chemischen Gleichgewicht laufen Hin- und Rückreaktion gleich schnell, in einem geschlossenen System; im Fließgleichgewicht bleibt eine Größe trotz laufender Zu- und Abflüsse konstant
@@ -567,9 +577,9 @@ T Rate | Menge pro Zeit
 T Fließgleichgewicht | Zustand, in dem Zufuhr und Abgabe gleich groß sind
 T Clearance | Plasmavolumen, das pro Zeit von einem Stoff befreit wird
 T Totraum | Teil des Atemzugvolumens, der nicht am Gasaustausch teilnimmt (etwa 150 ml)
-T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen × Frequenz)
+T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen · Frequenz)
 > **Beispiel 1: Dauerinfusion.** Ein Wirkstoff läuft mit 30 mg/h, die Clearance beträgt 5 l/h. Welche Konzentration stellt sich ein, und welche Rate braucht man für 8 mg/l?
-+ 1. Im Fließgleichgewicht: Zufuhr = Clearance × Konzentration.
++ 1. Im Fließgleichgewicht: Zufuhr = Clearance · Konzentration.
 + 2. Konzentration = 30 mg/h : 5 l/h = 6 mg/l (die Stunden kürzen sich).
 + 3. Für 8 mg/l: Rate = 5 l/h · 8 mg/l = 40 mg/h.
 +
@@ -601,7 +611,7 @@ T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen
 + - Bei Spannweiten untere mit unteren Grenzen verrechnen statt die Grenzen zu kombinieren, die in dieselbe Richtung wirken.
 U Ein Becken enthält 400 l. Es fließen 12 l/min zu und 20 l/min ab. Nach welcher Zeit ist es leer? | Erst die Netto-Rate bilden, dann Menge durch Rate. | Netto 8 l/min Abfluss; 400 : 8 = 50 min.
 U Ein Wirkstoff wird mit 0,5 mg/min infundiert, die Clearance beträgt 2 l/h. Welche Konzentration stellt sich im Fließgleichgewicht ein? | Erst die Rate in mg/h umrechnen. | 0,5 mg/min = 30 mg/h; 30 : 2 = 15 mg/l.
-U Im Urin werden pro Minute 1 ml mit 60 mg/ml eines Stoffs ausgeschieden, die Plasmakonzentration beträgt 0,5 mg/ml. Wie groß ist die Clearance? | Clearance = Urinkonzentration × Urinvolumen pro Zeit : Plasmakonzentration. | 60 · 1 : 0,5 = 120 ml/min.
+U Im Urin werden pro Minute 1 ml mit 60 mg/ml eines Stoffs ausgeschieden, die Plasmakonzentration beträgt 0,5 mg/ml. Wie groß ist die Clearance? | Clearance = Urinkonzentration · Urinvolumen pro Zeit : Plasmakonzentration. | 60 · 1 : 0,5 = 120 ml/min.
 U Ein Läufer setzt 800 kcal/h um, davon 25 % aus Fett. Wie viel Fett verbrennt er in 90 min? | Energie aus Fett pro Stunde, dann durch den Brennwert, dann auf 1,5 h. | 200 kcal/h : 9 kcal/g ≈ 22 g/h; in 1,5 h etwa 33 g.
 U Zufuhr 2,0 bis 2,5 l, Abgabe 1,8 bis 2,6 l pro Tag. Zwischen welchen Grenzen liegt die Bilanz? | Kleinste Zufuhr mit größter Abgabe, größte Zufuhr mit kleinster Abgabe. | −0,6 l bis +0,7 l.
 U Eine Person atmet 15-mal pro Minute je 400 ml, der Totraum beträgt 150 ml. Wie groß ist die alveoläre Ventilation? | Pro Atemzug zählt nur, was über den Totraum hinausgeht. | (400 − 150) ml · 15 = 3,75 l/min.

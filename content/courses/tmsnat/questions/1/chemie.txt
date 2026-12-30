@@ -21,7 +21,7 @@ B 35,25 u
 C 35,0 u
 D 36,0 u
 E 36,5 u
-L Gewichteter Mittelwert: 0,75 × 35 u + 0,25 × 37 u = 26,25 u + 9,25 u = 35,5 u.
+L Gewichteter Mittelwert: 0,75 · 35 u + 0,25 · 37 u = 26,25 u + 9,25 u = 35,5 u.
 K 0.75*35+0.25*37 ~ 35.5
 b Hier wurde das schwere Isotop nur mit 12,5 % gewichtet.
 c Das ist die Masse des häufigeren Isotops allein.
@@ -31,15 +31,15 @@ e Hier wurden die Häufigkeiten vertauscht.
 #CA3
 I CA3-1
 Q Welche der folgenden Bindungen ist am stärksten polar?
-A C–H
-B N–H
-C O–H
-D Cl–Cl
-E* H–F
-L Die Polarität wächst mit der Differenz der Elektronegativitäten. Fluor ist das elektronegativste Element (EN 4,0; H 2,2), die Differenz ist bei H–F am größten (ΔEN = 1,8). Das liegt knapp über der Faustregel-Grenze von 1,7 für Ionenbindungen, doch H–F ist eine stark polare Atombindung: Zwischen zwei Nichtmetallatomen entsteht keine Ionenbindung.
+A $\ce{C-H}$
+B $\ce{N-H}$
+C $\ce{O-H}$
+D $\ce{Cl-Cl}$
+E* $\ce{H-F}$
+L Die Polarität wächst mit der Differenz der Elektronegativitäten. Fluor ist das elektronegativste Element (EN 4,0; H 2,2), die Differenz ist bei $\ce{H-F}$ am größten (ΔEN = 1,8). Das liegt knapp über der Faustregel-Grenze von 1,7 für Ionenbindungen, doch $\ce{H-F}$ ist eine stark polare Atombindung: Zwischen zwei Nichtmetallatomen entsteht keine Ionenbindung.
 a C und H unterscheiden sich kaum (2,5 und 2,2); die Bindung ist nahezu unpolar.
-b Die Differenz bei N–H (3,0 und 2,2) ist kleiner als bei O–H und H–F.
-c O–H ist deutlich polar (3,5 und 2,2), aber weniger als H–F.
+b Die Differenz bei $\ce{N-H}$ (3,0 und 2,2) ist kleiner als bei $\ce{O-H}$ und $\ce{H-F}$.
+c $\ce{O-H}$ ist deutlich polar (3,5 und 2,2), aber weniger als $\ce{H-F}$.
 d Zwischen gleichen Atomen ist die Differenz null.
 
 #CA4
@@ -96,7 +96,7 @@ C $\ce{CH4}$
 D $\ce{NH3}$
 E $\ce{CO2}$
 L Ionenbindungen entstehen zwischen einem Metall und einem Nichtmetall mit großer Elektronegativitätsdifferenz. Magnesium gibt zwei Elektronen an Sauerstoff ab: $\ce{Mg^2+}$ und $\ce{O^2-}$ bilden ein Ionengitter.
-a HCl ist ein Molekül mit polarer Atombindung.
+a $\ce{HCl}$ ist ein Molekül mit polarer Atombindung.
 c Methan enthält nahezu unpolare Atombindungen.
 d Ammoniak enthält polare Atombindungen.
 e $\ce{CO2}$ besteht aus zwei Nichtmetallen mit Atombindungen.
@@ -134,7 +134,7 @@ I CB4-1
 Q Pentan ($\ce{C5H12}$) siedet bei 36 °C, Methan ($\ce{CH4}$) bei −162 °C. Worauf beruht dieser Unterschied?
 A* Zwischen den größeren Pentanmolekülen wirken stärkere Van-der-Waals-Kräfte.
 B Pentan ist ein starker Dipol.
-C Die C–H-Bindungen im Pentan sind stabiler.
+C Die $\ce{C-H}$-Bindungen im Pentan sind stabiler.
 D Pentan bildet Wasserstoffbrücken.
 E Pentan bildet Ionenbindungen aus.
 L Van-der-Waals-Kräfte (London-Kräfte) nehmen mit der Moleküloberfläche und der Zahl der Elektronen zu. Deshalb steigen die Siedepunkte in der homologen Reihe der Alkane.
@@ -208,7 +208,7 @@ B Exotherm und endergon
 C Exotherm und exergon
 D Endotherm und endergon
 E Weder Wärmeumsatz noch Änderung der freien Enthalpie
-L Der Beutel nimmt Wärme aus der Umgebung auf (ΔH > 0, endotherm). Dass der Vorgang freiwillig abläuft, bedeutet ΔG < 0 (exergon); treibende Kraft ist die Entropiezunahme (ΔG = ΔH − T·ΔS).
+L Der Beutel nimmt Wärme aus der Umgebung auf ($\Delta H > 0$, endotherm). Dass der Vorgang freiwillig abläuft, bedeutet $\Delta G < 0$ (exergon); treibende Kraft ist die Entropiezunahme ($\Delta G = \Delta H - T \cdot \Delta S$).
 b Der Vorgang ist weder wärmeabgebend noch unfreiwillig.
 c Ein exothermer Vorgang würde den Beutel erwärmen.
 d Ein endergoner Vorgang liefe nicht von selbst ab.
@@ -216,18 +216,18 @@ e Die Abkühlung zeigt einen Wärmeumsatz an.
 
 #CR3
 I CR3-1
-Q Für die Reaktion A + B ⇌ C liegen im Gleichgewicht folgende Konzentrationen vor: [A] = 0,5 mol/l, [B] = 0,2 mol/l, [C] = 0,4 mol/l. Wie groß ist die Gleichgewichtskonstante K?
+Q Für die Reaktion $\ce{A + B <=> C}$ liegen im Gleichgewicht folgende Konzentrationen vor: [A] = 0,5 mol/l, [B] = 0,2 mol/l, [C] = 0,4 mol/l. Wie groß ist die Gleichgewichtskonstante K?
 A 0,25 l/mol
 B 0,4 l/mol
 C 2,5 l/mol
 D* 4 l/mol
 E 10 l/mol
-L Massenwirkungsgesetz: K = [C] / ([A]·[B]) = 0,4 / (0,5 × 0,2) = 0,4 / 0,1 = 4 l/mol.
+L Massenwirkungsgesetz: $K = \frac{[C]}{[A] \cdot [B]} = \frac{0{,}4}{0{,}5 \cdot 0{,}2} = \frac{0{,}4}{0{,}1} = 4\ \text{l/mol}$.
 K 0.4/(0.5*0.2) ~ 4
 a Das ist der Zahlenwert des Kehrwerts (Konstante der Rückreaktion, die dann aber die Einheit mol/l hat).
 b Hier wurde nur [C] eingesetzt.
 c 2,5 ist der Kehrwert von [C] (1 : 0,4); [A] und [B] wurden nicht berücksichtigt.
-e 10 ergibt sich aus 1 : ([A]·[B]); der Zähler [C] fehlt.
+e 10 ergibt sich aus $1 : ([A] \cdot [B])$; der Zähler [C] fehlt.
 
 #CR3
 I CR3-2
@@ -265,10 +265,10 @@ B 6
 C* 8
 D 9
 E 30
-L 30 K Unterschied entsprechen drei Schritten von je 10 K: $2 \times 2 \times 2 = 2^3 = 8$.
+L 30 K Unterschied entsprechen drei Schritten von je 10 K: $2 \cdot 2 \cdot 2 = 2^3 = 8$.
 K 2**3 ~ 8
 a 3 ist die Zahl der 10-K-Schritte, nicht der Faktor.
-b 6 = 2 × 3; die Faktoren multiplizieren sich, sie addieren sich nicht.
+b 6 = 2 + 2 + 2: Die Faktoren der drei 10-K-Schritte wurden addiert; je Schritt wird aber mit 2 multipliziert.
 d $9 = 3^2$; Basis und Exponent sind vertauscht.
 e 30 ist die Temperaturdifferenz in Kelvin.
 
@@ -280,7 +280,7 @@ B 36 g
 C 18 g
 D 72 g
 E 90 g
-L M = 6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol. m = n × M = 0,25 mol × 180 g/mol = 45 g.
+L $M = 6 \cdot 12 + 12 \cdot 1 + 6 \cdot 16 = 72 + 12 + 96 = 180\ \text{g/mol}$. $m = n \cdot M = 0{,}25\ \text{mol} \cdot 180\ \text{g/mol} = 45\ \text{g}$.
 K 0.25*(6*12+12+6*16) ~ 45
 b 36 g entspricht 0,2 mol.
 c 18 g entspricht 0,1 mol.
@@ -289,28 +289,28 @@ e 90 g entspricht 0,5 mol.
 
 #CC2O
 I CC2-1
-Q Physiologische Kochsalzlösung enthält 9 g NaCl pro Liter (M = 58,5 g/mol). Welche Osmolarität hat sie ungefähr, wenn NaCl vollständig dissoziiert?
+Q Physiologische Kochsalzlösung enthält 9 g $\ce{NaCl}$ pro Liter (M = 58,5 g/mol). Welche Osmolarität hat sie ungefähr, wenn $\ce{NaCl}$ vollständig dissoziiert?
 A 77 mosmol/l
 B 154 mosmol/l
 C* 308 mosmol/l
 D 462 mosmol/l
 E 900 mosmol/l
-L $c = 9\ \text{g/l} : 58{,}5\ \text{g/mol} \approx 0{,}154\ \text{mol/l} = 154\ \text{mmol/l}$. Jede Formeleinheit liefert zwei Teilchen ($\ce{Na+}$ und $\ce{Cl-}$): 2 × 154 = 308 mosmol/l, was etwa der Osmolarität des Blutplasmas entspricht.
+L $c = 9\ \text{g/l} : 58{,}5\ \text{g/mol} \approx 0{,}154\ \text{mol/l} = 154\ \text{mmol/l}$. Jede Formeleinheit liefert zwei Teilchen ($\ce{Na+}$ und $\ce{Cl-}$): 2 · 154 = 308 mosmol/l, was etwa der Osmolarität des Blutplasmas entspricht.
 K 9/58.5*2*1000 ~ 308
 a Hier wurde halbiert statt verdoppelt.
 b 154 mmol/l ist die Stoffmengenkonzentration von NaCl, nicht die Teilchenkonzentration.
 d Der Faktor 3 gälte für ein Salz mit drei Ionen, z. B. $\ce{CaCl2}$.
-e 0,9 % bedeutet 9 g/l; das ist eine Massen-, keine Teilchenkonzentration.
+e 900 ist die Angabe 0,9 % als mg pro 100 ml gelesen (900 mg/dl); das ist eine Massen-, keine Teilchenkonzentration.
 
 #CC3
 I CC3-1
-Q Aus 50 ml einer Glucoselösung mit c = 2 mol/l soll eine Lösung mit c = 0,25 mol/l hergestellt werden. Wie viel Wasser muss zugegeben werden (Volumina näherungsweise additiv)?
+Q Aus 50 ml einer Glucoselösung mit $c = 2\ \text{mol/l}$ soll eine Lösung mit $c = 0{,}25\ \text{mol/l}$ hergestellt werden. Wie viel Wasser muss zugegeben werden (Volumina näherungsweise additiv)?
 A 200 ml
 B 300 ml
 C* 350 ml
 D 400 ml
 E 450 ml
-L $c_1 \cdot V_1 = c_2 \cdot V_2$, also $V_2 = 2\ \text{mol/l} \times 50\ \text{ml} : 0{,}25\ \text{mol/l} = 400\ \text{ml}$ Endvolumen. Zuzugeben sind 400 ml − 50 ml = 350 ml.
+L $c_1 \cdot V_1 = c_2 \cdot V_2$, also $V_2 = 2\ \text{mol/l} \cdot 50\ \text{ml} : 0{,}25\ \text{mol/l} = 400\ \text{ml}$ Endvolumen. Zuzugeben sind 400 ml − 50 ml = 350 ml.
 K 2*50/0.25-50 ~ 350
 a 200 ml Zugabe ergäbe 250 ml und damit 0,4 mol/l.
 b 300 ml Zugabe ergäbe 350 ml und damit etwa 0,29 mol/l.
@@ -339,7 +339,7 @@ B +4
 C +5
 D +6
 E* +7
-L Die Summe der Oxidationszahlen ist null: K (+1) + Mn (x) + 4 × O (−2) = 0, also x = +7.
+L Die Summe der Oxidationszahlen ist null. Mit K +1, Mn $x$ und jedem O −2 gilt $(+1) + x + 4 \cdot (-2) = 0$, also $x = +7$.
 K 4*2-1 ~ 7
 a +2 hat Mangan im $\ce{Mn^2+}$-Ion.
 b +4 hat Mangan im Braunstein $\ce{MnO2}$.
@@ -368,7 +368,7 @@ B 0,76 V
 C 0,80 V
 D* 1,56 V
 E 2,36 V
-L U = E°(Kathode) − E°(Anode) = +0,80 V − (−0,76 V) = 1,56 V.
+L $U = E^\circ(\text{Kathode}) - E^\circ(\text{Anode}) = +0{,}80\ \text{V} - (-0{,}76\ \text{V}) = 1{,}56\ \text{V}$.
 K 0.80-(-0.76) ~ 1.56
 a Hier wurden die Beträge voneinander abgezogen.
 b Das ist nur der Betrag des Zinkpotenzials.
@@ -602,7 +602,7 @@ B 7
 C 10
 D* 12
 E 14
-L NaOH dissoziiert vollständig: $[\ce{OH-}] = 10^{-2}\ \text{mol/l}$, $\text{pOH} = 2$. $\text{pH} = 14 - \text{pOH} = 12$.
+L $\ce{NaOH}$ dissoziiert vollständig: $[\ce{OH-}] = 10^{-2}\ \text{mol/l}$, $\text{pOH} = 2$. $\text{pH} = 14 - \text{pOH} = 12$.
 K 14-2 ~ 12
 a 2 ist der pOH-Wert bzw. der pH einer gleich konzentrierten starken Säure.
 b pH 7 hat reines Wasser.
@@ -626,15 +626,15 @@ e Faktor 10 entspräche einer ganzen pH-Einheit.
 
 #CS2
 I CS2-1
-Q Ein Puffer enthält Acetat und Essigsäure (pKs = 4,75) im Stoffmengenverhältnis 10 : 1. Welchen pH-Wert hat er?
+Q Ein Puffer enthält Acetat und Essigsäure ($\mathrm{p}K_\text{s} = 4{,}75$) im Stoffmengenverhältnis 10 : 1. Welchen pH-Wert hat er?
 A* 5,75
 B 4,75
 C 3,75
 D 6,75
 E 14,75
-L Henderson-Hasselbalch: $\text{pH} = \text{pKs} + \lg ([\ce{A-}]/[\ce{HA}]) = 4{,}75 + \lg 10 = 4{,}75 + 1 = 5{,}75$.
+L Henderson-Hasselbalch: $\text{pH} = \mathrm{p}K_\text{s} + \lg ([\ce{A-}]/[\ce{HA}]) = 4{,}75 + \lg 10 = 4{,}75 + 1 = 5{,}75$.
 K 4.75+1 ~ 5.75
-b pH = pKs gilt beim Verhältnis 1 : 1.
+b $\text{pH} = \mathrm{p}K_\text{s}$ gilt beim Verhältnis 1 : 1.
 c 3,75 ergäbe sich beim Verhältnis 1 : 10.
 d 6,75 ergäbe sich beim Verhältnis 100 : 1.
 e Hier wurde das Verhältnis 10 addiert statt sein Logarithmus.
@@ -671,12 +671,12 @@ e Auch in saurer Lösung sind stets $\ce{OH-}$-Ionen vorhanden.
 #CS5
 I CS5-1
 Q Fünf Säuren liegen jeweils in der Konzentration 0,1 mol/l vor. Welche Lösung hat den niedrigsten pH-Wert?
-A* Milchsäure (pKs = 3,9)
-B Essigsäure (pKs = 4,75)
-C Kohlensäure (pKs = 6,4)
-D Ammonium-Ion (pKs = 9,25)
-E Phenol (pKs = 10)
-L Je kleiner der pKs-Wert, desto stärker die Säure und desto mehr $\ce{H+}$ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten pKs.
+A* Milchsäure ($\mathrm{p}K_\text{s} = 3{,}9$)
+B Essigsäure ($\mathrm{p}K_\text{s} = 4{,}75$)
+C Kohlensäure ($\mathrm{p}K_\text{s} = 6{,}4$)
+D Ammonium-Ion ($\mathrm{p}K_\text{s} = 9{,}25$)
+E Phenol ($\mathrm{p}K_\text{s} = 10$)
+L Je kleiner der $\mathrm{p}K_\text{s}$-Wert, desto stärker die Säure und desto mehr $\ce{H+}$ wird bei gleicher Konzentration abgegeben. Milchsäure hat den kleinsten $\mathrm{p}K_\text{s}$.
 b Essigsäure ist knapp eine Zehnerpotenz schwächer als Milchsäure.
 c Kohlensäure ist deutlich schwächer.
 d Das Ammonium-Ion ist eine sehr schwache Säure.
@@ -707,8 +707,8 @@ E $10^{-2}\ \text{mol/l}$
 L $\ce{AgCl <=> Ag+ + Cl-}$ mit $[\ce{Ag+}] = [\ce{Cl-}] = x$. $K_L = x^2$, also $x = \sqrt{10^{-10}}\ \text{mol/l} = 10^{-5}\ \text{mol/l}$.
 K (1e-10)**0.5 ~ 1e-5
 a Hier wurde quadriert statt die Wurzel gezogen.
-b Das ist der Zahlenwert von KL selbst.
-d Hier wurde KL halbiert, statt die Wurzel zu ziehen.
+b Das ist der Zahlenwert von $K_\text{L}$ selbst.
+d Hier wurde $K_\text{L}$ halbiert, statt die Wurzel zu ziehen.
 e Beim Wurzelziehen wird der Exponent halbiert, nicht durch 5 geteilt.
 
 #CR1S
@@ -743,22 +743,22 @@ e 22,4 l entsteht aus 1 mol, also 100 g.
 
 #CS1
 I CS1-3
-Q Welchen pH-Wert hat Essigsäure der Konzentration 0,1 mol/l (pKs = 4,75) näherungsweise?
+Q Welchen pH-Wert hat Essigsäure der Konzentration 0,1 mol/l ($\mathrm{p}K_\text{s} = 4{,}75$) näherungsweise?
 A 1,0
 B 2,4
 C* 2,9
 D 3,75
 E 4,75
-L Für schwache Säuren gilt pH ≈ ½ · (pKs − lg c) = ½ · (4,75 − (−1)) = ½ · 5,75 ≈ 2,9. Nur etwa 1 % der Moleküle ist dissoziiert.
+L Für schwache Säuren gilt $\text{pH} \approx \frac{1}{2} \cdot (\mathrm{p}K_\text{s} - \lg c_0) = \frac{1}{2} \cdot (4{,}75 + 1) \approx 2{,}9$. Nur etwa 1 % der Moleküle ist dissoziiert.
 K 0.5*(4.75+1) ~ 2.875
 a pH 1 hätte eine starke Säure gleicher Konzentration.
-b 2,4 ist nur der halbe pKs; die Konzentration wurde nicht berücksichtigt.
-d 3,75 = pKs − 1; das wäre die Puffergleichung mit dem Verhältnis 1 : 10.
-e pH = pKs gilt nur, wenn Säure und konjugierte Base in gleicher Menge vorliegen.
+b 2,4 ist nur der halbe $\mathrm{p}K_\text{s}$; die Konzentration wurde nicht berücksichtigt.
+d $3{,}75 = \mathrm{p}K_\text{s} - 1$; das wäre die Puffergleichung mit dem Verhältnis 1 : 10.
+e $\text{pH} = \mathrm{p}K_\text{s}$ gilt nur, wenn Säure und konjugierte Base in gleicher Menge vorliegen.
 
 #CS2
 I CS2-2
-Q Ein Liter Puffer enthält je 0,1 mol Essigsäure und Acetat (pKs = 4,75). Es werden 0,05 mol HCl zugegeben (Volumen unverändert). Welcher pH-Wert stellt sich ein? (lg 3 ≈ 0,48)
+Q Ein Liter Puffer enthält je 0,1 mol Essigsäure und Acetat ($\mathrm{p}K_\text{s} = 4{,}75$). Es werden 0,05 mol $\ce{HCl}$ zugegeben (Volumen unverändert). Welcher pH-Wert stellt sich ein? (lg 3 ≈ 0,48)
 A 1,30
 B* 4,27
 C 4,45
@@ -766,7 +766,7 @@ D 4,75
 E 5,23
 L Die starke Säure protoniert Acetat: n(Acetat) = 0,1 − 0,05 = 0,05 mol; n(Essigsäure) = 0,1 + 0,05 = 0,15 mol. pH = 4,75 + lg (0,05/0,15) = 4,75 − lg 3 = 4,75 − 0,48 = 4,27.
 K 4.75-0.48 ~ 4.27
-a 1,30 wäre der pH von 0,05 mol/l HCl ohne Puffer.
+a 1,30 wäre der pH von 0,05 mol/l $\ce{HCl}$ ohne Puffer.
 c Hier wurde nur das Acetat verringert, die Essigsäure aber nicht erhöht (Verhältnis 1 : 2).
 d Der pH bleibt nicht exakt gleich; das Verhältnis hat sich von 1 : 1 auf 1 : 3 verschoben.
 e Hier wurde das Verhältnis umgekehrt eingesetzt; durch Säurezugabe kann der pH nicht steigen.
@@ -781,7 +781,7 @@ D 0,30 mol/l
 E 0,60 mol/l
 L $n(\ce{NaOH}) = 0{,}2\ \text{mol/l} \times 0{,}030\ \text{l} = 6\ \text{mmol}$. $\ce{H2SO4}$ gibt zwei Protonen ab: $n(\ce{H2SO4}) = 6\ \text{mmol} : 2 = 3\ \text{mmol}$. $c = 3\ \text{mmol} : 20\ \text{ml} = 0{,}15\ \text{mol/l}$.
 K 0.2*30/2/20 ~ 0.15
-b Hier wurden die Volumina vertauscht (0,2 × 20 : 30) und die zwei Protonen der Schwefelsäure vergessen.
+b Hier wurden die Volumina vertauscht (0,2 · 20 : 30) und die zwei Protonen der Schwefelsäure vergessen.
 c Hier wurde zweimal durch 2 geteilt.
 d 0,30 mol/l gälte für eine einprotonige Säure.
 e Hier wurde mit 2 multipliziert statt geteilt.
@@ -794,7 +794,7 @@ B 0,02 mol
 C 0,04 mol
 D 0,06 mol
 E* 0,1 mol
-L Mangan geht von +7 auf +2 und nimmt 5 Elektronen auf; jedes $\ce{Fe^2+}$ gibt 1 Elektron ab. Verhältnis 1 : 5, also 0,02 mol × 5 = 0,1 mol.
+L Mangan geht von +7 auf +2 und nimmt 5 Elektronen auf; jedes $\ce{Fe^2+}$ gibt 1 Elektron ab. Verhältnis 1 : 5, also 0,02 mol · 5 = 0,1 mol.
 K 0.02*5 ~ 0.1
 a Hier wurde durch 5 geteilt statt multipliziert.
 b Ein Verhältnis 1 : 1 würde die Elektronenbilanz nicht ausgleichen.
@@ -809,27 +809,28 @@ B 0,1 mol/l $\ce{NaCl}$
 C 0,12 mol/l $\ce{KCl}$
 D 0,15 mol/l Harnstoff
 E 0,25 mol/l Glucose
-L Osmolarität = Konzentration × Teilchenzahl. $\ce{CaCl2}$: 0,1 × 3 = 0,30; $\ce{NaCl}$: 0,1 × 2 = 0,20; $\ce{KCl}$: 0,12 × 2 = 0,24; Harnstoff: 0,15; Glucose: 0,25 osmol/l.
+L Osmolarität = Konzentration · Teilchenzahl. $\ce{CaCl2}$: 0,1 · 3 = 0,30; $\ce{NaCl}$: 0,1 · 2 = 0,20; $\ce{KCl}$: 0,12 · 2 = 0,24; Harnstoff: 0,15; Glucose: 0,25 osmol/l.
 K 0.1*3 ~ 0.3
-b NaCl zerfällt in 2 Ionen: 0,20 osmol/l.
-c KCl zerfällt in 2 Ionen: 0,24 osmol/l.
+b $\ce{NaCl}$ zerfällt in 2 Ionen: 0,20 osmol/l.
+c $\ce{KCl}$ zerfällt in 2 Ionen: 0,24 osmol/l.
 d Harnstoff dissoziiert nicht: 0,15 osmol/l.
 e Glucose dissoziiert nicht: 0,25 osmol/l, trotz der höchsten Stoffmengenkonzentration.
 
 #CG9S
 I CG9-2
-Q Offenkettige Glucose besitzt vier Chiralitätszentren. Wie viele Stereoisomere dieser Aldohexose sind höchstens möglich?
-A 4
-B 6
-C 8
-D* 16
-E 32
-L Jedes Chiralitätszentrum kann in zwei Konfigurationen vorliegen: $2^4 = 16$ Stereoisomere (8 D- und 8 L-Formen).
-K 2**4 ~ 16
-a 4 ist die Zahl der Chiralitätszentren.
-b 6 ist die Zahl der C-Atome.
-c $8 = 2^3$ ist nur die Zahl der D-Aldohexosen.
-e $32 = 2^5$ gälte bei fünf Chiralitätszentren.
+Y source:ai-checked
+Q In der DNA steckt 2-Desoxyribose; in ihrer offenkettigen Form $\ce{HOCH2-CH(OH)-CH(OH)-CH2-CHO}$ trägt C2 zwei H-Atome. Wie viele Stereoisomere sind zu dieser Konstitution höchstens möglich?
+A 2
+B 3
+C* 4
+D 8
+E 16
+L Chiral sind nur C3 und C4: C2 trägt zwei H-Atome, C1 (Aldehydgruppe) und C5 ($\ce{CH2OH}$) tragen keine vier verschiedenen Partner. Jedes der beiden Zentren hat zwei Konfigurationen: $2^2 = 4$ Stereoisomere (2 D- und 2 L-Formen).
+K 2**2 ~ 4
+a Gezählt wurden nur die D- und die L-Form; dass zwei Zentren unabhängig voneinander je zwei Konfigurationen haben, fehlt.
+b 3 ist die Zahl der Chiralitätszentren der Ribose, nicht die Zahl der Stereoisomere; bei der 2-Desoxyribose ist C2 zudem nicht chiral.
+d $8 = 2^3$ gälte für die Ribose; hier wurde C2 als Chiralitätszentrum mitgezählt, obwohl es zwei H-Atome trägt.
+e $16 = 2^4$: Zusätzlich zu C2 wurde auch C1 oder C5 als chiral gezählt; beide tragen keine vier verschiedenen Partner.
 
 #CR5
 I CR5-2
@@ -850,16 +851,16 @@ d 75 % sind nach zwei Halbwertszeiten (40 min) umgesetzt.
 I CA3-1a2367
 Y source:ai-checked
 Q Elektronegativitäten: F 4,0 · O 3,5 · N 3,0 · Cl 3,0 · C 2,5 · H 2,2 · Mg 1,2. Welche Zuordnung trifft nach der Faustregel für die Differenz ΔEN zu?
-A N–Cl: polare Atombindung, Cl trägt δ−
-B C–O: unpolare Atombindung
-C Mg–O: polare Atombindung, O trägt δ−
-D* N–H: polare Atombindung, N trägt δ−
-E C–Cl: polare Atombindung, C trägt δ−
-L Faustregel: ΔEN unter 0,5 unpolar, 0,5 bis 1,7 polare Atombindung, über 1,7 Ionenbindung. N–H: ΔEN = 3,0 − 2,2 = 0,8, also polar; das elektronegativere N trägt δ−.
+A $\ce{N-Cl}$: polare Atombindung, Cl trägt δ−
+B $\ce{C-O}$: unpolare Atombindung
+C $\ce{Mg-O}$: polare Atombindung, O trägt δ−
+D* $\ce{N-H}$: polare Atombindung, N trägt δ−
+E $\ce{C-Cl}$: polare Atombindung, C trägt δ−
+L Faustregel: ΔEN unter 0,5 unpolar, 0,5 bis 1,7 polare Atombindung, über 1,7 Ionenbindung. $\ce{N-H}$: ΔEN = 3,0 − 2,2 = 0,8, also polar; das elektronegativere N trägt δ−.
 K 3.0-2.2 ~ 0.8
 a N und Cl haben hier dieselbe Elektronegativität (ΔEN = 0); die Bindung ist unpolar.
-b ΔEN = 3,5 − 2,5 = 1,0; die C–O-Bindung ist polar.
-c $\Delta\text{EN} = 3{,}5 - 1{,}2 = 2{,}3$ liegt über 1,7; Mg und O bilden eine Ionenbindung ($\ce{Mg^2+}$, $\ce{O^2-}$).
+b ΔEN = 3,5 − 2,5 = 1,0; die $\ce{C-O}$-Bindung ist polar.
+c ΔEN = 3,5 − 1,2 = 2,3 liegt über 1,7; Mg und O bilden eine Ionenbindung ($\ce{Mg^2+}$, $\ce{O^2-}$).
 e ΔEN = 0,5, die Bindung ist polar, aber die Teilladungen sind vertauscht: Das elektronegativere Cl trägt δ−, C trägt δ+.
 
 #CB3
@@ -886,11 +887,11 @@ B 20 mmol/l
 C 26 mmol/l
 D* 50 mmol/l
 E 500 mmol/l
-L n = m : M = 1,15 g : 23 g/mol = 0,05 mol, also 0,05 mol/l = 50 mmol/l.
+L $n = m : M$, also 1,15 g : 23 g/mol = 0,05 mol, und damit 0,05 mol/l = 50 mmol/l.
 K 1.15/23*1000 ~ 50
 a Kommafehler: 0,05 mol sind 50 mmol, nicht 5 mmol.
-b Hier wurde mit der molaren Masse von NaCl (58,5 g/mol) gerechnet: 1,15 : 58,5 ≈ 0,02 mol. Gegeben ist aber die Masse des Natriums allein.
-c Masse und molare Masse wurden multipliziert statt dividiert (1,15 · 23 ≈ 26), und die Zahl wurde zusätzlich ohne Umrechnung von mol/l in mmol/l übernommen.
+b Hier wurde mit der molaren Masse von $\ce{NaCl}$ (58,5 g/mol) gerechnet: 1,15 : 58,5 ≈ 0,02 mol. Gegeben ist aber die Masse des Natriums allein.
+c Masse und molare Masse wurden multipliziert statt dividiert (1,15 · 23 ≈ 26); dieses Produkt ist gar keine Stoffmenge.
 e Beim Umrechnen wurde das Komma eine Stelle zu weit verschoben: 0,05 mol entsprechen 50 mmol, nicht 500 mmol.
 
 #CC1
@@ -912,13 +913,13 @@ e Die Masse wurde durch die Atommasse von Sauerstoff geteilt (37 : 16 ≈ 2,3), 
 #CC3
 I CC3-e6e5a9
 Y source:ai-checked
-Q Für die Kalibrierung eines Laktatmessgeräts in der Leistungsdiagnostik wird eine Laktat-Stammlösung mit c = 2 mol/l zweimal nacheinander 1 : 10 und anschließend 1 : 4 verdünnt (jeweils 1 Teil Lösung auf 10 bzw. 4 Teile Endvolumen). Welche Konzentration hat die Endlösung?
+Q Für die Kalibrierung eines Laktatmessgeräts in der Leistungsdiagnostik wird eine Laktat-Stammlösung mit $c = 2\ \text{mol/l}$ zweimal nacheinander 1 : 10 und anschließend 1 : 4 verdünnt (jeweils 1 Teil Lösung auf 10 bzw. 4 Teile Endvolumen). Welche Konzentration hat die Endlösung?
 A 0,5 mmol/l
 B* 5 mmol/l
 C 20 mmol/l
 D 50 mmol/l
 E 83 mmol/l
-L Die Faktoren einer Verdünnungsreihe werden multipliziert: 10 · 10 · 4 = 400. c = 2 mol/l : 400 = 0,005 mol/l = 5 mmol/l.
+L Die Faktoren einer Verdünnungsreihe werden multipliziert: 10 · 10 · 4 = 400. $c = 2\ \text{mol/l} : 400 = 0{,}005\ \text{mol/l} = 5\ \text{mmol/l}$.
 K 2000/(10*10*4) ~ 5
 a Beim Umrechnen in mmol/l ging ein Faktor 10 verloren: 0,005 mol/l sind 5 mmol/l, nicht 0,5 mmol/l.
 c Der letzte Schritt 1 : 4 wurde vergessen (2 mol/l : 100 = 20 mmol/l).
@@ -928,13 +929,13 @@ e Die Faktoren wurden addiert statt multipliziert (2 mol/l : 24 ≈ 83 mmol/l).
 #CC3
 I CC3-6f7b56
 Y source:ai-checked
-Q 200 ml einer Kochsalzlösung mit c = 3 mol/l werden mit 300 ml einer Kochsalzlösung mit c = 0,5 mol/l gemischt. Welche Konzentration hat die Mischung (die Volumina addieren sich)?
+Q 200 ml einer Kochsalzlösung mit $c = 3\ \text{mol/l}$ werden mit 300 ml einer Kochsalzlösung mit $c = 0{,}5\ \text{mol/l}$ gemischt. Welche Konzentration hat die Mischung (die Volumina addieren sich)?
 A 0,75 mol/l
 B* 1,5 mol/l
 C 1,75 mol/l
 D 2,0 mol/l
 E 2,5 mol/l
-L n = 0,2 l · 3 mol/l + 0,3 l · 0,5 mol/l = 0,6 mol + 0,15 mol = 0,75 mol. c = 0,75 mol : 0,5 l = 1,5 mol/l.
+L $n = 0{,}2\ \text{l} \cdot 3\ \text{mol/l} + 0{,}3\ \text{l} \cdot 0{,}5\ \text{mol/l} = 0{,}6\ \text{mol} + 0{,}15\ \text{mol} = 0{,}75\ \text{mol}$. $c = 0{,}75\ \text{mol} : 0{,}5\ \text{l} = 1{,}5\ \text{mol/l}$.
 K (0.2*3+0.3*0.5)/0.5 ~ 1.5
 a 0,75 mol ist die Stoffmenge; sie wurde nicht durch das Gesamtvolumen von 0,5 l geteilt.
 c Hier wurde der einfache Mittelwert (3 + 0,5) : 2 gebildet; die Volumina sind aber verschieden.
@@ -985,18 +986,18 @@ L Was beim Kochen ausfällt, ist die Carbonathärte: 3,0 − 1,0 = 2,0 mmol/l Er
 K 3.0-1.0 ~ 2.0
 a Vertauscht: Die bleibende Härte ist der Rest nach dem Kochen, 1,0 mmol/l.
 c Calciumsulfat gehört zur bleibenden Härte und bleibt im angenommenen Modell gelöst; aus fällt Calciumcarbonat.
-d Zu jedem $\ce{Ca^2+}$ (oder $\ce{Mg^2+}$) der Carbonathärte gehören zwei Hydrogencarbonat-Ionen: 2 · 2,0 = 4,0 mmol/l.
+d Zu jedem $\ce{Ca^2+}$ (oder $\ce{Mg^2+}$) der Carbonathärte gehören zwei Hydrogencarbonat-Ionen: mindestens 2 · 2,0 = 4,0 mmol/l, nicht 2,0 (überschüssiges Hydrogencarbonat kann zusätzlich von $\ce{Na+}$ ausgeglichen sein).
 e Die Resthärte von 1,0 mmol/l besteht aus $\ce{Ca^2+}$ und/oder $\ce{Mg^2+}$; dass kein $\ce{Ca^2+}$ mehr gelöst ist, folgt aus den Angaben nicht.
 
 #CR1
 I CR1-5e072d
 Y tag:redoxgleichung source:ai-checked
 Q Permanganat oxidiert in saurer Lösung Eisen(II)-Ionen: $\ce{MnO4-} + x\,\ce{Fe^2+} + y\,\ce{H+} \rightarrow \ce{Mn^2+} + x\,\ce{Fe^3+} + 4\,\ce{H2O}$. Welche Werte haben x und y?
-A x = 1, y = 8
-B x = 5, y = 4
-C x = 7, y = 8
-D* x = 5, y = 8
-E x = 5, y = 16
+A $x = 1$, $y = 8$
+B $x = 5$, $y = 4$
+C $x = 7$, $y = 8$
+D* $x = 5$, $y = 8$
+E $x = 5$, $y = 16$
 L Mn wird von +VII auf +II reduziert und nimmt 5 Elektronen auf; jedes $\ce{Fe^2+}$ gibt 1 Elektron ab, also $x = 5$. Die 4 O-Atome des Permanganats landen in $\ce{4 H2O}$, die 8 H-Atome brauchen: $y = 8$. Probe Ladung: links −1 + 10 + 8 = +17, rechts +2 + 15 = +17.
 K -1+5*2+8 ~ 2+5*3
 a Hier wurde die Elektronenbilanz ausgelassen; die Ladung ginge nicht auf (links +9, rechts +5).
@@ -1015,7 +1016,7 @@ D 4
 E 2/5
 L Cu gibt 2 Elektronen ab (0 → +II). Stickstoff wird von +V (in $\ce{HNO3}$) auf +IV (in $\ce{NO2}$) reduziert und nimmt je 1 Elektron auf. Für 2 Elektronen braucht es $\ce{2 NO2}$: $\ce{Cu + 4 H+ + 2 NO3- -> Cu^2+ + 2 NO2 + 2 H2O}$.
 K 2/1 ~ 2
-a 2/3 gälte für die Bildung von NO (N von +V auf +II, 3 Elektronen), wie bei verdünnter Säure; gefragt ist $\ce{NO2}$.
+a 2/3 gälte für die Bildung von $\ce{NO}$ (N von +V auf +II, 3 Elektronen), wie bei verdünnter Säure; gefragt ist $\ce{NO2}$.
 b Hier wurde 1 : 1 angenommen, ohne die Elektronen zu zählen; Cu gibt aber 2 Elektronen ab.
 d 4 ist der Koeffizient der Salpetersäure (bzw. der $\ce{H+}$) in der Gesamtgleichung, nicht der von $\ce{NO2}$.
 e Hier wurde die Oxidationszahl +V als Zahl der aufgenommenen Elektronen genommen (2 : 5); jedes N-Atom nimmt aber nur 1 Elektron auf (+V → +IV).
@@ -1106,14 +1107,14 @@ I CS2-7e3b6a
 Y source:ai-checked
 X 20 ml einer einprotonigen schwachen Säure (c = 0,1 mol/l) werden mit Natronlauge (c = 0,1 mol/l) titriert.
 G {"t":"line","x":[0,2,5,10,15,18,20,22,25,30],"s":{"pH":[2.9,3.85,4.3,4.8,5.3,5.75,8.7,11.7,12.05,12.3]},"xl":"zugegebene Natronlauge (ml)","yl":"pH-Wert","y":[0,14]}
-Q Welchen pKs-Wert hat die Säure ungefähr?
+Q Welchen $\mathrm{p}K_\text{s}$-Wert hat die Säure ungefähr?
 A 2,9
 B 5,3
 C 7,0
 D 8,7
 E* 4,8
-L Weil Säure und Lauge gleich konzentriert sind, liegt der Äquivalenzpunkt bei 20 ml (steilster Anstieg); dort ist die Säure vollständig neutralisiert. Nach der Henderson-Hasselbalch-Gleichung $\text{pH} = \text{pKs} + \lg(c(\ce{A-})/c(\ce{HA}))$ gilt bei halber Neutralisation (10 ml), wo $c(\ce{A-}) = c(\ce{HA})$ ist: $\text{pH} = \text{pKs}$. Abgelesen: pH 4,8 bei 10 ml.
-a 2,9 ist der Anfangs-pH der Säurelösung vor jeder Laugenzugabe, nicht der pKs-Wert.
+L Weil Säure und Lauge gleich konzentriert sind, liegt der Äquivalenzpunkt bei 20 ml (steilster Anstieg); dort ist die Säure vollständig neutralisiert. Nach der Henderson-Hasselbalch-Gleichung $\text{pH} = \mathrm{p}K_\text{s} + \lg(c(\ce{A-})/c(\ce{HA}))$ gilt bei halber Neutralisation (10 ml), wo $c(\ce{A-}) = c(\ce{HA})$ ist: $\text{pH} = \mathrm{p}K_\text{s}$. Abgelesen: pH 4,8 bei 10 ml.
+a 2,9 ist der Anfangs-pH der Säurelösung vor jeder Laugenzugabe, nicht der $\mathrm{p}K_\text{s}$-Wert.
 b 5,3 ist der pH bei 15 ml, der Hälfte der dargestellten Gesamtzugabe (30 ml) statt der Hälfte des Äquivalenzvolumens (20 ml).
 c pH 7 hätte (bei 25 °C) der Äquivalenzpunkt einer starken Säure; gesucht ist aber der pH am Halbäquivalenzpunkt der schwachen Säure.
 d 8,7 ist der pH am Äquivalenzpunkt; er liegt über 7, weil die korrespondierende Base $\ce{A-}$ schwach basisch reagiert.
@@ -1222,10 +1223,10 @@ B Es steht in der 3. Periode und hat drei Valenzelektronen.
 C Es steht in der IUPAC-Gruppe 15 und ist ein typisches Metall.
 D* Es hat fünf Valenzelektronen und gehört zu den Halbmetallen.
 E Es bildet bevorzugt einfach positive Ionen wie Kalium.
-L Krypton hat die Ordnungszahl 36; das Element mit Z = 33 steht drei Plätze davor in derselben, der 4. Periode. Ihm fehlen also drei Elektronen zum Oktett: 5. Hauptgruppe, fünf Valenzelektronen, nach IUPAC Gruppe 15. Es ist Arsen; es liegt an der Treppenlinie B–Si–As–Te und ist ein Halbmetall.
+L Krypton hat die Ordnungszahl 36; das Element mit $Z = 33$ steht drei Plätze davor in derselben, der 4. Periode. Ihm fehlen also drei Elektronen zum Oktett: 5. Hauptgruppe, fünf Valenzelektronen, nach IUPAC Gruppe 15. Es ist Arsen; es liegt an der Treppenlinie B–Si–As–Te und ist ein Halbmetall.
 K 36-33 ~ 3
 a Die Hauptgruppennummer wurde ohne die Nebengruppen als IUPAC-Nummer genommen; die 5. Hauptgruppe ist Gruppe 15, Gruppe 5 ist eine Nebengruppe (Vanadium).
-b Der Abstand 3 zum Edelgas wurde als Zahl der Valenzelektronen gelesen, und die Periode falsch bestimmt: Z = 33 liegt zwischen Ar (18) und Kr (36), also in der 4. Periode.
+b Der Abstand 3 zum Edelgas wurde als Zahl der Valenzelektronen gelesen, und die Periode falsch bestimmt: $Z = 33$ liegt zwischen Ar (18) und Kr (36), also in der 4. Periode.
 c Gruppe 15 stimmt, aber Arsen steht an der Treppenlinie zwischen Metallen und Nichtmetallen und ist ein Halbmetall, kein typisches Metall.
 e Einfach positive Ionen bilden Elemente mit einem Valenzelektron (1. Hauptgruppe); Arsen hat fünf.
 
@@ -1270,7 +1271,7 @@ B* 6 Tage
 C 8 Tage
 D 16 Tage
 E 32 Tage
-L Zerfall und Ausscheidung entfernen gleichzeitig je einen festen Anteil pro Zeit; deshalb addieren sich die Kehrwerte: $\frac{1}{T_\text{eff}} = \frac{1}{8} + \frac{1}{24} = \frac{3}{24} + \frac{1}{24} = \frac{4}{24} = \frac{1}{6}$. Also $T_\text{eff}$ = 6 Tage (Produkt durch Summe: 8 · 24 : 32 = 6). Die effektive Halbwertszeit ist kürzer als beide Einzelwerte.
+L Zerfall und Ausscheidung entfernen gleichzeitig je einen festen Anteil pro Zeit; deshalb addieren sich die Kehrwerte: $\frac{1}{T_\text{eff}} = \frac{1}{8} + \frac{1}{24} = \frac{3}{24} + \frac{1}{24} = \frac{4}{24} = \frac{1}{6}$. Also $T_\text{eff} = 6$ Tage (Produkt durch Summe: 8 · 24 : 32 = 6). Die effektive Halbwertszeit ist kürzer als beide Einzelwerte.
 K 8*24/(8+24) ~ 6
 a 4 Tage wären die Hälfte der physikalischen Halbwertszeit; das gälte nur, wenn auch die biologische Halbwertszeit 8 Tage betrüge.
 c 8 Tage berücksichtigen nur den Zerfall und vergessen die Ausscheidung, die die Aktivität zusätzlich senkt.
@@ -1313,16 +1314,16 @@ e Das wäre Calciumphosphid aus $\ce{P^3-}$-Ionen; Phosphat ist das mehratomige 
 I CB1-bdf272
 Y source:ai-checked
 Q Welches der folgenden Salze hat den höchsten Schmelzpunkt?
-A NaCl
-B KBr
-C NaF
-D* MgO
-E CsI
-L Die Gitterenergie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen. In MgO tragen beide Ionen die doppelte Ladung ($\ce{Mg^2+}$, $\ce{O^2-}$), und beide sind klein; die Anziehung ist viel stärker als zwischen einfach geladenen Ionen. MgO schmilzt erst bei etwa 2800 °C, NaCl bei 801 °C.
-a Wer Kochsalz als Muster eines hochschmelzenden Salzes nimmt, übersieht die Ladungen: $\ce{Na+}$ und $\ce{Cl-}$ sind nur einfach geladen, die Ionen in MgO doppelt.
-b $\ce{K+}$ und $\ce{Br-}$ sind einfach geladen und größer als $\ce{Na+}$ und $\ce{Cl-}$; die Gitterenergie ist sogar kleiner als bei NaCl.
-c NaF hat kleine Ionen und schmilzt höher als NaCl, doch die Ionen sind nur einfach geladen. Die Ladung wiegt schwerer als der kleine Abstand.
-e Wer nach der Masse der Ionen urteilt, wählt CsI. Entscheidend sind Ladung und Abstand: $\ce{Cs+}$ und $\ce{I-}$ sind große, einfach geladene Ionen.
+A $\ce{NaCl}$
+B $\ce{KBr}$
+C $\ce{NaF}$
+D* $\ce{MgO}$
+E $\ce{CsI}$
+L Die Gitterenergie wächst mit den Ionenladungen und sinkt mit dem Abstand der Ionen. In $\ce{MgO}$ tragen beide Ionen die doppelte Ladung ($\ce{Mg^2+}$, $\ce{O^2-}$), und beide sind klein; die Anziehung ist viel stärker als zwischen einfach geladenen Ionen. $\ce{MgO}$ schmilzt erst bei etwa 2800 °C, $\ce{NaCl}$ bei 801 °C.
+a Wer Kochsalz als Muster eines hochschmelzenden Salzes nimmt, übersieht die Ladungen: $\ce{Na+}$ und $\ce{Cl-}$ sind nur einfach geladen, die Ionen in $\ce{MgO}$ doppelt.
+b $\ce{K+}$ und $\ce{Br-}$ sind einfach geladen und größer als $\ce{Na+}$ und $\ce{Cl-}$; die Gitterenergie ist sogar kleiner als bei $\ce{NaCl}$.
+c $\ce{NaF}$ hat kleine Ionen und schmilzt höher als $\ce{NaCl}$, doch die Ionen sind nur einfach geladen. Die Ladung wiegt schwerer als der kleine Abstand.
+e Wer nach der Masse der Ionen urteilt, wählt $\ce{CsI}$. Entscheidend sind Ladung und Abstand: $\ce{Cs+}$ und $\ce{I-}$ sind große, einfach geladene Ionen.
 
 #CB1
 I CB1-d50760
@@ -1458,7 +1459,7 @@ B 0,33 kg
 C* 1,2 kg
 D 2,9 kg
 E 0,02 kg
-L Wärme: Q = P · t = 800 W · 3600 s = 2 880 000 J = 2880 kJ. Masse: m = 2880 kJ : 2400 kJ/kg = 1,2 kg.
+L Wärme: $Q = P \cdot t$, also 800 W · 3600 s = 2 880 000 J = 2880 kJ. Masse: $m = Q : q$, also 2880 kJ : 2400 kJ/kg = 1,2 kg.
 K 800*3600/1000/2400 ~ 1.2
 a Kommafehler: 2880 : 2400 = 1,2, nicht 0,12.
 b Die Zeit und die Umrechnung von J in kJ fehlen: Die Leistung in W wurde direkt durch die Verdampfungswärme geteilt (800 : 2400).
@@ -1489,11 +1490,11 @@ B 45 kJ
 C* 50 kJ
 D 54 kJ
 E 502 kJ
-L Kondensieren: $Q_1 = m \cdot q$ = 0,02 kg · 2260 kJ/kg = 45,2 kJ. Abkühlen von 100 °C auf 40 °C: $Q_2 = c \cdot m \cdot \Delta T$ = 4,2 · 0,02 · 60 ≈ 5,0 kJ. Zusammen etwa 50 kJ.
+L Kondensieren: $Q_1 = m \cdot q$, also 0,02 kg · 2260 kJ/kg = 45,2 kJ. Abkühlen von 100 °C auf 40 °C: $Q_2 = c \cdot m \cdot \Delta T$, also 4,2 · 0,02 · 60 ≈ 5,0 kJ. Zusammen etwa 50 kJ.
 K 0.02*2260+4.2*0.02*60 ~ 50.24
 a Nur das Abkühlen des Wassers wurde gerechnet; die beim Kondensieren frei werdende Verdampfungswärme fehlt.
 b Nur die Kondensationswärme wurde gerechnet; das Abkühlen von 100 °C auf 40 °C fehlt.
-d Beim Abkühlen wurde mit $\Delta T$ = 100 K statt 60 K gerechnet (45,2 + 8,4 kJ).
+d Beim Abkühlen wurde mit $\Delta T = 100\ \text{K}$ statt 60 K gerechnet (45,2 + 8,4 kJ).
 e Die Masse wurde als 0,2 kg statt 0,02 kg eingesetzt (Umrechnungsfehler g in kg).
 
 #CZ2
@@ -1567,9 +1568,9 @@ C Natriumchlorid ($\ce{NaCl}$)
 D Tristearin (Triglycerid der Stearinsäure)
 E* Natriumpalmitat ($\ce{C15H31COONa}$)
 L Natriumpalmitat ($\ce{C15H31COO-}$ $\ce{Na+}$) ist eine Seife: Der Carboxylatkopf ist geladen und hydrophil, die Kette aus 15 C-Atomen hydrophob. Oberhalb einer Mindestkonzentration lagern sich die Anionen in Wasser zu Mizellen zusammen: Köpfe außen zum Wasser, Ketten innen, wo Fett eingeschlossen werden kann.
-a Glucose ist mit ihren OH-Gruppen durchgehend hydrophil; ihr fehlt ein unpolarer Teil.
+a Glucose ist mit ihren $\ce{OH}$-Gruppen durchgehend hydrophil; ihr fehlt ein unpolarer Teil.
 b Hexadecan ist durchgehend unpolar; ihm fehlt ein polarer Kopf.
-c NaCl dissoziiert vollständig in Ionen; es hat keinen unpolaren Teil.
+c $\ce{NaCl}$ dissoziiert vollständig in Ionen; es hat keinen unpolaren Teil.
 d In Neutralfetten sind die Carboxygruppen mit Glycerin verestert; ohne geladenen Kopf ist das Molekül insgesamt hydrophob.
 
 #CR1S
@@ -1581,12 +1582,12 @@ B 60 %
 C 75 %
 D* 80 %
 E 133 %
-L Magnesium begrenzt: $n(\ce{Mg})$ = 12 g : 24 g/mol = 0,5 mol. Verhältnis Mg : MgO = 2 : 2 = 1 : 1, also theoretisch 0,5 mol MgO = 0,5 · 40 g = 20 g. Ausbeute: 16 g : 20 g = 0,8, also 80 %.
+L Magnesium begrenzt: $n(\ce{Mg}) = 12\ \text{g} : 24\ \text{g/mol} = 0{,}5\ \text{mol}$. Verhältnis Mg : $\ce{MgO}$ = 2 : 2 = 1 : 1, also theoretisch 0,5 mol $\ce{MgO}$ = 0,5 · 40 g = 20 g. Ausbeute: 16 g : 20 g = 0,8, also 80 %.
 K 16/(12/24*40)*100 ~ 80
-a Hier wurde als theoretische Menge 1 mol MgO (40 g) angesetzt, also die Stoffmenge mit dem Koeffizienten 2 verdoppelt; das Verhältnis Mg : MgO ist aber 1 : 1.
+a Hier wurde als theoretische Menge 1 mol $\ce{MgO}$ (40 g) angesetzt, also die Stoffmenge mit dem Koeffizienten 2 verdoppelt; das Verhältnis Mg : $\ce{MgO}$ ist aber 1 : 1.
 b Hier wurde die Masse des Edukts (12 g) durch die theoretische Produktmasse (20 g) geteilt; verglichen werden muss die erhaltene mit der theoretischen Menge desselben Produkts.
 c Hier wurden die Massen von Edukt und Produkt direkt verglichen (12 : 16); die Masse ändert sich aber, weil Sauerstoff hinzukommt.
-e Hier wurde die Produktmasse durch die eingesetzte Magnesiummasse geteilt (16 : 12) statt durch die theoretische MgO-Masse (20 g).
+e Hier wurde die Produktmasse durch die eingesetzte Magnesiummasse geteilt (16 : 12) statt durch die theoretische $\ce{MgO}$-Masse (20 g).
 
 #CR2
 I CR2-63557c
@@ -1597,12 +1598,12 @@ B* Oberhalb von 400 K
 C Oberhalb von 0,4 K
 D Bei keiner Temperatur, da sie endotherm ist
 E Bei jeder Temperatur, da ΔS positiv ist
-L Freiwillig heißt ΔG = ΔH − T·ΔS < 0, also T·ΔS > ΔH. In gleichen Einheiten: T > 40 000 J/mol : 100 J/(mol·K) = 400 K (etwa 127 °C).
+L Freiwillig heißt $\Delta G = \Delta H - T \cdot \Delta S < 0$, also $T \cdot \Delta S > \Delta H$. In gleichen Einheiten: $T > 40\,000\ \text{J/mol} : 100\ \text{J/(mol} \cdot \text{K)} = 400\ \text{K}$ (etwa 127 °C).
 K 40000/100 ~ 400
 a Die Ungleichung wurde falsch herum gelesen: Unterhalb von 400 K überwiegt ΔH, ΔG ist positiv.
 c kJ und J wurden nicht angeglichen (40 : 100 = 0,4).
-d Endotherme Vorgänge können freiwillig sein, wenn T·ΔS größer ist als ΔH (wie beim Kühlbeutel).
-e Bei tiefer Temperatur ist T·ΔS kleiner als ΔH; dann ist ΔG positiv.
+d Endotherme Vorgänge können freiwillig sein, wenn $T \cdot \Delta S$ größer ist als $\Delta H$ (wie beim Kühlbeutel).
+e Bei tiefer Temperatur ist $T \cdot \Delta S$ kleiner als $\Delta H$; dann ist ΔG positiv.
 
 #CR2
 I CR2-6b0ca6
@@ -1660,7 +1661,7 @@ B 80 kJ/mol
 C* 110 kJ/mol
 D 130 kJ/mol
 E 50 kJ/mol
-L Die Rückreaktion startet bei den Produkten (20 kJ/mol) und muss über denselben Übergangszustand (130 kJ/mol): Ea(rück) = 130 − 20 = 110 kJ/mol. Zum Vergleich: Ea(hin) = 130 − 50 = 80 kJ/mol, ΔH(hin) = −30 kJ/mol.
+L Die Rückreaktion startet bei den Produkten (20 kJ/mol) und muss über denselben Übergangszustand (130 kJ/mol): $E_\text{A}(\text{rück}) = 130 - 20 = 110\ \text{kJ/mol}$. Zum Vergleich: $E_\text{A}(\text{hin}) = 130 - 50 = 80\ \text{kJ/mol}$, $\Delta H(\text{hin}) = -30\ \text{kJ/mol}$.
 K 130-20 ~ 110
 a 30 kJ/mol ist der Betrag der Reaktionsenthalpie, nicht die Aktivierungsenergie.
 b 80 kJ/mol ist die Aktivierungsenergie der Hinreaktion (130 − 50).
@@ -1742,7 +1743,7 @@ B* 5 mmol/l
 C 50 mmol/l
 D 16,2 mmol/l
 E 2 mmol/l
-L 90 mg/dl = 900 mg/l = 0,9 g/l. c = β : M = 0,9 g/l : 180 g/mol = 0,005 mol/l = 5 mmol/l.
+L 90 mg/dl = 900 mg/l = 0,9 g/l. $c = \beta : M = 0{,}9\ \text{g/l} : 180\ \text{g/mol} = 0{,}005\ \text{mol/l} = 5\ \text{mmol/l}$.
 K 90*10/180 ~ 5
 a Deziliter wurden wie Liter behandelt: 90 mg/l : 180 g/mol = 0,5 mmol/l.
 c Für die Umrechnung von dl auf l wurde mit 100 statt mit 10 multipliziert.
@@ -1769,15 +1770,15 @@ e 88 % ist der Massenanteil des Wassers (220 g von 250 g), nicht der des Salzes.
 #CC2O
 I CC2-39248e
 Y source:ai-checked
-Q Erythrozyten (Osmolarität im Zellinneren etwa 300 mosmol/l) werden in eine NaCl-Lösung mit c = 0,3 mol/l gegeben. NaCl dissoziiert vollständig; Wasser passiert die Membran rasch, die Ionen bleiben kurzfristig osmotisch wirksam. Was ist zu erwarten?
+Q Erythrozyten (Osmolarität im Zellinneren etwa 300 mosmol/l) werden in eine $\ce{NaCl}$-Lösung mit $c = 0{,}3\ \text{mol/l}$ gegeben. $\ce{NaCl}$ dissoziiert vollständig; Wasser passiert die Membran rasch, die Ionen bleiben kurzfristig osmotisch wirksam. Was ist zu erwarten?
 A Die Lösung ist isoton; die Zellen bleiben unverändert.
 B Die Lösung ist hypoton; die Zellen schwellen an.
 C Die Lösung ist hypoton; die Zellen schrumpfen.
 D Die Lösung ist hyperton; die Zellen schwellen an.
 E* Die Lösung ist hyperton; die Zellen schrumpfen.
-L 0,3 mol/l NaCl liefern 2 · 0,3 = 0,6 osmol/l = 600 mosmol/l, doppelt so viel wie im Zellinneren. Wasser strömt osmotisch aus den Zellen in die Lösung; die Erythrozyten schrumpfen.
+L 0,3 mol/l $\ce{NaCl}$ liefern 2 · 0,3 = 0,6 osmol/l = 600 mosmol/l, doppelt so viel wie im Zellinneren. Wasser strömt osmotisch aus den Zellen in die Lösung; die Erythrozyten schrumpfen.
 K 2*0.3*1000 ~ 600
-a 300 mmol/l NaCl sind nicht 300 mosmol/l: Die Dissoziation in zwei Ionen wurde vergessen.
+a 300 mmol/l $\ce{NaCl}$ sind nicht 300 mosmol/l: Die Dissoziation in zwei Ionen wurde vergessen.
 b Hypoton wäre eine Lösung unter 300 mosmol/l; die Lösung hat aber 600 mosmol/l.
 c Die Lösung ist nicht hypoton, und in einer hypotonen Lösung würden die Zellen schwellen, nicht schrumpfen.
 d Hyperton stimmt, aber Wasser strömt zur höheren Teilchenkonzentration, also aus der Zelle heraus.
@@ -1834,14 +1835,14 @@ e Das Verhältnis wurde umgekehrt (40 · 250 : 5); mehr Stammlösung als Endvolu
 I CO1-ef3151
 Y source:ai-checked
 Q Bei intensiver Belastung setzt die Lactatdehydrogenase im Muskel um: $\text{Pyruvat} + \ce{NADH + H+} \to \text{Lactat} + \ce{NAD+}$. Dabei wird die Ketogruppe des Pyruvats zur Hydroxygruppe des Lactats. Welche Aussage trifft zu?
-A Pyruvat wird oxidiert, NADH ist das Oxidationsmittel.
+A Pyruvat wird oxidiert, $\ce{NADH}$ ist das Oxidationsmittel.
 B Pyruvat wird reduziert, $\ce{NAD+}$ ist das Reduktionsmittel.
-C* Pyruvat wird reduziert, NADH ist das Reduktionsmittel.
+C* Pyruvat wird reduziert, $\ce{NADH}$ ist das Reduktionsmittel.
 D Pyruvat wird oxidiert, $\ce{NAD+}$ ist das Oxidationsmittel.
 E Keine Redoxreaktion, nur eine Übertragung von $\ce{H+}$.
-L Pyruvat nimmt zwei Elektronen (zusammen mit zwei Protonen) auf: Das C-Atom der Ketogruppe geht von der Oxidationszahl +2 (zwei Bindungen zu O, zwei zu C) auf 0 (eine Bindung zu O, eine zu H). Pyruvat wird also reduziert. NADH gibt die Elektronen ab, wird selbst zu $\ce{NAD+}$ oxidiert und ist damit das Reduktionsmittel.
+L Pyruvat nimmt zwei Elektronen (zusammen mit zwei Protonen) auf: Das C-Atom der Ketogruppe geht von der Oxidationszahl +2 (zwei Bindungen zu O, zwei zu C) auf 0 (eine Bindung zu O, eine zu H). Pyruvat wird also reduziert. $\ce{NADH}$ gibt die Elektronen ab, wird selbst zu $\ce{NAD+}$ oxidiert und ist damit das Reduktionsmittel.
 a Aufnahme von Wasserstoff ($\ce{H+ + e-}$) bedeutet Reduktion; hier wurde die Richtung vertauscht. NADH gibt Elektronen ab und kann deshalb kein Oxidationsmittel sein.
-b Die Reduktion stimmt, aber $\ce{NAD+}$ ist das Produkt, die oxidierte Form; das Reduktionsmittel ist das Teilchen, das die Elektronen abgibt, also NADH.
+b Die Reduktion stimmt, aber $\ce{NAD+}$ ist das Produkt, die oxidierte Form; das Reduktionsmittel ist das Teilchen, das die Elektronen abgibt, also $\ce{NADH}$.
 d Pyruvat nimmt hier Elektronen auf und wird nicht oxidiert. $\ce{NAD+}$ ist nur in der Rückreaktion (Lactat → Pyruvat) das Oxidationsmittel.
 e Mit dem Wasserstoff wandern Elektronen, und die Oxidationszahl des Carbonyl-C sinkt von +2 auf 0: Es ist eine Redoxreaktion, keine reine Protonenübertragung.
 
@@ -1870,9 +1871,9 @@ B 2
 C 3
 D* 4
 E 6
-L Regel für organische Moleküle: Jede Bindung des C-Atoms zu O zählt +1, zu H −1, zu C 0. Ethanol (–$\ce{CH2OH}$): 2 · (−1) + 1 = −1. Ethanal (–CHO): −1 + 2 = +1. Essigsäure (–COOH): 3 · (+1) = +3. Die Oxidationszahl steigt von −1 auf +3, also um 4 Einheiten.
+L Regel für organische Moleküle: Jede Bindung des C-Atoms zu O zählt +1, zu H −1, zu C 0. Ethanol (–$\ce{CH2OH}$): 2 · (−1) + 1 = −1. Ethanal (–$\ce{CHO}$): −1 + 2 = +1. Essigsäure (–$\ce{COOH}$): 3 · (+1) = +3. Die Oxidationszahl steigt von −1 auf +3, also um 4 Einheiten.
 K 3-(-1) ~ 4
-a Gezählt wurde nur das eine zusätzliche O-Atom. Dass zwei C–H-Bindungen wegfallen und die C=O-Doppelbindung doppelt zählt, fehlt.
+a Gezählt wurde nur das eine zusätzliche O-Atom. Dass zwei $\ce{C-H}$-Bindungen wegfallen und die $\ce{C=O}$-Doppelbindung doppelt zählt, fehlt.
 b 2 ist nur der erste Schritt, Ethanol → Ethanal (−1 → +1); die Oxidation zur Säure fehlt.
 c Das C-Atom in Ethanol wurde mit 0 angesetzt, als glichen sich die Bindungen zu O und H aus; richtig ist 2 · (−1) + 1 = −1.
 e Ausgangswert −3 ist die Oxidationszahl des $\ce{CH3}$-Kohlenstoffs; dieses C-Atom ändert sich bei der Reaktion nicht.
@@ -1948,7 +1949,7 @@ B $\ce{2 Ag + Cu^2+ -> 2 Ag+ + Cu}$
 C $\ce{Cu + 2 H+ -> Cu^2+ + H2}$
 D $\ce{Cu + Fe^2+ -> Cu^2+ + Fe}$
 E* $\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$
-L Das unedlere Metall gibt Elektronen an die Ionen des edleren ab. Eisen (−0,44 V) ist unedler als Kupfer (+0,34 V): U = 0,34 V − (−0,44 V) = 0,78 V > 0. Ein Eisennagel in Kupfersulfatlösung überzieht sich deshalb mit Kupfer.
+L Das unedlere Metall gibt Elektronen an die Ionen des edleren ab. Eisen (−0,44 V) ist unedler als Kupfer (+0,34 V): $U = 0{,}34\ \text{V} - (-0{,}44\ \text{V}) = 0{,}78\ \text{V} > 0$. Ein Eisennagel in Kupfersulfatlösung überzieht sich deshalb mit Kupfer.
 K 0.34-(-0.44) ~ 0.78
 a Kupfer ist edler als Zink und kann $\ce{Zn^2+}$ nicht reduzieren; die Spannung wäre −1,10 V.
 b Silber ist edler als Kupfer; freiwillig läuft die Umkehrung ab: Kupfer reduziert $\ce{Ag+}$.
@@ -2105,7 +2106,7 @@ E Butanal-3-ol
 L Das Molekül trägt eine Aldehydgruppe und eine Hydroxygruppe. Der Aldehyd hat den höheren Rang und bekommt die Endung -al; die OH-Gruppe wird Vorsilbe Hydroxy-. Hauptkette einschließlich des Aldehyd-C: 4 C, gesättigt, Butanal. Das Aldehyd-C ist C1; von dort gezählt sitzt die OH-Gruppe an C3. Name: 3-Hydroxybutanal.
 b Hier wurde vom $\ce{CH3}$-Ende her nummeriert. Das Aldehyd-C ist immer C1, die ranghöhere Gruppe bekommt die kleinste Nummer.
 c Hier hat der Alkohol die Endung bekommen. Der Aldehyd steht in der Rangfolge über dem Alkohol und bestimmt die Endung.
-d Das C-Atom der Aldehydgruppe wurde nicht zur Hauptkette gezählt; es gehört dazu, die Kette hat 4 C.
+d Der Stamm wurde um das Aldehyd-C gekürzt (Propanal statt Butanal), die Nummer 3 aber beibehalten. 3-Hydroxypropanal ist $\ce{HO-CH2-CH2-CHO}$, ein anderer Stoff mit nur 3 C; die Kette hier hat einschließlich des Aldehyd-C 4 C.
 e Ein Name darf nur eine Gruppenendung haben; die rangniedrigere Gruppe wird als Vorsilbe genannt.
 
 #CG3
@@ -2142,7 +2143,7 @@ e Propansäure ist schon das Endglied der Oxidationsreihe; sie liegt in der alka
 I CG4-cf1d43
 Y format:i-iii source:ai-checked
 Q Welche der folgenden Aussagen über Carbonsäuren und ihre Derivate treffen zu?
-S Milchsäure (pKs 3,9) liegt im Blut (pH 7,4) überwiegend als Lactat-Anion vor.
+S Milchsäure ($\mathrm{p}K_\text{s}$ 3,9) liegt im Blut (pH 7,4) überwiegend als Lactat-Anion vor.
 S Bei der Veresterung von Essigsäure mit Ethanol wird Wasserstoff ($\ce{H2}$) abgespalten.
 S Die Peptidbindung in Proteinen ist eine Amidbindung aus Carboxy- und Aminogruppe.
 A nur I
@@ -2150,9 +2151,9 @@ B nur III
 C nur I und II
 D* nur I und III
 E I, II und III
-L I trifft zu: Der pH des Blutes liegt 3,5 Einheiten über dem pKs; die Säure hat ihr Proton fast vollständig abgegeben. II trifft nicht zu: Die Veresterung ist eine Kondensation, abgespalten wird Wasser (die OH-Gruppe der Säure und das H der Alkoholgruppe). III trifft zu: $\ce{-CO-NH\bond{-}}$ entsteht unter Wasserabspaltung aus $\ce{-COOH}$ und $\ce{-NH2}$. Zutreffend sind also I und III.
+L I trifft zu: Der pH des Blutes liegt 3,5 Einheiten über dem $\mathrm{p}K_\text{s}$; die Säure hat ihr Proton fast vollständig abgegeben. II trifft nicht zu: Die Veresterung ist eine Kondensation, abgespalten wird Wasser (die OH-Gruppe der Säure und das H der Alkoholgruppe). III trifft zu: $\ce{-CO-NH\bond{-}}$ entsteht unter Wasserabspaltung aus $\ce{-COOH}$ und $\ce{-NH2}$. Zutreffend sind also I und III.
 a III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart; chemisch ist sie ein Amid.
-b I trifft zu. Wer I verwirft, vergisst, dass bei pH > pKs die Base (Lactat) überwiegt.
+b I trifft zu. Wer I verwirft, vergisst, dass bei $\text{pH} > \mathrm{p}K_\text{s}$ die Base (Lactat) überwiegt.
 c II trifft nicht zu. Wer II zählt, verwechselt Wasserabspaltung mit Wasserstoffabspaltung. III trifft zu. Wer III verwirft, hält die Peptidbindung für eine eigene Bindungsart.
 e II trifft nicht zu. Wer II zählt, verwechselt die Kondensation (Abspaltung von $\ce{H2O}$) mit einer Abspaltung von $\ce{H2}$.
 
@@ -2180,7 +2181,7 @@ B* Es ist $\ce{CH3-CH2-CO-NH-CH2-CH3}$ und reagiert praktisch neutral.
 C Es ist $\ce{CH3-CH2-COO-CH2-CH3}$ und reagiert praktisch neutral.
 D Es ist das Salz aus Propanoat und Ethylammonium, verbunden durch eine Amidbindung.
 E Es ist $\ce{CH3-CH2-CO-NH-CH2-CH3}$; die C–N-Bindung ist frei drehbar.
-L Kondensation: Die OH-Gruppe der Säure und ein H der Aminogruppe werden formal als Wasser abgespalten, das N bindet an das Carbonyl-C. Formale Bilanz (mit einem Säurechlorid würde stattdessen HCl frei): $\ce{CH3-CH2-COOH + H2N-CH2-CH3 -> CH3-CH2-CO-NH-CH2-CH3 + H2O}$ (N-Ethylpropanamid). Das freie Elektronenpaar am N ist mit der C=O-Gruppe delokalisiert und nimmt kein $\ce{H+}$ auf: Das Amid reagiert praktisch neutral.
+L Kondensation: Die OH-Gruppe der Säure und ein H der Aminogruppe werden formal als Wasser abgespalten, das N bindet an das Carbonyl-C. Formale Bilanz (mit einem Säurechlorid würde stattdessen $\ce{HCl}$ frei): $\ce{CH3-CH2-COOH + H2N-CH2-CH3 -> CH3-CH2-CO-NH-CH2-CH3 + H2O}$ (N-Ethylpropanamid). Das freie Elektronenpaar am N ist mit der $\ce{C=O}$-Gruppe delokalisiert und nimmt kein $\ce{H+}$ auf: Das Amid reagiert praktisch neutral.
 a Die Formel stimmt, aber im Amid sitzt das N direkt am Carbonyl-C; sein Elektronenpaar ist mit der C=O-Gruppe geteilt, darum ist es nicht mehr basisch wie das Amin.
 c Das ist ein Ester (Ethylpropanoat) aus Propansäure und Ethanol; der Stickstoff des Amins fehlt.
 d Das Salz entsteht, wenn man Säure und Amin nur mischt (Protonenübergang). Zwischen dem Carbonyl-C des Propanoats und dem N des Ethylammoniums besteht keine kovalente Bindung; ein Amid entsteht erst mit aktivierter Säure.
@@ -2271,11 +2272,11 @@ B* $\ce{H3N^+-CH2-COO^-}$
 C $\ce{H3N^+-CH2-COOH}$
 D $\ce{H2N-CH2-COO^-}$
 E $\ce{H3N^+-CH2-COO^-}$ und $\ce{H2N-CH2-COO^-}$ zu gleichen Teilen
-L Bei pH 7 ist die Carboxygruppe ($\text{pKs} \approx 2$) deprotoniert und die Aminogruppe ($\text{pKs}$ von $\ce{-NH3^+} \approx 9{,}6$) protoniert. Glycin liegt als Zwitterion vor, mit $\ce{-COO^-}$ und $\ce{-NH3^+}$ im selben Molekül.
+L Bei pH 7 ist die Carboxygruppe ($\mathrm{p}K_\text{s} \approx 2$) deprotoniert und die Aminogruppe ($\mathrm{p}K_\text{s}$ von $\ce{-NH3^+} \approx 9{,}6$) protoniert. Glycin liegt als Zwitterion vor, mit $\ce{-COO^-}$ und $\ce{-NH3^+}$ im selben Molekül.
 a Die ungeladene Form ist in Wasser viel ungünstiger als das Zwitterion. Eine Gesamtladung von null bedeutet nicht, dass beide Gruppen ungeladen sind.
 c Diese Form überwiegt nur im stark Sauren (pH unter etwa 2), wo auch die Carboxygruppe protoniert ist.
 d Diese Form überwiegt nur im stark Basischen (pH über etwa 10), wo auch die Aminogruppe ihr Proton abgegeben hat.
-e Gleiche Anteile dieser beiden Formen liegen erst bei $\text{pH} \approx 9{,}6$ vor, dem $\text{pKs}$ der $\ce{-NH3^+}$-Gruppe; hier wurde dieser $\text{pKs}$ mit dem Neutralpunkt verwechselt.
+e Gleiche Anteile dieser beiden Formen liegen erst bei $\text{pH} \approx 9{,}6$ vor, dem $\mathrm{p}K_\text{s}$ der $\ce{-NH3^+}$-Gruppe; hier wurde dieser $\mathrm{p}K_\text{s}$ mit dem Neutralpunkt verwechselt.
 
 #CG8
 I CG8-c747b7
@@ -2348,7 +2349,7 @@ B Propan-2-ol ($\ce{CH3-CHOH-CH3}$)
 C Glycerin ($\ce{HOCH2-CHOH-CH2OH}$)
 D Aceton ($\ce{CH3-CO-CH3}$)
 E* Alanin ($\ce{CH3-CH(NH2)-COOH}$)
-L Am zentralen C-Atom von Alanin sitzen vier verschiedene Reste: H, $\ce{CH3}$, $\ce{NH2}$ und COOH. Es ist ein Chiralitätszentrum; in Proteinen kommt L-Alanin vor.
+L Am zentralen C-Atom von Alanin sitzen vier verschiedene Reste: H, $\ce{CH3}$, $\ce{NH2}$ und $\ce{COOH}$. Es ist ein Chiralitätszentrum; in Proteinen kommt L-Alanin vor.
 a Das zentrale C von Glycin trägt zwei H-Atome, also nicht vier verschiedene Reste.
 b Das C-Atom mit der OH-Gruppe trägt zwei gleiche $\ce{CH3}$-Reste.
 c Das mittlere C trägt zwei gleiche $\ce{CH2OH}$-Gruppen. Dass sie in der Strukturformel links und rechts stehen, macht sie nicht zu verschiedenen Resten.
@@ -2357,15 +2358,15 @@ d Das Carbonyl-C hat wegen der Doppelbindung nur drei Bindungspartner, darunter 
 #CG9S
 I CG9S-3101e1
 Y source:ai-checked
-X L-Serin $\ce{HOCH2-CH(NH2)-COOH}$ ist in der Fischer-Projektion so gezeichnet: COOH oben, $\ce{CH2OH}$ unten, $\ce{NH2}$ links, H rechts. Waagerechte Bindungen zeigen zum Betrachter, senkrechte von ihm weg.
+X L-Serin $\ce{HOCH2-CH(NH2)-COOH}$ ist in der Fischer-Projektion so gezeichnet: $\ce{COOH}$ oben, $\ce{CH2OH}$ unten, $\ce{NH2}$ links, H rechts. Waagerechte Bindungen zeigen zum Betrachter, senkrechte von ihm weg.
 Q Zusatzaufgabe (über den Themenkatalog hinaus): Welche Konfiguration hat das Chiralitätszentrum nach den Prioritätsregeln (CIP), und welche Rangfolge liegt zugrunde?
-A R; Rangfolge $\ce{NH2}$ vor $\ce{CH2OH}$ vor COOH vor H
-B* S; Rangfolge $\ce{NH2}$ vor COOH vor $\ce{CH2OH}$ vor H
-C R; Rangfolge $\ce{NH2}$ vor COOH vor $\ce{CH2OH}$ vor H
-D R; Rangfolge COOH vor $\ce{NH2}$ vor $\ce{CH2OH}$ vor H
+A R; Rangfolge $\ce{NH2}$ vor $\ce{CH2OH}$ vor $\ce{COOH}$ vor H
+B* S; Rangfolge $\ce{NH2}$ vor $\ce{COOH}$ vor $\ce{CH2OH}$ vor H
+C R; Rangfolge $\ce{NH2}$ vor $\ce{COOH}$ vor $\ce{CH2OH}$ vor H
+D R; Rangfolge $\ce{COOH}$ vor $\ce{NH2}$ vor $\ce{CH2OH}$ vor H
 E Nicht aus der Formel bestimmbar; R oder S folgt aus der gemessenen Drehrichtung.
-L Ränge: N (Ordnungszahl 7) vor den beiden C-Atomen; zwischen COOH (am C hängen O, O, O) und $\ce{CH2OH}$ (O, H, H) entscheidet das zweite Atom: COOH vor $\ce{CH2OH}$; H zuletzt. Richtung: 1 links → 2 oben → 3 unten, also im Uhrzeigersinn. Das H (Rang 4) steht waagerecht und zeigt zum Betrachter, deshalb wird das Ergebnis umgekehrt: S. Wie fast alle L-Aminosäuren ist L-Serin S-konfiguriert.
-a $\ce{CH2OH}$ wurde vor COOH gestellt. Beim Gleichstand des ersten Atoms (C gegen C) vergleicht man die angehängten Atome: O, O, O schlägt O, H, H.
+L Ränge: N (Ordnungszahl 7) vor den beiden C-Atomen; zwischen $\ce{COOH}$ (am C hängen O, O, O) und $\ce{CH2OH}$ (O, H, H) entscheidet das zweite Atom: $\ce{COOH}$ vor $\ce{CH2OH}$; H zuletzt. Richtung: 1 links → 2 oben → 3 unten, also im Uhrzeigersinn. Das H (Rang 4) steht waagerecht und zeigt zum Betrachter, deshalb wird das Ergebnis umgekehrt: S. Wie fast alle L-Aminosäuren ist L-Serin S-konfiguriert.
+a $\ce{CH2OH}$ wurde vor $\ce{COOH}$ gestellt. Beim Gleichstand des ersten Atoms (C gegen C) vergleicht man die angehängten Atome: O, O, O schlägt O, H, H.
 c Die Rangfolge stimmt, aber das Ergebnis wurde nicht umgekehrt, obwohl das H waagerecht steht und nach vorn zeigt.
 d Der Rang richtet sich nicht nach der Größe der Gruppe, sondern nach der Ordnungszahl des direkt gebundenen Atoms: N (7) vor C (6).
 e R und S beschreiben die räumliche Anordnung und lassen sich aus der Formel ablesen; die Drehrichtung des Lichts ist eine davon unabhängige Messgröße.
@@ -2405,7 +2406,7 @@ e Das Vorzeichen von $\lg c_0$ wurde übersehen: $\frac{1}{2} \cdot (5 - 3) = 1$
 #CS2
 I CS2-721d43
 Y source:ai-checked
-Q Vereinfachtes Rechenbeispiel: Nach erschöpfender Muskelarbeit beträgt bei einem Sportler das Plasma-Hydrogencarbonat 12 mmol/l, der $\ce{pCO2}$ 40 mmHg. Welchen pH hat das Plasma? ($\text{pH} = 6{,}1 + \lg ([\ce{HCO3-}] / (0{,}03 \cdot \ce{pCO2}))$, $[\ce{HCO3-}]$ in mmol/l, $\ce{pCO2}$ in mmHg)
+Q Vereinfachtes Rechenbeispiel: Nach erschöpfender Muskelarbeit beträgt bei einem Sportler das Plasma-Hydrogencarbonat 12 mmol/l, der $p\ce{CO2}$ 40 mmHg. Welchen pH hat das Plasma? ($\text{pH} = 6{,}1 + \lg ([\ce{HCO3-}] / (0{,}03 \cdot p\ce{CO2}))$, $[\ce{HCO3-}]$ in mmol/l, $p\ce{CO2}$ in mmHg)
 A 5,1
 B 5,6
 C 6,1
@@ -2415,7 +2416,7 @@ L Gelöstes $\ce{CO2}$: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, $\lg
 K 12/(0.03*40) ~ 10
 a Der Bruch wurde umgekehrt: lg (1,2 : 12) = −1.
 b Der Faktor 0,03 fehlt: 6,1 + lg (12 : 40) ≈ 6,1 − 0,5 = 5,6.
-c Nur der pK-Wert wurde übernommen; der Logarithmus des Verhältnisses fehlt.
+c Nur der $\mathrm{p}K$-Wert wurde übernommen; der Logarithmus des Verhältnisses fehlt.
 e 7,4 ist der Normalwert bei 24 : 1,2 = 20 : 1; die Abnahme des Hydrogencarbonats wurde nicht berücksichtigt.
 
 #CS2
@@ -2437,7 +2438,7 @@ e 13,3 wäre der pH von 0,2 mol/l Natronlauge ohne Essigsäure; die Lauge wird a
 #CS3
 I CS3-60ad42
 Y source:ai-checked
-Q Für die Reaktion von Milchsäure (HLac) mit Hydrogencarbonat gilt vereinfacht: $\ce{HLac + HCO3- <=> Lac- + H2CO3}$. Welche zwei Teilchen bilden ein konjugiertes Säure-Base-Paar?
+Q Für die Reaktion von Milchsäure ($\ce{HLac}$) mit Hydrogencarbonat gilt vereinfacht: $\ce{HLac + HCO3- <=> Lac- + H2CO3}$. Welche zwei Teilchen bilden ein konjugiertes Säure-Base-Paar?
 A $\ce{HLac}$ und $\ce{HCO3-}$
 B* $\ce{H2CO3}$ und $\ce{HCO3-}$
 C $\ce{HLac}$ und $\ce{H2CO3}$
@@ -2484,18 +2485,18 @@ e $\ce{NH4+}$ (9,25) müsste ein Proton abgeben, damit die stärkere Säure Kohl
 #CS4
 I CS4-7716f2
 Y source:ai-checked
-Q Bei 37 °C beträgt das Ionenprodukt des Wassers etwa $2{,}5 \cdot 10^{-14}\ \text{mol}^2/\text{l}^2$ ($\text{pKw} \approx 13{,}6$). Welche Aussage trifft auf reines Wasser bei 37 °C zu?
+Q Bei 37 °C beträgt das Ionenprodukt des Wassers etwa $2{,}5 \cdot 10^{-14}\ \text{mol}^2/\text{l}^2$ ($\mathrm{p}K_\text{w} \approx 13{,}6$). Welche Aussage trifft auf reines Wasser bei 37 °C zu?
 A pH 7,0; das Wasser ist neutral.
 B pH 6,8; das Wasser ist schwach sauer.
 C pH 7,2; das Wasser ist schwach basisch.
 D* pH 6,8; das Wasser ist neutral.
 E pH 13,6; das Wasser ist neutral.
-L In reinem Wasser entstehen $\ce{H+}$ und $\ce{OH-}$ immer paarweise, also gilt $[\ce{H+}] = [\ce{OH-}]$ und $\text{pH} = \text{pOH} = \tfrac{1}{2} \cdot \text{pKw} \approx 6{,}8$. Neutral bedeutet gleiche Konzentrationen, nicht pH 7; pH 7 ist nur bei 25 °C der Neutralpunkt.
+L In reinem Wasser entstehen $\ce{H+}$ und $\ce{OH-}$ immer paarweise, also gilt $[\ce{H+}] = [\ce{OH-}]$ und $\text{pH} = \text{pOH} = \tfrac{1}{2} \cdot \mathrm{p}K_\text{w} \approx 6{,}8$. Neutral bedeutet gleiche Konzentrationen, nicht pH 7; pH 7 ist nur bei 25 °C der Neutralpunkt.
 K 13.6/2 ~ 6.8
 a pH 7 gilt nur bei 25 °C ($K_w = 10^{-14}\ \text{mol}^2/\text{l}^2$); bei 37 °C ist das Ionenprodukt größer.
 b Der pH stimmt, aber sauer heißt $[\ce{H+}] > [\ce{OH-}]$; in reinem Wasser sind beide gleich. Hier wurde „pH unter 7 = sauer“ angewendet.
 c Die Autoprotolyse nimmt mit der Temperatur zu, $[\ce{H+}]$ steigt; der pH sinkt also, statt zu steigen.
-e Der $\text{pKw}$ wurde direkt als pH übernommen. Bei gleichen Konzentrationen von $\ce{H+}$ und $\ce{OH-}$ gilt $\text{pH} = \text{pKw} : 2$.
+e Der $\mathrm{p}K_\text{w}$ wurde direkt als pH übernommen. Bei gleichen Konzentrationen von $\ce{H+}$ und $\ce{OH-}$ gilt $\text{pH} = \mathrm{p}K_\text{w} : 2$.
 
 #CS4
 I CS4-5b345e
@@ -2516,34 +2517,34 @@ e Die Wurzel wurde vergessen: 16 ist der Betrag des Exponenten von $[\ce{H+}]^2$
 #CS5
 I CS5-a9ecab
 Y source:ai-checked
-Q Acetylsalicylsäure (pKs ≈ 3,5) gelangt in den Magen (pH 1,5). In welchem Verhältnis liegen dort ungeladene Säure und Anion vor (Säure : Anion)?
+Q Acetylsalicylsäure ($\mathrm{p}K_\text{s} \approx 3{,}5$) gelangt in den Magen (pH 1,5). In welchem Verhältnis liegen dort ungeladene Säure und Anion vor (Säure : Anion)?
 A 1 : 100
 B 1 : 2
 C 1 : 1
 D 2 : 1
 E* 100 : 1
-L Der pH liegt 2 Einheiten unter dem pKs, also überwiegt die Säure: $\lg ([\ce{A-}] : [\ce{HA}]) = 1{,}5 - 3{,}5 = -2$, $[\ce{A-}] : [\ce{HA}] = 1 : 100$. Säure : Anion = 100 : 1. Die ungeladene Form durchquert Membranen leicht.
+L Der pH liegt 2 Einheiten unter dem $\mathrm{p}K_\text{s}$, also überwiegt die Säure: $\lg ([\ce{A-}] : [\ce{HA}]) = 1{,}5 - 3{,}5 = -2$, $[\ce{A-}] : [\ce{HA}] = 1 : 100$. Säure : Anion = 100 : 1. Die ungeladene Form durchquert Membranen leicht.
 K 10**(3.5-1.5) ~ 100
-a Das Verhältnis wurde umgekehrt: Bei pH < pKs überwiegt die Säure, nicht das Anion.
+a Das Verhältnis wurde umgekehrt: Bei $\text{pH} < \mathrm{p}K_\text{s}$ überwiegt die Säure, nicht das Anion.
 b Zwei Fehler: Die Differenz von 2 Einheiten wurde als Faktor 2 gelesen, und das Verhältnis wurde umgekehrt.
-c 1 : 1 gilt nur bei pH = pKs.
+c 1 : 1 gilt nur bei $\text{pH} = \mathrm{p}K_\text{s}$.
 d Die Differenz von 2 pH-Einheiten wurde als Faktor 2 gelesen; sie bedeutet den Faktor $10^2 = 100$.
 
 #CS5
 I CS5-281cd6
 Y source:ai-checked
-Q Gegeben sind pKs-Werte in Wasser bei 25 °C: HCl ≈ −6, Milchsäure 3,9, Essigsäure 4,75, $\ce{CO2/H2CO3}$ (scheinbarer erster pKs) 6,4, $\ce{NH4+}$ 9,25. Welche der folgenden Basen ist am stärksten?
+Q Gegeben sind $\mathrm{p}K_\text{s}$-Werte in Wasser bei 25 °C: $\ce{HCl}$ ≈ −6, Milchsäure 3,9, Essigsäure 4,75, $\ce{CO2/H2CO3}$ (scheinbarer erster $\mathrm{p}K_\text{s}$) 6,4, $\ce{NH4+}$ 9,25. Welche der folgenden Basen ist am stärksten?
 A $\ce{Cl-}$
 B Lactat
 C Acetat
 D $\ce{HCO3-}$
 E* $\ce{NH3}$
-L Je schwächer eine Säure, desto stärker ihre konjugierte Base ($\text{pKs} + \text{pKb} = 14$). $\ce{NH4+}$ ist mit $\text{pKs}$ 9,25 die schwächste der Säuren, $\ce{NH3}$ ($\text{pKb} = 14 - 9{,}25 = 4{,}75$) deshalb die stärkste Base.
+L Je schwächer eine Säure, desto stärker ihre konjugierte Base ($\mathrm{p}K_\text{s} + \mathrm{p}K_\text{b} = 14$). $\ce{NH4+}$ ist mit $\mathrm{p}K_\text{s}$ 9,25 die schwächste der Säuren, $\ce{NH3}$ ($\mathrm{p}K_\text{b} = 14 - 9{,}25 = 4{,}75$) deshalb die stärkste Base.
 K 14-9.25 ~ 4.75
-a HCl ist die stärkste Säure, $\ce{Cl-}$ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
-b Lactat hat pKb = 14 − 3,9 = 10,1 und ist eine schwache Base; hier wurde die relative Säurestärke der Milchsäure (stärker als Essigsäure) auf ihre Base übertragen.
-c Acetat hat $\text{pKb} = 14 - 4{,}75 = 9{,}25$, Ammoniak dagegen 4,75: Hier wurde die Zahl 9,25 (pKs von $\ce{NH4+}$, zugleich pKb von Acetat) der falschen Base zugeordnet; der kleinere pKb kennzeichnet die stärkere Base.
-d Für das angegebene $\ce{CO2/H2CO3}$-System ergibt sich ein scheinbarer pKb von 14 − 6,4 = 7,6; $\ce{HCO3-}$ ist stärker als Acetat, aber schwächer basisch als $\ce{NH3}$.
+a $\ce{HCl}$ ist die stärkste Säure, $\ce{Cl-}$ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
+b Lactat hat $\mathrm{p}K_\text{b} = 14 - 3{,}9 = 10{,}1$ und ist eine schwache Base; hier wurde die relative Säurestärke der Milchsäure (stärker als Essigsäure) auf ihre Base übertragen.
+c Acetat hat $\mathrm{p}K_\text{b} = 14 - 4{,}75 = 9{,}25$, Ammoniak dagegen 4,75: Hier wurde die Zahl 9,25 ($\mathrm{p}K_\text{s}$ von $\ce{NH4+}$, zugleich $\mathrm{p}K_\text{b}$ von Acetat) der falschen Base zugeordnet; der kleinere $\mathrm{p}K_\text{b}$ kennzeichnet die stärkere Base.
+d Für das angegebene $\ce{CO2/H2CO3}$-System ergibt sich ein scheinbarer $\mathrm{p}K_\text{b}$ von 14 − 6,4 = 7,6; $\ce{HCO3-}$ ist stärker als Acetat, aber schwächer basisch als $\ce{NH3}$.
 
 #CS6
 I CS6-a67e10
@@ -2574,7 +2575,7 @@ L Der steilste Anstieg liegt zwischen 22 und 26 ml (7,0 → 9,3 → 11,6), der �
 K 0.1*24/30 ~ 0.08
 a 9,3 ist der pH am Äquivalenzpunkt. Dort ist alle Säure zu $\ce{A-}$ umgesetzt; der $\mathrm{p}K_\text{s}$ gilt beim halben Äquivalenzvolumen.
 c Hier wurde mit dem Volumen am Halbäquivalenzpunkt (12 ml) gerechnet; die Konzentration folgt aus dem ganzen Äquivalenzvolumen.
-d 3,5 ist der Anfangs-pH der reinen Säure; dort liegt erst sehr wenig $\ce{A-}$ vor, viel weniger als HA, das Verhältnis ist nicht 1 : 1.
+d 3,5 ist der Anfangs-pH der reinen Säure; dort liegt erst sehr wenig $\ce{A-}$ vor, viel weniger als $\ce{HA}$, das Verhältnis ist nicht 1 : 1.
 e Die Volumina wurden vertauscht (0,1 mol/l · 30 ml : 24 ml); die Stoffmenge der Lauge ist 0,1 mol/l mal das verbrauchte Laugenvolumen von 24 ml.
 
 #CS6T
@@ -2592,7 +2593,7 @@ K 0.5*(9+2) ~ 5.5
 a Der pH ist richtig, aber Phenolphthalein schlägt zwischen 8,2 und 10,0 um, also lange vor dem Äquivalenzpunkt, mitten im Pufferbereich der Base.
 b pH 7 am Äquivalenzpunkt gilt für starke Säure mit starker Base; bei dieser Titration bleibt die schwache Säure $\ce{HB+}$ übrig, der pH liegt darunter.
 c pH = $\mathrm{p}K_\text{s}$ = 9,0 gilt am Halbäquivalenzpunkt, wenn B und $\ce{HB+}$ gleich häufig sind, nicht am Äquivalenzpunkt.
-e pH 10,7 ist der Anfangs-pH der Basenlösung vor der Titration ($\mathrm{p}K_\text{b}$ = 5, pOH ≈ ½ · (5 + 1,7) ≈ 3,35, also pH ≈ 10,65 ≈ 10,7).
+e pH 10,7 ist der Anfangs-pH der Basenlösung vor der Titration ($\mathrm{p}K_\text{b} = 5$, $\text{pOH} \approx \frac{1}{2} \cdot (5 + 1{,}7) \approx 3{,}35$, also pH ≈ 10,65 ≈ 10,7).
 
 #CS7
 I CS7-c8955d

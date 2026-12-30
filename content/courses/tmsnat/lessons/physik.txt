@@ -13,7 +13,7 @@ P Man könnte für jede Größe eine eigene Einheit erfinden, doch dann bräucht
 = Abgeleitete Einheiten
 P Jede andere Einheit ist ein Produkt oder Quotient von Basiseinheiten, eine **abgeleitete Einheit**. Welches Produkt, verrät die Definitionsgleichung der Größe: Weil $\text{Kraft} = \text{Masse} \cdot \text{Beschleunigung}$ ist, ist $1\ \text{Newton} = 1\ \text{kg} \cdot 1\ \text{m/s}^2$. Wer die Gleichung kennt, braucht die Zerlegung nicht auswendig zu lernen, sondern setzt einfach die Einheiten der rechten Seite ein. So arbeitet man sich von Stufe zu Stufe: Aus dem Newton folgt das Joule (Kraft mal Weg), aus dem Joule das Watt (Energie pro Zeit). Bei Verhältnissen gleichartiger Größen kürzen sich die Einheiten zur Einheit 1.
 - Abgeleitete Einheiten: Newton $\text{N} = \text{kg} \cdot \text{m/s}^2$ · Joule $\text{J} = \text{N} \cdot \text{m} = \text{kg} \cdot \text{m}^2\text{/s}^2$ · Watt $\text{W} = \text{J/s}$ · Pascal $\text{Pa} = \text{N/m}^2$
-- Elektrisch: Coulomb C = A·s · Volt V = J/C · Ohm Ω = V/A · Farad F = C/V · Hertz Hz = 1/s
+- Elektrisch: Coulomb $\text{C} = \text{A} \cdot \text{s}$ · Volt $\text{V} = \text{J/C}$ · Ohm $\Omega = \text{V/A}$ · Farad $\text{F} = \text{C/V}$ · Hertz $\text{Hz} = 1/\text{s}$
 B p-si-einheiten.svg | Aus den sieben Basiseinheiten entstehen alle anderen, und die Definitionsgleichung sagt, wie: Aus $F = m \cdot a$ folgt $1\ \text{N} = 1\ \text{kg} \cdot \text{m/s}^2$, daraus Joule, Watt und Pascal.
 - Jede abgeleitete Einheit lässt sich als Produkt von Basiseinheiten schreiben: $1\ \text{V} = 1\ \text{kg} \cdot \text{m}^2/(\text{A} \cdot \text{s}^3)$
 - Man findet die Zerlegung immer über eine Definitionsgleichung: Newton aus $F = m \cdot a$, Joule aus $W = F \cdot s$, Watt aus $P = W/t$, Pascal aus $p = F/A$. Wer die Gleichung kennt, braucht die Einheit nicht auswendig zu lernen
@@ -102,7 +102,7 @@ U Ein systolischer Blutdruck von 150 mmHg: wie viel Kilopascal? | 1 mmHg ≈ 133
 U Wie viele Joule sind 2,5 kWh? | 1 kWh = 1000 W · 3600 s. | $2{,}5 \cdot 3{,}6 \cdot 10^6\ \text{J} = 9 \cdot 10^6\ \text{J}$.
 F Wie lautet das Joule in Basiseinheiten? | $\text{kg} \cdot \text{m}^2\text{/s}^2 = \text{kg} \cdot \text{m}^2 \cdot \text{s}^{-2}$.
 F Wie schreibt man $\text{kg}/(\text{m} \cdot \text{s}^2)$ mit negativen Exponenten? | $\text{kg} \cdot \text{m}^{-1} \cdot \text{s}^{-2}$, die Einheit des Pascal.
-F Welche Einheit hat Druck × Volumen? | $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{Joule}$, also eine Energie.
+F Welche Einheit hat Druck · Volumen? | $\text{Pa} \cdot \text{m}^3 = \text{N} \cdot \text{m} = \text{Joule}$, also eine Energie.
 F Wie viel Pascal ist 1 mmHg ungefähr, und woher kommt der Wert? | Etwa 133 Pa: der Druck $\rho \cdot g \cdot h$ einer 1 mm hohen Quecksilbersäule ($13\,600\ \text{kg/m}^3 \cdot 9{,}81\ \text{m/s}^2 \cdot 0{,}001\ \text{m}$).
 F Welche Einheit hat eine Größe, die als Kraft geteilt durch Geschwindigkeit definiert ist, in Basiseinheiten? | $(\text{kg} \cdot \text{m} \cdot \text{s}^{-2}) \cdot (\text{m}^{-1} \cdot \text{s}) = \text{kg} \cdot \text{s}^{-1} = \text{kg/s}$.
 
@@ -117,10 +117,10 @@ P Ein Winkel sagt, wie weit man sich um einen Punkt dreht. In Grad teilt man den
 - Vollwinkel: $360^\circ = 2\pi\ \text{rad}$; $180^\circ = \pi\ \text{rad}$
 B p-bogenmass.svg | Im Bogenmaß ist der Winkel die Bogenlänge geteilt durch den Radius, $\varphi = s / r$. Ist der Bogen so lang wie der Radius, beträgt der Winkel 1 rad, etwa 57°; der Vollkreis hat $2\pi$ rad.
 - Der Grund: Der Umfang eines Kreises ist $2\pi \cdot r$. Ein voller Umlauf legt also einen Bogen von $2\pi$ Radien zurück, und genau das ist der Vollwinkel im Bogenmaß
-- Umrechnung: rad = Grad · π/180; Grad = rad · 180/π
+- Umrechnung: $\text{rad} = \text{Grad} \cdot \pi/180$; $\text{Grad} = \text{rad} \cdot 180/\pi$
 - Das Bogenmaß ist das Verhältnis von Bogenlänge zu Radius und hat deshalb die Einheit 1; „rad“ ist ihr besonderer Name und dient der Kennzeichnung
 - Ohne Taschenrechner: 1 rad ≈ 57°, 0,1 rad ≈ 5,7°, 1° ≈ 0,017 rad
-- Wichtige Werte: 30° = π/6 · 45° = π/4 · 60° = π/3 · 90° = π/2
+- Wichtige Werte: $30^\circ = \pi/6$ · $45^\circ = \pi/4$ · $60^\circ = \pi/3$ · $90^\circ = \pi/2$
 = Sinus, Kosinus und Tangens im rechtwinkligen Dreieck
 P In einem rechtwinkligen Dreieck legt ein spitzer Winkel α die Form fest: Alle rechtwinkligen Dreiecke mit demselben α sind ähnlich, also nur vergrößerte oder verkleinerte Kopien voneinander. Darum sind die Verhältnisse ihrer Seiten immer gleich, egal wie groß das Dreieck ist, und diese Verhältnisse bekommen Namen. Die längste Seite gegenüber dem rechten Winkel ist die **Hypotenuse**; die Kathete, die am Winkel α anliegt, heißt Ankathete, die andere Gegenkathete. Kennt man den Winkel und eine Seite, findet man jede andere Seite durch Malnehmen; kennt man zwei Seiten, findet man den Winkel. Das gilt nur im rechtwinkligen Dreieck; in anderen Dreiecken teilt man erst durch eine Höhe in zwei rechtwinklige.
 - $\sin\alpha = \text{Gegenkathete}/\text{Hypotenuse}$, $\cos\alpha = \text{Ankathete}/\text{Hypotenuse}$, $\tan\alpha = \text{Gegenkathete}/\text{Ankathete}$
@@ -155,7 +155,7 @@ T Tangens | Verhältnis Gegenkathete zu Ankathete, gleich $\sin\alpha / \cos\alp
 > **Beispiel 1 (leicht): Umrechnen in beide Richtungen.** Wie viel rad sind 135°, wie viel Grad sind 2 rad?
 + 1. $135^\circ \cdot \pi/180 = (135/180) \cdot \pi = (3/4) \cdot \pi = 3\pi/4\ \text{rad}$.
 + 2. Probe: $3\pi/4$ liegt zwischen $\pi/2$ (90°) und $\pi$ (180°), passt.
-+ 3. 2 rad · 180°/π ≈ 2 · 57° ≈ 114° (genauer 114,6°).
++ 3. $2\ \text{rad} \cdot 180^\circ/\pi \approx 2 \cdot 57^\circ \approx 114^\circ$ (genauer 114,6°).
 +
 + **Beispiel 2 (mittel): Bogenlänge am Knie.** Der Unterschenkel dreht sich beim Beugen um 120°. Der Fuß ist 45 cm vom Kniegelenk entfernt. Wie lang ist der Weg des Fußes auf dem Kreisbogen? (π ≈ 3,14)
 + 1. Ins Bogenmaß: $120^\circ = 2\pi/3\ \text{rad}$.
@@ -169,7 +169,7 @@ T Tangens | Verhältnis Gegenkathete zu Ankathete, gleich $\sin\alpha / \cos\alp
 + 3. Probe mit Pythagoras: $2^2 + 3{,}5^2 \approx 4 + 12{,}25 \approx 16{,}25 \approx 4^2$, stimmt im Rahmen der Rundung.
 +
 + **Beispiel 4 (mittel): Kleinwinkelnäherung.** Wie groß ist sin 5° ungefähr?
-+ 1. 5° im Bogenmaß: 5 · π/180 ≈ 5 · 0,0175 ≈ 0,087.
++ 1. 5° im Bogenmaß: $5 \cdot \pi/180 \approx 5 \cdot 0{,}0175 \approx 0{,}087$.
 + 2. Für kleine Winkel gilt $\sin\varphi \approx \varphi$, also sin 5° ≈ 0,087 (genauer Wert 0,0872).
 +
 + **Beispiel 5 (TMS-Niveau): Werte ohne Tabelle.** Eine 5 m lange Leiter lehnt an einer Wand und bildet mit dem Boden einen Winkel von 60°. Wie hoch reicht sie, und wie weit steht ihr Fuß von der Wand entfernt? Es ist kein Sinuswert angegeben.
@@ -182,19 +182,19 @@ T Tangens | Verhältnis Gegenkathete zu Ankathete, gleich $\sin\alpha / \cos\alp
 + 1. Gegeben sind Gegenkathete (2 m) und Ankathete (3,5 m), also der Tangens: $\tan\alpha = 2 / 3{,}5 \approx 0{,}57$.
 + 2. Vergleich mit den bekannten Werten: tan 30° ≈ 0,58, tan 45° = 1. Der Winkel ist also etwa 30°, minimal flacher.
 + 3. Gegenprobe: Bei 30° wäre der Höhenunterschied 3,5 m · 0,58 ≈ 2,0 m, passt.
-! Merke: 180° = π rad, 1 rad ≈ 57°. $\text{Gegenkathete} = \text{Hypotenuse} \cdot \sin\alpha$, $\text{Ankathete} = \text{Hypotenuse} \cdot \cos\alpha$. sin 30° = 0,5, sin 45° ≈ 0,71, sin 60° ≈ 0,87; beim Kosinus dieselben Werte rückwärts.
+! Merke: $180^\circ = \pi\ \text{rad}$, 1 rad ≈ 57°. $\text{Gegenkathete} = \text{Hypotenuse} \cdot \sin\alpha$, $\text{Ankathete} = \text{Hypotenuse} \cdot \cos\alpha$. sin 30° = 0,5, sin 45° ≈ 0,71, sin 60° ≈ 0,87; beim Kosinus dieselben Werte rückwärts.
 ? - Falle: In Formeln wie $s = r \cdot \varphi$ oder $\omega = 2\pi \cdot f$ muss der Winkel im Bogenmaß stehen.
-+ - π/180 und 180/π vertauschen. Kontrolle: Grad sind immer die größere Zahl (90° gegen 1,57 rad).
++ - $\pi/180$ und $180/\pi$ vertauschen. Kontrolle: Grad sind immer die größere Zahl (90° gegen 1,57 rad).
 + - Sinus und Kosinus verwechseln: Der Kosinus gehört zur anliegenden Seite. Bei 0° ist der Kosinus 1, der Sinus 0.
 + - Den Winkel an der falschen Ecke messen: Ist der Winkel zur Senkrechten statt zur Waagerechten angegeben, tauschen Sinus und Kosinus die Rollen.
 + - Einen Sinus oder Kosinus über 1 herausbekommen: Dann wurden Kathete und Hypotenuse vertauscht.
 U Wie viel rad sind 45° und 270°? | $\text{Grad} \cdot \pi/180$. | $45^\circ = \pi/4\ \text{rad}$; $270^\circ = 270/180 \cdot \pi = 3\pi/2\ \text{rad}$.
 U Wie viel Grad sind 1,5 rad ungefähr? | 1 rad ≈ 57°. | 1,5 · 57° ≈ 86° (genauer 85,9°).
-U Ein Arm von 30 cm Länge dreht sich um 60°. Wie lang ist der Bogen, den die Hand beschreibt? (π ≈ 3,14) | Erst ins Bogenmaß: 60° = π/3. | $s = 30\ \text{cm} \cdot \pi/3 = 10\pi\ \text{cm} \approx 31\ \text{cm}$.
+U Ein Arm von 30 cm Länge dreht sich um 60°. Wie lang ist der Bogen, den die Hand beschreibt? (π ≈ 3,14) | Erst ins Bogenmaß: $60^\circ = \pi/3$. | $s = 30\ \text{cm} \cdot \pi/3 = 10\pi\ \text{cm} \approx 31\ \text{cm}$.
 U In einem rechtwinkligen Dreieck ist die Hypotenuse 10 cm lang, ein Winkel 30°. Wie lang sind die Katheten? | Die Gegenkathete gehört zum Sinus, die Ankathete zum Kosinus. | Gegenkathete 10 · 0,5 = 5 cm; Ankathete 10 · 0,87 ≈ 8,7 cm.
 U Begründe, warum $\sin 45^\circ = \cos 45^\circ$ ist, und berechne den Wert. | Welches Dreieck hat einen 45°-Winkel und zwei gleiche Katheten? | Im halbierten Quadrat sind beide Katheten gleich (1), die Hypotenuse ist $\sqrt{2}$; also beide $1/\sqrt{2} \approx 0{,}71$.
 U Wie groß ist sin 3° ungefähr? | Kleinwinkelnäherung im Bogenmaß; 1° ≈ 0,0175 rad. | 3 · 0,0175 ≈ 0,052.
-F Wie viel Radiant sind 90°? | π/2.
+F Wie viel Radiant sind 90°? | $\pi/2$.
 F Warum ist sin 30° genau 0,5? | Im halben gleichseitigen Dreieck liegt dem 30°-Winkel die halbe Seite gegenüber, die Hypotenuse ist die ganze Seite.
 F Wie lang ist der Kreisbogen bei $r = 2\ \text{m}$ und $\varphi = 0{,}5\ \text{rad}$? | 1 m.
 F Wie groß ist cos 30° ungefähr, und warum ist er gleich sin 60°? | Etwa 0,87; der Kosinus eines Winkels ist der Sinus seines Ergänzungswinkels zu 90°.
@@ -414,7 +414,7 @@ P Die Geschwindigkeit sagt, welchen Weg ein Körper in einer bestimmten Zeit zur
 - Geschwindigkeit ist ein Vektor: Sie hat einen Betrag (wie schnell) und eine Richtung. Wer im Kreis läuft und am Start ankommt, hat eine Strecke zurückgelegt, aber keine Ortsveränderung
 = Durchschnittsgeschwindigkeit
 P Die **Durchschnittsgeschwindigkeit** (das mittlere Tempo) einer Fahrt aus mehreren Abschnitten ist immer Gesamtweg durch Gesamtzeit. Sie ist die eine konstante Geschwindigkeit, mit der man in derselben Gesamtzeit denselben Weg geschafft hätte. Den Mittelwert der einzelnen Geschwindigkeiten darf man nur dann nehmen, wenn die Abschnitte gleich **lange dauern**. Sind sie dagegen gleich **lang** (gleiche Strecken), verbringt man im langsamen Abschnitt mehr Zeit, und der langsame Abschnitt zählt stärker: Die Durchschnittsgeschwindigkeit ist dann kleiner als der Mittelwert. Genauer: Die Durchschnittsgeschwindigkeit ist ein mit der Zeit gewichteter Mittelwert, nicht ein mit der Strecke gewichteter (Lektion „Durchschnitte und erwartete Anzahlen“). Der sichere Weg ist daher immer derselbe: für jeden Abschnitt die Zeit ausrechnen ($t = s/v$), Wege und Zeiten addieren, dann teilen.
-- Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit
+- $\text{Durchschnittsgeschwindigkeit} = \text{Gesamtweg} : \text{Gesamtzeit}$
 - Genau genommen ist das das mittlere Tempo (ohne Richtung). Die mittlere vektorielle Geschwindigkeit ist Ortsänderung : Gesamtzeit; bei Hin- und Rückfahrt zum Start (Beispiel 2) ist sie null, das mittlere Tempo dagegen 20 km/h. In Aufgaben ist mit Durchschnittsgeschwindigkeit fast immer das mittlere Tempo gemeint
 - Gleich lange Zeiten: Der Mittelwert der Geschwindigkeiten stimmt (1 h mit 40 km/h und 1 h mit 60 km/h ergeben 100 km in 2 h, also 50 km/h)
 - Gleich lange Strecken: Der Mittelwert ist zu groß; die Durchschnittsgeschwindigkeit ist $2 \cdot v_1 \cdot v_2 : (v_1 + v_2)$. Hin mit 20 km/h und zurück mit 30 km/h ergibt 1200 : 50 = 24 km/h, nicht 25 km/h
@@ -471,7 +471,7 @@ T Geschwindigkeit-Zeit-Diagramm | Diagramm der Geschwindigkeit über der Zeit; s
 + 1. Gerade heißt konstante Geschwindigkeit; die Steigung ist die Geschwindigkeit.
 + 2. $\Delta s = 1200\ \text{m} - 300\ \text{m} = 900\ \text{m}$; $\Delta t = 12\ \text{min} - 2\ \text{min} = 10\ \text{min} = 600\ \text{s}$.
 + 3. $v = 900\ \text{m} : 600\ \text{s} = 1{,}5\ \text{m/s}$, das sind 1,5 · 3,6 = 5,4 km/h.
-+ 4. Falsch wäre 1200 m : 12 min: Das gilt nur, wenn die Gerade durch den Nullpunkt geht. Hier hatte er bei $t = 0$ schon 300 − 2 · 90 = 120 m zurückgelegt.
++ 4. Falsch wäre 1200 m : 12 min: Das gilt nur, wenn die Gerade durch den Nullpunkt geht. Hier hatte er bei $t = 0$ schon 300 m − 2 min · 90 m/min = 120 m zurückgelegt (1,5 m/s = 90 m/min).
 +
 + **Beispiel 5 (TMS-Niveau): Aufzugsfahrt als Fläche.** Ein Aufzug fährt aus dem Stand an und erreicht nach 2 s gleichmäßig 3 m/s. Mit dieser Geschwindigkeit fährt er 8 s lang, dann bremst er in 3 s gleichmäßig bis zum Halt. Welche Höhe überwindet er, und wie groß ist seine Durchschnittsgeschwindigkeit?
 + 1. Das v-t-Diagramm zeichnen: Anstieg von 0 auf 3 m/s (0 bis 2 s), waagerecht bei 3 m/s (2 bis 10 s), Abfall auf 0 (10 bis 13 s). Der Weg ist die Fläche darunter.
@@ -781,7 +781,7 @@ T Drehimpuls | Produkt aus Trägheitsmoment und Winkelgeschwindigkeit, $L = J \c
 + 1. Kein äußeres Drehmoment, also Drehimpulserhaltung: $J_1 \cdot f_1 = J_2 \cdot f_2$.
 + 2. $3{,}6 \cdot 2 = 1{,}2 \cdot f_2$, also $f_2 = 7{,}2 : 1{,}2 = 6$ Umdrehungen pro Sekunde. Das Trägheitsmoment ist auf ein Drittel gesunken, die Drehzahl auf das Dreifache gestiegen.
 + 3. Drehenergie vorher: $\omega_1 = 2\pi \cdot 2 = 4\pi\ \text{rad/s}$, $E = \tfrac{1}{2} \cdot 3{,}6 \cdot 16\pi^2 \approx 1{,}8 \cdot 160 = 288\ \text{J}$.
-+ 4. Nachher: $\omega_2 = 12\pi\ \text{rad/s}$, $E = \tfrac{1}{2} \cdot 1{,}2 \cdot 144\pi^2 \approx 0{,}6 \cdot 1440 = 864\ \text{J}$, also das Dreifache. Die zusätzlichen 576 J leistet die Läuferin mit ihren Muskeln beim Heranziehen der Arme; erhalten bleibt der Drehimpuls, nicht die Drehenergie. Die Gesamtenergie bleibt erhalten: Die zusätzliche Drehenergie stammt aus der chemischen Energie der Muskeln.
++ 4. Nachher: $\omega_2 = 12\pi\ \text{rad/s}$, $E = \tfrac{1}{2} \cdot 1{,}2 \cdot 144\pi^2 \approx 0{,}6 \cdot 1440 = 864\ \text{J}$, also das Dreifache. Die zusätzlichen 576 J leistet die Läuferin mit ihren Muskeln beim Heranziehen der Arme; erhalten bleibt der Drehimpuls, nicht die Drehenergie; die Gesamtenergie bleibt erhalten, weil die Muskeln chemische Energie umsetzen.
 ! Merke: Drehzahl erst in Umdrehungen pro Sekunde umrechnen, dann $\omega = 2\pi \cdot f$ und $v = \omega \cdot r$. Die Zentripetalkraft wächst mit dem Quadrat der Geschwindigkeit oder der Drehzahl. Für das Drehmoment zählt nur der senkrechte Hebelarm. Ohne äußeres Drehmoment bleibt $J \cdot \omega$ gleich: kleineres Trägheitsmoment, schnellere Drehung.
 ? - Falle: Bei gleicher Winkelgeschwindigkeit ist der äußere Punkt schneller.
 + - Umdrehungen pro Minute nicht durch 60 teilen oder den Faktor $2\pi$ vergessen: Die Frequenz ist noch nicht die Winkelgeschwindigkeit.
@@ -913,7 +913,7 @@ P **Arbeit** misst, wie viel Energie eine Kraft auf einen Körper überträgt, w
 - Schräge Kraft: $W = F \cdot s \cdot \cos \alpha$ (konstante Kraft, gerader Weg, gleichbleibender Winkel α zwischen Kraft und Weg); cos 60° = 0,5, cos 30° ≈ 0,87, cos 45° ≈ 0,71
 - Nur der Anteil der Kraft in Wegrichtung zählt. Halten und waagerechtes Tragen sind keine Arbeit am Gegenstand; die Muskeln setzen trotzdem Energie um, die zu Wärme wird
 - Kraft gegen die Bewegung: negative Arbeit. Die Gleitreibung verrichtet am Körper $W_{\text{durch Reibung}} = -\mu \cdot F_{\text{Normal}} \cdot s$; wer den Körper gegen die Reibung bewegt, verrichtet $W_{\text{gegen Reibung}} = +\mu \cdot F_{\text{Normal}} \cdot s$ (bei konstanter Normalkraft; Lektion „Kräfte: Newtonsche Gesetze, Reibung, schiefe Ebene“)
-- Ändert sich die Kraft längs des Weges, (etwa bei einer Feder), gilt $W = F \cdot s$ nicht mehr; dann ist die Arbeit die Fläche unter der Kurve im Kraft-Weg-Diagramm (Lektion „Steigung und Fläche in Diagrammen“)
+- Ändert sich die Kraft längs des Weges (etwa bei einer Feder), gilt $W = F \cdot s$ nicht mehr; dann ist die Arbeit die Fläche unter der Kurve im Kraft-Weg-Diagramm (Lektion „Steigung und Fläche in Diagrammen“)
 B p-arbeit-schraeg.svg | Schräg ziehen: Nur der Anteil $F \cdot \cos\alpha$ in Wegrichtung verrichtet Arbeit, der senkrechte Anteil $F \cdot \sin\alpha$ nicht. Mit 50 N unter 60° über 20 m sind das $W = 50\ \text{N} \cdot 0{,}5 \cdot 20\ \text{m} = 500\ \text{J}$.
 = Hubarbeit und potenzielle Energie
 P Um einen Körper gleichmäßig anzuheben, muss man seine Gewichtskraft $m \cdot g$ tragen, und zwar über die Höhe h. Die **Hubarbeit** ist also $W = m \cdot g \cdot h$. Sie ist nicht verschwunden, sondern im Körper als **potenzielle Energie** (Lageenergie) gespeichert: Lässt man ihn los, kann er sie beim Herunterfallen wieder abgeben. Wichtig ist nur der Höhenunterschied, nicht der Weg. Auf einer Rampe braucht man weniger Kraft, nämlich nur die Hangabtriebskraft $m \cdot g \cdot \sin \alpha$, aber über einen längeren Weg; mit $\sin \alpha = h : \text{Rampenlänge}$ ergibt Kraft mal Weg wieder $m \cdot g \cdot h$. Eine Rampe spart also Kraft, aber keine Arbeit. Den Nullpunkt der Höhe darf man frei wählen (Boden, Tischplatte); es zählen immer nur Differenzen.
@@ -1034,7 +1034,7 @@ P Die Kilowattstunde klingt nach einer Leistung, ist aber eine Energie: Leistung
 = Wirkungsgrad
 P Keine reale Maschine und kein Muskel wandelt die eingesetzte Energie vollständig in die gewünschte Form um; immer geht ein Teil verloren, meist als Wärme. Der **Wirkungsgrad** $\eta = \text{Nutzen} : \text{Aufwand}$ gibt den nutzbaren Anteil an, als Bruch oder in Prozent. Er kann nie größer als 1 (100 %) sein, weil Energie nicht aus nichts entsteht. $\eta = 1$ gilt nur für eine ideale, verlustfreie Maschine, ein Modell wie der ideale Flaschenzug (Lektion „Hebel, Feder, Flaschenzug“); echte Maschinen und Muskeln liegen darunter. Aus η folgt der Rechenweg in beide Richtungen: $\text{Nutzen} = \eta \cdot \text{Aufwand}$ und $\text{Aufwand} = \text{Nutzen} : \eta$; der Verlust ist der Rest, Aufwand − Nutzen. Er kann auch als Schall oder Verformung auftreten; in den Aufgaben nimmt man meist an, dass er ganz zu Wärme wird. Dasselbe gilt für Leistungen: $\text{Nutzleistung} = \eta \cdot \text{aufgenommene Leistung}$. Laufen mehrere Stufen hintereinander (Motor, Getriebe), multiplizieren sich ihre Wirkungsgrade.
 - Wirkungsgrad $\eta = \text{Nutzen} / \text{Aufwand}$ (Energie oder Leistung); höchstens 1, bei echten Maschinen und Muskeln kleiner als 1
-- $\text{Aufwand} = \text{Nutzen} : \eta$; Verlust = Aufwand − Nutzen (in Aufgaben meist ganz als Wärme angenommen)
+- $\text{Aufwand} = \text{Nutzen} : \eta$; $\text{Verlust} = \text{Aufwand} - \text{Nutzen}$ (in Aufgaben meist ganz als Wärme angenommen)
 - Der menschliche Muskel setzt beim Radfahren nur etwa 20 bis 25 % der umgesetzten Energie in mechanische Arbeit um; der Rest wird Wärme. Deshalb wird einem bei Anstrengung heiß
 - Hintereinander geschaltete Wirkungsgrade multiplizieren sich: 0,8 · 0,5 = 0,4
 B p-wirkungsgrad-kette.svg | Wirkungsgrade hintereinander multiplizieren sich: Von 100 % Aufwand bleiben nach dem Motor ($\eta = 0{,}8$) 80 %, nach dem Getriebe ($\eta = 0{,}5$) 40 %. Der Rest wird Wärme.
@@ -1122,7 +1122,7 @@ B druck.svg | Der Druck wächst mit der Tiefe; der Auftrieb entspricht dem Gewic
 - Der Druck hängt nur von der Tiefe ab, nicht von der Form oder der Wassermenge des Gefäßes
 - Umgekehrt gilt: Höhe der Säule $h = p : (\rho \cdot g)$. So rechnet man aus, wie hoch eine Infusionsflasche hängen muss
 - Die Höhe einer Infusionsflasche über der Einstichstelle zählt, nicht die Länge des Schlauchs
-- Im Stehen ist der Blutdruck in den Füßen um die Blutsäule höher als am Herzen (etwa 100 mmHg mehr) und im Kopf niedriger
+- Im Stehen ist der Blutdruck in den Füßen um die Blutsäule höher als am Herzen (bei 1,2 bis 1,3 m Höhenunterschied etwa 90 bis 100 mmHg mehr, Beispiel 4) und im Kopf niedriger
 - Gase sind zusammendrückbar: Beim Apnoetauchen (ohne Gerät) wird die Luft in der Lunge mit steigendem Druck kleiner (bei gleicher Temperatur gilt $p \cdot V = \text{konstant}$, Lektion „Allgemeine Gasgleichung“)
 = Druckfortpflanzung und hydraulische Presse
 P Drückt man von außen auf eine eingeschlossene Flüssigkeit, steigt der Druck nicht nur unter dem Kolben, sondern überall in der Flüssigkeit um denselben Betrag (**Prinzip von Pascal**). Der Grund: Flüssigkeiten lassen sich praktisch nicht zusammendrücken, und eine ruhende Flüssigkeit kann keinen Druckunterschied auf gleicher Höhe dulden, sonst würde sie fließen, bis er ausgeglichen ist. Darauf beruht die **hydraulische Presse**: Auf einen kleinen Kolben (Fläche $A_1$) wirkt die Kraft $F_1$ und erzeugt den Druck $p = F_1/A_1$. Derselbe Druckanstieg wirkt auf den großen Kolben (Fläche $A_2$) und erzeugt dort die Kraft $F_2 = p \cdot A_2$; dabei stehen die Kolben auf gleicher Höhe, oder der Höhenunterschied ist so klein, dass der Druck $\rho \cdot g \cdot h$ der Flüssigkeit dazwischen nicht zählt. Also $F_1/A_1 = F_2/A_2$: Die Kräfte verhalten sich wie die Flächen. Geschenkt wird dabei nichts. Das Volumen, das der kleine Kolben hineinschiebt, kommt beim großen heraus: $A_1 \cdot s_1 = A_2 \cdot s_2$. Der kleine Kolben muss also einen viel längeren Weg zurücklegen, und die Arbeit $F \cdot s$ ist auf beiden Seiten gleich, wie beim Hebel (Lektion „Hebel, Feder, Flaschenzug“). Sind Durchmesser gegeben, zählt ihr Quadrat, denn die Fläche eines Kreises wächst mit $d^2$.
@@ -1388,8 +1388,8 @@ Z Du kannst Federkraft, Federkonstante und Spannenergie berechnen und erklären,
 Z Du kannst die Kraft und den Zugweg an einem Flaschenzug bestimmen und mit der goldenen Regel der Mechanik begründen.
 E Hebel, Federn und Rollen sind einfache Maschinen: Sie ändern Größe oder Richtung einer Kraft. Der Bewegungsapparat ist voller Hebel. Die Sehnen verhalten sich wie Federn und speichern beim Laufen Energie. Allen einfachen Maschinen ist eines gemeinsam: Sie ändern Kraft, Weg oder Richtung, sparen aber keine Arbeit. Was man an Kraft spart, zahlt man mit einem längeren Weg; der Unterarm macht es umgekehrt und gewinnt Weg auf Kosten der Kraft.
 = Hebel
-P Ein **Hebel** ist ein starrer Körper, der sich um eine Achse drehen kann: eine Wippe, eine Brechstange, ein Unterarm um den Ellenbogen. Eine Kraft dreht ihn umso stärker, je weiter von der Achse sie angreift; ihre Drehwirkung ist das Drehmoment Kraft mal Hebelarm (Lektion „Rotation, Winkelgeschwindigkeit, Drehmoment“). Ruht der Hebel, heben sich die Drehmomente auf beiden Seiten auf, und daraus folgt das **Hebelgesetz**: Kraft · Kraftarm = Last · Lastarm. Kraft und Hebelarm sind also umgekehrt proportional: Am doppelt so langen Arm genügt die halbe Kraft. Dafür bewegt sich das Ende des langen Arms beim Drehen doppelt so weit, denn bei gleichem Drehwinkel wächst der Weg mit dem Abstand von der Achse. Kraft mal Weg ist auf beiden Seiten gleich, das ist die goldene Regel der Mechanik. Das Gesetz gilt in dieser einfachen Form, wenn die Kräfte senkrecht zum Hebel wirken; sonst nimmt man den senkrechten Hebelarm.
-- Hebelgesetz: Kraft × Kraftarm = Last × Lastarm
+P Ein **Hebel** ist ein starrer Körper, der sich um eine Achse drehen kann: eine Wippe, eine Brechstange, ein Unterarm um den Ellenbogen. Eine Kraft dreht ihn umso stärker, je weiter von der Achse sie angreift; ihre Drehwirkung ist das Drehmoment Kraft mal Hebelarm (Lektion „Rotation, Winkelgeschwindigkeit, Drehmoment“). Ruht der Hebel, heben sich die Drehmomente auf beiden Seiten auf, und daraus folgt das **Hebelgesetz**: $\text{Kraft} \cdot \text{Kraftarm} = \text{Last} \cdot \text{Lastarm}$. Kraft und Hebelarm sind also umgekehrt proportional: Am doppelt so langen Arm genügt die halbe Kraft. Dafür bewegt sich das Ende des langen Arms beim Drehen doppelt so weit, denn bei gleichem Drehwinkel wächst der Weg mit dem Abstand von der Achse. Kraft mal Weg ist auf beiden Seiten gleich, das ist die goldene Regel der Mechanik. Das Gesetz gilt in dieser einfachen Form, wenn die Kräfte senkrecht zum Hebel wirken; sonst nimmt man den senkrechten Hebelarm.
+- Hebelgesetz: $\text{Kraft} \cdot \text{Kraftarm} = \text{Last} \cdot \text{Lastarm}$
 - Das ist ein Momentengleichgewicht um die Drehachse: Linksdrehendes und rechtsdrehendes Drehmoment sind gleich groß (Lektion „Rotation, Winkelgeschwindigkeit, Drehmoment“)
 - Einseitiger Hebel: beide Kräfte auf derselben Seite der Drehachse (Unterarm mit Bizeps)
 B hebel.svg | Zweiseitiger Hebel (Wippe) und einseitiger Hebel (Unterarm). Der Bizeps setzt nahe am Gelenk an und braucht deshalb eine große Kraft.
@@ -1411,7 +1411,7 @@ B p-feder.svg | Feder: Die Kraft wächst linear mit der Dehnung, $F = D \cdot s$
 = Rollen
 P Ein Seil überträgt an jeder Stelle dieselbe Zugkraft, solange man die Reibung, die Masse des Seils und die Trägheit der Rollen vernachlässigt (ideale Rollen). Eine **feste Rolle** hängt an der Decke und lenkt das Seil nur um: Man zieht nach unten statt nach oben, braucht aber die volle Kraft. Eine **lose Rolle** hängt mit der Last im Seil und wandert mit ihr. Sie hängt an zwei Seilabschnitten, und weil in beiden dieselbe Zugkraft herrscht, trägt jeder die Hälfte der Last. Hebt man die Last um 1 m, wird jeder der beiden Abschnitte um 1 m kürzer, und man muss 2 m Seil ziehen. Beim **Flaschenzug** mit n tragenden Seilabschnitten gilt dasselbe allgemein: ein n-tel der Kraft, das n-Fache des Wegs, vorausgesetzt die tragenden Abschnitte laufen parallel und die Last ruht oder wird gleichförmig gehoben. Kraft mal Weg, also die Arbeit, bleibt bei einer solchen idealen, verlustfreien Maschine gleich; das folgt aus der Energieerhaltung.
 - Feste Rolle: lenkt nur um; lose Rolle: halbe Kraft, doppelter Weg
-- Flaschenzug mit n tragenden Seilen: $F = \text{Last}/n$, $\text{Zugweg} = n \times \text{Hubweg}$
+- Flaschenzug mit n tragenden Seilen: $F = \text{Last}/n$, $\text{Zugweg} = n \cdot \text{Hubweg}$
 B flaschenzug.svg | Eine feste Rolle lenkt die Kraft nur um. Mit einer losen Rolle tragen zwei Seilabschnitte die Last, die Zugkraft halbiert sich, der Zugweg verdoppelt sich.
 - Zählen: Tragende Seile sind die Abschnitte, an denen die bewegliche Rolle (mit der Last) hängt. Das Seilende, an dem man zieht, zählt nur mit, wenn es von der beweglichen Rolle nach oben führt
 - Goldene Regel (ideale, verlustfreie Maschine; Weg jeweils in Kraftrichtung gemessen): Was an Kraft gespart wird, muss an Weg zugesetzt werden. Bei einer Feder ist die Kraft nicht konstant; dort zählt die Fläche unter der Kraft-Weg-Kurve ($\tfrac{1}{2} \cdot D \cdot s^2$)
@@ -1563,15 +1563,18 @@ T Anomalie des Wassers | Wasser hat bei 4 °C die größte Dichte und dehnt sich
 + - Bei Differenzen zusätzlich 273 addieren: Ein Anstieg um 5 °C ist ein Anstieg um 5 K, nicht um 278 K. Das gilt auch für $\Delta T$ in $\Delta L = \alpha \cdot L_0 \cdot \Delta T$.
 + - Bei der Längenausdehnung ΔT aus einer negativen Anfangstemperatur falsch bilden: Von −15 °C auf 25 °C sind es 40 K, nicht 10 K.
 + - Glauben, Wasser sei bei 0 °C am dichtesten oder Eis sei dichter als Wasser; die größte Dichte liegt bei 4 °C, Eis ist leichter.
++ - Bei der Volumenausdehnung eines Festkörpers mit $\alpha$ statt mit $\gamma \approx 3\alpha$ rechnen: Das Volumen wächst relativ etwa dreimal so stark wie die Länge.
 U Wie viel Kelvin sind −40 °C? | Plus 273. | −40 + 273 = 233 K.
 U Ein Gas wird von 300 K auf 330 K erwärmt. Um wie viel Prozent steigt die absolute Temperatur, und welchen Celsius-Werten entspricht das? | Differenz durch den Anfangswert in Kelvin. | 30 K : 300 K = 10 %; von 27 °C auf 57 °C (in Celsius wären es scheinbar über 100 %, was keinen Sinn ergibt).
 U Ein Aluminiumstab von 2 m Länge wird um 50 K erwärmt ($\alpha = 2{,}3 \cdot 10^{-5}\ \text{K}^{-1}$). Um wie viel wird er länger? | $\Delta L = \alpha \cdot L_0 \cdot \Delta T$, Zehnerpotenzen getrennt rechnen. | $2{,}3 \cdot 10^{-5} \cdot 2 \cdot 50 = 2{,}3 \cdot 10^{-5} \cdot 100 = 2{,}3 \cdot 10^{-3}\ \text{m} = 2{,}3\ \text{mm}$.
 U Eine 50 m lange Stahlschiene ($\alpha = 1{,}2 \cdot 10^{-5}\ \text{K}^{-1}$) wird an einem Sommertag 1,2 cm länger. Um wie viel ist ihre Temperatur gestiegen? | Die Formel nach ΔT auflösen. | $\Delta T = \Delta L : (\alpha \cdot L_0) = 0{,}012\ \text{m} : (1{,}2 \cdot 10^{-5}\ \text{K}^{-1} \cdot 50\ \text{m}) = 0{,}012 : 0{,}0006 = 20\ \text{K}$.
+U Ein Stahlwürfel ($\alpha = 1{,}2 \cdot 10^{-5}\ \text{K}^{-1}$) mit einem Volumen von 1 l wird um 100 K erwärmt. Um wie viel wächst sein Volumen? | Erst $\gamma \approx 3\alpha$ bilden, dann $\Delta V = \gamma \cdot V_0 \cdot \Delta T$. | $\gamma \approx 3 \cdot 1{,}2 \cdot 10^{-5}\ \text{K}^{-1} = 3{,}6 \cdot 10^{-5}\ \text{K}^{-1}$; $\Delta V = 3{,}6 \cdot 10^{-5}\ \text{K}^{-1} \cdot 1\ \text{l} \cdot 100\ \text{K} = 3{,}6 \cdot 10^{-3}\ \text{l} = 3{,}6\ \text{ml}$. Mit $\alpha$ allein käme man fälschlich auf 1,2 ml.
 U Welche Temperatur hat das Wasser am Grund eines tiefen, zugefrorenen Sees, und warum? | Bei welcher Temperatur ist Wasser am dichtesten? | Etwa 4 °C: Wasser von 4 °C ist am dichtesten und sinkt nach unten; kälteres Wasser bleibt oben und gefriert dort.
 F Wie viel Kelvin sind 37 °C? | 310 K.
 F Ein Körper erwärmt sich von 15 °C auf 25 °C. Wie groß ist die Differenz in Kelvin? | 10 K.
 F Warum darf man Celsius-Werte nicht ins Verhältnis setzen? | Die Celsius-Skala beginnt nicht am absoluten Nullpunkt; nur Kelvin-Werte sind (im idealen Gas) zur mittleren Bewegungsenergie der Teilchen proportional.
 F Ein Stab wird bei 10 K Erwärmung 1 mm länger. Um wie viel bei 30 K? | Um 3 mm: ΔL ist proportional zu ΔT.
+F Ein Metallstab wird beim Erwärmen um 0,1 % länger. Um wie viel Prozent wächst das Volumen eines Würfels aus demselben Metall bei derselben Erwärmung ungefähr? | Um etwa 0,3 %: Bei Festkörpern ist $\gamma \approx 3\alpha$, das Volumen wächst relativ dreimal so stark wie die Länge.
 F Bei welcher Temperatur hat Wasser seine größte Dichte, und was folgt daraus für Seen im Winter? | Bei 4 °C; das dichteste Wasser sinkt zum Grund, kälteres bleibt oben, deshalb frieren Seen von oben zu.
 
 #PW2
@@ -1711,7 +1714,7 @@ P Der **Wirkungsgrad** η sagt, welcher Anteil der eingesetzten Energie als Nutz
 - Wirkungsgrad $\eta = \text{abgegebene Nutzarbeit} / \text{zugeführte Energie}$ (oder Nutzleistung / aufgenommene Leistung)
 - Gesamtleistung (Umsatz) = Nutzleistung : η; Wärmeleistung = Gesamtleistung − Nutzleistung (in W); Wärmemenge = Wärmeleistung · Zeit (in J)
 - Eine Wärmekraftmaschine zwischen einem warmen und einem kalten Speicher erreicht höchstens $\eta = 1 - T_{\text{kalt}}/T_{\text{warm}}$, Temperaturen in Kelvin (Carnot-Wirkungsgrad); T in K = T in °C + 273
-- Die Abwärme an den kalten Speicher ist mindestens T(kalt)/T(warm) der aufgenommenen Wärme
+- Die Abwärme an den kalten Speicher ist mindestens der Anteil $T_{\text{kalt}}/T_{\text{warm}}$ der aufgenommenen Wärme
 - η wird größer, wenn der heiße Speicher heißer oder der kalte kälter wird; 100 % wären nur mit $T_{\text{kalt}} = 0\ \text{K}$ möglich, und den absoluten Nullpunkt erreicht man nicht
 B p-waermekraftmaschine.svg | Wärmekraftmaschine zwischen 500 K und 300 K: Höchstens $\eta = 1 - T_{\text{kalt}}/T_{\text{warm}} = 0{,}4$ der Wärme aus dem warmen Speicher wird Arbeit, mindestens 60 % gehen als Abwärme an den kalten Speicher.
 - Muskel: η etwa 20 bis 25 %, der Rest wird Wärme
@@ -1730,7 +1733,7 @@ T Abgeschlossenes System | System ohne Austausch von Energie und Materie
 T Entropie | Zustandsgröße, die mit der Zahl der möglichen mikroskopischen Anordnungen eines Zustands wächst (anschaulich „Unordnung“); nimmt bei freiwilligen Vorgängen insgesamt zu
 T Grundumsatz | Energieumsatz in völliger Ruhe
 T Wirkungsgrad η | Anteil der zugeführten Energie, der als Nutzarbeit herauskommt
-T Carnot-Wirkungsgrad | höchster Wirkungsgrad einer Wärmekraftmaschine zwischen zwei Temperaturen: 1 − T(kalt)/T(warm) in Kelvin
+T Carnot-Wirkungsgrad | höchster Wirkungsgrad einer Wärmekraftmaschine zwischen zwei Temperaturen: $1 - T_{\text{kalt}}/T_{\text{warm}}$ in Kelvin
 > **Beispiel 1 (leicht): Vorzeichen im 1. Hauptsatz.** Ein Gas wird mit 300 J Arbeit zusammengedrückt und gibt dabei 100 J Wärme an die Umgebung ab. Wie ändert sich seine innere Energie?
 + 1. Die Arbeit wird am Gas verrichtet, geht also hinein: $W = +300\ \text{J}$.
 + 2. Die Wärme verlässt das Gas: $Q = -100\ \text{J}$.
@@ -1808,7 +1811,7 @@ P Löst man die Gasgleichung nach dem Volumen eines Mols auf, erhält man $V/n =
 - Stoffmenge aus dem Gasvolumen: $n = V : V(\text{mol})$; Masse dann $m = n \cdot M$ (Lektion „Stoffmenge, molare Masse“)
 = Gasgemische und Partialdruck
 P In einem Gemisch wie der Luft stößt jede Gasart unabhängig von den anderen auf die Wand. Jede trägt deshalb einen eigenen Teildruck bei, den **Partialdruck**: den Druck, den sie allein im ganzen Volumen ausüben würde. Weil im idealen Gas nur die Zahl der Teilchen zählt, ist der Partialdruck der Anteil dieses Gases (Volumen- oder Stoffmengenanteil) mal dem Gesamtdruck, und alle Partialdrücke zusammen ergeben den Gesamtdruck (Dalton). Für den Körper ist der Partialdruck die entscheidende Größe, nicht der Anteil: Ein Gas diffundiert immer vom Ort des höheren zum Ort des niedrigeren Partialdrucks. In der Höhe bleibt der Sauerstoffanteil gleich, aber der Gesamtdruck und damit der Sauerstoffpartialdruck sinken; unter Wasser steigen beide Partialdrücke mit dem Gesamtdruck.
-- Partialdruck: Anteil × Gesamtdruck ($\ce{O2}$ in Luft: 21 %, $\ce{N2}$ 78 %)
+- Partialdruck: Anteil · Gesamtdruck ($\ce{O2}$ in Luft: 21 %, $\ce{N2}$ 78 %)
 - Gesamtdruck = Summe der Partialdrücke (Dalton)
 - In 5500 m Höhe ist der Luftdruck halbiert und damit auch der Sauerstoffpartialdruck. Der Anteil von 21 % bleibt gleich; die Luft ist nur „dünner“
 - Für den Gasaustausch zählt der Partialdruck: $\ce{O2}$ diffundiert aus den Lungenbläschen ins Blut, weil sein Partialdruck dort höher ist. In der Lunge ist die Luft mit Wasserdampf gesättigt (etwa 63 hPa), was den Anteil der übrigen Gase etwas senkt
@@ -1867,7 +1870,7 @@ T Gesetz von Henry | die gelöste Menge eines Gases ist bei konstanter Temperatu
 + 1. Apnoe: In 10 m (2 bar) wird ihre Luft auf 6 l · 1 bar : 2 bar = 3 l zusammengedrückt; an der Oberfläche sind es wieder 6 l. Die Lunge wird durch die Druckänderung allein nicht überdehnt.
 + 2. Gerätetaucher: 6 l bei 2 bar würden an der Oberfläche (1 bar) auf 12 l anwachsen, mehr als die Lunge fasst.
 + 3. Deshalb gilt beim Gerätetauchen: beim Aufsteigen ausatmen, sonst droht ein Lungenriss.
-! Merke: $p \cdot V = n \cdot R \cdot T$ mit $p$ in Pa, $V$ in $\text{m}^3$, $T$ in K ($R \approx 8{,}3\ \text{J/(mol} \cdot \text{K)}$); für eine feste Gasmenge genügen Verhältnisse: bei gleicher Temperatur halber Druck = doppeltes Volumen; Molvolumen 22,4 l bei 0 °C, etwa 24 l bei Zimmertemperatur; $\text{Partialdruck} = \text{Anteil} \times \text{Gesamtdruck}$; $\text{gelöste Konzentration} \propto \text{Partialdruck}$ (Henry); Temperatur immer in Kelvin.
+! Merke: $p \cdot V = n \cdot R \cdot T$ mit $p$ in Pa, $V$ in $\text{m}^3$, $T$ in K ($R \approx 8{,}3\ \text{J/(mol} \cdot \text{K)}$); für eine feste Gasmenge genügen Verhältnisse: bei gleicher Temperatur halber Druck = doppeltes Volumen; Molvolumen 22,4 l bei 0 °C, etwa 24 l bei Zimmertemperatur; $\text{Partialdruck} = \text{Anteil} \cdot \text{Gesamtdruck}$; $\text{gelöste Konzentration} \propto \text{Partialdruck}$ (Henry); Temperatur immer in Kelvin.
 ? - Celsius statt Kelvin einzusetzen ist der häufigste Fehler.
 + - Beim Rechnen mit R Liter und bar einsetzen: $R \approx 8{,}3\ \text{J/(mol} \cdot \text{K)}$ passt zu $\text{Pa} \cdot \text{m}^3$ (oder $\text{kPa} \cdot \text{l}$), nicht zu $\text{bar} \cdot \text{l}$; am sichersten alles in Pascal und Kubikmeter umrechnen ($1\ \text{l} = 10^{-3}\ \text{m}^3$, $1\ \text{bar} = 10^5\ \text{Pa}$).
 + - In der Höhe einen kleineren Sauerstoffanteil annehmen: Der Anteil bleibt 21 %, nur der Gesamtdruck und damit der Partialdruck sinken.
@@ -1961,7 +1964,7 @@ T Grenzwinkel | Einfallswinkel, bei dem der Brechungswinkel genau 90° ist; für
 + 2. 45° > 42°: Totalreflexion, das Prisma wirkt als verlustfreier Spiegel.
 + 3. Glas gegen Wasser: $\sin\alpha(\text{grenz}) = 1{,}33 : 1{,}5 \approx 0{,}89$, also $\alpha(\text{grenz}) \approx 63^\circ$.
 + 4. 45° < 63°: Keine Totalreflexion; ein großer Teil des Lichts tritt ins Wasser aus, das Bild wird dunkel. Das größere Verhältnis $n_2/n_1$ macht den Grenzwinkel größer.
-+ 5. Darum hat eine Glasfaser einen Mantel mit nur wenig kleinerer Brechzahl: Der Grenzwinkel wird zwar größer, aber das Licht läuft so flach entlang der Faser, dass seine Einfallswinkel an der Wand noch darüber liegen.
++ 5. Eine Glasfaser hat deshalb einen schützenden Mantel mit nur wenig kleinerer Brechzahl: Er hält Wasser und Schmutz, die wie in Schritt 3 die Totalreflexion verderben würden, von der reflektierenden Grenzfläche fern. Der Grenzwinkel wird zwar größer, aber das Licht läuft so flach entlang der Faser, dass seine Einfallswinkel an der Wand noch darüber liegen.
 +
 + **Beispiel 6 (TMS-Niveau): Dispersion an einer Glasfläche.** Weißes Licht fällt aus Luft so auf Glas, dass $\sin\alpha = 0{,}75$ ist. Für rotes Licht ist $n = 1{,}50$, für blaues $n = 1{,}53$. Wie groß sind die Brechungswinkel, wie schnell sind die Farben im Glas, und was folgt daraus für ein Prisma und eine Linse? (sin 30° = 0,5; sin 29,3° ≈ 0,49)
 + 1. Rot: $\sin\beta = 0{,}75 : 1{,}50 = 0{,}50$, also $\beta = 30^\circ$.
@@ -2532,7 +2535,7 @@ B p-doppelspalt.svg | Doppelspalt: Beide Spalte senden gleichphasige Kreiswellen
 = Dünne Schichten (qualitativ)
 P Eine dünne, durchsichtige Schicht (Seifenhaut, Ölfilm auf Wasser, Beschichtung auf einem Brillenglas) reflektiert Licht an ihrer Ober- und an ihrer Unterseite. Die beiden reflektierten Wellen stammen aus demselben Strahl, sind also kohärent, und interferieren. Die an der Unterseite reflektierte Welle legt bei senkrechtem Einfall den zusätzlichen Weg $2 \cdot d$ zurück, und zwar in der Schicht, in der die Wellenlänge um den Faktor n (Brechzahl) kürzer ist als in Luft. Dazu kommt eine Besonderheit: Bei der Reflexion an einem optisch dichteren Medium (größere Brechzahl) springt die Welle um eine halbe Wellenlänge, an einem dünneren nicht. Je nach Schichtdicke werden so manche Farben verstärkt und andere ausgelöscht; darum schillert eine Seifenblase, und ihre Farben wandern, wenn die Haut dünner wird.
 - Zusatzweg der unteren Reflexion bei senkrechtem Einfall: $2 \cdot d$; Wellenlänge in der Schicht: $\lambda/n$
-- Phasensprung um λ/2 bei Reflexion am optisch dichteren Medium, keiner am dünneren
+- Phasensprung um $\lambda/2$ bei Reflexion am optisch dichteren Medium, keiner am dünneren
 - Seifenhaut in Luft: nur eine der beiden Reflexionen springt; eine sehr dünne Haut (d viel kleiner als λ) erscheint deshalb dunkel, kurz bevor sie platzt
 - Entspiegelung (Antireflexschicht): Eine Schicht mit einer Brechzahl zwischen Luft und Glas springt an beiden Flächen gleich; ist sie $\lambda/4$ dick (gemessen in der Schicht), beträgt der Zusatzweg $\lambda/2$, die beiden Reflexe sind gegenphasig und die Reflexion wird minimal. Ganz verschwinden würde sie nur, wenn beide Reflexe auch gleich stark sind; bei senkrechtem Einfall verlangt das eine Schicht mit $n = \sqrt{n(\text{Luft}) \cdot n(\text{Glas})}$, für Glas mit 1,5 also etwa 1,22. Das Licht geht dann großenteils durch, statt reflektiert zu werden; am besten gelingt das nur für eine Farbe, darum schimmern entspiegelte Gläser leicht farbig
 = Beugung und Auflösung
@@ -2542,8 +2545,8 @@ P Trifft eine Welle auf eine Kante oder eine Öffnung, breitet sie sich auch in 
 - Daraus folgen die beiden Wege zu besserer Auflösung: kürzere Wellenlänge (blaues Licht, im Elektronenmikroskop Elektronen mit einer Wellenlänge weit unter 1 nm) und größere Apertur (Ölimmersion)
 - Mit sichtbarem Licht (400 bis 750 nm) liegt die Grenze bei etwa 200 nm: Ribosomen und den Aufbau der meisten Viren sieht man im Lichtmikroskop nicht aufgelöst, wohl aber im Elektronenmikroskop
 = Stehende Wellen
-P Läuft eine Welle auf ein festes Ende zu und wird dort reflektiert, überlagern sich hin- und rücklaufende Welle. An bestimmten Orten löschen sie sich zu jeder Zeit aus (Knoten), dazwischen schwingt das Medium besonders stark (Bäuche). Weil sich auf dem Weg zum Ende und zurück der Gangunterschied je halbe Wellenlänge Strecke um eine ganze Wellenlänge ändert, wiederholen sich die Knoten alle λ/2. Zwischen zwei festen Enden passen deshalb nur Wellen, für die die Länge ein Vielfaches von λ/2 ist.
-- Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand λ/2, zwischen zwei Knoten liegt immer ein Bauch
+P Läuft eine Welle auf ein festes Ende zu und wird dort reflektiert, überlagern sich hin- und rücklaufende Welle. An bestimmten Orten löschen sie sich zu jeder Zeit aus (Knoten), dazwischen schwingt das Medium besonders stark (Bäuche). Weil sich auf dem Weg zum Ende und zurück der Gangunterschied je halbe Wellenlänge Strecke um eine ganze Wellenlänge ändert, wiederholen sich die Knoten alle $\lambda/2$. Zwischen zwei festen Enden passen deshalb nur Wellen, für die die Länge ein Vielfaches von $\lambda/2$ ist.
+- Stehende Welle: Überlagerung mit der reflektierten Welle; Knoten im Abstand $\lambda/2$, zwischen zwei Knoten liegt immer ein Bauch
 - An den Knoten löschen sich hin- und rücklaufende Welle stets aus, an den Bäuchen schwingt das Medium am stärksten
 - Zwischen zwei festen Enden der Länge L passen nur Wellen mit $L = n \cdot \lambda/2$; so entstehen die Töne einer Saite (eine beidseitig offene Pfeife folgt derselben Regel). Grundton $n = 1$, Obertöne $n = 2, 3 \ldots$
 B p-stehende-welle.svg | Stehende Welle zwischen zwei festen Enden: Die Knoten bleiben immer in Ruhe, die Bäuche schwingen am stärksten. Benachbarte Knoten liegen $\lambda/2$ auseinander; hier passen drei halbe Wellenlängen auf die Länge L.
@@ -2594,7 +2597,7 @@ T Numerische Apertur NA | Maß für den Öffnungswinkel des Objektivs und das Me
 ? - Interferenz ändert weder Frequenz noch Wellenlänge; sie verteilt nur die Energie um (laute und leise Stellen).
 + - Gangunterschied nicht mit dem Abstand selbst verwechseln: Es zählt die Differenz der beiden Wege, geteilt durch λ.
 + - Bei einer Verschiebung um eine ganze Wellenlänge Auslöschung erwarten: Eine ganze Wellenlänge legt Berg auf Berg; auslöschen (bei gleichphasigen Quellen) kann nur eine halbe Wellenlänge zusätzlich zu beliebig vielen ganzen ($\lambda/2, 3\lambda/2 \ldots$).
-+ - Knoten liegen λ/2 auseinander, nicht λ; zwischen zwei Knoten liegt immer ein Bauch.
++ - Knoten liegen $\lambda/2$ auseinander, nicht $\lambda$; zwischen zwei Knoten liegt immer ein Bauch.
 + - Bei dünnen Schichten den Weg hin und zurück ($2 \cdot d$) oder die kürzere Wellenlänge in der Schicht ($\lambda/n$) vergessen.
 U Zwei gleichphasige Quellen senden Wellen mit $\lambda = 1{,}2\ \text{m}$. Ein Punkt ist von der einen 3 m weiter entfernt als von der anderen. Verstärkung oder Auslöschung? | Gangunterschied durch λ teilen. | 3 : 1,2 = 2,5, also Auslöschung.
 U Zwei Lautsprecher werden gegenphasig angeschlossen. Was hört man auf der Mittellinie zwischen ihnen, wo beide Wege gleich lang sind? | Bei gegenphasigen Quellen vertauschen sich die Regeln. | $\Delta s = 0$, die Wellen kommen gegenphasig an: Auslöschung, fast still.
@@ -2613,7 +2616,7 @@ Z Du kannst einen Schallpegel mit $L = 10 \cdot \lg (I/I_0)$ aus einer Intensit�
 Z Du kannst den Pegel mehrerer Schallquellen bestimmen, auch wenn sie verschieden laut sind.
 Z Du kannst mit dem Abstandsgesetz angeben, wie sich Intensität und Pegel mit dem Abstand ändern.
 Z Du kannst eine Dämpfung in Dezibel (Gehörschutz, Ultraschall im Gewebe) in einen Intensitätsfaktor übersetzen.
-E Das Ohr verarbeitet Schallintensitäten über zwölf Zehnerpotenzen, von der Hörschwelle bis zu etwa 120 dB nahe der Schmerzgrenze. Deshalb gibt man den Schallpegel logarithmisch an, in Dezibel: Jede Zehnerpotenz der Intensität wird zu 10 dB, und aus Multiplizieren wird Addieren. Dieselbe Rechnung gilt für Gehörschutz und für die Dämpfung von Ultraschall im Gewebe. Im TMS genügen drei Zahlen: 10 dB für den Faktor 10, 3 dB für den Faktor 2 und 6 dB für den doppelten Abstand. Wie der Logarithmus selbst funktioniert, erklärt die Lektion „Logarithmus und Exponentialgleichungen“.
+E Das Ohr verarbeitet Schallintensitäten über mehr als zwölf Zehnerpotenzen, von der Hörschwelle bis zur Schmerzgrenze bei etwa 130 dB. Deshalb gibt man den Schallpegel logarithmisch an, in Dezibel: Jede Zehnerpotenz der Intensität wird zu 10 dB, und aus Multiplizieren wird Addieren. Dieselbe Rechnung gilt für Gehörschutz und für die Dämpfung von Ultraschall im Gewebe. Im TMS genügen drei Zahlen: 10 dB für den Faktor 10, 3 dB für den Faktor 2 und 6 dB für den doppelten Abstand. Wie der Logarithmus selbst funktioniert, erklärt die Lektion „Logarithmus und Exponentialgleichungen“.
 = Intensität und Abstandsgesetz
 P Die Schallintensität $I$ sagt, wie viel Schallleistung pro Fläche ankommt (in $\text{W/m}^2$); bei gleicher Frequenz bestimmt sie, wie laut ein Ton wirkt (das Ohr ist nicht für alle Frequenzen gleich empfindlich). Eine Quelle, die gleichmäßig nach allen Seiten abstrahlt, verteilt ihre Leistung $P$ auf Kugelflächen $4\pi r^2$. Beim doppelten Abstand ist die Kugelfläche viermal so groß, beim dreifachen neunmal, beim zehnfachen hundertmal; dieselbe Leistung verteilt sich auf entsprechend mehr Fläche. Darum nimmt die Intensität mit dem Quadrat des Abstands ab: $I = P/(4\pi r^2)$. Das gilt im Freien ohne Reflexionen; in Räumen werfen die Wände Schall zurück, und die Abnahme ist schwächer.
 - Schallintensität $I$: Leistung pro Fläche ($\text{W/m}^2$); nimmt mit dem Quadrat des Abstands ab, $I \propto 1/r^2$. Der Grund: Eine Quelle, die nach allen Seiten abstrahlt, verteilt ihre Leistung auf eine Kugelfläche $4\pi r^2$; beim doppelten Radius ist die Fläche viermal so groß
@@ -3206,7 +3209,7 @@ P In jedem Widerstand wird elektrische Energie zu Wärme: Die Elektronen stoßen
 - Stromwärme: Im Widerstand wird elektrische Energie zu Wärme. Das nutzen Heizdraht, Wasserkocher und Föhn; in Leitungen ist es Verlust
 - Energiebilanz ohne Verluste: $P \cdot t = m \cdot c \cdot \Delta T$, mit $c(\text{Wasser}) = 4{,}2\ \text{kJ}/(\text{kg} \cdot \text{K})$; 1 l Wasser hat etwa 1 kg
 - Umgestellt: $t = m \cdot c \cdot \Delta T : P$; $\Delta T = P \cdot t : (m \cdot c)$; $P = m \cdot c \cdot \Delta T : t$
-- Eine Temperaturdifferenz von 1 °C ist 1 K: von 20 °C auf 100 °C sind $\Delta T = 80 K$
+- Eine Temperaturdifferenz von 1 °C ist 1 K: von 20 °C auf 100 °C sind $\Delta T = 80\ \text{K}$
 - Einheiten: kJ : kW = s; J : W = s; kJ : W = ks (Kilosekunden, 1 ks = 1000 s); kJ : s = kW
 = Zusammenhänge und was der TMS fragt
 - Die Formeln bauen auf dem Ohmschen Gesetz und den Schaltungsregeln auf (Lektionen „Stromstärke, Spannung, Widerstand“ und „Serien- und Parallelschaltung“); die Verluste $R \cdot I^2$ in Leitungen erklären, warum Strom mit Hochspannung transportiert wird (Lektion „Wechselstrom“); die Energie im Kondensator steht in Lektion „Kondensator und Kapazität“

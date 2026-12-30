@@ -32,28 +32,28 @@ e Hier wurde nicht durch die Konzentration geteilt (4 mg/min × 60).
 I QF1-3
 Q Sechs gleich schnelle Pflegekräfte benötigen für die Versorgung einer Station 4 Stunden. Wie lange brauchen acht Pflegekräfte bei gleichem Arbeitstempo?
 A* 3 h
-B 3,5 h
-C 4,5 h
+B 2,7 h
+C 12 h
 D 5,3 h
 E 6 h
 L Der Arbeitsumfang bleibt gleich: 6 × 4 h = 24 Personenstunden. 24 : 8 = 3 h (antiproportional: mehr Personen, weniger Zeit).
 K 6*4/8 ~ 3
-b Hier wurde nur geschätzt; das Produkt aus Personen und Zeit muss konstant sein.
-c Mehr Personen können nicht länger brauchen.
+b 2,7 h ≈ 4 h · 2/3: Die Personenzahl steigt um ein Drittel, und die Zeit wurde um ein Drittel gekürzt. Antiproportional heißt aber Faktor 6/8 = 3/4, nicht 1 − 1/3.
+c 12 h = 24 Personenstunden : 2: Geteilt wurde durch die zwei zusätzlichen Kräfte statt durch alle acht.
 d Hier wurde proportional gerechnet (4 × 8 : 6).
 e Hier wurde die Differenz der Personenzahl zur Zeit addiert.
 
 #QF1
 I QF1-4
 Q Nach dem Fickschen Prinzip gilt: Herzzeitvolumen = Sauerstoffaufnahme : arteriovenöse Sauerstoffdifferenz. In Ruhe nimmt ein Sportler 250 ml $\ce{O2}$/min auf, bei einer Differenz von 50 ml $\ce{O2}$ pro Liter Blut. Unter Belastung nimmt er 3000 ml $\ce{O2}$/min auf, bei einer Differenz von 150 ml/l. Auf das Wievielfache steigt das Herzzeitvolumen?
-A 2-fach
+A 0,25-fach
 B 3-fach
 C* 4-fach
 D 6-fach
 E 12-fach
 L Ruhe: 250 : 50 = 5 l/min. Belastung: 3000 : 150 = 20 l/min. 20 : 5 = 4. Der Rest der zwölffachen Sauerstoffaufnahme wird durch die dreifache Ausschöpfung gedeckt.
 K (3000/150)/(250/50) ~ 4
-a Dieser Faktor ergibt sich aus keiner der Größen.
+a 0,25 = 5 : 20: Der Quotient wurde falsch herum gebildet (Ruhe durch Belastung); gefragt ist Belastung durch Ruhe.
 b 3 ist der Faktor der Sauerstoffdifferenz.
 d Hier wurde 12 nur halbiert statt durch 3 geteilt.
 e 12 ist der Faktor der Sauerstoffaufnahme.
@@ -90,7 +90,7 @@ e Hier wurde mit 60 multipliziert statt geteilt (5 × 60).
 
 #QF2
 I QF2-3
-Q Ein Blutzuckerwert beträgt 180 mg/dl. Wie groß ist er in mmol/l? (M(Glucose) = 180 g/mol)
+Q Ein Blutzuckerwert beträgt 180 mg/dl. Wie groß ist er in mmol/l? ($M(\text{Glucose}) = 180\ \text{g/mol}$)
 A 1 mmol/l
 B* 10 mmol/l
 C 18 mmol/l
@@ -99,7 +99,7 @@ E 100 mmol/l
 L 180 mg/dl = 1800 mg/l = 1,8 g/l. 1,8 g/l : 180 g/mol = 0,01 mol/l = 10 mmol/l.
 K 180*10/180 ~ 10
 a Hier wurde nicht von Deziliter auf Liter umgerechnet.
-c 18 ist der Umrechnungsfaktor zwischen mg/dl und mmol/l, nicht das Ergebnis.
+c 18 = 180 : 10: Der Faktor 10 für dl → l wurde als Teiler genommen und die molare Masse weggelassen. Richtig ist mal 10 und durch 180 (kurz: mg/dl : 18 = mmol/l).
 d Hier wurde mit der molaren Masse multipliziert statt geteilt.
 e Hier wurde mit 1 l = 100 dl gerechnet.
 
@@ -130,7 +130,7 @@ L $m = \text{BMI} \times h^2$. $h^2 = 1{,}8^2 = 3{,}24\ \text{m}^2$. Differenz: 
 K 5*1.8**2 ~ 16.2
 a 5 ist die BMI-Differenz, noch nicht die Masse.
 b Hier wurde mit der Größe statt mit ihrem Quadrat multipliziert (5 × 1,8).
-d Dieser Wert ergibt sich aus keiner richtigen Umformung.
+d 25 kg verwechselt den Ziel-BMI 25 mit einer Masse; gefragt ist die Massendifferenz (30 − 25) · 3,24 kg.
 e Hier wurde mit 10 BMI-Punkten gerechnet.
 
 #QF3
@@ -143,9 +143,9 @@ D 120 ml/min
 E 180 ml/min
 L Bei $P = 1{,}0$ ist $U \cdot V = 120$. Mit $P = 1{,}5$: $C = 120 : 1{,}5 = 80\ \text{ml/min}$. Die Clearance ist umgekehrt proportional zu $P$.
 K 120/1.5 ~ 80
-a 60 ml/min ergäbe sich bei einer Verdopplung von P.
+a 60 ml/min ergäbe sich bei einer Verdopplung von $P$.
 c Hier wurde 120 um ein Viertel statt um ein Drittel verringert.
-d Die Clearance bleibt nicht gleich, wenn P steigt.
+d 120 ml/min ist der alte Wert: Hier wurde angenommen, die Clearance ändere sich nicht; bei gleicher Ausscheidung $U \cdot V$ sinkt sie aber, wenn $P$ steigt.
 e Hier wurde mit 1,5 multipliziert statt geteilt.
 
 #QF3
@@ -167,14 +167,14 @@ d Hier wurde das Ergebnis halbiert.
 I QF4-1
 Q Aus Ethanol mit 96 Volumenprozent und Wasser sollen 500 ml Desinfektionslösung mit 70 Volumenprozent hergestellt werden. Wie viel 96-prozentiges Ethanol wird ungefähr benötigt? (Volumenänderung beim Mischen vernachlässigt)
 A 135 ml
-B 300 ml
+B 336 ml
 C 350 ml
 D* 365 ml
 E 480 ml
 L Benötigtes reines Ethanol: 70 % von 500 ml = 350 ml. Diese Menge muss in der 96-prozentigen Lösung enthalten sein: 350 ml : 0,96 ≈ 365 ml. Der Rest (135 ml) ist Wasser.
 K 500*0.7/0.96 ~ 364.6
 a 135 ml ist die Wassermenge.
-b Dieser Wert ergibt sich aus keiner richtigen Bilanz.
+b 336 ml = 350 ml · 0,96: Hier wurde mit der Reinheit malgenommen statt durch sie geteilt; eine Lösung unter 100 % heißt mehr Lösung als reiner Stoff.
 c 350 ml ist die Menge an reinem Ethanol; die Ausgangslösung ist aber nur 96-prozentig.
 e 480 ml wären 96 % von 500 ml.
 
@@ -182,13 +182,13 @@ e 480 ml wären 96 % von 500 ml.
 I QF4-2
 Q Ein Patient hat 5 Liter Blut mit einem Hämatokrit von 45 %. Er verliert 500 ml Blut, das vollständig durch Kochsalzlösung ersetzt wird. Welcher Hämatokrit stellt sich ein?
 A* 40,5 %
-B 42 %
+B 40,9 %
 C 43,5 %
 D 44 %
 E 45 %
 L Mit dem Blut gehen 10 % der Zellen verloren; das Gesamtvolumen wird wieder auf 5 l aufgefüllt. Neuer Hämatokrit: 45 % × 0,9 = 40,5 %.
 K 45*4.5/5 ~ 40.5
-b Hier wurde ein fester Betrag statt eines Anteils abgezogen.
+b 40,9 % ≈ 45 % · 5 : 5,5: Der Blutverlust wurde vergessen und die 500 ml Kochsalzlösung zu den vollen 5 l gegeben; tatsächlich gehen erst 10 % der Zellen verloren, dann wird auf 5 l aufgefüllt.
 c Hier wurde nur ein Drittel des Verlusts berücksichtigt.
 d Hier wurde um einen Prozentpunkt verringert.
 e Unverändert bliebe der Hämatokrit nur ohne Volumenersatz.
@@ -249,7 +249,7 @@ E 2 %
 L $E = 2$ bedeutet $\tfrac{I_0}{I} = 10^2 = 100$. Also $I = \tfrac{I_0}{100} = 1\,\%$ der eingestrahlten Intensität.
 K 100/10**2 ~ 1
 a 0,01 % entspräche $E = 4$.
-b Dieser Wert ergibt sich aus keiner Zehnerpotenz.
+b 0,2 % entsteht, wenn die Extinktion 2 als 2 ‰ gelesen wird; $E$ ist aber ein Logarithmus: $\tfrac{I}{I_0} = 10^{-2}$.
 c Hier wurde 1 durch 2 geteilt; die Extinktion ist aber ein Logarithmus.
 e Die Extinktion ist kein Prozentwert.
 
@@ -294,7 +294,7 @@ E 4,2 l/min
 L Ruhig: (500 − 150) ml × 12 = 4200 ml/min. Flach: (250 − 150) ml × 24 = 2400 ml/min. Differenz: 1800 ml/min = 1,8 l/min.
 K ((500-150)*12-(250-150)*24)/1000 ~ 1.8
 b 2,4 l/min ist die alveoläre Ventilation bei flacher Atmung, nicht die Abnahme.
-c 3,0 l/min ergibt sich aus keiner der beiden Rechnungen.
+c 3,0 l/min = (500 − 250) ml · 12: die Differenz der Atemzugvolumina mit der alten Frequenz, ohne Totraum und ohne die neue Frequenz.
 d 3,6 l/min ist die Totraumventilation bei flacher Atmung (150 ml × 24).
 e 4,2 l/min ist die alveoläre Ventilation bei ruhiger Atmung.
 
@@ -360,18 +360,19 @@ e 15 ist der Wert in km/h, nicht in m/s.
 
 #QF2
 I QF2-6
-Q Ein Mensch setzt am Tag 2000 kcal um (1 kcal ≈ 4,2 kJ). Welcher mittleren Leistung entspricht das ungefähr?
-A 2,3 W
-B* etwa 100 W
-C 23 W
-D 350 W
-E 8400 W
-L $2000\ \text{kcal} \approx 8400\ \text{kJ} = 8{,}4 \cdot 10^6\ \text{J}$. Ein Tag hat 86 400 s. $8{,}4 \cdot 10^6 : 86\,400 \approx 97\ \text{W}$.
-K 2000*4200/86400 ~ 97.2
-a 2,3 W ist um den Faktor 40 zu klein.
-c 23 W ergibt sich, wenn die Umrechnung von kcal in kJ vergessen wird.
-d 350 W entsteht, wenn auf einen Tag von 24 000 Sekunden bezogen wird.
-e 8400 ist die Energie in kJ, keine Leistung.
+Y source:ai-checked
+Q Eine Läuferin setzt bei einem zweistündigen Dauerlauf 1440 kcal um ($1\ \mathrm{kcal} \approx 4{,}2\ \mathrm{kJ}$, $1\ \mathrm{W} = 1\ \mathrm{J/s}$). Welcher mittleren Leistung entspricht das ungefähr?
+A 0,84 W
+B* 840 W
+C 200 W
+D 1680 W
+E 50 400 W
+L 1440 kcal ≈ 1440 · 4,2 kJ = 6048 kJ = 6 048 000 J. Zwei Stunden sind 7200 s. 6 048 000 J : 7200 s = 840 W.
+K 1440*4200/7200 ~ 840
+a Hier wurden die Kilojoule nicht in Joule umgerechnet (6048 : 7200 = 0,84).
+c Hier fehlt der Faktor 4,2: Kalorien wurden wie Joule behandelt (1 440 000 : 7200 = 200).
+d Hier wurde durch 3600 s geteilt, als dauerte der Lauf nur eine Stunde (6 048 000 : 3600 = 1680).
+e Hier wurde durch die 120 Minuten statt durch die 7200 Sekunden geteilt (6 048 000 : 120 = 50 400).
 
 #QF3
 I QF3-5
@@ -438,13 +439,13 @@ I QF4-5
 Q Ein Sportler wiegt 90 kg bei einem Körperfettanteil von 30 %. Er möchte auf 20 % kommen und verliert dabei nur Fett. Wie viel muss er abnehmen?
 A* 11,25 kg
 B 9 kg
-C 10 kg
+C 14,4 kg
 D 18 kg
 E 27 kg
 L Die fettfreie Masse bleibt 63 kg. Sie soll 80 % der neuen Masse sein: 63 : 0,8 = 78,75 kg. Abnahme: 90 − 78,75 = 11,25 kg.
 K 90-90*0.7/0.8 ~ 11.25
 b 9 kg sind 10 % der Ausgangsmasse; dabei wird übersehen, dass auch die Gesamtmasse sinkt.
-c 10 kg ist ein gerundeter Schätzwert ohne Rechnung.
+c 14,4 kg = 27 kg − 0,2 · 63 kg: Die 20 % wurden auf die fettfreie Masse bezogen statt auf die neue Gesamtmasse.
 d 18 kg sind 20 % von 90 kg.
 e 27 kg ist die gesamte Fettmasse zu Beginn.
 
@@ -1361,7 +1362,7 @@ L Gedachte Gruppe von 1000: 200 Kranke, davon 75 % = 150 positiv und 50 negativ 
 K 50/810*100 ~ 6.17
 a 5 % ist 1 − Spezifität, der Anteil der Gesunden mit positivem Test; gefragt ist der Anteil der Kranken unter den Negativen (Nenner: alle Negativen).
 c 20 % ist die Prävalenz, der Anteil der Kranken unter allen Getesteten, nicht unter den Negativen.
-d 25 % ist 1 − Sensitivität, der Anteil der Kranken mit negativem Test (Nenner: alle Kranken). Die Bedingung wurde vertauscht: gefragt ist P(krank ∣ negativ), nicht P(negativ ∣ krank).
+d 25 % ist 1 − Sensitivität, der Anteil der Kranken mit negativem Test (Nenner: alle Kranken). Die Bedingung wurde vertauscht: gefragt ist $P(\text{krank} \mid \text{negativ})$, nicht $P(\text{negativ} \mid \text{krank})$.
 e 79 % ≈ 150 : 190 ist der positive Vorhersagewert, der Anteil der Kranken unter den Positiven.
 
 #QF4T

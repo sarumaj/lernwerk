@@ -121,7 +121,7 @@ MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P7	
 MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	57	30	format:i-iii
 MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beispielaufgaben)	P2	S. 7–11	A	MN*	1	1	setting:exams.1.formatShare.i-iii=0.6
 MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	29	20	
-MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3*	18	15	tag:leitungsbahnen
+MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3*	19	15	tag:leitungsbahnen
 MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	80	20	words:100-250
 QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P7	-	O	QF*	93	80	
 QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	15	15	

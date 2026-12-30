@@ -35,10 +35,10 @@ B m-distributiv-rechteck.svg | Rechteck mit der Höhe 17 und der Breite 36 + 64:
 - Teilen durch 25 heißt mal 4 und durch 100: 350 : 25 = 1400 : 100 = 14
 - Vor dem Rechnen überschlagen: Liegt das Ergebnis eher bei 100 oder bei 1000? Das fängt verrutschte Kommas und Vorzeichenfehler ab
 = Zusammenhänge und was der TMS fragt
-- Physik und Chemie: Temperaturdifferenzen über null hinweg, Ladungen (+ und −), Oxidationszahlen, negative Hochzahlen bei Zehnerpotenzen (Lektion Potenzrechnung, Logarithmus)
+- Physik und Chemie: Temperaturdifferenzen über null hinweg, Ladungen (+ und −), Oxidationszahlen, negative Hochzahlen bei Zehnerpotenzen (Lektionen „Potenzen und Zehnerpotenzen“ und „Logarithmus und Exponentialgleichungen“)
 - Quantitative Probleme: lange Terme ohne Taschenrechner, Bilanzen mit Zu- und Abfluss
 - Typische Fehler im Test entstehen hier: ein vergessenes Vorzeichen, Strich vor Punkt gerechnet, ein Bruch nur teilweise gekürzt
-T Betrag | Abstand einer Zahl von null, ohne Vorzeichen: |−7| = 7
+T Betrag | Abstand einer Zahl von null, ohne Vorzeichen: $\lvert -7 \rvert = 7$
 T Gegenzahl | Zahl mit demselben Betrag und anderem Vorzeichen: Gegenzahl von 4 ist −4
 T Term | Rechenausdruck aus Zahlen, Variablen und Rechenzeichen
 T Distributivgesetz | $a \cdot (b + c) = a \cdot b + a \cdot c$
@@ -151,6 +151,7 @@ T Hauptnenner | kleinster gemeinsamer Nenner mehrerer Brüche
 + - Aus Summen kürzen: $\dfrac{4 + x}{4 + y}$ lässt sich nicht durch 4 kürzen.
 + - Bei Arbeitsaufgaben die Zeiten addieren oder mitteln, statt die Leistungen pro Stunde zu addieren.
 + - Beim Teilen durch einen Bruch den Kehrwert des ersten statt des zweiten Bruchs nehmen.
+U Welcher Bruch ist größer, 7/9 oder 5/6? | Hauptnenner 18 oder über Kreuz multiplizieren. | 7/9 = 14/18, 5/6 = 15/18; also ist 5/6 größer. Über Kreuz: 7 · 6 = 42 < 5 · 9 = 45.
 U Kürze 45/60 vollständig und schreibe das Ergebnis als Prozent. | Der größte gemeinsame Teiler von 45 und 60 ist 15. | 45/60 = 3/4 = 75 %.
 U Berechne 5/6 − 3/8. | Hauptnenner 24. | 20/24 − 9/24 = 11/24.
 U Berechne 2/5 · 15/4 und 2/5 : 4/15. | Beim Multiplizieren über Kreuz kürzen, beim Teilen erst mit dem Kehrwert multiplizieren. | 2/5 · 15/4 = 30/20 = 3/2. 2/5 : 4/15 = 2/5 · 15/4 = 3/2; beide Ergebnisse sind gleich, weil der Kehrwert von 4/15 gerade 15/4 ist.
@@ -197,7 +198,8 @@ P Hat eine Aufgabe zwei Unbekannte, braucht man für eine eindeutige Lösung zwe
 = Zusammenhänge erkennen: welche Proportionalität?
 - $y \propto x$ (proportional): $\tfrac{y}{x}$ konstant; doppeltes $x$ → doppeltes $y$. $y \propto \tfrac{1}{x}$ (antiproportional): $x \cdot y$ konstant; doppeltes $x$ → halbes $y$
 - $y \propto x^2$: $\tfrac{y}{x^2}$ konstant; doppeltes $x$ → vierfaches $y$. $y \propto \sqrt{x}$: $\tfrac{y}{\sqrt{x}}$ konstant; vierfaches $x$ → doppeltes $y$. $y \propto \tfrac{1}{\sqrt{x}}$: $y \cdot \sqrt{x}$ konstant; vierfaches $x$ → halbes $y$
-- Aus einer Wertetabelle: zuerst schauen, wie sich $y$ ändert, wenn $x$ sich verdoppelt oder vervierfacht; dann die passende Größe (Quotient, Produkt, $\tfrac{y}{x^2}$, $y \cdot \sqrt{x}$) für alle Zeilen ausrechnen. Bleibt die Prüfgröße konstant, passt der vermutete Zusammenhang zu allen angegebenen Werten
+- $y \propto \tfrac{1}{x^2}$ (umgekehrt quadratisch): $y \cdot x^2$ konstant; doppeltes $x$ → ein Viertel $y$, dreifaches $x$ → ein Neuntel $y$. Das ist das Abstandsquadratgesetz, etwa für die Coulomb-Kraft zwischen zwei Ladungen oder die Intensität einer Strahlungsquelle
+- Aus einer Wertetabelle: zuerst schauen, wie sich $y$ ändert, wenn $x$ sich verdoppelt oder vervierfacht; dann die passende Größe (Quotient, Produkt, $\tfrac{y}{x^2}$, $y \cdot x^2$, $y \cdot \sqrt{x}$) für alle Zeilen ausrechnen. Bleibt die Prüfgröße konstant, passt der vermutete Zusammenhang zu allen angegebenen Werten
 - Verhältnisrechnung statt Formel: Bei $y \propto \tfrac{1}{\sqrt{x}}$ gilt $\tfrac{y_2}{y_1} = \sqrt{\tfrac{x_1}{x_2}}$; bei $y \propto x^2$ gilt $\tfrac{y_2}{y_1} = \left(\tfrac{x_2}{x_1}\right)^2$
 = Zusammenhänge und was der TMS fragt
 - Physik: Formeln nach jeder Größe umstellen ($s = \tfrac{1}{2}at^2$ nach $t$, $P = \tfrac{U^2}{R}$ nach $U$), Linsengleichung, Pendel
@@ -248,6 +250,7 @@ F Stelle $P = \tfrac{U^2}{R}$ nach $U$ um ($U \ge 0$, $R > 0$). | $U = \sqrt{P \
 F Was ergibt $(a - b)^2$? | $a^2 - 2ab + b^2$.
 F Woran erkennt man in einer Tabelle einen antiproportionalen Zusammenhang? | Das Produkt $x \cdot y$ ist in allen Zeilen gleich.
 F Wie ändert sich $y$, wenn $x$ vervierfacht wird und $y \propto \tfrac{1}{\sqrt{x}}$ gilt? | $y$ halbiert sich.
+F Wie ändert sich $y$, wenn $x$ verdoppelt wird und $y \propto \tfrac{1}{x^2}$ gilt? | $y$ sinkt auf ein Viertel, denn $y \cdot x^2$ bleibt konstant und $x^2$ wird vierfach.
 
 #MG4
 Z Du kennst die Quadratzahlen bis $20^2$ und die wichtigsten Wurzeln ($\sqrt{2}$, $\sqrt{3}$, $\sqrt{10}$) auswendig.
@@ -263,7 +266,7 @@ P Für $a \ge 0$ ist die Wurzel $\sqrt{a}$ die nicht negative Zahl, die mit sich
 = Wurzeln schätzen und verfeinern
 P Liegt $a$ zwischen zwei bekannten Quadratzahlen, liegt $\sqrt{a}$ zwischen ihren Wurzeln. $\sqrt{55}$ liegt zwischen $\sqrt{49} = 7$ und $\sqrt{64} = 8$. Wo genau? 55 liegt 6 über 49, und das ganze Intervall von 49 bis 64 ist 15 breit; also etwa $\tfrac{6}{15} = 0{,}4$ des Weges: $\sqrt{55} \approx 7{,}4$. Probe: $7{,}4^2 = 54{,}76$, sehr nah an 55. Diese lineare Verfeinerung liefert zwischen den Stützstellen einen zu kleinen Wert, weil die Wurzel umso langsamer wächst, je größer die Zahl wird. Zwischen großen Quadratzahlen ist der Fehler klein und reicht im Test fast immer; bei kleinen Zahlen kann er erheblich sein (zwischen 0 und 1 ergäbe sie für $\sqrt{0{,}25}$ nur 0,25 statt 0,5).
 - Schritt 1: die beiden benachbarten Quadratzahlen suchen. Schritt 2: den Anteil des Weges dazwischen schätzen. Schritt 3: die Schätzung quadrieren und vergleichen
-- Für Zahlen knapp über 1 hilft die Näherung $\sqrt{1 + x} \approx 1 + \tfrac{x}{2}$: $\sqrt{1{,}375} \approx 1 + \tfrac{0{,}375}{2} \approx 1{,}19$; die Probe mit $1{,}17^2 \approx 1{,}369$ und $1{,}18^2 \approx 1{,}392$ zeigt, dass $\sqrt{1{,}375} \approx 1{,}17$ ist. Für größere $x$ liegt die Näherung zu hoch
+- Für Zahlen knapp über 1 hilft die Näherung $\sqrt{1 + x} \approx 1 + \tfrac{x}{2}$: $\sqrt{1{,}375} \approx 1 + \tfrac{0{,}375}{2} \approx 1{,}19$; die Probe mit $1{,}17^2 \approx 1{,}369$ und $1{,}18^2 \approx 1{,}392$ zeigt, dass $\sqrt{1{,}375} \approx 1{,}17$ ist. Die Näherung liegt immer etwas zu hoch, für größere $x$ deutlich
 - Verhältnisse: $\sqrt{\tfrac{44}{32}} = \sqrt{1{,}375} \approx 1{,}17$. Oft lohnt es sich, erst zu kürzen: $\tfrac{44}{32} = \tfrac{11}{8}$
 - Prüfen durch Quadrieren ist schneller als Wurzelziehen: Welche Option ergibt quadriert den Ausgangswert?
 B m-wurzel-einschachteln.svg | $\sqrt{55}$ zwischen $\sqrt{49} = 7$ und $\sqrt{64} = 8$: 55 liegt 6 der 15 Schritte über 49, also etwa 0,4 des Weges; $\sqrt{55} \approx 7{,}4$.
@@ -351,8 +354,8 @@ P Bei einer gekrümmten Kurve ändert sich die Steigung von Punkt zu Punkt. Die 
 = Fläche unter der Kurve: Rate mal Zeit
 P Ist die $y$-Größe eine Rate (etwas pro Zeit) und die $x$-Achse die Zeit, dann ist die **Fläche** zwischen Kurve und $x$-Achse die Menge, die in dieser Zeit zusammenkommt. Der Grund ist die einfachste Formel überhaupt: Bei konstanter Rate gilt Menge = Rate · Zeit, und genau das ist die Fläche eines Rechtecks mit der Höhe „Rate“ und der Breite „Zeit“. Ändert sich die Rate, denkt man sich die Fläche in schmale Streifen zerlegt, in denen die Rate fast konstant ist; jeder Streifen ist ein kleines Rechteck, und alle zusammen ergeben die Fläche. Die Einheit der Fläche ist die Einheit von $y$ mal der Einheit von $x$: $\text{m/s} \cdot \text{s} = \text{m}$, $\text{ml/h} \cdot \text{h} = \text{ml}$, $\text{W} \cdot \text{s} = \text{J}$. Das funktioniert nur, wenn $y$ wirklich eine Rate in Bezug auf $x$ ist; die Fläche unter einer Temperatur-Zeit-Kurve ist keine Wärme.
 - Menge = Fläche unter der Rate-Zeit-Kurve; bei konstanter Rate einfach Rate · Dauer
-- Einheit der Fläche = y-Einheit · x-Einheit; vorher die Zeiteinheiten angleichen (ml/h mal Stunden, nicht mal Minuten)
-- Liegt die Kurve unter der x-Achse (negative Rate, etwa negative Geschwindigkeit), zählt die Fläche negativ: Der Körper fährt zurück, die Menge nimmt ab. Die Fläche mit Vorzeichen ergibt dann die Ortsänderung; den insgesamt zurückgelegten Weg erhält man, indem man an jedem Nulldurchgang teilt und die Beträge aller Teilflächen addiert
+- Einheit der Fläche = $y$-Einheit · $x$-Einheit; vorher die Zeiteinheiten angleichen (ml/h mal Stunden, nicht mal Minuten)
+- Liegt die Kurve unter der $x$-Achse (negative Rate, etwa negative Geschwindigkeit), zählt die Fläche negativ: Der Körper fährt zurück, die Menge nimmt ab. Die Fläche mit Vorzeichen ergibt dann die Ortsänderung; den insgesamt zurückgelegten Weg erhält man, indem man an jedem Nulldurchgang teilt und die Beträge aller Teilflächen addiert
 - Mittlere Rate = Fläche : gesamte Dauer; das ist die Höhe eines Rechtecks mit derselben Fläche
 = Flächen stückweise berechnen
 P Die meisten Diagramme im Test bestehen aus geraden Stücken. Dann zerlegt man die Fläche an den Knickstellen in einfache Figuren und addiert sie. Ein waagerechtes Stück ergibt ein Rechteck, ein Stück, das von null aus gleichmäßig ansteigt oder auf null abfällt, ein Dreieck, und ein schräges Stück, das nicht bei null beginnt, ein Trapez. Das Dreieck ist halb so groß wie das Rechteck um es herum, weil die Rate im Mittel nur halb so hoch ist wie am Ende. Beim Trapez nimmt man aus demselben Grund den Mittelwert der beiden Höhen. Ist die Kurve krumm, zählt man Kästchen: Jedes Kästchen hat einen festen Wert (Breite mal Höhe in Achseneinheiten), volle Kästchen zählen ganz, angeschnittene schätzt man.
@@ -366,7 +369,7 @@ B m-flaeche.svg | Die Fläche unter einer Rate-Zeit-Kurve ist die Menge: links d
 = Beispiele aus Physik und Medizin
 P Welche Deutung Steigung und Fläche haben, liest man an den Einheiten ab: Steigung heißt „$y$ geteilt durch $x$“, Fläche heißt „$y$ mal $x$“. Steht auf der $y$-Achse ein Weg und auf der $x$-Achse die Zeit, ist die Steigung m/s, eine Geschwindigkeit; die Fläche ($\text{m} \cdot \text{s}$) hat dagegen keine sinnvolle Bedeutung. Steht dort eine Geschwindigkeit, ist die Steigung $\text{m/s}^2$, eine Beschleunigung, und die Fläche $\text{m/s} \cdot \text{s} = \text{m}$, eine Ortsänderung (bei stets positiver Geschwindigkeit der zurückgelegte Weg). Dieselbe Größe kann also im einen Diagramm als Steigung, im nächsten als Fläche auftauchen. Bevor du rechnest, schreibe dir die Einheit des Ergebnisses hin; sie zeigt, ob du die Steigung oder die Fläche brauchst.
 - Weg-Zeit-Diagramm: Steigung = Geschwindigkeit
-- Geschwindigkeit-Zeit-Diagramm: Steigung = Beschleunigung, Fläche mit Vorzeichen = Ortsänderung; Summe der Flächenbeträge = zurückgelegter Weg (beides gleich, solange v nie negativ wird) (Lektion „Bewegung beschreiben: Geschwindigkeit und Diagramme“)
+- Geschwindigkeit-Zeit-Diagramm: Steigung = Beschleunigung, Fläche mit Vorzeichen = Ortsänderung; Summe der Flächenbeträge = zurückgelegter Weg (beides gleich, solange $v$ nie negativ wird) (Lektion „Bewegung beschreiben: Geschwindigkeit und Diagramme“)
 - Beschleunigung-Zeit-Diagramm: Fläche = Geschwindigkeitsänderung
 - Infusion oder Harnfluss (ml/h über der Zeit): Fläche = Volumen
 - Leistung über der Zeit: Fläche = Energie ($\text{W} \cdot \text{s} = \text{J}$; $\text{kW} \cdot \text{h} = \text{kWh}$) (Lektion „Leistung und Wirkungsgrad“)
@@ -377,11 +380,11 @@ P Welche Deutung Steigung und Fläche haben, liest man an den Einheiten ab: Stei
 - Physik: Bewegungsdiagramme (Lektionen „Bewegung beschreiben: Geschwindigkeit und Diagramme“ und „Beschleunigung, freier Fall, Wurf“), Erwärmungskurven (Lektion „Wärme, Wärmekapazität“)
 - Geometrie der Teilflächen: Rechteck, Dreieck, Trapez in Lektion „Flächen- und Volumenberechnungen“
 - Typische Aufgaben: eine Rate aus zwei abgelesenen Punkten; den Abschnitt mit der größten Steigung finden; den Weg aus einem stückweise geraden v-t-Diagramm; das gegebene Volumen aus einer Infusionsrate mit Stufen; die Energie aus einem Leistungsdiagramm
-T Steigung | Änderung von y geteilt durch die Änderung von x, mit der Einheit „y-Einheit pro x-Einheit“
-T Steigungsdreieck | rechtwinkliges Dreieck an einer Geraden, an dem man Δx und Δy abliest
+T Steigung | Änderung von $y$ geteilt durch die Änderung von $x$, mit der Einheit „y-Einheit pro x-Einheit“
+T Steigungsdreieck | rechtwinkliges Dreieck an einer Geraden, an dem man $\Delta x$ und $\Delta y$ abliest
 T Tangente | Gerade, die an einer Stelle die Richtung der Kurve hat (Grenzfall der Sekanten); ihre Steigung ist die Steigung der Kurve dort
 T Sekante | Gerade durch zwei Punkte einer Kurve; ihre Steigung ist die mittlere Steigung dazwischen
-T Fläche unter der Kurve | Fläche zwischen Kurve und x-Achse, Teile unter der Achse negativ gezählt; bei einer Rate über der Zeit die Gesamtänderung der Menge
+T Fläche unter der Kurve | Fläche zwischen Kurve und $x$-Achse, Teile unter der Achse negativ gezählt; bei einer Rate über der Zeit die Gesamtänderung der Menge
 T Trapez | Viereck mit zwei parallelen Seiten; Fläche = mittlere Höhe · Breite
 > **Beispiel 1 (leicht): Steigung einer Geraden.** Wasser wird gleichmäßig erhitzt. Bei $t = 2\ \text{min}$ zeigt das Thermometer 20 °C, bei $t = 8\ \text{min}$ 50 °C. Wie groß ist die Erwärmungsrate, und welche Temperatur herrschte bei $t = 4\ \text{min}$?
 + 1. $\Delta y = 50\ ^\circ\text{C} - 20\ ^\circ\text{C} = 30\ ^\circ\text{C}$; $\Delta x = 8\ \text{min} - 2\ \text{min} = 6\ \text{min}$.
@@ -422,12 +425,13 @@ T Trapez | Viereck mit zwei parallelen Seiten; Fläche = mittlere Höhe · Breit
 + - Ein Dreieck wie ein Rechteck rechnen und den Faktor ½ vergessen.
 + - Den höchsten Wert für die größte Steigung halten; an einem glatten Hochpunkt im Inneren ist die Steigung null.
 + - Zeiteinheiten mischen: 80 ml/h über 30 min ergibt 40 ml, nicht 2400 ml.
-+ - Die Fläche unter einer Kurve als Menge deuten, obwohl y keine Rate ist (die Fläche unter einer Temperatur-Zeit-Kurve ist keine Wärme).
++ - Die Fläche unter einer Kurve als Menge deuten, obwohl $y$ keine Rate ist (die Fläche unter einer Temperatur-Zeit-Kurve ist keine Wärme).
 U Eine Gerade geht durch (1 s; 3 m) und (5 s; 11 m). Wie groß ist ihre Steigung? | $\Delta y$ durch $\Delta x$, mit Einheiten. | (11 − 3) m : (5 − 1) s = 8 m : 4 s = 2 m/s.
 U Ein Infusionsbeutel enthält bei $t = 10\ \text{min}$ noch 900 ml, bei $t = 40\ \text{min}$ noch 300 ml, gleichmäßig abnehmend. Wie groß ist die Steigung, und was bedeutet sie? | $\Delta y$ ist hier negativ. | (300 − 900) ml : 30 min = −20 ml/min; es laufen 20 ml pro Minute aus dem Beutel.
 U Ein Rollstuhl fährt 20 s mit konstant 3 m/s und rollt dann in 4 s gleichmäßig aus bis zum Stillstand. Wie weit kommt er? | Rechteck plus Dreieck. | $3 \cdot 20 = 60\ \text{m}$ und $\tfrac{1}{2} \cdot 4 \cdot 3 = 6\ \text{m}$, zusammen 66 m.
 U Eine Pumpe läuft 30 min mit 120 ml/h und danach 90 min mit 40 ml/h. Wie viel Lösung fördert sie? | Erst die Minuten in Stunden umrechnen. | 120 ml/h · 0,5 h = 60 ml und 40 ml/h · 1,5 h = 60 ml, zusammen 120 ml.
 U Die Leistung eines Heizgeräts steigt in 10 s gleichmäßig von 200 W auf 400 W. Wie viel Energie gibt es dabei ab? | Trapez: mittlere Höhe mal Breite. | (200 + 400) : 2 = 300 W; 300 W · 10 s = 3000 J.
+U Ein Körper fährt 4 s mit 3 m/s vorwärts und dann 2 s mit −2 m/s zurück. Wie groß sind Ortsänderung und zurückgelegter Weg? | Die Fläche unter der Achse zählt für die Ortsänderung negativ, für den Weg mit ihrem Betrag. | Vorwärts 3 m/s · 4 s = 12 m, zurück −2 m/s · 2 s = −4 m. Ortsänderung 12 m − 4 m = 8 m; Weg 12 m + 4 m = 16 m.
 U In einem v-t-Diagramm ist ein Kästchen 0,5 s breit und 2 m/s hoch. Unter der Kurve liegen 23 Kästchen. Wie weit hat sich der Körper bewegt? | Erst den Wert eines Kästchens bestimmen. | 0,5 s · 2 m/s = 1 m pro Kästchen; 23 · 1 m = 23 m.
 F Welche Einheit hat die Steigung im Weg-Zeit-Diagramm (Weg in m, Zeit in s), und welche Größe ist das? | m/s, die Geschwindigkeit.
 F Wie groß ist die Steigung einer glatten Kurve an einem Hochpunkt im Inneren (nicht am Rand)? | Null, die Tangente ist dort waagerecht.
@@ -529,11 +533,13 @@ U Schreibe 0,000 052 und 7 300 000 in wissenschaftlicher Schreibweise. | Zähle,
 U Berechne $6 \cdot 10^5 - 4 \cdot 10^4$. | Erst auf die gleiche Hochzahl bringen. | $60 \cdot 10^4 - 4 \cdot 10^4 = 56 \cdot 10^4 = 5{,}6 \cdot 10^5$.
 U Berechne $\dfrac{3 \cdot 10^{4} \cdot 8 \cdot 10^{-7}}{6 \cdot 10^{-5}}$. | Vorzahlen und Hochzahlen getrennt rechnen. | Vorzahlen: $3 \cdot 8 : 6 = 4$. Hochzahlen: $4 + (-7) - (-5) = 2$. Ergebnis $4 \cdot 10^2 = 400$. Probe: $3 \cdot 10^4 \cdot 8 \cdot 10^{-7} = 24 \cdot 10^{-3} = 0{,}024$; $0{,}024 : 0{,}000\,06 = 400$.
 U Berechne $\sqrt{8{,}1 \cdot 10^{-5}}$. | Die Hochzahl ist ungerade: erst einen Faktor 10 in die Vorzahl schieben. | $8{,}1 \cdot 10^{-5} = 81 \cdot 10^{-6}$, also $\sqrt{81 \cdot 10^{-6}} = 9 \cdot 10^{-3}$. Probe: $(9 \cdot 10^{-3})^2 = 81 \cdot 10^{-6}$.
+U Berechne $\sqrt[3]{6{,}4 \cdot 10^{-5}}$. | Die Hochzahl muss durch 3 teilbar werden: einen Faktor 10 in die Vorzahl schieben. | $6{,}4 \cdot 10^{-5} = 64 \cdot 10^{-6}$, also $\sqrt[3]{64} \cdot 10^{-2} = 4 \cdot 10^{-2}$. Probe: $4^3 = 64$.
 U Eine Bakterienkultur verdoppelt sich alle 20 min. Auf das Wievielfache wächst sie in 4 h ungefähr? | Erst die Zahl der Verdopplungen bestimmen, dann $2^{10} \approx 10^3$ nutzen. | 4 h = 240 min sind 12 Verdopplungen: $2^{12} = 2^2 \cdot 2^{10} \approx 4 \cdot 10^3$ (genau 4096).
 F Was ergibt $10^{-3} \cdot 10^5$? | $10^2 = 100$.
 F Wie viel ist $2^{-4}$? | $\tfrac{1}{16} = 0{,}0625$.
 F Wie viel ist $4 \cdot 10^3 + 3 \cdot 10^2$? | $40 \cdot 10^2 + 3 \cdot 10^2 = 43 \cdot 10^2 = 4{,}3 \cdot 10^3$.
 F Wie groß ist $\sqrt{9 \cdot 10^{-8}}$? | $3 \cdot 10^{-4}$.
+F Wie groß ist $8^{2/3}$? | $(\sqrt[3]{8})^2 = 2^2 = 4$: erst die dritte Wurzel, dann quadrieren.
 F Wie viele Verdopplungen braucht es ungefähr für einen Faktor 1000? | Etwa zehn, denn $2^{10} = 1024 \approx 10^3$.
 
 #M1L
@@ -567,7 +573,7 @@ P Oft ist der Logarithmus gegeben, und die Zahl ist gesucht, etwa die $\ce{H+}$-
 - Tabelle rückwärts: $10^{0{,}3} \approx 2$, $10^{0{,}48} \approx 3$, $10^{0{,}6} \approx 4$, $10^{0{,}7} \approx 5$, $10^{0{,}78} \approx 6$, $10^{0{,}85} \approx 7$, $10^{0{,}9} \approx 8$, $10^{0{,}95} \approx 9$
 - Zwischenwerte: $10^{0{,}5} = \sqrt{10} \approx 3{,}16$; $10^{0{,}1} = 10^{1} : 10^{0{,}9} \approx 10 : 8 = 1{,}25$ (genauer etwa 1,26); $10^{0{,}2} = 10^{0{,}5} : 10^{0{,}3} \approx 3{,}16 : 2 \approx 1{,}6$
 - Kontrolle: Der ganzzahlige Teil allein gibt die Größenordnung. $-2{,}3$ liegt zwischen $-3$ und $-2$, die Zahl also zwischen $10^{-3}$ und $10^{-2}$
-- Eine Differenz Δ zweier Zehnerlogarithmen entspricht dem Faktor $10^{\Delta}$ zwischen den Zahlen: Unterschied 0,3 → Faktor etwa 2; 0,6 → etwa 4; 1 → genau 10; 1,3 → etwa 20
+- Eine Differenz $\Delta$ zweier Zehnerlogarithmen entspricht dem Faktor $10^{\Delta}$ zwischen den Zahlen: Unterschied 0,3 → Faktor etwa 2; 0,6 → etwa 4; 1 → genau 10; 1,3 → etwa 20
 = Der natürliche Logarithmus ln und die Zahl e
 P Neben der Basis 10 gibt es eine zweite wichtige Basis, die Eulersche Zahl $e \approx 2{,}72$. Sie ist die Basis stetiger Vorgänge: Ändert sich eine Größe in jedem Augenblick proportional zu sich selbst, wie bei Wachstum, Zerfall oder Abbau erster Ordnung, schreibt man $N(t) = N_0 \cdot e^{-\lambda t}$ (bei Abnahme, mit der Konstanten $\lambda$). Der Logarithmus zur Basis $e$ heißt natürlicher Logarithmus $\ln$. Er folgt denselben Gesetzen wie $\lg$, und man rechnet ihn mit einem festen Faktor um: $\ln x \approx 2{,}3 \cdot \lg x$. Der Grund: Für jede Zahl $x > 0$ gilt $x = 10^{\lg x}$, und $10 = e^{\ln 10}$. Also ist $x = (e^{\ln 10})^{\lg x} = e^{\ln 10 \cdot \lg x}$. Die Hochzahl zur Basis $e$ ist $\ln x$, also $\ln x = \ln 10 \cdot \lg x$. Und $\ln 10 \approx 2{,}3$, denn $e^2 \approx 7{,}4$ und $e^{0{,}3} \approx 1{,}35$, zusammen etwa 10.
 - $\ln 1 = 0$, $\ln e = 1$, $\ln 10 \approx 2{,}30$, $\ln 2 \approx 2{,}3 \cdot 0{,}301 \approx 0{,}69$, $\ln 3 \approx 2{,}3 \cdot 0{,}477 \approx 1{,}1$
@@ -594,7 +600,7 @@ P Logarithmische Skalen machen aus Faktoren Abstände. Beim pH-Wert rechnen wir 
 - Chemie: $\text{pH} = -\lg [\ce{H+}]$; ein pH-Schritt ist ein Faktor 10 in der $\ce{H+}$-Konzentration, und $\lg 2 \approx 0{,}3$ erklärt, warum $[\ce{H+}] = 2 \cdot 10^{-5}\ \text{mol/l}$ den pH 4,7 ergibt; Extinktion $E = \lg (\tfrac{I_0}{I})$
 - Physik: Dezibel sind zehnmal der Logarithmus eines Intensitätsverhältnisses; +10 dB heißt zehnfache Intensität
 - Biologie und Medizin: Wachstum und Abbau mit konstanter relativer Änderungsrate verlaufen exponentiell; die Zahl der Verdopplungen oder Halbierungen ist ein Logarithmus zur Basis 2
-- Typische Aufgaben: eine Summe oder Differenz von Logarithmen bestimmen, lg einer „krummen“ Zahl aus lg 2 und lg 3 zusammensetzen, von einem pH-Wert auf die Konzentration schließen, eine Exponentialgleichung lösen, eine Halbwertszeit aus λ bestimmen
+- Typische Aufgaben: eine Summe oder Differenz von Logarithmen bestimmen, lg einer „krummen“ Zahl aus lg 2 und lg 3 zusammensetzen, von einem pH-Wert auf die Konzentration schließen, eine Exponentialgleichung lösen, eine Halbwertszeit aus $\lambda$ bestimmen
 T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten: $\log_b x = y$ heißt $b^y = x$
 T Zehnerlogarithmus lg | Logarithmus zur Basis 10
 T Natürlicher Logarithmus ln | Logarithmus zur Basis $e \approx 2{,}72$; $\ln x \approx 2{,}3 \cdot \lg x$
@@ -640,6 +646,7 @@ F Wie groß ist lg 0,001? | −3.
 F Schätze lg 200. | lg 2 + lg 100 ≈ 0,3 + 2 = 2,3.
 F Welche Zahl ist $10^{0{,}7}$ ungefähr? | 5, weil lg 5 ≈ 0,7.
 F Wie groß ist $\ln 2$ ungefähr, und warum? | Etwa 0,69, denn $\ln x \approx 2{,}3 \cdot \lg x$ und $\lg 2 \approx 0{,}3$.
+F In wie vielen Jahren verdoppelt sich eine Größe bei 5 % Wachstum pro Jahr ungefähr? | 70er-Regel: 70 : 5 = 14 Jahre (genau etwa 14,2).
 F Auf das Wievielfache steigt $[\ce{H+}]$, wenn der pH um 0,3 sinkt? | Auf etwa das Doppelte, weil $10^{0{,}3} \approx 2$.
 
 #M2
@@ -670,7 +677,7 @@ B m-faktor-rueckrechnen.svg | Eine Abnahme um 15 % ist der Faktor 0,85: $14 \cdo
 = Dreisatz
 - Dreisatz: erst auf 1 rechnen, dann auf die gesuchte Menge
 - Proportional: Quotient konstant; antiproportional: Produkt konstant
-- Antiproportional: erst das Produkt bilden (Personen × Zeit), dann teilen
+- Antiproportional: erst das Produkt bilden (Personen · Zeit), dann teilen
 - Vor dem Rechnen eine Satzprobe: „Je mehr …, desto mehr …“ spricht für proportional, „je mehr …, desto weniger …“ für antiproportional. Sicher ist es erst, wenn der Quotient (proportional) bzw. das Produkt (antiproportional) konstant bleibt; die Kreisfläche wächst mit dem Radius, aber quadratisch. Mehr Pumpen füllen ein Becken schneller; antiproportional ist das aber erst, wenn jede Pumpe unabhängig dieselbe konstante Förderleistung hat und das Becken gleich groß bleibt
 - Der Dreisatz geht auch in einem Schritt mit einem Faktor: 4 Tabletten wiegen 2 g, 10 Tabletten sind das 2,5-Fache, also 5 g
 = Zusammenhänge und was der TMS fragt
@@ -684,7 +691,7 @@ T Prozentsatz | der Anteil in Hundertsteln, $p\ \% = W : G$; die Prozentzahl $p$
 T Promille | Tausendstel: 1 ‰ = 0,1 % = 1/1000
 T Prozentpunkt | Differenz zweier Prozentsätze
 T Proportional | zwei Größen wachsen im gleichen Verhältnis
-T Antiproportional | wird die eine Größe k-mal so groß, wird die andere k-mal so klein; das Produkt bleibt gleich
+T Antiproportional | wird die eine Größe $k$-mal so groß, wird die andere $k$-mal so klein; das Produkt bleibt gleich
 T Änderungsfaktor | Zahl, mit der man multipliziert, um den neuen Wert zu erhalten: $1 + \tfrac{p}{100}$ bei Zunahme, $1 - \tfrac{p}{100}$ bei Abnahme
 > **Beispiel 1 (leicht): Die drei Grundaufgaben an einem Fall.** Eine Mannschaft trainiert 40 Stunden im Monat. a) 15 % davon sind Krafttraining: wie viele Stunden? b) Im Folgemonat sind 9 Stunden Krafttraining 18 % der gesamten Trainingszeit: wie lang ist diese? c) In einem dritten Monat sind von 50 Stunden 7 Stunden Krafttraining: welcher Prozentsatz?
 + 1. a) Prozentwert: $W = 40\ \text{h} \cdot 0{,}15 = 6\ \text{h}$. Kopfrechnen: 10 % sind 4 h, 5 % sind 2 h, zusammen 6 h.
@@ -746,7 +753,7 @@ P Eine Fläche misst, wie viele Einheitsquadrate hineinpassen. In ein Rechteck v
 P Die Zahl $\pi$ ist das Verhältnis von Umfang zu Durchmesser, für jeden Kreis gleich: $U = \pi \cdot d = 2\pi \cdot r$, $\pi \approx 3{,}14$. Die Fläche erhält man so: Man schneidet den Kreis wie eine Torte in viele schmale Stücke und legt sie abwechselnd mit der Spitze nach oben und nach unten nebeneinander. Es entsteht fast ein Rechteck: Seine Höhe ist der Radius $r$, seine Länge der halbe Umfang $\pi \cdot r$ (die eine Hälfte der Bögen liegt oben, die andere unten). Je schmaler die Stücke, desto genauer das Rechteck. Seine Fläche ist $\pi \cdot r \cdot r$, also $A = \pi \cdot r^2$.
 - Kreis $A = \pi \cdot r^2$, Umfang $U = 2\pi \cdot r$. Mit dem Durchmesser: $A = \tfrac{\pi \cdot d^2}{4}$
 - Der Radius steht im Quadrat: doppelter Radius ergibt vierfache Fläche. Gefäßquerschnitt: doppelter Durchmesser bedeutet vierfache Fläche
-- Kreisring (etwa eine Gefäßwand im Querschnitt): $A = \pi \cdot (R^2 - r^2)$ mit Außenradius $R$ und Innenradius $r$
+- Kreisring (etwa eine Gefäßwand im Querschnitt): große Kreisfläche minus Loch, $A = \pi \cdot (R^2 - r^2)$ mit Außenradius $R$ und Innenradius $r$; nicht $\pi \cdot (R - r)^2$, denn erst wird quadriert, dann abgezogen
 - $\pi \approx 3{,}14$; zum Überschlagen genügt 3
 = Satz des Pythagoras
 P Im rechtwinkligen Dreieck heißen die beiden Seiten am rechten Winkel Katheten ($a$, $b$), die Seite gegenüber dem rechten Winkel Hypotenuse ($c$); sie ist die längste. Der Satz des Pythagoras: $a^2 + b^2 = c^2$. Warum? Man zeichnet ein großes Quadrat mit der Seitenlänge $a + b$ und legt in jede Ecke eine Kopie des Dreiecks, so dass die vier Hypotenusen in der Mitte ein schräg liegendes Viereck mit vier Seiten $c$ umschließen. Es ist ein Quadrat: An jeder Seite des großen Quadrats liegen die beiden spitzen Winkel des Dreiecks nebeneinander, und die ergeben zusammen 90°, also bleibt für den Innenwinkel des mittleren Vierecks 180° − 90° = 90°. Die Fläche des großen Quadrats ist $(a + b)^2 = a^2 + 2ab + b^2$. Sie besteht aber auch aus den vier Dreiecken (zusammen $4 \cdot \tfrac{1}{2} \cdot a \cdot b = 2ab$) und dem inneren Quadrat $c^2$. Also $a^2 + 2ab + b^2 = 2ab + c^2$, und nach Abziehen von $2ab$ bleibt $a^2 + b^2 = c^2$.
@@ -777,9 +784,9 @@ B geometrie.svg | Grundkörper mit ihren Formeln. Bei doppelter Kantenlänge wä
 - Flächeneinheiten rechnen mit dem Quadrat, Volumeneinheiten mit der dritten Potenz des Längenfaktors: 1 m = 100 cm, also $1\ \text{m}^2 = 10^4\ \text{cm}^2$ und $1\ \text{m}^3 = 10^6\ \text{cm}^3$; 1 m = 1000 mm, also $1\ \text{m}^2 = 10^6\ \text{mm}^2$
 - $1\ \text{ha} = 10\,000\ \text{m}^2$ (ein Quadrat von 100 m Seitenlänge), $1\ \text{km}^2 = 100\ \text{ha}$
 = Skalieren
-- Skalierung um Faktor $k$: Längen $\times k$, Flächen $\times k^2$, Volumen $\times k^3$
+- Skalierung um Faktor $k$: Längen mal $k$, Flächen mal $k^2$, Volumen mal $k^3$
 - Oberfläche/Volumen sinkt mit der Größe. Für die Kugel gilt $\tfrac{O}{V} = \tfrac{3}{r}$: Bei doppeltem Radius halbiert sich das Verhältnis
-- Bei gleicher Dichte ist die Masse proportional zum Volumen, wächst also mit $k^3$; Wärmeabgabe und Stoffaustausch laufen über die Oberfläche, und die Austauschfläche wächst nur mit $k^2$; bei gleichem Fluss pro Fläche gilt das auch für Wärmeabgabe und Stoffaustausch. Darum haben kleine Lebewesen und Zellen relativ viel Austauschfläche, und große Zellen teilen sich, bevor ihr Verhältnis zu klein wird
+- Bei gleicher Dichte ist die Masse proportional zum Volumen, wächst also mit $k^3$; Wärmeabgabe und Stoffaustausch laufen über die Oberfläche, die Austauschfläche wächst nur mit $k^2$, und bei gleichem Fluss pro Fläche wachsen Wärmeabgabe und Stoffaustausch ebenso. Darum haben kleine Lebewesen und Zellen relativ viel Austauschfläche, und große Zellen teilen sich, bevor ihr Verhältnis zu klein wird
 = Zusammenhänge und was der TMS fragt
 - Physik: Strömungsgeschwindigkeit = Volumenstrom : Querschnittsfläche; Druck = Kraft : Fläche
 - Biologie: Oberfläche-Volumen-Verhältnis von Zellen, Lungenbläschen und Darmzotten; Medizin: Dosierung nach Körperoberfläche bei Kindern
@@ -790,7 +797,7 @@ T Oberfläche-Volumen-Verhältnis | Oberfläche geteilt durch Volumen; bei klein
 T Hypotenuse | längste Seite im rechtwinkligen Dreieck, gegenüber dem rechten Winkel
 T Kathete | eine der beiden Seiten, die den rechten Winkel bilden
 T Ähnliche Figuren | Figuren, deren Längen alle im selben Verhältnis stehen und deren Winkel gleich sind
-T Maßstab 1 : n | 1 Längeneinheit auf dem Plan entspricht $n$ Längeneinheiten in Wirklichkeit
+T Maßstab $1 : n$ | 1 Längeneinheit auf dem Plan entspricht $n$ Längeneinheiten in Wirklichkeit
 T Skalierungsfaktor | Faktor, um den alle Längen eines Körpers vergrößert oder verkleinert werden
 > **Beispiel 1 (leicht): Trapez als Querschnitt.** Ein Wassergraben hat einen trapezförmigen Querschnitt: oben 6 m breit, unten 4 m, 2 m tief. Wie groß ist der Querschnitt, und wie viel Wasser fasst der Graben auf 100 m Länge?
 + 1. Trapez: $A = \tfrac{1}{2} \cdot (6\ \text{m} + 4\ \text{m}) \cdot 2\ \text{m} = 5\ \text{m} \cdot 2\ \text{m} = 10\ \text{m}^2$.
@@ -827,9 +834,9 @@ T Skalierungsfaktor | Faktor, um den alle Längen eines Körpers vergrößert od
 + 3. Gegenprobe über $n^2$: $6\ \text{cm}^2 \cdot 20\,000^2 = 6 \cdot 4 \cdot 10^8\ \text{cm}^2 = 2{,}4 \cdot 10^9\ \text{cm}^2$; durch $10^4$ ergibt $2{,}4 \cdot 10^5\ \text{m}^2$.
 + 4. Falsch wäre $6\ \text{cm}^2 \cdot 20\,000 = 1{,}2 \cdot 10^5\ \text{cm}^2 = 12\ \text{m}^2$: Flächen wachsen mit dem Quadrat des Maßstabs.
 +
-+ **Beispiel 7 (TMS-Niveau): Kind und Erwachsener.** Ein Kind sei vereinfacht ein auf die Hälfte verkleinerter Erwachsener (alle Längen × ½). Wie ändern sich Oberfläche, Masse und Oberfläche pro kg?
-+ 1. Oberfläche: $\times (\tfrac{1}{2})^2 = \tfrac{1}{4}$.
-+ 2. Masse (bei gleicher Dichte proportional zum Volumen): $\times (\tfrac{1}{2})^3 = \tfrac{1}{8}$.
++ **Beispiel 7 (TMS-Niveau): Kind und Erwachsener.** Ein Kind sei vereinfacht ein auf die Hälfte verkleinerter Erwachsener (alle Längen mal ½). Wie ändern sich Oberfläche, Masse und Oberfläche pro kg?
++ 1. Oberfläche: mal $(\tfrac{1}{2})^2 = \tfrac{1}{4}$.
++ 2. Masse (bei gleicher Dichte proportional zum Volumen): mal $(\tfrac{1}{2})^3 = \tfrac{1}{8}$.
 + 3. Oberfläche pro kg: ¼ : ⅛ = 2, also doppelt so viel.
 + 4. Folge: Bei gleichem Wärmestrom pro Fläche gibt das Kind pro kg doppelt so viel Wärme ab und kühlt schneller aus.
 ! Merke: Dreieck $\tfrac{1}{2} \cdot g \cdot h$, Trapez $\tfrac{1}{2} \cdot (a + c) \cdot h$, Kreis $\pi \cdot r^2$, Kugel $\tfrac{4}{3} \cdot \pi \cdot r^3$ und $4\pi \cdot r^2$, Quaderoberfläche $2 \cdot (ab + ac + bc)$. Pythagoras: Hypotenuse mit Plus, Kathete mit Minus. Alle Längen doppelt (etwa der Radius einer Kugel) → 4-fache Fläche, 8-faches Volumen; Maßstab $1 : n$ → Flächen mal $n^2$.
@@ -851,6 +858,7 @@ F Welches Volumen hat ein Zylinder mit $r = 2\ \text{cm}$ und $h = 10\ \text{cm}
 F Welche Oberfläche hat ein Quader von 2 cm mal 3 cm mal 4 cm? | $2 \cdot (6 + 8 + 12)\ \text{cm}^2 = 52\ \text{cm}^2$.
 F Wie lang ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Katheten 5 und 12? | 13, denn 25 + 144 = 169.
 F Auf welches Vielfache wächst eine Fläche beim Maßstab 1 : 100? | Auf das 10 000-Fache ($100^2$).
+F Ein Rohr hat innen 1 cm, außen 1,2 cm Radius. Wie groß ist die Wandfläche im Querschnitt? | Kreisring: $\pi \cdot (1{,}2^2 - 1^2)\ \text{cm}^2 = \pi \cdot 0{,}44\ \text{cm}^2 \approx 1{,}4\ \text{cm}^2$.
 F Ein senkrechter, 1 m hoher Stab wirft 1,5 m Schatten, ein Haus daneben zur selben Zeit 12 m. Wie hoch ist das Haus? | 12 m · 1/1,5 = 8 m (Höhe : Schatten ist bei beiden gleich).
 
 #M4K
@@ -866,12 +874,12 @@ B m-baum-zaehlprinzip.svg | Baum für 3 T-Shirts und 2 Hosen: An jedem der 3 Äs
 - Addiert wird nur, wenn man zwischen getrennten Fällen wählt, die sich ausschließen: Ein Hauptgang mit Fisch (3 Gerichte) *oder* Fleisch (4 Gerichte) bietet 3 + 4 = 7 Möglichkeiten; Vorspeise (2) *und* Hauptgang (7) ergeben 2 · 7 = 14 Menüs. Merksatz: „und“ (nacheinander) multiplizieren, „oder“ (getrennte Fälle) addieren
 - Welche Möglichkeiten eine Stufe hat, darf von der vorigen Wahl abhängen, solange ihre *Anzahl* gleich bleibt: Beim Ziehen ohne Zurücklegen ist die zweite Person je nach erster eine andere, aber es sind immer $n - 1$ übrig
 = Alle Objekte anordnen: $n!$
-P Wie viele Reihenfolgen gibt es für 4 Patienten im Wartezimmer? Für den ersten Platz kommen 4 in Frage, für den zweiten noch 3, für den dritten 2, für den letzten bleibt einer. Nach dem Zählprinzip sind das 4 · 3 · 2 · 1 = 24 Reihenfolgen. Dieses Produkt heißt **Fakultät** und wird n! geschrieben („n Fakultät“).
+P Wie viele Reihenfolgen gibt es für 4 Patienten im Wartezimmer? Für den ersten Platz kommen 4 in Frage, für den zweiten noch 3, für den dritten 2, für den letzten bleibt einer. Nach dem Zählprinzip sind das 4 · 3 · 2 · 1 = 24 Reihenfolgen. Dieses Produkt heißt **Fakultät** und wird $n!$ geschrieben („$n$ Fakultät“).
 - $n! = n \cdot (n - 1) \cdot \ldots \cdot 2 \cdot 1$. Die Werte bis 7 lohnt es sich zu kennen: 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120, 6! = 720, 7! = 5040
 - 0! = 1: Es gibt genau eine Art, nichts anzuordnen. So stimmen die Formeln auch in Randfällen
 - Fakultäten wachsen sehr schnell: 10! sind schon gut 3,6 Millionen. In Brüchen darum immer zuerst kürzen: 8! : 6! = 8 · 7 = 56, denn 6! steckt in 8! vollständig drin
-- Am runden Tisch gelten Sitzordnungen oft als gleich, wenn alle nur einen Platz weiterrücken (Drehungen), während Spiegelbilder verschieden bleiben. Dann setzt man eine Person fest und ordnet die übrigen an: $(n - 1)!$ Sitzordnungen
-= Nur k Plätze besetzen: mit Reihenfolge, ohne Wiederholung
+- Am runden Tisch gelten Sitzordnungen oft als gleich, wenn alle nur einen Platz weiterrücken (Drehungen), während Spiegelbilder verschieden bleiben. Dann setzt man eine Person fest und ordnet die übrigen an: $(n - 1)!$ Sitzordnungen. Der Grund: In einer Reihe gezählt erscheint jede Sitzordnung $n$-mal, einmal pro Drehung, darum $n! : n = (n - 1)!$. Spiegelbilder sind keine Drehungen, denn dabei tauschen alle ihren linken und rechten Nachbarn. Bei 5 Personen: 5! : 5 = 4! = 24
+= Nur $k$ Plätze besetzen: mit Reihenfolge, ohne Wiederholung
 P Aus 8 Läuferinnen werden Gold, Silber und Bronze vergeben. Für Gold gibt es 8 Kandidatinnen, für Silber noch 7, für Bronze 6: 8 · 7 · 6 = 336 mögliche Siegerlisten. Man bricht das Produkt der Fakultät nach $k$ Faktoren ab. Als Formel schreibt man $n! : (n - k)!$, denn das Teilen durch $(n - k)!$ entfernt genau die Faktoren, die nicht gebraucht werden: $8! : 5! = 8 \cdot 7 \cdot 6$.
 - Anzahl $= n \cdot (n - 1) \cdot \ldots \cdot (n - k + 1)$, das sind genau $k$ Faktoren, $= n! : (n - k)!$
 - Signale in der Aufgabe: verschiedene Plätze, Ämter, Ränge oder Startpositionen, also eine Reihenfolge, die etwas bedeutet; und jede Person oder jedes Objekt kommt höchstens einmal vor
@@ -893,11 +901,11 @@ P Wie viele verschiedene „Wörter“ kann man aus den Buchstaben von ANNA lege
 = Zusammenhänge und was der TMS fragt
 - Genetik: Codons ($4^3$), Keimzellsorten ($2^n$); Wahrscheinlichkeiten bauen auf dem Zählen günstiger und möglicher Fälle auf (Lektion Wahrscheinlichkeit)
 - Quantitative Probleme: Dienstpläne, Sitzordnungen, PIN und Codes, Startaufstellungen
-- Typische Aufgaben: Reihenfolgen von n Personen, Ränge 1 bis 3, Codes mit und ohne doppelte Ziffern, Wörter mit gleichen Buchstaben, „nebeneinander“ und „nicht nebeneinander“
+- Typische Aufgaben: Reihenfolgen von $n$ Personen, Ränge 1 bis 3, Codes mit und ohne doppelte Ziffern, Wörter mit gleichen Buchstaben, „nebeneinander“ und „nicht nebeneinander“
 T Zählprinzip (Produktregel) | Bei mehreren Stufen, die nacheinander entschieden werden und deren Zahl der Möglichkeiten nicht von den vorigen Entscheidungen abhängt, multipliziert man diese Zahlen
-T Permutation | Anordnung von Objekten in einer Reihenfolge; n verschiedene Objekte haben n! Permutationen
-T Fakultät n! | Produkt $1 \cdot 2 \cdot \ldots \cdot n$; $0! = 1$
-T Mit Wiederholung (mit Zurücklegen) | ein Objekt darf mehrmals gewählt werden; jede Stufe hat wieder alle n Möglichkeiten
+T Permutation | Anordnung von Objekten in einer Reihenfolge; $n$ verschiedene Objekte haben $n!$ Permutationen
+T Fakultät $n!$ | Produkt $1 \cdot 2 \cdot \ldots \cdot n$; $0! = 1$
+T Mit Wiederholung (mit Zurücklegen) | ein Objekt darf mehrmals gewählt werden; jede Stufe hat wieder alle $n$ Möglichkeiten
 T Ohne Wiederholung (ohne Zurücklegen) | jedes Objekt höchstens einmal; jede Stufe hat eine Möglichkeit weniger
 > **Beispiel 1 (leicht): Menüs.** Eine Kantine bietet 3 Suppen, 4 Hauptgerichte und 2 Desserts. Wie viele dreigängige Menüs gibt es? Und wie viele, wenn man statt des Desserts auch einen von 3 Säften wählen darf?
 + 1. Drei Stufen, jede unabhängig von den anderen: 3 · 4 · 2 = 24 Menüs.
@@ -937,26 +945,26 @@ F Wann addiert man Anzahlen von Möglichkeiten, statt sie zu multiplizieren? | W
 F Was ist 9! : 7!? | 9 · 8 = 72.
 
 #M4A
-Z Du kannst begründen, warum man beim Auswählen ohne Reihenfolge durch k! teilt, und den Binomialkoeffizienten von Hand berechnen.
+Z Du kannst begründen, warum man beim Auswählen ohne Reihenfolge durch $k!$ teilt, und den Binomialkoeffizienten von Hand berechnen.
 Z Du kannst für jede Zählaufgabe mit der Vier-Felder-Tafel (Reihenfolge ja oder nein, Wiederholung ja oder nein) die passende Formel wählen.
-Z Du kannst Teams aus zwei Gruppen, „mindestens eine“ und „genau k von n“ (Bernoulli-Kette) zählen und daraus Wahrscheinlichkeiten bestimmen.
-E Oft kommt es nicht auf die Reihenfolge an: Wer im Team ist, zählt, nicht in welcher Reihenfolge die Mitglieder aufgerufen wurden. Solche Auswahlen zählt man mit demselben Trick wie gleiche Buchstaben in einem Wort: erst geordnet zählen, dann durch die Zahl der Reihenfolgen teilen, die dasselbe Ergebnis darstellen. Daraus entsteht der Binomialkoeffizient, die wichtigste Zahl der TMS-Kombinatorik. Diese Lektion baut auf der Lektion „Zählen und Anordnen“ auf.
-= Vom Anordnen zum Auswählen: durch k! teilen
+Z Du kannst Teams aus zwei Gruppen, „mindestens eine“ und „genau $k$ von $n$“ (Bernoulli-Kette) zählen und daraus Wahrscheinlichkeiten bestimmen.
+E Oft kommt es nicht auf die Reihenfolge an: Wer im Team ist, zählt, nicht in welcher Reihenfolge die Mitglieder aufgerufen wurden. Solche Auswahlen zählt man mit demselben Trick wie gleiche Buchstaben in einem Wort: erst geordnet zählen, dann durch die Zahl der Reihenfolgen teilen, die dasselbe Ergebnis darstellen. Daraus entsteht der Binomialkoeffizient, die wichtigste Zahl der TMS-Kombinatorik. Diese Lektion baut auf der Lektion „Kombinatorik: Zählen und Anordnen“ auf.
+= Vom Anordnen zum Auswählen: durch $k!$ teilen
 P Aus 5 Studierenden (A, B, C, D, E) werden 2 für ein Praktikum ausgewählt. Geordnet gezählt, erst eine Person und dann eine zweite, gibt es 5 · 4 = 20 Möglichkeiten. Darin kommt das Paar {A, B} aber zweimal vor: als „A, dann B“ und als „B, dann A“. Das gilt für jedes Paar, also gibt es 20 : 2 = 10 Paare. Bei 3 aus 5 kommt jede Dreiergruppe 3! = 6-mal vor, so viele Reihenfolgen haben drei Personen: 5 · 4 · 3 = 60 geordnete Auswahlen, also 60 : 6 = 10 Gruppen.
 B m-paare-durch-k.svg | Alle geordneten Auswahlen von 2 aus 5 Personen: $5 \cdot 4 = 20$ Felder (die Diagonale entfällt). Jedes Paar steht zweimal da, etwa AB und BA, also gibt es $20 : 2! = 10$ Paare.
-- Zahl der Auswahlen von k aus n ohne Reihenfolge und ohne Wiederholung: $\binom{n}{k} = \dfrac{n \cdot (n-1) \cdots (n-k+1)}{k!} = \dfrac{n!}{k! \cdot (n-k)!}$, gesprochen „n über k“
-- Von Hand: oben k Faktoren von n abwärts, unten k!, und vor dem Ausmultiplizieren kürzen: $\binom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1}$; 9 : 3 = 3 und 8 : 2 = 4, bleibt 10 · 3 · 4 = 120
-- Symmetrie: $\binom{n}{k} = \binom{n}{n-k}$. Wer 2 von 10 auswählt, legt zugleich fest, welche 8 nicht ausgewählt sind. Man rechnet darum immer mit dem kleineren k: $\binom{10}{8} = \binom{10}{2} = 45$
-- Randwerte: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = n$, $\binom{n}{2} = n \cdot (n-1) : 2$; das ist auch die Zahl der Händedrücke unter n Personen
+- Zahl der Auswahlen von $k$ aus $n$ ohne Reihenfolge und ohne Wiederholung: $\binom{n}{k} = \dfrac{n \cdot (n-1) \cdots (n-k+1)}{k!} = \dfrac{n!}{k! \cdot (n-k)!}$, gesprochen „$n$ über $k$“
+- Von Hand: oben $k$ Faktoren von $n$ abwärts, unten $k!$, und vor dem Ausmultiplizieren kürzen: $\binom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1}$; 9 : 3 = 3 und 8 : 2 = 4, bleibt 10 · 3 · 4 = 120
+- Symmetrie: $\binom{n}{k} = \binom{n}{n-k}$. Wer 2 von 10 auswählt, legt zugleich fest, welche 8 nicht ausgewählt sind. Man rechnet darum immer mit dem kleineren $k$: $\binom{10}{8} = \binom{10}{2} = 45$
+- Randwerte: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = n$, $\binom{n}{2} = n \cdot (n-1) : 2$; das ist auch die Zahl der Händedrücke unter $n$ Personen
 - Werte zum Wiedererkennen: $\binom{4}{2} = 6$, $\binom{5}{2} = 10$, $\binom{6}{2} = 15$, $\binom{6}{3} = 20$, $\binom{8}{2} = 28$, $\binom{10}{2} = 45$, $\binom{10}{3} = 120$; Lotto „6 aus 49“ hat knapp 14 Millionen Möglichkeiten
 = Die Vier-Felder-Tafel: welche Formel wann?
-P Jede Aufgabe, in der k-mal aus n Möglichkeiten gewählt wird, beantwortet zwei Fragen. Erstens: Zählt die Reihenfolge, ist also „A, dann B“ ein anderes Ergebnis als „B, dann A“? Zweitens: Darf dasselbe mehrmals vorkommen (mit Zurücklegen) oder nicht? Das ergibt vier Fälle. Man stellt sie sich als Ziehen von k Kugeln aus einer Urne mit n nummerierten Kugeln vor:
+P Jede Aufgabe, in der $k$-mal aus $n$ Möglichkeiten gewählt wird, beantwortet zwei Fragen. Erstens: Zählt die Reihenfolge, ist also „A, dann B“ ein anderes Ergebnis als „B, dann A“? Zweitens: Darf dasselbe mehrmals vorkommen (mit Zurücklegen) oder nicht? Das ergibt vier Fälle. Man stellt sie sich als Ziehen von $k$ Kugeln aus einer Urne mit $n$ nummerierten Kugeln vor:
 +
-+ | k aus n | ohne Zurücklegen (keine Wiederholung) | mit Zurücklegen (Wiederholung erlaubt) |
++ | $k$ aus $n$ | ohne Zurücklegen (keine Wiederholung) | mit Zurücklegen (Wiederholung erlaubt) |
 + |---|---|---|
 + | **mit Reihenfolge** | $n \cdot (n-1) \cdots (n-k+1)$ (Ränge, Ämter, Startplätze) | $n^k$ (Codes, PIN, Würfelfolgen) |
 + | **ohne Reihenfolge** | $\binom{n}{k}$ (Teams, Gruppen, Lotto) | $\binom{n+k-1}{k}$ (Mengen gleicher Dinge: 3 Kugeln Eis aus 5 Sorten) |
-- Der Grund für jedes Feld: oben links hat jede Stufe eine Möglichkeit weniger (Zählprinzip); oben rechts hat jede Stufe wieder alle n; unten links ist oben links geteilt durch k!, weil jede Gruppe in k! Reihenfolgen vorkommt
+- Der Grund für jedes Feld: oben links hat jede Stufe eine Möglichkeit weniger (Zählprinzip); oben rechts hat jede Stufe wieder alle $n$; unten links ist oben links geteilt durch $k!$, weil jede Gruppe in $k!$ Reihenfolgen vorkommt
 - Unten rechts kann man *nicht* einfach durch $k!$ teilen, weil Auswahlen mit Wiederholungen weniger Reihenfolgen haben: „Vanille, Vanille, Schoko“ kommt nur in 3 Reihenfolgen vor, nicht in 6. Man zählt stattdessen Kugeln und Trennstriche: Die $k$ Kugeln und die $n - 1$ Striche zwischen den Sorten bilden eine Reihe aus $n + k - 1$ Zeichen, und man wählt, welche $k$ davon Kugeln sind. 3 Kugeln aus 5 Sorten: $\binom{7}{3} = 35$. Dieser Fall ist im TMS selten
 - Signalwörter: „Rangliste, Reihenfolge, verschiedene Ämter, Code“ → mit Reihenfolge; „Gruppe, Team, Stichprobe, gleichzeitig ziehen“ → ohne Reihenfolge. „Darf mehrfach, mit Zurücklegen, jede Ziffer“ → mit Wiederholung; „verschiedene Personen, ohne Zurücklegen“ → ohne
 - Kontrollfrage: Ergibt das Vertauschen zweier Gewählter ein anderes Ergebnis, das die Aufgabe getrennt zählen will? Dann mit Reihenfolge
@@ -966,19 +974,19 @@ P Jede Aufgabe, in der k-mal aus n Möglichkeiten gewählt wird, beantwortet zwe
 - „Mindestens eine“: entweder in getrennte Fälle zerlegen und addieren („genau 1“ + „genau 2“ + …) oder alle minus die verbotenen. 3 aus 6 Ärztinnen und 4 Pflegekräften mit mindestens einer Pflegekraft: $\binom{10}{3} - \binom{6}{3} = 120 - 20 = 100$
 - Der häufigste Fehler dabei: „erst eine Pflegekraft fest wählen (4), dann 2 beliebige aus den übrigen 9 (36)“ ergibt 144, weil Teams mit zwei oder drei Pflegekräften mehrfach gezählt werden
 = Von der Anzahl zur Wahrscheinlichkeit
-P Sind alle Auswahlen gleich wahrscheinlich, weil zufällig gelost wird, ist die Wahrscheinlichkeit eines Ereignisses die Zahl der günstigen durch die Zahl aller möglichen Auswahlen (Laplace-Regel, Lektion Wahrscheinlichkeit). Beim Ziehen ohne Zurücklegen ist es dann gleich, ob man mit oder ohne Reihenfolge zählt, solange Zähler und Nenner auf dieselbe Weise gezählt werden: Jede Gruppe aus k verschiedenen Personen kommt in genau k! Reihenfolgen vor, der Faktor kürzt sich.
-- Beispiel: Aus 4 Frauen und 3 Männern werden 2 Personen ausgelost. P(beide Frauen) = $\binom{4}{2} : \binom{7}{2}$ = 6/21 = 2/7. Gegenprobe mit Reihenfolge: 4/7 · 3/6 = 12/42 = 2/7
-- **Genau k Treffer in n Versuchen (Bernoulli-Kette):** Wird ein Versuch n-mal unabhängig wiederholt, jedes Mal mit der Trefferwahrscheinlichkeit p, dann hat jede bestimmte Folge mit k Treffern die Wahrscheinlichkeit $p^k \cdot (1-p)^{n-k}$. Solche Folgen gibt es so viele, wie man k Plätze für die Treffer aus n wählen kann, also $\binom{n}{k}$. Damit gilt $P(\text{genau } k) = \binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$
-- Genetik: Eltern Aa × Aa haben 4 Kinder; die Krankheit ist autosomal-rezessiv, krank ist also nur aa. P(genau 2 krank) = $\binom{4}{2} \cdot (\tfrac{1}{4})^2 \cdot (\tfrac{3}{4})^2$ = 6 · 9/256 = 54/256 ≈ 21 %
+P Sind alle Auswahlen gleich wahrscheinlich, weil zufällig gelost wird, ist die Wahrscheinlichkeit eines Ereignisses die Zahl der günstigen durch die Zahl aller möglichen Auswahlen (Laplace-Regel, Lektion Wahrscheinlichkeit). Beim Ziehen ohne Zurücklegen ist es dann gleich, ob man mit oder ohne Reihenfolge zählt, solange Zähler und Nenner auf dieselbe Weise gezählt werden: Jede Gruppe aus $k$ verschiedenen Personen kommt in genau $k!$ Reihenfolgen vor, der Faktor kürzt sich.
+- Beispiel: Aus 4 Frauen und 3 Männern werden 2 Personen ausgelost. $P(\text{beide Frauen}) = \binom{4}{2} : \binom{7}{2} = \tfrac{6}{21} = \tfrac{2}{7}$. Gegenprobe mit Reihenfolge: 4/7 · 3/6 = 12/42 = 2/7
+- **Genau k Treffer in n Versuchen (Bernoulli-Kette):** Wird ein Versuch $n$-mal unabhängig wiederholt, jedes Mal mit der Trefferwahrscheinlichkeit $p$, dann hat jede bestimmte Folge mit $k$ Treffern die Wahrscheinlichkeit $p^k \cdot (1-p)^{n-k}$. Solche Folgen gibt es so viele, wie man $k$ Plätze für die Treffer aus $n$ wählen kann, also $\binom{n}{k}$. Damit gilt $P(\text{genau } k) = \binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$
+- Genetik: Eltern Aa × Aa haben 4 Kinder; die Krankheit ist autosomal-rezessiv, krank ist also nur aa. $P(\text{genau 2 krank}) = \binom{4}{2} \cdot (\tfrac{1}{4})^2 \cdot (\tfrac{3}{4})^2 = 6 \cdot \tfrac{9}{256} = \tfrac{54}{256} \approx 21\ \%$
 - Voraussetzung: in jedem Versuch dieselbe Trefferwahrscheinlichkeit und unabhängige Versuche (Münzwürfe, Kinder, Ziehen mit Zurücklegen). Beim Ziehen ohne Zurücklegen aus einer kleinen Gruppe gilt die Formel nicht; dort zählt man günstige und mögliche Auswahlen wie oben
 B m-bernoulli-drei-kinder.svg | Genau ein krankes von drei Kindern (Eltern Aa × Aa, Beispiel 4): Jede der 3 Folgen hat die Wahrscheinlichkeit $\tfrac{1}{4} \cdot \tfrac{3}{4} \cdot \tfrac{3}{4} = \tfrac{9}{64}$, zusammen $\tfrac{27}{64} \approx 42\,\%$.
 = Zusammenhänge und was der TMS fragt
 - Genetik: „Wie wahrscheinlich ist genau eines von drei Kindern krank?“ ist eine Bernoulli-Kette; der Faktor $\binom{n}{k}$ zählt, *welche* Kinder es sind
 - Medizin: Stichproben für Studien, Teams aus Ärztinnen und Pflegekräften, Gruppen für Untersuchungen
-- Typische Aufgaben: Gruppen von k aus n, Teams aus zwei Gruppen, „mindestens eine“, lottoartige Wahrscheinlichkeiten, Rangliste gegen Gruppe
+- Typische Aufgaben: Gruppen von $k$ aus $n$, Teams aus zwei Gruppen, „mindestens eine“, lottoartige Wahrscheinlichkeiten, Rangliste gegen Gruppe
 T Binomialkoeffizient | $\binom{n}{k}$, die Zahl der Auswahlen von $k$ aus $n$ ohne Reihenfolge und ohne Wiederholung, $= n! : (k! \cdot (n - k)!)$
 T Kombination | Auswahl ohne Reihenfolge; mit Reihenfolge spricht man von Variation
-T Urnenmodell | das Zählen als Ziehen von k Kugeln aus n gedacht: mit oder ohne Zurücklegen, mit oder ohne Reihenfolge
+T Urnenmodell | das Zählen als Ziehen von $k$ Kugeln aus $n$ gedacht: mit oder ohne Zurücklegen, mit oder ohne Reihenfolge
 T Bernoulli-Kette | $n$ unabhängige Wiederholungen eines Versuchs mit zwei Ausgängen (Treffer mit $p$, Niete mit $1 - p$)
 > **Beispiel 1 (leicht): Binomialkoeffizient von Hand.** Berechne $\binom{7}{3}$ und $\binom{12}{10}$.
 + 1. $\binom{7}{3} = \dfrac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1}$; die 6 im Zähler kürzt sich gegen 3 · 2, es bleibt 7 · 5 = 35.
@@ -997,7 +1005,7 @@ T Bernoulli-Kette | $n$ unabhängige Wiederholungen eines Versuchs mit zwei Ausg
 + 4. Probe über getrennte Fälle: genau 1 Pflegekraft $4 \cdot \binom{6}{2} = 60$, genau 2: $\binom{4}{2} \cdot 6 = 36$, genau 3: $\binom{4}{3} = 4$; 60 + 36 + 4 = 100.
 +
 + **Beispiel 4 (TMS-Niveau): Genau k von n.** Beide Eltern sind Überträger (Aa) einer rezessiven Krankheit und bekommen 3 Kinder. Wie wahrscheinlich ist genau ein Kind krank?
-+ 1. Pro Kind gilt P(krank) = ¼ und P(gesund) = ¾; die Kinder sind unabhängig.
++ 1. Pro Kind gilt $P(\text{krank}) = \tfrac{1}{4}$ und $P(\text{gesund}) = \tfrac{3}{4}$; die Kinder sind unabhängig.
 + 2. Eine bestimmte Folge, etwa krank–gesund–gesund: ¼ · ¾ · ¾ = 9/64.
 + 3. Das kranke Kind kann das erste, zweite oder dritte sein: $\binom{3}{1} = 3$ Folgen.
 + 4. $P = 3 \cdot \tfrac{9}{64} = \tfrac{27}{64} \approx 42\ \%$.
@@ -1007,7 +1015,7 @@ T Bernoulli-Kette | $n$ unabhängige Wiederholungen eines Versuchs mit zwei Ausg
 + 2. Grund: 3 Riegel und 3 Trennstriche zwischen den 4 Sorten bilden eine Reihe aus 6 Zeichen; man wählt, welche 3 davon Riegel sind: $\binom{6}{3} = 20$.
 + 3. Kontrolle durch Fälle: drei verschiedene Sorten $\binom{4}{3} = 4$; zwei gleiche und eine andere 4 · 3 = 12; dreimal dieselbe 4. Zusammen 4 + 12 + 4 = 20.
 + 4. Falsch wären $4^3 = 64$ (Reihenfolge mitgezählt) oder $64 : 3! \approx 10{,}7$ (durch $k!$ teilen geht bei Wiederholungen nicht; das Ergebnis ist nicht einmal ganzzahlig).
-! Merke: Gruppe ohne Wiederholung statt Rangliste: geordnet zählen und durch k! teilen, das ist $\binom{n}{k}$. Erst die zwei Fragen stellen: Zählt die Reihenfolge? Darf sich etwas wiederholen? „Mindestens eine“: alle minus keine.
+! Merke: Gruppe ohne Wiederholung statt Rangliste: geordnet zählen und durch $k!$ teilen, das ist $\binom{n}{k}$. Erst die zwei Fragen stellen: Zählt die Reihenfolge? Darf sich etwas wiederholen? „Mindestens eine“: alle minus keine.
 ? - Bei einer Gruppe mit Reihenfolge zählen (10 · 9 · 8 statt $\binom{10}{3}$) oder bei verschiedenen Ämtern ohne.
 + - „Mindestens eine Pflegekraft“ als „eine fest wählen, Rest beliebig“ zählen; Teams mit mehreren Pflegekräften werden dann mehrfach gezählt.
 + - Bei zwei Gruppen die Teilanzahlen addieren statt multiplizieren, oder den Binomialkoeffizienten der ganzen Gruppe nehmen.
@@ -1015,14 +1023,14 @@ T Bernoulli-Kette | $n$ unabhängige Wiederholungen eines Versuchs mit zwei Ausg
 U Wie viele Händedrücke gibt es, wenn sich 8 Personen gegenseitig je einmal die Hand geben? | Ein Händedruck ist ein Paar ohne Reihenfolge. | $\binom{8}{2} = 8 \cdot 7 : 2 = 28$.
 U Berechne $\binom{9}{3}$ ohne Taschenrechner. | Oben drei Faktoren ab 9, unten 3! = 6; vor dem Multiplizieren kürzen. | 9 · 8 · 7 : 6 = 3 · 4 · 7 = 84.
 U Aus 5 Biologie- und 4 Chemieaufgaben sollen 3 Biologie- und 2 Chemieaufgaben für einen Übungsbogen gewählt werden; die Reihenfolge auf dem Bogen zählt nicht. Wie viele Bögen sind möglich? | In jeder Gruppe für sich wählen, dann multiplizieren. | $\binom{5}{3} \cdot \binom{4}{2} = 10 \cdot 6 = 60$.
-U In einer Urne liegen 5 rote und 3 blaue Kugeln. Man zieht 2 Kugeln gleichzeitig. Wie wahrscheinlich sind beide rot? | Günstige Paare durch alle möglichen Paare. | $\binom{5}{2} : \binom{8}{2}$ = 10 : 28 = 5/14. Probe mit Reihenfolge: 5/8 · 4/7 = 20/56 = 5/14.
+U In einer Urne liegen 5 rote und 3 blaue Kugeln. Man zieht 2 Kugeln gleichzeitig. Wie wahrscheinlich sind beide rot? | Günstige Paare durch alle möglichen Paare. | $\binom{5}{2} : \binom{8}{2} = 10 : 28 = \tfrac{5}{14}$. Probe mit Reihenfolge: 5/8 · 4/7 = 20/56 = 5/14.
 U Eine Münze wird 4-mal geworfen. Wie wahrscheinlich ist genau zweimal Kopf? | Jede Folge hat die Wahrscheinlichkeit $(\tfrac{1}{2})^4$; wie viele Folgen haben genau zwei Köpfe? | $\binom{4}{2} \cdot (\tfrac{1}{2})^4 = \tfrac{6}{16} = \tfrac{3}{8}$.
-U Ein Eisstand hat 4 Sorten. Wie viele Becher mit 2 Kugeln gibt es, wenn eine Sorte auch doppelt genommen werden darf und die Reihenfolge egal ist? | Ohne Reihenfolge, mit Wiederholung; oder in Fälle zerlegen: zwei verschiedene Sorten oder zweimal dieselbe. | $\binom{4}{2}$ + 4 = 6 + 4 = 10; mit der Formel $\binom{4+2-1}{2} = \binom{5}{2} = 10$.
+U Ein Eisstand hat 4 Sorten. Wie viele Becher mit 2 Kugeln gibt es, wenn eine Sorte auch doppelt genommen werden darf und die Reihenfolge egal ist? | Ohne Reihenfolge, mit Wiederholung; oder in Fälle zerlegen: zwei verschiedene Sorten oder zweimal dieselbe. | $\binom{4}{2} + 4 = 6 + 4 = 10$; mit der Formel $\binom{4+2-1}{2} = \binom{5}{2} = 10$.
 F Was ist $\binom{6}{2}$? | 15.
 F Warum ist $\binom{20}{18} = \binom{20}{2}$? | Wer 18 auswählt, legt zugleich die 2 nicht Ausgewählten fest; jede Auswahl der einen Art entspricht genau einer der anderen.
 F Wie viele Dreiergruppen lassen sich aus 6 Personen bilden? | $\binom{6}{3} = 20$.
 F Zählt bei „Wähle 4 Spielerinnen aus 10“ die Reihenfolge? | Nein, wenn alle vier gleichberechtigt sind: $\binom{10}{4} = 210$. Ja, wenn es vier verschiedene Positionen sind: 10 · 9 · 8 · 7 = 5040.
-F Wie groß ist die Wahrscheinlichkeit für genau k Treffer in n unabhängigen Versuchen mit der Trefferwahrscheinlichkeit p? | $\binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$.
+F Wie groß ist die Wahrscheinlichkeit für genau $k$ Treffer in $n$ unabhängigen Versuchen mit der Trefferwahrscheinlichkeit $p$? | $\binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$.
 
 #M4
 Z Du kannst Wahrscheinlichkeiten mit der Laplace-Regel bestimmen und weißt, wann sie gilt.
@@ -1045,7 +1053,7 @@ P Ohne Lücken und ohne Doppelzählung zählt man mit einer Tabelle aller 36 Paa
 - Die Fälle so wählen, dass sie gleich wahrscheinlich sind: bei Münzen und Würfeln die geordneten Ergebnisse (Kopf–Zahl und Zahl–Kopf sind zwei Fälle), bei Personen jede Person oder jede mögliche Auswahl
 - Ist eine Wahrscheinlichkeit nicht aus der Symmetrie bekannt, nimmt man die relative Häufigkeit aus vielen Beobachtungen, etwa „8 % der Bevölkerung“
 = Gegenereignis und „mindestens einmal“
-- $P(\text{nicht } E) = 1 - P(E)$, denn $E$ und „nicht E“ zusammen sind sicher
+- $P(\text{nicht } E) = 1 - P(E)$, denn $E$ und „nicht $E$“ zusammen sind sicher
 - „Mindestens einmal“ ist das Gegenteil von „keinmal“: $P(\text{mindestens einmal}) = 1 - P(\text{keinmal})$. Bei $n$ unabhängigen Versuchen mit der Trefferwahrscheinlichkeit $p$: $1 - (1 - p)^n$
 - Warum Addieren falsch ist: Zwei Kinder von Aa × Aa haben je $P = \tfrac{1}{4}$, krank zu sein. $\tfrac{1}{4} + \tfrac{1}{4} = \tfrac{1}{2}$ zählt den Fall „beide krank“ ($\tfrac{1}{16}$) doppelt; richtig ist $1 - (\tfrac{3}{4})^2 = \tfrac{7}{16}$. Mit mehr Versuchen stiege die Summe sogar über 1
 - Plausibilität: Ist $n \cdot p$ klein, liegt $1 - (1 - p)^n$ knapp unter $n \cdot p$; bei großem $n \cdot p$ wird $n \cdot p$ viel zu groß und kann sogar über 1 steigen
@@ -1053,11 +1061,11 @@ P Ohne Lücken und ohne Doppelzählung zählt man mit einer Tabelle aller 36 Paa
 P Wie wahrscheinlich ist bei zwei Münzwürfen zweimal Kopf? Beim ersten Wurf kommt in der Hälfte der Fälle Kopf, und von diesen Fällen zeigt der zweite Wurf wieder in der Hälfte Kopf: die Hälfte der Hälfte, also ¼. „Und“ heißt: ein Anteil von einem Anteil. Darum wird multipliziert.
 - **Unabhängig** heißt: Das Eintreten des einen Ereignisses ändert die Wahrscheinlichkeit des anderen nicht (zwei Würfe, zwei Kinder derselben Eltern, Ziehen *mit* Zurücklegen). Dann gilt $P(A \text{ und } B) = P(A) \cdot P(B)$
 - Ziehen *ohne* Zurücklegen ist abhängig: Nach dem ersten Zug liegt eine Kugel weniger in der Urne. Man multipliziert dann mit der Wahrscheinlichkeit des zweiten Zugs *unter der Bedingung* des ersten. Zwei Asse aus 32 Karten mit 4 Assen: 4/32 · 3/31 = 12/992 = 3/248
-- P(A und B) ist höchstens so groß wie die kleinere der beiden Einzelwahrscheinlichkeiten: „und“ macht ein Ereignis nie wahrscheinlicher
+- $P(A \text{ und } B)$ ist höchstens so groß wie die kleinere der beiden Einzelwahrscheinlichkeiten: „und“ macht ein Ereignis nie wahrscheinlicher
 = „Oder“: addieren, ohne doppelt zu zählen
 - Schließen sich $A$ und $B$ aus (sie können nicht zugleich eintreten), gilt $P(A \text{ oder } B) = P(A) + P(B)$: eine 1 oder eine 2 mit einem Würfel: ⅙ + ⅙ = ⅓
 - Sonst wird die Überschneidung doppelt gezählt und muss einmal abgezogen werden: $P(A \text{ oder } B) = P(A) + P(B) - P(A \text{ und } B)$. Eine Karte aus 32 ist Herz (8 Karten) oder ein Ass (4 Karten): $\tfrac{8}{32} + \tfrac{4}{32} - \tfrac{1}{32} = \tfrac{11}{32}$, denn das Herz-Ass steckt in beiden Gruppen
-- „Oder“ schließt in der Mathematik „beide“ ein. „Entweder … oder“ (genau eines) ist $P(A) + P(B) - 2 \cdot P(A \text{ und } B)$
+- „Oder“ schließt in der Mathematik „beide“ ein. „Entweder … oder“ (genau eines) ist $P(A) + P(B) - 2 \cdot P(A \text{ und } B)$: Die Überschneidung steckt in beiden Summanden und soll gar nicht mitzählen, darum wird sie zweimal abgezogen. Entweder Herz oder Ass, aber nicht das Herz-Ass: $\tfrac{8}{32} + \tfrac{4}{32} - \tfrac{2}{32} = \tfrac{10}{32}$
 = Mehrstufige Versuche: das Baumdiagramm
 - Auf jeder Stufe verzweigt sich jeder bisherige Pfad in die möglichen Ausgänge dieser Stufe. An jedem Ast steht seine Wahrscheinlichkeit, und die Äste, die von einem Punkt ausgehen, ergeben zusammen 1
 - **Pfadregel:** entlang eines Pfades multiplizieren („und“). **Summenregel:** Gehören mehrere Pfade zum Ereignis, ihre Ergebnisse addieren („oder“; verschiedene Pfade schließen sich aus)
@@ -1066,7 +1074,7 @@ P Wie wahrscheinlich ist bei zwei Münzwürfen zweimal Kopf? Beim ersten Wurf ko
 B baumdiagramm.svg | Baumdiagramm für zwei Kinder heterozygoter Eltern: Entlang eines Pfades wird multipliziert, die vier Endwahrscheinlichkeiten ergeben zusammen 1.
 = Bedingte Wahrscheinlichkeit
 P $P(B \mid A)$, gelesen „B unter der Bedingung A“, ist die Wahrscheinlichkeit von $B$, wenn man schon weiß, dass $A$ eingetreten ist. Man betrachtet nur noch die Fälle mit $A$ als neues Ganzes: $P(B \mid A) = P(A \text{ und } B) : P(A)$, sofern $P(A) > 0$. Beispiel: In einem Kurs mit 30 Personen sind 12 Frauen, 4 von ihnen tragen eine Brille. Ist eine zufällig gewählte Person eine Frau, trägt sie mit der Wahrscheinlichkeit $\tfrac{4}{12} = \tfrac{1}{3}$ eine Brille, nicht $\tfrac{4}{30}$.
-- Die Bedingung bestimmt den Nenner: $P(\text{Brille} \mid \text{Frau}) = 4 : (\text{alle Frauen})$, aber $P(\text{Frau} \mid \text{Brille}) = 4 : (\text{alle mit Brille})$. Beides zu verwechseln ist der häufigste Denkfehler bei Testergebnissen (Lektion Statistik und Testgüte)
+- Die Bedingung bestimmt den Nenner: $P(\text{Brille} \mid \text{Frau}) = 4 : (\text{alle Frauen})$, aber $P(\text{Frau} \mid \text{Brille}) = 4 : (\text{alle mit Brille})$. Beides zu verwechseln ist der häufigste Denkfehler bei Testergebnissen (Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“)
 - Sicherer Rechenweg: Wahrscheinlichkeiten in eine gedachte Gruppe von 100 oder 1000 Personen übersetzen, die Teilgruppen auszählen, dann teilen
 - Genetik: Ein gesundes Kind von Aa × Aa ist mit $P = \tfrac{2}{3}$ Überträger, nicht mit $\tfrac{1}{2}$: Unter den gesunden Möglichkeiten AA, Aa und aA sind zwei heterozygot
 = Zusammenhänge und was der TMS fragt
@@ -1077,7 +1085,7 @@ T Laplace-Experiment | Zufallsversuch, bei dem alle Ergebnisse gleich wahrschein
 T Gegenereignis | alle Fälle, in denen das Ereignis nicht eintritt
 T Unabhängige Ereignisse | das Eintreten des einen ändert die Wahrscheinlichkeit des anderen nicht
 T Unvereinbare Ereignisse | zwei Ereignisse, die nicht zugleich eintreten können
-T Bedingte Wahrscheinlichkeit P(B ∣ A) | Wahrscheinlichkeit von B unter den Fällen, in denen A eingetreten ist
+T Bedingte Wahrscheinlichkeit $P(B \mid A)$ | Wahrscheinlichkeit von $B$ unter den Fällen, in denen $A$ eingetreten ist
 > **Beispiel 1 (leicht): Augensumme.** Zwei Würfel werden geworfen. Wie wahrscheinlich ist die Augensumme 9?
 + 1. Gleich wahrscheinliche Fälle: 6 · 6 = 36 geordnete Paare.
 + 2. Günstig: (3, 6), (4, 5), (5, 4), (6, 3), also 4 Paare.
@@ -1086,7 +1094,7 @@ T Bedingte Wahrscheinlichkeit P(B ∣ A) | Wahrscheinlichkeit von B unter den F�
 + **Beispiel 2 (mittel): mindestens einmal.** Ein Medikament verursacht bei 10 % der Behandelten Kopfschmerzen. Drei Patienten nehmen es; ob Kopfschmerzen auftreten, ist bei den dreien voneinander unabhängig. Wie wahrscheinlich bekommt mindestens einer Kopfschmerzen?
 + 1. Gegenereignis: keiner bekommt Kopfschmerzen, jeder mit $P = 0{,}9$.
 + 2. $P(\text{keiner}) = 0{,}9^3 = 0{,}729$.
-+ 3. P(mindestens einer) = 1 − 0,729 = 0,271, also etwa 27 %.
++ 3. $P(\text{mindestens einer}) = 1 - 0{,}729 = 0{,}271$, also etwa 27 %.
 + 4. Plausibel: knapp unter 3 · 10 % = 30 %, weil die Summe Fälle mit zwei oder drei Betroffenen mehrfach zählen würde.
 +
 + **Beispiel 3 (mittel): ohne Zurücklegen.** In einer Schachtel liegen 3 defekte und 7 einwandfreie Ampullen. Zwei werden ohne Zurücklegen entnommen. Wie wahrscheinlich ist genau eine defekt?
@@ -1098,13 +1106,13 @@ T Bedingte Wahrscheinlichkeit P(B ∣ A) | Wahrscheinlichkeit von B unter den F�
 + **Beispiel 4 (TMS-Niveau): Überträger unter Gesunden.** Die Eltern sind beide Aa (rezessive Krankheit). Ihr erstes Kind ist gesund. Wie wahrscheinlich ist es Überträger? Und wie wahrscheinlich ist ein weiteres Kind dieser Eltern krank?
 + 1. Kreuzungsschema: AA, Aa, aA, aa, jeweils ¼.
 + 2. Bedingung „gesund“: Es bleiben AA, Aa, aA, zusammen ¾.
-+ 3. P(Überträger ∣ gesund) = ½ : ¾ = 2/3.
++ 3. $P(\text{Überträger} \mid \text{gesund}) = \tfrac{1}{2} : \tfrac{3}{4} = \tfrac{2}{3}$.
 + 4. Das nächste Kind ist unabhängig vom ersten: $P(\text{krank}) = \tfrac{1}{4}$; das gesunde erste Kind ändert daran nichts.
 ! Merke: Laplace nur bei gleich wahrscheinlichen Fällen. „Und“ multiplizieren (ohne Zurücklegen mit den geänderten Werten), „oder“ addieren und die Überschneidung abziehen, „mindestens einmal“ = 1 − „keinmal“. Die Bedingung bestimmt den Nenner.
 ? - Augensummen oder ungeordnete Ergebnisse als gleich wahrscheinliche Fälle zählen; die 7 ist sechsmal so wahrscheinlich wie die 12.
 + - Wahrscheinlichkeiten für „mindestens einmal“ einfach addieren; die Summe zählt Überschneidungen mehrfach und kann über 1 steigen.
 + - Beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit den alten Zahlen rechnen.
-+ - P(A ∣ B) und P(B ∣ A) verwechseln: Der Nenner ist immer die Gruppe, über die man schon Bescheid weiß.
++ - $P(A \mid B)$ und $P(B \mid A)$ verwechseln: Der Nenner ist immer die Gruppe, über die man schon Bescheid weiß.
 U Wie wahrscheinlich ist bei drei Münzwürfen dreimal Zahl? Wie wahrscheinlich ist mindestens einmal Kopf? | Pfadregel; für die zweite Frage das Gegenereignis. | $(\tfrac{1}{2})^3 = \tfrac{1}{8}$; „mindestens einmal Kopf“ ist das Gegenteil von „dreimal Zahl“: 1 − ⅛ = ⅞.
 U Aus einem Spiel mit 32 Karten (8 Herz, 4 Damen) wird eine Karte gezogen. Wie wahrscheinlich ist sie ein Herz oder eine Dame? | Die Herz-Dame gehört zu beiden Gruppen. | 8/32 + 4/32 − 1/32 = 11/32.
 U In einer Gruppe sind 60 % Frauen. 20 % der Frauen und 10 % der Männer rauchen. Wie groß ist der Raucheranteil insgesamt? | Baum: erst das Geschlecht, dann Rauchen; die beiden Raucherpfade addieren. | 0,6 · 0,2 + 0,4 · 0,1 = 0,12 + 0,04 = 0,16 = 16 %.
@@ -1113,8 +1121,9 @@ U Aus einer Urne mit 4 weißen und 2 schwarzen Kugeln werden zwei ohne Zurückle
 F Wie wahrscheinlich ist mit zwei Würfeln die Augensumme 7? | 6/36 = 1/6.
 F Wie wahrscheinlich ist bei vier Würfen eines Würfels mindestens eine Sechs? | $1 - (\tfrac{5}{6})^4 = 1 - \tfrac{625}{1296} = \tfrac{671}{1296}$, etwa 52 %.
 F Wann darf man Wahrscheinlichkeiten einfach addieren? | Wenn sich die Ereignisse gegenseitig ausschließen.
+F Eine Karte aus 32 (8 Kreuz, 4 Damen) wird gezogen. Wie wahrscheinlich ist sie entweder ein Kreuz oder eine Dame, aber nicht beides? | 8/32 + 4/32 − 2 · 1/32 = 10/32 = 5/16; die Kreuz-Dame zählt nicht mit.
 F Ein Kind von Aa × Aa ist gesund. Wie wahrscheinlich ist es Überträger? | 2/3.
-F Was unterscheidet P(krank ∣ positiv) von P(positiv ∣ krank)? | Der Nenner: einmal alle Positiven, einmal alle Kranken. Das Zweite ist die Sensitivität.
+F Was unterscheidet $P(\text{krank} \mid \text{positiv})$ von $P(\text{positiv} \mid \text{krank})$? | Der Nenner: einmal alle Positiven, einmal alle Kranken. Das Zweite ist die Sensitivität.
 
 #M4S
 Z Du kannst Mittelwert, gewichteten Mittelwert, Median und Modus bestimmen und begründen, welches Maß bei Ausreißern besser passt.
@@ -1131,21 +1140,21 @@ P Der **Mittelwert** (das arithmetische Mittel) verteilt die Summe gleichmäßig
 = Streumaße: Wie stark weichen die Werte ab?
 P Zwei Gruppen können denselben Mittelwert haben und doch ganz verschieden sein: Die Ruhepulse 70, 70, 70 und 50, 70, 90 haben beide den Mittelwert 70, aber in der zweiten Gruppe weichen die Werte stark ab. Ein **Streumaß** misst, wie weit die Werte typischerweise auseinanderliegen. Das einfachste ist die Spannweite, ein robustes der Quartilsabstand, das gebräuchlichste die Standardabweichung.
 - Spannweite = größter − kleinster Wert; einfach, aber von einem einzigen Ausreißer bestimmt
-- Addiert man zu allen Werten denselben Betrag, verschiebt sich der Mittelwert, die Streuung bleibt gleich. Multipliziert man alle Werte mit einem positiven Faktor a, werden Mittelwert und Standardabweichung mit a multipliziert
+- Addiert man zu allen Werten denselben Betrag, verschiebt sich der Mittelwert, die Streuung bleibt gleich. Multipliziert man alle Werte mit einem positiven Faktor $a$, werden Mittelwert und Standardabweichung mit $a$ multipliziert
 = Quartile und Boxplot
-P Der Median teilt die sortierte Reihe in zwei Hälften. Die **Quartile** teilen jede Hälfte noch einmal: Das untere Quartil Q1 ist der Median der unteren Hälfte, das obere Quartil Q3 der Median der oberen Hälfte. Damit liegen etwa ein Viertel der Werte unter Q1, die Hälfte unter dem Median und drei Viertel unter Q3. Der **Quartilsabstand** Q3 − Q1 umfasst die mittleren 50 % der Werte; ein einzelner Ausreißer ändert ihn kaum. Bei wenigen Werten rechnen Bücher die Quartile leicht verschieden (mit oder ohne den Median in den Hälften); im TMS sind die Zahlen so gewählt, dass das nicht entscheidet, oder die Aufgabe nennt das Verfahren.
+P Der Median teilt die sortierte Reihe in zwei Hälften. Die **Quartile** teilen jede Hälfte noch einmal: Das untere Quartil $Q_1$ ist der Median der unteren Hälfte, das obere Quartil $Q_3$ der Median der oberen Hälfte. Damit liegen etwa ein Viertel der Werte unter $Q_1$, die Hälfte unter dem Median und drei Viertel unter $Q_3$. Der **Quartilsabstand** $Q_3 - Q_1$ umfasst die mittleren 50 % der Werte; ein einzelner Ausreißer ändert ihn kaum. Bei wenigen Werten rechnen Bücher die Quartile leicht verschieden (mit oder ohne den Median in den Hälften); im TMS sind die Zahlen so gewählt, dass das nicht entscheidet, oder die Aufgabe nennt das Verfahren.
 - Verfahren: sortieren, Median bestimmen, dann den Median der unteren und der oberen Hälfte (bei ungerader Anzahl ohne den Median selbst)
-- Ein **Boxplot** zeichnet die Box von Q1 bis Q3, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen am äußersten Wert, der noch innerhalb einer Ausreißergrenze liegt (oft 1,5 Quartilsabstände über die Box hinaus); Werte jenseits davon erscheinen als einzelne Punkte
-- Lesen: Eine lange Box heißt große Streuung in der Mitte; ein Median nahe Q1 und eine lange obere Antenne deuten auf eine rechtsschiefe Verteilung hin (einige hohe Werte)
-- Perzentile verallgemeinern das: Das 90. Perzentil ist der Wert, unter dem etwa 90 % der Werte liegen. Q1, Median und Q3 sind das 25., 50. und 75. Perzentil
+- Ein **Boxplot** zeichnet die Box von $Q_1$ bis $Q_3$, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen am äußersten Wert, der noch innerhalb einer Ausreißergrenze liegt (oft 1,5 Quartilsabstände über die Box hinaus); Werte jenseits davon erscheinen als einzelne Punkte
+- Lesen: Eine lange Box heißt große Streuung in der Mitte; ein Median nahe $Q_1$ und eine lange obere Antenne deuten auf eine rechtsschiefe Verteilung hin (einige hohe Werte)
+- Perzentile verallgemeinern das: Das 90. Perzentil ist der Wert, unter dem etwa 90 % der Werte liegen. $Q_1$, Median und $Q_3$ sind das 25., 50. und 75. Perzentil. Ein Kind auf dem 90. Perzentil der Körpergröße ist größer als etwa 90 % der Gleichaltrigen; das sagt nichts darüber, ob es zu groß ist
 B m-boxplot-sprint.svg | Boxplot der elf Sprintzeiten aus Beispiel 4: Box von $Q_1 = 12{,}1$ s bis $Q_3 = 13{,}2$ s, Median 12,6 s; die obere Antenne endet bei 13,5 s, der Ausreißer 15,0 s liegt jenseits der Grenze 14,85 s.
 = Die Standardabweichung
-P Die **Standardabweichung** (σ oder s) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind. Mittelt man die Abweichungen mit ihrem Vorzeichen, kommt immer null heraus, weil sich die Abweichungen nach oben und unten genau aufheben. Man könnte ihre Beträge mitteln (die mittlere absolute Abweichung); die Standardabweichung quadriert sie stattdessen, so werden alle nichtnegativ, mittelt die Quadrate (das ist die **Varianz**) und zieht am Ende die Wurzel, damit die Einheit wieder stimmt. Große Abweichungen zählen durch das Quadrieren stärker. Sind alle Werte gleich, ist die Standardabweichung 0; je breiter die Verteilung, desto größer.
+P Die **Standardabweichung** ($\sigma$ oder $s$) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind. Mittelt man die Abweichungen mit ihrem Vorzeichen, kommt immer null heraus, weil sich die Abweichungen nach oben und unten genau aufheben. Man könnte ihre Beträge mitteln (die mittlere absolute Abweichung); die Standardabweichung quadriert sie stattdessen, so werden alle nichtnegativ, mittelt die Quadrate (das ist die **Varianz**) und zieht am Ende die Wurzel, damit die Einheit wieder stimmt. Große Abweichungen zählen durch das Quadrieren stärker. Sind alle Werte gleich, ist die Standardabweichung 0; je breiter die Verteilung, desto größer.
 - Rechenweg: 1. Mittelwert; 2. jede Abweichung vom Mittelwert; 3. Abweichungen quadrieren; 4. die Quadrate mitteln; 5. Wurzel ziehen
 - Für eine Stichprobe teilt man in Schritt 4 meist durch $n - 1$ statt durch $n$ (um den Stichprobenmittelwert ist die Summe der quadrierten Abweichungen am kleinsten, kleiner als um den wahren Mittelwert; mit $n$ würde die Streuung darum im Mittel unterschätzt); für das Deuten macht das keinen Unterschied, und Aufgaben nennen den Nenner
-- Im TMS muss man σ selten berechnen, aber deuten können: Wer liegt mehr als zwei Standardabweichungen vom Mittelwert entfernt? Welche Gruppe streut stärker?
+- Im TMS muss man $\sigma$ selten berechnen, aber deuten können: Wer liegt mehr als zwei Standardabweichungen vom Mittelwert entfernt? Welche Gruppe streut stärker?
 = Normalverteilung: die 68-95-Regel
-- Manche biologische Messgrößen, etwa die Körpergröße in einer einheitlichen Gruppe, verteilen sich näherungsweise glockenförmig und symmetrisch um den Mittelwert μ (Normalverteilung); Mittelwert, Median und Modus fallen dann zusammen. Viele Laborwerte sind dagegen schief verteilt
+- Manche biologische Messgrößen, etwa die Körpergröße in einer einheitlichen Gruppe, verteilen sich näherungsweise glockenförmig und symmetrisch um den Mittelwert $\mu$ (Normalverteilung); Mittelwert, Median und Modus fallen dann zusammen. Viele Laborwerte sind dagegen schief verteilt
 - Für normalverteilte Werte gilt: Etwa 68 % der Werte liegen in $\mu \pm 1\sigma$, etwa 95 % in $\mu \pm 2\sigma$, etwa 99,7 % in $\mu \pm 3\sigma$
 - Wegen der Symmetrie liegt der Rest je zur Hälfte auf beiden Seiten: über $\mu + 2\sigma$ etwa 2,5 %, über $\mu + 1\sigma$ etwa 16 %, denn (100 % − 68 %) : 2 = 16 %
 - Referenzbereiche von Laborwerten umfassen oft die mittleren 95 % der Gesunden. Darum liegen etwa 5 % der Gesunden definitionsgemäß außerhalb des Referenzbereichs
@@ -1154,7 +1163,7 @@ B m-normalverteilung-blutzucker.svg | Normalverteilter Nüchternblutzucker mit $
 - Sensitivität = Anteil der Kranken, die der Test erkennt; Spezifität = Anteil der Gesunden, die er als gesund erkennt; positiver Vorhersagewert = Anteil der Kranken unter allen Positiven
 - Rechenweg: eine gedachte Gruppe (1000 oder 10 000 Personen) in eine Vierfeldertafel verteilen, dann teilen. Ausführlich mit Beispielen und Übungen: Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“
 = Korrelation und Ursache
-P Zwei Größen **korrelieren positiv**, wenn große Werte der einen tendenziell mit großen Werten der anderen einhergehen (Körpergröße und Schuhgröße), und **negativ**, wenn mit kleinen (Trainingsumfang und Ruhepuls). Im Streudiagramm liegen die Punkte dann um eine steigende bzw. fallende Linie. Der Korrelationskoeffizient r liegt zwischen −1 und +1: Bei ±1 liegen alle Punkte genau auf einer Geraden, bei 0 gibt es keinen linearen Zusammenhang. Eine Korrelation beweist aber keine Ursache. Drei andere Erklärungen muss man immer prüfen: eine **dritte Größe** (Störgröße), die beide beeinflusst; die **umgekehrte Richtung** (nicht A bewirkt B, sondern B bewirkt A); und den **Zufall**, besonders bei wenigen Daten.
+P Zwei Größen **korrelieren positiv**, wenn große Werte der einen tendenziell mit großen Werten der anderen einhergehen (Körpergröße und Schuhgröße), und **negativ**, wenn mit kleinen (Trainingsumfang und Ruhepuls). Im Streudiagramm liegen die Punkte dann um eine steigende bzw. fallende Linie. Der Korrelationskoeffizient $r$ liegt zwischen $-1$ und $+1$: Bei $\pm 1$ liegen alle Punkte genau auf einer Geraden, bei 0 gibt es keinen linearen Zusammenhang. Eine Korrelation beweist aber keine Ursache. Drei andere Erklärungen muss man immer prüfen: eine **dritte Größe** (Störgröße), die beide beeinflusst; die **umgekehrte Richtung** (nicht A bewirkt B, sondern B bewirkt A); und den **Zufall**, besonders bei wenigen Daten.
 - Störgröße: An Tagen mit mehr Eisverkauf gibt es mehr Sonnenbrände; die gemeinsame Ursache ist das sonnige Wetter
 - Umgekehrte Richtung: Wer krank ist, bewegt sich weniger; dass Menschen mit wenig Bewegung häufiger krank sind, zeigt allein noch nicht, dass der Bewegungsmangel die Ursache ist
 - $r = 0$ heißt nur „kein *linearer* Zusammenhang“: Ein U-förmiger Zusammenhang (zu wenig und zu viel ist schlecht) kann $r \approx 0$ haben
@@ -1166,10 +1175,10 @@ P Zwei Größen **korrelieren positiv**, wenn große Werte der einen tendenziell
 T Arithmetisches Mittel | Summe der Werte geteilt durch ihre Anzahl
 T Median | mittlerer Wert der sortierten Reihe; teilt sie in zwei gleich große Hälften
 T Modus | häufigster Wert
-T Quartilsabstand | Q3 − Q1, der Bereich der mittleren 50 % der Werte
+T Quartilsabstand | $Q_3 - Q_1$, der Bereich der mittleren 50 % der Werte
 T Standardabweichung | typischer Abstand der Werte vom Mittelwert: Wurzel aus dem Mittel der quadrierten Abweichungen
 T Varianz | Mittel der quadrierten Abweichungen vom Mittelwert; das Quadrat der Standardabweichung
-T Boxplot | Diagramm aus Box (Q1 bis Q3), Median-Strich und Antennen bis zu den äußersten Werten
+T Boxplot | Diagramm aus Box ($Q_1$ bis $Q_3$), Median-Strich und Antennen bis zu den äußersten Werten
 T Korrelation | gleich- oder gegenläufiger Zusammenhang zweier Größen; kein Beweis für eine Ursache
 > **Beispiel 1 (leicht): Median bei gerader Anzahl.** Sechs Ruhepulswerte: 72, 58, 64, 90, 60, 66. Bestimme Median und Mittelwert.
 + 1. Sortieren: 58, 60, 64, 66, 72, 90.
@@ -1185,10 +1194,10 @@ T Korrelation | gleich- oder gegenläufiger Zusammenhang zweier Größen; kein B
 + 1. $106 = 90 + 2 \cdot 8$, also $\mu + 2\sigma$. Innerhalb von $\pm 2\sigma$ liegen 95 %, außerhalb 5 %, je zur Hälfte oben und unten: über 106 mg/dl etwa 2,5 %.
 + 2. 82 bis 98 mg/dl ist $\mu \pm 1\sigma$: etwa 68 %.
 +
-+ **Beispiel 4 (mittel): Quartile und Boxplot.** Elf Sprintzeiten (s), sortiert: 11,8; 12,0; 12,1; 12,3; 12,4; 12,6; 12,7; 12,9; 13,2; 13,5; 15,0. Bestimme Median, Q1, Q3 und den Quartilsabstand.
++ **Beispiel 4 (mittel): Quartile und Boxplot.** Elf Sprintzeiten (s), sortiert: 11,8; 12,0; 12,1; 12,3; 12,4; 12,6; 12,7; 12,9; 13,2; 13,5; 15,0. Bestimme Median, $Q_1$, $Q_3$ und den Quartilsabstand.
 + 1. Median: Platz (11 + 1) : 2 = 6, also 12,6 s.
-+ 2. Untere Hälfte (Platz 1 bis 5): 11,8; 12,0; 12,1; 12,3; 12,4. Ihr Median Q1 = 12,1 s.
-+ 3. Obere Hälfte (Platz 7 bis 11): 12,7; 12,9; 13,2; 13,5; 15,0. Ihr Median Q3 = 13,2 s.
++ 2. Untere Hälfte (Platz 1 bis 5): 11,8; 12,0; 12,1; 12,3; 12,4. Ihr Median $Q_1 = 12{,}1$ s.
++ 3. Obere Hälfte (Platz 7 bis 11): 12,7; 12,9; 13,2; 13,5; 15,0. Ihr Median $Q_3 = 13{,}2$ s.
 + 4. Quartilsabstand: 13,2 − 12,1 = 1,1 s. Die Spannweite (3,2 s) wird vom Ausreißer 15,0 bestimmt, der Quartilsabstand nicht.
 + 5. Im Boxplot mit der Grenze 13,2 + 1,5 · 1,1 = 14,85 s endet die obere Antenne bei 13,5 s, und 15,0 s erscheint als einzelner Punkt.
 +
@@ -1213,13 +1222,14 @@ T Korrelation | gleich- oder gegenläufiger Zusammenhang zweier Größen; kein B
 U Bestimme Median und Modus von 4, 7, 2, 7, 9, 3, 7. | Erst sortieren; bei sieben Werten steht der Median auf Platz 4. | Sortiert 2, 3, 4, 7, 7, 7, 9: Median 7, Modus 7.
 U Eine Klasse mit 20 Kindern hat im Mittel 1,5 Geschwister pro Kind, eine mit 30 Kindern im Mittel 2. Wie viele Geschwister haben die 50 Kinder im Mittel? | Gewichten: erst die beiden Summen bilden. | (20 · 1,5 + 30 · 2) : 50 = (30 + 60) : 50 = 1,8.
 U Ein Wert ist normalverteilt mit $\mu = 50$ und $\sigma = 5$. Etwa welcher Anteil liegt unter 45? | 45 ist $\mu - 1\sigma$; innerhalb von $\pm 1\sigma$ liegen etwa 68 %. | Außerhalb liegen 32 %, die Hälfte davon unten: etwa 16 %.
-U Bestimme Q1, Median und Q3 von 3, 5, 6, 8, 9, 11, 14. | Sieben Werte: Median auf Platz 4; dann die Mediane der drei Werte darunter und darüber. | Median 8; Q1 = 5 (Median von 3, 5, 6), Q3 = 11 (Median von 9, 11, 14); Quartilsabstand 6.
+U Bestimme $Q_1$, Median und $Q_3$ von 3, 5, 6, 8, 9, 11, 14. | Sieben Werte: Median auf Platz 4; dann die Mediane der drei Werte darunter und darüber. | Median 8; $Q_1 = 5$ (Median von 3, 5, 6), $Q_3 = 11$ (Median von 9, 11, 14); Quartilsabstand 6.
 U Berechne die Standardabweichung (Nenner $n$) von 2, 4, 4, 6. | Mittelwert, Abweichungen, Quadrate, Mittel, Wurzel. | Mittelwert 4; Abweichungen −2, 0, 0, 2; Quadrate 4, 0, 0, 4; Mittel 2; $\sigma = \sqrt{2} \approx 1{,}4$.
 U Alle Werte einer Reihe werden verdoppelt. Was geschieht mit Mittelwert, Standardabweichung und Quartilsabstand? | Ein positiver Faktor streckt alle Abstände. | Alle drei verdoppeln sich.
 U In Städten mit mehr Ärzten pro Einwohner gibt es mehr Krankheitsfälle pro Einwohner. Nenne eine Erklärung ohne „Ärzte machen krank“. | Umgekehrte Richtung oder dritte Größe. | Wo viele Kranke sind, lassen sich mehr Ärzte nieder (umgekehrte Richtung); oder ältere Bevölkerung als Störgröße; oder mehr Ärzte finden mehr Fälle (mehr Diagnosen).
 F Was ist der Median von 3, 9, 4, 20, 5? | Sortiert 3, 4, 5, 9, 20: Der Median ist 5.
 F Fünf Werte haben den Mittelwert 8. Wie groß ist ihre Summe? | 40.
 F Ein Laborwert ist normalverteilt mit Mittelwert 100 und Standardabweichung 10. In welchem Bereich liegen etwa 95 % der Werte? | Zwischen 80 und 120 (± 2 Standardabweichungen).
-F Welcher Anteil der Werte liegt zwischen Q1 und Q3? | Etwa die Hälfte, die mittleren 50 %.
+F Welcher Anteil der Werte liegt zwischen $Q_1$ und $Q_3$? | Etwa die Hälfte, die mittleren 50 %.
+F Ein Kind liegt beim Gewicht auf dem 90. Perzentil. Was heißt das? | Etwa 90 % der gleichaltrigen Kinder wiegen weniger, etwa 10 % mehr.
 F Warum quadriert man bei der Standardabweichung die Abweichungen? | Weil sich die Abweichungen nach oben und unten sonst zu null aufheben; das Quadrat macht alle nichtnegativ.
-F Was bedeutet ein Korrelationskoeffizient von r = −0,9? | Ein starker negativer linearer Zusammenhang; über eine Ursache sagt er nichts.
+F Was bedeutet ein Korrelationskoeffizient von $r = -0{,}9$? | Ein starker negativer linearer Zusammenhang; über eine Ursache sagt er nichts.
