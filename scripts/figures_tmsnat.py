@@ -7673,4 +7673,459 @@ def b_tech_mtped():
 b_tech_mtped()
 # ---- end Biologie ----
 
+# ---- Diagramme (d-*): own figures of the lessons ----
+
+# dt, axes
+# Diagramme, group axes (DT1, DT1B): shared helpers
+d_axes_BLU, d_axes_ORA, d_axes_GRN, d_axes_GRY, d_axes_GRID = '#1c4e9c', '#f76707', '#0ca678', '#868e96', '#e9ecef'
+def d_axes_num(v):
+    """Zahl deutsch: Dezimalkomma, echtes Minuszeichen."""
+    s = f'{v:g}'.replace('.', ',')
+    return s.replace('-', '−')
+def d_axes_yticks(x0, x1, Y, vals, col=INK, side='left', grid=True):
+    """Waagerechte Hilfslinien und Beschriftungen an der linken (oder rechten) Achse."""
+    b = []
+    for v in vals:
+        if grid: b.append(line(x0, Y(v), x1, Y(v), d_axes_GRID, 1))
+        b.append(line(x0 - 5, Y(v), x0, Y(v), col, 1.6) if side == 'left' else line(x1, Y(v), x1 + 5, Y(v), col, 1.6))
+        b.append(txt(x0 - 9, Y(v) + 5, d_axes_num(v), 'end', 13, False, col) if side == 'left' else txt(x1 + 9, Y(v) + 5, d_axes_num(v), 'start', 13, False, col))
+    return b
+def d_axes_xticks(y0, X, vals, labels=None):
+    return [line(X(v), y0, X(v), y0 + 5, INK, 1.6) for v in vals] + [txt(X(v), y0 + 21, (labels or {}).get(v, d_axes_num(v)), 'middle', 13) for v in vals]
+def d_axes_ylab(x, ymid, text, col=INK, size=14):
+    return f'<text x="{x}" y="{ymid}" text-anchor="middle" font-size="{size}" font-weight="800" fill="{col}" transform="rotate(-90 {x} {ymid})">{text}</text>'
+def d_axes_arr(x1, y1, x2, y2, col, w=2.5, dash=''):
+    """Farbiger Pfeil, Linie optional gestrichelt."""
+    ang = math.atan2(y2 - y1, x2 - x1); L = 11
+    p = [(x2, y2), (x2 - L*math.cos(ang - .45), y2 - L*math.sin(ang - .45)), (x2 - L*math.cos(ang + .45), y2 - L*math.sin(ang + .45))]
+    return line(x1, y1, x2 - 7*math.cos(ang), y2 - 7*math.sin(ang), col, w, dash) + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def d_axes_sq(pts, r, col):
+    return ''.join(f'<rect x="{x - r}" y="{y - r}" width="{2*r}" height="{2*r}" fill="{col}"/>' for x, y in pts)
+
+# d-abgeschnittene-achse: same bars 50 and 55 on an axis from 0 and on an axis from 48 (scale break)
+d_axes_b = []
+d_axes_Y0 = lambda v: 290 - v / 60 * 210
+d_axes_Y1 = lambda v: 290 - (v - 48) / 8 * 210
+for d_axes_x0, d_axes_Y, d_axes_ticks, d_axes_title in ((90, d_axes_Y0, range(0, 61, 10), 'Achse ab 0'), (390, d_axes_Y1, range(48, 57, 2), 'Achse ab 48')):
+    d_axes_x1 = d_axes_x0 + 190
+    d_axes_b += d_axes_yticks(d_axes_x0, d_axes_x1, d_axes_Y, d_axes_ticks)
+    d_axes_b += [axes(d_axes_x0, 290, d_axes_x1, 80, '', 'Wert', 46), txt(d_axes_x0 + 95, 28, d_axes_title, 'middle', 15, True)]
+    for d_axes_k, (d_axes_v, d_axes_n) in enumerate(((50, 'vorher'), (55, 'nachher'))):
+        d_axes_cx = d_axes_x0 + 48 + d_axes_k * 80
+        d_axes_b += [rect(d_axes_cx - 27, d_axes_Y(d_axes_v), 54, 290 - d_axes_Y(d_axes_v), d_axes_BLU, d_axes_BLU, 1, 0),
+                     txt(d_axes_cx, 311, d_axes_n, 'middle', 13), txt(d_axes_cx, d_axes_Y(d_axes_v) - 7, str(d_axes_v), 'middle', 14, True)]
+# scale break: white gap with two slanted strokes just above the bottom of the right y axis
+d_axes_b += [rect(382, 268, 16, 9, '#ffffff', '#ffffff', 0, 0), line(381, 272, 399, 264, INK, 2), line(381, 281, 399, 273, INK, 2)]
+d_axes_b += [txt(438, d_axes_Y1(50) - 26, 'sichtbar 2', 'middle', 13, False, '#495057'),
+             txt(552, d_axes_Y1(51.5) + 5, 'sichtbar 7', 'start', 13, False, '#495057'),
+             txt(485, 52, 'wirkt 3,5-mal so hoch', 'middle', 14, True, d_axes_ORA),
+             txt(185, 342, 'Wert nur +10 %', 'middle', 14, True, INK)]
+save('d-abgeschnittene-achse', 640, 360, d_axes_b)
+
+# d-zwei-y-achsen: flu cases (left axis) and temperature (right axis) over a year, crossing in October read on both axes
+d_axes_X = lambda i: 118 + i * 38
+d_axes_YF = lambda f: 300 - f / 2000 * 220
+d_axes_YT = lambda t: 300 - (t + 5) / 30 * 220
+d_axes_F = (1800, 1600, 1100, 600, 300, 200, 150, 150, 250, 500, 1000, 1500)
+d_axes_T = (-3, -1, 4, 9, 14, 18, 21, 20, 12, 2.5, 0, -2)
+d_axes_b = d_axes_yticks(95, 555, d_axes_YF, range(0, 2001, 500), d_axes_BLU)
+d_axes_b += d_axes_yticks(95, 555, d_axes_YT, range(-5, 26, 5), d_axes_ORA, 'right', False)
+d_axes_b += [line(95, 300, 555, 300, INK, 2.2), line(95, 300, 95, 66, d_axes_BLU, 2.2), line(555, 300, 555, 66, d_axes_ORA, 2.2),
+             d_axes_ylab(34, 190, 'Grippefälle', d_axes_BLU), d_axes_ylab(612, 190, 'Temperatur (°C)', d_axes_ORA)]
+d_axes_b += [txt(d_axes_X(i), 321, m, 'middle', 13) for i, m in enumerate('JFMAMJJASOND')] + [txt(325, 346, 'Monat', 'middle', 14, True)]
+d_axes_pf = [(d_axes_X(i), d_axes_YF(f)) for i, f in enumerate(d_axes_F)]
+d_axes_pt = [(d_axes_X(i), d_axes_YT(t)) for i, t in enumerate(d_axes_T)]
+d_axes_cx, d_axes_cy = d_axes_X(9), d_axes_YF(500)
+d_axes_b += [line(95, d_axes_cy, d_axes_cx - 11, d_axes_cy, d_axes_BLU, 1.6, '5 4'), line(d_axes_cx + 11, d_axes_cy, 555, d_axes_cy, d_axes_ORA, 1.6, '5 4'),
+             curve(d_axes_pf, d_axes_BLU, 3), dots(d_axes_pf, 5, d_axes_BLU), curve(d_axes_pt, d_axes_ORA, 3, '8 5'), d_axes_sq(d_axes_pt, 4.5, d_axes_ORA),
+             ring(d_axes_cx, d_axes_cy, 11, INK, 2.5),
+             txt(103, d_axes_cy - 8, '500 Fälle', 'start', 14, True, d_axes_BLU), txt(549, d_axes_cy - 8, '2,5 °C', 'end', 14, True, d_axes_ORA)]
+d_axes_b += [line(150, 30, 180, 30, d_axes_BLU, 3), dots([(165, 30)], 5, d_axes_BLU), txt(188, 35, 'Fälle (links)', 'start', 14),
+             line(330, 30, 360, 30, d_axes_ORA, 3, '8 5'), d_axes_sq([(345, 30)], 4.5, d_axes_ORA), txt(368, 35, 'Temperatur (rechts)', 'start', 14)]
+save('d-zwei-y-achsen', 640, 360, d_axes_b)
+
+# d-mehrteilig-verketten: panel A concentration over time, panel B inhibition over concentration; 8 h -> 6 mg/l -> 60 %
+d_axes_XA = lambda t: 80 + t * 22
+d_axes_YA = lambda c: 250 - c / 14 * 180
+d_axes_XB = lambda c: 395 + c * 16
+d_axes_YB = lambda h: 250 - h / 100 * 180
+d_axes_b = d_axes_yticks(80, 256, d_axes_YA, range(0, 15, 2)) + d_axes_xticks(250, d_axes_XA, range(0, 9, 2))
+d_axes_b += d_axes_yticks(395, 587, d_axes_YB, range(0, 101, 20)) + d_axes_xticks(250, d_axes_XB, range(0, 13, 2))
+d_axes_b += [axes(80, 250, 256, 70, 'Zeit (h)', 'Konzentration (mg/l)', 46), axes(395, 250, 587, 70, 'Konzentration (mg/l)', 'Hemmung (%)', 48),
+             txt(168, 34, 'A: Konzentration', 'middle', 15, True), txt(491, 34, 'B: Hemmung', 'middle', 15, True)]
+d_axes_pa = [(d_axes_XA(t), d_axes_YA(c)) for t, c in ((0, 0), (1, 8), (2, 12), (4, 10), (8, 6))]
+d_axes_pb = [(d_axes_XB(c), d_axes_YB(h)) for c, h in ((0, 0), (2, 30), (4, 50), (6, 60), (8, 70), (10, 75), (12, 80))]
+d_axes_b += [line(d_axes_XA(8), 250, d_axes_XA(8), d_axes_YA(6), d_axes_ORA, 2.2, '6 4'), line(d_axes_XA(8), d_axes_YA(6), 80, d_axes_YA(6), d_axes_ORA, 2.2, '6 4'),
+             line(d_axes_XB(6), 250, d_axes_XB(6), d_axes_YB(60), d_axes_ORA, 2.2, '6 4'), line(d_axes_XB(6), d_axes_YB(60), 395, d_axes_YB(60), d_axes_ORA, 2.2, '6 4'),
+             curve(d_axes_pa, d_axes_BLU, 3), dots(d_axes_pa, 5, d_axes_BLU), curve(d_axes_pb, d_axes_BLU, 3), dots(d_axes_pb, 5, d_axes_BLU),
+             ring(d_axes_XA(8), d_axes_YA(6), 9, d_axes_ORA, 2.5), ring(d_axes_XB(6), d_axes_YB(60), 9, d_axes_ORA, 2.5),
+             txt(d_axes_XA(4.2), d_axes_YA(6) - 8, '6 mg/l', 'middle', 14, True, d_axes_ORA),
+             txt(403, d_axes_YB(60) - 8, '60 %', 'start', 14, True, d_axes_ORA),
+             d_axes_arr(276, 160, 330, 160, d_axes_ORA, 3), txt(303, 150, '6 mg/l', 'middle', 13, True, d_axes_ORA)]
+save('d-mehrteilig-verketten', 640, 320, d_axes_b)
+
+# d-phasendiagramm-wege: invented substance X, triple point (20 °C, 4 bar), three paths with their crossings
+d_axes_X = lambda T: 90 + (T + 40) / 120 * 500
+d_axes_Y = lambda p: 340 - p * 28
+d_axes_b = d_axes_yticks(90, 590, d_axes_Y, range(0, 11, 2)) + d_axes_xticks(340, d_axes_X, range(-40, 81, 20))
+d_axes_b += [axes(90, 340, 590, 60, 'Temperatur (°C)', 'Druck (bar)', 48)]
+d_axes_b += [curve([(d_axes_X(T), d_axes_Y(p)) for T, p in ((-40, .5), (-20, 1), (0, 2), (20, 4))], INK, 3),
+             curve([(d_axes_X(20), d_axes_Y(4)), (d_axes_X(80), d_axes_Y(10))], INK, 3),
+             curve([(d_axes_X(20), d_axes_Y(4)), (d_axes_X(26), d_axes_Y(10))], INK, 3)]
+d_axes_b += [txt(d_axes_X(-20), d_axes_Y(6) + 5, 'fest', 'middle', 16, True, d_axes_GRY), txt(d_axes_X(48), d_axes_Y(9) + 5, 'flüssig', 'middle', 16, True, d_axes_GRY),
+             txt(d_axes_X(55), d_axes_Y(3) + 5, 'gasförmig', 'middle', 16, True, d_axes_GRY)]
+d_axes_b += [d_axes_arr(d_axes_X(-30), d_axes_Y(2), d_axes_X(60), d_axes_Y(2), c_BLU, 2.5, '7 5'),
+             d_axes_arr(d_axes_X(0), d_axes_Y(6), d_axes_X(80), d_axes_Y(6), d_axes_ORA, 2.5, '7 5'),
+             d_axes_arr(d_axes_X(30), d_axes_Y(1), d_axes_X(30), d_axes_Y(10), d_axes_GRN, 2.5, '7 5')]
+d_axes_b += [dots([(d_axes_X(0), d_axes_Y(2))], 6, c_BLU), txt(d_axes_X(0) + 10, d_axes_Y(2) + 21, 'sublimiert', 'start', 14, True, c_BLU),
+             dots([(d_axes_X(22), d_axes_Y(6))], 6, d_axes_ORA), txt(d_axes_X(22) - 10, d_axes_Y(6) - 9, 'schmilzt', 'end', 14, True, d_axes_ORA),
+             dots([(d_axes_X(40), d_axes_Y(6))], 6, d_axes_ORA), txt(d_axes_X(40) + 10, d_axes_Y(6) + 21, 'siedet', 'start', 14, True, d_axes_ORA),
+             dots([(d_axes_X(30), d_axes_Y(5))], 6, d_axes_GRN), txt(d_axes_X(30) + 10, d_axes_Y(5) + 26, 'kondensiert', 'start', 14, True, d_axes_GRN),
+             dots([(d_axes_X(20), d_axes_Y(4))], 6.5, INK), txt(d_axes_X(20) - 10, d_axes_Y(4) - 8, 'T', 'end', 16, True)]
+save('d-phasendiagramm-wege', 640, 400, d_axes_b)
+
+# d-fehlerbalken-boxplot: SD and SEM bars of the same data (300 ms, SD 40, n = 16); labelled boxplot of DT1B Beispiel 1
+d_axes_Y = lambda ms: 300 - (ms - 200) / 200 * 230
+d_axes_b = d_axes_yticks(90, 260, d_axes_Y, range(200, 401, 50)) + [axes(90, 300, 260, 60, '', 'Reaktionszeit (ms)', 52)]
+for d_axes_cx, d_axes_e, d_axes_n in ((140, 40, 'SD'), (215, 10, 'SEM')):
+    d_axes_b += [line(d_axes_cx, d_axes_Y(300 - d_axes_e), d_axes_cx, d_axes_Y(300 + d_axes_e), d_axes_BLU, 2.5),
+                 line(d_axes_cx - 9, d_axes_Y(300 - d_axes_e), d_axes_cx + 9, d_axes_Y(300 - d_axes_e), d_axes_BLU, 2.5),
+                 line(d_axes_cx - 9, d_axes_Y(300 + d_axes_e), d_axes_cx + 9, d_axes_Y(300 + d_axes_e), d_axes_BLU, 2.5),
+                 dots([(d_axes_cx, d_axes_Y(300))], 6, d_axes_BLU), txt(d_axes_cx + 14, d_axes_Y(300) + 5, f'± {d_axes_e}', 'start', 13),
+                 txt(d_axes_cx, 321, d_axes_n, 'middle', 14, True)]
+d_axes_b += [txt(175, 345, 'n = 16', 'middle', 13)]
+d_axes_Y = lambda d: 300 - d * 7.6
+d_axes_b += d_axes_yticks(360, 520, d_axes_Y, range(0, 31, 5)) + [axes(360, 300, 520, 60, '', 'Liegedauer (Tage)', 44)]
+d_axes_cx = 478
+d_axes_b += [line(d_axes_cx, d_axes_Y(2), d_axes_cx, d_axes_Y(4), INK, 2), line(d_axes_cx - 10, d_axes_Y(2), d_axes_cx + 10, d_axes_Y(2), INK, 2),
+             line(d_axes_cx, d_axes_Y(10), d_axes_cx, d_axes_Y(16), INK, 2), line(d_axes_cx - 10, d_axes_Y(16), d_axes_cx + 10, d_axes_Y(16), INK, 2),
+             rect(d_axes_cx - 24, d_axes_Y(10), 48, d_axes_Y(4) - d_axes_Y(10), '#d0ebff', INK, 2, 0),
+             line(d_axes_cx - 24, d_axes_Y(6), d_axes_cx + 24, d_axes_Y(6), d_axes_BLU, 4),
+             ring(d_axes_cx, d_axes_Y(25), 5.5, INK, 2, '#ffffff')]
+d_axes_b += [f'<path d="M{d_axes_cx - 32} {d_axes_Y(10)} h-7 v{d_axes_Y(4) - d_axes_Y(10)} h7" fill="none" stroke="{INK}" stroke-width="2"/>',
+             txt(d_axes_cx - 45, d_axes_Y(7) - 4, 'Quartils-', 'end', 13), txt(d_axes_cx - 45, d_axes_Y(7) + 12, 'abstand 6', 'end', 13)]
+d_axes_b += [lab(d_axes_cx + 1, d_axes_Y(13), 530, d_axes_Y(13) - 22, 'Whisker'), lab(d_axes_cx + 24, d_axes_Y(10), 530, d_axes_Y(10) - 3, 'Q₃ = 10'),
+             lab(d_axes_cx + 24, d_axes_Y(6), 530, d_axes_Y(6) - 6, 'Median = 6'), lab(d_axes_cx + 24, d_axes_Y(4), 530, d_axes_Y(4) + 5, 'Q₁ = 4'),
+             lab(d_axes_cx + 6, d_axes_Y(25), 530, d_axes_Y(25) + 5, 'Ausreißer')]
+save('d-fehlerbalken-boxplot', 640, 360, d_axes_b)
+
+# dt, curves
+# ---------------------------------------------------------------- Diagramme: curves and tables (DT2, DT3)
+d_curves_BLU, d_curves_LBL, d_curves_GRN, d_curves_RED = '#1864ab', '#d0ebff', '#2f9e44', '#e03131'
+d_curves_GRID, d_curves_GRY, d_curves_LGR = '#e9ecef', '#868e96', '#dee2e6'
+def d_curves_tri(x, y, s, fill, stroke=INK, dash=''):
+    """Triangle pointing up with its tip at (x, y), height s."""
+    return (f'<polygon points="{x},{y} {x - s * 0.6:.1f},{y + s} {x + s * 0.6:.1f},{y + s}" fill="{fill}" stroke="{stroke}" stroke-width="2"'
+            f'{" stroke-dasharray=\"" + dash + "\"" if dash else ""}/>')
+
+# d-steigung-ungleiche-abschnitte: walking distance after 0, 1, 3, 6, 10 weeks; step triangles give rates 60, 45, 30, 15 m per week
+d_curves_X = lambda w: 90 + w * 50
+d_curves_Y = lambda m: 320 - (m - 150) * 0.7
+d_curves_b = [axes(90, 320, 590, 40, 'Woche', 'Gehstrecke (m)', 56)]
+for d_curves_m in range(150, 551, 50):
+    d_curves_b += [line(90, d_curves_Y(d_curves_m), 590, d_curves_Y(d_curves_m), d_curves_GRID, 1) if d_curves_m > 150 else '',
+                   line(84, d_curves_Y(d_curves_m), 90, d_curves_Y(d_curves_m), INK, 2), txt(80, d_curves_Y(d_curves_m) + 5, str(d_curves_m), 'end', 13)]
+for d_curves_w in range(0, 11):
+    d_curves_b += [line(d_curves_X(d_curves_w), 320, d_curves_X(d_curves_w), 326, INK, 2)]
+    if d_curves_w % 2 == 0: d_curves_b += [txt(d_curves_X(d_curves_w), 344, str(d_curves_w), 'middle', 13)]
+d_curves_pts = [(0, 200), (1, 260), (3, 350), (6, 440), (10, 500)]
+d_curves_lbl = ['60 m in 1 Woche = 60', '90 m in 2 Wochen = 45', '90 m in 3 Wochen = 30', '60 m in 4 Wochen = 15']
+for d_curves_i, ((d_curves_w0, d_curves_m0), (d_curves_w1, d_curves_m1)) in enumerate(zip(d_curves_pts, d_curves_pts[1:])):
+    d_curves_x0, d_curves_x1 = d_curves_X(d_curves_w0), d_curves_X(d_curves_w1)
+    d_curves_y0, d_curves_y1 = d_curves_Y(d_curves_m0), d_curves_Y(d_curves_m1)
+    d_curves_hi = d_curves_m1 - d_curves_m0 == 90
+    d_curves_b += [f'<polygon points="{d_curves_x0},{d_curves_y0} {d_curves_x1},{d_curves_y0} {d_curves_x1},{d_curves_y1}" fill="#f1f3f5"/>',
+                   line(d_curves_x0, d_curves_y0, d_curves_x1, d_curves_y0, d_curves_GRY, 2),
+                   line(d_curves_x1, d_curves_y0, d_curves_x1, d_curves_y1, ORA if d_curves_hi else d_curves_GRY, 4 if d_curves_hi else 2),
+                   txt(d_curves_x0 + 4, d_curves_y0 + 19, d_curves_lbl[d_curves_i], 'start', 13, d_curves_hi, ORA if d_curves_hi else INK)]
+d_curves_b += [curve([(d_curves_X(w), d_curves_Y(m)) for w, m in d_curves_pts], d_curves_BLU, 3.5),
+               dots([(d_curves_X(w), d_curves_Y(m)) for w, m in d_curves_pts], 6, d_curves_BLU),
+               txt(586, 272, 'Zahl nach „=“: Steigung,', 'end', 13, False, '#495057'),
+               txt(586, 290, 'also Rate in m pro Woche', 'end', 13, False, '#495057')]
+save('d-steigung-ungleiche-abschnitte', 640, 380, d_curves_b)
+
+# d-proportional-achsenabschnitt: A y = 2x through the origin, B y = x + 10 with intercept 10; doubling test at 20 and 40 kg
+d_curves_X = lambda kg: 100 + kg * 5.6
+d_curves_Y = lambda mg: 330 - mg * 1.7
+d_curves_b = [axes(100, 330, 548, 41, 'Körpermasse (kg)', 'Dosis (mg)', 58)]
+for d_curves_m in range(20, 161, 20):
+    d_curves_b += [line(100, d_curves_Y(d_curves_m), 548, d_curves_Y(d_curves_m), d_curves_GRID, 1), line(94, d_curves_Y(d_curves_m), 100, d_curves_Y(d_curves_m), INK, 2)]
+    if d_curves_m % 40 == 0: d_curves_b += [txt(90, d_curves_Y(d_curves_m) + 5, str(d_curves_m), 'end', 13)]
+for d_curves_k in range(0, 81, 10):
+    d_curves_b += [line(d_curves_X(d_curves_k), 330, d_curves_X(d_curves_k), 336, INK, 2), txt(d_curves_X(d_curves_k), 354, str(d_curves_k), 'middle', 13)]
+for d_curves_k in (20, 40):
+    d_curves_b += [line(d_curves_X(d_curves_k), 330, d_curves_X(d_curves_k), d_curves_Y(2 * d_curves_k) - 8, d_curves_GRY, 1.6, '6 4')]
+d_curves_b += [curve([(d_curves_X(0), d_curves_Y(0)), (d_curves_X(80), d_curves_Y(160))], d_curves_BLU, 3.5),
+               curve([(d_curves_X(0), d_curves_Y(10)), (d_curves_X(80), d_curves_Y(90))], ORA, 3.5),
+               dots([(d_curves_X(k), d_curves_Y(2 * k)) for k in (10, 20, 40, 80)], 6, d_curves_BLU),
+               dots([(d_curves_X(k), d_curves_Y(k + 10)) for k in (20, 40, 80)], 6, ORA),
+               ring(d_curves_X(10), d_curves_Y(20), 7, INK, 2, ORA),   # both schemes give 20 mg at 10 kg
+               txt(d_curves_X(64), d_curves_Y(150), 'A: y = 2 · x', 'end', 15, True, d_curves_BLU),
+               txt(d_curves_X(80), d_curves_Y(90) - 22, 'B: y = x + 10', 'end', 15, True, ORA),
+               txt(d_curves_X(20) - 10, d_curves_Y(40) - 4, '40', 'end', 14, True, d_curves_BLU),
+               txt(d_curves_X(40) - 10, d_curves_Y(80) - 4, '80 (doppelt)', 'end', 14, True, d_curves_BLU),
+               txt(d_curves_X(20) + 10, d_curves_Y(30) + 20, '30', 'start', 14, True, ORA),
+               txt(d_curves_X(40) + 10, d_curves_Y(50) + 20, '50 (nicht 60)', 'start', 14, True, ORA),
+               ring(d_curves_X(0), d_curves_Y(0), 7, INK, 2, '#ffffff'),
+               txt(100, 376, 'Ursprung', 'middle', 13, True),
+               f'<path d="M94 {d_curves_Y(0) - 1} h-6 v{-(d_curves_Y(0) - d_curves_Y(10)) + 2} h6" fill="none" stroke="{ORA}" stroke-width="2"/>',
+               ring(d_curves_X(0), d_curves_Y(10), 5, ORA, 2, ORA),
+               txt(82, d_curves_Y(5) + 5, 'b = 10 mg', 'end', 13, True, ORA)]
+save('d-proportional-achsenabschnitt', 640, 400, d_curves_b)
+
+# d-bestand-aus-zuwaechsen: daily change (admissions minus discharges) as bars, running sum from 20 beds as a line; maximum on Wednesday
+d_curves_days = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa']
+d_curves_chg = [5, 3, 1, -3, -4, 0]
+d_curves_X = lambda i: 140 + i * 86
+d_curves_Yu = lambda v: 108 - v * 11          # upper panel: -5 .. +6
+d_curves_Yl = lambda v: 372 - (v - 18) * 12.5  # lower panel: 18 .. 30
+d_curves_b = [txt(30, 26, 'Änderung je Tag (Betten)', 'start', 14, True), txt(30, 196, 'belegte Betten am Tagesende', 'start', 14, True)]
+for d_curves_i in range(6):
+    d_curves_b += [line(d_curves_X(d_curves_i), 36, d_curves_X(d_curves_i), 372, d_curves_GRID, 1)]
+for d_curves_v in range(-4, 7, 2):
+    d_curves_b += [line(84, d_curves_Yu(d_curves_v), 90, d_curves_Yu(d_curves_v), INK, 2),
+                   txt(80, d_curves_Yu(d_curves_v) + 5, ('+' if d_curves_v > 0 else '−' if d_curves_v < 0 else '') + str(abs(d_curves_v)), 'end', 13)]
+d_curves_b += [line(90, d_curves_Yu(6) - 6, 90, d_curves_Yu(-5), INK, 2), line(90, d_curves_Yu(0), 640 - 30, d_curves_Yu(0), INK, 3)]
+for d_curves_i, d_curves_v in enumerate(d_curves_chg):
+    d_curves_x = d_curves_X(d_curves_i)
+    if d_curves_v:
+        d_curves_b += [rect(d_curves_x - 24, min(d_curves_Yu(d_curves_v), d_curves_Yu(0)), 48, abs(d_curves_v) * 11,
+                            d_curves_GRN if d_curves_v > 0 else d_curves_RED, INK, 1.5, 2)]
+    d_curves_ty = d_curves_Yu(d_curves_v) - 7 if d_curves_v >= 0 else d_curves_Yu(d_curves_v) + 19
+    d_curves_b += [txt(d_curves_x, d_curves_ty, ('+' if d_curves_v > 0 else '−' if d_curves_v < 0 else '') + str(abs(d_curves_v)), 'middle', 14, True)]
+d_curves_b += [txt(d_curves_X(0) + 46, 40, 'größter Zuwachs', 'start', 13, True), arrow(d_curves_X(0) + 42, 36, d_curves_X(0) + 27, d_curves_Yu(5) + 6, 2)]
+for d_curves_v in range(18, 31, 2):
+    d_curves_b += [line(84, d_curves_Yl(d_curves_v), 90, d_curves_Yl(d_curves_v), INK, 2), txt(80, d_curves_Yl(d_curves_v) + 5, str(d_curves_v), 'end', 13)]
+d_curves_b += [line(90, d_curves_Yl(30) - 6, 90, d_curves_Yl(18), INK, 2), line(90, d_curves_Yl(18), 640 - 30, d_curves_Yl(18), INK, 2),
+               line(90, d_curves_Yl(20), 640 - 30, d_curves_Yl(20), d_curves_GRY, 2, '3 4'), txt(96, d_curves_Yl(20) - 7, 'Start 20', 'start', 13, True, '#495057')]
+d_curves_run, d_curves_s = [], 20
+for d_curves_v in d_curves_chg:
+    d_curves_s += d_curves_v; d_curves_run.append(d_curves_s)   # 25, 28, 29, 26, 22, 22
+d_curves_b += [curve([(d_curves_X(i), d_curves_Yl(v)) for i, v in enumerate(d_curves_run)], d_curves_BLU, 3.5),
+               dots([(d_curves_X(i), d_curves_Yl(v)) for i, v in enumerate(d_curves_run)], 6, d_curves_BLU),
+               ring(d_curves_X(2), d_curves_Yl(29), 10, INK, 2.5, d_curves_BLU),
+               txt(d_curves_X(2) + 18, d_curves_Yl(29) - 4, 'höchster Bestand 29', 'start', 14, True, d_curves_BLU)]
+for d_curves_i, d_curves_v in enumerate(d_curves_run):
+    if d_curves_i == 2: continue
+    d_curves_b += [txt(d_curves_X(d_curves_i) - (14 if d_curves_i < 2 else 0), d_curves_Yl(d_curves_v) + (-12 if d_curves_i < 2 else 26), str(d_curves_v), 'end' if d_curves_i < 2 else 'middle', 14, True)]
+for d_curves_i, d_curves_d in enumerate(d_curves_days):
+    d_curves_b += [txt(d_curves_X(d_curves_i), 396, d_curves_d, 'middle', 14, True)]
+save('d-bestand-aus-zuwaechsen', 640, 420, d_curves_b)
+
+# d-tabelle-je-einheit: falls and care days of three wards; computed column falls per 1000 care days (4, 6, 3)
+d_curves_cols = [(30, 90), (120, 150), (270, 120), (390, 180)]   # x, width
+d_curves_rows = [('1', '12', '3000', '4'), ('2', '9', '1500', '6'), ('3', '15', '5000', '3')]
+d_curves_T, d_curves_H, d_curves_R = 62, 54, 44
+d_curves_b = [rect(390, d_curves_T, 180, d_curves_H + 3 * d_curves_R, d_curves_LBL, 'none', 0, 0),
+              txt(570, 46, '= Stürze : (Pflegetage : 1000)', 'end', 14, True, d_curves_BLU),
+              rect(120, d_curves_T + d_curves_H + 2 * d_curves_R, 150, d_curves_R, '#ced4da', 'none', 0, 0),
+              rect(390, d_curves_T + d_curves_H + d_curves_R, 180, d_curves_R, '#ffc078', 'none', 0, 0)]
+for (d_curves_x, d_curves_w), d_curves_h in zip(d_curves_cols, [('Station',), ('Stürze',), ('Pflegetage',), ('Stürze je', '1000 Pflegetage')]):
+    d_curves_b += [txt(d_curves_x + d_curves_w / 2, d_curves_T + (33 if len(d_curves_h) == 1 else 23) + 20 * k, t, 'middle', 14, True) for k, t in enumerate(d_curves_h)]
+for d_curves_r, d_curves_row in enumerate(d_curves_rows):
+    d_curves_y = d_curves_T + d_curves_H + d_curves_r * d_curves_R + 28
+    for d_curves_c, ((d_curves_x, d_curves_w), d_curves_v) in enumerate(zip(d_curves_cols, d_curves_row)):
+        d_curves_note = (d_curves_r, d_curves_c) in ((2, 1), (1, 3))
+        d_curves_b += [txt(d_curves_x + (36 if d_curves_note else d_curves_w / 2), d_curves_y, d_curves_v, 'middle', 16, d_curves_note)]
+d_curves_b += [txt(120 + 54, d_curves_T + d_curves_H + 2 * d_curves_R + 27, 'größte Zahl', 'start', 13, True),
+               txt(390 + 62, d_curves_T + d_curves_H + d_curves_R + 27, 'höchste Rate', 'start', 13, True)]
+for d_curves_k in range(5):
+    d_curves_y = d_curves_T + (0 if d_curves_k == 0 else d_curves_H + (d_curves_k - 1) * d_curves_R)
+    d_curves_b += [line(30, d_curves_y, 570, d_curves_y, INK, 2.5 if d_curves_k in (0, 1, 4) else 1.2)]
+for d_curves_x in (30, 120, 270, 390, 570):
+    d_curves_b += [line(d_curves_x, d_curves_T, d_curves_x, d_curves_T + d_curves_H + 3 * d_curves_R, INK, 2.5 if d_curves_x in (30, 570) else 1.2)]
+d_curves_b += [txt(d_curves_x, 284, d_curves_t, 'middle', 14, False, d_curves_BLU) for d_curves_x, d_curves_t in ((150, '12 : 3 = 4'), (300, '9 : 1,5 = 6'), (450, '15 : 5 = 3'))]
+save('d-tabelle-je-einheit', 600, 300, d_curves_b)
+
+# d-gewichtetes-mittel: three shifts as circles (area 3 : 2 : 1) at 40, 70, 100 min; balance point 60 (weighted), dashed 70 (unweighted)
+d_curves_X = lambda m: 60 + (m - 30) * 6.5
+d_curves_L = 150
+d_curves_b = [txt(20, 28, 'mittlere Wartezeit (min)', 'start', 14, True), txt(620, 28, 'Kreisfläche: Zahl der Patienten', 'end', 13, False, '#495057'),
+              line(d_curves_X(30), d_curves_L, d_curves_X(110), d_curves_L, INK, 3)]
+for d_curves_m in range(30, 111, 10):
+    d_curves_b += [line(d_curves_X(d_curves_m), d_curves_L - 6, d_curves_X(d_curves_m), d_curves_L + 6, INK, 2),
+                   txt(d_curves_X(d_curves_m), 194, str(d_curves_m), 'middle', 13)]
+for d_curves_m, d_curves_n, d_curves_t in ((40, 30, 'Früh, 30'), (70, 20, 'Spät, 20'), (100, 10, 'Nacht, 10')):
+    d_curves_r = 38 * math.sqrt(d_curves_n / 30)
+    d_curves_b += [ring(d_curves_X(d_curves_m), d_curves_L - 2 - d_curves_r, d_curves_r, INK, 2, '#74c0fc'),
+                   txt(d_curves_X(d_curves_m), d_curves_L - 2 - 2 * d_curves_r - 10, d_curves_t, 'middle', 14, True)]
+d_curves_b += [d_curves_tri(d_curves_X(70), d_curves_L + 2, 22, 'none', d_curves_GRY, '4 3'), d_curves_tri(d_curves_X(60), d_curves_L + 2, 22, INK),
+               txt(d_curves_X(60) + 8, 218, 'gewichtet: 60 min', 'end', 14, True),
+               txt(d_curves_X(70) - 8, 218, 'ungewichtet: 70 min', 'start', 14, True, '#495057'),
+               txt(320, 246, '(30 · 40 + 20 · 70 + 10 · 100) : 60 = 3600 : 60 = 60', 'middle', 14)]
+save('d-gewichtetes-mittel', 640, 260, d_curves_b)
+
+# d-zeilen-spaltenanteil: the same 2x2 table twice; row share 64 : 160 = 40 % (orange), column share 64 : 112 = 57 % (blue)
+def d_curves_table(x0, mode):
+    """2x2 table with margins at x0; mode 'row' outlines the shift-work row, 'col' the sleep-problem column."""
+    cw = [116, 80, 62, 66]; hh, rh, top = 50, 38, 54
+    xs = [x0]
+    for w in cw: xs.append(xs[-1] + w)
+    col = ORA if mode == 'row' else d_curves_BLU
+    o = []
+    hdr = [('',), ('Schlaf-', 'störungen'), ('keine',), ('Summe',)]
+    for k, h in enumerate(hdr):
+        o += [txt((xs[k] + xs[k + 1]) / 2, top + (31 if len(h) == 1 else 21) + 18 * j, t, 'middle', 13, True) for j, t in enumerate(h)]
+    rows = [('Schichtdienst', '64', '96', '160'), ('andere', '48', '192', '240'), ('Summe', '112', '288', '400')]
+    for r, row in enumerate(rows):
+        y = top + hh + r * rh + 25
+        for k, v in enumerate(row):
+            bold = k == 0 or (r, k) == (0, 1)
+            fill = col if (mode == 'row' and (r, k) == (0, 3)) or (mode == 'col' and (r, k) == (2, 1)) else INK
+            bold = bold or fill != INK
+            o += [txt(xs[k] + 8 if k == 0 else (xs[k] + xs[k + 1]) / 2, y, v, 'start' if k == 0 else 'middle', 13 if k == 0 else 15, bold, fill)]
+    bottom = top + hh + 3 * rh
+    for y, w in ((top, 2), (top + hh, 2), (top + hh + rh, 1.2), (top + hh + 2 * rh, 2), (bottom, 2)):
+        o.append(line(x0, y, xs[-1], y, INK, w))
+    for k, x in enumerate(xs):
+        o.append(line(x, top, x, bottom, INK, 2 if k in (0, 1, 3, 4) else 1.2))
+    if mode == 'row':
+        o.append(rect(x0 - 3, top + hh - 3, xs[-1] - x0 + 6, rh + 6, 'none', ORA, 4, 6))
+        o += [txt((x0 + xs[-1]) / 2, 34, 'Von allen im Schichtdienst …', 'middle', 14, True, ORA),
+              txt((x0 + xs[-1]) / 2, bottom + 36, 'Zeilenanteil: 64 : 160 = 40 %', 'middle', 15, True, ORA)]
+    else:
+        o.append(rect(xs[1] - 3, top - 3, cw[1] + 6, hh + 3 * rh + 6, 'none', d_curves_BLU, 4, 6))
+        o += [txt((x0 + xs[-1]) / 2, 34, 'Von allen mit Schlafstörungen …', 'middle', 14, True, d_curves_BLU),
+              txt((x0 + xs[-1]) / 2, bottom + 36, 'Spaltenanteil: 64 : 112 ≈ 57 %', 'middle', 15, True, d_curves_BLU)]
+    return ''.join(o)
+save('d-zeilen-spaltenanteil', 700, 320, [d_curves_table(20, 'row'), d_curves_table(360, 'col'),
+                                          txt(350, 300, 'gleicher Zähler (64), verschiedene Nenner', 'middle', 14, True)])
+
+# dt, risk
+# ---------------------------------------------------------------- Diagramme, group risk (DT4, DT4R, DT5)
+d_risk_BLU, d_risk_ORA, d_risk_RED, d_risk_GRY, d_risk_DGR = '#4dabf7', '#f76707', '#e03131', '#ced4da', '#495057'
+def d_risk_rot(x, y, text, size=14, bold=True, col=INK):
+    """Vertical axis title, read from bottom to top."""
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" fill="{col}"{" font-weight=\"800\"" if bold else ""} transform="rotate(-90 {x} {y})">{text}</text>'
+def d_risk_arr(x1, y1, x2, y2, col=INK, w=2, head=9):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 5*math.cos(ang), y2 - 5*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def d_risk_carr(x1, y1, cx, cy, x2, y2, col=INK, w=2, head=9):
+    """Curved arrow (quadratic Bézier through the control point cx, cy)."""
+    ang = math.atan2(y2 - cy, x2 - cx)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (f'<path d="M{x1} {y1} Q{cx} {cy} {x2 - 5*math.cos(ang):.1f} {y2 - 5*math.sin(ang):.1f}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def d_risk_brace(x, y1, y2, side, col=INK, w=2):
+    """Square bracket from y1 to y2 at x, the ticks pointing to side (+1 right, -1 left)."""
+    return f'<path d="M{x + 7*side} {y1} H{x} V{y2} H{x + 7*side}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+
+# d-prozentpunkte-prozent: share 10 % -> 15 %; +5 percentage points on the bar, related to the 10 % base = +50 %
+d_risk_Y = lambda v: 300 - v * 12
+d_risk_b = [line(64, 300, 440, 300, INK, 2.2), arrow(64, 300, 64, 46, 2.2), d_risk_rot(22, 180, 'Anteil (%)')]
+for d_risk_v in range(0, 21, 5):
+    d_risk_b += [line(58, d_risk_Y(d_risk_v), 64, d_risk_Y(d_risk_v), INK, 2), txt(52, d_risk_Y(d_risk_v) + 5, str(d_risk_v), 'end', 14)]
+d_risk_b += [rect(178, d_risk_Y(10), 70, d_risk_Y(0) - d_risk_Y(10), d_risk_BLU, INK, 2, 0),
+             rect(290, d_risk_Y(10), 70, d_risk_Y(0) - d_risk_Y(10), d_risk_BLU, INK, 2, 0),
+             rect(290, d_risk_Y(15), 70, d_risk_Y(10) - d_risk_Y(15), '#ffa94d', INK, 2, 0),
+             line(248, d_risk_Y(10), 360, d_risk_Y(10), INK, 2, '6 4'),
+             txt(213, 322, 'vorher', 'middle', 15, True), txt(325, 322, 'nachher', 'middle', 15, True),
+             d_risk_brace(168, d_risk_Y(0), d_risk_Y(10), 1, d_risk_DGR),
+             txt(116, d_risk_Y(5) - 4, 'Ausgangs-', 'middle', 14, True, d_risk_DGR), txt(116, d_risk_Y(5) + 14, 'wert 10 %', 'middle', 14, True, d_risk_DGR),
+             d_risk_brace(370, d_risk_Y(10), d_risk_Y(15), -1, d_risk_ORA, 2.5),
+             txt(380, d_risk_Y(12.5) + 5, '+5 Prozentpunkte', 'start', 15, True, '#d9480f'),
+             txt(224, 104, '5 von 10 = +50 %', 'middle', 15, True, '#d9480f'),
+             d_risk_carr(286, d_risk_Y(12.5), 222, 124, 172, d_risk_Y(10) - 4, '#d9480f', 2)]
+save('d-prozentpunkte-prozent', 560, 360, d_risk_b)
+
+# d-gestapelt-hundert: emergency rooms P (300 cases) and Q (900) as stacked counts (left) and as 100 % columns (right)
+d_risk_COL = (('leicht', '#8ce99a'), ('mittel', '#fcc419'), ('schwer', '#c92a2a'))
+d_risk_data = (('P', (180, 90, 30), (60, 30, 10)), ('Q', (630, 198, 72), (70, 22, 8)))
+d_risk_b = []
+for d_risk_ax, d_risk_top, d_risk_step, d_risk_k, d_risk_title, d_risk_unit in ((80, 1000, 200, 0.22, 'Anzahl der Fälle', ''), (390, 100, 20, 2.2, 'Anteil der Fälle (%)', ' %')):
+    d_risk_Y = lambda v, k=d_risk_k: 290 - v * k
+    d_risk_b += [line(d_risk_ax, 290, d_risk_ax + 210, 290, INK, 2.2), arrow(d_risk_ax, 290, d_risk_ax, 52, 2.2), txt(d_risk_ax + 95, 32, d_risk_title, 'middle', 15, True)]
+    for d_risk_v in range(0, d_risk_top + 1, d_risk_step):
+        d_risk_b += [line(d_risk_ax - 6, d_risk_Y(d_risk_v), d_risk_ax, d_risk_Y(d_risk_v), INK, 2), txt(d_risk_ax - 10, d_risk_Y(d_risk_v) + 5, str(d_risk_v), 'end', 13)]
+        if d_risk_v: d_risk_b.append(line(d_risk_ax + 2, d_risk_Y(d_risk_v), d_risk_ax + 206, d_risk_Y(d_risk_v), '#e9ecef', 1.2))
+    for d_risk_i, (d_risk_name, d_risk_n, d_risk_p) in enumerate(d_risk_data):
+        d_risk_vals = d_risk_n if d_risk_ax == 80 else d_risk_p
+        d_risk_x = d_risk_ax + 30 + d_risk_i * 95; d_risk_s = 0
+        for (d_risk_lbl, d_risk_c), d_risk_v in zip(d_risk_COL, d_risk_vals):
+            d_risk_b.append(rect(d_risk_x, d_risk_Y(d_risk_s + d_risk_v), 50, d_risk_Y(d_risk_s) - d_risk_Y(d_risk_s + d_risk_v), d_risk_c, INK, 1.6, 0))
+            d_risk_s += d_risk_v
+        d_risk_b += [txt(d_risk_x + 56, d_risk_Y(d_risk_s - d_risk_vals[2] / 2) + 5, f'{d_risk_vals[2]}{d_risk_unit}', 'start', 14, True, '#c92a2a'),
+                     txt(d_risk_x + 25, 310, d_risk_name, 'middle', 15, True)]
+d_risk_x = 170
+for d_risk_lbl, d_risk_c in d_risk_COL:
+    d_risk_b += [rect(d_risk_x, 330, 18, 18, d_risk_c, INK, 1.4, 3), txt(d_risk_x + 26, 345, d_risk_lbl, 'start', 14)]
+    d_risk_x += 110
+save('d-gestapelt-hundert', 640, 360, d_risk_b)
+
+# d-risiko-absolut-relativ: 100 people each without/with treatment; 4 vs 2 ill, 2 prevented; relative -50 %, absolute 2 pp
+d_risk_b = []
+for d_risk_gx, d_risk_title, d_risk_ill in ((30, 'ohne Behandlung', 4), (270, 'mit Behandlung', 2)):
+    d_risk_b.append(txt(d_risk_gx + 100, 32, d_risk_title, 'middle', 16, True))
+    for d_risk_k in range(100):
+        d_risk_cx = d_risk_gx + 10 + (d_risk_k % 10) * 20; d_risk_cy = 58 + (d_risk_k // 10) * 20
+        if d_risk_k < d_risk_ill: d_risk_b.append(ring(d_risk_cx, d_risk_cy, 7.5, d_risk_RED, 1.5, d_risk_RED))
+        elif d_risk_k < 4: d_risk_b.append(ring(d_risk_cx, d_risk_cy, 6.5, d_risk_RED, 2.5, '#ffffff', '3 2'))
+        else: d_risk_b.append(ring(d_risk_cx, d_risk_cy, 7, d_risk_GRY, 1, d_risk_GRY))
+    d_risk_b.append(txt(d_risk_gx + 100, 268, f'{d_risk_ill} von 100 erkrankt = {d_risk_ill} %', 'middle', 14, True, '#c92a2a'))
+d_risk_b += [ring(510, 64, 7.5, d_risk_RED, 1.5, d_risk_RED), txt(524, 69, 'erkrankt', 'start', 13),
+             ring(510, 94, 6.5, d_risk_RED, 2.5, '#ffffff', '3 2'), txt(524, 99, 'verhindert', 'start', 13),
+             ring(510, 124, 7, d_risk_GRY, 1, d_risk_GRY), txt(524, 129, 'nicht erkrankt', 'start', 13),
+             txt(30, 302, 'relativ: 2 von 4 weniger = −50 %', 'start', 15, True), txt(30, 326, 'absolut: 4 % − 2 % = 2 Prozentpunkte', 'start', 15, True)]
+save('d-risiko-absolut-relativ', 640, 340, d_risk_b)
+
+# d-badewanne-inzidenz: bathtub picture; inflow = incidence, water level = prevalence, drain = recovery or death
+d_risk_W = '#74c0fc'
+d_risk_b = ['<g transform="translate(-40 0)">', f'<path d="M150 215 V240 A50 50 0 0 0 200 290 H400 A50 50 0 0 0 450 240 V215 Z" fill="#d0ebff"/>',
+            line(150, 215, 450, 215, '#1c7ed6', 2.5),
+            rect(181, 92, 14, 123, d_risk_W, d_risk_W, 0, 2),
+            f'<path d="M150 150 V240 A50 50 0 0 0 200 290 H400 A50 50 0 0 0 450 240 V150" fill="none" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>',
+            line(140, 150, 160, 150, INK, 5), line(440, 150, 460, 150, INK, 5),
+            line(200, 290, 192, 314, INK, 5), line(400, 290, 408, 314, INK, 5),
+            f'<path d="M80 76 H198 V92" fill="none" stroke="#868e96" stroke-width="14" stroke-linejoin="round"/>',
+            rect(110, 58, 14, 18, '#868e96', '#868e96', 0, 3), rect(98, 52, 38, 8, '#868e96', '#868e96', 0, 3),
+            txt(220, 104, 'Inzidenz', 'start', 15, True, '#1c7ed6'), txt(220, 124, 'neue Fälle je Jahr (Zufluss)', 'start', 14, False, '#1c7ed6'),
+            f'<path d="M424 290 V328 H520" fill="none" stroke="#868e96" stroke-width="12" stroke-linejoin="round"/>',
+            d_risk_arr(522, 328, 570, 328, '#1c7ed6', 3, 12),
+            txt(470, 270, 'Heilung oder Tod', 'start', 14, True), txt(470, 289, '(Abfluss)', 'start', 14),
+            f'<path d="M427 220 L421 230 H433 Z M427 285 L421 275 H433 Z" fill="{INK}"/>', line(427, 228, 427, 277, INK, 2),
+            txt(292, 242, 'Prävalenz', 'middle', 15, True, '#1864ab'), txt(292, 264, 'alle Erkrankten jetzt (Wasserstand)', 'middle', 14, False, '#1864ab'), '</g>',
+            txt(300, 366, 'Längere Krankheitsdauer = kleinerer Abfluss = höherer Wasserstand', 'middle', 14, True, d_risk_DGR)]
+save('d-badewanne-inzidenz', 600, 380, d_risk_b)
+
+# d-teilgruppen-gesamt: Simpson; B lower in both subgroups (1 vs 2 %, 15 vs 20 %), higher in total (12,2 vs 5,6 %)
+d_risk_Y = lambda v: 300 - v * 9.6
+d_risk_A, d_risk_B = '#1c7ed6', d_risk_ORA
+d_risk_b = [line(80, 300, 610, 300, INK, 2.2), arrow(80, 300, 80, 46, 2.2), d_risk_rot(30, 180, 'Sterberate (%)')]
+for d_risk_v in range(0, 26, 5):
+    d_risk_b += [line(74, d_risk_Y(d_risk_v), 80, d_risk_Y(d_risk_v), INK, 2), txt(68, d_risk_Y(d_risk_v) + 5, str(d_risk_v), 'end', 14)]
+    if d_risk_v: d_risk_b.append(line(82, d_risk_Y(d_risk_v), 606, d_risk_Y(d_risk_v), '#e9ecef', 1.2))
+for d_risk_cx, d_risk_name, d_risk_a, d_risk_bv, d_risk_n in ((190, 'leichte Fälle', 2, 1, 'A 400, B 100'), (350, 'schwere Fälle', 20, 15, 'A 100, B 400'), (530, 'insgesamt', 5.6, 12.2, 'A 500, B 500')):
+    for d_risk_x, d_risk_v, d_risk_c in ((d_risk_cx - 50, d_risk_a, d_risk_A), (d_risk_cx + 4, d_risk_bv, d_risk_B)):
+        d_risk_b += [rect(d_risk_x, d_risk_Y(d_risk_v), 46, d_risk_Y(0) - d_risk_Y(d_risk_v), d_risk_c, INK, 1.6, 0),
+                     txt(d_risk_x + 23, d_risk_Y(d_risk_v) - 7, f'{d_risk_v:g} %'.replace('.', ','), 'middle', 14, True, d_risk_c)]
+    d_risk_b += [txt(d_risk_cx, 322, d_risk_name, 'middle', 15, True), txt(d_risk_cx, 342, d_risk_n, 'middle', 13, False, d_risk_DGR)]
+d_risk_b += [line(440, 70, 440, 340, '#adb5bd', 1.5, '5 4'),
+             rect(100, 30, 18, 18, d_risk_A, INK, 1.4, 3), txt(126, 45, 'Klinik A', 'start', 14, True),
+             rect(220, 30, 18, 18, d_risk_B, INK, 1.4, 3), txt(246, 45, 'Klinik B', 'start', 14, True)]
+save('d-teilgruppen-gesamt', 640, 360, d_risk_b)
+
+# d-diagonale-streu: resting pulse before (x) and after (y), same scale, diagonal y = x; 7 points below, (70, 72) above
+d_risk_S = 380 / 35
+d_risk_X = lambda v: 90 + (v - 55) * d_risk_S; d_risk_Y = lambda v: 430 - (v - 55) * d_risk_S
+d_risk_b = [f'<polygon points="{d_risk_X(55)},{d_risk_Y(55)} {d_risk_X(90)},{d_risk_Y(90)} {d_risk_X(55)},{d_risk_Y(90)}" fill="#fff4e6"/>',
+            f'<polygon points="{d_risk_X(55)},{d_risk_Y(55)} {d_risk_X(90)},{d_risk_Y(90)} {d_risk_X(90)},{d_risk_Y(55)}" fill="#e7f5ff"/>']
+for d_risk_v in range(55, 91, 5):
+    d_risk_b += [line(d_risk_X(d_risk_v), 430, d_risk_X(d_risk_v), 436, INK, 2), txt(d_risk_X(d_risk_v), 452, str(d_risk_v), 'middle', 14),
+                 line(84, d_risk_Y(d_risk_v), 90, d_risk_Y(d_risk_v), INK, 2), txt(78, d_risk_Y(d_risk_v) + 5, str(d_risk_v), 'end', 14)]
+d_risk_b += [line(90, 430, 470, 430, INK, 2.2), line(90, 430, 90, 50, INK, 2.2),
+             txt(280, 482, 'Ruhepuls vorher (1/min)', 'middle', 15, True), d_risk_rot(28, 240, 'Ruhepuls nachher (1/min)', 15),
+             line(d_risk_X(55), d_risk_Y(55), d_risk_X(90), d_risk_Y(90), '#868e96', 2.2, '8 5'),
+             f'<text x="{d_risk_X(78.5)}" y="{d_risk_Y(78.5) - 10}" text-anchor="middle" font-size="14" font-weight="800" fill="{d_risk_DGR}" transform="rotate(-45 {d_risk_X(78.5)} {d_risk_Y(78.5) - 10})">y = x (unverändert)</text>',
+             txt(d_risk_X(63), d_risk_Y(84), 'nachher höher', 'middle', 15, True, '#d9480f'),
+             txt(d_risk_X(81), d_risk_Y(59), 'nachher niedriger', 'middle', 15, True, '#1864ab'),
+             line(d_risk_X(72), d_risk_Y(72), d_risk_X(72), d_risk_Y(65), INK, 2, '2 3'),
+             txt(d_risk_X(72) - 8, d_risk_Y(68.5) + 5, '−7', 'end', 15, True)]
+for d_risk_px, d_risk_py in ((60, 56), (64, 60), (68, 66), (70, 72), (72, 65), (76, 70), (80, 74), (84, 78)):
+    d_risk_b.append(ring(d_risk_X(d_risk_px), d_risk_Y(d_risk_py), 6.5, '#ffffff', 1.8, d_risk_ORA if d_risk_py > d_risk_px else '#1c7ed6'))
+save('d-diagonale-streu', 520, 520, d_risk_b)
+# ---- end Diagramme (d-*) ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')

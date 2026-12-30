@@ -86,6 +86,7 @@
       "name": "Diagramme und Tabellen",
       "icon": "📊",
       "color": "#e67700",
+      "figures": "required",
       "tips": [
         "Erst Achsen, Einheiten und Legende lesen, dann die Aussagen.",
         "Logarithmische Achse: Gleiche Abstände bedeuten gleiche Faktoren, nicht gleiche Differenzen.",

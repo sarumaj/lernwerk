@@ -39,7 +39,7 @@ B um etwa 12 %
 C um etwa 50 %
 D* um etwa 8 %
 E um etwa 66 %
-L Der Ruhepuls sank von 72 auf 66, also um 6 Schläge. 6 : 72 ≈ 0,083, das sind etwa 8 %.
+L Der Ruhepuls sank von 72 auf 66, also um 6 Schläge pro Minute. 6 : 72 ≈ 0,083, das sind etwa 8 %.
 K 6/72 ~ 0.0833
 a 6 ist die Abnahme in Schlägen pro Minute, nicht in Prozent.
 b 12 ist die Höhe der linken Säule über dem Achsenbeginn bei 60, kein Prozentwert.
@@ -71,7 +71,7 @@ B zwischen 10 und 12 km/h
 C zwischen 12 und 14 km/h
 D* zwischen 14 und 16 km/h
 E in allen Abschnitten gleich stark
-L Anstiege je Abschnitt: 0,2 · 0,6 · 1,6 · 3,6 mmol/l. Am größten ist der letzte.
+L Anstiege je Abschnitt: 0,2; 0,6; 1,6 und 3,6 mmol/l. Am größten ist der letzte.
 K 7.0-3.4 ~ 3.6
 a Hier steigt der Wert nur um 0,2 mmol/l.
 b Hier steigt der Wert um 0,6 mmol/l.
@@ -122,7 +122,7 @@ L (1) 97 − 90 = 7 Prozentpunkte. (2) 75 − 35 = 40 Prozentpunkte. Im flachen 
 a Die Werte sind vertauscht: Der große Abfall liegt im steilen unteren Teil.
 c Von 40 auf 20 mmHg fällt die Sättigung von 75 auf 35 %, also um 40, nicht um 20.
 d Von 100 auf 60 mmHg fällt die Sättigung von 97 auf 90 %, also um 7.
-e 37 und 22 ergeben sich, wenn man bei den falschen Druckwerten abliest.
+e 37 entsteht, wenn man Sättigung und Druck vermischt (97 − 60); 22 ist der Abfall von 30 auf 20 mmHg (57 − 35), nicht von 40 auf 20 mmHg.
 
 #DT2
 I DT2-5
@@ -136,7 +136,7 @@ E 150 ml
 L Jede Säule steht für eine Stunde: 100 + 100 + 150 + 150 + 150 + 50 = 700 ml.
 K 100+100+150+150+150+50 ~ 700
 a 300 ml ergibt sich, wenn jede der drei verschiedenen Raten nur einmal gezählt wird.
-b 600 ml lässt die letzte Stunde und eine der ersten weg oder rechnet 6 · 100.
+b 600 ml erhält man, wenn man eine der beiden ersten Stunden auslässt oder für alle sechs Stunden 100 ml/h ansetzt.
 c 900 ml rechnet mit 150 ml/h über alle sechs Stunden.
 e 150 ml/h ist die höchste Rate, kein Gesamtvolumen.
 
@@ -165,7 +165,7 @@ B Turnen
 C Schwimmen
 D Volleyball
 E* Handball
-L Verletzungen je Aktivem: Fußball 0,30 · Handball 0,40 · Turnen 0,15 · Schwimmen 0,04 · Volleyball 0,25.
+L Verletzungen je Aktivem: Fußball 0,30; Handball 0,40; Turnen 0,15; Schwimmen 0,04; Volleyball 0,25.
 K 60/150 ~ 0.4
 a Fußball hat die meisten Verletzungen, aber auch die meisten Aktiven: 120 : 400 = 0,30.
 b Turnen: 30 : 200 = 0,15.
@@ -235,7 +235,7 @@ b Bei 60 Minuten gäbe es in 2 Stunden nur 2 Verdopplungen, also das Vierfache.
 c 120 Minuten ist die Zeit für eine Verzehnfachung, nicht für eine Verdopplung.
 d 200 Minuten ist länger als die Zeit für die Verzehnfachung.
 
-#DT4
+#DT4R
 I DT4-2
 G {"t":"table","h":["Gruppe","Teilnehmer","Herzinfarkte in 5 Jahren"],"r":[["Medikament","2 000",40],["Scheinmedikament","2 000",60]]}
 Q Um wie viel Prozent senkt das Medikament in dieser Studie das Risiko für einen Herzinfarkt im Vergleich zum Scheinmedikament (relative Risikosenkung)?
@@ -251,7 +251,7 @@ b 20 ist die Differenz der Fallzahlen (60 − 40), kein Prozentwert.
 c 50 % ergibt sich, wenn man die Differenz auf das Risiko unter dem Medikament bezieht (1 : 2).
 e 67 % ist das verbleibende Risiko im Verhältnis (2 : 3), nicht die Senkung.
 
-#DT4
+#DT4R
 I DT4-3
 G {"t":"table","h":["Gruppe","Teilnehmer","Herzinfarkte in 5 Jahren"],"r":[["Medikament","2 000",40],["Scheinmedikament","2 000",60]]}
 Q Wie viele Personen müssen nach diesen Daten fünf Jahre lang das Medikament einnehmen, damit rechnerisch ein Herzinfarkt verhindert wird?
@@ -267,7 +267,7 @@ b 33 ist die relative Risikosenkung in Prozent.
 d 50 ergäbe sich bei einer Risikodifferenz von 2 Prozentpunkten.
 e 2000 ist die Gruppengröße; unter 2000 Behandelten werden 20 Infarkte verhindert.
 
-#DT4
+#DT4R
 I DT4-4
 G {"t":"table","h":["Altersgruppe","Einwohner","Neuerkrankungen pro Jahr"],"r":[["20 bis 39 Jahre","500 000",50],["40 bis 59 Jahre","400 000",120],["60 bis 79 Jahre","250 000",200],["ab 80 Jahre","50 000",90]]}
 Q In welcher Altersgruppe ist die Zahl der Neuerkrankungen je 100 000 Einwohner am höchsten?
@@ -361,9 +361,9 @@ b Die Zahl sank von 105 000 auf 80 000.
 c 2018 waren es 2,40, 2021 etwa 2,18 je 1000.
 e Was ohne Helmpflicht geschehen wäre, zeigen die Daten nicht.
 
-#DT5
+#DT4R
 I DT5-4
-G {"t":"table","h":["","Test positiv","Test negativ","Summe"],"r":[["krank",45,5,50],["gesund",95,855,950],["Summe",140,860,"1 000"]]}
+G {"t":"table","h":["","Test positiv","Test negativ","Summe"],"r":[["krank",45,5,50],["gesund",95,855,950],["Summe",140,860,1000]]}
 Q Die Tabelle zeigt die Ergebnisse eines Schnelltests bei 1000 Personen. Welche Aussage trifft zu?
 A Der Test erkennt 95 % der Kranken.
 B Der Test stuft 95 % der Gesunden als gesund ein.
@@ -393,10 +393,10 @@ C nur II und III
 D I, II und III
 E keine der drei
 L I ist ableitbar: Abgelesen: 3,4 − 1,9 = 1,5 mmol/l. II ist nicht ableitbar: Gemessen wurde nur bis 16 km/h; über den Wert bei 18 km/h sagt die Abbildung nichts. III ist ableitbar: A steigt von 3,4 auf 6,0, also um 2,6 mmol/l; B steigt insgesamt von 1,0 auf 3,2, also um 2,2 mmol/l. Ableitbar sind also I und III.
-a III ist ableitbar. Wer III streicht, vergleicht die Endwerte statt der Differenzen oder schätzt die Steigungen nur nach Augenmaß.
+a III ist ableitbar. Wer III streicht, hält den Endwert von B (3,2 mmol/l) für dessen Gesamtanstieg (richtig: 3,2 − 1,0 = 2,2) oder schätzt die Steigungen nur nach Augenmaß.
 c I ist ableitbar. Wer I streicht, liest bei 14 km/h einen falschen Kurvenpunkt ab oder vertauscht die beiden Kurven. II ist nicht ableitbar. Wer II mitzählt, verlängert die Kurve über den gemessenen Bereich hinaus, obwohl der weitere Verlauf unbekannt ist.
 d II ist nicht ableitbar. Wer II mitzählt, verlängert die Kurve über den gemessenen Bereich hinaus, obwohl der weitere Verlauf unbekannt ist.
-e I ist ableitbar. Wer I streicht, liest bei 14 km/h einen falschen Kurvenpunkt ab oder vertauscht die beiden Kurven. III ist ableitbar. Wer III streicht, vergleicht die Endwerte statt der Differenzen oder schätzt die Steigungen nur nach Augenmaß.
+e I ist ableitbar. Wer I streicht, liest bei 14 km/h einen falschen Kurvenpunkt ab oder vertauscht die beiden Kurven. III ist ableitbar. Wer III streicht, hält den Endwert von B (3,2 mmol/l) für dessen Gesamtanstieg (richtig: 3,2 − 1,0 = 2,2) oder schätzt die Steigungen nur nach Augenmaß.
 
 #DT3
 I DT3-407d40
@@ -457,9 +457,9 @@ D nur I und II
 E* keine der drei
 L I ist nicht ableitbar: Die Anstiege betragen 6, 5, 5, 4, 2 und 2; in den letzten beiden Abschnitten sind es nur 2. II ist nicht ableitbar: 166 : 148 ≈ 1,12; sie ist also nur um etwa 12 % höher. III ist nicht ableitbar: Sie steigt von 140 auf 148 pro Minute. Keine der drei Aussagen ist ableitbar.
 a I ist nicht ableitbar. Wer I mitzählt, prüft nur die ersten Abschnitte, in denen die Kurve steil ist, und übersieht, dass sie am Ende flacher wird.
-b II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen als Prozentwert.
+b II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen pro Minute als Prozentwert.
 c III ist nicht ableitbar. Wer III mitzählt, hält die flache Kurve für eine waagrechte und liest die Werte nicht ab.
-d I ist nicht ableitbar. Wer I mitzählt, prüft nur die ersten Abschnitte, in denen die Kurve steil ist, und übersieht, dass sie am Ende flacher wird. II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen als Prozentwert.
+d I ist nicht ableitbar. Wer I mitzählt, prüft nur die ersten Abschnitte, in denen die Kurve steil ist, und übersieht, dass sie am Ende flacher wird. II ist nicht ableitbar. Wer II mitzählt, nimmt die Differenz von 18 Schlägen pro Minute als Prozentwert.
 
 #DT1
 I DT1-46847e
@@ -677,7 +677,7 @@ d 10 mg entstehen im ganzen Abschnitt von 4 Minuten, also 2,5 mg pro Minute.
 I DT1-a2dbac
 Y source:ai-checked
 G {"t":"line","x":[0,1,2,3,4,5],"s":{"Geschwindigkeit":[0,4,6,8,10,10]},"xl":"Zeit nach dem Start (s)","yl":"Geschwindigkeit (m/s)"}
-Q Die Abbildung zeigt die Geschwindigkeit eines Sprinters nach dem Start. Um wie viele km/h nimmt seine Geschwindigkeit zwischen der 1. und der 3. Sekunde nach dem Start zu?
+Q Die Abbildung zeigt die Geschwindigkeit eines Sprinters nach dem Start. Um wie viele km/h nimmt seine Geschwindigkeit vom Zeitpunkt 1 s bis zum Zeitpunkt 3 s nach dem Start zu?
 A 4 km/h
 B 7,2 km/h
 C 21,6 km/h
@@ -717,7 +717,7 @@ B Greta
 C Hanna
 D* Ida
 E Jule
-L Zeit je Kilometer: Frieda 26 : 5 = 5,2 min; Greta 54 : 10 = 5,4 min (0,9 h = 54 min); Hanna 15 : 3 = 5,0 min; Ida 36 : 8 = 4,5 min (0,6 h = 36 min, nicht 60 min); Jule 66 : 12 = 5,5 min. Ida braucht je Kilometer am wenigsten Zeit.
+L Zeit je Kilometer: Frieda 26 : 5 = 5,2 min/km; Greta 54 : 10 = 5,4 min/km (0,9 h = 54 min); Hanna 15 : 3 = 5,0 min/km; Ida 36 : 8 = 4,5 min/km (0,6 h = 36 min, nicht 60 min); Jule 66 : 12 = 5,5 min/km. Ida braucht je Kilometer am wenigsten Zeit.
 K 0.6*60/8 ~ 4.5
 a Frieda braucht 5,2 min je Kilometer, mehr als Ida.
 b Greta läuft weit, braucht aber 5,4 min je Kilometer (0,9 h = 54 min).
@@ -768,7 +768,7 @@ B um 20 %
 C um etwa 15 %
 D* um etwa 18 %
 E um 40 %
-L Bei 100 W sind es 110/min, bei 200 W 130/min: ein Anstieg um 20 Schläge, 20 : 110 ≈ 0,18. Die Herzfrequenz steigt linear, aber nicht proportional: Doppelte Leistung bringt nicht die doppelte Herzfrequenz.
+L Bei 100 W sind es 110/min, bei 200 W 130/min: ein Anstieg um 20 Schläge pro Minute, 20 : 110 ≈ 0,18. Die Herzfrequenz steigt linear, aber nicht proportional: Doppelte Leistung bringt nicht die doppelte Herzfrequenz.
 K 20/110 ~ 0.1818
 a Bei proportionalem Zusammenhang würde eine Verdopplung der Leistung die Herzfrequenz verdoppeln (+100 %); hier steigt sie nur von 110 auf 130/min.
 b 20 ist der Anstieg in Schlägen pro Minute, kein Prozentwert.
@@ -1094,7 +1094,7 @@ B* Basketball
 C Laufen
 D Schwimmen
 E in allen gleich viele
-L Erwartete Verletzungen = Rate × Stunden : 1000. Fußball 6 · 0,15 = 0,9; Basketball 4 · 0,3 = 1,2; Laufen 2 · 0,5 = 1,0; Schwimmen 1 · 0,4 = 0,4.
+L Erwartete Verletzungen = Rate · Stunden : 1000. Fußball 6 · 0,15 = 0,9; Basketball 4 · 0,3 = 1,2; Laufen 2 · 0,5 = 1,0; Schwimmen 1 · 0,4 = 0,4.
 K 4*300/1000 ~ 1.2
 a Fußball hat die höchste Rate, wird aber nur 150 Stunden betrieben: 0,9 Verletzungen.
 c Laufen hat die meisten Stunden, aber eine niedrige Rate: 1,0 Verletzungen.
@@ -1457,7 +1457,7 @@ b A wächst auf das 16-Fache (100 auf 1600), B auf das 4-Fache (10 000 auf 40 00
 c C vervierfacht sich alle zwei Tage (10, 40, 160), in vier Tagen also auf das 16-Fache.
 d An Tag 8 liegt C mit etwa 2500 über A mit etwa 1600 Zellen pro ml; die Linie von C kreuzt die von A zwischen Tag 6 und Tag 8.
 
-#DT1
+#DT1B
 I DT1-cb5852
 Y source:ai-checked
 G {"t":"scatter","s":{"Person":[[125,138],[130,146],[118,127],[140,152],[135,141],[122,135],[145,155],[128,122],[138,131],[150,144]]},"xr":[110,160],"y":[110,160],"ref":[[110,110,160,160]],"xl":"systolischer Blutdruck zu Hause (mmHg)","yl":"in der Praxis (mmHg)"}
@@ -1473,7 +1473,7 @@ b 5 Personen haben einen Praxiswert über 140 mmHg; gefragt ist aber der Verglei
 d 8 Personen haben einen Praxiswert über 130 mmHg; wer so zählt, liest die Diagonale wie eine waagerechte Grenze.
 e Bei 3 Personen lag der Praxiswert unter dem Heimwert; ein höherer Praxiswert gilt nicht für alle.
 
-#DT1
+#DT1B
 I DT1-fa1d09
 Y source:ai-checked
 X Das Phasendiagramm zeigt, in welchem Zustand ein Stoff Z bei einer bestimmten Kombination aus Temperatur und Druck vorliegt. Jede Fläche steht für einen Zustand; auf den durchgezogenen Grenzlinien liegen zwei Zustände nebeneinander vor, im Punkt T alle drei. Wer bei konstantem Druck erwärmt, bewegt sich auf einer waagerechten Linie nach rechts; jedes Überschreiten einer Grenzlinie ist ein Zustandswechsel.
@@ -1490,7 +1490,7 @@ b Rechts von etwa −70 °C liegt die Linie in der Fläche gasförmig.
 c Die bei −70 °C gekreuzte Grenze trennt fest und gasförmig; die Fläche flüssig erreicht die Linie bei 3 bar nicht.
 e Gasförmig zu fest wäre der Weg beim Abkühlen; beim Erwärmen führt die Linie von der Fläche fest in die Fläche gasförmig.
 
-#DT1
+#DT1B
 I DT1-9f447b
 Y source:ai-checked
 X Das Phasendiagramm zeigt, in welchem Zustand ein Stoff W bei einer bestimmten Kombination aus Temperatur und Druck vorliegt. Jede Fläche steht für einen Zustand; auf den durchgezogenen Grenzlinien liegen zwei Zustände nebeneinander vor, im Punkt T alle drei. Wer bei konstanter Temperatur den Druck erhöht, bewegt sich auf einer senkrechten Linie nach oben; jedes Überschreiten einer Grenzlinie ist ein Zustandswechsel.
@@ -1507,7 +1507,7 @@ c Bei etwa 6 bar kreuzt die Linie noch die Grenze fest/flüssig; oberhalb davon 
 d Die Grenze flüssig/gasförmig beginnt erst im Punkt T bei −10 °C; bei −15 °C liegt zwischen gasförmig und flüssig die Fläche fest.
 e Bei 1 bar und −15 °C liegt W unterhalb der Grenze fest/gasförmig, also in der Fläche gasförmig, nicht fest.
 
-#DT1
+#DT1B
 I DT1-167b88
 Y source:ai-checked
 G {"t":"multi","p":[{"t":"line","ti":"Trainingsgruppe","x":[0,4,8,12],"s":{"VO₂max":[42,44,46,48]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,50]},{"t":"line","ti":"Kontrollgruppe","x":[0,4,8,12],"s":{"VO₂max":[41,41.5,42.5,43.5]},"xl":"Woche","yl":"VO₂max (ml/(kg·min))","y":[40,44]}]}
@@ -1519,10 +1519,115 @@ D Von Woche 8 bis 12 stieg der Wert der Kontrollgruppe stärker als der der Trai
 E* Die Trainingsgruppe legte mehr als doppelt so viel zu wie die Kontrollgruppe.
 L Die beiden Teilabbildungen haben verschiedene y-Achsen. Trainingsgruppe: 42 auf 48, also plus 6 ml/(kg·min); Kontrollgruppe: 41 auf 43,5, also plus 2,5. 6 : 2,5 = 2,4.
 K 6/2.5 ~ 2.4
-a Die Kurven wirken gleich steil, weil die rechte Achse nur 4, die linke 10 Einheiten umfasst; die Zunahmen sind 6 und 2,5.
+a Über die zwölf Wochen wirken die Anstiege ungefähr gleich groß, weil die rechte Achse nur 4, die linke 10 Einheiten umfasst; die Zunahmen sind aber 6 und 2,5.
 b In Woche 0 liegen die Gruppen bei 42 und 41, also nur 1 ml/(kg·min) auseinander.
 c 6 von 42 sind etwa 14 %, nicht mehr als 20 %.
 d Von Woche 8 bis 12 stieg die Kontrollgruppe um 1 (42,5 auf 43,5), die Trainingsgruppe um 2 (46 auf 48).
+
+#DT1B
+I DT1B-40f15e
+Y source:ai-checked
+G {"t":"multi","p":[{"t":"line","ti":"Wassertemperatur eines Teichs","x":[6,10,14,18,22],"s":{"Temperatur":[12,16,24,20,14]},"xl":"Uhrzeit (h)","yl":"Temperatur (°C)","y":[10,26]},{"t":"line","ti":"Löslichkeit von Sauerstoff in Wasser","x":[10,12,14,16,18,20,22,24],"s":{"Löslichkeit":[11.3,10.8,10.3,9.9,9.5,9.1,8.7,8.4]},"xl":"Temperatur (°C)","yl":"Sauerstoff höchstens (mg/l)","y":[8,12]}]}
+Q Die linke Teilabbildung zeigt die Wassertemperatur eines Teichs im Lauf eines Tages, die rechte, wie viel Sauerstoff sich bei einer bestimmten Temperatur höchstens im Wasser lösen kann. Um wie viel nimmt diese Höchstkonzentration von 6 Uhr bis 14 Uhr ab?
+A um 0,5 mg/l
+B* um 2,4 mg/l
+C um 12 mg/l
+D um 2,9 mg/l
+E um 1,7 mg/l
+L Links ablesen: 6 Uhr 12 °C, 14 Uhr 24 °C. Diese Temperaturen rechts auf der x-Achse suchen: 12 °C ergibt 10,8 mg/l, 24 °C ergibt 8,4 mg/l. Abnahme: 10,8 − 8,4 = 2,4 mg/l.
+K 10.8-8.4 ~ 2.4
+a 0,5 mg/l entsteht, wenn man den Ausgangswert richtig bei 12 °C abliest (10,8 mg/l), für 14 Uhr aber die Uhrzeit 14 direkt als 14 °C auf der x-Achse der rechten Teilabbildung sucht (10,3 mg/l) statt 24 °C; dort stehen °C, keine Uhrzeiten.
+c 12 ist der Anstieg der Wassertemperatur in °C (24 − 12), keine Sauerstoffkonzentration; die Kette führt erst über die rechte Teilabbildung zur Antwort.
+d 2,9 mg/l rechnet vom ersten Wert der rechten Teilabbildung (11,3 mg/l bei 10 °C) aus statt von der Temperatur um 6 Uhr (12 °C).
+e 1,7 mg/l verwendet die Temperatur um 18 Uhr (20 °C, 9,1 mg/l) statt der um 14 Uhr (24 °C).
+
+#DT1B
+I DT1B-dc96bc
+Y source:ai-checked
+X Das Bereichsdiagramm zeigt für die Samen einer Pflanzenart, bei welcher Kombination aus Bodenfeuchte und Bodentemperatur sie keimen. Jede Fläche steht für einen Bereich; die durchgezogenen Linien sind die Grenzen zwischen ihnen. Bei konstanter Temperatur bewegt man sich auf einer waagerechten Linie.
+G {"t":"phase","c":{"zu trocken/Keimung":[[20,0],[25,15],[30,30]],"Keimung/Fäulnis":[[60,0],[55,15],[50,30]]},"r":[[10,22,"zu trocken"],[40,22,"Keimung"],[70,22,"Fäulnis"]],"ref":[[0,15,80,15,"15 °C"]],"xr":[0,80],"y":[0,30],"xl":"Bodenfeuchte (%)","yl":"Bodentemperatur (°C)"}
+Q Bei konstant 15 °C (gestrichelte Linie) wird die Bodenfeuchte von 10 % auf 70 % erhöht. Welche Aussage lässt sich aus der Abbildung ableiten?
+A Bei 15 °C reicht der Keimungsbereich von etwa 20 % bis etwa 60 % Bodenfeuchte.
+B Bei 15 °C reicht der Keimungsbereich von etwa 30 % bis etwa 50 % Bodenfeuchte.
+C Bei 15 °C keimen die Samen bei jeder Bodenfeuchte über 25 %.
+D Der Bereich Keimung ist bei 15 °C breiter als bei 0 °C.
+E* Bei 15 °C reicht der Keimungsbereich von etwa 25 % bis etwa 55 % Bodenfeuchte.
+L Die waagerechte Linie bei 15 °C kreuzt die Grenze zu trocken/Keimung bei 25 % und die Grenze Keimung/Fäulnis bei 55 %. Dazwischen liegt sie in der Fläche Keimung; links davon ist es zu trocken, rechts davon faulen die Samen. Der Keimungsbereich reicht also von 25 % bis 55 %.
+a 20 % und 60 % sind die Grenzen bei 0 °C, am unteren Rand des Diagramms; die Grenzlinien sind geneigt und liegen bei 15 °C weiter innen.
+b 30 % und 50 % sind die Grenzen bei 30 °C, am oberen Rand des Diagramms, nicht bei 15 °C; bei 15 °C keimen die Samen auch bei 27 % oder 53 %.
+c Über 55 % kreuzt die Linie die Grenze zur Fläche Fäulnis; dort keimen die Samen nicht mehr.
+d Der Bereich ist bei 0 °C 40 Prozentpunkte breit (20 % bis 60 %), bei 15 °C nur 30 (25 % bis 55 %); er wird mit steigender Temperatur schmaler.
+
+#DT1B
+I DT1B-48cd0f
+Y source:ai-checked
+G {"t":"table","h":["Gruppe","Anzahl n","Mittelwert (mmHg)","Standardabweichung (mmHg)"],"r":[["A",16,120,20],["B",64,126,24]]}
+Q Die Tabelle fasst den systolischen Blutdruck zweier Gruppen zusammen. Eine Abbildung soll die Mittelwerte mit dem Standardfehler des Mittelwerts (SEM) als Fehlerbalken zeigen. Wie weit reicht der Fehlerbalken von Gruppe B über ihren Mittelwert hinaus?
+A* 3 mmHg
+B 24 mmHg
+C 6 mmHg
+D 0,375 mmHg
+E 5 mmHg
+L Der Standardfehler ist $\text{SEM} = \frac{\text{SD}}{\sqrt{n}}$. Für Gruppe B: 24 : √64 = 24 : 8 = 3 mmHg. Der Balken reicht also von 123 bis 129 mmHg.
+K 24/64**0.5 ~ 3
+b 24 mmHg ist die Standardabweichung; sie beschreibt die Streuung der Personen, nicht die Genauigkeit des Mittelwerts.
+c 6 mmHg teilt die Standardabweichung von B durch √16, die Wurzel aus der Gruppengröße von A.
+d 0,375 mmHg teilt durch n = 64 statt durch √64 = 8.
+e 5 mmHg ist der Standardfehler von Gruppe A (20 : √16 = 20 : 4).
+
+#DT1B
+I DT1B-d8c9cd
+Y format:i-iii source:ai-checked
+X Eine Studie vergleicht die Ausdauer (Minuten bis zur Erschöpfung auf dem Fahrradergometer) zweier Gruppen mit je 25 Personen. Eine Abbildung zeigt die Werte der Tabelle als Säulen mit Fehlerbalken (Mittelwert ± Standardabweichung); die Fehlerbalken überlappen sich.
+G {"t":"table","h":["Gruppe","Anzahl n","Mittelwert (min)","Standardabweichung (min)"],"r":[["A",25,52,10],["B",25,60,10]]}
+Q Welche der folgenden Aussagen lassen sich aus den Angaben ableiten?
+S Weil sich die Fehlerbalken überlappen, unterscheiden sich die beiden Gruppen nicht.
+S Der Standardfehler des Mittelwerts beträgt in beiden Gruppen 2 min.
+S Sind die Werte etwa normalverteilt, sind in Gruppe B rund zwei Drittel der Werte zwischen 50 und 70 min zu erwarten.
+A nur II
+B nur III
+C* nur II und III
+D I, II und III
+E keine der drei
+L I ist nicht ableitbar: Die Überlappung der SD-Balken allein erlaubt keine Entscheidung; ob der Unterschied von 8 min statistisch signifikant ist, müsste ein statistischer Test gesondert prüfen. II ist ableitbar: 10 : √25 = 10 : 5 = 2 min. III ist ableitbar: Bei Normalverteilung erwartet man rund 68 % der Werte in Mittelwert ± 1 Standardabweichung, also 60 ± 10 min. Ableitbar sind II und III.
+K 10/25**0.5 ~ 2
+a III ist ableitbar. Wer III streicht, hält den Balken der Standardabweichung für ein Maß der Messgenauigkeit; er beschreibt aber die Streuung der Personen, und in ± 1 SD erwartet man bei Normalverteilung rund 68 % der Werte.
+b II ist ableitbar. Wer II streicht, teilt die Standardabweichung durch n (10 : 25 = 0,4) statt durch √n.
+d I ist nicht ableitbar. Wer I mitzählt, hält überlappende Fehlerbalken für den Nachweis, dass es keinen Unterschied gibt.
+e II und III sind ableitbar: 10 : √25 = 2 min, und rund 68 % der Werte sind in 60 ± 10 min zu erwarten.
+
+#DT1B
+I DT1B-c3a71d
+Y source:ai-checked
+G {"t":"table","h":["Notaufnahme","unteres Whisker-Ende","unteres Quartil","Median","oberes Quartil","oberes Whisker-Ende"],"r":[["Nord",5,15,25,40,75],["Süd",10,20,30,35,50]],"cap":"Wartezeit in Minuten: Kennwerte zweier Boxplots"}
+Q Die Tabelle gibt die Kennwerte zweier Boxplots wieder, die die Wartezeiten in zwei Notaufnahmen zeigen. Die Wartezeiten sind auf die Sekunde genau erfasst, gleiche Werte kommen kaum vor. Welche Aussage lässt sich daraus ableiten?
+A Die mittlere Wartezeit (der Mittelwert) war in Süd höher als in Nord.
+B In Nord lagen die mittleren 50 % der Wartezeiten enger beieinander als in Süd.
+C* In Süd warteten etwa drei Viertel der Patienten mindestens 20 Minuten.
+D In Nord warteten mehr Patienten länger als 40 Minuten als in Süd länger als 35 Minuten.
+E In Nord wartete ein Viertel der Patienten länger als 75 Minuten.
+L Weil kaum gleiche Werte vorkommen, liegt unter dem unteren Quartil etwa ein Viertel der Werte, darüber etwa drei Viertel. In Süd ist das untere Quartil 20 Minuten: Etwa drei Viertel warteten mindestens so lange.
+a Ein Boxplot zeigt den Median, nicht den Mittelwert. Dass der Median in Süd höher ist (30 gegen 25 min), sagt über die Mittelwerte nichts Sicheres.
+b Die mittleren 50 % liegen in der Box; ihr Quartilsabstand ist in Nord 40 − 15 = 25 min, in Süd 35 − 20 = 15 min. In Nord liegen sie also weiter auseinander.
+d Über dem oberen Quartil liegt jeweils etwa ein Viertel der Patienten. Wie viele das sind, hängt von der Zahl der Patienten ab, und die nennt die Tabelle nicht.
+e 75 Minuten ist das Ende des oberen Whiskers, nicht das obere Quartil. Etwa ein Viertel wartete länger als das obere Quartil, also länger als 40 Minuten; welcher Anteil länger als 75 Minuten wartete, ergibt sich aus dem Whisker-Ende allein nicht.
+
+#DT1B
+I DT1B-f35d18
+Y source:ai-checked
+X Ein Boxplot zeigt die Konzentration eines Laborwerts bei 40 Personen. Die Box reicht vom unteren Quartil bei 12 mg/l bis zum oberen Quartil bei 20 mg/l. Als Ausreißer gilt ein Wert, der mehr als 1,5 Quartilsabstände unter dem unteren oder über dem oberen Quartil liegt; er wird als einzelner Punkt gezeichnet.
+Q Welcher der folgenden gemessenen Werte erscheint im Boxplot als einzelner Punkt?
+A 31 mg/l
+B 1 mg/l
+C 29 mg/l
+D* 33 mg/l
+E 22 mg/l
+L Quartilsabstand: 20 − 12 = 8 mg/l; 1,5 · 8 = 12 mg/l. Ausreißergrenzen: oben 20 + 12 = 32 mg/l, unten 12 − 12 = 0 mg/l. Nur 33 mg/l liegt außerhalb.
+K 20+1.5*8 ~ 32
+a 31 mg/l liegt unter der Grenze von 32 mg/l. Als Ausreißer erschiene es nur, wenn man die Grenze als 1,5 · 20 = 30 mg/l berechnet, also das obere Quartil statt des Quartilsabstands mit 1,5 multipliziert.
+b Die untere Grenze ist 12 − 12 = 0 mg/l; 1 mg/l liegt darüber. Als Ausreißer erschiene es nur mit einem einfachen Quartilsabstand (12 − 8 = 4 mg/l).
+c 29 mg/l liegt unter 32 mg/l. Ausreißer wäre es nur, wenn man nur einen Quartilsabstand statt des 1,5-Fachen des Quartilsabstands addiert (20 + 8 = 28 mg/l).
+e 22 mg/l liegt zwar außerhalb der Box, aber innerhalb der Whisker; außerhalb der Box ist nicht dasselbe wie Ausreißer.
 
 #DT2
 I DT2-193676
@@ -1535,7 +1640,7 @@ C Ohne Wirkstoff wächst die Keimzahl in den ersten sechs Stunden linear mit der
 D* Ohne Wirkstoff verzehnfacht sich die Keimzahl bis 6 h alle zwei Stunden.
 E Nach acht Stunden hat die Kultur ohne Wirkstoff zehnmal so viele Keime wie die Kultur mit Wirkstoff.
 L Ohne Wirkstoff steigt die Keimzahl von 1000 über 10 000 und 100 000 auf 1 000 000: in jedem Abschnitt von zwei Stunden um eine Dekade, also auf das Zehnfache.
-a Von 0 bis 2 h kommen 9000 Keime hinzu, von 2 bis 4 h 90 000. Gleiche Abstände auf der logarithmischen Achse bedeuten gleiche Faktoren, keine gleichen Differenzen.
+a Von 0 bis 2 h steigt die Keimzahl um 9000 pro ml, von 2 bis 4 h um 90 000 pro ml. Gleiche Abstände auf der logarithmischen Achse bedeuten gleiche Faktoren, keine gleichen Differenzen.
 b Mit Wirkstoff verdoppelt sich die Keimzahl alle zwei Stunden (1000 auf 16 000); die Linie ist nur flacher.
 c Eine Gerade auf einer logarithmischen Achse bedeutet Wachstum um denselben Faktor pro Zeit, also exponentielles, kein lineares Wachstum.
 e Nach acht Stunden stehen 1 000 000 gegen etwa 16 000 Keime pro ml, ungefähr 60 : 1.
@@ -1569,8 +1674,8 @@ D Er sinkt um etwa 4 Schläge pro Minute.
 E* Er sinkt um etwa 2 Schläge pro Minute.
 L Die Gerade fällt von 75 bei 0 Stunden auf 55 bei 10 Stunden: (55 − 75) : 10 = −2 Schläge pro Minute je Stunde. Die Gerade beschreibt einen Zusammenhang in der Gruppe, keine Wirkung bei einer einzelnen Person.
 K (75-55)/10 ~ 2
-a 20 Schläge ist die Abnahme über den ganzen Bereich von 10 Stunden, nicht je Stunde.
-b 0,5 ist der Kehrwert: 10 Stunden geteilt durch 20 Schläge.
+a 20 Schläge pro Minute sind die Abnahme über den ganzen Bereich von 10 Stunden, nicht je Stunde.
+b 0,5 ist der Kehrwert: 10 Stunden geteilt durch 20 Schläge pro Minute.
 c Die Gerade fällt nach rechts; der Ruhepuls sinkt also mit mehr Training.
 d Von einem Teilstrich der x-Achse zum nächsten sind es zwei Stunden; über diesen Abstand sinkt der Ruhepuls um vier Schläge pro Minute.
 
@@ -1608,6 +1713,100 @@ b 160 pro Minute ist der Wert vor der Saison bei 12 km/h; es wurde durchgehend d
 c 175 pro Minute gehört zu 14 km/h, aber zur Kurve vor der Saison.
 d 180 pro Minute gehört zu 16 km/h; dort hat die Läuferin nach der Saison schon 7 mmol/l.
 
+#DT2
+I DT2-7c1136
+Y source:ai-checked
+G {"t":"table","h":["Tag nach der Spende","Hämoglobin (g/dl)"],"r":[[0,12.0],[1,12.1],[3,12.5],[7,13.1],[14,13.8],[28,14.5]]}
+Q Die Tabelle zeigt den Hämoglobinwert einer Spenderin an verschiedenen Tagen nach einer Blutspende. In welchem Abschnitt steigt der Wert im Mittel pro Tag am stärksten?
+A zwischen Tag 0 und Tag 1
+B* zwischen Tag 1 und Tag 3
+C zwischen Tag 3 und Tag 7
+D zwischen Tag 7 und Tag 14
+E zwischen Tag 14 und Tag 28
+L Die Abschnitte sind verschieden lang (1, 2, 4, 7 und 14 Tage); jede Differenz wird durch ihre eigene Dauer geteilt: 0,1 : 1 = 0,1; 0,4 : 2 = 0,2; 0,6 : 4 = 0,15; 0,7 : 7 = 0,1; 0,7 : 14 = 0,05 g/dl pro Tag. Am stärksten steigt der Wert zwischen Tag 1 und Tag 3.
+K 0.4/2 ~ 0.2
+a Hier steigt der Wert nur um 0,1 g/dl in einem Tag, also 0,1 g/dl pro Tag.
+c Die Differenz ist mit 0,6 g/dl größer, verteilt sich aber auf 4 Tage: 0,15 g/dl pro Tag, weniger als 0,2.
+d Hier liegt eine der größten Differenzen (0,7 g/dl), aber über 7 Tage: nur 0,1 g/dl pro Tag. Wer nur die Differenzen vergleicht, erhält D und E fälschlich als gleichwertige Kandidaten.
+e Die Differenz von 0,7 g/dl verteilt sich auf 14 Tage: 0,05 g/dl pro Tag, der schwächste Anstieg.
+
+#DT2
+I DT2-d2ad02
+Y source:ai-checked
+X Außer durch Eingang und Ausgabe ändert sich der Bestand des Blutdepots nicht.
+G {"t":"bar","x":["1","2","3","4","5","6"],"s":{"Eingang":[120,110,90,100,130,140],"Ausgabe":[100,130,140,120,110,100]},"xl":"Woche","yl":"Blutkonserven je Woche"}
+Q Die Abbildung zeigt, wie viele Blutkonserven ein Blutdepot in sechs Wochen erhalten und ausgegeben hat. Am Ende welcher Woche war der Bestand am kleinsten?
+A Woche 3
+B Woche 2
+C Woche 5
+D Woche 6
+E* Woche 4
+L Änderung je Woche = Eingang − Ausgabe: +20, −20, −50, −20, +20, +40. Laufende Summe der Änderungen: +20, 0, −50, −70, −50, −10. Nach dem Anstieg in Woche 1 sinkt der Bestand von Woche 2 bis einschließlich Woche 4, ab Woche 5 steigt er wieder; am kleinsten ist er also am Ende von Woche 4.
+K 20-20-50-20 ~ -70
+a In Woche 3 sinkt der Bestand am stärksten (−50), aber auch in Woche 4 wird mehr ausgegeben als erhalten; der Bestand sinkt also noch weiter.
+b Woche 2 ist die erste Woche mit Abnahme; danach sinkt der Bestand noch zwei Wochen lang.
+c In Woche 5 ist der Eingang größer als die Ausgabe; der Bestand steigt wieder, er liegt am Ende von Woche 5 über dem von Woche 4.
+d In Woche 6 ist die Ausgabe ebenso niedrig wie in Woche 1 und der Zuwachs am größten; der Bestand steigt hier. Wer nur die Säulen der Ausgabe ansieht, verwechselt den kleinsten Abfluss mit dem kleinsten Bestand.
+
+#DT2
+I DT2-dd2938
+Y format:i-iii source:ai-checked
+X Infusion A beginnt bei 0 ml. Vor Beginn von Infusion B wurde einmalig eine Startdosis gegeben, die im verabreichten Volumen mitgezählt ist.
+G {"t":"line","x":[0,1,2,3,4],"s":{"Infusion A":[0,100,200,300,400],"Infusion B":[100,150,200,250,300]},"xl":"Zeit seit Beginn (h)","yl":"insgesamt verabreichtes Volumen (ml)"}
+K 300/200 ~ 1.5
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Bei Infusion A ist das insgesamt verabreichte Volumen der Zeit proportional.
+S Bei Infusion B verdoppelt sich das insgesamt verabreichte Volumen, wenn sich die Zeit von 2 auf 4 Stunden verdoppelt.
+S In jeder dargestellten Stunde wird mit Infusion B halb so viel Volumen verabreicht wie mit Infusion A.
+A nur I
+B nur II
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: A ist eine Gerade durch den Ursprung; 100 ml je Stunde, und jede Verdopplung der Zeit (1 → 2 h, 2 → 4 h) verdoppelt das Volumen. II ist nicht ableitbar: B steigt von 200 ml (2 h) auf 300 ml (4 h), also auf das 1,5-Fache; wegen der Startdosis von 100 ml ist B linear, aber nicht proportional. III ist ableitbar: B nimmt in jeder Stunde um 50 ml zu, A um 100 ml. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, vergleicht die Volumina statt der Zuwächse je Stunde; die Volumina sind wegen der Startdosis nicht halb so groß, die Zuwächse aber schon.
+b I ist ableitbar: A verläuft durch den Ursprung; bei doppelter Zeit verdoppelt sich das verabreichte Volumen. II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml.
+d II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml. I ist ableitbar: A verläuft durch den Ursprung.
+e II ist nicht ableitbar. Wer II mitzählt, hält eine Gerade mit Achsenabschnitt für proportional; 300 ml ist nicht das Doppelte von 200 ml.
+
+#DT3
+I DT3-0d51b8
+Y source:ai-checked
+G {"t":"table","h":["Gruppe","Teilnehmende","mittlere Gewichtsabnahme (kg)"],"r":[["1",10,1.8],["2",25,1.2],["3",15,1.6]]}
+Q Die Tabelle zeigt für drei Gruppen einer Ernährungsstudie die Zahl der Teilnehmenden und ihre mittlere Gewichtsabnahme. Wie groß ist die mittlere Gewichtsabnahme aller 50 Teilnehmenden?
+A* 1,44 kg
+B etwa 1,53 kg
+C 1,6 kg
+D 1,2 kg
+E 1,5 kg
+L Jeden Gruppenmittelwert in eine Summe zurückrechnen: 10 · 1,8 = 18 kg; 25 · 1,2 = 30 kg; 15 · 1,6 = 24 kg. Zusammen 72 kg, geteilt durch 50 Teilnehmende: 1,44 kg. Der Wert liegt zwischen 1,2 und 1,8 kg und unter dem ungewichteten Mittel von rund 1,53 kg, weil die größte Gruppe den kleinsten Wert hat.
+K (10*1.8+25*1.2+15*1.6)/50 ~ 1.44
+b Das ist das einfache Mittel der drei Gruppenwerte, (1,8 + 1,2 + 1,6) : 3 ≈ 1,53 kg. Es zählt die 10 Personen von Gruppe 1 so stark wie die 25 von Gruppe 2.
+c Das ist der mittlere der drei Gruppenwerte (ihr Median), nicht der Mittelwert aller Teilnehmenden.
+d Das ist nur der Wert der größten Gruppe; die beiden anderen Gruppen mit höheren Werten ziehen den Gesamtmittelwert nach oben.
+e Das ist die Mitte zwischen dem kleinsten und dem größten Gruppenwert, (1,2 + 1,8) : 2; die Gruppengrößen bleiben dabei unberücksichtigt.
+
+#DT3
+I DT3-ac6018
+Y format:i-iii source:ai-checked
+X Die Tabelle zeigt für die drei Abteilungen eines Krankenhauses die Zahl der Beschäftigten und ihre mittleren Überstunden in einem Monat.
+G {"t":"table","h":["Abteilung","Beschäftigte","mittlere Überstunden (h)"],"r":[["Pflege",60,10],["Ärztlicher Dienst",20,18],["Verwaltung",20,4]]}
+K (60*10+20*18+20*4)/100 ~ 10.4
+Q Welche der folgenden Aussagen lassen sich aus der Tabelle ableiten?
+S Der Mittelwert der Überstunden aller 100 Beschäftigten liegt über 10 Stunden.
+S Der Mittelwert aller 100 Beschäftigten ist gleich dem Mittelwert der drei Abteilungswerte.
+S Die Pflege hat zusammen mehr Überstunden geleistet als die beiden anderen Abteilungen zusammen.
+A nur I
+B nur II
+C* nur I und III
+D nur II und III
+E I, II und III
+L Summen: Pflege 60 · 10 = 600 h, Ärztlicher Dienst 20 · 18 = 360 h, Verwaltung 20 · 4 = 80 h. I ist ableitbar: (600 + 360 + 80) : 100 = 10,4 h. II ist nicht ableitbar: Das einfache Mittel der Abteilungswerte ist (10 + 18 + 4) : 3 ≈ 10,7 h, nicht 10,4 h; die große Pflege zählt im Gesamtmittel stärker. III ist ableitbar: 600 h gegen 360 + 80 = 440 h. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, vergleicht die Mittelwerte (10 h gegen 18 h und 4 h) statt der Summen; die Pflege hat zwar keinen hohen Mittelwert, aber dreimal so viele Beschäftigte wie jede der beiden anderen Abteilungen.
+b I ist ableitbar: Über die Summen ergibt sich 10,4 h. II ist nicht ableitbar. Wer II mitzählt, mittelt die Abteilungswerte, ohne mit der Zahl der Beschäftigten zu gewichten (10,7 h statt 10,4 h).
+d II ist nicht ableitbar. Wer II mitzählt, mittelt die Abteilungswerte, ohne mit der Zahl der Beschäftigten zu gewichten (10,7 h statt 10,4 h). I ist ableitbar: Über die Summen ergibt sich 10,4 h.
+e II ist nicht ableitbar. Wer II mitzählt, mittelt die Abteilungswerte, ohne mit der Zahl der Beschäftigten zu gewichten (10,7 h statt 10,4 h).
+
 #DT4
 I DT4-4b70f3
 Y source:ai-checked
@@ -1618,7 +1817,7 @@ B B trainiert pro Woche doppelt so lange in Zone 3 wie A.
 C B trainiert pro Woche länger in Zone 1 als C.
 D C trainiert pro Woche kürzer in Zone 2 als A.
 E A trainiert in Zone 1 mehr als doppelt so lange wie C.
-L Stunden = Anteil × Wochenstunden. A: 70 %, 20 %, 10 % von 10 h = 7, 2 und 1 h. B: 60 %, 20 %, 20 % von 5 h = 3, 1 und 1 h. C: 50 %, 25 %, 25 % von 8 h = 4, 2 und 2 h. In Zone 3 trainieren A und B je 1 h.
+L Stunden = Anteil · Wochenstunden. A: 70 %, 20 %, 10 % von 10 h = 7, 2 und 1 h. B: 60 %, 20 %, 20 % von 5 h = 3, 1 und 1 h. C: 50 %, 25 %, 25 % von 8 h = 4, 2 und 2 h. In Zone 3 trainieren A und B je 1 h.
 K 0.2*5 ~ 1
 b B hat in Zone 3 den doppelten Anteil (20 % gegen 10 %), trainiert aber insgesamt nur halb so lange: je 1 h.
 c B hat in Zone 1 den größeren Anteil (60 % gegen 50 %), trainiert dort aber nur 3 h, C 4 h.
@@ -1652,7 +1851,7 @@ B nach dem Wettkampf
 C nach dem Krafttraining
 D nach Ruhetag und Krafttraining gleich viele
 E Das lässt sich aus den Angaben nicht bestimmen.
-L Tiefschlaf in Minuten = Anteil × Schlafdauer: 20 % von 480 min = 96 min, 25 % von 360 min = 90 min, 20 % von 420 min = 84 min.
+L Tiefschlaf in Minuten = Anteil · Schlafdauer: 20 % von 480 min = 96 min, 25 % von 360 min = 90 min, 20 % von 420 min = 84 min.
 K 0.2*480 ~ 96
 b Nach dem Wettkampf ist der Anteil am größten (25 %), die Nacht aber am kürzesten: 90 min.
 c Nach dem Krafttraining ist der REM-Anteil am größten; Tiefschlaf sind es nur 84 min.
@@ -1704,7 +1903,7 @@ B 40–49 Jahre
 C 60–69 Jahre
 D* 50–59 Jahre
 E Das lässt sich nicht bestimmen.
-L Anzahl mit Bluthochdruck = Teilnehmende × Anteil: 200 · 10 % = 20, 400 · 20 % = 80, 300 · 40 % = 120, 100 · 60 % = 60. Am meisten sind es bei 50–59 Jahren.
+L Anzahl mit Bluthochdruck = Teilnehmende · Anteil: 200 · 10 % = 20, 400 · 20 % = 80, 300 · 40 % = 120, 100 · 60 % = 60. Am meisten sind es bei 50–59 Jahren.
 K 300*0.4 ~ 120
 a In der jüngsten Gruppe sind es nur 200 · 10 % = 20 Personen.
 b Die Gruppe 40–49 hat die meisten Teilnehmenden, aber nur 400 · 20 % = 80 mit Bluthochdruck.
@@ -1727,6 +1926,62 @@ a 75 g sind 15 % von 2000 kcal geteilt durch 4: Die Energie von Kost A wurde ver
 b 100 g sind 20 % von 2000 kcal geteilt durch 4: das Eiweiß von Kost A.
 c 150 g sind 20 % von 3000 kcal geteilt durch 4: der Eiweißanteil von Kost A mit der Energie von Kost B.
 d 450 sind die Kilokalorien aus Eiweiß; die Umrechnung in Gramm fehlt.
+
+#DT4R
+I DT4R-1f97b2
+Y source:ai-checked
+X Bei stabiler Lage gilt vereinfacht: $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$ (Inzidenz und Dauer in derselben Zeiteinheit).
+G {"t":"table","h":["Krankheit","Neuerkrankungen je 100 000 und Jahr","mittlere Krankheitsdauer"],"r":[["1",600,"2 Wochen"],["2",40,"10 Jahre"],["3",150,"2 Jahre"],["4",8,"30 Jahre"]]}
+Q Die Tabelle zeigt für vier Krankheiten die Inzidenz und die mittlere Krankheitsdauer. Welche Krankheit hat die höchste Prävalenz?
+A Krankheit 1
+B* Krankheit 2
+C Krankheit 3
+D Krankheit 4
+E Das lässt sich ohne die Zahl der Erkrankten nicht bestimmen.
+L $\text{Prävalenz} \approx \text{Inzidenz} \cdot \text{mittlere Dauer}$, je 100 000 und mit der Dauer in Jahren. Krankheit 1: 600 · 2/52 ≈ 23; Krankheit 2: 40 · 10 = 400; Krankheit 3: 150 · 2 = 300; Krankheit 4: 8 · 30 = 240. Am höchsten ist sie bei Krankheit 2.
+K 40*10 ~ 400
+a Krankheit 1 hat die höchste Inzidenz, dauert aber nur 2 Wochen: etwa 600 · 2/52 ≈ 23 Erkrankte je 100 000 zu einem Zeitpunkt.
+c Krankheit 3: 150 · 2 = 300 je 100 000, weniger als bei Krankheit 2.
+d Krankheit 4 dauert am längsten, tritt aber selten auf: 8 · 30 = 240 je 100 000.
+e Inzidenz und mittlere Dauer stehen in der Tabelle; mit der Beziehung aus dem Text lässt sich die Prävalenz abschätzen.
+
+#DT4R
+I DT4R-5dc1f5
+Y source:ai-checked
+G {"t":"table","h":["","krank","gesund","Summe"],"r":[["Test positiv",36,64,100],["Test negativ",4,896,900],["Summe",40,960,1000]]}
+Q Die Tabelle zeigt die Ergebnisse eines Suchtests bei 1000 Personen. Welcher Anteil der positiv Getesteten ist tatsächlich krank?
+A 90 %
+B 4 %
+C etwa 93 %
+D 10 %
+E* 36 %
+L Positiv getestet sind 36 + 64 = 100 Personen (Zeile „Test positiv“), davon sind 36 krank: 36 : 100 = 36 %. Obwohl der Test 90 % der Kranken erkennt, sind fast zwei Drittel der Positiven gesund, weil es 24-mal so viele Gesunde wie Kranke gibt.
+K 36/100 ~ 0.36
+a 90 % ist die Sensitivität: 36 von 40 Kranken sind positiv. Sie bezieht sich auf die Kranken, nicht auf die Positiven.
+b 4 % ist die Prävalenz: 40 Kranke unter 1000 Getesteten.
+c 896 : 960 ≈ 93 % ist die Spezifität, der Anteil der Gesunden mit negativem Test.
+d 10 % ist der Anteil der Positiven an allen Getesteten (100 von 1000).
+
+#DT4R
+I DT4R-c37f19
+Y format:i-iii source:ai-checked
+X In einer Studie wurden Personen mit niedrigem und mit hohem Ausgangsrisiko jeweils zufällig einem Wirkstoff oder einem Placebo zugeteilt. Das Diagramm zeigt, welcher Anteil in drei Jahren einen Schlaganfall hatte.
+G {"t":"bar","x":["niedriges Ausgangsrisiko","hohes Ausgangsrisiko"],"s":{"Placebo":[4,12],"Wirkstoff":[3,9]},"xl":"","yl":"Schlaganfall in 3 Jahren (%)","y":[0,14]}
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S In beiden Gruppen ist das Risiko unter dem Wirkstoff um 25 % niedriger als unter Placebo.
+S Bei hohem Ausgangsrisiko müssen rechnerisch etwa 34 Personen drei Jahre lang den Wirkstoff nehmen, damit ein Schlaganfall verhindert wird.
+S Die absolute Risikodifferenz ist in beiden Gruppen gleich groß.
+A nur I
+B nur II
+C nur III
+D* nur I und II
+E I, II und III
+L I ist ableitbar: niedriges Ausgangsrisiko (4 − 3) : 4 = 1 : 4 = 25 %; hohes Ausgangsrisiko (12 − 9) : 12 = 3 : 12 = 25 %. II ist ableitbar: Die absolute Differenz beträgt 3 Prozentpunkte = 0,03; 1 : 0,03 ≈ 33,3, aufgerundet 34. III ist nicht ableitbar: Die Differenzen betragen 1 und 3 Prozentpunkte. Ableitbar sind also I und II.
+K 1/(0.12-0.09) ~ 33.33
+a II ist ableitbar. Wer II streicht, rechnet mit der relativen Senkung (1 : 0,25 = 4) oder mit der Gruppe mit niedrigem Ausgangsrisiko (1 : 0,01 = 100) statt mit der absoluten Differenz bei hohem Ausgangsrisiko.
+b I ist ableitbar. Wer I streicht, bezieht die Senkung auf das Risiko unter dem Wirkstoff (1 : 3 und 3 : 9, je etwa 33 %) statt auf das unter Placebo.
+c I ist ableitbar. Wer I streicht, bezieht die Senkung auf das Risiko unter dem Wirkstoff statt auf das unter Placebo. II ist ableitbar. Wer II streicht, rechnet nicht mit der absoluten Differenz von 3 Prozentpunkten. III ist nicht ableitbar. Wer III zählt, schließt von gleicher relativer auf gleiche absolute Senkung; die Differenzen sind 1 und 3 Prozentpunkte.
+e III ist nicht ableitbar. Wer III zählt, schließt von gleicher relativer auf gleiche absolute Senkung; die Differenzen sind 1 und 3 Prozentpunkte.
 
 #DT5
 I DT5-88a875
@@ -1848,3 +2103,40 @@ a II ist ableitbar. Wer II verwirft, ordnet die Kurven der Läufer in den beiden
 b I ist ableitbar. Wer I verwirft, liest die Kurven der Abbildung „Natrium im Blut“ statt der Massekurven ab.
 d II ist ableitbar. Wer II verwirft, ordnet die Kurven der Läufer in den beiden Teilabbildungen verschieden zu. III ist nicht ableitbar. Wer III zählt, ergänzt eine fachlich naheliegende Erklärung, die nicht in der Abbildung steht.
 e III ist nicht ableitbar. Wer III zählt, ergänzt eine fachlich naheliegende Erklärung, die nicht in der Abbildung steht.
+
+#DT5
+I DT5-c8ae22
+Y format:i-iii source:ai-checked
+X Vor der Geburt wurde bei neun Kindern das Gewicht mit Ultraschall geschätzt (x-Achse); die y-Achse zeigt das tatsächliche Geburtsgewicht. Beide Achsen haben dieselbe Skala; auf der gestrichelten Linie sind beide Werte gleich.
+G {"t":"scatter","s":{"Kind":[[2600,2800],[2900,3000],[3100,3050],[3300,3500],[3400,3300],[3600,3800],[3800,4000],[4000,3800],[4200,4300]]},"xr":[2500,4500],"y":[2500,4500],"ref":[[2500,2500,4500,4500]],"xl":"geschätztes Gewicht (g)","yl":"Geburtsgewicht (g)"}
+Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
+S Bei den meisten Kindern war das Geburtsgewicht höher als das geschätzte Gewicht.
+S Bei jedem Kind mit einem geschätzten Gewicht über 3500 g war das Geburtsgewicht höher als die Schätzung.
+S Kinder mit höherem geschätztem Gewicht waren tendenziell auch bei der Geburt schwerer.
+A nur I
+B nur III
+C* nur I und III
+D nur II und III
+E I, II und III
+L I ist ableitbar: Sechs der neun Punkte liegen über der gestrichelten Linie, dort ist das Geburtsgewicht größer als die Schätzung. II ist nicht ableitbar: Das Kind mit 4000 g Schätzung wog bei der Geburt 3800 g; sein Punkt liegt unter der Linie. III ist ableitbar: Die Punktwolke steigt von links unten nach rechts oben. Ableitbar sind also I und III.
+a III ist ableitbar. Wer III streicht, verwechselt die Lage zur Diagonale mit dem Trend der Punktwolke: Die Wolke steigt, auch wenn einzelne Punkte unter der Diagonale liegen.
+b I ist ableitbar. Wer I streicht, liest die Diagonale falsch herum oder zählt nicht: Sechs der neun Punkte liegen darüber.
+d I ist ableitbar. Wer I streicht, liest die Diagonale falsch herum oder zählt nicht. II ist nicht ableitbar. Wer II zählt, übersieht das Kind mit 4000 g Schätzung und 3800 g Geburtsgewicht unter der Diagonale.
+e II ist nicht ableitbar. Wer II zählt, übersieht das Kind mit 4000 g Schätzung und 3800 g Geburtsgewicht unter der Diagonale.
+
+#DT5
+I DT5-e31d5c
+Y source:ai-checked
+X Bei zehn rechtshändigen Erwachsenen wurde die Griffkraft beider Hände gemessen: die rechte Hand auf der x-Achse, die linke auf der y-Achse. Beide Achsen haben dieselbe Skala; auf der gestrichelten Linie sind beide Werte gleich.
+G {"t":"scatter","s":{"Person":[[30,27],[34,30],[36,36],[40,35],[42,38],[45,48],[48,43],[50,44],[55,50],[58,52]]},"xr":[25,60],"y":[25,60],"ref":[[25,25,60,60]],"xl":"Griffkraft rechts (kg)","yl":"Griffkraft links (kg)"}
+Q Welche Aussage lässt sich aus der Abbildung ableiten?
+A* Bei acht der zehn Personen ist die linke Hand schwächer als die rechte.
+B Bei allen Personen ist die linke Hand schwächer als die rechte.
+C Die linke Hand erreicht im Mittel nur etwa die Hälfte der Kraft der rechten.
+D Wer rechts kräftiger zugreift, greift links tendenziell schwächer zu.
+E Gezieltes Training der linken Hand würde den Unterschied ausgleichen.
+L Punkte unter der gestrichelten Linie bedeuten: links weniger als rechts. Darunter liegen acht Punkte; einer liegt auf der Linie (beide Hände 36 kg), einer darüber (rechts 45, links 48 kg).
+b Ein Punkt liegt auf der Diagonale (beide 36 kg), einer darüber (links 48, rechts 45 kg); „alle“ ist damit widerlegt.
+c Die linken Werte liegen nur wenig unter den rechten (im Mittel etwa 40 gegen 44 kg); die Hälfte wären etwa 22 kg.
+d Die Punktwolke steigt: Wer rechts kräftiger ist, ist auch links meist kräftiger.
+e Ein Training wurde nicht untersucht; die Abbildung zeigt nur eine Messung je Person.

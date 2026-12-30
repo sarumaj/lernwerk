@@ -139,20 +139,20 @@ TV-LAENGE	5	Texte von etwa einer Seite (600–900 Wörter)	P2	S. 47	O	TV*	80	80	
 TV-I-III	5	Ableitbare Aussagen I–III	P2	S. 47	O	TV2,TV3	41	20	format:i-iii
 TV-MIX	5	Simulation: höchstens 80 % Aussagen I–III (Broschüre: 5 von 6 Beispielaufgaben)	P2	S. 22–23	A	TV*	1	1	setting:exams.3.formatShare.i-iii=0.8
 TV-ABLAUF	5	Abläufe in Raum und Zeit, Steuersysteme	P2	S. 47–48	O	TV1	12	5	
-DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P7	-	O	DT*	108	80	
-DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	16	10	format:i-iii
+DT-POOL	7	Diagramme und Tabellen, 20 Aufgaben	P7	-	O	DT*	124	80	
+DT-I-III	7	Aussagen I–III zu Grafiken und Tabellen	-	-	A	DT*	21	10	format:i-iii
 DT-MIX	7	Simulation: höchstens 20 % Aussagen I–III (Broschüre: keine von 8 Beispielaufgaben)	P2	S. 26–33	A	DT*	1	1	setting:exams.5.formatShare.i-iii=0.2
-DT-TABELLE	7	Tabellen	P2	S. 50	O	DT*	31	13	chart:table
-DT-SAEULE	7	Säulendiagramme, absolute und relative Einheiten	P2	S. 51	O	DT*	23	15	chart:bar
+DT-TABELLE	7	Tabellen	P2	S. 50	O	DT*	39	13	chart:table
+DT-SAEULE	7	Säulendiagramme, absolute und relative Einheiten	P2	S. 51	O	DT*	25	15	chart:bar
 DT-GESTAPELT	7	Gestapelte Säulen	P2	S. 51	O	DT*	8	8	chart:stackedbar
-DT-KURVE	7	Kurven: monoton, linear, proportional	P2	S. 51–52	O	DT*	26	15	chart:line
-DT-SONDER	7	Besondere Diagramme, in der Aufgabe erklärt (Phasendiagramm)	P2	S. 52	O	DT*	5	5	chart:phase
+DT-KURVE	7	Kurven: monoton, linear, proportional	P2	S. 51–52	O	DT*	27	15	chart:line
+DT-SONDER	7	Besondere Diagramme, in der Aufgabe erklärt (Phasendiagramm)	P2	S. 52	O	DT*	6	5	chart:phase
 DT-LOG	7	Logarithmische Achse	-	-	A	DT*	5	5	chart:log
-DT-STREU	7	Streudiagramm	-	-	A	DT*	5	5	chart:scatter
-DT-MEHRFACH	7	Mehrteilige Abbildung	-	-	A	DT*	5	5	chart:multi
-DT-GEGENBSP	7	Ein Gegenbeispiel widerlegt die Aussage	P2	S. 50	O	DT5	22	4	
-DT-ACHSEN	7	Achsen, Skalen, Einheiten	P2	S. 50–52	O	DT1	23	4	
-DT-ANTEILE	7	Anteile und Raten, Prozent und Prozentpunkte	S2	-	S	DT4	24	8	
+DT-STREU	7	Streudiagramm	-	-	A	DT*	7	5	chart:scatter
+DT-MEHRFACH	7	Mehrteilige Abbildung	-	-	A	DT*	6	5	chart:multi
+DT-GEGENBSP	7	Ein Gegenbeispiel widerlegt die Aussage	P2	S. 50	O	DT5	23	4	
+DT-ACHSEN	7	Achsen, Skalen, Einheiten	P2	S. 50–52	O	DT1*	29	4	
+DT-ANTEILE	7	Anteile und Raten, Prozent und Prozentpunkte	S2	-	S	DT4*	28	8	
 AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P7	-	O	AP*	69	64	
 AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2*,AP4*,AP5	58	0	
 AP-BEWEGUNG	8	Bewegung, Arbeit, Zeit	S1	-	S	AP3	11	10	
