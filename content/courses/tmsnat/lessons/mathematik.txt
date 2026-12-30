@@ -320,193 +320,418 @@ F Wie groß ist √(10⁻⁸)? | 10⁻⁴.
 F Um wie viel Prozent wächst x² ungefähr, wenn x um 4 % wächst? | Um etwa 8 % (genau 8,16 %).
 
 #M1
-Z Du kannst die Potenzgesetze anwenden und mit Zehnerpotenzen im Kopf rechnen.
-Z Du kannst Logarithmen zur Basis 10 bestimmen und mit lg 2 und lg 3 abschätzen.
-Z Du kannst einfache Exponentialgleichungen mit dem Logarithmus lösen und Wurzeln aus Zehnerpotenzen ziehen.
-E Sehr große und sehr kleine Zahlen schreibt man als Zehnerpotenzen. Der Logarithmus ist die Umkehrung: Er fragt nach der Hochzahl. pH-Wert, Dezibel und Halbwertszeiten sind ohne diese beiden Werkzeuge nicht zu rechnen, und im Test gibt es keinen Taschenrechner. Wer die Potenzgesetze sicher beherrscht und eine Handvoll Logarithmen auswendig kennt, rechnet solche Aufgaben in Sekunden: Die Zahlen werden für sich, die Hochzahlen für sich behandelt, und am Ende wird nur noch zusammengesetzt.
-= Potenzen
-- Potenzgesetze: $a^m \cdot a^n = a^{m+n}$ · $\dfrac{a^m}{a^n} = a^{m-n}$ · $(a^m)^n = a^{m \cdot n}$ · $a^{-n} = \dfrac{1}{a^n}$ · $a^0 = 1$ (für a ≠ 0)
-- Der Grund ist einfaches Abzählen: $10^2 \cdot 10^3$ heißt (10 · 10) · (10 · 10 · 10), also fünf Faktoren 10. Beim Teilen kürzen sich Faktoren weg, deshalb wird subtrahiert; und $a^0 = 1$ folgt aus $a^n : a^n = 1$
-- Wurzel als Potenz: $\sqrt{a} = a^{1/2}$. Aus einer Zehnerpotenz mit gerader Hochzahl zieht man die Wurzel, indem man die Hochzahl halbiert: $\sqrt{10^{6}} = 10^{3}$; bei ungerader Hochzahl erst umschreiben: $10^{-5} = 10 \cdot 10^{-6}$, also $\sqrt{10^{-5}} \approx 3{,}2 \cdot 10^{-3}$
-- Zehnerpotenzen: Zahlen und Exponenten getrennt rechnen. Am Ende die Vorzahl in den Bereich 1 bis 10 bringen: 24 · 10⁻³ = 2,4 · 10⁻²; wandert das Komma eine Stelle nach links, steigt die Hochzahl um eins
-- Plus und Minus gehen nur bei gleicher Hochzahl direkt: 3 · 10⁴ + 5 · 10³ = 30 · 10³ + 5 · 10³ = 35 · 10³ = 3,5 · 10⁴
-- Wichtige Zweierpotenzen: 2⁵ = 32, 2⁸ = 256, 2¹⁰ = 1024 ≈ 10³. Daraus folgt 2²⁰ ≈ 10⁶ und 2³⁰ ≈ 10⁹: Zehn Verdopplungen sind ungefähr ein Faktor 1000, das braucht man bei Bakterienwachstum und Halbwertszeiten
-= Logarithmus
-- Logarithmus: lg x ist die Hochzahl zur Basis 10: lg 1000 = 3, lg 0,01 = −2. Der Logarithmus einer Zahl zwischen 0 und 1 ist negativ, der von 1 ist null; von null und negativen Zahlen gibt es keinen
-- Rechenregeln: lg (a·b) = lg a + lg b · lg (a/b) = lg a − lg b · lg aⁿ = n·lg a. Sie sind die Potenzgesetze, nur von der Seite der Hochzahlen gelesen: Beim Multiplizieren addieren sich die Hochzahlen
-- Stützwerte: lg 2 ≈ 0,3 · lg 3 ≈ 0,48 · lg 5 ≈ 0,7
-- Viele weitere folgen daraus, andere schätzt man ein: lg 4 = 2 · lg 2 ≈ 0,6; lg 8 ≈ 0,9; lg 5 = lg (10/2) ≈ 1 − 0,3 = 0,7; lg 6 ≈ 0,78; lg 9 ≈ 0,95; lg 7 liegt dazwischen, etwa 0,85
-- Zahl in wissenschaftlicher Schreibweise: lg (a · 10ⁿ) = lg a + n. Beispiel: lg 3000 = lg 3 + 3 ≈ 3,48; lg 0,02 = lg 2 − 2 ≈ −1,7
-B funktionen.svg | Exponentialfunktion und Logarithmus sind Umkehrungen voneinander: Die eine wächst immer schneller, der andere immer langsamer.
-- Natürlicher Logarithmus ln: Basis e ≈ 2,72; ln x ≈ 2,3 · lg x; ln 2 ≈ 0,69
-- Aus 10ˣ = a folgt x = lg a. Eine Gleichung mit einer anderen Basis löst man, indem man auf beiden Seiten den Logarithmus nimmt: 2ˣ = 1000 → x · lg 2 = 3 → x ≈ 3 : 0,3 = 10 (genau 9,97; 2¹⁰ = 1024)
+Z Du kannst die Potenzgesetze anwenden und begründen, auch für negative Hochzahlen und für a⁰ = 1.
+Z Du kannst Zahlen in wissenschaftlicher Schreibweise schreiben, Produkte und Brüche aus Zehnerpotenzen im Kopf auswerten und Zehnerpotenzen addieren und subtrahieren.
+Z Du kannst Wurzeln als Potenzen lesen, Wurzeln aus Zehnerpotenzen ziehen und mit Zweierpotenzen Verdopplungen und Halbierungen zählen.
+E Sehr große und sehr kleine Zahlen schreibt man als Zehnerpotenzen: rund 6 · 10²³ Teilchen in einem Mol, bei 25 °C ungefähr 10⁻⁷ mol/l H⁺-Ionen in neutralem Wasser. Im Test gibt es keinen Taschenrechner, und das ist bei solchen Zahlen kein Nachteil, wenn man die Potenzgesetze sicher beherrscht: Die Vorzahlen werden für sich, die Hochzahlen für sich behandelt, und am Ende wird nur noch zusammengesetzt. Diese Lektion zeigt jedes Gesetz zusammen mit seinem Grund, denn wer weiß, warum es gilt, verwechselt es nicht. Der Logarithmus, die Umkehrung der Potenz, folgt in der nächsten Lektion.
+= Was eine Potenz ist
+P Eine Potenz ist eine Kurzschrift für wiederholtes Multiplizieren: Für eine positive ganze Zahl n heißt aⁿ „n Faktoren a“; was die Hochzahl 0, negative und gebrochene Hochzahlen bedeuten, folgt weiter unten. 2⁵ = 2 · 2 · 2 · 2 · 2 = 32, 10³ = 10 · 10 · 10 = 1000. Die Zahl unten heißt Basis, die Hochzahl oben Exponent. Bei Zehnerpotenzen zählt der Exponent die Nullen: 10⁶ ist eine 1 mit sechs Nullen, eine Million.
+- Die Hochzahl gehört nur zu dem, was direkt vor ihr steht: −3² = −9, aber (−3)² = 9; 2 · 10³ = 2000, aber (2 · 10)³ = 8000
+- Gerade Hochzahlen machen jede Basis außer null positiv, ungerade behalten das Vorzeichen: (−2)³ = −8
+= Die Potenzgesetze und warum sie gelten
+P Alle Gesetze folgen aus dem Abzählen der Faktoren. $10^2 \cdot 10^3$ heißt (10 · 10) · (10 · 10 · 10): zusammen fünf Faktoren 10, also $10^5$. Beim Multiplizieren werden die Hochzahlen deshalb addiert. Beim Teilen kürzen sich Faktoren weg: $\dfrac{10^5}{10^2} = \dfrac{10 \cdot 10 \cdot 10 \cdot 10 \cdot 10}{10 \cdot 10} = 10^3$, also wird subtrahiert. Und $(10^2)^3$ heißt $10^2 \cdot 10^2 \cdot 10^2$: dreimal zwei Faktoren, also $10^6$; bei der Potenz einer Potenz werden die Hochzahlen multipliziert.
+- Gleiche Basis, multiplizieren: $a^m \cdot a^n = a^{m+n}$
+- Gleiche Basis, teilen: $\dfrac{a^m}{a^n} = a^{m-n}$
+- Potenz einer Potenz: $(a^m)^n = a^{m \cdot n}$
+- Gleiche Hochzahl, verschiedene Basen: $a^n \cdot b^n = (a \cdot b)^n$, weil man die Faktoren umsortieren darf: $2^3 \cdot 5^3 = 10^3 = 1000$
+- Verschiedene Basen und verschiedene Hochzahlen lassen sich nicht zusammenfassen; dann rechnet man aus: $2^3 \cdot 3^2 = 8 \cdot 9 = 72$. Oft hilft es, eine Basis umzuschreiben: $4^5 = (2^2)^5 = 2^{10}$
+- Für Summen gibt es kein Potenzgesetz: $10^2 + 10^3 = 1100$, nicht $10^5$
+= Hochzahl null und negative Hochzahlen
+P Was soll $10^0$ oder $10^{-2}$ heißen, wenn man doch nicht „null Faktoren“ oder „minus zwei Faktoren“ hinschreiben kann? Die Antwort gibt ein Muster: $10^3 = 1000$, $10^2 = 100$, $10^1 = 10$. Jeder Schritt nach unten in der Hochzahl teilt durch 10. Setzt man das fort, folgt $10^0 = 1$, $10^{-1} = \dfrac{1}{10} = 0{,}1$ und $10^{-2} = \dfrac{1}{100} = 0{,}01$. Dasselbe liefert das Quotientengesetz: $\dfrac{a^3}{a^3} = 1$, nach dem Gesetz aber $a^{3-3} = a^0$, also ist $a^0 = 1$. Und $\dfrac{a^2}{a^5}$ ergibt nach dem Kürzen $\dfrac{1}{a^3}$, nach dem Gesetz $a^{-3}$; also ist $a^{-n} = \dfrac{1}{a^n}$. Nur so passen die Gesetze auch für diese Hochzahlen. Für a = 0 gilt das nicht, weil man durch null nicht teilen kann.
+- $a^0 = 1$ und $a^{-n} = \dfrac{1}{a^n}$ für a ≠ 0. Beispiele: $5^0 = 1$, $2^{-3} = \dfrac{1}{8} = 0{,}125$, $10^{-4} = 0{,}0001$ (die 1 steht an der vierten Stelle nach dem Komma)
+- Eine negative Hochzahl macht die Zahl nicht negativ, sondern zum Kehrwert: $2^{-3}$ ist positiv und kleiner als 1
+- Bei Brüchen dreht die negative Hochzahl den Bruch um: $\left(\dfrac{1}{2}\right)^{-3} = 2^3 = 8$; $\left(\dfrac{2}{3}\right)^{-2} = \dfrac{9}{4}$
+- Durch eine negative Potenz teilen heißt mit der positiven multiplizieren: $\dfrac{1}{10^{-3}} = 10^3$ und $10^3 : 10^{-2} = 10^{3-(-2)} = 10^5$
+= Wissenschaftliche Schreibweise
+P In der wissenschaftlichen Schreibweise steht eine Zahl als Vorzahl zwischen 1 und 10 (die 10 selbst nicht) mal einer Zehnerpotenz: 36 000 = 3,6 · 10⁴ und 0,000 42 = 4,2 · 10⁻⁴. Man zählt, um wie viele Stellen das Komma wandern muss, bis eine Ziffer ungleich null vor ihm steht: Wandert es nach links, ist die Hochzahl positiv, wandert es nach rechts, negativ. Der Vorteil: Die Größenordnung steht in der Hochzahl, und Rechnungen zerfallen in eine kleine Rechnung mit den Vorzahlen und eine mit den Hochzahlen.
+- Vorzahl normieren: Was die Vorzahl an Zehnern verliert, gewinnt die Hochzahl. 24 · 10⁻³ = 2,4 · 10⁻² (Vorzahl durch 10, Hochzahl plus 1); 0,5 · 10⁶ = 5 · 10⁵ (Vorzahl mal 10, Hochzahl minus 1)
+- Multiplizieren und Teilen: Vorzahlen und Hochzahlen getrennt rechnen, dann normieren: (4 · 10⁵) · (5 · 10⁻⁸) = 20 · 10⁻³ = 2 · 10⁻²
+- Potenzieren: die Vorzahl potenzieren, die Hochzahl mit dem äußeren Exponenten multiplizieren: $(3 \cdot 10^{-4})^2 = 3^2 \cdot 10^{(-4) \cdot 2} = 9 \cdot 10^{-8}$
+- Vorsilben sind Zehnerpotenzen: k = 10³, M = 10⁶, G = 10⁹; m = 10⁻³, µ = 10⁻⁶, n = 10⁻⁹, p = 10⁻¹². So ist 250 µmol = 2,5 · 10⁻⁴ mol
+= Zehnerpotenzen addieren und subtrahieren
+P Plus und Minus gehen nur bei gleicher Hochzahl direkt, aus demselben Grund, aus dem man 3 Äpfel und 5 Äpfel zu 8 Äpfeln zusammenfasst, aber nicht 3 Äpfel und 5 Birnen: $3 \cdot 10^4 + 5 \cdot 10^3$ wird erst auf eine gemeinsame Hochzahl gebracht, $30 \cdot 10^3 + 5 \cdot 10^3$, und dann nach dem Distributivgesetz zusammengefasst: $(30 + 5) \cdot 10^3 = 35 \cdot 10^3 = 3{,}5 \cdot 10^4$. Ebenso gut schreibt man den kleineren Summanden auf die größere Hochzahl um: $5 \cdot 10^3 = 0{,}5 \cdot 10^4$, also $3 \cdot 10^4 + 0{,}5 \cdot 10^4 = 3{,}5 \cdot 10^4$.
+- Subtrahieren genauso: 2 · 10⁻³ − 5 · 10⁻⁴ = 20 · 10⁻⁴ − 5 · 10⁻⁴ = 15 · 10⁻⁴ = 1,5 · 10⁻³
+- Gleiche Zehnerpotenzen addieren: 10³ + 10³ = 2 · 10³, nicht 10⁶ und nicht 10⁹ (die Hochzahlen werden nur beim Multiplizieren addiert)
+- Liegen die Hochzahlen weit auseinander, ist der kleine Summand beim Schätzen oft vernachlässigbar: 10⁶ + 10² = 1 000 100 ≈ 10⁶ (ein Unterschied von 0,01 %)
+= Wurzeln als Potenzen
+P Die Quadratwurzel ist eine Potenz mit der Hochzahl ½: $\sqrt{a} = a^{1/2}$. Der Grund ist das Gesetz für Potenzen von Potenzen: $(a^{1/2})^2 = a^{\frac{1}{2} \cdot 2} = a^1 = a$. Für a ≥ 0 ist √a die nichtnegative Zahl, deren Quadrat a ist: Auch (−3)² = 9, aber √9 = 3. Genau diese Zahl meint man mit $a^{1/2}$. Ebenso ist die dritte Wurzel $\sqrt[3]{a} = a^{1/3}$. Daraus folgt sofort, wie man Wurzeln aus Zehnerpotenzen zieht: Man teilt die Hochzahl durch 2 (bei der dritten Wurzel durch 3). $\sqrt{10^6} = 10^3$, $\sqrt[3]{10^{9}} = 10^{3}$. Bei einer Vorzahl zieht man die Wurzel aus Vorzahl und Zehnerpotenz getrennt, denn für a, b ≥ 0 gilt $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$.
+- Ungerade Hochzahl erst gerade machen, indem man einen Faktor 10 in die Vorzahl schiebt: $\sqrt{4 \cdot 10^{-7}} = \sqrt{40 \cdot 10^{-8}} \approx 6{,}3 \cdot 10^{-4}$; $\sqrt{10^{-5}} = \sqrt{10 \cdot 10^{-6}} \approx 3{,}2 \cdot 10^{-3}$
+- Am bequemsten ist eine Vorzahl, die eine Quadratzahl ist: $\sqrt{9 \cdot 10^{-8}} = 3 \cdot 10^{-4}$; $\sqrt{2{,}5 \cdot 10^{5}} = \sqrt{25 \cdot 10^{4}} = 5 \cdot 10^{2}$
+- Bei der dritten Wurzel muss die Hochzahl durch 3 teilbar werden: $\sqrt[3]{8 \cdot 10^{-6}} = 2 \cdot 10^{-2}$; $\sqrt[3]{2{,}7 \cdot 10^{4}} = \sqrt[3]{27 \cdot 10^{3}} = 3 \cdot 10$
+- Brüche als Hochzahl kombinieren Wurzel und Potenz: $a^{m/n} = (\sqrt[n]{a})^m$; $4^{3/2} = (\sqrt{4})^3 = 8$
+- Wie man die Wurzel einer Vorzahl schätzt, die keine Quadratzahl ist (√40 ≈ 6,3, √1,375 ≈ 1,17), zeigt die Lektion „Quadrate, Wurzeln, Schätzen“
+= Zweierpotenzen
+P Zweierpotenzen zählen Verdopplungen: Wer sich n-mal verdoppelt, wächst auf das 2ⁿ-Fache. Die ersten zehn lohnt es sich zu kennen: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. Die letzte ist ein Glücksfall für das Kopfrechnen: 2¹⁰ = 1024 ≈ 10³, nur 2,4 % mehr. Daraus folgt 2²⁰ = (2¹⁰)² ≈ 10⁶ und 2³⁰ ≈ 10⁹: Zehn Verdopplungen sind ungefähr ein Faktor 1000.
+- Zerlegen: 2¹³ = 2³ · 2¹⁰ ≈ 8 · 10³ (genau 8192); 2²⁵ = 2⁵ · 2²⁰ ≈ 32 · 10⁶ = 3,2 · 10⁷
+- Halbierungen sind negative Zweierpotenzen: Nach n Halbierungen bleibt der Anteil 2⁻ⁿ = 1/2ⁿ; nach 10 Halbwertszeiten also 1/1024 ≈ 0,1 %
+- Ist die Zahl der Verdopplungen keine ganze Zahl oder gesucht, braucht man den Logarithmus (nächste Lektion)
 = Zusammenhänge und was der TMS fragt
-- Chemie: pH = −lg [H⁺]; ein pH-Schritt ist ein Faktor 10 in der H⁺-Konzentration, und lg 2 = 0,3 erklärt, warum [H⁺] = 2 · 10⁻⁵ mol/l den pH 4,7 ergibt
-- Physik: Dezibel sind zehnmal der Logarithmus eines Intensitätsverhältnisses; +10 dB heißt zehnfache Intensität
-- Biologie und Medizin: Wachstum und Abbau verlaufen exponentiell; die Zahl der Verdopplungen oder Halbierungen ist ein Logarithmus zur Basis 2
-- Typische Aufgaben: einen Bruch aus Zehnerpotenzen auswerten, eine Summe oder Differenz von Logarithmen bestimmen, lg einer „krummen“ Zahl aus lg 2 und lg 3 zusammensetzen, eine Exponentialgleichung lösen
-T Potenz | Kurzschreibweise für wiederholtes Multiplizieren: aⁿ
+- Chemie: Avogadro-Konstante rund 6 · 10²³ /mol, Konzentrationen mit Vorsilben (mmol/l, µmol/l), Ionenprodukt des Wassers bei 25 °C ungefähr 10⁻¹⁴ (mol/l)²
+- Physik: Lichtgeschwindigkeit 3 · 10⁸ m/s, Einheiten mit Vorsilben, Wurzeln in Formeln wie v = √(2gh)
+- Biologie und Medizin: Zellzahlen, Bakterienwachstum in Verdopplungen, Verdünnungsreihen in Zehnerschritten
+- Typische Aufgaben: einen Bruch aus Zehnerpotenzen auswerten, eine Summe von Zehnerpotenzen bilden, eine Wurzel aus einer Zehnerpotenz ziehen, eine Zahl der Verdopplungen in einen Faktor übersetzen
+T Potenz | Kurzschreibweise für wiederholtes Multiplizieren: für positive ganze Zahlen n ist aⁿ das Produkt aus n Faktoren a; die Hochzahl 0, negative und gebrochene Hochzahlen sind so festgelegt, dass die Potenzgesetze weiter gelten
 T Basis | die Zahl, die potenziert wird
 T Exponent | die Hochzahl
-T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten
+T Negative Hochzahl | a⁻ⁿ ist der Kehrwert von aⁿ, also 1/aⁿ (a ≠ 0)
 T Wissenschaftliche Schreibweise | Zahl als Vorzahl zwischen 1 und 10 mal einer Zehnerpotenz, z. B. 4,2 · 10⁻³
-> **Beispiel 1: Ein Bruch aus Zehnerpotenzen.** Berechne $\dfrac{3 \cdot 10^{4} \cdot 8 \cdot 10^{-7}}{6 \cdot 10^{-5}}$.
-+ 1. Vorzahlen für sich: 3 · 8 : 6 = 24 : 6 = 4.
-+ 2. Hochzahlen für sich: Zähler 4 + (−7) = −3; durch den Nenner: −3 − (−5) = +2.
-+ 3. Ergebnis: 4 · 10² = 400.
-+ 4. Probe durch Überschlag: 3 · 10⁴ · 8 · 10⁻⁷ = 24 · 10⁻³ = 0,024; 0,024 : 0,00006 = 400.
+T n-te Wurzel | die Potenz mit der Hochzahl 1/n; die Quadratwurzel ist a^½
+> **Beispiel 1 (leicht): Hochzahl null und negative Hochzahlen.** Berechne $2^{-2} \cdot 2^{5}$, $7^0 + 10^{-1}$ und $\dfrac{3}{10^{-2}}$.
++ 1. Gleiche Basis: Hochzahlen addieren, −2 + 5 = 3, also $2^3 = 8$. Probe: $\dfrac{1}{4} \cdot 32 = 8$.
++ 2. $7^0 = 1$ und $10^{-1} = 0{,}1$, zusammen 1,1.
++ 3. Durch $10^{-2}$ teilen heißt mit $10^2$ multiplizieren: 3 · 100 = 300.
 +
-+ **Beispiel 2: Logarithmus einer krummen Zahl.** Schätze lg 0,006 und lg 1200.
++ **Beispiel 2 (mittel): Summe von Zehnerpotenzen.** Eine Probe enthält 4 · 10⁻³ mol Na⁺ und 6 · 10⁻⁴ mol K⁺. Wie groß ist die Stoffmenge beider Ionen zusammen?
++ 1. Auf die gleiche Hochzahl bringen: 4 · 10⁻³ = 40 · 10⁻⁴.
++ 2. Vorzahlen addieren: 40 · 10⁻⁴ + 6 · 10⁻⁴ = 46 · 10⁻⁴.
++ 3. Normieren: 46 · 10⁻⁴ = 4,6 · 10⁻³ mol.
++ 4. Plausibel: Der zweite Summand ist eine Größenordnung kleiner und erhöht den ersten um 15 %. Falsch wäre 10 · 10⁻⁷: Hochzahlen werden beim Addieren nicht addiert.
++
++ **Beispiel 3 (mittel): Wurzeln aus Zehnerpotenzen.** Berechne $\sqrt{3{,}6 \cdot 10^{-7}}$ und $\sqrt{4{,}9 \cdot 10^{5}}$.
++ 1. Die Hochzahl −7 ist ungerade; einen Faktor 10 in die Vorzahl schieben: 3,6 · 10⁻⁷ = 36 · 10⁻⁸.
++ 2. $\sqrt{36} \cdot \sqrt{10^{-8}} = 6 \cdot 10^{-4}$.
++ 3. Ebenso 4,9 · 10⁵ = 49 · 10⁴, also $\sqrt{4{,}9 \cdot 10^{5}} = 7 \cdot 10^{2} = 700$.
++ 4. Probe durch Quadrieren: 700² = 490 000 = 4,9 · 10⁵.
++
++ **Beispiel 4 (TMS-Niveau): Ein Bruch mit allem.** Berechne $\dfrac{(2 \cdot 10^{-3})^2 \cdot 5 \cdot 10^{4}}{8 \cdot 10^{-6}}$.
++ 1. Klammer zuerst: $(2 \cdot 10^{-3})^2 = 4 \cdot 10^{-6}$; die Vorzahl wird quadriert, die Hochzahl verdoppelt.
++ 2. Vorzahlen für sich: 4 · 5 : 8 = 20 : 8 = 2,5.
++ 3. Hochzahlen für sich: Zähler −6 + 4 = −2; durch den Nenner: −2 − (−6) = +4.
++ 4. Ergebnis: 2,5 · 10⁴ = 25 000.
++ 5. Typische Fehler: (2 · 10⁻³)² als 2 · 10⁻⁶ (nur die Hochzahl verdoppelt, die Vorzahl nicht quadriert) oder −2 − 6 = −8 (das Minus vor der negativen Hochzahl des Nenners übersehen).
+! Merke: Bei gleicher Basis beim Multiplizieren die Hochzahlen addieren, beim Teilen subtrahieren; bei der Potenz einer Potenz multiplizieren. a⁰ = 1 und a⁻ⁿ = 1/aⁿ. Addieren nur bei gleicher Hochzahl. Die Quadratwurzel einer Zehnerpotenz ziehen heißt die Hochzahl halbieren (bei der dritten Wurzel durch 3 teilen); bei ungerader Hochzahl erst einen Faktor 10 in die Vorzahl schieben.
+? - Eine negative Hochzahl für eine negative Zahl halten: 2⁻³ ist 1/8, nicht −8.
++ - Beim Teilen durch eine negative Hochzahl das Vorzeichen falsch behandeln: 10³ : 10⁻² = 10⁵, nicht 10¹.
++ - (10²)³ mit 10² · 10³ verwechseln: Potenz einer Potenz heißt multiplizieren (10⁶), nicht addieren (10⁵).
++ - Beim Addieren die Hochzahlen addieren oder verschiedene Hochzahlen einfach zusammenzählen: 3 · 10⁴ + 5 · 10³ ist 3,5 · 10⁴, nicht 8 · 10⁴ und nicht 8 · 10⁷.
++ - Beim Normieren in die falsche Richtung schieben: 24 · 10⁻³ ist 2,4 · 10⁻², nicht 2,4 · 10⁻⁴.
++ - Bei (3 · 10⁻⁴)² nur die Hochzahl verdoppeln und die Vorzahl vergessen: richtig ist 9 · 10⁻⁸.
+U Berechne $4^{-1} \cdot 4^{3}$ und $\left(\dfrac{1}{2}\right)^{-3}$. | Gleiche Basis: Hochzahlen addieren; eine negative Hochzahl dreht den Bruch um. | $4^{-1+3} = 4^2 = 16$; $\left(\dfrac{1}{2}\right)^{-3} = 2^3 = 8$.
+U Schreibe 0,000 052 und 7 300 000 in wissenschaftlicher Schreibweise. | Zähle, um wie viele Stellen das Komma wandern muss, bis genau eine Ziffer ungleich null vor ihm steht. | 0,000 052 = 5,2 · 10⁻⁵ (fünf Stellen nach rechts); 7 300 000 = 7,3 · 10⁶ (sechs Stellen nach links).
+U Berechne 6 · 10⁵ − 4 · 10⁴. | Erst auf die gleiche Hochzahl bringen. | 60 · 10⁴ − 4 · 10⁴ = 56 · 10⁴ = 5,6 · 10⁵.
+U Berechne $\dfrac{3 \cdot 10^{4} \cdot 8 \cdot 10^{-7}}{6 \cdot 10^{-5}}$. | Vorzahlen und Hochzahlen getrennt rechnen. | Vorzahlen: 3 · 8 : 6 = 4. Hochzahlen: 4 + (−7) − (−5) = 2. Ergebnis 4 · 10² = 400. Probe: 3 · 10⁴ · 8 · 10⁻⁷ = 24 · 10⁻³ = 0,024; 0,024 : 0,000 06 = 400.
+U Berechne $\sqrt{8{,}1 \cdot 10^{-5}}$. | Die Hochzahl ist ungerade: erst einen Faktor 10 in die Vorzahl schieben. | 8,1 · 10⁻⁵ = 81 · 10⁻⁶, also √(81 · 10⁻⁶) = 9 · 10⁻³. Probe: (9 · 10⁻³)² = 81 · 10⁻⁶.
+U Eine Bakterienkultur verdoppelt sich alle 20 min. Auf das Wievielfache wächst sie in 4 h ungefähr? | Erst die Zahl der Verdopplungen bestimmen, dann 2¹⁰ ≈ 10³ nutzen. | 4 h = 240 min sind 12 Verdopplungen: 2¹² = 2² · 2¹⁰ ≈ 4 · 10³ (genau 4096).
+F Was ergibt 10⁻³ · 10⁵? | 10² = 100.
+F Wie viel ist 2⁻⁴? | 1/16 = 0,0625.
+F Wie viel ist 4 · 10³ + 3 · 10²? | 40 · 10² + 3 · 10² = 43 · 10² = 4,3 · 10³.
+F Wie groß ist $\sqrt{9 \cdot 10^{-8}}$? | 3 · 10⁻⁴.
+F Wie viele Verdopplungen braucht es ungefähr für einen Faktor 1000? | Etwa zehn, denn 2¹⁰ = 1024 ≈ 10³.
+
+#M1L
+Z Du kannst Logarithmen zur Basis 10 bestimmen, ihr Vorzeichen vorhersagen und die Logarithmengesetze aus den Potenzgesetzen begründen.
+Z Du kannst mit lg 2, lg 3 und lg 5 Logarithmen schätzen und von einem Logarithmus zurück auf die Zahl schließen.
+Z Du kannst Exponentialgleichungen lösen, mit Halbwertszeiten und Verdopplungen rechnen, ln in lg umrechnen und pH- und Dezibel-Werte in Faktoren übersetzen.
+E Der Logarithmus ist die Umkehrung der Potenz: Er fragt nach der Hochzahl. „10 hoch wie viel ergibt 1000?“ Antwort: 3, also lg 1000 = 3. pH-Wert, Dezibel und Halbwertszeiten sind ohne ihn nicht zu rechnen, und im Test gibt es keinen Taschenrechner. Das ist weniger schlimm, als es klingt: Wer drei Stützwerte (lg 2, lg 3, lg 5) kennt und die Logarithmengesetze als rückwärts gelesene Potenzgesetze versteht, kann fast jeden Logarithmus auf eine Nachkommastelle genau schätzen und ebenso schnell vom Logarithmus zurück zur Zahl gehen. Die Potenzgesetze der vorigen Lektion sind die Voraussetzung.
+= Was der Logarithmus fragt
+P lg x (der Zehnerlogarithmus, auch log₁₀ x) ist die Hochzahl, mit der man 10 potenzieren muss, um x zu erhalten: lg x = y bedeutet 10ʸ = x. Darum ist lg 1000 = 3, lg 10 = 1, lg 1 = 0 und lg 0,01 = −2. Dasselbe geht mit jeder positiven Basis b ≠ 1: log₂ 8 = 3, weil 2³ = 8. Weil 10ʸ für jede Hochzahl y positiv ist, gibt es den Logarithmus nur von positiven Zahlen. Sein Vorzeichen sagt, auf welcher Seite der 1 die Zahl liegt.
+- Vorzeichen: x > 1 → lg x > 0; x = 1 → lg x = 0 (weil 10⁰ = 1); 0 < x < 1 → lg x < 0. Für null und negative Zahlen gibt es keinen Logarithmus
+- Jeder Faktor 10 erhöht den Logarithmus um genau 1: lg 20 = lg 2 + 1, lg 200 = lg 2 + 2. Der Logarithmus wächst darum sehr langsam
+- Logarithmus und Potenz heben sich auf: lg (10ˣ) = x und $10^{\lg x} = x$
+- Für Verdopplungen ist die Basis 2 bequem: log₂ 32 = 5, denn fünf Verdopplungen ergeben das 32-Fache
+B funktionen.svg | Exponentialfunktion und Logarithmus sind Umkehrungen voneinander: Die eine wächst immer schneller, der andere immer langsamer.
+= Die Gesetze: Potenzgesetze rückwärts gelesen
+P Jede positive Zahl lässt sich als Zehnerpotenz schreiben: $x = 10^{\lg x}$. Multipliziert man zwei solche Zahlen, addieren sich nach dem Potenzgesetz die Hochzahlen: $x \cdot y = 10^{\lg x} \cdot 10^{\lg y} = 10^{\lg x + \lg y}$. Die Hochzahl des Produkts ist also die Summe der Hochzahlen, und das heißt lg (x · y) = lg x + lg y. Genauso wird beim Teilen subtrahiert und beim Potenzieren multipliziert. Die Logarithmengesetze sind keine neuen Regeln, sondern die Potenzgesetze, von der Seite der Hochzahlen gelesen.
+- Produktregel (a, b > 0): lg (a · b) = lg a + lg b
+- Quotientenregel (a, b > 0): lg (a / b) = lg a − lg b
+- Potenzregel (a > 0): lg aⁿ = n · lg a
+- Sonderfälle: lg (1/x) = −lg x; lg √x = ½ · lg x, also lg √10 = 0,5
+- Zahl in wissenschaftlicher Schreibweise: lg (a · 10ⁿ) = lg a + n. Beispiel: lg 3000 = lg 3 + 3 ≈ 3,48; lg 0,02 = lg 2 − 2 ≈ −1,7
+- Für Summen gibt es keine Regel: lg (10 + 10) = lg 20 ≈ 1,3, nicht lg 10 + lg 10 = 2. Und das Produkt zweier Logarithmen ist nicht der Logarithmus des Produkts: lg 2 · lg 5 ≈ 0,21, aber lg 10 = 1
+= Stützwerte und Schätzen
+P Drei Werte genügen: lg 2 ≈ 0,30, lg 3 ≈ 0,48 und lg 5 ≈ 0,70. Man muss sie nicht blind lernen. lg 2: Weil 2¹⁰ = 1024 ≈ 10³, ist 10 · lg 2 ≈ 3, also lg 2 ≈ 0,3 (genauer etwa 0,301). lg 5: 5 = 10 : 2, also lg 5 = 1 − lg 2 ≈ 0,7. lg 3: 3² = 9 liegt knapp unter 10, also ist 2 · lg 3 knapp unter 1, und lg 3 knapp unter 0,5; genauer etwa 0,477. Die übrigen Logarithmen der ganzen Zahlen von 1 bis 10 außer lg 7 lassen sich daraus berechnen; für lg 7 verwendet man eine Näherung.
+- lg 4 = 2 · lg 2 ≈ 0,60; lg 6 = lg 2 + lg 3 ≈ 0,78; lg 8 = 3 · lg 2 ≈ 0,90; lg 9 = 2 · lg 3 ≈ 0,95
+- lg 7 lässt sich nicht aus 2, 3 und 5 zusammensetzen; es liegt zwischen lg 6 und lg 8, etwa 0,85. Ein Grund dafür: 7² = 49 ≈ 50, also 2 · lg 7 ≈ lg 50 ≈ 1,7
+- Der Logarithmus ist nicht linear: lg 5 ≈ 0,7, nicht 0,5. Die Mitte zwischen 1 und 10 auf der logarithmischen Skala ist $10^{0{,}5} = \sqrt{10} \approx 3{,}16$
+- Viele weitere folgen daraus: lg 1200 = lg (4 · 3 · 100) ≈ 0,6 + 0,48 + 2 = 3,08; lg 0,006 = lg 6 − 3 ≈ −2,22
+= Vom Logarithmus zurück zur Zahl
+P Oft ist der Logarithmus gegeben, und die Zahl ist gesucht, etwa die H⁺-Konzentration zu einem pH-Wert. Die Regel: den Logarithmus in einen ganzzahligen Teil und einen Nachkommateil zwischen 0 und 1 zerlegen. Der ganzzahlige Teil wird die Zehnerpotenz, der Nachkommateil die Vorzahl, die man aus der Stützwerttabelle rückwärts abliest. $10^{3{,}48} = 10^{0{,}48} \cdot 10^{3} \approx 3 \cdot 10^3$. Bei negativen Logarithmen muss der Nachkommateil trotzdem zwischen 0 und 1 liegen. Auch −0,3 − 2 ergibt −2,3, aber die Tabelle braucht einen nichtnegativen Nachkommateil, daher wählen wir −2,3 = 0,7 − 3. Also $10^{-2{,}3} = 10^{0{,}7} \cdot 10^{-3} \approx 5 \cdot 10^{-3}$.
+- Tabelle rückwärts: $10^{0{,}3} \approx 2$, $10^{0{,}48} \approx 3$, $10^{0{,}6} \approx 4$, $10^{0{,}7} \approx 5$, $10^{0{,}78} \approx 6$, $10^{0{,}85} \approx 7$, $10^{0{,}9} \approx 8$, $10^{0{,}95} \approx 9$
+- Zwischenwerte: $10^{0{,}5} = \sqrt{10} \approx 3{,}16$; $10^{0{,}1} = 10^{1} : 10^{0{,}9} \approx 10 : 8 = 1{,}25$ (genauer etwa 1,26); $10^{0{,}2} = 10^{0{,}5} : 10^{0{,}3} \approx 3{,}16 : 2 \approx 1{,}6$
+- Kontrolle: Der ganzzahlige Teil allein gibt die Größenordnung. −2,3 liegt zwischen −3 und −2, die Zahl also zwischen 10⁻³ und 10⁻²
+- Eine Differenz Δ zweier Zehnerlogarithmen entspricht dem Faktor $10^{\Delta}$ zwischen den Zahlen: Unterschied 0,3 → Faktor etwa 2; 0,6 → etwa 4; 1 → genau 10; 1,3 → etwa 20
+= Der natürliche Logarithmus ln und die Zahl e
+P Neben der Basis 10 gibt es eine zweite wichtige Basis, die Eulersche Zahl e ≈ 2,72. Sie ist die Basis stetiger Vorgänge: Ändert sich eine Größe in jedem Augenblick proportional zu sich selbst, wie bei Wachstum, Zerfall oder Abbau erster Ordnung, schreibt man $N(t) = N_0 \cdot e^{-\lambda t}$ (bei Abnahme, mit der Konstanten λ). Der Logarithmus zur Basis e heißt natürlicher Logarithmus ln. Er folgt denselben Gesetzen wie lg, und man rechnet ihn mit einem festen Faktor um: ln x ≈ 2,3 · lg x. Der Grund: Für jede Zahl x > 0 gilt $x = 10^{\lg x}$, und $10 = e^{\ln 10}$. Also ist $x = (e^{\ln 10})^{\lg x} = e^{\ln 10 \cdot \lg x}$. Die Hochzahl zur Basis e ist ln x, also ln x = ln 10 · lg x. Und ln 10 ≈ 2,3, denn $e^2 \approx 7{,}4$ und $e^{0{,}3} \approx 1{,}35$, zusammen etwa 10.
+- ln 1 = 0, ln e = 1, ln 10 ≈ 2,30, ln 2 ≈ 2,3 · 0,301 ≈ 0,69, ln 3 ≈ 2,3 · 0,477 ≈ 1,1
+- Rückwärts: lg x ≈ ln x : 2,3. Beispiel: ln x = 4,6 → lg x ≈ 2 → x ≈ 100 (genauer etwa 99,5, weil 2,3 gerundet ist)
+- Halbwertszeit aus der Zerfallskonstanten: Aus $e^{-\lambda \cdot t_{1/2}} = \tfrac{1}{2}$ folgt λ · t½ = ln 2, also t½ = ln 2 / λ ≈ 0,69 / λ. Mit λ = 0,2 pro Stunde ist t½ ≈ 3,5 h. Dieselbe Rechnung steckt hinter der 70er-Regel: Bei kleinen jährlichen Wachstumsraten p % verdoppelt sich eine Größe in etwa 70 : p Jahren (ln 2 ≈ 0,7 geteilt durch die Rate p/100). Bei großen Raten wird die Regel ungenau: Bei 100 % pro Jahr dauert die Verdopplung ein Jahr, nicht 0,7
+- Für kleine x ist eˣ ≈ 1 + x, also $e^{-x} \approx 1 - x$: Ein Abbau mit λ = 0,02 pro Minute nimmt pro Minute etwa 2 % weg
+= Exponentialgleichungen
+P In einer Exponentialgleichung steht die Unbekannte in der Hochzahl. Es gibt drei Fälle. Ist die Basis 10, liest man die Lösung als Logarithmus ab: 10ˣ = 20 → x = lg 20 ≈ 1,3. Lassen sich beide Seiten als Potenz derselben Basis schreiben, vergleicht man die Hochzahlen: 2ˣ = 64 = 2⁶ → x = 6; 4ˣ = 8 heißt $2^{2x} = 2^3$, also x = 1,5. In allen anderen Fällen nimmt man auf beiden Seiten den Logarithmus und nutzt lg bˣ = x · lg b: Aus bˣ = a wird x = lg a : lg b.
+- 2ˣ = 1000 → x · lg 2 = 3 → x ≈ 3 : 0,3 = 10 (genauer etwa 9,97, denn 2¹⁰ = 1024)
+- 3ˣ = 50 → x = lg 50 : lg 3 ≈ 1,7 : 0,48 ≈ 3,5 (genauer etwa 3,56). Probe durch Einschachteln: 3³ = 27 und 3⁴ = 81, 50 liegt dazwischen
+- Zuerst die Potenz allein stellen: 5 · 2ˣ = 80 → 2ˣ = 16 → x = 4. Den Faktor 5 nicht mit in die Basis ziehen: 5 · 2ˣ ist nicht 10ˣ
+- Achtung beim Bruch: x = lg a : lg b ist nicht lg (a : b). Bei 2ˣ = 1000 ist x ≈ 3 : 0,3 = 10, nicht lg 500 ≈ 2,7
+= Halbwertszeiten und Verdopplungen
+P Bei exponentiellem Wachstum mit der Verdopplungszeit T ist die Menge nach der Zeit t auf das $2^{t/T}$-Fache gewachsen; bei Zerfall mit der Halbwertszeit t½ ist noch der Anteil $2^{-t/t_{1/2}}$ übrig. Die Zahl der Schritte n = t : T ist das Entscheidende. Ist sie ganzzahlig, genügen die Zweierpotenzen; ist sie gesucht, löst man eine Exponentialgleichung. Bei Wachstum um den Faktor F gilt 2ⁿ = F, also n = lg F : lg 2. Bei Zerfall auf den verbleibenden Anteil F (kleiner als 1) gilt 2⁻ⁿ = F, also n = −lg F : lg 2.
+- Wie viele Halbwertszeiten, bis nur noch 1 % übrig ist? 2⁻ⁿ = 0,01 → n = −lg 0,01 : lg 2 ≈ 2 : 0,3 ≈ 6,7. Probe: 2⁶ = 64 und 2⁷ = 128, 100 liegt dazwischen
+- Halbe Schritte: Nach 1,5 Halbwertszeiten ist der Anteil $2^{-1{,}5} = \dfrac{1}{2 \cdot \sqrt{2}} \approx 0{,}35$ übrig, nicht der Mittelwert aus 50 % und 25 % (37,5 %)
+- Wie man Restmengen, Startmengen und Diagramme exponentieller Vorgänge schrittweise rechnet, übt die Lektion „Exponentielle Vorgänge und Logarithmus“
+= Logarithmische Skalen: pH und Dezibel
+P Logarithmische Skalen machen aus Faktoren Abstände. Beim pH-Wert rechnen wir mit dem üblichen Schulmodell pH = −lg [H⁺] (H⁺-Konzentration in mol/l); streng definiert ist der pH über die Aktivität der H⁺-Ionen, und für verdünnte Lösungen ist die Konzentration eine gute Näherung. Ein pH-Schritt ist ein Faktor 10 in der Konzentration, und wegen lg 2 ≈ 0,3 entsprechen 0,3 pH-Einheiten einem Faktor 2: [H⁺] = 2 · 10⁻⁵ mol/l ergibt pH ≈ −(0,3 − 5) = 4,7. Beim Schallpegel gilt L = 10 · lg (I / I₀) in Dezibel: +10 dB heißt zehnfache Intensität, +20 dB hundertfache, +3 dB etwa doppelte (10 · 0,3).
+- Richtung beim pH: Sinkt der pH, steigt [H⁺]. Von pH 7 auf pH 5 steigt [H⁺] auf das 100-Fache
+- Zwei gleich laute, voneinander unabhängige Schallquellen (ohne feste Phasenbeziehung, also ohne Interferenz; ihre Intensitäten addieren sich) sind zusammen nur etwa 3 dB lauter als eine: 60 dB und 60 dB ergeben etwa 63 dB, nicht 120 dB
+- Vom pH zur Konzentration: pH 8,3 → lg [H⁺] = −8,3 = 0,7 − 9 → [H⁺] ≈ 5 · 10⁻⁹ mol/l
+= Zusammenhänge und was der TMS fragt
+- Chemie: pH = −lg [H⁺]; ein pH-Schritt ist ein Faktor 10 in der H⁺-Konzentration, und lg 2 ≈ 0,3 erklärt, warum [H⁺] = 2 · 10⁻⁵ mol/l den pH 4,7 ergibt; Extinktion E = lg (I₀ / I)
+- Physik: Dezibel sind zehnmal der Logarithmus eines Intensitätsverhältnisses; +10 dB heißt zehnfache Intensität
+- Biologie und Medizin: Wachstum und Abbau mit konstanter relativer Änderungsrate verlaufen exponentiell; die Zahl der Verdopplungen oder Halbierungen ist ein Logarithmus zur Basis 2
+- Typische Aufgaben: eine Summe oder Differenz von Logarithmen bestimmen, lg einer „krummen“ Zahl aus lg 2 und lg 3 zusammensetzen, von einem pH-Wert auf die Konzentration schließen, eine Exponentialgleichung lösen, eine Halbwertszeit aus λ bestimmen
+T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu erhalten: $\log_b x = y$ heißt $b^y = x$
+T Zehnerlogarithmus lg | Logarithmus zur Basis 10
+T Natürlicher Logarithmus ln | Logarithmus zur Basis e ≈ 2,72; ln x ≈ 2,3 · lg x
+T Exponentialgleichung | Gleichung, in der die Unbekannte in der Hochzahl steht
+T Halbwertszeit | Zeit, nach der von einer exponentiell abnehmenden Größe noch die Hälfte übrig ist
+T Verdopplungszeit | Zeit, in der sich eine exponentiell wachsende Größe verdoppelt
+> **Beispiel 1 (leicht): Logarithmen ablesen.** Bestimme lg 10 000, lg 0,1 und lg 1, und sage, ob lg 0,5 positiv oder negativ ist.
++ 1. 10 000 = 10⁴, also lg 10 000 = 4.
++ 2. 0,1 = 10⁻¹, also lg 0,1 = −1; und 1 = 10⁰, also lg 1 = 0.
++ 3. 0,5 liegt zwischen 0 und 1, also ist lg 0,5 negativ: lg 0,5 = lg (1/2) = −lg 2 ≈ −0,3.
++
++ **Beispiel 2 (mittel): Logarithmus einer krummen Zahl.** Schätze lg 0,006 und lg 1200.
 + 1. 0,006 = 6 · 10⁻³. lg 6 = lg 2 + lg 3 ≈ 0,3 + 0,48 = 0,78.
 + 2. lg 0,006 ≈ 0,78 − 3 = −2,22.
 + 3. 1200 = 12 · 10² = 4 · 3 · 10². lg 1200 ≈ 0,6 + 0,48 + 2 = 3,08.
 + 4. Plausibel: 1200 liegt knapp über 1000, der Logarithmus knapp über 3.
 +
-+ **Beispiel 3: Vom pH zur Konzentration und zurück.** Eine Lösung hat [H⁺] = 4 · 10⁻⁶ mol/l. Welcher pH? Welche [H⁺] hat eine Lösung mit pH 8,3?
-+ 1. pH = −lg (4 · 10⁻⁶) = −(lg 4 − 6) = 6 − 0,6 = 5,4.
-+ 2. pH 8,3 bedeutet lg [H⁺] = −8,3 = 0,7 − 9.
-+ 3. $10^{0{,}7} \approx 5$ (weil lg 5 ≈ 0,7), also [H⁺] ≈ 5 · 10⁻⁹ mol/l.
++ **Beispiel 3 (mittel): Vom pH zur Konzentration und zurück.** Eine Lösung hat [H⁺] = 4 · 10⁻⁶ mol/l. Welcher pH? Welche [H⁺] hat eine Lösung mit pH 2,6?
++ 1. pH = −lg (4 · 10⁻⁶) = −(lg 4 − 6) ≈ 6 − 0,6 = 5,4.
++ 2. pH 2,6 bedeutet lg [H⁺] = −2,6. Zerlegen mit einem Nachkommateil zwischen 0 und 1: −2,6 = 0,4 − 3.
++ 3. $10^{0{,}4}$ steht nicht in der Tabelle, liegt aber zwischen $10^{0{,}3} \approx 2$ und $10^{0{,}48} \approx 3$, etwa bei 2,5 (genauer etwa 2,51; Kontrolle: lg 2,5 = lg 10 − lg 4 ≈ 1 − 0,6 = 0,4).
++ 4. [H⁺] ≈ 2,5 · 10⁻³ mol/l. Falsch wäre, −2,6 als „Vorzahl zu 0,6, Hochzahl −2“ zu lesen (4 · 10⁻²).
 +
-+ **Beispiel 4: Exponentialgleichungen.** Löse 10ˣ = 20 und 2ˣ = 10⁶.
-+ 1. 10ˣ = 20 → x = lg 20 = lg 2 + 1 ≈ 1,3.
-+ 2. 2ˣ = 10⁶: Logarithmus auf beiden Seiten: x · lg 2 = 6.
-+ 3. x ≈ 6 : 0,3 = 20 (genau knapp darunter). Kontrolle mit 2¹⁰ ≈ 10³: 2²⁰ ≈ 10⁶.
-! Merke: Mit lg 2 und lg 3 lassen sich fast alle Werte abschätzen (lg 6 = 0,3 + 0,48). Vorzahlen und Hochzahlen immer getrennt rechnen.
-? - lg (a + b) ist nicht lg a + lg b; die Regel gilt nur für das Produkt.
-+ - Beim Teilen durch eine negative Hochzahl das Vorzeichen falsch behandeln: 10³ : 10⁻² = 10⁵, nicht 10¹.
-+ - (10²)³ mit 10² · 10³ verwechseln: Potenz einer Potenz heißt multiplizieren (10⁶), nicht addieren (10⁵).
-F Was ergibt 10⁻³ · 10⁵? | 10² = 100.
++ **Beispiel 4 (TMS-Niveau): Abbau eines Medikaments.** Ein Medikament hat eine Halbwertszeit von 8 h; zu Beginn sind 400 mg im Körper. Wie viel ist nach 20 h übrig? Nach wie vielen Stunden sind es noch 50 mg, und nach wie vielen etwa 4 mg?
++ 1. 20 h sind 20 : 8 = 2,5 Halbwertszeiten. Anteil $2^{-2{,}5} = \dfrac{1}{4 \cdot \sqrt{2}} \approx \dfrac{1}{5{,}66} \approx 0{,}18$, also etwa 71 mg.
++ 2. 50 mg sind ein Achtel von 400 mg: 2⁻ⁿ = 1/8, also 2ⁿ = 8 → n = 3 Halbwertszeiten = 24 h.
++ 3. 4 mg sind ein Hundertstel: 2⁻ⁿ = 0,01, also 2ⁿ = 100 → n = lg 100 : lg 2 ≈ 2 : 0,3 ≈ 6,7 Halbwertszeiten ≈ 53 h.
++ 4. Probe: Nach 6 Halbwertszeiten (48 h) sind es 400 : 64 ≈ 6,3 mg, nach 7 (56 h) 400 : 128 ≈ 3,1 mg; 4 mg liegen dazwischen.
+! Merke: Der Logarithmus ist die Hochzahl. lg 2 ≈ 0,3, lg 3 ≈ 0,48, lg 5 ≈ 0,7. Zurück zur Zahl: in ganzzahligen Teil und Nachkommateil zwischen 0 und 1 zerlegen. Exponentialgleichung bˣ = a: x = lg a : lg b. ln ≈ 2,3 · lg, t½ ≈ 0,69 / λ.
+? - lg (a + b) für lg a + lg b halten; die Regel gilt nur für das Produkt.
++ - Einen negativen Logarithmus falsch zerlegen: $10^{-2{,}3}$ ist 5 · 10⁻³ (−2,3 = 0,7 − 3), nicht 2 · 10⁻² (aus „0,3 und −2“, dabei ist 0,3 − 2 = −1,7).
++ - Den Logarithmus für linear halten: lg 5 ≈ 0,7, nicht 0,5.
++ - ln und lg verwechseln: ln 10 ≈ 2,3, nicht 1; ln 2 ≈ 0,69, nicht 0,3.
++ - Bei bˣ = a den Logarithmus des Quotienten nehmen: x = lg a : lg b, nicht lg (a : b).
++ - Dezibel einfach addieren: Zwei unabhängige Quellen mit je 60 dB ergeben etwa 63 dB, nicht 120 dB.
+U Schätze lg 0,0002. | 0,0002 = 2 · 10⁻⁴. | lg 2 − 4 ≈ 0,3 − 4 = −3,7.
+U Löse 2ˣ = 10⁶. | Auf beiden Seiten den Logarithmus nehmen; Kontrolle mit 2¹⁰ ≈ 10³. | x · lg 2 = 6, x ≈ 6 : 0,3 = 20 (genauer etwa 19,9). Kontrolle: 2²⁰ = (2¹⁰)² ≈ (10³)² = 10⁶.
+U Welche Zahl ist $10^{-4{,}52}$ ungefähr? | Den Logarithmus so zerlegen, dass der Nachkommateil zwischen 0 und 1 liegt. | −4,52 = 0,48 − 5, und $10^{0{,}48} \approx 3$: die Zahl ist etwa 3 · 10⁻⁵.
+U Schätze ln 20. | Erst lg 20 bestimmen, dann mit dem Umrechnungsfaktor multiplizieren. | lg 20 = lg 2 + 1 ≈ 1,3; ln 20 ≈ 2,3 · 1,3 ≈ 3,0 (genauer etwa 2,996).
+U Löse 3ˣ = 200 auf eine Nachkommastelle. | x = lg 200 : lg 3; prüfe mit 3⁴ und 3⁵. | lg 200 ≈ 2,3, lg 3 ≈ 0,48: x ≈ 2,3 : 0,48 ≈ 4,8. Probe: 3⁴ = 81 und 3⁵ = 243, 200 liegt näher an 243.
+U Ein Gerät erzeugt 70 dB. Welchen Pegel hat ein Gerät mit 100-facher Intensität, und welchen haben zwei unabhängige Geräte zu je 70 dB zusammen? | Jeder Faktor 10 sind +10 dB; ein Faktor 2 sind 10 · lg 2 dB. | 100 = 10², also +20 dB: 90 dB. Zwei unabhängige Geräte: Die Intensitäten addieren sich, doppelte Intensität, +3 dB: etwa 73 dB.
 F Wie groß ist lg 0,001? | −3.
-F Schätze lg 200. | lg 2 + lg 100 = 0,3 + 2 = 2,3.
-F Wie viele Verdopplungen braucht es ungefähr für einen Faktor 1000? | Etwa zehn, denn 2¹⁰ = 1024 ≈ 10³.
-F Wie groß ist $\sqrt{9 \cdot 10^{-8}}$? | 3 · 10⁻⁴.
+F Schätze lg 200. | lg 2 + lg 100 ≈ 0,3 + 2 = 2,3.
+F Welche Zahl ist $10^{0{,}7}$ ungefähr? | 5, weil lg 5 ≈ 0,7.
+F Wie groß ist ln 2 ungefähr, und warum? | Etwa 0,69, denn ln x ≈ 2,3 · lg x und lg 2 ≈ 0,3.
+F Auf das Wievielfache steigt [H⁺], wenn der pH um 0,3 sinkt? | Auf etwa das Doppelte, weil $10^{0{,}3} \approx 2$.
 
 #M2
-Z Du kannst Prozentwert, Grundwert und Prozentsatz berechnen und Änderungen als Faktor schreiben.
-Z Du kannst proportionale und antiproportionale Zuordnungen mit dem Dreisatz lösen.
-Z Du kannst von einem Wert nach einer Änderung auf den Ausgangswert zurückrechnen und Prozent von Prozentpunkten unterscheiden.
+Z Du kannst die drei Grundaufgaben der Prozentrechnung lösen: Prozentwert, Grundwert und Prozentsatz, auch mit Promille.
+Z Du kannst Änderungen als Faktor schreiben, von einem Wert nach einer Änderung auf den Ausgangswert zurückrechnen und Prozent von Prozentpunkten unterscheiden.
+Z Du kannst proportionale und antiproportionale Zuordnungen erkennen und mit dem Dreisatz lösen.
 E Prozentrechnung und Dreisatz stecken in fast jeder Rechenaufgabe des Tests, von der Dosierung bis zur Statistik. Der sicherste Weg ist immer derselbe: Prozentangaben in Faktoren umwandeln und bei jedem Prozent fragen, worauf es sich bezieht. „Prozent“ heißt nichts anderes als „Hundertstel“: 7 % sind 7/100 = 0,07. Wer so denkt, braucht keine eigenen Formeln für Zuwachs, Abnahme oder Rückrechnung, sondern multipliziert und teilt nur.
-= Prozent
-P „Prozent“ heißt „von Hundert“. Jede Prozentaufgabe hat drei Größen: das Ganze (den Grundwert G), den Teil (den Prozentwert W) und den Anteil (den Prozentsatz p %). Eine einzige Gleichung verbindet sie: W = G · p/100. Sind zwei der drei Größen bekannt, folgt die dritte durch Umstellen: G = W : (p/100) und p = W : G · 100. Man braucht also keine drei Formeln, sondern nur die Frage, welche Größe fehlt, und für das Kopfrechnen den Prozentsatz als Bruch.
-- Prozentwert = Grundwert × Prozentsatz/100
+= Prozent: eine Gleichung, drei Grundaufgaben
+P „Prozent“ heißt „von Hundert“. Jede Prozentaufgabe hat drei Größen: das Ganze (den Grundwert G), den Teil (den Prozentwert W) und den Anteil (den Prozentsatz p %; die Zahl p davor heißt Prozentzahl). Eine einzige Gleichung verbindet sie: W = G · p/100. Sie sagt: p % von G sind p Hundertstel von G. Sind zwei der drei Größen bekannt, folgt die dritte durch Umstellen: G = W : (p/100) und p = W : G · 100. Man braucht also keine drei Formeln, sondern nur die Frage, welche Größe fehlt, und für das Kopfrechnen den Prozentsatz als Bruch.
+- **Prozentwert gesucht** (Teil vom Ganzen): Von 450 Teilnehmenden eines Kurses bestehen 84 %. Wie viele sind das? W = 450 · 0,84 = 378. Der Grund: 1 % von 450 ist 4,5, und 84 % sind 84-mal so viel. Kopfrechnen: 450 · 0,84 = 450 − 450 · 0,16 = 450 − 72 = 378
+- **Grundwert gesucht** (das Ganze aus einem Teil): 30 g Zucker sind 6 % der Masse eines Sportgetränks. Wie schwer ist das Getränk? G = 30 g : 0,06 = 500 g. Der Grund ist ein Dreisatz über 1 %: 6 % sind 30 g, also 1 % sind 5 g und 100 % sind 500 g. Probe: 6 % von 500 g sind 30 g
+- **Prozentsatz gesucht** (welcher Anteil?): Von 1250 Blutproben sind 75 auffällig. Wie viel Prozent? p = 75 : 1250 · 100 = 6, also 6 %. Der Grund: Der Anteil ist ein Bruch, Teil durch Ganzes, und Prozent schreibt ihn in Hundertsteln. Kopfrechnen: 75/1250 = 6/100, wenn man Zähler und Nenner durch 12,5 teilt
 - Zum Kopfrechnen helfen Brüche: 50 % = ½, 25 % = ¼, 20 % = ⅕, 12,5 % = ⅛, 10 % = 1/10, 33⅓ % = ⅓. Und Prozent ist vertauschbar: 8 % von 50 = 50 % von 8 = 4
-- Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen multiplizieren. Der Grund: Jede neue Änderung bezieht sich auf den schon geänderten Wert, nicht auf den Anfang. Dreimal +10 % ergibt 1,1³ = 1,331, also +33,1 % und nicht +30 %
-- Prozent und Prozentpunkte unterscheiden (von 20 % auf 25 % = +5 Punkte = +25 %)
-- Rückrechnen: Grundwert = Prozentwert : Faktor (nach +25 % sind es 150 → vorher 120). Falsch wäre, vom neuen Wert 25 % abzuziehen (150 − 37,5 = 112,5), denn die 25 % beziehen sich auf den alten Wert
-- Promille: 1 ‰ = 0,1 % = 1/1000
+- Ein Prozentsatz kann über 100 % liegen: Ein Wert von 150 % des Normwerts ist das 1,5-Fache
+= Promille
+P Promille (‰) heißt „von Tausend“: 1 ‰ = 1/1000 = 0,1 %. Man rechnet genauso wie mit Prozent, nur mit Tausendsteln statt Hundertsteln: W = G · p/1000. Promille nimmt man für kleine Anteile, bei denen Prozentangaben unhandliche Kommas bekämen. Umrechnen: Prozent mal 10 ergibt Promille, Promille durch 10 ergibt Prozent.
+- Blutalkohol: 0,8 ‰ heißt 0,8 g Alkohol in 1000 g Blut, also 0,08 %. Bei 5 kg Blut sind das 5000 g · 0,8/1000 = 4 g Alkohol im Blut
+- Salzgehalt: Meerwasser hat etwa 35 ‰ Salz, das sind 3,5 % oder 35 g pro kg. Eine Kochsalzlösung mit 0,9 % Massenanteil hat 9 ‰, also 9 g NaCl pro kg Lösung
+- Grundwert aus Promille: 7 g Salz bei 35 ‰ stecken in 7 g : 0,035 = 200 g Meerwasser
+= Änderungen als Faktor
+- Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen nacheinander multiplizieren. Der Grund: Jede neue Änderung bezieht sich auf den schon geänderten Wert, nicht auf den Anfang. Dreimal +10 % ergibt 1,1³ = 1,331, also +33,1 % und nicht +30 %
+- +20 % und dann −20 % heben sich nicht auf: 1,2 · 0,8 = 0,96, also −4 %
+- Rückrechnen: Grundwert = neuer Wert : Faktor (nach +25 % sind es 150 → vorher 150 : 1,25 = 120). Falsch wäre, vom neuen Wert 25 % abzuziehen (150 − 37,5 = 112,5), denn die 25 % beziehen sich auf den alten Wert
+- Prozent und Prozentpunkte unterscheiden: Von 20 % auf 25 % sind +5 Prozentpunkte (Differenz der Prozentsätze), aber +25 % (relativ zum alten Anteil, 5 : 20)
+- Ändert sich das Ganze mit, muss man den Anteil neu ausrechnen: erst die Mengen, dann den neuen Anteil
 = Dreisatz
 - Dreisatz: erst auf 1 rechnen, dann auf die gesuchte Menge
 - Proportional: Quotient konstant; antiproportional: Produkt konstant
 - Antiproportional: erst das Produkt bilden (Personen × Zeit), dann teilen
-- Vor dem Rechnen eine Satzprobe: „Je mehr …, desto mehr …“ spricht für proportional, „je mehr …, desto weniger …“ für antiproportional. Sicher ist es erst, wenn der Quotient (proportional) bzw. das Produkt (antiproportional) konstant bleibt; die Kreisfläche wächst mit dem Radius, aber quadratisch. Mehr Pumpen füllen ein Becken schneller: antiproportional
+- Vor dem Rechnen eine Satzprobe: „Je mehr …, desto mehr …“ spricht für proportional, „je mehr …, desto weniger …“ für antiproportional. Sicher ist es erst, wenn der Quotient (proportional) bzw. das Produkt (antiproportional) konstant bleibt; die Kreisfläche wächst mit dem Radius, aber quadratisch. Mehr Pumpen füllen ein Becken schneller; antiproportional ist das aber erst, wenn jede Pumpe unabhängig dieselbe konstante Förderleistung hat und das Becken gleich groß bleibt
 - Der Dreisatz geht auch in einem Schritt mit einem Faktor: 4 Tabletten wiegen 2 g, 10 Tabletten sind das 2,5-Fache, also 5 g
 = Zusammenhänge und was der TMS fragt
-- Medizin: Dosierungen, Infusionsraten, Laborwerte vor und nach einer Behandlung, Körperzusammensetzung (Fett- und Wasseranteil)
+- Medizin: Dosierungen, Infusionsraten, Laborwerte vor und nach einer Behandlung, Körperzusammensetzung (Fett- und Wasseranteil), Blutalkohol in Promille
 - Statistik: Häufigkeiten und Anteile in Studien, Prozentpunkte bei Raten
 - Quantitative und formale Probleme bauen fast immer auf Prozent und Dreisatz auf; dort kommen nur mehr Schritte hinzu
 - Typische Aufgaben: zwei Änderungen nacheinander, den Ausgangswert aus dem neuen Wert bestimmen, einen Anteil nach Änderung des Ganzen neu berechnen, Arbeitszeit bei mehr oder weniger Personen
 T Grundwert | das Ganze, auf das sich der Prozentsatz bezieht
 T Prozentwert | der Anteil am Grundwert in der Einheit des Grundwerts
+T Prozentsatz | der Anteil in Hundertsteln, p % = W : G; die Prozentzahl p ist Prozentwert durch Grundwert mal 100
+T Promille | Tausendstel: 1 ‰ = 0,1 % = 1/1000
 T Prozentpunkt | Differenz zweier Prozentsätze
 T Proportional | zwei Größen wachsen im gleichen Verhältnis
 T Antiproportional | wird die eine Größe k-mal so groß, wird die andere k-mal so klein; das Produkt bleibt gleich
 T Änderungsfaktor | Zahl, mit der man multipliziert, um den neuen Wert zu erhalten: 1 + p/100 bei Zunahme, 1 − p/100 bei Abnahme
-> **Beispiel 1: Auf den Ausgangswert zurück.** Nach einer Blutung ist der Hämoglobinwert um 15 % gesunken und liegt bei 11,9 g/dl. Wie hoch war er vorher?
+> **Beispiel 1 (leicht): Die drei Grundaufgaben an einem Fall.** Eine Mannschaft trainiert 40 Stunden im Monat. a) 15 % davon sind Krafttraining: wie viele Stunden? b) Im Folgemonat sind 9 Stunden Krafttraining 18 % der gesamten Trainingszeit: wie lang ist diese? c) In einem dritten Monat sind von 50 Stunden 7 Stunden Krafttraining: welcher Prozentsatz?
++ 1. a) Prozentwert: W = 40 h · 0,15 = 6 h. Kopfrechnen: 10 % sind 4 h, 5 % sind 2 h, zusammen 6 h.
++ 2. b) Grundwert: 18 % entsprechen 9 h, also 1 % entspricht 0,5 h und 100 % entsprechen 50 h. In einem Schritt: G = 9 h : 0,18 = 50 h.
++ 3. c) Prozentsatz: p = 7 : 50 · 100 = 14, also 14 %. Der Bruch 7/50 wird auf Hundertstel erweitert: 14/100.
++ 4. Probe jeweils mit W = G · p/100: 40 · 0,15 = 6; 50 · 0,18 = 9; 50 · 0,14 = 7.
++
++ **Beispiel 2 (leicht): Promille.** Wie viel Gramm NaCl braucht man für 500 g einer Kochsalzlösung mit 0,9 % Massenanteil? Und wie viele Promille Salz enthält eine Lösung mit 1,5 g Salz in 2 kg?
++ 1. 0,9 % = 9 ‰; 500 g · 9/1000 = 4,5 g NaCl.
++ 2. 1,5 g : 2000 g = 0,000 75 = 0,75/1000, also 0,75 ‰ (das sind 0,075 %).
++
++ **Beispiel 3 (mittel): Auf den Ausgangswert zurück.** Nach einer Blutung ist der Hämoglobinwert um 15 % gesunken und liegt bei 11,9 g/dl. Wie hoch war er vorher?
 + 1. Faktor der Änderung: 1 − 0,15 = 0,85.
 + 2. Neu = Alt · 0,85, also Alt = 11,9 : 0,85.
 + 3. 11,9 : 0,85 = 1190 : 85 = 14 g/dl.
 + 4. Probe: 15 % von 14 sind 2,1; 14 − 2,1 = 11,9.
 +
-+ **Beispiel 2: Prozent oder Prozentpunkte?** Der Anteil der Raucher in einer Gruppe sinkt von 25 % auf 20 %. Um wie viel ist er gesunken?
-+ 1. Differenz der Prozentsätze: 25 − 20 = 5 Prozentpunkte.
-+ 2. Relativ zum Ausgangswert: 5 : 25 = 0,2, also um 20 %.
-+ 3. Beide Angaben sind richtig, sie messen Verschiedenes; die Frage entscheidet, welche gemeint ist.
++ **Beispiel 4 (mittel): Mehr Pumpen, weniger Zeit.** 5 gleiche Pumpen leeren einen Tank in 12 h. Wie lange brauchen 4 Pumpen?
++ 1. Satzprobe: weniger Pumpen, mehr Zeit. Antiproportional ist es, weil jede Pumpe unabhängig dieselbe konstante Förderleistung hat und der Tank gleich groß bleibt: Pumpenzahl mal Zeit ist dann konstant.
++ 2. Produkt bilden: 5 · 12 = 60 Pumpenstunden.
++ 3. Durch die neue Zahl teilen: 60 : 4 = 15 h.
 +
-+ **Beispiel 3: Der Grundwert ändert sich mit.** Ein Läufer wiegt 70 kg, davon sind 60 % Wasser. Er verliert beim Lauf 2 kg Schweiß (nur Wasser). Wie hoch ist sein Wasseranteil danach?
++ **Beispiel 5 (TMS-Niveau): Der Grundwert ändert sich mit.** Ein Läufer wiegt 70 kg, davon sind 60 % Wasser. Er verliert beim Lauf 2 kg Schweiß (nur Wasser). Wie hoch ist sein Wasseranteil danach?
 + 1. Wasser vorher: 60 % von 70 kg = 42 kg.
 + 2. Wasser nachher: 40 kg; Körpermasse nachher: 68 kg.
 + 3. Anteil: 40 : 68 ≈ 0,588, also etwa 58,8 %.
 + 4. Falsch wäre 60 % − 2 % = 58 %: Die 2 kg sind keine 2 Prozentpunkte, und das Ganze ist auch kleiner geworden.
-+
-+ **Beispiel 4: Mehr Pumpen, weniger Zeit.** 5 gleiche Pumpen leeren einen Tank in 12 h. Wie lange brauchen 4 Pumpen?
-+ 1. Satzprobe: weniger Pumpen, mehr Zeit, also antiproportional.
-+ 2. Produkt bilden: 5 · 12 = 60 Pumpenstunden.
-+ 3. Durch die neue Zahl teilen: 60 : 4 = 15 h.
-! Merke: Immer fragen: Prozent wovon? Prozentänderungen werden als Faktoren multipliziert, nie einfach addiert.
-? - Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), den Anteil neu berechnen.
+! Merke: W = G · p/100, und je nach fehlender Größe umstellen. Immer fragen: Prozent wovon? Promille sind Tausendstel. Aufeinanderfolgende Prozentänderungen, jede auf den schon geänderten Wert bezogen, werden als Faktoren multipliziert, nicht addiert; addieren darf man nur Änderungen mit demselben festen Bezugswert.
+? - Grundwert und Prozentwert vertauschen: Sind 9 h 18 % der Zeit, ist die Gesamtzeit 9 : 0,18 = 50 h, nicht 18 % von 9 h.
++ - Beim Prozentsatz durch die falsche Größe teilen: Teil durch Ganzes, nicht Ganzes durch Teil.
++ - Promille wie Prozent behandeln: 0,8 ‰ sind 0,08 %, nicht 0,8 %.
++ - Ändert sich der Grundwert mit (z. B. Körpermasse beim Fettverlust), den Anteil neu berechnen.
 + - Beim Rückrechnen den Prozentsatz vom neuen Wert abziehen, statt durch den Faktor zu teilen.
 + - Prozentpunkte und Prozent verwechseln, oder +20 % und −20 % für „unverändert“ halten.
 U Eine Tablette enthält 250 mg Wirkstoff, das sind 5 % ihrer Masse. Wie schwer ist die Tablette? | Gesucht ist das Ganze, der Grundwert; 5 % sind 1/20. | G = 250 mg : 0,05 = 5000 mg = 5 g. Probe: 5 % von 5 g sind 0,25 g = 250 mg.
+U In einer Gruppe von 240 Sportlerinnen haben 42 eine Verletzung erlitten. Wie viel Prozent sind das? | Teil durch Ganzes, dann in Hundertstel umrechnen. | 42 : 240 = 7 : 40 = 0,175, also 17,5 %.
+U Wie viel Gramm Salz enthalten 3 kg Meerwasser mit 35 ‰ Salzgehalt? | 35 ‰ sind 35 g pro 1000 g. | 3000 g · 35/1000 = 105 g.
 U Ein Preis steigt erst um 10 %, dann um weitere 20 %. Um wie viel Prozent ist er insgesamt gestiegen? | Jede Änderung als Faktor schreiben und die Faktoren multiplizieren. | 1,1 · 1,2 = 1,32, also um 32 %. Nicht 30 %: Die 20 % beziehen sich auf den schon erhöhten Preis.
+U Der Anteil der Raucher in einer Gruppe sinkt von 25 % auf 20 %. Um wie viele Prozentpunkte und um wie viel Prozent ist er gesunken? | Prozentpunkte sind die Differenz der Prozentsätze; Prozent bezieht die Differenz auf den Ausgangswert. | Um 25 − 20 = 5 Prozentpunkte; relativ 5 : 25 = 0,2, also um 20 %. Beide Angaben sind richtig, sie messen Verschiedenes.
+U 6 Helfer bauen eine Tribüne in 10 h auf. Wie lange brauchen 4 Helfer bei gleichem Arbeitstempo? | Weniger Helfer, mehr Zeit: antiproportional. Erst das Produkt bilden. | 6 · 10 = 60 Helferstunden; 60 : 4 = 15 h.
 F Wie viel sind 15 % von 80? | 12.
 F Ein Wert steigt um 20 % und fällt dann um 20 %. Wo liegt er? | Bei 96 % des Ausgangswerts (1,2 · 0,8).
-F 4 Pumpen füllen ein Becken in 6 h. Wie lange brauchen 3 Pumpen? | 8 h.
+F 4 gleiche Pumpen (jede mit derselben Förderleistung) füllen ein Becken in 6 h. Wie lange brauchen 3 dieser Pumpen? | 4 · 6 = 24 Pumpenstunden, also 24 : 3 = 8 h.
 F Nach einer Erhöhung um 50 % kostet etwas 90 €. Was kostete es vorher? | 90 : 1,5 = 60 €.
 F Wie viel sind 0,5 ‰ in Prozent? | 0,05 %.
 
 #M3
-Z Du kannst Flächen und Volumen der Grundkörper berechnen.
-Z Du kannst angeben, wie sich Fläche und Volumen ändern, wenn man einen Körper vergrößert.
-Z Du kannst Flächen- und Volumeneinheiten umrechnen und den Satz des Pythagoras anwenden.
-E Flächen und Volumen braucht man für Dosierungen, Durchflüsse und Gefäßquerschnitte. Noch wichtiger ist das Skalieren: Warum kühlen kleine Kinder schneller aus als Erwachsene? Weil die Oberfläche langsamer wächst als das Volumen. Im Test werden selten neue Formeln verlangt; meist geht es darum, die Grundformeln sicher einzusetzen und vorherzusagen, um welchen Faktor sich eine Größe ändert, wenn sich eine Länge ändert.
-= Flächen
-- Rechteck A = a·b · Dreieck A = ½·g·h · Kreis A = π·r², Umfang U = 2π·r
-- Ein Dreieck hat halb so viel Fläche wie ein Rechteck mit derselben Grundseite und Höhe, daher das ½. Beim Kreis steht der Radius im Quadrat, weil eine Fläche immer das Produkt zweier Längen ist
-- Trapez A = ½·(a + c)·h · Satz des Pythagoras im rechtwinkligen Dreieck: a² + b² = c²
-- Dabei ist c die Hypotenuse, die längste Seite gegenüber dem rechten Winkel. Merkenswerte ganzzahlige Dreiecke: 3–4–5, 6–8–10, 5–12–13
-= Volumen
-- Quader V = a·b·c · Zylinder V = π·r²·h · Kugel V = 4/3·π·r³, Oberfläche O = 4π·r²
-- Jedes Prisma und jeder Zylinder folgt demselben Muster: Grundfläche mal Höhe. Wer das weiß, braucht für den Zylinder keine eigene Formel
+Z Du kannst Flächen von Rechteck, Dreieck, Trapez und Kreis berechnen und begründen, woher die Formeln kommen.
+Z Du kannst den Satz des Pythagoras begründen und anwenden, auch wenn eine Kathete gesucht ist.
+Z Du kannst Volumen und Oberflächen von Quader, Zylinder und Kugel berechnen, Einheiten umrechnen und mit Skalierungsfaktor, Maßstab und ähnlichen Dreiecken rechnen.
+E Flächen und Volumen braucht man für Dosierungen, Durchflüsse und Gefäßquerschnitte. Noch wichtiger ist das Skalieren: Warum kühlen kleine Kinder schneller aus als Erwachsene? Weil die Oberfläche langsamer wächst als das Volumen. Im Test werden selten neue Formeln verlangt; meist geht es darum, die Grundformeln sicher einzusetzen und vorherzusagen, um welchen Faktor sich eine Größe ändert, wenn sich eine Länge ändert. Diese Lektion zeigt zu jeder Formel, woher sie kommt, denn eine Formel, die man herleiten kann, verwechselt man nicht.
+= Flächen: Rechteck, Dreieck, Trapez
+P Eine Fläche misst, wie viele Einheitsquadrate hineinpassen. In ein Rechteck von 4 cm mal 3 cm passen 3 Reihen zu je 4 Quadraten von 1 cm²: A = a · b = 12 cm². Darum ist eine Fläche immer das Produkt zweier Längen. Ein Parallelogramm mit Grundseite g und Höhe h hat die Fläche g · h: Schneidet man an einer Seite ein Dreieck ab und legt es an der anderen an, entsteht ein Rechteck g mal h. Ein Dreieck ist halb so groß: Zwei gleiche Kopien davon, eine um 180° gedreht, ergeben zusammengelegt ein Parallelogramm mit derselben Grundseite g und Höhe h. Das gilt für jedes Dreieck, auch für ein stumpfwinkliges, bei dem der Fußpunkt der Höhe außerhalb der Grundseite liegt. Also A = ½ · g · h. Die Höhe steht dabei senkrecht auf der Grundseite; die schräge Seite ist nicht die Höhe.
+- Rechteck A = a · b; Dreieck A = ½ · g · h; Parallelogramm A = g · h
+- Trapez (zwei parallele Seiten a und c, Abstand h): A = ½ · (a + c) · h. Der Grund: Legt man zwei gleiche Trapeze, eines davon umgedreht, aneinander, entsteht ein Parallelogramm mit der Grundseite a + c und der Höhe h; das Trapez ist die Hälfte davon. Anders gelesen: mittlere Breite mal Höhe
+- Trapez-Beispiel: parallele Seiten 8 cm und 4 cm, Abstand 3 cm: A = ½ · (8 + 4) · 3 = 6 · 3 = 18 cm²
+- Zusammengesetzte Flächen zerlegt man in Rechtecke und Dreiecke, oder man zieht ein fehlendes Stück von einem großen Rechteck ab
+= Kreis
+P Die Zahl π ist das Verhältnis von Umfang zu Durchmesser, für jeden Kreis gleich: U = π · d = 2π · r, π ≈ 3,14. Die Fläche erhält man so: Man schneidet den Kreis wie eine Torte in viele schmale Stücke und legt sie abwechselnd mit der Spitze nach oben und nach unten nebeneinander. Es entsteht fast ein Rechteck: Seine Höhe ist der Radius r, seine Länge der halbe Umfang π · r (die eine Hälfte der Bögen liegt oben, die andere unten). Je schmaler die Stücke, desto genauer das Rechteck. Seine Fläche ist π · r · r, also A = π · r².
+- Kreis A = π · r², Umfang U = 2π · r. Mit dem Durchmesser: A = π · d²/4
+- Der Radius steht im Quadrat: doppelter Radius ergibt vierfache Fläche. Gefäßquerschnitt: doppelter Durchmesser bedeutet vierfache Fläche
+- Kreisring (etwa eine Gefäßwand im Querschnitt): A = π · (R² − r²) mit Außenradius R und Innenradius r
+- π ≈ 3,14; zum Überschlagen genügt 3
+= Satz des Pythagoras
+P Im rechtwinkligen Dreieck heißen die beiden Seiten am rechten Winkel Katheten (a, b), die Seite gegenüber dem rechten Winkel Hypotenuse (c); sie ist die längste. Der Satz des Pythagoras: a² + b² = c². Warum? Man zeichnet ein großes Quadrat mit der Seitenlänge a + b und legt in jede Ecke eine Kopie des Dreiecks, so dass die vier Hypotenusen in der Mitte ein schräg liegendes Viereck mit vier Seiten c umschließen. Es ist ein Quadrat: An jeder Seite des großen Quadrats liegen die beiden spitzen Winkel des Dreiecks nebeneinander, und die ergeben zusammen 90°, also bleibt für den Innenwinkel des mittleren Vierecks 180° − 90° = 90°. Die Fläche des großen Quadrats ist (a + b)² = a² + 2ab + b². Sie besteht aber auch aus den vier Dreiecken (zusammen 4 · ½ · a · b = 2ab) und dem inneren Quadrat c². Also a² + 2ab + b² = 2ab + c², und nach Abziehen von 2ab bleibt a² + b² = c².
+- Hypotenuse gesucht: c = √(a² + b²). Die Quadrate werden addiert
+- Kathete gesucht: a = √(c² − b²). Die Quadrate werden subtrahiert, weil man a² + b² = c² nach a² umstellt: a² = c² − b². Kontrolle: Die Kathete muss kürzer als die Hypotenuse sein. Beispiel: Eine 5 m lange Leiter steht unten 1,4 m von der Wand entfernt; sie reicht √(25 − 1,96) m = √23,04 m = 4,8 m hoch
+- Merkenswerte ganzzahlige Dreiecke: 3–4–5, 6–8–10, 5–12–13, 8–15–17, 7–24–25, und alle ihre Vielfachen (1,4–4,8–5 ist 7–24–25 mal 0,2)
+- Diagonale eines Quadrats mit der Seite a: √(a² + a²) = a · √2 ≈ 1,41 · a
+- Der Satz gilt nur mit rechtem Winkel, und die Summe der Quadrate darf man nicht gliedweise wurzeln: √(3² + 4²) = 5, nicht 3 + 4 = 7
+= Ähnliche Figuren und Maßstab
+P Zwei Figuren sind ähnlich, wenn die eine eine maßstäbliche Vergrößerung oder Verkleinerung der anderen ist: Alle Längen sind mit demselben Faktor k multipliziert, alle Winkel gleich. Bei Dreiecken genügt es, dass die Winkel übereinstimmen. Darum sind die Dreiecke aus einem senkrechten Gegenstand und seinem Schatten auf waagerechtem Boden am selben Ort zur selben Zeit ähnlich: Beide haben einen rechten Winkel, und die Sonnenstrahlen fallen unter demselben Winkel ein. In ähnlichen Dreiecken stehen entsprechende Seiten im gleichen Verhältnis, Höhe : Schatten ist also für alle senkrechten Gegenstände dort gleich. Ein Maßstab 1 : n ist dasselbe Prinzip auf einer Karte: 1 cm auf dem Plan entspricht n cm in Wirklichkeit.
+- Ähnliche Dreiecke: Höhe₁ : Schatten₁ = Höhe₂ : Schatten₂. Ein 2 m hoher senkrechter Stab wirft auf waagerechtem Boden 2,5 m Schatten, ein Baum daneben zur selben Zeit 20 m: Baum = 20 m · 2/2,5 = 16 m
+- Maßstab 1 : n: Längen mal n; Flächen mal n², Volumen mal n³ (Skalieren mit k = n). Auf einer Karte 1 : 25 000 sind 4 cm in Wirklichkeit 100 000 cm = 1 km
+- Erst die Längen umrechnen, dann die Fläche bilden; das vermeidet die meisten Einheitenfehler. Oder die Planfläche mit n² multiplizieren und dann die Einheit umrechnen (1 m² = 10 000 cm²)
+- Die Verhältnisse und Maßstabsaufgaben im Arithmetischen Problemlösen folgen denselben Regeln
+= Volumen und Oberfläche
+- Volumen: Quader V = a · b · c; Zylinder V = π · r² · h; Kugel V = 4/3 · π · r³
+- Oberfläche des Quaders: O = 2 · (ab + ac + bc), denn er hat sechs Rechtecke, von denen je zwei gegenüberliegende gleich sind
+- Oberfläche des Zylinders: O = 2π · r² + 2π · r · h, also Boden und Deckel (zwei Kreise) plus Mantel
+- Oberfläche der Kugel: O = 4π · r²
+- Jedes Prisma und jeder Zylinder folgt demselben Muster: Grundfläche mal Höhe. Wer das weiß, braucht für den Zylinder keine eigene Formel. Mantel des Zylinders: 2π · r · h (aufgerollt ein Rechteck aus Umfang mal Höhe)
+- Kugel: Auf eine vollständige Herleitung verzichten wir hier (sie gelingt zum Beispiel mit dem Prinzip von Cavalieri), aber die Formeln lassen sich gut merken: Die Kugel füllt genau ⅔ des Zylinders, der sie umschließt (Radius r, Höhe 2r): ⅔ · π · r² · 2r = 4/3 · π · r³. Ihre Oberfläche ist so groß wie der Mantel dieses Zylinders: 2π · r · 2r = 4π · r², das Vierfache der Fläche eines Kreises mit demselben Radius
+- Mit dem Durchmesser: V = π · d³/6 ≈ 0,52 · d³; eine Kugel füllt also gut die Hälfte des Würfels, in den sie genau passt
+- Verwendung: Zellen, Fetttröpfchen, Lungenbläschen und Tropfen werden oft als Kugeln angenähert; Volumen zählt für Inhalt und Masse, Oberfläche für Austausch und Wärmeabgabe
 B geometrie.svg | Grundkörper mit ihren Formeln. Bei doppelter Kantenlänge wächst die Oberfläche auf das Vierfache, das Volumen auf das Achtfache.
 = Einheiten
 - 1 cm³ = 1 ml; 1 dm³ = 1 l
 - 1 m³ = 1000 l; 1 l = 1000 cm³
-- Flächeneinheiten rechnen mit dem Quadrat, Volumeneinheiten mit der dritten Potenz des Längenfaktors: 1 m = 100 cm, also 1 m² = 10⁴ cm² und 1 m³ = 10⁶ cm³
+- Flächeneinheiten rechnen mit dem Quadrat, Volumeneinheiten mit der dritten Potenz des Längenfaktors: 1 m = 100 cm, also 1 m² = 10⁴ cm² und 1 m³ = 10⁶ cm³; 1 m = 1000 mm, also 1 m² = 10⁶ mm²
+- 1 ha = 10 000 m² (ein Quadrat von 100 m Seitenlänge), 1 km² = 100 ha
 = Skalieren
 - Skalierung um Faktor k: Längen × k, Flächen × k², Volumen × k³
 - Oberfläche/Volumen sinkt mit der Größe. Für die Kugel gilt O/V = 3/r: Bei doppeltem Radius halbiert sich das Verhältnis
-- Bei gleicher Dichte ist die Masse proportional zum Volumen, wächst also mit k³; Wärmeabgabe und Stoffaustausch laufen über die Oberfläche, wachsen also nur mit k². Darum haben kleine Lebewesen und Zellen relativ viel Austauschfläche, und große Zellen teilen sich, bevor ihr Verhältnis zu klein wird
-- Gefäßquerschnitt: doppelter Durchmesser bedeutet vierfache Fläche
-- π ≈ 3,14; zum Überschlagen genügt 3
+- Bei gleicher Dichte ist die Masse proportional zum Volumen, wächst also mit k³; Wärmeabgabe und Stoffaustausch laufen über die Oberfläche, und die Austauschfläche wächst nur mit k²; bei gleichem Fluss pro Fläche gilt das auch für Wärmeabgabe und Stoffaustausch. Darum haben kleine Lebewesen und Zellen relativ viel Austauschfläche, und große Zellen teilen sich, bevor ihr Verhältnis zu klein wird
 = Zusammenhänge und was der TMS fragt
 - Physik: Strömungsgeschwindigkeit = Volumenstrom : Querschnittsfläche; Druck = Kraft : Fläche
 - Biologie: Oberfläche-Volumen-Verhältnis von Zellen, Lungenbläschen und Darmzotten; Medizin: Dosierung nach Körperoberfläche bei Kindern
-- Typische Aufgaben: Volumen eines Gefäßes oder einer Spritze, Wirkung einer Radius- oder Durchmesseränderung, Masse eines größeren Körpers bei gleichen Proportionen
+- Typische Aufgaben: Volumen eines Gefäßes oder einer Spritze, Wirkung einer Radius- oder Durchmesseränderung, Masse eines größeren Körpers bei gleichen Proportionen, eine Strecke mit Pythagoras, eine Höhe über ähnliche Dreiecke, eine Fläche nach Maßstab
 T Radius | Abstand vom Mittelpunkt zum Rand; halber Durchmesser
 T Mantelfläche | gekrümmte Seitenfläche eines Zylinders: 2π·r·h
 T Oberfläche-Volumen-Verhältnis | Oberfläche geteilt durch Volumen; bei kleinen Körpern groß
 T Hypotenuse | längste Seite im rechtwinkligen Dreieck, gegenüber dem rechten Winkel
+T Kathete | eine der beiden Seiten, die den rechten Winkel bilden
+T Ähnliche Figuren | Figuren, deren Längen alle im selben Verhältnis stehen und deren Winkel gleich sind
+T Maßstab 1 : n | 1 Längeneinheit auf dem Plan entspricht n Längeneinheiten in Wirklichkeit
 T Skalierungsfaktor | Faktor, um den alle Längen eines Körpers vergrößert oder verkleinert werden
-> **Beispiel 1: Spritze.** Eine Spritze hat innen den Radius r = 1 cm und eine Füllhöhe von h = 5 cm. Welches Volumen fasst sie?
-+ 1. Grundfläche: π · r² = π · 1 cm² ≈ 3,14 cm².
-+ 2. Volumen: 3,14 cm² · 5 cm ≈ 15,7 cm³.
-+ 3. Einheit: 1 cm³ = 1 ml, also etwa 15,7 ml.
+> **Beispiel 1 (leicht): Trapez als Querschnitt.** Ein Wassergraben hat einen trapezförmigen Querschnitt: oben 6 m breit, unten 4 m, 2 m tief. Wie groß ist der Querschnitt, und wie viel Wasser fasst der Graben auf 100 m Länge?
++ 1. Trapez: A = ½ · (6 m + 4 m) · 2 m = 5 m · 2 m = 10 m².
++ 2. Der Graben ist ein Prisma: Grundfläche mal Länge, V = 10 m² · 100 m = 1000 m³.
++ 3. 1 m³ = 1000 l, also 10⁶ l.
 +
-+ **Beispiel 2: Wie schnell fließt das Blut in der Aorta?** Das Herz fördert 6 l/min, die Aorta hat einen Durchmesser von 2 cm.
++ **Beispiel 2 (mittel): Wie schnell fließt das Blut in der Aorta?** Das Herz fördert 6 l/min, die Aorta hat einen Durchmesser von 2 cm.
 + 1. Radius 1 cm, Querschnitt π · 1 cm² ≈ 3,14 cm².
 + 2. Volumenstrom: 6 l/min = 6000 cm³ : 60 s = 100 cm³/s.
 + 3. Geschwindigkeit = Volumenstrom : Fläche = 100 : 3,14 ≈ 32 cm/s.
 + 4. Einheitenprobe: (cm³/s) : cm² = cm/s.
 +
-+ **Beispiel 3: Kind und Erwachsener.** Ein Kind sei vereinfacht ein auf die Hälfte verkleinerter Erwachsener (alle Längen × ½). Wie ändern sich Oberfläche, Masse und Oberfläche pro kg?
++ **Beispiel 3 (mittel): Pythagoras, Kathete gesucht.** Eine Rampe ist 2,6 m lang und überwindet eine Höhe von 1 m. Wie lang ist sie, waagerecht gemessen?
++ 1. Die Rampe selbst liegt gegenüber dem rechten Winkel zwischen Boden und Höhe: Sie ist die Hypotenuse, c = 2,6 m. Gesucht ist eine Kathete.
++ 2. a = √(c² − b²) = √(6,76 − 1) m = √5,76 m.
++ 3. √5,76 = 2,4 (24² = 576), also 2,4 m. Das Dreieck ist 5–12–13 mal 0,2.
++ 4. Falsch wäre √(6,76 + 1) ≈ 2,8 m: Eine Kathete kann nicht länger als die Hypotenuse sein.
++
++ **Beispiel 4 (mittel): Kugel.** Ein Medizinball hat einen Durchmesser von 30 cm. Wie groß sind Volumen und Oberfläche?
++ 1. Radius 15 cm; r² = 225 cm², r³ = 3375 cm³.
++ 2. V = 4/3 · π · 3375 cm³ = 4500π cm³ ≈ 14 100 cm³ ≈ 14 l.
++ 3. O = 4π · 225 cm² = 900π cm² ≈ 2830 cm².
++ 4. Kontrolle mit V ≈ 0,52 · d³: 0,52 · 27 000 cm³ ≈ 14 000 cm³.
++
++ **Beispiel 5 (mittel): Höhe aus dem Schatten.** Auf einem waagerechten Schulhof wirft ein senkrechter, 1,5 m hoher Pfosten einen 2 m langen Schatten. Zur selben Zeit ist der Schatten eines senkrechten Kletterturms 36 m lang. Wie hoch ist der Turm?
++ 1. Beide Dreiecke aus Höhe, Schatten und Sonnenstrahl haben einen rechten Winkel und denselben Einfallswinkel der Sonne: Sie sind ähnlich.
++ 2. Also ist Höhe : Schatten bei beiden gleich: 1,5 : 2 = 3 : 4 = 0,75.
++ 3. Turm: 36 m · 0,75 = 27 m.
++ 4. Falsch wäre, die Differenz zu übertragen (Schatten 0,5 m länger als die Höhe, also 36 m − 0,5 m = 35,5 m) oder das Verhältnis umzudrehen (36 m · 4/3 = 48 m): Bei ähnlichen Figuren gilt ein gemeinsamer Faktor, und der Turm ist wie der Pfosten niedriger als sein Schatten.
++
++ **Beispiel 6 (TMS-Niveau): Maßstab.** Auf einer Karte im Maßstab 1 : 20 000 ist ein rechteckiger Park 3 cm lang und 2 cm breit. Wie groß ist er in Wirklichkeit, in m² und in Hektar?
++ 1. Längen umrechnen: 3 cm · 20 000 = 60 000 cm = 600 m; 2 cm · 20 000 = 400 m.
++ 2. Fläche: 600 m · 400 m = 240 000 m² = 24 ha.
++ 3. Gegenprobe über n²: 6 cm² · 20 000² = 6 · 4 · 10⁸ cm² = 2,4 · 10⁹ cm²; durch 10⁴ ergibt 2,4 · 10⁵ m².
++ 4. Falsch wäre 6 cm² · 20 000 = 1,2 · 10⁵ cm² = 12 m²: Flächen wachsen mit dem Quadrat des Maßstabs.
++
++ **Beispiel 7 (TMS-Niveau): Kind und Erwachsener.** Ein Kind sei vereinfacht ein auf die Hälfte verkleinerter Erwachsener (alle Längen × ½). Wie ändern sich Oberfläche, Masse und Oberfläche pro kg?
 + 1. Oberfläche: × (½)² = ¼.
 + 2. Masse (bei gleicher Dichte proportional zum Volumen): × (½)³ = ⅛.
 + 3. Oberfläche pro kg: ¼ : ⅛ = 2, also doppelt so viel.
 + 4. Folge: Bei gleichem Wärmestrom pro Fläche gibt das Kind pro kg doppelt so viel Wärme ab und kühlt schneller aus.
-+
-+ **Beispiel 4: Pythagoras.** Ein Patient geht 6 m geradeaus und dann rechtwinklig 8 m weiter. Wie weit ist er in Luftlinie vom Start entfernt?
-+ 1. Die beiden Wege sind die Katheten, die Luftlinie ist die Hypotenuse.
-+ 2. c² = 6² + 8² = 36 + 64 = 100.
-+ 3. c = 10 m (das Dreieck 3–4–5, verdoppelt).
-! Merke: alle Längen doppelt (etwa der Radius einer Kugel) → 4-fache Fläche, 8-faches Volumen. Flächen mit k², Volumen mit k³.
+! Merke: Dreieck ½ · g · h, Trapez ½ · (a + c) · h, Kreis π · r², Kugel 4/3 · π · r³ und 4π · r², Quaderoberfläche 2 · (ab + ac + bc). Pythagoras: Hypotenuse mit Plus, Kathete mit Minus. Alle Längen doppelt (etwa der Radius einer Kugel) → 4-fache Fläche, 8-faches Volumen; Maßstab 1 : n → Flächen mal n².
 ? - Durchmesser und Radius nicht verwechseln: Steht der Durchmesser da, erst halbieren, dann quadrieren.
++ - Beim Dreieck oder Trapez die schräge Seite statt der senkrechten Höhe einsetzen oder das ½ vergessen.
++ - Bei gesuchter Kathete die Quadrate addieren statt subtrahieren; das Ergebnis wäre länger als die Hypotenuse.
 + - Flächen- und Volumeneinheiten wie Längen umrechnen: 1 m² sind 10 000 cm², nicht 100 cm².
++ - Beim Maßstab Flächen nur mit n statt mit n² multiplizieren.
 + - Bei einer Vergrößerung aller Längen um 10 % die Masse auch nur um 10 % erhöhen; richtig ist 1,1³ ≈ 1,33, also etwa +33 %.
+U Wie groß ist die Fläche eines Kreises mit dem Durchmesser 6 cm? | Erst den Radius bestimmen. | r = 3 cm, A = π · 9 cm² ≈ 28,3 cm².
+U Der Zylinder einer Spritze hat einen Innenradius von 1,5 cm. Der Kolben wird 4 cm weit zurückgezogen. Welches Volumen wird aufgezogen? | Zylinder: Grundfläche mal Höhe; 1 cm³ = 1 ml. | π · (1,5 cm)² · 4 cm = π · 2,25 cm² · 4 cm = 9π cm³ ≈ 28,3 cm³ = 28,3 ml.
+U Ein Läufer läuft 6 m geradeaus und dann rechtwinklig 8 m weiter. Wie weit ist er in Luftlinie vom Start entfernt? | Die beiden Wege sind die Katheten. | c² = 36 + 64 = 100, c = 10 m (das Dreieck 3–4–5, verdoppelt).
+U Ein Fernsehbildschirm hat eine Diagonale von 1,3 m und eine Breite von 1,2 m. Wie hoch ist er? | Die Diagonale ist die Hypotenuse; gesucht ist eine Kathete. | √(1,69 − 1,44) m = √0,25 m = 0,5 m (5–12–13 mal 0,1).
+U Welches Volumen und welche Oberfläche hat eine Kugel mit dem Radius 3 cm? | r³ = 27 und r² = 9 einsetzen. | V = 4/3 · π · 27 cm³ = 36π cm³ ≈ 113 cm³; O = 4π · 9 cm² = 36π cm² ≈ 113 cm². Gleiche Zahlenwerte nur, weil hier O/V = 3/r = 1 pro cm ist.
+U Auf einer Wanderkarte im Maßstab 1 : 50 000 ist ein Weg 2,4 cm lang. Wie lang ist er in Wirklichkeit? | Länge mal n, dann in km umrechnen. | 2,4 cm · 50 000 = 120 000 cm = 1200 m = 1,2 km.
 F Welche Fläche hat ein Kreis mit Radius 2 cm? | 4π ≈ 12,6 cm².
 F Wie ändert sich das Volumen einer Kugel bei dreifachem Radius? | Es wird 27-mal so groß.
 F Welches Volumen hat ein Zylinder mit r = 2 cm und h = 10 cm? | 40π ≈ 126 cm³ = 126 ml.
-F Wie viele Liter fasst ein Würfel mit 1 m Kantenlänge? | 1000 l.
+F Welche Oberfläche hat ein Quader von 2 cm mal 3 cm mal 4 cm? | 2 · (6 + 8 + 12) cm² = 52 cm².
 F Wie lang ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Katheten 5 und 12? | 13, denn 25 + 144 = 169.
+F Auf welches Vielfache wächst eine Fläche beim Maßstab 1 : 100? | Auf das 10 000-Fache (100²).
+F Ein senkrechter, 1 m hoher Stab wirft 1,5 m Schatten, ein Haus daneben zur selben Zeit 12 m. Wie hoch ist das Haus? | 12 m · 1/1,5 = 8 m (Höhe : Schatten ist bei beiden gleich).
 
 #M4K
 Z Du kannst mit dem Zählprinzip (Produktregel) die Zahl der Möglichkeiten mehrstufiger Entscheidungen bestimmen und weißt, wann man addiert statt multipliziert.
