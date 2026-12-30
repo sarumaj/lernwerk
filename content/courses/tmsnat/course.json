@@ -25,6 +25,7 @@
       "name": "Chemie",
       "icon": "⚗️",
       "color": "#f2600c",
+      "figures": "required",
       "tips": [
         "Ein Mol sind etwa 6,022 · 10²³ Teilchen.",
         "Oxidation ist Elektronenabgabe, Reduktion Elektronenaufnahme. Beides passiert immer zusammen.",

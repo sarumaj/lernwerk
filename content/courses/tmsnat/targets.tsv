@@ -38,44 +38,44 @@ PH-VEKTOR	1	Vektoren: Komponenten zerlegen, Resultierende bilden (in Mechanik-Au
 NW-CA1	1	Atomkern, Elektronenhülle; Ordnungszahlen	P6	S. 2	O	CA1	3	3	
 NW-CA2	1	Atommasse, Isotope	P6	S. 2	O	CA2	3	3	
 NW-CA3	1	Elektronegativität	P6	S. 2	O	CA3	3	3	
-NW-CA4	1	Periodensystem der Elemente	P6	S. 2	O	CA4	3	3	
-NW-CA5	1	Radioaktivität	P6	S. 2	O	CA5	4	4	
-NW-CB1	1	Ionische Bindung	P6	S. 2	O	CB1	3	3	
-NW-CB2	1	kovalente Bindung	P6	S. 2	O	CB2	3	3	
+NW-CA4	1	Periodensystem der Elemente	P6	S. 2	O	CA4	4	3	
+NW-CA5	1	Radioaktivität	P6	S. 2	O	CA5	6	4	
+NW-CB1	1	Ionische Bindung	P6	S. 2	O	CB1	4	3	
+NW-CB2	1	kovalente Bindung	P6	S. 2	O	CB2	5	3	
 NW-CB3	1	Wasserstoffbrückenbindung	P6	S. 2	O	CB3	3	3	
 NW-CB4	1	van der Waals Bindungen	P6	S. 2	O	CB4	3	3	
-NW-CZ1	1	Phasen und -übergänge	P6	S. 2	O	CZ1	3	3	
-NW-CZ2	1	Stoffe, Gemische, Lösungen	P6	S. 2	O	CZ2	3	3	
+NW-CZ1	1	Phasen und -übergänge	P6	S. 2	O	CZ1	5	3	
+NW-CZ2	1	Stoffe, Gemische, Lösungen	P6	S. 2	O	CZ2	4	3	
 NW-CZ3	1	hydrophil/hydrophob, Löslichkeit	P6	S. 2	O	CZ3	3	3	
-NW-CR1	1	Formelschreibweise; Stöchiometrie	P6	S. 2	O	CR1	6	4	
-NW-CR2	1	Exotherm/endotherm und exergon/endergon	P6	S. 2	O	CR2	3	3	
+NW-CR1	1	Formelschreibweise; Stöchiometrie	P6	S. 2	O	CR1*	7	4	
+NW-CR2	1	Exotherm/endotherm und exergon/endergon	P6	S. 2	O	CR2	4	3	
 NW-CR3	1	Massenwirkungsgesetz und Gleichgewichte	P6	S. 2	O	CR3	3	3	
 NW-CR4	1	Aktivierungsenergie, Katalysator	P6	S. 2	O	CR4	3	3	
-NW-CR5	1	Reaktionsgeschwindigkeit	P6	S. 2	O	CR5	3	3	
+NW-CR5	1	Reaktionsgeschwindigkeit	P6	S. 2	O	CR5	4	3	
 NW-CC1	1	Stoffmenge, molare Masse	P6	S. 2	O	CC1	4	4	
-NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P6	S. 2	O	CC2	4	4	
+NW-CC2	1	Konzentrationen, Molarität, Osmolarität	P6	S. 2	O	CC2*	7	4	
 NW-CC3	1	Verdünnungen	P6	S. 2	O	CC3	4	4	
-NW-CO1	1	Redoxreaktionen	P6	S. 2	O	CO1	3	3	
+NW-CO1	1	Redoxreaktionen	P6	S. 2	O	CO1	4	3	
 NW-CO2	1	Oxidationszahlen	P6	S. 2	O	CO2	3	3	
-NW-CO3	1	Galvanisches Element	P6	S. 2	O	CO3	3	3	
-NW-CO4	1	Spannungsreihe	P6	S. 2	O	CO4	3	3	
-NW-CG1	1	Kohlenstoff; funktionelle Gruppen	P6	S. 2	O	CG1	3	3	
-NW-CG2	1	Alkane, Alkene, Alkine	P6	S. 2	O	CG2	3	3	
+NW-CO3	1	Galvanisches Element	P6	S. 2	O	CO3	4	3	
+NW-CO4	1	Spannungsreihe	P6	S. 2	O	CO4	4	3	
+NW-CG1	1	Kohlenstoff; funktionelle Gruppen	P6	S. 2	O	CG1	4	3	
+NW-CG2	1	Alkane, Alkene, Alkine	P6	S. 2	O	CG2*	6	3	
 NW-CG3	1	Alkohole, Aldehyde, Ketone	P6	S. 2	O	CG3	3	3	
-NW-CG4	1	Carbonsäuren, Ester	P6	S. 2	O	CG4	3	3	
-NW-CG5	1	Aromaten (Benzol)	P6	S. 2	O	CG5	3	3	
-NW-CG6	1	Kohlenhydrate	P6	S. 2	O	CG6	3	3	
+NW-CG4	1	Carbonsäuren, Ester	P6	S. 2	O	CG4	4	3	
+NW-CG5	1	Aromaten (Benzol)	P6	S. 2	O	CG5	4	3	
+NW-CG6	1	Kohlenhydrate	P6	S. 2	O	CG6	4	3	
 NW-CG7	1	Proteine	P6	S. 2	O	CG7	3	3	
 NW-CG8	1	Fette	P6	S. 2	O	CG8	3	3	
-NW-CG9	1	Isomerie	P6	S. 2	O	CG9	9	3	
-NW-CG9-ZUCKER	1	Isomerie bei Kohlenhydraten: D/L in der Fischer-Projektion, Enantiomere, Epimere	P6	S. 2	O	CG9	6	6	tag:zucker
-NW-CS1	1	pH-Wert	P6	S. 2	O	CS1	4	4	
-NW-CS2	1	Henderson-Hasselbalch-Gleichung; Puffer	P6	S. 2	O	CS2	4	4	
-NW-CS3	1	Säuren/Basen nach Brönsted	P6	S. 2	O	CS3	3	3	
+NW-CG9	1	Isomerie	P6	S. 2	O	CG9*	12	3	
+NW-CG9-ZUCKER	1	Isomerie bei Kohlenhydraten: D/L in der Fischer-Projektion, Enantiomere, Epimere	P6	S. 2	O	CG9*	6	6	tag:zucker
+NW-CS1	1	pH-Wert	P6	S. 2	O	CS1	5	4	
+NW-CS2	1	Henderson-Hasselbalch-Gleichung; Puffer	P6	S. 2	O	CS2	5	4	
+NW-CS3	1	Säuren/Basen nach Brönsted	P6	S. 2	O	CS3	4	3	
 NW-CS4	1	Autoprotolyse/Ionenprodukt des Wassers	P6	S. 2	O	CS4	3	3	
 NW-CS5	1	Säurestärke	P6	S. 2	O	CS5	3	3	
-NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P6	S. 2	O	CS6	3	3	
-NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P6	S. 2	O	CS7	4	3	
+NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P6	S. 2	O	CS6*	5	3	
+NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P6	S. 2	O	CS7*	5	3	
 NW-BZ1	1	Prokaryonten	P6	S. 3	O	BZ1	3	3	
 NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P6	S. 3	O	BZ2	4	4	
 NW-BZ3	1	Membranen	P6	S. 3	O	BZ3	4	4	
@@ -111,9 +111,9 @@ NW-BV1	1	Darwinsche Theorie	P6	S. 3	O	BV1	3	3
 NW-BV2	1	Endosymbiontentheorie	P6	S. 3	O	BV2	3	3	
 NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P6	S. 1	O	M4*	9	3	tag:kombinatorik
 NW-PO2-KONKAV	1	Strahlengang an konkaven Linsen	P6	S. 1	O	PO2	3	3	tag:konkav
-NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P6	S. 2	O	CR1	3	3	tag:redoxgleichung
+NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P6	S. 2	O	CR1*	3	3	tag:redoxgleichung
 NW-CG5-MESO	1	Mesomerie	P6	S. 2	O	CG5	3	3	tag:mesomerie
-NW-CS7-HAERTE	1	Wasserhärte	P6	S. 2	O	CS7	3	3	tag:wasserhaerte
+NW-CS7-HAERTE	1	Wasserhärte	P6	S. 2	O	CS7*	3	3	tag:wasserhaerte
 NW-BZ5-KEIM	1	Keimzellen	P6	S. 3	O	BZ5	3	3	tag:keimzellen
 NW-BG1-GENE	1	Gene und Vererbung	P6	S. 3	O	BG1	3	3	tag:vererbung
 NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	13	10	chart:any
