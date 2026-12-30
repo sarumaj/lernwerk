@@ -6,7 +6,7 @@
 <!-- cspell:words Ergebnis Formeln Fristen Geplante Keimzellen Naturwissenschaften Termine -->
 <!-- cspell:words Testregeln Themenkatalog Universität Vererbung Wasserhärte Wichtiges -->
 <!-- cspell:words Zusammensetzung Aktuelles Bewerbung Hinweise Inhalt Kenntnisse Lernplattform -->
-<!-- cspell:words Naturwissenschaftliche Regeln Techniken -->
+<!-- cspell:words Naturwissenschaftliche Regeln Techniken Kombinatorik -->
 
 What is planned for Lernwerk, in order. It builds on the coverage rule (`targets.tsv`, from PR #9).
 The TMSnat items come from the coverage audit of December 2026 (an audit of the course against the
