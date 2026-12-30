@@ -17,8 +17,10 @@ E Im arithmetischen Problemlösen sind die Rechnungen einfach, die Zeit ist knap
 - Einsetzen: eine Gleichung nach einer Unbekannten auflösen und in die andere einsetzen
 - Symmetrische Aufgaben (3 A + 2 B und 2 A + 3 B) löst man am schnellsten durch Addieren und Subtrahieren beider Gleichungen: Das ergibt Summe und Differenz von A und B
 - „Alles von einer Sorte“: Bei Mischungen aus zwei Sorten (Köpfe und Beine, Münzen, Bälle zu zwei Preisen) nimmt man an, alles wäre die billigere Sorte; der Überschuss geteilt durch den Unterschied pro Stück ergibt die Zahl der teureren
+B a-koepfe-beine.svg | Köpfe und Beine aus Beispiel 4: Wären alle 20 Tiere Hühner, hätten sie $20 \cdot 2 = 40$ Beine. Die fehlenden 16 Beine bringen die Kaninchen mit je 2 zusätzlichen Beinen: $16 : 2 = 8$ Kaninchen, 12 Hühner.
 = Typische Aufgaben und Kontrolle
 - Altersaufgaben: Tabelle heute / später anlegen; alle werden gleich viel älter
+B a-altersaufgabe-balken.svg | Balkenmodell zu Beispiel 1: Heute Tochter $x$, Mutter $4x$; in 6 Jahren kommt bei beiden ein Block 6 dazu. Die Mutter in 6 Jahren ist so lang wie dreimal die Tochter in 6 Jahren ($4x + 6 = 3x + 18$). Nach dem Umsortieren deckt das vierte $x$ genau zwei Sechser: $x = 12$.
 - Am Ende die Probe im Text machen
 - Rückwärtsrechnen mit den Optionen: Die Antworten sind meist der Größe nach geordnet. Mit der mittleren beginnen. Ist das Ergebnis zu groß und wächst es mit dem eingesetzten Wert, kommen nur die kleineren Optionen in Frage; fällt es mit dem eingesetzten Wert, die größeren. So genügen meist höchstens zwei Proben
 - Plausibilität: Eine Anzahl ist eine ganze Zahl ab null, ein Alter in vollen Jahren ebenfalls ganzzahlig; ein Ergebnis wie 7,5 Kinder zeigt einen Fehler in der Gleichung
@@ -72,12 +74,14 @@ E Ein Verhältnis vergleicht Größen in „Teilen“: 3 : 2 heißt, auf je 3 Te
 = Was ein Verhältnis sagt
 P Ein Verhältnis a : b sagt nur, wie oft die eine Menge in die andere passt, nicht wie groß sie sind. 3 : 2 kann 3 und 2 Personen heißen, 30 und 20 oder 300 und 200. Darum setzt man die Mengen als Vielfache eines unbekannten Teils k an: 3k und 2k. Das Ganze besteht dann aus 3k + 2k = 5k, und daraus liest man die Anteile ab: Die erste Sorte ist 3/5 des Ganzen, die zweite 2/5. Ein Verhältnis ändert sich nicht, wenn man beide Seiten mit derselben Zahl multipliziert oder durch sie teilt (erweitern und kürzen wie bei Brüchen): 12 : 8 = 3 : 2.
 - Aufteilen: Teile zählen, Gesamtmenge durch die Zahl der Teile teilen (Wert eines Teils), dann mit den Teilen jeder Sorte multiplizieren
+B a-verhaeltnis-aufteilen.svg | 360 € im Verhältnis 4 : 3 : 2 (Beispiel 1): 9 gleiche Teile zu je 40 €. Platz 1 bekommt 4 Teile (160 €), Platz 2 drei (120 €), Platz 3 zwei (80 €).
 - Anteil einer Sorte = ihre Teile : alle Teile. Bei 2 : 3 sind das 2/5 und 3/5, nicht 2/3
 - Ist nur eine Sorte bekannt, rechnet man vom Teil aus: Bei 3 : 2 und 18 Mädchen ist ein Teil 6, also gibt es 12 Jungen
 - Ist der Unterschied bekannt, auch: Bei 5 : 3 und 10 Personen Unterschied sind 2 Teile 10 Personen, ein Teil 5
 = Verhältnisse verketten
 - a : b = 2 : 3 und b : c = 3 : 4 → a : b : c = 2 : 3 : 4, weil b in beiden Verhältnissen 3 Teile hat
 - Hat b verschiedene Teilzahlen, erst erweitern: In beiden Verhältnissen muss b dieselbe Zahl von Teilen haben, sonst misst man mit zwei verschiedenen Einheiten. Man erweitert auf das kgV der beiden b-Werte (a : b = 3 : 2, b : c = 4 : 5 → 6 : 4 und 4 : 5 → 6 : 4 : 5)
+B a-verhaeltnis-verketten.svg | Verkettetes Verhältnis aus Beispiel 2: Anfänger zu Fortgeschrittenen 3 : 2 wird durch Teilen jedes Teils zu 6 : 4, damit die Fortgeschrittenen wie in 4 : 5 vier Teile haben. Zusammen 6 : 4 : 5 = 15 Teile zu je $75 : 15 = 5$ Personen.
 = Wenn sich ein Verhältnis ändert
 P Kommen Personen hinzu oder gehen welche, ändert sich das Verhältnis, aber nicht die Zahl der anderen Sorte. Man setzt darum für den Anfang 3k und 2k an und schreibt das neue Verhältnis als Gleichung. Beispiel: Mädchen zu Jungen 5 : 4; nachdem 3 Mädchen gehen, ist es 1 : 1. Dann gilt 5k − 3 = 4k, also k = 3: Anfangs waren es 15 Mädchen und 12 Jungen. Diese Gleichung ist meist schneller als jedes Probieren, und die Probe ist leicht.
 - Ansatz: Anfangsmengen als ak und bk, Änderung anbringen, neues Verhältnis als Gleichung ((5k − 3) : 4k = 1 : 1 heißt 5k − 3 = 4k)
@@ -137,11 +141,13 @@ P Der Durchschnitt (das arithmetische Mittel) verteilt eine Summe gleichmäßig:
 - Hinzugekommener Wert = neue Summe − alte Summe; weggefallener Wert = alte Summe − neue Summe (vorher je Durchschnitt · Anzahl bilden)
 - Kommt ein Wert über dem Durchschnitt hinzu, steigt der Durchschnitt; liegt er darunter, fällt er; genau auf dem Durchschnitt bleibt er gleich
 - Steigt der Durchschnitt von n Werten durch einen neuen Wert um d, liegt der neue Wert um (n + 1) · d über dem alten Durchschnitt: Er muss allen n + 1 Werten d „abgeben“. Beispiel: 9 Werte mit Schnitt 30, ein zehnter hebt ihn um 2: neuer Wert 30 + 10 · 2 = 50
+B a-durchschnitt-ausgleich.svg | Beispiel 1 als Säulen: Acht Werte 15, der neunte 24. Er gibt seine 8 Punkte über 16 ab, je einen an die anderen, und alle stehen auf dem neuen Schnitt 16. Über die Summen: $9 \cdot 16 - 8 \cdot 15 = 144 - 120 = 24$.
 - Wird ein Wert ersetzt, ändert sich die Summe um die Differenz: Schnitt 6 bei 10 Werten, eine 2 wird durch 12 ersetzt: Summe + 10, Schnitt 7
 = Gewichtete Durchschnitte
 P Haben zwei Gruppen verschiedene Größen, darf man ihre Durchschnitte nicht einfach mitteln. 10 Personen mit 70 kg und 30 Personen mit 80 kg wiegen zusammen 700 + 2400 = 3100 kg, im Mittel 77,5 kg, nicht 75 kg. Jede Gruppe zählt so oft, wie sie Mitglieder hat. Daraus folgt eine schnelle Kontrolle: Der Gesamtdurchschnitt liegt immer zwischen den beiden Gruppendurchschnitten, und zwar näher bei der größeren Gruppe. Die Abstände zum Gesamtdurchschnitt verhalten sich umgekehrt wie die Gruppengrößen (wie beim Mischungskreuz): 77,5 liegt 7,5 von 70 und 2,5 von 80 entfernt, und 7,5 : 2,5 = 3 : 1 = 30 : 10.
 - Gesamtdurchschnitt = (n₁ · d₁ + n₂ · d₂) : (n₁ + n₂)
 - Liegt das Ergebnis nicht zwischen den Gruppenwerten oder näher bei der kleineren Gruppe, ist etwas falsch
+B a-gewichtet-hebel.svg | Gewichteter Durchschnitt aus Beispiel 2 als Hebel: Kurs A (18 Personen, 12 Punkte) und Kurs B (12 Personen, 17 Punkte) balancieren bei 14. Die Abstände 2 und 3 verhalten sich umgekehrt wie die Gruppengrößen, $2 : 3 = 12 : 18$.
 - Die Konzentration einer Mischung ist ebenfalls ein gewichteter Durchschnitt, gewichtet mit den Volumina (Lektion „Mischen, Verdünnen, Anteile“)
 - Durchschnittsgeschwindigkeiten sind gewichtet mit der Zeit, nicht mit der Strecke (Lektion „Bewegung, Arbeit, Zeit“)
 = Der Erwartungswert
@@ -212,6 +218,7 @@ E Preise, Rabatte, Steuern und Zinsen sind Prozentrechnung in einer bestimmten V
 P Ein Preis mit Mehrwertsteuer ist der Nettopreis mal den Faktor 1 + Steuersatz. Die Steuer bezieht sich also auf den **Nettopreis**, nicht auf den Endpreis. Wer aus einem Bruttopreis von 238 € die 19 % Steuer herausrechnen will, darf darum nicht 19 % von 238 € abziehen: Die 238 € sind 119 % des Nettopreises. Genauso bei einem Rabatt: Nach 20 % Rabatt zahlt man 80 % des alten Preises. Rückwärts teilt man durch den Faktor.
 - Bruttopreis = Nettopreis · (1 + Steuersatz); Nettopreis = Bruttopreis : (1 + Steuersatz)
 - Enthaltene Steuer = Bruttopreis − Nettopreis = Bruttopreis · Steuersatz : (1 + Steuersatz). Bei 19 % ist das 19/119 des Bruttopreises, bei 7 % 7/107
+B a-steuer-faktor.svg | Beispiel 2: Die 7 % Steuer werden auf den Nettopreis 140 € aufgeschlagen, der Bruttopreis 149,80 € sind 107 %. Rückwärts durch $1{,}07$ teilen; 7 % von 149,80 € wären der falsche Grundwert.
 - Preis nach Rabatt = alter Preis · (1 − Rabatt); alter Preis = neuer Preis : (1 − Rabatt). Ein Rabatt von 20 % wird durch : 0,8 (also · 1,25) rückgängig gemacht, nicht durch + 20 %
 - Mehrere Änderungen nacheinander: Faktoren multiplizieren. +10 %, −20 %, +25 % ergeben 1,1 · 0,8 · 1,25 = 1,1, also +10 %. Die Reihenfolge der Faktoren spielt keine Rolle
 = Einfache Zinsen
@@ -223,6 +230,7 @@ P Bei **einfachen Zinsen** bringt das Kapital jedes Jahr denselben Betrag, weil 
 = Zinseszins
 P Beim **Zinseszins** bleiben die Zinsen auf dem Konto und werden im nächsten Jahr mitverzinst. Jedes Jahr wird das Guthaben mit demselben Faktor 1 + p multipliziert, nach n Jahren also mit (1 + p)ⁿ. Das ist exponentielles Wachstum wie in der Lektion „Exponentielle Vorgänge und Logarithmus“. Weil die Zinsen selbst Zinsen bringen, wächst das Guthaben schneller als bei einfachen Zinsen; der Unterschied ist im ersten Jahr null und wird mit jedem Jahr größer.
 - Endkapital = Anfangskapital · (1 + p)ⁿ; Anfangskapital = Endkapital : (1 + p)ⁿ
+B a-zinseszins-einfach.svg | Zinsen pro Jahr aus Beispiel 4 (2 000 € zu 10 %): Einfache Zinsen bringen jedes Jahr 200 €, Zinseszins 200, 220 und 242 €. Die orangen Stücke sind Zinsen auf Zinsen, zusammen $20 + 42 = 62$ €.
 - Zinssatz aus End- und Anfangswert: den Gesamtfaktor bilden (Endwert : Anfangswert) und erkennen, welche Potenz er ist. Dafür hilft die Tabelle der Zinsfaktoren
 - Zinsfaktoren kennen: 1,05² = 1,1025; 1,08² = 1,1664; 1,1² = 1,21; 1,1³ = 1,331; 1,2² = 1,44; 1,5² = 2,25
 - 70er-Regel für die Verdopplungszeit: etwa 70 : Zinssatz in Prozent Jahre (bei 7 % etwa 10 Jahre)
@@ -367,6 +375,7 @@ E Zahlenfolgen prüfen, ob du ein Muster schnell und sicher erkennst. Im Test gi
 P Unter jede Folge schreibt man die Differenzen benachbarter Glieder (das spätere minus das frühere). Diese eine Zeile verrät die meisten Bauarten. Sind die Differenzen gleich, wächst die Folge gleichmäßig (arithmetische Folge). Wachsen die Differenzen selbst gleichmäßig, bildet man eine zweite Zeile, die Differenzen der Differenzen; sind diese gleich, steckt ein Quadrat dahinter (wie bei 1, 4, 9, 16 mit den Differenzen 3, 5, 7 und den zweiten Differenzen 2, 2). Verdoppeln oder verdreifachen sich die Differenzen, ist ein Faktor im Spiel. Erst wenn die Differenzen kein Muster zeigen, prüft man die Quotienten.
 - 1. Differenzen gleich: arithmetische Folge, nächstes Glied = letztes + Differenz (5, 9, 13, 17 → 21)
 - 2. Differenzen wachsen gleichmäßig (zweite Differenzen gleich und nicht null): quadratisches Muster (2, 6, 12, 20: Differenzen 4, 6, 8; zweite Differenzen 2)
+B a-differenzen-tabelle.svg | Differenzenschema zu Beispiel 2: Unter 1, 4, 10, 19, 31 stehen die Differenzen 3, 6, 9, 12 und darunter die gleichen zweiten Differenzen 3. Von unten nach oben fortgesetzt: $12 + 3 = 15$, dann $31 + 15 = 46$.
 - 3. Differenzen wachsen mit einem Faktor (2, 4, 8, 16): ein Faktor 2 steckt in der Folge, oft „mal 2 plus/minus eine Zahl“
 - 4. Quotienten gleich: geometrische Folge, nächstes Glied = letztes · Quotient (3, 6, 12, 24 → 48; 81, 27, 9 → 3)
 - 5. Die Folge springt auf und ab: zwei verschachtelte Folgen (jedes zweite Glied getrennt) oder zwei abwechselnde Rechenschritte
@@ -446,11 +455,13 @@ P Eine **Primzahl** ist eine natürliche Zahl größer als 1, die nur durch 1 un
 = Die Zahl der Teiler
 P Jeder Teiler von n = 2³ · 3² entsteht, indem man aus der Zerlegung einen Teil der Faktoren nimmt: die 2 null-, ein-, zwei- oder dreimal (4 Möglichkeiten) und die 3 null-, ein- oder zweimal (3 Möglichkeiten). Nach dem Zählprinzip (Möglichkeiten multiplizieren) gibt es 4 · 3 = 12 Teiler. Allgemein hat n = pᵃ · qᵇ · rᶜ genau (a + 1) · (b + 1) · (c + 1) Teiler; die „+ 1“ steht für die Möglichkeit, den Faktor gar nicht zu nehmen. Die 1 und n selbst sind mitgezählt.
 - 72 = 2³ · 3²: (3 + 1) · (2 + 1) = 12 Teiler: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72
+B a-teiler-gitter.svg | Alle Teiler von $72 = 2^3 \cdot 3^2$ in einem Gitter: Jede Spalte nimmt die 2 null- bis dreimal, jede Zeile die 3 null- bis zweimal. Jedes Feld ist ein Teiler, zusammen $(3 + 1) \cdot (2 + 1) = 12$.
 - Teiler treten in Paaren auf (2 · 36, 3 · 24 …); nur bei Quadratzahlen ist einer allein (6 · 6 bei 36), darum haben genau die Quadratzahlen eine ungerade Zahl von Teilern
 - „Gleich große Gruppen, mindestens zwei, je mindestens zwei Personen“: Teiler zählen und 1 und n ausschließen
 = Reste: Wochentage und Uhrzeiten
 P Wochentage wiederholen sich alle 7 Tage, Uhrzeiten alle 24 Stunden. Für den Wochentag in 100 Tagen zählt darum nur der **Rest** beim Teilen durch 7: 100 = 14 · 7 + 2, also ist es zwei Wochentage später. Bei regelmäßigen Terminen muss man zusätzlich die Zahl der **Abstände** richtig zählen: Zwischen der 1. und der 20. Gabe liegen 19 Abstände, nicht 20, so wie zwischen dem 1. und dem 20. Glied einer Folge 19 Schritte liegen.
 - Tage bis zum Termin = (Nummer − 1) · Abstand; dann den Rest beim Teilen durch 7 bestimmen und so viele Wochentage weiterzählen
+B a-wochentag-rest.svg | Wochentag des 30. Trainings aus Beispiel 4: 29 Abstände zu 4 Tagen sind 116 Tage $= 16 \cdot 7 + 4$. Die 16 vollen Wochen führen wieder auf Montag, es zählt nur der Rest: Montag + 4 = Freitag.
 - Uhrzeit: Stunden durch 24 teilen; der Rest wird zur Uhrzeit addiert (über 24 hinaus wieder 24 abziehen)
 - Gleichzeitige Termine zweier Takte: nach dem kgV der Takte (Medikament alle 6 und alle 8 Stunden: alle 24 Stunden gemeinsam)
 = Zaunpfähle und Abstände
@@ -597,6 +608,7 @@ E Der ganze Test läuft ohne Taschenrechner: Er gehört zu den verbotenen Gegens
 P Jede Umformung beruht auf einer Rechenregel, die den Wert nicht ändert. **Zerlegen** nutzt das Distributivgesetz: 17 · 6 = (10 + 7) · 6 = 60 + 42. **Ergänzen** ebenfalls: 49 · 8 = (50 − 1) · 8 = 400 − 8. **Komma verschieben** beim Teilen nutzt, dass ein Quotient gleich bleibt, wenn man Dividend und Divisor mit derselben Zahl multipliziert: 4,8 : 0,06 = 480 : 6 = 80 (beide mal 100). **Runde Paare** nutzt, dass man die Faktoren eines Produkts beliebig ordnen darf: 4 · 7 · 25 = (4 · 25) · 7 = 700.
 - × 5 = × 10 : 2; × 25 = × 100 : 4; × 125 = × 1000 : 8; : 5 = : 10 × 2; : 0,5 = × 2; : 0,25 = × 4
 - Zerlegen: 17 · 6 = 10 · 6 + 7 · 6; 49 · 8 = 50 · 8 − 8; 99 · 7 = 700 − 7
+B a-zerlegen-flaeche.svg | Zerlegen und Ergänzen als Flächenmodell: $17 \cdot 6$ ist ein Rechteck aus $10 \cdot 6 = 60$ und $7 \cdot 6 = 42$, zusammen 102. $49 \cdot 8$ ist das Rechteck $50 \cdot 8 = 400$ ohne einen Streifen $1 \cdot 8$: 392.
 - Komma: erst ohne Kommas rechnen, am Ende die Stellen zählen oder per Überschlag setzen (0,3 · 0,04: 3 · 4 = 12, drei Nachkommastellen, 0,012)
 - Durch eine Dezimalzahl teilen: das Komma in beiden Zahlen gleich weit nach rechts verschieben, bis der Divisor ganz ist
 - Runde Paare suchen: 4 · 25 = 100, 8 · 125 = 1000, 2 · 5 = 10, 16 · 625 = 10 000

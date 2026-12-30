@@ -8,6 +8,7 @@ E „Fakten lernen“ prüft das Gedächtnis für Einzelheiten, die keinen inner
 - Reproduktionsphase: 20 Fragen in 7 Minuten, also gut 20 Sekunden pro Frage
 - Notizen zur Patientenliste sind erst in der Reproduktionsphase erlaubt: Beim Einprägen und während des Textverständnisses sind sie verboten, und wer in der Abfrage aus solchen Notizen abschreibt, begeht einen schweren Verstoß (tmsnat.org, „Testregeln“). In 7 Minuten für 20 Fragen hilft eine Notiz ohnehin kaum
 - Was die Wartezeit bedeutet: Abgefragt wird nicht das Kurzzeitgedächtnis, das nach Sekunden bis Minuten verblasst, sondern was nach fast einer Stunde voller anderer Inhalte noch abrufbar ist. Eine Technik muss also Spuren legen, die eine ganze Aufgabengruppe überstehen
+B f-ablauf-merkspanne.svg | Der Ablauf am Testtag: 6 Minuten Einprägen (15 Patienten, je 24 Sekunden), dann 50 Minuten Textverständnis, dann 7 Minuten Abfrage mit 20 Fragen. Die Merkbilder müssen die ganze Aufgabengruppe dazwischen überstehen; Notizen zur Liste sind erst in der Abfrage erlaubt.
 = Die Liste
 - Zu jedem Patienten: Name, Altersgruppe, Beruf, ein weiteres Merkmal, Diagnose; das Geschlecht steckt in der Berufsbezeichnung (Lehrerin, Lehrer) und wird mit abgefragt
 - Die Patienten stehen in Altersgruppen (im Beispiel der Broschüre etwa 20, 25, 35, 45 und 50 Jahre), bei 15 Patienten zu je 3, bei 20 zu je 4 Personen
@@ -19,6 +20,7 @@ E „Fakten lernen“ prüft das Gedächtnis für Einzelheiten, die keinen inner
 - Die falschen Optionen stammen von den anderen Patienten der Liste
 - Gefragt wird in verschiedenen Richtungen: von der Diagnose zum Beruf, vom Merkmal zum Namen, vom Beruf zum Alter, und über Alter und Geschlecht: „Welche Diagnose hat die Frau der Altersgruppe ca. 35 Jahre?“
 - Weil viele Richtungen vorkommen, reicht es nicht, Name → Diagnose zu lernen wie eine Vokabel. Fast jedes Merkmal muss als Einstieg taugen; das gelingt am ehesten, wenn alle fünf Angaben einer Person in einem einzigen Gedächtnisbild stecken
+B f-eintrag-fragen.svg | Der Eintrag aus Beispiel 1 mit seinen fünf Angaben um ein einziges Merkbild: Name, Alter, Beruf (mit dem Geschlecht), Merkmal und Diagnose. Jede Angabe kann in der Abfrage gegeben oder gesucht sein.
 - Weil die Distraktoren aus der Liste stammen, kommen dir alle Optionen bekannt vor. „Habe ich schon gesehen“ hilft deshalb nicht; entscheidend ist, zu wem eine Angabe gehört
 = Zusammenhänge und was der TMS fragt
 - Die nächste Lektion zeigt die Technik (Merkbild und Orte für die Altersgruppen), die übernächste die Abfrage und das Training
@@ -68,6 +70,7 @@ E Bilder und Geschichten helfen, Angaben ohne inneren Zusammenhang zu verbinden.
 - Jeder Altersgruppe einen festen Ort oder ein Symbol geben, das du schon vor dem Test festlegst
 - Vorschlag: 20 Jahre → Universität, 25 → erste Wohnung, 35 → Büro, 45 → Einfamilienhaus, 50 → Schrebergarten; ändern sich die Altersgruppen, die Orte nach der Reihenfolge vergeben
 - Das Merkbild spielt an diesem Ort; so ist das Alter mitgelernt, ohne eigene Mühe
+B f-orte-altersgruppen.svg | Fünf feste Orte für die Altersgruppen: Universität, erste Wohnung, Büro, Einfamilienhaus, Schrebergarten. Darunter Beispiel 1: Sommer (ca. 50 Jahre) wird zum Kapitän unter dem Sonnenschirm im Schrebergarten, den sein Hund in den geschwollenen großen Zeh (Gicht) beißt; ein Bild trägt alle fünf Angaben.
 - Die Orte sind Loci im Sinne der Loci-Methode: gut bekannte, unterscheidbare Plätze, an denen die Bilder abgelegt werden. Weil es nur fünf Altersgruppen sind, genügen fünf Orte, die du im Training immer wieder benutzt
 - Innerhalb eines Ortes können die drei oder vier Personen an verschiedenen Stellen stehen (im Büro am Schreibtisch, am Fenster, an der Tür). Das trennt sie und hilft bei ähnlichen Namen
 = Zeit einteilen
@@ -122,6 +125,7 @@ E In der Abfrage hast du rund 20 Sekunden pro Frage. Das reicht, wenn das Bild s
 - Keine Frage offen lassen und nicht hängen bleiben; unsichere Fragen markieren und am Ende noch einmal ansehen
 - Warum erst das Bild und dann die Optionen: Alle Optionen stammen aus der Liste und wirken vertraut. Wer zuerst liest, lässt sich von der vertrautesten Option leiten statt vom eigenen Bild
 - Ausschluss ist echtes Wissen: Wer sicher weiß, dass „Gicht“ zum Kapitän gehört und nur einmal vorkam, kann sie bei einer Frage zur Floristin streichen. Diagnosen können zweimal vorkommen (erste Lektion). Mit zwei bis drei sicher gestrichenen Optionen steigt die Trefferchance beim Raten deutlich
+B f-abruf-ausschluss.svg | Oben die Reihenfolge in der Abfrage: Die gegebene Angabe ruft das Bild ab; erst wenn keins kommt, werden die Optionen angesehen und sicher fremde gestrichen. Unten Beispiel 2: Gicht, Asthma und Tennisarm gehören sicher zu anderen und kamen nur einmal vor; von fünf Optionen bleiben zwei, die Trefferchance steigt von 1 zu 5 auf 1 zu 2.
 = Die Wartezeit überstehen
 - Zwischen Einprägen und Abfrage liegt das Textverständnis; währenddessen nicht an die Liste denken, sondern dem Text die volle Aufmerksamkeit geben
 - Direkt vor der Abfrage kurz die fünf Orte im Kopf durchgehen

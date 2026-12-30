@@ -54,6 +54,7 @@
       "name": "Mathematik",
       "icon": "📐",
       "color": "#d6339a",
+      "figures": "required",
       "tips": [
         "Erst 10 % mehr, dann 10 % weniger ergibt nicht 100 %, sondern 99 %.",
         "Beim Multiplizieren von Potenzen gleicher Basis werden die Exponenten addiert: 10³ · 10⁴ = 10⁷.",
@@ -66,6 +67,7 @@
       "name": "Quantitative und formale Probleme",
       "icon": "🧮",
       "color": "#5c940d",
+      "figures": "required",
       "tips": [
         "Gegeben, gesucht, Formel: Schreib die Größen kurz mit Einheit auf.",
         "Proportional oder antiproportional? Die Frage klärt viele Textaufgaben in Sekunden.",
@@ -76,6 +78,7 @@
       "name": "Arithmetisches Problemlösen",
       "icon": "🔢",
       "color": "#862e9c",
+      "figures": "required",
       "tips": [
         "Ohne Taschenrechner: Zehnerpotenzen ausklammern und mit glatten Zahlen rechnen.",
         "Erst kürzen, dann multiplizieren. Das spart Rechenschritte.",
@@ -126,6 +129,7 @@
       "name": "Fakten lernen",
       "icon": "🗂️",
       "color": "#364fc7",
+      "figures": "required",
       "tips": [
         "Verknüpf Name, Beruf und Diagnose zu einem Bild oder einer kleinen Geschichte. Das hilft, die Angaben zusammenzuhalten.",
         "Gedächtnispalast: Stell dir jeden Patienten an einer festen Station auf einem Weg vor, den du gut kennst."
@@ -136,6 +140,7 @@
       "name": "Strategie und Testtag",
       "icon": "🧭",
       "color": "#495057",
+      "figures": "required",
       "tips": [
         "Spiel den Testtag einmal komplett durch, mit allen Pausen. Dann kennst du deine Durststrecken.",
         "Plane Schlaf, Essen und Anreise für den Testtag so sorgfältig wie das Lernen."

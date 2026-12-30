@@ -9,6 +9,7 @@ P Stell dir die Zahlen auf einer Linie vor, wie ein Thermometer: rechts von der 
 - Zwei negative Zahlen addieren: Die Beträge addieren, das Vorzeichen bleibt negativ: −4 + (−6) = −10
 - Unterschiedliche Vorzeichen: den kleineren Betrag vom größeren abziehen, das Vorzeichen des größeren Betrags nehmen: −9 + 4 = −5, 9 + (−4) = 5
 - Der Abstand zweier Werte ist immer „größerer minus kleinerer“: Von −5 °C auf 3 °C steigt die Temperatur um 3 − (−5) = 8 Grad
+B m-zahlenstrahl-temperatur.svg | Kühlschrank (4 °C) und Gefrierfach (−18 °C) auf dem Zahlenstrahl: Der Unterschied ist $4 - (-18) = 22$ Grad; 5 Grad wärmer heißt 5 Schritte nach rechts, $-18 + 5 = -13$ °C.
 = Multiplizieren und Dividieren mit Vorzeichen
 P Warum ist Minus mal Minus Plus? Man kann es aus einem Muster ablesen. 3 · (−2) = −6, 2 · (−2) = −4, 1 · (−2) = −2, 0 · (−2) = 0: Jedes Mal, wenn der erste Faktor um 1 kleiner wird, wächst das Ergebnis um 2. Setzt man das Muster fort, folgt (−1) · (−2) = 2 und (−2) · (−2) = 4. Eine zweite Begründung: Das Minuszeichen bedeutet „umdrehen“. Einmal umdrehen zeigt in die Gegenrichtung, zweimal umdrehen wieder in die ursprüngliche Richtung.
 - Gleiche Vorzeichen ergeben ein positives, verschiedene ein negatives Ergebnis; für die Division gilt dasselbe: (−12) : (−3) = 4, (−12) : 3 = −4
@@ -23,6 +24,7 @@ P In einem Term wie 3 + 4 · 2 muss klar sein, was zuerst geschieht, sonst hätt
 - Ein Minus vor einer Klammer dreht jedes Vorzeichen darin um: 10 − (4 − 3) = 10 − 4 + 3 = 9
 = Distributivgesetz: ausmultiplizieren und ausklammern
 P Das Distributivgesetz sagt: a · (b + c) = a · b + a · c. Man sieht es an einem Rechteck mit der Höhe a, dessen Breite aus zwei Stücken b und c besteht. Seine Fläche ist einmal Höhe mal ganze Breite, a · (b + c), und einmal die Summe der beiden Teilflächen, a · b + a · c. Liest man die Gleichung von links nach rechts, multipliziert man aus; liest man sie von rechts nach links, klammert man einen gemeinsamen Faktor aus.
+B m-distributiv-rechteck.svg | Rechteck mit der Höhe 17 und der Breite 36 + 64: Die beiden Teilflächen $17 \cdot 36 + 17 \cdot 64$ ergeben zusammen $17 \cdot 100 = 1700$.
 - Ausmultiplizieren: 3 · (x + 4) = 3x + 12; mit Minus: −2 · (x − 5) = −2x + 10
 - Zwei Klammern: jedes Glied mit jedem: (a + b) · (c + d) = ac + ad + bc + bd
 - Ausklammern: 6x + 9 = 3 · (2x + 3); 7 · 13 + 7 · 7 = 7 · (13 + 7) = 7 · 20 = 140
@@ -97,12 +99,14 @@ P 1/2 + 1/3 ist nicht 2/5. Man kann nur Stücke derselben Größe zusammenzähle
 - Gleicher Nenner: Zähler addieren, Nenner bleibt: 2/9 + 5/9 = 7/9
 - Verschiedene Nenner: erweitern auf den Hauptnenner: 3/4 − 1/6 = 9/12 − 2/12 = 7/12
 - Mit ganzen Zahlen: 2 − 3/5 = 10/5 − 3/5 = 7/5
+B m-bruch-hauptnenner.svg | Halbe und Drittel werden zu Sechsteln: $\tfrac{1}{2} = \tfrac{3}{6}$ und $\tfrac{1}{3} = \tfrac{2}{6}$, zusammen $\tfrac{5}{6}$, nicht $\tfrac{2}{5}$.
 = Multiplizieren und Dividieren
 P Multiplizieren heißt „ein Anteil von einem Anteil“: Die Hälfte von einem Drittel ist ein Sechstel, also 1/2 · 1/3 = 1/6. Allgemein: Zähler mal Zähler, Nenner mal Nenner. Dividieren fragt: Wie oft passt der zweite Bruch in den ersten? In 3 Pizzen passen 6 halbe Pizzen, also 3 : 1/2 = 6 = 3 · 2. Durch einen Bruch teilen heißt darum mit seinem Kehrwert multiplizieren: Durch 1/2 teilen ist dasselbe wie mal 2, durch 2/3 teilen dasselbe wie mal 3/2.
 - Multiplizieren: $\dfrac{a}{b} \cdot \dfrac{c}{d} = \dfrac{a \cdot c}{b \cdot d}$; vorher über Kreuz kürzen: 4/9 · 3/8 = (1 · 1)/(3 · 2) = 1/6
 - Dividieren: $\dfrac{a}{b} : \dfrac{c}{d} = \dfrac{a}{b} \cdot \dfrac{d}{c}$: 3/4 : 3/8 = 3/4 · 8/3 = 2 (3/8 passt zweimal in 3/4)
 - Ein Doppelbruch ist eine Division: $\dfrac{2/3}{4/5}$ = 2/3 · 5/4 = 10/12 = 5/6
 - Teilt man eine positive Zahl durch eine Zahl zwischen 0 und 1, wird sie größer; multipliziert man sie damit, wird sie kleiner
+B m-bruch-teilen.svg | Wie oft passt $\tfrac{3}{20}$ l in $\tfrac{3}{4}$ l $= \tfrac{15}{20}$ l? Genau fünfmal: $\tfrac{3}{4} : \tfrac{3}{20} = \tfrac{3}{4} \cdot \tfrac{20}{3} = 5$ Portionen.
 = Bruch, Dezimalzahl, Prozent
 - Bruch → Dezimalzahl: Zähler durch Nenner teilen, oder auf Nenner 10, 100, 1000 erweitern: 3/8 = 375/1000 = 0,375
 - Dezimalzahl → Prozent: mal 100: 0,375 = 37,5 %. Prozent → Bruch: durch 100 und kürzen: 15 % = 15/100 = 3/20
@@ -171,6 +175,7 @@ P Eine Gleichung ist wie eine Waage im Gleichgewicht: Links und rechts liegt gle
 - Mit Klammern: erst ausmultiplizieren, dann ordnen: 2 · (x − 4) = x + 1 → 2x − 8 = x + 1 → x = 9
 - Mit Brüchen: mit dem Hauptnenner multiplizieren, dann sind die Brüche weg: x/3 + x/6 = 5, mal 6: 2x + x = 30, x = 10
 - Teilen durch einen Ausdruck mit der Unbekannten ist nur erlaubt, wenn er nicht null sein kann; im Zweifel ausklammern statt teilen
+B m-waage-gleichung.svg | Die Gleichung $3x + 5 = 20$ als Waage: Nimmt man auf beiden Seiten 5 weg, bleibt das Gleichgewicht, $3x = 15$; durch 3 geteilt ist $x = 5$.
 = Formeln umstellen
 P Beim Umstellen einer Formel behandelt man alle anderen Buchstaben wie Zahlen. Gesucht sei v in $F = \dfrac{m v^2}{r}$. Mit v ist nacheinander geschehen: quadrieren, mal m, durch r. Rückwärts: mal r, durch m, Wurzel ziehen. Also $F r = m v^2$, $v^2 = \dfrac{F r}{m}$, $v = \sqrt{\dfrac{F r}{m}}$. Eine Einheitenprobe oder ein Zahlenbeispiel zeigt, ob das Ergebnis stimmt.
 - Gesuchte Größe im Nenner: zuerst mit ihr multiplizieren, damit sie in den Zähler kommt: c = n/V nach V: c · V = n, V = n/c
@@ -181,6 +186,7 @@ P Beim Umstellen einer Formel behandelt man alle anderen Buchstaben wie Zahlen. 
 = Binomische Formeln
 - (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b². Alle drei folgen aus dem Distributivgesetz: Jedes Glied der ersten Klammer mal jedes der zweiten
 - Das Rechteckbild: Ein Quadrat mit der Seite a + b besteht aus a², b² und zwei Rechtecken a · b. Darum ist (a + b)² nicht a² + b²
+B m-binom-quadrat.svg | Das Quadrat mit der Seite $a + b$ besteht aus $a^2$, $b^2$ und zwei Rechtecken $a \cdot b$: $(a + b)^2 = a^2 + 2ab + b^2$.
 - Mit kleinen Zahlen: (1 + a)(1 − a) = 1 − a², also 1,1 · 0,9 = 1 − 0,01 = 0,99. Ein Wert, der um 10 % steigt und dann um 10 % fällt, landet bei 99 %
 - Kopfrechnen: 49 · 51 = (50 − 1)(50 + 1) = 2500 − 1 = 2499; 31² = 900 + 60 + 1 = 961
 = Zwei Gleichungen, zwei Unbekannte
@@ -260,12 +266,14 @@ P Liegt a zwischen zwei bekannten Quadratzahlen, liegt √a zwischen ihren Wurze
 - Für Zahlen knapp über 1 hilft die Näherung √(1 + x) ≈ 1 + x/2: √1,375 ≈ 1 + 0,375/2 ≈ 1,19; die Probe mit 1,17² ≈ 1,369 und 1,18² ≈ 1,392 zeigt, dass √1,375 ≈ 1,17 ist. Für größere x liegt die Näherung zu hoch
 - Verhältnisse: √(44/32) = √1,375 ≈ 1,17. Oft lohnt es sich, erst zu kürzen: 44/32 = 11/8
 - Prüfen durch Quadrieren ist schneller als Wurzelziehen: Welche Option ergibt quadriert den Ausgangswert?
+B m-wurzel-einschachteln.svg | $\sqrt{55}$ zwischen $\sqrt{49} = 7$ und $\sqrt{64} = 8$: 55 liegt 6 der 15 Schritte über 49, also etwa 0,4 des Weges; $\sqrt{55} \approx 7{,}4$.
 = Wurzeln aus Zehnerpotenzen
 - Gerade Hochzahl halbieren: √(10⁸) = 10⁴; √(9 · 10⁻⁶) = 3 · 10⁻³
 - Ungerade Hochzahl erst gerade machen: 4 · 10⁻⁷ = 40 · 10⁻⁸, √ ≈ 6,3 · 10⁻⁴ (√40 = 2 · √10 ≈ 6,32)
 - Zahl in Zweiergruppen vom Komma aus: √0,0049 = 0,07, denn 0,07² = 0,0049; √1600 = 40
 = Kleine Änderungen: (1 + x)ⁿ ≈ 1 + n · x
 P Wächst eine Länge um 3 %, wie stark wächst eine Fläche (Länge zum Quadrat)? Genau: 1,03² = 1,0609, also +6,09 %. Näherungsweise: +2 · 3 % = +6 %. Allgemein gilt für kleine x: (1 + x)ⁿ ≈ 1 + n · x. Der Grund: Beim Ausmultiplizieren von (1 + x)² = 1 + 2x + x² ist x² für kleine x winzig (0,03² = 0,0009). Für Wurzeln ist n = ½: √(1,04) ≈ 1,02.
+B m-kleine-aenderung.svg | Ein Quadrat mit der Seite $1{,}03$: Zum Quadrat 1 kommen zwei Streifen $0{,}03$ und die winzige Ecke $0{,}03^2 = 0{,}0009$, darum ist $1{,}03^2 \approx 1 + 2 \cdot 0{,}03 = 1{,}06$ (Streifen breiter gezeichnet).
 - Gilt gut bis etwa x = 10 % und nicht zu großes n; bei 10 % und n = 2 ist der Fehler 1 Prozentpunkt (1,1² = 1,21 statt 1,20)
 - Bei großen Änderungen versagt die Näherung: 1,5² = 2,25, nicht 2,0; zehnmal +10 % ergibt 1,1¹⁰ ≈ 2,59, nicht 2
 - Mit Abnahmen genauso: 0,98³ ≈ 1 − 3 · 0,02 = 0,94 (genau 0,941192)
@@ -446,6 +454,7 @@ P Alle Gesetze folgen aus dem Abzählen der Faktoren. $10^2 \cdot 10^3$ heißt (
 - Für Summen gibt es kein Potenzgesetz: $10^2 + 10^3 = 1100$, nicht $10^5$
 = Hochzahl null und negative Hochzahlen
 P Was soll $10^0$ oder $10^{-2}$ heißen, wenn man doch nicht „null Faktoren“ oder „minus zwei Faktoren“ hinschreiben kann? Die Antwort gibt ein Muster: $10^3 = 1000$, $10^2 = 100$, $10^1 = 10$. Jeder Schritt nach unten in der Hochzahl teilt durch 10. Setzt man das fort, folgt $10^0 = 1$, $10^{-1} = \dfrac{1}{10} = 0{,}1$ und $10^{-2} = \dfrac{1}{100} = 0{,}01$. Dasselbe liefert das Quotientengesetz: $\dfrac{a^3}{a^3} = 1$, nach dem Gesetz aber $a^{3-3} = a^0$, also ist $a^0 = 1$. Und $\dfrac{a^2}{a^5}$ ergibt nach dem Kürzen $\dfrac{1}{a^3}$, nach dem Gesetz $a^{-3}$; also ist $a^{-n} = \dfrac{1}{a^n}$. Nur so passen die Gesetze auch für diese Hochzahlen. Für a = 0 gilt das nicht, weil man durch null nicht teilen kann.
+B m-zehnerpotenz-treppe.svg | Das Muster der Zehnerpotenzen: Jeder Schritt nach unten in der Hochzahl teilt durch 10, fortgesetzt folgt $10^0 = 1$, $10^{-1} = 0{,}1$ und $10^{-2} = 0{,}01$.
 - $a^0 = 1$ und $a^{-n} = \dfrac{1}{a^n}$ für a ≠ 0. Beispiele: $5^0 = 1$, $2^{-3} = \dfrac{1}{8} = 0{,}125$, $10^{-4} = 0{,}0001$ (die 1 steht an der vierten Stelle nach dem Komma)
 - Eine negative Hochzahl macht die Zahl nicht negativ, sondern zum Kehrwert: $2^{-3}$ ist positiv und kleiner als 1
 - Bei Brüchen dreht die negative Hochzahl den Bruch um: $\left(\dfrac{1}{2}\right)^{-3} = 2^3 = 8$; $\left(\dfrac{2}{3}\right)^{-2} = \dfrac{9}{4}$
@@ -455,6 +464,7 @@ P In der wissenschaftlichen Schreibweise steht eine Zahl als Vorzahl zwischen 1 
 - Vorzahl normieren: Was die Vorzahl an Zehnern verliert, gewinnt die Hochzahl. 24 · 10⁻³ = 2,4 · 10⁻² (Vorzahl durch 10, Hochzahl plus 1); 0,5 · 10⁶ = 5 · 10⁵ (Vorzahl mal 10, Hochzahl minus 1)
 - Multiplizieren und Teilen: Vorzahlen und Hochzahlen getrennt rechnen, dann normieren: (4 · 10⁵) · (5 · 10⁻⁸) = 20 · 10⁻³ = 2 · 10⁻²
 - Potenzieren: die Vorzahl potenzieren, die Hochzahl mit dem äußeren Exponenten multiplizieren: $(3 \cdot 10^{-4})^2 = 3^2 \cdot 10^{(-4) \cdot 2} = 9 \cdot 10^{-8}$
+B m-vorzahl-hochzahl.svg | Beispiel 4 in zwei Spuren: Die Vorzahlen ergeben $4 \cdot 5 : 8 = 2{,}5$, die Hochzahlen $-6 + 4 - (-6) = 4$, zusammen $2{,}5 \cdot 10^4 = 25\,000$.
 - Vorsilben sind Zehnerpotenzen: k = 10³, M = 10⁶, G = 10⁹; m = 10⁻³, µ = 10⁻⁶, n = 10⁻⁹, p = 10⁻¹². So ist 250 µmol = 2,5 · 10⁻⁴ mol
 = Zehnerpotenzen addieren und subtrahieren
 P Plus und Minus gehen nur bei gleicher Hochzahl direkt, aus demselben Grund, aus dem man 3 Äpfel und 5 Äpfel zu 8 Äpfeln zusammenfasst, aber nicht 3 Äpfel und 5 Birnen: $3 \cdot 10^4 + 5 \cdot 10^3$ wird erst auf eine gemeinsame Hochzahl gebracht, $30 \cdot 10^3 + 5 \cdot 10^3$, und dann nach dem Distributivgesetz zusammengefasst: $(30 + 5) \cdot 10^3 = 35 \cdot 10^3 = 3{,}5 \cdot 10^4$. Ebenso gut schreibt man den kleineren Summanden auf die größere Hochzahl um: $5 \cdot 10^3 = 0{,}5 \cdot 10^4$, also $3 \cdot 10^4 + 0{,}5 \cdot 10^4 = 3{,}5 \cdot 10^4$.
@@ -641,6 +651,7 @@ E Prozentrechnung und Dreisatz stecken in fast jeder Rechenaufgabe des Tests, vo
 P „Prozent“ heißt „von Hundert“. Jede Prozentaufgabe hat drei Größen: das Ganze (den Grundwert G), den Teil (den Prozentwert W) und den Anteil (den Prozentsatz p %; die Zahl p davor heißt Prozentzahl). Eine einzige Gleichung verbindet sie: W = G · p/100. Sie sagt: p % von G sind p Hundertstel von G. Sind zwei der drei Größen bekannt, folgt die dritte durch Umstellen: G = W : (p/100) und p = W : G · 100. Man braucht also keine drei Formeln, sondern nur die Frage, welche Größe fehlt, und für das Kopfrechnen den Prozentsatz als Bruch.
 - **Prozentwert gesucht** (Teil vom Ganzen): Von 450 Teilnehmenden eines Kurses bestehen 84 %. Wie viele sind das? W = 450 · 0,84 = 378. Der Grund: 1 % von 450 ist 4,5, und 84 % sind 84-mal so viel. Kopfrechnen: 450 · 0,84 = 450 − 450 · 0,16 = 450 − 72 = 378
 - **Grundwert gesucht** (das Ganze aus einem Teil): 30 g Zucker sind 6 % der Masse eines Sportgetränks. Wie schwer ist das Getränk? G = 30 g : 0,06 = 500 g. Der Grund ist ein Dreisatz über 1 %: 6 % sind 30 g, also 1 % sind 5 g und 100 % sind 500 g. Probe: 6 % von 500 g sind 30 g
+B m-prozent-grundwert.svg | Der Grundwert aus einem Teil (Beispiel 1 b): 9 h sind 18 % der Trainingszeit, also ist 1 % gleich 0,5 h und das Ganze 100 % gleich 50 h.
 - **Prozentsatz gesucht** (welcher Anteil?): Von 1250 Blutproben sind 75 auffällig. Wie viel Prozent? p = 75 : 1250 · 100 = 6, also 6 %. Der Grund: Der Anteil ist ein Bruch, Teil durch Ganzes, und Prozent schreibt ihn in Hundertsteln. Kopfrechnen: 75/1250 = 6/100, wenn man Zähler und Nenner durch 12,5 teilt
 - Zum Kopfrechnen helfen Brüche: 50 % = ½, 25 % = ¼, 20 % = ⅕, 12,5 % = ⅛, 10 % = 1/10, 33⅓ % = ⅓. Und Prozent ist vertauschbar: 8 % von 50 = 50 % von 8 = 4
 - Ein Prozentsatz kann über 100 % liegen: Ein Wert von 150 % des Normwerts ist das 1,5-Fache
@@ -653,6 +664,7 @@ P Promille (‰) heißt „von Tausend“: 1 ‰ = 1/1000 = 0,1 %. Man rechnet g
 - Änderung um p %: Faktor (1 ± p/100); mehrere Änderungen nacheinander multiplizieren. Der Grund: Jede neue Änderung bezieht sich auf den schon geänderten Wert, nicht auf den Anfang. Dreimal +10 % ergibt 1,1³ = 1,331, also +33,1 % und nicht +30 %
 - +20 % und dann −20 % heben sich nicht auf: 1,2 · 0,8 = 0,96, also −4 %
 - Rückrechnen: Grundwert = neuer Wert : Faktor (nach +25 % sind es 150 → vorher 150 : 1,25 = 120). Falsch wäre, vom neuen Wert 25 % abzuziehen (150 − 37,5 = 112,5), denn die 25 % beziehen sich auf den alten Wert
+B m-faktor-rueckrechnen.svg | Eine Abnahme um 15 % ist der Faktor 0,85: $14 \cdot 0{,}85 = 11{,}9$ g/dl. Zurück teilt man durch denselben Faktor: $11{,}9 : 0{,}85 = 14$ g/dl.
 - Prozent und Prozentpunkte unterscheiden: Von 20 % auf 25 % sind +5 Prozentpunkte (Differenz der Prozentsätze), aber +25 % (relativ zum alten Anteil, 5 : 20)
 - Ändert sich das Ganze mit, muss man den Anteil neu ausrechnen: erst die Mengen, dann den neuen Anteil
 = Dreisatz
@@ -850,6 +862,7 @@ E Kombinatorik ist geschicktes Zählen. Fast jede Aufgabe lässt sich auf eine e
 P Stell dir vor, du ziehst dich an und hast 3 T-Shirts und 2 Hosen. Zu jedem der 3 T-Shirts passt jede der 2 Hosen, also gibt es 3 · 2 = 6 Kombinationen. Schreibt man sie auf, entsteht ein Baum: 3 Äste für das T-Shirt, an jedem Ast 2 Äste für die Hose, am Ende 6 Blätter. Das ist das **Zählprinzip** (die Produktregel): Besteht eine Auswahl aus mehreren Stufen, die nacheinander entschieden werden, und hat jede Stufe eine feste Zahl von Möglichkeiten, gleich wie man vorher entschieden hat, dann multipliziert man diese Zahlen.
 - Produktregel: Stufe 1 hat n₁ Möglichkeiten, Stufe 2 hat n₂ Möglichkeiten … → insgesamt n₁ · n₂ · … Möglichkeiten
 - Warum multiplizieren und nicht addieren? Jede Wahl der ersten Stufe wird mit jeder Wahl der zweiten kombiniert; die zweite Stufe kommt also n₁-mal vor
+B m-baum-zaehlprinzip.svg | Baum für 3 T-Shirts und 2 Hosen: An jedem der 3 Äste hängen 2 Äste, am Ende stehen $3 \cdot 2 = 6$ Kombinationen.
 - Addiert wird nur, wenn man zwischen getrennten Fällen wählt, die sich ausschließen: Ein Hauptgang mit Fisch (3 Gerichte) *oder* Fleisch (4 Gerichte) bietet 3 + 4 = 7 Möglichkeiten; Vorspeise (2) *und* Hauptgang (7) ergeben 2 · 7 = 14 Menüs. Merksatz: „und“ (nacheinander) multiplizieren, „oder“ (getrennte Fälle) addieren
 - Welche Möglichkeiten eine Stufe hat, darf von der vorigen Wahl abhängen, solange ihre *Anzahl* gleich bleibt: Beim Ziehen ohne Zurücklegen ist die zweite Person je nach erster eine andere, aber es sind immer n − 1 übrig
 = Alle Objekte anordnen: n!
@@ -930,6 +943,7 @@ Z Du kannst Teams aus zwei Gruppen, „mindestens eine“ und „genau k von n�
 E Oft kommt es nicht auf die Reihenfolge an: Wer im Team ist, zählt, nicht in welcher Reihenfolge die Mitglieder aufgerufen wurden. Solche Auswahlen zählt man mit demselben Trick wie gleiche Buchstaben in einem Wort: erst geordnet zählen, dann durch die Zahl der Reihenfolgen teilen, die dasselbe Ergebnis darstellen. Daraus entsteht der Binomialkoeffizient, die wichtigste Zahl der TMS-Kombinatorik. Diese Lektion baut auf der Lektion „Zählen und Anordnen“ auf.
 = Vom Anordnen zum Auswählen: durch k! teilen
 P Aus 5 Studierenden (A, B, C, D, E) werden 2 für ein Praktikum ausgewählt. Geordnet gezählt, erst eine Person und dann eine zweite, gibt es 5 · 4 = 20 Möglichkeiten. Darin kommt das Paar {A, B} aber zweimal vor: als „A, dann B“ und als „B, dann A“. Das gilt für jedes Paar, also gibt es 20 : 2 = 10 Paare. Bei 3 aus 5 kommt jede Dreiergruppe 3! = 6-mal vor, so viele Reihenfolgen haben drei Personen: 5 · 4 · 3 = 60 geordnete Auswahlen, also 60 : 6 = 10 Gruppen.
+B m-paare-durch-k.svg | Alle geordneten Auswahlen von 2 aus 5 Personen: $5 \cdot 4 = 20$ Felder (die Diagonale entfällt). Jedes Paar steht zweimal da, etwa AB und BA, also gibt es $20 : 2! = 10$ Paare.
 - Zahl der Auswahlen von k aus n ohne Reihenfolge und ohne Wiederholung: $\binom{n}{k} = \dfrac{n \cdot (n-1) \cdots (n-k+1)}{k!} = \dfrac{n!}{k! \cdot (n-k)!}$, gesprochen „n über k“
 - Von Hand: oben k Faktoren von n abwärts, unten k!, und vor dem Ausmultiplizieren kürzen: $\binom{10}{3} = \dfrac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1}$; 9 : 3 = 3 und 8 : 2 = 4, bleibt 10 · 3 · 4 = 120
 - Symmetrie: $\binom{n}{k} = \binom{n}{n-k}$. Wer 2 von 10 auswählt, legt zugleich fest, welche 8 nicht ausgewählt sind. Man rechnet darum immer mit dem kleineren k: $\binom{10}{8} = \binom{10}{2} = 45$
@@ -957,6 +971,7 @@ P Sind alle Auswahlen gleich wahrscheinlich, weil zufällig gelost wird, ist die
 - **Genau k Treffer in n Versuchen (Bernoulli-Kette):** Wird ein Versuch n-mal unabhängig wiederholt, jedes Mal mit der Trefferwahrscheinlichkeit p, dann hat jede bestimmte Folge mit k Treffern die Wahrscheinlichkeit $p^k \cdot (1-p)^{n-k}$. Solche Folgen gibt es so viele, wie man k Plätze für die Treffer aus n wählen kann, also $\binom{n}{k}$. Damit gilt $P(\text{genau } k) = \binom{n}{k} \cdot p^k \cdot (1-p)^{n-k}$
 - Genetik: Eltern Aa × Aa haben 4 Kinder; die Krankheit ist autosomal-rezessiv, krank ist also nur aa. P(genau 2 krank) = $\binom{4}{2} \cdot (\tfrac{1}{4})^2 \cdot (\tfrac{3}{4})^2$ = 6 · 9/256 = 54/256 ≈ 21 %
 - Voraussetzung: in jedem Versuch dieselbe Trefferwahrscheinlichkeit und unabhängige Versuche (Münzwürfe, Kinder, Ziehen mit Zurücklegen). Beim Ziehen ohne Zurücklegen aus einer kleinen Gruppe gilt die Formel nicht; dort zählt man günstige und mögliche Auswahlen wie oben
+B m-bernoulli-drei-kinder.svg | Genau ein krankes von drei Kindern (Eltern Aa × Aa, Beispiel 4): Jede der 3 Folgen hat die Wahrscheinlichkeit $\tfrac{1}{4} \cdot \tfrac{3}{4} \cdot \tfrac{3}{4} = \tfrac{9}{64}$, zusammen $\tfrac{27}{64} \approx 42\,\%$.
 = Zusammenhänge und was der TMS fragt
 - Genetik: „Wie wahrscheinlich ist genau eines von drei Kindern krank?“ ist eine Bernoulli-Kette; der Faktor $\binom{n}{k}$ zählt, *welche* Kinder es sind
 - Medizin: Stichproben für Studien, Teams aus Ärztinnen und Pflegekräften, Gruppen für Untersuchungen
@@ -1123,6 +1138,7 @@ P Der Median teilt die sortierte Reihe in zwei Hälften. Die **Quartile** teilen
 - Ein **Boxplot** zeichnet die Box von Q1 bis Q3, den Median als Strich darin und mit den „Antennen“ (Whiskern) den Bereich bis zu den äußersten Werten; in vielen Boxplots enden die Antennen am äußersten Wert, der noch innerhalb einer Ausreißergrenze liegt (oft 1,5 Quartilsabstände über die Box hinaus); Werte jenseits davon erscheinen als einzelne Punkte
 - Lesen: Eine lange Box heißt große Streuung in der Mitte; ein Median nahe Q1 und eine lange obere Antenne deuten auf eine rechtsschiefe Verteilung hin (einige hohe Werte)
 - Perzentile verallgemeinern das: Das 90. Perzentil ist der Wert, unter dem etwa 90 % der Werte liegen. Q1, Median und Q3 sind das 25., 50. und 75. Perzentil
+B m-boxplot-sprint.svg | Boxplot der elf Sprintzeiten aus Beispiel 4: Box von $Q_1 = 12{,}1$ s bis $Q_3 = 13{,}2$ s, Median 12,6 s; die obere Antenne endet bei 13,5 s, der Ausreißer 15,0 s liegt jenseits der Grenze 14,85 s.
 = Die Standardabweichung
 P Die **Standardabweichung** (σ oder s) gibt an, wie weit die Werte typischerweise vom Mittelwert entfernt sind. Mittelt man die Abweichungen mit ihrem Vorzeichen, kommt immer null heraus, weil sich die Abweichungen nach oben und unten genau aufheben. Man könnte ihre Beträge mitteln (die mittlere absolute Abweichung); die Standardabweichung quadriert sie stattdessen, so werden alle nichtnegativ, mittelt die Quadrate (das ist die **Varianz**) und zieht am Ende die Wurzel, damit die Einheit wieder stimmt. Große Abweichungen zählen durch das Quadrieren stärker. Sind alle Werte gleich, ist die Standardabweichung 0; je breiter die Verteilung, desto größer.
 - Rechenweg: 1. Mittelwert; 2. jede Abweichung vom Mittelwert; 3. Abweichungen quadrieren; 4. die Quadrate mitteln; 5. Wurzel ziehen
@@ -1133,6 +1149,7 @@ P Die **Standardabweichung** (σ oder s) gibt an, wie weit die Werte typischerwe
 - Für normalverteilte Werte gilt: Etwa 68 % der Werte liegen in μ ± 1σ, etwa 95 % in μ ± 2σ, etwa 99,7 % in μ ± 3σ
 - Wegen der Symmetrie liegt der Rest je zur Hälfte auf beiden Seiten: über μ + 2σ etwa 2,5 %, über μ + 1σ etwa 16 %, denn (100 % − 68 %) : 2 = 16 %
 - Referenzbereiche von Laborwerten umfassen oft die mittleren 95 % der Gesunden. Darum liegen etwa 5 % der Gesunden definitionsgemäß außerhalb des Referenzbereichs
+B m-normalverteilung-blutzucker.svg | Normalverteilter Nüchternblutzucker mit $\mu = 90$ mg/dl und $\sigma = 8$ mg/dl (Beispiel 3): Etwa 68 % liegen zwischen 82 und 98, etwa 95 % zwischen 74 und 106, über 106 etwa 2,5 %.
 = Testgüte: ein Überblick
 - Sensitivität = Anteil der Kranken, die der Test erkennt; Spezifität = Anteil der Gesunden, die er als gesund erkennt; positiver Vorhersagewert = Anteil der Kranken unter allen Positiven
 - Rechenweg: eine gedachte Gruppe (1000 oder 10 000 Personen) in eine Vierfeldertafel verteilen, dann teilen. Ausführlich mit Beispielen und Übungen: Lektion „Diagnostische Tests und bedingte Wahrscheinlichkeit“
