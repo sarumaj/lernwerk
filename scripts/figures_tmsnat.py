@@ -1111,4 +1111,41 @@ b += [txt(780, 205, '4 Nährboden mit', 'middle', 13), txt(780, 223, 'Antibiotik
       rect(330, 290, 24, 14, ORA, INK, 1, 3), txt(362, 302, 'eingebautes Gen', 'start', 13), rect(520, 290, 24, 14, PUR, INK, 1, 3), txt(552, 302, 'Plasmid (Vektor)', 'start', 13)]
 save('klonierung', 860, 330, b)
 
+# ---------------------------------------------------------------- Diagrams, added with the depth pass
+# 76 The same growth on a linear and on a logarithmic axis (DT1)
+b = []
+pts = [(0, 10), (1, 100), (2, 1000), (3, 10000)]
+# left: linear axis 0 to 10 000
+lx = lambda t: 90 + t * 80; ly = lambda v: 290 - v / 10000 * 200
+b += [axes(90, 290, 340, 80, 'Zeit in Stunden', 'Zellzahl', 64), txt(215, 40, 'lineare Achse', size=15, bold=True)]
+for v in (0, 2500, 5000, 7500, 10000): b += [line(90, ly(v), 340, ly(v), GRY, 1, '3 4'), txt(82, ly(v) + 5, f'{v:,}'.replace(',', '.'), 'end', 12)]
+for t in range(4): b += [txt(lx(t), 310, str(t), size=12)]
+b += [curve([(lx(t / 10), ly(10 * 10 ** (t / 10))) for t in range(31)], PUR), dots([(lx(t), ly(v)) for t, v in pts], 5, PUR),
+      txt(215, 372, 'Anfang kaum zu sehen, am Ende steil', size=13)]
+# right: logarithmic axis 1 to 10 000
+rx = lambda t: 520 + t * 80; ry = lambda v: 290 - math.log10(v) / 4 * 200
+b += [axes(520, 290, 770, 80, 'Zeit in Stunden', 'Zellzahl (log)', 52), txt(645, 40, 'logarithmische Achse', size=15, bold=True)]
+for e in range(5): b += [line(520, ry(10 ** e), 770, ry(10 ** e), GRY, 1, '3 4'), txt(512, ry(10 ** e) + 5, f'{10 ** e:,}'.replace(',', '.'), 'end', 12)]
+for t in range(4): b += [txt(rx(t), 310, str(t), size=12)]
+b += [curve([(rx(t), ry(v)) for t, v in pts], ORA), dots([(rx(t), ry(v)) for t, v in pts], 5, ORA),
+      txt(645, 372, 'gerade: je Stunde derselbe Faktor (× 10)', size=13)]
+save('logachse', 830, 395, b)
+
+# 77 Share and count: a larger share can be a smaller number (DT4)
+b = []
+data = (('Klinik A', 400, 20, PUR), ('Klinik B', 1000, 12, ORA))
+py = lambda p: 290 - p / 25 * 200
+b += [axes(90, 290, 330, 80, 'Klinik', 'Anteil mit Komplikation', 60), txt(210, 40, 'Anteil in %', size=15, bold=True)]
+for p in (0, 5, 10, 15, 20, 25): b += [line(90, py(p), 330, py(p), GRY, 1, '3 4'), txt(82, py(p) + 5, str(p), 'end', 12)]
+cy = lambda n: 290 - n / 150 * 200
+b += [axes(520, 290, 760, 80, 'Klinik', 'Zahl der Betroffenen', 60), txt(640, 40, 'Anzahl', size=15, bold=True)]
+for n in (0, 50, 100, 150): b += [line(520, cy(n), 760, cy(n), GRY, 1, '3 4'), txt(512, cy(n) + 5, str(n), 'end', 12)]
+for k, (name, total, p, col) in enumerate(data):
+    x = 130 + k * 110; n = total * p // 100
+    b += [rect(x, py(p), 60, 290 - py(p), col, INK, 1.5, 0), txt(x + 30, py(p) - 8, f'{p} %', size=13, bold=True), txt(x + 30, 310, name, size=12)]
+    x2 = 560 + k * 110
+    b += [rect(x2, cy(n), 60, 290 - cy(n), col, INK, 1.5, 0), txt(x2 + 30, cy(n) - 8, str(n), size=13, bold=True), txt(x2 + 30, 310, name, size=12)]
+b += [txt(425, 372, 'A: 20 % von 400 = 80 · B: 12 % von 1000 = 120', size=13, bold=True)]
+save('anteilanzahl', 830, 395, b)
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
