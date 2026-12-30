@@ -4,6 +4,7 @@
 # the official structure (P7) and the brochure's task types (P2).
 # min is the aim; floor is today's count and only rises (make ratchet).
 id	group	topic	source	page	conf	keys	floor	min	form
+NW-MG	1	Mathematische Grundlagen: Rechnen, Brüche, Gleichungen, Wurzeln	-	-	A	MG*	12	12	
 NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1	4	4	
 NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	4	4	
 NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	3	3	
