@@ -5,6 +5,7 @@ import { answerEvent } from './mito.js'
 import { K, subjectStyle } from './course.js'
 import { LETTERS, Rich } from './Question.jsx'
 import { t } from './i18n.js'
+import { useLeaveGuard } from './navigation.js'
 
 /** Free recall: the question without options; answer first, then compare and rate yourself. */
 export function Recall({ qs, setState, go }) {
@@ -14,11 +15,12 @@ export function Recall({ qs, setState, go }) {
   // Typing an answer counts as busy; the subject on screen picks Mito's tips; the end gets a line.
   useEffect(() => { setBusy(!!q && !revealed); setSubject(q ? CAT[q.cat].subject : null); if (!q) say('roundOver', 'party') }, [q, revealed])
   useEffect(() => () => { setBusy(false); setSubject(null) }, [])
+  useLeaveGuard(q && (i > 0 || revealed || text) ? t('run.leave') : null)
   if (!q) return (
     <section className="card"><h1>{t('recall.done')}</h1>
       <p className="big">{t('recall.score', { a: tally[0], b: tally[1], c: tally[2] })}</p>
       <p className="muted">{t('recall.note')}</p>
-      <div className="row"><button className="primary" onClick={() => go('start')}>{t('overview')}</button></div></section>
+      <div className="row"><button className="primary" onClick={() => go('start', {}, { exit: true })}>{t('overview')}</button></div></section>
   )
   const entry = CAT[q.cat]
   // level: 0 known, 1 partly, 2 not known
@@ -29,7 +31,7 @@ export function Recall({ qs, setState, go }) {
   }
   return (
     <section className="card run" style={subjectStyle(entry.subject)}>
-      <div className="run-head"><span className="chip">{ICON[entry.subject]} {entry.subject}</span><span className="muted small">{entry.topic}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
+      <div className="run-head"><span className="chip">{ICON[entry.subject]} {entry.subject}</span><span className="muted small">{entry.topic}</span><span className="spacer" /><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('quit')}</button></div>
       <div className="track"><i style={{ width: `${(i / qs.length) * 100}%` }} /></div>
       <p className="muted small">{t('recall.count', { i: i + 1, n: qs.length })}</p>
       <Rich as="h2" className="question" html={q.q} />
@@ -55,7 +57,8 @@ export function Recall({ qs, setState, go }) {
 /** True/false blitz: a question plus a single option; decide quickly whether it is the correct one. */
 export function Blitz({ qs, setState, go }) {
   const { CAT } = K
-  const items = useMemo(() => shuffle(qs).slice(0, 12).map((q) => {
+  // The round's questions come drawn and in order (kept in the history entry: a reload asks them again).
+  const items = useMemo(() => qs.slice(0, 12).map((q) => {
     const isTrue = Math.random() < 0.5
     const shown = isTrue ? q.a : shuffle([0, 1, 2, 3, 4].filter((x) => x !== q.a))[0]
     return { q, shown, isTrue }
@@ -64,9 +67,10 @@ export function Blitz({ qs, setState, go }) {
   const item = items[i], misses = useRef(0)
   useEffect(() => { setBusy(!!item && result === null); setSubject(item ? CAT[item.q.cat].subject : null); if (!item) say('roundOver', 'party') }, [item, result])
   useEffect(() => () => { setBusy(false); setSubject(null) }, [])
+  useLeaveGuard(item && (i > 0 || result !== null) ? t('run.leave') : null)
   if (!item) return (
     <section className="card"><h1>{t('blitz.done')}</h1><p className="big">{t('blitz.score', { c: correct, n: items.length })}</p>
-      <div className="row"><button className="primary" onClick={() => go('blitz', { qs, round: Date.now() })}>{t('blitz.again')}</button><button onClick={() => go('start')}>{t('overview')}</button></div></section>
+      <div className="row"><button className="primary" onClick={() => go('blitz', {}, { replace: true })}>{t('blitz.again')}</button><button onClick={() => go('start', {}, { exit: true })}>{t('overview')}</button></div></section>
   )
   const entry = CAT[item.q.cat]
   const answer = (saidTrue) => {
@@ -79,7 +83,7 @@ export function Blitz({ qs, setState, go }) {
   }
   return (
     <section className="card run blitz" style={subjectStyle(entry.subject)}>
-      <div className="run-head"><span className="chip">⚡ Blitz</span><span className="muted small">{t('blitz.count', { i: i + 1, n: items.length, s: run })}</span><span className="spacer" /><button className="link" onClick={() => go('start')}>{t('quit')}</button></div>
+      <div className="run-head"><span className="chip">⚡ Blitz</span><span className="muted small">{t('blitz.count', { i: i + 1, n: items.length, s: run })}</span><span className="spacer" /><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('quit')}</button></div>
       <div className="track"><i style={{ width: `${(i / items.length) * 100}%` }} /></div>
       <Rich as="p" className="question compact" html={item.q.q} />
       <div className="statement"><Rich html={item.q.opts[item.shown]} /></div>

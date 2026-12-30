@@ -1,4 +1,5 @@
 import { t } from './i18n.js'
+import { RETURN } from './router.js'
 
 // Sign-in, configured at runtime from config.json next to index.html:
 //   { "auth": "header" | "oidc" | "none", "api": "./api", "logoutUrl": "…", "oidc": { … } }
@@ -127,7 +128,11 @@ async function request(path, { method = 'GET', body, profile } = {}) {
 /** The API client, or null in guest mode. */
 export const api = () => (me ? request : null)
 
+/** Keeps the view (the hash) for after a sign-in redirect, which comes back to the app's bare URL. */
+const keepView = () => { try { if (window.location.hash) window.sessionStorage.setItem(RETURN, window.location.hash) } catch { /* private mode */ } }
+
 export function login() {
+  if (mgr || optional()) keepView()
   if (mgr) return mgr.signinRedirect().catch((e) => window.alert(t('auth.failed', { msg: e.message })))
   if (!optional()) return window.location.reload()
   hint(true)
