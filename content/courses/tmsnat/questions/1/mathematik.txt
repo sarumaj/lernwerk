@@ -287,7 +287,7 @@ e Ein Verlust von 4 kg Fett senkt den Anteil deutlich stärker als um einen Proz
 
 #M2
 I M2-2
-Q Die Laktatkonzentration steigt zunächst um 25 % und fällt anschließend um 20 % des erreichten Wertes. Wie hat sie sich insgesamt verändert?
+Q Die Lactatkonzentration steigt zunächst um 25 % und fällt anschließend um 20 % des erreichten Wertes. Wie hat sie sich insgesamt verändert?
 A Sie ist um 5 % gesunken.
 B Sie ist um 2,5 % gesunken.
 C* Sie ist unverändert.
@@ -362,7 +362,7 @@ e 25/36 ist die Wahrscheinlichkeit des Gegenereignisses.
 
 #M4S
 I M4-2
-Q Fünf Athleten erreichen im Test folgende Laktatwerte (mmol/l): 2, 3, 3, 5, 12. Welche Aussage trifft zu?
+Q Fünf Athleten erreichen im Test folgende Lactatwerte (mmol/l): 2, 3, 3, 5, 12. Welche Aussage trifft zu?
 A Mittelwert 3, Median 5
 B Mittelwert 5, Median 5
 C* Mittelwert 5, Median 3
@@ -649,7 +649,7 @@ c 126 mmHg vertauscht die Gewichte: 0,6 · 130 + 0,4 · 120; die größere Grupp
 d 250 mmHg ist die Summe der beiden Mittelwerte; sie wurde nicht durch die Zahl der Gruppen geteilt und nicht gewichtet.
 e 12 400 mmHg ist die Summe aller Einzelwerte; sie muss noch durch die 100 Personen geteilt werden.
 
-#M4S
+#M4
 I M4S-d2a32e
 Y source:ai-checked
 Q Ein Screeningtest hat eine Sensitivität von 80 % und eine Spezifität von 90 %. In der getesteten Gruppe sind 10 % erkrankt. Wie groß ist etwa der Anteil der wirklich Erkrankten unter allen positiv Getesteten?

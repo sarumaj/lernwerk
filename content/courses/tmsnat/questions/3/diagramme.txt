@@ -64,8 +64,8 @@ d Masse und Anteil sind gegeben; daraus folgt die Fettmasse.
 
 #DT2
 I DT2-1
-G {"t":"line","x":[8,10,12,14,16],"s":{"Laktat":[1.0,1.2,1.8,3.4,7.0]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)"}
-Q In welchem Abschnitt steigt die Laktatkonzentration am stärksten?
+G {"t":"line","x":[8,10,12,14,16],"s":{"Lactat":[1.0,1.2,1.8,3.4,7.0]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Lactat (mmol/l)"}
+Q In welchem Abschnitt steigt die Lactatkonzentration am stärksten?
 A zwischen 8 und 10 km/h
 B zwischen 10 und 12 km/h
 C zwischen 12 und 14 km/h
@@ -380,12 +380,12 @@ e 5 Kranke haben ein negatives Ergebnis.
 #DT2
 I DT2-b2413c
 Y format:i-iii source:ai-checked
-X Das Diagramm zeigt die Laktatkonzentration im Blut zweier Personen bei einem Stufentest auf dem Laufband.
-G {"t":"line","x":[8,10,12,14,16],"s":{"Läuferin A":[1.2,1.4,2.0,3.4,6.0],"Läufer B":[1.0,1.1,1.3,1.9,3.2]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)","y":[0,7]}
+X Das Diagramm zeigt die Lactatkonzentration im Blut zweier Personen bei einem Stufentest auf dem Laufband.
+G {"t":"line","x":[8,10,12,14,16],"s":{"Läuferin A":[1.2,1.4,2.0,3.4,6.0],"Läufer B":[1.0,1.1,1.3,1.9,3.2]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Lactat (mmol/l)","y":[0,7]}
 K 6.0-3.4 ~ 2.6
 Q Welche der folgenden Aussagen lassen sich aus der Abbildung ableiten?
-S Bei 14 km/h liegt die Laktatkonzentration von A um etwa 1,5 mmol/l über der von B.
-S Bei 18 km/h läge die Laktatkonzentration von B noch unter 4 mmol/l.
+S Bei 14 km/h liegt die Lactatkonzentration von A um etwa 1,5 mmol/l über der von B.
+S Bei 18 km/h läge die Lactatkonzentration von B noch unter 4 mmol/l.
 S Der Anstieg bei A zwischen 14 und 16 km/h ist größer als der gesamte Anstieg bei B zwischen 8 und 16 km/h.
 A nur I
 B* nur I und III
@@ -1700,14 +1700,14 @@ e Was die Kurve verschiebt, zeigt die Abbildung nicht; die Ursache ist zusätzli
 #DT2
 I DT2-08c0b4
 Y source:ai-checked
-G {"t":"multi","p":[{"t":"line","ti":"Laktat","x":[8,10,12,14,16],"s":{"vor der Saison":[1.2,1.8,4,7,10],"nach der Saison":[1,1.2,2,4,7]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Laktat (mmol/l)","y":[0,10]},{"t":"line","ti":"Herzfrequenz","x":[8,10,12,14,16],"s":{"vor der Saison":[130,145,160,175,188],"nach der Saison":[125,140,155,170,180]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Herzfrequenz (1/min)","y":[120,190]}]}
-Q Die Abbildung zeigt Laktat und Herzfrequenz einer Läuferin in einem Stufentest vor und nach einer Saison. Welche Herzfrequenz hatte sie nach der Saison bei der Geschwindigkeit, bei der ihr Laktat 4 mmol/l erreichte?
+G {"t":"multi","p":[{"t":"line","ti":"Lactat","x":[8,10,12,14,16],"s":{"vor der Saison":[1.2,1.8,4,7,10],"nach der Saison":[1,1.2,2,4,7]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Lactat (mmol/l)","y":[0,10]},{"t":"line","ti":"Herzfrequenz","x":[8,10,12,14,16],"s":{"vor der Saison":[130,145,160,175,188],"nach der Saison":[125,140,155,170,180]},"xl":"Laufgeschwindigkeit (km/h)","yl":"Herzfrequenz (1/min)","y":[120,190]}]}
+Q Die Abbildung zeigt Lactat und Herzfrequenz einer Läuferin in einem Stufentest vor und nach einer Saison. Welche Herzfrequenz hatte sie nach der Saison bei der Geschwindigkeit, bei der ihr Lactat 4 mmol/l erreichte?
 A 155 pro Minute
 B 160 pro Minute
 C 175 pro Minute
 D 180 pro Minute
 E* 170 pro Minute
-L In der Abbildung „Laktat“ erreicht die Kurve nach der Saison 4 mmol/l bei 14 km/h. In der Abbildung „Herzfrequenz“ gehört zu 14 km/h nach der Saison eine Frequenz von 170 pro Minute.
+L In der Abbildung „Lactat“ erreicht die Kurve nach der Saison 4 mmol/l bei 14 km/h. In der Abbildung „Herzfrequenz“ gehört zu 14 km/h nach der Saison eine Frequenz von 170 pro Minute.
 a 155 pro Minute gehört nach der Saison zu 12 km/h; 12 km/h ist die Geschwindigkeit für 4 mmol/l vor der Saison.
 b 160 pro Minute ist der Wert vor der Saison bei 12 km/h; es wurde durchgehend die Kurve vor der Saison verwendet.
 c 175 pro Minute gehört zu 14 km/h, aber zur Kurve vor der Saison.

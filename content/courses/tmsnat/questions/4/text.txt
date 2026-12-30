@@ -519,6 +519,22 @@ b II ist ableitbar. Wer II streicht, denkt an einzelne Raucher, bei denen es and
 c I ist ableitbar. Wer I streicht, setzt Alltagsbelastung und Wettkampfbelastung gleich.
 e I ist ableitbar. Wer I streicht, setzt Alltagsbelastung und Wettkampfbelastung gleich. II ist ableitbar. Wer II streicht, denkt an einzelne Raucher, bei denen es anders sein mag; die Aussage spricht vom Mittel. III ist ableitbar. Wer III streicht, überträgt die Aussage über Erwachsene („gelingt das kaum“) auf Kinder.
 
+#TV1
+I TV1-2dd2b2
+Y source:ai-checked
+P T6
+Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. Welche Antwort gibt die Abfolge der Veränderungen im Bruchbereich nach dem Text vollständig und in der richtigen Reihenfolge wieder?
+A* Bluterguss → lockeres Bindegewebe → Knorpel → Geflechtknochen → Lamellenknochen
+B Bluterguss → Knorpel → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
+C Bluterguss → lockeres Bindegewebe → Knorpel → Lamellenknochen → Geflechtknochen
+D Bluterguss → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
+E lockeres Bindegewebe → Bluterguss → Knorpel → Geflechtknochen → Lamellenknochen
+L Absatz 1: Zwischen den Bruchenden sammelt sich Blut, der Bluterguss (Frakturhämatom). Absatz 2: Das Hämatom wird durch lockeres Bindegewebe ersetzt; wo die Versorgung schlechter ist und sich die Bruchenden ein wenig bewegen, entsteht anschließend zunächst Knorpel (weicher Kallus). Absatz 3: Der Knorpel wird abgebaut und durch Geflechtknochen ersetzt (harter Kallus). Absatz 4: Beim Umbau ersetzen Osteoblasten den Geflechtknochen durch Lamellenknochen.
+b Laut Absatz 2 wird zuerst das Hämatom durch lockeres Bindegewebe ersetzt; erst anschließend entwickeln sich die Vorläuferzellen zu Knorpel- oder Knochenzellen. Wer den Knorpel vorzieht, übersieht diese Reihenfolge.
+c Lamellenknochen entsteht laut Absatz 4 erst beim Umbau, wenn der Geflechtknochen des harten Kallus abgebaut wird; wer ihn davorsetzt, verwechselt die dritte mit der vierten Phase.
+d D ist unvollständig: Es lässt den Knorpel aus, der laut Absatz 2 und 3 zwischen dem Bindegewebe und dem Geflechtknochen liegt, und behauptet damit, dass auf das Bindegewebe direkt Knochen folgt. Direkt Knochenzellen bilden sich laut Absatz 2 aber nur, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
+e Laut Absatz 1 bildet sich zuerst der Bluterguss; erst in der zweiten Phase wird er durch Bindegewebe ersetzt. Die ersten beiden Gewebe sind vertauscht.
+
 @T7 Der Weg des Sauerstoffs in den Muskel
 Ein Muskel, der arbeitet, braucht Sauerstoff. In Ruhe nimmt ein Erwachsener etwa 0,25 Liter Sauerstoff pro Minute auf; bei einer harten Ausdauerbelastung kann es mehr als das Zehnfache sein. Auf dem Weg von der Außenluft bis in die Mitochondrien der Muskelzelle muss der Sauerstoff mehrere Stationen durchlaufen, und an jeder Station kann der Nachschub begrenzt werden.
 Die erste Station ist die Atmung. Mit jedem Atemzug gelangt Luft über Luftröhre und Bronchien in die Lungenbläschen. Die Menge Luft, die pro Minute ein- und ausgeatmet wird, das Atemminutenvolumen, ist das Produkt aus der Tiefe und der Zahl der Atemzüge. Ein Teil jedes Atemzugs füllt nur die Atemwege und erreicht die Lungenbläschen nicht; dieser Teil ist bei jedem Atemzug etwa gleich groß. Flaches, schnelles Atmen bringt deshalb bei gleichem Atemminutenvolumen weniger frische Luft in die Lungenbläschen als tiefes, langsames Atmen. Beim Gesunden ist die Atmung selten der begrenzende Schritt: Auch bei maximaler Belastung könnte er meist noch mehr Luft bewegen.
@@ -623,6 +639,22 @@ a II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung n
 b III ist ableitbar. Wer III streicht, sucht eine einzige Ursache, obwohl der Text die $\text{VO}_2\text{max}$ als Produkt zweier Größen beschreibt.
 c II ist ableitbar. Wer II streicht, verbindet eine unvollständige Sättigung nur mit großer Höhe.
 d I ist ableitbar. Wer I streicht, übersieht, dass beide Faktoren die Menge bestimmen.
+
+#TV1
+I TV1-c12bf9
+Y source:ai-checked
+P T7
+Q In welcher Reihenfolge durchläuft der Sauerstoff nach dem Text die folgenden Stationen auf seinem Weg von der Außenluft bis zu den Mitochondrien einer Muskelzelle?
+A Bronchien → Lungenbläschen → Myoglobin → Hämoglobin → Mitochondrien
+B Lungenbläschen → Bronchien → Hämoglobin → Myoglobin → Mitochondrien
+C Bronchien → Hämoglobin → Lungenbläschen → Myoglobin → Mitochondrien
+D* Bronchien → Lungenbläschen → Hämoglobin → Myoglobin → Mitochondrien
+E Bronchien → Lungenbläschen → Hämoglobin → Mitochondrien → Myoglobin
+L Absatz 2: Die Luft gelangt über Luftröhre und Bronchien in die Lungenbläschen. Absatz 3: Aus den Lungenbläschen tritt der Sauerstoff ins Blut über. Absatz 4: Im Blut ist er fast vollständig an das Hämoglobin gebunden. Absatz 6: In der Muskelzelle übernimmt Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter.
+a Myoglobin übernimmt den Sauerstoff laut Absatz 6 erst in der Muskelzelle; im Blut trägt ihn laut Absatz 4 das Hämoglobin. Die beiden Farbstoffe sind vertauscht.
+b Laut Absatz 2 gelangt die Luft über die Bronchien in die Lungenbläschen; wer die Bläschen davorsetzt, kehrt den Weg der Atemluft um.
+c Laut Absatz 3 tritt der Sauerstoff aus den Lungenbläschen ins Blut über. Dort bindet er sich laut Absatz 4 fast vollständig an Hämoglobin. Wer das Hämoglobin davorsetzt, übersieht die zweite Station.
+e Laut Absatz 6 gibt Myoglobin den Sauerstoff an die Mitochondrien weiter; die Mitochondrien sind das Ziel, keine Zwischenstation vor dem Myoglobin.
 
 @T8 Wie Schmerz entsteht und gehemmt wird
 Schmerz ist ein Warnsignal. Er entsteht nicht im verletzten Gewebe selbst, sondern im Gehirn, das Meldungen aus dem Körper auswertet. Die Meldungen stammen von freien Nervenendigungen, den Nozizeptoren, die in Haut, Muskeln, Gelenken und vielen inneren Organen liegen. Nozizeptoren reagieren auf starke Reize, die Gewebe schädigen oder zu schädigen drohen: auf starken Druck, auf Hitze über etwa 45 °C, auf Kälte und auf Stoffe, die bei einer Verletzung oder Entzündung frei werden. Das Gehirn selbst besitzt keine Nozizeptoren; Eingriffe am Gehirngewebe schmerzen deshalb nicht, wohl aber Eingriffe an seinen Hirnhäuten.
@@ -729,13 +761,29 @@ c I ist nicht ableitbar. Wer I mitzählt, vermischt die beiden Hemmwege des Text
 d II ist nicht ableitbar. Wer II mitzählt, verdreht die Richtung des Zusammenhangs.
 e III ist ableitbar. Wer III streicht, überträgt die Einschränkung, die für Ibuprofen gilt, auf die Opioide.
 
+#TV1
+I TV1-7d2f0e
+Y source:ai-checked
+P T8
+Q Ein Schnitt in die Fingerkuppe erregt Nozizeptoren. Welchen Weg nimmt die Meldung nach dem Text bis zur Großhirnrinde?
+A Nozizeptor → Hinterhorn → Thalamus → Kreuzung auf die andere Seite → Großhirnrinde
+B* Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Thalamus → Großhirnrinde
+C Nozizeptor → Kreuzung auf die andere Seite → Hinterhorn → Thalamus → Großhirnrinde
+D Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Großhirnrinde → Thalamus
+E Nozizeptor → Hirnstamm → Hinterhorn → Thalamus → Großhirnrinde
+L Absatz 2: Von den Nozizeptoren führen Nervenfasern zum Rückenmark. Absatz 3: Im Hinterhorn geben sie die Meldung an eine zweite Nervenzelle weiter, deren Fortsatz auf die andere Seite des Rückenmarks kreuzt und dort zum Thalamus zieht; im Thalamus wird auf Nervenzellen umgeschaltet, deren Fortsätze in die Großhirnrinde ziehen.
+a Laut Absatz 3 kreuzt der Fortsatz der zweiten Nervenzelle schon im Rückenmark und zieht dort zum Thalamus; die Kreuzung liegt also vor dem Thalamus, nicht danach.
+c Laut Absatz 3 kreuzt erst der Fortsatz der zweiten Nervenzelle, die im Hinterhorn erregt wird; die Kreuzung kann nicht vor dem Hinterhorn liegen.
+d Laut Absatz 3 wird die Meldung im Thalamus umgeschaltet, und erst von dort ziehen Fortsätze in die Großhirnrinde; wer den Thalamus ans Ende setzt, vertauscht Umschaltstelle und Ziel.
+e Bahnen vom Hirnstamm ziehen laut Absatz 4 abwärts zum Hinterhorn und hemmen dort die Weiterleitung; sie gehören nicht zum Weg der Meldung nach oben.
+
 @T9 Was im Muskel nach dem Krafttraining geschieht
 Krafttraining setzt einen Reiz, auf den der Muskel mit Anpassung antwortet. Die Anpassung geschieht nicht während des Trainings, sondern in den Stunden und Tagen danach. Während des Trainings wird der Muskel zunächst schwächer: Seine Energievorräte nehmen ab, Stoffwechselprodukte sammeln sich an, und bei ungewohnten Übungen werden feine Strukturen in den Muskelfasern beschädigt.
 Ein Muskel besteht aus langen Muskelfasern, von denen jede viele Zellkerne enthält. In jeder Faser liegen Bündel von Eiweißfäden, die sich bei der Kontraktion ineinanderschieben. Die Kraft eines Muskels hängt vor allem von seinem Querschnitt ab, also davon, wie viele dieser Eiweißfäden nebeneinanderliegen, und davon, wie gut das Nervensystem die Fasern gleichzeitig ansteuert.
 In den ersten Wochen eines Krafttrainings nimmt die Kraft deutlich zu, obwohl der Muskel kaum dicker wird. Diese frühe Zunahme geht vor allem auf das Nervensystem zurück: Es lernt, mehr Fasern zugleich zu aktivieren, die Fasern im richtigen Takt anzusteuern und die Gegenspieler weniger mitarbeiten zu lassen. Erst nach etwa sechs bis acht Wochen trägt das Dickenwachstum der Fasern einen wachsenden Anteil zur Kraftzunahme bei.
 Das Dickenwachstum entsteht dadurch, dass die Faser mehr Eiweiß aufbaut, als sie abbaut. Eiweiß wird im Muskel ständig auf- und abgebaut. Nach einem Krafttraining ist der Aufbau für etwa ein bis zwei Tage gesteigert. Damit die Bilanz positiv wird, braucht der Muskel Bausteine, die Aminosäuren, die mit eiweißhaltiger Nahrung aufgenommen werden. Ohne ausreichende Zufuhr kann der Abbau den gesteigerten Aufbau aufwiegen, und der Muskel wächst nicht. Ein Signalweg in der Faser, an dem das Enzym mTOR beteiligt ist, verknüpft dabei die mechanische Belastung und das Angebot an Aminosäuren mit dem Aufbau.
 Jeder Zellkern einer Muskelfaser kann nur einen begrenzten Bereich der Faser mit Eiweiß versorgen. Wird eine Faser stark dicker, braucht sie zusätzliche Zellkerne. Diese liefern die Satellitenzellen, Stammzellen, die zwischen der Faser und ihrer äußeren Hülle liegen. Nach Belastung oder Verletzung teilen sie sich; ein Teil der Tochterzellen verschmilzt mit der Faser und gibt ihr seinen Zellkern, ein anderer Teil bleibt als Satellitenzelle zurück. Bei einer Verletzung reparieren Satellitenzellen auch beschädigte Fasern. Mit zunehmendem Alter nimmt die Zahl der Satellitenzellen ab.
-Der Muskelkater, der ein bis zwei Tage nach einer ungewohnten Belastung einsetzt und nach etwa drei bis fünf Tagen abklingt, entsteht vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen oder beim langsamen Absenken einer Hantel. Er geht auf feine Schäden in den Muskelfasern und die darauf folgende Entzündung zurück. Lange galt das Laktat als Ursache; es ist jedoch schon eine Stunde nach der Belastung weitgehend aus dem Muskel verschwunden und kann den Kater, der erst Tage später seinen Höhepunkt hat, nicht erklären. Wird dieselbe Übung nach einigen Tagen wiederholt, ist der Muskelkater meist deutlich schwächer; der Muskel hat sich bereits an diese Belastung gewöhnt.
+Der Muskelkater, der ein bis zwei Tage nach einer ungewohnten Belastung einsetzt und nach etwa drei bis fünf Tagen abklingt, entsteht vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen oder beim langsamen Absenken einer Hantel. Er geht auf feine Schäden in den Muskelfasern und die darauf folgende Entzündung zurück. Lange galt das Lactat als Ursache; es ist jedoch schon eine Stunde nach der Belastung weitgehend aus dem Muskel verschwunden und kann den Kater, der erst Tage später seinen Höhepunkt hat, nicht erklären. Wird dieselbe Übung nach einigen Tagen wiederholt, ist der Muskelkater meist deutlich schwächer; der Muskel hat sich bereits an diese Belastung gewöhnt.
 Wie stark ein Muskel auf dasselbe Training anspricht, unterscheidet sich zwischen Menschen erheblich. Manche gewinnen in zwölf Wochen kaum Muskelmasse, andere ein Vielfaches davon. Ein Teil dieser Unterschiede ist angeboren; ein anderer hängt davon ab, wie gut jemand schläft, sich ernährt und zwischen den Einheiten erholt. Auch das Alter spielt eine Rolle, unter anderem, weil die Zahl der Satellitenzellen mit den Jahren abnimmt.
 Wie oft ein Muskel trainiert werden sollte, hängt mit diesen Abläufen zusammen. Kommt der nächste starke Reiz, bevor sich der Muskel erholt hat, kann die Leistung über Wochen sinken. Kommt er sehr viel später, ist der gesteigerte Aufbau längst abgeklungen, und die Wirkung der einzelnen Einheiten summiert sich kaum. Viele Trainingspläne sehen deshalb für dieselbe Muskelgruppe zwei bis drei Einheiten pro Woche vor. Hört man mit dem Training ganz auf, geht die Kraft langsamer verloren, als sie aufgebaut wurde; die zusätzlichen Zellkerne bleiben nach heutigem Wissen zum Teil über lange Zeit erhalten.
 
@@ -763,7 +811,7 @@ I TV3-289ef4
 Y format:i-iii source:ai-checked
 P T9
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
-S Muskelkater entsteht vor allem, weil sich Laktat im Muskel ansammelt.
+S Muskelkater entsteht vor allem, weil sich Lactat im Muskel ansammelt.
 S Wer zum ersten Mal lange bergab läuft, kann zwei Tage später Muskelkater haben.
 S Wer einige Tage nach einem ersten langen Bergablauf dieselbe Strecke mit vergleichbarem Tempo wieder läuft, hat danach meist schwächeren Muskelkater als beim ersten Mal.
 A nur I
@@ -771,7 +819,7 @@ B nur II
 C nur III
 D* nur II und III
 E I, II und III
-L I ist nicht ableitbar: Der Text weist das zurück: Laktat ist eine Stunde nach der Belastung weitgehend verschwunden, der Kater erreicht erst Tage später seinen Höhepunkt. II ist ableitbar: Laut Text entsteht Muskelkater vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen, und setzt ein bis zwei Tage nach einer ungewohnten Belastung ein. III ist ableitbar: Laut Text ist der Kater bei einer Wiederholung nach einigen Tagen meist deutlich schwächer, weil sich der Muskel an die Belastung gewöhnt hat. Ableitbar sind also II und III.
+L I ist nicht ableitbar: Der Text weist das zurück: Lactat ist eine Stunde nach der Belastung weitgehend verschwunden, der Kater erreicht erst Tage später seinen Höhepunkt. II ist ableitbar: Laut Text entsteht Muskelkater vor allem bei Bewegungen, bei denen der Muskel unter Spannung gedehnt wird, etwa beim Bergablaufen, und setzt ein bis zwei Tage nach einer ungewohnten Belastung ein. III ist ableitbar: Laut Text ist der Kater bei einer Wiederholung nach einigen Tagen meist deutlich schwächer, weil sich der Muskel an die Belastung gewöhnt hat. Ableitbar sind also II und III.
 a I ist nicht ableitbar. Wer I mitzählt, folgt der alten Erklärung, die der Text ausdrücklich zurückweist. II ist ableitbar. Wer II streicht, hält Bergablaufen für zu leicht, um Muskelkater auszulösen; der Text nennt es als Beispiel. III ist ableitbar. Wer III streicht, übersieht den Gewöhnungseffekt am Ende des Absatzes über den Muskelkater.
 b III ist ableitbar. Wer III streicht, übersieht den Gewöhnungseffekt am Ende des Absatzes über den Muskelkater.
 c II ist ableitbar. Wer II streicht, hält Bergablaufen für zu leicht, um Muskelkater auszulösen; der Text nennt es als Beispiel.
@@ -1446,54 +1494,6 @@ a Laut Absatz 3 folgen die Makrophagen den Granulozyten erst nach ein bis zwei T
 b Die Blutstillung durch die Plättchen kommt laut Absatz 2 zuerst; die Plättchen setzen die Wachstumsfaktoren frei, die die folgenden Phasen erst in Gang bringen.
 d Die Makrophagen locken laut Absatz 3 die Bindegewebszellen an; die Myofibroblasten aus der Proliferationsphase kommen also danach.
 e Die Makrophagen gehören laut Absatz 3 zur Entzündungsphase und kommen nach den Granulozyten; wer sie an den Anfang stellt, übersieht die Blutstillung.
-
-#TV1
-I TV1-2dd2b2
-Y source:ai-checked
-P T6
-Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. Welche Antwort gibt die Abfolge der Veränderungen im Bruchbereich nach dem Text vollständig und in der richtigen Reihenfolge wieder?
-A* Bluterguss → lockeres Bindegewebe → Knorpel → Geflechtknochen → Lamellenknochen
-B Bluterguss → Knorpel → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
-C Bluterguss → lockeres Bindegewebe → Knorpel → Lamellenknochen → Geflechtknochen
-D Bluterguss → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
-E lockeres Bindegewebe → Bluterguss → Knorpel → Geflechtknochen → Lamellenknochen
-L Absatz 1: Zwischen den Bruchenden sammelt sich Blut, der Bluterguss (Frakturhämatom). Absatz 2: Das Hämatom wird durch lockeres Bindegewebe ersetzt; wo die Versorgung schlechter ist und sich die Bruchenden ein wenig bewegen, entsteht anschließend zunächst Knorpel (weicher Kallus). Absatz 3: Der Knorpel wird abgebaut und durch Geflechtknochen ersetzt (harter Kallus). Absatz 4: Beim Umbau ersetzen Osteoblasten den Geflechtknochen durch Lamellenknochen.
-b Laut Absatz 2 wird zuerst das Hämatom durch lockeres Bindegewebe ersetzt; erst anschließend entwickeln sich die Vorläuferzellen zu Knorpel- oder Knochenzellen. Wer den Knorpel vorzieht, übersieht diese Reihenfolge.
-c Lamellenknochen entsteht laut Absatz 4 erst beim Umbau, wenn der Geflechtknochen des harten Kallus abgebaut wird; wer ihn davorsetzt, verwechselt die dritte mit der vierten Phase.
-d D ist unvollständig: Es lässt den Knorpel aus, der laut Absatz 2 und 3 zwischen dem Bindegewebe und dem Geflechtknochen liegt, und behauptet damit, dass auf das Bindegewebe direkt Knochen folgt. Direkt Knochenzellen bilden sich laut Absatz 2 aber nur, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
-e Laut Absatz 1 bildet sich zuerst der Bluterguss; erst in der zweiten Phase wird er durch Bindegewebe ersetzt. Die ersten beiden Gewebe sind vertauscht.
-
-#TV1
-I TV1-c12bf9
-Y source:ai-checked
-P T7
-Q In welcher Reihenfolge durchläuft der Sauerstoff nach dem Text die folgenden Stationen auf seinem Weg von der Außenluft bis zu den Mitochondrien einer Muskelzelle?
-A Bronchien → Lungenbläschen → Myoglobin → Hämoglobin → Mitochondrien
-B Lungenbläschen → Bronchien → Hämoglobin → Myoglobin → Mitochondrien
-C Bronchien → Hämoglobin → Lungenbläschen → Myoglobin → Mitochondrien
-D* Bronchien → Lungenbläschen → Hämoglobin → Myoglobin → Mitochondrien
-E Bronchien → Lungenbläschen → Hämoglobin → Mitochondrien → Myoglobin
-L Absatz 2: Die Luft gelangt über Luftröhre und Bronchien in die Lungenbläschen. Absatz 3: Aus den Lungenbläschen tritt der Sauerstoff ins Blut über. Absatz 4: Im Blut ist er fast vollständig an das Hämoglobin gebunden. Absatz 6: In der Muskelzelle übernimmt Myoglobin den Sauerstoff und gibt ihn an die Mitochondrien weiter.
-a Myoglobin übernimmt den Sauerstoff laut Absatz 6 erst in der Muskelzelle; im Blut trägt ihn laut Absatz 4 das Hämoglobin. Die beiden Farbstoffe sind vertauscht.
-b Laut Absatz 2 gelangt die Luft über die Bronchien in die Lungenbläschen; wer die Bläschen davorsetzt, kehrt den Weg der Atemluft um.
-c Laut Absatz 3 tritt der Sauerstoff aus den Lungenbläschen ins Blut über. Dort bindet er sich laut Absatz 4 fast vollständig an Hämoglobin. Wer das Hämoglobin davorsetzt, übersieht die zweite Station.
-e Laut Absatz 6 gibt Myoglobin den Sauerstoff an die Mitochondrien weiter; die Mitochondrien sind das Ziel, keine Zwischenstation vor dem Myoglobin.
-
-#TV1
-I TV1-7d2f0e
-Y source:ai-checked
-P T8
-Q Ein Schnitt in die Fingerkuppe erregt Nozizeptoren. Welchen Weg nimmt die Meldung nach dem Text bis zur Großhirnrinde?
-A Nozizeptor → Hinterhorn → Thalamus → Kreuzung auf die andere Seite → Großhirnrinde
-B* Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Thalamus → Großhirnrinde
-C Nozizeptor → Kreuzung auf die andere Seite → Hinterhorn → Thalamus → Großhirnrinde
-D Nozizeptor → Hinterhorn → Kreuzung auf die andere Seite → Großhirnrinde → Thalamus
-E Nozizeptor → Hirnstamm → Hinterhorn → Thalamus → Großhirnrinde
-L Absatz 2: Von den Nozizeptoren führen Nervenfasern zum Rückenmark. Absatz 3: Im Hinterhorn geben sie die Meldung an eine zweite Nervenzelle weiter, deren Fortsatz auf die andere Seite des Rückenmarks kreuzt und dort zum Thalamus zieht; im Thalamus wird auf Nervenzellen umgeschaltet, deren Fortsätze in die Großhirnrinde ziehen.
-a Laut Absatz 3 kreuzt der Fortsatz der zweiten Nervenzelle schon im Rückenmark und zieht dort zum Thalamus; die Kreuzung liegt also vor dem Thalamus, nicht danach.
-c Laut Absatz 3 kreuzt erst der Fortsatz der zweiten Nervenzelle, die im Hinterhorn erregt wird; die Kreuzung kann nicht vor dem Hinterhorn liegen.
-d Laut Absatz 3 wird die Meldung im Thalamus umgeschaltet, und erst von dort ziehen Fortsätze in die Großhirnrinde; wer den Thalamus ans Ende setzt, vertauscht Umschaltstelle und Ziel.
-e Bahnen vom Hirnstamm ziehen laut Absatz 4 abwärts zum Hinterhorn und hemmen dort die Weiterleitung; sie gehören nicht zum Weg der Meldung nach oben.
 
 #TV3
 I TV3-b805a8

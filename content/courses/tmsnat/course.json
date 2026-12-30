@@ -28,7 +28,7 @@
       "color": "#f2600c",
       "figures": "required",
       "tips": [
-        "Ein Mol sind etwa 6,022 · 10²³ Teilchen.",
+        "Ein Mol sind etwa 602 Trilliarden Teilchen, eine 6 mit 23 Stellen dahinter: die Avogadro-Konstante.",
         "Oxidation ist Elektronenabgabe, Reduktion Elektronenaufnahme. Beides passiert immer zusammen.",
         "In verdünnten Lösungen gilt: zehnmal so viele Oxoniumionen pro Liter, eine pH-Einheit weniger.",
         "Der Neutralpunkt pH 7 gilt für 25 °C. Bei 37 °C liegt er etwas darunter.",
@@ -42,9 +42,9 @@
       "color": "#1f7ae0",
       "figures": "required",
       "tips": [
-        "g ≈ 9,81 m/s². Zum Überschlagen reichen oft 10 m/s².",
+        "Die Fallbeschleunigung g beträgt etwa 9,81 Meter pro Sekunde zum Quadrat. Zum Überschlagen reichen oft 10.",
         "Reihenschaltung: Widerstände addieren sich. Parallelschaltung: Die Kehrwerte addieren sich.",
-        "Druck ist Kraft pro Fläche: 1 Pa = 1 N/m², 1 bar = 10⁵ Pa.",
+        "Druck ist Kraft pro Fläche: Ein Pascal ist ein Newton pro Quadratmeter, ein Bar sind 100 000 Pascal.",
         "Ohne Luftwiderstand erfahren alle Körper dieselbe Fallbeschleunigung, egal wie schwer sie sind.",
         "Energie geht nicht verloren, sie wird nur umgewandelt, zum Beispiel in Wärme.",
         "Einheitenprobe: Passt die Einheit am Ende nicht, prüf Formel, eingesetzte Werte und Umrechnungen."
@@ -57,8 +57,8 @@
       "figures": "required",
       "tips": [
         "Erst 10 % mehr, dann 10 % weniger ergibt nicht 100 %, sondern 99 %.",
-        "Beim Multiplizieren von Potenzen gleicher Basis werden die Exponenten addiert: 10³ · 10⁴ = 10⁷.",
-        "lg 1000 = 3, weil 10³ = 1000.",
+        "Beim Multiplizieren von Potenzen gleicher Basis werden die Exponenten addiert: Tausend mal zehntausend sind zehn Millionen, 3 plus 4 Nullen gibt 7 Nullen.",
+        "Der Zehnerlogarithmus von 1000 ist 3: So oft steckt der Faktor 10 in 1000.",
         "Dreisatz bei Proportionalität: erst auf eins, dann auf die gesuchte Menge.",
         "Erst überschlagen, dann rechnen. So fallen Kommafehler sofort auf."
       ]

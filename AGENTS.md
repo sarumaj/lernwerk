@@ -328,7 +328,11 @@ still points at the same questions.
   multiplication `\cdot`, minus `-`, words `\text{}`, never `|` (use `\lvert … \rvert`). A dollar
   sign in text is `\$`. Options of one question use one style. `scripts/notation_rule.py` fails the
   build on Unicode sub-/superscripts and roots, plain `x_1`/`x^2`, and numbers glued to a variable
-  (3x) outside math; figures (SVG) keep Unicode indices.
+  (3x) outside math; figures (SVG) and charts (`G`) keep Unicode indices. Plain-text fields have no
+  math renderer (course.json's strings such as the mascot's `tips`, catalog.tsv's titles): no
+  formulas there, say it in words („602 Trilliarden Teilchen“, „NAD“); the rule checks them too.
+- Spelling follows the chemical nomenclature, with c rather than k: Lactat, Pyruvat, Glucose,
+  Gluconeogenese; primes in figures are ′ (5′→3′), not an apostrophe.
 - Markdown in content only where structure helps (a table or code in a lesson, a list in a
   solution); a field spans several lines with continuation lines (starting with a plus and a space).
 

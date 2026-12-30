@@ -319,7 +319,7 @@ P Zeigt eine Aufgabe zwei Kurven (zwei Gruppen, vorher und nachher) oder zwei Di
 - Unterschied zweier Kurven an einer Stelle: beide Werte beim selben x ablesen und subtrahieren
 - Vergleich von Änderungen: je Kurve die Differenz zwischen denselben zwei x-Werten bilden, dann vergleichen (Kurve A fällt von 90 auf 70 %, also um 20 Prozentpunkte; Kurve B von 85 auf 45 %, um 40 Prozentpunkte: doppelt so stark)
 - Höchsten Wert und Zeitpunkt des Maximums jeder Kurve getrennt bestimmen; zwei Kurven können ihr Maximum zu verschiedenen Zeiten haben
-- Mehrteilige Abbildung: Bedingung im ersten Teil suchen (z. B. „Laktat erreicht 4 mmol/l“), den x-Wert notieren, im zweiten Teil beim selben x-Wert und derselben Gruppe ablesen
+- Mehrteilige Abbildung: Bedingung im ersten Teil suchen (z. B. „Lactat erreicht 4 mmol/l“), den x-Wert notieren, im zweiten Teil beim selben x-Wert und derselben Gruppe ablesen
 - Logarithmische y-Achse: Gleiche Abstände bedeuten gleiche Faktoren; bei linearer Zeitachse bedeutet eine Gerade, dass sich die Größe in gleichen Zeiten um denselben Faktor ändert (konstante Verdopplungs- oder Halbwertszeit). Eine Dekade höher ist das Zehnfache, nicht „10 mehr“ (Lektion „Achsen, Skalen, Einheiten“)
 = Was eine Kurve nicht zeigt
 P Ein Diagramm zeigt die gemessenen Werte und sonst nichts. Werte außerhalb des Messbereichs sind Extrapolation: oft plausibel, aber nicht ableitbar, denn Sättigung, Umkippen oder ein neuer Anstieg sind immer möglich. Werte zwischen zwei Messpunkten sind nur genähert; ob dazwischen ein Gipfel liegt, weiß man nicht. Ursachen zeigt eine Kurve gar nicht: Dass sie nach einer Belastung verschoben ist, sagt nicht, wodurch. Eine Aussage ist nur ableitbar, wenn die gezeigten Zahlen sie belegen.
@@ -331,7 +331,7 @@ P Einige Kurvenformen kehren in der Medizin immer wieder, und ihre Form verrät 
 - Sättigungskurve: steigt erst steil, dann flach (Enzymkinetik, Sauerstoffbindung am Myoglobin); die Sauerstoffbindungskurve des Hämoglobins ist dagegen S-förmig
 - Dosis-Wirkungs-Kurve: bei logarithmischer Dosisachse meist S-förmig; die Dosis mit halbmaximaler Wirkung kennzeichnet die Wirkstärke
 - Exponentielle Abklingkurve: Abfall mit konstanter Halbwertszeit; nach n Halbwertszeiten ist noch der Anteil $\left(\frac{1}{2}\right)^{n}$ übrig
-- Laktatkurve: bleibt bei steigender Belastung zunächst flach und steigt dann steil an
+- Lactatkurve: bleibt bei steigender Belastung zunächst flach und steigt dann steil an
 - Konzentrations-Zeit-Kurve eines Medikaments: steigt nach der Einnahme an (Aufnahme überwiegt), erreicht ein Maximum (im einfachen Modell vereinfacht: Aufnahme und Elimination gleich schnell) und fällt dann ab (Elimination überwiegt)
 - Im flachen Teil einer S-Kurve ändert sich y bei großer Änderung von x kaum, im steilen Teil stark (Hämoglobin: oberhalb von etwa 60 mmHg ändert sich die Sättigung kaum, im mittleren Bereich von etwa 10 bis 40 mmHg stark; ganz unten flacht die Kurve wieder ab)
 = Zusammenhänge und was der TMS fragt

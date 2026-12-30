@@ -913,7 +913,7 @@ e Die Masse wurde durch die Atommasse von Sauerstoff geteilt (37 : 16 ≈ 2,3), 
 #CC3
 I CC3-e6e5a9
 Y source:ai-checked
-Q Für die Kalibrierung eines Laktatmessgeräts in der Leistungsdiagnostik wird eine Laktat-Stammlösung mit $c = 2\ \text{mol/l}$ zweimal nacheinander 1 : 10 und anschließend 1 : 4 verdünnt (jeweils 1 Teil Lösung auf 10 bzw. 4 Teile Endvolumen). Welche Konzentration hat die Endlösung?
+Q Für die Kalibrierung eines Lactatmessgeräts in der Leistungsdiagnostik wird eine Lactat-Stammlösung mit $c = 2\ \text{mol/l}$ zweimal nacheinander 1 : 10 und anschließend 1 : 4 verdünnt (jeweils 1 Teil Lösung auf 10 bzw. 4 Teile Endvolumen). Welche Konzentration hat die Endlösung?
 A 0,5 mmol/l
 B* 5 mmol/l
 C 20 mmol/l

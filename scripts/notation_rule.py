@@ -16,9 +16,13 @@ use. The rule flags, in every shown line of the lesson and question files:
 Text inside $…$ and $$…$$, code spans (`…`), fenced code (```), and links (http…) is exempt, as are
 the lines the learner never sees (ids, labels, charts, arithmetic checks: I, Y, G, K). Number-only
 arithmetic without exponents or roots (3 + 4 · 2 = 11, 400 m : 80 s = 5 m/s) may stay plain.
+The plain-text fields (course.json's strings: the mascot's tips, module texts, sources; the catalogue's
+section and lesson titles) have no math renderer, so they may hold no Unicode sub- or superscript or
+root either: say it in words there ("602 Trilliarden", "NAD"). Charts and tables (G lines) are
+drawings like the figures and keep their Unicode units.
 Run as a script, it prints the findings of the given files.
 """
-import pathlib, re, sys
+import json, pathlib, re, sys
 
 HIDDEN = {'I', 'Y', 'G', 'K'}
 PLAIN = re.compile(r'[^\W\d_]_(?:[^\W_]|\{)|(?:[^\W_]|\))\^(?:[^\W_]|[-−{(])')
@@ -48,10 +52,31 @@ def findings(text, name):
     return out
 
 
+def plain_findings(course, catalog_text):
+    """Messages for Unicode sub/superscripts and roots in course.json's strings and catalog.tsv's titles."""
+    out = []
+    def walk(value, path):
+        if isinstance(value, str):
+            out.extend(f'course.json {path}: Unicode sub/superscript or root {m.group()!r} in a plain-text field; '
+                       'write it in words (no math is rendered there)' for m in UNICODE.finditer(value))
+        elif isinstance(value, list):
+            for i, v in enumerate(value): walk(v, f'{path}[{i}]')
+        elif isinstance(value, dict):
+            for k, v in value.items(): walk(v, f'{path}.{k}' if path else k)
+    walk(course, '')
+    for n, line in enumerate(catalog_text.splitlines(), 1):
+        out.extend(f'catalog.tsv:{n}: Unicode sub/superscript or root {m.group()!r} in a title; write it in words '
+                   '(no math is rendered there)' for m in UNICODE.finditer(line))
+    return out
+
+
 def check(course_dir):
-    """Findings for every lesson and question file of a course, with paths relative to the course."""
+    """Findings for every lesson and question file of a course and its plain-text fields, with paths
+    relative to the course."""
     files = sorted((course_dir/'lessons').glob('*.txt')) + sorted((course_dir/'questions').glob('*/*.txt'))
-    return [e for path in files for e in findings(path.read_text(encoding='utf8'), path.relative_to(course_dir).as_posix())]
+    out = [e for path in files for e in findings(path.read_text(encoding='utf8'), path.relative_to(course_dir).as_posix())]
+    course = json.loads((course_dir/'course.json').read_text(encoding='utf8'))
+    return out + plain_findings(course, (course_dir/'catalog.tsv').read_text(encoding='utf8'))
 
 
 if __name__ == '__main__':

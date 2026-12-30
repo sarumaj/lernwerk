@@ -1112,18 +1112,18 @@ d 60 min = 50 · 1,2: 20 % weniger Geschwindigkeit bedeuten nicht 20 % mehr Zeit
 #QF4
 I QF4-d6a000
 Y source:ai-checked
-Q In einem Trainingslager mit 40 Teilnehmenden erhalten 25 eine Laktatmessung und 22 eine Spiroergometrie. Wie viele Teilnehmende erhalten mindestens und wie viele höchstens beide Untersuchungen?
+Q In einem Trainingslager mit 40 Teilnehmenden erhalten 25 eine Lactatmessung und 22 eine Spiroergometrie. Wie viele Teilnehmende erhalten mindestens und wie viele höchstens beide Untersuchungen?
 A mindestens 0, höchstens 22
 B mindestens 3, höchstens 22
 C* mindestens 7, höchstens 22
 D mindestens 7, höchstens 25
 E mindestens 15, höchstens 25
-L Ungünstigster Fall (kleinste Überschneidung): 25 + 22 = 47 Untersuchungen, aber nur 40 Personen; selbst wenn jede Person mindestens eine Untersuchung erhält, überschneiden sich mindestens 47 − 40 = 7. Günstigster Fall (größte Überschneidung): Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 22 (alle Spiroergometrierten erhalten auch eine Laktatmessung).
+L Ungünstigster Fall (kleinste Überschneidung): 25 + 22 = 47 Untersuchungen, aber nur 40 Personen; selbst wenn jede Person mindestens eine Untersuchung erhält, überschneiden sich mindestens 47 − 40 = 7. Günstigster Fall (größte Überschneidung): Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 22 (alle Spiroergometrierten erhalten auch eine Lactatmessung).
 K 25+22-40 ~ 7
 a Eine Überschneidung von 0 ist unmöglich, weil 25 + 22 mehr als 40 ergibt.
 b 3 ist die Differenz der beiden Gruppengrößen, keine Grenze der Überschneidung.
 d Die Untergrenze stimmt, aber mehr als 22 Personen können nicht beide Untersuchungen erhalten, weil nur 22 eine Spiroergometrie bekommen.
-e 15 = 40 − 25 Personen erhalten keine Laktatmessung; diese Zahl ist keine Untergrenze der Überschneidung, und die Obergrenze von 25 übersteigt die kleinere Gruppe.
+e 15 = 40 − 25 Personen erhalten keine Lactatmessung; diese Zahl ist keine Untergrenze der Überschneidung, und die Obergrenze von 25 übersteigt die kleinere Gruppe.
 
 #QF4
 I QF4-3ce309

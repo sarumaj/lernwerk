@@ -204,24 +204,24 @@ d Hier wurden $K_\text{m}$ und $V_\text{max}$ als gekoppelt angenommen; der komp
 #BM2
 I BM2-1
 Q Eine hohe ATP-Konzentration hemmt die Phosphofruktokinase, ein frühes Schlüsselenzym der Glykolyse, durch Bindung außerhalb des aktiven Zentrums. Wie heißt dieses Regulationsprinzip?
-A Kompetitive Hemmung
-B Positive Rückkopplung
+A Kompetitive Hemmung am aktiven Zentrum des Enzyms
+B Positive Rückkopplung durch das Endprodukt
 C Irreversible Hemmung
 D Enzyminduktion
-E* Allosterische Hemmung im Sinne einer negativen Rückkopplung
+E* Allosterische Hemmung als negative Rückkopplung
 L Ein Endprodukt des Stoffwechselwegs (ATP) bindet an ein regulatorisches Zentrum und drosselt den eigenen Nachschub. Unter Belastung nimmt die ATP-Hemmung ab, vor allem weil steigende AMP- und ADP-Konzentrationen ihr entgegenwirken, und die Glykolyse läuft schneller.
-a Kompetitive Hemmstoffe binden am aktiven Zentrum.
-b Bei positiver Rückkopplung würde das Produkt den Weg weiter beschleunigen.
+a Kompetitive Hemmstoffe binden am aktiven Zentrum; ATP bindet laut Frage außerhalb davon.
+b Bei positiver Rückkopplung würde das Endprodukt den Weg weiter beschleunigen; ATP bremst ihn.
 c Die Hemmung ist reversibel und konzentrationsabhängig.
 d Induktion meint vermehrte Enzymsynthese über die Genexpression.
 
 #BM3
 I BM3-1
 Q Welches System regeneriert im Muskel in den ersten Sekunden eines 100-m-Sprints ATP am schnellsten?
-A* Übertragung der Phosphatgruppe von Kreatinphosphat auf ADP
+A* Kreatinphosphat-System (Kreatinkinase)
 B β-Oxidation von Fettsäuren
 C Gluconeogenese
-D Aerobe Oxidation von Glucose
+D Aerobe Oxidation von Glucose in den Mitochondrien
 E Abbau von Aminosäuren
 L Die Kreatinkinase überträgt in einem einzigen Schritt Phosphat von Kreatinphosphat auf ADP. Der Speicher reicht nur für etwa 10 Sekunden; danach dominiert die anaerobe Glykolyse, bei längerer Belastung die oxidative Phosphorylierung.
 b Die Fettsäureoxidation ist der langsamste Weg und dominiert bei langer, moderater Belastung.
@@ -232,16 +232,16 @@ e Aminosäuren tragen nur wenig und langsam zur Energiegewinnung bei.
 #BM4
 I BM4-1
 Q Bei hoher Belastungsintensität reduziert der Muskel Pyruvat zu Lactat. Welchen Hauptzweck hat diese Reaktion?
-A* Regeneration von $\ce{NAD+}$, damit die Glykolyse weiterlaufen kann
-B Direkte Gewinnung von zusätzlichem ATP
+A* Regeneration von $\ce{NAD+}$ für die Glykolyse
+B Direkte Gewinnung von zusätzlichem ATP aus Pyruvat
 C Abgabe von $\ce{CO2}$
 D Speicherung von Sauerstoff
-E Aufbau von Glykogen
+E Aufbau von Glykogen aus dem gebildeten Lactat
 L In der Glykolyse wird $\ce{NAD+}$ zu NADH reduziert. Ohne ausreichende Reoxidation in der Atmungskette überträgt die Lactatdehydrogenase die Elektronen von NADH auf Pyruvat. So steht wieder $\ce{NAD+}$ bereit.
 b Die Reaktion Pyruvat → Lactat liefert kein ATP.
 c Bei der Lactatbildung wird kein $\ce{CO2}$ frei (anders als bei der alkoholischen Gärung).
 d Sauerstoff speichert im Muskel das Myoglobin.
-e Glykogen wird aus Glucose aufgebaut, nicht durch Lactatbildung.
+e Glykogen baut der Muskel aus Glucose auf; das Lactat wird erst in der Leber über die Gluconeogenese wieder zu Glucose (Cori-Zyklus).
 
 #BM5
 I BM5-1
@@ -276,13 +276,13 @@ d Es entstehen 3 NADH und 1 GTP.
 I BM7-1
 Q Ein Entkoppler macht die innere Mitochondrienmembran für Protonen durchlässig. Welche Folge ist zu erwarten?
 A Sauerstoffverbrauch und ATP-Synthese sinken.
-B Der Sauerstoffverbrauch sinkt, die ATP-Synthese steigt.
+B Der Sauerstoffverbrauch sinkt, die ATP-Synthese steigt, es wird weniger Wärme frei.
 C Der Protonengradient wird steiler.
 D Die Atmungskette kommt sofort zum Stillstand.
-E* Der Sauerstoffverbrauch steigt, die ATP-Synthese sinkt, es wird mehr Wärme frei.
+E* Mehr Sauerstoffverbrauch und Wärme, weniger ATP.
 L Protonen fließen an der ATP-Synthase vorbei zurück, der Gradient bricht zusammen. Die Atmungskette läuft ungebremst (mehr $\ce{O2}$-Verbrauch), die Energie wird als Wärme frei. Physiologisches Beispiel: Thermogenin im braunen Fettgewebe.
 a Der Elektronentransport ist nicht blockiert, er beschleunigt sich.
-b Ohne Protonengradient kann die ATP-Synthase kein ATP bilden.
+b Ohne Protonengradient kann die ATP-Synthase kein ATP bilden, und die Energie des Gradienten wird als mehr, nicht weniger Wärme frei.
 c Der Gradient wird abgebaut, nicht verstärkt.
 d Stillstand tritt erst bei vollständiger Blockade des gemeinsamen Elektronenwegs zum Sauerstoff ein (z. B. Cyanid an Komplex IV).
 
@@ -723,7 +723,7 @@ e Eine irreversible Hemmung legt Enzymmoleküle dauerhaft still und senkt damit 
 I BZ1-ffbe6c
 Y source:ai-checked
 X Eine Bakterienkultur wird in frisches Nährmedium geimpft; die Tabelle zeigt die Zellzahl im Verlauf.
-G {"t":"table","h":["Zeit (h)",0,1,2,3,4,5,6,7],"r":[["Zellzahl (10⁶ je ml)",5,5,10,20,40,80,95,96]]}
+G {"t":"table","h":["Zeit (h)",0,1,2,3,4,5,6,7],"r":[["Zellzahl (Millionen je ml)",5,5,10,20,40,80,95,96]]}
 Q Wie viele Zellen je ml wären nach 7 h zu erwarten, wenn die Kultur ab 5 h mit derselben Generationszeit weitergewachsen wäre wie zwischen 2 und 5 h?
 A $96 \cdot 10^{6}$
 B $160 \cdot 10^{6}$
