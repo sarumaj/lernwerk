@@ -47,6 +47,11 @@ jobs:
       - name: Unit tests
         run: python3 -I -m unittest discover -s tests
 
+      # Every audio file of content/music is a track of tracks.json, CC0 or CC BY, with its source
+      # page; CREDITS.md is the one tracks.json gives.
+      - name: Music licences
+        run: python3 -I scripts/check_music.py
+
       # The coverage floors of targets.tsv only rise (and the cue ceilings of cues.tsv only fall): compared with the pull request's base, or
       # with the commit before a push. Removing a question on purpose shows up here as a failure.
       - name: Coverage floors only rise, cue ceilings only fall
@@ -170,6 +175,9 @@ jobs:
           # storage's signed download links, which refuse a request with two kinds of auth.
           git -c "http.${{ github.server_url }}/.extraHeader=Authorization: Basic $auth" lfs pull
           head -c 4 content/courses/tmsnat/figures/external/tierzelle.png | grep -q PNG || { echo "Git LFS objects missing"; exit 1; }
+          # The music's audio too (WebM starts with the EBML magic 1A 45 DF A3, MP4 has "ftyp" at byte 4).
+          for f in content/music/*.webm; do [ "$(head -c 4 "$f" | od -An -tx1 | tr -d ' ')" = 1a45dfa3 ] || { echo "Git LFS object missing: $f"; exit 1; }; done
+          for f in content/music/*.m4a; do [ "$(head -c 8 "$f" | tail -c 4)" = ftyp ] || { echo "Git LFS object missing: $f"; exit 1; }; done
 
       # Only a plain version tag (v1.2.3) names an image: a tag name is not trusted shell text.
       - name: Tags

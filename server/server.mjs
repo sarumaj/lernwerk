@@ -14,7 +14,9 @@
 // OIDC_SCOPE, OIDC_GROUPS_CLAIM; COURSE_PACKS_DIR (content/packs: the protected courses' encrypted
 // packs) and COURSE_PACKS_KEY or COURSE_PACKS_KEY_FILE (the server's age identity; without one the
 // public courses alone are served); ADMIN_GROUP (`admins`; members may read everyone's progress and
-// delete data); CORS_ORIGIN only if the app is served from another origin (not recommended).
+// delete data); CORS_ORIGIN only if the app is served from another origin (not recommended);
+// MUSIC_DIR (content/music: the background music, server/music.mjs; without it the app hides its
+// music control).
 //
 //   GET    /api/me                              the signed-in person { id, name, admin }
 //   GET    /api/login                           back to the app (../), once the proxy signed the person in
@@ -33,6 +35,7 @@
 //          base is the revision the admin's preview saw, else 409 "changed" (nothing newer is dropped)
 //   DELETE /api/admin/people/<id>               delete a person's data (admin)
 //   GET    /healthz
+//   GET    /music/tracks.json, /music/<id>.webm|.m4a   the background music (music.mjs)
 // Progress requests carry X-Lernwerk-Profile, the id the client loaded its copy for; a different
 // signed-in person (another account in the same browser) gets 409 "user changed".
 import { readFileSync } from 'node:fs'
@@ -40,6 +43,7 @@ import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { AuthError, fromEnv } from './auth.mjs'
+import { musicFiles } from './music.mjs'
 import { loadPacks, mayRead, packKey, served, summary } from './packs.mjs'
 import { storage } from './storage.mjs'
 import { staticApp } from './static.mjs'
@@ -258,6 +262,7 @@ export function configFromEnv(env, { readFile } = {}) {
   if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
   return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir,
     packsDir: env.COURSE_PACKS_DIR || path.join(here, '../content/packs'),
+    musicDir: env.MUSIC_DIR || path.join(here, '../content/music'),
     port: Number(env.PORT || 8080), corsOrigin: env.CORS_ORIGIN || '' }
 }
 
@@ -267,6 +272,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const id of packs.keys()) if (cfg.courses.includes(id)) throw new Error(`pack ${id}: a public course of the build has the same id`)
   const api = createApi({ auth: cfg.auth, store: storage(cfg.dataDir), courses: cfg.courses, packs, appDir: cfg.appDir, corsOrigin: cfg.corsOrigin })
   const app = staticApp({ dir: cfg.appDir, mode: cfg.auth?.mode, env: process.env })
-  http.createServer(async (req, res) => { if (!(await api(req, res))) await app(req, res) })
+  const music = musicFiles({ dir: cfg.musicDir })
+  http.createServer(async (req, res) => { if (!(await api(req, res)) && !(await music(req, res))) await app(req, res) })
     .listen(cfg.port, () => console.log(`Lernwerk API on port ${cfg.port}, auth ${cfg.auth ? cfg.auth.mode : 'none'}, courses ${cfg.courses.join(', ') || '-'}, protected ${packs.size}`))
 }
