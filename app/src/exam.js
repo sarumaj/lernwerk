@@ -3,25 +3,30 @@
  * browser), so the server's test runner can test it.
  *
  * Default kind: subjects in proportion to the pool, shuffled. Kind "grouped": whole reading
- * passages in random order, their questions kept together and in file order.
+ * passages in random order, their questions kept together and in file order. A passage is never
+ * cut: passages are added until the exam has at least exam.count questions, so the last one may
+ * take it past the count (20 nominal, 20–23 with the course's passages of five and six). The
+ * exam's time follows the questions drawn (exam.minutes / exam.count per question, App.jsx).
  *
  * exam.formatShare ({"i-iii": 0.6}) caps the questions of an answer format (a question's
  * `format`, from its `Y format:<x>` label) at floor(share × count), so a simulation keeps the mix
- * of the real test however the pool grows. Grouped exams skip a passage that would exceed a cap.
- * Only when the pool cannot fill the exam otherwise are capped questions (or passages) added after
- * all; the content build checks that the course's pools never need that.
+ * of the real test however the pool grows; for a grouped exam the count is the questions drawn
+ * once they pass exam.count (floor(share × max(count, drawn))). Grouped exams skip a passage that
+ * would exceed a cap. Only when the pool cannot fill the exam otherwise are capped questions (or
+ * passages) added after all; the content build checks that the course's pools never need that.
  */
 export function drawExam(exam, pool, subjectOf, shuffle) {
   const n = Math.min(exam.count, pool.length)
-  const caps = Object.fromEntries(Object.entries(exam.formatShare || {}).map(([f, share]) => [f, Math.floor(share * n + 1e-9)]))
+  const shares = exam.formatShare || {}
+  const capOf = (f, total) => Math.floor(shares[f] * Math.max(n, total) + 1e-9)
   const used = {}
-  const fits = (qs) => qs.every((q) => !(q.format in caps)) ||
-    Object.entries(caps).every(([f, cap]) => (used[f] || 0) + qs.filter((q) => q.format === f).length <= cap)
+  const out = []
+  const fits = (qs) => qs.every((q) => !(q.format in shares)) ||
+    Object.keys(shares).every((f) => (used[f] || 0) + qs.filter((q) => q.format === f).length <= capOf(f, out.length + qs.length))
   const take = (qs, out) => {
-    for (const q of qs) if (q.format in caps) used[q.format] = (used[q.format] || 0) + 1
+    for (const q of qs) if (q.format in shares) used[q.format] = (used[q.format] || 0) + 1
     out.push(...qs)
   }
-  const out = []
   if (exam.kind === 'grouped') {
     // A passage that mixes formats can make one random order fail where another fits: a few tries.
     const ids = [...new Set(pool.map((q) => q.passage))]
@@ -32,12 +37,11 @@ export function drawExam(exam, pool, subjectOf, shuffle) {
       const skipped = []
       for (const qs of passages) {
         if (out.length >= n) break
-        const part = qs.slice(0, n - out.length)
-        if (fits(part)) take(part, out)
+        if (fits(qs)) take(qs, out)
         else skipped.push(qs)
       }
       if (out.length >= n || attempt >= 20) {
-        for (const qs of skipped) if (out.length < n) out.push(...qs.slice(0, n - out.length))
+        for (const qs of skipped) if (out.length < n) out.push(...qs)
         return out
       }
     }

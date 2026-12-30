@@ -58,3 +58,50 @@ test('a grouped exam with mixed passages finds an order that keeps the cap', () 
   for (let run = 0; run < 100; run++) assert.ok(count(drawExam(exam, pool, subjectOf, shuffle), 'i-iii') <= 5)
 })
 
+
+// The course's Text pool in miniature: passages of five and of six questions. A grouped draw
+// never cuts a passage: it adds whole passages until it has at least count questions.
+const passage = (p, size, capped) => Array.from({ length: size }, (_, i) => ({ id: `${p}-${i}`, s: 'A', passage: p, ...(i < capped ? { format: 'i-iii' } : {}) }))
+const sizes = (qs) => qs.reduce((m, q) => m.set(q.passage, (m.get(q.passage) || 0) + 1), new Map())
+
+test('a grouped exam takes whole passages only, also those of six questions', () => {
+  const pool = [
+    ...['T1', 'T2', 'T3', 'T4', 'T5'].flatMap((p) => passage(p, 5, 0)),
+    ...['T6', 'T7', 'T8'].flatMap((p) => passage(p, 6, 5)),
+    ...['T9', 'T10', 'T11'].flatMap((p) => passage(p, 5, 3)),
+  ]
+  const size = sizes(pool)
+  const exam = { subjects: ['A'], count: 20, kind: 'grouped', formatShare: { 'i-iii': 0.8 } }
+  const seen = new Set()
+  for (let run = 0; run < 500; run++) {
+    const qs = drawExam(exam, pool, subjectOf, shuffle)
+    assert.ok(qs.length >= 20 && qs.length <= 23, `${qs.length} questions`)
+    assert.equal(new Set(qs).size, qs.length)
+    for (const [p, n] of sizes(qs)) { assert.equal(n, size.get(p), `${p} cut to ${n}`); seen.add(p) }
+    // Each passage's questions stay together and in file order.
+    const order = qs.map((q) => q.passage).filter((p, i, a) => p !== a[i - 1])
+    assert.equal(order.length, new Set(order).size)
+    assert.ok(count(qs, 'i-iii') <= Math.floor(0.8 * qs.length))
+  }
+  for (const p of ['T6', 'T7', 'T8']) assert.ok(seen.has(p), `${p} never drawn`)
+})
+
+test('a grouped exam with passages of six draws four of them: 24 questions, not 20', () => {
+  const pool = ['P1', 'P2', 'P3', 'P4', 'P5'].flatMap((p) => passage(p, 6, 0))
+  const qs = drawExam({ subjects: ['A'], count: 20, kind: 'grouped' }, pool, subjectOf, shuffle)
+  assert.equal(qs.length, 24)
+  assert.equal(sizes(qs).size, 4)
+})
+
+test('a grouped exam caps a format by the questions drawn once they pass the count', () => {
+  // Four passages of 6 with 5 capped each: 20 of 24 capped is over floor(0.8 x 24) = 19, so a
+  // fourth such passage is skipped for an uncapped one.
+  const pool = [...['C1', 'C2', 'C3', 'C4'].flatMap((p) => passage(p, 6, 5)), ...passage('U1', 5, 0)]
+  const exam = { subjects: ['A'], count: 20, kind: 'grouped', formatShare: { 'i-iii': 0.8 } }
+  for (let run = 0; run < 200; run++) {
+    const qs = drawExam(exam, pool, subjectOf, shuffle)
+    assert.equal(qs.length, 23)
+    assert.equal(count(qs, 'i-iii'), 15)
+    assert.ok(sizes(qs).has('U1'))
+  }
+})

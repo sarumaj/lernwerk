@@ -573,9 +573,10 @@ def figure_shortfalls(catalog, lessons, subjects):
 def check_format_shares(course, catalog, questions):
     """An exam's formatShare ({"i-iii": 0.6}: at most floor(share x count) questions of that answer
     format per draw, app/src/exam.js) must name a format the course uses and leave enough other
-    questions (whole passages for a grouped exam) to fill the exam without breaking the cap. The
-    check fills greedily, fewest capped questions first: exact for one capped format, cautious for
-    several (it may refuse a pool that some other choice of passages could fill)."""
+    questions (whole passages for a grouped exam, which may take it past count; the cap then
+    counts the questions drawn) to fill the exam without breaking the cap. The check fills
+    greedily, fewest capped questions first: exact for one capped format, cautious for several (it
+    may refuse a pool that some other choice of passages could fill)."""
     errors = []
     for exam in course['exams']:
         shares = exam.get('formatShare')
@@ -585,15 +586,15 @@ def check_format_shares(course, catalog, questions):
         for fmt, share in shares.items():
             if not (isinstance(share, (int, float)) and 0 <= share <= 1): errors.append(f'exam {exam["name"]}: formatShare {fmt} must be 0..1')
             elif not any(q.get('format') == fmt for q in questions): errors.append(f'exam {exam["name"]}: formatShare names {fmt}, a format no question has')
-        caps = {f: int(s * n + 1e-9) for f, s in shares.items() if isinstance(s, (int, float))}
+        caps = {f: s for f, s in shares.items() if isinstance(s, (int, float))}
         units = list({q.get('passage'): [p for p in pool if p.get('passage') == q.get('passage')] for q in pool}.values()) \
             if exam.get('kind') == 'grouped' else [[q] for q in pool]
         used, filled = collections.Counter(), 0
         for unit in sorted(units, key=lambda u: sum(q.get('format') in caps for q in u)):
-            part = unit[:n - filled]
-            need = collections.Counter(q['format'] for q in part if q.get('format') in caps)
-            if filled < n and all(used[f] + c <= caps[f] for f, c in need.items()):
-                used += need; filled += len(part)
+            need = collections.Counter(q['format'] for q in unit if q.get('format') in caps)
+            total = max(n, filled + len(unit))
+            if filled < n and all(used[f] + c <= int(caps[f] * total + 1e-9) for f, c in need.items()):
+                used += need; filled += len(unit)
         if filled < n: errors.append(f'exam {exam["name"]}: its pool fills only {filled} of {n} questions within formatShare')
     return errors
 
