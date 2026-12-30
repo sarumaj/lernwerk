@@ -105,3 +105,12 @@ test('a grouped exam caps a format by the questions drawn once they pass the cou
     assert.ok(sizes(qs).has('U1'))
   }
 })
+
+test('a grouped exam that random orders keep failing ends in the build check\'s order, within the cap', () => {
+  // In file order X, Y, A, B, taking X first blocks the rest (cap 4 of 10); A and B together fit.
+  const pool = [...passage('X', 5, 3), ...passage('Y', 5, 3), ...passage('A', 5, 2), ...passage('B', 5, 2)]
+  const unshuffled = (arr) => [...arr]
+  const qs = drawExam({ subjects: ['A'], count: 10, kind: 'grouped', formatShare: { 'i-iii': 0.4 } }, pool, subjectOf, unshuffled)
+  assert.deepEqual([...sizes(qs).keys()], ['A', 'B'])
+  assert.equal(count(qs, 'i-iii'), 4)
+})

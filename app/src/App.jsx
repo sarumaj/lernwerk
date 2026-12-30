@@ -1269,6 +1269,8 @@ function TestDay({ setState, go, results: kept, who }) {
   if (i < 0) {
     const total = steps.reduce((sum, x, n) => sum + (!active[n] ? 0 : x.type === 'break' ? breakMinutes(x) : x.minutes), 0)
     const testBreak = steps.find((x) => x.type === 'break')
+    // A grouped exam may take a passage more than its count, and its time grows with it.
+    const grouped = steps.some((x, n) => active[n] && x.exam?.kind === 'grouped')
     return (
       <section className="card">
         <div className="row tight"><button className="link" onClick={() => go('start', {}, { exit: true })}>{t('back')}</button></div>
@@ -1283,7 +1285,7 @@ function TestDay({ setState, go, results: kept, who }) {
             {[['test', t('td.break.test', { n: testBreak.minutes })], ['short', t('td.break.short')], ['none', t('td.break.none')]].map(([mode, label]) => <button key={mode} className={breakMode === mode ? 'on' : ''} onClick={() => setBreakMode(mode)}>{label}</button>)}
           </div>
         </>)}
-        <div className="row"><button className="primary" onClick={() => advance(-1)}>{t('td.start', { h: Math.floor(total / 60), m: total % 60 })}</button></div>
+        <div className="row"><button className="primary" onClick={() => advance(-1)}>{t(grouped ? 'td.start.min' : 'td.start', { h: Math.floor(total / 60), m: total % 60 })}</button></div>
       </section>
     )
   }
