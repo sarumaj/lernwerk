@@ -239,6 +239,15 @@
       "checked": "2026-12-29"
     },
     {
+      "title": "Ablauf der Anmeldung",
+      "by": "heiTEST-Koordinationsstelle (tmsnat.org)",
+      "url": "https://service.tmsnat.org/info/anmeldung/ablauf",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Benutzerkonto, Testort und -tag reservieren, danach die Gebühr von 100 Euro bezahlen (PayPal oder Kreditkarte); Erstattung nur bei Rücknahme innerhalb der Anmeldefrist, Nachteilsausgleich.",
+      "checked": "2026-12-30"
+    },
+    {
       "title": "Satzung zur Durchführung des TMSnat",
       "by": "Universität Heidelberg (heiTEST)",
       "url": "https://backend.uni-heidelberg.de/sites/default/files/documents/2026-05/Durchf%C3%BChrungssatzung_TMSnat_20260521.pdf",
@@ -246,6 +255,15 @@
       "for": "Organisation, Wertung",
       "text": "Satzung vom 03.02.2026 (Lesefassung 21.05.2026): Zulassung und Ausweis § 5, Wiederholung § 6, Täuschung § 8, Wertung § 10 (ein Punkt je richtige Antwort, Rasch-Modell), Testwert und Prozentrang §§ 11–12.",
       "checked": "2026-12-29"
+    },
+    {
+      "title": "Gebührensatzung TMSnat",
+      "by": "Universität Heidelberg",
+      "url": "https://backend.uni-heidelberg.de/de/dokumente/gebuehrensatzung-test-fuer-medizinische-studiengaenge-tms/download",
+      "cost": "free",
+      "for": "Organisation",
+      "text": "Satzung über die Erhebung von Gebühren für den TMSnat vom 03.02.2026, gilt ab dem Testzeitraum Mai 2027: 100 Euro pro Person (§ 2), Eingang bis zum Ende der Anmeldefrist (§ 3), keine Erstattung bei Nichterscheinen (§ 4), Erlass auf Antrag in Härtefällen (§ 5).",
+      "checked": "2026-12-30"
     },
     {
       "title": "Beispielaufgaben zur Vorbereitung (ITB-Broschüre, bisheriger TMS)",

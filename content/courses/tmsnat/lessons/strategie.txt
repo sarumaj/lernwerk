@@ -171,7 +171,7 @@ E Am Testtag soll nichts mehr überraschen. Der Ablauf ist als Planungsstand ver
 - Nachmittag: Fakten lernen einprägen (6 min), Textverständnis (50 min), Fakten lernen abfragen (7 min), Diagramme und Tabellen (50 min), Arithmetisches Problemlösen (25 min)
 - Zusammen 156 Aufgaben in 298 Minuten reiner Testzeit; mit Einlass, Erklärungen und Pause dauert der Tag deutlich länger
 - Einlass 8:30 bis 10:00 Uhr, danach kein Zutritt mehr; Mittagspause etwa 13 bis 14 Uhr, Ende gegen 17 Uhr (tmsnat.org, „Am Testtag“)
-- Termine 2027 (tmsnat.org, „Termine und Fristen“): Mai: Anmeldung 2. 2. bis 2. 3., Test 8. oder 9. 5., Ergebnis 30. 6.; November: Anmeldung 3. 8. bis 31. 8., Test 6. oder 7. 11., Ergebnis 20. 12. Angemeldet wird über ein eigenes Benutzerkonto; die Fristen sind Ausschlussfristen (§ 4 Abs. 1). Die Teilnahmegebühr (100 Euro) muss innerhalb der Anmeldefrist eingegangen sein; erst danach wählst du einen freien Testort und Testtag, sonst wird einer zugeteilt (§ 4 Abs. 3)
+- Termine 2027 (tmsnat.org, „Termine und Fristen“): Mai: Anmeldung 2. 2. bis 2. 3., Test 8. oder 9. 5., Ergebnis 30. 6.; November: Anmeldung 3. 8. bis 31. 8., Test 6. oder 7. 11., Ergebnis 20. 12. Angemeldet wird über ein eigenes Benutzerkonto; die Fristen sind Ausschlussfristen (§ 4 Abs. 1). Im Portal reservierst du einen freien Testort und Testtag und bezahlst direkt danach die Teilnahmegebühr von 100 Euro (PayPal oder Kreditkarte), sonst verfällt die Reservierung nach wenigen Minuten (tmsnat.org, „Ablauf der Anmeldung“). Gültig ist die Anmeldung erst, wenn die Gebühr innerhalb der Anmeldefrist eingegangen ist (Gebührensatzung der Universität Heidelberg zum TMSnat vom 03.02.2026, §§ 2–3; Satzung § 4 Abs. 3); wer keinen Ort wählt, bekommt einen zugeteilt. Wer nicht erscheint, bekommt die Gebühr nicht zurück; erstattet wird nur, wer die Anmeldung noch innerhalb der Anmeldefrist zurückzieht (Gebührensatzung § 4; tmsnat.org). In Härtefällen kann die Gebühr auf Antrag ganz oder teilweise erlassen werden (Gebührensatzung § 5)
 - Der Test darf beliebig oft wiederholt werden, jedes Mal mit neuer Anmeldung (§ 6 Abs. 2). Ein Ergebnis gilt 26 Monate nach seiner Bereitstellung (tmsnat.org, „Der TMSnat“) und lässt sich für höchstens vier Bewerbungstermine nutzen (tmsnat.org, „Ergebnis und Bewerbung“); wie stark es zählt, legt jede Hochschule fest
 = Die Woche davor
 - Keine neuen Themen mehr; nur wiederholen und eine letzte Simulation spätestens vier Tage vorher
@@ -206,7 +206,7 @@ T Rohpunkte | Zahl der gewerteten und richtig gelösten Aufgaben; sie stehen nic
 + 4. Folge für das Training: Merkbilder nicht sofort abfragen, sondern nach einer Stunde mit anderer Arbeit dazwischen.
 +
 + **Beispiel 3: Termine für den Novembertest.** Du willst am 6. oder 7. November 2027 schreiben. Was ist wann zu tun?
-+ 1. Anmeldung vom 3. bis 31. August im Benutzerkonto; bis zum 31. August muss auch die Gebühr (100 Euro) eingegangen sein, danach wählst du Ort und Tag. Die Frist ist eine Ausschlussfrist.
++ 1. Anmeldung vom 3. bis 31. August im Benutzerkonto: Ort und Tag reservieren und gleich danach die Gebühr (100 Euro) bezahlen; bis zum 31. August, 24 Uhr, muss sie eingegangen sein. Die Frist ist eine Ausschlussfrist.
 + 2. In der Woche vor dem Test: Anfahrt, Sektor und Ausweis prüfen, die aktuelle Liste der erlaubten Gegenstände lesen.
 + 3. Das Ergebnis kommt am 20. Dezember und gilt 26 Monate nach seiner Bereitstellung.
 ! Merke: Der Ablauf ist bekannt. Übe ihn mindestens dreimal vollständig.

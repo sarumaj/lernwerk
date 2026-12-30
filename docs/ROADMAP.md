@@ -49,6 +49,7 @@ that date.
 | Themenkatalog "Naturwissenschaftliche Kenntnisse" (December 2026)                           | NaWi                                    | linked with page hints; `targets.tsv` source P6   |
 | ITB Beispielaufgaben (brochure of the old TMS)                                              | MedNat, Quanti, Fakten, Text, Diagramme | linked with page hints per group                  |
 | Durchführungssatzung TMSnat (Universität Heidelberg)                                        | scoring, rules                          | linked with paragraph hints                       |
+| TMSnat fee statute (Universität Heidelberg), tmsnat.org registration steps                  | fee, registration steps                 | linked (checked 2026-12-30)                       |
 | Geplante Zusammensetzung des TMSnat (tms-info.org, 26.06.2026)                              | structure (history)                     | linked, marked as superseded                      |
 | HAM-Nat Themenkatalog July 2024 (archived copy)                                             | NaWi (history)                          | linked, marked as archived                        |
 | viaMINT HAM-Nat Altfragen (free account)                                                    | NaWi, Mathematik                        | linked; offline until 04.01.2027 (noted)          |
