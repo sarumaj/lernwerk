@@ -77,45 +77,45 @@ NW-CS5	1	Säurestärke	P6	S. 2	O	CS5	3	3
 NW-CS6	1	häufig verwendete Säuren, Basen, Salze	P6	S. 2	O	CS6*	5	3	
 NW-CS7	1	Wasserhärte, Löslichkeitsprodukt	P6	S. 2	O	CS7*	5	3	
 NW-BZ1	1	Prokaryonten	P6	S. 3	O	BZ1	3	3	
-NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P6	S. 3	O	BZ2	4	4	
-NW-BZ3	1	Membranen	P6	S. 3	O	BZ3	4	4	
+NW-BZ2	1	Eukaryonten; Zellaufbau, Organellen	P6	S. 3	O	BZ2	5	4	
+NW-BZ3	1	Membranen	P6	S. 3	O	BZ3	6	4	
 NW-BZ4	1	Zellteilung, Mitose	P6	S. 3	O	BZ4	4	4	
-NW-BZ5	1	Meiose	P6	S. 3	O	BZ5	4	4	
-NW-BZ6	1	Blutgruppen	P6	S. 3	O	BZ6	3	3	
-NW-BZ7	1	Viren	P6	S. 3	O	BZ7	3	3	
-NW-BS1	1	Auge	P6	S. 3	O	BS1	3	3	
-NW-BS2	1	Ohr	P6	S. 3	O	BS2	3	3	
+NW-BZ5	1	Meiose	P6	S. 3	O	BZ5	6	4	
+NW-BZ6	1	Blutgruppen	P6	S. 3	O	BZ6	4	3	
+NW-BZ7	1	Viren	P6	S. 3	O	BZ7	5	3	
+NW-BS1	1	Auge	P6	S. 3	O	BS1	4	3	
+NW-BS2	1	Ohr	P6	S. 3	O	BS2	4	3	
 NW-BS3	1	Gleichgewichtsorgan	P6	S. 3	O	BS3	3	3	
-NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P6	S. 3	O	BS4	3	3	
-NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P6	S. 3	O	BS5	4	4	
+NW-BS4	1	Prinzipien hormoneller Signalweiterleitung	P6	S. 3	O	BS4	5	3	
+NW-BS5	1	Nerven: Reizleitung, Gleichgewichts- und Aktionspotenzial, Ionenleitfähigkeit	P6	S. 3	O	BS5*	7	4	
 NW-BM1	1	enzymatische Reaktionen	P6	S. 3	O	BM1	4	4	
-NW-BM2	1	Regulationsprinzipien	P6	S. 3	O	BM2	3	3	
+NW-BM2	1	Regulationsprinzipien	P6	S. 3	O	BM2	4	3	
 NW-BM3	1	Energieübertragung durch ATP	P6	S. 3	O	BM3	3	3	
 NW-BM4	1	Elektronenübertragung durch NAD+	P6	S. 3	O	BM4	3	3	
 NW-BM5	1	Glykolyse	P6	S. 3	O	BM5	3	3	
-NW-BM6	1	Citratzyklus	P6	S. 3	O	BM6	3	3	
-NW-BM7	1	Atmungskette	P6	S. 3	O	BM7	3	3	
-NW-BG1	1	Mendelsche Regeln	P6	S. 3	O	BG1	4	4	
-NW-BG2	1	Hardy-Weinberg-Gesetz	P6	S. 3	O	BG2	3	3	
-NW-BG3	1	Erbgänge, Stammbäume	P6	S. 3	O	BG3	4	4	
-NW-BG4	1	Vererbung der Blutgruppen	P6	S. 3	O	BG4	3	3	
+NW-BM6	1	Citratzyklus	P6	S. 3	O	BM6	4	3	
+NW-BM7	1	Atmungskette	P6	S. 3	O	BM7	4	3	
+NW-BG1	1	Mendelsche Regeln	P6	S. 3	O	BG1	5	4	
+NW-BG2	1	Hardy-Weinberg-Gesetz	P6	S. 3	O	BG2	4	3	
+NW-BG3	1	Erbgänge, Stammbäume	P6	S. 3	O	BG3	5	4	
+NW-BG4	1	Vererbung der Blutgruppen	P6	S. 3	O	BG4	4	3	
 NW-BN1	1	Aufbau von DNA, Genen und Genom	P6	S. 3	O	BN1	3	3	
-NW-BN2	1	DNA-Replikation und -reparatur	P6	S. 3	O	BN2	3	3	
+NW-BN2	1	DNA-Replikation und -reparatur	P6	S. 3	O	BN2	5	3	
 NW-BN3	1	Konjugation	P6	S. 3	O	BN3	3	3	
-NW-BN4	1	Proteinbiosynthese: Transkription, Translation	P6	S. 3	O	BN4,BN5	4	4	
-NW-BN6	1	Mutationen	P6	S. 3	O	BN6	3	3	
-NW-BT1	1	Polymerasekettenreaktion	P6	S. 3	O	BT1	3	3	
-NW-BT2	1	Reverse Transkriptase, cDNA	P6	S. 3	O	BT2	3	3	
-NW-BT3	1	Klonierung	P6	S. 3	O	BT3	3	3	
-NW-BV1	1	Darwinsche Theorie	P6	S. 3	O	BV1	3	3	
-NW-BV2	1	Endosymbiontentheorie	P6	S. 3	O	BV2	3	3	
+NW-BN4	1	Proteinbiosynthese: Transkription, Translation	P6	S. 3	O	BN4,BN5	6	4	
+NW-BN6	1	Mutationen	P6	S. 3	O	BN6	5	3	
+NW-BT1	1	Polymerasekettenreaktion	P6	S. 3	O	BT1	4	3	
+NW-BT2	1	Reverse Transkriptase, cDNA	P6	S. 3	O	BT2	4	3	
+NW-BT3	1	Klonierung	P6	S. 3	O	BT3	4	3	
+NW-BV1	1	Darwinsche Theorie	P6	S. 3	O	BV1	4	3	
+NW-BV2	1	Endosymbiontentheorie	P6	S. 3	O	BV2	4	3	
 NW-M4-KOMB	1	Kombinatorik (n!, k aus n)	P6	S. 1	O	M4*	9	3	tag:kombinatorik
 NW-PO2-KONKAV	1	Strahlengang an konkaven Linsen	P6	S. 1	O	PO2	3	3	tag:konkav
 NW-CR1-REDOX	1	Redoxgleichungen ausgleichen	P6	S. 2	O	CR1*	3	3	tag:redoxgleichung
 NW-CG5-MESO	1	Mesomerie	P6	S. 2	O	CG5	3	3	tag:mesomerie
 NW-CS7-HAERTE	1	Wasserhärte	P6	S. 2	O	CS7*	3	3	tag:wasserhaerte
 NW-BZ5-KEIM	1	Keimzellen	P6	S. 3	O	BZ5	3	3	tag:keimzellen
-NW-BG1-GENE	1	Gene und Vererbung	P6	S. 3	O	BG1	3	3	tag:vererbung
+NW-BG1-GENE	1	Gene und Vererbung	P6	S. 3	O	BG1	4	3	tag:vererbung
 NW-GRAFIK	1	Aufgaben mit Grafik, Skizze oder Strukturformel	S5	-	S	M*,P*,C*,B*	13	10	chart:any
 MN-POOL	2	Medizinisch-naturwissenschaftliches Grundverständnis, 20 Aufgaben	P7	-	O	MN*	95	80	
 MN-I-III	2	Drei Aussagen I–III, Kombinationsformat	P2	S. 34	O	MN*	53	30	format:i-iii

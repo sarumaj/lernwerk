@@ -15,31 +15,31 @@ e Bakterien teilen sich durch Zweiteilung; Mitose setzt einen Spindelapparat und
 
 #BZ2
 I BZ2-1
-Q In welchem Organell werden sekretorische Proteine abschließend modifiziert, sortiert und in Vesikel verpackt?
+Q In welchem Organell werden sekretorische Proteine weiter modifiziert, sortiert und in Vesikel verpackt?
 A* Golgi-Apparat
 B Glattes endoplasmatisches Retikulum
 C Peroxisom
 D Nucleolus
 E Lysosom
-L Sekretorische Proteine entstehen am rauen ER, gelangen per Vesikel zum Golgi-Apparat, werden dort u. a. weiter glykosyliert, sortiert und zur Zellmembran oder zu Lysosomen verschickt.
-b Das glatte ER dient u. a. der Lipidsynthese und Ca²⁺-Speicherung.
-c Peroxisomen bauen u. a. Fettsäuren und H₂O₂ ab.
+L Sekretorische Proteine entstehen am rauen ER, gelangen per Vesikel zum Golgi-Apparat, werden dort u. a. weiter glykosyliert, sortiert und zur Zellmembran verschickt; Lysosomenproteine laufen denselben Weg und werden dort zu den Lysosomen sortiert.
+b Das glatte ER dient u. a. der Lipidsynthese und $\ce{Ca^2+}$-Speicherung.
+c Peroxisomen bauen u. a. Fettsäuren und $\ce{H2O2}$ ab.
 d Im Nucleolus entstehen rRNA und Ribosomenuntereinheiten.
 e Lysosomen bauen Makromoleküle ab; sie sind ein Zielort, keine Sortierstation.
 
 #BZ3
 I BZ3-1
-Q Die Na⁺/K⁺-ATPase hält das Ruhemembranpotenzial von Muskel- und Nervenzellen aufrecht. Was transportiert sie pro gespaltenem ATP?
-A 2 Na⁺ nach außen, 3 K⁺ nach innen
-B 1 Na⁺ nach außen, 1 K⁺ nach innen
-C 3 Na⁺ nach innen, 2 K⁺ nach außen
-D 3 Na⁺ und 2 K⁺ nach außen
-E* 3 Na⁺ nach außen, 2 K⁺ nach innen
-L Die Pumpe befördert primär aktiv 3 Na⁺ aus der Zelle und 2 K⁺ hinein. Sie ist damit elektrogen (netto eine positive Ladung nach außen).
+Q Die $\ce{Na+}$/$\ce{K+}$-ATPase hält das Ruhemembranpotenzial von Muskel- und Nervenzellen aufrecht. Was transportiert sie pro gespaltenem ATP?
+A 2 $\ce{Na+}$ nach außen, 3 $\ce{K+}$ nach innen
+B 1 $\ce{Na+}$ nach außen, 1 $\ce{K+}$ nach innen
+C 3 $\ce{Na+}$ nach innen, 2 $\ce{K+}$ nach außen
+D 3 $\ce{Na+}$ und 2 $\ce{K+}$ nach außen
+E* 3 $\ce{Na+}$ nach außen, 2 $\ce{K+}$ nach innen
+L Die Pumpe befördert primär aktiv 3 $\ce{Na+}$ aus der Zelle und 2 $\ce{K+}$ hinein. Sie ist damit elektrogen (netto eine positive Ladung nach außen).
 a Die Zahlen sind vertauscht.
 b Ein 1:1-Austausch wäre elektroneutral; die Pumpe arbeitet im Verhältnis 3:2.
-c Die Richtungen sind vertauscht; Na⁺ ist außen, K⁺ innen angereichert.
-d K⁺ wird in die Zelle gepumpt, nicht hinaus.
+c Die Richtungen sind vertauscht; $\ce{Na+}$ ist außen, $\ce{K+}$ innen angereichert.
+d $\ce{K+}$ wird in die Zelle gepumpt, nicht hinaus.
 
 #BZ4
 I BZ4-1
@@ -68,7 +68,7 @@ K 23*2 ~ 46
 a Das ist der Zustand vor der Meiose I (nach der S-Phase).
 b Das entspricht einer diploiden Zelle in der G1-Phase.
 d Dieser Zustand liegt erst nach der Meiose II vor.
-e 92 Chromosomen gibt es nur kurz in der Anaphase der Mitose (und in polyploiden Zellen); die Meiose I halbiert die Chromosomenzahl, statt sie zu verdoppeln.
+e 92 Chromosomen in einer Zelle gibt es nur kurz von der Anaphase der Mitose bis zur Zytokinese, verteilt auf die beiden Pole oder Tochterkerne (und in polyploiden Zellen); die Meiose I halbiert die Chromosomenzahl, statt sie zu verdoppeln.
 
 #BZ6
 I BZ6-1
@@ -116,7 +116,7 @@ d Die Hornhaut hat eine feste Brechkraft; akkommodiert wird nur über die Linse.
 
 #BS2
 I BS2-1
-Q Wo werden im Ohr mechanische Schwingungen in elektrische Signale umgewandelt?
+Q Wo werden im Ohr beim Hören die Schallschwingungen in elektrische Signale umgewandelt?
 A Am Trommelfell
 B In den Gehörknöchelchen
 C In den Bogengängen
@@ -160,16 +160,16 @@ d Hormone sind Signalstoffe, sie katalysieren selbst keine Reaktion.
 I BS5-1
 Y source:ai-checked
 Q Wodurch entsteht der Aufstrich (Depolarisation) eines Aktionspotenzials am Axon?
-A* Durch Na⁺-Einstrom über spannungsgesteuerte Kanäle
-B Durch K⁺-Ausstrom über spannungsgesteuerte K⁺-Kanäle
-C Durch Cl⁻-Einstrom
-D Durch die Na⁺/K⁺-ATPase
-E Durch K⁺-Einstrom
-L Wird die Schwelle überschritten, öffnen spannungsgesteuerte Na⁺-Kanäle. Na⁺ strömt entlang seines elektrochemischen Gradienten ein, das Membranpotenzial wird positiv.
-b Der K⁺-Ausstrom bewirkt die Repolarisation.
-c Cl⁻-Einstrom würde hyperpolarisieren.
+A* Durch $\ce{Na+}$-Einstrom über spannungsgesteuerte Kanäle
+B Durch $\ce{K+}$-Ausstrom über spannungsgesteuerte $\ce{K+}$-Kanäle
+C Durch $\ce{Cl-}$-Einstrom
+D Durch die $\ce{Na+}$/$\ce{K+}$-ATPase
+E Durch $\ce{K+}$-Einstrom
+L Wird die Schwelle überschritten, öffnen spannungsgesteuerte $\ce{Na+}$-Kanäle. $\ce{Na+}$ strömt entlang seines elektrochemischen Gradienten ein, das Membranpotenzial wird positiv.
+b Der $\ce{K+}$-Ausstrom bewirkt die Repolarisation.
+c $\ce{Cl-}$-Einstrom würde hyperpolarisieren.
 d Die Pumpe hält langfristig die Gradienten aufrecht, sie ist für den Aufstrich viel zu langsam.
-e K⁺ strömt entlang seines Gradienten aus, nicht ein.
+e $\ce{K+}$ strömt entlang seines Gradienten aus, nicht ein.
 
 #BS5
 I BS5-2
@@ -177,12 +177,12 @@ Y source:ai-checked
 Q Warum leiten myelinisierte Nervenfasern Aktionspotenziale schneller als gleich dicke marklose Fasern?
 A* Bei der Weiterleitung werden Aktionspotenziale nur an den Schnürringen erneuert.
 B Die Myelinscheide senkt den Widerstand der Membran.
-C Myelin enthält besonders viele Na⁺-Kanäle.
+C Myelin enthält besonders viele $\ce{Na+}$-Kanäle.
 D Myelin erhöht das Ruhemembranpotenzial.
 E In myelinisierten Fasern wird das Signal chemisch statt elektrisch weitergeleitet.
 L Myelin isoliert das Axon (hoher Membranwiderstand, kleine Kapazität). Die Erregung breitet sich elektrotonisch unter der Markscheide aus und wird nur an den Schnürringen neu aufgebaut (saltatorische Erregungsleitung).
 b Myelin erhöht den Membranwiderstand.
-c Na⁺-Kanäle sind an den Schnürringen konzentriert, nicht im Myelin.
+c $\ce{Na+}$-Kanäle sind an den Schnürringen konzentriert, nicht im Myelin.
 d Das Ruhepotenzial wird durch Myelin nicht verändert.
 e Chemisch übertragen wird an Synapsen, nicht entlang des Axons.
 
@@ -209,7 +209,7 @@ B Positive Rückkopplung
 C Irreversible Hemmung
 D Enzyminduktion
 E* Allosterische Hemmung im Sinne einer negativen Rückkopplung
-L Ein Endprodukt des Stoffwechselwegs (ATP) bindet an ein regulatorisches Zentrum und drosselt den eigenen Nachschub. Fällt der ATP-Spiegel unter Belastung, entfällt die Hemmung und die Glykolyse läuft schneller.
+L Ein Endprodukt des Stoffwechselwegs (ATP) bindet an ein regulatorisches Zentrum und drosselt den eigenen Nachschub. Unter Belastung nimmt die ATP-Hemmung ab, vor allem weil steigende AMP- und ADP-Konzentrationen ihr entgegenwirken, und die Glykolyse läuft schneller.
 a Kompetitive Hemmstoffe binden am aktiven Zentrum.
 b Bei positiver Rückkopplung würde das Produkt den Weg weiter beschleunigen.
 c Die Hemmung ist reversibel und konzentrationsabhängig.
@@ -232,14 +232,14 @@ e Aminosäuren tragen nur wenig und langsam zur Energiegewinnung bei.
 #BM4
 I BM4-1
 Q Bei hoher Belastungsintensität reduziert der Muskel Pyruvat zu Lactat. Welchen Hauptzweck hat diese Reaktion?
-A* Regeneration von NAD⁺, damit die Glykolyse weiterlaufen kann
+A* Regeneration von $\ce{NAD+}$, damit die Glykolyse weiterlaufen kann
 B Direkte Gewinnung von zusätzlichem ATP
-C Abgabe von CO₂
+C Abgabe von $\ce{CO2}$
 D Speicherung von Sauerstoff
 E Aufbau von Glykogen
-L In der Glykolyse wird NAD⁺ zu NADH reduziert. Ohne ausreichende Reoxidation in der Atmungskette überträgt die Lactatdehydrogenase die Elektronen von NADH auf Pyruvat. So steht wieder NAD⁺ bereit.
+L In der Glykolyse wird $\ce{NAD+}$ zu NADH reduziert. Ohne ausreichende Reoxidation in der Atmungskette überträgt die Lactatdehydrogenase die Elektronen von NADH auf Pyruvat. So steht wieder $\ce{NAD+}$ bereit.
 b Die Reaktion Pyruvat → Lactat liefert kein ATP.
-c Bei der Lactatbildung wird kein CO₂ frei (anders als bei der alkoholischen Gärung).
+c Bei der Lactatbildung wird kein $\ce{CO2}$ frei (anders als bei der alkoholischen Gärung).
 d Sauerstoff speichert im Muskel das Myoglobin.
 e Glykogen wird aus Glucose aufgebaut, nicht durch Lactatbildung.
 
@@ -253,7 +253,7 @@ D 12 ATP
 E etwa 30 ATP
 L In der Glykolyse werden 2 ATP investiert und 4 ATP durch Substratkettenphosphorylierung gebildet: netto 4 − 2 = 2 ATP. Die Lactatbildung selbst liefert kein weiteres ATP.
 K 4-2 ~ 2
-a Pro Glucose entstehen zwei Triosen; 1 ATP wäre der Gewinn pro Triose.
+a Pro Glucose entstehen zwei Triosen; 1 ATP ergibt sich nur rechnerisch pro Glucosehälfte, wenn man die 2 investierten ATP anteilig abzieht.
 c 4 ATP ist der Bruttowert, vor Abzug der 2 investierten ATP.
 d Dieser Wert kommt in der Bilanz der Glykolyse nicht vor.
 e Etwa 30 ATP entstehen nur bei vollständiger aerober Oxidation.
@@ -261,15 +261,15 @@ e Etwa 30 ATP entstehen nur bei vollständiger aerober Oxidation.
 #BM6
 I BM6-1
 Q Welche Produkte entstehen im Citratzyklus pro umgesetztem Acetyl-CoA?
-A 1 NADH, 3 FADH₂, 1 GTP, 2 CO₂
-B 2 NADH, 2 FADH₂, 2 GTP, 1 CO₂
-C 3 NADH, 1 FADH₂, 1 GTP, 3 CO₂
-D 4 NADH, 1 FADH₂, 2 GTP, 2 CO₂
-E* 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂
-L Mit der Acetylgruppe kommen zwei C-Atome in den Zyklus, und in jeder Runde verlassen ihn zwei C-Atome als 2 CO₂ (bei der Isocitrat- und der α-Ketoglutarat-Dehydrogenase). In der Bilanz geht also so viel Kohlenstoff, wie kommt; die beiden in einer Runde abgegebenen C-Atome stammen aber aus dem Oxalacetat-Teil des Citrats, die C-Atome der Acetylgruppe werden erst in späteren Runden frei. Die Elektronen werden auf 3 NAD⁺ und 1 FAD übertragen, dazu entsteht 1 GTP (bzw. ATP). Der Zyklus läuft in der Mitochondrienmatrix ab.
-a NADH und FADH₂ sind vertauscht.
-b Es entstehen 2 CO₂, 3 NADH und nur 1 GTP.
-c Mit einer Acetylgruppe kommen nur zwei C-Atome in den Zyklus; in der Bilanz entstehen je Runde also nur 2 CO₂, nicht 3.
+A 1 NADH, 3 $\ce{FADH2}$, 1 GTP, 2 $\ce{CO2}$
+B 2 NADH, 2 $\ce{FADH2}$, 2 GTP, 1 $\ce{CO2}$
+C 3 NADH, 1 $\ce{FADH2}$, 1 GTP, 3 $\ce{CO2}$
+D 4 NADH, 1 $\ce{FADH2}$, 2 GTP, 2 $\ce{CO2}$
+E* 3 NADH, 1 $\ce{FADH2}$, 1 GTP, 2 $\ce{CO2}$
+L Mit der Acetylgruppe kommen zwei C-Atome in den Zyklus, und in jeder Runde verlassen ihn zwei C-Atome als 2 $\ce{CO2}$ (bei der Isocitrat- und der α-Ketoglutarat-Dehydrogenase). In der Bilanz geht also so viel Kohlenstoff, wie kommt; die beiden in einer Runde abgegebenen C-Atome stammen aber aus dem Oxalacetat-Teil des Citrats, die C-Atome der Acetylgruppe werden erst in späteren Runden frei. Die Elektronen werden auf 3 $\ce{NAD+}$ und 1 FAD übertragen, dazu entsteht 1 GTP (bzw. ATP). Der Zyklus läuft in der Mitochondrienmatrix ab.
+a NADH und $\ce{FADH2}$ sind vertauscht.
+b Es entstehen 2 $\ce{CO2}$, 3 NADH und nur 1 GTP.
+c Mit einer Acetylgruppe kommen nur zwei C-Atome in den Zyklus; in der Bilanz entstehen je Runde also nur 2 $\ce{CO2}$, nicht 3.
 d Es entstehen 3 NADH und 1 GTP.
 
 #BM7
@@ -280,11 +280,11 @@ B Der Sauerstoffverbrauch sinkt, die ATP-Synthese steigt.
 C Der Protonengradient wird steiler.
 D Die Atmungskette kommt sofort zum Stillstand.
 E* Der Sauerstoffverbrauch steigt, die ATP-Synthese sinkt, es wird mehr Wärme frei.
-L Protonen fließen an der ATP-Synthase vorbei zurück, der Gradient bricht zusammen. Die Atmungskette läuft ungebremst (mehr O₂-Verbrauch), die Energie wird als Wärme frei. Physiologisches Beispiel: Thermogenin im braunen Fettgewebe.
+L Protonen fließen an der ATP-Synthase vorbei zurück, der Gradient bricht zusammen. Die Atmungskette läuft ungebremst (mehr $\ce{O2}$-Verbrauch), die Energie wird als Wärme frei. Physiologisches Beispiel: Thermogenin im braunen Fettgewebe.
 a Der Elektronentransport ist nicht blockiert, er beschleunigt sich.
 b Ohne Protonengradient kann die ATP-Synthase kein ATP bilden.
 c Der Gradient wird abgebaut, nicht verstärkt.
-d Stillstand tritt bei Hemmung eines Komplexes ein (z. B. Cyanid an Komplex IV).
+d Stillstand tritt erst bei vollständiger Blockade des gemeinsamen Elektronenwegs zum Sauerstoff ein (z. B. Cyanid an Komplex IV).
 
 #BG1
 I BG1-1
@@ -377,17 +377,17 @@ e 70 % ist der Anteil aller Basen außer Adenin.
 
 #BN2
 I BN2-1
-Q Bakterien mit vollständig ¹⁵N-markierter DNA wachsen für genau zwei Generationen in ¹⁴N-Medium. Wie verteilt sich die DNA danach (semikonservative Replikation)?
-A 100 % Hybrid-DNA (¹⁵N/¹⁴N)
+Q Bakterien mit vollständig $\ce{^{15}N}$-markierter DNA wachsen für genau zwei Generationen in $\ce{^{14}N}$-Medium. Wie verteilt sich die DNA danach (semikonservative Replikation)?
+A 100 % Hybrid-DNA ($\ce{^{15}N}$/$\ce{^{14}N}$)
 B* 50 % Hybrid-DNA, 50 % leichte DNA
 C 25 % schwere, 75 % leichte DNA
 D 25 % Hybrid-DNA, 75 % leichte DNA
 E 50 % schwere, 50 % leichte DNA
 L Nach der 1. Generation ist jede Doppelhelix hybrid. In der 2. Generation liefert jeder Hybrid eine hybride und eine rein leichte Doppelhelix: 50 % zu 50 % (Meselson-Stahl-Experiment).
 a Das ist das Ergebnis nach einer Generation.
-c Rein schwere DNA gibt es nach der ersten Replikation nicht mehr.
+c Rein schwere DNA gibt es nach der ersten Replikation nicht mehr; 25 % schwere und 75 % leichte DNA ergäbe eine konservative Replikation nach zwei Generationen.
 d Dieses Verhältnis liegt nach drei Generationen vor.
-e Das würde eine konservative Replikation ergeben.
+e Das wäre das Ergebnis einer konservativen Replikation nach einer Generation (eine ganz schwere und eine ganz leichte Doppelhelix).
 
 #BN3
 I BN3-1
@@ -405,13 +405,13 @@ e Das ist Crossing-over; Bakterien durchlaufen keine Meiose.
 
 #BN4
 I BN4-1
-Q Der Matrizenstrang eines Gens lautet 3'-TAC GGA-5'. Welche mRNA entsteht bei der Transkription?
-A 5'-UAC GGA-3'
-B 5'-ATG CCT-3'
-C 3'-AUG CCU-5'
-D 5'-AUG GGA-3'
-E* 5'-AUG CCU-3'
-L Die RNA-Polymerase liest die Matrize in 3'→5'-Richtung und synthetisiert komplementär und antiparallel in 5'→3'-Richtung: T→A, A→U, C→G, G→C ergibt 5'-AUG CCU-3'.
+Q Der Matrizenstrang eines Gens lautet 3′-TAC GGA-5′. Welche mRNA entsteht bei der Transkription?
+A 5′-UAC GGA-3′
+B 5′-ATG CCT-3′
+C 3′-AUG CCU-5′
+D 5′-AUG GGA-3′
+E* 5′-AUG CCU-3′
+L Die RNA-Polymerase liest die Matrize in 3′→5′-Richtung und synthetisiert komplementär und antiparallel in 5′→3′-Richtung: T→A, A→U, C→G, G→C ergibt 5′-AUG CCU-3′.
 a Hier wurde nur T durch U ersetzt, aber nicht komplementär gepaart.
 b Das ist der codierende DNA-Strang; RNA enthält Uracil statt Thymin.
 c Die Basenfolge stimmt, die Polarität ist jedoch falsch angegeben.
@@ -440,30 +440,30 @@ B Deletion von drei aufeinanderfolgenden Nukleotiden
 C Inversion von drei Nukleotiden eines Codons
 D Insertion von sechs Nukleotiden
 E* Insertion von zwei Nukleotiden
-L Das Leseraster verschiebt sich, wenn die Zahl eingefügter oder verlorener Nukleotide nicht durch 3 teilbar ist. Ab der Mutation werden alle Codons falsch gelesen.
+L Das Leseraster verschiebt sich, wenn die Zahl eingefügter oder verlorener Nukleotide nicht durch 3 teilbar ist. Ab der Mutation werden alle folgenden Basen anders in Codons gruppiert.
 a Eine Substitution ändert höchstens ein Codon.
-b Es fällt genau eine Aminosäure weg, das Raster bleibt erhalten.
+b Drei Nukleotide sind durch 3 teilbar: Das Raster bleibt erhalten (meist fehlt eine Aminosäure, an einer Codongrenze kann sich zusätzlich eine ändern).
 c Die Länge ändert sich nicht, nur das betroffene Codon.
-d Es kommen zwei Aminosäuren hinzu, das Raster bleibt erhalten.
+d Sechs Nukleotide sind durch 3 teilbar: Das Raster bleibt erhalten (meist kommen zwei Aminosäuren hinzu, sofern kein Stoppcodon entsteht).
 
 #BT1
 I BT1-1
 Q Eine Probe enthält 10 Kopien eines DNA-Abschnitts. Wie viele Kopien liegen nach 20 idealen PCR-Zyklen ungefähr vor?
-A 2 · 10²
-B 4 · 10³
-C 10⁵
-D* 10⁷
-E 10²¹
-L Pro Zyklus verdoppelt sich die Kopienzahl: 10 × 2²⁰. Mit 2¹⁰ ≈ 10³ gilt 2²⁰ ≈ 10⁶, also etwa 10⁷ Kopien.
+A $2 \cdot 10^{2}$
+B $4 \cdot 10^{3}$
+C $10^{5}$
+D* $10^{7}$
+E $10^{21}$
+L Pro Zyklus verdoppelt sich die Kopienzahl: 10 × $2^{20}$. Mit $2^{10}$ ≈ $10^{3}$ gilt $2^{20}$ ≈ $10^{6}$, also etwa $10^{7}$ Kopien.
 K 10*2**20 ~ 1.05e7
 a 200 = 10 × 20; das Wachstum ist exponentiell, nicht linear.
-b 4000 = 10 × 20²; richtig ist 2²⁰, nicht 20².
-c Hier wurde 2²⁰ um zwei Größenordnungen zu klein geschätzt.
-e Hier wurde 10²⁰ statt 2²⁰ gerechnet.
+b 4000 = 10 × $20^{2}$; richtig ist $2^{20}$, nicht $20^{2}$.
+c Hier wurde $2^{20}$ um zwei Größenordnungen zu klein geschätzt.
+e Hier wurde $10^{20}$ statt $2^{20}$ gerechnet.
 
 #BT2
 I BT2-1
-Q Wodurch unterscheidet sich die cDNA eines eukaryontischen Gens von dessen genomischer DNA?
+Q Wodurch unterscheidet sich die cDNA eines eukaryontischen Gens mit Introns von dessen genomischer DNA?
 A Sie enthält Uracil statt Thymin.
 B* Sie enthält keine Introns.
 C Sie ist immer einzelsträngig.
@@ -501,7 +501,7 @@ L Mutationen entstehen ungerichtet. Das Antibiotikum wirkt als Selektionsfaktor:
 b Das entspricht der Vorstellung Lamarcks (Vererbung erworbener Eigenschaften).
 c Mutationen entstehen zufällig, nicht zielgerichtet als Antwort auf den Wirkstoff.
 d Selektion wirkt auf Unterschiede zwischen Individuen, nicht auf alle gleich.
-e Gerade zu niedrige Dosen und zu kurze Therapien begünstigen die Selektion.
+e Resistente Varianten entstehen zufällig, unabhängig von der Dosis; gerade Wirkstoffspiegel, die nur einen Teil der Bakterien abtöten, begünstigen ihre Selektion.
 
 #BV2
 I BV2-1
@@ -535,17 +535,17 @@ e Im Zellkern entsteht die mRNA, nicht das Protein; markierte Aminosäuren werde
 #BZ3
 I BZ3-68c2e5
 Y source:ai-checked
-Q In einer Darmzelle wird die Na⁺/K⁺-ATPase durch einen Hemmstoff blockiert. Was ist für die Aufnahme von Glucose über den Na⁺-Glucose-Symporter zu erwarten?
+Q In einer Darmzelle wird die $\ce{Na+}$/$\ce{K+}$-ATPase durch einen Hemmstoff blockiert. Was ist für die Aufnahme von Glucose über den $\ce{Na+}$-Glucose-Symporter zu erwarten?
 A Sie bleibt unverändert, weil der Symporter selbst kein ATP spaltet.
-B Sie steigt, weil sich Na⁺ in der Zelle anreichert und Glucose mitzieht.
-C* Sie nimmt ab, weil das Na⁺-Gefälle allmählich zusammenbricht.
+B Sie steigt, weil sich $\ce{Na+}$ in der Zelle anreichert und Glucose mitzieht.
+C* Sie nimmt ab, weil das $\ce{Na+}$-Gefälle allmählich zusammenbricht.
 D Sie steigt, weil der Zelle mehr ATP für den Symporter bleibt.
 E Sie endet sofort, weil der Symporter direkt ATP verbraucht.
-L Der Symporter arbeitet sekundär aktiv: Er nutzt das Na⁺-Gefälle (außen viel, innen wenig Na⁺), um Glucose gegen ihr eigenes Gefälle in die Zelle zu bringen. Dieses Na⁺-Gefälle baut die Na⁺/K⁺-ATPase unter ATP-Verbrauch auf. Fällt die Pumpe aus, steigt Na⁺ in der Zelle an, das Gefälle wird kleiner, und die Glucoseaufnahme nimmt ab.
-a Der Symporter spaltet zwar kein ATP, hängt aber vom Na⁺-Gefälle ab, das nur die Pumpe aufrechterhält (sekundär aktiver Transport).
-b Mehr Na⁺ in der Zelle verkleinert das Gefälle; die Triebkraft für den gemeinsamen Einstrom von Na⁺ und Glucose sinkt.
+L Der Symporter arbeitet sekundär aktiv: Er nutzt das $\ce{Na+}$-Gefälle (außen viel, innen wenig $\ce{Na+}$), um Glucose gegen ihr eigenes Gefälle in die Zelle zu bringen. Dieses $\ce{Na+}$-Gefälle baut die $\ce{Na+}$/$\ce{K+}$-ATPase unter ATP-Verbrauch auf. Fällt die Pumpe aus, steigt $\ce{Na+}$ in der Zelle an, das Gefälle wird kleiner, und die Glucoseaufnahme nimmt ab.
+a Der Symporter spaltet zwar kein ATP, hängt aber vom $\ce{Na+}$-Gefälle ab, das nur die Pumpe aufrechterhält (sekundär aktiver Transport).
+b Mehr $\ce{Na+}$ in der Zelle verkleinert das Gefälle; die Triebkraft für den gemeinsamen Einstrom von $\ce{Na+}$ und Glucose sinkt.
 d Der Symporter verbraucht kein ATP; eingespartes ATP nützt ihm nichts.
-e Der Symporter ist nicht primär aktiv. Die Aufnahme sinkt allmählich mit dem Na⁺-Gefälle, statt sofort zu enden.
+e Der Symporter ist nicht primär aktiv. Die Aufnahme sinkt allmählich mit dem $\ce{Na+}$-Gefälle, statt sofort zu enden.
 
 #BZ4
 I BZ4-066615
@@ -556,7 +556,7 @@ B 2m bzw. 2m
 C m bzw. m
 D* 2m bzw. m
 E 4m bzw. 2m
-L In der S-Phase wird die DNA verdoppelt; von da an bis zur Trennung in der Anaphase enthält die Zelle 2m, jedes Chromosom besteht aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder m und gleicht genetisch der Ausgangszelle.
+L In der S-Phase wird die DNA verdoppelt; von da an bis zum Abschluss der Zytokinese enthält die Zelle 2m; bis zur Anaphase besteht jedes Chromosom aus zwei Schwesterchromatiden. Die Mitose verteilt diese Menge gleichmäßig, jede Tochterzelle erhält wieder m und gleicht genetisch der Ausgangszelle.
 a Die DNA ist in der Metaphase bereits verdoppelt; eine Halbierung auf m/2 bringt erst die Meiose.
 b Die Mitose verteilt die Schwesterchromatiden auf zwei Tochterkerne, die Zytokinese teilt die Zelle; jede Tochterzelle hat daher wieder m, nicht 2m.
 c Die Verdopplung in der S-Phase wurde übersehen: In der Metaphase besteht jedes Chromosom aus zwei Chromatiden.
@@ -571,7 +571,7 @@ B Es können keine RNA-Primer mehr gesetzt werden.
 C Die Polymerase verliert ihre Korrekturlesefunktion.
 D* Die Okazaki-Fragmente bleiben unverbunden.
 E Der Leitstrang entsteht in Stücken, der Folgestrang dagegen durchgehend.
-L Die DNA-Polymerase baut nur in Richtung 5' nach 3'. Am Folgestrang entstehen deshalb kurze Stücke (Okazaki-Fragmente), die erst die Ligase zu einem durchgehenden Strang verknüpft. Ohne Ligase bleibt der neue Folgestrang in Fragmenten; der Leitstrang wird weitgehend durchgehend gebildet.
+L Die DNA-Polymerase baut nur in Richtung 5′ nach 3′. Am Folgestrang entstehen deshalb kurze Stücke (Okazaki-Fragmente), die erst die Ligase zu einem durchgehenden Strang verknüpft. Ohne Ligase bleibt der neue Folgestrang in Fragmenten; der Leitstrang wird weitgehend durchgehend gebildet.
 a Die Doppelhelix öffnet die Helikase, die laut Aufgabe normal arbeitet.
 b Die Primer setzt die Primase; sie ist nicht betroffen.
 c Das Korrekturlesen leistet die Polymerase selbst, nicht die Ligase.
@@ -604,7 +604,7 @@ D Steigt die Glucose auf 10 mmol/l, verdoppelt sich die Aktivität der Hexokinas
 E Das Enzym mit dem größeren Km setzt bei jeder Glucosekonzentration mehr um.
 L Km ist die Substratkonzentration, bei der ein Enzym mit halber Vmax arbeitet. Für die Glucokinase liegen 5 mmol/l unter ihrem Km von 8 mmol/l; sie arbeitet also unterhalb der halben Vmax (nach Michaelis-Menten bei etwa 5 : 13 ≈ 40 %) und reagiert deutlich auf Schwankungen der Glucose. Die Hexokinase ist bei 5 mmol/l, dem 50-Fachen ihres Km, praktisch gesättigt.
 K 5/(8+5) ~ 0.385
-a Ein kleines Km bedeutet hohe Affinität; die Hexokinase hat die höhere.
+a Ein kleines Km spricht (vereinfacht) für eine hohe scheinbare Affinität; die Hexokinase hat die höhere.
 c Nur die Hexokinase ist nahezu gesättigt; für die Glucokinase liegen 5 mmol/l unter dem Km.
 d Linear gedacht, Sättigung übersehen: Die Hexokinase arbeitet schon bei 5 mmol/l mit etwa 98 % ihrer Vmax; mehr Glucose steigert ihre Geschwindigkeit kaum.
 e Km sagt nichts über die Höchstgeschwindigkeit; der Umsatz pro Zeit hängt auch von Vmax und Enzymmenge ab, die hier nicht angegeben sind. Bei 5 mmol/l ist zudem gerade die Hexokinase näher an ihrer Vmax.
@@ -682,7 +682,7 @@ E 9/16
 L F1: alle Rr (rosa). Rr × Rr ergibt RR : Rr : rr = 1 : 2 : 1. Beim intermediären Erbgang sieht man jeden Genotyp: rot, rosa, weiß im Verhältnis 1 : 2 : 1. Rosa (Rr) sind 2/4 = 1/2.
 K 2/4 ~ 0.5
 a Hier wurde angenommen, dass in der F2 nur die Elternfarben wiederkehren; aus Rr × Rr entstehen aber auch wieder Rr-Pflanzen.
-b 1/4 ist der Anteil roter (RR) oder weißer (rr) Pflanzen, nicht der rosa.
+b Je 1/4 der Pflanzen sind rot (RR) beziehungsweise weiß (rr); rosa sind 1/2.
 c 3/4 gälte für den dominanten Phänotyp im dominant-rezessiven Erbgang; hier gibt es keine Dominanz.
 e 9/16 gehört zum dihybriden Erbgang mit zwei Genen; hier ist es eines.
 
@@ -695,12 +695,12 @@ B 6
 C* 8
 D 9
 E 27
-L Jede Keimzelle erhält von jedem Gen genau ein Allel. Bei unabhängiger Verteilung gibt es pro Gen 2 Möglichkeiten, für drei Gene 2 · 2 · 2 = 2³ = 8 (ABC, ABc, AbC, Abc, aBC, aBc, abC, abc).
+L Jede Keimzelle erhält von jedem Gen genau ein Allel. Bei unabhängiger Verteilung gibt es pro Gen 2 Möglichkeiten, für drei Gene 2 · 2 · 2 = $2^{3}$ = 8 (ABC, ABc, AbC, Abc, aBC, aBc, abC, abc).
 K 2**3 ~ 8
 a 3 zählt nur die Gene, nicht die Kombinationen ihrer Allele.
 b Hier wurden die Möglichkeiten addiert (2 + 2 + 2) statt multipliziert.
-d 9 = 3² verwechselt die Anzahl der Gene mit der Basis; richtig sind 2 Allele hoch 3 Gene.
-e 27 = 3³ ist die Zahl der Genotypen in der F2 einer AaBbCc-Kreuzung (je Gen AA, Aa, aa), nicht der Keimzellen.
+d 9 = $3^{2}$ verwechselt die Anzahl der Gene mit der Basis; richtig sind 2 Allele hoch 3 Gene.
+e 27 = $3^{3}$ ist die Zahl der Genotypen in der F2 einer AaBbCc-Kreuzung (je Gen AA, Aa, aa), nicht der Keimzellen.
 
 #BM1
 I BM1-e86be6
@@ -714,7 +714,7 @@ C Kompetitive Hemmung; die Michaelis-Konstante sinkt von 6 auf 2 mmol/l.
 D Nichtkompetitive Hemmung; die Michaelis-Konstante bleibt bei 2 mmol/l.
 E Irreversible Hemmung; ein Teil der Enzymmoleküle ist dauerhaft blockiert.
 L Die Michaelis-Konstante ist die Substratkonzentration bei halbmaximaler Geschwindigkeit (50 µmol/min). Ohne Hemmstoff wird sie bei 2 mmol/l erreicht, mit Hemmstoff erst bei 6 mmol/l. Weil die Maximalgeschwindigkeit bei sehr hoher Substratkonzentration gleich bleibt, verdrängt viel Substrat den Hemmstoff: Das spricht für eine kompetitive Hemmung, bei der Substrat und Hemmstoff um die Bindung am Enzym konkurrieren; die (scheinbare) Michaelis-Konstante steigt.
-b 77 µmol/min ist nur der Wert bei 20 mmol/l; laut Text erreicht auch der gehemmte Ansatz bei hoher Substratkonzentration die volle Maximalgeschwindigkeit, was gegen eine nichtkompetitive Hemmung spricht.
+b 77 µmol/min ist nur der Wert bei 20 mmol/l; laut Text erreicht auch der gehemmte Ansatz bei hoher Substratkonzentration nahezu dieselbe Maximalgeschwindigkeit, was gegen eine nichtkompetitive Hemmung spricht.
 c Richtung vertauscht: Mit Hemmstoff wird die halbmaximale Geschwindigkeit erst bei der höheren Konzentration erreicht, die Michaelis-Konstante steigt also.
 d Eine nichtkompetitive Hemmung senkt die Maximalgeschwindigkeit bei gleicher Michaelis-Konstante; hier ist es umgekehrt.
 e Eine irreversible Hemmung legt Enzymmoleküle dauerhaft still und senkt damit die Maximalgeschwindigkeit; die bleibt hier aber gleich.
@@ -725,17 +725,17 @@ Y source:ai-checked
 X Eine Bakterienkultur wird in frisches Nährmedium geimpft; die Tabelle zeigt die Zellzahl im Verlauf.
 G {"t":"table","h":["Zeit (h)",0,1,2,3,4,5,6,7],"r":[["Zellzahl (10⁶ je ml)",5,5,10,20,40,80,95,96]]}
 Q Wie viele Zellen je ml wären nach 7 h zu erwarten, wenn die Kultur ab 5 h mit derselben Generationszeit weitergewachsen wäre wie zwischen 2 und 5 h?
-A 96 · 10⁶
-B 160 · 10⁶
-C 240 · 10⁶
-D* 320 · 10⁶
-E 640 · 10⁶
-L Zwischen 2 und 5 h verdoppelt sich die Zellzahl jede Stunde (10 → 20 → 40 → 80 · 10⁶): Generationszeit 1 h, exponentielle Phase. Zwei weitere Stunden wären zwei weitere Verdopplungen: 80 · 10⁶ · 2² = 320 · 10⁶ je ml. Gemessen werden nur 96 · 10⁶: Die Messwerte deuten auf den Übergang in die stationäre Phase hin, etwa weil Nährstoffe knapp werden.
+A $96 \cdot 10^{6}$
+B $160 \cdot 10^{6}$
+C $240 \cdot 10^{6}$
+D* $320 \cdot 10^{6}$
+E $640 \cdot 10^{6}$
+L Zwischen 2 und 5 h verdoppelt sich die Zellzahl jede Stunde (10 → 20 → 40 → $80 \cdot 10^{6}$): Generationszeit 1 h, exponentielle Phase. Zwei weitere Stunden wären zwei weitere Verdopplungen: $80 \cdot 10^{6}$ · $2^{2}$ = $320 \cdot 10^{6}$ je ml. Gemessen werden nur $96 \cdot 10^{6}$: Die Messwerte deuten auf den Übergang in die stationäre Phase hin, etwa weil Nährstoffe knapp werden.
 K 80*2**2 ~ 320
-a 96 · 10⁶ ist der gemessene Wert; gefragt ist der Wert bei ungebremstem exponentiellem Wachstum.
+a $96 \cdot 10^{6}$ ist der gemessene Wert; gefragt ist der Wert bei ungebremstem exponentiellem Wachstum.
 b Hier wurde nur eine Verdopplung gerechnet; bei einer Generationszeit von 1 h verdoppelt sich die Zahl in zwei Stunden zweimal.
-c Hier wurden pro Stunde 80 · 10⁶ Zellen addiert statt die jeweils aktuelle Zahl zu verdoppeln: lineares statt exponentielles Wachstum.
-e 640 · 10⁶ = 80 · 10⁶ · 2³ wären drei Verdopplungen; zwischen 5 und 7 h liegen nur zwei Generationszeiten.
+c Hier wurden pro Stunde $80 \cdot 10^{6}$ Zellen addiert statt die jeweils aktuelle Zahl zu verdoppeln: lineares statt exponentielles Wachstum.
+e $640 \cdot 10^{6}$ = $80 \cdot 10^{6}$ · $2^{3}$ wären drei Verdopplungen; zwischen 5 und 7 h liegen nur zwei Generationszeiten.
 
 #BG2
 I BG2-d7f34d
@@ -758,16 +758,16 @@ e Wer für das Gleichgewicht gleiche Allelhäufigkeiten (p = q) voraussetzt, üb
 #BZ1
 I BZ1-1686ee
 Y source:ai-checked
-Q Bei einer Gram-Färbung erscheint ein Bakterium rot (gram-negativ). Welche Aussage über seine Zellhülle trifft zu?
+Q Bei einer Gram-Färbung erscheint ein Bakterium rot (gramnegativ). Welche Aussage über seine Zellhülle trifft zu?
 A Sie besteht aus einer dicken Mureinschicht ohne äußere Membran.
 B Sie enthält statt Murein vor allem Cellulose, wie bei Pflanzen.
 C* Sie hat eine dünne Mureinschicht und darüber eine äußere Membran.
 D Sie fehlt ganz, weshalb der blauviolette Farbstoff nicht haften kann.
 E Sie besteht aus Chitin und ähnelt damit der Zellwand von Pilzen.
-L Gram-negative Bakterien haben eine dünne Mureinschicht und zusätzlich eine äußere Membran; der blauviolette Farbstoff wird ausgewaschen, die Zellen erscheinen nach der Gegenfärbung rot. Gram-positive Bakterien halten den Farbstoff in ihrer dicken Mureinschicht fest.
-a Eine dicke Mureinschicht ohne äußere Membran ist typisch für gram-positive Bakterien, die blauviolett erscheinen.
+L Gramnegative Bakterien haben eine dünne Mureinschicht und zusätzlich eine äußere Membran; der blauviolette Farbstoff wird ausgewaschen, die Zellen erscheinen nach der Gegenfärbung rot. Grampositive Bakterien halten den Farbstoff in ihrer dicken Mureinschicht fest.
+a Eine dicke Mureinschicht ohne äußere Membran ist typisch für grampositive Bakterien, die blauviolett erscheinen.
 b Cellulose ist der Wandbaustoff der Pflanzen; Bakterien bauen ihre Zellwand aus Murein.
-d Gram-negative Bakterien haben eine Zellwand; sie ist nur dünner und hält den Farbstoff deshalb nicht fest.
+d Gramnegative Bakterien haben eine Zellwand; sie ist nur dünner und hält den Farbstoff deshalb nicht fest.
 e Chitin kommt in Pilzzellwänden und bei Insekten vor, nicht bei Bakterien.
 
 #BZ2
@@ -780,7 +780,7 @@ C Peroxisom
 D Mitochondrium
 E* Ribosom
 L Ribosomen bestehen aus rRNA und Proteinen und haben keine Membran; sie zählen deshalb nicht zu den membranumhüllten Organellen (ebenso wenig das Zytoskelett). Alle anderen genannten Strukturen sind abgegrenzte Reaktionsräume.
-a Lysosomen sind von einer Membran umhüllte Bläschen; sie schließt die Abbauenzyme vom Zytoplasma ab.
+a Lysosomen sind von einer Membran umhüllte Bläschen; sie schließt die Abbauenzyme vom Zytosol ab.
 b Der Golgi-Apparat besteht aus gestapelten, membranumhüllten Zisternen.
 c Peroxisomen sind von einer einfachen Membran umgeben.
 d Mitochondrien besitzen sogar zwei Membranen (äußere und innere Membran).
@@ -788,17 +788,32 @@ d Mitochondrien besitzen sogar zwei Membranen (äußere und innere Membran).
 #BZ2
 I BZ2-d54523
 Y source:ai-checked
-Q In einer Skelettmuskelfaser wird bei jeder Erregung Ca²⁺ aus einem Speicher im Zellinneren freigesetzt und löst die Kontraktion aus. Welche Struktur ist dieser Hauptspeicher?
+Q In einer Skelettmuskelfaser wird bei jeder Erregung $\ce{Ca^2+}$ aus einem Speicher im Zellinneren freigesetzt und löst die Kontraktion aus. Welche Struktur ist dieser Hauptspeicher?
 A Raues endoplasmatisches Retikulum mit Ribosomen
 B* Glattes ER (sarkoplasmatisches Retikulum)
 C Golgi-Apparat
 D Nucleolus im Zellkern
 E Lysosomen der Muskelfaser
-L Das glatte ER bildet Lipide, entgiftet und speichert Calcium. In der Muskelfaser heißt es sarkoplasmatisches Retikulum; es gibt bei Erregung Ca²⁺ ab und nimmt es danach unter ATP-Verbrauch wieder auf.
+L Das glatte ER bildet Lipide, entgiftet und speichert Calcium. In der Muskelfaser heißt es sarkoplasmatisches Retikulum; es gibt bei Erregung $\ce{Ca^2+}$ ab und nimmt es danach unter ATP-Verbrauch wieder auf.
 a Das raue ER trägt Ribosomen und stellt Proteine für Export und Membran her; Calciumspeicher ist das glatte ER.
-c Der Golgi-Apparat verändert, sortiert und verpackt Proteine; er ist kein Ca²⁺-Speicher für die Kontraktion.
+c Der Golgi-Apparat verändert, sortiert und verpackt Proteine; er ist kein $\ce{Ca^2+}$-Speicher für die Kontraktion.
 d Im Nucleolus entstehen die Bausteine der Ribosomen.
 e Lysosomen bauen Makromoleküle und alte Zellbestandteile ab.
+
+#BZ2
+I BZ2-b76ee8
+Y source:ai-checked
+Q Ein Krebsmedikament bindet an Mikrotubuli und verhindert, dass sie wieder abgebaut werden; neue Mikrotubuli können weiter entstehen. In einer Zellkultur zählt man danach auffallend viele Zellen mit verdichteten Chromosomen, die die Mitose nicht beenden. Welche Erklärung ist am besten begründet?
+A Die Zellen können keine Actin-Myosin-Ringe mehr bilden und sich deshalb nicht durchschnüren.
+B* Die Spindelmikrotubuli verlieren ihre Dynamik und können die Chromosomen nicht ordnen und trennen.
+C Die Intermediärfilamente verlieren ihre Reißfestigkeit, und die Kernhülle löst sich nicht mehr auf.
+D Ohne abbaubare Mikrotubuli fehlen den Ribosomen die Bausteine, sodass keine Proteine für die Teilung entstehen.
+E Die Zentriolen werden durch das Medikament zerstört, und ohne Zentriolen kann keine Zelle eine Spindel bilden.
+L Die Spindel besteht aus Mikrotubuli, die ständig wachsen und schrumpfen; nur so können sie die Chromosomen einfangen, in der Äquatorebene ordnen und in der Anaphase durch Verkürzen auseinanderziehen. Ein Stoff, der den Abbau verhindert, macht die Spindel starr: Die Chromosomen werden nicht richtig angeheftet und in der Äquatorebene ausgerichtet, ein Kontrollpunkt der Zelle hält die Mitose deshalb an, und auch das Auseinanderziehen durch Verkürzen fällt aus. Die Zellen bleiben mit verdichteten Chromosomen in der Mitose stehen. Darauf beruht die Wirkung solcher Krebsmedikamente; Hemmstoffe des Aufbaus (wie Colchicin) stoppen die Mitose ebenfalls, nur über den umgekehrten Weg.
+a Der Actin-Myosin-Ring besteht aus Mikrofilamenten, nicht aus Mikrotubuli; außerdem bleiben die Zellen laut Befund mit verdichteten Chromosomen in der Mitose stehen, also schon vor der Durchschnürung.
+c Intermediärfilamente sorgen für Reißfestigkeit, das Medikament wirkt aber auf Mikrotubuli; die Befunde betreffen die Chromosomentrennung, nicht die Festigkeit.
+d Ribosomen bauen Proteine aus Aminosäuren, nicht aus Tubulin abgebauter Mikrotubuli; die Proteinbildung ist nicht das Problem.
+e Das Medikament greift Mikrotubuli an, nicht gezielt die Zentriolen; zudem bilden auch Pflanzenzellen ohne Zentriolen eine Spindel.
 
 #BZ3
 I BZ3-24b0c9
@@ -806,14 +821,14 @@ Y source:ai-checked
 Q Ein Ultraläufer trinkt über Stunden große Mengen reinen Wassers, ohne Salz zu ersetzen; die Teilchenkonzentration seines Blutplasmas sinkt deutlich. Was geschieht vereinfacht mit seinen Körperzellen?
 A Wasser strömt aus den Zellen ins Plasma, die Zellen schrumpfen.
 B Sie bleiben unverändert, weil Wasser die Membran nicht durchdringt.
-C Na⁺ strömt in die Zellen und gleicht den Unterschied ohne Wasserbewegung aus.
+C $\ce{Na+}$ strömt in die Zellen und gleicht den Unterschied ohne Wasserbewegung aus.
 D* Wasser strömt aus dem Plasma in die Zellen, die Zellen schwellen an.
-E Die Na⁺/K⁺-ATPase pumpt verstärkt Wasser in die Zellen hinein.
+E Die $\ce{Na+}$/$\ce{K+}$-ATPase pumpt verstärkt Wasser in die Zellen hinein.
 L Das Plasma ist nun hypoton gegenüber dem Zellinneren. Bei der Osmose wandert Wasser zur Seite mit der höheren Teilchenkonzentration, also in die Zellen; sie schwellen an. Im Gehirn ist das besonders gefährlich.
 a Die Richtung ist vertauscht: Zellen schrumpfen in hypertoner Umgebung, hier ist das Plasma hypoton.
 b Wasser gelangt durch die Membran (u. a. über Wasserkanäle); gerade darauf beruht die Osmose.
-c Außen ist die Teilchenkonzentration gesunken; ein Na⁺-Einstrom ließe außen noch weniger Teilchen zurück und gliche nichts aus. Ausgeglichen wird über Wasser (Osmose).
-e Die Pumpe transportiert Na⁺ und K⁺, kein Wasser; das Wasser folgt passiv dem osmotischen Gefälle.
+c Außen ist die Teilchenkonzentration gesunken; ein $\ce{Na+}$-Einstrom ließe außen noch weniger Teilchen zurück und gliche nichts aus. Ausgeglichen wird über Wasser (Osmose).
+e Die Pumpe transportiert $\ce{Na+}$ und $\ce{K+}$, kein Wasser; das Wasser folgt passiv dem osmotischen Gefälle.
 
 #BZ3
 I BZ3-4db0b0
@@ -825,10 +840,41 @@ C Primär aktiver Transport
 D Sekundär aktiver Transport (Symport)
 E Osmose
 L Der Transport folgt dem Gefälle und braucht keine Energie, ist also passiv. Weil Glucose polar ist, braucht sie ein Membranprotein: erleichterte Diffusion über einen Carrier.
-b Ohne Hilfe gelangen vor allem kleine unpolare Teilchen wie O₂ und CO₂ durch die Lipidschicht; die größere, polare Glucose braucht einen Carrier.
+b Ohne Hilfe gelangen vor allem kleine unpolare Teilchen wie $\ce{O2}$ und $\ce{CO2}$ durch die Lipidschicht; die größere, polare Glucose braucht einen Carrier.
 c Primär aktiver Transport spaltet ATP und arbeitet gegen das Gefälle; beides trifft hier nicht zu.
-d Sekundär aktiver Transport koppelt Glucose an Na⁺ (Na⁺-Glucose-Symporter); hier wird kein Ion mittransportiert.
+d Sekundär aktiver Transport koppelt Glucose an $\ce{Na+}$ ($\ce{Na+}$-Glucose-Symporter); hier wird kein Ion mittransportiert.
 e Osmose ist die Wanderung von Wasser, nicht von gelösten Teilchen.
+
+#BZ3
+I BZ3-c6e4f3
+Y source:ai-checked
+Q In einer Zelllinie ist ein Protein defekt, ohne das sich keine Clathrin-Gruben in der Zellmembran bilden. Alle Kanäle, Carrier und Pumpen arbeiten normal. Welche Aufnahme ist am stärksten beeinträchtigt?
+A Die Aufnahme von $\ce{O2}$ aus dem Gewebe
+B Die Aufnahme von Glucose über GLUT-Carrier entlang ihres Gefälles
+C Der Einstrom von $\ce{Na+}$ durch geöffnete Natriumkanäle
+D* Die Aufnahme von Eisen, das an Transferrin gebunden ist
+E Die Aufnahme von Wasser durch Aquaporine in hypotoner Lösung
+L Transferrin mit gebundenem Eisen ist ein großes Protein; es gelangt regulär durch rezeptorvermittelte Endozytose über den Transferrinrezeptor in die Zelle. Dabei bindet es an seinen Rezeptor, die beladenen Rezeptoren sammeln sich in Clathrin-Gruben, und diese schnüren sich als Vesikel nach innen ab. Ohne Clathrin-Gruben fällt dieser Weg aus. Alle anderen genannten Stoffe gehen durch die Lipidschicht oder durch Membranproteine, die laut Aufgabe normal arbeiten.
+a $\ce{O2}$ ist klein und unpolar und diffundiert direkt durch die Lipidschicht; dafür braucht es kein Vesikel.
+b Glucose gelangt über Carrier in die Zelle (erleichterte Diffusion); die Carrier arbeiten normal.
+c Ionen strömen durch Kanäle; Vesikel sind dafür nicht nötig.
+e Wasser folgt dem osmotischen Gefälle durch die Lipidschicht und durch Aquaporine, nicht in Vesikeln.
+
+#BZ3
+I BZ3-a9a2fc
+Y source:ai-checked
+Q Rote Blutkörperchen (innen etwa 300 mosmol/l) werden in eine Lösung mit 40 mmol/l $\ce{Na2SO4}$, 120 mmol/l Saccharose und 60 mmol/l Harnstoff gebracht. $\ce{Na2SO4}$ dissoziiert vollständig; Harnstoff passiert die Membran, $\ce{Na+}$, Sulfat und Saccharose nicht. Wie groß ist die für die Zellen wirksame Osmolarität der Lösung, und was geschieht mit den Zellen?
+A 300 mosmol/l; die Zellen bleiben unverändert.
+B 160 mosmol/l; die Zellen schwellen stark an.
+C* 240 mosmol/l; die Zellen schwellen an.
+D 240 mosmol/l; die Zellen schrumpfen.
+E 200 mosmol/l; die Zellen schwellen an.
+L $\ce{Na2SO4}$ zerfällt in 2 $\ce{Na+}$ und 1 Sulfation, also 3 Teilchen: 3 · 40 = 120 mosmol/l. Saccharose zerfällt nicht: 120 mosmol/l. Wirksam sind nur diese Teilchen: 120 + 120 = 240 mosmol/l. Harnstoff (60 mosmol/l) erhöht zwar die Gesamtosmolarität auf 300 mosmol/l, verteilt sich aber in die Zellen und hält kein Wasser zurück. Außen sind also weniger wirksame Teilchen als innen: Die Lösung ist hypoton, Wasser strömt in die Zellen, sie schwellen an.
+K 3*40+120 ~ 240
+a 300 mosmol/l ist die Gesamtosmolarität mit Harnstoff; die Lösung ist isoosmolar, aber nicht isoton, weil Harnstoff die Membran passiert.
+b Hier wurde $\ce{Na2SO4}$ als ein Teilchen gezählt (40 + 120); es zerfällt aber in drei Ionen.
+d Die Zahl stimmt, aber die Richtung ist vertauscht: Wasser strömt zur Seite mit mehr wirksamen Teilchen, hier also in die Zellen.
+e Hier wurde $\ce{Na2SO4}$ mit nur zwei Teilchen gezählt (80 + 120); es liefert zwei $\ce{Na+}$ und ein Sulfation, also drei.
 
 #BZ4
 I BZ4-08c466
@@ -859,6 +905,37 @@ a Die Chromosomen können sich erst anordnen, wenn sie verdoppelt und verdichtet
 b Die DNA wird in der Interphase verdoppelt, also vor der Verdichtung in der Prophase.
 c Getrennt wird erst in der Anaphase, nachdem sich die verdichteten Chromosomen in der Metaphase angeordnet haben.
 d Die Verdichtung (Prophase) geht der Anordnung (Metaphase) voraus.
+
+#BZ5
+I BZ5-8706d2
+Y source:ai-checked
+Q Ein Tier hat in seinen Körperzellen $2n = 16$ Chromosomen. Wie viele verschiedene Kombinationen mütterlicher und väterlicher Chromosomen können seine Keimzellen allein durch die zufällige Verteilung der Chromosomen in der Meiose I höchstens erhalten (ohne Crossing-over)?
+A 8
+B 16
+C 32
+D* 256
+E 65 536
+L $2n = 16$ heißt 8 Paare homologer Chromosomen. In der Metaphase I ordnet sich jedes Paar zufällig und unabhängig von den anderen an, sodass jede Keimzelle von jedem Paar entweder das mütterliche oder das väterliche Chromosom erhält: 2 Möglichkeiten je Paar, also $2^8 = 256$ Kombinationen.
+K 2**8 ~ 256
+a 8 ist die Zahl der Paare ($n$), nicht die Zahl der Kombinationen; jedes Paar bietet zwei Möglichkeiten, die sich multiplizieren.
+b 16 ist die Chromosomenzahl der Körperzelle; sie gibt nicht an, wie viele Kombinationen möglich sind.
+c Hier wurde 2 · 16 gerechnet: Die Möglichkeiten der Paare werden aber miteinander multipliziert ($2^n$), nicht einmal verdoppelt.
+e $2^{16}$ setzt die Chromosomenzahl statt der Zahl der Paare in die Hochzahl ein; jedes Paar liefert aber eine unabhängige Entscheidung zwischen zwei Homologen, die Hochzahl ist also die Zahl der Paare.
+
+#BZ5
+I BZ5-6089f2
+Y source:ai-checked
+Q In einem primären Spermatozyten trennen sich in der Meiose I die beiden homologen Chromosomen 13 nicht; alle übrigen Schritte der Meiose verlaufen normal. Wie viele der vier Spermien, die aus dieser Zelle hervorgehen, enthalten genau ein Chromosom 13?
+A 4
+B 3
+C 2
+D 1
+E* 0
+L Bleiben in der Meiose I beide Chromosomen 13 zusammen, gelangen sie gemeinsam in einen der beiden sekundären Spermatozyten; der andere erhält kein Chromosom 13. In der Meiose II werden die Chromatiden normal getrennt: Aus dem einen sekundären Spermatozyten entstehen zwei Spermien mit je zwei Chromosomen 13 ($n + 1$), aus dem anderen zwei Spermien ohne Chromosom 13 ($n - 1$). Kein Spermium ist normal.
+a Ein Fehler in der Meiose I wirkt sich auf alle Tochterzellen aus; er wird in der Meiose II nicht ausgeglichen.
+b Hier wurde angenommen, nur eine einzige Keimzelle sei betroffen; die Nichttrennung verteilt aber das ganze Paar falsch auf die beiden Zellen der Meiose I.
+c Zwei normale Spermien entstehen bei einem Fehler in der Meiose II, wenn sich nur in einem sekundären Spermatozyten die Chromatiden nicht trennen.
+d Es gibt keinen Weg, auf dem nach dieser Nichttrennung genau ein normales Spermium entsteht; die Spermien entstehen paarweise aus den beiden sekundären Spermatozyten.
 
 #BZ6
 I BZ6-fc435a
@@ -893,6 +970,21 @@ b II trifft zu. Wer II streicht, übersieht, dass der Kontakt bei der Geburt die
 c I trifft nicht zu. Wer I mitzählt, überträgt die AB0-Regel (Antikörper ohne Vorkontakt) auf den Rhesusfaktor. III trifft zu. Wer III streicht, übersieht, dass die einmal gebildeten Antikörper in der nächsten Schwangerschaft wirken.
 e II und III treffen zu. Wer beide streicht, hält den Rhesusfaktor in der Schwangerschaft für bedeutungslos.
 
+#BZ6
+I BZ6-ed3408
+Y source:ai-checked
+Q Auf der Testkarte einer Patientin bleibt ihr Blut mit Anti-A, Anti-B und Anti-D glatt. In der Serumgegenprobe verklumpt ihr Serum Testerythrozyten der Gruppe A und der Gruppe B. Sie hatte nie eine Transfusion oder Schwangerschaft. Welche Aussage trifft zu?
+A* Sie hat Blutgruppe 0 Rh-negativ und sollte Erythrozyten der Gruppe 0 Rh-negativ erhalten.
+B Sie hat Blutgruppe AB Rh-negativ, denn ohne Verklumpen auf der Karte fehlen ihr Antikörper.
+C Sie hat Blutgruppe 0 Rh-positiv, denn ihr Serum enthält Antikörper gegen A und B.
+D Sie hat Blutgruppe 0 Rh-negativ und kann Erythrozyten aller AB0-Gruppen erhalten.
+E Beide Tests widersprechen sich; die Blutgruppe lässt sich so nicht bestimmen.
+L Auf der Testkarte zeigt Verklumpen ein Antigen an: Kein Verklumpen mit Anti-A, Anti-B und Anti-D heißt, ihre Erythrozyten tragen weder A noch B noch D, also 0 Rh-negativ. Die Gegenprobe bestätigt das: Ihr Serum enthält Anti-A und Anti-B, wie es Blutgruppe 0 entspricht. Für Erythrozyten zählen die Antikörper des Empfängers: Mit Anti-A und Anti-B verträgt sie nur Zellen der Gruppe 0, und damit sie kein Anti-D bildet, Rh-negative.
+b Die Testkarte weist Antigene nach, keine Antikörper: Ohne Verklumpen fehlen ihr A und B, also nicht AB.
+c Auch Anti-D verklumpt ihr Blut nicht, das Antigen D fehlt; sie ist Rh-negativ.
+d Mit Anti-A und Anti-B im Plasma würde sie Zellen der Gruppen A, B und AB verklumpen; hier wurde die Regel für Plasma verwechselt oder die Antikörper des Empfängers übersehen.
+e Die Befunde passen zusammen: Blutgruppe 0 trägt weder A- noch B-Antigene und hat Anti-A und Anti-B.
+
 #BZ7
 I BZ7-f1a036
 Y source:ai-checked
@@ -904,7 +996,7 @@ D Candida albicans, ein Hefepilz
 E Ein DNA-Bakteriophage im lytischen Zyklus
 L Die reverse Transkriptase schreibt RNA in DNA um. Retroviren wie HIV brauchen sie, um ihr RNA-Erbgut als DNA ins Wirtsgenom einzubauen; wird sie gehemmt, bricht die Vermehrung ab.
 b Bakterien vermehren ihre DNA selbst und brauchen keine reverse Transkriptase; gegen sie wirken Antibiotika.
-c Ein DNA-Virus wie das Herpes-simplex-Virus vervielfältigt DNA direkt zu DNA, ohne den Umweg über die reverse Transkriptase.
+c Das Herpes-simplex-Virus, ein DNA-Virus, vervielfältigt seine DNA direkt zu DNA, ohne den Umweg über die reverse Transkriptase.
 d Ein Pilz ist eine eukaryontische Zelle mit eigener DNA-Replikation; die reverse Transkriptase ist kein Angriffspunkt.
 e Ein DNA-Phage vervielfältigt sein Erbgut direkt als DNA, ohne reverse Transkription; die neuen Phagen werden durch Platzen der Bakterienzelle frei.
 
@@ -922,6 +1014,36 @@ a Ribosomen haben auch die Zellen vieler anderer Gewebe; ihr Vorhandensein erkl�
 b Viren haben keine Geißeln und bewegen sich nicht aktiv; sie werden passiv verteilt.
 c Menschliche Zellen haben keine Zellwand; das Hindernis ist ein fehlender Rezeptor.
 e Viren teilen sich überhaupt nicht und haben keinen eigenen Stoffwechsel; sie werden in der Wirtszelle zusammengebaut.
+
+#BZ7
+I BZ7-43d15d
+Y source:ai-checked
+Q Ein Impfstoff enthält mRNA, die nur die Bauanleitung für ein Oberflächenprotein eines Virus trägt. Die mRNA wird in den Körperzellen innerhalb weniger Tage abgebaut. Warum schützt die Impfung trotzdem noch Monate später vor einer Erkrankung?
+A Die mRNA wird in das Genom der Körperzellen eingebaut und lässt dort dauerhaft Virusprotein entstehen.
+B Die mRNA vermehrt sich in den Körperzellen wie ein Virus und bleibt so lange erhalten.
+C* Gegen das gebildete Virusprotein sind Gedächtniszellen entstanden, die bei Kontakt rasch antworten.
+D Mit dem Impfstoff wurden fertige Antikörper übertragen, die jahrelang unverändert im Blut bleiben.
+E Die Körperzellen bilden nach der Impfung keinen Rezeptor mehr, an den das Virus beim Anheften binden könnte.
+L Die Körperzellen stellen nach der Bauanleitung eine Zeit lang das Virusprotein her. Das Immunsystem reagiert darauf wie auf ein Antigen bei einer ersten Infektion: B- und T-Zellen werden aktiviert, Plasmazellen bilden Antikörper, und es bleiben Gedächtniszellen zurück. Das ist eine aktive Impfung. Kommt später das echte Virus, antworten die Gedächtniszellen innerhalb weniger Tage stark, oft bevor Beschwerden entstehen. Der Schutz hängt also nicht davon ab, dass die mRNA erhalten bleibt.
+a Die Impf-mRNA wird an den Ribosomen abgelesen, aber nicht in DNA umgeschrieben und nicht ins Genom eingebaut; sie wird nach wenigen Tagen abgebaut.
+b Laut Aufgabe trägt die Impf-mRNA nur die Bauanleitung für ein Protein, keine Gene für eine eigene Vermehrung, und sie wird innerhalb weniger Tage abgebaut.
+d Fertige Antikörper wären eine passive Impfung; ihr Schutz endet nach Wochen bis Monaten, weil die Antikörper abgebaut werden.
+e Die Impfung verändert die Rezeptoren der Körperzellen nicht; sie wirkt über das Immunsystem.
+
+#BZ7
+I BZ7-796084
+Y source:ai-checked
+Q Menschliche Zellen, die schon länger mit HIV infiziert sind, das Provirus in ihrem Genom tragen und laufend neue Viruspartikel freisetzen, werden in Kultur mit einem Hemmstoff der viralen Protease behandelt. Was beobachtet man am ehesten?
+A Die Zellen bilden keine Virus-RNA mehr, weil die reverse Transkriptase ausfällt.
+B* Weiterhin werden Viruspartikel frei, die aber keine weiteren Zellen infizieren können.
+C Die Zellen verlieren den Rezeptor CD4 und werden dadurch dauerhaft vor HIV geschützt.
+D Das Provirus wird aus dem Genom der Zellen herausgeschnitten, die Infektion ist beseitigt.
+E Die Ribosomen der Wirtszelle stellen die Synthese aller Proteine ein.
+L Das Provirus ist bereits eingebaut; die Zelle liest es mit ihren eigenen Enzymen ab und bildet an ihren Ribosomen die Virusproteine, die Proteine des Virusinneren zunächst als lange Vorstufen. Die virale Protease schneidet diese Vorstufen in die fertigen Bausteine. Wird sie gehemmt, werden zwar weiter Viruspartikel zusammengesetzt und freigesetzt, sie reifen aber nicht und sind nicht infektiös. So bremst ein Proteasehemmer die Ausbreitung auf neue Zellen.
+a Die Virus-RNA entsteht in diesen Zellen durch Ablesen des eingebauten Provirus mit zellulären Enzymen; die reverse Transkriptase wird dafür nicht mehr gebraucht, und sie wird vom Proteasehemmer ohnehin nicht getroffen.
+c Der Proteasehemmer wirkt auf ein Virusenzym, nicht auf die Rezeptoren der Zelle.
+d Kein Medikament entfernt das Provirus aus dem Genom; deshalb lässt sich die Infektion unterdrücken, aber nicht heilen.
+e Der Stoff hemmt gezielt die virale Protease; die Proteinsynthese der Zelle läuft weiter, nur die Virusproteine werden nicht zurechtgeschnitten.
 
 #BS1
 I BS1-3b7f50
@@ -941,7 +1063,7 @@ e Bei wenig Licht wird die Pupille weiter, nicht enger; eine engere Pupille lie�
 #BS1
 I BS1-eaf9e1
 Y source:ai-checked
-Q Ein kurzsichtiger Schwimmer sieht ohne Brille die Uhr am anderen Beckenende unscharf. Wo entsteht das Bild der Uhr, und welche Linse korrigiert den Fehler?
+Q Ein kurzsichtiger Schwimmer sieht ohne Brille, mit dem Kopf über Wasser, die Uhr am anderen Beckenende unscharf. Wo entsteht das Bild der Uhr, und welche Linse korrigiert den Fehler?
 A Hinter der Netzhaut; eine Sammellinse
 B Vor der Netzhaut; eine Sammellinse
 C Hinter der Netzhaut; eine Zerstreuungslinse
@@ -952,6 +1074,22 @@ a Das beschreibt die Weitsichtigkeit, die mit einer Sammellinse korrigiert wird.
 b Der Ort stimmt, aber eine Sammellinse würde die ohnehin zu große Brechkraft noch erhöhen.
 c Ein Bild hinter der Netzhaut (Weitsichtigkeit) würde eine Zerstreuungslinse noch weiter nach hinten verlegen.
 d Läge das Bild auf der Netzhaut, wäre es scharf; dann wäre keine Korrektur nötig.
+
+#BS1
+I BS1-b378a6
+Y source:ai-checked
+Q Eine 55-jährige Frau ist normalsichtig (Fernpunkt im Unendlichen). Ihr Nahpunkt liegt inzwischen bei 1 m. Sie möchte eine Zeitung in 40 cm Abstand lesen. Welche Lesebrille braucht sie mindestens, wenn sie ihre eigene Akkommodation voll einsetzt (Brille dicht am Auge)?
+A* Eine Sammellinse mit +1,5 dpt
+B Eine Zerstreuungslinse mit −1,5 dpt
+C Eine Sammellinse mit +2,5 dpt
+D Eine Sammellinse mit +1,0 dpt
+E Eine Zerstreuungslinse mit −2,5 dpt
+L Für einen Gegenstand in 40 cm braucht das Auge 1 : 0,4 m = 2,5 dpt mehr Brechkraft als für die Ferne. Ihr Fernpunkt liegt im Unendlichen; ihre Akkommodationsbreite ist also 1 : 1 m = 1 dpt. Setzt sie diese voll ein, fehlen 2,5 dpt − 1 dpt = 1,5 dpt. Fehlende Brechkraft liefert eine Sammellinse (Plusglas): mindestens +1,5 dpt.
+K 1/0.4-1/1 ~ 1.5
+b Der Betrag stimmt, das Vorzeichen nicht: Eine Zerstreuungslinse nimmt Brechkraft weg; sie hilft dem kurzsichtigen Auge, nicht dem alterssichtigen, dem Brechkraft fehlt.
+c Hier fehlt der Abzug der eigenen Akkommodation: 2,5 dpt braucht das Auge insgesamt, 1 dpt bringt es noch selbst auf. Mit +2,5 dpt könnte sie zwar ganz ohne Akkommodation lesen, gefragt ist aber die geringste Stärke.
+d Das ist ihre eigene Akkommodationsbreite (1 : 1 m), nicht der fehlende Rest.
+e Zwei Fehler: falsches Vorzeichen (Minusglas statt Plusglas) und die eigene Akkommodation nicht abgezogen.
 
 #BS2
 I BS2-62d817
@@ -982,6 +1120,21 @@ b Die Richtung ist vertauscht: Der Druck steigt außen, im Mittelohr bleibt er n
 c Die Bogengänge messen Drehbeschleunigung; eine Druckänderung im Mittelohr ist keine Drehung.
 d Der Gehörgang ist durch das Trommelfell vom Mittelohr getrennt; den Druckausgleich leistet nur die Ohrtrompete.
 e Die Haarzellen liegen im flüssigkeitsgefüllten Innenohr; die Luft erreicht sie nicht.
+
+#BS2
+I BS2-84b4b1
+Y source:ai-checked
+Q Werden die Härchen einer Haarzelle im Corti-Organ zum längsten Härchen hin ausgelenkt, öffnen sich Ionenkanäle, und die Zelle depolarisiert. Welche Erklärung trifft zu?
+A $\ce{Na+}$ strömt aus der natriumreichen Endolymphe in die Zelle.
+B $\ce{K+}$ strömt aus der Zelle in die Endolymphe, wie an Nervenzellen.
+C* $\ce{K+}$ strömt ein, vor allem getrieben von der Spannung der Endolymphe.
+D $\ce{Cl-}$ strömt aus der Zelle in die Perilymphe und lässt dabei innen positive Ladung zurück.
+E $\ce{K+}$ strömt ein, weil die Endolymphe viel mehr $\ce{K+}$ enthält als die Zelle.
+L Die Härchen ragen in die Endolymphe des mittleren Gangs. Sie enthält etwa so viel $\ce{K+}$ wie das Zellinnere (rund 150 mmol/l), ein Konzentrationsgefälle gibt es also kaum. Sie liegt aber bei etwa +80 mV, das Zellinnere bei etwa −50 mV. Dieses elektrische Gefälle von über 100 mV treibt $\ce{K+}$ durch die geöffneten Kanäle in die Zelle; positive Ladung kommt herein, die Zelle depolarisiert, öffnet $\ce{Ca^2+}$-Kanäle und schüttet Glutamat aus.
+a Die Endolymphe ist kaliumreich und natriumarm; natriumreich ist die Perilymphe.
+b Ein Ausstrom positiver Ladung würde hyperpolarisieren, nicht depolarisieren; an der Haarzelle der Schnecke ist die Flussrichtung des $\ce{K+}$ derjenigen an Nervenzellen entgegengesetzt.
+d Die Kanäle der Härchen sind Kationenkanäle für $\ce{K+}$, keine Chloridkanäle; zudem liegen die Härchen in der Endolymphe, nicht in der Perilymphe.
+e Richtige Richtung, falsche Begründung: Die $\ce{K+}$-Konzentrationen innen und in der Endolymphe sind fast gleich; der Antrieb ist die positive Spannung der Endolymphe.
 
 #BS3
 I BS3-231265
@@ -1046,20 +1199,81 @@ b Ein Rezeptor mit Tyrosinkinase ist der Insulinrezeptor; Glukagon hebt den Blut
 d Hormone erreichen zwar alle Zellen, wirken aber nur auf solche mit passendem Rezeptor.
 e Hier wird die Wirkung eines Neurotransmitters an einem ligandengesteuerten Ionenkanal mit dem Membranrezeptor des Glukagons verwechselt.
 
-#BS5
+#BS4
+I BS4-a7ad8d
+Y source:ai-checked
+Q In Leberzellen fehlt durch eine Mutation die Proteinkinase A; alle anderen Glieder der Signalkette sind normal. Betrachte nur den Signalweg über das G-Protein $\text{G}_\text{s}$, cAMP und Proteinkinase A. Was ist zu erwarten, wenn Glukagon an diese Zellen bindet?
+A cAMP steigt nicht an, weil der Rezeptor ohne Proteinkinase A kein G-Protein aktivieren kann.
+B* cAMP steigt an, aber der Glykogenabbau wird nicht angeschaltet.
+C cAMP steigt an und aktiviert die Glykogen-Phosphorylase direkt, sodass Glucose frei wird.
+D Glukagon gelangt in die Zelle und wirkt ersatzweise über einen Rezeptor im Zellkern.
+E cAMP steigt nicht an, aber die Glucoseabgabe ist normal, weil das G-Protein die Phosphorylase aktiviert.
+L Die Kette lautet: Glukagon → Rezeptor → G-Protein ($\text{G}_\text{s}$) → Adenylatcyclase → cAMP → Proteinkinase A → Phosphorylase-Kinase → Glykogen-Phosphorylase. Die Glieder vor der Proteinkinase A sind intakt; cAMP wird also wie gewohnt gebildet. Ohne Proteinkinase A werden die nachfolgenden Enzyme aber nicht phosphoryliert: Die Glykogen-Phosphorylase wird nicht angeschaltet, die Glykogen-Synthase nicht abgeschaltet, und über diesen Weg gibt die Leberzelle keine zusätzliche Glucose ab.
+a Die Proteinkinase A liegt hinter dem G-Protein und der Adenylatcyclase; ihr Fehlen verhindert die Bildung von cAMP nicht.
+c cAMP wirkt in der Leber über die Proteinkinase A; die Glykogen-Phosphorylase wird über Phosphorylierung angeschaltet, nicht direkt durch cAMP.
+d Glukagon ist ein wasserlösliches Peptidhormon und gelangt nicht durch die Membran; es hat keinen Rezeptor im Kern.
+e Das G-Protein schaltet die Adenylatcyclase an, nicht die Phosphorylase; außerdem wird cAMP gebildet, weil die Glieder davor intakt sind.
+
+#BS4
+I BS4-6f14d2
+Y source:ai-checked
+Q Welche Zuordnung von Drüse, Hormon und Wirkung trifft zu?
+A Nebennierenmark – Cortisol – dämpft Entzündungen
+B Hypophysenhinterlappen – TSH – regt die Schilddrüse an
+C A-Zellen der Bauchspeicheldrüse – Insulin – senkt den Blutzucker
+D* Nebenschilddrüsen – Parathormon – hebt das Calcium im Blut
+E Nebennierenrinde – Adrenalin – beschleunigt den Herzschlag
+L Die Nebenschilddrüsen bilden Parathormon; es hebt den Calciumspiegel im Blut (Freisetzung aus dem Knochen, weniger Verlust über die Niere, über aktiviertes Vitamin D mehr Aufnahme im Darm). In den anderen Antworten ist jeweils die Wirkung richtig, aber die Herkunft vertauscht.
+a Cortisol stammt aus der Nebennierenrinde; das Mark bildet Adrenalin und Noradrenalin.
+b TSH stammt aus dem Vorderlappen der Hypophyse; der Hinterlappen gibt ADH und Oxytocin ab.
+c Insulin stammt aus den B-Zellen; die A-Zellen bilden Glukagon, das den Blutzucker hebt.
+e Adrenalin stammt aus dem Nebennierenmark; die Rinde bildet Steroide wie Cortisol und Aldosteron.
+
+#BS5R
 I BS5-93dfe5
 Y source:ai-checked
-Q Bei einem schweren Muskelschaden steigt die K⁺-Konzentration außerhalb der Zellen an. Wie verändert sich dadurch das Ruhemembranpotenzial benachbarter Nervenzellen?
-A* Es wird weniger negativ, weil weniger K⁺ ausströmt.
-B Es wird negativer, weil mehr K⁺ in die Zelle gelangt.
-C Es bleibt gleich, weil es nur von der Na⁺/K⁺-Pumpe abhängt.
-D Es wird weniger negativ, weil mehr Na⁺ ausströmt.
-E Es wird negativer, weil das K⁺-Gefälle steiler wird.
-L In Ruhe ist die Membran vor allem für K⁺ durchlässig; K⁺ strömt entlang seines Gefälles aus und lässt innen negative Ladung zurück. Steigt K⁺ außen, wird das Gefälle kleiner, es strömt weniger K⁺ aus, und das Ruhepotenzial wird weniger negativ (die Zelle ist depolarisiert).
+Q Bei einem schweren Muskelschaden steigt die $\ce{K+}$-Konzentration außerhalb der Zellen an. Wie verändert sich dadurch das Ruhemembranpotenzial benachbarter Nervenzellen?
+A* Es wird weniger negativ, weil weniger $\ce{K+}$ ausströmt.
+B Es wird negativer, weil mehr $\ce{K+}$ in die Zelle gelangt.
+C Es bleibt gleich, weil es nur von der $\ce{Na+}$/$\ce{K+}$-Pumpe abhängt.
+D Es wird weniger negativ, weil mehr $\ce{Na+}$ ausströmt.
+E Es wird negativer, weil das $\ce{K+}$-Gefälle steiler wird.
+L In Ruhe ist die Membran vor allem für $\ce{K+}$ durchlässig; $\ce{K+}$ strömt entlang seines Gefälles aus und lässt innen negative Ladung zurück. Steigt $\ce{K+}$ außen, wird das Gefälle kleiner, es strömt weniger $\ce{K+}$ aus, und das Ruhepotenzial wird weniger negativ (die Zelle ist depolarisiert).
 b Positive Ionen, die in die Zelle gelangen, machen das Innere positiver, nicht negativer.
-c Die Pumpe hält die Gradienten langfristig aufrecht; das Ruhepotenzial selbst entsteht durch den K⁺-Ausstrom und hängt vom K⁺-Gefälle ab.
-d Na⁺ ist außen angereichert und würde einströmen, nicht ausströmen; die Änderung beruht hier auf K⁺.
-e Mehr K⁺ außen verkleinert das Gefälle von innen nach außen, statt es zu verstärken.
+c Die Pumpe hält die Gradienten langfristig aufrecht; das Ruhepotenzial selbst entsteht durch den $\ce{K+}$-Ausstrom und hängt vom $\ce{K+}$-Gefälle ab.
+d $\ce{Na+}$ ist außen angereichert und würde einströmen, nicht ausströmen; die Änderung beruht hier auf $\ce{K+}$.
+e Mehr $\ce{K+}$ außen verkleinert das Gefälle von innen nach außen, statt es zu verstärken.
+
+#BS5R
+I BS5R-d68930
+Y source:ai-checked
+Q Eine Nervenzelle hat außen 150 mmol/l und innen 15 mmol/l $\ce{Na+}$. Nach längerer Hemmung der $\ce{Na+}$/$\ce{K+}$-ATPase ist $\ce{Na+}$ innen auf 30 mmol/l gestiegen, außen unverändert. Wie ändert sich das Gleichgewichtspotenzial von Natrium bei 37 °C (61 mV pro Zehnerpotenz, $\lg 2 \approx 0{,}3$), und was folgt für die Spitze des Aktionspotenzials? (Die Zelle bildet weiterhin Aktionspotenziale; betrachte für die Spitze allein die Änderung von $E_\text{Na}$.)
+A Es sinkt auf etwa +30 mV, weil das Konzentrationsverhältnis halbiert wird; die Spitze bleibt gleich.
+B Es steigt auf etwa +79 mV, weil innen mehr Natrium ist; die Spitze wird höher.
+C* Es sinkt auf etwa +43 mV; die Spitze des Aktionspotenzials fällt niedriger aus.
+D Es bleibt bei etwa +61 mV, weil es nur von der Zahl offener Natriumkanäle abhängt.
+E Es sinkt auf etwa 0 mV, weil sich die Konzentration innen um eine Zehnerpotenz geändert hat.
+L Vorher ist das Verhältnis außen : innen = 150 : 15 = 10, eine Zehnerpotenz: $E_\text{Na}$ ≈ +61 mV. Nachher ist es 150 : 30 = 5, also halb so groß. Eine Halbierung entspricht lg 2 ≈ 0,3 Zehnerpotenzen weniger, das sind 0,3 · 61 ≈ 18 mV. $E_\text{Na}$ sinkt also auf etwa 61 − 18 = 43 mV (genauer 61 · lg 5 = 61 · 0,7 ≈ 42,7 mV). Weil das Membranpotenzial beim Aufstrich auf $E_\text{Na}$ zuläuft, erreicht die Spitze einen niedrigeren Wert; die Triebkraft für den $\ce{Na+}$-Einstrom ist kleiner.
+K 61*0.7 ~ 42.7
+a Linear gerechnet: Das Potenzial hängt vom Logarithmus des Verhältnisses ab; ein halbiertes Verhältnis kostet nur etwa 18 mV, nicht die Hälfte. Zudem ändert sich die Spitze sehr wohl.
+b Richtung vertauscht: Mehr Natrium innen verkleinert das Gefälle von außen nach innen, das Gleichgewichtspotenzial wird kleiner, nicht größer.
+d Das Gleichgewichtspotenzial hängt von den Konzentrationen ab, nicht von der Zahl offener Kanäle; die Kanäle bestimmen die Leitfähigkeit.
+e Eine Verdopplung ist keine Zehnerpotenz: Von 15 auf 30 mmol/l ist der Faktor 2, nicht 10; erst bei gleichen Konzentrationen innen und außen wäre $E_\text{Na}$ = 0 mV.
+
+#BS5R
+I BS5R-f15548
+Y source:ai-checked
+Q Ein Gift schließt einen Großteil der Kalium-Leckkanäle einer ruhenden Nervenzelle (Ruhepotenzial −70 mV, $E_\text{K}$ = −90 mV, $E_\text{Na}$ = +60 mV). Die Ionenkonzentrationen ändern sich dabei nicht. Welche Aussage trifft auf die unmittelbare Spannungsänderung zu, vor einer möglichen Aktivierung spannungsgesteuerter Kanäle?
+A Das Membranpotenzial wird negativer, weil $\ce{K+}$ nun in der Zelle bleibt und $E_\text{K}$ sinkt.
+B* Das Membranpotenzial wird weniger negativ, weil der Einfluss von $E_\text{Na}$ relativ wächst.
+C Das Membranpotenzial bleibt gleich, weil es nur von den Ionenkonzentrationen abhängt.
+D Das Membranpotenzial wird weniger negativ, weil $E_\text{K}$ durch das Schließen der Kanäle auf etwa −70 mV steigt.
+E Das Membranpotenzial springt auf +60 mV und bleibt dort, weil nur noch $\ce{Na+}$ die Membran passiert.
+L Das Membranpotenzial liegt dort, wo sich die Ionenströme aufheben, nahe am Gleichgewichtspotenzial des Ions mit der größten Leitfähigkeit. Schließen viele Kaliumkanäle, sinkt die Kaliumleitfähigkeit; die kleine Natriumleitfähigkeit zählt nun relativ mehr, das Potenzial wandert von −70 mV in Richtung $E_\text{Na}$: Die Zelle depolarisiert. Die Gleichgewichtspotenziale selbst hängen nur von den Konzentrationen ab und bleiben gleich.
+a Weniger $\ce{K+}$-Ausstrom heißt, dass weniger positive Ladung die Zelle verlässt; das Innere wird positiver, nicht negativer. $E_\text{K}$ ändert sich ohne Konzentrationsänderung nicht.
+c Das Membranpotenzial hängt auch von den Leitfähigkeiten ab; genau die ändert das Gift.
+d Richtige Richtung, falsche Begründung: Das Gleichgewichtspotenzial hängt vom Konzentrationsverhältnis ab, nicht von der Zahl offener Kanäle.
+e Ein Teil der Kaliumkanäle bleibt offen, und die Natriumleitfähigkeit in Ruhe ist klein; das Potenzial verschiebt sich in Richtung $E_\text{Na}$, erreicht es aber nicht.
 
 #BS5
 I BS5-7a3944
@@ -1069,12 +1283,28 @@ A Sie werden etwa doppelt so hoch.
 B Sie werden höher und folgen dabei seltener aufeinander.
 C Sie werden länger, bei gleicher Frequenz.
 D* Sie folgen häufiger aufeinander, bei gleicher Höhe.
-E Sie laufen langsamer, aber mit mehr Na⁺-Einstrom.
+E Sie laufen langsamer, aber mit mehr $\ce{Na+}$-Einstrom.
 L Aktionspotenziale folgen dem Alles-oder-nichts-Prinzip: Ist die Schwelle erreicht, haben sie stets die gleiche Höhe. Die Reizstärke wird über die Frequenz codiert; ein stärkerer Reiz löst mehr Aktionspotenziale pro Zeit aus. Die Refraktärzeit begrenzt, wie dicht sie aufeinander folgen können.
-a Die Höhe ist immer gleich (Alles-oder-nichts); die Reizstärke steckt nicht in der Amplitude.
+a Die Höhe ist bei gleichen Membranbedingungen gleich (Alles-oder-nichts); die Reizstärke steckt nicht in der Amplitude.
 b Die Höhe bleibt gleich, und ein stärkerer Reiz erhöht die Frequenz, statt sie zu senken.
-c Die Dauer eines Aktionspotenzials ist festgelegt; codiert wird über die Frequenz.
-e Leitungsgeschwindigkeit und Na⁺-Einstrom pro Aktionspotenzial hängen von der Faser ab, nicht von der Reizstärke.
+c Die Dauer eines Aktionspotenzials hängt nicht von der Reizstärke ab; codiert wird über die Frequenz.
+e Leitungsgeschwindigkeit und $\ce{Na+}$-Einstrom pro Aktionspotenzial hängen von der Faser ab, nicht von der Reizstärke.
+
+#BS5
+I BS5-a97631
+Y source:ai-checked
+Q Ein myelinisiertes Axon hat alle 1,5 mm einen Ranvier-Schnürring. Von einem Schnürring bis zum Aktionspotenzial am nächsten vergehen jeweils 0,02 ms (Annahme). Wie lange braucht die Erregung für eine Strecke von 30 cm?
+A 0,4 ms
+B 6 ms
+C 40 ms
+D* 4 ms
+E 4 s
+L 30 cm = 300 mm. Das sind 300 : 1,5 = 200 Abschnitte von Schnürring zu Schnürring, jeder kostet 0,02 ms: 200 · 0,02 ms = 4 ms. Zur Kontrolle die Geschwindigkeit: 1,5 mm : 0,02 ms = 75 mm/ms = 75 m/s, typisch für eine dicke myelinisierte Faser; 0,3 m : 75 m/s = 0,004 s = 4 ms.
+K 300/1.5*0.02 ~ 4
+a 30 cm wurden als 30 mm gerechnet (20 Abschnitte); die Strecke ist zehnmal länger.
+b Die 0,02 ms wurden pro Millimeter statt pro Schnürringabstand angesetzt: 300 · 0,02 = 6 ms.
+c 30 cm wurden als 3000 mm gerechnet (2000 Abschnitte); ein Zentimeter hat 10 mm, nicht 100.
+e Die Geschwindigkeit wurde als 75 mm/s statt 75 mm/ms gedeutet; 1 mm/ms entspricht 1 m/s.
 
 #BM2
 I BM2-03a0e5
@@ -1105,6 +1335,21 @@ a Allosterie ändert in Sekunden die Aktivität vorhandener Enzyme, nicht ihre A
 c Phosphorylierung schaltet vorhandene Enzyme an oder ab; neue Enzymmoleküle entstehen dadurch nicht.
 d Endprodukthemmung bremst einen Weg kurzfristig; sie vermehrt keine Enzyme.
 e Eine Hemmung senkt die Aktivität und erklärt keine größere Enzymmenge.
+
+#BM2
+I BM2-aa709c
+Y source:ai-checked
+Q Leberzellen werden zunächst mit Glukagon behandelt, sodass Glykogenphosphorylase und Glykogensynthase phosphoryliert sind. Danach wird Glukagon ausgewaschen und ein Stoff zugegeben, der die Proteinphosphatasen der Zelle hemmt; dann folgen Insulin und reichlich Glucose. Die Phosphatasen bleiben vollständig gehemmt. Betrachte ausschließlich die Regulation durch Phosphorylierung (allosterische Effekte vernachlässigt). Was ist zu erwarten?
+A Die Synthase wird aktiv und die Phosphorylase inaktiv; Glykogen wird normal aufgebaut, weil Insulin wirkt.
+B Beide Enzyme werden aktiv; Glykogen wird gleichzeitig auf- und abgebaut.
+C Beide Enzyme werden inaktiv, weil der Hemmstoff alle Enzyme des Glykogenstoffwechsels hemmt.
+D Weil kein cAMP mehr gebildet wird, verlieren die Enzyme ihre Phosphatgruppen von selbst; Glykogen wird aufgebaut.
+E* Die Phosphorylase bleibt aktiv und die Synthase inaktiv; Glykogen wird kaum aufgebaut, sondern weiter abgebaut.
+L Phosphorylierung ist eine kovalente Modifikation: Die Phosphatgruppen bleiben gebunden, bis eine Phosphatase sie abspaltet, auch wenn das auslösende Signal (Glukagon, cAMP) weg ist. Insulin schaltet auf Glykogenaufbau, indem es eine Proteinphosphatase aktiviert. Ist sie gehemmt, bleiben beide Enzyme phosphoryliert: Im Phosphorylierungsmodell ist die Glykogenphosphorylase phosphoryliert aktiv, die Glykogensynthase phosphoryliert inaktiv. Der Abbau läuft weiter, der Aufbau bleibt aus. (In echten Zellen dämpfen Glucose und Glucose-6-phosphat diesen Zustand zusätzlich allosterisch; das schließt die Aufgabe ausdrücklich aus.)
+a Insulin wirkt auf die beiden Enzyme über die Dephosphorylierung; mit gehemmter Phosphatase kann es nicht umschalten.
+b Beide Enzyme haben denselben Zustand (phosphoryliert), wirken aber gegensinnig: Im Phosphorylierungsmodell macht die Phosphorylierung die Phosphorylase aktiv und die Synthase inaktiv, nicht beide aktiv.
+c Der Hemmstoff hemmt die Phosphatasen, nicht die Enzyme des Glykogenstoffwechsels; die Phosphorylase bleibt aktiv.
+d Kovalent gebundene Phosphatgruppen lösen sich nicht von selbst; ohne Phosphatase bleibt der Zustand trotz fehlendem cAMP erhalten.
 
 #BM3
 I BM3-d053b2
@@ -1140,34 +1385,34 @@ e Den größten Teil des ATP bilden die Mitochondrien; Lysosomen bauen Makromole
 #BM4
 I BM4-e71413
 Y source:ai-checked
-Q Lactat aus der Beinmuskulatur eines Ruderers wird im Herzmuskel wieder zu Pyruvat umgesetzt und dann weiter abgebaut. Was geschieht bei diesem Schritt mit NAD⁺?
-A NAD⁺ gibt Elektronen an Lactat ab und wird zu NADH.
-B NAD⁺ wird verbraucht und dabei zu ATP umgebaut.
-C NADH gibt Elektronen an Pyruvat ab und wird zu NAD⁺.
-D* NAD⁺ nimmt Elektronen von Lactat auf und wird zu NADH.
-E NAD⁺ bleibt unverändert, weil nur ein Phosphat übertragen wird.
-L Die Lactatbildung im arbeitenden Muskel lautet Pyruvat + NADH + H⁺ → Lactat + NAD⁺. Im Herzmuskel läuft der Schritt umgekehrt: Lactat wird oxidiert (gibt Elektronen ab), NAD⁺ wird zu NADH reduziert. Das NADH gibt seine Elektronen anschließend an die Atmungskette ab.
+Q Lactat aus der Beinmuskulatur eines Ruderers wird im Herzmuskel wieder zu Pyruvat umgesetzt und dann weiter abgebaut. Was geschieht bei diesem Schritt mit $\ce{NAD+}$?
+A $\ce{NAD+}$ gibt Elektronen an Lactat ab und wird zu NADH.
+B $\ce{NAD+}$ wird verbraucht und dabei zu ATP umgebaut.
+C NADH gibt Elektronen an Pyruvat ab und wird zu $\ce{NAD+}$.
+D* $\ce{NAD+}$ nimmt Elektronen von Lactat auf und wird zu NADH.
+E $\ce{NAD+}$ bleibt unverändert, weil nur ein Phosphat übertragen wird.
+L Die Lactatbildung im arbeitenden Muskel lautet Pyruvat + NADH + $\ce{H+}$ → Lactat + $\ce{NAD+}$. Im Herzmuskel läuft der Schritt umgekehrt: Lactat wird oxidiert (gibt Elektronen ab), $\ce{NAD+}$ wird zu NADH reduziert. Das NADH gibt seine Elektronen anschließend an die Atmungskette ab.
 a Die Endform stimmt, aber die Richtung nicht: Wer zu NADH wird, nimmt Elektronen auf (Reduktion), statt sie abzugeben.
-b NAD⁺ ist ein Elektronenträger, kein Vorläufer von ATP; es wird reduziert, nicht umgebaut.
+b $\ce{NAD+}$ ist ein Elektronenträger, kein Vorläufer von ATP; es wird reduziert, nicht umgebaut.
 c Das ist die Reaktion im arbeitenden Muskel (Pyruvat → Lactat); hier läuft sie umgekehrt.
-e Übertragen werden Elektronen (eine Redoxreaktion), keine Phosphatgruppe; NAD⁺ wird dabei reduziert.
+e Übertragen werden Elektronen (eine Redoxreaktion), keine Phosphatgruppe; $\ce{NAD+}$ wird dabei reduziert.
 
 #BM4
 I BM4-431a0d
 Y format:i-iii source:ai-checked
-Q Welche der folgenden Aussagen über NAD⁺ und NADH treffen zu?
-S Wird ein Nährstoff durch ein NAD⁺-abhängiges Enzym oxidiert, nimmt NAD⁺ Elektronen auf und wird zu NADH reduziert.
-S Unter aeroben Bedingungen gibt NADH aus Glykolyse und Citratzyklus seine Elektronen an die Atmungskette ab.
+Q Welche der folgenden Aussagen über $\ce{NAD+}$ und NADH treffen zu?
+S Wird ein Nährstoff durch ein $\ce{NAD+}$-abhängiges Enzym oxidiert, nimmt $\ce{NAD+}$ Elektronen auf und wird zu NADH reduziert.
+S Beim vollständigen aeroben Glucoseabbau in einer Zelle mit funktionsfähigen Mitochondrien gelangen die Elektronen des NADH aus Glykolyse und Citratzyklus zur Atmungskette.
 S Bei der Reduktion von Pyruvat zu Lactat im Muskel entsteht zusätzlich NADH.
 A nur I
 B* nur I und II
 C nur I und III
 D I, II und III
 E keine der drei
-L I trifft zu: Die Oxidation des Nährstoffs ist gekoppelt an die Reduktion von NAD⁺ zu NADH. II trifft zu: Unter aeroben Bedingungen gibt NADH seine Elektronen an die Atmungskette ab und wird wieder zu NAD⁺. III trifft nicht zu: Bei der Lactatbildung wird NADH verbraucht und NAD⁺ zurückgewonnen. Es treffen also I und II zu.
+L I trifft zu: Die Oxidation des Nährstoffs ist gekoppelt an die Reduktion von $\ce{NAD+}$ zu NADH. II trifft zu: Unter aeroben Bedingungen gibt NADH seine Elektronen an die Atmungskette ab und wird wieder zu $\ce{NAD+}$. III trifft nicht zu: Bei der Lactatbildung wird NADH verbraucht und $\ce{NAD+}$ zurückgewonnen. Es treffen also I und II zu.
 a II trifft zu. Wer II streicht, übersieht, wohin NADH seine Elektronen unter aeroben Bedingungen abgibt.
-c II trifft zu. Wer II streicht, übersieht, wohin NADH seine Elektronen unter aeroben Bedingungen abgibt. III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert NAD⁺.
-d III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert NAD⁺.
+c II trifft zu. Wer II streicht, übersieht, wohin NADH seine Elektronen unter aeroben Bedingungen abgibt. III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert $\ce{NAD+}$.
+d III trifft nicht zu. Wer III mitzählt, verwechselt die Richtung: Die Lactatbildung regeneriert $\ce{NAD+}$.
 e I und II treffen zu. Wer beide streicht, verwechselt reduzierte und oxidierte Form und übersieht die Abgabe an die Atmungskette.
 
 #BM5
@@ -1179,27 +1424,27 @@ B Über die Atmungskette in der Zellmembran
 C Über die β-Oxidation von Fettsäuren
 D Über Glykolyse mit Ethanol als Endprodukt
 E* Über Glykolyse mit Lactat als Endprodukt
-L Citratzyklus und Atmungskette laufen in den Mitochondrien; ohne sie bleibt nur die Glykolyse, die im Zytosol keinen Sauerstoff braucht. Damit sie weiterläuft, muss NAD⁺ regeneriert werden: Pyruvat wird wie im arbeitenden Muskel zu Lactat reduziert. So entstehen 2 ATP pro Glucose.
+L Citratzyklus und Atmungskette laufen in den Mitochondrien; ohne sie bleibt nur die Glykolyse, die im Zytosol keinen Sauerstoff braucht. Damit sie weiterläuft, muss $\ce{NAD+}$ regeneriert werden: Pyruvat wird wie im arbeitenden Muskel zu Lactat reduziert. So entstehen 2 ATP pro Glucose.
 a Der Citratzyklus läuft in der Mitochondrienmatrix, nicht im Zytosol.
 b Bei Bakterien sitzt die Atmungskette in der Zellmembran; bei Eukaryonten liegt sie in der inneren Mitochondrienmembran.
 c Die β-Oxidation liefert Acetyl-CoA für den Citratzyklus; ohne Mitochondrien (Citratzyklus und Atmungskette) gewinnt die Zelle daraus kein ATP.
-d Ethanol und CO₂ bilden Hefen; menschliche Zellen reduzieren Pyruvat zu Lactat.
+d Ethanol und $\ce{CO2}$ bilden Hefen; menschliche Zellen reduzieren Pyruvat zu Lactat.
 
 #BM5
 I BM5-36a2f6
 Y source:ai-checked
-Q Unter aeroben Bedingungen werden die beiden Pyruvatmoleküle aus einem Glucosemolekül zu Acetyl-CoA umgebaut. Wie viel CO₂ wird dabei insgesamt frei, und wo?
-A* 2 CO₂ in den Mitochondrien
-B 2 CO₂ im Zytosol
-C 4 CO₂ in den Mitochondrien
-D 6 CO₂ in den Mitochondrien
-E Kein CO₂, es entsteht erst in der Atmungskette
-L Pyruvat (3 C) wird ins Mitochondrium transportiert und dort zu Acetyl-CoA (Acetylgruppe mit 2 C) umgebaut; dabei werden je ein CO₂ (3 C − 2 C = 1 C) und ein NADH frei. Für zwei Pyruvat: 2 CO₂.
+Q Unter aeroben Bedingungen werden die beiden Pyruvatmoleküle aus einem Glucosemolekül zu Acetyl-CoA umgebaut. Wie viel $\ce{CO2}$ wird dabei insgesamt frei, und wo?
+A* 2 $\ce{CO2}$ in den Mitochondrien
+B 2 $\ce{CO2}$ im Zytosol
+C 4 $\ce{CO2}$ in den Mitochondrien
+D 6 $\ce{CO2}$ in den Mitochondrien
+E Kein $\ce{CO2}$, es entsteht erst in der Atmungskette
+L Pyruvat (3 C) wird ins Mitochondrium transportiert und dort zu Acetyl-CoA (Acetylgruppe mit 2 C) umgebaut; dabei werden je ein $\ce{CO2}$ (3 C − 2 C = 1 C) und ein NADH frei. Für zwei Pyruvat: 2 $\ce{CO2}$.
 K 2*(3-2) ~ 2
 b Die Zahl stimmt, aber nur die Glykolyse läuft im Zytosol; der Umbau zu Acetyl-CoA findet nach dem Transport in der Mitochondrienmatrix statt.
-c 4 CO₂ entstehen anschließend im Citratzyklus (2 pro Acetyl-CoA), nicht beim Umbau zu Acetyl-CoA.
-d 6 CO₂ ist die Gesamtmenge beim vollständigen Abbau einer Glucose (6 C), einschließlich des Citratzyklus.
-e In der Atmungskette entsteht kein CO₂, sondern Wasser; CO₂ wird schon beim Umbau zu Acetyl-CoA frei.
+c 4 $\ce{CO2}$ entstehen anschließend im Citratzyklus (2 pro Acetyl-CoA), nicht beim Umbau zu Acetyl-CoA.
+d 6 $\ce{CO2}$ ist die Gesamtmenge beim vollständigen Abbau einer Glucose (6 C), einschließlich des Citratzyklus.
+e In der Atmungskette entsteht kein $\ce{CO2}$, sondern Wasser; $\ce{CO2}$ wird schon beim Umbau zu Acetyl-CoA frei.
 
 #BM6
 I BM6-abbede
@@ -1209,12 +1454,12 @@ A Als Pyruvat aus der Glykolyse im Zytosol
 B Als Lactat aus dem Blut
 C* Als Acetyl-CoA aus der β-Oxidation
 D Als Glucose aus der Leber
-E Als CO₂ aus der Atmungskette
+E Als $\ce{CO2}$ aus der Atmungskette
 L Fettsäuren werden in den Mitochondrien durch die β-Oxidation in Acetyl-CoA zerlegt. Dessen Acetylgruppe (2 C) verbindet sich mit Oxalacetat zu Citrat. So ist der Citratzyklus die Drehscheibe für den Abbau von Kohlenhydraten, Fetten und vielen Aminosäuren.
 a Pyruvat entsteht beim Abbau von Glucose, nicht von Fettsäuren.
 b Lactat stammt aus der anaeroben Glykolyse; aus Fettsäuren entsteht es nicht.
 d Glucose ist der Ausgangsstoff der Glykolyse; der Kohlenstoff der Fettsäuren wird nicht über Glucose, sondern direkt als Acetyl-CoA eingeschleust.
-e CO₂ verlässt den Citratzyklus als Endprodukt, es gelangt nicht hinein; in der Atmungskette entsteht zudem Wasser, kein CO₂.
+e $\ce{CO2}$ verlässt den Citratzyklus als Endprodukt, es gelangt nicht hinein; in der Atmungskette entsteht zudem Wasser, kein $\ce{CO2}$.
 
 #BM6
 I BM6-390b21
@@ -1222,26 +1467,42 @@ Y source:ai-checked
 Q Der Citratzyklus verbraucht selbst keinen Sauerstoff. Warum kommt er bei anhaltendem, vollständigem Sauerstoffmangel trotzdem zum Erliegen?
 A Sauerstoff ist der Ausgangsstoff, aus dem Oxalacetat entsteht.
 B Ohne Sauerstoff wird Acetyl-CoA sofort zu Lactat umgesetzt.
-C Sauerstoff wird für die Abspaltung von CO₂ aus dem Citrat gebraucht.
+C Sauerstoff wird für die Abspaltung von $\ce{CO2}$ aus dem Citrat gebraucht.
 D Bei Sauerstoffmangel wird der Zyklus vom Zytosol aus allosterisch gehemmt.
-E* Die Atmungskette oxidiert NADH nicht mehr, es fehlt NAD⁺.
-L Der Citratzyklus überträgt Elektronen auf NAD⁺ und FAD. Wieder frei werden diese Träger nur, wenn die Atmungskette die Elektronen an Sauerstoff abgibt. Fehlt Sauerstoff, staut sich NADH, NAD⁺ wird knapp, und der Zyklus steht still.
+E* Die Atmungskette oxidiert NADH nicht mehr, es fehlt $\ce{NAD+}$.
+L Der Citratzyklus überträgt Elektronen auf $\ce{NAD+}$ und FAD. Wieder frei werden diese Träger nur, wenn die Atmungskette die Elektronen an Sauerstoff abgibt. Fehlt Sauerstoff, staut sich NADH, $\ce{NAD+}$ wird knapp, und der Zyklus steht still.
 a Oxalacetat wird im Zyklus selbst zurückgebildet; Sauerstoff ist kein Baustein dafür.
 b Zu Lactat wird Pyruvat reduziert, nicht Acetyl-CoA.
-c CO₂ wird aus den Zwischenprodukten des Zyklus abgespalten; molekularer Sauerstoff wird dafür nicht verbraucht.
-d Der Zyklus läuft in der Mitochondrienmatrix; er steht bei Sauerstoffmangel still, weil NAD⁺ fehlt, nicht wegen eines Reglers aus dem Zytosol.
+c $\ce{CO2}$ wird aus den Zwischenprodukten des Zyklus abgespalten; molekularer Sauerstoff wird dafür nicht verbraucht.
+d Der Zyklus läuft in der Mitochondrienmatrix; er steht bei Sauerstoffmangel still, weil $\ce{NAD+}$ fehlt, nicht wegen eines Reglers aus dem Zytosol.
+
+#BM6
+I BM6-ee2b06
+Y source:ai-checked
+Q Eine gesättigte Fettsäure mit 14 C-Atomen (Myristinsäure) wird in den Mitochondrien über β-Oxidation und Citratzyklus vollständig zu $\ce{CO2}$ abgebaut. Wie viele NADH entstehen dabei insgesamt (vor der Atmungskette)?
+A 6
+B 21
+C* 27
+D 28
+E 33
+L Aus 14 C-Atomen entstehen 14 : 2 = 7 Acetyl-CoA. Dafür braucht die β-Oxidation nur 7 − 1 = 6 Runden, weil die letzte Runde ein Stück mit 4 C-Atomen in zwei Acetyl-CoA zerlegt. Jede Runde liefert 1 NADH (und 1 $\ce{FADH2}$): 6 NADH. Jedes Acetyl-CoA durchläuft den Citratzyklus einmal und liefert 3 NADH: 7 · 3 = 21 NADH. Insgesamt 6 + 21 = 27 NADH.
+K 6 + 7*3 ~ 27
+a 6 NADH stammen nur aus den Runden der β-Oxidation; die 21 NADH aus dem Citratzyklus fehlen.
+b 21 NADH liefert nur der Citratzyklus; die NADH aus den 6 Runden der β-Oxidation fehlen.
+d 28 = 7 + 21: Hier wurden 7 Runden gezählt, als gäbe es so viele Runden wie Acetyl-CoA; die letzte Runde liefert aber zwei Acetyl-CoA, es sind nur 6 Runden.
+e 33 = 6 + 21 + 6: Hier wurden die 6 $\ce{FADH2}$ der β-Oxidation als NADH mitgezählt; der erste Oxidationsschritt jeder Runde reduziert FAD, nicht $\ce{NAD+}$.
 
 #BM7
 I BM7-77a8c0
 Y source:ai-checked
-Q Eine Versuchsperson atmet Luft ein, deren Sauerstoff mit dem Isotop ¹⁸O markiert ist. In welchem Produkt der Zellatmung findet sich die Markierung zuerst?
-A Im ausgeatmeten CO₂
+Q Eine Versuchsperson atmet Luft ein, deren Sauerstoff mit dem Isotop $\ce{^{18}O}$ markiert ist. In welchem Produkt der Zellatmung findet sich die Markierung zuerst?
+A Im ausgeatmeten $\ce{CO2}$
 B* Im Wasser
 C Im ATP
 D Im Acetyl-CoA
 E Im Pyruvat
-L Sauerstoff ist der Endakzeptor der Atmungskette: Er nimmt die Elektronen auf und wird mit H⁺ zu Wasser. Das CO₂ stammt aus dem Kohlenstoff der Nährstoffe im Citratzyklus und beim Umbau von Pyruvat.
-a Der eingeatmete Sauerstoff wird in der Atmungskette zuerst zu Wasser reduziert; die Sauerstoffatome des CO₂ stammen aus den Nährstoffen und aus Wasser, nicht direkt aus dem eingeatmeten O₂.
+L Sauerstoff ist der Endakzeptor der Atmungskette: Er nimmt die Elektronen auf und wird mit $\ce{H+}$ zu Wasser. Das $\ce{CO2}$ stammt aus dem Kohlenstoff der Nährstoffe im Citratzyklus und beim Umbau von Pyruvat.
+a Der eingeatmete Sauerstoff wird in der Atmungskette zuerst zu Wasser reduziert; die Sauerstoffatome des $\ce{CO2}$ stammen aus den Nährstoffen und aus Wasser, nicht direkt aus dem eingeatmeten $\ce{O2}$.
 c Die Phosphatgruppen des ATP stammen aus Phosphat, nicht aus eingeatmetem Sauerstoff.
 d Acetyl-CoA entsteht aus Pyruvat oder Fettsäuren; Sauerstoff aus der Luft wird dafür nicht eingebaut.
 e Pyruvat entsteht in der Glykolyse, die ohne Sauerstoff abläuft.
@@ -1249,17 +1510,49 @@ e Pyruvat entsteht in der Glykolyse, die ohne Sauerstoff abläuft.
 #BM7
 I BM7-736edf
 Y source:ai-checked
-Q Wo ist die H⁺-Konzentration in einem arbeitenden Mitochondrium am höchsten, und in welche Richtung fließen H⁺ durch die ATP-Synthase?
+Q Wo ist die $\ce{H+}$-Konzentration in einem arbeitenden Mitochondrium am höchsten, und in welche Richtung fließen $\ce{H+}$ durch die ATP-Synthase?
 A In der Matrix; aus der Matrix in den Intermembranraum
 B Im Intermembranraum; aus der Matrix in den Intermembranraum
 C In der Matrix; aus dem Intermembranraum in die Matrix
 D* Im Intermembranraum; aus dem Intermembranraum in die Matrix
 E Im Zytosol; aus dem Zytosol durch die äußere Membran in die Matrix
-L Die Komplexe der Atmungskette pumpen H⁺ aus der Matrix in den Intermembranraum; dort ist die Konzentration deshalb am höchsten. Entlang dieses Gradienten strömen die H⁺ durch die ATP-Synthase in der inneren Membran zurück in die Matrix und treiben die ATP-Bildung an.
+L Die Komplexe der Atmungskette pumpen $\ce{H+}$ aus der Matrix in den Intermembranraum; dort ist die Konzentration deshalb am höchsten. Entlang dieses Gradienten strömen die $\ce{H+}$ durch die ATP-Synthase in der inneren Membran zurück in die Matrix und treiben die ATP-Bildung an.
 a Hier sind beide Angaben umgekehrt: Gepumpt wird aus der Matrix hinaus, gebildet wird ATP beim Rückstrom.
-b Der Ort stimmt, aber aus der Matrix hinaus pumpen die Komplexe der Atmungskette; durch die ATP-Synthase fließen die H⁺ mit dem Gefälle zurück in die Matrix.
-c Die Richtung stimmt, aber in der Matrix ist die H⁺-Konzentration niedrig, weil von dort gepumpt wird.
+b Der Ort stimmt, aber aus der Matrix hinaus pumpen die Komplexe der Atmungskette; durch die ATP-Synthase fließen die $\ce{H+}$ mit dem Gefälle zurück in die Matrix.
+c Die Richtung stimmt, aber in der Matrix ist die $\ce{H+}$-Konzentration niedrig, weil von dort gepumpt wird.
 e Der Gradient besteht an der inneren Membran zwischen Intermembranraum und Matrix; die ATP-Synthase sitzt in der inneren, nicht in der äußeren Membran.
+
+#BM7
+I BM7-6bf40a
+Y source:ai-checked
+Q Isolierte Mitochondrien atmen in einem Puffer mit Pyruvat und Malat als Substraten bei ausreichend ADP, Phosphat und Sauerstoff. Dann wird Rotenon zugegeben, ein Hemmstoff von Komplex I der Atmungskette. Ihr Sauerstoffverbrauch sinkt fast auf null. Durch welche Zugabe steigt er wieder deutlich an?
+A weiteres Pyruvat
+B weiteres Malat
+C noch mehr ADP
+D* Succinat
+E Glucose
+L Rotenon blockiert Komplex I: Elektronen von NADH gelangen nicht mehr zum Ubichinon. Succinat wird von der Succinat-Dehydrogenase (Komplex II) oxidiert; Komplex II überträgt die Elektronen über sein gebundenes FAD und weitere Redoxzentren auf Ubichinon, also hinter der Hemmstelle. Über Komplex III und IV fließen sie zum Sauerstoff, der Verbrauch steigt wieder. Es werden dabei 6 statt 10 $\ce{H+}$ pro Elektronenpaar gepumpt, ATP entsteht also weiterhin, nur weniger.
+a Pyruvat wird zu Acetyl-CoA umgebaut und im Citratzyklus abgebaut; dabei entsteht vor allem NADH, dessen Elektronen über den blockierten Komplex I müssten. Weil $\ce{NAD+}$ nicht mehr zurückgewonnen wird, stehen die Pyruvat-Dehydrogenase und die $\ce{NAD+}$-abhängigen Schritte des Citratzyklus bald still, sodass auch kaum Succinat nachgeliefert wird.
+b Die Malat-Dehydrogenase bildet NADH; dessen Elektronen kommen am gehemmten Komplex I nicht vorbei.
+c ADP beschleunigt die Atmung nur, wenn Elektronen fließen können; vor der Hemmstelle staut sich alles, und ADP ist ohnehin schon vorhanden.
+e Glucose wird in der Glykolyse im Zytosol abgebaut; isolierte Mitochondrien können sie nicht verwerten.
+
+#BG1
+I BG1-280613
+Y tag:vererbung source:ai-checked
+X Ein Maisstamm ist für zwei Gene heterozygot (AaBb); er hat von einem Elternteil die Allele A und B, vom anderen a und b erhalten. In einer Testkreuzung mit aabb entstehen 2 000 Nachkommen: 740 mit den Merkmalen AB, 260 mit Ab, 260 mit aB und 740 mit ab.
+Q Welche Aussage über die Rekombinationshäufigkeit und die Lage der beiden Gene trifft zu?
+A 13 %; die Gene liegen gekoppelt auf demselben Chromosom.
+B 26 %; die Gene liegen auf verschiedenen Chromosomen.
+C* 26 %; die Gene liegen gekoppelt auf demselben Chromosom.
+D 74 %; die Gene liegen gekoppelt auf demselben Chromosom.
+E 50 %; die Gene werden unabhängig vererbt, weil alle vier Kombinationen auftreten.
+L In der Testkreuzung zeigt jeder Nachkomme die Keimzelle des AaBb-Elters. Bei unabhängiger Vererbung wären alle vier Klassen etwa gleich groß (je 500). Hier sind die Elterntypen AB und ab (je 740) viel häufiger als die neuen Kombinationen Ab und aB (je 260): Die Gene sind gekoppelt, und Ab und aB sind die Rekombinanten aus einem Crossing-over zwischen den Genorten. Rekombinationshäufigkeit = (260 + 260) : 2 000 = 0,26 = 26 %.
+K (260+260)/2000 ~ 0.26
+a 13 % zählt nur eine der beiden Rekombinantenklassen; beide entstehen durch Crossing-over und gehören zusammen.
+b Der Wert stimmt, die Deutung nicht: Bei Genen auf verschiedenen Chromosomen wären alle vier Klassen im Mittel gleich häufig, also etwa 50 % Rekombinanten.
+d 74 % ist der Anteil der Elterntypen (740 + 740 von 2 000), nicht der Rekombinanten.
+e Auch gekoppelte Gene bilden bei unvollständiger Kopplung alle vier Kombinationen, weil Crossing-over sie gelegentlich trennt; entscheidend ist, dass die Rekombinanten deutlich unter 50 % liegen.
 
 #BG2
 I BG2-f926e7
@@ -1276,6 +1569,22 @@ a 24 % ist pq; der Faktor 2 fehlt, der die beiden Wege (R von der Mutter oder vo
 b 36 % ist p², der Anteil der homozygoten RR.
 d 60 % ist die Allelfrequenz p, keine Genotyphäufigkeit.
 e 84 % ist 1 − q², der Anteil aller Menschen mit mindestens einem R-Allel (RR und RX zusammen).
+
+#BG2
+I BG2-dfd311
+Y source:ai-checked
+Q Ein X-chromosomal-rezessives Merkmal zeigen in einer Bevölkerung 9 % der Männer. Welcher Anteil der Frauen zeigt das Merkmal, wenn die Population im Hardy-Weinberg-Gleichgewicht ist?
+A 9 %
+B 0,09 %
+C 16,4 %
+D* 0,81 %
+E 4,5 %
+L Männer haben nur ein X-Chromosom und damit nur ein Allel dieses Gens; der Anteil betroffener Männer ist deshalb direkt die Allelfrequenz: $q = 0{,}09$. Frauen zeigen das rezessive Merkmal nur mit zwei Allelen a: $q^2 = 0{,}09 \cdot 0{,}09 = 0{,}0081$ = 0,81 %.
+K 0.09*0.09 ~ 0.0081
+a 9 % ergibt sich, wenn man aus den 9 % der Männer die Wurzel zieht ($q = 0{,}3$) und dann $q^2$ bildet; Männer haben für X-chromosomale Gene aber nur ein Allel, ihr Anteil ist $q$ selbst.
+b 0,09 % entsteht, wenn man die Dezimalzahl $q = 0{,}09$ ohne Quadrieren als Prozentangabe liest; richtig ist $q^2 = 0{,}09 \cdot 0{,}09 = 0{,}0081$, also 0,81 %.
+c 16,4 % ist gerundet $2pq = 2 \cdot 0{,}91 \cdot 0{,}09 = 0{,}1638$, der Anteil der Überträgerinnen, nicht der betroffenen Frauen.
+e 4,5 % ist die Hälfte des Männeranteils; Frauen brauchen zwei Allele a, die Wahrscheinlichkeit ist ein Produkt, kein halber Wert.
 
 #BG3
 I BG3-3a832b
@@ -1311,6 +1620,23 @@ b 1/4 gilt nur, wenn Person 4 sicher Trägerin wäre; ihr Trägerstatus ist aber
 d 1/8 = 1/2 · 1/4: Hier wurde für Person 4 die Trägerwahrscheinlichkeit 1/2 angesetzt; dass sie gesund ist, schließt aa aus und erhöht sie auf 2/3.
 e 1/9 = 2/3 · 2/3 · 1/4: Hier wurde auch Person 5 nur mit 2/3 als Träger gerechnet, obwohl der Gentest es sicher zeigt.
 
+#BG3
+I BG3-c9729b
+Y source:ai-checked
+X Der Bruder der Mutter einer gesunden Frau hat eine Muskeldystrophie Duchenne (X-chromosomal-rezessiv). Die Großeltern der Frau sind gesund, ebenso ihre Eltern. Neumutationen werden ausgeschlossen.
+Q Die Frau erwartet mit einem gesunden Mann einen Sohn. Wie groß ist die Wahrscheinlichkeit, dass er erkrankt?
+A 1/4
+B 1/6
+C 1/3
+D 1/16
+E* 1/8
+L Der kranke Onkel hat sein X von der gesunden Großmutter: Sie ist sicher Konduktorin. Die Mutter der Frau hat von ihr mit 1/2 das mutierte X erhalten; dass die Mutter gesund ist, schließt keinen Fall aus, weil auch Konduktorinnen gesund sind. Die Frau ist deshalb mit 1/2 · 1/2 = 1/4 Konduktorin (vom gesunden Vater hat sie ein gesundes X). Ein Sohn erhält sein X von ihr und ist betroffen, wenn sie Konduktorin ist und das mutierte X weitergibt: 1/4 · 1/2 = 1/8. Dass es ein Sohn wird, ist bekannt; ein Faktor für das Geschlecht entfällt.
+K 1/2*1/2*1/2 ~ 1/8
+a 1/4 gilt, wenn man die Mutter der Frau als sichere Konduktorin rechnet; sie ist es nur mit 1/2.
+b 1/6 = 2/3 · 1/2 · 1/2 überträgt die 2/3 des autosomal-rezessiven Erbgangs; hier streicht „gesund“ keinen Fall, die Mutter ist mit 1/2 Konduktorin.
+c 1/3 = 2/3 · 1/2 rechnet die Frau selbst mit 2/3 als Konduktorin; dafür gibt es bei diesem Erbgang keinen Grund.
+d 1/16 enthält zusätzlich den Faktor 1/2 für „Sohn“; das Geschlecht ist aber schon bekannt.
+
 #BG4
 I BG4-937341
 Y source:ai-checked
@@ -1342,21 +1668,37 @@ b 1/4 gilt nur für eines der beiden Merkmale; beide müssen gleichzeitig zutref
 c 3/16 = 1/4 · 3/4 ist die Wahrscheinlichkeit für Blutgruppe 0 und Rh-positiv; gefragt ist Rh-negativ (1/4).
 d 1/8 = 1/2 · 1/4: Für eines der Merkmale wurde nur berücksichtigt, dass ein Elternteil das rezessive Allel (mit 1/2) weitergibt; beide müssen es tun.
 
+#BG4
+I BG4-ef22b1
+Y source:ai-checked
+Q Ein Mann hat Blutgruppe B; seine Eltern haben beide Blutgruppe B, seine Schwester hat Blutgruppe 0. Seine Partnerin hat Blutgruppe 0. Wie groß ist die Wahrscheinlichkeit, dass ihr erstes Kind Blutgruppe 0 hat?
+A 1/2
+B* 1/3
+C 1/4
+D 1/6
+E 0
+L Die Schwester (00) zeigt, dass beide Eltern B0 sind. Ihre Kinder sind BB, B0, 0B oder 00, je mit 1/4. Der Mann hat Blutgruppe B: Der Fall 00 ist gestrichen, von den drei gleich wahrscheinlichen übrigen Fällen sind zwei B0. Er ist also mit 2/3 B0. Die Partnerin (00) gibt sicher 0 weiter. Kind mit 0: 2/3 · 1/2 · 1 = 1/3.
+K 2/3*1/2 ~ 1/3
+a 1/2 gilt nur, wenn der Mann sicher B0 wäre; das ist er nur mit 2/3.
+c 1/4 rechnet den Mann mit 1/2 als B0; seine Blutgruppe B schließt 00 aber aus und erhöht den Wert auf 2/3.
+d 1/6 = 2/3 · 1/2 · 1/2 nimmt auch für die Partnerin den Faktor 1/2; sie ist 00 und gibt immer 0 weiter.
+e Ein Mann mit Blutgruppe B kann ein verborgenes 0-Allel tragen; ein Kind mit 0 ist deshalb möglich.
+
 #BN1
 I BN1-c51d02
 Y source:ai-checked
-Q Der einfache (haploide) Chromosomensatz des Menschen umfasst etwa 3 · 10⁹ Basenpaare. Wie viele Nukleotide enthält die DNA im Zellkern einer Körperzelle mit 46 Chromosomen vor der Replikation ungefähr?
-A 3 · 10⁹
-B 6 · 10⁹
-C* 1,2 · 10¹⁰
-D 2,4 · 10¹⁰
-E 1,38 · 10¹¹
-L Eine Körperzelle ist diploid: 2 · 3 · 10⁹ = 6 · 10⁹ Basenpaare. Jedes Basenpaar besteht aus zwei Nukleotiden: 2 · 6 · 10⁹ = 1,2 · 10¹⁰ Nukleotide.
+Q Der einfache (haploide) Chromosomensatz des Menschen umfasst etwa $3 \cdot 10^{9}$ Basenpaare. Wie viele Nukleotide enthält die DNA im Zellkern einer Körperzelle mit 46 Chromosomen vor der Replikation ungefähr?
+A $3 \cdot 10^{9}$
+B $6 \cdot 10^{9}$
+C* $1{,}2 \cdot 10^{10}$
+D $2{,}4 \cdot 10^{10}$
+E $1{,}38 \cdot 10^{11}$
+L Eine Körperzelle ist diploid: 2 · $3 \cdot 10^{9}$ = $6 \cdot 10^{9}$ Basenpaare. Jedes Basenpaar besteht aus zwei Nukleotiden: 2 · $6 \cdot 10^{9}$ = $1{,}2 \cdot 10^{10}$ Nukleotide.
 K 2*2*3e9 ~ 1.2e10
-a 3 · 10⁹ sind die Basenpaare des einfachen Satzes; der doppelte Satz und die zwei Nukleotide je Paar fehlen.
-b 6 · 10⁹ ist die Zahl der Basenpaare; ein Basenpaar besteht aber aus zwei Nukleotiden.
+a $3 \cdot 10^{9}$ sind die Basenpaare des einfachen Satzes; der doppelte Satz und die zwei Nukleotide je Paar fehlen.
+b $6 \cdot 10^{9}$ ist die Zahl der Basenpaare; ein Basenpaar besteht aber aus zwei Nukleotiden.
 d Hier wurde ein Faktor 2 zu viel angesetzt, als wäre die DNA schon repliziert; gefragt ist die Zelle vor der Replikation.
-e Hier wurde der einfache Satz mit 46 multipliziert; die 3 · 10⁹ Basenpaare verteilen sich aber auf alle 23 Chromosomen des Satzes.
+e Hier wurde der einfache Satz mit 46 multipliziert; die $3 \cdot 10^{9}$ Basenpaare verteilen sich aber auf alle 23 Chromosomen des Satzes.
 
 #BN1
 I BN1-d2c93e
@@ -1379,15 +1721,48 @@ I BN2-3b149a
 Y source:ai-checked
 Q Bei einer Form der seltenen Erbkrankheit Xeroderma pigmentosum ist ein Reparatursystem defekt, das UV-geschädigte DNA-Abschnitte herausschneidet und ersetzt. Welche Folge ist bei Betroffenen am ehesten zu erwarten?
 A Die Zellen können ihre DNA nicht mehr verdoppeln.
-B Die Polymerase baut nur noch von 3' nach 5'.
+B Die Polymerase baut nur noch von 3′ nach 5′.
 C Die Okazaki-Fragmente werden nicht mehr verknüpft.
 D Die Replikation verläuft nun konservativ.
 E* In belichteter Haut häufen sich Mutationen.
 L Reparaturenzyme schneiden beschädigte Stellen heraus, etwa nach UV-Strahlung, und die Lücke wird neu aufgefüllt. Fällt dieses System aus, bleiben die Schäden bestehen und können bei der Replikation zu bleibenden Mutationen führen, vor allem in sonnenbelichteter Haut; Hautkrebs wird deutlich wahrscheinlicher.
 a Der Reparaturdefekt verhindert die Replikation nicht; Helikase, Primase, Polymerase und Ligase arbeiten weiter.
-b Die Polymerase baut immer von 5' nach 3'; ein Reparaturdefekt ändert daran nichts.
+b Die Polymerase baut immer von 5′ nach 3′; ein Reparaturdefekt ändert daran nichts.
 c Das Verknüpfen der Okazaki-Fragmente leistet die Ligase, die hier nicht betroffen ist.
 d Die Replikation bleibt semikonservativ; das hängt nicht von der Reparatur ab.
+
+#BN2
+I BN2-ff366d
+Y source:ai-checked
+X Bei E. coli erkennt die Fehlpaarungsreparatur den alten Strang an Methylgruppen. Normalerweise erhält der neu gebaute Strang diese Methylgruppen erst mit kurzer Verzögerung nach der Replikation. In einem Mutantenstamm werden neue Stränge dagegen schon während der Replikation vollständig methyliert; alle anderen Enzyme arbeiten normal.
+Q Welche Folge ist für diesen Stamm am ehesten zu erwarten?
+A Die Replikation läuft nun konservativ ab.
+B* Mehr Mutationen, da alter und neuer Strang nicht unterscheidbar sind.
+C Die Polymerase liest nicht mehr Korrektur.
+D Weniger Mutationen, da Fehler sofort markiert sind.
+E Thymin-Dimere nach UV-Bestrahlung bleiben unrepariert.
+L Ein Replikationsfehler steht immer im neuen Strang; die Fehlpaarungsreparatur muss deshalb wissen, welcher Strang neu ist. Bei E. coli verrät das der kurze Zeitraum, in dem nur der alte Strang methyliert ist. Werden beide Stränge sofort methyliert, fehlt dieses Kennzeichen: Die Reparatur kann den neuen Strang nicht mehr gezielt korrigieren, und Fehler, die dem Korrekturlesen der Polymerase entgangen sind, bleiben bestehen. Bei der nächsten Replikation werden sie zu bleibenden Mutationen; die Mutationsrate steigt.
+a Ob die Replikation semikonservativ ist, folgt aus der Basenpaarung an jedem alten Strang; die Methylierung ändert daran nichts.
+c Das Korrekturlesen ist eine Tätigkeit der Polymerase selbst (3′→5′-Exonuklease) und hängt nicht von Methylgruppen ab; die Polymerase arbeitet hier normal.
+d Die Methylgruppen markieren keine Fehler, sondern den alten Strang; sind beide Stränge markiert, geht die Unterscheidung verloren.
+e Thymin-Dimere entfernt die Nukleotid-Exzisionsreparatur; sie braucht kein Kennzeichen für den neuen Strang, denn der Schaden selbst zeigt den fehlerhaften Strang an.
+
+#BN2
+I BN2-7c7f8c
+Y source:ai-checked
+X Faustwerte zur Genauigkeit der Replikation: Beim Auswählen der Basen baut die DNA-Polymerase etwa ein falsches Nukleotid auf $10^5$ ein. Das Korrekturlesen senkt die Fehlerzahl auf ein Hundertstel, die Fehlpaarungsreparatur die verbleibenden Fehler nochmals auf ein Tausendstel. Eine menschliche Körperzelle verdoppelt vor der Teilung $6 \cdot 10^9$ Basenpaare; dabei entstehen zwei neue Stränge, es werden also $1{,}2 \cdot 10^{10}$ Nukleotide eingebaut.
+Q Wie viele Fehler bleiben nach diesen Faustwerten pro Replikation des gesamten Genoms ungefähr übrig?
+A 120 000
+B 1200
+C 120
+D* 1,2
+E 12
+L Ohne Korrektur: $1{,}2 \cdot 10^{10} : 10^5 = 1{,}2 \cdot 10^5 = 120\,000$ Fehler. Korrekturlesen: 120 000 : 100 = 1200. Fehlpaarungsreparatur: 1200 : 1000 = 1,2. Im Mittel bleibt also etwa ein Fehler pro Replikation des ganzen Genoms, das entspricht einem Fehler auf $10^{10}$ eingebaute Nukleotide.
+K 1.2e10/1e5/100/1000 ~ 1.2
+a 120 000 ist die Fehlerzahl ohne jede Korrektur; Korrekturlesen und Fehlpaarungsreparatur fehlen.
+b 1200 bleiben nach dem Korrekturlesen allein; die Fehlpaarungsreparatur wurde vergessen.
+c 120 ergibt sich, wenn nur die Fehlpaarungsreparatur angewendet und das Korrekturlesen vergessen wird.
+e Hier ist eine Zehnerpotenz verloren gegangen, etwa durch Teilen durch $10^4$ statt $10^5$ beim ersten Schritt.
 
 #BN3
 I BN3-bddf73
@@ -1417,7 +1792,7 @@ B nur III
 C nur I und II
 D* nur II und III
 E keine der drei
-L I trifft nicht zu: Bei der Konjugation wird nur DNA zwischen zwei vorhandenen Zellen übertragen; die Zellzahl bleibt gleich, es ist keine Fortpflanzung. II trifft zu: Plasmide mit Resistenzgenen wandern beim horizontalen Gentransfer auch zwischen verschiedenen Arten. III trifft zu: Die Konjugation erfordert direkten Zellkontakt; ein Sexpilus stellt ihn her, die DNA gelangt über eine Plasmabrücke in die Empfängerzelle. Es treffen also II und III zu.
+L I trifft nicht zu: Bei der Konjugation wird nur DNA zwischen zwei vorhandenen Zellen übertragen; die Zellzahl bleibt gleich, es ist keine Fortpflanzung. II trifft zu: Plasmide mit Resistenzgenen wandern beim horizontalen Gentransfer auch zwischen verschiedenen Arten. III trifft zu: Die Konjugation erfordert direkten Zellkontakt; beim klassischen F-Plasmid-Modell stellt ein Sexpilus ihn her, die DNA gelangt über eine Plasmabrücke in die Empfängerzelle. Es treffen also II und III zu.
 a III trifft zu. Wer III streicht, verwechselt die Konjugation mit der Transformation (freie DNA) oder der Transduktion (Phage).
 b II trifft zu. Wer II streicht, hält Gentransfer nur innerhalb einer Art für möglich.
 c I trifft nicht zu. Wer I mitzählt, verwechselt die Konjugation mit der Zweiteilung, also mit Fortpflanzung. III trifft zu. Wer III streicht, übersieht die Plasmabrücke zwischen den Zellen.
@@ -1442,33 +1817,65 @@ e 2600 ist die Länge der unreifen Vorläufer-mRNA vor dem Spleißen.
 #BN4
 I BN4-d11a73
 Y source:ai-checked
-Q Der codierende Strang (nicht der Matrizenstrang) eines Genabschnitts lautet 5'-ATG GCA TTC-3'. Welche mRNA wird von diesem Abschnitt gebildet?
-A 5'-UAC CGU AAG-3'
-B 3'-UAC CGU AAG-5'
-C* 5'-AUG GCA UUC-3'
-D 5'-ATG GCA TTC-3'
-E 3'-AUG GCA UUC-5'
-L Die RNA-Polymerase liest den Matrizenstrang (3'-TAC CGT AAG-5') und baut die mRNA komplementär von 5' nach 3'. Die mRNA gleicht deshalb dem codierenden Strang, nur mit U statt T: 5'-AUG GCA UUC-3'.
+Q Der codierende Strang (nicht der Matrizenstrang) eines Genabschnitts lautet 5′-ATG GCA TTC-3′. Welche mRNA wird von diesem Abschnitt gebildet?
+A 5′-UAC CGU AAG-3′
+B 3′-UAC CGU AAG-5′
+C* 5′-AUG GCA UUC-3′
+D 5′-ATG GCA TTC-3′
+E 3′-AUG GCA UUC-5′
+L Die RNA-Polymerase liest den Matrizenstrang (3′-TAC CGT AAG-5′) und baut die mRNA komplementär von 5′ nach 3′. Die mRNA gleicht deshalb dem codierenden Strang, nur mit U statt T: 5′-AUG GCA UUC-3′.
 a Hier wurde der codierende Strang selbst als Matrize genommen und ohne Richtungswechsel umgeschrieben.
 b Das ist der Matrizenstrang mit U statt T; die mRNA ist aber zur Matrize komplementär.
 d Die Basenfolge stimmt, aber RNA enthält Uracil statt Thymin.
 e Die Basenfolge stimmt, die Polarität ist jedoch vertauscht.
 
+#BN5
+I BN5-acc657
+Y source:ai-checked
+X Ausschnitt aus der Codesonne (mRNA-Codons, 5′ → 3′): ACC → Threonin; CCA → Prolin; GGU → Glycin; UGG → Tryptophan.
+Q Eine tRNA hat das Anticodon 5′-CCA-3′. Welche Aminosäure wird an diese tRNA gebunden, wenn sie richtig beladen ist?
+A Prolin
+B Glycin
+C Threonin
+D* Tryptophan
+E Das lässt sich nicht angeben, weil die Synthetase und nicht das Anticodon die Aminosäure festlegt.
+L Das Anticodon paart komplementär und antiparallel mit dem Codon. 5′-CCA-3′ ist von der anderen Seite gelesen 3′-ACC-5′; komplementär dazu ist das Codon 5′-UGG-3′. Die Codesonne gilt für Codons: UGG steht für Tryptophan. Die richtig arbeitende Synthetase belädt diese tRNA deshalb mit Tryptophan.
+a Hier wurde das Anticodon direkt in die Codesonne eingetragen; sie gilt aber nur für Codons der mRNA.
+b GGU ist komplementär zu CCA, aber nicht umgedreht; das Codon muss antiparallel gelesen werden (5′-UGG-3′).
+c ACC ist das Anticodon nur rückwärts gelesen, ohne die Basen komplementär zu ersetzen.
+e Die Synthetase legt die Aminosäure zwar fest, sie belädt aber jede tRNA mit der Aminosäure, die zum Codon ihres Anticodons gehört; bei richtiger Beladung ist sie daher über den Code bestimmbar.
+
+#BN5
+I BN5-424e30
+Y source:ai-checked
+Q Eine reife mRNA ist 1500 Nukleotide lang. Vor dem Startcodon liegen 120 nicht übersetzte Nukleotide, hinter dem Stoppcodon 357 (einschließlich Poly-A-Schwanz). Aus wie vielen Aminosäuren besteht die bei der Translation gebildete Kette?
+A 500
+B* 340
+C 341
+D 381
+E 460
+L Der Bereich vom ersten Nukleotid des Startcodons bis zum letzten des Stoppcodons umfasst 1500 − 120 − 357 = 1023 Nukleotide. Das Stoppcodon (3 Nukleotide) codiert keine Aminosäure: 1023 − 3 = 1020. Je drei Nukleotide eine Aminosäure: 1020 : 3 = 340.
+K (1500-120-357-3)/3 ~ 340
+a 1500 : 3 setzt die ganze mRNA als codierend an; die nicht übersetzten Bereiche vor dem Start und hinter dem Stopp liefern keine Aminosäuren.
+c 1023 : 3 = 341 zählt das Stoppcodon als Aminosäure; es beendet die Translation, ohne eine Aminosäure zu liefern.
+d (1500 − 357) : 3 = 381 vergisst den nicht übersetzten Bereich vor dem Startcodon (und zählt dazu das Stoppcodon mit).
+e (1500 − 120) : 3 = 460 vergisst den Bereich hinter dem Stoppcodon mit dem Poly-A-Schwanz und zählt dazu das Stoppcodon als Aminosäure.
+
 #BN6
 I BN6-809a8d
 Y source:ai-checked
 X Ausschnitt aus dem genetischen Code (mRNA-Codons): UGG → Tryptophan; UGU und UGC → Cystein; UGA → Stopp.
-Q Im Gen eines Muskelproteins verändert eine Punktmutation ein Triplett des Matrizenstrangs von 3'-ACC-5' zu 3'-ACT-5'. Um welche Mutation handelt es sich, und welche Folge hat sie?
+Q Im Gen eines Muskelproteins verändert eine Punktmutation ein Triplett des Matrizenstrangs von 3′-ACC-5′ zu 3′-ACT-5′. Um welche Mutation handelt es sich, und welche Folge hat sie?
 A Stille Mutation, das Protein bleibt unverändert.
 B Missense-Mutation, Cystein statt Tryptophan.
 C Rasterverschiebung ab dieser Stelle.
 D Genommutation mit veränderter Chromosomenzahl.
 E* Nonsense-Mutation, das Protein endet vorzeitig.
-L Die mRNA ist komplementär zur Matrize: 3'-ACC-5' ergibt 5'-UGG-3' (Tryptophan), 3'-ACT-5' ergibt 5'-UGA-3'. UGA ist ein Stoppcodon. Statt Tryptophan wird die Translation an dieser Stelle beendet; das Protein ist verkürzt. Das ist eine Nonsense-Mutation.
+L Die mRNA ist komplementär zur Matrize: 3′-ACC-5′ ergibt 5′-UGG-3′ (Tryptophan), 3′-ACT-5′ ergibt 5′-UGA-3′. UGA ist ein Stoppcodon. Statt Tryptophan wird die Translation an dieser Stelle beendet; das Protein ist verkürzt. Das ist eine Nonsense-Mutation.
 a Eine stille Mutation ändert die Aminosäure nicht; hier entsteht aber ein Stoppcodon.
 b Cystein wäre bei UGU oder UGC eingebaut worden, nicht bei UGA.
 c Ein Basenaustausch ändert die Zahl der Nukleotide nicht; das Leseraster bleibt erhalten.
-d Eine Genommutation betrifft ganze Chromosomen, nicht ein einzelnes Codon.
+d Eine Genommutation verändert die Anzahl vollständiger Chromosomen oder Chromosomensätze, nicht ein einzelnes Codon.
 
 #BN6
 I BN6-637afd
@@ -1484,6 +1891,37 @@ b Eine Weitergabe an Kinder setzt eine Mutation in den Keimzellen voraus; die Ha
 c Ein einzelner Basenaustausch ist eine Punktmutation; eine Genommutation verändert die Chromosomenzahl.
 d Die Mutation entstand in einer einzigen Zelle und wird nur an deren Tochterzellen weitergegeben.
 e Die Mutation entstand in der Haut, nicht in den Keimzellen; UV-Licht erreicht die Eizellen nicht.
+
+#BN6
+I BN6-e22931
+Y source:ai-checked
+Q Eine gesunde Frau hatte drei Fehlgeburten. Bei ihr wird eine angeborene Veränderung gefunden, die in allen Körperzellen vorliegt: Ein Chromosom 4 und ein Chromosom 11 haben ihre Endstücke miteinander getauscht; sie hat 46 Chromosomen, und kein Abschnitt fehlt oder ist doppelt. Welche Aussage trifft zu?
+A Es handelt sich um eine Genommutation, denn zwei Chromosomen sind betroffen.
+B Es handelt sich um eine Inversion; die Fehlgeburten sind davon unabhängig.
+C Die Veränderung betrifft nur ihre Blutzellen und kann deshalb nicht an Kinder weitergegeben werden.
+D Ihr fehlen Gene, denn eine Translokation ist immer mit Genverlust verbunden; das erklärt die Fehlgeburten.
+E* Balancierte Translokation; ihre Eizellen können Abschnitte doppelt oder gar nicht tragen.
+L Zwei nicht homologe Chromosomen haben Stücke ausgetauscht: eine reziproke Translokation, also eine Chromosomenmutation. Weil kein Abschnitt verloren ging, ist jedes Gen weiterhin zweimal vorhanden; Träger sind deshalb meist gesund (balanciert), sofern die Bruchstellen kein wichtiges Gen stören. In der Meiose müssen sich die veränderten Chromosomen aber mit ihren normalen Partnern paaren und werden verteilt; dabei entstehen auch Eizellen mit einem fehlenden oder doppelten Abschnitt. Embryonen aus solchen unbalancierten Eizellen sterben oft früh ab. Weil der Befund in allen Körperzellen vorliegt, stammt er aus der Zygote und betrifft auch die Keimbahn.
+a Eine Genommutation ändert die Chromosomenzahl; hier sind es weiterhin 46 Chromosomen, nur ihr Bau ist verändert.
+b Bei einer Inversion wird ein Abschnitt innerhalb desselben Chromosoms umgedreht; hier wurden Stücke zwischen zwei verschiedenen Chromosomen getauscht.
+c Die Veränderung liegt laut Befund in allen Körperzellen vor; sie stammt also aus der Zygote und betrifft damit in aller Regel auch die Keimbahn. (Ein Karyogramm nur aus Blutzellen allein würde das noch nicht sicher zeigen.)
+d Bei einer balancierten Translokation gehen keine Gene verloren; der Befund sagt ausdrücklich, dass kein Abschnitt fehlt. Unbalancierte Keimzellen können die Fehlgeburten erklären.
+
+#BN6
+I BN6-746465
+Y source:ai-checked
+Q Eine Pflanzenart hat $2n = 18$ Chromosomen. Eine tetraploide Sorte dieser Art wird mit einer normalen diploiden Pflanze gekreuzt. Wie viele Chromosomen haben die Nachkommen, und warum bilden sie kaum keimfähige Samen?
+A 54, weil sich die Chromosomenzahlen beider Eltern addieren; so viele Chromosomen kann die Meiose nicht verteilen.
+B 19, weil ein Chromosom zusätzlich vorliegt (Trisomie); das gestörte Mengenverhältnis der Gene verhindert die Samenbildung.
+C* 27; triploid: Drei Homologe lassen sich in der Meiose nicht gleichmäßig auf zwei Pole verteilen.
+D 27; sie sind triploid, und ihre Zellen können wegen des dritten Satzes keine Spindel mehr bilden.
+E 45, weil die tetraploide Pflanze alle ihre 36 Chromosomen und die diploide eine Keimzelle mit 9 Chromosomen beiträgt.
+L Die tetraploide Sorte hat $4n = 36$ und bildet Keimzellen mit $2n = 18$; die diploide Pflanze hat Keimzellen mit $n = 9$. Die Zygote erhält 18 + 9 = 27 Chromosomen, drei Sätze: triploid ($3n$). In der Meiose I hat jedes Chromosom zwei Homologe; drei Partner lassen sich nicht gleichmäßig auf zwei Pole verteilen, sodass fast alle Keimzellen unbalanciert sind. Deshalb entstehen kaum keimfähige Samen.
+K 36/2+18/2 ~ 27
+a 54 = 36 + 18 addiert die Chromosomenzahlen der Körperzellen beider Eltern; in die Zygote gelangen aber nur ihre Keimzellen mit je der Hälfte (18 + 9).
+b Eine Trisomie betrifft ein einzelnes Chromosom; hier wird ein ganzer Satz zusätzlich übertragen (Polyploidie, nicht Aneuploidie).
+d Die Zahl stimmt, die Begründung nicht: Triploide Zellen bilden eine normale Spindel und teilen sich durch Mitose; das Problem ist die Paarung und Verteilung von drei Homologen in der Meiose.
+e 45 = 36 + 9 nimmt für die tetraploide Pflanze die Chromosomenzahl ihrer Körperzellen; auch sie gibt nur eine Keimzelle mit der Hälfte ihrer Chromosomen (18) weiter, also 18 + 9 = 27.
 
 #BT1
 I BT1-0a080a
@@ -1503,18 +1941,33 @@ e Schon die erste Denaturierung zerstört die Polymerase, also vor der ersten Ve
 #BT1
 I BT1-3eac22
 Y source:ai-checked
-Q Eine Probe enthält 1000 Kopien eines Erregergens. Für den Nachweis werden mindestens 10⁹ Kopien benötigt. Wie viele ideale PCR-Zyklen sind dafür mindestens nötig?
+Q Eine Probe enthält 1000 Kopien eines Erregergens. Für den Nachweis werden mindestens $10^{9}$ Kopien benötigt. Wie viele ideale PCR-Zyklen sind dafür mindestens nötig?
 A 6
 B 9
 C 10
 D* 20
 E 30
-L Benötigt wird der Faktor 10⁹ : 10³ = 10⁶. Jeder Zyklus verdoppelt: 2²⁰ ≈ 1,05 · 10⁶, 2¹⁹ ≈ 5,2 · 10⁵ reicht nicht. Also 20 Zyklen.
+L Benötigt wird der Faktor $10^{9}$ : $10^{3}$ = $10^{6}$. Jeder Zyklus verdoppelt: $2^{20}$ ≈ $1{,}05 \cdot 10^{6}$, $2^{19}$ ≈ $5{,}2 \cdot 10^{5}$ reicht nicht. Also 20 Zyklen.
 K 1000*2**20 ~ 1.05e9
-a 6 ist der Exponent des nötigen Faktors 10⁶; ein Zyklus verdoppelt aber nur, er verzehnfacht nicht.
-b 9 ist der Exponent der Zielmenge 10⁹; weder die Startmenge noch die Verdopplung wurden berücksichtigt.
-c Nach 10 Zyklen (2¹⁰ ≈ 10³) liegen erst etwa 10⁶ Kopien vor.
-e 2³⁰ ≈ 10⁹ wäre der Faktor ab einer einzigen Kopie; die 1000 Ausgangskopien wurden vergessen.
+a 6 ist der Exponent des nötigen Faktors $10^{6}$; ein Zyklus verdoppelt aber nur, er verzehnfacht nicht.
+b 9 ist der Exponent der Zielmenge $10^{9}$; weder die Startmenge noch die Verdopplung wurden berücksichtigt.
+c Nach 10 Zyklen ($2^{10}$ ≈ $10^{3}$) liegen erst etwa $10^{6}$ Kopien vor.
+e $2^{30}$ ≈ $10^{9}$ wäre der Faktor ab einer einzigen Kopie; die 1000 Ausgangskopien wurden vergessen.
+
+#BT1
+I BT1-d119f2
+Y source:ai-checked
+Q Nach einer PCR zeigt das Gel neben der erwarteten Bande mehrere zusätzliche Banden verschiedener Länge. Die Negativkontrolle mit Wasser statt Probe zeigt keine Bande. Welche Ursache ist am wahrscheinlichsten?
+A* Die Anlagerungstemperatur war zu niedrig.
+B Die Polymerase war nicht hitzestabil.
+C Die Denaturierungstemperatur war zu niedrig.
+D Die gemeinsam verwendeten Zutaten waren mit fremder DNA verunreinigt.
+E Es wurde nur einer der beiden Primer zugegeben.
+L Ist die Anlagerungstemperatur zu niedrig, binden die Primer auch an Stellen, die nur teilweise passen. Liegen zwei solche Stellen passend zueinander, entstehen zusätzliche Produkte anderer Länge; im Gel erscheinen weitere Banden neben der richtigen.
+b Eine Polymerase, die die Denaturierung nicht übersteht, liefert praktisch gar kein Produkt, auch nicht die erwartete Bande.
+c Bei zu geringer Hitze trennen sich die Stränge unvollständig; das vermindert typischerweise die Ausbeute und erklärt zusätzliche Banden anderer Länge kaum.
+d Die Negativkontrolle enthält dieselben Zutaten; wären diese verunreinigt, zeigte auch sie Banden. Sie bleibt hier aber leer.
+e Mit nur einem Primer wächst die Menge nur linear; die erwartete Bande wäre schwach oder fehlte; mehrere zusätzliche Banden erklärt das kaum.
 
 #BT2
 I BT2-5b1dfb
@@ -1545,6 +1998,21 @@ a Das Ablesen von DNA zu RNA ist die Transkription durch die RNA-Polymerase.
 b Die Translation erfolgt an den Ribosomen der Wirtszelle, nicht durch die reverse Transkriptase.
 d Integrierte Virus-DNA wird mit dem Wirtsgenom von zellulären DNA-Polymerasen kopiert, nicht von der reversen Transkriptase.
 e Das Spleißen entfernt Introns aus mRNA; es ist kein Schritt der reversen Transkriptase.
+
+#BT2
+I BT2-beb4a7
+Y source:ai-checked
+Q Ein Labor legt aus Leberzellen zwei Sammlungen an: eine genomische Bibliothek (zerschnittene Kern-DNA) und eine cDNA-Bibliothek (umgeschriebene mRNA). Gesucht wird das Gen für das Wachstumshormon; es wird in Hypophysenzellen abgelesen, in Leberzellen nicht. Welche Aussage trifft zu?
+A Das Gen findet sich in beiden Bibliotheken, in der cDNA-Bibliothek ohne Introns.
+B Das Gen findet sich nur in der cDNA-Bibliothek, weil Leberzellen es nicht ablesen.
+C Das Gen findet sich in keiner der beiden, weil Leberzellen es nicht besitzen.
+D* Das Gen findet sich nur in der genomischen Bibliothek, und zwar mit Introns.
+E Das Gen findet sich in beiden Bibliotheken, in der cDNA-Bibliothek mit Promotor.
+L Fast alle Körperzellen tragen dasselbe Genom, also auch Leberzellen das Gen des Wachstumshormons; die genomische Bibliothek enthält es samt Introns und Promotor. Die cDNA entsteht dagegen aus der mRNA, die in der Zelle gerade vorhanden ist. Leberzellen lesen das Gen nicht ab, bilden also keine mRNA davon; in der cDNA-Bibliothek der Leber fehlt es. Für die cDNA müsste man mRNA aus der Hypophyse nehmen.
+a Ohne mRNA in der Leber entsteht dort auch keine cDNA dieses Gens; hier wurde übersehen, dass die cDNA nur abgelesene Gene abbildet.
+b Die Begründung widerspricht der Aussage: Weil Leberzellen das Gen nicht ablesen, fehlt es gerade in der cDNA-Bibliothek.
+c Leberzellen besitzen das Gen im Genom wie fast alle Körperzellen; sie lesen es nur nicht ab.
+e Der vorgelagerte Promotor des Gens steckt nicht in einer cDNA aus reifer mRNA, weil er nicht in mRNA abgeschrieben wird; außerdem fehlt die cDNA dieses Gens in der Leber ganz.
 
 #BT3
 I BT3-ef1c81
@@ -1577,6 +2045,21 @@ b Die Enden lagern sich nur über Wasserstoffbrücken an; erst die Ligase verbin
 c Introns entfernt kein Restriktionsenzym; dafür nimmt man cDNA.
 d Die Längen der Stücke hängen von den Schnittstellen ab und müssen nicht übereinstimmen.
 
+#BT3
+I BT3-0b4726
+Y source:ai-checked
+Q Ein Plasmid trägt ein Kanamycin-Resistenzgen und ein Gen für ein Enzym, das einen zugesetzten farblosen Stoff blau färbt. Ein Fremdgen wird mitten in dieses Enzym-Gen eingebaut. Die Bakterien sind ohne Plasmid kanamycinempfindlich; vereinfacht entstehen nur leere Plasmide und Plasmide mit eingebautem Fremdgen. Nach der Transformation wachsen auf einem Nährboden mit Kanamycin und dem farblosen Stoff blaue und weiße Kolonien. Welche Aussage trifft zu?
+A Die blauen Kolonien tragen das Fremdgen, weil es zusätzlich abgelesen wird.
+B* Die weißen Kolonien tragen das Fremdgen; die blauen ein Plasmid ohne Fremdgen.
+C Die weißen Kolonien haben kein Plasmid aufgenommen.
+D Blaue und weiße Kolonien tragen das Fremdgen, nur in unterschiedlicher Richtung.
+E Die Farbe zeigt nur, ob ein Plasmid aufgenommen wurde, nicht, ob es das Fremdgen trägt.
+L Auf Kanamycin wachsen nur Zellen mit Plasmid. Der Einbau des Fremdgens zerstört das Enzym-Gen (Insertionsinaktivierung): Zellen mit rekombinantem Plasmid bilden kein funktionsfähiges Enzym und bleiben weiß. Ein leeres Plasmid hat ein intaktes Enzym-Gen, die Kolonie wird blau.
+a Der Einbau zerstört das Enzym-Gen; blau färbt nur ein intaktes Enzym, also ein Plasmid ohne Fremdgen.
+c Zellen ohne Plasmid wären auf Kanamycin gar nicht gewachsen.
+d Ein Einbau in beliebiger Richtung unterbricht das Enzym-Gen; blau bleibt nur, wo nichts eingebaut wurde.
+e Dass ein Plasmid da ist, zeigt schon das Kanamycin; die Farbe unterscheidet leere von rekombinanten Plasmiden.
+
 #BV1
 I BV1-ba3656
 Y source:ai-checked
@@ -1604,11 +2087,26 @@ B nur III
 C* nur I und III
 D nur II und III
 E I, II und III
-L I trifft zu: Gendrift sind zufällige Schwankungen der Allelhäufigkeiten; sie wirkt umso stärker, je kleiner die Population ist. II trifft nicht zu: Gendrift ist zufällig und unabhängig davon, ob ein Allel vorteilhaft ist; die Bevorzugung besser angepasster Varianten ist ein Merkmal der Selektion. III trifft zu: Schwankt die Häufigkeit eines Allels zufällig weiter nach unten, kann es auf null fallen, besonders in kleinen Populationen. Es treffen also I und III zu.
+L I trifft zu: Gendrift bedeutet zufällige Schwankungen der Allelhäufigkeiten; sie wirkt umso stärker, je kleiner die Population ist. II trifft nicht zu: Gendrift ist zufällig und unabhängig davon, ob ein Allel vorteilhaft ist; die Bevorzugung besser angepasster Varianten ist ein Merkmal der Selektion. III trifft zu: Schwankt die Häufigkeit eines Allels zufällig weiter nach unten, kann es auf null fallen, besonders in kleinen Populationen. Es treffen also I und III zu.
 a III trifft zu. Wer III streicht, unterschätzt, dass zufällige Schwankungen bis zum völligen Verlust eines Allels gehen können.
 b I trifft zu. Wer I streicht, übersieht, dass Zufallseffekte in kleinen Populationen viel stärker ins Gewicht fallen.
 d I trifft zu, II nicht. Wer I streicht und II mitzählt, verwechselt die zufällige Gendrift mit der gerichteten Selektion.
 e II trifft nicht zu. Wer II mitzählt, verwechselt die zufällige Gendrift mit der gerichteten Selektion.
+
+#BV1
+I BV1-203bf6
+Y source:ai-checked
+Q Bei einer Falterart waren hell gefärbte Tiere in einer Gegend über lange Zeit häufig, dunkle sehr selten. Als Ruß aus Fabriken die Baumstämme schwärzte, wurden innerhalb weniger Jahrzehnte die dunklen Falter häufig; nach Einführung der Luftreinhaltung nahm ihr Anteil wieder ab. Die Falter ruhen tagsüber auf den Stämmen und werden von Vögeln gefressen. Welche Erklärung passt am besten zu den Beobachtungen?
+A* Vögel fraßen jeweils die auffälligere Variante öfter; die schon vorhandene, besser getarnte hatte mehr Nachkommen.
+B Der Ruß löste in den Faltern gezielt Mutationen für eine dunkle Färbung aus, die Luftreinhaltung machte sie rückgängig.
+C Die Falter dunkelten auf den schwarzen Stämmen im Lauf ihres Lebens nach und vererbten die erworbene Färbung.
+D Gendrift hat das Allel für dunkle Färbung zufällig häufiger und dann wieder seltener gemacht.
+E Stabilisierende Selektion hat die mittlere Färbung der Population begünstigt.
+L Die dunkle Variante gab es schon vorher, wenn auch selten (ungerichtete Mutation). Auf rußgeschwärzten Stämmen waren helle Falter auffälliger und wurden öfter gefressen; dunkle hatten mehr Nachkommen, ihr Anteil stieg (gerichtete Selektion, Fressfeinde als Selektionsfaktor). Mit sauberen Stämmen kehrte sich der Vorteil um. Dass der Anteil der Färbung der Umwelt folgt, spricht stark für natürliche Selektion und nicht für Zufall.
+b Mutationen entstehen ungerichtet; der Ruß bestellt keine passende Mutation, er verändert nur, welche Variante im Vorteil ist.
+c Das ist die Vorstellung Lamarcks; eine im Leben erworbene Verdunkelung der Flügel wird nicht als genetische Veränderung vererbt.
+d Gendrift folgt nicht der Umwelt; dass die Häufigkeit mit der Verschmutzung stieg und mit der Luftreinhaltung fiel, spricht für Selektion.
+e Begünstigt war jeweils eine Randvariante, nicht die Mitte; das ist gerichtete Selektion.
 
 #BV2
 I BV2-c7760c
@@ -1639,3 +2137,18 @@ a Alle Kinder erben die mitochondriale DNA der Mutter, nicht die des Vaters.
 b Hier wurde eine Y-chromosomale Vererbung angenommen; mitochondriale DNA liegt nicht auf dem Y.
 c Hier wurde ein X-chromosomal-dominanter Erbgang angenommen; mitochondriale DNA liegt nicht auf dem X.
 d 1/2 gilt für ein Allel im Zellkern, das ein heterozygoter Elternteil weitergibt; Mitochondrien stammen aber aus der Eizelle.
+
+#BV2
+I BV2-0f3424
+Y source:ai-checked
+Q In einer Familie tritt eine Muskelerkrankung auf. Welcher Befund spricht gegen eine Vererbung über die mitochondriale DNA?
+A Eine betroffene Frau und ein gesunder Mann haben einen betroffenen Sohn und eine betroffene Tochter.
+B Die Kinder einer betroffenen Frau sind unterschiedlich schwer erkrankt.
+C* Ein betroffener Mann und eine Frau ohne die Mutation haben eine betroffene Tochter.
+D Alle Kinder eines betroffenen Mannes und einer gesunden Frau sind gesund.
+E Die Tochter einer betroffenen Frau gibt die Erkrankung an ihren Sohn und an ihre Tochter weiter.
+L Die Mitochondrien des Kindes stammen fast nur aus der Eizelle. Ein betroffener Vater gibt die Mutation deshalb an kein Kind weiter. Hat ein betroffener Mann eine betroffene Tochter, obwohl deren Mutter die Mutation nicht trägt, passt das nicht zur mitochondrialen, wohl aber zu einer Vererbung über Kern-Gene (etwa X-chromosomal-dominant).
+a Eine betroffene Mutter gibt ihre mitochondriale DNA an Söhne und Töchter weiter; das passt.
+b Unterschiedliche Schwere passt zur Heteroplasmie: Der Anteil mutierter DNA schwankt von Kind zu Kind.
+d Dass ein betroffener Vater die Mutation an kein Kind weitergibt, ist gerade typisch für die mitochondriale Vererbung.
+e Töchter geben die mitochondriale DNA an alle ihre Kinder weiter, Söhne wie Töchter; das passt.

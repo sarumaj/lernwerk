@@ -2746,7 +2746,7 @@ B p-plattenfeld.svg | Zwischen zwei geladenen Platten ist das Feld homogen: Die 
 = Zusammenhänge und was der TMS fragt
 - Die Kraft zwischen zwei Punktladungen und das Feld einer Punktladung beschreibt die Lektion „Coulombsches Gesetz“; Kapazität, gespeicherte Ladung und Energie, die Membran als Kondensator und den Defibrillator die Lektion „Kondensator und Kapazität“
 - Strom ist bewegte Ladung, $I = Q/t$ (Lektion „Stromstärke, Spannung, Widerstand“); die Energie $W = Q \cdot U$ mit $Q = I \cdot t$ ergibt $W = U \cdot I \cdot t$ (Lektion „Elektrische Leistung, Arbeit, Energie“); $W = F \cdot s$ ist die mechanische Arbeit aus Lektion „Arbeit und Energie“
-- Zehnerpotenzen und Präfixe: Lektionen „Potenzen und Zehnerpotenzen“ und „SI-Präfixe“; das Membranpotenzial verbindet die Physik mit der Lektion „Nerven, Aktionspotenzial“
+- Zehnerpotenzen und Präfixe: Lektionen „Potenzen und Zehnerpotenzen“ und „SI-Präfixe“; das Membranpotenzial verbindet die Physik mit den Lektionen „Ruhe- und Gleichgewichtspotenzial“ und „Nerven, Aktionspotenzial“
 - Typische Aufgaben: Elektronenzahl zu einer Ladung; Energie eines Ions oder Elektrons, das eine Spannung durchläuft (in J oder eV); Feldstärke in der Membran oder zwischen Platten; Kraft auf ein Ion im Feld
 T Elementarladung | kleinste frei vorkommende Ladung, Betrag der Ladung eines Elektrons, 1,6 · 10⁻¹⁹ C
 T Elektrische Feldstärke | Kraft pro Ladung an einem Ort, Einheit N/C = V/m
@@ -2832,11 +2832,11 @@ P Die Zellmembran hat alles, was ein Kondensator braucht: Die Lipiddoppelschicht
 - Spezifische Membrankapazität (Kapazität pro Fläche): etwa 1 µF/cm² = 10⁻⁶ F/cm²; die Kapazität einer ganzen Zelle (in F) ist dieser Wert mal ihrer Oberfläche
 - Ladung pro Fläche: $Q/A = (C/A) \cdot U$; Zahl der Ionen pro Fläche = $(Q/A) : e$ (bei einwertigen Ionen)
 - Umrechnung der Flächen: 1 cm = 10⁴ µm, also 1 cm² = 10⁸ µm²
-- Für die Spannung genügt eine winzige Zahl getrennter Ionen an der Membran; die Konzentrationen im Zellinneren ändern sich dabei praktisch nicht (Lektion „Nerven, Aktionspotenzial“)
+- Für die Spannung genügt eine winzige Zahl getrennter Ionen an der Membran; die Konzentrationen im Zellinneren ändern sich dabei praktisch nicht (Lektion „Ruhe- und Gleichgewichtspotenzial“)
 - Ruhepotenzial etwa −70 mV; die Feldstärke in der dünnen Membran ist enorm (rund 10⁷ V/m, Rechnung in Lektion „Ladung, Feld, Spannung“)
 = Zusammenhänge und was der TMS fragt
 - Ladung, Feldstärke, $E = U/d$ und Spannung als Energie pro Ladung: Lektion „Ladung, Feld, Spannung“; der Faktor $\varepsilon_r = 80$ von Wasser schwächt auch die Coulomb-Kraft (Lektion „Coulombsches Gesetz“)
-- Die Leistung beim Entladen ($P = W/t$) und Energie in Wh: Lektion „Elektrische Leistung, Arbeit, Energie“; das Membranpotenzial und seine Ionen: Lektionen „Nerven, Aktionspotenzial“ und „Membranen“
+- Die Leistung beim Entladen ($P = W/t$) und Energie in Wh: Lektion „Elektrische Leistung, Arbeit, Energie“; das Membranpotenzial und seine Ionen: Lektionen „Ruhe- und Gleichgewichtspotenzial“ und „Membranen“
 - Rechnen mit µ, n, p und Quadraten von Zehnerpotenzen: Lektionen „SI-Präfixe“ und „Potenzen und Zehnerpotenzen“; Proportionalitäten ($C \propto A/d$, $W \propto U^2$): Lektion „Proportionen und Dreisatz“
 - Typische Aufgaben: Ladung aus C und U und die Zahl der Elektronen; gespeicherte Energie eines Defibrillators oder nötige Spannung; Kapazität, Ladung und Spannung nach einer Änderung von Fläche, Abstand oder Dielektrikum (an der Quelle oder abgeklemmt); Ionen pro Membranfläche
 T Kondensator | Bauteil aus zwei leitenden Flächen, die durch einen Isolator getrennt sind, speichert Ladung und Energie
