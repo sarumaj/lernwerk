@@ -23,7 +23,7 @@ B* Limonade
 C Sportgetränk
 D Milch
 E Eistee
-L Zucker je Portion = Gehalt × Portion : 100. Apfelsaft 20 g, Limonade 36,3 g, Sportgetränk 30 g, Milch 12,5 g, Eistee 35 g.
+L $\text{Zucker je Portion} = \text{Gehalt} \cdot \text{Portion} : 100$. Apfelsaft 20 g, Limonade 36,3 g, Sportgetränk 30 g, Milch 12,5 g, Eistee 35 g.
 K 11*330/100 ~ 36.3
 a 10 g je 100 ml mal 200 ml ergibt nur 20 g.
 c 6 g je 100 ml mal 500 ml ergibt 30 g, weniger als bei der Limonade.
@@ -55,7 +55,7 @@ B Person B
 C A und C haben gleich viel
 D Das lässt sich aus den Angaben nicht bestimmen
 E* Person C
-L Fettmasse = Körpermasse × Anteil. A: 9,6 kg, B: 10,0 kg, C: 10,5 kg.
+L $\text{Fettmasse} = \text{Körpermasse} \cdot \text{Anteil}$. A: 9,6 kg, B: 10,0 kg, C: 10,5 kg.
 K 70*0.15 ~ 10.5
 a A hat 80 · 0,12 = 9,6 kg, den kleinsten Wert.
 b B hat 100 · 0,10 = 10,0 kg, weniger als C.
@@ -222,13 +222,13 @@ e Geordnet 5, 7, 12, 12: Der Median liegt zwischen 7 und 12, also bei 9,5.
 #DT4
 I DT4-1
 G {"t":"table","h":["Zeit (h)","Bakterien je ml"],"r":[["0","1 000"],["2","10 000"],["4","100 000"],["6","1 000 000"]]}
-Q Die Bakterienzahl wächst gleichmäßig exponentiell. Wie groß ist die Verdopplungszeit ungefähr? (lg 2 ≈ 0,3)
+Q Die Bakterienzahl wächst gleichmäßig exponentiell. Wie groß ist die Verdopplungszeit ungefähr? ($\lg 2 \approx 0{,}3$)
 A 12 Minuten
 B 60 Minuten
 C 120 Minuten
 D 200 Minuten
 E* 36 Minuten
-L In 2 Stunden wächst die Zahl auf das Zehnfache. Zehnfach entspricht lg 10 : lg 2 ≈ 3,3 Verdopplungen. 120 min : 3,3 ≈ 36 min.
+L In 2 Stunden wächst die Zahl auf das Zehnfache. Zehnfach entspricht $\lg 10 : \lg 2 \approx 3{,}3$ Verdopplungen. 120 min : 3,3 ≈ 36 min.
 K 120/(1/0.3) ~ 36
 a 12 Minuten wären 10 Verdopplungen in 2 Stunden, also etwa das 1000-Fache.
 b Bei 60 Minuten gäbe es in 2 Stunden nur 2 Verdopplungen, also das Vierfache.
@@ -276,7 +276,7 @@ B* ab 80 Jahre
 C 40 bis 59 Jahre
 D 60 bis 79 Jahre
 E in allen Gruppen gleich
-L Je 100 000 Einwohner: 10 · 30 · 80 · 180. Am höchsten ist der Wert ab 80 Jahren.
+L Je 100 000 Einwohner: 10; 30; 80; 180. Am höchsten ist der Wert ab 80 Jahren.
 K 90/50000*100000 ~ 180
 a 50 : 500 000 ergibt 10 je 100 000, den niedrigsten Wert.
 c 120 : 400 000 ergibt 30 je 100 000.
@@ -632,9 +632,9 @@ B Ben
 C* Cem
 D Anna und Cem gleich viel
 E alle drei gleich viel
-L Verlust in kg = Prozentwert × Körpermasse. Anna: 3 % von 55 kg = 1,65 kg. Ben: 2 % von 80 kg = 1,6 kg. Cem: 2,5 % von 70 kg = 1,75 kg.
+L $\text{Verlust in kg} = \text{Prozentsatz} \cdot \text{Körpermasse}$. Anna: 3 % von 55 kg = 1,65 kg. Ben: 2 % von 80 kg = 1,6 kg. Cem: 2,5 % von 70 kg = 1,75 kg.
 K 0.025*70 ~ 1.75
-a Anna hat den höchsten Prozentwert, wegen ihrer geringeren Körpermasse aber nur 1,65 kg verloren.
+a Anna hat den höchsten Prozentsatz, wegen ihrer geringeren Körpermasse aber nur 1,65 kg verloren.
 b Ben hat die größte Körpermasse, mit 1,6 kg aber den kleinsten Verlust.
 d Anna verlor 1,65 kg, Cem 1,75 kg. Wer beide Verluste auf etwa 2 kg rundet, übersieht den Unterschied von 0,1 kg.
 e Die Verluste betragen 1,65, 1,6 und 1,75 kg. Die Säulen zeigen Anteile mit verschiedenen Bezugsgrößen, keine Massen.
@@ -922,7 +922,7 @@ B Magerquark
 C Tofu
 D Thunfisch in Öl
 E Emmentaler
-L Eiweiß je 100 kcal = Eiweiß : Energie · 100. Magerquark 17,1 g, Hähnchenbrust 20,9 g, Linsen 7,5 g, Thunfisch 12 g, Tofu 11,7 g, Emmentaler 7,4 g.
+L $\text{Eiweiß je 100 kcal} = \text{Eiweiß} : \text{Energie} \cdot 100$. Magerquark 17,1 g, Hähnchenbrust 20,9 g, Linsen 7,5 g, Thunfisch 12 g, Tofu 11,7 g, Emmentaler 7,4 g.
 K 23/110*100 ~ 20.9
 b Magerquark hat die wenigsten Kalorien, liefert aber nur 17,1 g Eiweiß je 100 kcal.
 c Tofu liefert zwar je 100 g mehr Eiweiß als Magerquark, je 100 kcal aber nur 11,7 g.
@@ -1026,7 +1026,7 @@ B Q
 C R
 D S
 E T
-L Tagesdosis = Dosis je Einnahme × Einnahmen pro Tag: P 1500, Q 2000, R 1200, S 200, T 400 mg. Nur bei P liegt sie über der Höchstdosis (1500 > 1200).
+L $\text{Tagesdosis} = \text{Dosis je Einnahme} \cdot \text{Einnahmen pro Tag}$: P 1500, Q 2000, R 1200, S 200, T 400 mg. Nur bei P liegt sie über der Höchstdosis (1500 > 1200).
 K 250*6 ~ 1500
 b Q hat die höchste Einzeldosis, kommt aber nur auf 2000 von 3000 mg.
 c R erreicht mit 1200 mg genau die Höchstdosis, überschreitet sie aber nicht.
@@ -1094,7 +1094,7 @@ B* Basketball
 C Laufen
 D Schwimmen
 E in allen gleich viele
-L Erwartete Verletzungen = Rate · Stunden : 1000. Fußball 6 · 0,15 = 0,9; Basketball 4 · 0,3 = 1,2; Laufen 2 · 0,5 = 1,0; Schwimmen 1 · 0,4 = 0,4.
+L $\text{Erwartete Verletzungen} = \text{Rate} \cdot \text{Stunden} : 1000$. Fußball 6 · 0,15 = 0,9; Basketball 4 · 0,3 = 1,2; Laufen 2 · 0,5 = 1,0; Schwimmen 1 · 0,4 = 0,4.
 K 4*300/1000 ~ 1.2
 a Fußball hat die höchste Rate, wird aber nur 150 Stunden betrieben: 0,9 Verletzungen.
 c Laufen hat die meisten Stunden, aber eine niedrige Rate: 1,0 Verletzungen.

@@ -290,9 +290,9 @@ Z Du kannst Aufgaben zur gemeinsamen Arbeit über Leistungen pro Zeit lösen.
 Z Du kannst Geschwindigkeiten und Raten zwischen Einheiten umrechnen (km/h und m/s, Tropfen und Milliliter).
 E Bewegungs- und Arbeitsaufgaben folgen demselben Muster: Eine Menge (Weg oder Arbeit) ist Rate mal Zeit. Wer die Raten richtig addiert oder subtrahiert, hat die Aufgabe im Griff. Hilfreich ist die Vorstellung, sich mit einem der beiden Beteiligten mitzubewegen: Dann zählt nur noch, wie schnell der Abstand schrumpft. Genauso bei der Arbeit: Man fragt nicht, wie lange jeder braucht, sondern welchen Anteil jeder pro Stunde schafft.
 = Bewegung
-- Grundformel: Weg = Geschwindigkeit × Zeit
+- Grundformel: Weg = Geschwindigkeit · Zeit
 - Aufeinander zu: Geschwindigkeiten addieren; Einholen: Geschwindigkeiten subtrahieren
-- Vorsprung = Geschwindigkeit des Ersten × Zeitvorsprung
+- Vorsprung = Geschwindigkeit des Ersten · Zeitvorsprung
 - Warum man addiert oder subtrahiert: Laufen zwei aufeinander zu, verkürzen beide den Abstand, er schrumpft mit der Summe der Geschwindigkeiten. Läuft einer hinter dem anderen her, holt er pro Stunde nur den Unterschied auf
 - Durchschnittsgeschwindigkeit = Gesamtweg : Gesamtzeit. Der einfache Mittelwert der Geschwindigkeiten stimmt nur, wenn beide Geschwindigkeiten gleich lange gefahren werden
 - Bei zwei gleich langen Abschnitten mit verschiedenen Geschwindigkeiten liegt sie unter dem Mittelwert, weil man auf dem langsamen Abschnitt länger unterwegs ist. Mit einer bequemen Strecke (dem kgV der Geschwindigkeiten) rechnet man ohne Brüche

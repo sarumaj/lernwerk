@@ -107,8 +107,8 @@ L Mit $v$ ist nacheinander geschehen: quadrieren, mal $m$, mal $\tfrac{1}{2}$. R
 K (2*50/4)**0.5 ~ 5
 b Das ½ wurde falsch rückgängig gemacht: durch 2 geteilt statt mit 2 multipliziert.
 c Die Wurzel fehlt; so erhält man $v^2$, nicht $v$.
-d Mit m multipliziert statt durch m geteilt; m stand auf der rechten Seite als Faktor und muss durch Teilen weg.
-e Die Wurzel wurde nur aus 2E gezogen, m steht aber auch unter ihr, weil zuerst durch m geteilt und dann die Wurzel gezogen wird.
+d Mit $m$ multipliziert statt durch $m$ geteilt; $m$ stand auf der rechten Seite als Faktor und muss durch Teilen weg.
+e Die Wurzel wurde nur aus $2E$ gezogen, $m$ steht aber auch unter ihr, weil zuerst durch m geteilt und dann die Wurzel gezogen wird.
 
 #MG3
 I MG3-068496
@@ -251,7 +251,7 @@ E $3 \cdot 10^{6}$
 L Zahlen und Zehnerpotenzen getrennt rechnen: $2 \cdot 6 : 4 = 3$. Exponenten: $-3 + 5 - (-2) = 4$. Ergebnis: $3 \cdot 10^{4}$.
 K 2e-3*6e5/4e-2 ~ 3e4
 a Hier wurden die Vorzeichen aller Exponenten vertauscht: 3 − 5 − 2 = −4 statt −3 + 5 + 2 = 4.
-b Hier wurden die Exponenten falsch zusammengefasst; richtig ist −3 + 5 + 2 = 4.
+b $10^0$ entsteht aus $-3 + 5 + (-2) = 0$: Die Hochzahl des Nenners wurde addiert, statt sie abzuziehen; richtig ist $-3 + 5 - (-2) = 4$.
 c $10^2$ ergibt sich aus $-3 + 5$; der Exponent $-2$ des Nenners fehlt.
 e $10^6$ ergibt sich, wenn $-(-2)$ doppelt addiert wird.
 
@@ -263,9 +263,9 @@ B −5
 C* −1
 D 1
 E 5
-L $\lg 0{,}001 = \lg 10^{-3} = -3$ und $\lg 100 = \lg 10^2 = 2$. Summe: $-3 + 2 = -1$. Kontrolle: $\lg (0{,}001 \times 100) = \lg 0{,}1 = -1$.
+L $\lg 0{,}001 = \lg 10^{-3} = -3$ und $\lg 100 = \lg 10^2 = 2$. Summe: $-3 + 2 = -1$. Kontrolle: $\lg (0{,}001 \cdot 100) = \lg 0{,}1 = -1$.
 K -3+2 ~ -1
-a Hier wurden die Logarithmen multipliziert: (−3) × 2.
+a Hier wurden die Logarithmen multipliziert: (−3) · 2.
 b Hier wurde 2 abgezogen statt addiert.
 d Hier wurde lg 0,001 als +3 gerechnet und 2 abgezogen.
 e Hier wurde lg 0,001 als +3 gerechnet und 2 addiert.
@@ -293,11 +293,11 @@ B Sie ist um 2,5 % gesunken.
 C* Sie ist unverändert.
 D Sie ist um 2,5 % gestiegen.
 E Sie ist um 5 % gestiegen.
-L Prozentuale Änderungen werden multipliziert: 1,25 × 0,80 = 1,00. Der Ausgangswert ist wieder erreicht.
+L Prozentuale Änderungen werden multipliziert: 1,25 · 0,80 = 1,00. Der Ausgangswert ist wieder erreicht.
 K 1.25*0.8 ~ 1
-a Die beiden Prozentsätze beziehen sich auf verschiedene Grundwerte.
+a −5 % rechnet 20 % − 25 %, verrechnet die Prozentsätze also additiv und mit vertauschter Richtung; Änderungen nacheinander werden als Faktoren multipliziert: 1,25 · 0,8 = 1.
 b Für eine Abnahme müsste das Produkt der Faktoren kleiner als 1 sein; es ist genau 1.
-d Hier wurde die Differenz der Prozentsätze (5 %) halbiert; Prozentsätze werden multipliziert.
+d +2,5 % ist der Mittelwert der beiden Änderungen, (25 % − 20 %) : 2; gefragt ist die Gesamtänderung, und die ergibt das Produkt der Faktoren: 1,25 · 0,8 = 1.
 e Hier wurde einfach 25 % − 20 % gerechnet; die Grundwerte sind aber verschieden.
 
 #M2
@@ -308,7 +308,7 @@ B* 42 Tropfen/min
 C 63 Tropfen/min
 D 83 Tropfen/min
 E 125 Tropfen/min
-L Gesamtzahl: 500 ml × 20 Tropfen/ml = 10 000 Tropfen. Zeit: 4 h = 240 min. 10 000 : 240 ≈ 41,7, also etwa 42 Tropfen pro Minute.
+L Gesamtzahl: 500 ml · 20 Tropfen/ml = 10 000 Tropfen. Zeit: 4 h = 240 min. 10 000 : 240 ≈ 41,7, also etwa 42 Tropfen pro Minute.
 K 500*20/240 ~ 41.7
 a Hier wurde mit 8 Stunden gerechnet.
 c Dieser Wert gälte für eine Laufzeit von etwa 2 h 40 min.
@@ -338,12 +338,12 @@ B 10,0 ml
 C* 15,7 ml
 D 31,4 ml
 E 78,5 ml
-L Zylindervolumen: $V = \pi \cdot r^2 \cdot h = 3{,}14 \times (1\ \text{cm})^2 \times 5\ \text{cm} = 15{,}7\ \text{cm}^3 = 15{,}7\ \text{ml}$.
+L Zylindervolumen: $V = \pi \cdot r^2 \cdot h = 3{,}14 \cdot (1\ \text{cm})^2 \cdot 5\ \text{cm} = 15{,}7\ \text{cm}^3 = 15{,}7\ \text{ml}$.
 K 3.14*1**2*5 ~ 15.7
 a Hier fehlt der Faktor π.
 b Hier wurde $2 \cdot r \cdot h$ gerechnet.
 d Hier wurde mit dem Mantel $2\pi \cdot r \cdot h$ gerechnet.
-e Hier wurden Radius und Höhe vertauscht ($\pi \times 5^2 \times 1$).
+e Hier wurden Radius und Höhe vertauscht ($\pi \cdot 5^2 \cdot 1$).
 
 #M4
 I M4-1
@@ -353,7 +353,7 @@ B 1/6
 C* 11/36
 D 1/3
 E 25/36
-L Über das Gegenereignis: $P(\text{keine Sechs}) = \tfrac{5}{6} \times \tfrac{5}{6} = \tfrac{25}{36}$. $P(\text{mindestens eine Sechs}) = 1 - \tfrac{25}{36} = \tfrac{11}{36}$.
+L Über das Gegenereignis: $P(\text{keine Sechs}) = \tfrac{5}{6} \cdot \tfrac{5}{6} = \tfrac{25}{36}$. $P(\text{mindestens eine Sechs}) = 1 - \tfrac{25}{36} = \tfrac{11}{36}$.
 K 1-(5/6)**2 ~ 11/36
 a 1/36 ist die Wahrscheinlichkeit für zwei Sechsen.
 b 1/6 gilt für einen einzelnen Wurf.
@@ -367,13 +367,13 @@ A Mittelwert 3, Median 5
 B Mittelwert 5, Median 5
 C* Mittelwert 5, Median 3
 D Mittelwert 3, Median 3
-E Mittelwert 6, Median 3
+E Mittelwert 7, Median 3
 L Mittelwert: (2 + 3 + 3 + 5 + 12) : 5 = 25 : 5 = 5. Median: der mittlere Wert der geordneten Reihe, also der dritte Wert = 3. Der Ausreißer 12 zieht nur den Mittelwert nach oben.
 K (2+3+3+5+12)/5 ~ 5
 a Die beiden Kennwerte sind vertauscht.
 b Der Median ist der dritte, nicht der vierte Wert.
 d 3 ist Median und häufigster Wert, aber nicht der Mittelwert.
-e Die Summe 25 wird durch die Anzahl 5 geteilt; das ergibt 5, nicht 6.
+e 7 ist die Mitte zwischen kleinstem und größtem Wert, (2 + 12) : 2; der Mittelwert teilt die Summe aller Werte, 25, durch ihre Anzahl 5.
 
 #M4A
 I M4-3
@@ -384,9 +384,9 @@ B* 120
 C 240
 D 720
 E 1000
-L Auswahl ohne Beachtung der Reihenfolge: (10 × 9 × 8) : (3 × 2 × 1) = 720 : 6 = 120.
+L Auswahl ohne Beachtung der Reihenfolge: (10 · 9 · 8) : (3 · 2 · 1) = 720 : 6 = 120.
 K 10*9*8/6 ~ 120
-a 30 = 10 × 3; so wird keine Auswahl gezählt.
+a 30 = 10 · 3; so wird keine Auswahl gezählt.
 c Hier wurde nur durch 3 statt durch 3! = 6 geteilt.
 d 720 zählt jede Gruppe in allen 6 Reihenfolgen.
 e $1000 = 10^3$ gälte bei Auslosung mit Zurücklegen und Beachtung der Reihenfolge.
@@ -748,7 +748,7 @@ e 17 h: Die 16,7 Verdopplungen wurden als Stunden gelesen; jede Verdopplung daue
 #M1L
 I M1L-7ca5c8
 Y source:ai-checked
-Q Ein Wirkstoff wird nach $c(t) = c_0 \cdot e^{-0{,}1 \cdot t}$ abgebaut (t in Stunden). Wie groß ist seine Halbwertszeit ungefähr? (lg 2 ≈ 0,3)
+Q Ein Wirkstoff wird nach $c(t) = c_0 \cdot e^{-0{,}1 \cdot t}$ abgebaut ($t$ in Stunden). Wie groß ist seine Halbwertszeit ungefähr? ($\lg 2 \approx 0{,}3$)
 A 3,0 h
 B 5,0 h
 C* 6,9 h
@@ -892,7 +892,7 @@ d 125 000 l ist nur der Faktor $50^3$; die 2 l des Modells wurden nicht mitmulti
 #M4S
 I M4S-ebe91e
 Y source:ai-checked
-Q Welche Standardabweichung haben die fünf Messwerte 3, 5, 7, 9 und 11, wenn man durch die Anzahl n der Werte teilt (gerundet)?
+Q Welche Standardabweichung haben die fünf Messwerte 3, 5, 7, 9 und 11, wenn man durch die Anzahl $n$ der Werte teilt (gerundet)?
 A 8
 B 2,4
 C* 2,8

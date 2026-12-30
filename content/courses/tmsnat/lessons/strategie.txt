@@ -17,9 +17,9 @@ B zeitplan.svg | Ablauf des Testtags nach der offiziellen Übersicht (tmsnat.org
 - Innerhalb einer Gruppe kommen im Allgemeinen die leichteren Aufgaben zuerst; Schwierigkeit empfindet aber jeder anders, also nach einer harten Aufgabe nicht aufgeben
 - Nach dem Anderthalbfachen des Richtwerts ohne Lösungsweg: beste Vermutung ankreuzen, markieren, weiter
 - Zwei Durchgänge: erst alle Aufgaben, die sofort gehen; dann die markierten
-- Laufend übertragen (ST2) und am Ende einer Gruppe etwa zwei Minuten für die Kontrolle des Bogens lassen: keine Lücken, keine verrutschte Zeile
+- Laufend übertragen (Lektion „Raten und Antwortbogen“) und am Ende einer Gruppe etwa zwei Minuten für die Kontrolle des Bogens lassen: keine Lücken, keine verrutschte Zeile
 = Zwischenzeiten
-- Vor Beginn Zwischenziele festlegen, z. B. bei 40 Aufgaben in 60 Minuten: nach 20 Minuten bei Aufgabe 14, nach 40 Minuten bei Aufgabe 28
+- Vor Beginn Zwischenziele festlegen, z. B. bei 40 Aufgaben in 60 Minuten: nach 20 Minuten bei Aufgabe 14, nach 40 Minuten bei Aufgabe 28 (mit zwei Minuten Reserve für den Bogen, siehe Beispiel 1)
 - Armbanduhren sind verboten, einfache Wecker und Stoppuhren ohne Rechnerfunktion (nicht tickend, nicht blinkend) erlaubt, Alarm und andere störende Funktionen ausgeschaltet; im Testraum werden keine Uhren bereitgestellt (tmsnat.org, „Am Testtag“, Stand Dezember 2026). Deshalb mit einer einfachen Stoppuhr üben und die Zwischenziele an ihr ablesen
 = Zusammenhänge und was der TMS fragt
 - Die Richtwerte sind Mittelwerte: Leichte Aufgaben am Anfang einer Gruppe brauchen weniger, schwere am Ende mehr. Wer bei den ersten Aufgaben Zeit gutmacht, hat Puffer für später
@@ -196,7 +196,7 @@ B s-termine-november.svg | Die Termine für den Novembertest 2027 (Beispiel 3) a
 - Der Testwert ist kein Prozentsatz richtiger Antworten; er wird aus den Punkten aller Gruppen errechnet und normiert
 T Teilnahmeinformationen | verbindliche Regeln der Testorganisation zu Ablauf und erlaubten Gegenständen
 T Standardwert | das berichtete Ergebnis (in der Satzung „Testwert“): Für jede Aufgabengruppe wird aus den richtigen Antworten mit einem Rasch-Modell ein Fähigkeitswert geschätzt; diese Werte werden nach der Zahl der gewerteten Aufgaben gewichtet zu einem Gesamtwert zusammengeführt, per Equating zwischen Testversionen vergleichbar gemacht und auf eine Skala mit Mittelwert 100 und Standardabweichung 10 in der TMSnat-Norm umgerechnet (Satzung, § 10). Selbst ausrechnen lässt er sich nicht, auch nicht aus einer Simulation
-T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Standardwert, dazu die Hälfte derer mit gleichem Testwert, in Prozent; der Testbericht nennt Testwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12). tmsnat.org beschreibt ihn vereinfacht als Anteil mit niedrigerem oder gleichem Ergebnis
+T Prozentrang | Anteil der Teilnehmenden der TMSnat-Norm mit niedrigerem Standardwert, dazu die Hälfte derer mit gleichem Standardwert, in Prozent; der Testbericht nennt Standardwert und Prozentrang für jede Gruppe und den Gesamttest (§§ 11, 12). tmsnat.org beschreibt ihn vereinfacht als Anteil mit niedrigerem oder gleichem Ergebnis
 T Rohpunkte | Zahl der gewerteten und richtig gelösten Aufgaben; sie stehen nicht im Testbericht
 > **Beispiel 1: Die reine Testzeit nachrechnen.** Woher kommen die 298 Minuten und die 156 Aufgaben?
 + 1. Vormittag: 60 + 50 + 50 = 160 Minuten mit 40 + 20 + 20 = 80 Aufgaben.
@@ -208,7 +208,7 @@ T Rohpunkte | Zahl der gewerteten und richtig gelösten Aufgaben; sie stehen nic
 + 1. Eingeprägt wird direkt nach der Pause, 6 Minuten.
 + 2. Danach folgt das Textverständnis mit 50 Minuten, dazu die Erklärungen.
 + 3. Die Abfrage beginnt also frühestens etwa 50 Minuten nach dem Ende des Einprägens.
-+ 4. Folge für das Training: Merkbilder nicht sofort abfragen, sondern nach einer Stunde mit anderer Arbeit dazwischen.
++ 4. Folge für das Training: Merkbilder nicht sofort abfragen, sondern nach mindestens 30, besser 50 Minuten mit anderer Arbeit dazwischen (Lektion „Abruf und Training“).
 +
 + **Beispiel 3: Termine für den Novembertest.** Du willst am 6. oder 7. November 2027 schreiben. Was ist wann zu tun?
 + 1. Anmeldung vom 3. bis 31. August im Benutzerkonto: Ort und Tag reservieren und gleich danach die Gebühr (100 Euro) bezahlen; bis zum 31. August, 24 Uhr, muss sie eingegangen sein. Die Frist ist eine Ausschlussfrist.

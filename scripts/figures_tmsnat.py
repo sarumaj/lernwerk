@@ -305,7 +305,7 @@ b = [txt(30, 36, 'Stammbaum einer autosomal-rezessiven Erkrankung', 'start', 15,
      txt(60, 106, 'I', 'middle', 16, True), txt(60, 218, 'II', 'middle', 16, True), txt(140, 68, 'Aa', 'middle', 13), txt(320, 68, 'Aa', 'middle', 13),
      txt(110, 256, 'aa', 'middle', 13), txt(190, 256, 'Aa', 'middle', 13), txt(270, 256, 'AA', 'middle', 13), txt(350, 256, 'Aa', 'middle', 13),
      person(470, 80, True, 'gesund'), txt(500, 86, 'Mann', 'start', 14), person(470, 132, False, 'gesund'), txt(500, 138, 'Frau', 'start', 14),
-     person(470, 184, True, 'krank'), txt(500, 190, 'betroffen', 'start', 14), person(470, 236, False, 'traeger'), txt(500, 242, 'gesunder Träger (Konduktor)', 'start', 14),
+     person(470, 184, True, 'krank'), txt(500, 190, 'betroffen', 'start', 14), person(470, 236, False, 'traeger'), txt(500, 242, 'gesunder Träger (heterozygot)', 'start', 14),
      txt(30, 300, 'Hinweis auf rezessiv: gesunde Eltern haben ein betroffenes Kind. Beide Eltern müssen dann Träger sein.', 'start', 13)]
 (OUT/'stammbaum.svg').write_text(svg(800, 322, b), encoding='utf8')
 
@@ -9933,7 +9933,7 @@ def h_hgb_brace(x, y1, y2, col=INK, left=True):
     d = -8 if left else 8
     return h_hgb_path(f'M{x + d} {y1} H{x} V{y2} H{x + d}', col, 2, cap='butt')
 
-# h-blut-haematokrit: centrifuged tube, red cells 45 % at the bottom, thin white band (about 1 %), plasma 55 % on top
+# h-blut-haematokrit: centrifuged tube, red cells 45 % at the bottom, thin white band (under 1 %), plasma 55 % on top
 h_hgb_top, h_hgb_bot = 110, 430
 h_hgb_H = h_hgb_bot - h_hgb_top
 h_hgb_red = h_hgb_bot - 0.45 * h_hgb_H
@@ -9948,7 +9948,7 @@ h_hgb_b = ['<defs><clipPath id="h_hgb_tube"><path d="M172 60 V418 Q172 430 184 4
            txt(140, (h_hgb_red + h_hgb_bot) / 2 + 16, '≈ 45 %', 'end', 14, True, '#a61e2d'),
            h_hgb_brace(156, h_hgb_top, h_hgb_wbc - 1), txt(140, (h_hgb_top + h_hgb_wbc) / 2 + 5, '≈ 55 %', 'end', 14, True, '#e67700'),
            h_hgb_lab(222, 360, 250, 356, 'rote Blutkörperchen', 'start', '#a61e2d', True), txt(250, 374, '(Erythrozyten)', 'start', 14, False, '#a61e2d'),
-           h_hgb_lab(224, h_hgb_wbc + 2, 250, h_hgb_wbc + 4, 'weiße Blutkörperchen', 'start', INK, True, 13), txt(250, h_hgb_wbc + 21, 'und Blutplättchen (≈ 1 %)', 'start', 13, False),
+           h_hgb_lab(224, h_hgb_wbc + 2, 250, h_hgb_wbc + 4, 'weiße Blutkörperchen', 'start', INK, True, 13), txt(250, h_hgb_wbc + 21, 'und Blutplättchen (unter 1 %)', 'start', 13, False),
            h_hgb_lab(222, 170, 250, 150, 'Plasma:', 'start', '#e67700', True)]
 for h_hgb_k, h_hgb_s in enumerate(['Wasser, Eiweiße (Albumin,', 'Gerinnungsfaktoren,', 'Antikörper), Salze,', 'Nährstoffe']):
     h_hgb_b.append(txt(250, 170 + 18 * h_hgb_k, h_hgb_s, 'start', 14, False))

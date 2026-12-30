@@ -34,13 +34,13 @@ Q Drei Hefte und zwei Stifte kosten zusammen 5,60 €. Zwei Hefte und drei Stift
 A 1,00 €
 B* 1,20 €
 C 1,40 €
-D 1,60 €
+D 1,87 €
 E 2,20 €
 L Addieren: 5 Hefte + 5 Stifte = 11,00 €, also Heft + Stift = 2,20 €. Subtrahieren: Heft − Stift = 0,20 €. Daraus: 2 Hefte = 2,40 €, ein Heft = 1,20 €.
 K (2.2+0.2)/2 ~ 1.2
 a 1,00 € ist der Preis eines Stifts.
 c Mit 1,40 € ergäbe die erste Gleichung einen Stiftpreis von 0,70 €, die zweite stimmte dann nicht.
-d Dieser Preis erfüllt keine der beiden Gleichungen zusammen mit der anderen.
+d 1,87 € ≈ 5,60 € : 3: Die zwei Stifte der ersten Gleichung wurden übersehen, als kosteten drei Hefte allein 5,60 €.
 e 2,20 € kosten ein Heft und ein Stift zusammen.
 
 #AP1
@@ -136,16 +136,16 @@ e 18 h ist das Produkt der Zeiten.
 #AP3
 I AP3-3
 Q Ein Lieferwagen fährt eine Strecke mit 60 km/h hin und dieselbe Strecke mit 40 km/h zurück. Wie groß ist seine Durchschnittsgeschwindigkeit für die gesamte Fahrt?
-A 45 km/h
+A 24 km/h
 B* 48 km/h
 C 50 km/h
 D 52 km/h
 E 100 km/h
 L Mit einer Strecke von 120 km je Richtung: hin 2 h, zurück 3 h. Gesamt: 240 km in 5 h = 48 km/h. Auf dem langsamen Abschnitt verbringt er mehr Zeit.
 K 2*60*40/(60+40) ~ 48
-a Dieser Wert liegt zu tief; die Rechnung über Strecke und Zeit ergibt 48 km/h.
+a 24 km/h = einfache Strecke : Gesamtzeit (bei 120 km je Richtung 120 km : 5 h): Der Rückweg fehlt in der Strecke, steckt aber in der Zeit.
 c 50 km/h wäre der Mittelwert der Geschwindigkeiten; gemittelt wird aber über die Zeit.
-d Die Durchschnittsgeschwindigkeit liegt näher an der langsameren Geschwindigkeit.
+d 52 km/h = (60 · 3 + 40 · 2) : 5: Die Fahrzeiten wurden als Gewichte vertauscht; die längere Zeit (3 h) gehört zur langsameren Geschwindigkeit.
 e 100 km/h ist die Summe der Geschwindigkeiten.
 
 #AP3
@@ -212,13 +212,13 @@ e Vertauscht entsteht 36, eine kleinere Zahl.
 I AP5-1
 Q Welchen Wert hat 0,48 × 0,25 : 0,06?
 A* 2
-B 5
+B 8
 C 12
 D 20
 E 50
 L 0,48 × 0,25 = 0,48 : 4 = 0,12. 0,12 : 0,06 = 2.
 K 0.48*0.25/0.06 ~ 2
-b Dieser Wert ergibt sich aus keinem der Rechenschritte.
+b 8 = 0,48 : 0,06: Der Faktor 0,25 wurde vergessen.
 c 0,12 ist das Zwischenergebnis; die Ziffernfolge 12 wurde hier als Ergebnis genommen.
 d Hier wurde das Komma um eine Stelle verschoben.
 e Hier wurde durch 0,0024 statt durch 0,06 geteilt.
@@ -318,14 +318,14 @@ I AP3-5
 Q Ein Boot fährt in ruhigem Wasser 12 km/h. Der Fluss strömt mit 4 km/h. Wie lange dauert eine Fahrt 16 km flussabwärts und wieder zurück?
 A 2 Stunden
 B 2 Stunden 40 Minuten
-C 2 Stunden 15 Minuten
+C 1 Stunde
 D* 3 Stunden
 E 4 Stunden
 L Flussabwärts 16 km/h: 1 Stunde. Flussaufwärts 8 km/h: 2 Stunden. Zusammen 3 Stunden.
 K 16/(12+4)+16/(12-4) ~ 3
 a 2 Stunden zählt nur den Rückweg.
 b 2 Stunden 40 Minuten ergibt sich ohne Strömung (32 km bei 12 km/h).
-c 2 Stunden 15 Minuten hat keine Grundlage in den Angaben.
+c 1 Stunde zählt nur den Hinweg flussabwärts (16 km bei 16 km/h).
 e 4 Stunden ergibt sich, wenn beide Strecken mit 8 km/h gerechnet werden.
 
 #AP3
@@ -341,7 +341,7 @@ K (3*8-3*2)/2 ~ 9
 a 6 Stunden wäre die Restzeit mit allen drei Maschinen.
 c 8 Stunden ist die ursprüngliche Gesamtzeit.
 d 12 Stunden bräuchten zwei Maschinen für den ganzen Auftrag.
-e 4 Stunden nimmt an, dass weniger Maschinen schneller fertig sind.
+e 4 Stunden = 6 h · 2/3: Die Restzeit für drei Maschinen wurde mit 2/3 malgenommen statt durch 2/3 geteilt; weniger Maschinen brauchen aber länger (6 h · 3/2 = 9 h).
 
 #AP3
 I AP3-7
@@ -407,16 +407,16 @@ e Quersumme 9, aber die Endung 30 ist nicht durch 4 teilbar.
 I AP5-3
 Q Welchen Wert hat 0,125 × 64 + 0,75 × 16?
 A 16
-B 18
+B 28
 C 24
-D 56
+D 140
 E* 20
 L 0,125 = 1/8, also 64 : 8 = 8. 0,75 = 3/4, also 16 · 3/4 = 12. Summe: 20.
 K 0.125*64+0.75*16 ~ 20
 a 16 ergibt sich, wenn der zweite Summand als 8 gerechnet wird.
-b 18 hat keinen der beiden Summanden richtig.
+b 28 = 16 + 12: 0,125 wurde als ein Viertel genommen (64 : 4 = 16 statt 64 : 8 = 8).
 c 24 ergibt sich, wenn der zweite Summand als 16 gerechnet wird.
-d 56 ergibt sich, wenn 0,125 · 64 als 44 gerechnet wird.
+d 140 = (8 + 0,75) · 16: Hier wurde von links nach rechts gerechnet; Punkt vor Strich verlangt, erst beide Produkte zu bilden und dann zu addieren.
 
 #AP5
 I AP5-4
@@ -443,7 +443,7 @@ D 40
 E 4000
 L Überschlag: 5 · 20 = 100. Durch 0,25 teilen heißt mit 4 multiplizieren: 400.
 K 4.98*20.1/0.25 ~ 400.4
-b 4 ergibt sich, wenn zweimal durch 5 geteilt wird.
+b 4 = 5 · 20 : 25: Das Komma in 0,25 wurde übersehen, also durch 25 statt durch 0,25 geteilt.
 c 25 ergibt sich, wenn mit 0,25 multipliziert statt geteilt wird.
 d 40 enthält einen Kommafehler.
 e 4000 enthält einen Kommafehler in die andere Richtung.
@@ -1071,4 +1071,4 @@ K 4+29*7 ~ 207
 b Das 29. Glied ist genau 200 und damit nicht größer als 200; gefragt ist das erste Glied über 200.
 c 28 = 196 : 7 ist die Zahl der Schritte bis zum Glied 200, nicht die Nummer eines Glieds; vom 1. Glied aus sind es $n - 1$ Schritte.
 d Das 31. Glied (214) ist größer als 200, aber nicht das erste; schon das 30. ist 207.
-e 50 = 200 : 4: Das erste Glied 4 wurde als Schrittweite genommen und dazu die Grenze 200 selbst mitgezählt; die Schrittweite ist die Differenz 7, und gesucht ist das erste Glied über 200.
+e 50 = 200 : 4: Die Grenze wurde durch das erste Glied 4 statt durch die Differenz 7 geteilt, als wären die Glieder Vielfache von 4.

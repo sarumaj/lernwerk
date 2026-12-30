@@ -34,7 +34,7 @@ T Distraktor | falsche Antwortoption; hier eine Angabe, die zu einem anderen Pat
 + 1. Fünf Angaben: Name, Alter, Beruf (und damit das Geschlecht: weiblich), Merkmal, Diagnose.
 + 2. Fast jede Angabe kann der Einstieg sein: „Wie alt ist die Person mit der Diagnose Schlüsselbeinbruch?“, „Welches Merkmal gehört zu Bergmann?“, „Wie heißt die Person mit dem Merkmal ‚lebt allein‘?“
 + 3. Auch Alter und Geschlecht zusammen sind ein Einstieg: „Welche Diagnose hat die Frau der Altersgruppe ca. 25 Jahre?“ Das funktioniert nur, wenn sie die einzige Frau dieser Gruppe ist.
-+ 4. Folgerung: Wer nur „Bergmann – Schlüsselbeinbruch“ lernt, kann von diesen Fragen höchstens eine sicher beantworten.
++ 4. Folgerung: Wer nur „Bergmann – Schlüsselbeinbruch“ lernt, kann keine dieser Fragen beantworten, nur die Frage nach Bergmanns Diagnose.
 +
 + **Beispiel 2: Die Zeit pro Person.** Wie viel Zeit hast du bei 15 Patienten für jeden, und was heißt das für die Technik?
 + 1. 6 Minuten = 360 Sekunden; 360 : 15 = 24 Sekunden pro Person.

@@ -1246,7 +1246,7 @@ C Lymphkapillare → Lymphknoten → große Vene → Brustlymphgang
 D Lymphkapillare → Lymphknoten → rechter kurzer Abfluss → große Vene
 E* Lymphkapillare → Lymphknoten → Brustlymphgang → große Vene
 L Absatz 2: Die Flüssigkeit tritt in die blind endenden Lymphkapillaren ein. Absatz 3 und 4: Auf dem Weg durch immer größere Gefäße passiert die Lymphe Lymphknoten und sammelt sich im Brustlymphgang, der in eine große Vene mündet; nur der rechte obere Körperabschnitt hat einen eigenen Abfluss.
-a Der Brustlymphgang ist laut Absatz 3 die Sammelstelle am Ende, die in die Vene mündet; die Knoten liegen auf dem Weg dorthin.
+a Der Brustlymphgang mündet laut Absatz 3 in eine große Vene; zwischen ihm und der Vene liegt also kein Lymphknoten. Die Knoten passiert die Lymphe laut Absatz 4 vorher, auf ihrem Weg zur Sammelstelle.
 b Die Lymphe beginnt laut Absatz 2 in den Lymphkapillaren; ein Lymphknoten kann nicht vor dem ersten Lymphgefäß liegen.
 c Der Brustlymphgang mündet laut Absatz 3 in die große Vene; wer die Vene davorsetzt, kehrt die Mündung um.
 d Den eigenen, kürzeren Abfluss hat laut Absatz 3 nur der rechte obere Körperabschnitt; der Unterschenkel gehört zum Gebiet des Brustlymphgangs.
@@ -1451,7 +1451,7 @@ e Die Makrophagen gehören laut Absatz 3 zur Entzündungsphase und kommen nach d
 I TV1-2dd2b2
 Y source:ai-checked
 P T6
-Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. In welcher Reihenfolge treten die folgenden Veränderungen im Bruchbereich nach dem Text auf?
+Q Ein Bruch heilt auf dem gewöhnlichen, indirekten Weg, und zwar an einer Stelle, die eher schlecht mit Sauerstoff versorgt ist und an der sich die Bruchenden ein wenig gegeneinander bewegen. Welche Antwort gibt die Abfolge der Veränderungen im Bruchbereich nach dem Text vollständig und in der richtigen Reihenfolge wieder?
 A* Bluterguss → lockeres Bindegewebe → Knorpel → Geflechtknochen → Lamellenknochen
 B Bluterguss → Knorpel → lockeres Bindegewebe → Geflechtknochen → Lamellenknochen
 C Bluterguss → lockeres Bindegewebe → Knorpel → Lamellenknochen → Geflechtknochen
@@ -1460,7 +1460,7 @@ E lockeres Bindegewebe → Bluterguss → Knorpel → Geflechtknochen → Lamell
 L Absatz 1: Zwischen den Bruchenden sammelt sich Blut, der Bluterguss (Frakturhämatom). Absatz 2: Das Hämatom wird durch lockeres Bindegewebe ersetzt; wo die Versorgung schlechter ist und sich die Bruchenden ein wenig bewegen, entsteht anschließend zunächst Knorpel (weicher Kallus). Absatz 3: Der Knorpel wird abgebaut und durch Geflechtknochen ersetzt (harter Kallus). Absatz 4: Beim Umbau ersetzen Osteoblasten den Geflechtknochen durch Lamellenknochen.
 b Laut Absatz 2 wird zuerst das Hämatom durch lockeres Bindegewebe ersetzt; erst anschließend entwickeln sich die Vorläuferzellen zu Knorpel- oder Knochenzellen. Wer den Knorpel vorzieht, übersieht diese Reihenfolge.
 c Lamellenknochen entsteht laut Absatz 4 erst beim Umbau, wenn der Geflechtknochen des harten Kallus abgebaut wird; wer ihn davorsetzt, verwechselt die dritte mit der vierten Phase.
-d Laut Absatz 2 bilden sich dort direkt Knochenzellen, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
+d D ist unvollständig: Es lässt den Knorpel aus, der laut Absatz 2 und 3 zwischen dem Bindegewebe und dem Geflechtknochen liegt, und behauptet damit, dass auf das Bindegewebe direkt Knochen folgt. Direkt Knochenzellen bilden sich laut Absatz 2 aber nur, wo die Versorgung gut ist und die Bruchenden ruhig liegen; die Frage beschreibt den anderen Fall, in dem zunächst Knorpel entsteht.
 e Laut Absatz 1 bildet sich zuerst der Bluterguss; erst in der zweiten Phase wird er durch Bindegewebe ersetzt. Die ersten beiden Gewebe sind vertauscht.
 
 #TV1

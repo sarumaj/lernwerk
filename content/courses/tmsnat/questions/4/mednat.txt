@@ -165,14 +165,14 @@ e Laktat entsteht aus dem Pyruvat, das die Mitochondrien nicht mehr verarbeiten 
 
 #MN3
 I MN3-3
-X Für eine Muskelkontraktion wird ATP gespalten. Der Vorrat an ATP reicht nur für ein bis zwei Sekunden. In den ersten Sekunden einer maximalen Belastung wird ATP aus Kreatinphosphat nachgebildet: Ein Enzym überträgt dessen Phosphatgruppe auf ADP. Sauerstoff ist dafür nicht nötig, und es entsteht kein Laktat. Der Vorrat an Kreatinphosphat ist nach etwa zehn Sekunden weitgehend verbraucht. In der Erholung wird er unter Verbrauch von ATP aus der Zellatmung wieder aufgefüllt.
+X Für eine Muskelkontraktion wird ATP gespalten. Der Vorrat an ATP reicht nur für ein bis zwei Sekunden. In den ersten Sekunden einer maximalen Belastung wird ATP aus Kreatinphosphat nachgebildet: Ein Enzym überträgt dessen Phosphatgruppe auf ADP. Sauerstoff ist dafür nicht nötig, und es entsteht kein Laktat. Der Vorrat an Kreatinphosphat ist nach etwa zehn Sekunden weitgehend verbraucht. In der Erholung wird er wieder aufgefüllt, und zwar nur mit ATP aus der Zellatmung.
 Q Welche Aussage lässt sich aus dem Text ableiten?
-A Ein 100-Meter-Sprint wird überwiegend durch Zellatmung gedeckt.
+A Ein 100-Meter-Sprint (etwa zehn Sekunden) wird überwiegend durch Zellatmung gedeckt.
 B Kreatinphosphat wird unter Bildung von Laktat gespalten.
 C Kreatinphosphat liefert die Energie direkt an die Myosinköpfe.
 D Ohne Sauerstoff kann aus Kreatinphosphat kein ATP nachgebildet werden.
 E* Das Auffüllen des Kreatinphosphats nach der Belastung setzt Zellatmung voraus.
-L Der Text sagt, dass der Vorrat in der Erholung unter Verbrauch von ATP aus der Zellatmung aufgefüllt wird.
+L Der Text sagt, dass der Vorrat in der Erholung nur mit ATP aus der Zellatmung aufgefüllt wird; ohne Zellatmung wird er also nicht aufgefüllt.
 a Für die ersten rund zehn Sekunden nennt der Text das Kreatinphosphat als Quelle.
 b Laut Text entsteht dabei kein Laktat.
 c Die Phosphatgruppe wird auf ADP übertragen; gespalten wird bei der Kontraktion ATP.
@@ -295,7 +295,7 @@ E Das Verhältnis der Fasertypen lässt sich durch Training beliebig verändern.
 L Der Text sagt, dass die Zahl der Mitochondrien durch Ausdauertraining in beiden Fasertypen zunimmt, also auch in Typ II.
 a Von einer Umwandlung spricht der Text nicht; es nehmen die Mitochondrien zu.
 b „Überwiegend ohne Sauerstoff“ schließt Mitochondrien nicht aus; ihre Zahl kann laut Text sogar zunehmen.
-c Über Sprinter und über „ausschließlich" sagt der Text nichts.
+c Über Sprinter und über „ausschließlich“ sagt der Text nichts.
 e Das Verhältnis ist laut Text überwiegend erblich festgelegt.
 
 #MN3
@@ -1160,7 +1160,7 @@ d Der Text nennt die Lunge als Ausnahme; für die meisten Organe gilt das Gegent
 #MN2
 I MN2-ee5a91
 Y source:ai-checked
-X Der Bergschläfer ist ein erfundenes kleines Säugetier. Im Sommer hält er seine Körpertemperatur bei etwa 37 °C. Ein Temperaturzentrum im Gehirn vergleicht dazu die Meldungen von Fühlern, die die Körpertemperatur messen, mit einem Sollwert. Liegt die gemessene Temperatur unter dem Sollwert, steigert das Zentrum die Wärmebildung im Körper; liegt sie darüber, drosselt es die Wärmebildung. Im Herbst legt das Tier Fettreserven an und zieht sich zum Winterschlaf in einen Bau zurück. Zu Beginn des Winterschlafs stellt das Gehirn den Sollwert auf etwa 5 °C. Die Wärmebildung ist dann fast eingestellt, und der Körper kühlt auf die Temperatur des Baus ab, solange diese nicht unter 5 °C liegt. Etwa alle zwei Wochen stellt das Gehirn den Sollwert für einen Tag wieder auf 37 °C: Das Tier wärmt sich innerhalb weniger Stunden auf, wacht auf und schläft danach wieder ein. Dieses Aufwärmen verbraucht einen großen Teil der Fettreserven.
+X Der Bergschläfer ist ein erfundenes kleines Säugetier. Im Sommer hält er seine Körpertemperatur bei etwa 37 °C. Ein Temperaturzentrum im Gehirn vergleicht laufend die Meldungen von Fühlern, die die Körpertemperatur messen, mit einem Sollwert. Liegt die gemessene Temperatur unter dem Sollwert, steigert das Zentrum die Wärmebildung im Körper; liegt sie darüber, drosselt es die Wärmebildung. Im Herbst legt das Tier Fettreserven an und zieht sich zum Winterschlaf in einen Bau zurück. Zu Beginn des Winterschlafs stellt das Gehirn den Sollwert auf etwa 5 °C. Die Wärmebildung ist dann fast eingestellt, und der Körper kühlt auf die Temperatur des Baus ab, solange diese nicht unter 5 °C liegt. Etwa alle zwei Wochen stellt das Gehirn den Sollwert für einen Tag wieder auf 37 °C: Das Tier wärmt sich innerhalb weniger Stunden auf, wacht auf und schläft danach wieder ein. Dieses Aufwärmen verbraucht einen großen Teil der Fettreserven.
 Q Mitten im Winterschlaf, während der Sollwert bei etwa 5 °C liegt, sinkt die Temperatur im Bau in einer Frostnacht auf −2 °C. Was lässt sich aus dem Text ableiten?
 A Das Tier bildet keine Wärme, weil die Wärmebildung im Winterschlaf eingestellt ist.
 B* Sinkt seine Körpertemperatur unter etwa 5 °C, steigert es die Wärmebildung.
@@ -1337,7 +1337,7 @@ e II ist ableitbar. Wer II streicht, verwechselt das Blockieren der Wirkung mit 
 
 #MN3B
 I MN3-d8e284
-Y source:ai-checked
+Y tag:leitungsbahnen source:ai-checked
 X Fällt Licht in ein Auge, melden Sinneszellen der Netzhaut das über den Sehnerv dieses Auges an zwei Kerngebiete im Mittelhirn, eines auf jeder Seite. Jedes der beiden Kerngebiete erhält dabei Signale von beiden Augen. Es gibt seine Befehle über den Augenmuskelnerv seiner Seite an den Ringmuskel der Iris desselben Auges weiter. Zieht sich der Ringmuskel zusammen, wird die Pupille eng. Deshalb verengen sich beim Gesunden auch dann beide Pupillen gleich stark, wenn Licht nur in ein Auge fällt. Die Weitstellung der Pupille im Dunkeln oder bei Aufregung übernimmt ein anderer Muskel der Iris, der vom Sympathikus gesteuert wird. Prüft ein Arzt den Reflex, leuchtet er nacheinander mit einer Lampe in jedes Auge und beobachtet dabei jedes Mal beide Pupillen. So kann er unterscheiden, ob eine Störung auf dem Weg der Meldung zum Mittelhirn oder auf dem Weg des Befehls zum Ringmuskel liegt.
 Q Bei einem Patienten ist der Sehnerv des linken Auges vollständig durchtrennt; alle anderen Strukturen sind intakt. Was ist nach dem Text zu erwarten?
 A Leuchtet der Arzt ins linke Auge, verengt sich nur die rechte Pupille.
