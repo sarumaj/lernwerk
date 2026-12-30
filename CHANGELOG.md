@@ -8,6 +8,8 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.2.0 - 2026-12-30
+
 - Protected courses: a course's `visibility` (`public`, `signed-in`, `{"groups": […]}`); only public courses reach the bundle, protected ones are age-encrypted packs (`content/packs/`, `scripts/packs.mjs`) that the server decrypts at runtime and serves through the API (`/api/courses`) to whom may see them, with their study sheets and a per-person offline copy (`/api/offline`, named and dated). CI checks without a key that no protected plaintext reaches `dist/` or the image (`scripts/check_packs.py`). Design: `docs/DESIGN-protected-courses.md`.
 - A loading indicator (violet and yellow, `role=status`, static under reduced motion) shows at once while the bundle loads: the build moves the inlined script and styles behind it; without JavaScript a note says so instead. The app shows the same indicator while it signs in and loads the learners.
 - Admins restore from a backup (one person's or everyone's, new download): preview, merge or replace per person and course, typed confirmation, refused when the stored copy changed meanwhile, logged. Learners and guests load their own backup by merging it.
@@ -16,6 +18,14 @@ Unreleased section.
   and personal-best milestones, answer streaks of 5 and 10, comfort after three misses, subject tips
   on a tap (from `course.json`), a wink, a spin, sleep when idle, confetti, a draggable corner and a
   talk setting (quietly, normally, a lot) with a rate limit for spontaneous lines
+
+### Dependencies
+
+- vite 8 with @vitejs/plugin-react 6, lock file refreshed
+- update react monorepo to v19
+- update node.js to v26
+- update dependency jose to v6
+- pin dependencies
 
 ## 0.1.0 - 2026-12-29
 
