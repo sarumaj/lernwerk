@@ -37,20 +37,20 @@ Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then op
 
 | Part                                                 | Lessons | Questions            |
 |------------------------------------------------------|---------|----------------------|
-| Biologie, Chemie, Physik, Mathematik                 | 111     | 378                  |
+| Biologie, Chemie, Physik, Mathematik                 | 111     | 379                  |
 | Medizinisch-naturwissenschaftliches Grundverständnis | 4       | 95                   |
-| Quantitative und formale Probleme                    | 6       | 85                   |
+| Quantitative und formale Probleme                    | 7       | 93                   |
 | Textverständnis                                      | 3       | 80 (16 texts)        |
 | Fakten lernen                                        | 3       | generated in the app |
 | Diagramme und Tabellen                               | 5       | 108                  |
-| Arithmetisches Problemlösen                          | 5       | 64                   |
+| Arithmetisches Problemlösen                          | 9       | 69                   |
 | Hintergrundwissen                                    | 5       | none                 |
 | Strategie und Testtag                                | 4       | none                 |
 
-- 146 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
+- 151 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
   self-test; 90 figures (7 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also
   a PDF study sheet (Lernzettel).
-- 810 questions, each with a worked solution and a note on every wrong option. 438 carry an
+- 824 questions, each with a worked solution and a note on every wrong option. 452 carry an
   arithmetic check that the build evaluates.
 - All 7 task groups can be simulated with their real size and time, and the whole test day runs in
   the order of the test (156 questions, 298 minutes, 1 break).

@@ -9,7 +9,7 @@ M3	Mathematik	Mathematik	Flächen- und Volumenberechnungen
 M4K	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Kombinatorik: Zählen und Anordnen
 M4A	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Kombinatorik: Auswählen (k aus n)
 M4	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Wahrscheinlichkeit
-M4S	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Statistik und Testgüte
+M4S	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Statistik: Lage und Streuung
 PE1	Physik	Größen und Einheiten	SI-Einheiten (Basis und abgeleitet)
 PE2	Physik	Größen und Einheiten	Winkelmaße (Grad und Radiant)
 PE3	Physik	Größen und Einheiten	SI-Präfixe
@@ -113,12 +113,17 @@ QF1	Quantitative und formale Probleme	Quantitative und formale Probleme	Proporti
 QF2	Quantitative und formale Probleme	Quantitative und formale Probleme	Einheiten und Größenordnungen
 QF3	Quantitative und formale Probleme	Quantitative und formale Probleme	Formeln und Abhängigkeiten
 QF4	Quantitative und formale Probleme	Quantitative und formale Probleme	Mischen, Verdünnen, Anteile
+QF4T	Quantitative und formale Probleme	Quantitative und formale Probleme	Diagnostische Tests und bedingte Wahrscheinlichkeit
 QF5	Quantitative und formale Probleme	Quantitative und formale Probleme	Exponentielle Vorgänge und Logarithmus
 QF6	Quantitative und formale Probleme	Quantitative und formale Probleme	Raten und Bilanzen
 AP1	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Gleichungen aus Texten
-AP2	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Verhältnisse und Durchschnitte
+AP2	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Verhältnisse und Maßstab
+AP2D	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Durchschnitte und erwartete Anzahlen
+AP2Z	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Prozente und Zinsen in Textaufgaben
 AP3	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Bewegung, Arbeit, Zeit
-AP4	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Zahlen, Teiler, Folgen
+AP4F	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Zahlenfolgen
+AP4	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Teiler, Reste, Ziffern
+AP4W	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Abzählen und Wahrscheinlichkeit in Textaufgaben
 AP5	Arithmetisches Problemlösen	Arithmetisches Problemlösen	Kopfrechnen und Überschlagen
 DT1	Diagramme und Tabellen	Diagramme lesen	Achsen, Skalen, Einheiten
 DT2	Diagramme und Tabellen	Diagramme lesen	Kurvenverläufe und Steigungen

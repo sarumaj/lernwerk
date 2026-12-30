@@ -8,7 +8,7 @@ NW-MG	1	Mathematische Grundlagen: Rechnen, Brüche, Gleichungen, Wurzeln	-	-	A	M
 NW-M1	1	Potenzrechnung, Logarithmus	P6	S. 1	O	M1*	11	4	
 NW-M2	1	Prozentrechnung	P6	S. 1	O	M2	7	4	
 NW-M3	1	Flächen- und Volumenberechnungen	P6	S. 1	O	M3	7	3	
-NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4*	16	4	
+NW-M4	1	Wahrscheinlichkeit, Kombinatorik und Statistik	P6	S. 1	O	M4*	17	4	
 NW-PE1	1	SI-Einheiten (Basis und abgeleitet)	P6	S. 1	O	PE1	3	3	
 NW-PE2	1	Winkelmaße (Grad und Radiant)	P6	S. 1	O	PE2	3	3	
 NW-PE3	1	SI-Präfixe für Zehnerpotenzen	P6	S. 1	O	PE3	4	4	
@@ -122,13 +122,14 @@ MN-MIX	2	Simulation: höchstens 60 % Aussagen I–III (Broschüre: 5 von 8 Beisp
 MN-REGEL	2	Regelkreise, Plus/Minus-Pfeile	P2	S. 35	O	MN2	29	20	
 MN-BAHNEN	2	Leitungsbahnen, Versorgungsgebiete von Nerven und Gefäßen	P2	S. 35–36	O	MN2,MN3	15	15	tag:leitungsbahnen
 MN-STIMULUS	2	Einleitungstext mit 100–250 Wörtern	P2	S. 7–11	O	MN*	71	20	words:100-250
-QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P7	-	O	QF*	85	80	
+QF-POOL	3	Quantitative und formale Probleme, 20 Aufgaben	P7	-	O	QF*	93	80	
 QF-PROP	3	Proportionale und umgekehrt proportionale Zusammenhänge	P2	S. 39–40	O	QF1	15	15	
 QF-EINHEIT	3	Einheiten und Dimensionen, Einheitengleichung	P2	S. 41–42	O	QF2	15	15	
 QF-FORMEL	3	Formeln aufstellen und umformen	P2	S. 41	O	QF3	30	30	
 QF-SYMBOL	3	Formeln mit symbolischen Antwortoptionen	P2	S. 41	O	QF3	19	15	format:symbolisch
-QF-AUFTEIL	3	Aufteilungen, günstigster und ungünstigster Fall	P2	S. 39	O	QF4,QF6	15	15	
-QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	10	10	
+QF-AUFTEIL	3	Aufteilungen, günstigster und ungünstigster Fall	P2	S. 39	O	QF4,QF6	17	15	
+QF-TEST	3	Diagnostische Tests: Vierfeldertafel, Vorhersagewerte, erwartete Anzahlen	-	-	A	QF4T	4	4	
+QF-EXP	3	Potenzen, exponentielle Vorgänge, Logarithmus	P2	S. 38	O	QF5	12	10	
 FL-EINPRAEG	4	Fakten lernen, Einprägephase 6 Minuten	P7	-	O	FL1,FL2	1	1	setting:facts.minutes=6
 FL-FAELLE	4	Fakten lernen, 15 Fälle	P7	-	O	FL1	1	1	setting:facts.cases=15
 FL-REPRO	6	Fakten lernen, Reproduktionsphase nach dem Textverständnis	P7	-	O	FL1,FL3	1	1	setting:testDay.6.exam=Fakten lernen
@@ -151,12 +152,12 @@ DT-MEHRFACH	7	Mehrteilige Abbildung	-	-	A	DT*	5	5	chart:multi
 DT-GEGENBSP	7	Ein Gegenbeispiel widerlegt die Aussage	P2	S. 50	O	DT5	22	4	
 DT-ACHSEN	7	Achsen, Skalen, Einheiten	P2	S. 50–52	O	DT1	23	4	
 DT-ANTEILE	7	Anteile und Raten, Prozent und Prozentpunkte	S2	-	S	DT4	24	8	
-AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P7	-	O	AP*	64	64	
-AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2,AP4,AP5	53	0	
+AP-POOL	8	Arithmetisches Problemlösen, 16 Aufgaben	P7	-	O	AP*	69	64	
+AP-KATALOG	8	Arithmetisches Problemlösen (HAM-Nat "Logisches Denken")	P5	S. 1	O	AP1,AP2*,AP4*,AP5	58	0	
 AP-BEWEGUNG	8	Bewegung, Arbeit, Zeit	S1	-	S	AP3	11	10	
-AP-ZINS	8	Zinsrechnung	S2	-	S	AP*	6	5	tag:zinsen
+AP-ZINS	8	Zinsrechnung	S2	-	S	AP*	7	5	tag:zinsen
 AP-GEOM	8	Geometrie in Textaufgaben	S2	-	S	AP*	6	5	tag:geometrie
-AP-WAHRSCH	8	Wahrscheinlichkeit und Kombinatorik in Textaufgaben	S1	-	S	AP*	6	5	tag:wahrscheinlichkeit
+AP-WAHRSCH	8	Wahrscheinlichkeit und Kombinatorik in Textaufgaben	S1	-	S	AP*	7	5	tag:wahrscheinlichkeit
 ST-ZEIT	-	Zeiten der Aufgabengruppen, Pause	P7	-	O	ST1	0	0	
 ST-WERTUNG	-	Ein Punkt je richtige Antwort, kein Abzug, Testwert und Prozentrang	P3	§ 10–12	O	ST2	0	0	
 ST-LERNPLAN	-	Lernplan bis November 2027	-	-	A	ST3	0	0	

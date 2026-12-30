@@ -838,3 +838,19 @@ a 100 l = 2 l · 50: Hier wurde nur der Längenfaktor genommen; Volumen wachsen 
 b 5 000 l = 2 l · 50²: Das ist der Faktor für Flächen; für Volumen gilt 50³.
 c 25 000 l: Hier wurde 50³ als 12 500 gerechnet; richtig ist 50 · 50 · 50 = 2500 · 50 = 125 000.
 d 125 000 l ist nur der Faktor 50³; die 2 l des Modells wurden nicht mitmultipliziert.
+
+#M4S
+I M4S-ebe91e
+Y source:ai-checked
+Q Welche Standardabweichung haben die fünf Messwerte 3, 5, 7, 9 und 11, wenn man durch die Anzahl n der Werte teilt (gerundet)?
+A 8
+B 2,4
+C* 2,8
+D 0
+E 3,2
+L Mittelwert: 35 : 5 = 7. Abweichungen: −4, −2, 0, 2, 4. Quadrate: 16, 4, 0, 4, 16; Summe 40. Mittel der Quadrate (Varianz): 40 : 5 = 8. Standardabweichung: √8 ≈ 2,8 (2,8² = 7,84 < 8 < 8,41 = 2,9², also liegt √8 zwischen 2,8 und 2,9; wegen 2,85² ≈ 8,12 > 8 gerundet 2,8).
+K (40/5)**0.5 ~ 2.83
+a 8 ist die Varianz, das Mittel der quadrierten Abweichungen; die Wurzel wurde nicht gezogen.
+b 2,4 = 12 : 5 ist der Mittelwert der Beträge der Abweichungen; die Standardabweichung quadriert die Abweichungen erst, mittelt dann und zieht die Wurzel.
+d 0 entsteht, wenn man die Abweichungen ohne Quadrieren addiert: Ihre Summe ist immer null.
+e 3,2 ≈ √10 = √(40 : 4): Es wurde durch n − 1 = 4 geteilt (Stichprobenformel); verlangt ist die Teilung durch n = 5.

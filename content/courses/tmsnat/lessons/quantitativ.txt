@@ -2,7 +2,7 @@
 Z Du kannst erkennen, ob zwei Größen proportional oder antiproportional zusammenhängen.
 Z Du kannst mehrstufige Dosierungs- und Infusionsaufgaben in Einzelschritte zerlegen.
 Z Du kannst bei Dreisätzen mit mehreren Größen jede Größe einzeln betrachten und das Ergebnis sinnvoll runden.
-E Die Aufgabengruppe „Quantitative und formale Probleme" prüft, ob du mit Größen, Einheiten und Formeln sicher umgehst. Vorwissen wird kaum verlangt; alles Nötige steht im Text. Der häufigste Aufgabentyp ist der Dreisatz in medizinischer Verkleidung. Die Rechnungen selbst sind leicht; Punkte gehen verloren, weil ein Schritt fehlt, eine Einheit nicht umgerechnet wird oder ein antiproportionaler Zusammenhang proportional gerechnet wird. Ein fester Ablauf schützt davor.
+E Die Aufgabengruppe „Quantitative und formale Probleme“ prüft, ob du mit Größen, Einheiten und Formeln sicher umgehst. Vorwissen wird kaum verlangt; alles Nötige steht im Text. Der häufigste Aufgabentyp ist der Dreisatz in medizinischer Verkleidung. Die Rechnungen selbst sind leicht; Punkte gehen verloren, weil ein Schritt fehlt, eine Einheit nicht umgerechnet wird oder ein antiproportionaler Zusammenhang proportional gerechnet wird. Ein fester Ablauf schützt davor.
 = Zwei Grundmuster
 - Proportional: doppelt so viel A → doppelt so viel B; der Quotient bleibt gleich
 - Antiproportional: doppelt so viel A → halb so viel B; das Produkt bleibt gleich
@@ -11,7 +11,7 @@ E Die Aufgabengruppe „Quantitative und formale Probleme" prüft, ob du mit Gr�
 - Bei mehreren Einflussgrößen jede einzeln behandeln: Doppelt so viele Geräte und die halbe Zeit ergeben dieselbe Menge. Man multipliziert die einzelnen Faktoren
 B proportional.svg | Proportional: Gerade durch den Ursprung. Antiproportional: Hyperbel, das Produkt bleibt gleich.
 = Dosierung und Infusion
-- Dosierungen: Tagesdosis in mg/kg × Körpermasse → Tagesmenge → durch Zahl der Gaben → mit der Konzentration in ml umrechnen
+- Dosierungen: Tagesdosis in mg/kg × Körpermasse → Tagesmenge → durch Zahl der Gaben → durch die Konzentration (mg/ml) teilen, das ergibt das Volumen in ml
 - Infusionsraten: erst mg/min, dann ml/min, zuletzt ml/h (× 60)
 - Tropfgeschwindigkeit: ml/h × Tropfen pro ml : 60 = Tropfen pro Minute
 - Die Konzentration einer Lösung ist ein Dreisatz für sich: 100 mg in 5 ml sind 20 mg/ml. Gesucht ist meist das Volumen: Menge : Konzentration
@@ -53,6 +53,11 @@ T Perfusor | Spritzenpumpe, die eine kleine Menge Lösung sehr gleichmäßig zuf
 ? - Antiproportionale Aufgaben proportional rechnen (mehr Personen, mehr Zeit).
 + - µg und mg oder Minuten und Stunden nicht umrechnen; der Fehler um den Faktor 60 oder 1000 steht fast immer als Antwortoption da.
 + - Die Zahl der Gaben vergessen und die Tagesdosis als Einzeldosis nehmen.
+U Ein Patient (80 kg) soll 0,1 mg/kg eines Wirkstoffs erhalten; die Lösung enthält 2 mg/ml. Wie viel ml werden aufgezogen? | Erst die Dosis in mg, dann durch die Konzentration teilen. | 0,1 · 80 = 8 mg; 8 mg : 2 mg/ml = 4 ml.
+U 1 000 ml Infusion sollen in 8 h einlaufen; 1 ml sind 20 Tropfen. Wie viele Tropfen pro Minute sind einzustellen? | Erst ml/h, dann Tropfen pro Stunde, dann pro Minute. | 125 ml/h · 20 = 2 500 Tropfen/h; 2 500 : 60 ≈ 42 Tropfen/min.
+U Ein Perfusor soll 5 µg/(kg · min) für einen Patienten mit 70 kg liefern. Die Lösung enthält 1 mg/ml. Welche Rate in ml/h? | Erst µg/min, dann µg/h, dann mg/h und ml/h. | 5 · 70 = 350 µg/min = 21 000 µg/h = 21 mg/h, also 21 ml/h.
+U 4 Pflegekräfte brauchen für eine Station 3 h. Wie lange brauchen 6, und wie lange brauchen 6 für zwei solche Stationen? | Arbeitsmenge in Personenstunden; mehr Arbeit verlängert, mehr Personen verkürzen. | 12 Personenstunden : 6 = 2 h; für zwei Stationen 24 : 6 = 4 h.
+U Prüfe an der Tabelle x = 2, 4, 5 und y = 10, 5, 4, ob y proportional oder antiproportional zu x ist. | Quotient oder Produkt für alle drei Paare bilden. | Produkte 20, 20, 20: antiproportional (y = 20/x).
 F Ein Kind (20 kg) erhält 15 mg/kg pro Tag in 3 Gaben. Wie viel mg pro Gabe? | 300 mg pro Tag, also 100 mg pro Gabe.
 F 500 ml sollen in 4 h einlaufen. Welche Rate ist einzustellen? | 125 ml/h.
 F Eine Lösung enthält 50 mg in 2 ml. Wie viel ml enthalten 125 mg? | 5 ml.
@@ -122,6 +127,10 @@ T Vorsilbe | Zeichen vor einer Einheit für eine Zehnerpotenz, z. B. m = 10⁻³
 ? - Deziliter übersehen: 1 mg/dl = 10 mg/l; beim Umrechnen von mg/dl in mg/l wird der Zahlenwert mit 10 multipliziert.
 + - Vergessen, bei Einheiten im Nenner die Richtung umzukehren: Aus „pro Minute“ wird „pro Stunde“ durch Malnehmen mit 60, nicht durch Teilen.
 + - µl und ml oder µg und mg verwechseln; der Fehler um den Faktor 1000 führt zu einer typischen falschen Option.
+U Rechne 3 mg/min in g/Tag um. | Zähler und Nenner getrennt umrechnen: mg in g, Minute in Tag. | 3 mg/min · 1 440 min/Tag = 4 320 mg/Tag = 4,32 g/Tag.
+U Glucose: 99 mg/dl. Wie viel mmol/l sind das? (M = 180 g/mol) | mg/dl → mg/l (× 10), dann durch die molare Masse (mg/mmol). | 990 mg/l : 180 mg/mmol = 5,5 mmol/l.
+U Ein Erwachsener hat 5 l Blut mit 5 · 10⁶ Erythrozyten pro µl. Wie viele Erythrozyten sind das insgesamt? | Liter in µl umrechnen; Zehnerpotenzen multiplizieren heißt Exponenten addieren. | 5 l = 5 · 10⁶ µl; 5 · 10⁶ · 5 · 10⁶ = 2,5 · 10¹³.
+U Welche Einheit hat die Konstante k in Q = k · A · Δt, wenn Q eine Energie (J), A eine Fläche (m²) und Δt eine Zeit (s) ist? | Nach k umstellen, dann die Einheiten einsetzen. | k = Q : (A · Δt), also J/(m² · s) = W/m².
 F Rechne 90 mg/dl in g/l um. | 0,9 g/l.
 F Wie viele Sekunden hat ein Tag? | 86 400.
 F Rechne 72 km/h in m/s um. | 20 m/s.
@@ -138,6 +147,16 @@ E Viele Aufgaben geben eine Formel vor und fragen, was passiert, wenn eine Grö�
 - Nach der gesuchten Größe umstellen, erst dann einsetzen
 - Umstellen: auf beiden Seiten dasselbe tun; die gesuchte Größe allein auf eine Seite bringen
 - Reihenfolge beim Umstellen: zuerst wegschaffen, was zuletzt gerechnet würde. Bei $B = m / h^2$ nach h: erst mit h² malnehmen und durch B teilen ($h^2 = m/B$), dann die Wurzel ziehen
+= Formelzeichen lesen
+P Formeln im TMS benutzen Zeichen, die im Text oft nicht erklärt werden. Sie sind keine eigene Rechenart, sondern Abkürzungen, und wer sie laut übersetzt, versteht die Formel: Ein **Index** (tiefgestellt) unterscheidet Größen derselben Art, ein **Δ** steht für eine Differenz, ein **Punkt** über dem Buchstaben für eine Rate pro Zeit. Diese Lesart hilft auch beim Umstellen, denn eine Größe mit Index ist eine ganz normale Variable: $c_a$ und $c_v$ sind zwei verschiedene Zahlen, so verschieden wie $a$ und $b$.
+- Index: $c_a$ und $c_v$ (arterielle und venöse Konzentration), $V_S$ (Schlagvolumen), $m_1$ und $m_2$ (zwei Massen). Der Index ist ein Name, keine Hochzahl und kein Faktor
+- Δ (Delta): Differenz zweier Werte, „nachher minus vorher“ oder „hier minus dort“. $\Delta p = p_1 - p_2$ ist ein Druckunterschied, $\Delta T = T_2 - T_1$ eine Temperaturänderung. Eine Temperaturdifferenz ist in Kelvin und Grad Celsius gleich groß
+- Punkt über dem Buchstaben: Menge pro Zeit. $\dot{V}$ ist ein Volumenstrom (l/min), $\dot{Q}$ ein Wärmestrom (W), $\dot{m}$ ein Massenstrom (g/s); bei gleichmäßigem Fluss ist $\dot{V} = V / t$
+- ~ oder ∝: „proportional zu“, also gleich bis auf einen festen Faktor. R ∝ 1/r⁴ heißt R = k/r⁴ mit einer Konstanten k
+- ≈: „ungefähr gleich“; := heißt „ist definiert als“; ≡ steht je nach Zusammenhang für „identisch gleich“ oder ebenfalls für eine Definition
+- Σ (Sigma): Summe; $\sum x_i$ heißt $x_1 + x_2 + \ldots + x_n$. $\bar{x}$ (x mit Strich) ist meist ein Mittelwert
+- Griechische Buchstaben sind gewöhnliche Variablen: λ (Wellenlänge oder Zerfallskonstante), ρ (Dichte), η (Viskosität), τ (Zeitkonstante); ihre Bedeutung steht im Aufgabentext
+- Zwei Buchstaben nebeneinander ohne Zeichen sind ein Produkt (ab = a · b). Ausnahme: Abkürzungen, die als Name erkennbar sind (HZV, SV, HF, BMI). Im Zweifel klärt der Text, ob „HF“ ein Produkt oder eine Größe ist
 = Formeln aufstellen
 - Den Text Satz für Satz übersetzen: „je“ und „pro“ heißen geteilt durch, „proportional zu“ heißt mal einer Konstanten, „um p % mehr“ heißt mal $(1 + p/100)$
 - Schrittweise aufbauen: erst die Menge je Einheit (je Kilogramm, je Minute), dann mit der Zahl der Einheiten multiplizieren
@@ -180,85 +199,241 @@ T Grenzfall | einfacher Sonderfall, an dem man eine Formel prüft (eine Größe 
 + 2. Formel: $N = \dfrac{7 \cdot w \cdot D}{T}$.
 + 3. Einheitenprobe: mg : mg ergibt eine reine Zahl, wie es sein muss.
 + 4. Zahlenprobe mit w = 2, D = 500 mg, T = 250 mg: 14 Tage · 2 Tabletten = 28; die Formel gibt 7 · 2 · 500 : 250 = 28.
++
++ **Beispiel 5 (TMS-Niveau): Formelzeichen lesen und umstellen.** Für die Sauerstoffaufnahme gilt $\dot{V}_{O_2} = V_S \cdot f \cdot (c_a - c_v)$ mit dem Schlagvolumen $V_S$, der Herzfrequenz $f$ und dem Sauerstoffgehalt $c_a$ (arteriell) und $c_v$ (venös). Gesucht ist $c_v$, wenn $\dot{V}_{O_2}$ = 0,3 l/min, $V_S$ = 0,075 l, $f$ = 80/min und $c_a$ = 0,2 l O₂ pro l Blut.
++ 1. Übersetzen: $\dot{V}_{O_2}$ ist eine Rate (l O₂ pro Minute), $c_a - c_v$ eine Differenz; $c_a$ und $c_v$ sind zwei verschiedene Größen.
++ 2. Umstellen, zuerst den Faktor vor der Klammer wegschaffen: $c_a - c_v = \dot{V}_{O_2} / (V_S \cdot f)$, dann $c_v = c_a - \dot{V}_{O_2} / (V_S \cdot f)$.
++ 3. Einsetzen: $V_S \cdot f$ = 0,075 l · 80/min = 6 l/min; 0,3 : 6 = 0,05; $c_v$ = 0,2 − 0,05 = 0,15 l O₂ pro l Blut.
++ 4. Einheitenprobe: (l/min) : (l/min) ergibt l O₂ pro l Blut, wie bei $c_a$.
 ! Merke: Mit Faktoren rechnen, nicht mit Prozenten. Erst umstellen, dann einsetzen; jede Größe für sich betrachten, dann multiplizieren.
 ? - Nur die Änderung potenzieren (0,5² statt 1,5²).
++ - Einen Index wie eine Hochzahl oder einen Faktor behandeln: $c_a$ ist eine eigene Größe, nicht $c \cdot a$.
++ - Bei Δ die Reihenfolge vertauschen und so das Vorzeichen falsch erhalten.
 + - Eine Größe im Nenner wie eine im Zähler behandeln: Doppelte Länge im Nenner halbiert das Ergebnis.
 + - Formeloptionen nur mit Einsen oder gleichen Zahlen prüfen; dann sehen falsche Formeln oft richtig aus.
+U Stelle $s = \frac{1}{2} a t^2$ nach $t$ um. | Was zuletzt gerechnet würde, zuerst wegschaffen: erst mal 2 und durch a, dann die Wurzel. | $t^2 = 2s/a$, also $t = \sqrt{2s/a}$ (t positiv).
+U Stelle $\frac{1}{f} = \frac{1}{g} + \frac{1}{b}$ nach $b$ um. | Erst $\frac{1}{b}$ allein stellen, dann auf einen Nenner bringen, dann den Kehrwert. | $\frac{1}{b} = \frac{1}{f} - \frac{1}{g} = \frac{g - f}{f g}$, also $b = \frac{f g}{g - f}$.
+U Die Leistung ist $P = U^2 / R$. Die Spannung steigt um 10 %, der Widerstand sinkt um 10 %. Um wie viel Prozent ändert sich P ungefähr? | Jeden Faktor für sich: U im Quadrat, R im Nenner. | 1,1² : 0,9 = 1,21 : 0,9 ≈ 1,34, also etwa +34 %.
+U Ein Volumenstrom $\dot{V}$ = 5 l/min fließt 2 Stunden lang. Welches Volumen ist geflossen? | Der Punkt heißt „pro Zeit“: Volumen = Rate · Zeit, Einheiten angleichen. | 5 l/min · 120 min = 600 l.
+U Die Tagesdosis beträgt 2 mg pro kg Körpermasse m und wird auf n gleiche Gaben verteilt. Welche Formel liefert die Einzeldosis E? | Satz für Satz übersetzen, dann mit kleinen Zahlen prüfen. | $E = \frac{2 \cdot m}{n}$ (E in mg, m in kg). Probe: m = 10, n = 2 ergibt 10 mg pro Gabe, und 20 mg am Tag sind 2 mg/kg.
 F y ist proportional zu x². Wie ändert sich y, wenn x verdreifacht wird? | y wird neunmal so groß.
+F Was bedeutet der Punkt in $\dot{V}$? | Eine Rate: Volumen pro Zeit (Volumenstrom).
+F Was bedeutet $\Delta p$? | Eine Differenz zweier Drücke, etwa $p_1 - p_2$.
 F Stelle p·V = n·R·T nach T um. | T = p·V / (n·R).
 F Zwei Pumpen leeren einen Beutel allein in je 2 Stunden. Wie lange brauchen sie zusammen? | 1 Stunde: Zusammen schaffen sie je Stunde 1/2 + 1/2 = 1 Beutel.
 F Der Widerstand ist proportional zu 1/r⁴. Was bewirkt eine Verdopplung des Radius? | Der Widerstand sinkt auf 1/16.
 F Die Fallzeit ist proportional zu √h. Auf welches Vielfache muss h steigen, damit die Fallzeit sich verdreifacht? | Auf das Neunfache.
 
 #QF4
-Z Du kannst Misch- und Verdünnungsaufgaben über eine Mengenbilanz lösen.
-Z Du kannst aus Sensitivität, Spezifität und Häufigkeit den Vorhersagewert eines Tests berechnen.
-Z Du kannst mit dem Mischungskreuz ein Mischungsverhältnis bestimmen und Überschneidungen zweier Gruppen abschätzen.
-E Bei Mischungen und Anteilen hilft immer derselbe Gedanke: Die Menge des betrachteten Stoffs geht nicht verloren. Derselbe Bilanzgedanke löst auch die Aufgaben zu diagnostischen Tests, bei denen die Intuition fast immer danebenliegt. Statt mit Formeln für jeden Fall zu arbeiten, schreibt man auf, wie viel Stoff (oder wie viele Personen) vorher da sind und wie viel nachher, und rechnet den Anteil erst ganz am Schluss.
-= Mischen und Verdünnen
-- Bilanz aufstellen: Menge des gelösten Stoffs vorher = nachher
-- Verdünnen: c₁·V₁ = c₂·V₂; reiner Stoff = Anteil × Volumen
-- Mischen zweier Lösungen: (c₁·V₁ + c₂·V₂) : (V₁ + V₂); dabei rechnet man das Volumen der Mischung als Summe (beim Mischen von Ethanol und Wasser nur näherungsweise)
-- Die Mischkonzentration liegt immer zwischen den beiden Ausgangskonzentrationen, und näher bei der Lösung, von der man mehr nimmt. Eine Option außerhalb dieses Bereichs fällt sofort weg
-- Austausch (Blutverlust mit Ersatz): Der Anteil sinkt um den Bruchteil des ausgetauschten Volumens
-- Bei wiederholtem Austausch wird der Faktor jedes Mal angewendet: Zweimal ein Viertel ersetzen ergibt 0,75 · 0,75 ≈ 0,56 des Anfangswerts, nicht die Hälfte
-- Mischungskreuz: Die Volumina verhalten sich umgekehrt wie die Abstände der Konzentrationen zur Zielkonzentration
-- Der Grund: Was die starke Lösung zu viel hat, muss die schwache genau ausgleichen. Je weiter eine Lösung vom Ziel entfernt ist, desto weniger braucht man von ihr
+Z Du kannst Misch-, Verdünnungs- und Austauschaufgaben über eine Mengenbilanz lösen und das Mischungskreuz begründen.
+Z Du kannst mit Massenanteilen und der Reinheit eines Pulvers rechnen.
+Z Du kannst die kleinste und größte Überschneidung zweier Gruppen bestimmen und mit dem ungünstigsten Fall (Schubfachprinzip) rechnen.
+E Bei Mischungen und Anteilen hilft immer derselbe Gedanke: Die Menge des betrachteten Stoffs geht nicht verloren. Statt für jeden Fall eine eigene Formel zu lernen, schreibt man auf, wie viel Stoff vorher da ist und wie viel nachher, und rechnet den Anteil erst ganz am Schluss. Derselbe Zählgedanke löst auch die Aufgaben zu Überschneidungen und zum ungünstigsten Fall: Man zählt Personen oder Gegenstände, nicht Prozente. Diagnostische Tests (Vierfeldertafel, Vorhersagewerte) haben eine eigene Lektion: „Diagnostische Tests und bedingte Wahrscheinlichkeit“.
+= Die Mengenbilanz
+P Eine Konzentration oder ein Anteil sagt, wie viel gelöster Stoff in einer bestimmten Menge Lösung steckt. Drei Angaben kommen vor: der **Massenanteil** (0,9 % Kochsalz: 0,9 g Salz in 100 g Lösung), der **Volumenanteil** (70 Vol.-% Ethanol: 70 ml Ethanol in 100 ml Lösung) und die **Masse pro Volumen** (eine 5-%-Glucoselösung zur Infusion: 5 g Glucose in 100 ml Lösung). Die **Menge des gelösten Stoffs** ist darum immer Anteil mal Gesamtmenge: In 300 ml einer Glucoselösung mit 5 g pro 100 ml stecken 15 g Glucose, in 300 ml Ethanol-Lösung mit 70 Vol.-% stecken 210 ml Ethanol. Beim Verdünnen kommt nur Lösungsmittel hinzu, beim Mischen kommen zwei Stoffmengen zusammen; verschwinden kann der gelöste Stoff nicht. Daraus folgt die **Bilanz**: Stoff vorher = Stoff nachher. Erst wenn die Stoffmenge feststeht, teilt man durch die neue Gesamtmenge.
+- Verdünnen: c₁ · V₁ = c₂ · V₂. Links steht der Stoff vor dem Verdünnen, rechts nach dem Verdünnen; beide sind gleich, weil nur Wasser hinzukommt. Gesucht ist meist V₂ (das Endvolumen) oder die Wassermenge V₂ − V₁
+- Mischen zweier Lösungen: c = (c₁ · V₁ + c₂ · V₂) : (V₁ + V₂). Das ist ein gewichteter Mittelwert der Konzentrationen, gewichtet mit den Volumina; so rechnet man bei Volumenanteilen und bei Masse pro Volumen. Bei Massenanteilen gewichtet man genauso mit den Massen: w = (w₁ · m₁ + w₂ · m₂) : (m₁ + m₂). Das Volumen der Mischung rechnet man als Summe (bei Ethanol und Wasser stimmt das nur näherungsweise, weil das Gemisch etwas schrumpft; Aufgaben sagen dann, dass man es vernachlässigt)
+- Die Mischkonzentration liegt immer zwischen den beiden Ausgangskonzentrationen, und zwar näher bei der Lösung, von der man mehr nimmt. Eine Option außerhalb dieses Bereichs fällt sofort weg
+- Wasser ist eine Lösung mit 0 %; reiner Stoff (etwa reines Ethanol) eine mit 100 %. So wird auch „Wasser zugeben“ oder „reinen Stoff zugeben“ zu einer gewöhnlichen Mischaufgabe
+- Massen- und Volumenanteile nicht vermischen: Jede Prozentangabe bezieht sich auf ein bestimmtes Ganzes (die Masse des fertigen Getränks, das Volumen der Lösung). Steht im Text „Massenanteil des fertigen Getränks“, ist das fertige Getränk der Grundwert, nicht das Wasser
+= Das Mischungskreuz und warum es stimmt
+P Soll aus einer starken Lösung (c₁) und einer schwachen (c₂) eine Lösung mit der Zielkonzentration c entstehen, hat jeder Liter der starken Lösung c₁ − c „zu viel“, jeder Liter der schwachen c − c₂ „zu wenig“. Damit die Mischung genau c hat, muss das Zuviel das Zuwenig ausgleichen: V₁ · (c₁ − c) = V₂ · (c − c₂). Daraus folgt V₁ : V₂ = (c − c₂) : (c₁ − c). Die Volumina verhalten sich also **umgekehrt** wie die Abstände zur Zielkonzentration: Von der Lösung, die weiter vom Ziel entfernt ist, braucht man weniger. Im Mischungskreuz schreibt man die Abstände über Kreuz und liest das Verhältnis ab (der Volumina bei Volumenangaben, der Massen bei Massenanteilen).
 B mischungskreuz.svg | Mischungskreuz: Aus 40-%- und 10-%-Lösung soll 20 % entstehen. Die Abstände zum Ziel, über Kreuz gelesen, ergeben das Verhältnis 10 : 20 = 1 : 2.
-- Massen- und Volumenanteile nicht mischen: Prozentangaben beziehen sich immer auf ein bestimmtes Ganzes, etwa die Masse des fertigen Getränks. Enthält ein Pulver nur einen Teil Wirkstoff, teilt man die nötige Wirkstoffmenge durch diesen Anteil
-= Diagnostische Tests
-- Testgüte: mit 1000 Personen eine Vierfeldertafel aufstellen (krank/gesund × positiv/negativ)
-- Positiver Vorhersagewert = richtig Positive : alle Positiven
-B vierfelder.svg | Vierfeldertafel für 1000 Personen bei 1 % Häufigkeit, 90 % Sensitivität und 90 % Spezifität.
-- Negativer Vorhersagewert = richtig Negative : alle Negativen
-- Warum die Häufigkeit so viel ausmacht: Sensitivität und Spezifität sind Eigenschaften des Tests, der Vorhersagewert hängt zusätzlich davon ab, wie viele Kranke und Gesunde getestet werden. Bei einer seltenen Krankheit gibt es so viele Gesunde, dass schon wenige Prozent Fehlalarme die richtig Positiven übertreffen
-= Überschneidungen
-- Zwei Gruppen A und B in einer Gesamtheit N: Die Überschneidung ist mindestens A + B − N (falls positiv, sonst 0) und höchstens die kleinere der beiden Gruppen
-- Ungünstigster Fall (Schubfachprinzip): Um sicher ein Element einer Sorte zu erhalten, rechnet man so, als kämen zuerst alle anderen
+- Das Kreuz gilt nur, wenn das Ziel zwischen den beiden Konzentrationen liegt. Liegt es außerhalb, ist die Mischung unmöglich
+- Mit Wasser (0 %) liefert das Kreuz das Verdünnungsverhältnis: 30 % auf 10 % heißt Lösung : Wasser = (10 − 0) : (30 − 10) = 1 : 2
+= Austausch
+- Wird ein Teil einer Lösung entnommen und durch Wasser ersetzt (Blutverlust mit Ersatz durch Kochsalzlösung, Spülen eines Gefäßes), sinkt die Konzentration um den ausgetauschten Bruchteil: Ein Viertel ersetzen heißt Faktor 0,75
+- Der Grund: Mit dem entnommenen Teil geht derselbe Bruchteil des gelösten Stoffs verloren; das ersetzte Wasser bringt keinen Stoff mit, das Volumen bleibt gleich
+- Wiederholter Austausch: Der Faktor wird jedes Mal angewendet, weil sich jeder Austausch auf die schon verdünnte Lösung bezieht. Zweimal ein Viertel ergibt 0,75 · 0,75 ≈ 0,56, nicht 0,5
+= Massenanteil und Reinheit
+P Ein Pulver oder eine Tablette besteht selten nur aus dem gewünschten Stoff. Hat ein Pulver eine Reinheit von 90 %, sind in 100 g Pulver nur 90 g Wirkstoff. Braucht man eine bestimmte Menge Wirkstoff, ist das eine Grundwert-Aufgabe (Lektion Prozentrechnung): Pulver = benötigter Wirkstoff : Anteil. Man rechnet also in zwei Schritten: zuerst, wie viel reiner Stoff im fertigen Produkt stecken soll, dann, wie viel Pulver diesen Stoff liefert. Das Wasser ist der Rest bis zur Gesamtmasse.
+- Schritt 1: Stoff im Endprodukt = Anteil im Endprodukt × Masse des Endprodukts
+- Schritt 2: Pulver = Stoff : Reinheit des Pulvers (eine Reinheit unter 100 % heißt immer: mehr Pulver als Stoff)
+- Schritt 3, falls gefragt: Lösungsmittel = Masse des Endprodukts − Pulver
+= Überschneidungen zweier Gruppen
+P Haben in einer Gruppe von N Personen A eine Eigenschaft und B eine andere, fragt man oft, wie viele **beide** haben müssen oder höchstens haben können. Die Überlegung: Würden sich die Gruppen gar nicht überschneiden, bräuchte man A + B verschiedene Personen. Gibt es weniger Personen, nämlich N, müssen mindestens A + B − N Personen doppelt gezählt sein. Ist A + B ≤ N, kann die Überschneidung auch null sein. Größer als die kleinere Gruppe kann die Überschneidung nie sein, denn wer zu beiden gehört, gehört auch zur kleineren.
+- Mindestens: A + B − N, falls das positiv ist, sonst 0
+- Höchstens: die kleinere der beiden Gruppen
+- Mit Prozent genauso: 70 % und 60 % einer Gruppe überschneiden sich zu mindestens 30 % und höchstens 60 %
+- Wer „keines von beiden“ hat: höchstens N − (größere Gruppe), mindestens N − A − B (falls positiv, sonst 0)
+= Der ungünstigste Fall (Schubfachprinzip)
+P Fragen wie „Wie viele muss man mindestens ziehen, damit man **sicher** …?“ beantwortet man, indem man sich das Pech ausmalt: Man nimmt an, dass zuerst alle Gegenstände kommen, die man nicht braucht, und zählt so lange, bis es nicht mehr anders geht. Das nächste gezogene Stück erfüllt dann zwangsläufig die Bedingung. Dahinter steht das **Schubfachprinzip**: Verteilt man mehr Gegenstände auf Schubfächer, als es Schubfächer gibt, liegen in mindestens einem Fach zwei.
+- „Sicher zwei derselben Sorte“ bei k Sorten: k + 1 Stück (im ungünstigsten Fall zuerst eins von jeder Sorte)
+- „Sicher eines einer bestimmten Sorte“: alle anderen + 1
+- „Sicher eines von jeder Sorte“: alle Gruppen außer der kleinsten zusammen + 1; im ungünstigsten Fall fehlt am längsten die kleinste Sorte
+- Nicht mit Wahrscheinlichkeit verwechseln: Gefragt ist keine wahrscheinliche, sondern eine garantierte Zahl
 = Zusammenhänge und was der TMS fragt
-- Chemie: Verdünnungsreihen und Konzentrationen in mol/l folgen derselben Bilanz
-- Medizin: Hämatokrit nach Blutverlust und Ersatz, Desinfektionsmittel aus Ethanol, Glucoselösungen, Körperfettanteil, Screening-Tests
-- Typische Aufgaben: Konzentration einer Mischung, Volumen eines Konzentrats, Anteil nach Austausch, Vorhersagewert eines Tests, kleinste und größte Überschneidung zweier Gruppen
-T Mengenbilanz | Gleichung: Menge vorher = Menge nachher
-T Prävalenz | Anteil der Erkrankten in der untersuchten Gruppe
-T Positiver Vorhersagewert | Wahrscheinlichkeit, bei positivem Test wirklich krank zu sein
-T Falsch positiv | gesund, aber Test positiv
+- Chemie: Verdünnungsreihen und Konzentrationen in mol/l folgen derselben Bilanz (c₁ · V₁ = c₂ · V₂)
+- Medizin: Hämatokrit nach Blutverlust und Ersatz, Desinfektionsmittel aus Ethanol, Glucose- und Kochsalzlösungen, Sportgetränke aus Pulver, Körperfettanteil
+- Typische Aufgaben: Konzentration einer Mischung, Volumen eines Konzentrats, Wasser zum Verdünnen, Anteil nach Austausch, Pulver mit Reinheit, kleinste und größte Überschneidung zweier Gruppen, „wie viele sicher“
+T Mengenbilanz | Gleichung: Menge des Stoffs vorher = Menge des Stoffs nachher
+T Massenanteil | Masse des Stoffs geteilt durch die Masse des Ganzen, oft in Prozent
+T Reinheit | Anteil des gewünschten Stoffs an einem Pulver oder Präparat
 T Mischungskreuz | Schema, das aus den Abständen zweier Konzentrationen zur Zielkonzentration das Mischungsverhältnis liefert
-> **Beispiel 1: Mischungskreuz.** Aus einer 40-%- und einer 10-%-Lösung sollen 300 ml einer 20-%-Lösung entstehen. Wie viel nimmt man von jeder?
+T Schubfachprinzip | Sind mehr Gegenstände als Fächer da, liegen in einem Fach mindestens zwei
+T Ungünstigster Fall | die Reihenfolge, in der die gesuchte Bedingung so spät wie möglich erfüllt wird
+> **Beispiel 1 (leicht): Verdünnen.** Wie viel Wasser muss man zu 50 ml einer 12-%-Lösung geben, damit eine 4-%-Lösung entsteht?
++ 1. Stoff vorher: 0,12 · 50 ml = 6 ml.
++ 2. Diese 6 ml sollen 4 % der neuen Lösung sein: Endvolumen = 6 ml : 0,04 = 150 ml (oder c₁ · V₁ = c₂ · V₂: 12 · 50 = 4 · V₂).
++ 3. Wasser: 150 ml − 50 ml = 100 ml. Das Endvolumen ist nicht die Wassermenge.
++
++ **Beispiel 2 (mittel): Mischungskreuz.** Aus einer 40-%- und einer 10-%-Lösung sollen 300 ml einer 20-%-Lösung entstehen. Wie viel nimmt man von jeder?
 + 1. Abstände zum Ziel: 40 − 20 = 20 und 20 − 10 = 10.
 + 2. Über Kreuz: Von der 40-%-Lösung 10 Teile, von der 10-%-Lösung 20 Teile, also 1 : 2.
 + 3. 300 ml in 3 Teile: 100 ml der 40-%- und 200 ml der 10-%-Lösung.
 + 4. Bilanzprobe: 40 ml + 20 ml = 60 ml gelöster Stoff in 300 ml = 20 %.
 +
-+ **Beispiel 2: Zweimal austauschen.** Ein Gefäß enthält 4 l Lösung mit 50 g/l. Zweimal hintereinander wird 1 l entnommen und durch Wasser ersetzt. Welche Konzentration bleibt?
++ **Beispiel 3 (mittel): Pulver mit Reinheit.** Eine Elektrolytlösung soll 5 % Salze (Massenanteil der fertigen Lösung) enthalten. Das Salzpulver besteht zu 75 % aus Salzen, der Rest ist Zucker. Wie viel Pulver und wie viel Wasser braucht man für 600 g Lösung?
++ 1. Salze in der fertigen Lösung: 5 % von 600 g = 30 g.
++ 2. Pulver: 30 g : 0,75 = 40 g (Probe: 75 % von 40 g = 30 g).
++ 3. Wasser: 600 g − 40 g = 560 g.
++ 4. Falsch wären 30 g Pulver (Reinheit vergessen) oder 5 % von 560 g (Wasser statt fertiger Lösung als Grundwert).
++
++ **Beispiel 4 (TMS-Niveau): Zweimal austauschen.** Ein Gefäß enthält 4 l Lösung mit 50 g/l. Zweimal hintereinander wird 1 l entnommen und durch Wasser ersetzt; nach jedem Austausch wird gut durchmischt. Welche Konzentration bleibt?
 + 1. Vorher: 4 l · 50 g/l = 200 g gelöster Stoff.
 + 2. Erster Austausch: 1 l mit 50 g geht weg, 150 g bleiben in 4 l, also 37,5 g/l (Faktor 0,75).
 + 3. Zweiter Austausch: Faktor wieder 0,75: 37,5 · 0,75 ≈ 28,1 g/l.
 + 4. Zum Vergleich: Wer zweimal 25 % des Anfangswerts abzieht, käme fälschlich auf 25 g/l.
 +
-+ **Beispiel 3: Vorhersagewert.** Eine Krankheit hat eine Häufigkeit von 2 %, der Test hat 95 % Sensitivität und 95 % Spezifität. Wie wahrscheinlich ist man bei positivem Test krank?
++ **Beispiel 5 (mittel): Kleinste und größte Überschneidung.** Von 30 Patienten haben 18 Diabetes und 15 Bluthochdruck. Wie viele haben mindestens, wie viele höchstens beides?
++ 1. Mindestens: 18 + 15 = 33 Diagnosen bei nur 30 Personen, also mindestens 33 − 30 = 3 mit beidem.
++ 2. Höchstens: Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 15.
++ 3. Kontrolle des Minimums: 3 mit beidem, 15 nur Diabetes, 12 nur Bluthochdruck, das sind genau 30.
++
++ **Beispiel 6 (TMS-Niveau): Der ungünstigste Fall.** In einem Wäschesack liegen 7 rote, 5 blaue und 4 grüne Trikots, alle gleich gefaltet. Wie viele muss man mindestens blind herausnehmen, um sicher zwei derselben Farbe zu haben? Und wie viele mindestens, um sicher von jeder Farbe eines zu haben?
++ 1. Zwei derselben Farbe: Im ungünstigsten Fall kommen zuerst ein rotes, ein blaues und ein grünes. Das vierte passt zwangsläufig zu einem davon: 3 + 1 = 4.
++ 2. Jede Farbe: Im ungünstigsten Fall kommen zuerst alle Trikots der beiden größten Gruppen, 7 rote und 5 blaue, also 12. Das 13. ist sicher grün: 13.
++ 3. Falsch wären 4 + 1 (die kleinste Gruppe zuerst aufgebraucht gedacht) oder 16 (alle: Das reicht zwar, ist aber nicht die kleinste Zahl).
+! Merke: Erst die Stoffmenge bilanzieren, den Anteil ganz am Schluss. Beim Mischungskreuz verhalten sich die Volumina umgekehrt wie die Abstände zum Ziel. Beim „sicher“ immer den ungünstigsten Fall durchspielen.
+? - Konzentrationen einfach mitteln, ohne die Volumina zu gewichten: 1 l mit 10 % und 3 l mit 30 % ergeben 25 %, nicht 20 %.
++ - Beim Verdünnen das zugegebene Wasser mit dem Endvolumen verwechseln.
++ - Die Reinheit eines Pulvers vergessen oder mit ihr multiplizieren statt durch sie zu teilen.
++ - Beim wiederholten Austausch den Anteil jedes Mal vom Anfangswert abziehen.
++ - Beim ungünstigsten Fall die kleinste statt der größten Gruppen zuerst kommen lassen.
+U Wie viel Prozent hat eine Mischung aus 200 ml 30-%-Lösung und 600 ml 10-%-Lösung? | Erst die Stoffmengen beider Lösungen bilden, dann durch das Gesamtvolumen teilen. | 60 ml + 60 ml = 120 ml Stoff in 800 ml, also 15 %. Liegt zwischen 10 % und 30 %, näher an der größeren Portion (10 %).
+U In welchem Verhältnis mischt man eine 70-%- mit einer 20-%-Lösung, um 30 % zu erhalten? | Abstände zum Ziel bilden und über Kreuz lesen. | Abstände 40 und 10; 70-%-Lösung : 20-%-Lösung = 10 : 40 = 1 : 4.
+U Wie viel Wasser braucht man, um aus 80 ml einer 25-%-Lösung eine 10-%-Lösung zu machen? | Stoffmenge bleibt gleich; erst das Endvolumen, dann die Wassermenge. | Stoff 20 ml; Endvolumen 20 ml : 0,1 = 200 ml; Wasser 120 ml.
+U Ein Proteinpulver enthält 80 % Protein. Ein Shake soll 24 g Protein liefern. Wie viel Pulver braucht man? | Stoff durch Reinheit teilen. | 24 g : 0,8 = 30 g Pulver.
+U Von 50 Sportlerinnen laufen 32 und 27 schwimmen. Wie viele tun mindestens beides, wie viele höchstens? | Summe minus Gesamtzahl für das Minimum, kleinere Gruppe für das Maximum. | Mindestens 32 + 27 − 50 = 9, höchstens 27.
+U In einer Schublade liegen 10 schwarze und 10 weiße Socken. Wie viele muss man im Dunkeln nehmen, um sicher ein gleichfarbiges Paar zu haben, und wie viele für sicher zwei schwarze? | Für das Paar: so viele Farben wie möglich verschieden ziehen. Für zwei schwarze: erst alle weißen. | Paar: 3 (zwei Farben + 1). Zwei schwarze: 10 weiße + 2 = 12.
+F 200 ml einer 10-%-Lösung werden mit 300 ml Wasser gemischt. Welche Konzentration entsteht? | 4 %.
+F Wie viel reiner Alkohol steckt in 0,5 l Bier mit 5 Vol.-%? | 25 ml.
+F In welchem Verhältnis mischt man 50-%- und 20-%-Lösung, um 30 % zu erhalten? | 1 : 2 (Abstände 20 und 10, über Kreuz gelesen).
+F Wie viel Pulver mit 90 % Reinheit liefert 18 g Wirkstoff? | 20 g, denn 18 g : 0,9 = 20 g.
+F Von 40 Personen sind 25 geimpft und 30 genesen. Wie viele sind mindestens beides? | 25 + 30 − 40 = 15.
+F Wie viele Kugeln muss man aus einem Beutel mit 4 Farben ziehen, um sicher zwei gleiche Farben zu haben? | 5.
+
+#QF4T
+Z Du kannst für einen diagnostischen Test eine Vierfeldertafel mit natürlichen Häufigkeiten aufstellen und daraus Sensitivität, Spezifität und beide Vorhersagewerte berechnen.
+Z Du kannst erklären, warum die Vorhersagewerte von der Häufigkeit der Krankheit abhängen, und P(krank ∣ positiv) von P(positiv ∣ krank) unterscheiden.
+Z Du kannst erwartete Anzahlen (n · p) bestimmen und einen zweiten Test an den Positiven des ersten durchrechnen.
+E „Der Test ist zu 95 % sicher, also ist ein positives Ergebnis zu 95 % richtig“: Dieser Schluss ist fast immer falsch, und der TMS prüft genau ihn. Wie gut ein Test ist, beschreiben zwei Zahlen, die sich auf die Kranken bzw. die Gesunden beziehen. Wie sehr man einem Ergebnis trauen kann, hängt zusätzlich davon ab, wie viele Kranke unter den Getesteten sind. Statt mit Formeln rechnet man am sichersten mit einer gedachten Gruppe von 1000 oder 10 000 Personen: Man verteilt sie auf vier Felder und zählt. Das ist dieselbe bedingte Wahrscheinlichkeit wie in der Lektion „Wahrscheinlichkeit“, nur in Personen statt in Brüchen.
+= Die Vierfeldertafel
+P Ein diagnostischer Test teilt Menschen in positiv und negativ. Ob er recht hat, sieht man erst, wenn man den wahren Zustand kennt. Ordnet man beides in einer Tabelle an, entstehen vier Felder:
++
++ |                  | krank                   | gesund                  | zusammen          |
++ |------------------|-------------------------|-------------------------|-------------------|
++ | **Test positiv** | richtig positiv (RP)    | falsch positiv (FP)     | alle Positiven    |
++ | **Test negativ** | falsch negativ (FN)     | richtig negativ (RN)    | alle Negativen    |
++ | **zusammen**     | alle Kranken            | alle Gesunden           | alle Getesteten   |
++
++ Jede Kenngröße ist ein Anteil, und der Trick ist immer der richtige Nenner: eine **Spalte** (alle Kranken oder alle Gesunden) oder eine **Zeile** (alle Positiven oder alle Negativen).
+B vierfelder.svg | Vierfeldertafel für 1000 Personen bei 1 % Häufigkeit, 90 % Sensitivität und 90 % Spezifität.
+- Prävalenz = Kranke : alle Getesteten (die Häufigkeit der Krankheit in der getesteten Gruppe)
+- Sensitivität = RP : (RP + FN): der Anteil der Kranken, die der Test erkennt (Spalte „krank“). 1 − Sensitivität ist der Anteil der Kranken, die er übersieht
+- Spezifität = RN : (RN + FP): der Anteil der Gesunden, die der Test als gesund erkennt (Spalte „gesund“). 1 − Spezifität ist der Anteil der Gesunden mit Fehlalarm
+- Positiver Vorhersagewert = RP : (RP + FP): Wie viele Positive sind wirklich krank? (Zeile „positiv“)
+- Negativer Vorhersagewert = RN : (RN + FN): Wie viele Negative sind wirklich gesund? (Zeile „negativ“)
+= Rechenweg mit natürlichen Häufigkeiten
+P Die Angaben stehen fast immer als Prozente: Prävalenz, Sensitivität, Spezifität. Man wandelt sie in Anzahlen um, indem man eine bequeme Gesamtzahl wählt, so groß, dass keine Bruchteile von Personen entstehen (bei 1 % Prävalenz und 5 % Fehlalarmen reichen 10 000). Dann füllt man die Tafel in fester Reihenfolge: zuerst die Spalten (Kranke und Gesunde), dann innerhalb jeder Spalte positiv und negativ, zuletzt die Zeilensummen. Erst am Ende teilt man. So sieht man jede Zahl einzeln und kann sie prüfen: Alle vier Felder zusammen müssen die Gesamtzahl ergeben.
+- 1. Kranke = Gesamtzahl · Prävalenz; Gesunde = Rest
+- 2. RP = Kranke · Sensitivität; FN = Kranke − RP
+- 3. RN = Gesunde · Spezifität; FP = Gesunde − RN
+- 4. Positive = RP + FP; Negative = FN + RN; dann die gesuchte Größe als Anteil der passenden Zeile oder Spalte
+= Erwartete Anzahlen
+P Was „20 % von 1000 Personen“ bedeutet, wenn es um Zufall geht: Man **erwartet** 200, wird aber in einer echten Gruppe mal 190, mal 213 finden. Die Zahl n · p heißt **erwartete Anzahl** (der Erwartungswert der Anzahl): Bei n unabhängigen Fällen, von denen jeder mit der Wahrscheinlichkeit p eintritt, kommen im Mittel n · p Treffer heraus. Darum darf man in der Vierfeldertafel mit Anzahlen statt mit Wahrscheinlichkeiten rechnen: Die Felder sind erwartete Anzahlen, und ihre Verhältnisse sind die Wahrscheinlichkeiten.
+- Erwartete Anzahl = Anzahl der Fälle · Wahrscheinlichkeit pro Fall (5000 Getestete, 2 % Fehlalarm bei den 4900 Gesunden: 98 falsch Positive erwartet)
+- Die erwartete Anzahl darf eine Kommazahl sein (im Mittel 2,5 Fehlalarme pro Tag); bei einer echten Zählung kommt immer eine ganze Zahl heraus
+- Eine erwartete Anzahl ist keine Garantie: „Mindestens einer“ oder „genau k“ rechnet man mit Wahrscheinlichkeiten (Lektion „Wahrscheinlichkeit“)
+= Warum die Häufigkeit so viel ausmacht
+P Sensitivität und Spezifität sind Eigenschaften des Tests: Sie beziehen sich nur auf die Kranken bzw. nur auf die Gesunden und ändern sich darum nicht, wenn sich nur die Häufigkeit der Krankheit ändert. (In echten Gruppen können sie sich trotzdem unterscheiden, etwa wenn in einer Klinik mehr fortgeschrittene Fälle getestet werden; die Aufgaben rechnen mit festen Werten.) Die Vorhersagewerte mischen dagegen beide Spalten: Unter den Positiven stehen richtig Positive aus der kleinen Spalte der Kranken und falsch Positive aus der großen Spalte der Gesunden. Ist die Krankheit selten, ist die Spalte der Gesunden riesig, und schon wenige Prozent Fehlalarme ergeben mehr falsch Positive, als es überhaupt Kranke gibt. Darum ist der positive Vorhersagewert beim Screening der Allgemeinbevölkerung oft niedrig und in einer Gruppe mit Beschwerden (hohe Prävalenz) hoch. Für den negativen Vorhersagewert gilt das Umgekehrte: Er ist bei seltenen Krankheiten fast 100 % und sinkt, wenn die Krankheit häufig wird.
+- Bei gleichen Testwerten gilt: Je seltener die Krankheit, desto niedriger der positive und desto höher der negative Vorhersagewert; je häufiger, desto höher der positive und desto niedriger der negative
+- Hohe Sensitivität heißt wenige falsch Negative: Ist auch die Spezifität brauchbar, spricht ein negatives Ergebnis dann deutlich gegen die Krankheit. Hohe Spezifität heißt wenige Fehlalarme: Ist auch die Sensitivität brauchbar, spricht ein positives Ergebnis deutlich für sie. Wie deutlich, hängt jeweils auch von der Prävalenz ab
+= Bedingte Wahrscheinlichkeit: die Richtung zählt
+P Die Sensitivität ist eine bedingte Wahrscheinlichkeit: P(positiv ∣ krank), „positiv unter der Bedingung krank“. Der positive Vorhersagewert ist die umgekehrte Frage: P(krank ∣ positiv). In der Tafel ist der Unterschied sichtbar: Bei der Sensitivität ist das neue Ganze die Spalte der Kranken, beim Vorhersagewert die Zeile der Positiven. Beide Zahlen teilen sich den Zähler RP, aber nicht den Nenner, und darum können sie weit auseinanderliegen (90 % und 8 %). Wer die Bedingung vertauscht, macht den häufigsten Fehler dieser Aufgaben. Hilfreich ist, jede Frage in die Form „Von allen …, wie viele …?“ zu bringen: „Von allen Positiven, wie viele sind krank?“ ist der Vorhersagewert.
+- „Wie viele der Kranken werden erkannt?“: Nenner Kranke (Sensitivität)
+- „Wie viele der Positiven sind krank?“: Nenner Positive (positiver Vorhersagewert)
+- „Wie viele der Gesunden sind positiv?“: Nenner Gesunde (1 − Spezifität)
+- „Wie viele der Negativen sind krank?“: Nenner Negative (1 − negativer Vorhersagewert)
+= Zwei Tests nacheinander
+- Wird nur bei den Positiven eines ersten Tests ein zweiter Test gemacht, sind die Positiven des ersten Tests die neue getestete Gruppe. Ihre Prävalenz ist der positive Vorhersagewert des ersten Tests
+- Man füllt einfach eine zweite Tafel mit den Kranken und Gesunden unter den Erst-Positiven. Ein guter Bestätigungstest kann den positiven Vorhersagewert so deutlich erhöhen, weil die meisten Gesunden schon im ersten Schritt ausgesiebt wurden
+- Voraussetzung: Bei den Kranken und ebenso bei den Gesunden fällt der zweite Test unabhängig vom ersten aus (bedingte Unabhängigkeit). Irrt der zweite Test bei denselben Personen wie der erste, gewinnt man weniger; Aufgaben sagen meist, dass die Tests unabhängig sind
+= Zusammenhänge und was der TMS fragt
+- Mathematik: bedingte Wahrscheinlichkeit, Baumdiagramm und Vierfeldertafel sind drei Darstellungen derselben Rechnung (Lektion „Wahrscheinlichkeit“)
+- Medizin: Screening (Mammografie, Neugeborenen-Screening), Schnelltests, Bestätigungstests, Dopingproben im Sport
+- Diagramme und Tabellen: Vierfeldertafeln als Tabelle mit Zeilen- und Spaltensummen
+- Typische Aufgaben: positiver Vorhersagewert aus drei Prozentangaben, negativer Vorhersagewert, Zahl der Fehlalarme, Wirkung einer höheren Prävalenz, zweiter Test bei den Positiven, Aussagen über Sensitivität und Vorhersagewert prüfen
+T Prävalenz | Anteil der Kranken in der untersuchten Gruppe
+T Sensitivität | Anteil der Kranken, die der Test als krank erkennt: P(positiv ∣ krank)
+T Spezifität | Anteil der Gesunden, die der Test als gesund erkennt: P(negativ ∣ gesund)
+T Positiver Vorhersagewert | Anteil der wirklich Kranken unter allen Testpositiven: P(krank ∣ positiv)
+T Negativer Vorhersagewert | Anteil der wirklich Gesunden unter allen Testnegativen: P(gesund ∣ negativ)
+T Falsch positiv | gesund, aber Test positiv (Fehlalarm)
+T Falsch negativ | krank, aber Test negativ (übersehen)
+T Erwartete Anzahl | n · p: die Zahl der Treffer, die man bei n Fällen mit der Wahrscheinlichkeit p im Mittel erhält
+> **Beispiel 1 (leicht): Kenngrößen aus Anzahlen.** Ein Test wird an 60 Kranken und 240 Gesunden geprüft: 54 Kranke und 12 Gesunde sind positiv. Bestimme Sensitivität, Spezifität und beide Vorhersagewerte.
++ 1. Tafel: RP = 54, FN = 60 − 54 = 6, FP = 12, RN = 240 − 12 = 228. Positive 66, Negative 234.
++ 2. Sensitivität = 54 : 60 = 90 %; Spezifität = 228 : 240 = 95 %.
++ 3. Positiver Vorhersagewert = 54 : 66 ≈ 82 %; negativer = 228 : 234 ≈ 97 %.
++ 4. Probe: 54 + 6 + 12 + 228 = 300 Getestete.
++
++ **Beispiel 2 (mittel): Der positive Vorhersagewert.** Eine Krankheit hat eine Häufigkeit von 2 %, der Test hat 95 % Sensitivität und 95 % Spezifität. Wie wahrscheinlich ist man bei positivem Test krank?
 + 1. Von 1000 Personen sind 20 krank, 980 gesund.
 + 2. Richtig positiv: 95 % von 20 = 19. Falsch positiv: 5 % von 980 = 49.
 + 3. Positiver Vorhersagewert: 19 : (19 + 49) = 19 : 68 ≈ 28 %.
 + 4. Negativ sind 1 Kranker und 931 Gesunde; der negative Vorhersagewert ist 931 : 932, fast 100 %.
 +
-+ **Beispiel 4: Kleinste und größte Überschneidung.** Von 30 Patienten haben 18 Diabetes und 15 Bluthochdruck. Wie viele haben mindestens, wie viele höchstens beides?
-+ 1. Mindestens: 18 + 15 = 33 Diagnosen bei nur 30 Personen, also mindestens 33 − 30 = 3 mit beidem.
-+ 2. Höchstens: Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 15.
-! Merke: Bei seltenen Krankheiten sind oft die meisten positiven Tests falsch positiv; wie viele, entscheiden Häufigkeit, Sensitivität und Spezifität. Erst die Stoffmenge bilanzieren, den Anteil ganz am Schluss.
-? - Sensitivität mit dem Vorhersagewert verwechseln: 95 % Sensitivität heißt nicht, dass ein Positiver zu 95 % krank ist.
-+ - Konzentrationen einfach mitteln, ohne die Volumina zu gewichten: 1 l mit 10 % und 3 l mit 30 % ergeben 25 %, nicht 20 %.
-+ - Beim Verdünnen das zugegebene Wasser mit dem Endvolumen verwechseln.
-F 200 ml einer 10-%-Lösung werden mit 300 ml Wasser gemischt. Welche Konzentration entsteht? | 4 %.
-F Wie viel reiner Alkohol steckt in 0,5 l Bier mit 5 Vol.-%? | 25 ml.
-F Warum ist der Vorhersagewert bei seltenen Krankheiten niedrig? | Weil die vielen Gesunden schon bei kleiner Fehlerquote viele falsch positive Ergebnisse liefern, oft mehr als die richtig positiven.
-F In welchem Verhältnis mischt man 50-%- und 20-%-Lösung, um 30 % zu erhalten? | 1 : 2 (Abstände 20 und 10, über Kreuz gelesen).
-F Ändert sich die Sensitivität eines Tests, wenn die Krankheit häufiger wird? | Nein; sie ist eine Eigenschaft des Tests. Der positive Vorhersagewert steigt.
++ **Beispiel 3 (mittel): Häufige Krankheit, negativer Vorhersagewert.** In einer Sprechstunde haben 30 % der Getesteten die Krankheit. Der Test hat 80 % Sensitivität und 90 % Spezifität. Wie verlässlich sind ein positives und ein negatives Ergebnis?
++ 1. 1000 Personen: 300 krank, 700 gesund.
++ 2. Kranke: RP = 240, FN = 60. Gesunde: RN = 630, FP = 70.
++ 3. Positiver Vorhersagewert = 240 : 310 ≈ 77 %. Negativer Vorhersagewert = 630 : 690 ≈ 91 %.
++ 4. Deutung: Bei hoher Prävalenz ist ein positives Ergebnis viel verlässlicher als beim Screening, ein negatives aber weniger: 60 der 690 Negativen (fast 9 %) sind krank.
++
++ **Beispiel 4 (TMS-Niveau): Zweiter Test bei den Positiven.** Prävalenz 1 %, ein erster Test mit 90 % Sensitivität und 95 % Spezifität. Alle Positiven machen einen zweiten Test mit denselben Werten, der bei Kranken wie bei Gesunden unabhängig vom ersten ausfällt. Welcher Anteil der doppelt Positiven ist krank?
++ 1. 10 000 Personen: 100 krank, 9900 gesund. Erster Test: 90 richtig positiv, 5 % von 9900 = 495 falsch positiv. Positiver Vorhersagewert 90 : 585 ≈ 15 %.
++ 2. Neue Gruppe: die 585 Positiven, davon 90 krank und 495 gesund.
++ 3. Zweiter Test: 90 % von 90 = 81 richtig positiv; 5 % von 495 = 24,75 falsch positiv (eine erwartete Anzahl darf eine Kommazahl sein; erst am Ende runden).
++ 4. Positiver Vorhersagewert nach beiden Tests: 81 : (81 + 24,75) = 81 : 105,75 ≈ 77 %. Der erste Test hat die meisten Gesunden ausgesiebt.
++
++ **Beispiel 5 (mittel): Erwartete Fehlalarme.** Bei einem Wettkampf werden 2 000 Dopingproben mit einem Test untersucht, der eine Spezifität von 99,5 % hat. Angenommen, alle Sportler sind sauber: Wie viele positive Proben erwartet man?
++ 1. Jede saubere Probe ist mit der Wahrscheinlichkeit 1 − 0,995 = 0,005 falsch positiv.
++ 2. Erwartete Anzahl: 2 000 · 0,005 = 10 positive Proben, alle falsch positiv.
++ 3. Das zeigt, weshalb positive Befunde durch eine weitere Analyse überprüft werden.
+! Merke: Sensitivität und Spezifität teilen durch eine Spalte (die Kranken bzw. die Gesunden), die Vorhersagewerte durch eine Zeile (die Positiven bzw. die Negativen). Mit einer gedachten Gruppe von 1000 oder 10 000 Personen rechnen, zuerst die Spalten füllen, erst am Ende teilen.
+? - Sensitivität mit dem positiven Vorhersagewert verwechseln: 95 % Sensitivität heißt nicht, dass ein Positiver zu 95 % krank ist.
++ - Die Fehlalarme auf die Kranken statt auf die Gesunden beziehen: 5 % falsch positiv heißt 5 % der Gesunden.
++ - Glauben, ein guter Test liefere bei jeder Prävalenz dieselben Vorhersagewerte.
++ - Beim zweiten Test wieder mit der ursprünglichen Prävalenz rechnen statt mit den Positiven des ersten Tests.
++ - Eine erwartete Anzahl für eine sichere Zahl halten.
+U Prävalenz 5 %, Sensitivität 80 %, Spezifität 90 %. Bestimme den positiven Vorhersagewert. | 1000 Personen: erst Kranke und Gesunde, dann die Positiven in beiden Spalten. | 50 Kranke, davon 40 positiv; 950 Gesunde, davon 95 positiv. 40 : 135 ≈ 30 %.
+U Wie hoch ist im selben Beispiel der negative Vorhersagewert? | Die Zeile der Negativen: richtig Negative und falsch Negative. | RN = 855, FN = 10; 855 : 865 ≈ 98,8 %.
+U Ein Test hat 99 % Spezifität. Wie viele Fehlalarme erwartet man, wenn 5 000 Gesunde getestet werden? | Erwartete Anzahl = Zahl der Fälle · Wahrscheinlichkeit pro Fall. | 5 000 · 0,01 = 50.
+U Von 200 Positiven eines Tests sind 50 krank. Ein zweiter Test (Sensitivität 90 %, Spezifität 90 %), der bei Kranken wie bei Gesunden unabhängig vom ersten ausfällt, wird an allen 200 gemacht. Welcher Anteil der doppelt Positiven ist krank? | Die 200 Positiven sind die neue Gruppe: 50 Kranke, 150 Gesunde. | 45 richtig positiv, 15 falsch positiv; 45 : 60 = 75 %.
+U Was ändert sich an Sensitivität und positivem Vorhersagewert, wenn derselbe Test statt in der Allgemeinbevölkerung (1 %) in einer Risikogruppe (20 %) eingesetzt wird? | Sensitivität: Spalte der Kranken. Vorhersagewert: Zeile der Positiven, in der die Gesunden mitzählen. | Im Rechenmodell bleibt die Sensitivität gleich. Der positive Vorhersagewert steigt, weil auf jeden Kranken viel weniger Gesunde kommen, also auch weniger Fehlalarme.
+U Übersetze: „Wie groß ist die Wahrscheinlichkeit, dass ein Kranker negativ getestet wird?“ Welcher Nenner, welcher Wert bei 85 % Sensitivität? | Von allen …, wie viele …? | Von allen Kranken, wie viele sind negativ: P(negativ ∣ krank) = 1 − Sensitivität = 15 %.
+F Was bedeutet eine Spezifität von 98 %? | 98 % der Gesunden werden richtig als negativ erkannt, 2 % der Gesunden sind falsch positiv.
+F Ändert sich die Sensitivität eines Tests, wenn nur die Krankheit häufiger wird? | Im Rechenmodell nein: Sie bezieht sich nur auf die Kranken. Der positive Vorhersagewert steigt.
+F Warum ist der positive Vorhersagewert bei seltenen Krankheiten meist niedrig? | Weil die vielen Gesunden schon bei kleiner Fehlerquote viele falsch positive Ergebnisse liefern, oft mehr als die richtig positiven.
+F Welche Zahl ist P(krank ∣ positiv)? | Der positive Vorhersagewert: richtig Positive durch alle Positiven.
+F Welcher Vorhersagewert ist bei einer seltenen Krankheit meist fast 100 %? | Der negative: Unter den Negativen sind fast nur Gesunde.
+F Wie viele Treffer erwartet man bei 400 Würfen mit einer Trefferwahrscheinlichkeit von 0,3? | 400 · 0,3 = 120.
 
 #QF5
 Z Du kannst exponentielle Zu- und Abnahme über die Zahl der Verdopplungen oder Halbierungen berechnen.
 Z Du kannst logarithmische Größen in Faktoren übersetzen.
 Z Du kannst exponentielle Vorgänge ohne Taschenrechner abschätzen und lineare von exponentiellen Fragen unterscheiden.
+Z Du kannst aus einer Verdünnungsreihe und gezählten Kolonien auf die Ausgangskonzentration zurückrechnen und die Menge bei wiederholten Gaben bestimmen.
 E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Das alles beschreibt man meist als exponentielle Vorgänge (Bakterien in der Wachstumsphase, viele Medikamente bei Abbau erster Ordnung). Sie lassen sich im Kopf rechnen, wenn man in Schritten denkt. Verwandt sind die logarithmischen Skalen wie pH und Dezibel. Im TMS tauchen diese Aufgaben in vielen Verkleidungen auf: als Halbwertszeit eines Medikaments, als Wachstum einer Kultur, als Verdünnungsreihe oder als Trainingsplan, der jede Woche um einen festen Prozentsatz steigt. Der Kern ist immer derselbe: Man zählt Schritte und rechnet mit einem festen Faktor pro Schritt.
 = Exponentiell rechnen
 - Exponentiell: pro Zeitschritt gleicher Faktor (nicht gleicher Betrag). Bei linearer Abnahme verschwindet in jeder Stunde dieselbe Menge, bei exponentieller derselbe Anteil des jeweiligen Restes. Deshalb wird eine exponentiell abnehmende Größe nie ganz null, sie wird nur immer kleiner
@@ -268,11 +443,21 @@ E Bakterien vermehren sich, Medikamente werden abgebaut, Strahlung klingt ab: Da
 B zerfall.svg | Exponentielle Abnahme: In gleichen Zeitabständen halbiert sich der jeweilige Rest.
 - Rechenweg: erst die Zahl der Schritte (Zeit : Schrittdauer), dann den Faktor hoch Schrittzahl. Rückwärts geht es genauso: Wer wissen will, wie viel am Anfang da gewesen sein muss, verdoppelt für jede Halbwertszeit
 - Zinseszins-Muster: Wachstum um p % pro Schritt bedeutet Faktor (1 + p/100) hoch Zahl der Schritte
-- Verdünnungsreihen sind ebenfalls exponentiell: nach n Schritten 1 : 10 ist die Konzentration auf das 10⁻ⁿ-Fache gesunken (rückwärts: mal 10ⁿ)
-- Wiederholte Gaben: Jede Gabe nimmt für sich exponentiell ab, die Reste aller Gaben addieren sich. Wird jeweils nach einer Halbwertszeit nachdosiert, nähert sich die Menge im Körper direkt nach jeder Gabe dem Doppelten einer Einzelgabe (1 + ½ + ¼ + … = 2), direkt vor der nächsten Gabe dem Einfachen
+= Verdünnungsreihen und Kolonien zählen
+P Eine Verdünnungsreihe ist ein exponentieller Vorgang in Schritten: Man nimmt einen Teil der Lösung, verdünnt ihn mit einem festen Faktor, nimmt davon wieder einen Teil und so weiter. Bei jedem Schritt 1 : 10 (1 Teil Probe + 9 Teile Verdünnungsmittel) sinkt die Konzentration auf ein Zehntel; nach n Schritten ist sie auf das 10⁻ⁿ-Fache gesunken. In der Mikrobiologie zählt man am Ende die Kolonien auf einer Nährbodenplatte. Man nimmt vereinfachend an, dass jede Kolonie aus einer einzelnen lebenden Zelle wächst (genau genommen zählt man koloniebildende Einheiten, denn auch ein Zellhaufen ergibt eine Kolonie); dann ist die Zahl der Kolonien die Zahl der Zellen im ausgestrichenen Volumen. Rückwärts rechnet man in zwei Schritten: erst auf 1 ml der letzten Stufe, dann für jeden Verdünnungsschritt mal den Faktor zurück.
+- Gesamtfaktor: Faktoren aller Schritte multiplizieren. Fünfmal 1 : 10 ergibt 1 : 10⁵; zweimal 1 : 10 und einmal 1 : 2 ergibt 1 : 200
+- „1 : 10 verdünnt“ heißt: 1 Teil Probe in insgesamt 10 Teilen (1 + 9), nicht 1 + 10. Wer 1 ml mit 10 ml Wasser mischt, verdünnt 1 : 11
+- Zellen pro ml der letzten Stufe = Kolonien : ausgestrichenes Volumen in ml (42 Kolonien aus 0,1 ml → 420 pro ml)
+- Ausgangskonzentration = Zellen pro ml der letzten Stufe · Gesamtverdünnungsfaktor
+- Ausgestrichen wird oft nur 0,1 ml: Das ist ein weiterer Faktor 10, den man leicht vergisst
+= Wiederholte Gaben
+P Nimmt jemand ein Medikament regelmäßig ein, das sofort vollständig aufgenommen und exponentiell abgebaut wird (Kinetik erster Ordnung), nimmt jede einzelne Gabe für sich exponentiell ab, und die Reste aller Gaben addieren sich. Man rechnet darum am sichersten mit einer kleinen Tabelle: für jede Gabe, wie viele Halbwertszeiten sie schon im Körper ist, und was davon übrig ist. Wird genau nach einer Halbwertszeit nachdosiert, sind direkt nach der n-ten Gabe 1 + ½ + ¼ + … (n Summanden) Einzelgaben im Körper. Die Summe nähert sich 2, erreicht sie aber nie: Der Körper kumuliert (häuft an) bis zu einem Gleichgewicht, in dem pro Intervall so viel abgebaut wird, wie eine Gabe zuführt.
+- Direkt nach jeder Gabe nähert sich die Menge dem Doppelten einer Einzelgabe, direkt vor der nächsten Gabe dem Einfachen (wenn das Intervall eine Halbwertszeit ist)
+- Ist das Intervall kürzer als die Halbwertszeit, bleibt von jeder Gabe mehr übrig, und die Menge steigt höher (bei einem Rest von ¾ pro Intervall bis zum Vierfachen einer Gabe, denn im Gleichgewicht muss pro Intervall eine ganze Gabe abgebaut werden: ¼ der Menge = 1 Gabe)
+- Faustregel: Nach etwa 4 bis 5 Halbwertszeiten ist das Gleichgewicht praktisch erreicht (über 90 %)
 = Logarithmische Skalen
 - Ein Logarithmus beantwortet die Frage: Mit welcher Hochzahl erhält man die Zahl? lg 1000 = 3, weil 10³ = 1000. Logarithmische Skalen machen aus Faktoren Abstände und fassen so riesige Bereiche auf eine handliche Skala
-- Logarithmische Größen (pH, dB, Extinktion): je Einheit eine Zehnerpotenz bzw. je 10 dB
+- Logarithmische Größen: pH und Extinktion je Einheit eine Zehnerpotenz; beim Dezibel je 10 dB eine Zehnerpotenz der Intensität oder Leistung (bei Schalldruck oder Spannung je 20 dB)
 - lg 2 ≈ 0,3: Verdopplung = +0,3 auf der Logarithmus-Skala
 - Daraus folgen weitere Werte: lg 4 ≈ 0,6, lg 5 = lg 10 − lg 2 ≈ 0,7, lg 8 ≈ 0,9. Ein Unterschied von 1,3 bedeutet also Faktor 20, ein Unterschied von 0,7 Faktor 5
 - Beim pH ist die Richtung umgekehrt: Sinkt der pH um 1, steigt die H⁺-Konzentration auf das Zehnfache
@@ -303,7 +488,7 @@ T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu
 + 4. Linear gedacht („pro 20 min kommen 500 dazu“) käme man auf fast 14 Tage: der typische Fehler.
 +
 + **Beispiel 3: Aus Logarithmen Faktoren machen.** Eine Lösung hat die Extinktion 1,3. Welcher Anteil des Lichts geht hindurch? Und um welchen Faktor ändert sich [H⁺], wenn der Blut-pH von 7,4 auf 7,1 fällt?
-+ 1. E = 1,3 = 1 + 0,3, also I₀/I = 10 · 10⁰·³ ≈ 10 · 2 = 20.
++ 1. E = 1,3 = 1 + 0,3, also $I_0/I = 10 \cdot 10^{0{,}3} \approx 10 \cdot 2 = 20$.
 + 2. Durchgelassen wird 1/20 = 5 % des Lichts.
 + 3. pH-Differenz 0,3 entspricht dem Faktor 2. Weil der pH sinkt, steigt [H⁺]: Sie verdoppelt sich ungefähr.
 +
@@ -311,20 +496,42 @@ T Logarithmus | Hochzahl, mit der man die Basis potenzieren muss, um die Zahl zu
 + 1. 70er-Regel: 70 : 7 = 10 Jahre.
 + 2. Grobe Kontrolle: Linear wären es 10 · 7 % = 70 %; durch den Zinseszins kommt deutlich mehr dazu, also plausibel etwa 100 %.
 + 3. Genauer: 1,07¹⁰ ≈ 1,97. Die Regel liefert eine gute Schätzung, keine exakte Zahl.
-! Merke: Erst die Zahl der Schritte bestimmen, dann mit der Schrittdauer multiplizieren.
++
++ **Beispiel 5 (TMS-Niveau): Kolonien zurückrechnen.** Eine Wasserprobe wird viermal nacheinander 1 : 10 verdünnt. Von der letzten Stufe werden 0,2 ml ausplattiert; es wachsen 36 Kolonien, jede aus einer Zelle. Wie viele Bakterien enthielt 1 ml der unverdünnten Probe?
++ 1. Letzte Stufe: 36 Zellen in 0,2 ml, also 36 : 0,2 = 180 Zellen pro ml.
++ 2. Gesamtverdünnung: 10⁴.
++ 3. Ausgangsprobe: 180 · 10⁴ = 1,8 · 10⁶ Bakterien pro ml.
++ 4. Typische Fehler: das ausplattierte Volumen vergessen (36 · 10⁴) oder mit 10⁻⁴ statt 10⁴ multiplizieren (rückwärts heißt: mal 10 pro Schritt).
++
++ **Beispiel 6 (TMS-Niveau): Drei Gaben.** Ein Wirkstoff mit einer Halbwertszeit von 12 h wird alle 12 h zu 80 mg gegeben und sofort vollständig aufgenommen. Wie viel ist direkt nach der dritten Gabe im Körper, und wie viel direkt vor der vierten?
++ 1. Nach der dritten Gabe: dritte Gabe 80 mg, zweite (eine Halbwertszeit alt) 40 mg, erste (zwei Halbwertszeiten) 20 mg. Zusammen 140 mg.
++ 2. 12 h später, vor der vierten Gabe, hat sich alles halbiert: 70 mg.
++ 3. Kontrolle mit der Faustregel: Die Menge nach einer Gabe nähert sich 160 mg (das Doppelte), 140 mg liegt darunter. Falsch wäre 3 · 80 = 240 mg (Abbau vergessen).
+! Merke: Erst die Zahl der Schritte bestimmen. Ist eine Menge gesucht, den Faktor hoch Schrittzahl nehmen; ist eine Zeit gesucht, Schrittzahl mal Schrittdauer.
 ? - Linear statt exponentiell rechnen: Nach zwei Halbwertszeiten ist ein Viertel übrig, nicht null.
 + - Die Zahl der Halbierungen mit der Zahl der Werte verwechseln: 80 → 40 → 20 → 10 sind vier Werte, aber drei Schritte.
 + - Beim pH die Richtung vertauschen: Ein kleinerer pH bedeutet mehr H⁺, und eine Einheit ist ein Faktor 10, nicht 2.
++ - Bei einer Verdünnungsreihe das ausplattierte Volumen vergessen oder beim Zurückrechnen durch den Faktor teilen statt mit ihm zu multiplizieren.
++ - Bei wiederholten Gaben die Gaben einfach addieren, ohne den Abbau der früheren Gaben abzuziehen.
+U Ein Medikament hat eine Halbwertszeit von 4 h. Wie viel bleibt von 320 mg nach 20 h? | Erst die Zahl der Halbwertszeiten, dann so oft halbieren (oder durch 2ⁿ teilen). | 20 : 4 = 5 Halbwertszeiten; 320 : 2⁵ = 320 : 32 = 10 mg.
+U Von einem Radionuklid ist nach 18 h noch ein Achtel übrig. Wie groß ist die Halbwertszeit? | Ein Achtel ist (½)³: Wie viele Halbierungen sind das? | 3 Halbierungen in 18 h, also 6 h.
+U Eine Kultur verdoppelt sich alle 25 min. Nach welcher Zeit ist sie etwa 1000-mal so groß? | 1000 ≈ 2¹⁰. | 10 Verdopplungen · 25 min = 250 min, gut 4 Stunden.
+U Der pH-Wert im Magen sinkt von 3 auf 1,3. Um welchen Faktor steigt die H⁺-Konzentration? | Differenz 1,7 = 1 + 0,7; lg 5 ≈ 0,7. | 10 · 5 = 50-fach.
+U Eine Probe wird dreimal 1 : 10 verdünnt; aus 0,1 ml der letzten Stufe wachsen 25 Kolonien, jede aus einer Zelle. Wie viele Zellen enthält 1 ml der Probe? | Erst Zellen pro ml der letzten Stufe, dann mal den Gesamtfaktor. | 25 : 0,1 = 250 pro ml; 250 · 10³ = 2,5 · 10⁵ pro ml.
+U Jeden Tag werden 60 mg eines Wirkstoffs mit einer Halbwertszeit von einem Tag gegeben und sofort vollständig aufgenommen. Wie viel ist direkt nach der dritten Gabe im Körper? | Für jede Gabe zählen, wie viele Halbwertszeiten sie alt ist. | 60 + 30 + 15 = 105 mg.
 F Eine Bakterienkultur verdoppelt sich alle 20 min. Wie viele Bakterien entstehen aus einem in 2 h? | 2⁶ = 64.
 F Nach wie vielen Halbwertszeiten sind von 160 mg noch 5 mg übrig? | Nach fünf.
 F Um welchen Faktor unterscheidet sich die H⁺-Konzentration bei pH 5 und pH 7? | Um den Faktor 100.
 F Welcher Faktor gehört zu einem Unterschied von 0,6 auf einer Logarithmus-Skala? | Etwa 4, denn 0,6 = 2 · 0,3 und lg 2 ≈ 0,3.
 F Welcher Anteil ist nach 5 Halbwertszeiten noch übrig? | 1/32, rund 3 %.
+F Eine Probe wird sechsmal 1 : 10 verdünnt. Um welchen Faktor ist sie verdünnt? | 10⁶.
+F Was bedeutet „1 : 10 verdünnen“? | 1 Teil Probe in insgesamt 10 Teilen, also 1 Teil Probe und 9 Teile Verdünnungsmittel.
 
 #QF6
 Z Du kannst mit Zufuhr- und Abgaberaten Bilanzen aufstellen.
 Z Du kannst Fließgleichgewicht, Clearance und Energieumsatz berechnen.
 Z Du kannst Raten mit verschiedenen Einheiten (pro Minute, pro Stunde, pro Tag) sicher umrechnen.
+Z Du kannst bei Angaben „von … bis …“ die kleinste und die größte mögliche Bilanz bestimmen.
 E Der Körper ist ein System im Fließgleichgewicht: Ständig kommt etwas hinzu und etwas geht ab. Aufgaben dazu sehen kompliziert aus, folgen aber einer einzigen Gleichung. Wer sie aufschreibt, hat die Aufgabe meist schon gelöst. Die Verkleidungen wechseln: Infusion und Ausscheidung, Wasserbilanz eines Tages, Glykogenvorrat beim Lauf, Herzzeitvolumen und Sauerstoffaufnahme. Wichtig ist, die Einheiten mitzuschreiben, denn sie zeigen, welche Größen multipliziert und welche geteilt werden.
 = Die Bilanzgleichung
 - Rate = Menge pro Zeit; Bilanz: Zufuhrrate − Abgaberate = Änderungsrate
@@ -332,12 +539,18 @@ E Der Körper ist ein System im Fließgleichgewicht: Ständig kommt etwas hinzu 
 B bilanz.svg | Bilanz wie bei einer Badewanne: Die Menge ändert sich um die Differenz aus Zufluss und Abfluss.
 - Bei konstanten Raten: Änderung der Menge = (Zufuhrrate − Abgaberate) × Zeit
 - Warum das so einfach ist: Was hineinkommt und nicht hinausgeht, muss im System bleiben. Diese Erhaltung gilt für Wasser, Energie, Sauerstoff und jeden Wirkstoff; wird ein Stoff im System gebildet oder verbraucht (Sauerstoff in der Zelle, ein Wirkstoff in der Leber), zählt das als weitere Zufuhr oder Abgabe
-- Gesucht ist meist eine Zeit: verfügbare Menge geteilt durch die Netto-Rate. Netto heißt: Zufuhr und Verbrauch erst verrechnen, dann teilen
+- Gesucht ist meist die Zeit, bis ein Vorrat erschöpft ist: verfügbare Menge geteilt durch den Netto-Verbrauch (Abgabe minus Zufuhr, wenn die Abgabe größer ist). Netto heißt: Zufuhr und Verbrauch erst verrechnen, dann teilen
 - Einheiten angleichen, bevor man rechnet: 2,5 g/min sind 150 g/h, 1 l/min sind 60 l/h und 1440 l am Tag
-- Bei Spannweiten (Werte „von … bis …“) die Grenzen kombinieren: Die kleinste Bilanz entsteht aus der kleinsten Zufuhr und der größten Abgabe
+= Spannweiten: die kleinste und die größte Bilanz
+P Oft sind Zufuhr und Abgabe nicht genau bekannt, sondern nur als Bereich („0,8 bis 1,2 l“). Gefragt ist dann, zwischen welchen Grenzen das Ergebnis liegen kann. Der Gedanke: Die Bilanz ist Zufuhr minus Abgabe. Sie wird am kleinsten, wenn man möglichst wenig hinzunimmt und möglichst viel abzieht, und am größten im umgekehrten Fall. Man kombiniert also nicht untere mit unteren Grenzen, sondern jeweils die Grenzen, die in dieselbe Richtung wirken. Bei einer Summe mehrerer Posten addiert man erst alle unteren und alle oberen Grenzen für sich.
+- Kleinste Bilanz = kleinste Zufuhr − größte Abgabe
+- Größte Bilanz = größte Zufuhr − kleinste Abgabe
+- Summe von Bereichen: untere Grenzen addieren, obere Grenzen addieren (0,8 bis 1,2 l plus 1,5 l ergibt 2,3 bis 2,7 l)
+- Lassen sich die Grenzen der Posten unabhängig voneinander kombinieren, ist die Breite des Ergebnisbereichs die Summe der Breiten aller Posten: Unsicherheiten addieren sich, auch wenn man subtrahiert
+- Bei Quotienten mit positivem Zähler und Nenner gilt dasselbe Prinzip: Der kleinste Wert entsteht aus dem kleinsten Zähler und dem größten Nenner
 = Anwendungen
 - Clearance: Plasmavolumen, das pro Zeit vom Stoff befreit wird; Ausscheidung = Clearance × Konzentration
-- Im Fließgleichgewicht einer Dauerinfusion gilt deshalb: Infusionsrate = Clearance × Konzentration, also Konzentration = Rate : Clearance. Eine doppelte Rate ergibt die doppelte Konzentration, eine halbierte Clearance (etwa bei Nierenschwäche) ebenfalls
+- Im Fließgleichgewicht einer Dauerinfusion gilt deshalb: Wirkstoffzufuhr pro Zeit (Dosisrate, etwa mg/h) = Clearance × Konzentration, also Konzentration = Dosisrate : Clearance. Eine doppelte Rate ergibt die doppelte Konzentration, eine halbierte Clearance (etwa bei Nierenschwäche) ebenfalls
 - In der Niere wird die Clearance aus Urin und Plasma bestimmt: Clearance = Urinkonzentration × Urinvolumen pro Zeit : Plasmakonzentration. Ein Stoff, der nur filtriert und weder resorbiert noch sezerniert wird (Inulin), zeigt so die glomeruläre Filtrationsrate, beim Gesunden etwa 120 ml/min
 - Energieumsatz: Gesamtenergie → Anteil eines Brennstoffs → durch den Brennwert (Fett 9, Kohlenhydrate 4 kcal/g)
 - Atmung: Atemminutenvolumen = Atemzugvolumen × Frequenz; alveolär zählt nur (Atemzugvolumen − Totraum)
@@ -371,10 +584,24 @@ T Herzzeitvolumen | Blutvolumen, das das Herz pro Minute auswirft (Schlagvolumen
 + 1. Energie aus Kohlenhydraten: 50 % von 600 kcal/h = 300 kcal/h.
 + 2. Masse: 300 kcal/h : 4 kcal/g = 75 g/h.
 + 3. In 2 Stunden: 150 g.
++
++ **Beispiel 5 (TMS-Niveau): Bilanz mit Spannweiten.** Ein Sportler trinkt während eines Trainings 1,0 bis 1,4 l und verliert über Schweiß 1,6 bis 2,2 l sowie über die Atmung 0,2 bis 0,3 l. Zwischen welchen Grenzen liegt seine Wasserbilanz?
++ 1. Abgabe als Bereich: 1,6 + 0,2 = 1,8 l bis 2,2 + 0,3 = 2,5 l.
++ 2. Kleinste Bilanz: kleinste Zufuhr minus größte Abgabe: 1,0 − 2,5 = −1,5 l.
++ 3. Größte Bilanz: größte Zufuhr minus kleinste Abgabe: 1,4 − 1,8 = −0,4 l.
++ 4. Ergebnis: −1,5 l bis −0,4 l; er verliert in jedem Fall Wasser. Probe der Breite: 0,4 + 0,6 + 0,1 = 1,1 l, und −0,4 − (−1,5) = 1,1 l.
++ 5. Falsch wäre „untere minus untere Grenze“ (1,0 − 1,8 = −0,8 l) als kleinster Wert.
 ! Merke: Im Gleichgewicht gilt Zufuhr = Abgabe; daraus folgt die gesuchte Größe direkt.
 ? - Gleiche Gesamtmenge heißt nicht gleiche Wirkung (flache Atmung ventiliert vor allem den Totraum).
 + - Brutto statt netto rechnen: Wer unterwegs Nachschub bekommt, verbraucht seinen Vorrat langsamer; erst Zufuhr und Verbrauch verrechnen, dann die Zeit bestimmen.
 + - Einheiten mischen: Eine Rate pro Minute mit einer Zeit in Stunden zu multiplizieren, ergibt einen Fehler um den Faktor 60.
++ - Bei Spannweiten untere mit unteren Grenzen verrechnen statt die Grenzen zu kombinieren, die in dieselbe Richtung wirken.
+U Ein Becken enthält 400 l. Es fließen 12 l/min zu und 20 l/min ab. Nach welcher Zeit ist es leer? | Erst die Netto-Rate bilden, dann Menge durch Rate. | Netto 8 l/min Abfluss; 400 : 8 = 50 min.
+U Ein Wirkstoff wird mit 0,5 mg/min infundiert, die Clearance beträgt 2 l/h. Welche Konzentration stellt sich im Fließgleichgewicht ein? | Erst die Rate in mg/h umrechnen. | 0,5 mg/min = 30 mg/h; 30 : 2 = 15 mg/l.
+U Im Urin werden pro Minute 1 ml mit 60 mg/ml eines Stoffs ausgeschieden, die Plasmakonzentration beträgt 0,5 mg/ml. Wie groß ist die Clearance? | Clearance = Urinkonzentration × Urinvolumen pro Zeit : Plasmakonzentration. | 60 · 1 : 0,5 = 120 ml/min.
+U Ein Läufer setzt 800 kcal/h um, davon 25 % aus Fett. Wie viel Fett verbrennt er in 90 min? | Energie aus Fett pro Stunde, dann durch den Brennwert, dann auf 1,5 h. | 200 kcal/h : 9 kcal/g ≈ 22 g/h; in 1,5 h etwa 33 g.
+U Zufuhr 2,0 bis 2,5 l, Abgabe 1,8 bis 2,6 l pro Tag. Zwischen welchen Grenzen liegt die Bilanz? | Kleinste Zufuhr mit größter Abgabe, größte Zufuhr mit kleinster Abgabe. | −0,6 l bis +0,7 l.
+U Eine Person atmet 15-mal pro Minute je 400 ml, der Totraum beträgt 150 ml. Wie groß ist die alveoläre Ventilation? | Pro Atemzug zählt nur, was über den Totraum hinausgeht. | (400 − 150) ml · 15 = 3,75 l/min.
 F In einen Behälter fließen 3 l/min, 2 l/min fließen ab. Wie ändert sich der Inhalt in 10 min? | Er nimmt um 10 l zu.
 F Wie groß ist das Herzzeitvolumen bei 100 ml Schlagvolumen und 150 Schlägen pro Minute? | 15 l/min.
 F Wie groß ist die alveoläre Ventilation bei 500 ml Atemzug, 150 ml Totraum und 12 Zügen pro Minute? | 350 ml · 12 = 4,2 l/min.

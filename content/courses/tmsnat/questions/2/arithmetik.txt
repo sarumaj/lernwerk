@@ -88,7 +88,7 @@ c Bei 25 Kindern (15 und 10) blieben 11 Mädchen und 10 Jungen.
 d Bei 30 Kindern (18 und 12) blieben 14 Mädchen und 12 Jungen.
 e Bei 40 Kindern (24 und 16) blieben 20 Mädchen und 16 Jungen.
 
-#AP2
+#AP2D
 I AP2-3
 Q Nach vier Tests hat eine Schülerin einen Durchschnitt von 70 Punkten. Nach dem fünften Test liegt ihr Durchschnitt bei 72 Punkten. Wie viele Punkte hat sie im fünften Test erreicht?
 A 72
@@ -163,7 +163,7 @@ b Hier wurde durch 20 km/h geteilt.
 d 30 min ist der zeitliche Vorsprung des Läufers.
 e 50 min ist die Laufzeit des Läufers bis zum Einholen.
 
-#AP4
+#AP4F
 I AP4-1
 Q Wie lautet das nächste Glied der Folge 2, 6, 12, 20, 30, …?
 A 36
@@ -268,7 +268,7 @@ b 45 € ist der Betrag, den beide nach der Übergabe haben.
 c Bei 75 € hätte Ben 37,50 €; nach der Übergabe wären es 60 € und 52,50 €.
 d Bei 90 € hätte Ben 45 €; nach der Übergabe wären es 75 € und 60 €.
 
-#AP2
+#AP2D
 I AP2-4
 Q Die 12 Spieler einer Mannschaft sind im Durchschnitt 25 Jahre alt. Rechnet man den Trainer mit, steigt der Durchschnitt auf 26 Jahre. Wie alt ist der Trainer?
 A 26 Jahre
@@ -298,7 +298,7 @@ c 0,75 l ergibt sich, wenn durch 4 statt durch 5 geteilt wird.
 d 1 l wäre ein Drittel der Schorle.
 e 2,4 l ist die Menge des Wassers.
 
-#AP2
+#AP2Z
 I AP2-6
 Q Nach einem Rabatt von 20 % kostet ein Paar Laufschuhe 96 €. Wie hoch war der ursprüngliche Preis?
 A 115,20 €
@@ -358,7 +358,7 @@ c 20 Sekunden berücksichtigen nur die Tunnellänge.
 d 8 Sekunden ergeben sich, wenn 600 m durch 72 geteilt werden, ohne umzurechnen.
 e 40 Sekunden gehören zu einer Strecke von 800 m.
 
-#AP4
+#AP4F
 I AP4-4
 Q Wie lautet das nächste Glied der Folge 3, 5, 9, 17, 33, …?
 A 49
@@ -512,7 +512,7 @@ b 10 = 40 : (3 + 1) nimmt gleich viele Siege wie Unentschieden an; das wären 20
 d 13 = 40 : 3 (abgerundet) übersieht die Punkte aus den Unentschieden.
 e 16 ist die Zahl der Spiele ohne Niederlage, also Siege und Unentschieden zusammen.
 
-#AP2
+#AP2Z
 I AP2-ddc2c1
 Y tag:zinsen source:ai-checked
 Q Ein Sparbetrag von 2 400 € wird mit 2,5 % pro Jahr verzinst. Die Zinsen werden jedes Jahr ausgezahlt und nicht mitverzinst. Wie viel Zinsen erhält man in 3 Jahren insgesamt?
@@ -528,7 +528,7 @@ c 184,54 € ergibt sich mit Zinseszins (2 400 € · 1,025³ − 2 400 €); di
 d 1 800 € entsteht, wenn 2,5 % als 25 % gerechnet werden.
 e 2 580 € ist der gesamte Betrag nach drei Jahren, nicht die Zinsen.
 
-#AP2
+#AP2Z
 I AP2-f30093
 Y tag:zinsen source:ai-checked
 Q Der Wert eines Fondsanteils steigt im ersten Jahr um 10 %, fällt im zweiten Jahr um 20 % und steigt im dritten Jahr um 25 %. Um wie viel Prozent hat sich der Wert nach den drei Jahren insgesamt verändert?
@@ -544,7 +544,7 @@ b ±0 % berücksichtigt nur das zweite und dritte Jahr (0,8 · 1,25 = 1).
 c +5,6 % rechnet für das dritte Jahr irrtümlich mit demselben Prozentsatz wie für den Rückgang im zweiten Jahr (1,1 · 0,8 · 1,2 = 1,056).
 e +15 % entsteht, wenn die Prozentsätze einfach addiert werden (10 − 20 + 25); jede Änderung bezieht sich aber auf einen anderen Grundwert.
 
-#AP2
+#AP2Z
 I AP2-64ef34
 Y tag:zinsen source:ai-checked
 Q Eine Pulsuhr kostet 238 € einschließlich 19 % Mehrwertsteuer. Wie viel Mehrwertsteuer ist im Preis enthalten?
@@ -560,7 +560,7 @@ c 47,60 € sind 20 % von 238 €: Steuersatz gerundet und zudem auf den Bruttop
 d 200 € ist der Nettopreis ohne Steuer, nicht die Steuer.
 e 283,22 € entsteht, wenn auf 238 € noch einmal 19 % aufgeschlagen werden.
 
-#AP2
+#AP2Z
 I AP2-958506
 Y tag:zinsen source:ai-checked
 Q Auf einem Tagesgeldkonto liegen 3 000 € zu 3 % Zinsen pro Jahr. Das Geld wird nach 8 Monaten abgehoben. Wie viel Zinsen sind bis dahin angefallen, ohne Zinseszins und wenn jeder Monat als ein Zwölftel des Jahres zählt?
@@ -608,7 +608,7 @@ c 31,4 m überträgt die Differenz (2,40 m − 1,80 m = 0,60 m) statt des Verhä
 d 42,7 m nimmt das Verhältnis falsch herum (32 m · 4/3).
 e 57,6 m multipliziert 32 m mit 1,8, ohne durch die Schattenlänge der Läuferin zu teilen.
 
-#AP2
+#AP2D
 I AP2-13dd51
 Y tag:wahrscheinlichkeit source:ai-checked
 X In einer angenommenen Reihenuntersuchung werden 5 000 Personen getestet; 2 % von ihnen haben die gesuchte Krankheit. Der Test fällt bei 90 % der Kranken positiv aus und bei 5 % der Gesunden fälschlich ebenfalls positiv.
@@ -641,7 +641,7 @@ b 180 ml = 300 ml · 6/10 gibt Wasser im Verhältnis der Zielkonzentration zu; 3
 d 300 ml halbiert die Konzentration auf 5 g pro 100 ml.
 e 500 ml ist das Endvolumen des Getränks, nicht die zugegebene Wassermenge.
 
-#AP2
+#AP2D
 I AP2-5d49d5
 Y source:ai-checked
 Q Auf Station A bleiben 30 Patientinnen und Patienten im Durchschnitt 4 Tage, auf Station B 20 im Durchschnitt 9 Tage. Wie lang ist die durchschnittliche Liegedauer aller 50?
@@ -753,7 +753,7 @@ c 44 zählt für jede Seite 11 Pfosten und damit die vier Eckpfosten doppelt.
 d 120 ist der Umfang in Metern, nicht die Zahl der Pfosten.
 e 300 teilt die Fläche statt des Umfangs durch 3.
 
-#AP4
+#AP4W
 I AP4-24cdc2
 Y tag:wahrscheinlichkeit source:ai-checked
 Q Bei einem Spieleabend wird mit zwei gewöhnlichen Würfeln gewürfelt. Wie groß ist die Wahrscheinlichkeit, eine Augensumme von mindestens 10 zu erzielen?
@@ -769,7 +769,7 @@ b 1/9 = 4/36 zählt (4, 6) und (6, 4) sowie (5, 6) und (6, 5) jeweils nur einmal
 d 3/11 nimmt die elf möglichen Augensummen 2 bis 12 als gleich wahrscheinlich an.
 e 5/18 = 10/36 zählt auch die Augensumme 9 mit.
 
-#AP4
+#AP4W
 I AP4-04fd56
 Y tag:wahrscheinlichkeit source:ai-checked
 Q Aus den 7 Spielerinnen einer Volleyball-Trainingsgruppe werden eine Kapitänin und eine Stellvertreterin bestimmt. Zwei Schwestern in der Gruppe sollen nicht beide ein Amt bekommen. Wie viele Möglichkeiten gibt es?
@@ -785,7 +785,7 @@ b 30 = 6 · 5 schließt eine Schwester ganz aus; sie darf aber ein Amt bekommen,
 c 41 zieht nur eine Besetzung ab; die Schwestern können die beiden Ämter auf zwei Arten unter sich aufteilen.
 d 42 übersieht die Einschränkung für die Schwestern.
 
-#AP4
+#AP4W
 I AP4-7c24a0
 Y tag:wahrscheinlichkeit source:ai-checked
 Q Ein Spind hat ein Zahlenschloss mit drei Ringen, jeder mit den Ziffern 0 bis 9. Bekannt ist: Die erste Ziffer ist gerade, und keine Ziffer kommt doppelt vor. Wie viele Kombinationen erfüllen diese Bedingungen?
@@ -801,7 +801,7 @@ c 500 = 5 · 10 · 10 lässt doppelte Ziffern zu.
 d 720 = 10 · 9 · 8 übersieht, dass die erste Ziffer gerade sein muss.
 e 1 000 = 10³ beachtet keine der beiden Bedingungen.
 
-#AP4
+#AP4W
 I AP4-64b178
 Y tag:wahrscheinlichkeit source:ai-checked
 Q Ein Basketballspieler trifft seine Freiwürfe unabhängig voneinander mit einer Wahrscheinlichkeit von 80 %. Wie groß ist die Wahrscheinlichkeit, dass er von zwei Freiwürfen mindestens einen trifft?
@@ -817,7 +817,7 @@ b 64 % ist die Wahrscheinlichkeit, beide zu treffen (0,8 · 0,8).
 c 80 % ist die Trefferwahrscheinlichkeit eines einzelnen Wurfs.
 e 4 % = 0,2 · 0,2 ist die Wahrscheinlichkeit, dass beide Würfe danebengehen; das Gegenereignis wurde nicht gebildet.
 
-#AP4
+#AP4W
 I AP4-1fa584
 Y tag:wahrscheinlichkeit source:ai-checked
 Q In einer Kiste liegen 4 rote und 6 blaue Trinkflaschen. Ein Trainer nimmt ohne hinzusehen nacheinander zwei Flaschen heraus, ohne sie zurückzulegen. Wie groß ist die Wahrscheinlichkeit, dass beide rot sind?
@@ -833,7 +833,7 @@ c 1/3 = 3/9 ist die Wahrscheinlichkeit für eine rote zweite Flasche unter der B
 d 2/5 = 4/10 ist nur die Wahrscheinlichkeit für den ersten Zug.
 e 11/15 addiert die Wahrscheinlichkeiten der beiden Züge (4/10 + 3/9), statt sie zu multiplizieren.
 
-#AP4
+#AP4F
 I AP4-d1aea8
 Y source:ai-checked
 Q In einer Zahlenfolge wechseln sich das Addieren einer festen Zahl und das Multiplizieren mit einer festen Zahl ab. Die Folge beginnt mit 1, 2, 6, 7, 21, 22. Wie lautet das nächste Glied?
@@ -881,7 +881,7 @@ b Dienstag ergibt sich mit 18 Abständen (90 Tage = 12 Wochen + 6 Tage).
 c Freitag ergibt sich mit 20 Abständen (100 Tage = 14 Wochen + 2 Tage); zwischen der 1. und der 20. Gabe liegen aber nur 19.
 d Samstag zählt den Mittwoch selbst als ersten der vier Resttage mit.
 
-#AP5
+#AP2Z
 I AP5-defb19
 Y tag:zinsen source:ai-checked
 Q Ein Guthaben wird zwei Jahre lang mit 10 % pro Jahr verzinst, die Zinsen werden mitverzinst. Danach beträgt es 6 050 €. Wie hoch war das Anfangsguthaben?
@@ -897,7 +897,7 @@ b 4 900,50 € verringert den Endbetrag zweimal um 10 % (6 050 € · 0,9²); ei
 d 5 041,67 € rechnet mit einfachen Zinsen (6 050 € : 1,2); die Zinsen werden aber mitverzinst.
 e 5 500 € ist das Guthaben nach dem ersten Jahr.
 
-#AP5
+#AP2Z
 I AP5-e9f4c5
 Y tag:zinsen source:ai-checked
 Q Eine Physiotherapiepraxis leiht sich für ein Behandlungsgerät 8 000 € und zahlt nach zwei Jahren einschließlich Zinseszins 9 331,20 € zurück. Wie hoch ist der jährliche Zinssatz?
@@ -992,3 +992,83 @@ a 1/3 ist kleiner als 3/8 (1 · 8 = 8 < 9 = 3 · 3); wer nur die obere Grenze 2/
 b 4/11 ≈ 0,364 liegt knapp unter 3/8 = 0,375; ohne genauen Vergleich (Kreuzprodukt 4 · 8 = 32 < 33 = 3 · 11) wirkt er passend.
 d 5/12 ≈ 0,417 ist größer als 2/5 = 0,4 (Kreuzprodukt 5 · 5 = 25 > 24 = 2 · 12).
 e 9/22 ≈ 0,409 ist größer als 2/5 (Kreuzprodukt 9 · 5 = 45 > 44 = 2 · 22).
+
+#AP2D
+I AP2D-d406fd
+Y tag:wahrscheinlichkeit source:ai-checked
+Q Bei einem Wurfspiel bringt ein Wurf mit der Wahrscheinlichkeit 0,2 drei Punkte, mit der Wahrscheinlichkeit 0,5 einen Punkt und sonst keinen Punkt. Wie viele Punkte erwartet man bei 40 Würfen insgesamt?
+A 20
+B 24
+C* 44
+D 53
+E 1,1
+L Erwartungswert pro Wurf: 3 · 0,2 + 1 · 0,5 + 0 · 0,3 = 0,6 + 0,5 = 1,1 Punkte. Bei 40 Würfen: 40 · 1,1 = 44 Punkte.
+K 40*(3*0.2+1*0.5) ~ 44
+a 20 = 40 · 0,5 · 1 zählt nur die Ein-Punkt-Würfe; die Drei-Punkt-Würfe fehlen.
+b 24 = 40 · 0,2 · 3 zählt nur die Drei-Punkt-Würfe.
+d 53 ≈ 40 · 4/3: Die drei möglichen Punktzahlen 3, 1 und 0 wurden ungewichtet gemittelt; jede zählt aber mit ihrer Wahrscheinlichkeit.
+e 1,1 ist der Erwartungswert eines einzelnen Wurfs, nicht von 40 Würfen.
+
+#AP2Z
+I AP2Z-ca32d1
+Y tag:zinsen source:ai-checked
+Q Eine Sportschule nimmt einen Kredit über 3 600 € zu 4 % Zinsen pro Jahr auf. Die Zinsen werden nicht mitverzinst; jeder Monat zählt als ein Zwölftel des Jahres. Nach 15 Monaten wird alles zurückgezahlt. Wie hoch ist der Rückzahlungsbetrag?
+A 3 744 €
+B* 3 780 €
+C 3 888 €
+D 5 760 €
+E 180 €
+L Zinsen pro Jahr: 4 % von 3 600 € = 144 €. Für 15 Monate: 144 € · 15/12 = 180 €. Rückzahlung: 3 600 € + 180 € = 3 780 €.
+K 3600+3600*0.04*15/12 ~ 3780
+a 3 744 € enthält die Zinsen für genau ein Jahr; die drei weiteren Monate fehlen.
+c 3 888 € = 3 600 € + 2 · 144 €: 15 Monate wurden auf zwei volle Jahre aufgerundet.
+d 5 760 € = 3 600 € + 15 · 144 €: Die 15 Monate wurden als 15 Jahre gezählt.
+e 180 € sind nur die Zinsen; gefragt ist der ganze Betrag, der zurückgezahlt wird.
+
+#AP4
+I AP4-ac386c
+Y source:ai-checked
+Q Wie viele der positiven Teiler von 360 sind gerade?
+A 6
+B 9
+C 12
+D* 18
+E 24
+L Primfaktorzerlegung: 360 = 2³ · 3² · 5. Ein Teiler ist gerade, wenn er die 2 mindestens einmal enthält: für die 2 also ein-, zwei- oder dreimal (3 Möglichkeiten), für die 3 null- bis zweimal (3), für die 5 null- oder einmal (2). Gerade Teiler: 3 · 3 · 2 = 18 (von insgesamt 4 · 3 · 2 = 24 Teilern).
+K 3*3*2 ~ 18
+a 6 = (2 + 1) · (1 + 1) ist die Zahl der ungeraden Teiler (die 2 gar nicht genommen), nicht der geraden.
+b 9 = 3 · 3: Der Faktor 5 wurde vergessen; er kann in jedem Teiler fehlen oder einmal vorkommen (2 Möglichkeiten).
+c 12 = 24 : 2: Angenommen, die Hälfte der Teiler sei gerade. Für die 2 gibt es aber vier Möglichkeiten (2⁰ bis 2³), und drei davon machen den Teiler gerade.
+e 24 = (3 + 1) · (2 + 1) · (1 + 1) ist die Zahl aller Teiler, die ungeraden eingeschlossen.
+
+#AP4
+I AP4-0fe0a3
+Y source:ai-checked
+Q Ein Kurs findet alle 3 Tage statt; der erste Termin ist an einem Samstag. An welchem Wochentag ist der 25. Termin?
+A Sonntag
+B Dienstag
+C Donnerstag
+D Samstag
+E* Montag
+L Zwischen dem 1. und dem 25. Termin liegen 24 Abstände: 24 · 3 = 72 Tage. 72 = 10 · 7 + 2, also zwei Wochentage weiter: Samstag + 2 = Montag.
+K 24*3-10*7 ~ 2
+a Sonntag ist Samstag + 1: Der Rest von 72 beim Teilen durch 7 ist 2, nicht 1.
+b Dienstag ist Samstag + 3: Die Zahl der Abstände (24 = 3 · 7 + 3) wurde durch 7 geteilt statt der Zahl der Tage (72).
+c Donnerstag ist Samstag + 5: Mit 25 · 3 = 75 Tagen wurde ein Abstand zu viel gezählt (75 = 10 · 7 + 5); zwischen dem 1. und dem 25. Termin liegen 24 Abstände.
+d Samstag würde stimmen, wenn die Tage ein Vielfaches von 7 wären; 72 lässt beim Teilen durch 7 den Rest 2.
+
+#AP4F
+I AP4F-6f4e25
+Y source:ai-checked
+Q Das wievielte Glied der arithmetischen Folge 4, 11, 18, 25, … ist das erste, das größer als 200 ist?
+A* das 30.
+B das 29.
+C das 28.
+D das 31.
+E das 50.
+L Die Differenz ist 7; das n-te Glied ist 4 + (n − 1) · 7. Größer als 200 heißt (n − 1) · 7 > 196, also n − 1 > 28 und n − 1 mindestens 29: n = 30. Probe: Das 29. Glied ist 4 + 28 · 7 = 200 (nicht größer), das 30. ist 207.
+K 4+29*7 ~ 207
+b Das 29. Glied ist genau 200 und damit nicht größer als 200; gefragt ist das erste Glied über 200.
+c 28 = 196 : 7 ist die Zahl der Schritte bis zum Glied 200, nicht die Nummer eines Glieds; vom 1. Glied aus sind es n − 1 Schritte.
+d Das 31. Glied (214) ist größer als 200, aber nicht das erste; schon das 30. ist 207.
+e 50 = 200 : 4: Das erste Glied 4 wurde als Schrittweite genommen und dazu die Grenze 200 selbst mitgezählt; die Schrittweite ist die Differenz 7, und gesucht ist das erste Glied über 200.

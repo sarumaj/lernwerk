@@ -193,7 +193,7 @@ c Hier wurde nur ein Drittel des Verlusts berücksichtigt.
 d Hier wurde um einen Prozentpunkt verringert.
 e Unverändert bliebe der Hämatokrit nur ohne Volumenersatz.
 
-#QF4
+#QF4T
 I QF4-3
 Q Eine Krankheit hat eine Häufigkeit von 1 %. Ein Test erkennt 90 % der Kranken (Sensitivität) und stuft 90 % der Gesunden richtig als gesund ein (Spezifität). Mit welcher Wahrscheinlichkeit ist eine Person mit positivem Testergebnis tatsächlich krank?
 A 1 %
@@ -1315,3 +1315,131 @@ a 93,75 mg = 187,5 : 2: Nach der vierten Einnahme wurde noch eine weitere Halbwe
 b 175 mg = 100 + 50 + 25: Nur drei Gaben wurden gezählt; der Rest der ersten Gabe (12,5 mg) fehlt.
 d 200 mg ist der Grenzwert nach sehr vielen Gaben (100 + 50 + 25 + …), nicht der Wert nach vier Gaben.
 e 400 mg = 4 · 100: Der Abbau zwischen den Gaben wurde nicht berücksichtigt.
+
+#QF4
+I QF4-558d0c
+Y source:ai-checked
+Q Wie viel Wasser muss man zu 250 ml einer Desinfektionslösung mit 36 % Wirkstoff (Volumenanteil) geben, damit eine Lösung mit 9 % entsteht? Die Volumenänderung beim Mischen wird vernachlässigt.
+A 62,5 ml
+B 83 ml
+C 500 ml
+D* 750 ml
+E 1 000 ml
+L Wirkstoff: 36 % von 250 ml = 90 ml. Bei 9 % gehören diese 90 ml in 90 ml : 0,09 = 1 000 ml Lösung. Wasser: 1 000 ml − 250 ml = 750 ml. (Mischungskreuz mit Wasser als 0-%-Lösung: Lösung : Wasser = 9 : 27 = 1 : 3, also 3 · 250 ml.)
+K 250*0.36/0.09-250 ~ 750
+a 62,5 ml = 250 ml · 9 : 36: Der Dreisatz wurde falsch herum angesetzt. Beim Verdünnen wird das Volumen größer, nicht kleiner.
+b 83 ml ≈ 250 ml : 3: Das Mischungskreuz wurde verkehrt gelesen (Lösung : Wasser = 3 : 1 statt 1 : 3). Die Volumina verhalten sich umgekehrt wie die Abstände zum Ziel.
+c 500 ml: Für jede Halbierung (36 → 18 → 9 %) wurden 250 ml Wasser angesetzt. Die zweite Halbierung braucht aber die Verdopplung von 500 ml, also 500 ml weitere.
+e 1 000 ml ist das Endvolumen der Lösung, nicht die zugegebene Wassermenge; die 250 ml Ausgangslösung stecken schon darin.
+
+#QF4
+I QF4-0d57bb
+Y source:ai-checked
+Q In einer Sportgruppe mit 60 Mitgliedern trainieren 42 Ausdauer und 35 Kraft. Wie viele Mitglieder trainieren mindestens und wie viele höchstens beides (kleinster bis größter möglicher Wert)?
+A* 17 bis 35
+B 7 bis 35
+C 0 bis 35
+D 17 bis 42
+E 18 bis 35
+L Mindestens: 42 + 35 = 77 Nennungen bei 60 Personen, also müssen mindestens 77 − 60 = 17 doppelt gezählt sein. Höchstens: Die Überschneidung kann nicht größer sein als die kleinere Gruppe, also 35 (dann trainieren alle 35 Kraftsportler auch Ausdauer).
+K 42+35-60 ~ 17
+b 7 = 42 − 35 ist der Unterschied der beiden Gruppen; die Untergrenze ist aber Summe minus Gesamtzahl.
+c 0 als Untergrenze übersieht, dass 42 + 35 mehr ist als 60: Ohne Überschneidung bräuchte man 77 Personen.
+d Bis 42 geht es nicht: Wer beides trainiert, gehört auch zu den 35 Kraftsportlern; die Obergrenze ist die kleinere Gruppe.
+e 18 = 60 − 42 ist die Zahl derer, die keine Ausdauer trainieren, nicht die kleinste Überschneidung.
+
+#QF4T
+I QF4T-0e155d
+Y source:ai-checked
+Q In einer Sprechstunde haben 20 % der Getesteten eine bestimmte Krankheit. Ein Test hat eine Sensitivität von 75 % und eine Spezifität von 95 %. Welcher Anteil der Personen mit negativem Test ist trotzdem krank (gerundet)?
+A 5,0 %
+B* 6,2 %
+C 20 %
+D 25 %
+E 79 %
+L Gedachte Gruppe von 1000: 200 Kranke, davon 75 % = 150 positiv und 50 negativ (falsch negativ). 800 Gesunde, davon 95 % = 760 negativ und 40 positiv. Negativ sind 50 + 760 = 810, davon krank 50: 50 : 810 ≈ 0,062, also etwa 6,2 % (1 − negativer Vorhersagewert).
+K 50/810*100 ~ 6.17
+a 5 % ist 1 − Spezifität, der Anteil der Gesunden mit positivem Test; gefragt ist der Anteil der Kranken unter den Negativen (Nenner: alle Negativen).
+c 20 % ist die Prävalenz, der Anteil der Kranken unter allen Getesteten, nicht unter den Negativen.
+d 25 % ist 1 − Sensitivität, der Anteil der Kranken mit negativem Test (Nenner: alle Kranken). Die Bedingung wurde vertauscht: gefragt ist P(krank ∣ negativ), nicht P(negativ ∣ krank).
+e 79 % ≈ 150 : 190 ist der positive Vorhersagewert, der Anteil der Kranken unter den Positiven.
+
+#QF4T
+I QF4T-0e176c
+Y source:ai-checked
+Q Eine Krankheit hat eine Prävalenz von 2 %. Alle Personen machen einen ersten Test mit 90 % Sensitivität und 90 % Spezifität. Wer positiv ist, macht einen zweiten Test mit 90 % Sensitivität und 95 % Spezifität, der bei Kranken wie bei Gesunden unabhängig vom ersten ausfällt. Welcher Anteil der Personen, die in beiden Tests positiv sind, ist tatsächlich krank (gerundet)?
+A 2 %
+B 16 %
+C 81 %
+D 90 %
+E* 77 %
+L Gedachte Gruppe von 10 000: 200 Kranke, 9 800 Gesunde. Erster Test: 180 Kranke und 980 Gesunde positiv. Zweiter Test bei diesen 1 160: 90 % von 180 = 162 Kranke und 5 % von 980 = 49 Gesunde positiv. Anteil der Kranken: 162 : (162 + 49) = 162 : 211 ≈ 0,77, also etwa 77 %.
+K 162/211*100 ~ 76.8
+a 2 % ist die Prävalenz vor dem ersten Test; die beiden positiven Ergebnisse ändern die Wahrscheinlichkeit stark.
+b 16 % ≈ 180 : 1 160 ist der positive Vorhersagewert nach dem ersten Test allein; der zweite Test wurde nicht eingerechnet.
+c 81 % = 0,9 · 0,9 ist die Wahrscheinlichkeit, dass ein Kranker in beiden Tests positiv ist; die falsch Positiven aus den Gesunden fehlen.
+d 90 % ist die Sensitivität; sie sagt, wie viele Kranke erkannt werden, nicht wie viele Positive krank sind.
+
+#QF4T
+I QF4T-fc5257
+Y source:ai-checked
+Q Bei einem Neugeborenen-Screening werden 50 000 Kinder untersucht. Eine Stoffwechselkrankheit kommt bei 1 von 2 500 Neugeborenen vor. Der Test erkennt alle kranken Kinder und ist bei 0,1 % der gesunden Kinder fälschlich positiv. Etwa wie viele positive Befunde erwartet man insgesamt?
+A 20
+B 25
+C* 70
+D 520
+E 50
+L Erwartete Kranke: 50 000 : 2 500 = 20, alle positiv. Gesunde: 49 980, davon 0,1 % ≈ 50 falsch positiv. Positive Befunde insgesamt: 20 + 50 = 70 (davon nur 20 richtig positiv, gut ein Viertel).
+K 20+49980*0.001 ~ 70
+a 20 sind nur die kranken Kinder; die falsch positiven Befunde der Gesunden wurden vergessen.
+b 25 = 20 + 5: Die Fehlalarmrate wurde als 0,01 % statt 0,1 % gerechnet, ein Kommafehler um den Faktor 10.
+d 520 = 20 + 500: Die Fehlalarmrate wurde als 1 % statt 0,1 % gerechnet.
+e 50 sind nur die falsch positiven Befunde; die 20 richtig positiven fehlen.
+
+#QF5
+I QF5-8f35b6
+Y source:ai-checked
+Q Eine Bakteriensuspension wird zweimal nacheinander 1 : 10 und danach einmal 1 : 5 verdünnt. Von der letzten Stufe werden 0,05 ml ausplattiert; es wachsen 30 Kolonien, jede aus einer Zelle. Wie viele Bakterien pro ml enthielt die unverdünnte Suspension?
+A 1,2
+B 6 · 10²
+C 1,5 · 10⁴
+D* 3 · 10⁵
+E 6 · 10⁵
+L Letzte Stufe: 30 Zellen in 0,05 ml, also 30 : 0,05 = 600 pro ml. Gesamtverdünnung: 10 · 10 · 5 = 500. Ausgangssuspension: 600 · 500 = 3 · 10⁵ pro ml.
+K 30/0.05*10*10*5 ~ 3e5
+a 1,2 = 600 : 500: Beim Zurückrechnen wurde durch den Verdünnungsfaktor geteilt statt mit ihm multipliziert.
+b 600 pro ml gilt für die letzte Verdünnungsstufe; der Verdünnungsfaktor 500 fehlt.
+c 1,5 · 10⁴ = 30 · 500: Das ausplattierte Volumen von 0,05 ml wurde vergessen; 30 Kolonien sind 600 pro ml, nicht 30.
+e 6 · 10⁵ = 600 · 1 000: Die dritte Stufe wurde wie die anderen als 1 : 10 gerechnet statt 1 : 5.
+
+#QF5
+I QF5-508cf9
+Y source:ai-checked
+Q Ein Wirkstoff mit einer Halbwertszeit von 12 Stunden wird alle 12 Stunden in einer Dosis von 40 mg gegeben, beginnend ohne Wirkstoff im Körper. Jede Gabe wird sofort vollständig aufgenommen. Wie viel Wirkstoff ist unmittelbar vor der vierten Gabe im Körper?
+A* 35 mg
+B 5 mg
+C 70 mg
+D 75 mg
+E 120 mg
+L Unmittelbar nach der dritten Gabe: dritte Gabe 40 mg, zweite (eine Halbwertszeit alt) 20 mg, erste (zwei Halbwertszeiten) 10 mg, zusammen 70 mg. Bis zur vierten Gabe vergeht eine weitere Halbwertszeit: 70 : 2 = 35 mg.
+K (40+20+10)/2 ~ 35
+b 5 mg = 40 mg : 8 ist nur der Rest der ersten Gabe; die zweite und dritte Gabe fehlen.
+c 70 mg ist die Menge direkt nach der dritten Gabe; bis zur vierten Gabe halbiert sie sich noch einmal.
+d 75 mg = 40 + 20 + 10 + 5 ist die Menge direkt nach der vierten Gabe, nicht davor.
+e 120 mg = 3 · 40 mg: Die Gaben wurden addiert, ohne den Abbau einzurechnen.
+
+#QF6
+I QF6-db1df1
+Y source:ai-checked
+Q Ein Ausdauersportler nimmt in der Wettkampfvorbereitung täglich 2 400 bis 2 800 kcal auf und verbraucht 2 500 bis 3 100 kcal. Alle Werte innerhalb der Bereiche sind unabhängig voneinander möglich. Wie groß ist seine tägliche Energiebilanz (Aufnahme − Verbrauch) mindestens und höchstens?
+A −300 bis −100 kcal
+B −300 bis +700 kcal
+C −700 bis −100 kcal
+D 0 bis +300 kcal
+E* −700 bis +300 kcal
+L Kleinste Bilanz: kleinste Aufnahme minus größter Verbrauch: 2 400 − 3 100 = −700 kcal. Größte Bilanz: größte Aufnahme minus kleinster Verbrauch: 2 800 − 2 500 = +300 kcal.
+K 2800-2500 ~ 300
+a Hier wurden untere mit unteren (2 400 − 2 500 = −100) und obere mit oberen Grenzen (2 800 − 3 100 = −300) verrechnet; die Extreme entstehen aber aus Grenzen, die in dieselbe Richtung wirken.
+b Die Bilanz wurde als Verbrauch minus Aufnahme gerechnet: Die Grenzen haben das falsche Vorzeichen.
+c −700 ist richtig, aber −100 (untere minus untere Grenze) ist nicht die größte Bilanz; größte Aufnahme und kleinster Verbrauch ergeben +300.
+d 0 als Untergrenze nimmt an, dass sich Aufnahme und Verbrauch mindestens ausgleichen; bei 2 400 kcal Aufnahme und 3 100 kcal Verbrauch fehlen aber 700 kcal.
