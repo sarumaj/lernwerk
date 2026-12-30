@@ -108,12 +108,12 @@ test('signing in from a lesson comes back to that lesson', async ({ browser }) =
   const page = await context.newPage()
   acceptDialogs(page)
   // The proxy's sign-in returns to the app's bare URL; the app keeps the view in the tab's session.
-  await page.goto('/#/c/tmsnat/lesson/M4')
-  await expect(page.getByRole('heading', { level: 1, name: 'Wahrscheinlichkeit, Kombinatorik, Statistik' })).toBeVisible()
+  await page.goto('/#/c/tmsnat/lesson/M4K')
+  await expect(page.getByRole('heading', { level: 1, name: 'Kombinatorik: Zählen und Anordnen' })).toBeVisible()
   await page.locator('.profile').getByRole('button', { name: 'Sign in' }).click()
   await expect(page.locator('.profile-name')).toHaveText(user)
-  await expect(page).toHaveURL(/#\/c\/tmsnat\/lesson\/M4$/)
-  await expect(page.getByRole('heading', { level: 1, name: 'Wahrscheinlichkeit, Kombinatorik, Statistik' })).toBeVisible()
+  await expect(page).toHaveURL(/#\/c\/tmsnat\/lesson\/M4K$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Kombinatorik: Zählen und Anordnen' })).toBeVisible()
   await context.close()
 })
 

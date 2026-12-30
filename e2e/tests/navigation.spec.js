@@ -5,7 +5,7 @@
 import { test, expect } from '@playwright/test'
 import { course, openCourse } from './helpers.js'
 
-const LESSON = { key: 'M4', topic: 'Wahrscheinlichkeit, Kombinatorik, Statistik', subject: 'Mathematik' }
+const LESSON = { key: 'M4K', topic: 'Kombinatorik: Zählen und Anordnen', subject: 'Mathematik' }
 const startHeading = (page) => page.getByRole('button', { name: 'Start daily session' }).first()
 const lessonHeading = (page) => page.getByRole('heading', { level: 1, name: LESSON.topic })
 const exam = course.exams.find((e) => e.kind !== 'facts')
