@@ -2,6 +2,7 @@ MG1	Mathematik	Grundlagen	Rechnen mit Zahlen: Vorzeichen, Rechenreihenfolge, Kla
 MG2	Mathematik	Grundlagen	Bruchrechnung und Bruchterme
 MG3	Mathematik	Grundlagen	Gleichungen lösen und Formeln umstellen
 MG4	Mathematik	Grundlagen	Quadrate, Wurzeln, Schätzen
+MG5	Mathematik	Grundlagen	Steigung und Fläche in Diagrammen
 M1	Mathematik	Mathematik	Potenzen und Zehnerpotenzen
 M1L	Mathematik	Mathematik	Logarithmus und Exponentialgleichungen
 M2	Mathematik	Mathematik	Prozentrechnung, Dreisatz
@@ -13,10 +14,17 @@ M4S	Mathematik	Wahrscheinlichkeit, Kombinatorik, Statistik	Statistik: Lage und S
 PE1	Physik	Größen und Einheiten	SI-Einheiten (Basis und abgeleitet)
 PE2	Physik	Größen und Einheiten	Winkelmaße (Grad und Radiant)
 PE3	Physik	Größen und Einheiten	SI-Präfixe
-PM1	Physik	Mechanik	Geschwindigkeit, Beschleunigung, Impuls
+PE4	Physik	Größen und Einheiten	Vektoren: zerlegen und zusammensetzen
+PM1	Physik	Mechanik	Bewegung beschreiben: Geschwindigkeit und Diagramme
+PM1A	Physik	Mechanik	Beschleunigung, freier Fall, Wurf
+PM1I	Physik	Mechanik	Impuls, Kraftstoß, Stöße
 PM2	Physik	Mechanik	Rotation, Winkelgeschwindigkeit, Drehmoment
-PM3	Physik	Mechanik	Kraft, Arbeit, Leistung, Energie
-PM4	Physik	Mechanik	Druck, Dichte
+PM3K	Physik	Mechanik	Kräfte: Newtonsche Gesetze, Reibung, schiefe Ebene
+PM3	Physik	Mechanik	Arbeit und Energie
+PM3L	Physik	Mechanik	Leistung und Wirkungsgrad
+PM4	Physik	Mechanik	Druck und hydrostatischer Druck
+PM4A	Physik	Mechanik	Dichte und Auftrieb
+PM4S	Physik	Mechanik	Strömung: Kontinuität und Hagen-Poiseuille
 PM5	Physik	Mechanik	Hebel, Feder, Flaschenzug
 PW1	Physik	Wärme	Temperatur
 PW2	Physik	Wärme	Wärme, Wärmekapazität
@@ -27,9 +35,11 @@ PO2	Physik	Wellen und Optik	Strahlengang an Linsen
 PO3	Physik	Wellen und Optik	Linsengleichung
 PO4	Physik	Wellen und Optik	Schwingungen, Frequenz
 PO5	Physik	Wellen und Optik	Wellenlänge, Wellengeschwindigkeit
+PO5U	Physik	Wellen und Optik	Ultraschall und Doppler-Effekt
 PO6	Physik	Wellen und Optik	Interferenz
 PO7	Physik	Wellen und Optik	Akustik, Dämpfung (dB)
-PL1	Physik	Elektrizität	Ladung, Feld, Kapazität
+PL1	Physik	Elektrizität	Ladung, Feld, Spannung
+PL1K	Physik	Elektrizität	Kondensator und Kapazität
 PL2	Physik	Elektrizität	Coulombsches Gesetz
 PL3	Physik	Elektrizität	Stromstärke, Spannung, Widerstand
 PL4	Physik	Elektrizität	Serien- und Parallelschaltung

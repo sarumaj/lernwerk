@@ -190,6 +190,56 @@ b 40 % = 4 · 10 % nutzt die Näherung 1 + n · x bei einer zu großen Änderung
 c 19 % = 1 − 0,9² rechnet nur mit dem Quadrat des Radius, das gilt für die Querschnittsfläche, nicht für den Durchfluss.
 d 66 % ist der verbleibende Anteil (0,9⁴ ≈ 0,66), nicht die Abnahme.
 
+#MG5
+I MG5-c284fc
+Y source:ai-checked
+Q Eine Infusionspumpe läuft zuerst 90 min lang mit 80 ml/h und danach 2,5 h lang mit 40 ml/h. Wie viel Lösung hat der Patient insgesamt erhalten?
+A 120 ml
+B 172 ml
+C 240 ml
+D 480 ml
+E* 220 ml
+L Im Rate-Zeit-Diagramm sind das zwei Rechtecke; ihre Flächen sind die Volumina. 90 min = 1,5 h: 80 ml/h · 1,5 h = 120 ml. Dazu 40 ml/h · 2,5 h = 100 ml. Zusammen 220 ml.
+K 80*1.5+40*2.5 ~ 220
+a 120 ml ist nur das Volumen der ersten Stufe; das zweite Rechteck fehlt.
+b 172 ml entsteht, wenn 90 min als 0,9 h gerechnet werden (72 ml + 100 ml); 90 min sind 1,5 h.
+c 240 ml rechnet mit dem einfachen Mittelwert der Raten (60 ml/h) über 4 h; die Stufen dauern aber verschieden lange.
+d 480 ml addiert die Raten (120 ml/h) und nimmt sie mal die gesamte Dauer von 4 h; die Raten liefen nacheinander, nicht gleichzeitig.
+
+#MG5
+I MG5-aa5e6e
+Y source:ai-checked
+X Nach der Gabe eines Medikaments wird gemessen, wie schnell ein Abbauprodukt über die Niere ausgeschieden wird. Zwischen den Messpunkten verläuft die Kurve geradlinig.
+G {"t":"line","x":[0,2,4,6,8],"s":{"Ausscheidungsrate":[0,10,10,5,0]},"xl":"Zeit (h)","yl":"Ausscheidungsrate (mg/h)","y":[0,12]}
+Q Wie viel des Abbauprodukts wird in den 8 Stunden insgesamt ausgeschieden?
+A* 50 mg
+B 25 mg
+C 70 mg
+D 80 mg
+E 45 mg
+L Die Menge ist die Fläche unter der Rate-Zeit-Kurve, zerlegt an den Messpunkten: 0–2 h Dreieck ½ · 2 h · 10 mg/h = 10 mg; 2–4 h Rechteck 2 h · 10 mg/h = 20 mg; 4–6 h Trapez ½ · (10 + 5) mg/h · 2 h = 15 mg; 6–8 h Dreieck ½ · 2 h · 5 mg/h = 5 mg. Zusammen 50 mg.
+K 0.5*2*10+2*10+0.5*(10+5)*2+0.5*2*5 ~ 50
+b 25 entsteht, wenn man die abgelesenen Raten addiert (0 + 10 + 10 + 5 + 0 = 25 mg/h) und das Ergebnis als Menge in mg ausgibt; eine Rate muss aber über die Zeit aufsummiert werden (Fläche), die Breite der Abschnitte von 2 h fehlt.
+c 70 mg rechnet jedes schräge Stück als Rechteck mit seiner größeren Höhe (20 + 20 + 20 + 10 mg); Dreiecke brauchen den Faktor ½, Trapeze die mittlere Höhe.
+d 80 mg = 10 mg/h · 8 h nimmt den Höchstwert für die ganze Zeit an.
+e 45 mg rechnet das Trapez von 4 bis 6 h als Rechteck mit der kleineren Höhe 5 mg/h (10 mg statt 15 mg).
+
+#MG5
+I MG5-aa1d5b
+Y source:ai-checked
+Q Der Inhalt eines Urinbeutels steigt gleichmäßig von 150 ml um 7:30 Uhr auf 330 ml um 10:30 Uhr. Wie groß ist die Harnflussrate?
+A 110 ml/h
+B 50 ml/h
+C 45 ml/h
+D* 60 ml/h
+E 180 ml/h
+L Die Rate ist die Steigung der Geraden im Volumen-Zeit-Diagramm: Δy = 330 ml − 150 ml = 180 ml, Δx = 10:30 Uhr − 7:30 Uhr = 3 h. Steigung = 180 ml : 3 h = 60 ml/h.
+K (330-150)/3 ~ 60
+a 110 ml/h teilt den Endwert 330 ml durch die Zeit; die 150 ml waren aber schon vorher im Beutel.
+b Hier wurde der Anfangswert (150 ml) statt der Zunahme durch die verstrichene Zeit (3 h) geteilt.
+c 45 ml/h teilt die Zunahme durch 4 h; von 7:30 bis 10:30 Uhr vergehen 3 h.
+e 180 ml ist die Zunahme selbst; für eine Rate muss sie noch durch die Zeit geteilt werden.
+
 #M1
 I M1-1
 Q Welchen Wert hat der Term $\dfrac{2 \cdot 10^{-3} \cdot 6 \cdot 10^{5}}{4 \cdot 10^{-2}}$?

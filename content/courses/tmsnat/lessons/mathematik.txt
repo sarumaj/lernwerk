@@ -319,6 +319,112 @@ F Zwischen welchen ganzen Zahlen liegt √130? | Zwischen 11 (121) und 12 (144),
 F Wie groß ist √(10⁻⁸)? | 10⁻⁴.
 F Um wie viel Prozent wächst x² ungefähr, wenn x um 4 % wächst? | Um etwa 8 % (genau 8,16 %).
 
+#MG5
+Z Du kannst die Steigung einer Geraden aus zwei Punkten berechnen und als Rate mit Einheit deuten.
+Z Du kannst an einer gekrümmten Kurve abschätzen, wo die Steigung groß, klein, null oder negativ ist (Tangente), und eine mittlere Steigung (Sekante) bestimmen.
+Z Du kannst die Fläche unter einer Kurve aus Rechtecken, Dreiecken und Trapezen oder durch Kästchenzählen bestimmen.
+Z Du kannst die Fläche unter einer Rate-Zeit-Kurve als Menge deuten: Weg, Infusionsvolumen, Energie.
+E Zwei Fragen stellt man an fast jedes Diagramm: Wie schnell ändert sich etwas, und wie viel ist insgesamt zusammengekommen? Die erste beantwortet die **Steigung**, die zweite die **Fläche unter der Kurve**. Aus einem Weg-Zeit-Diagramm liest man so die Geschwindigkeit, aus einem Geschwindigkeit-Zeit-Diagramm die Ortsänderung (bei stets positiver Geschwindigkeit den zurückgelegten Weg), aus der Tropfrate einer Infusion die gegebene Menge, aus der Heizleistung die zugeführte Energie. Wer diese beiden Werkzeuge mit ihren Einheiten beherrscht, löst viele Physik- und Diagrammaufgaben, ohne eine Formel auswendig zu kennen.
+= Steigung einer Geraden
+P Bei einer Geraden wächst y bei jedem gleichen Schritt in x um denselben Betrag. Dieser Betrag pro x-Einheit ist die **Steigung**: m = Δy / Δx = (y₂ − y₁) / (x₂ − x₁). Weil die Gerade überall gleich steil ist, darf man zwei beliebige Punkte nehmen; am genauesten ist es mit zwei weit auseinanderliegenden Punkten, die genau auf Gitterlinien liegen. Die Steigung ist eine **Rate**, und ihre Einheit ist die Einheit von y geteilt durch die Einheit von x: Steigt die Temperatur in 4 min um 12 °C, ist die Steigung 3 °C/min. Sinkt y, ist die Steigung negativ; eine waagerechte Linie hat die Steigung null, y bleibt gleich.
+- m = (y₂ − y₁) : (x₂ − x₁); Einheit „y-Einheit pro x-Einheit“
+- Steigungsdreieck: von einem Punkt waagerecht nach rechts (Δx), dann senkrecht bis zur Geraden (Δy); m = Δy : Δx
+- Immer die Werte an den Achsen ablesen, nicht die Kästchen zählen: Die Achsen können verschieden eingeteilt sein
+- Wie steil eine Linie aussieht, hängt vom Maßstab ab; vergleiche zwei Diagramme nur über die ausgerechneten Steigungen
+- Wichtige Steigungen: im Weg-Zeit-Diagramm die Geschwindigkeit (m/s), im Geschwindigkeit-Zeit-Diagramm die Beschleunigung (m/s²), im Temperatur-Zeit-Diagramm die Erwärmungsrate (°C/min), im Volumen-Zeit-Diagramm der Volumenstrom (ml/min)
+- Gerade durch den Ursprung: y = m · x, y ist proportional zu x; die Steigung ist der Proportionalitätsfaktor
+= Steigung einer Kurve: Tangente und Sekante
+P Bei einer gekrümmten Kurve ändert sich die Steigung von Punkt zu Punkt. Die Steigung an einer Stelle ist die Steigung der **Tangente**: der Geraden, die an dieser Stelle genau die Richtung der Kurve hat. Man erhält sie als Grenzfall von Sekanten durch zwei immer näher zusammenrückende Punkte; sie darf die Kurve an anderer Stelle durchaus schneiden. Im Test genügt fast immer die qualitative Frage: Wo ist die Kurve steil, wo flach, wo waagerecht? Wo sie am steilsten steigt, ist die Rate am größten; an einem glatten inneren Hoch- oder Tiefpunkt (ohne Knick, nicht am Rand des Diagramms) ist die Tangente waagerecht, die Steigung null. An einem Knick oder am Rand kann ein Maximum auch ohne Steigung null liegen. Will man eine Zahl, nimmt man die **mittlere Steigung** zwischen zwei Punkten: die Steigung der **Sekante**, der Geraden durch beide Punkte. Sie ist die durchschnittliche Rate in diesem Abschnitt, etwa die Durchschnittsgeschwindigkeit.
+- Steigung an einer Stelle = Steigung der Tangente; steigende Kurve: positiv, fallende: negativ, waagerechte Tangente: null
+- Mittlere Steigung zwischen zwei Punkten = (y₂ − y₁) : (x₂ − x₁) = Steigung der Sekante; je kürzer der Abschnitt, desto näher liegt sie an der Tangentensteigung
+- Wird eine steigende Kurve immer steiler, wächst die Rate (beschleunigte Bewegung); wird sie flacher, nimmt die Rate ab (Sättigung)
+- Hoch ist nicht steil: Der größte Wert und die größte Steigung liegen meist an verschiedenen Stellen (Lektion „Kurvenverläufe und Steigungen“)
+= Fläche unter der Kurve: Rate mal Zeit
+P Ist die y-Größe eine Rate (etwas pro Zeit) und die x-Achse die Zeit, dann ist die **Fläche** zwischen Kurve und x-Achse die Menge, die in dieser Zeit zusammenkommt. Der Grund ist die einfachste Formel überhaupt: Bei konstanter Rate gilt Menge = Rate · Zeit, und genau das ist die Fläche eines Rechtecks mit der Höhe „Rate“ und der Breite „Zeit“. Ändert sich die Rate, denkt man sich die Fläche in schmale Streifen zerlegt, in denen die Rate fast konstant ist; jeder Streifen ist ein kleines Rechteck, und alle zusammen ergeben die Fläche. Die Einheit der Fläche ist die Einheit von y mal der Einheit von x: m/s · s = m, ml/h · h = ml, W · s = J. Das funktioniert nur, wenn y wirklich eine Rate in Bezug auf x ist; die Fläche unter einer Temperatur-Zeit-Kurve ist keine Wärme.
+- Menge = Fläche unter der Rate-Zeit-Kurve; bei konstanter Rate einfach Rate · Dauer
+- Einheit der Fläche = y-Einheit · x-Einheit; vorher die Zeiteinheiten angleichen (ml/h mal Stunden, nicht mal Minuten)
+- Liegt die Kurve unter der x-Achse (negative Rate, etwa negative Geschwindigkeit), zählt die Fläche negativ: Der Körper fährt zurück, die Menge nimmt ab. Die Fläche mit Vorzeichen ergibt dann die Ortsänderung; den insgesamt zurückgelegten Weg erhält man, indem man an jedem Nulldurchgang teilt und die Beträge aller Teilflächen addiert
+- Mittlere Rate = Fläche : gesamte Dauer; das ist die Höhe eines Rechtecks mit derselben Fläche
+= Flächen stückweise berechnen
+P Die meisten Diagramme im Test bestehen aus geraden Stücken. Dann zerlegt man die Fläche an den Knickstellen in einfache Figuren und addiert sie. Ein waagerechtes Stück ergibt ein Rechteck, ein Stück, das von null aus gleichmäßig ansteigt oder auf null abfällt, ein Dreieck, und ein schräges Stück, das nicht bei null beginnt, ein Trapez. Das Dreieck ist halb so groß wie das Rechteck um es herum, weil die Rate im Mittel nur halb so hoch ist wie am Ende. Beim Trapez nimmt man aus demselben Grund den Mittelwert der beiden Höhen. Ist die Kurve krumm, zählt man Kästchen: Jedes Kästchen hat einen festen Wert (Breite mal Höhe in Achseneinheiten), volle Kästchen zählen ganz, angeschnittene schätzt man.
+- Rechteck: Breite · Höhe
+- Dreieck: ½ · Breite · Höhe (gleichmäßiger Anstieg von 0 auf die Höhe)
+- Trapez: ½ · (Höhe am Anfang + Höhe am Ende) · Breite = mittlere Höhe · Breite; oder als Rechteck plus Dreieck
+- Kästchenwert = Breite eines Kästchens in x-Einheiten · Höhe in y-Einheiten; Fläche = Zahl der Kästchen · Kästchenwert
+- Beim Kästchenzählen: volle Kästchen zählen, angeschnittene paarweise zu ganzen zusammenfassen oder als halbe zählen
+- Kontrolle: Die Fläche liegt zwischen „kleinster Wert · Dauer“ und „größter Wert · Dauer“
+= Beispiele aus Physik und Medizin
+P Welche Deutung Steigung und Fläche haben, liest man an den Einheiten ab: Steigung heißt „y geteilt durch x“, Fläche heißt „y mal x“. Steht auf der y-Achse ein Weg und auf der x-Achse die Zeit, ist die Steigung m/s, eine Geschwindigkeit; die Fläche (m · s) hat dagegen keine sinnvolle Bedeutung. Steht dort eine Geschwindigkeit, ist die Steigung m/s², eine Beschleunigung, und die Fläche m/s · s = m, eine Ortsänderung (bei stets positiver Geschwindigkeit der zurückgelegte Weg). Dieselbe Größe kann also im einen Diagramm als Steigung, im nächsten als Fläche auftauchen. Bevor du rechnest, schreibe dir die Einheit des Ergebnisses hin; sie zeigt, ob du die Steigung oder die Fläche brauchst.
+- Weg-Zeit-Diagramm: Steigung = Geschwindigkeit
+- Geschwindigkeit-Zeit-Diagramm: Steigung = Beschleunigung, Fläche mit Vorzeichen = Ortsänderung; Summe der Flächenbeträge = zurückgelegter Weg (beides gleich, solange v nie negativ wird) (Lektion „Bewegung beschreiben: Geschwindigkeit und Diagramme“)
+- Beschleunigung-Zeit-Diagramm: Fläche = Geschwindigkeitsänderung
+- Infusion oder Harnfluss (ml/h über der Zeit): Fläche = Volumen
+- Leistung über der Zeit: Fläche = Energie (W · s = J; kW · h = kWh) (Lektion „Leistung und Wirkungsgrad“)
+- Temperatur über der Zeit beim Erhitzen: Steigung = Erwärmungsrate, daraus mit der zugeführten Leistung die Wärmekapazität (Lektion „Wärme, Wärmekapazität“)
+- Kraftkomponente in Wegrichtung über dem Weg: Fläche = Arbeit (N · m = J) (Lektion „Arbeit und Energie“)
+= Zusammenhänge und was der TMS fragt
+- Diagramme lesen: Achsen und Einheiten (Lektion „Achsen, Skalen, Einheiten“), Kurvenformen (Lektion „Kurvenverläufe und Steigungen“), Zu- und Abflüsse (Lektion „Raten und Bilanzen“)
+- Physik: Bewegungsdiagramme (Lektionen „Bewegung beschreiben: Geschwindigkeit und Diagramme“ und „Beschleunigung, freier Fall, Wurf“), Erwärmungskurven (Lektion „Wärme, Wärmekapazität“)
+- Geometrie der Teilflächen: Rechteck, Dreieck, Trapez in Lektion „Flächen- und Volumenberechnungen“
+- Typische Aufgaben: eine Rate aus zwei abgelesenen Punkten; den Abschnitt mit der größten Steigung finden; den Weg aus einem stückweise geraden v-t-Diagramm; das gegebene Volumen aus einer Infusionsrate mit Stufen; die Energie aus einem Leistungsdiagramm
+T Steigung | Änderung von y geteilt durch die Änderung von x, mit der Einheit „y-Einheit pro x-Einheit“
+T Steigungsdreieck | rechtwinkliges Dreieck an einer Geraden, an dem man Δx und Δy abliest
+T Tangente | Gerade, die an einer Stelle die Richtung der Kurve hat (Grenzfall der Sekanten); ihre Steigung ist die Steigung der Kurve dort
+T Sekante | Gerade durch zwei Punkte einer Kurve; ihre Steigung ist die mittlere Steigung dazwischen
+T Fläche unter der Kurve | Fläche zwischen Kurve und x-Achse, Teile unter der Achse negativ gezählt; bei einer Rate über der Zeit die Gesamtänderung der Menge
+T Trapez | Viereck mit zwei parallelen Seiten; Fläche = mittlere Höhe · Breite
+> **Beispiel 1 (leicht): Steigung einer Geraden.** Wasser wird gleichmäßig erhitzt. Bei t = 2 min zeigt das Thermometer 20 °C, bei t = 8 min 50 °C. Wie groß ist die Erwärmungsrate, und welche Temperatur herrschte bei t = 4 min?
++ 1. Δy = 50 °C − 20 °C = 30 °C; Δx = 8 min − 2 min = 6 min.
++ 2. Steigung m = 30 °C : 6 min = 5 °C/min.
++ 3. Von 2 min bis 4 min vergehen 2 min: 20 °C + 2 · 5 °C = 30 °C.
++
++ **Beispiel 2 (leicht): Infusion mit zwei Stufen.** Eine Infusionspumpe läuft 2 h mit 100 ml/h, danach 3 h mit 60 ml/h. Wie viel Lösung ist eingelaufen, und wie groß war die mittlere Rate?
++ 1. Im Rate-Zeit-Diagramm sind das zwei Rechtecke.
++ 2. Erstes Rechteck: 100 ml/h · 2 h = 200 ml. Zweites: 60 ml/h · 3 h = 180 ml.
++ 3. Zusammen 380 ml; die Einheit ml/h · h = ml zeigt, dass eine Menge herauskommt.
++ 4. Mittlere Rate: 380 ml : 5 h = 76 ml/h; sie liegt zwischen 60 und 100, näher an 60, weil diese Stufe länger lief. Falsch wäre der einfache Mittelwert 80 ml/h.
++
++ **Beispiel 3 (mittel): Weg aus einem v-t-Diagramm.** Ein Auto fährt an einer Ampel los: Es beschleunigt gleichmäßig in 6 s von 0 auf 12 m/s, fährt 10 s mit 12 m/s und bremst dann gleichmäßig in 3 s bis zum Stillstand. Wie lang ist der Weg, und wie groß sind Anfahr- und Bremsbeschleunigung?
++ 1. Die Fläche zerfällt in Dreieck, Rechteck, Dreieck.
++ 2. Anfahren: ½ · 6 s · 12 m/s = 36 m. Konstante Fahrt: 10 s · 12 m/s = 120 m. Bremsen: ½ · 3 s · 12 m/s = 18 m.
++ 3. Gesamtweg: 36 + 120 + 18 = 174 m; mittlere Geschwindigkeit 174 m : 19 s ≈ 9,2 m/s.
++ 4. Steigungen: Anfahren 12 m/s : 6 s = 2 m/s²; Bremsen (0 − 12) m/s : 3 s = −4 m/s², das Minus heißt Abbremsen.
++ 5. Kontrolle: Der Weg liegt unter 12 m/s · 19 s = 228 m, weil das Auto nicht die ganze Zeit Höchstgeschwindigkeit fährt.
++
++ **Beispiel 4 (mittel): Das Trapez.** Eine Läuferin wird in 5 s gleichmäßig von 4 m/s auf 10 m/s schneller. Wie weit läuft sie in diesen 5 s?
++ 1. Im v-t-Diagramm ist die Fläche ein Trapez mit den Höhen 4 m/s und 10 m/s und der Breite 5 s.
++ 2. Mittlere Höhe: (4 + 10) : 2 = 7 m/s; Weg: 7 m/s · 5 s = 35 m.
++ 3. Kontrolle als Rechteck plus Dreieck: 4 m/s · 5 s = 20 m und ½ · 5 s · 6 m/s = 15 m, zusammen 35 m.
++
++ **Beispiel 5 (TMS-Niveau): Kästchen zählen.** Ein Diagramm zeigt die Heizleistung eines Wasserkochers über der Zeit als gekrümmte Kurve. Ein Kästchen ist 1 min breit und 100 W hoch. Unter der Kurve liegen 12 volle Kästchen und 6 angeschnittene, die jeweils etwa zur Hälfte unter der Kurve liegen. Wie viel Energie wurde zugeführt? Um wie viel erwärmt sie 1 kg Wasser? (c = 4,2 kJ/(kg·K), keine Verluste)
++ 1. Kästchenwert: 100 W · 60 s = 6000 J (Leistung mal Zeit ist Energie; Minuten in Sekunden umrechnen).
++ 2. Zahl der Kästchen: 12 + 6 · ½ = 15.
++ 3. Energie: 15 · 6000 J = 90 000 J = 90 kJ.
++ 4. Die spezifische Wärmekapazität c sagt, wie viel Energie 1 kg um 1 K erwärmt. Für m Kilogramm und ΔT Kelvin braucht man also E = c · m · ΔT; umgestellt ΔT = E : (m · c) = 90 kJ : (1 kg · 4,2 kJ/(kg·K)) ≈ 21 K.
++
++ **Beispiel 6 (TMS-Niveau): Steigung einer Kurve abschätzen.** Ein Weg-Zeit-Diagramm eines Sprinters geht durch die Messpunkte (0 s; 0 m), (2 s; 2 m), (4 s; 8 m), (6 s; 16 m), (8 s; 24 m). In welchen Abschnitten ist er im Mittel am schnellsten, und wie groß ist seine Durchschnittsgeschwindigkeit?
++ 1. Mittlere Steigung je Abschnitt: 0–2 s: 2 m : 2 s = 1 m/s; 2–4 s: 6 m : 2 s = 3 m/s; 4–6 s: 8 m : 2 s = 4 m/s; 6–8 s: 8 m : 2 s = 4 m/s.
++ 2. Deutung: Fünf Messpunkte liefern nur mittlere Geschwindigkeiten der Abschnitte, keine Werte in einzelnen Zeitpunkten. Am größten sind sie in den Abschnitten 4–6 s und 6–8 s (je 4 m/s). Die Sekantensteigungen wachsen zuerst (er beschleunigt im Mittel) und bleiben dann gleich; verbindet man die Punkte geradlinig, ist dieses Stück ab 4 s eine Gerade.
++ 3. Durchschnittsgeschwindigkeit über alles: Sekante vom Start zum Ende, 24 m : 8 s = 3 m/s.
++ 4. Im Abschnitt 0–2 s war er im Mittel nur 1 m/s schnell, viel langsamer als 3 m/s; die Durchschnittsgeschwindigkeit über alles sagt nichts über einen einzelnen Abschnitt oder Zeitpunkt.
+! Merke: Steigung = Δy : Δx, Einheit „y pro x“; sie ist eine Rate. Fläche unter der Kurve: bei konstantem y einfach y · Δx, sonst Summe der Teilflächen (oder mittleres y · Δx), Einheit „y mal x“; ist y eine Rate pro Zeit, ist die Fläche die Mengenänderung (Teile unter der Achse negativ). Dreieck mit ½, Trapez mit der mittleren Höhe.
+? - Für die Steigung Kästchen zählen statt die Achsenwerte abzulesen; die Achsen sind oft verschieden eingeteilt.
++ - Ein Dreieck wie ein Rechteck rechnen und den Faktor ½ vergessen.
++ - Den höchsten Wert für die größte Steigung halten; an einem glatten Hochpunkt im Inneren ist die Steigung null.
++ - Zeiteinheiten mischen: 80 ml/h über 30 min ergibt 40 ml, nicht 2400 ml.
++ - Die Fläche unter einer Kurve als Menge deuten, obwohl y keine Rate ist (die Fläche unter einer Temperatur-Zeit-Kurve ist keine Wärme).
+U Eine Gerade geht durch (1 s; 3 m) und (5 s; 11 m). Wie groß ist ihre Steigung? | Δy durch Δx, mit Einheiten. | (11 − 3) m : (5 − 1) s = 8 m : 4 s = 2 m/s.
+U Ein Infusionsbeutel enthält bei t = 10 min noch 900 ml, bei t = 40 min noch 300 ml, gleichmäßig abnehmend. Wie groß ist die Steigung, und was bedeutet sie? | Δy ist hier negativ. | (300 − 900) ml : 30 min = −20 ml/min; es laufen 20 ml pro Minute aus dem Beutel.
+U Ein Rollstuhl fährt 20 s mit konstant 3 m/s und rollt dann in 4 s gleichmäßig aus bis zum Stillstand. Wie weit kommt er? | Rechteck plus Dreieck. | 3 · 20 = 60 m und ½ · 4 · 3 = 6 m, zusammen 66 m.
+U Eine Pumpe läuft 30 min mit 120 ml/h und danach 90 min mit 40 ml/h. Wie viel Lösung fördert sie? | Erst die Minuten in Stunden umrechnen. | 120 ml/h · 0,5 h = 60 ml und 40 ml/h · 1,5 h = 60 ml, zusammen 120 ml.
+U Die Leistung eines Heizgeräts steigt in 10 s gleichmäßig von 200 W auf 400 W. Wie viel Energie gibt es dabei ab? | Trapez: mittlere Höhe mal Breite. | (200 + 400) : 2 = 300 W; 300 W · 10 s = 3000 J.
+U In einem v-t-Diagramm ist ein Kästchen 0,5 s breit und 2 m/s hoch. Unter der Kurve liegen 23 Kästchen. Wie weit hat sich der Körper bewegt? | Erst den Wert eines Kästchens bestimmen. | 0,5 s · 2 m/s = 1 m pro Kästchen; 23 · 1 m = 23 m.
+F Welche Einheit hat die Steigung im Weg-Zeit-Diagramm (Weg in m, Zeit in s), und welche Größe ist das? | m/s, die Geschwindigkeit.
+F Wie groß ist die Steigung einer glatten Kurve an einem Hochpunkt im Inneren (nicht am Rand)? | Null, die Tangente ist dort waagerecht.
+F In einem v-t-Diagramm steigt die Geschwindigkeit in 4 s gleichmäßig von 0 auf 10 m/s. Welcher Weg gehört dazu? | ½ · 4 s · 10 m/s = 20 m.
+F Was ergibt die Fläche unter einem Leistung-Zeit-Diagramm? | Die Energie, denn W · s = J.
+F Wie berechnet man die Fläche eines Trapezes unter einer Kurve? | Mittlere Höhe mal Breite: ½ · (Anfangswert + Endwert) · Breite.
+
 #M1
 Z Du kannst die Potenzgesetze anwenden und begründen, auch für negative Hochzahlen und für a⁰ = 1.
 Z Du kannst Zahlen in wissenschaftlicher Schreibweise schreiben, Produkte und Brüche aus Zehnerpotenzen im Kopf auswerten und Zehnerpotenzen addieren und subtrahieren.
