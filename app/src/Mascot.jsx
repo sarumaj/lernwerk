@@ -2,13 +2,14 @@ import React, { useEffect, useRef, useState } from 'react'
 import { t } from './i18n.js'
 import { K } from './course.js'
 import { TALK, CELEBRATE, gate, pickIndex, sideOf } from './mito.js'
+import { setSoundOn, silence, speak, unlock } from './mitoAudio.js'
 
 // Mito, the mascot: a mitochondrion with a headband. Other components report events through say();
 // what may be shown when is decided in mito.js.
 const listeners = new Set()
 
-// Mito's own settings on this device (not part of the synced progress): how much it talks, the
-// corner it sits in, the day of the last greeting and the time of the last spontaneous line (so the
+// Mito's own settings on this device (not part of the synced progress): how much it talks, whether
+// it makes sounds (off by default), the corner it sits in, the day of the last greeting and the time of the last spontaneous line (so the
 // rate limit holds across reloads and tabs).
 const PREFS = 'lernwerk:mito'
 const SIDES = ['left', 'right']
@@ -16,12 +17,13 @@ const readPrefs = () => {
   let p = {}
   try { p = JSON.parse(localStorage.getItem(PREFS)) || {} } catch { /* private mode or damaged */ }
   return {
-    talk: TALK.includes(p.talk) ? p.talk : 'normal', side: SIDES.includes(p.side) ? p.side : 'right',
+    talk: TALK.includes(p.talk) ? p.talk : 'normal', sound: p.sound === 'on' ? 'on' : 'off', side: SIDES.includes(p.side) ? p.side : 'right',
     seen: Number.isInteger(p.seen) ? p.seen : null, spokeAt: Number.isFinite(p.spokeAt) ? p.spokeAt : 0,
   }
 }
 let prefs = readPrefs()
-const prefListeners = new Set()
+const prefListeners = new Set([(p) => setSoundOn(p.sound === 'on')])
+setSoundOn(prefs.sound === 'on')
 export const getPrefs = () => prefs
 /** Calls fn after every change of Mito's settings (also from another tab); returns the unsubscribe function. */
 export const onPrefs = (fn) => { prefListeners.add(fn); return () => prefListeners.delete(fn) }
@@ -88,11 +90,12 @@ export default function Mascot({ active }) {
     const text = list[i].replace(/\{(\w+)\}/g, (_, name) => vars[name] ?? '')
     wake()
     setMsg(text); setMood(next)
+    speak(event, text)
     if (CELEBRATE.has(event)) { setParty(now); later('party', 1800, () => setParty(0)) }
-    later('msg', Math.min(9000, Math.max(4200, text.length * 70)), () => { setMsg(null); setMood('idle') })
+    later('msg', Math.min(9000, Math.max(4200, text.length * 70)), () => { setMsg(null); setMood('idle'); silence() })
     return true
   }
-  const hush = () => { clearTimeout(timers.current.msg); setMsg(null); setMood('idle') }
+  const hush = () => { clearTimeout(timers.current.msg); setMsg(null); setMood('idle'); silence() }
   // Hidden (exam, test day, switched off): nothing of the last bubble survives until it shows again.
   useEffect(() => { if (!active) { hush(); setParty(0); setSpin(false) } }, [active])
   useEffect(() => { listeners.add(show); return () => listeners.delete(show) }, [])
@@ -121,11 +124,15 @@ export default function Mascot({ active }) {
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerdown', activity)
     window.addEventListener('keydown', key)
+    // Sound needs a learner's action first: the first tap, click or key with sounds on makes it
+    // (a touch counts only once lifted, hence the click as well).
+    for (const type of ['pointerdown', 'click', 'keydown']) window.addEventListener(type, unlock, true)
     window.addEventListener('scroll', activity, { passive: true })
     return () => {
       clearInterval(tick)
       window.removeEventListener('pointermove', move); window.removeEventListener('pointerdown', activity)
       window.removeEventListener('keydown', key); window.removeEventListener('scroll', activity)
+      for (const type of ['pointerdown', 'click', 'keydown']) window.removeEventListener(type, unlock, true)
       Object.values(timers.current).forEach(clearTimeout)
     }
   }, [])

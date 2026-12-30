@@ -73,7 +73,12 @@ and gives a short tip for the subject on screen when tapped; it can be dragged t
 corner, dozes off when the page is idle and stays away during exam simulations, the fact-learning
 drill and the test day. Under "More" it can be hidden, and how much it talks is set there (quietly:
 only taps and milestones; normally; a lot). Its animations follow the system's reduced-motion
-setting.
+setting. Mito can also make sounds (off by default, switched on under "More"): a babbling voice of
+its own, in the style of Animal Crossing (pitched syllables timed to its line, the same line always
+the same, livelier after a right answer, lower after a mistake, sleepy at night), and short sounds
+for a tap, a tickle, a spin, the confetti and waking up. All of it is synthesised with Web Audio
+(`app/src/mitoVoice.js` decides, `app/src/mitoSound.js` plays), no speech and no audio files; it
+is quiet, the music dips under it, and it is silent in timed tasks and while the page is hidden.
 
 Background music is optional and off by default: in lessons and free practice the ♪ button in the
 header opens a small player (tracks or generated, play or pause, next, volume; volume, source,
