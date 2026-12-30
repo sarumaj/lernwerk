@@ -8980,4 +8980,241 @@ fig_rest_b += [line(fig_rest_dx(0), 130, fig_rest_dx(153), 130, '#adb5bd', 2),
 save('s-termine-november', 700, 262, fig_rest_b)
 # ---- end Übrige Fächer ----
 
+# ---- Textverständnis (t-*): own figures of the lessons ----
+
+# tv, tv
+# ---- Textverständnis (t-*), group tv: TV1, TV2, TV3 ----
+t_tv_PUR, t_tv_BLU, t_tv_RED, t_tv_GRN, t_tv_GRY, t_tv_ORA = '#7048e8', '#1c7ed6', '#e03131', '#2f9e44', '#868e96', '#f76707'
+t_tv_LPUR, t_tv_LBLU, t_tv_LRED, t_tv_LGRN, t_tv_LGRY = '#e5dbff', '#d0ebff', '#ffe3e3', '#d3f9d8', '#f1f3f5'
+t_tv_YEL = '#ffd43b'
+def t_tv_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Straight arrow in any colour, its tip at (x2, y2)."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w, dash)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def t_tv_t(x, y, text, anchor='middle', size=14, bold=False, fill=INK):
+    """Text with a white halo, readable on top of lines."""
+    return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" fill="{fill}" stroke="#ffffff" stroke-width="4" paint-order="stroke"'
+            + (' font-weight="800"' if bold else '') + f'>{text}</text>')
+def t_tv_lines(x, y, rows, anchor='middle', size=14, bold=False, fill=INK, lh=18):
+    """Several lines of text, the first baseline at y."""
+    return ''.join(txt(x, y + k * lh, r, anchor, size, bold, fill) for k, r in enumerate(rows))
+def t_tv_num(x, y, n, fill=t_tv_YEL, r=12, size=13):
+    """Step number in a filled circle, centred at (x, y)."""
+    return ring(x, y, r, INK, 2, fill) + txt(x, y + 5, n, 'middle', size, True)
+def t_tv_card(x, y, w, h, title, sub=None, fill=t_tv_LGRY, stroke=INK, tcol=INK, size=14, rx=10, sw=2.2):
+    """Rounded box with a bold title line and an optional second line, both centred."""
+    if sub:
+        return rect(x, y, w, h, fill, stroke, sw, rx) + txt(x + w/2, y + h/2 - 3, title, 'middle', size, True, tcol) + txt(x + w/2, y + h/2 + 14, sub, 'middle', 13, False, tcol)
+    return rect(x, y, w, h, fill, stroke, sw, rx) + txt(x + w/2, y + h/2 + 5, title, 'middle', size, True, tcol)
+
+# t-textlandkarte: margin tags give each paragraph its role; three questions point to their paragraph; our marking legend
+t_tv_b = [txt(220, 30, 'Text', 'middle', 15, True), rect(168, 40, 104, 414, '#f8f9fa', '#adb5bd', 2, 8)]
+t_tv_roles = [('1 Einleitung', 'Überblick', t_tv_GRY, t_tv_LGRY), ('2 Bau', 'Normalfall', t_tv_GRY, t_tv_LGRY),
+              ('3 Mechanismus', 'Ablauf', t_tv_PUR, t_tv_LPUR), ('4 Regulation', 'Hormon', t_tv_BLU, t_tv_LBLU),
+              ('5 Störung', 'Krankheit', t_tv_RED, t_tv_LRED), ('6 Behandlung', 'Medikament', t_tv_GRN, t_tv_LGRN)]
+for t_tv_i, (t_tv_r, t_tv_k, t_tv_c, t_tv_f) in enumerate(t_tv_roles):
+    t_tv_y = 54 + t_tv_i * 66
+    for t_tv_j, t_tv_len in enumerate((76, 70, 78, 46)):
+        t_tv_b.append(line(180, t_tv_y + 8 + t_tv_j * 12, 180 + t_tv_len, t_tv_y + 8 + t_tv_j * 12, '#ced4da', 5).replace('/>', ' stroke-linecap="round"/>'))
+    t_tv_b.append(rect(10, t_tv_y, 148, 50, t_tv_f, t_tv_c, 2.2, 10))
+    t_tv_b.append(txt(84, t_tv_y + 21, t_tv_r, 'middle', 14, True, INK) + txt(84, t_tv_y + 40, t_tv_k, 'middle', 13))
+for t_tv_i, t_tv_q in ((2, ['Ablauf?']), (3, ['Was', 'steuert?']), (4, ['Folge der', 'Krankheit?'])):
+    t_tv_y = 54 + t_tv_i * 66 + 25
+    t_tv_h = 30 if len(t_tv_q) == 1 else 46
+    t_tv_b += [rect(298, t_tv_y - t_tv_h/2, 92, t_tv_h, '#ffffff', t_tv_GRY, 1.8, 14), t_tv_arr(298, t_tv_y, 276, t_tv_y, t_tv_GRY, 2, 9),
+               t_tv_lines(344, t_tv_y + (5 if len(t_tv_q) == 1 else -3), t_tv_q, 'middle', 13, False, INK, 16)]
+t_tv_b.append(txt(412, 34, 'Markierungslegende', 'start', 15, True))
+t_tv_leg = [('Kreis: Akteur', 'Stoff, Zelle, Organ'), ('Unterstreichung:', 'Zahl mit Einheit'), ('Pfeil: Wirkung', 'fördert (+), hemmt (−)'),
+            ('Kasten: Signalwort', 'nur, jedoch, erst wenn'), ('Ziffern: Schritte', 'eines Ablaufs')]
+for t_tv_i, (t_tv_l1, t_tv_l2) in enumerate(t_tv_leg):
+    t_tv_y = 62 + t_tv_i * 70
+    t_tv_b.append(txt(512, t_tv_y + 18, t_tv_l1, 'start', 14, True) + txt(512, t_tv_y + 36, t_tv_l2, 'start', 13))
+t_tv_b += [f'<ellipse cx="456" cy="86" rx="40" ry="16" fill="none" stroke="{t_tv_PUR}" stroke-width="2.5"/>', txt(456, 91, 'Insulin', 'middle', 13),
+           txt(456, 158, '120 ml', 'middle', 15, True), line(426, 165, 486, 165, '#fab005', 5).replace('/>', ' stroke-linecap="round"/>'),
+           txt(424, 216, 'A', 'middle', 14, True), t_tv_arr(434, 211, 474, 211, t_tv_GRN, 2.2, 9), txt(454, 205, '+', 'middle', 15, True, t_tv_GRN), txt(486, 216, 'B', 'middle', 14, True),
+           txt(424, 242, 'C', 'middle', 14, True), t_tv_arr(434, 237, 474, 237, t_tv_RED, 2.2, 9), txt(454, 231, '−', 'middle', 15, True, t_tv_RED), txt(486, 242, 'D', 'middle', 14, True),
+           rect(436, 280, 40, 26, 'none', INK, 2, 3), txt(456, 298, 'nur', 'middle', 14),
+           t_tv_num(426, 362, '1', '#ffffff', 11), t_tv_num(456, 362, '2', '#ffffff', 11), t_tv_num(486, 362, '3', '#ffffff', 11),
+           rect(412, 404, 278, 50, '#fff9db', '#fab005', 1.8, 10), t_tv_lines(551, 424, ['höchstens 3–5 Markierungen', 'pro Absatz'], 'middle', 14, True, INK, 18)]
+save('t-textlandkarte', 700, 468, t_tv_b)
+
+# t-ablaufskizze: three margin sketches: stations in space with a dashed branch, steps in time with 3a/3b and a gate, a control loop with − on the feedback
+t_tv_b = [txt(16, 28, 'Stationen im Raum', 'start', 15, True, '#495057')]
+t_tv_st = [('Magen', None, 76), ('Dünndarm', None, 100), ('Pfortader', None, 100), ('Leber', None, 72), ('untere', 'Hohlvene', 96), ('Herz', None, 72)]
+t_tv_x = 12
+for t_tv_i, (t_tv_a, t_tv_c, t_tv_w) in enumerate(t_tv_st):
+    if t_tv_c:
+        t_tv_b.append(rect(t_tv_x, 104, t_tv_w, 48, t_tv_LBLU, INK, 2.2, 10) + t_tv_lines(t_tv_x + t_tv_w/2, 124, [t_tv_a, t_tv_c], 'middle', 14, True, INK, 17))
+    else:
+        t_tv_b.append(t_tv_card(t_tv_x, 104, t_tv_w, 48, t_tv_a, None, t_tv_LBLU))
+    if t_tv_i < 5:
+        t_tv_b.append(t_tv_arr(t_tv_x + t_tv_w + 2, 128, t_tv_x + t_tv_w + 26, 128, INK, 2.5, 10))
+    t_tv_x += t_tv_w + 28
+t_tv_hx = t_tv_x - 28 - 72 / 2   # centre of the Herz box
+t_tv_dash = ' stroke-dasharray="6 4"/>'
+t_tv_b += [rect(12, 44, 160, 34, '#ffffff', t_tv_GRY, 2, 10).replace('/>', t_tv_dash), txt(92, 66, 'Mundschleimhaut', 'middle', 14, True, '#495057'),
+           rect(446, 44, 134, 34, '#ffffff', t_tv_GRY, 2, 10).replace('/>', t_tv_dash), txt(513, 66, 'obere Hohlvene', 'middle', 14, True, '#495057'),
+           line(174, 61, 434, 61, t_tv_GRY, 2.5, '7 5'), t_tv_arr(424, 61, 444, 61, t_tv_GRY, 2.5, 10),
+           f'<path d="M580 61 H{t_tv_hx} V96" fill="none" stroke="{t_tv_GRY}" stroke-width="2.5" stroke-dasharray="7 5"/>', t_tv_arr(t_tv_hx, 90, t_tv_hx, 104, t_tv_GRY, 2.5, 10),
+           rect(234, 50, 142, 22, '#ffffff', 'none', 0, 0), txt(305, 66, 'Abzweig: ohne Leber', 'middle', 14, True, '#495057')]
+# steps in time
+t_tv_b.append(txt(16, 182, 'Schritte in der Zeit', 'start', 15, True, '#495057'))
+t_tv_Y = 235   # top of the single boxes, height 38; their middle at y 254
+t_tv_steps = [('1', ['Reiz'], 60), ('2', ['Einatmen'], 84), ('3', None, 96), ('4', ['Druck', 'steigt'], 72), ('5', ['Stimmritze', 'auf'], 96), ('6', ['Luft', 'strömt aus'], 96)]
+t_tv_x = 20; t_tv_prev = None
+for t_tv_n, t_tv_lab, t_tv_w in t_tv_steps:
+    if t_tv_n == '6':   # the gate: only once ⑤ has happened, ⑥ follows
+        t_tv_b += [line(t_tv_x + 2, 226, t_tv_x + 2, 284, t_tv_RED, 5), txt(t_tv_x + 2, 216, 'erst wenn 5', 'middle', 13, True, t_tv_RED)]
+        t_tv_x += 26
+    if t_tv_lab:
+        if t_tv_prev and t_tv_n == '4':   # from 3a and 3b
+            t_tv_b += [t_tv_arr(t_tv_prev + 2, 234, t_tv_x - 2, 251, INK, 2, 8), t_tv_arr(t_tv_prev + 2, 274, t_tv_x - 2, 262, INK, 2, 8)]
+        elif t_tv_prev:
+            t_tv_b.append(t_tv_arr(t_tv_prev + 2, 254, t_tv_x - 2, 254, INK, 2, 8))
+        t_tv_b.append(rect(t_tv_x, t_tv_Y, t_tv_w, 38, t_tv_LPUR, INK, 2, 9))
+        t_tv_b.append(t_tv_lines(t_tv_x + t_tv_w/2 + (0 if len(t_tv_lab) == 1 else 6), t_tv_Y + (25 if len(t_tv_lab) == 1 else 17), t_tv_lab, 'middle', 13, False, INK, 15))
+        t_tv_b.append(t_tv_num(t_tv_x + 2, t_tv_Y + 2, t_tv_n, t_tv_YEL, 11))
+    else:   # 3a and 3b at the same place in time
+        t_tv_b += [t_tv_arr(t_tv_prev + 2, 250, t_tv_x - 2, 234, INK, 2, 8), t_tv_arr(t_tv_prev + 2, 262, t_tv_x - 2, 274, INK, 2, 8)]
+        t_tv_b.append(rect(t_tv_x - 5, 196, t_tv_w + 10, 146, '#f8f9fa', t_tv_PUR, 1.5, 10).replace('/>', ' stroke-dasharray="5 4"/>'))
+        t_tv_b.append(txt(t_tv_x + t_tv_w/2, 333, 'gleichzeitig', 'middle', 13, True, t_tv_PUR))
+        for t_tv_y, t_tv_nn, t_tv_ll in ((206, '3a', ['Stimmritze', 'zu']), (262, '3b', ['Muskeln', 'spannen'])):
+            t_tv_b.append(rect(t_tv_x, t_tv_y, t_tv_w, 40, t_tv_LPUR, INK, 2, 9) + t_tv_lines(t_tv_x + t_tv_w/2 + 6, t_tv_y + 17, t_tv_ll, 'middle', 13, False, INK, 15))
+            t_tv_b.append(t_tv_num(t_tv_x + 2, t_tv_y + 2, t_tv_nn, t_tv_YEL, 14, 13))
+    t_tv_prev = t_tv_x + t_tv_w
+    t_tv_x += t_tv_w + 22
+t_tv_b += [t_tv_arr(20, 356, 664, 356, INK, 2.2, 11), txt(664, 378, 'Zeit', 'end', 14, True),
+           txt(20, 378, 'Reihenfolge der Zeitwörter, nicht der Sätze', 'start', 13, False, '#495057')]
+# control loop
+t_tv_b.append(txt(16, 420, 'Regelkreis', 'start', 15, True, '#495057'))
+t_tv_b.append('<g transform="translate(0 18)">')
+t_tv_b += [t_tv_card(190, 414, 170, 50, 'Fühler', 'misst den Wert', t_tv_LBLU), t_tv_card(470, 414, 196, 50, 'Zentrale', 'vergleicht mit Sollwert', t_tv_LBLU),
+           t_tv_card(470, 540, 196, 50, 'Signal', 'Hormon oder Nerv', t_tv_LBLU), t_tv_card(190, 540, 170, 50, 'Erfolgsorgan', 'reagiert', t_tv_LBLU),
+           f'<ellipse cx="92" cy="502" rx="74" ry="30" fill="#fff3bf" stroke="{INK}" stroke-width="2.2"/>', t_tv_lines(92, 498, ['geregelter', 'Wert'], 'middle', 14, True, INK, 17),
+           t_tv_arr(362, 439, 468, 439), t_tv_arr(568, 466, 568, 538), t_tv_arr(468, 565, 362, 565), t_tv_arr(188, 565, 108, 534),
+           t_tv_arr(104, 470, 188, 441), ring(148, 549, 13, t_tv_RED, 2.5, '#ffffff'), txt(148, 555, '−', 'middle', 18, True, t_tv_RED),
+           t_tv_lines(98, 584, ['Rückmeldung (−):', 'wirkt der', 'Abweichung entgegen'], 'middle', 13, True, t_tv_RED, 16),
+           txt(418, 508, 'negative Rückkopplung', 'middle', 14, True, t_tv_RED), '</g>']
+save('t-ablaufskizze', 680, 652, t_tv_b)
+
+# t-frage-zur-textstelle: four steps per question, three verdicts, paraphrase versus distortion checklist
+t_tv_b = []
+t_tv_W, t_tv_G = 146, 26
+t_tv_xs = [14 + k * (t_tv_W + t_tv_G) for k in range(4)]
+for t_tv_k, (t_tv_x, t_tv_hd) in enumerate(zip(t_tv_xs, (['Frage', 'lesen'], ['Schlüssel-', 'begriff'], ['Randnotiz', '→ Absatz'], ['Wort für Wort', 'vergleichen']))):
+    t_tv_b.append(rect(t_tv_x, 16, t_tv_W, 146, '#f8f9fa', t_tv_PUR, 2.2, 12) + t_tv_lines(t_tv_x + t_tv_W/2, 42, t_tv_hd, 'middle', 14, True, INK, 18))
+    t_tv_b.append(t_tv_num(t_tv_x + 4, 20, str(t_tv_k + 1), t_tv_YEL, 12))
+    if t_tv_k < 3:
+        t_tv_b.append(t_tv_arr(t_tv_x + t_tv_W + 2, 89, t_tv_x + t_tv_W + t_tv_G - 1, 89, t_tv_PUR, 4, 12))
+t_tv_x = t_tv_xs[0] + t_tv_W/2
+t_tv_b += [txt(t_tv_x - 42, 100, '…', 'middle', 15), txt(t_tv_x, 100, 'NICHT', 'middle', 15), txt(t_tv_x + 42, 100, '…', 'middle', 15), rect(t_tv_x - 31, 84, 62, 22, 'none', t_tv_RED, 2.2, 3),
+           t_tv_lines(t_tv_x, 130, ['Signalwort', 'markieren'], 'middle', 13, False, '#495057', 16)]
+t_tv_x = t_tv_xs[1] + t_tv_W/2
+t_tv_b += [txt(t_tv_x, 86, 'der seltenste', 'middle', 13, False, '#495057'), txt(t_tv_x, 116, 'Fluorapatit ✓', 'middle', 14, True, t_tv_GRN), txt(t_tv_x, 142, 'Zahn ✗', 'middle', 14, True, '#495057')]
+t_tv_x = t_tv_xs[2]
+t_tv_b += [rect(t_tv_x + 58, 76, 52, 74, '#ffffff', '#adb5bd', 1.8, 4), rect(t_tv_x + 63, 104, 42, 20, '#fff3bf', 'none', 0, 3), rect(t_tv_x + 24, 104, 28, 20, t_tv_LPUR, t_tv_PUR, 1.8, 5),
+           t_tv_arr(t_tv_x + 52, 114, t_tv_x + 62, 114, t_tv_PUR, 2, 7)]
+for t_tv_yy in (86, 96, 110, 118, 132, 140):
+    t_tv_b.append(line(t_tv_x + 66, t_tv_yy, t_tv_x + 102, t_tv_yy, '#adb5bd', 3))
+t_tv_x = t_tv_xs[3] + 12
+t_tv_b += [rect(t_tv_x + 37, 90, 76, 22, '#fff3bf', 'none', 0, 3), txt(t_tv_x, 106, 'Text:', 'start', 13), txt(t_tv_x + 40, 106, 'A-Zellen', 'start', 13, True),
+           rect(t_tv_x + 56, 124, 76, 22, '#fff3bf', 'none', 0, 3), txt(t_tv_x, 140, 'Option:', 'start', 13), txt(t_tv_x + 59, 140, 'B-Zellen', 'start', 13, True)]
+# three verdicts
+t_tv_bins = [(14, 'belegt', None, t_tv_GRN, t_tv_LGRN), (237, 'widerlegt', '(Gegenteil)', t_tv_RED, t_tv_LRED), (460, 'steht nicht', 'im Text', '#495057', t_tv_LGRY)]
+t_tv_cx = t_tv_xs[3] + t_tv_W/2
+t_tv_b.append(line(t_tv_cx, 162, t_tv_cx, 180, INK, 2.2) + line(117, 180, t_tv_cx, 180, INK, 2.2))
+for t_tv_x, t_tv_a, t_tv_c, t_tv_s, t_tv_f in t_tv_bins:
+    t_tv_b.append(t_tv_arr(t_tv_x + 103, 180, t_tv_x + 103, 202, INK, 2.2, 9))
+    if t_tv_c:
+        t_tv_b.append(rect(t_tv_x, 204, 206, 50, t_tv_f, t_tv_s, 2.5, 10) + t_tv_lines(t_tv_x + 103, 225, [t_tv_a, t_tv_c], 'middle', 15, True, t_tv_s, 18))
+    else:
+        t_tv_b.append(t_tv_card(t_tv_x, 204, 206, 50, t_tv_a, None, t_tv_f, t_tv_s, t_tv_s, 16, 10, 2.5))
+t_tv_b += [t_tv_lines(117, 276, ['nur dieses Fach', 'ist „trifft zu“'], 'middle', 13, True, t_tv_GRN, 17),
+           f'<path d="M243 262 v6 H660 v-6" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+           t_tv_lines(451, 288, ['beide falsch bei', '„Welche Aussage trifft zu?“'], 'middle', 13, True, t_tv_RED, 17),
+           f'<text x="340" y="334" text-anchor="middle" font-size="13" fill="{INK}"><tspan font-weight="800">NICHT-Frage:</tspan> gesucht ist die eine Option, die nicht belegt ist</text>']
+# checklist
+t_tv_b += [rect(14, 350, 310, 30, t_tv_GRN, t_tv_GRN, 0, 8), txt(169, 370, 'Paraphrase = gleicher Inhalt', 'middle', 14, True, '#ffffff'),
+           rect(340, 350, 326, 30, t_tv_RED, t_tv_RED, 0, 8), txt(503, 370, 'Verzerrung = anderer Inhalt', 'middle', 14, True, '#ffffff')]
+for t_tv_k, t_tv_r in enumerate(['Aktiv ↔ Passiv', 'Begriff ↔ Definition', 'senkt ↔ ohne ihn höher']):
+    t_tv_b.append(txt(26, 404 + t_tv_k * 24, t_tv_r, 'start', 13))
+for t_tv_k, (t_tv_a, t_tv_r) in enumerate([('Richtung:', 'steigt ↔ sinkt'), ('Akteur:', 'A-Zellen ↔ B-Zellen'), ('Menge:', 'meist ↔ immer'),
+                                           ('Bedingung:', '„nur, solange“ fehlt'), ('Reihenfolge:', 'zuerst ↔ danach'), ('Ursache ↔ Folge', 'vertauscht')]):
+    t_tv_b.append(f'<text x="352" y="{404 + t_tv_k * 24}" font-size="13"><tspan font-weight="800">{t_tv_a}</tspan> {t_tv_r}</text>')
+save('t-frage-zur-textstelle', 680, 536, t_tv_b)
+
+# t-zwei-stellen-verbinden: A → B (Absatz 2) and B → C (Absatz 4) joined by the same B give A → C; a chain with one failed step and a store
+t_tv_b = [rect(20, 16, 110, 196, '#f8f9fa', '#adb5bd', 2, 8)]
+for t_tv_k in range(5):
+    t_tv_y = 26 + t_tv_k * 36
+    if t_tv_k == 1:
+        t_tv_b.append(rect(28, t_tv_y, 94, 30, t_tv_LPUR, t_tv_PUR, 2, 5) + txt(75, t_tv_y + 20, 'Absatz 2', 'middle', 13, True))
+    elif t_tv_k == 3:
+        t_tv_b.append(rect(28, t_tv_y, 94, 30, t_tv_LBLU, t_tv_BLU, 2, 5) + txt(75, t_tv_y + 20, 'Absatz 4', 'middle', 13, True))
+    else:
+        for t_tv_j in range(2):
+            t_tv_b.append(line(34, t_tv_y + 9 + t_tv_j * 12, 112 - t_tv_j * 22, t_tv_y + 9 + t_tv_j * 12, '#ced4da', 5).replace('/>', ' stroke-linecap="round"/>'))
+t_tv_b += [t_tv_arr(124, 77, 186, 54, t_tv_PUR, 2.2, 9), t_tv_arr(124, 149, 266, 168, t_tv_BLU, 2.2, 9),
+           rect(188, 30, 124, 44, t_tv_LPUR, t_tv_PUR, 2.2, 10), rect(268, 146, 124, 44, t_tv_LBLU, t_tv_BLU, 2.2, 10),
+           line(290, 67, 290, 153, t_tv_ORA, 3),
+           txt(212, 58, 'A', 'middle', 17, True), t_tv_arr(226, 52, 268, 52, INK, 2.2, 9), ring(290, 52, 15, t_tv_ORA, 3, '#fff4e6'), txt(290, 58, 'B', 'middle', 17, True),
+           ring(290, 168, 15, t_tv_ORA, 3, '#fff4e6'), txt(290, 174, 'B', 'middle', 17, True), t_tv_arr(308, 168, 352, 168, INK, 2.2, 9), txt(368, 174, 'C', 'middle', 17, True),
+           t_tv_lines(302, 104, ['Verbindungsglied:', 'in beiden dasselbe'], 'start', 13, True, '#d9480f', 17),
+           t_tv_arr(316, 54, 506, 98, INK, 4.5, 14), t_tv_arr(396, 166, 506, 124, INK, 4.5, 14),
+           rect(510, 84, 150, 54, t_tv_LGRN, t_tv_GRN, 2.5, 10), txt(585, 108, 'A → C', 'middle', 17, True), txt(585, 127, 'ableitbar', 'middle', 13, True, t_tv_GRN),
+           rect(440, 152, 230, 82, '#ffffff', t_tv_GRY, 1.8, 14), f'<path d="M574 152 l11 -12 l5 12" fill="#ffffff" stroke="{t_tv_GRY}" stroke-width="1.8" stroke-linejoin="round"/>',
+           line(576, 152, 589, 152, '#ffffff', 3),
+           t_tv_lines(555, 172, ['Kann jemand, der beide Stellen', 'glaubt, das bestreiten?'], 'middle', 13, False, INK, 17),
+           txt(555, 222, 'Nein → zwingend', 'middle', 14, True, t_tv_GRN)]
+# chain with a failed step
+t_tv_b.append(txt(20, 270, 'Ein Schritt fällt aus', 'start', 15, True, '#495057'))
+t_tv_cx = [20, 150, 280, 440, 570]
+for t_tv_k, t_tv_x in enumerate(t_tv_cx):
+    t_tv_f, t_tv_s, t_tv_op = [(t_tv_LGRN, t_tv_GRN, 1), (t_tv_LGRN, t_tv_GRN, 1), ('#ffffff', t_tv_RED, 1), (t_tv_LGRY, '#adb5bd', .55), (t_tv_LGRY, '#adb5bd', .55)][t_tv_k]
+    t_tv_b.append(f'<g opacity="{t_tv_op}">' + rect(t_tv_x, 318, 80, 48, t_tv_f, t_tv_s, 2.5, 10) + t_tv_num(t_tv_x + 40, 342, str(t_tv_k + 1), '#ffffff', 14, 15) + '</g>')
+    if t_tv_k < 4:
+        t_tv_nx = t_tv_cx[t_tv_k + 1]
+        t_tv_b.append(t_tv_arr(t_tv_x + 82, 342, t_tv_nx - 2, 342, INK if t_tv_k < 2 else '#adb5bd', 2.5, 10))
+t_tv_b += [line(288, 324, 352, 360, t_tv_RED, 4), line(352, 324, 288, 360, t_tv_RED, 4),
+           txt(125, 392, 'läuft weiter', 'middle', 14, True, t_tv_GRN), txt(320, 392, 'fällt aus', 'middle', 14, True, t_tv_RED),
+           txt(545, 392, 'fehlt oder geschwächt', 'middle', 14, True, '#495057')]
+# store (barrel) delays the consequence
+t_tv_b += [f'<path d="M376 270 v30 a18 6 0 0 0 36 0 v-30" fill="#ffe8cc" stroke="{t_tv_ORA}" stroke-width="2.2"/>',
+           f'<ellipse cx="394" cy="270" rx="18" ry="6" fill="#fff4e6" stroke="{t_tv_ORA}" stroke-width="2.2"/>',
+           line(376, 285, 412, 285, t_tv_ORA, 1.5),
+           t_tv_arr(410, 306, 452, 318, t_tv_ORA, 2, 9, '5 4'),
+           txt(422, 276, 'Vorrat: Folge', 'start', 13, True, '#d9480f'), txt(422, 293, 'kommt später', 'start', 13, True, '#d9480f')]
+save('t-zwei-stellen-verbinden', 680, 410, t_tv_b)
+
+# t-nicht-enthalten-oder-widerspricht: decision tree with three end colours: green belegt, red widerlegt, grey (no place / text says less)
+def t_tv_q(cx, cy, w, h, rows):
+    """Decision node: a flat hexagon (pointed left and right) with centred lines of text."""
+    p = 26
+    pts = f'{cx - w/2},{cy} {cx - w/2 + p},{cy - h/2} {cx + w/2 - p},{cy - h/2} {cx + w/2},{cy} {cx + w/2 - p},{cy + h/2} {cx - w/2 + p},{cy + h/2}'
+    return (f'<polygon points="{pts}" fill="#fff9db" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>'
+            + t_tv_lines(cx, cy - (len(rows) - 1) * 9 + 5, rows, 'middle', 14, True, INK, 18))
+t_tv_b = [t_tv_card(280, 14, 120, 36, 'Option', None, t_tv_LPUR, t_tv_PUR), t_tv_arr(340, 50, 340, 68),
+          t_tv_q(340, 100, 270, 60, ['Gibt es eine Textstelle', 'zum selben Gegenstand?']),
+          t_tv_arr(477, 100, 514, 100, INK, 2.5, 10), rect(516, 74, 114, 52, t_tv_LGRY, '#495057', 2.5, 10), t_tv_lines(573, 96, ['steht nicht', 'im Text'], 'middle', 14, True, '#495057', 18),
+          t_tv_arr(340, 130, 340, 168), t_tv_t(352, 156, 'ja', 'start', 14, True),
+          t_tv_q(340, 212, 330, 84, ['Sagt sie dasselbe (auch mit', 'anderen Worten oder zwingend', 'aus zwei Stellen)?']),
+          t_tv_arr(175, 212, 136, 212, INK, 2.5, 10), t_tv_card(14, 188, 120, 48, 'belegt', None, t_tv_LGRN, t_tv_GRN, t_tv_GRN, 16, 10, 2.5),
+          t_tv_arr(340, 254, 340, 290), t_tv_t(352, 278, 'nein', 'start', 14, True),
+          t_tv_q(340, 320, 300, 56, ['Sagt sie das Gegenteil?']),
+          t_tv_arr(190, 320, 136, 320, INK, 2.5, 10), t_tv_card(14, 296, 120, 48, 'widerlegt', None, t_tv_LRED, t_tv_RED, t_tv_RED, 16, 10, 2.5),
+          t_tv_arr(340, 348, 340, 382), t_tv_t(352, 370, 'nein', 'start', 14, True),
+          rect(190, 384, 300, 74, t_tv_LGRY, '#495057', 2.5, 10), t_tv_lines(340, 406, ['nicht ableitbar:', 'Text sagt weniger'], 'middle', 14, True, '#495057', 18),
+          txt(340, 446, '(auch „steht nicht im Text“)', 'middle', 13, False, '#495057'),
+          t_tv_t(495, 91, 'nein', 'middle', 14, True), t_tv_t(155, 204, 'ja', 'middle', 14, True), t_tv_t(163, 312, 'ja', 'middle', 14, True)]
+for t_tv_k, t_tv_r in enumerate(['Vermutung („wird diskutiert“)', '„meist“, „im Mittel“', 'andere Gruppe', 'nur notwendig, nicht hinreichend', 'Zusammenhang ≠ Ursache']):
+    t_tv_x = 20 + (t_tv_k % 2) * 310 if t_tv_k < 4 else 175; t_tv_y = 478 + (t_tv_k // 2) * 36
+    t_tv_b.append(rect(t_tv_x, t_tv_y, 290, 28, '#ffffff', '#adb5bd', 1.6, 14) + txt(t_tv_x + 145, t_tv_y + 19, t_tv_r, 'middle', 13))
+t_tv_b += [line(340, 458, 340, 478, '#adb5bd', 1.6),
+           txt(320, 614, 'Bei „Welche Aussage lässt sich ableiten?“', 'middle', 14, True),
+           f'<text x="320" y="634" text-anchor="middle" font-size="14" font-weight="800">nur <tspan fill="{t_tv_GRN}">belegt</tspan> richtig, <tspan fill="{t_tv_RED}">rot</tspan> und <tspan fill="#495057">grau</tspan> falsch</text>']
+save('t-nicht-enthalten-oder-widerspricht', 640, 652, t_tv_b)
+# ---- end Textverständnis (t-*) ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
