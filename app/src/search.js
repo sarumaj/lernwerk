@@ -8,7 +8,8 @@
 
 /** Folds a text for matching: lower case, ä/ö/ü to ae/oe/ue, ß to ss, other accents dropped. */
 export function fold(s) {
-  return String(s).toLowerCase()
+  // NFC first: an "ä" pasted as "a" plus a combining mark folds like the composed one.
+  return String(s).normalize('NFC').toLowerCase()
     .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 }
@@ -29,7 +30,7 @@ export function plain(html) {
     .replace(/<math[\s\S]*?<\/math>/g, '').replace(/<(svg|style|script)[\s\S]*?<\/\1>/g, '')
     .replace(/<[^>]*>/g, ' ')
     .replace(/&(#\d+|#x[\da-f]+|\w+);/gi, (m, e) => (e[0] === '#' ? String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1))) : ENTITIES[e] ?? m))
-    .replace(/\s+/g, ' ').trim()
+    .replace(/\s+/g, ' ').trim().normalize('NFC')
 }
 
 // Common endings that a query word loses before it is matched as a prefix (German and English),
@@ -43,8 +44,19 @@ export function stem(word) {
   return word
 }
 
-/** The words of a query, folded and stemmed, without repeats; words of one letter are dropped. */
-export const queryWords = (q) => [...new Set(words(q).filter((w) => w.length > 1).map(stem))]
+/**
+ * The words of a query, folded and stemmed, without repeats. A word of one letter or digit
+ * ("Vitamin C") counts only next to longer words, and then as a whole word, not as a prefix.
+ */
+export function queryWords(q) {
+  const all = words(q)
+  return all.some((w) => w.length > 1) ? [...new Set(all.map(stem))] : []
+}
+
+/** Whether a folded word (from the text) matches a query word: a prefix, or the letter itself. */
+const matchesWord = (word, q) => (q.length === 1 ? word === q : word.startsWith(q))
+/** What a field's folded words (between spaces) must contain for a query word. */
+const needle = (q) => (q.length === 1 ? ` ${q} ` : ` ${q}`)
 
 /** The kinds of documents, in the order of their groups in the results. */
 export const KINDS = ['lesson', 'term', 'section', 'card', 'figure', 'question']
@@ -98,13 +110,14 @@ export function buildIndex(courses) {
 /** How well a document holds a query word: the best weight of a field with it, doubled for a whole word. */
 function hold(doc, q) {
   let best = 0
+  const find = needle(q)
   doc.folded.forEach((f, n) => {
-    let at = f.indexOf(` ${q}`)
+    let at = f.indexOf(find)
     if (at < 0) return
     const w = doc.fields[n][1]
     let s = w
     // A whole word, or one that is the query word plus an ending (stem), counts double.
-    for (; at >= 0 && s === w; at = f.indexOf(` ${q}`, at + 1)) {
+    for (; at >= 0 && s === w; at = f.indexOf(find, at + 1)) {
       const end = f.indexOf(' ', at + 1)
       if (stem(f.slice(at + 1, end)) === q || end === at + 1 + q.length) s = w * 2
     }
@@ -115,20 +128,20 @@ function hold(doc, q) {
 
 /**
  * Searches the index: documents holding every query word (as a prefix of one of their words).
- * Score: the sum over the query words of hold(); ties by kind, then title. Best first, at most limit.
+ * Score: the sum over the query words of hold(); ties by kind, then title. Best first, every hit
+ * (the page shows a part of each group; the counts are those of all hits).
  */
-export function search(index, query, limit = 200) {
+export function search(index, query) {
   const qs = queryWords(query)
   if (!qs.length) return []
   const out = []
   for (const doc of index.docs) {
     let score = 0
-    if (!qs.every((q) => doc.all.includes(` ${q}`))) continue
+    if (!qs.every((q) => doc.all.includes(needle(q)))) continue
     for (const q of qs) score += hold(doc, q)
     if (score) out.push({ doc, score })
   }
   return out.sort((a, b) => b.score - a.score || KINDS.indexOf(a.doc.kind) - KINDS.indexOf(b.doc.kind) || a.doc.title.localeCompare(b.doc.title))
-    .slice(0, limit)
 }
 
 /**
@@ -137,10 +150,11 @@ export function search(index, query, limit = 200) {
  */
 export function snippet(doc, query, size = 160) {
   const qs = queryWords(query)
-  const matches = (word) => { const f = fold(word); return qs.some((q) => f.startsWith(q)) }
+  const matches = (word) => { const f = fold(word); return qs.some((q) => matchesWord(f, q)) }
   let best = null
   for (const [text, w] of doc.fields) {
-    const first = [...text.matchAll(WORD)].find((m) => matches(m[0]))
+    let first = null
+    for (const m of text.matchAll(WORD)) if (matches(m[0])) { first = m; break }
     if (first && (!best || w > best.w)) best = { text, w, at: first.index }
   }
   const text = best ? best.text : doc.fields[0]?.[0] || ''

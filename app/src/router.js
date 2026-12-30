@@ -93,7 +93,7 @@ let made = 0
 const newId = () => `${Date.now().toString(36)}.${++made}`
 const entry = () => (window.history.state?.lw ? window.history.state : null)
 
-/** The route on screen: { route, data, id, how } (how: load, push, replace, quiet, pop). */
+/** The route on screen: { route, data, id, how } (how: load, push, replace, quiet, pop, typed). */
 let now = null
 const snapshot = (how) => {
   const s = entry()
@@ -159,9 +159,11 @@ function onPop(e) {
     return
   }
   bypass = false
-  if (s) idx = s.idx
-  else write('replaceState', { lw: 1, id: newId(), idx: ++idx, from: null, data: null, scroll: 0 })   // a hash typed in
-  notify('pop')
+  if (s) { idx = s.idx; notify('pop'); return }
+  // A hash typed in (or a plain link followed): a new entry, opened like a link (its place in a
+  // lesson, the top otherwise), but no simulation starts by itself.
+  write('replaceState', { lw: 1, id: newId(), idx: ++idx, from: null, data: null, scroll: 0 })
+  notify('typed')
 }
 
 /** Subscribes to route changes; returns the unsubscribe function. */

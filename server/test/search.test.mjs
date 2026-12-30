@@ -37,6 +37,7 @@ test('folding: case, umlauts written either way, ß and accents', () => {
   assert.equal(fold('FAKULTÄT'), fold('fakultaet'))
   assert.equal(fold('Größe'), 'groesse')
   assert.equal(fold('Café'), 'cafe')
+  assert.equal(fold('Fakulta\u0308t'), 'fakultaet')               // a decomposed umlaut too
 })
 
 test('the readable text of rendered markup: tags, MathML and entities', () => {
@@ -50,7 +51,9 @@ test('stemming takes common endings off longer words only, and keeps a stem of f
   assert.equal(stem('enzyme'), 'enzym')
   assert.equal(stem('meiose'), 'meios')
   assert.equal(stem('zelle'), 'zelle')
-  assert.deepEqual(queryWords('Die  Meiose, die MEIOSE! a'), ['die', 'meios'])
+  assert.deepEqual(queryWords('Die  Meiose, die MEIOSE!'), ['die', 'meios'])
+  assert.deepEqual(queryWords('a'), [])                        // one letter alone finds nothing
+  assert.deepEqual(queryWords('Vitamin C'), ['vitami', 'c'])    // next to a word it counts
 })
 
 test('every query word must match, as the start of a word, in any spelling of the umlauts', () => {
@@ -61,6 +64,9 @@ test('every query word must match, as the start of a word, in any spelling of th
   assert.deepEqual(titles('ultät'), [])                    // not inside a word
   assert.deepEqual(titles(''), [])
   assert.deepEqual(titles('a'), [])
+  // A single letter next to a word is a whole word: "Prophase I" is not "Prophase Interphase".
+  assert.deepEqual(new Set(titles('Prophase I')), new Set(['question:Wann findet das Crossing-over statt?', 'section:Quellen der Vielfalt']))
+  assert.deepEqual(titles('Prophase X'), [])
 })
 
 test('ranking: a lesson title before its section, a term before the question that names it', () => {

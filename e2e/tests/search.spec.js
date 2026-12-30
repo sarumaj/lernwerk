@@ -78,6 +78,24 @@ test('a question result shows the question with its solution; a link to a search
   await expect(page.getByRole('status').filter({ hasText: 'Nothing found for “xyzzyqq”' })).toBeVisible()
 })
 
+test('a group shown whole stays whole on Back; a typed link to a lesson place lands there', async ({ page }) => {
+  await page.goto('/#/search/Enzym')
+  const questions = page.locator('.search-group', { has: page.getByRole('heading', { name: /^Questions/ }) })
+  await expect(questions.getByRole('option')).toHaveCount(9)                 // eight and "show all"
+  await questions.getByRole('option', { name: /^Show all \d+$/ }).click()
+  const many = await questions.getByRole('option').count()
+  expect(many).toBeGreaterThan(9)
+  await questions.getByRole('option').nth(8).click()
+  await expect(page).toHaveURL(/\/question\//)
+  await expect(page.locator('.card p b', { hasText: 'Correct:' })).toBeVisible()
+  await page.goBack()
+  await expect(questions.getByRole('option')).toHaveCount(many)
+  // A hash typed into the address bar of the open app: the place in the lesson, not the top.
+  await page.evaluate(() => { window.location.hash = '#/c/tmsnat/lesson/M4K/t3' })
+  await expect(page.locator('dl.terms .found')).toContainText('Fakultät')
+  await expect(page.locator('dl.terms .found')).toBeInViewport()
+})
+
 test('the index is built in the browser on the first search: how long it takes', async ({ page }) => {
   await openCourse(page)
   const ms = await page.evaluate(async () => {

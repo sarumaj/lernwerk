@@ -682,6 +682,7 @@ function QuestionView({ id, go }) {
       <div className="opts">
         {q.opts.map((option, n) => <div key={n} className={`opt ${n === q.a ? 'right' : 'dim'}`}><b>{LETTERS[n]}</b><Rich html={option} /></div>)}
       </div>
+      <p><b>{t('res.correct')}</b> {LETTERS[q.a]} <Rich html={q.opts[q.a]} /></p>
       <div className="feedback">
         <h3>{t('fb.solution')}</h3>
         <Rich as="p" html={q.sol} />
