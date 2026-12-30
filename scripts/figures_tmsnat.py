@@ -1189,4 +1189,2447 @@ b += [rect(392, 186, 22, 18, '#63e6be', INK, 2, 5), arrow(403, 244, 403, 208, 2.
 b += [badge(92, 40, '1'), badge(222, 172, '2'), badge(334, 180, '3'), badge(232, 290, '4'), badge(430, 222, '5')]
 save('synapse', 900, 350, b)
 
+
+# ---- Chemie (c-*): own figures of the chemistry lessons ----
+
+# Chemie, atom
+# ---------------------------------------------------------------- Chemistry figures, group atom (CA1–CA5)
+c_RED, c_BLU, c_GRN, c_ORA, c_GRY, c_LGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#868e96', '#ced4da'
+def c_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def c_spin(x, y, up, col=INK):
+    """One electron as a small arrow up or down, centred at (x, y)."""
+    return c_arr(x, y + 10, x, y - 11, col, 2.2, 7) if up else c_arr(x, y - 10, x, y + 11, col, 2.2, 7)
+
+# c-orbitale: energy ladder of the orbitals up to 4s/3d, filled for phosphorus
+b = [c_arr(50, 400, 50, 34, INK, 2.5), f'<text x="34" y="220" text-anchor="middle" font-size="15" font-weight="800" transform="rotate(-90 34 220)">Energie</text>']
+c_rows = (('1s', 385, 1, c_BLU, [2]), ('2s', 318, 1, c_GRN, [2]), ('2p', 280, 3, c_GRN, [2, 2, 2]), ('3s', 213, 1, c_ORA, [2]),
+        ('3p', 175, 3, c_ORA, [1, 1, 1]), ('4s', 112, 1, c_GRY, [0]), ('3d', 72, 5, c_GRY, [0] * 5))
+for name, y, n, col, fill in c_rows:
+    empty = col == c_GRY
+    b.append(txt(118, y + 6, name, 'end', 16, True, col))
+    for k in range(n):
+        x = 132 + k * 42
+        b.append(f'<rect x="{x}" y="{y - 15}" width="40" height="30" fill="{"#f8f9fa" if empty else "#fff"}" stroke="{col}" stroke-width="2.2"{" stroke-dasharray=\"5 4\"" if name == "3d" else ""}/>')
+        if fill[k] >= 1: b.append(c_spin(x + (12 if fill[k] == 2 else 20), y, True))
+        if fill[k] == 2: b.append(c_spin(x + 28, y, False))
+b += [txt(232, 390, 'Schale 1: 2', 'start', 14, True, c_BLU), txt(270, 304, 'Schale 2: 8', 'start', 14, True, c_GRN),
+      txt(270, 199, 'Schale 3: 5', 'start', 14, True, c_ORA), txt(190, 118, '4s: noch leer', 'start', 16, False, '#495057'),
+      txt(352, 78, '3d: leer, liegt über 4s', 'start', 16, False, '#495057')]
+b += [rect(430, 236, 190, 150, '#f8f9fa', c_LGR, 1.5, 10), txt(525, 264, 'Phosphor, Z = 15', 'middle', 15, True),
+      txt(525, 288, 'Schalen: 2, 8, 5', 'middle', 14), c_spin(452, 318, True), c_spin(466, 318, False), txt(480, 323, 'Paar: Spin entgegen', 'start', 13),
+      c_spin(452, 352, True), txt(480, 357, 'einzeln (3p, Hund)', 'start', 13)]
+save('c-orbitale', 640, 420, b)
+
+# c-isotope: the three carbon isotopes as clusters of protons and neutrons
+def c_nucleus(cx, cy, p, n):
+    """Cluster of p protons (red) and n neutrons (grey), packed on a sunflower spiral, mixed evenly."""
+    tot = p + n; out = []
+    kinds = []
+    for k in range(tot):  # spread protons evenly through the list
+        kinds.append('p' if (k * p) // tot != ((k + 1) * p) // tot else 'n')
+    for k in range(tot):
+        r = 10.2 * math.sqrt(k + 0.6); a = k * 2.39996
+        x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+        out.append(ring(round(x, 1), round(y, 1), 10.5, INK, 1.5, '#ff8787' if kinds[k] == 'p' else '#ced4da'))
+    return ''.join(out)
+b = [ring(200, 30, 9, INK, 1.5, '#ff8787'), txt(216, 35, 'Proton', 'start', 14), ring(340, 30, 9, INK, 1.5, '#ced4da'), txt(356, 35, 'Neutron', 'start', 14)]
+for cx, a, nn, tag, tc in ((120, '¹²C', 6, 'stabil', c_GRN), (320, '¹³C', 7, 'stabil', c_GRN), (520, '¹⁴C', 8, 'radioaktiv', c_RED)):
+    b += [c_nucleus(cx, 108, 6, nn), txt(cx, 186, a, 'middle', 22, True), txt(cx, 208, f'6 p, {nn} n', 'middle', 14),
+          txt(cx, 228, tag, 'middle', 13, True, tc)]
+b += [f'<path d="M60 242 v8 h520 v-8" fill="none" stroke="{INK}" stroke-width="2"/>', txt(320, 274, 'Ordnungszahl 6: Kohlenstoff', 'middle', 14, True)]
+save('c-isotope', 640, 290, b)
+
+# c-chlor-isotope: abundance of 35Cl and 37Cl with the weighted mean 35,5 u
+X = lambda m: 110 + (m - 34) * 110; Y = lambda f: 310 - f * 2.3
+b = [axes(110, 310, 560, 70, 'Masse in u', 'Anteil in %', 56)]
+for m in range(34, 39): b += [line(X(m), 310, X(m), 316, INK, 2), txt(X(m), 334, str(m), size=13)]
+for f in (25, 50, 75, 100): b += [line(110, Y(f), 560, Y(f), '#f1f3f5', 1), txt(102, Y(f) + 5, str(f), 'end', 13)]
+b.append(txt(102, 315, '0', 'end', 13))
+for m, f in ((35, 75), (37, 25)):
+    b += [rect(X(m) - 26, Y(f), 52, 310 - Y(f), '#74c0fc', INK, 2, 2), txt(X(m), Y(f) - 10, f'{m == 35 and "³⁵" or "³⁷"}Cl: {f} %', 'middle', 14, True)]
+b += [line(X(35.5), 310, X(35.5), 66, c_RED, 2.5, '7 5'), txt(X(35.5) - 6, 64, 'Mittel 35,5 u', 'end', 14, True, c_RED),
+      line(X(36), 310, X(36), 96, c_GRY, 2, '2 4'), txt(X(36) + 6, 100, 'einfacher Mittelwert 36 (falsch)', 'start', 13, False, '#495057')]
+save('c-chlor-isotope', 640, 360, b)
+
+# c-polaritaet: Delta EN scale from nonpolar via polar to ionic
+X = lambda v: 60 + v * 190
+b = [rect(X(0), 60, X(.5) - X(0), 190, '#f1f3f5', 'none', 0, 0), rect(X(.5), 60, X(1.7) - X(.5), 190, '#d0ebff', 'none', 0, 0),
+     rect(X(1.7), 60, X(3.0) - X(1.7), 190, '#ffe8cc', 'none', 0, 0),
+     line(X(.5), 60, X(.5), 250, INK, 1.6, '6 5'), line(X(1.7), 60, X(1.7), 250, INK, 1.6, '6 5'),
+     txt((X(0) + X(.5)) / 2, 84, 'unpolar', 'middle', 15, True), txt((X(.5) + X(1.7)) / 2, 84, 'polar', 'middle', 15, True, c_BLU),
+     txt((X(1.7) + X(3)) / 2, 84, 'ionisch', 'middle', 15, True, c_ORA), c_arr(X(0), 250, X(3.0) + 30, 250, INK, 2.2), txt(674, 240, 'ΔEN', 'end', 15, True)]
+for v, s in ((0, '0'), (.5, '0,5'), (1, '1,0'), (1.5, '1,5'), (1.7, '1,7'), (2, '2,0'), (2.5, '2,5'), (3, '3,0')):
+    b += [line(X(v), 250, X(v), 257, INK, 2), txt(X(v), 274, s, 'middle', 13)]
+def c_ball(x, y, r, sym, fill): return ring(x, y, r, INK, 2, fill) + txt(x, y + 5, sym, 'middle', 14, True)
+def c_epair(x, y): return dots([(x, y - 6), (x, y + 6)], 4, c_PUR)
+c_PUR = PUR
+# Cl–Cl at the left
+x0 = (X(0) + X(.5)) / 2
+b += [c_ball(x0 - 25, 150, 18, 'Cl', '#d3f9d8'), c_ball(x0 + 25, 150, 18, 'Cl', '#d3f9d8'), c_epair(x0, 150),
+      txt(x0, 200, 'Cl–Cl', 'middle', 14, True), txt(x0, 220, 'ΔEN = 0', 'middle', 13)]
+# H–Cl at 0,8
+x1 = X(.8)
+b += [c_ball(x1 - 36, 150, 13, 'H', '#fff'), c_ball(x1 + 14, 150, 22, 'Cl', '#d3f9d8'), c_epair(x1 - 14, 150),
+      txt(x1 - 36, 125, 'δ+', 'middle', 15, True, c_BLU), txt(x1 + 14, 119, 'δ−', 'middle', 15, True, c_RED),
+      txt(x1, 200, 'H–Cl', 'middle', 14, True), txt(x1, 220, 'ΔEN = 0,8', 'middle', 13)]
+# Na+ Cl- at 2,1
+x2 = X(2.1)
+b += [c_ball(x2 - 34, 150, 16, 'Na', '#fff3bf'), c_ball(x2 + 26, 150, 24, 'Cl', '#d3f9d8'), c_epair(x2 + 8, 150),
+      txt(x2 - 34, 124, '+', 'middle', 18, True, c_BLU), txt(x2 + 26, 118, '−', 'middle', 18, True, c_RED),
+      txt(x2, 200, 'Na⁺ Cl⁻', 'middle', 14, True), txt(x2, 220, 'ΔEN = 2,1', 'middle', 13)]
+b += [c_arr(X(1.8), 290, X(1.8), 254, INK, 1.4, 8), txt(X(1.8) + 8, 306, 'H–F: polar trotz 1,8', 'start', 13)]
+save('c-polaritaet', 680, 320, b)
+
+# c-dipol: bond dipoles cancel in linear CO2 and add up in bent H2O
+b = []
+cx, cy = 160, 140
+for s in (-1, 1):
+    ox = cx + s * 84
+    b += [line(cx + s * 22, cy - 6, ox - s * 22, cy - 6, INK, 4), line(cx + s * 22, cy + 6, ox - s * 22, cy + 6, INK, 4),
+          atom(ox, cy, 'O'), txt(ox, cy + 48, 'δ−', 'middle', 16, True, c_RED),
+          c_arr(cx + s * 12, cy - 44, ox + s * 8, cy - 44, PUR, 3.5, 12), line(cx + s * 12, cy - 52, cx + s * 12, cy - 36, PUR, 3)]
+b += [atom(cx, cy, 'C'), txt(cx, cy + 48, 'δ+', 'middle', 16, True, c_BLU),
+      txt(cx, 236, 'CO₂, linear: Dipole heben sich auf', 'middle', 14), txt(cx, 262, 'kein Dipol', 'middle', 16, True)]
+ox, oy = 470, 92; L = 102; half = math.radians(52.25)
+hs = [(ox - L * math.sin(half), oy + L * math.cos(half)), (ox + L * math.sin(half), oy + L * math.cos(half))]
+mid = (hs[0][1] + hs[1][1]) / 2
+b.append(c_arr(ox, mid + 30, ox, oy - 52, c_RED, 5, 15))
+for hx, hy in hs:
+    b.append(line(ox, oy, hx, hy, INK, 4))
+    # bond dipole arrow parallel to the bond, outside the molecule, from H (δ+) to O (δ−)
+    ux, uy = (ox - hx) / L, (oy - hy) / L; nx, ny = (uy, -ux) if hx < ox else (-uy, ux)
+    off = 24
+    b += [c_arr(hx + ux * 14 + nx * off, hy + uy * 14 + ny * off, hx + ux * 74 + nx * off, hy + uy * 74 + ny * off, PUR, 3.5, 12)]
+b += [f'<path d="M{ox - 30 * math.sin(half):.1f} {oy + 30 * math.cos(half):.1f} A30 30 0 0 0 {ox + 30 * math.sin(half):.1f} {oy + 30 * math.cos(half):.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
+for hx, hy in hs: b += [ring(hx, hy, 14, INK, 2.5, '#fff'), txt(hx, hy + 5, 'H', size=13, bold=True)]
+b += [atom(ox, oy, 'O'), txt(ox - 34, oy - 12, 'δ−', 'middle', 16, True, c_RED), txt(hs[0][0] - 26, hs[0][1] + 6, 'δ+', 'middle', 16, True, c_BLU),
+      txt(hs[1][0] + 26, hs[1][1] + 6, 'δ+', 'middle', 16, True, c_BLU), txt(ox + 8, oy + 64, '≈ 105°', 'start', 13, True),
+      txt(ox + 12, oy - 46, 'Gesamtdipol', 'start', 14, True, c_RED),
+      txt(ox, 236, 'H₂O, gewinkelt: Dipole addieren sich', 'middle', 14), txt(ox, 262, 'Dipol', 'middle', 16, True)]
+b += [txt(320, 290, 'Pfeil zeigt von δ+ nach δ−', 'middle', 13, False, PUR)]
+save('c-dipol', 640, 300, b)
+
+# c-metalle-nichtmetalle: main groups coloured as metal, semimetal, nonmetal, with the stair line
+grid = ['H . . . . . . He', 'Li Be B C N O F Ne', 'Na Mg Al Si P S Cl Ar', 'K Ca Ga Ge As Se Br Kr', 'Rb Sr In Sn Sb Te I Xe', 'Cs Ba Tl Pb Bi Po At Rn']
+semi = {'B', 'Si', 'Ge', 'As', 'Sb', 'Te'}; nonm = {'H', 'C', 'N', 'O', 'P', 'S', 'Se', 'F', 'Cl', 'Br', 'I', 'He', 'Ne', 'Ar', 'Kr', 'Xe', 'Rn'}
+CW, CH, Y0 = 56, 44, 52
+def c_colx(k): return 30 + k * CW + (80 if k >= 2 else 0)
+b = []
+for k, g in enumerate(('1', '2', '13', '14', '15', '16', '17', '18')): b.append(txt(c_colx(k) + CW / 2, 40, g, 'middle', 14, True))
+for r, row in enumerate(grid):
+    b.append(txt(22, Y0 + r * CH + CH / 2 + 5, str(r + 1), 'end', 13, False, c_GRY))
+    for k, s in enumerate(row.split()):
+        if s == '.': continue
+        fill = '#fff3bf' if s in semi else '#d3f9d8' if s in nonm else '#e9ecef' if s == 'At' else '#d0ebff'
+        b += [rect(c_colx(k) + 2, Y0 + r * CH + 2, CW - 4, CH - 4, fill, '#868e96', 1.2, 5), txt(c_colx(k) + CW / 2, Y0 + r * CH + CH / 2 + 6, s, 'middle', 16, True)]
+b += [txt(c_colx(2) - 40, 152, 'Neben-', 'middle', 13, False, '#495057'), txt(c_colx(2) - 40, 170, 'gruppen', 'middle', 13, False, '#495057'),
+      txt(c_colx(2) - 40, 188, '3–12', 'middle', 13, False, '#495057')]
+# stair line: B–Si–As–Te–At, down between Po and At at the end
+c_first = [2, 3, 4, 5, 6]
+pts = []
+for i, k in enumerate(c_first):
+    top, bot = Y0 + (i + 1) * CH, Y0 + (i + 2) * CH
+    pts += [(c_colx(k), top), (c_colx(k), bot)]
+b.append(curve(pts, INK, 5))
+lx = 586
+for i, (fill, name) in enumerate((('#d0ebff', 'Metall'), ('#fff3bf', 'Halbmetall'), ('#d3f9d8', 'Nichtmetall'), ('#e9ecef', 'Grenzfall'))):
+    b += [rect(lx, 70 + i * 40, 26, 26, fill, '#868e96', 1.2, 5), txt(lx + 34, 89 + i * 40, name, 'start', 14)]
+b += [line(lx, 250, lx + 26, 250, INK, 5), txt(lx + 34, 255, 'Treppe', 'start', 14), txt(lx + 34, 273, 'B bis At', 'start', 13, False, '#495057')]
+save('c-metalle-nichtmetalle', 720, 330, b)
+
+# c-ie-sprung: first four ionisation energies of magnesium
+Y = lambda e: 310 - e / 12000 * 250
+b = [axes(100, 310, 540, 60, 'Ionisierung', 'Energie in kJ/mol', 66)]
+for e in range(0, 12001, 2000):
+    b += [txt(92, Y(e) + 5, f'{e // 1000} 000' if e >= 10000 else (str(e) if e else '0'), 'end', 13)]
+    if e: b.append(line(100, Y(e), 540, Y(e), '#f1f3f5', 1))
+for k, (e, val) in enumerate(((740, '740'), (1450, '1450'), (7730, '7730'), (10500, '10 500'))):
+    x = 160 + k * 105
+    b += [rect(x - 30, Y(e), 60, 310 - Y(e), '#8ce99a' if k < 2 else '#ced4da', INK, 2, 2), txt(x, Y(e) - 8, val, 'middle', 14, True), txt(x, 334, f'{k + 1}.', 'middle', 14)]
+b += [f'<path d="M265 {Y(1450) - 26} C 272 {Y(5200)}, 290 {Y(6600)}, 318 {Y(6700)}" fill="none" stroke="{c_RED}" stroke-width="3"/>',
+      c_arr(310, Y(6690), 327, Y(6700), c_RED, 3, 12), txt(255, Y(5600), 'Sprung', 'end', 15, True, c_RED),
+      rect(120, 70, 18, 18, '#8ce99a', INK, 1.5, 3), txt(146, 85, 'Valenzelektronen', 'start', 14),
+      rect(120, 98, 18, 18, '#ced4da', INK, 1.5, 3), txt(146, 113, 'innere Schale', 'start', 14),
+      txt(580, 34, 'Mg: 2, 8, 2', 'end', 15, True)]
+save('c-ie-sprung', 600, 380, b)
+
+# c-zerfallsarten: what alpha, beta-, beta+ and gamma do to Z and A
+X = lambda dz: 400 + dz * 120; Y = lambda da: 110 - da * 50
+b = []
+for dz in (-2, -1, 0, 1):
+    b += [line(X(dz), Y(0) - 30, X(dz), Y(-4) + 30, '#e9ecef', 1.5), txt(X(dz), 372, 'Z' if dz == 0 else f'Z {"+" if dz > 0 else "−"} {abs(dz)}', 'middle', 14)]
+for da in range(0, -5, -1):
+    b += [line(X(-2) - 40, Y(da), X(1) + 40, Y(da), '#e9ecef', 1.5), txt(X(-2) - 52, Y(da) + 5, 'A' if da == 0 else f'A − {-da}', 'end', 14)]
+b += [txt(X(-0.5), 400, 'Ordnungszahl Z', 'middle', 14, True),
+      f'<text x="36" y="{Y(-2)}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 36 {Y(-2)})">Massenzahl A</text>']
+def c_cell(dz, da, col, fill): return rect(X(dz) - 22, Y(da) - 22, 44, 44, fill, col, 2.5, 6)
+b += [c_cell(0, 0, INK, INK), c_cell(-2, -4, c_RED, '#ffe3e3'), c_cell(1, 0, c_BLU, '#d0ebff'), c_cell(-1, 0, c_GRN, '#c3fae8'),
+      c_arr(X(0) - 18, Y(0) + 18, X(-2) + 22, Y(-4) - 22, c_RED, 3.5, 13), txt(X(-1) + 14, Y(-2) + 14, 'α', 'start', 20, True, c_RED),
+      txt(X(-1) + 14, Y(-2) + 36, '2 p + 2 n weg', 'start', 14, False, c_RED),
+      c_arr(X(0) + 24, Y(0), X(1) - 24, Y(0), c_BLU, 3.5, 13), txt(X(0.5), Y(0) - 26, 'β⁻: n → p', 'middle', 15, True, c_BLU),
+      c_arr(X(0) - 24, Y(0), X(-1) + 24, Y(0), c_GRN, 3.5, 13), txt(X(-0.5), Y(0) - 26, 'β⁺: p → n', 'middle', 15, True, c_GRN),
+      txt(X(0) + 22, Y(0) + 44, 'Ausgangskern', 'middle', 14, True)]
+wave = ' '.join(f'{X(0) + 7 * math.sin(t / 3):.1f},{Y(0) - 24 - t * 1.6:.1f}' for t in range(0, 31))
+b += [f'<polyline points="{wave}" fill="none" stroke="{c_ORA}" stroke-width="3"/>',
+      f'<polygon points="{X(0)},{Y(0) - 82} {X(0) - 7},{Y(0) - 70} {X(0) + 7},{Y(0) - 70}" fill="{c_ORA}"/>',
+      txt(X(0) + 14, Y(0) - 70, 'γ: A und Z gleich', 'start', 15, True, c_ORA)]
+save('c-zerfallsarten', 640, 420, b)
+
+# c-effektive-hwz: physical decay, excretion and both together (effective half-life)
+X = lambda t: 100 + t * 20; Y = lambda f: 320 - f * 2.4
+b = [axes(100, 320, 580, 80, 'Zeit in h', 'Aktivität im Körper in %', 60)]
+for t in range(0, 25, 4): b.append(txt(X(t), 340, str(t), size=13, bold=t in (4, 12), fill=c_RED if t == 4 else '#495057' if t == 12 else INK))
+b.append(txt(X(6), 340, '6', size=13, bold=True, fill=c_BLU))
+for f in (0, 25, 50, 75, 100): b.append(txt(92, Y(f) + 5, str(f), 'end', 13))
+b += [line(100, Y(50), X(12), Y(50), INK, 1.4, '2 4')] + [line(X(t), Y(50), X(t), 320, INK, 1.4, '2 4') for t in (4, 6, 12)]
+for T, col, dash in ((12, c_GRY, '9 6'), (6, c_BLU, '9 6'), (4, c_RED, '')):
+    b.append(curve([(X(t / 4), Y(100 * 0.5 ** (t / 4 / T))) for t in range(0, 97)], col, 4 if not dash else 3.5, dash))
+b += [rect(352, 64, 236, 104, '#fff', c_LGR, 1.5, 8)]
+for i, (col, dash, name) in enumerate(((c_GRY, '9 6', 'nur Ausscheidung: 12 h'), (c_BLU, '9 6', 'nur Zerfall: 6 h'), (c_RED, '', 'beides: effektiv 4 h'))):
+    y = 88 + i * 28
+    b += [line(364, y - 5, 404, y - 5, col, 4 if not dash else 3.5, dash), txt(412, y, name, 'start', 14, i == 2, c_RED if i == 2 else INK)]
+save('c-effektive-hwz', 640, 380, b)
+
+# Chemie, bond
+# ---------------------------------------------------------------- Chemistry figures, group bond (CB1–CB4, CZ1)
+c_RED, c_BLU, c_GRN, c_ORA, c_GRY, c_LGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#868e96', '#ced4da'
+def c_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def c_darr(x1, y1, x2, y2, col=INK, w=2.5, head=9):
+    """Double-headed arrow."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    return c_arr(mx, my, x1, y1, col, w, head) + c_arr(mx, my, x2, y2, col, w, head)
+def c_bez(p0, p1, p2, n=40):
+    """Points of a quadratic Bezier curve."""
+    return [((1-t)**2*p0[0] + 2*(1-t)*t*p1[0] + t*t*p2[0], (1-t)**2*p0[1] + 2*(1-t)*t*p1[1] + t*t*p2[1]) for t in (k / n for k in range(n + 1))]
+def c_cross(pts, y):
+    """x where a polyline first crosses the height y."""
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        if (ya - y) * (yb - y) <= 0 and ya != yb: return xa + (xb - xa) * (y - ya) / (yb - ya)
+
+# c-ionengitter-sproede: ionic lattice before and after shifting a layer by one ion
+def c_ion(x, y, plus):
+    return (ring(x, y, 13, INK, 2, '#a5d8ff') + txt(x, y + 6, '+', 'middle', 17, True)) if plus else (ring(x, y, 20, INK, 2, '#b2f2bb') + txt(x, y + 6, '−', 'middle', 19, True))
+b = [txt(142, 36, 'vorher', 'middle', 16, True), txt(505, 36, 'nach dem Verschieben', 'middle', 16, True)]
+S = 46
+for r in range(4):
+    for c in range(5): b.append(c_ion(50 + c * S, 100 + r * S, (r + c) % 2 == 0))
+ys = [100, 146, 222, 268]
+b += [c_arr(400, 68, 470, 68, INK, 3, 12), txt(480, 73, 'Schlag', 'start', 14, True)]
+for r in range(4):
+    shift = S if r < 2 else 0
+    for c in range(5): b.append(c_ion(390 + shift + c * S, ys[r], (r + c) % 2 == 0))
+for c in (1, 2, 3):
+    x = 390 + c * S
+    b.append(c_darr(x, 168, x, 200, c_RED, 3, 9))
+b += [txt(560, 190, 'Abstoßung', 'start', 14, True, c_RED)]
+b += [c_ion(200, 318, True), txt(220, 323, 'Na⁺ (klein)', 'start', 14), c_ion(360, 318, False), txt(388, 323, 'Cl⁻ (groß)', 'start', 14)]
+save('c-ionengitter-sproede', 680, 346, b)
+
+# c-metallbindung: metal cations in an electron gas, before and after shifting a layer
+def c_core(x, y): return ring(x, y, 16, INK, 2, '#ced4da') + txt(x, y + 6, '+', 'middle', 17, True)
+c_seed = [0.13, 0.71, 0.42, 0.88, 0.27, 0.59, 0.05, 0.93, 0.36, 0.64, 0.18, 0.79, 0.51, 0.02, 0.69, 0.31, 0.85, 0.47, 0.22, 0.97, 0.56, 0.11]
+def c_egas(x0, y0, cores):
+    """Electron dots between the cores: on the gaps of the grid, jittered, never inside a core."""
+    out = []
+    k = 0
+    for r in range(4):
+        for c in range(6):
+            x = x0 - 23 + c * 46 + (c_seed[k % 22] - .5) * 18; y = y0 - 23 + r * 46 + (c_seed[(k + 7) % 22] - .5) * 14
+            k += 1
+            if all(math.hypot(x - cx, y - cy) > 22 for cx, cy in cores): out.append((round(x, 1), round(y, 1)))
+    return out
+b = [txt(150, 36, 'Metallgitter', 'middle', 16, True), txt(482, 36, 'nach dem Verschieben', 'middle', 16, True)]
+for x0, shift in ((58, 0), (380, 23)):
+    cores = [(x0 + c * 46 + (shift if r == 0 else 0), 100 + r * 46) for r in range(3) for c in range(5)]
+    b.append(rect(x0 - 38, 64, 260 + shift, 172, '#d0ebff', 'none', 0, 18))
+    b += [dots(c_egas(x0, 100, cores) + [(x0 + 4 * 46 + 23 + shift, 77)] if shift else c_egas(x0, 100, cores), 3.6, INK)]
+    b += [c_core(x, y) for x, y in cores]
+b += [c_arr(420, 56, 500, 56, INK, 3, 12), txt(510, 61, 'Kraft', 'start', 14, True),
+      txt(150, 262, 'Elektronen überall verteilt', 'middle', 14), txt(482, 262, 'hält weiter zusammen', 'middle', 14, True, c_GRN)]
+b += [c_core(190, 296), txt(214, 301, 'Atomrumpf (+)', 'start', 14), dots([(380, 296)], 3.6, INK), txt(392, 301, 'freies Elektron (e⁻)', 'start', 14)]
+save('c-metallbindung', 640, 320, b)
+
+# c-ammonium-koordinativ: the lone pair of NH3 binds H+ to the ammonium ion
+def c_lb(x, y, dx, dy, kind='plain', a=15, e=11):
+    """Bond from the atom letter at (x, y) along (dx, dy), shortened at both ends (plain, wedge or dash)."""
+    L = math.hypot(dx, dy); ux, uy = dx / L, dy / L
+    x1, y1, x2, y2 = x + ux * a, y + uy * a, x + dx - ux * e, y + dy - uy * e
+    if kind == 'wedge':
+        nx, ny = -uy * 6, ux * 6
+        return f'<polygon points="{x1:.1f},{y1:.1f} {x2 + nx:.1f},{y2 + ny:.1f} {x2 - nx:.1f},{y2 - ny:.1f}" fill="{INK}"/>'
+    return line(x1, y1, x2, y2, INK, 3, '3 4' if kind == 'dash' else '')
+def c_nh(x, y, dirs):
+    out = [txt(x, y + 8, 'N', 'middle', 24, True)]
+    for (dx, dy), kind in dirs: out += [c_lb(x, y, dx, dy, kind), txt(x + dx, y + dy + 7, 'H', 'middle', 20, True)]
+    return ''.join(out)
+tet = [((-58, 30), 'plain'), ((34, 50), 'wedge'), ((62, 10), 'dash')]
+b = [c_nh(130, 130, tet), line(120, 106, 140, 106, c_ORA, 5), txt(112, 100, 'freies Paar', 'end', 13, True, c_ORA),
+     txt(232, 140, '+', 'middle', 24, True),
+     ring(290, 130, 20, c_GRY, 1.8, 'none', '4 4'), txt(290, 137, 'H⁺', 'middle', 20, True), txt(290, 174, 'Lücke', 'middle', 13, False, '#495057'),
+     f'<path d="M136 98 C 160 30, 250 40, 277 100" fill="none" stroke="{c_ORA}" stroke-width="3"/>', c_arr(271, 88, 278, 104, c_ORA, 3, 11),
+     c_arr(340, 130, 396, 130, INK, 3, 12)]
+cx = 505
+b += [c_nh(cx, 130, [((0, -62), 'plain')] + tet), ring(cx + 20, 110, 9, c_RED, 2, '#fff'), txt(cx + 20, 115, '+', 'middle', 15, True, c_RED),
+      f'<path d="M{cx - 74} 58 h-8 v150 h8 M{cx + 76} 58 h8 v150 h-8" fill="none" stroke="{INK}" stroke-width="3"/>', txt(cx + 94, 66, '+', 'middle', 20, True)]
+b += [txt(130, 236, 'NH₃: pyramidal, 107°', 'middle', 14, True), txt(130, 256, '3 Bindungen, 1 freies Paar', 'middle', 13),
+      txt(cx, 236, 'NH₄⁺: tetraedrisch, 109,5°', 'middle', 14, True), txt(cx, 256, '4 gleiche Bindungen', 'middle', 13),
+      txt(cx, 274, 'Formalladung am N: +1', 'middle', 13)]
+save('c-ammonium-koordinativ', 640, 290, b)
+
+# c-siedepunkte-wasserstoffverbindungen: boiling points of the hydrides of groups 14-17
+X = lambda per: 150 + (per - 2) * 140; Y = lambda T: 350 - (T + 180) * 0.9
+b = [axes(90, 350, 590, 70, 'Periode', 'Siedepunkt in °C', 62)]
+for T in (-150, -100, -50, 0, 50, 100): b += [line(90, Y(T), 590, Y(T), INK if T == 0 else '#f1f3f5', 1.2 if T == 0 else 1), txt(82, Y(T) + 5, str(T).replace('-', '−'), 'end', 13)]
+for per in (2, 3, 4, 5): b.append(txt(X(per), 372, str(per), 'middle', 14))
+series = (('Gruppe 16', c_RED, (100, -60, -41, -2), 'H₂O'), ('Gruppe 17', c_GRN, (20, -85, -67, -35), 'HF'),
+          ('Gruppe 15', c_BLU, (-33, -88, -62, -17), 'NH₃'), ('Gruppe 14', '#495057', (-162, -112, -88, -52), 'CH₄'))
+for name, col, vals, first in series:
+    pts = [(X(p), Y(v)) for p, v in zip((2, 3, 4, 5), vals)]
+    b += [curve(pts, col, 3), dots(pts, 5.5, col), txt(X(2) - 12, Y(vals[0]) + 5, first, 'end', 14, True, col)]
+b += [rect(440, 64, 150, 108, '#fff', c_LGR, 1.5, 8)]
+for i, (name, col, _, _) in enumerate(series): b += [line(452, 84 + i * 24, 478, 84 + i * 24, col, 3), dots([(465, 84 + i * 24)], 5, col), txt(486, 89 + i * 24, name, 'start', 14)]
+b += [txt(X(2) + 16, Y(100) + 2, 'Wasserstoffbrücken', 'start', 14, True, c_RED)]
+save('c-siedepunkte-wasserstoffverbindungen', 640, 400, b)
+
+# c-dna-bindungen: DNA ladder with phosphodiester, N-glycosidic bonds and hydrogen bonds
+def c_sugar(x, y): return f'<polygon points="{" ".join(f"{px:.1f},{py:.1f}" for px, py in on_ring(x, y, 22, 5))}" fill="#fff3bf" stroke="{INK}" stroke-width="2.2"/>'
+def c_phos(x, y): return ring(x, y, 15, INK, 2.2, '#ffd8a8') + txt(x, y + 6, 'P', 'middle', 15, True) + txt(x + 21, y - 8, '−', 'middle', 16, True, c_RED)
+LX, RX = 220, 560
+b = []
+for x in (LX, RX):
+    b += [line(x, 54, x, 386, INK, 3)]
+    for y in (50, 210, 370): b.append(c_phos(x, y))
+    for y in (130, 290): b.append(c_sugar(x, y))
+for y, (lb, rb, nh) in ((130, ('A', 'T', 2)), (290, ('G', 'C', 3))):
+    b += [line(LX + 22, y, 262, y, INK, 3), line(RX - 22, y, 518, y, INK, 3),
+          rect(262, y - 18, 110, 36, FARB[lb], INK, 2, 6), txt(317, y + 7, lb, 'middle', 18, True),
+          rect(408, y - 18, 110, 36, FARB[rb], INK, 2, 6), txt(463, y + 7, rb, 'middle', 18, True)]
+    for k in range(nh):
+        yy = y + (k - (nh - 1) / 2) * 11
+        b.append(line(374, yy, 406, yy, c_BLU, 2.5, '4 3'))
+b += [txt(390, 92, 'Wasserstoffbrücken', 'middle', 14, True, c_BLU), line(390, 98, 390, 116, c_BLU, 1.4),
+      txt(390, 338, 'A–T: zwei, G–C: drei', 'middle', 13, False, c_BLU),
+      txt(LX - 30, 136, 'Desoxyribose', 'end', 13),
+      f'<path d="M{LX - 36} 156 h-8 v110 h8" fill="none" stroke="{INK}" stroke-width="2"/>',
+      txt(LX - 52, 200, 'Phosphodiester-', 'end', 13, True), txt(LX - 52, 218, 'bindung', 'end', 13, True), txt(LX - 52, 236, '(3′–5′)', 'end', 13, True),
+      lab(244, 296, 262, 238, 'N-glykosidische', 'start'), txt(262, 255, 'Bindung', 'start', 15),
+      txt(LX, 24, '5′', 'middle', 16, True, PUR), txt(LX, 410, '3′', 'middle', 16, True, PUR),
+      txt(RX, 24, '3′', 'middle', 16, True, PUR), txt(RX, 410, '5′', 'middle', 16, True, PUR),
+      c_arr(LX - 120, 300, LX - 120, 370, PUR, 2.5, 10), txt(LX - 128, 340, '5′→3′', 'end', 13, True, PUR),
+      c_arr(RX + 44, 370, RX + 44, 300, PUR, 2.5, 10),
+      line(30, 400, 60, 400, INK, 3), txt(66, 405, 'kovalent', 'start', 13)]
+save('c-dna-bindungen', 640, 420, b)
+
+# c-london-dipol: momentary dipole induces a dipole in the neighbour, both attract
+def c_atomcloud(x, y, shift=0):
+    return f'<circle cx="{x + shift}" cy="{y}" r="32" fill="#d0ebff" stroke="{c_BLU}" stroke-width="2" fill-opacity="0.9"/>' + dots([(x, y)], 5, '#495057')
+b = []
+for k, (title, s1, s2) in enumerate((('gleichmäßig', 0, 0), ('kurzzeitiger Dipol', 15, 0), ('induzierter Dipol', 15, 15))):
+    cx = 112 + k * 226; y = 116
+    b += [txt(cx, 36, title, 'middle', 15, True), c_atomcloud(cx - 52, y, s1), c_atomcloud(cx + 52, y, s2)]
+    if s1: b += [txt(cx - 52 - 30, y - 42, 'δ+', 'middle', 14, True, c_BLU), txt(cx - 52 + 34, y - 42, 'δ−', 'middle', 14, True, c_RED)]
+    if s2: b += [txt(cx + 52 - 18, y - 42, 'δ+', 'middle', 14, True, c_BLU), txt(cx + 52 + 46, y - 42, 'δ−', 'middle', 14, True, c_RED)]
+    if k < 2: b.append(c_arr(cx + 98, y, cx + 124, y, c_GRY, 2.5, 9))
+    if k == 2: b += [c_darr(cx - 4, y, cx + 32, y, c_RED, 2.5, 8), txt(cx + 14, y + 62, 'Anziehung', 'middle', 14, True, c_RED)]
+b += [txt(112, 178, 'Elektronen gleich verteilt', 'middle', 13, False, '#495057'), txt(338, 178, 'Nachbar noch unverändert', 'middle', 13, False, '#495057'),
+      dots([(220, 214)], 5, '#495057'), txt(230, 219, 'Kern', 'start', 13), ring(310, 214, 9, c_BLU, 2, '#d0ebff'), txt(326, 219, 'Elektronenwolke', 'start', 13)]
+save('c-london-dipol', 680, 240, b)
+
+# c-kontaktflaeche-isomere: contact area of n-pentane chains versus compact 2,2-dimethylpropane
+def c_cball(x, y): return ring(x, y, 14, INK, 2, '#adb5bd') + txt(x, y + 5, 'C', 'middle', 13, True)
+def c_chain(x0, y0):
+    pts = [(x0 + k * 46, y0 + (10 if k % 2 else -10)) for k in range(5)]
+    return ''.join(line(*pts[k], *pts[k + 1], INK, 3) for k in range(4)) + ''.join(c_cball(x, y) for x, y in pts)
+def c_neo(x, y):
+    arms = [(x - 30, y), (x + 30, y), (x, y - 30), (x, y + 30)]
+    return ''.join(line(x, y, ax, ay, INK, 3) for ax, ay in arms) + ''.join(c_cball(ax, ay) for ax, ay in arms) + c_cball(x, y)
+b = [txt(160, 36, 'n-Pentan', 'middle', 16, True), txt(160, 56, 'Siedepunkt 36 °C', 'middle', 14),
+     txt(480, 36, '2,2-Dimethylpropan', 'middle', 16, True), txt(480, 56, 'Siedepunkt ≈ 10 °C', 'middle', 14),
+     line(320, 30, 320, 260, c_LGR, 1.5),
+     rect(58, 128, 204, 34, '#ffd8a8', 'none', 0, 10), c_chain(68, 112), c_chain(68, 176),
+     txt(160, 228, 'große Kontaktfläche', 'middle', 14, True, c_ORA),
+     ring(430, 145, 47, c_LGR, 1.5, '#f8f9fa'), ring(530, 145, 47, c_LGR, 1.5, '#f8f9fa'), c_neo(430, 145), c_neo(530, 145), f'<ellipse cx="480" cy="145" rx="6" ry="11" fill="#ff922b" stroke="{c_ORA}" stroke-width="1.5"/>',
+     txt(480, 228, 'kleine Kontaktfläche', 'middle', 14, True, c_ORA),
+     txt(160, 262, 'C₅H₁₂, gleiche Masse', 'middle', 14), txt(480, 262, 'C₅H₁₂, gleiche Masse', 'middle', 14)]
+save('c-kontaktflaeche-isomere', 640, 285, b)
+
+# c-phasendiagramm-wasser-co2: schematic phase diagrams of water and carbon dioxide
+def c_phase(x0, title, tp, melt_top, cp, bar_y, sub_start, tp_text, bctrl=None):
+    """One schematic phase diagram: axes from (x0, 300) to (x0 + 270, 70), triple point tp, critical point cp."""
+    sub = c_bez(sub_start, (tp[0] - 40, tp[1] + 36), tp)
+    boil = c_bez(tp, bctrl or (tp[0] + 70, tp[1] - 20), cp)
+    out = [axes(x0, 300, x0 + 270, 80, 'Temperatur', 'Druck', 18), txt(x0 + 135, 40, title, 'middle', 17, True),
+           curve(sub, INK, 3), curve(boil, INK, 3), curve([tp, melt_top], INK, 3),
+           dots([tp], 6, c_RED), dots([cp], 6, PUR), txt(cp[0] - 4, cp[1] - 14, 'kritischer Punkt', 'middle', 13, False, PUR),
+           line(x0, bar_y, x0 + 270, bar_y, c_BLU, 2, '7 5'), (txt(x0 + 6, bar_y - 6, '1 bar', 'start', 13, True, c_BLU) if bar_y < tp[1] else txt(x0 + 268, bar_y - 6, '1 bar', 'end', 13, True, c_BLU))]
+    return out, sub, boil
+b = []
+# water: melting line leans left; 1 bar lies above the triple point
+tp = (150, 250); mtop = (132, 86)
+o, sub, boil = c_phase(50, 'Wasser', tp, mtop, (282, 120), 176, (62, 294), '')
+b += o
+xm = tp[0] + (mtop[0] - tp[0]) * (176 - tp[1]) / (mtop[1] - tp[1]); xb = c_cross(boil, 176)
+b += [dots([(xm, 176), (xb, 176)], 4.5, c_BLU), txt(xm - 6, 194, '0 °C', 'end', 13, True, c_BLU), txt(xb + 6, 194, '100 °C', 'start', 13, True, c_BLU),
+      txt(88, 120, 'fest', 'middle', 15, True), txt(208, 120, 'flüssig', 'middle', 15, True), txt(268, 236, 'gasförmig', 'middle', 15, True),
+      txt(tp[0] + 12, tp[1] + 16, 'Tripelpunkt', 'start', 13, True, c_RED), txt(tp[0] + 12, tp[1] + 34, '0,01 °C; 6,1 hPa', 'start', 13, False, c_RED)]
+# carbon dioxide: melting line leans right; 1 bar lies below the triple point
+tp = (512, 176); mtop = (540, 80)
+o, sub, boil = c_phase(410, 'CO₂', tp, mtop, (660, 132), 262, (422, 296), '', (592, 170))
+b += o
+xs = c_cross(sub, 262)
+b += [dots([(xs, 262)], 4.5, c_BLU), txt(xs + 8, 280, '−78 °C', 'start', 13, True, c_BLU),
+      txt(456, 110, 'fest', 'middle', 15, True), txt(588, 92, 'flüssig', 'middle', 15, True), txt(620, 240, 'gasförmig', 'middle', 15, True),
+      txt(tp[0] + 14, tp[1] + 20, 'Tripelpunkt', 'start', 13, True, c_RED), txt(tp[0] + 14, tp[1] + 38, '−57 °C; 5,2 bar', 'start', 13, False, c_RED)]
+save('c-phasendiagramm-wasser-co2', 720, 360, b)
+
+# Chemie, conc
+# ---------------------------------------------------------------- Chemistry figures, group conc (CC1–CC3, CZ2, CZ3)
+c_RED, c_BLU, c_GRN, c_ORA, c_GRY, c_LGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#868e96', '#ced4da'
+def c_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+c_JIT = [0.13, 0.71, 0.42, 0.88, 0.27, 0.59, 0.05, 0.93, 0.36, 0.64, 0.18, 0.79, 0.51, 0.02, 0.69, 0.31, 0.85, 0.47, 0.22, 0.97, 0.56, 0.11, 0.74, 0.39]
+def c_scatter(x0, y0, w, h, n, seed=0):
+    """n points spread over a box: a jittered grid, the same on every run."""
+    cols = max(1, round(math.sqrt(n * w / h))); rows = math.ceil(n / cols); out = []
+    for k in range(n):
+        r, c = divmod(k, cols)
+        jx, jy = c_JIT[(k + seed) % 24] - .5, c_JIT[(k + seed + 9) % 24] - .5
+        out.append((round(x0 + (c + .5 + jx * .7) * w / cols, 1), round(y0 + (r + .5 + jy * .7) * h / rows, 1)))
+    return out
+
+# c-teilchengroesse: true solution, colloid (Tyndall effect) and suspension in a light beam
+def c_beaker(cx, fill):
+    return (f'<path d="M{cx - 58} 96 V226 Q{cx - 58} 236 {cx - 48} 236 H{cx + 48} Q{cx + 58} 236 {cx + 58} 226 V96" fill="none" stroke="{INK}" stroke-width="3"/>'
+            + f'<path d="M{cx - 56.5} 114 V226 Q{cx - 56.5} 234.5 {cx - 48} 234.5 H{cx + 48} Q{cx + 56.5} 234.5 {cx + 56.5} 226 V114 Z" fill="{fill}"/>')
+def c_laser(x, y): return rect(x - 30, y - 8, 22, 16, '#495057', INK, 1.5, 3)
+b = []
+for k, (name, size, filt, fill) in enumerate((('Lösung', '&lt; 1 nm', 'passiert den Filter', '#e7f5ff'), ('Kolloid', '1–1000 nm', 'passiert den Filter', '#e7f5ff'),
+                                              ('Suspension', '&gt; 1 µm', 'bleibt im Filter', '#ced4da'))):
+    cx = 120 + k * 210; y = 170
+    b += [txt(cx, 40, name, 'middle', 16, True), c_beaker(cx, fill), c_laser(cx - 72, y), line(cx - 80, y, cx - 59, y, c_RED, 3.5)]
+    if k == 0:
+        b += [dots(c_scatter(cx - 52, 120, 104, 110, 40, 3), 1.4, '#495057'), line(cx + 59, y, cx + 82, y, c_RED, 3.5),
+              txt(cx, 84, 'Strahl unsichtbar', 'middle', 13, False, '#495057')]
+    elif k == 1:
+        b += [f'<rect x="{cx - 56}" y="{y - 9}" width="112" height="18" fill="{c_RED}" opacity="0.25"/><rect x="{cx - 56}" y="{y - 4}" width="112" height="8" fill="{c_RED}" opacity="0.8"/>', dots(c_scatter(cx - 52, 120, 104, 110, 30, 5), 2.6, '#495057'),
+              line(cx + 59, y, cx + 82, y, c_RED, 3.5), txt(cx, 84, 'Strahl sichtbar (Tyndall)', 'middle', 13, True, c_RED)]
+    else:
+        b += [f'<rect x="{cx - 56}" y="{y - 5}" width="34" height="10" fill="{c_RED}" opacity="0.4"/>',
+              dots(c_scatter(cx - 50, 120, 100, 78, 12, 7), 5, '#495057'), dots([(cx - 46 + j * 11.5, 222 + (j % 2) * 6) for j in range(9)], 5.5, '#495057'),
+              txt(cx, 84, 'trüb, setzt sich ab', 'middle', 13, True)]
+    b += [txt(cx, 262, size, 'middle', 15, True), txt(cx, 284, filt, 'middle', 13, False, '#495057')]
+save('c-teilchengroesse', 640, 300, b)
+
+# c-zentrifuge-blut: centrifuged blood in a tube: red cells, buffy coat, plasma
+TOP, BOT = 80, 370; H = BOT - TOP; yr = BOT - 0.45 * H
+b = [txt(180, 26, 'nach dem Zentrifugieren', 'middle', 15, True),
+     f'<path d="M150 {TOP} V{yr - 6} H200 V{TOP} Z" fill="#ffec99"/>',
+     f'<path d="M150 {yr} V{BOT - 25} A25 25 0 0 0 200 {BOT - 25} V{yr} Z" fill="#c92a2a"/>',
+     rect(150, yr - 6, 50, 6, '#f8f9fa', 'none', 0, 0),
+     f'<path d="M150 44 V{BOT - 25} A25 25 0 0 0 200 {BOT - 25} V44" fill="none" stroke="{INK}" stroke-width="3"/>',
+     f'<path d="M136 {yr} h-8 V{BOT} h8" fill="none" stroke="{INK}" stroke-width="2"/>',
+     f'<path d="M108 {TOP} h-8 V{BOT} h8" fill="none" stroke="{INK}" stroke-width="2"/>',
+     f'<text x="118" y="{(yr + BOT) / 2}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 118 {(yr + BOT) / 2})">45 %</text>',
+     f'<text x="90" y="{(TOP + BOT) / 2}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 90 {(TOP + BOT) / 2})">100 %</text>',
+     lab(200, 150, 216, 145, 'Plasma'), txt(216, 163, '(≈ 55 %)', 'start', 14),
+     lab(200, yr - 2, 216, yr - 20, 'Leukozyten,'), txt(216, yr - 2, 'Thrombozyten', 'start', 15),
+     lab(200, 310, 216, 305, 'Erythrozyten'), txt(216, 323, '(Hämatokrit', 'start', 14), txt(216, 341, '≈ 45 %)', 'start', 14)]
+save('c-zentrifuge-blut', 360, 400, b)
+
+# c-hydrathuelle: hydration shells around Na+ and Cl-
+def c_water(ox, oy, hdir):
+    """Small water molecule with O at (ox, oy); hdir = direction (degrees) of the bisector towards the H atoms."""
+    out = []; hs = []
+    for d in (-52, 52):
+        a = math.radians(hdir + d); hs.append((ox + 29 * math.cos(a), oy + 29 * math.sin(a)))
+    out += [line(ox, oy, hx, hy, INK, 2.5) for hx, hy in hs]
+    out += [ring(hx, hy, 7.5, INK, 1.8, '#fff') for hx, hy in hs]
+    out.append(ring(ox, oy, 13, INK, 2, '#ff8787'))
+    return ''.join(out), hs
+b = [txt(170, 32, 'um ein Kation', 'middle', 15, True), txt(470, 32, 'um ein Anion', 'middle', 15, True)]
+cx, cy = 170, 164
+for k in range(6):
+    th = -90 + k * 60; a = math.radians(th)
+    m, hs = c_water(cx + 64 * math.cos(a), cy + 64 * math.sin(a), th)
+    b.append(m)
+    if k == 1: b += [txt(cx + 64 * math.cos(a) - 6, cy + 64 * math.sin(a) - 18, 'δ−', 'end', 14, True, c_RED), txt(hs[1][0] + 12, hs[1][1] + 4, 'δ+', 'start', 14, True, c_BLU)]
+b += [ring(cx, cy, 20, INK, 2.5, '#a5d8ff'), txt(cx, cy + 6, 'Na⁺', 'middle', 15, True), txt(cx, 284, 'O-Seite (δ−) zeigt zum Na⁺', 'middle', 14)]
+cx = 470
+for k in range(6):
+    th = -90 + k * 60; a = math.radians(th)
+    ox, oy = cx + 90 * math.cos(a), cy + 90 * math.sin(a)
+    # one O-H bond points straight at the ion: bisector turned by 52 degrees from the inward direction
+    m, hs = c_water(ox, oy, th + 180 + 52)
+    b.append(m)
+    if k == 0: b += [txt(ox + 16, oy - 8, 'δ−', 'start', 14, True, c_RED), txt(hs[0][0] - 12, hs[0][1] + 6, 'δ+', 'end', 14, True, c_BLU)]
+b += [ring(cx, cy, 30, INK, 2.5, '#b2f2bb'), txt(cx, cy + 6, 'Cl⁻', 'middle', 16, True), txt(cx, 284, 'H-Seite (δ+) zeigt zum Cl⁻', 'middle', 14)]
+b += [ring(250, 306, 8, INK, 1.5, '#ff8787'), txt(262, 311, 'O', 'start', 13), ring(310, 306, 6, INK, 1.5, '#fff'), txt(320, 311, 'H', 'start', 13)]
+save('c-hydrathuelle', 640, 320, b)
+
+# c-henry: doubling the partial pressure doubles the dissolved gas
+b = []
+for k, (name, ngas, nliq) in enumerate((('p', 6, 3), ('2 p', 12, 6))):
+    x0 = 96 + k * 254; w = 150
+    b += [rect(x0, 200, w, 70, '#a5d8ff', 'none', 0, 0),
+          f'<path d="M{x0} 50 V270 H{x0 + w} V50" fill="none" stroke="{INK}" stroke-width="3"/>',
+          rect(x0 + 3, 66, w - 6, 16, '#868e96', INK, 2, 3), line(x0 + w / 2, 30, x0 + w / 2, 66, INK, 5),
+          dots(c_scatter(x0 + 8, 92, w - 16, 96, ngas, 2 + k), 5, c_ORA), dots(c_scatter(x0 + 10, 210, w - 20, 52, nliq, 11), 5, c_ORA),
+          c_arr(x0 + 40, 214, x0 + 40, 186, c_BLU, 2, 8), c_arr(x0 + 110, 186, x0 + 110, 214, c_BLU, 2, 8),
+          txt(x0 + w + 14, 145, name, 'start', 20, True), txt(x0 + w / 2, 294, f'{ngas} im Gas, {nliq} gelöst', 'middle', 14)]
+b += [txt(86, 145, 'Gas', 'end', 13, False, '#495057'), txt(86, 240, 'Wasser', 'end', 13, False, '#495057'),
+      ring(270, 320, 5, c_ORA, 0, c_ORA), txt(282, 325, 'Gasteilchen', 'start', 13)]
+save('c-henry', 560, 336, b)
+
+# c-mol-dreieck: mass, amount of substance and number of particles
+NA = 'N<tspan dy="5" font-size="13">A</tspan>'
+def c_box(x, y, w, h, main, sub, fill='#f3f0ff'):
+    return rect(x, y, w, h, fill, INK, 2.2, 12) + txt(x + w / 2, y + h / 2 - 2, main, 'middle', 16, True) + txt(x + w / 2, y + h / 2 + 17, sub, 'middle', 13)
+b = []
+for x, main, sub in ((30, 'Masse m', 'in g'), (245, 'Stoffmenge n', 'in mol'), (460, 'Teilchenzahl N', 'ohne Einheit')):
+    b.append(c_box(x, 50, 150, 60, main, sub))
+for x1, top, bot in ((180, ': M', '· M'), (395, '· ' + NA, ': ' + NA)):
+    b += [c_arr(x1 + 4, 66, x1 + 61, 66, INK, 2.5, 10), txt(x1 + 32, 54, top, 'middle', 16, True, c_BLU),
+          c_arr(x1 + 61, 94, x1 + 4, 94, INK, 2.5, 10), txt(x1 + 32, 124, bot, 'middle', 16, True, c_ORA)]
+b += [txt(320, 168, '18 g Wasser = 1 mol = 6 · 10²³ Moleküle', 'middle', 15, True),
+      txt(320, 194, 'M(H₂O) = 18 g/mol;  ' + NA + '<tspan dy="-5" dx="5">= 6,022 · 10²³ /mol</tspan>', 'middle', 15)]
+save('c-mol-dreieck', 640, 212, b)
+
+# c-konzentrationsangaben: conversion chain between concentration units
+b = []
+xs = (20, 180, 340, 500); names = ('% (m/V)', 'g/l', 'mol/l', 'mmol/l'); c_ex = ('5 %', '50 g/l', '0,28 mol/l', '280 mmol/l')
+for x, n, e in zip(xs, names, c_ex): b += [box(x, 40, 92, 50, n, '#f3f0ff', 15), txt(x + 46, 112, e, 'middle', 14, True, c_ORA)]
+for x, lb in zip(xs[:3], ('· 10', ': M', '· 1000')): b += [c_arr(x + 96, 72, x + 156, 72, INK, 2.5, 10), txt(x + 126, 62, lb, 'middle', 14, True, c_BLU)]
+b += [c_arr(226, 122, 226, 166, INK, 2.5, 10), txt(236, 150, '· 100', 'start', 15, True, c_BLU), box(180, 170, 92, 50, 'mg/dl', '#f3f0ff', 15),
+      txt(284, 202, '5000 mg/dl', 'start', 14, True, c_ORA),
+      txt(24, 256, 'Beispiel in orange: Glucose, M = 180 g/mol', 'start', 14, False, '#495057')]
+save('c-konzentrationsangaben', 640, 276, b)
+
+# c-erythrozyten-tonizitaet: red blood cells in hypotonic, isotonic and hypertonic solution
+CELL, RIM = '#ff8787', '#c92a2a'
+b = []
+for k, (name, res, val) in enumerate((('hypoton', 'schwillt (Hämolyse)', 'außen &lt; 300 mosmol/l'), ('isoton', 'unverändert', 'außen ≈ 300 mosmol/l'), ('hyperton', 'schrumpft', 'außen &gt; 300 mosmol/l'))):
+    cx, cy = 110 + k * 210, 120
+    b.append(txt(cx, 34, name, 'middle', 16, True))
+    if k == 0:
+        b.append(ring(cx, cy, 44, RIM, 2.5, CELL))
+        for a in (0, 90, 180, 270):
+            ux, uy = math.cos(math.radians(a)), math.sin(math.radians(a))
+            b.append(c_arr(cx + ux * 74, cy + uy * 74, cx + ux * 50, cy + uy * 50, c_BLU, 3, 10))
+    elif k == 1:
+        b.append(f'<path d="M{cx - 54} {cy} C{cx - 54} {cy - 28} {cx - 28} {cy - 26} {cx} {cy - 16} C{cx + 28} {cy - 26} {cx + 54} {cy - 28} {cx + 54} {cy} '
+                 f'C{cx + 54} {cy + 28} {cx + 28} {cy + 26} {cx} {cy + 16} C{cx - 28} {cy + 26} {cx - 54} {cy + 28} {cx - 54} {cy} Z" fill="{CELL}" stroke="{RIM}" stroke-width="2.5"/>')
+        b += [c_arr(cx - 18, cy - 62, cx - 18, cy - 34, c_BLU, 3, 10), c_arr(cx + 18, cy - 34, cx + 18, cy - 62, c_BLU, 3, 10),
+              c_arr(cx - 18, cy + 62, cx - 18, cy + 34, c_BLU, 3, 10), c_arr(cx + 18, cy + 34, cx + 18, cy + 62, c_BLU, 3, 10)]
+    else:
+        pts = []
+        for j in range(28):
+            a = math.radians(j * 360 / 28); r = 30 if j % 2 else 38
+            pts.append(f'{cx + r * math.cos(a):.1f},{cy + r * math.sin(a):.1f}')
+        b.append(f'<polygon points="{" ".join(pts)}" fill="{CELL}" stroke="{RIM}" stroke-width="2.2" stroke-linejoin="round"/>')
+        for a in (0, 90, 180, 270):
+            ux, uy = math.cos(math.radians(a)), math.sin(math.radians(a))
+            b.append(c_arr(cx + ux * 44, cy + uy * 44, cx + ux * 70, cy + uy * 70, c_BLU, 3, 10))
+    b += [txt(cx, 214, res, 'middle', 14, True), txt(cx, 236, val, 'middle', 13, False, '#495057')]
+b += [line(540, 256, 566, 256, c_BLU, 3), txt(574, 261, 'Wasser', 'start', 13)]
+save('c-erythrozyten-tonizitaet', 640, 270, b)
+
+# c-osmotischer-druck: U-tube with a semipermeable membrane
+b = [f'<path d="M100 170 V310 H240 V260 H150 V170 Z" fill="#d0ebff"/>',
+     f'<path d="M240 260 V310 H380 V110 H330 V260 Z" fill="#a5d8ff"/>',
+     dots(c_scatter(334, 118, 42, 136, 10, 1) + c_scatter(246, 266, 128, 40, 8, 5), 4, PUR),
+     f'<path d="M100 50 V310 H380 V50 M150 50 V260 H330 V50" fill="none" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>',
+     line(240, 258, 240, 312, INK, 3, '5 4'),
+     c_arr(214, 285, 266, 285, c_BLU, 2.5, 9), txt(214, 279, 'H₂O', 'end', 14, True, c_BLU),
+     txt(125, 40, 'Wasser', 'middle', 15, True), txt(355, 40, 'Lösung', 'middle', 15, True),
+     line(150, 170, 420, 170, c_GRY, 1.5, '4 4'), line(380, 110, 420, 110, c_GRY, 1.5, '4 4'),
+     c_arr(410, 140, 410, 112, INK, 2, 8), c_arr(410, 140, 410, 168, INK, 2, 8), txt(420, 145, 'Δh', 'start', 16, True),
+     lab(240, 312, 260, 340, 'halbdurchlässige Membran')]
+b += [ring(176, 120, 4, PUR, 0, PUR), txt(186, 125, 'gelöste Teilchen', 'start', 13)]
+save('c-osmotischer-druck', 480, 360, b)
+
+# c-mischungskreuz: mixing cross for 40 % and 5 % to 10 %
+b = [line(150, 92, 370, 208, INK, 2.5), line(150, 208, 370, 92, INK, 2.5),
+     rect(60, 64, 96, 44, '#ffe8cc', c_ORA, 2.2, 10), txt(108, 93, '40 %', 'middle', 18, True),
+     rect(60, 192, 96, 44, '#d0ebff', c_BLU, 2.2, 10), txt(108, 221, '5 %', 'middle', 18, True),
+     rect(214, 128, 92, 44, '#fff', INK, 2.2, 10), txt(260, 157, '10 %', 'middle', 18, True), txt(260, 192, 'Ziel', 'middle', 13, False, '#495057'),
+     txt(380, 92, '5 Teile', 'start', 18, True, c_ORA), txt(380, 112, '10 − 5', 'start', 14, False, '#495057'),
+     txt(380, 220, '30 Teile', 'start', 18, True, c_BLU), txt(380, 240, '40 − 10', 'start', 14, False, '#495057'),
+     txt(260, 282, 'Verhältnis 40 % : 5 % = 5 : 30 = 1 : 6', 'middle', 15, True)]
+save('c-mischungskreuz', 520, 300, b)
+
+# Chemie, react
+# ---------------------------------------------------------------- Chemistry figures, group react (CR1–CR5)
+c_r_RED, c_r_BLU, c_r_GRN, c_r_ORA, c_r_GRY, c_r_LGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#868e96', '#ced4da'
+def c_r_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w, dash)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def c_r_darr(x1, y1, x2, y2, col=INK, w=2.5, head=9):
+    """Double-headed arrow."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    return c_r_arr(mx, my, x1, y1, col, w, head) + c_r_arr(mx, my, x2, y2, col, w, head)
+def c_r_sub(base, sub, rest='', fs=11):
+    """Text with a lowered index, e.g. c_r_sub('E', 'A', ' = 40') for E with index A."""
+    return f'{base}<tspan font-size="{fs}" dy="4">{sub}</tspan>' + (f'<tspan dy="-4"{" dx=\"5\"" if rest[0] == " " else ""}>{rest.strip().replace(" ", chr(160))}{chr(160) if rest[-1] == " " else ""}</tspan>' if rest else '')
+def c_r_box(x, y, w, h, lines, fill='#f3f0ff', stroke=INK, sizes=(15, 14), step=20):
+    """Rounded box with one or more centred text lines (first line bold)."""
+    out = [rect(x, y, w, h, fill, stroke, 2.2, 12)]
+    n = len(lines)
+    y0 = y + h / 2 - (n - 1) * step / 2 + 5
+    for k, s in enumerate(lines):
+        out.append(txt(x + w / 2, y0 + k * step, s, 'middle', sizes[min(k, len(sizes) - 1)], k == 0))
+    return ''.join(out)
+def c_r_ball(x, y, el):
+    """Ball model atom: O red, H white, N blue, Cl green."""
+    r, f = {'O': (19, '#ff8787'), 'H': (12, '#f8f9fa'), 'N': (18, '#74c0fc'), 'Cl': (20, '#8ce99a')}[el]
+    return ring(x, y, r, INK, 2, f) + txt(x, y + (6 if r > 15 else 5), el, 'middle', 15 if r > 15 else 13, True)
+def c_r_water(cx, cy, rot=0):
+    """Bent water molecule (104,5°), O at (cx, cy), H pointing down, turned by rot degrees."""
+    out = []
+    for s in (-1, 1):
+        a = math.radians(90 + rot + s * 52.25)
+        hx, hy = cx + 36 * math.cos(a), cy + 36 * math.sin(a)
+        out.append(line(cx, cy, hx, hy, INK, 3)); out.append(c_r_ball(hx, hy, 'H'))
+    return out[0] + out[2] + out[1] + out[3] + c_r_ball(cx, cy, 'O')
+def c_r_di(cx, cy, el, rot=0):
+    """Diatomic molecule H2 or O2 as two touching balls."""
+    d = 11 if el == 'H' else 17
+    a = math.radians(rot); dx, dy = d * math.cos(a), d * math.sin(a)
+    return c_r_ball(cx - dx, cy - dy, el) + c_r_ball(cx + dx, cy + dy, el)
+
+# c-koeffizient-index: 2 H2O (two water molecules) against H2O2 (one hydrogen peroxide molecule)
+b = [line(320, 20, 320, 220, c_r_LGR, 2),
+     f'<text x="160" y="56" text-anchor="middle" font-size="32" font-weight="800"><tspan fill="{c_r_BLU}">2</tspan> H₂O</text>',
+     f'<text x="480" y="56" text-anchor="middle" font-size="32" font-weight="800">H₂O<tspan fill="{c_r_ORA}">₂</tspan></text>',
+     c_r_water(105, 108), c_r_water(215, 108),
+     txt(160, 196, '2 Moleküle Wasser', 'middle', 15, True), txt(160, 216, '4 H, 2 O', 'middle', 14)]
+o1, o2 = (453, 118), (507, 118)
+h1, h2 = (o1[0] - 24, o1[1] - 28), (o2[0] + 24, o2[1] + 28)
+b += [line(*o1, *o2, INK, 3), line(*o1, *h1, INK, 3), line(*o2, *h2, INK, 3), c_r_ball(*h1, 'H'), c_r_ball(*h2, 'H'), c_r_ball(*o1, 'O'), c_r_ball(*o2, 'O'),
+      txt(480, 196, '1 Molekül Wasserstoffperoxid', 'middle', 15, True), txt(480, 216, '2 H, 2 O', 'middle', 14),
+      rect(40, 240, 16, 16, c_r_BLU, c_r_BLU, 1, 3), txt(66, 253, 'Koeffizient = Zahl der Teilchen (darf man ändern)', 'start', 14),
+      rect(40, 268, 16, 16, c_r_ORA, c_r_ORA, 1, 3), txt(66, 281, 'Index = Teil der Formel (nie ändern)', 'start', 14)]
+save('c-koeffizient-index', 640, 300, b)
+
+# c-redox-schritte: flow chart of the five steps for balancing redox equations, split acid/alkaline at step 3
+b = [c_r_box(60, 16, 520, 50, ['1. Oxidationszahlen: Wer gibt, wer nimmt Elektronen?']), c_r_arr(320, 66, 320, 96, INK, 2.5),
+     c_r_box(60, 96, 520, 50, ['2. Elektronen über das kgV angleichen']),
+     c_r_arr(250, 146, 175, 186, INK, 2.5), c_r_arr(390, 146, 465, 186, INK, 2.5),
+     c_r_box(20, 186, 290, 92, ['3. sauer: Ladung mit H⁺', 'Beispiel, fertig:', 'H₂O₂ + 2 H⁺ + 2 e⁻ → 2 H₂O'], '#ffe3e3', c_r_RED, step=24),
+     c_r_box(330, 186, 290, 92, ['3. alkalisch: Ladung mit OH⁻', 'Beispiel, fertig:', 'H₂O₂ + 2 e⁻ → 2 OH⁻'], '#d0ebff', c_r_BLU, step=24),
+     c_r_arr(175, 278, 250, 318, INK, 2.5), c_r_arr(465, 278, 390, 318, INK, 2.5),
+     c_r_box(60, 318, 520, 50, ['4. O und H mit H₂O ausgleichen']), c_r_arr(320, 368, 320, 398, INK, 2.5),
+     c_r_box(60, 398, 520, 50, ['5. Probe: Atome und Ladung'], '#d3f9d8', c_r_GRN)]
+save('c-redox-schritte', 640, 460, b)
+
+# c-stoechiometrie-weg: mass -> amount -> ratio of coefficients -> amount -> mass or gas volume, never mass to mass directly
+b = [c_r_box(20, 30, 170, 60, ['Masse m(A)', 'in g'], '#fff3bf'),
+     c_r_box(20, 200, 170, 60, ['Stoffmenge n(A)', 'in mol']),
+     c_r_arr(105, 90, 105, 198, INK, 2.8), txt(115, 150, ': M(A)', 'start', 15, True),
+     c_r_box(470, 200, 190, 60, ['Stoffmenge n(B)', 'in mol']),
+     c_r_arr(190, 230, 468, 230, INK, 4, 14),
+     txt(330, 218, '· Koeffizient B : Koeffizient A', 'middle', 14, True), txt(330, 252, 'aus der Gleichung', 'middle', 14),
+     c_r_box(400, 30, 120, 60, ['Masse m(B)', 'in g'], '#fff3bf'),
+     c_r_box(540, 30, 130, 60, ['Gasvolumen', 'V(B) in l'], '#e7f5ff'),
+     c_r_arr(480, 200, 470, 92, INK, 2.8), txt(466, 150, '· M(B)', 'end', 15, True),
+     c_r_arr(620, 200, 610, 92, INK, 2.8), txt(545, 150, '· 22,4 l/mol', 'middle', 14, True),
+     txt(545, 170, '(0 °C, 1013 hPa)', 'middle', 13),
+     c_r_arr(192, 60, 396, 60, c_r_RED, 2.5, 10, '8 6'),
+     line(282, 48, 306, 72, c_r_RED, 4), line(306, 48, 282, 72, c_r_RED, 4), txt(294, 38, 'nie direkt!', 'middle', 15, True, c_r_RED)]
+save('c-stoechiometrie-weg', 680, 300, b)
+
+# c-begrenzender-stoff: 6 H2 + 2 O2 -> 4 H2O + 2 H2 left over (O2 limits)
+b = [rect(15, 40, 240, 210, '#f8f9fa', c_r_LGR, 2, 12), txt(135, 30, 'vorher', 'middle', 15, True),
+     rect(410, 40, 255, 210, '#f8f9fa', c_r_LGR, 2, 12), txt(537, 30, 'nachher', 'middle', 15, True)]
+for (x, y, r) in ((60, 80, 0), (130, 75, 30), (205, 85, -20), (55, 170, 60), (140, 215, 10), (215, 200, -40)):
+    b.append(c_r_di(x, y, 'H', r))
+for (x, y, r) in ((110, 140, 15), (200, 145, -30)):
+    b.append(c_r_di(x, y, 'O', r))
+for (x, y) in ((455, 88), (545, 80), (455, 175), (545, 170)):
+    b.append(c_r_water(x, y))
+b += [ring(627, 105, 27, c_r_ORA, 3, 'none', '6 4'), c_r_di(627, 105, 'H', 90), ring(627, 195, 27, c_r_ORA, 3, 'none', '6 4'), c_r_di(627, 195, 'H', 70),
+      txt(620, 274, 'Überschuss', 'middle', 14, True, c_r_ORA), line(627, 222, 627, 258, c_r_ORA, 1.5),
+      c_r_arr(266, 150, 398, 150, INK, 4, 14), txt(332, 132, '2 H₂ + O₂ → 2 H₂O', 'middle', 14, True),
+      txt(135, 274, 'O₂: begrenzend', 'middle', 14, True, c_r_RED), txt(135, 294, '6 H₂, 2 O₂', 'middle', 13),
+      txt(500, 294, '4 H₂O, 2 H₂', 'middle', 13)]
+save('c-begrenzender-stoff', 680, 300, b)
+
+# c-bindungsenthalpie: H2 + Cl2 -> 2 HCl, energy up to break the bonds (+679 kJ), down when forming (-864 kJ), dH = -185 kJ
+E = lambda e: 300 - e * 0.33
+b = [c_r_arr(50, 400, 50, 30, INK, 2.5), f'<text x="34" y="215" text-anchor="middle" font-size="15" font-weight="800" transform="rotate(-90 34 215)">Energie</text>',
+     line(80, E(0), 210, E(0), INK, 4), txt(145, E(0) + 26, 'H₂ + Cl₂', 'middle', 16, True),
+     line(190, E(679), 420, E(679), INK, 4), txt(305, E(679) - 12, '2 H + 2 Cl (Atome)', 'middle', 15, True),
+     line(390, E(-185), 520, E(-185), INK, 4), txt(455, E(-185) + 26, '2 HCl', 'middle', 16, True),
+     line(210, E(0), 560, E(0), c_r_GRY, 1.5, '6 5'),
+     c_r_arr(200, E(0), 200, E(679) + 2, c_r_RED, 3.5, 14), txt(212, E(420), 'Bindungen lösen:', 'start', 14, True, c_r_RED),
+     txt(212, E(420) + 20, '+436 + 243 = +679 kJ', 'start', 14, False, c_r_RED),
+     c_r_arr(410, E(679), 410, E(-185) - 2, c_r_GRN, 3.5, 14), txt(400, E(220), 'Bindungen bilden:', 'end', 14, True, c_r_GRN),
+     txt(400, E(220) + 20, '−2 · 432 = −864 kJ', 'end', 14, False, c_r_GRN),
+     c_r_arr(540, E(0), 540, E(-185) - 2, c_r_BLU, 3.5, 12), txt(550, E(-92) - 4, 'ΔH =', 'start', 15, True, c_r_BLU),
+     txt(550, E(-92) + 16, '−185 kJ', 'start', 15, True, c_r_BLU)]
+save('c-bindungsenthalpie', 640, 420, b)
+
+# c-hess-kreis: C + O2 -> CO2 directly (-394 kJ/mol) or via CO (-111, then -283 kJ/mol)
+E = lambda e: 70 + -e * 0.66
+b = [c_r_arr(50, 370, 50, 30, INK, 2.5), f'<text x="34" y="200" text-anchor="middle" font-size="15" font-weight="800" transform="rotate(-90 34 200)">Enthalpie</text>',
+     line(90, E(0), 500, E(0), INK, 4), txt(100, E(0) - 12, 'C + O₂', 'start', 16, True),
+     line(360, E(-111), 500, E(-111), INK, 4), txt(510, E(-111) + 6, 'CO + ½ O₂', 'start', 16, True),
+     line(90, E(-394), 500, E(-394), INK, 4), txt(100, E(-394) + 26, 'CO₂', 'start', 16, True),
+     c_r_arr(180, E(0), 180, E(-394) - 2, c_r_BLU, 4, 14), txt(194, E(-197) + 5, '−394 kJ/mol', 'start', 15, True, c_r_BLU),
+     txt(194, E(-197) + 25, 'direkt', 'start', 14, False, c_r_BLU),
+     c_r_arr(430, E(0), 430, E(-111) - 2, c_r_ORA, 4, 14), txt(418, E(-55) + 5, '−111 kJ/mol', 'end', 15, True, c_r_ORA),
+     c_r_arr(430, E(-111), 430, E(-394) - 2, c_r_ORA, 4, 14), txt(418, E(-252) + 5, '−283 kJ/mol', 'end', 15, True, c_r_ORA),
+     txt(320, 380, '−111 + (−283) = −394', 'middle', 15, True)]
+save('c-hess-kreis', 640, 400, b)
+
+# c-gibbs-vier-faelle: 2 x 2 grid of the signs of dH and dS and when a process is spontaneous
+b = [txt(245, 40, 'ΔS &gt; 0', 'middle', 16, True), txt(475, 40, 'ΔS &lt; 0', 'middle', 16, True),
+     txt(70, 125, 'ΔH &lt; 0', 'middle', 16, True), txt(70, 255, 'ΔH &gt; 0', 'middle', 16, True)]
+cells = ((130, 60, '#d3f9d8', c_r_GRN, 'immer freiwillig', 'z. B. Verbrennung'),
+         (360, 60, '#fff3bf', '#e67700', 'nur bei tiefer T', 'z. B. Wasser gefriert'),
+         (130, 190, '#fff3bf', '#e67700', 'nur bei hoher T', 'z. B. Eis schmilzt'),
+         (360, 190, '#ffe3e3', c_r_RED, 'nie freiwillig', 'z. B. Photosynthese'))
+for x, y, f, s, t1, t2 in cells:
+    b += [rect(x, y, 225, 125, f, s, 2.5, 12), txt(x + 112, y + 58, t1, 'middle', 17, True), txt(x + 112, y + 84, t2, 'middle', 14)]
+b += [txt(472, y + 102, '(ohne Licht)', 'middle', 14),
+      txt(300, 358, 'ΔG = ΔH − T · ΔS', 'middle', 17, True), txt(300, 390, 'Grenze: T = ΔH : ΔS', 'middle', 15)]
+save('c-gibbs-vier-faelle', 600, 420, b)
+
+# c-gleichgewicht-einstellung: forward rate falls, reverse rate rises until both are equal and constant
+X = lambda t: 90 + t * 5.0; V = lambda v: 320 - v * 240
+tG, v0, ve = 50, 1.0, 0.42
+fw = [(X(t), V(ve + (v0 - ve) * (1 - t / tG) ** 2)) for t in range(0, tG + 1)]
+rv = [(X(t), V(ve * (1 - (1 - t / tG) ** 2))) for t in range(0, tG + 1)]
+b = [axes(90, 320, 600, 50, 'Zeit', 'Geschwindigkeit', 40),
+     curve(fw + [(X(tG), V(ve) - 2.5), (X(100), V(ve) - 2.5)], c_r_BLU), curve(rv + [(X(tG), V(ve) + 2.5), (X(100), V(ve) + 2.5)], c_r_RED),
+     line(X(tG), 66, X(tG), 320, c_r_GRY, 1.8, '6 5'), txt(X(tG), 54, 'Gleichgewicht: gleich schnell', 'middle', 14, True),
+     txt(X(6), V(1.0) + 4, 'Hinreaktion', 'start', 15, True, c_r_BLU), txt(X(19), V(0.16), 'Rückreaktion', 'start', 15, True, c_r_RED),
+     txt(X(25), 308, 'Einstellung', 'middle', 14), txt(X(76), 290, 'dynamisches', 'middle', 14), txt(X(76), 308, 'Gleichgewicht', 'middle', 14),
+     txt(X(76), V(ve) - 16, 'beide gleich, nicht null', 'middle', 13)]
+save('c-gleichgewicht-einstellung', 640, 380, b)
+
+# c-le-chatelier: ammonia synthesis, what shifts the equilibrium to which side
+b = [txt(330, 178, 'N₂ + 3 H₂ ⇌ 2 NH₃', 'middle', 24, True), txt(330, 246, 'ΔH &lt; 0 (exotherm)', 'middle', 15),
+     f'<path d="M214 188 v6 h120 v-6 M372 188 v6 h76 v-6" fill="none" stroke="{INK}" stroke-width="1.8"/>',
+     txt(274, 216, '4 Gasteilchen', 'middle', 15, True), txt(410, 216, '2 Gasteilchen', 'middle', 15, True)]
+corners = ((20, 20, 'Druck ↑', 1, c_r_GRN, 'nach rechts'), (440, 20, 'NH₃ entfernen', 1, c_r_GRN, 'nach rechts'),
+           (20, 264, 'Temperatur ↑', -1, c_r_RED, 'nach links, K sinkt'), (440, 264, 'Katalysator', 0, c_r_GRY, 'nur schneller'))
+for x, y, t, d, col, note in corners:
+    b += [rect(x, y, 200, 96, '#f8f9fa', col, 2.5, 12), txt(x + 100, y + 28, t, 'middle', 16, True)]
+    if d: b.append(c_r_arr(x + 100 - 34 * d, y + 50, x + 100 + 34 * d, y + 50, col, 4, 13))
+    else: b.append(txt(x + 100, y + 59, '=', 'middle', 26, True, col))
+    b.append(txt(x + 100, y + 82, note, 'middle', 14, True, col))
+save('c-le-chatelier', 660, 380, b)
+
+def c_r_path(keys, X, Y, n=30):
+    """Smooth energy profile through (x, E) key points: flat tangents at each key point (cosine steps)."""
+    pts = []
+    for (xa, ea), (xb, eb) in zip(keys, keys[1:]):
+        for k in range(n + (1 if (xb, eb) == keys[-1] else 0)):
+            t = k / n
+            pts.append((X(xa + (xb - xa) * t), Y(ea + (eb - ea) * (1 - math.cos(math.pi * t)) / 2)))
+    return pts
+
+# c-energiediagramm-ablesen: reading E_A(forward) = 40, E_A(reverse) = 90 and dH = -50 off an energy diagram
+X = lambda x: x; Y = lambda e: 360 - e * 2.1
+b = [axes(100, 360, 600, 50, 'Reaktionsverlauf', 'Energie in kJ/mol', 54)]
+for e in range(0, 141, 20): b += [line(96, Y(e), 104, Y(e), INK, 1.6), txt(90, Y(e) + 5, str(e), 'end', 13)]
+prof = c_r_path([(110, 80), (220, 80), (330, 120), (440, 30), (600, 30)], X, Y)
+b += [line(160, Y(120), 330, Y(120), c_r_GRY, 1.5, '6 5'), line(330, Y(120), 500, Y(120), c_r_GRY, 1.5, '6 5'),
+      line(220, Y(80), 610, Y(80), c_r_GRY, 1.5, '6 5'),
+      curve(prof, PUR),
+      txt(150, Y(80) + 24, 'Edukte 80', 'middle', 14, True), txt(530, Y(30) + 24, 'Produkte 30', 'middle', 14, True),
+      txt(338, Y(120) - 12, 'Übergangszustand 120', 'start', 14, True),
+      c_r_darr(180, Y(80), 180, Y(120), c_r_BLU, 3), txt(180, Y(120) - 12, c_r_sub('E', 'A', '(hin) = 40'), 'middle', 15, True, c_r_BLU),
+      c_r_darr(470, Y(30), 470, Y(120), c_r_ORA, 3), txt(480, Y(98), c_r_sub('E', 'A', '(rück) = 90'), 'start', 15, True, c_r_ORA),
+      c_r_darr(590, Y(80), 590, Y(30), c_r_GRN, 3), txt(580, Y(55) + 5, 'ΔH = −50', 'end', 15, True, c_r_GRN)]
+save('c-energiediagramm-ablesen', 640, 420, b)
+
+# c-energieverteilung: Maxwell-Boltzmann energy distribution at T1 and T2 > T1, share above E_A shaded
+f = lambda e, T: 2 * math.sqrt(e / math.pi) * T ** -1.5 * math.exp(-e / T)
+X = lambda e: 90 + e * 72; Y = lambda v: 320 - v * 500
+EA = 3.5
+def c_r_tail(T, col, op):
+    pts = [(X(EA + k * 0.05), Y(f(EA + k * 0.05, T))) for k in range(0, 61)]
+    return f'<polygon points="{X(EA)},{Y(0)} {" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)} {X(EA + 3)},{Y(0)}" fill="{col}" fill-opacity="{op}"/>'
+b = ['<defs><pattern id="c_r_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+     f'<line x1="0" y1="0" x2="0" y2="7" stroke="{c_r_BLU}" stroke-width="3"/></pattern></defs>',
+     axes(90, 320, 610, 50, 'Energie der Teilchen', 'Anteil der Teilchen', 40),
+     c_r_tail(1.3, c_r_RED, 0.45), c_r_tail(1.0, 'url(#c_r_hatch)', 1),
+     curve([(X(k * 0.05), Y(f(k * 0.05, 1.0))) for k in range(0, 141)], c_r_BLU),
+     curve([(X(k * 0.05), Y(f(k * 0.05, 1.3))) for k in range(0, 141)], c_r_RED),
+     line(X(EA), 70, X(EA), 320, INK, 2, '7 5'), txt(X(EA), 60, c_r_sub('E', 'A', '', 12), 'middle', 17, True),
+     txt(X(0.85), Y(0.5), c_r_sub('T', '1'), 'start', 17, True, c_r_BLU),
+     txt(X(2.0), Y(0.3), c_r_sub('T', '2', ' &gt; T') + '<tspan font-size="11" dy="4">1</tspan>', 'start', 17, True, c_r_RED),
+     txt(X(EA) + 14, 120, 'Anteil oberhalb von ' + c_r_sub('E', 'A', ':'), 'start', 14, True),
+     rect(X(EA) + 14, 134, 16, 16, 'url(#c_r_hatch)', c_r_BLU, 1, 2), txt(X(EA) + 38, 147, c_r_sub('bei T', '1', ': klein'), 'start', 14),
+     f'<rect x="{X(EA) + 14}" y="160" width="16" height="16" rx="2" fill="{c_r_RED}" fill-opacity="0.45" stroke="{c_r_RED}"/>',
+     txt(X(EA) + 38, 173, c_r_sub('bei T', '2', ': etwa doppelt'), 'start', 14)]
+save('c-energieverteilung', 640, 380, b)
+
+# c-zwischenstufe: two-step reaction, intermediate in the valley, second (higher) peak rate-determining
+X = lambda x: x; Y = lambda e: 350 - (e + 40) * 1.95
+b = [axes(100, 350, 600, 50, 'Reaktionsverlauf', 'Energie in kJ/mol', 56)]
+for e in range(-40, 101, 20): b += [line(96, Y(e), 104, Y(e), INK, 1.6), txt(90, Y(e) + 5, str(e).replace('-', '−'), 'end', 13)]
+prof = c_r_path([(110, 0), (170, 0), (240, 60), (320, 20), (410, 100), (490, -30), (600, -30)], X, Y)
+b += [line(140, Y(60), 240, Y(60), c_r_GRY, 1.5, '6 5'), line(320, Y(100), 410, Y(100), c_r_GRY, 1.5, '6 5'),
+      line(170, Y(0), 610, Y(0), c_r_GRY, 1.5, '6 5'),
+      curve(prof, PUR),
+      txt(135, Y(0) + 24, 'Edukte', 'middle', 14, True), txt(545, Y(-30) - 8, 'Produkte', 'middle', 14, True),
+      txt(240, Y(60) - 12, 'ÜZ 1', 'middle', 14, True), txt(410, Y(100) - 12, 'ÜZ 2', 'middle', 14, True),
+      txt(320, Y(20) + 26, 'Zwischenstufe', 'middle', 14, True),
+      c_r_darr(150, Y(0), 150, Y(60), '#495057', 3), txt(150, Y(60) - 12, c_r_sub('E', 'A', ' = 60'), 'middle', 14, True, '#495057'),
+      c_r_darr(320, Y(20), 320, Y(100), c_r_RED, 3), txt(310, Y(100) - 12, c_r_sub('E', 'A', ' = 80'), 'end', 15, True, c_r_RED),
+      txt(310, Y(100) + 8, 'geschwindigkeits-', 'end', 14, True, c_r_RED), txt(310, Y(100) + 26, 'bestimmend', 'end', 14, True, c_r_RED),
+      c_r_darr(600, Y(0), 600, Y(-30), c_r_GRN, 3), txt(590, Y(-6) + 5, 'ΔH = −30', 'end', 15, True, c_r_GRN)]
+save('c-zwischenstufe', 640, 400, b)
+
+# c-rgt-regel: RGT rule with factor 2, rate doubles per 10 K (1, 2, 4, 8), not 6 by adding
+X = lambda k: 170 + k * 110; Y = lambda v: 300 - v * 30
+b = [axes(100, 300, 560, 50, 'Temperatur in °C', 'relative Geschwindigkeit', 50)]
+for v in range(0, 9, 2): b += [line(96, Y(v), 104, Y(v), INK, 1.6), txt(90, Y(v) + 5, str(v), 'end', 13)]
+b += [line(100, Y(6), 560, Y(6), c_r_GRY, 2, '7 5'), txt(110, Y(6) - 8, '6 (falsch: addiert)', 'start', 14, True, c_r_GRY)]
+for k, (t, v) in enumerate(((20, 1), (30, 2), (40, 4), (50, 8))):
+    b += [rect(X(k) - 28, Y(v), 56, 300 - Y(v), '#74c0fc', INK, 2, 2), txt(X(k), Y(v) - 10, str(v), 'middle', 16, True), txt(X(k), 322, str(t), 'middle', 14)]
+    if k < 3:
+        v2 = 2 * v; x1, y1, x2, y2 = X(k) + 16, Y(v) - 32, X(k + 1) - 34, Y(v2) - 10
+        cx, cy = x1, y2
+        mx, my = 0.25 * x1 + 0.5 * cx + 0.25 * x2, 0.25 * y1 + 0.5 * cy + 0.25 * y2
+        b += [f'<path d="M{x1} {y1} Q{cx} {cy} {x2 - 8} {y2}" fill="none" stroke="{c_r_ORA}" stroke-width="2.5"/>',
+              c_r_arr(x2 - 10, y2, x2, y2, c_r_ORA, 2.5, 10), txt((x1 + x2) / 2, y2 - 10, '· 2', 'middle', 15, True, c_r_ORA)]
+save('c-rgt-regel', 600, 360, b)
+
+# c-geschwindigkeitsgesetz: rate against concentration for order 0 (flat), 1 (line), 2 (parabola)
+X = lambda c: 100 + c * 360; Y = lambda v: 320 - v * 250
+b = [axes(100, 320, 490, 50, 'Konzentration c', 'Geschwindigkeit v', 50)]
+for c, s_ in ((0, '0'), (0.5, '0,5'), (1, '1')): b += [line(X(c), 316, X(c), 324, INK, 1.6), txt(X(c), 342, s_, 'middle', 13)]
+for v, s_ in ((0.25, '0,25'), (0.5, '0,5'), (1, '1')): b += [line(96, Y(v), 104, Y(v), INK, 1.6), txt(90, Y(v) + 5, s_, 'end', 13)]
+b += [line(X(0.5), Y(0.25), X(0.5), 320, c_r_GRY, 1.3, '5 5'), line(100, Y(0.25), X(0.5), Y(0.25), c_r_GRY, 1.3, '5 5'),
+      line(100, Y(1), X(1), Y(1), c_r_GRY, 1.3, '5 5'), line(X(1), Y(1), X(1), 320, c_r_GRY, 1.3, '5 5'),
+      curve([(X(0), Y(0.5)), (X(1.05), Y(0.5))], '#495057'),
+      curve([(X(0), Y(0)), (X(1.05), Y(1.05))], c_r_BLU),
+      curve([(X(k / 50), Y((k / 50) ** 2)) for k in range(0, 53)], c_r_RED),
+      dots([(X(0.5), Y(0.25)), (X(1), Y(1))], 6, c_r_RED),
+      txt(X(1.07), Y(0.5) + 5, '0. Ordnung:', 'start', 14, True, '#495057'), txt(X(1.07), Y(0.5) + 23, 'v = k', 'start', 14, False, '#495057'),
+      txt(X(0.42), Y(0.62), '1. Ordnung:', 'end', 14, True, c_r_BLU), txt(X(0.42), Y(0.62) + 18, 'v = k · c', 'end', 14, False, c_r_BLU),
+      txt(X(1.07), Y(1.05) + 5, '2. Ordnung:', 'start', 14, True, c_r_RED), txt(X(1.07), Y(1.05) + 23, 'v = k · c²', 'start', 14, False, c_r_RED),
+      txt(X(0.62), Y(0.13), 'c doppelt → v vierfach', 'start', 14, True, c_r_RED), txt(X(0.62), Y(0.13) + 18, '(0,25 → 1)', 'start', 14, False, c_r_RED)]
+save('c-geschwindigkeitsgesetz', 600, 380, b)
+
+# Chemie, redox
+# ---------------------------------------------------------------- Chemistry figures, group redox (CO1–CO4)
+# The c_r_ helpers are the same as in the react group (defined again so that this fragment runs on its own).
+c_r_RED, c_r_BLU, c_r_GRN, c_r_ORA, c_r_GRY, c_r_LGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#868e96', '#ced4da'
+def c_r_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10, dash=''):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w, dash)
+            + f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def c_r_darr(x1, y1, x2, y2, col=INK, w=2.5, head=9):
+    """Double-headed arrow."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    return c_r_arr(mx, my, x1, y1, col, w, head) + c_r_arr(mx, my, x2, y2, col, w, head)
+def c_r_box(x, y, w, h, lines, fill='#f3f0ff', stroke=INK, sizes=(15, 14), step=20):
+    """Rounded box with one or more centred text lines (first line bold)."""
+    out = [rect(x, y, w, h, fill, stroke, 2.2, 12)]
+    n = len(lines)
+    y0 = y + h / 2 - (n - 1) * step / 2 + 5
+    for k, s in enumerate(lines):
+        out.append(txt(x + w / 2, y0 + k * step, s, 'middle', sizes[min(k, len(sizes) - 1)], k == 0))
+    return ''.join(out)
+def c_r_qarr(x1, y1, cx, cy, x2, y2, col=INK, w=2.5):
+    """Curved arrow (quadratic Bezier through control point (cx, cy)) with the head at (x2, y2)."""
+    return (f'<path d="M{x1} {y1} Q{cx} {cy} {x2} {y2}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+            + c_r_arr(x2 - (x2 - cx) * 0.12, y2 - (y2 - cy) * 0.12, x2, y2, col, w, 11))
+
+# c-redox-zink-kupfer: zinc strip in copper sulfate solution, zoom: Zn gives 2 e- to Cu2+
+b = [f'<path d="M30 90 v200 a14 14 0 0 0 14 14 h192 a14 14 0 0 0 14 -14 v-200" fill="none" stroke="{INK}" stroke-width="3"/>',
+     f'<path d="M32 140 h216 v150 a12 12 0 0 1 -12 12 h-192 a12 12 0 0 1 -12 -12z" fill="#a5d8ff"/>',
+     rect(122, 50, 34, 220, '#adb5bd', INK, 2.5, 4), txt(139, 40, 'Zn', 'middle', 16, True)]
+b += [dots([(158, y) for y in range(160, 266, 13)], 4.5, '#a0522d'), dots([(120, y) for y in range(166, 266, 15)], 4.5, '#a0522d'),
+      txt(205, 230, 'Cu²⁺', 'middle', 15, True, c_r_BLU), txt(205, 250, '(blau)', 'middle', 13, False, c_r_BLU),
+      txt(140, 330, 'Kupfer setzt sich ab', 'middle', 14)]
+zx, zy, zr = 465, 140, 105
+b += [line(158, 200, zx - zr * 0.8, zy - zr * 0.6, c_r_GRY, 1.5), line(158, 212, zx - zr * 0.8, zy + zr * 0.6, c_r_GRY, 1.5), ring(158, 206, 10, c_r_GRY, 1.5),
+      '<defs><clipPath id="c_r_zoom"><circle cx="465" cy="140" r="105"/></clipPath></defs>',
+      ring(zx, zy, zr, INK, 2.5, '#d0ebff'),
+      f'<g clip-path="url(#c_r_zoom)"><rect x="300" y="0" width="112" height="300" fill="#dee2e6"/>']
+for y in (50, 86, 122, 158, 194, 230): b.append(ring(392, y, 17, INK, 1.8, '#adb5bd'))
+b += ['</g>', txt(392, 127, 'Zn', 'middle', 14, True),
+      ring(430, 72, 17, INK, 1.8, '#d9480f'), txt(430, 77, 'Cu', 'middle', 13, True, '#fff'),
+      ring(433, 140, 21, INK, 2, c_r_BLU), txt(433, 145, 'Cu²⁺', 'middle', 13, True, '#fff'),
+      ring(480, 205, 17, INK, 1.8, '#e9ecef'), txt(480, 210, 'Zn²⁺', 'middle', 13, True),
+      c_r_arr(410, 170, 460, 196, INK, 2.2, 9),
+      c_r_qarr(404, 110, 440, 98, 446, 120, c_r_ORA, 2.8),
+      txt(456, 108, '2 e⁻', 'start', 15, True, c_r_ORA), txt(500, 150, 'an der', 'middle', 13, False, INK), txt(500, 166, 'Oberfläche', 'middle', 13, False, INK),
+      txt(300, 266, 'Zn: Reduktionsmittel', 'start', 14, True), txt(300, 286, 'Cu²⁺: Oxidationsmittel', 'start', 14, True),
+      txt(300, 314, 'Oxidation: Zn → Zn²⁺ + 2 e⁻', 'start', 15, True, c_r_GRN),
+      txt(300, 340, 'Reduktion: Cu²⁺ + 2 e⁻ → Cu', 'start', 15, True, c_r_RED)]
+save('c-redox-zink-kupfer', 640, 360, b)
+
+# c-redox-ausgleichen: Al gives 3 e-, Cu2+ takes 2 e-, multiply by 2 and 3 to 6 electrons each, sum equation
+b = [txt(20, 30, 'Oxidation', 'start', 15, True, c_r_GRN), c_r_box(20, 40, 220, 50, ['Al → Al³⁺ + 3 e⁻'], '#d3f9d8', c_r_GRN, (16,)),
+     c_r_arr(244, 65, 316, 65, INK, 2.8), txt(280, 55, '· 2', 'middle', 16, True),
+     c_r_box(320, 40, 240, 50, ['2 Al → 2 Al³⁺ + 6 e⁻'], '#d3f9d8', c_r_GRN, (16,)),
+     txt(280, 118, 'kgV(3, 2) = 6', 'middle', 15, True, PUR),
+     txt(20, 138, 'Reduktion', 'start', 15, True, c_r_RED), c_r_box(20, 148, 220, 50, ['Cu²⁺ + 2 e⁻ → Cu'], '#ffe3e3', c_r_RED, (16,)),
+     c_r_arr(244, 173, 316, 173, INK, 2.8), txt(280, 163, '· 3', 'middle', 16, True),
+     c_r_box(320, 148, 240, 50, ['3 Cu²⁺ + 6 e⁻ → 3 Cu'], '#ffe3e3', c_r_RED, (16,)),
+     f'<path d="M562 65 H590 V173 H562" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+     f'<path d="M590 119 H612 V240 H546" fill="none" stroke="{INK}" stroke-width="2.5"/>', c_r_arr(560, 240, 542, 240, INK, 2.5),
+     c_r_box(120, 216, 420, 50, ['2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu'], '#f8f9fa', INK, (17,)),
+     txt(330, 296, '6 e⁻ kürzen sich  ·  Ladung: 3 · (+2) = 2 · (+3) = +6', 'middle', 14)]
+save('c-redox-ausgleichen', 640, 320, b)
+
+# c-oxzahl-buchfuehrung: bonding pairs assigned to the more electronegative atom: O -2 in water, -1 in peroxide
+def c_r_pair(x1, y1, x2, y2):
+    """Bonding electron pair as two dots across the middle of the bond."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2; L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    return dots([(mx - ux * 6, my - uy * 6), (mx + ux * 6, my + uy * 6)], 4.5, INK)
+def c_r_oval(x1, y1, x2, y2, rx, ry):
+    """Dashed red oval around the atom at (x1, y1) and the middle of its bond to (x2, y2)."""
+    mx, my = x1 + (x2 - x1) * 0.185, y1 + (y2 - y1) * 0.185; ang = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    return f'<ellipse cx="{mx:.1f}" cy="{my:.1f}" rx="{rx}" ry="{ry}" transform="rotate({ang:.1f} {mx:.1f} {my:.1f})" fill="none" stroke="{c_r_RED}" stroke-width="2.2" stroke-dasharray="6 4"/>'
+def c_r_at(x, y, el):
+    return ring(x, y, 21 if el == 'O' else 14, INK, 2, '#ff8787' if el == 'O' else '#f8f9fa') + txt(x, y + 6 if el == 'O' else y + 5, el, 'middle', 16 if el == 'O' else 13, True)
+O, H1, H2 = (160, 120), (95, 168), (225, 168)
+b = [f'<ellipse cx="160" cy="138" rx="58" ry="38" fill="none" stroke="{c_r_RED}" stroke-width="2.2" stroke-dasharray="6 4"/>',
+     c_r_pair(*O, *H1), c_r_pair(*O, *H2), c_r_at(*O, 'O'), c_r_at(*H1, 'H'), c_r_at(*H2, 'H'),
+     txt(160, 82, '−2', 'middle', 17, True, c_r_RED), txt(H1[0], H1[1] + 40, '+1', 'middle', 17, True, c_r_BLU), txt(H2[0], H2[1] + 40, '+1', 'middle', 17, True, c_r_BLU),
+     txt(160, 240, 'H₂O', 'middle', 17, True)]
+O1, O2, Ha, Hb = (400, 135), (490, 135), (345, 180), (545, 180)
+b += [c_r_oval(*O1, *Ha, 38, 28), c_r_oval(*O2, *Hb, 38, 28),
+      c_r_pair(*O1, *Ha), c_r_pair(*O2, *Hb), dots([(437, 135), (453, 135)], 4.5, INK), line(445, 108, 445, 162, c_r_RED, 2, '4 4'),
+      c_r_at(*O1, 'O'), c_r_at(*O2, 'O'), c_r_at(*Ha, 'H'), c_r_at(*Hb, 'H'),
+      txt(O1[0], 90, '−1', 'middle', 17, True, c_r_RED), txt(O2[0], 90, '−1', 'middle', 17, True, c_r_RED),
+      txt(Ha[0], Ha[1] + 40, '+1', 'middle', 17, True, c_r_BLU), txt(Hb[0], Hb[1] + 40, '+1', 'middle', 17, True, c_r_BLU),
+      txt(445, 240, 'H₂O₂ (Peroxid)', 'middle', 17, True),
+      f'<ellipse cx="38" cy="270" rx="16" ry="9" fill="none" stroke="{c_r_RED}" stroke-width="2.2" stroke-dasharray="5 3"/>',
+      txt(62, 275, 'Paar geht an das elektronegativere Atom', 'start', 14), line(400, 262, 400, 280, c_r_RED, 2, '4 4'),
+      txt(412, 275, 'gleiche Atome: teilen', 'start', 14)]
+save('c-oxzahl-buchfuehrung', 640, 300, b)
+
+# c-oxzahl-grenzen: oxidation number range of N (-3 … +5) and S (-2 … +6) with example species
+Y = lambda n: 330 - (n + 3) * 30
+def c_r_ozs(n): return ('+' if n > 0 else '−' if n < 0 else '') + str(abs(n))
+b = [f'<text x="26" y="195" text-anchor="middle" font-size="15" font-weight="800" transform="rotate(-90 26 195)">Oxidationszahl</text>']
+for ax, title, lo, hi, col, fill, species in (
+        (120, 'Stickstoff (5. Hauptgruppe)', -3, 5, c_r_BLU, '#a5d8ff', {-3: 'NH₃, NH₄⁺', 0: 'N₂', 2: 'NO', 3: 'NO₂⁻', 4: 'NO₂', 5: 'NO₃⁻, HNO₃'}),
+        (370, 'Schwefel (6. Hauptgruppe)', -2, 6, '#e67700', '#ffe066', {-2: 'H₂S', 0: 'S₈', 4: 'SO₂', 6: 'SO₄²⁻, H₂SO₄'})):
+    b += [txt(ax + 50, 34, title, 'middle', 15, True), line(ax, Y(-3) + 8, ax, Y(6) - 8, INK, 2),
+          rect(ax - 7, Y(hi), 14, Y(lo) - Y(hi), fill, col, 2, 4)]
+    for n in range(-3, 7):
+        end = n in (lo, hi)
+        b += [line(ax - 12, Y(n), ax - 7, Y(n), INK, 1.6), txt(ax - 16, Y(n) + 5, c_r_ozs(n), 'end', 15 if end else 13, end, col if end else INK)]
+    for n, s_ in species.items():
+        b += [line(ax + 7, Y(n), ax + 20, Y(n), col, 2), txt(ax + 26, Y(n) + 5, s_, 'start', 15, True)]
+b += [txt(320, 368, 'Obergrenze = Hauptgruppennummer, Untergrenze = Hauptgruppennummer − 8', 'middle', 14),
+      c_r_arr(600, 260, 600, 90, c_r_GRN, 3.5, 13), txt(588, 120, 'oxidiert', 'end', 14, True, c_r_GRN),
+      c_r_arr(620, 90, 620, 260, c_r_RED, 3.5, 13), txt(588, 240, 'reduziert', 'end', 14, True, c_r_RED)]
+save('c-oxzahl-grenzen', 640, 380, b)
+
+# c-elektrolyse: electrolysis of copper chloride solution, minus pole = cathode (Cu), plus pole = anode (Cl2)
+b = [f'<path d="M140 140 v170 a14 14 0 0 0 14 14 h332 a14 14 0 0 0 14 -14 v-170" fill="none" stroke="{INK}" stroke-width="3"/>',
+     f'<path d="M142 172 h356 v138 a12 12 0 0 1 -12 12 h-332 a12 12 0 0 1 -12 -12z" fill="#d0ebff"/>',
+     rect(196, 96, 26, 200, '#495057', INK, 2, 3), rect(418, 96, 26, 200, '#495057', INK, 2, 3),
+     rect(221, 180, 7, 116, '#c0592b', '#c0592b', 0, 2), txt(252, 296, 'Cu', 'middle', 14, True, '#a0522d'),
+     f'<path d="M209 96 V50 H310 M330 50 H431 V96" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+     line(312, 38, 312, 62, INK, 6), line(328, 30, 328, 70, INK, 3),
+     txt(300, 90, '−', 'middle', 22, True), txt(340, 90, '+', 'middle', 20, True),
+     c_r_arr(280, 34, 230, 34, c_r_BLU, 2.5), txt(255, 26, 'e⁻', 'middle', 15, True, c_r_BLU),
+     c_r_arr(410, 34, 360, 34, c_r_BLU, 2.5), txt(385, 26, 'e⁻', 'middle', 15, True, c_r_BLU),
+     txt(188, 112, 'Minuspol', 'end', 14, True), txt(188, 130, '= Kathode', 'end', 14, True),
+     txt(452, 112, 'Pluspol', 'start', 14, True), txt(452, 130, '= Anode', 'start', 14, True)]
+for x, y in ((300, 215), (290, 275)):
+    b += [c_r_arr(x - 22, y, x - 48, y, c_r_BLU, 2.2, 8), ring(x, y, 20, INK, 1.8, c_r_BLU), txt(x, y + 5, 'Cu²⁺', 'middle', 13, True, '#fff')]
+for x, y in ((350, 200), (372, 245), (338, 270), (385, 292)):
+    b += [c_r_arr(x + 18, y, x + 34, y, c_r_GRN, 2.2, 8), ring(x, y, 16, INK, 1.8, '#8ce99a'), txt(x, y + 5, 'Cl⁻', 'middle', 13, True)]
+for x, y, r in ((410, 240, 5), (406, 214, 6), (411, 186, 5), (405, 160, 7)): b.append(ring(x, y, r, INK, 1.4, '#fff'))
+b += [txt(400, 150, 'Cl₂', 'end', 14, True, c_r_GRN),
+      txt(209, 352, 'Reduktion', 'middle', 14, True, c_r_RED), txt(209, 374, 'Cu²⁺ + 2 e⁻ → Cu', 'middle', 15, True, c_r_RED),
+      txt(431, 352, 'Oxidation', 'middle', 14, True, c_r_GRN), txt(431, 374, '2 Cl⁻ → Cl₂ + 2 e⁻', 'middle', 15, True, c_r_GRN)]
+save('c-elektrolyse', 640, 400, b)
+
+# c-faraday-kette: chain I, t -> Q -> n(e-) -> n(Cu) -> m(Cu) with the numbers of CO3 Beispiel 4
+xs = [14 + k * 138 for k in range(5)]
+cont = (('I und t', '2 A, 1930 s'), ('Q', '3860 C'), ('n(e⁻)', '0,04 mol'), ('n(Cu)', '0,02 mol'), ('m(Cu)', '1,27 g'))
+ops = (('Q = I · t', ''), (': F', '96 500 C/mol'), (': z', 'Cu²⁺: z = 2'), ('· M', '63,5 g/mol'))
+b = []
+for k, (a, v) in enumerate(cont):
+    b.append(c_r_box(xs[k], 84, 100, 60, [a, v], '#d0ebff', c_r_BLU, (16, 14), 22))
+for k, (o, v) in enumerate(ops):
+    x1, x2 = xs[k] + 100, xs[k + 1]; mx = (x1 + x2) / 2
+    b.append(c_r_arr(x1 + 2, 114, x2 - 2, 114, INK, 2.8))
+    ya = (50 if v else 66) if k % 2 == 0 else 170
+    b.append(txt(mx, ya, o, 'middle', 16, True))
+    if v: b.append(txt(mx, ya + 20, v, 'middle', 15, False, INK))
+b += [c_r_arr(640, 222, 40, 222, c_r_GRY, 2), txt(340, 214, 'rückwärts: Masse → Zeit', 'middle', 15, True, '#495057')]
+save('c-faraday-kette', 680, 240, b)
+
+# c-spannungsreihe: vertical scale of standard potentials, Cu2+ oxidises Zn, U = 1,10 V
+Y = lambda e: 60 + (2 - e) * 85
+b = [rect(150, Y(2), 440, Y(0) - Y(2), '#e7f5ff', '#e7f5ff', 0, 0), rect(150, Y(0), 440, Y(-3) - Y(0), '#fff4e6', '#fff4e6', 0, 0),
+     txt(580, Y(1.75), 'edel', 'end', 16, True, c_r_BLU), txt(580, Y(-2.8), 'unedel', 'end', 16, True, '#e8590c'),
+     c_r_arr(150, Y(-3) + 10, 150, Y(2) - 30, INK, 2.5), txt(150, 22, 'E° in V', 'middle', 16, True)]
+for k in range(-6, 5):
+    e = k / 2
+    b.append(line(142 if k % 2 == 0 else 145, Y(e), 150, Y(e), INK, 1.6))
+    if k % 2 == 0: b.append(txt(136, Y(e) + 5, ('+' if e > 0 else '−' if e < 0 else '') + str(abs(int(e))), 'end', 14))
+b += [line(150, Y(0), 172, Y(0), INK, 2), line(360, Y(0), 590, Y(0), INK, 2, '7 5')]
+for name, e in (('Mg²⁺/Mg', -2.37), ('Al³⁺/Al', -1.66), ('Zn²⁺/Zn', -0.76), ('Fe²⁺/Fe', -0.44), ('H⁺/H₂', 0.0), ('Cu²⁺/Cu', 0.34), ('Ag⁺/Ag', 0.80), ('Cl₂/Cl⁻', 1.36)):
+    v = f'{e:+.2f}'.replace('.', ',').replace('-', '−') if e else '0 (Bezug)'
+    b += [line(150, Y(e), 172, Y(e), INK, 3), txt(180, Y(e) + 5, name, 'start', 15, True), txt(350, Y(e) + 5, v, 'end', 15)]
+b += [c_r_qarr(356, Y(0.34) + 2, 430, (Y(0.34) + Y(-0.76)) / 2, 358, Y(-0.76) - 4, c_r_RED, 2.5),
+      txt(404, (Y(0.34) + Y(-0.76)) / 2 + 5, 'reagiert', 'start', 14, True, c_r_RED),
+      line(470, Y(0.34), 500, Y(0.34), PUR, 1.5, '4 3'), line(470, Y(-0.76), 500, Y(-0.76), PUR, 1.5, '4 3'),
+      c_r_darr(490, Y(0.34), 490, Y(-0.76), PUR, 2.5), txt(500, Y(-0.1) + 5, 'U =', 'start', 15, True, PUR), txt(500, Y(-0.1) + 25, '1,10 V', 'start', 15, True, PUR),
+      f'<text x="32" y="{Y(-0.5)}" text-anchor="middle" font-size="15" font-weight="800" fill="{c_r_BLU}" transform="rotate(-90 32 {Y(-0.5)})">stärkeres Oxidationsmittel (links im Paar)</text>',
+      c_r_arr(44, Y(-3) - 10, 44, Y(2) + 10, c_r_BLU, 2.5, 11),
+      f'<text x="78" y="{Y(-0.5)}" text-anchor="middle" font-size="15" font-weight="800" fill="#e8590c" transform="rotate(-90 78 {Y(-0.5)})">stärkeres Reduktionsmittel (rechts im Paar)</text>',
+      c_r_arr(90, Y(2) + 10, 90, Y(-3) - 10, '#e8590c', 2.5, 11)]
+save('c-spannungsreihe', 600, 520, b)
+
+# c-korrosion-kratzer: scratch down to the iron: zinc coating is the anode and protects, tin coating makes iron the anode
+def c_r_sheet(cx, coat, coat_name):
+    """Cross-section: iron base, coating with a V scratch at cx, water drop over the scratch."""
+    return (f'<path d="M{cx - 150} 190 H{cx - 22} L{cx} 204 L{cx + 22} 190 H{cx + 150} V246 H{cx - 150}Z" fill="#adb5bd" stroke="{INK}" stroke-width="2"/>'
+            + f'<path d="M{cx - 150} 172 H{cx - 34} L{cx - 22} 190 H{cx - 150}Z M{cx + 150} 172 H{cx + 34} L{cx + 22} 190 H{cx + 150}Z" fill="{coat}" stroke="{INK}" stroke-width="2"/>'
+            + f'<path d="M{cx - 78} 172 Q{cx - 70} 104 {cx} 100 Q{cx + 70} 104 {cx + 78} 172 L{cx + 34} 172 L{cx + 22} 190 L{cx} 204 L{cx - 22} 190 L{cx - 34} 172Z" fill="#a5d8ff" fill-opacity="0.75" stroke="{c_r_BLU}" stroke-width="1.5"/>'
+            + txt(cx - 92, 187, coat_name, 'middle', 15, True) + txt(cx + 92, 187, coat_name, 'middle', 15, True) + txt(cx - 100, 228, 'Eisen', 'middle', 14, True))
+L, R = 170, 510
+b = [txt(L, 28, 'verzinkt (Zn −0,76 V)', 'middle', 16, True), txt(R, 28, 'verzinnt (Sn −0,14 V)', 'middle', 16, True),
+     txt(340, 62, 'Fe −0,44 V', 'middle', 16, True), line(340, 72, 340, 300, c_r_LGR, 1.5),
+     c_r_sheet(L, '#c5d6e8', 'Zink'), c_r_sheet(R, '#e9ecef', 'Zinn'),
+     # left: zinc dissolves at the scratch edge, electrons through the metal to the iron, O2 reduced there
+     c_r_arr(L - 36, 168, L - 52, 128, c_r_GRN, 2.5, 9), txt(L - 58, 122, 'Zn²⁺', 'end', 14, True, c_r_GRN),
+     c_r_arr(L - 60, 222, L - 8, 214, c_r_BLU, 2.5, 9), txt(L - 30, 240, 'e⁻', 'middle', 14, True, c_r_BLU),
+     c_r_arr(L + 30, 130, L + 6, 194, c_r_RED, 2.2, 8), txt(L + 32, 126, 'O₂', 'start', 14, True, c_r_RED),
+     txt(L, 270, 'Zn → Zn²⁺ + 2 e⁻ (Anode)', 'middle', 14, True, c_r_GRN), txt(L, 290, 'O₂ wird am Eisen reduziert', 'middle', 14, False, c_r_RED),
+     txt(L, 314, '✓ Eisen geschützt', 'middle', 15, True, c_r_GRN),
+     # right: iron dissolves in the scratch (rust), electrons to the tin, O2 reduced at the tin
+     f'<ellipse cx="{R}" cy="197" rx="13" ry="6" fill="#a0522d"/>',
+     c_r_arr(R - 4, 192, R - 22, 130, c_r_GRN, 2.5, 9), txt(R - 26, 124, 'Fe²⁺', 'end', 14, True, c_r_GRN),
+     c_r_arr(R + 8, 214, R + 60, 200, c_r_BLU, 2.5, 9), txt(R + 34, 240, 'e⁻', 'middle', 14, True, c_r_BLU),
+     c_r_arr(R + 66, 130, R + 52, 170, c_r_RED, 2.2, 8), txt(R + 68, 124, 'O₂', 'start', 14, True, c_r_RED),
+     txt(R, 270, 'Fe → Fe²⁺ + 2 e⁻ (Anode)', 'middle', 14, True, c_r_GRN), txt(R, 290, 'O₂ wird am Zinn reduziert', 'middle', 14, False, c_r_RED),
+     txt(R, 314, '✗ Eisen rostet', 'middle', 15, True, c_r_RED)]
+save('c-korrosion-kratzer', 680, 320, b)
+
+# c-konzentrationszelle: two Ag half-cells 0,001 and 0,1 mol/l, the dilute side is the anode, U = 0,118 V
+b = [f'<path d="M122 100 V50 H296 M344 50 H518 V100" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+     ring(320, 50, 22, INK, 2.5, '#ffd43b'), txt(320, 56, 'V', 'middle', 16, True), txt(320, 92, '0,118 V', 'middle', 15, True),
+     c_r_arr(180, 36, 260, 36, c_r_BLU, 2.5), txt(220, 28, 'e⁻', 'middle', 15, True, c_r_BLU),
+     c_r_arr(380, 36, 460, 36, c_r_BLU, 2.5), txt(420, 28, 'e⁻', 'middle', 15, True, c_r_BLU)]
+seed = [7]
+def c_r_rnd():
+    seed[0] = (seed[0] * 1103515245 + 12345) % 2147483648
+    return seed[0] / 2147483648
+for x0, sol, n, lab_, eq, note, ncol in ((80, '#f8f9fa', 6, '0,001 mol/l', 'Ag → Ag⁺ + e⁻', 'Konzentration steigt', c_r_GRN),
+                                         (360, '#dee2e6', 40, '0,1 mol/l', 'Ag⁺ + e⁻ → Ag', 'Konzentration sinkt', c_r_RED)):
+    b += [f'<path d="M{x0} 130 v120 a12 12 0 0 0 12 12 h176 a12 12 0 0 0 12 -12 v-120" fill="none" stroke="{INK}" stroke-width="3"/>',
+          f'<path d="M{x0 + 2} 156 h196 v94 a10 10 0 0 1 -10 10 h-176 a10 10 0 0 1 -10 -10z" fill="{sol}"/>',
+          dots([(x0 + 12 + c_r_rnd() * 176, 166 + c_r_rnd() * 86) for k in range(n)], 3.2, '#495057'),
+          txt(x0 + 100, 286, 'Ag⁺: ' + lab_, 'middle', 14, True),
+          txt(x0 + 100, 308, eq, 'middle', 15, True, ncol), txt(x0 + 100, 328, ('↑ ' if ncol == c_r_GRN else '↓ ') + note, 'middle', 14, False, ncol)]
+b += [f'<path d="M250 215 V140 H390 V215" fill="none" stroke="#868e96" stroke-width="14" stroke-linejoin="round"/>', txt(320, 124, 'Salzbrücke', 'middle', 13),
+      rect(110, 100, 24, 140, '#dee2e6', INK, 2, 3), rect(506, 100, 24, 140, '#dee2e6', INK, 2, 3),
+      txt(142, 118, 'Anode (−)', 'start', 14, True), txt(498, 118, 'Kathode (+)', 'end', 14, True),
+      txt(320, 354, 'Verhältnis 100 = 10² → U = 2 · 0,059 V', 'middle', 14, True)]
+save('c-konzentrationszelle', 640, 370, b)
+
+# Chemie, acid1
+# ---------------------------------------------------------------- Chemistry figures, group acid1 (CS1–CS5)
+c_s_RED, c_s_BLU, c_s_GRN, c_s_ORA, c_s_GRY, c_s_DGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#adb5bd', '#495057'
+c_s_PKS = 'p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="75%">s</tspan>'
+def c_s_head(x2, y2, ang, col, head=10):
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def c_s_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    return line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w) + c_s_head(x2, y2, ang, col, head)
+def c_s_carc(x1, y1, x2, y2, bend, col=c_s_RED, w=2.5, head=10):
+    """Curved arrow: quadratic curve bent sideways by `bend` (positive = to the left of the direction of travel)."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2; L = math.hypot(x2 - x1, y2 - y1)
+    cx, cy = mx + (y2 - y1) / L * bend, my - (x2 - x1) / L * bend
+    ang = math.atan2(y2 - cy, x2 - cx)
+    ex, ey = x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang)
+    return (f'<path d="M{x1:.1f} {y1:.1f} Q{cx:.1f} {cy:.1f} {ex:.1f} {ey:.1f}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>'
+            + c_s_head(x2, y2, ang, col, head))
+def c_s_eq(x1, x2, y, col=INK, w1=2.2, w2=2.2):
+    """Equilibrium arrow (two harpoons): upper one to the right (width w1), lower one to the left (width w2)."""
+    return (line(x1, y - 4, x2, y - 4, col, w1) + f'<path d="M{x2} {y - 4} l-11 -8" stroke="{col}" stroke-width="{w1}" stroke-linecap="round"/>'
+            + line(x1, y + 4, x2, y + 4, col, w2) + f'<path d="M{x1} {y + 4} l11 8" stroke="{col}" stroke-width="{w2}" stroke-linecap="round"/>')
+def c_s_lp(x, y, deg, d=31):
+    """Lone pair: two dots at distance d from an atom centre, in direction deg."""
+    a = math.radians(deg); cx, cy = x + d*math.cos(a), y + d*math.sin(a); s = 5
+    return dots([(cx - s*math.sin(a), cy + s*math.cos(a)), (cx + s*math.sin(a), cy - s*math.cos(a))], 2.8, INK)
+def c_s_vtxt(x, y, text, size=14, bold=True, fill=INK, rot=-90):
+    return (f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" fill="{fill}"{" font-weight=\"800\"" if bold else ""}'
+            f' transform="rotate({rot} {x} {y})">{text}</text>')
+
+# c-starke-schwache-saeure: 0,1 mol/l hydrochloric acid fully protolysed, acetic acid only about 1 %
+def c_s_beaker(cx, top=80, bot=240, hw=80):
+    return (f'<path d="M{cx - hw + 1.5} {top + 22} V{bot - 10} Q{cx - hw + 1.5} {bot - 1.5} {cx - hw + 10} {bot - 1.5} H{cx + hw - 10} Q{cx + hw - 1.5} {bot - 1.5} {cx + hw - 1.5} {bot - 10} V{top + 22} Z" fill="#e7f5ff"/>'
+            + f'<path d="M{cx - hw} {top} V{bot - 10} Q{cx - hw} {bot} {cx - hw + 10} {bot} H{cx + hw - 10} Q{cx + hw} {bot} {cx + hw} {bot - 10} V{top}" fill="none" stroke="{INK}" stroke-width="3"/>')
+def c_s_h3o(x, y): return ring(x, y, 8, INK, 1.6, c_s_RED)
+def c_s_ion(x, y, col): return ring(x, y, 10, INK, 1.6, col)
+def c_s_ha(x, y): return ring(x + 7, y, 10, INK, 1.6, '#ced4da') + ring(x - 8, y - 4, 6, INK, 1.6, '#868e96')
+c_s_P = [(-52, 125), (-10, 118), (36, 128), (58, 160), (-40, 160), (4, 154), (-58, 200), (-16, 194), (28, 204), (60, 222), (-34, 226), (6, 228)]
+b = []
+for cx, tag, name, ph in ((120, 'stark: vollständig', 'Salzsäure 0,1 mol/l', 'pH 1'), (350, 'schwach: etwa 1 %', 'Essigsäure 0,1 mol/l', 'pH 2,9')):
+    b += [c_s_beaker(cx), txt(cx, 50, tag, 'middle', 15, True), txt(cx, 266, name, 'middle', 15, True), txt(cx, 290, ph, 'middle', 15, True, c_s_RED)]
+for k, (dx, dy) in enumerate(c_s_P[:10]):
+    b.append(c_s_h3o(120 + dx, dy) if k % 2 == 0 else c_s_ion(120 + dx, dy, c_s_GRN))
+for k, (dx, dy) in enumerate(c_s_P):
+    if k == 4: b.append(c_s_h3o(350 + dx, dy))
+    elif k == 8: b.append(c_s_ion(350 + dx, dy, c_s_ORA))
+    elif k < 12: b.append(c_s_ha(350 + dx, dy))
+for k, (col, name) in enumerate(((c_s_RED, 'H₃O⁺'), (c_s_GRN, 'Cl⁻'), (c_s_ORA, 'A⁻ (Acetat)'), (None, 'HA (Essigsäure)'))):
+    y = 110 + k * 36
+    b += [c_s_ha(484, y) if col is None else (c_s_h3o(484, y) if k == 0 else c_s_ion(484, y, col)), txt(502, y + 5, name, 'start', 14)]
+b.append(txt(470, 80, 'Teilchen', 'start', 14, True))
+save('c-starke-schwache-saeure', 640, 320, b)
+
+# c-puffer-wirkung: a buffer turns added H3O+ into HA and added OH- into A-; only the ratio HA : A- changes
+def c_s_bars(cx, ha, a, base=210):
+    """Two bars HA (blue) and A- (orange) with heights in units of 50 px."""
+    return (rect(cx - 44, base - ha * 50, 36, ha * 50, '#74c0fc', INK, 2, 3) + rect(cx + 8, base - a * 50, 36, a * 50, '#ffa94d', INK, 2, 3)
+            + line(cx - 60, base, cx + 60, base, INK, 2) + txt(cx - 26, base + 20, 'HA', 'middle', 14, True, c_s_BLU) + txt(cx + 26, base + 20, 'A⁻', 'middle', 14, True, c_s_ORA))
+b = [rect(250, 50, 180, 220, '#f3f0ff'), txt(340, 76, 'Puffer', 'middle', 16, True), c_s_bars(340, 1, 1), txt(340, 254, '1 : 1, pH = ' + c_s_PKS, 'middle', 14, True),
+     rect(16, 50, 180, 220, '#fff5f5'), txt(106, 76, 'nach Säurezugabe', 'middle', 15, True), c_s_bars(106, 1.5, 0.5), txt(106, 254, 'pH sinkt wenig', 'middle', 14, True, c_s_RED),
+     rect(484, 50, 180, 220, '#e7f5ff'), txt(574, 76, 'nach Basenzugabe', 'middle', 15, True), c_s_bars(574, 0.5, 1.5), txt(574, 254, 'pH steigt wenig', 'middle', 14, True, c_s_BLU),
+     c_s_arr(246, 160, 200, 160, c_s_RED, 3.5, 13), txt(223, 146, '+ H₃O⁺', 'middle', 13, True, c_s_RED),
+     c_s_arr(434, 160, 480, 160, c_s_BLU, 3.5, 13), txt(457, 146, '+ OH⁻', 'middle', 13, True, c_s_BLU),
+     txt(106, 300, 'A⁻ + H₃O⁺ → HA + H₂O', 'middle', 14), txt(574, 300, 'HA + OH⁻ → A⁻ + H₂O', 'middle', 14),
+     txt(340, 300, 'HA ⇌ H⁺ + A⁻', 'middle', 14, False, c_s_DGR), txt(340, 340, 'Nur das Verhältnis HA : A⁻ verschiebt sich.', 'middle', 14, True)]
+save('c-puffer-wirkung', 680, 360, b)
+
+# c-bicarbonat-puffer: CO2/HCO3- blood buffer, lung (fast) and kidney (slow), Henderson-Hasselbalch with pCO2
+def c_s_lung(cx, cy):
+    """Two lobes and a trachea, outline only."""
+    return (f'<path d="M{cx - 6} {cy - 22} C{cx - 30} {cy - 30} {cx - 46} {cy + 6} {cx - 40} {cy + 30} C{cx - 30} {cy + 40} {cx - 10} {cy + 34} {cx - 6} {cy + 20} Z" fill="#ffe3e3" stroke="{INK}" stroke-width="2.4"/>'
+            + f'<path d="M{cx + 6} {cy - 22} C{cx + 30} {cy - 30} {cx + 46} {cy + 6} {cx + 40} {cy + 30} C{cx + 30} {cy + 40} {cx + 10} {cy + 34} {cx + 6} {cy + 20} Z" fill="#ffe3e3" stroke="{INK}" stroke-width="2.4"/>'
+            + f'<path d="M{cx} {cy - 44} V{cy - 14} M{cx} {cy - 18} l-8 8 M{cx} {cy - 18} l8 8" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>')
+def c_s_kidney(cx, cy):
+    return (f'<path d="M{cx - 4} {cy - 32} C{cx - 40} {cy - 38} {cx - 44} {cy + 34} {cx - 4} {cy + 32} C{cx + 10} {cy + 30} {cx + 12} {cy + 14} {cx + 4} {cy + 6}'
+            f' C{cx - 2} {cy + 2} {cx - 2} {cy - 2} {cx + 4} {cy - 6} C{cx + 12} {cy - 14} {cx + 10} {cy - 30} {cx - 4} {cy - 32} Z" fill="#e599a8" stroke="{INK}" stroke-width="2.4"/>')
+b = [txt(110, 156, 'CO₂ + H₂O', 'middle', 18, True), c_s_eq(180, 236, 150), txt(290, 156, 'H₂CO₃', 'middle', 18, True), c_s_eq(340, 396, 150),
+     txt(475, 156, 'HCO₃⁻ + H⁺', 'middle', 18, True),
+     c_s_lung(110, 80), c_s_arr(110, 128, 110, 10, c_s_RED, 3, 12), txt(166, 62, 'Lunge: CO₂ abatmen', 'start', 14, True), txt(166, 82, '(Minuten)', 'start', 14),
+     c_s_kidney(440, 232), line(452, 172, 452, 200, INK, 2.5), c_s_head(452, 166, -math.pi / 2, INK), c_s_head(452, 206, math.pi / 2, INK),
+     txt(480, 226, 'Niere: HCO₃⁻ regeln', 'start', 14, True), txt(480, 246, '(Stunden bis Tage)', 'start', 14),
+     rect(20, 214, 360, 112, '#f8f9fa'), txt(46, 263, 'pH = 6,1 + lg', 'start', 16, True),
+     txt(240, 250, '[HCO₃⁻]', 'middle', 15), line(170, 258, 310, 258, INK, 1.8), txt(240, 278, '0,03 · <tspan font-style="italic">p</tspan>CO₂', 'middle', 15),
+     txt(200, 312, 'normal: 24 : 1,2 = 20 : 1 → pH 7,4', 'middle', 14)]
+save('c-bicarbonat-puffer', 680, 340, b)
+
+# c-protonenuebergang: H2O + NH3 <=> OH- + NH4+ with the two conjugate pairs and the moving proton
+b = []
+for x, name, tag, col in ((85, 'H₂O', 'Säure 1', c_s_BLU), (245, 'NH₃', 'Base 2', c_s_ORA), (435, 'OH⁻', 'Base 1', c_s_BLU), (595, 'NH₄⁺', 'Säure 2', c_s_ORA)):
+    b += [rect(x - 46, 124, 92, 52, '#ffffff', col, 2.5, 10), txt(x, 159, name, 'middle', 22, True), txt(x, 198, tag, 'middle', 15, True, col)]
+b += [txt(165, 159, '+', 'middle', 22, True), c_s_eq(312, 368, 150, INK, 2.5, 2.5), txt(515, 159, '+', 'middle', 22, True),
+      f'<path d="M85 212 V232 H435 V212" fill="none" stroke="{c_s_BLU}" stroke-width="3"/>', txt(260, 254, 'Paar 1: H₂O / OH⁻', 'middle', 15, True, c_s_BLU),
+      f'<path d="M265 118 V88 H595 V118" fill="none" stroke="{c_s_ORA}" stroke-width="3"/>', txt(430, 78, 'Paar 2: NH₄⁺ / NH₃', 'middle', 15, True, c_s_ORA),
+      c_s_carc(100, 120, 232, 120, 60, c_s_RED, 3, 12), ring(166, 74, 13, c_s_RED, 2, '#ffe3e3'), txt(166, 79, 'H⁺', 'middle', 13, True, c_s_RED),
+      txt(340, 290, 'Die Partner eines Paares unterscheiden sich um genau ein H⁺.', 'middle', 14)]
+save('c-protonenuebergang', 680, 310, b)
+
+# c-gleichgewichtslage: pKs axis; proton goes from acetic acid (4,75) to ammonia (base of NH4+, 9,25); K = 10^4,5
+Y = lambda p: 66 + p * 19
+b = [line(110, Y(0), 110, Y(14), INK, 2.5), txt(110, 40, c_s_PKS, 'middle', 16, True)]
+for p in range(0, 15, 2): b += [line(104, Y(p), 116, Y(p), INK, 2), txt(98, Y(p) + 5, str(p), 'end', 13)]
+b += [c_s_arr(40, Y(11), 40, Y(3), c_s_RED, 3.5, 13), c_s_vtxt(28, Y(7), 'stärkere Säure', 14, True, c_s_RED),
+      c_s_arr(610, Y(3), 610, Y(11), c_s_BLU, 3.5, 13), c_s_vtxt(626, Y(7), 'stärkere Base', 14, True, c_s_BLU, 90),
+      txt(260, 40, 'Säure', 'middle', 15, True), txt(470, 40, 'Base', 'middle', 15, True)]
+for p, ac, ba, lab_ in ((4.75, 'CH₃COOH', 'CH₃COO⁻', '4,75'), (9.25, 'NH₄⁺', 'NH₃', '9,25')):
+    b += [line(116, Y(p), 186, Y(p), c_s_GRY, 1.5, '5 4'), dots([(110, Y(p))], 5, INK), txt(124, Y(p) - 8, lab_, 'start', 13, True),
+          rect(195, Y(p) - 22, 130, 40, '#fff5f5', c_s_RED, 2), txt(260, Y(p) + 5, ac, 'middle', 16, True),
+          line(325, Y(p), 405, Y(p), c_s_GRY, 1.5), rect(405, Y(p) - 22, 130, 40, '#e7f5ff', c_s_BLU, 2), txt(470, Y(p) + 5, ba, 'middle', 16, True)]
+b += [c_s_carc(325, Y(4.75) + 8, 420, Y(9.25) - 24, -30, c_s_RED, 3, 12), txt(392, Y(7) - 6, 'H⁺', 'middle', 15, True, c_s_RED),
+      rect(60, 346, 520, 60, '#f8f9fa'), txt(320, 370, 'CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺: liegt rechts', 'middle', 14, True),
+      txt(320, 394, 'K = 10<tspan baseline-shift="super" font-size="75%">9,25 − 4,75</tspan> ≈ 3 · 10⁴ (Seite der schwächeren Säure)', 'middle', 14)]
+save('c-gleichgewichtslage', 640, 420, b)
+
+# c-autoprotolyse: 2 H2O <=> H3O+ + OH- with lone pairs, proton transfer, equilibrium far left
+def c_s_mol(ox, oy, hs, lps, fill='#ffc9c9', hcol=INK):
+    """O atom with H atoms at the given angles (degrees) and lone pairs at the given angles."""
+    out = []
+    for a in hs:
+        r = math.radians(a); hx, hy = ox + 40*math.cos(r), oy + 40*math.sin(r)
+        out += [line(ox, oy, hx, hy, INK, 3.5), atom(hx, hy, 'H', 13, '#ffffff')]
+    out += [c_s_lp(ox, oy, a) for a in lps]
+    return ''.join(out) + atom(ox, oy, 'O', 20, fill)
+b = [c_s_mol(70, 120, (128, 0), (-60, -130)), ring(110, 120, 13, c_s_RED, 3), c_s_mol(220, 120, (-38, 66), (180, 120)),
+     c_s_carc(112, 104, 186, 112, 40, c_s_RED, 3, 11), txt(150, 66, 'H⁺', 'middle', 15, True, c_s_RED),
+     txt(80, 200, 'Säure', 'middle', 15, True), txt(220, 200, 'Base', 'middle', 15, True),
+     line(290, 116, 350, 116, INK, 1.4), f'<path d="M350 116 l-10 -7" stroke="{INK}" stroke-width="1.4"/>',
+     line(290, 126, 350, 126, INK, 4.5), f'<path d="M290 126 l11 8" stroke="{INK}" stroke-width="4.5" stroke-linecap="round"/>',
+     txt(320, 160, 'liegt weit', 'middle', 13), txt(320, 177, 'links', 'middle', 13),
+     c_s_mol(440, 122, (-90, 30, 150), (90,)), txt(476, 92, '+', 'middle', 22, True),
+     c_s_mol(570, 122, (0,), (-120, 120, 180)), txt(600, 98, '−', 'middle', 22, True),
+     txt(440, 200, 'H₃O⁺', 'middle', 15, True), txt(575, 200, 'OH⁻', 'middle', 15, True),
+     txt(320, 244, 'bei 25 °C: je 10⁻⁷ mol/l H₃O⁺ und OH⁻', 'middle', 14, True)]
+save('c-autoprotolyse', 640, 260, b)
+
+# c-h-oh-gegenlaeufig: lg[H3O+] = -pH and lg[OH-] = pH - 14 (25 °C), computed lines crossing at pH 7
+X = lambda ph: 110 + ph * 34; Y = lambda e: 60 + e * 18   # e = minus the decadic exponent of the concentration
+b = [f'<rect x="{X(0)}" y="{Y(0)}" width="{X(7) - X(0)}" height="{Y(14) - Y(0)}" fill="#fff5f5"/>',
+     f'<rect x="{X(7)}" y="{Y(0)}" width="{X(14) - X(7)}" height="{Y(14) - Y(0)}" fill="#e7f5ff"/>',
+     axes(110, Y(14), X(14), Y(0) - 6, 'pH', 'Konzentration in mol/l', 64)]
+for ph in range(0, 15, 2): b += [line(X(ph), Y(14), X(ph), Y(14) + 6, INK, 2), txt(X(ph), Y(14) + 24, str(ph), 'middle', 13)]
+for e in range(0, 15, 2):
+    sup = '⁰' if e == 0 else '⁻' + ''.join('⁰¹²³⁴⁵⁶⁷⁸⁹'[int(d)] for d in str(e))
+    b += [line(104, Y(e), 110, Y(e), INK, 2), txt(100, Y(e) + 5, '10' + sup, 'end', 13)]
+b += [curve([(X(p / 2), Y(p / 2)) for p in range(29)], c_s_RED), curve([(X(p / 2), Y(14 - p / 2)) for p in range(29)], c_s_BLU),
+      dots([(X(7), Y(7))], 7, INK), txt(X(7), Y(7) + 62, 'neutral (25 °C)', 'middle', 14, True),
+      txt(X(2.2) + 10, Y(2.2) - 6, '[H₃O⁺]', 'start', 15, True, c_s_RED), txt(X(11.8) - 10, Y(2.2) - 6, '[OH⁻]', 'end', 15, True, c_s_BLU),
+      txt(X(3.5), Y(7) + 5, 'sauer', 'middle', 15, True, c_s_RED), txt(X(10.5), Y(7) + 5, 'basisch', 'middle', 15, True, c_s_BLU),
+      txt(X(7), 34, 'Produkt immer 10⁻¹⁴ mol²/l²', 'middle', 14, True)]
+save('c-h-oh-gegenlaeufig', 640, 400, b)
+
+# c-pks-leiter: acids ordered by pKs (rank order, not to scale), with their conjugate bases
+c_s_rows = (('−6', 'HCl', 'Cl⁻'), ('3,9', 'Milchsäure', 'Lactat'), ('4,75', 'Essigsäure', 'Acetat'), ('6,4', 'H₂CO₃ (scheinbar)', 'HCO₃⁻'),
+            ('7,2', 'H₂PO₄⁻', 'HPO₄²⁻'), ('9,25', 'NH₄⁺', 'NH₃'), ('10', 'Phenol', 'Phenolat'), ('16', 'Ethanol', 'Ethanolat'))
+c_s_ys = [92] + [148 + k * 42 for k in range(7)]
+b = [line(300, 66, 300, c_s_ys[-1] + 18, INK, 3), txt(300, 40, c_s_PKS, 'middle', 17, True),
+     txt(175, 40, 'Säure', 'middle', 16, True, c_s_RED), txt(425, 40, 'konjugierte Base', 'middle', 16, True, c_s_BLU),
+     line(80, 119, 520, 119, c_s_DGR, 1.5, '6 5'), txt(510, 114, 'starke Säuren: ' + c_s_PKS + ' &lt; 0', 'end', 13, False, c_s_DGR),
+     c_s_arr(44, c_s_ys[-1], 44, c_s_ys[0] - 10, c_s_RED, 4, 14), c_s_vtxt(30, 268, 'Säurestärke nimmt zu', 15, True, c_s_RED),
+     c_s_arr(556, c_s_ys[0] - 10, 556, c_s_ys[-1], c_s_BLU, 4, 14), c_s_vtxt(572, 268, 'Basenstärke nimmt zu', 15, True, c_s_BLU, 90)]
+for y, (v, ac, ba) in zip(c_s_ys, c_s_rows):
+    b += [line(250, y, 350, y, c_s_GRY, 1.5), rect(276, y - 13, 48, 26, '#ffffff', INK, 1.8, 8), txt(300, y + 5, v, 'middle', 13, True),
+          txt(240, y + 5, ac, 'end', 15, True), txt(360, y + 5, ba, 'start', 15, True)]
+b.append(txt(300, 450, 'je Paar: ' + c_s_PKS + ' + p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="75%">b</tspan> = 14', 'middle', 14))
+save('c-pks-leiter', 600, 470, b)
+
+# c-carboxylat-mesomerie: acetate spreads the negative charge over two O (two resonance structures), ethanolate keeps it on one O
+def c_s_at(x, y, s, size=18): return txt(x, y + 6, s, 'middle', size, True)
+def c_s_bd(x1, y1, x2, y2, kind='single'):
+    """Bond between two atom labels, shortened at both ends; kind single, double or partial (solid + dashed)."""
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L; nx, ny = -uy * 4, ux * 4
+    a, b_, c, d = x1 + ux * 13, y1 + uy * 13, x2 - ux * 13, y2 - uy * 13
+    if kind == 'single': return line(a, b_, c, d, INK, 2.5)
+    return line(a + nx, b_ + ny, c + nx, d + ny, INK, 2.5) + line(a - nx, b_ - ny, c - nx, d - ny, INK, 2.5, '' if kind == 'double' else '4 4')
+def c_s_cloud(x, y, r): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffa8a8" opacity="0.55"/>'
+def c_s_acetate(cx, cy, up):
+    """CH3-C with O above right and O below right; `up` = which O carries the charge ('top', 'bottom' or 'half')."""
+    ox, ot, ob = cx + 34, cy - 40, cy + 40
+    out = [c_s_at(cx - 66, cy, 'H₃C'), c_s_bd(cx - 48, cy, cx, cy)]
+    if up == 'half':
+        out += [c_s_cloud(ox, ot, 16), c_s_cloud(ox, ob, 16), c_s_bd(cx, cy, ox, ot, 'partial'), c_s_bd(cx, cy, ox, ob, 'partial'),
+                txt(ox + 16, ot - 4, '½−', 'start', 15, True, c_s_RED), txt(ox + 16, ob + 16, '½−', 'start', 15, True, c_s_RED)]
+    else:
+        qo = ot if up == 'top' else ob
+        out += [c_s_cloud(ox, qo, 22), c_s_bd(cx, cy, ox, ot, 'single' if up == 'top' else 'double'), c_s_bd(cx, cy, ox, ob, 'single' if up == 'bottom' else 'double'),
+                txt(ox + 17, qo - 6 if up == 'top' else qo + 16, '−', 'start', 20, True, c_s_RED)]
+    return ''.join(out) + c_s_at(cx, cy, 'C') + c_s_at(ox, ot, 'O') + c_s_at(ox, ob, 'O')
+b = [c_s_acetate(102, 84, 'top'), txt(200, 92, '↔', 'middle', 28, True), c_s_acetate(308, 84, 'bottom'),
+     txt(200, 166, 'in Wirklichkeit:', 'middle', 13, False, c_s_DGR),
+     c_s_acetate(200, 226, 'half'),
+     txt(195, 306, 'Acetat: Ladung auf 2 O verteilt', 'middle', 15, True), txt(195, 328, c_s_PKS + ' 4,75', 'middle', 14, True, c_s_RED),
+     line(400, 30, 400, 330, c_s_GRY, 1.5, '6 5'),
+     c_s_at(450, 160, 'H₃C'), c_s_bd(468, 160, 522, 160), c_s_at(540, 160, 'CH₂'), c_s_bd(560, 160, 612, 160), c_s_cloud(626, 160, 24), c_s_at(626, 160, 'O'),
+     txt(644, 148, '−', 'start', 22, True, c_s_RED),
+     txt(550, 306, 'Ethanolat: Ladung auf 1 O', 'middle', 15, True), txt(550, 328, c_s_PKS + ' ≈ 16', 'middle', 14, True, c_s_RED)]
+save('c-carboxylat-mesomerie', 700, 345, b)
+
+# Chemie, acid2
+# ---------------------------------------------------------------- Chemistry figures, group acid2 (CS6, CS6T, CS7, CS7H)
+# The c_s_ helpers are the same as in group acid1 (repeated so this block also runs alone).
+c_s_RED, c_s_BLU, c_s_GRN, c_s_ORA, c_s_GRY, c_s_DGR = '#e03131', '#1c7ed6', '#0ca678', '#f76707', '#adb5bd', '#495057'
+c_s_PKS = 'p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="75%">s</tspan>'
+def c_s_head(x2, y2, ang, col, head=10):
+    p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def c_s_arr(x1, y1, x2, y2, col=INK, w=2.5, head=10):
+    """Straight arrow in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1)
+    return line(x1, y1, x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang), col, w) + c_s_head(x2, y2, ang, col, head)
+def c_s_carc(x1, y1, x2, y2, bend, col=c_s_RED, w=2.5, head=10):
+    """Curved arrow: quadratic curve bent sideways by `bend` (positive = to the left of the direction of travel)."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2; L = math.hypot(x2 - x1, y2 - y1)
+    cx, cy = mx + (y2 - y1) / L * bend, my - (x2 - x1) / L * bend
+    ang = math.atan2(y2 - cy, x2 - cx)
+    ex, ey = x2 - 0.6*head*math.cos(ang), y2 - 0.6*head*math.sin(ang)
+    return (f'<path d="M{x1:.1f} {y1:.1f} Q{cx:.1f} {cy:.1f} {ex:.1f} {ey:.1f}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>'
+            + c_s_head(x2, y2, ang, col, head))
+def c_s_eq(x1, x2, y, col=INK, w1=2.2, w2=2.2):
+    """Equilibrium arrow (two harpoons): upper one to the right (width w1), lower one to the left (width w2)."""
+    return (line(x1, y - 4, x2, y - 4, col, w1) + f'<path d="M{x2} {y - 4} l-11 -8" stroke="{col}" stroke-width="{w1}" stroke-linecap="round"/>'
+            + line(x1, y + 4, x2, y + 4, col, w2) + f'<path d="M{x1} {y + 4} l11 8" stroke="{col}" stroke-width="{w2}" stroke-linecap="round"/>')
+def c_s_lp(x, y, deg, d=31):
+    """Lone pair: two dots at distance d from an atom centre, in direction deg."""
+    a = math.radians(deg); cx, cy = x + d*math.cos(a), y + d*math.sin(a); s = 5
+    return dots([(cx - s*math.sin(a), cy + s*math.cos(a)), (cx + s*math.sin(a), cy - s*math.cos(a))], 2.8, INK)
+def c_s_vtxt(x, y, text, size=14, bold=True, fill=INK, rot=-90):
+    return (f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" fill="{fill}"{" font-weight=\"800\"" if bold else ""}'
+            f' transform="rotate({rot} {x} {y})">{text}</text>')
+
+
+# c-phosphat-stufen: H3PO4 -> H2PO4- -> HPO4 2- -> PO4 3-, one P=O and three P-O in every step, pKs 2,1 / 7,2 / 12,3
+def c_s_patom(x, y, sym, r, fill):
+    """Atom circle with a 16 px letter (14 px for H), readable at phone size."""
+    return ring(x, y, r, INK, 2.5, fill) + txt(x, y + (5 if sym == 'H' else 6), sym, 'middle', 14 if sym == 'H' else 16, True)
+def c_s_phos(cx, cy, nh):
+    """Phosphate with P=O on top and three single-bonded O (left, bottom, right); the first nh of them (left, right, bottom) carry H, the rest a minus."""
+    o = [(cx - 40, cy + 6, -1), (cx + 40, cy + 6, 1), (cx, cy + 44, 0)]
+    out = [line(cx - 4, cy, cx - 4, cy - 40, INK, 3), line(cx + 4, cy, cx + 4, cy - 40, INK, 3)]
+    for k, (x, y, s) in enumerate(o):
+        out.append(line(cx, cy, x, y, INK, 3))
+        if k < nh:
+            hx, hy = (x + s * 14, y + 28) if s else (x + 28, y + 8)
+            out += [line(x, y, hx, hy, INK, 3), c_s_patom(hx, hy, 'H', 12, '#ffffff')]
+    out += [c_s_patom(cx, cy - 42, 'O', 15, '#ffc9c9'), c_s_patom(cx, cy, 'P', 17, '#ffa94d')]
+    for k, (x, y, s) in enumerate(o):
+        out.append(c_s_patom(x, y, 'O', 15, '#ffc9c9'))
+        if k >= nh: out.append(txt(x + (19 if s >= 0 else -19), y - 11, '−', 'middle', 20, True, c_s_RED))
+    return ''.join(out)
+b = []
+for k, (name, sub, q) in enumerate((('H₃PO₄', 'Phosphorsäure', '0'), ('H₂PO₄⁻', 'Dihydrogen-', '−1'), ('HPO₄²⁻', 'Hydrogen-', '−2'), ('PO₄³⁻', 'Phosphat', '−3'))):
+    x = 32 + k * 186; cx = x + 68
+    b += [rect(x, 20, 136, 262, '#f8f9fa'), c_s_phos(cx, 96, 3 - k), txt(cx, 196, name, 'middle', 18, True),
+          txt(cx, 220, sub, 'middle', 15), txt(cx, 239, 'phosphat' if k in (1, 2) else '', 'middle', 15),
+          txt(cx, 268, 'Ladung ' + q, 'middle', 15, True, c_s_RED if k else INK)]
+    if k < 3:
+        b += [c_s_arr(x + 142, 120, x + 180, 120, INK, 3, 11), txt(x + 161, 104, '−H⁺', 'middle', 15, True, c_s_RED),
+              txt(x + 161, 146, c_s_PKS, 'middle', 15, True), txt(x + 161, 165, ('2,1', '7,2', '12,3')[k], 'middle', 15, True)]
+save('c-phosphat-stufen', 760, 300, b)
+
+# c-salzloesungen: NH4Cl acidic (NH4+ gives H+ to water), NaCl neutral, sodium acetate basic (acetate takes H+ from water)
+b = []
+for k, (title, bg, col) in enumerate((('sauer', '#fff5f5', c_s_RED), ('neutral', '#f1f3f5', c_s_DGR), ('basisch', '#e7f5ff', c_s_BLU))):
+    x = 10 + k * 236
+    b += [rect(x, 14, 228, 312, bg, col, 2), txt(x + 114, 44, title, 'middle', 18, True, col)]
+# acidic: NH4+ + H2O <=> NH3 + H3O+
+b += [txt(66, 134, 'NH₄⁺', 'middle', 17, True), txt(112, 134, '+', 'middle', 17), txt(158, 134, 'H₂O', 'middle', 17, True),
+      c_s_carc(74, 112, 150, 112, 34, c_s_RED, 2.5, 10), txt(112, 82, 'H⁺', 'middle', 14, True, c_s_RED),
+      c_s_eq(40, 76, 174), txt(106, 180, 'NH₃', 'middle', 17, True), txt(138, 180, '+', 'middle', 17), txt(178, 180, 'H₃O⁺', 'middle', 17, True, c_s_RED),
+      txt(124, 250, 'Salz: NH₄Cl', 'middle', 15), txt(124, 298, 'pH &lt; 7', 'middle', 20, True, c_s_RED)]
+# neutral: Na+ and Cl- next to water, no reaction
+b += [ring(300, 130, 16, INK, 2, '#d0bfff'), txt(300, 135, 'Na⁺', 'middle', 13, True), ring(350, 130, 19, INK, 2, '#8ce99a'), txt(350, 135, 'Cl⁻', 'middle', 13, True),
+      txt(418, 136, 'H₂O', 'middle', 17, True), txt(360, 186, 'keine Reaktion', 'middle', 15, True, c_s_DGR),
+      txt(360, 250, 'Salz: NaCl', 'middle', 15), txt(360, 298, 'pH = 7', 'middle', 20, True, c_s_DGR)]
+# basic: CH3COO- + H2O <=> CH3COOH + OH-
+b += [txt(542, 134, 'CH₃COO⁻', 'middle', 16, True), txt(596, 134, '+', 'middle', 16), txt(634, 134, 'H₂O', 'middle', 16, True),
+      c_s_carc(626, 112, 556, 112, -34, c_s_RED, 2.5, 10), txt(591, 82, 'H⁺', 'middle', 14, True, c_s_RED),
+      c_s_eq(494, 528, 174), txt(578, 180, 'CH₃COOH', 'middle', 16, True), txt(632, 180, '+', 'middle', 16), txt(668, 180, 'OH⁻', 'middle', 16, True, c_s_BLU),
+      txt(596, 250, 'Salz: CH₃COONa', 'middle', 15), txt(596, 298, 'pH &gt; 7', 'middle', 20, True, c_s_BLU)]
+save('c-salzloesungen', 720, 340, b)
+
+# c-titration-aufbau: stand, burette (0 ml on top, reading 18 ml), stopcock, drop, Erlenmeyer flask with sample and indicator
+YB = lambda v: 50 + v * 6      # burette scale: 0 ml at y 50, 50 ml at y 350
+b = [rect(40, 494, 320, 14, '#ced4da', INK, 2, 3), line(80, 30, 80, 494, '#868e96', 6),
+     line(80, 200, 226, 200, '#868e96', 5), rect(222, 192, 36, 16, '#868e96', INK, 1.5, 3),
+     f'<path d="M229 {YB(18) + 4} V362 H251 V{YB(18) + 4} Q240 {YB(18) - 2} 229 {YB(18) + 4} Z" fill="#a5d8ff"/>',
+     f'<path d="M234 362 V384 L238 404 H242 L246 384 V362 Z" fill="#a5d8ff"/>',
+     f'<path d="M228 24 V362 L234 370 V384 L238 404 H242 L246 384 V370 L252 362 V24" fill="none" stroke="{INK}" stroke-width="2.5"/>',
+     rect(222, 370, 36, 10, '#495057', INK, 1.5, 2), line(258, 375, 272, 375, INK, 4),
+     f'<ellipse cx="240" cy="418" rx="3.5" ry="5" fill="#74c0fc"/>',
+     f'<path d="M194 462 H286 L320 492 H160 Z" fill="#ffdeeb"/>',
+     f'<ellipse cx="244" cy="466" rx="18" ry="4" fill="#f783ac" opacity="0.7"/>',
+     f'<path d="M224 410 V432 L160 492 H320 L256 432 V410" fill="none" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"/>']
+for v in range(0, 51, 2):
+    big = v % 10 == 0
+    b.append(line(228, YB(v), 228 + (11 if big else 6), YB(v), INK, 1.6 if big else 1))
+    if big: b.append(txt(220, YB(v) + 5, str(v), 'end', 13, True))
+b += [txt(214, 22, 'ml', 'end', 13, True),
+      lab(252, 100, 290, 82, 'Bürette:', 'start', True), txt(290, 100, 'Maßlösung (NaOH,', 'start', 14), txt(290, 118, 'c bekannt)', 'start', 14),
+      lab(252, YB(18), 290, YB(18) + 22, 'Ablesen:', 'start', True), txt(290, YB(18) + 40, 'verbrauchtes V', 'start', 14), txt(290, YB(18) + 58, '(hier 18 ml)', 'start', 14),
+      lab(272, 375, 290, 380, 'Hahn', 'start', True),
+      lab(296, 474, 330, 428, 'Kolben: Probe', 'start', True), txt(330, 446, '(Säure, V bekannt)', 'start', 14), txt(330, 464, '+ Indikator', 'start', 14)]
+save('c-titration-aufbau', 480, 520, b)
+
+# c-titrationskurven: 20 ml HCl and 20 ml acetic acid (0,1 mol/l each) with NaOH 0,1 mol/l, pH from the full charge balance
+def c_s_ph(v, ka=None, va=20, ca=0.1, cb=0.1, kw=1e-14):
+    """pH after v ml base; ka None = strong acid. Bisection on lg[H3O+] of h + Na+ = OH- + anion."""
+    vt = va + v; ct, na = ca * va / vt, cb * v / vt
+    lo, hi = -14.5, 0.5
+    for _ in range(80):
+        m = (lo + hi) / 2; h = 10 ** m
+        an = ct if ka is None else ct * ka / (ka + h)
+        if h + na - kw / h - an > 0: hi = m
+        else: lo = m
+    return -(lo + hi) / 2
+X = lambda v: 90 + v * 13; Y = lambda ph: 370 - ph * 22
+c_s_vs = [k / 10 for k in range(0, 190)] + [18 + k / 50 for k in range(0, 200)] + [22 + k / 10 for k in range(0, 181)]
+b = [rect(X(4), Y(14), X(16) - X(4), Y(0) - Y(14), '#e7f5ff', 'none', 0, 0), txt(X(10), Y(13.3), 'Pufferbereich', 'middle', 14, True, c_s_BLU),
+     axes(90, 370, X(40), Y(14) - 6, 'V(NaOH) in ml', 'pH', 46)]
+for v in range(0, 41, 5): b += [line(X(v), 370, X(v), 376, INK, 2), txt(X(v), 394, str(v), 'middle', 13)]
+for ph in range(0, 15, 2): b += [line(84, Y(ph), 90, Y(ph), INK, 2), txt(80, Y(ph) + 5, str(ph), 'end', 13)]
+b += [line(X(20), Y(14), X(20), 370, c_s_DGR, 1.5, '6 5'), txt(X(20) + 8, Y(1.2), 'Äquivalenzvolumen 20 ml', 'start', 13, False, c_s_DGR),
+      curve([(X(v), Y(c_s_ph(v, 10 ** -4.75))) for v in c_s_vs], c_s_BLU, 4), curve([(X(v), Y(c_s_ph(v))) for v in c_s_vs if v <= 20.2], c_s_RED),
+      curve([(X(v), Y(c_s_ph(v))) for v in c_s_vs if v >= 20.2], c_s_RED, 4, '10 10'),
+      line(90, Y(4.75), X(10), Y(4.75), c_s_BLU, 1.5, '5 4'), line(X(10), Y(4.75), X(10), 370, c_s_BLU, 1.5, '5 4'),
+      ring(X(10), Y(4.75), 7, c_s_BLU, 3, '#ffffff'), txt(X(10), Y(9.4), '½ V(ÄP) = 10 ml:', 'middle', 14, True, c_s_BLU), txt(X(10), Y(9.4) + 19, 'pH = ' + c_s_PKS + ' = 4,75', 'middle', 14, True, c_s_BLU),
+      line(X(10), Y(9.4) + 26, X(10), Y(4.75) - 8, c_s_BLU, 1.5),
+      dots([(X(20), Y(7))], 7, c_s_RED), txt(X(20) + 12, Y(7) + 5, 'ÄP pH 7', 'start', 14, True, c_s_RED),
+      dots([(X(20), Y(8.72))], 7, c_s_BLU), txt(X(20) + 12, Y(8.72) + 5, 'ÄP pH 8,7', 'start', 14, True, c_s_BLU),
+      txt(X(5), Y(1.2) - 10, 'Salzsäure', 'middle', 15, True, c_s_RED), txt(X(11), Y(6.7), 'Essigsäure', 'start', 15, True, c_s_BLU),
+      txt(X(31), Y(12.6) - 14, 'nach dem ÄP: gleich', 'middle', 14, False, c_s_DGR)]
+save('c-titrationskurven', 680, 440, b)
+
+# c-indikatoren: transition ranges of four indicators on the pH axis, equivalence points of three titrations
+X = lambda ph: 160 + ph * 33
+c_s_ind = (('Methylorange', 3.1, 4.4, '#e03131', '#fab005', '3,1–4,4'), ('Methylrot', 4.4, 6.2, '#e03131', '#ffd43b', '4,4–6,2'),
+           ('Bromthymolblau', 6.0, 7.6, '#ffd43b', '#1c7ed6', '6,0–7,6'), ('Phenolphthalein', 8.2, 10.0, '#f8f9fa', '#e64980', '8,2–10,0'))
+b = ['<defs>' + ''.join(f'<linearGradient id="c-s-g{k}"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{c}"/></linearGradient>'
+                        for k, (_, _, _, a, c, _) in enumerate(c_s_ind)) + '</defs>']
+for ph, name in ((5.3, 'NH₃ + HCl'), (7, 'HCl + NaOH'), (8.7, 'Essigsäure + NaOH')):
+    b.append(line(X(ph), 54, X(ph), 270, c_s_DGR, 1.4, '4 4'))
+for k, (name, a, e, ca, cb, rng) in enumerate(c_s_ind):
+    y = 70 + k * 52; edge = '#adb5bd' if ca == '#f8f9fa' else INK
+    b += [txt(150, y + 5, name, 'end', 15, True),
+          line(X(0), y, X(a), y, '#dee2e6' if ca == '#f8f9fa' else ca, 3), line(X(e), y, X(14), y, cb, 3),
+          f'<rect x="{X(a)}" y="{y - 11}" width="{X(e) - X(a)}" height="22" rx="5" fill="url(#c-s-g{k})" stroke="{edge}" stroke-width="1.5"/>',
+          txt((X(a) + X(e)) / 2, y - 16, rng, 'middle', 13).replace('<text ', '<text stroke="#ffffff" stroke-width="5" paint-order="stroke" ')]
+b.append(arrow(X(0), 276, X(14) + 16, 276, 2.2))
+for ph in range(15): b += [line(X(ph), 270, X(ph), 282, INK, 1.6), txt(X(ph), 300, str(ph), 'middle', 13)]
+b.append(txt(X(14) + 24, 281, 'pH', 'start', 15, True))
+for ph, name, anc, dy in ((5.3, 'NH₃ + HCl', 'end', 0), (7, 'HCl + NaOH', 'middle', 22), (8.7, 'Essigsäure + NaOH', 'start', 0)):
+    b += [f'<polygon points="{X(ph)},{308} {X(ph) - 7},{320} {X(ph) + 7},{320}" fill="{INK}"/>',
+          txt(X(ph) + {'end': -10, 'middle': 0, 'start': 10}[anc], 336 + dy, name, anc, 13, True)]
+b.append(txt(150, 330, 'Äquivalenzpunkte:', 'end', 13, False, c_s_DGR))
+save('c-indikatoren', 680, 370, b)
+
+# c-loesungsgleichgewicht: saturated AgCl solution, dissolving and depositing equally fast, K_L = [Ag+] · [Cl-]
+def c_s_ag(x, y): return ring(x, y, 8, INK, 1.6, '#adb5bd')
+def c_s_cl(x, y): return ring(x, y, 12, INK, 1.6, '#8ce99a')
+b = [f'<path d="M42 92 V318 Q42 336 60 336 H280 Q298 336 298 318 V92 Z" fill="#e7f5ff"/>',
+     f'<path d="M40 60 V318 Q40 338 60 338 H280 Q300 338 300 318 V60" fill="none" stroke="{INK}" stroke-width="3"/>',
+     line(42, 92, 298, 92, c_s_BLU, 2)]
+for r in range(3):
+    for c in range(7):
+        x, y = 122 + c * 16, 326 - r * 16
+        b.append(c_s_ag(x, y) if (r + c) % 2 == 0 else ring(x, y, 9.5, INK, 1.6, '#8ce99a'))
+for x, y in ((80, 140), (210, 128), (140, 200), (260, 220)): b.append(c_s_ag(x, y))
+for x, y in ((150, 132), (250, 160), (78, 230), (196, 250)): b.append(c_s_cl(x, y))
+b += [c_s_carc(108, 300, 82, 262, -18, c_s_ORA, 3, 11), txt(48, 298, 'lösen', 'start', 13, True, c_s_ORA),
+      c_s_carc(254, 262, 228, 300, -18, c_s_GRN, 3, 11), txt(292, 252, 'anlagern', 'end', 13, True, c_s_GRN),
+      txt(170, 364, 'AgCl(s), Bodenkörper', 'middle', 15, True),
+      txt(458, 110, 'AgCl(s) ⇌ Ag⁺ + Cl⁻', 'middle', 18, True),
+      txt(458, 156, '<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="75%">L</tspan> = [Ag⁺] · [Cl⁻]', 'middle', 18, True),
+      txt(458, 194, 'Lösen und Anlagern', 'middle', 14), txt(458, 212, 'gleich schnell', 'middle', 14),
+      c_s_ag(400, 258), txt(418, 263, 'Ag⁺', 'start', 15, True), c_s_cl(480, 258), txt(500, 263, 'Cl⁻', 'start', 15, True)]
+save('c-loesungsgleichgewicht', 600, 390, b)
+
+# c-ionenprodukt: Q below K_L dissolves, above K_L precipitates, at K_L saturated
+c_s_KL = '<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="75%">L</tspan>'
+def c_s_cup(cx, top, fill='#e7f5ff'):
+    return (f'<path d="M{cx - 30} {top + 10} V{top + 56} Q{cx - 30} {top + 62} {cx - 24} {top + 62} H{cx + 24} Q{cx + 30} {top + 62} {cx + 30} {top + 56} V{top + 10} Z" fill="{fill}"/>'
+            + f'<path d="M{cx - 30} {top} V{top + 56} Q{cx - 30} {top + 62} {cx - 24} {top + 62} H{cx + 24} Q{cx + 30} {top + 62} {cx + 30} {top + 56} V{top}" fill="none" stroke="{INK}" stroke-width="2.5"/>')
+b = [rect(30, 30, 310, 180, '#ebfbee', 'none', 0, 0), rect(340, 30, 310, 180, '#fff4e6', 'none', 0, 0),
+     c_s_arr(30, 210, 664, 210, INK, 3, 13), txt(650, 236, 'Ionenprodukt <tspan font-style="italic">Q</tspan>', 'end', 15, True),
+     line(340, 30, 340, 222, INK, 3), txt(340, 254, 'gesättigt', 'middle', 15, True), txt(340, 274, '<tspan font-style="italic">Q</tspan> = ' + c_s_KL, 'middle', 15, True),
+     txt(185, 56, '<tspan font-style="italic">Q</tspan> &lt; ' + c_s_KL + ': ungesättigt', 'middle', 15, True, c_s_GRN),
+     txt(495, 56, '<tspan font-style="italic">Q</tspan> &gt; ' + c_s_KL + ': übersättigt', 'middle', 15, True, c_s_ORA),
+     c_s_cup(120, 82), rect(110, 128, 20, 14, '#ced4da', INK, 1.5, 2), c_s_arr(106, 128, 98, 112, c_s_GRN, 2, 7), c_s_arr(120, 126, 120, 106, c_s_GRN, 2, 7), c_s_arr(134, 128, 142, 112, c_s_GRN, 2, 7),
+     txt(166, 124, 'Salz löst sich', 'start', 14, True),
+     c_s_cup(430, 82), dots([(418, 106), (436, 100), (446, 118), (424, 124)], 2.6, '#495057'), dots([(412 + k * 6, 139 - (k % 2) * 3) for k in range(7)], 3.2, '#495057'),
+     txt(476, 124, 'Fällung', 'start', 14, True),
+     c_s_arr(80, 186, 326, 186, c_s_GRN, 3, 12), c_s_arr(600, 186, 354, 186, c_s_ORA, 3, 12),
+     txt(185, 178, '<tspan font-style="italic">Q</tspan> nähert sich ' + c_s_KL, 'middle', 13), txt(495, 178, '<tspan font-style="italic">Q</tspan> nähert sich ' + c_s_KL, 'middle', 13)]
+save('c-ionenprodukt', 680, 290, b)
+
+# c-kalk-kohlensaeure: CaCO3 + CO2 + H2O <=> Ca2+ + 2 HCO3-; CO2-rich water dissolves lime, heating drives CO2 out and lime precipitates
+b = [txt(180, 186, 'CaCO₃ + CO₂ + H₂O', 'middle', 21, True), c_s_eq(314, 376, 180, INK, 2.6, 2.6), txt(500, 186, 'Ca²⁺ + 2 HCO₃⁻', 'middle', 21, True),
+     txt(100, 212, 'schwer löslich', 'middle', 14, False, c_s_DGR), txt(500, 212, 'gelöst (Carbonathärte)', 'middle', 14, False, c_s_DGR),
+     c_s_arr(250, 120, 470, 120, c_s_BLU, 3.5, 13), txt(360, 104, 'CO₂-haltiges Wasser löst Kalk', 'middle', 15, True, c_s_BLU),
+     f'<path d="M60 112 L84 80 L150 76 L176 98 L170 132 L76 136 Z" fill="#ced4da" stroke="{INK}" stroke-width="2.2"/>', txt(118, 154, 'Kalkstein', 'middle', 13, False, c_s_DGR),
+     dots([(96, 104), (126, 96), (148, 116), (110, 122)], 2.2, '#868e96'),
+     c_s_arr(470, 246, 250, 246, c_s_RED, 3.5, 13), txt(360, 274, 'Erhitzen: CO₂ entweicht,', 'middle', 15, True, c_s_RED), txt(360, 294, 'Kalk fällt aus', 'middle', 15, True, c_s_RED)]
+# beaker over a flame, CO2 bubbles, white deposit
+b += ['<g transform="translate(0 18)">', f'<path d="M562 262 V316 Q562 324 570 324 H646 Q654 324 654 316 V262 Z" fill="#e7f5ff"/>',
+      f'<path d="M562 324 H654 V316 Q654 312 650 312 H566 Q562 312 562 316 Z" fill="#f8f9fa"/>', dots([(570 + k * 8, 316) for k in range(11)], 2.6, '#ced4da'),
+      f'<path d="M560 244 V316 Q560 326 570 326 H646 Q656 326 656 316 V244" fill="none" stroke="{INK}" stroke-width="2.6"/>',
+      ring(586, 290, 4, INK, 1.4, '#ffffff'), ring(610, 276, 5, INK, 1.4, '#ffffff'), ring(632, 296, 4, INK, 1.4, '#ffffff'), ring(604, 300, 3.5, INK, 1.4, '#ffffff'),
+      c_s_arr(598, 254, 592, 226, '#868e96', 2, 8), c_s_arr(620, 254, 626, 226, '#868e96', 2, 8), txt(609, 218, 'CO₂', 'middle', 14, True),
+      f'<path d="M596 352 Q588 340 600 330 Q602 340 608 336 Q606 326 614 330 Q626 340 618 352 Z" fill="#ff922b" stroke="{c_s_RED}" stroke-width="1.6"/>',
+      lab(568, 318, 548, 322, 'Kesselstein', 'end'), '</g>']
+save('c-kalk-kohlensaeure', 720, 390, b)
+
+# c-haertearten: total hardness 2,8 mmol/l = 1,8 carbonate hardness + 1,0 permanent hardness; after boiling 1,0 remains
+Y = lambda v: 340 - v * 90
+c_s_PERM, c_s_CARB = '#a5b4c8', '#ffa94d'
+b = [axes(100, 340, 520, Y(3), '', 'Härte in mmol/l (Ca²⁺ + Mg²⁺)', 56)]
+for k in range(7):
+    v = k / 2; b += [line(94, Y(v), 100, Y(v), INK, 2), txt(88, Y(v) + 5, f'{v:.1f}'.replace('.', ','), 'end', 13)]
+b += [rect(150, Y(1), 90, Y(0) - Y(1), c_s_PERM, INK, 2, 0), rect(150, Y(2.8), 90, Y(1) - Y(2.8), c_s_CARB, INK, 2, 0),
+      txt(195, Y(0.5) + 6, '1,0', 'middle', 16, True), txt(195, Y(1.9) + 6, '1,8', 'middle', 16, True),
+      f'<path d="M250 {Y(2.8)} q10 0 10 10 V{(Y(2.8) + Y(0)) / 2 - 10} q0 10 10 10 q-10 0 -10 10 V{Y(0) - 10} q0 10 -10 10" fill="none" stroke="{INK}" stroke-width="2.2"/>',
+      txt(278, (Y(2.8) + Y(0)) / 2 - 4, 'Gesamthärte', 'start', 14, True), txt(278, (Y(2.8) + Y(0)) / 2 + 14, '2,8', 'start', 14, True),
+      rect(390, Y(1), 90, Y(0) - Y(1), c_s_PERM, INK, 2, 0), txt(435, Y(0.5) + 6, '1,0', 'middle', 16, True),
+      f'<rect x="390" y="{Y(2.8)}" width="90" height="{Y(1) - Y(2.8)}" fill="none" stroke="{c_s_ORA}" stroke-width="2.2" stroke-dasharray="7 5"/>',
+      txt(490, Y(2.05), 'als CaCO₃', 'start', 14, True, c_s_ORA), txt(490, Y(2.05) + 18, 'ausgefallen', 'start', 14, True, c_s_ORA),
+      txt(195, 362, 'vor dem Kochen', 'middle', 14, True), txt(435, 362, 'nach dem Kochen', 'middle', 14, True),
+      rect(120, 392, 18, 18, c_s_CARB, INK, 1.5, 3), txt(146, 406, 'Carbonathärte (HCO₃⁻)', 'start', 14),
+      rect(360, 392, 18, 18, c_s_PERM, INK, 1.5, 3), txt(386, 406, 'bleibende Härte (SO₄²⁻, Cl⁻)', 'start', 14)]
+save('c-haertearten', 620, 430, b)
+
+# Chemie, org1
+# ---------------------------------------------------------------- Chemistry figures, group org1 (CG1, CG2, CG2N, CG3, CG4)
+c_o1_RED, c_o1_BLU, c_o1_GRN, c_o1_ORA, c_o1_GRY, c_o1_LGR, c_o1_BRN = '#e03131', '#1c7ed6', '#2f9e44', '#f76707', '#868e96', '#ced4da', '#a0522d'
+c_o1_YEL = '#ffe066'
+def c_o1_width(c_o1_s, fs):
+    """Rough rendered width of a label (tags stripped; sub/superscripts narrower)."""
+    plain = ''
+    depth = 0
+    for ch in c_o1_s:
+        if ch == '<': depth += 1
+        elif ch == '>': depth -= 1
+        elif not depth: plain += ch
+    c_o1_w = 0
+    for ch in plain:
+        if ch in '₀₁₂₃₄₅₆₇₈₉⁺⁻′\'': c_o1_w += 0.42
+        elif ch in 'il': c_o1_w += 0.32
+        elif ch.isupper(): c_o1_w += 0.74
+        else: c_o1_w += 0.6
+    return c_o1_w * fs
+def c_o1_trim(c_o1_lbl, ux, uy, fs):
+    """Distance from an atom centre to the edge of its label box along (ux, uy)."""
+    if not c_o1_lbl: return 0
+    hw, hh = c_o1_width(c_o1_lbl, fs) / 2 + 3, fs * 0.5 + 3
+    return min(hw / abs(ux) if abs(ux) > 1e-6 else 1e9, hh / abs(uy) if abs(uy) > 1e-6 else 1e9)
+def c_o1_mol(c_o1_A, c_o1_B, fs=17, c_o1_w=2.4):
+    """Structural formula. A: dict key -> (x, y, label, colour); label '' is a bare skeleton vertex.
+    B: list of (key1, key2[, order[, colour[, kind]]]); order 1, 2, 3; kind 'wedge', 'dash' (hashed wedge
+    from key1 to key2) or 'part' (solid line plus dashed second line, partial double bond)."""
+    out = []
+    for bd in c_o1_B:
+        k1, k2 = bd[0], bd[1]
+        order = bd[2] if len(bd) > 2 else 1
+        c_o1_col = bd[3] if len(bd) > 3 else INK
+        c_o1_kind = bd[4] if len(bd) > 4 else ''
+        c_o1_x1, c_o1_y1, l1 = c_o1_A[k1][:3]; x2, y2, l2 = c_o1_A[k2][:3]
+        L = math.hypot(x2 - c_o1_x1, y2 - c_o1_y1); ux, uy = (x2 - c_o1_x1) / L, (y2 - c_o1_y1) / L
+        c_o1_t1, c_o1_t2 = c_o1_trim(l1, ux, uy, fs), c_o1_trim(l2, ux, uy, fs)
+        ax, ay, bx, by = c_o1_x1 + ux * c_o1_t1, c_o1_y1 + uy * c_o1_t1, x2 - ux * c_o1_t2, y2 - uy * c_o1_t2
+        nx, ny = -uy, ux
+        if c_o1_kind == 'wedge':
+            out.append(f'<polygon points="{ax:.1f},{ay:.1f} {bx + nx*6:.1f},{by + ny*6:.1f} {bx - nx*6:.1f},{by - ny*6:.1f}" fill="{c_o1_col}"/>')
+            continue
+        if c_o1_kind == 'dash':
+            c_o1_n = 6
+            for c_o1_k in range(1, c_o1_n + 1):
+                c_o1_f = c_o1_k / c_o1_n; px, py = ax + (bx - ax) * c_o1_f, ay + (by - ay) * c_o1_f; h = 1 + 5.5 * c_o1_f
+                out.append(line(round(px - nx*h, 1), round(py - ny*h, 1), round(px + nx*h, 1), round(py + ny*h, 1), c_o1_col, 2))
+            continue
+        offs = {1: [0], 2: [-3.6, 3.6], 3: [-5.5, 0, 5.5]}[order]
+        for c_o1_k, o in enumerate(offs):
+            dash = '5 4' if (c_o1_kind == 'part' and c_o1_k == 1) else ''
+            out.append(line(round(ax + nx*o, 1), round(ay + ny*o, 1), round(bx + nx*o, 1), round(by + ny*o, 1), c_o1_col, c_o1_w, dash))
+    for c_o1_x, c_o1_y, c_o1_lbl, c_o1_col in c_o1_A.values():
+        if c_o1_lbl: out.append(txt(c_o1_x, c_o1_y + fs * 0.36, c_o1_lbl, 'middle', fs, True, c_o1_col))
+    return ''.join(out)
+def c_o1_panel(c_o1_x, c_o1_y, c_o1_w, h, c_o1_title, c_o1_fill='#ffffff', stroke=c_o1_LGR):
+    return rect(c_o1_x, c_o1_y, c_o1_w, h, c_o1_fill, stroke, 1.6, 10) + (txt(c_o1_x + c_o1_w / 2, c_o1_y + 24, c_o1_title, 'middle', 15, True) if c_o1_title else '')
+def c_o1_zig(c_o1_x0, c_o1_y0, c_o1_n, c_o1_dx=38, c_o1_dy=22, down=True):
+    """Points of a zigzag with n segments starting at (x0, y0)."""
+    pts = [(c_o1_x0, c_o1_y0)]
+    for c_o1_k in range(c_o1_n):
+        c_o1_s = (1 if c_o1_k % 2 == 0 else -1) * (1 if down else -1)
+        pts.append((pts[-1][0] + c_o1_dx, pts[-1][1] + c_o1_s * c_o1_dy))
+    return pts
+def c_o1_carr(c_o1_x1, c_o1_y1, x2, y2, c_o1_col=INK, c_o1_w=2.5, head=10, dash=''):
+    """Arrow in any colour."""
+    ang = math.atan2(y2 - c_o1_y1, x2 - c_o1_x1)
+    c_o1_p = [(x2, y2), (x2 - head*math.cos(ang - .45), y2 - head*math.sin(ang - .45)), (x2 - head*math.cos(ang + .45), y2 - head*math.sin(ang + .45))]
+    return (line(round(c_o1_x1, 1), round(c_o1_y1, 1), round(x2 - 0.6*head*math.cos(ang), 1), round(y2 - 0.6*head*math.sin(ang), 1), c_o1_col, c_o1_w, dash)
+            + f'<polygon points="{" ".join(f"{c_o1_x:.1f},{c_o1_y:.1f}" for c_o1_x, c_o1_y in c_o1_p)}" fill="{c_o1_col}"/>')
+def c_o1_eq(c_o1_x1, x2, c_o1_y, c_o1_col=INK, c_o1_w=2.2):
+    """Equilibrium arrows (⇌) from x1 to x2 at height y."""
+    return (line(c_o1_x1, c_o1_y - 4, x2 - 2, c_o1_y - 4, c_o1_col, c_o1_w) + f'<polygon points="{x2},{c_o1_y - 4} {x2 - 10},{c_o1_y - 10} {x2 - 10},{c_o1_y - 4}" fill="{c_o1_col}"/>'
+            + line(c_o1_x1 + 2, c_o1_y + 4, x2, c_o1_y + 4, c_o1_col, c_o1_w) + f'<polygon points="{c_o1_x1},{c_o1_y + 4} {c_o1_x1 + 10},{c_o1_y + 10} {c_o1_x1 + 10},{c_o1_y + 4}" fill="{c_o1_col}"/>')
+
+# c-formelarten: Butan-1-ol as molecular, structural, condensed and skeletal formula
+c_o1_b = [c_o1_panel(14, 14, 300, 196, 'Summenformel'), c_o1_panel(326, 14, 300, 196, 'Strukturformel'),
+     c_o1_panel(14, 220, 300, 186, 'Halbstrukturformel'), c_o1_panel(326, 220, 300, 186, 'Skelettformel'),
+     txt(164, 134, 'C₄H₁₀O', 'middle', 38, True)]
+c_o1_A = {'h0': (350, 118, 'H', INK)}
+c_o1_B = [('h0', 'c0')]
+for c_o1_k in range(4):
+    c_o1_x = 392 + c_o1_k * 42
+    c_o1_A[f'c{c_o1_k}'] = (c_o1_x, 118, 'C', INK); c_o1_A[f'u{c_o1_k}'] = (c_o1_x, 74, 'H', INK); c_o1_A[f'd{c_o1_k}'] = (c_o1_x, 162, 'H', INK)
+    c_o1_B += [(f'c{c_o1_k}', f'u{c_o1_k}'), (f'c{c_o1_k}', f'd{c_o1_k}')]
+    if c_o1_k: c_o1_B.append((f'c{c_o1_k-1}', f'c{c_o1_k}'))
+c_o1_A['o'] = (560, 118, 'O', c_o1_RED); c_o1_A['ho'] = (602, 118, 'H', c_o1_RED)
+c_o1_B += [('c3', 'o'), ('o', 'ho', 1, c_o1_RED)]
+c_o1_b += [c_o1_mol(c_o1_A, c_o1_B), txt(476, 196, 'jedes C mit vier Strichen', 'middle', 13, False, c_o1_GRY)]
+c_o1_b.append(f'<text x="164" y="322" text-anchor="middle" font-size="19" font-weight="800">CH₃–CH₂–CH₂–CH₂–<tspan fill="{c_o1_RED}">OH</tspan></text>')
+c_o1_p = c_o1_zig(372, 312, 4, 46, 27, False)
+c_o1_A = {c_o1_k: (c_o1_x, c_o1_y, '', INK) for c_o1_k, (c_o1_x, c_o1_y) in enumerate(c_o1_p[:4])}
+c_o1_A[4] = (c_o1_p[4][0] + 8, c_o1_p[4][1], 'OH', c_o1_RED)
+c_o1_b.append(c_o1_mol(c_o1_A, [(0, 1), (1, 2), (2, 3), (3, 4)], 18, 3))
+for c_o1_k in range(4):
+    c_o1_x, c_o1_y = c_o1_p[c_o1_k]
+    c_o1_b += [dots([(c_o1_x, c_o1_y)], 4.5, c_o1_GRY), txt(c_o1_x, c_o1_y + (24 if c_o1_k % 2 == 0 else -12), str(4 - c_o1_k), 'middle', 13, True, c_o1_GRY)]
+c_o1_b += [txt(476, 384, 'Ecke = C, H an C weggelassen', 'middle', 13, False, c_o1_GRY)]
+save('c-formelarten', 640, 420, c_o1_b)
+
+# c-skelettformel-lesen: skeleton of Pentan-2-ol, then each corner filled up with H atoms
+c_o1_p = c_o1_zig(42, 120, 4, 46, 28)
+c_o1_A = {c_o1_k: (c_o1_x, c_o1_y, '', INK) for c_o1_k, (c_o1_x, c_o1_y) in enumerate(c_o1_p)}
+c_o1_A['o'] = (c_o1_p[1][0], c_o1_p[1][1] + 56, 'OH', c_o1_RED)
+c_o1_b = [txt(134, 50, 'Skelettformel', 'middle', 15, True), c_o1_mol(c_o1_A, [(0, 1), (1, 2), (2, 3), (3, 4), (1, 'o')], 18, 3),
+     txt(134, 240, 'Pentan-2-ol', 'middle', 15, True), c_o1_carr(244, 140, 304, 140, INK, 2.5), txt(274, 126, 'H ergänzen', 'middle', 13, True)]
+c_o1_q = c_o1_zig(360, 112, 4, 58, 36)
+c_o1_grp = ['CH₃', 'CH', 'CH₂', 'CH₂', 'CH₃']
+c_o1_A = {c_o1_k: (c_o1_x, c_o1_y, c_o1_grp[c_o1_k], INK) for c_o1_k, (c_o1_x, c_o1_y) in enumerate(c_o1_q)}
+c_o1_A['o'] = (c_o1_q[1][0], c_o1_q[1][1] + 58, 'OH', c_o1_RED)
+c_o1_b += [txt(476, 50, 'mit allen H-Atomen', 'middle', 15, True), c_o1_mol(c_o1_A, [(0, 1, 1, c_o1_GRY), (1, 2, 1, c_o1_GRY), (2, 3, 1, c_o1_GRY), (3, 4, 1, c_o1_GRY), (1, 'o', 1, c_o1_GRY)], 17, 3)]
+for c_o1_k, (c_o1_x, c_o1_y) in enumerate(c_o1_q):
+    c_o1_b.append(txt(c_o1_x, 254, f'{[3, 1, 2, 2, 3][c_o1_k]} H', 'middle', 15, True, c_o1_BLU))
+c_o1_b += [line(30, 278, 610, 278, c_o1_LGR, 1.5), txt(320, 304, 'H an einer Ecke = 4 − Zahl der Striche', 'middle', 15, True),
+      f'<text x="320" y="334" text-anchor="middle" font-size="15"><tspan fill="{c_o1_BLU}" font-weight="800">3 + 1 + 2 + 2 + 3 = 11 H</tspan> an C, <tspan fill="{c_o1_RED}" font-weight="800">+ 1 H</tspan> am O → <tspan font-weight="800">C₅H₁₂O</tspan></text>']
+save('c-skelettformel-lesen', 640, 360, c_o1_b)
+
+# c-carbonyl-familie: what sits on the carbonyl C decides the class (six cards), ether without C=O below
+c_o1_b = [txt(340, 30, 'Was hängt am C=O?', 'middle', 16, True)]
+c_o1_cards = [('Aldehyd', ('R', INK), ('H', INK), None), ('Keton', ('R', INK), ('R', INK), None), ('Carbonsäure', ('R', INK), ('OH', INK), None),
+         ('Ester', ('R', INK), ('O', INK), ('R', INK)), ('Amid', ('R', INK), ('NH₂', c_o1_BLU), None), ('Harnstoff (Diamid)', ('H₂N', c_o1_BLU), ('NH₂', c_o1_BLU), None)]
+for c_o1_k, (c_o1_name, c_o1_left, c_o1_right, c_o1_far) in enumerate(c_o1_cards):
+    c_o1_x0, c_o1_y0 = 18 + (c_o1_k % 3) * 220, 46 + (c_o1_k // 3) * 154
+    c_o1_cx = c_o1_x0 + 104 - (18 if c_o1_far else 0)
+    c_o1_A = {'c': (c_o1_cx, c_o1_y0 + 74, 'C', c_o1_RED), 'o': (c_o1_cx, c_o1_y0 + 26, 'O', c_o1_RED),
+         'l': (c_o1_cx - 46, c_o1_y0 + 101, c_o1_left[0], c_o1_left[1]), 'r': (c_o1_cx + 46, c_o1_y0 + 101, c_o1_right[0], c_o1_right[1])}
+    c_o1_B = [('c', 'o', 2, c_o1_RED), ('c', 'l'), ('c', 'r')]
+    if c_o1_far: c_o1_A['f'] = (c_o1_cx + 92, c_o1_y0 + 74, c_o1_far[0], c_o1_far[1]); c_o1_B.append(('r', 'f'))
+    c_o1_b += [rect(c_o1_x0, c_o1_y0, 208, 146, '#f8f9fa', c_o1_LGR, 1.6, 12), c_o1_mol(c_o1_A, c_o1_B, 18), txt(c_o1_x0 + 104, c_o1_y0 + 136, c_o1_name, 'middle', 15, True)]
+c_o1_A = {'l': (244, 398, 'R', c_o1_GRY), 'o': (290, 374, 'O', c_o1_GRY), 'r': (336, 398, 'R', c_o1_GRY)}
+c_o1_b += [line(18, 356, 662, 356, c_o1_LGR, 1.5), rect(200, 362, 290, 52, '#f1f3f5', c_o1_LGR, 1.6, 12), c_o1_mol(c_o1_A, [('l', 'o', 1, c_o1_GRY), ('o', 'r', 1, c_o1_GRY)], 18),
+      txt(362, 393, 'Ether: kein C=O', 'start', 15, True, '#495057')]
+save('c-carbonyl-familie', 680, 420, c_o1_b)
+
+# c-kohlenwasserstoffe-bau: ethane (tetrahedral), ethene (planar), ethyne (linear) as ball models with angles
+def c_o1_arc(c_o1_cx, c_o1_cy, r, a1, a2, c_o1_col=PUR, c_o1_w=2.2):
+    """Circular arc around (cx, cy) from angle a1 to a2 (degrees, SVG orientation: positive is clockwise)."""
+    c_o1_x1, c_o1_y1 = c_o1_cx + r * math.cos(math.radians(a1)), c_o1_cy + r * math.sin(math.radians(a1))
+    x2, y2 = c_o1_cx + r * math.cos(math.radians(a2)), c_o1_cy + r * math.sin(math.radians(a2))
+    large = 1 if abs(a2 - a1) > 180 else 0; sweep = 1 if a2 > a1 else 0
+    return f'<path d="M{c_o1_x1:.1f} {c_o1_y1:.1f} A{r} {r} 0 {large} {sweep} {x2:.1f} {y2:.1f}" fill="none" stroke="{c_o1_col}" stroke-width="{c_o1_w}"/>'
+def c_o1_dir(c_o1_a, L): return L * math.cos(math.radians(c_o1_a)), L * math.sin(math.radians(c_o1_a))
+c_o1_C, c_o1_H = '#adb5bd', '#ffffff'
+c_o1_b = []
+for c_o1_k, (c_o1_title, c_o1_cxs) in enumerate((('Ethan C₂H₆', 120), ('Ethen C₂H₄', 360), ('Ethin C₂H₂', 600))):
+    c_o1_b.append(txt(c_o1_cxs, 40, c_o1_title, 'middle', 17, True))
+    if c_o1_k < 2: c_o1_b.append(line(c_o1_cxs + 120, 60, c_o1_cxs + 120, 310, c_o1_LGR, 1.5))
+c_o1_cy = 160
+# ethane: C-C in the plane, per C one H in the plane, one wedge, one hashed
+c_o1_c1, c_o1_c2 = (78, c_o1_cy), (162, c_o1_cy)
+c_o1_hs = []
+for (c_o1_x, c_o1_y), c_o1_s in ((c_o1_c1, 1), (c_o1_c2, -1)):
+    for c_o1_a, c_o1_kind in ((-109.5, 'plain'), (145, 'wedge'), (105, 'dash')):
+        c_o1_dx, c_o1_dy = c_o1_dir(c_o1_a, 58)
+        c_o1_dx *= c_o1_s
+        c_o1_hs.append((c_o1_x + c_o1_dx, c_o1_y + c_o1_dy)); c_o1_b.append(bond(c_o1_x, c_o1_y, round(c_o1_dx, 1), round(c_o1_dy, 1), c_o1_kind))
+c_o1_b.append(line(*c_o1_c1, *c_o1_c2, INK, 4))
+c_o1_b += [atom(hx, hy, 'H', 13, c_o1_H) for hx, hy in c_o1_hs] + [atom(*c_o1_c1, 'C', 20, c_o1_C), atom(*c_o1_c2, 'C', 20, c_o1_C)]
+c_o1_b += [c_o1_arc(*c_o1_c1, 32, -109.5, 0), txt(120, 104, '109,5°', 'middle', 15, True, PUR)]
+# ethene: planar, 120°
+c_o1_c1, c_o1_c2 = (326, c_o1_cy), (394, c_o1_cy)
+c_o1_b += [line(c_o1_c1[0], c_o1_cy - 6, c_o1_c2[0], c_o1_cy - 6, INK, 4), line(c_o1_c1[0], c_o1_cy + 6, c_o1_c2[0], c_o1_cy + 6, INK, 4)]
+c_o1_hs = []
+for (c_o1_x, c_o1_y), c_o1_s in ((c_o1_c1, -1), (c_o1_c2, 1)):
+    for c_o1_a in (-60, 60):
+        c_o1_dx, c_o1_dy = c_o1_dir(c_o1_a, 58); c_o1_dx *= c_o1_s
+        c_o1_hs.append((c_o1_x + c_o1_dx, c_o1_y + c_o1_dy)); c_o1_b.append(line(c_o1_x, c_o1_y, round(c_o1_x + c_o1_dx, 1), round(c_o1_y + c_o1_dy, 1), INK, 4))
+c_o1_b += [atom(hx, hy, 'H', 13, c_o1_H) for hx, hy in c_o1_hs] + [atom(*c_o1_c1, 'C', 20, c_o1_C), atom(*c_o1_c2, 'C', 20, c_o1_C)]
+c_o1_b += [c_o1_arc(*c_o1_c1, 32, -120, 0), txt(c_o1_c1[0] + 34, c_o1_c1[1] - 42, '120°', 'start', 15, True, PUR)]
+# ethyne: linear, 180°
+c_o1_c1, c_o1_c2 = (570, c_o1_cy), (630, c_o1_cy)
+c_o1_b += [line(c_o1_c1[0], c_o1_cy + o, c_o1_c2[0], c_o1_cy + o, INK, 3.5) for o in (-8, 0, 8)]
+c_o1_b += [line(512, c_o1_cy, c_o1_c1[0], c_o1_cy, INK, 4), line(c_o1_c2[0], c_o1_cy, 688, c_o1_cy, INK, 4), atom(512, c_o1_cy, 'H', 13, c_o1_H), atom(688, c_o1_cy, 'H', 13, c_o1_H),
+      atom(*c_o1_c1, 'C', 20, c_o1_C), atom(*c_o1_c2, 'C', 20, c_o1_C), c_o1_arc(*c_o1_c1, 30, -180, 0), txt(c_o1_c1[0], c_o1_c1[1] - 40, '180°', 'middle', 15, True, PUR)]
+for c_o1_cxs, c_o1_kind, c_o1_form in ((120, 'Einfachbindung, tetraedrisch', 'CₙH₂ₙ₊₂'), (360, 'Doppelbindung, eben', 'CₙH₂ₙ'), (600, 'Dreifachbindung, linear', 'CₙH₂ₙ₋₂')):
+    c_o1_b += [txt(c_o1_cxs, 262, c_o1_kind, 'middle', 14), txt(c_o1_cxs, 300, c_o1_form, 'middle', 19, True)]
+c_o1_b.append(txt(16, 330, 'Keil: Bindung nach vorn, gestrichelt: nach hinten', 'start', 13, False, c_o1_GRY))
+save('c-kohlenwasserstoffe-bau', 720, 340, c_o1_b)
+
+# c-reaktionstypen: substitution (CH4 + Cl2), addition (ethene + Br2), elimination (ethanol -> ethene + water)
+c_o1_b = []
+for c_o1_k, (c_o1_name, c_o1_fill, c_o1_col) in enumerate((('Substitution', '#d3f9d8', c_o1_GRN), ('Addition', '#ffe8cc', c_o1_BRN), ('Eliminierung', '#d0ebff', c_o1_BLU))):
+    c_o1_y = (76, 212, 340)[c_o1_k]
+    c_o1_b += [rect(12, c_o1_y - 20, 120, 40, c_o1_fill, c_o1_col, 2, 10), txt(72, c_o1_y + 5, c_o1_name, 'middle', 14, True)]
+    if c_o1_k: c_o1_b.append(line(12, (144, 272)[c_o1_k - 1], 708, (144, 272)[c_o1_k - 1], c_o1_LGR, 1.5))
+def c_o1_ethene(c_o1_x, c_o1_y, d=48, c_o1_col=INK):
+    """H2C=CH2 with the left C at (x, y)."""
+    c_o1_A = {'a': (c_o1_x, c_o1_y, 'C', c_o1_col), 'b': (c_o1_x + d, c_o1_y, 'C', c_o1_col)}
+    c_o1_B = [('a', 'b', 2, c_o1_col)]
+    for c_o1_k, (c_o1_cx, c_o1_s) in enumerate(((c_o1_x, -1), (c_o1_x + d, 1))):
+        for j, c_o1_a in enumerate((-60, 60)):
+            c_o1_dx, c_o1_dy = c_o1_dir(c_o1_a, 40)
+            c_o1_A[f'h{c_o1_k}{j}'] = (c_o1_cx + c_o1_s * c_o1_dx, c_o1_y + c_o1_dy, 'H', c_o1_col); c_o1_B.append(('a' if c_o1_k == 0 else 'b', f'h{c_o1_k}{j}'))
+    return c_o1_mol(c_o1_A, c_o1_B, 16)
+# row 1
+c_o1_y = 76; c_o1_hl = c_o1_ORA
+c_o1_A = {'c': (190, c_o1_y, 'C', INK), 'u': (190, c_o1_y - 38, 'H', INK), 'd': (190, c_o1_y + 38, 'H', INK), 'l': (152, c_o1_y, 'H', INK), 'r': (228, c_o1_y, 'H', c_o1_hl)}
+c_o1_b += [ring(228, c_o1_y, 13, c_o1_hl, 2, '#fff4e6'), c_o1_mol(c_o1_A, [('c', 'u'), ('c', 'd'), ('c', 'l'), ('c', 'r')], 16), txt(258, c_o1_y + 6, '+', 'middle', 18, True),
+      c_o1_mol({'a': (288, c_o1_y, 'Cl', c_o1_GRN), 'b': (338, c_o1_y, 'Cl', c_o1_GRN)}, [('a', 'b', 1, c_o1_GRN)], 16),
+      c_o1_carr(366, c_o1_y, 424, c_o1_y), txt(395, c_o1_y - 10, 'Licht', 'middle', 13, True)]
+c_o1_A = {'c': (486, c_o1_y, 'C', INK), 'u': (486, c_o1_y - 38, 'H', INK), 'd': (486, c_o1_y + 38, 'H', INK), 'l': (448, c_o1_y, 'H', INK), 'r': (526, c_o1_y, 'Cl', c_o1_GRN)}
+c_o1_b += [ring(526, c_o1_y, 15, c_o1_GRN, 2, '#ebfbee'), c_o1_mol(c_o1_A, [('c', 'u'), ('c', 'd'), ('c', 'l'), ('c', 'r')], 16), txt(558, c_o1_y + 6, '+', 'middle', 18, True),
+      ring(586, c_o1_y, 13, c_o1_hl, 2, '#fff4e6'), c_o1_mol({'a': (586, c_o1_y, 'H', c_o1_hl), 'b': (632, c_o1_y, 'Cl', c_o1_GRN)}, [('a', 'b')], 16)]
+# row 2
+c_o1_y = 212
+c_o1_b += [c_o1_ethene(190, c_o1_y), txt(276, c_o1_y + 6, '+', 'middle', 18, True),
+      c_o1_mol({'a': (306, c_o1_y, 'Br', c_o1_BRN), 'b': (358, c_o1_y, 'Br', c_o1_BRN)}, [('a', 'b', 1, c_o1_BRN)], 16),
+      c_o1_carr(384, c_o1_y, 450, c_o1_y), txt(417, c_o1_y + 26, '2 → 1 Molekül', 'middle', 13, False, c_o1_GRY)]
+c_o1_A = {'l': (478, c_o1_y, 'Br', c_o1_BRN), 'a': (522, c_o1_y, 'C', INK), 'b': (568, c_o1_y, 'C', INK), 'r': (612, c_o1_y, 'Br', c_o1_BRN),
+     'au': (522, c_o1_y - 38, 'H', INK), 'ad': (522, c_o1_y + 38, 'H', INK), 'bu': (568, c_o1_y - 38, 'H', INK), 'bd': (568, c_o1_y + 38, 'H', INK)}
+c_o1_b.append(c_o1_mol(c_o1_A, [('l', 'a', 1, c_o1_BRN), ('a', 'b'), ('b', 'r', 1, c_o1_BRN), ('a', 'au'), ('a', 'ad'), ('b', 'bu'), ('b', 'bd')], 16))
+# row 3: ethanol with OH (C1) and one H (C2) in a dashed box
+c_o1_y = 340
+c_o1_A = {'c2': (190, c_o1_y - 14, 'C', INK), 'c1': (238, c_o1_y - 14, 'C', INK), 'h2l': (152, c_o1_y - 14, 'H', INK), 'h2u': (190, c_o1_y - 52, 'H', INK), 'h2d': (190, c_o1_y + 26, 'H', c_o1_BLU),
+     'h1u': (238, c_o1_y - 52, 'H', INK), 'h1r': (276, c_o1_y - 14, 'H', INK), 'o': (238, c_o1_y + 26, 'O', c_o1_BLU), 'ho': (276, c_o1_y + 26, 'H', c_o1_BLU)}
+c_o1_b += [rect(176, c_o1_y + 11, 114, 30, 'none', c_o1_BLU, 2, 8).replace('/>', ' stroke-dasharray="6 4"/>'),
+      c_o1_mol(c_o1_A, [('c2', 'c1'), ('c2', 'h2l'), ('c2', 'h2u'), ('c2', 'h2d', 1, c_o1_BLU), ('c1', 'h1u'), ('c1', 'h1r'), ('c1', 'o', 1, c_o1_BLU), ('o', 'ho', 1, c_o1_BLU)], 16),
+      c_o1_carr(310, c_o1_y, 430, c_o1_y), txt(370, c_o1_y - 10, 'H₂SO₄, Hitze', 'middle', 13, True), txt(370, c_o1_y + 26, '1 → 2 Moleküle', 'middle', 13, False, c_o1_GRY),
+      c_o1_ethene(476, c_o1_y), txt(570, c_o1_y + 6, '+', 'middle', 18, True), txt(612, c_o1_y + 7, 'H₂O', 'middle', 18, True, c_o1_BLU)]
+save('c-reaktionstypen', 720, 420, c_o1_b)
+
+# c-siedepunkte-alkane: boiling points of the unbranched alkanes C1 to C8, gases up to butane
+def c_o1_smooth(pts, c_o1_col, c_o1_w=3):
+    """Smooth path through the points (Catmull-Rom as cubic Bezier)."""
+    d = f'M{pts[0][0]:.1f} {pts[0][1]:.1f}'
+    for i in range(len(pts) - 1):
+        p0, p1, p2 = pts[max(i - 1, 0)], pts[i], pts[i + 1]; p3 = pts[min(i + 2, len(pts) - 1)]
+        c_o1_c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6); c_o1_c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        d += f' C{c_o1_c1[0]:.1f} {c_o1_c1[1]:.1f} {c_o1_c2[0]:.1f} {c_o1_c2[1]:.1f} {p2[0]:.1f} {p2[1]:.1f}'
+    return f'<path d="{d}" fill="none" stroke="{c_o1_col}" stroke-width="{c_o1_w}" stroke-linecap="round"/>'
+c_o1_X = lambda c_o1_n: 100 + (c_o1_n - 0.5) * 62
+c_o1_Y = lambda c_o1_v: 286 - (c_o1_v + 200) / 350 * 250
+c_o1_bp = [-162, -89, -42, -0.5, 36, 69, 98, 126]
+c_o1_b = [arrow(100, 286, 616, 286, 2.2), arrow(100, 286, 100, 22, 2.2),
+     f'<text x="36" y="160" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 36 160)">Siedepunkt in °C</text>',
+     txt(358, 372, 'Zahl der C-Atome', 'middle', 14, True)]
+for c_o1_v in range(-200, 151, 50):
+    c_o1_b += [line(94, c_o1_Y(c_o1_v), 100, c_o1_Y(c_o1_v), INK, 2), txt(88, c_o1_Y(c_o1_v) + 5, str(c_o1_v).replace('-', '−'), 'end', 13)]
+    if c_o1_v: c_o1_b.append(line(101, c_o1_Y(c_o1_v), 600, c_o1_Y(c_o1_v), '#f1f3f5', 1))
+c_o1_names = ['Methan', 'Ethan', 'Propan', 'Butan', 'Pentan', 'Hexan', 'Heptan', 'Octan']
+for c_o1_n in range(1, 9):
+    c_o1_x = c_o1_X(c_o1_n)
+    c_o1_b += [line(c_o1_x, 286, c_o1_x, 292, INK, 2), txt(c_o1_x, 306, str(c_o1_n), 'middle', 13, True),
+          f'<text x="{c_o1_x + 4:.1f}" y="320" text-anchor="end" font-size="13" transform="rotate(-30 {c_o1_x + 4:.1f} 320)">{c_o1_names[c_o1_n - 1]}</text>']
+c_o1_b += [line(101, c_o1_Y(20), 600, c_o1_Y(20), c_o1_GRY, 1.8, '7 5'), txt(598, c_o1_Y(20) - 8, 'Raumtemperatur (20 °C)', 'end', 13, False, '#495057'),
+      c_o1_smooth([(c_o1_X(c_o1_n + 1), c_o1_Y(c_o1_v)) for c_o1_n, c_o1_v in enumerate(c_o1_bp)], c_o1_GRY, 2.5)]
+for c_o1_n, c_o1_v in enumerate(c_o1_bp, 1):
+    c_o1_col = c_o1_BLU if c_o1_n <= 4 else c_o1_ORA
+    c_o1_vs = f'{c_o1_v:g}'.replace('-', '−').replace('.', ',')
+    c_o1_lx, c_o1_ly, c_o1_anc = (c_o1_X(c_o1_n) + 11, c_o1_Y(c_o1_v) + 5, 'start') if c_o1_n == 1 else (c_o1_X(c_o1_n) + 9, c_o1_Y(c_o1_v) + 20, 'start') if c_o1_n == 4 else (c_o1_X(c_o1_n) - 9, c_o1_Y(c_o1_v) - 9, 'end')
+    c_o1_b += [ring(c_o1_X(c_o1_n), c_o1_Y(c_o1_v), 6, '#ffffff', 2, c_o1_col), txt(c_o1_lx, c_o1_ly, c_o1_vs, c_o1_anc, 13, True, c_o1_col)]
+c_o1_b += [txt(c_o1_X(3.4), c_o1_Y(-150), 'gasförmig bei 20 °C', 'middle', 15, True, c_o1_BLU), txt(c_o1_X(3.6), c_o1_Y(80), 'flüssig bei 20 °C', 'middle', 15, True, c_o1_ORA)]
+save('c-siedepunkte-alkane', 640, 380, c_o1_b)
+
+# c-name-bauplan: 3-Methylbutan-2-ol split into prefix, parent name and ending, each pointing to its part of the molecule
+c_o1_parts = (('3-Methyl', c_o1_ORA, '#fff4e6', 130, 'Vorsilbe', 'Rest + Nummer', 110),
+         ('butan', c_o1_BLU, '#e7f5ff', 96, 'Stammname', '4 C, -an = gesättigt', 320),
+         ('-2-ol', c_o1_GRN, '#ebfbee', 76, 'Endung', 'OH an C2', 530))
+c_o1_b = []; c_o1_x = 320 - (130 + 96 + 76 + 8) / 2
+for c_o1_name, c_o1_col, c_o1_fill, c_o1_w, c_o1_t1, c_o1_t2, c_o1_lx in c_o1_parts:
+    c_o1_b += [rect(c_o1_x, 18, c_o1_w, 44, c_o1_fill, c_o1_col, 2.2, 8), txt(c_o1_x + c_o1_w / 2, 48, c_o1_name, 'middle', 22, True, c_o1_col),
+          line(c_o1_x + c_o1_w / 2, 62, c_o1_lx, 84, c_o1_col, 1.8), rect(c_o1_lx - 95, 84, 190, 48, c_o1_fill, c_o1_col, 1.8, 10),
+          txt(c_o1_lx, 104, c_o1_t1, 'middle', 14, True, c_o1_col), txt(c_o1_lx, 123, c_o1_t2, 'middle', 13, False, INK)]
+    c_o1_x += c_o1_w + 4
+c_o1_cy = 296
+c_o1_A = {4: (200, c_o1_cy, 'CH₃', c_o1_BLU), 3: (290, c_o1_cy, 'CH', c_o1_BLU), 2: (380, c_o1_cy, 'CH', c_o1_BLU), 1: (470, c_o1_cy, 'CH₃', c_o1_BLU),
+     'm': (290, c_o1_cy - 72, 'CH₃', c_o1_ORA), 'o': (380, c_o1_cy - 72, 'OH', c_o1_GRN)}
+c_o1_b += [c_o1_mol(c_o1_A, [(4, 3, 1, c_o1_BLU), (3, 2, 1, c_o1_BLU), (2, 1, 1, c_o1_BLU), (3, 'm', 1, c_o1_ORA), (2, 'o', 1, c_o1_GRN)], 19)]
+c_o1_b += [txt(c_o1_A[c_o1_n][0], c_o1_cy + 32, str(c_o1_n), 'middle', 14, True, c_o1_BLU) for c_o1_n in (1, 2, 3, 4)]
+c_o1_b += [c_o1_carr(110, 134, 266, 212, c_o1_ORA, 2), c_o1_carr(335, 134, 335, 280, c_o1_BLU, 2), c_o1_carr(530, 134, 404, 212, c_o1_GRN, 2),
+      txt(560, 302, 'C₅H₁₂O', 'start', 15, True, c_o1_GRY)]
+save('c-name-bauplan', 640, 360, c_o1_b)
+
+# c-hauptkette: 2,4-Dimethylhexan; the longest chain (6 C, red) turns the corner through the ethyl branch
+c_o1_y = 204
+c_o1_A = {'a': (150, c_o1_y, 'CH₃', '#495057'), 'b': (250, c_o1_y, 'CH', c_o1_RED), 'c': (350, c_o1_y, 'CH₂', c_o1_RED), 'd': (450, c_o1_y, 'CH', c_o1_RED), 'e': (550, c_o1_y, 'CH₃', c_o1_RED),
+     'f': (250, c_o1_y - 76, 'CH₂', c_o1_RED), 'g': (250, c_o1_y - 152, 'CH₃', c_o1_RED), 'h': (450, c_o1_y + 80, 'CH₃', '#495057')}
+c_o1_b = [rect(106, 172, 488, 66, 'none', c_o1_GRY, 1.6, 14).replace('/>', ' stroke-dasharray="7 5"/>'), txt(594, 162, 'geradeaus nur 5 C', 'end', 13, False, c_o1_GRY),
+     c_o1_mol(c_o1_A, [('a', 'b', 1, '#495057'), ('b', 'c', 1, c_o1_RED), ('c', 'd', 1, c_o1_RED), ('d', 'e', 1, c_o1_RED), ('b', 'f', 1, c_o1_RED), ('f', 'g', 1, c_o1_RED), ('d', 'h', 1, '#495057')], 19).replace(f'stroke="{c_o1_RED}" stroke-width="2.4"', f'stroke="{c_o1_RED}" stroke-width="4.5"')]
+for c_o1_k, c_o1_n in zip('edcb', (1, 2, 3, 4)): c_o1_b.append(txt(c_o1_A[c_o1_k][0] + 20, c_o1_y + 28, str(c_o1_n), 'middle', 13, True, c_o1_RED))
+for c_o1_k, c_o1_n in zip('fg', (5, 6)): c_o1_b.append(txt(c_o1_A[c_o1_k][0] + 38, c_o1_A[c_o1_k][1] + 6, str(c_o1_n), 'middle', 13, True, c_o1_RED))
+c_o1_b += [txt(150, 162, 'Methyl', 'middle', 13, True, '#495057'), txt(480, c_o1_y + 86, 'Methyl', 'start', 13, True, '#495057'),
+      txt(320, 340, 'Hauptkette: 6 C → Hexan; Methyl an C2 und C4 → 2,4-Dimethylhexan', 'middle', 14, True)]
+save('c-hauptkette', 640, 360, c_o1_b)
+
+# c-rangfolge-gruppen: rank order of the functional groups with ending and prefix
+c_o1_rows = [('Carbonsäure', '–COOH', '-säure', 'Carboxy-'), ('Ester', '–COO–R', '-oat', '–'), ('Amid', '–CO–NH₂', '-amid', '–'),
+        ('Aldehyd', '–CHO', '-al', 'Oxo-'), ('Keton', '&gt;C=O', '-on', 'Oxo-'), ('Alkohol', '–OH', '-ol', 'Hydroxy-'), ('Amin', '–NH₂', '-amin', 'Amino-')]
+c_o1_cols = ((64, 'Gruppe', INK), (218, 'Formel', INK), (356, 'Endung', c_o1_GRN), (466, 'Vorsilbe', c_o1_ORA))
+c_o1_b = [txt(c_o1_x, 36, h, 'start', 14, True, c_o1_c) for c_o1_x, h, c_o1_c in c_o1_cols] + [line(56, 48, 584, 48, INK, 2)]
+for c_o1_k, c_o1_row in enumerate(c_o1_rows):
+    c_o1_y = 80 + c_o1_k * 38
+    if c_o1_k % 2 == 0: c_o1_b.append(rect(56, c_o1_y - 24, 528, 36, '#f8f9fa', '#f8f9fa', 0, 6))
+    for (c_o1_x, c_o1__, c_o1_c), c_o1_v in zip(c_o1_cols, c_o1_row):
+        c_o1_b.append(txt(c_o1_x, c_o1_y, c_o1_v, 'start', 15, c_o1_x != 64, c_o1_c if c_o1_x > 300 and c_o1_v != '–' else INK))
+c_o1_b += [c_o1_carr(34, 318, 34, 62, INK, 2.5), f'<text x="22" y="190" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 22 190)">Rang</text>',
+      line(56, 336, 584, 336, c_o1_LGR, 1.5),
+      txt(300, 366, 'Nur Vorsilben: Halogene (Chlor-, Brom-), Alkylreste (Methyl-)', 'middle', 14),
+      f'<text x="300" y="404" text-anchor="middle" font-size="15" font-weight="800">HO–CH(CH₃)–COOH → 2-<tspan fill="{c_o1_ORA}">Hydroxy</tspan>propan<tspan fill="{c_o1_GRN}">säure</tspan></text>']
+save('c-rangfolge-gruppen', 600, 440, c_o1_b)
+
+# c-alkohol-einteilung: primary, secondary, tertiary alcohol by the C neighbours of the OH-bearing C
+c_o1_b = []
+c_o1_spec = (('primär', 'Propan-1-ol', 150, {'l': 'CH₂', 'u': 'H', 'r': 'H'}, '1 C-Nachbar, 2 H', 'C₃H₈O'),
+        ('sekundär', 'Propan-2-ol', 380, {'l': 'CH₃', 'u': 'H', 'r': 'CH₃'}, '2 C-Nachbarn, 1 H', 'C₃H₈O'),
+        ('tertiär', '2-Methylpropan-2-ol', 610, {'l': 'CH₃', 'u': 'CH₃', 'r': 'CH₃'}, '3 C-Nachbarn, 0 H', 'C₄H₁₀O'))
+for c_o1_k, (c_o1_t, c_o1_name, c_o1_cx, c_o1_nb, c_o1_cnt, c_o1_f) in enumerate(c_o1_spec):
+    c_o1_cy = 150
+    c_o1_pos = {'l': (c_o1_cx - 58, c_o1_cy), 'u': (c_o1_cx, c_o1_cy - 56), 'r': (c_o1_cx + 58, c_o1_cy)}
+    c_o1_A = {'c': (c_o1_cx, c_o1_cy, 'C', INK), 'o': (c_o1_cx, c_o1_cy + 62, 'OH', c_o1_RED)}
+    c_o1_B = [('c', 'o', 1, c_o1_RED)]
+    for c_o1_key, c_o1_lbl in c_o1_nb.items():
+        c_o1_A[c_o1_key] = (*c_o1_pos[c_o1_key], c_o1_lbl, INK if c_o1_lbl == 'H' else c_o1_BLU); c_o1_B.append(('c', c_o1_key))
+    if c_o1_k == 0: c_o1_A['x'] = (c_o1_cx - 114, c_o1_cy, 'CH₃', INK); c_o1_B.append(('l', 'x'))
+    c_o1_b += [txt(c_o1_cx, 34, c_o1_t, 'middle', 17, True), txt(c_o1_cx, 56, c_o1_name, 'middle', 13), ring(c_o1_cx, c_o1_cy, 17, '#f59f00', 2, c_o1_YEL), c_o1_mol(c_o1_A, c_o1_B, 18),
+          txt(c_o1_cx, 266, c_o1_cnt, 'middle', 15, True), txt(c_o1_cx, 290, c_o1_f, 'middle', 14, False, c_o1_GRY)]
+    if c_o1_k: c_o1_b.append(line((268, 496)[c_o1_k - 1], 30, (268, 496)[c_o1_k - 1], 296, c_o1_LGR, 1.5))
+save('c-alkohol-einteilung', 720, 320, c_o1_b)
+
+# c-oxidationsreihe: primary alcohol -> aldehyde -> acid, secondary -> ketone, tertiary not oxidised; oxidation numbers of the functional C
+def c_o1_form(c_o1_x, c_o1_y, pre, fun, c_o1_name, oz, fs=18):
+    """Condensed formula pre + fun starting at x, name above, oxidation-number badge under the first C of fun."""
+    bx = c_o1_x + c_o1_width(pre, fs) + 0.37 * fs
+    return (txt(c_o1_x, c_o1_y, pre + fun, 'start', fs, True) + txt(c_o1_x, c_o1_y - 30, c_o1_name, 'start', 13, False, '#495057')
+            + line(bx, c_o1_y + 6, bx, c_o1_y + 14, c_o1_GRY, 1.5) + ring(bx, c_o1_y + 30, 15, PUR, 2, '#e5dbff') + txt(bx, c_o1_y + 35, oz, 'middle', 13, True))
+def c_o1_stop(c_o1_x, c_o1_y, note):
+    return (c_o1_carr(c_o1_x, c_o1_y, c_o1_x + 48, c_o1_y) + line(c_o1_x + 58, c_o1_y - 9, c_o1_x + 76, c_o1_y + 9, c_o1_RED, 4) + line(c_o1_x + 58, c_o1_y + 9, c_o1_x + 76, c_o1_y - 9, c_o1_RED, 4)
+            + txt(c_o1_x + 86, c_o1_y + 5, note, 'start', 14, True, c_o1_RED))
+c_o1_b = []
+for c_o1_k, (c_o1_lbl, c_o1_fill) in enumerate((('primär', '#d3f9d8'), ('sekundär', '#fff3bf'), ('tertiär', '#ffe3e3'))):
+    c_o1_y = 84 + c_o1_k * 116
+    c_o1_b += [rect(12, c_o1_y - 22, 92, 36, c_o1_fill, INK, 1.6, 10), txt(58, c_o1_y + 2, c_o1_lbl, 'middle', 14, True)]
+    if c_o1_k: c_o1_b.append(line(12, c_o1_y - 62, 708, c_o1_y - 62, c_o1_LGR, 1.5))
+c_o1_y = 84
+c_o1_b += [c_o1_form(122, c_o1_y, 'CH₃–', 'CH₂–OH', 'Ethanol', '−1'), c_o1_carr(250, c_o1_y - 6, 312, c_o1_y - 6), txt(281, c_o1_y - 16, 'Oxidation', 'middle', 13, True),
+      c_o1_form(322, c_o1_y, 'CH₃–', 'CHO', 'Ethanal', '+1'), c_o1_carr(420, c_o1_y - 6, 482, c_o1_y - 6), txt(451, c_o1_y - 16, 'Oxidation', 'middle', 13, True),
+      c_o1_form(492, c_o1_y, 'CH₃–', 'COOH', 'Essigsäure', '+3')]
+c_o1_y = 200
+c_o1_b += [c_o1_form(122, c_o1_y, 'CH₃–', 'CH(OH)–CH₃', 'Propan-2-ol', '0'), c_o1_carr(300, c_o1_y - 6, 362, c_o1_y - 6), txt(331, c_o1_y - 16, 'Oxidation', 'middle', 13, True),
+      c_o1_form(372, c_o1_y, 'CH₃–', 'CO–CH₃', 'Propanon', '+2'), c_o1_stop(500, c_o1_y - 6, 'kein H am C')]
+c_o1_y = 316
+c_o1_b += [c_o1_form(122, c_o1_y, '(CH₃)₃', 'C–OH', '2-Methylpropan-2-ol', '+1'), c_o1_stop(250, c_o1_y - 6, 'keine Oxidation')]
+c_o1_b.append(txt(360, 390, 'Kreis: Oxidationszahl des C-Atoms mit der funktionellen Gruppe; jeder Schritt +2', 'middle', 13, False, '#495057'))
+save('c-oxidationsreihe', 720, 400, c_o1_b)
+
+# c-halbacetal: aldehyde + alcohol -> hemiacetal; 5-hydroxypentanal closes a six-membered ring the same way
+c_o1_y = 112
+c_o1_A = {'c': (84, c_o1_y, 'C', INK), 'o': (84, c_o1_y - 50, 'O', c_o1_RED), 'r': (42, c_o1_y + 26, 'R', INK), 'h': (126, c_o1_y + 26, 'H', INK)}
+c_o1_b = [txt(340, 30, 'Aldehyd + Alkohol ⇌ Halbacetal', 'middle', 15, True), c_o1_mol(c_o1_A, [('c', 'o', 2, c_o1_RED), ('c', 'r'), ('c', 'h')], 18),
+     txt(166, c_o1_y + 6, '+', 'middle', 20, True),
+     c_o1_mol({'h': (200, c_o1_y, 'H', INK), 'o': (242, c_o1_y, 'O', c_o1_BLU), 'r': (286, c_o1_y, 'R′', INK)}, [('h', 'o'), ('o', 'r')], 18),
+     c_o1_eq(320, 384, c_o1_y), txt(352, c_o1_y + 30, 'Addition,', 'middle', 13, False, '#495057'), txt(352, c_o1_y + 47, 'kein Wasser frei', 'middle', 13, False, '#495057')]
+c_o1_A = {'c': (466, c_o1_y, 'C', INK), 'r': (420, c_o1_y, 'R', INK), 'h': (466, c_o1_y - 50, 'H', INK), 'o': (466, c_o1_y + 52, 'O', c_o1_RED), 'oh': (508, c_o1_y + 52, 'H', INK),
+     'ob': (512, c_o1_y, 'O', c_o1_BLU), 'rb': (556, c_o1_y, 'R′', INK)}
+c_o1_b += [ring(466, c_o1_y, 17, '#f59f00', 2, c_o1_YEL), c_o1_mol(c_o1_A, [('c', 'r'), ('c', 'h'), ('c', 'o', 1, c_o1_RED), ('o', 'oh'), ('c', 'ob'), ('ob', 'rb')], 18),
+      lab(480, c_o1_y + 12, 548, c_o1_y + 58, 'Halbacetal-C', 'start', True)]
+c_o1_b.append(line(20, 206, 660, 206, c_o1_LGR, 1.5))
+def c_o1_hexpos(c_o1_cx, c_o1_cy, r): return [(c_o1_cx + r * math.cos(math.radians(c_o1_a)), c_o1_cy + r * math.sin(math.radians(c_o1_a))) for c_o1_a in (-30, -90, -150, 150, 90, 30)]
+# open chain, bent: C1 upper right, C2..C5, the C5 hydroxyl O where the ring O will be
+c_o1_P = c_o1_hexpos(150, 318, 66)
+c_o1_A = {1: (*c_o1_P[0], 'C', c_o1_RED), 2: (*c_o1_P[1], 'CH₂', INK), 3: (*c_o1_P[2], 'CH₂', INK), 4: (*c_o1_P[3], 'CH₂', INK), 5: (*c_o1_P[4], 'CH₂', INK), 'o5': (*c_o1_P[5], 'O', c_o1_BLU),
+     'h5': (c_o1_P[5][0] + 42, c_o1_P[5][1], 'H', INK), 'o1': (c_o1_P[0][0] + 46, c_o1_P[0][1], 'O', c_o1_RED), 'h1': (c_o1_P[0][0], c_o1_P[0][1] - 44, 'H', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [(1, 2), (2, 3), (3, 4), (4, 5), (5, 'o5'), ('o5', 'h5'), (1, 'o1', 2, c_o1_RED), (1, 'h1')], 17),
+      f'<path d="M{c_o1_P[5][0] + 8:.1f} {c_o1_P[5][1] - 14:.1f} Q{c_o1_P[5][0] + 30:.1f} {(c_o1_P[0][1] + c_o1_P[5][1]) / 2:.1f} {c_o1_P[0][0] + 10:.1f} {c_o1_P[0][1] + 16:.1f}" fill="none" stroke="{c_o1_BLU}" stroke-width="2.2"/>',
+      f'<polygon points="{c_o1_P[0][0] + 10:.1f},{c_o1_P[0][1] + 15:.1f} {c_o1_P[0][0] + 9:.1f},{c_o1_P[0][1] + 28:.1f} {c_o1_P[0][0] + 19:.1f},{c_o1_P[0][1] + 23:.1f}" fill="{c_o1_BLU}"/>']
+c_o1_b += [txt(150 + (px - 150) * 0.56, 318 + (py - 318) * 0.56 + 5, str(c_o1_n), 'middle', 13, True, c_o1_GRY) for c_o1_n, (px, py) in zip((1, 2, 3, 4, 5), c_o1_P[:5])]
+c_o1_b += [
+      txt(150, 412, '5-Hydroxypentanal', 'middle', 14, True), c_o1_carr(300, 318, 376, 318), txt(338, 306, 'Ringschluss', 'middle', 13, True)]
+# ring
+c_o1_Q = c_o1_hexpos(520, 318, 66)
+c_o1_A = {1: (*c_o1_Q[0], 'C', INK), 2: (*c_o1_Q[1], 'CH₂', INK), 3: (*c_o1_Q[2], 'CH₂', INK), 4: (*c_o1_Q[3], 'CH₂', INK), 5: (*c_o1_Q[4], 'CH₂', INK), 'o': (*c_o1_Q[5], 'O', c_o1_BLU),
+     'oh': (c_o1_Q[0][0] + 54, c_o1_Q[0][1], 'OH', c_o1_RED), 'h': (c_o1_Q[0][0], c_o1_Q[0][1] - 44, 'H', INK)}
+c_o1_b += [ring(*c_o1_Q[0], 17, '#f59f00', 2, c_o1_YEL), c_o1_mol(c_o1_A, [(1, 2), (2, 3), (3, 4), (4, 5), (5, 'o'), ('o', 1, 1, c_o1_BLU), (1, 'oh', 1, c_o1_RED), (1, 'h')], 17),
+      txt(520, 412, 'Sechsring: 5 C + 1 O', 'middle', 14, True)]
+c_o1_b += [txt(520 + (px - 520) * 0.56, 318 + (py - 318) * 0.56 + 5, str(c_o1_n), 'middle', 13, True, c_o1_GRY) for c_o1_n, (px, py) in zip((1, 2, 3, 4, 5), c_o1_Q[:5])]
+save('c-halbacetal', 680, 420, c_o1_b)
+
+# c-veresterung: acetic acid + ethanol <=> ethyl ethanoate + water; water from acid OH + alcohol H; cut at C(=O)-O
+c_o1_y = 96
+c_o1_A = {'m': (28, c_o1_y, 'CH₃', INK), 'c': (70, c_o1_y, 'C', INK), 'od': (70, c_o1_y - 46, 'O', INK), 'o': (118, c_o1_y, 'O', c_o1_BLU), 'h': (152, c_o1_y, 'H', c_o1_BLU),
+     'ha': (198, c_o1_y, 'H', c_o1_BLU), 'oa': (232, c_o1_y, 'O', c_o1_GRN), 'c1': (272, c_o1_y, 'CH₂', INK), 'c2': (318, c_o1_y, 'CH₃', INK)}
+c_o1_b = [rect(104, c_o1_y - 17, 108, 34, 'none', c_o1_BLU, 2, 8).replace('/>', ' stroke-dasharray="6 4"/>'),
+     c_o1_mol(c_o1_A, [('m', 'c'), ('c', 'od', 2), ('c', 'o'), ('o', 'h', 1, c_o1_BLU), ('ha', 'oa'), ('oa', 'c1'), ('c1', 'c2')], 16),
+     txt(175, c_o1_y + 6, '+', 'middle', 18, True), c_o1_eq(342, 414, c_o1_y), txt(377, c_o1_y - 26, 'Kondensation (H⁺)', 'middle', 13, True), txt(377, c_o1_y + 32, 'Hydrolyse', 'middle', 13, True)]
+c_o1_A = {'m': (444, c_o1_y, 'CH₃', INK), 'c': (486, c_o1_y, 'C', INK), 'od': (486, c_o1_y - 46, 'O', INK), 'o': (526, c_o1_y, 'O', c_o1_GRN), 'c1': (566, c_o1_y, 'CH₂', INK), 'c2': (612, c_o1_y, 'CH₃', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [('m', 'c'), ('c', 'od', 2), ('c', 'o'), ('o', 'c1'), ('c1', 'c2')], 16), txt(640, c_o1_y + 6, '+', 'middle', 18, True), txt(680, c_o1_y + 6, 'H₂O', 'middle', 16, True, c_o1_BLU),
+      f'<path d="M158 {c_o1_y + 17} V{c_o1_y + 56} H680 V{c_o1_y + 24}" fill="none" stroke="{c_o1_BLU}" stroke-width="1.6" stroke-dasharray="5 4"/>',
+      f'<polygon points="680,{c_o1_y + 16} 675,{c_o1_y + 26} 685,{c_o1_y + 26}" fill="{c_o1_BLU}"/>',
+      txt(24, 34, 'Essigsäure', 'start', 13, False, '#495057'), txt(194, 34, 'Ethanol', 'start', 13, False, '#495057'),
+      line(20, 178, 700, 178, c_o1_LGR, 1.5), txt(360, 206, 'Ester zerlegen: Schnitt zwischen Carbonyl-C und Brücken-O', 'middle', 14, True)]
+c_o1_y = 266
+c_o1_A = {'m': (190, c_o1_y, 'CH₃', INK), 'c': (244, c_o1_y, 'C', INK), 'od': (244, c_o1_y - 50, 'O', INK), 'o': (304, c_o1_y, 'O', c_o1_GRN), 'c1': (356, c_o1_y, 'CH₂', INK), 'c2': (412, c_o1_y, 'CH₃', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [('m', 'c'), ('c', 'od', 2), ('c', 'o'), ('o', 'c1'), ('c1', 'c2')], 19), line(274, c_o1_y - 34, 274, c_o1_y + 30, c_o1_RED, 3, '7 5'),
+      txt(262, c_o1_y + 52, '+ OH → Säure (Teil mit C=O)', 'end', 14, True, '#495057'), txt(288, c_o1_y + 52, '+ H → Alkohol', 'start', 14, True, '#495057'),
+      txt(590, c_o1_y - 6, 'Ethylethanoat', 'middle', 15, True), txt(590, c_o1_y + 16, '(Essigsäureethylester)', 'middle', 13, False, '#495057')]
+save('c-veresterung', 720, 360, c_o1_b)
+
+# c-amidbildung: acetic acid + methylamine -> N-methylacetamide + water; planar amide group with partial C-N double bond
+c_o1_y = 96
+c_o1_A = {'m': (28, c_o1_y, 'CH₃', INK), 'c': (70, c_o1_y, 'C', INK), 'od': (70, c_o1_y - 46, 'O', INK), 'o': (118, c_o1_y, 'O', c_o1_BLU), 'h': (152, c_o1_y, 'H', c_o1_BLU),
+     'ha': (198, c_o1_y, 'H', c_o1_BLU), 'n': (234, c_o1_y, 'N', c_o1_BLU), 'hn': (234, c_o1_y + 40, 'H', INK), 'c1': (278, c_o1_y, 'CH₃', INK)}
+c_o1_b = [rect(104, c_o1_y - 17, 108, 34, 'none', c_o1_BLU, 2, 8).replace('/>', ' stroke-dasharray="6 4"/>'),
+     c_o1_mol(c_o1_A, [('m', 'c'), ('c', 'od', 2), ('c', 'o'), ('o', 'h', 1, c_o1_BLU), ('ha', 'n'), ('n', 'hn'), ('n', 'c1')], 16),
+     txt(175, c_o1_y + 6, '+', 'middle', 18, True), c_o1_carr(312, c_o1_y, 376, c_o1_y),
+     txt(24, 34, 'Essigsäure', 'start', 13, False, '#495057'), txt(194, 34, 'Methylamin', 'start', 13, False, '#495057'), txt(398, 34, 'N-Methylacetamid', 'start', 13, False, '#495057')]
+c_o1_A = {'m': (404, c_o1_y, 'CH₃', INK), 'c': (446, c_o1_y, 'C', INK), 'od': (446, c_o1_y - 46, 'O', INK), 'n': (488, c_o1_y, 'N', c_o1_BLU), 'hn': (488, c_o1_y + 40, 'H', INK), 'c1': (532, c_o1_y, 'CH₃', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [('m', 'c'), ('c', 'od', 2), ('c', 'n'), ('n', 'hn'), ('n', 'c1')], 16), txt(570, c_o1_y + 6, '+', 'middle', 18, True), txt(612, c_o1_y + 6, 'H₂O', 'middle', 16, True, c_o1_BLU),
+      f'<path d="M158 {c_o1_y + 17} V{c_o1_y + 64} H612 V{c_o1_y + 24}" fill="none" stroke="{c_o1_BLU}" stroke-width="1.6" stroke-dasharray="5 4"/>',
+      f'<polygon points="612,{c_o1_y + 16} 607,{c_o1_y + 26} 617,{c_o1_y + 26}" fill="{c_o1_BLU}"/>', line(20, 186, 700, 186, c_o1_LGR, 1.5)]
+# enlarged amide group in its plane
+c_o1_cx, c_o1_cy = 230, 274
+c_o1_b.append('<polygon points="150,204 400,204 370,370 120,370" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.6"/>')
+c_o1_A = {'c': (c_o1_cx, c_o1_cy, 'C', INK), 'o': (c_o1_cx, c_o1_cy - 54, 'O', INK), 'ca': (c_o1_cx - 56, c_o1_cy + 32, 'CH₃', INK), 'n': (c_o1_cx + 58, c_o1_cy + 32, 'N', c_o1_BLU),
+     'hn': (c_o1_cx + 58, c_o1_cy + 84, 'H', INK), 'cb': (c_o1_cx + 114, c_o1_cy, 'CH₃', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [('c', 'o', 2), ('c', 'ca'), ('c', 'n', 2, INK, 'part'), ('n', 'hn'), ('n', 'cb')], 19),
+      dots([(c_o1_cx + 36, c_o1_cy + 58), (c_o1_cx + 44, c_o1_cy + 64)], 3.2, c_o1_BLU),
+      f'<path d="M{c_o1_cx + 30} {c_o1_cy + 66} Q{c_o1_cx + 4} {c_o1_cy + 50} {c_o1_cx + 22} {c_o1_cy + 26}" fill="none" stroke="{c_o1_RED}" stroke-width="2"/>',
+      f'<polygon points="{c_o1_cx + 25},{c_o1_cy + 20} {c_o1_cx + 16},{c_o1_cy + 27} {c_o1_cx + 26},{c_o1_cy + 31}" fill="{c_o1_RED}"/>',
+      txt(388, 226, 'eben', 'end', 14, True, c_o1_GRY),
+      txt(440, 248, 'C–N: Teil-Doppelbindung', 'start', 15, True), txt(440, 284, 'C–N nicht frei drehbar', 'start', 15, True),
+      txt(440, 320, 'N nicht basisch', 'start', 15, True, c_o1_BLU), txt(440, 350, 'Elektronenpaar am N wird geteilt', 'start', 13, False, '#495057')]
+save('c-amidbildung', 720, 380, c_o1_b)
+
+# c-phosphodiester: a phosphate links C3' of one deoxyribose to C5' of the next, one negative charge
+def c_o1_sugar(c_o1_c3x, c_o1_c3y, r=46):
+    """Deoxyribose pentagon (ring O on top) placed so that C3' sits at (c3x, c3y); returns the vertex dict."""
+    c_o1_cx, c_o1_cy = c_o1_c3x - r * math.cos(math.radians(126)), c_o1_c3y - r * math.sin(math.radians(126))
+    c_o1_v = {c_o1_n: (c_o1_cx + r * math.cos(math.radians(c_o1_a)), c_o1_cy + r * math.sin(math.radians(c_o1_a))) for c_o1_n, c_o1_a in (('O', -90), ('1', -18), ('2', 54), ('3', 126), ('4', 198))}
+    return c_o1_v
+c_o1_POR = '#e8590c'
+c_o1_b = []
+for c_o1_top, (c_o1_c3x, c_o1_c3y) in ((True, (300, 150)), (False, (358, 432))):
+    c_o1_v = c_o1_sugar(c_o1_c3x, c_o1_c3y)
+    c_o1_A = {'O': (*c_o1_v['O'], 'O', INK), **{c_o1_k: (*c_o1_v[c_o1_k], '', INK) for c_o1_k in '1234'}}
+    c_o1_c5 = (c_o1_v['4'][0] - 40, c_o1_v['4'][1] - 34) if c_o1_top else None
+    c_o1_b.append(c_o1_mol(c_o1_A, [('O', '1'), ('1', '2'), ('2', '3'), ('3', '4'), ('4', 'O')], 17, 3))
+    c_o1_x1, c_o1_y1 = c_o1_v['1']
+    c_o1_b += [line(c_o1_x1, c_o1_y1, c_o1_x1 + 24, c_o1_y1, INK, 3), rect(c_o1_x1 + 24, c_o1_y1 - 16, 62, 32, '#e7f5ff', c_o1_BLU, 2, 8), txt(c_o1_x1 + 55, c_o1_y1 + 5, 'Base', 'middle', 14, True)]
+    for c_o1_k, (c_o1_dx, c_o1_dy, c_o1_anc) in {'1': (0, -14, 'middle'), '2': (8, 22, 'start'), '3': (-10, 20, 'end'), '4': (-10, 22, 'end')}.items():
+        c_o1_b.append(txt(c_o1_v[c_o1_k][0] + c_o1_dx, c_o1_v[c_o1_k][1] + c_o1_dy, f'C{c_o1_k}′', c_o1_anc, 13, True, '#495057'))
+    if c_o1_top:
+        c_o1_A = {'4': (*c_o1_v['4'], '', INK), 'c5': (240, 62, 'CH₂', INK)}
+        c_o1_b += [c_o1_mol(c_o1_A, [('4', 'c5')], 17, 3), txt(240, 40, 'C5′', 'middle', 13, True, '#495057')]
+        c_o1_b.append(line(214, 62, 186, 62, c_o1_GRY, 2.5, '4 4'))
+    else:
+        c_o1_b.append(line(c_o1_c3x, c_o1_c3y, c_o1_c3x, 476, c_o1_GRY, 2.5, '4 4'))
+        c_o1_lower4 = c_o1_v['4']
+c_o1_A = {'c3': (300, 150, '', INK), 'o3': (300, 202, 'O', c_o1_POR), 'p': (300, 256, '', INK), 'od': (240, 256, 'O', INK), 'om': (360, 256, f'O<tspan fill="{c_o1_RED}">⁻</tspan>', INK),
+     'o5': (300, 310, 'O', c_o1_POR), 'c5': (300, 360, 'CH₂', INK), 'c4': (*c_o1_lower4, '', INK)}
+c_o1_b += [c_o1_mol(c_o1_A, [('c3', 'o3', 1, c_o1_POR), ('o3', 'p', 1, c_o1_POR), ('p', 'od', 2), ('p', 'om'), ('p', 'o5', 1, c_o1_POR), ('o5', 'c5', 1, c_o1_POR), ('c5', 'c4')], 18, 3.5),
+      ring(300, 256, 16, c_o1_POR, 2.5, '#ffe8cc'), txt(300, 262, 'P', 'middle', 18, True),
+      txt(268, 384, 'C5′', 'end', 13, True, '#495057'),
+      txt(318, 207, 'Ester an C3′', 'start', 13, True, c_o1_POR), txt(318, 315, 'Ester an C5′', 'start', 13, True, c_o1_POR),
+      f'<path d="M222 190 h-8 v130 h8" fill="none" stroke="{c_o1_POR}" stroke-width="2.5"/>',
+      txt(204, 244, 'Phosphodiester:', 'end', 14, True, c_o1_POR), txt(204, 264, 'zwei', 'end', 14, True, c_o1_POR), txt(204, 284, 'Esterbindungen', 'end', 14, True, c_o1_POR),
+      txt(384, 261, '(bei pH 7)', 'start', 13, False, c_o1_RED)]
+save('c-phosphodiester', 560, 480, c_o1_b)
+
+# Chemie, org2
+# ---------------------------------------------------------------- Chemistry figures, group org2 (CG5, CG6, CG7, CG8, CG9, CG9S)
+c_o2_RED, c_o2_BLU, c_o2_GRN, c_o2_ORA, c_o2_GRY, c_o2_LGR, c_o2_DGR = '#e03131', '#1c7ed6', '#2f9e44', '#f76707', '#868e96', '#ced4da', '#495057'
+def c_o2_width(c_o2_s, fs):
+    """Rough rendered width of a label (tags stripped; sub/superscripts narrower)."""
+    plain, depth = '', 0
+    for ch in c_o2_s:
+        if ch == '<': depth += 1
+        elif ch == '>': depth -= 1
+        elif not depth: plain += ch
+    c_o2_w = 0
+    for ch in plain:
+        if ch in '₀₁₂₃₄₅₆₇₈₉⁺⁻′\'': c_o2_w += 0.42
+        elif ch in 'il': c_o2_w += 0.32
+        elif ch.isupper(): c_o2_w += 0.74
+        else: c_o2_w += 0.6
+    return c_o2_w * fs
+def c_o2_trim(c_o2_lbl, ux, uy, fs):
+    """Distance from an atom centre to the edge of its label box along (ux, uy)."""
+    if not c_o2_lbl: return 0
+    hw, hh = c_o2_width(c_o2_lbl, fs) / 2 + 3, fs * 0.5 + 3
+    return min(hw / abs(ux) if abs(ux) > 1e-6 else 1e9, hh / abs(uy) if abs(uy) > 1e-6 else 1e9)
+def c_o2_mol(c_o2_A, c_o2_B, fs=17, c_o2_w=2.4):
+    """Structural formula. A: dict key -> (x, y, label, colour); label '' is a bare skeleton vertex.
+    B: list of (key1, key2[, order[, colour[, kind]]]); order 1, 2, 3; kind 'in' puts the second line of a
+    double bond on the left side of key1 -> key2 only (skeleton style), 'part' draws it dashed."""
+    out = []
+    for bd in c_o2_B:
+        k1, k2 = bd[0], bd[1]
+        order = bd[2] if len(bd) > 2 else 1
+        c_o2_col = bd[3] if len(bd) > 3 else INK
+        c_o2_kind = bd[4] if len(bd) > 4 else ''
+        x1, y1, l1 = c_o2_A[k1][:3]; x2, y2, l2 = c_o2_A[k2][:3]
+        L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+        t1, t2 = c_o2_trim(l1, ux, uy, fs), c_o2_trim(l2, ux, uy, fs)
+        ax, ay, bx, by = x1 + ux * t1, y1 + uy * t1, x2 - ux * t2, y2 - uy * t2
+        nx, ny = -uy, ux
+        if c_o2_kind == 'in':
+            out.append(line(round(ax, 1), round(ay, 1), round(bx, 1), round(by, 1), c_o2_col, c_o2_w))
+            sh = 0.16 * L
+            out.append(line(round(ax + ux * sh + nx * 7, 1), round(ay + uy * sh + ny * 7, 1), round(bx - ux * sh + nx * 7, 1), round(by - uy * sh + ny * 7, 1), c_o2_col, c_o2_w))
+            continue
+        offs = {1: [0], 2: [-3.6, 3.6], 3: [-5.5, 0, 5.5]}[order]
+        for c_o2_k, o in enumerate(offs):
+            dash = '5 4' if (c_o2_kind == 'part' and c_o2_k == 1) else ''
+            out.append(line(round(ax + nx*o, 1), round(ay + ny*o, 1), round(bx + nx*o, 1), round(by + ny*o, 1), c_o2_col, c_o2_w, dash))
+    for x, y, c_o2_lbl, c_o2_col in c_o2_A.values():
+        if c_o2_lbl: out.append(txt(x, y + fs * 0.36, c_o2_lbl, 'middle', fs, True, c_o2_col))
+    return ''.join(out)
+def c_o2_head(x, y, ang, c_o2_col, head=10):
+    return f'<polygon points="{x:.1f},{y:.1f} {x - head*math.cos(ang - .45):.1f},{y - head*math.sin(ang - .45):.1f} {x - head*math.cos(ang + .45):.1f},{y - head*math.sin(ang + .45):.1f}" fill="{c_o2_col}"/>'
+def c_o2_carr(x1, y1, x2, y2, c_o2_col=INK, c_o2_w=2.5, head=10, dash='', both=False):
+    """Straight arrow in any colour; both=True gives a double-headed arrow."""
+    ang = math.atan2(y2 - y1, x2 - x1); s = 0.6 * head if both else 0
+    return (line(round(x1 + s*math.cos(ang), 1), round(y1 + s*math.sin(ang), 1), round(x2 - 0.6*head*math.cos(ang), 1), round(y2 - 0.6*head*math.sin(ang), 1), c_o2_col, c_o2_w, dash)
+            + c_o2_head(x2, y2, ang, c_o2_col, head) + (c_o2_head(x1, y1, ang + math.pi, c_o2_col, head) if both else ''))
+def c_o2_qarr(x0, y0, cx, cy, x2, y2, c_o2_col=c_o2_RED, c_o2_w=2.2, head=9):
+    """Curved arrow (quadratic Bézier from (x0, y0) over (cx, cy) to (x2, y2)), head at the end."""
+    return (f'<path d="M{x0:.1f} {y0:.1f} Q{cx:.1f} {cy:.1f} {x2:.1f} {y2:.1f}" fill="none" stroke="{c_o2_col}" stroke-width="{c_o2_w}"/>'
+            + c_o2_head(x2, y2, math.atan2(y2 - cy, x2 - cx), c_o2_col, head))
+def c_o2_arc(cx, cy, r, a1, a2, c_o2_col=INK, c_o2_w=2.5, head=11):
+    """Circular arc arrow from angle a1 to a2 (degrees, screen sense: a2 > a1 runs clockwise), head at a2."""
+    p1 = (cx + r*math.cos(math.radians(a1)), cy + r*math.sin(math.radians(a1)))
+    p2 = (cx + r*math.cos(math.radians(a2)), cy + r*math.sin(math.radians(a2)))
+    big = 1 if abs(a2 - a1) > 180 else 0; sweep = 1 if a2 > a1 else 0
+    tang = math.radians(a2) + (math.pi / 2 if a2 > a1 else -math.pi / 2)
+    return (f'<path d="M{p1[0]:.1f} {p1[1]:.1f} A{r} {r} 0 {big} {sweep} {p2[0]:.1f} {p2[1]:.1f}" fill="none" stroke="{c_o2_col}" stroke-width="{c_o2_w}"/>'
+            + c_o2_head(p2[0] + 3*math.cos(tang), p2[1] + 3*math.sin(tang), tang, c_o2_col, head))
+def c_o2_eq(x1, x2, y, c_o2_col=INK, c_o2_w=2.2):
+    """Equilibrium arrows (⇌) from x1 to x2 at height y."""
+    return (line(x1, y - 4, x2 - 2, y - 4, c_o2_col, c_o2_w) + f'<polygon points="{x2},{y - 4} {x2 - 10},{y - 10} {x2 - 10},{y - 4}" fill="{c_o2_col}"/>'
+            + line(x1 + 2, y + 4, x2, y + 4, c_o2_col, c_o2_w) + f'<polygon points="{x1},{y + 4} {x1 + 10},{y + 10} {x1 + 10},{y + 4}" fill="{c_o2_col}"/>')
+def c_o2_veq(x, y1, y2, c_o2_col=INK, c_o2_w=2.2):
+    """Vertical equilibrium arrows from y1 down to y2 and back."""
+    return (line(x + 4, y1, x + 4, y2 - 2, c_o2_col, c_o2_w) + f'<polygon points="{x + 4},{y2} {x + 10},{y2 - 10} {x + 4},{y2 - 10}" fill="{c_o2_col}"/>'
+            + line(x - 4, y1 + 2, x - 4, y2, c_o2_col, c_o2_w) + f'<polygon points="{x - 4},{y1} {x - 10},{y1 + 10} {x - 4},{y1 + 10}" fill="{c_o2_col}"/>')
+def c_o2_lp(x, y, ang, d=17, c_o2_col=INK):
+    """Free electron pair as two dots at distance d from (x, y) in direction ang (degrees)."""
+    ux, uy = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+    return dots([(x + ux*d - uy*4.5, y + uy*d + ux*4.5), (x + ux*d + uy*4.5, y + uy*d - ux*4.5)], 2.6, c_o2_col)
+def c_o2_charge(x, y, sign, c_o2_col=INK):
+    return ring(x, y, 8, c_o2_col, 1.6, '#ffffff') + txt(x, y + 5, '+' if sign > 0 else '−', 'middle', 15, True, c_o2_col)
+def c_o2_bg(x, y, w, h, fill='#ffffff'): return rect(x, y, w, h, fill, 'none', 0, 4)
+def c_o2_box(x, y, w, h, text, fill='#ffffff', stroke=INK, sub=None, size=15):
+    """Rounded box with a bold line and an optional smaller second line."""
+    out = rect(x, y, w, h, fill, stroke, 2, 10)
+    if sub: return out + txt(x + w/2, y + h/2 - 3, text, 'middle', size, True) + txt(x + w/2, y + h/2 + 15, sub, 'middle', 13)
+    return out + txt(x + w/2, y + h/2 + 5, text, 'middle', size, True)
+def c_o2_rot(x, y, text, size=15, bold=True, c_o2_col=INK):
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" fill="{c_o2_col}"{" font-weight=\"800\"" if bold else ""} transform="rotate(-90 {x} {y})">{text}</text>'
+def c_o2_haworth(cx, cy, subs, sx=70, sy=34, L=28, Li=14, fs=15, fill='#f3f0ff'):
+    """Haworth formula of a pyranose: ring O at the back right, C1 right, C2 and C3 in front (thick edge), C4 left,
+    C5 at the back left. subs: dict 1..5 -> (label up, label down, colour up, colour down); every ring C gets one
+    substituent above and one below the ring plane. Bonds that point into the ring (C2, C3 up; C5 down) are short (Li)."""
+    P = {'O': (cx + 0.4*sx, cy - sy), 1: (cx + sx, cy), 2: (cx + 0.52*sx, cy + sy), 3: (cx - 0.52*sx, cy + sy), 4: (cx - sx, cy), 5: (cx - 0.4*sx, cy - sy)}
+    pts = ' '.join(f'{P[k][0]:.1f},{P[k][1]:.1f}' for k in (5, 'O', 1, 2, 3, 4))
+    out = [f'<polygon points="{pts}" fill="{fill}" stroke="none"/>']
+    for k1, k2, w in ((5, 'O', 2.4), ('O', 1, 2.4), (1, 2, 4.5), (2, 3, 7.5), (3, 4, 4.5), (4, 5, 2.4)):
+        (x1, y1), (x2, y2) = P[k1], P[k2]
+        if k1 == 'O': x1, y1 = x1 + (x2 - x1) * 0.22, y1 + (y2 - y1) * 0.22
+        if k2 == 'O': x2, y2 = x2 - (x2 - x1) * 0.22, y2 - (y2 - y1) * 0.22
+        out.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{INK}" stroke-width="{w}" stroke-linecap="round"/>')
+    out.append(txt(P['O'][0], P['O'][1] + fs * 0.36, 'O', 'middle', fs + 1, True, c_o2_RED))
+    for k, (up, dn, cu, cd) in subs.items():
+        x, y = P[k]
+        lu, ld = (Li if k in (2, 3) else L), (Li if k == 5 else L)
+        out += [line(x, y - 2, x, y - lu, INK, 2.2), line(x, y + 2, x, y + ld, INK, 2.2),
+                txt(x, y - lu - (3 if lu == Li else 4), up, 'middle', fs, True, cu), txt(x, y + ld + fs * 0.82 + 1, dn, 'middle', fs, True, cd)]
+    return ''.join(out)
+
+# c-benzol-hydrierwaerme: hydrogenation enthalpies to cyclohexane; benzene lies about 150 kJ/mol below the imagined cyclohexatriene
+c_o2_Y = lambda e: 330 - e * 0.68
+c_o2_b = [arrow(72, 342, 72, 40, 2.5), c_o2_rot(50, 190, 'Energie')]
+for c_o2_e, c_o2_col, c_o2_dash, c_o2_dbl, c_o2_circ, c_o2_name, c_o2_sub in (
+        (360, c_o2_GRY, '9 6', (0, 2, 4), False, 'Cyclohexatrien', '(gedacht: 3 feste C=C)'),
+        (208, c_o2_BLU, '', (), True, 'Benzol', ''), (0, INK, '', (), False, 'Cyclohexan', '')):
+    c_o2_y = c_o2_Y(c_o2_e)
+    c_o2_b += [line(92, c_o2_y, 410, c_o2_y, c_o2_col, 3.5, c_o2_dash), hexagon(448, c_o2_y, 24, c_o2_dbl, c_o2_circ),
+               txt(484, c_o2_y + (0 if c_o2_sub else 6), c_o2_name, 'start', 16, True, c_o2_col if c_o2_col != c_o2_GRY else c_o2_DGR)]
+    if c_o2_sub: c_o2_b.append(txt(484, c_o2_y + 20, c_o2_sub, 'start', 13, False, c_o2_DGR))
+c_o2_b += [c_o2_carr(120, c_o2_Y(360) + 4, 120, c_o2_Y(0) - 3, c_o2_GRY, 2.6, 12, '8 5'),
+           txt(130, 268, 'erwartet', 'start', 15, True, c_o2_DGR), txt(130, 288, '3 · 120 = 360 kJ/mol', 'start', 14, False, c_o2_DGR),
+           c_o2_carr(320, c_o2_Y(208) + 4, 320, c_o2_Y(0) - 3, c_o2_BLU, 3, 12),
+           txt(330, 268, 'gemessen', 'start', 15, True, c_o2_BLU), txt(330, 288, '≈ 208 kJ/mol', 'start', 14, False, c_o2_BLU),
+           c_o2_carr(212, c_o2_Y(360) + 4, 212, c_o2_Y(208) - 4, c_o2_RED, 2.6, 10, '', True),
+           txt(224, 132, 'Mesomerieenergie', 'start', 15, True, c_o2_RED), txt(224, 152, '≈ 150 kJ/mol', 'start', 14, False, c_o2_RED),
+           rect(92, 360, 356, 48, '#f8f9fa', c_o2_LGR, 1.5, 8), hexagon(124, 384, 16, (0,)), c_o2_carr(148, 384, 184, 384, INK, 2, 8), hexagon(208, 384, 16),
+           txt(236, 389, 'eine C=C: 120 kJ/mol', 'start', 14, True)]
+save('c-benzol-hydrierwaerme', 640, 420, c_o2_b)
+
+# c-amid-mesomerie: the two resonance structures of the peptide group, both in one plane; C-N 133 pm
+c_o2_b = [c_o2_carr(306, 186, 376, 186, INK, 2.6, 11, '', True)]
+for c_o2_k in (0, 1):
+    c_o2_dx = 370 * c_o2_k
+    c_o2_c = (142 + c_o2_dx, 150)
+    c_o2_A = {'c': (*c_o2_c, 'C', INK), 'o': (c_o2_c[0], c_o2_c[1] - 70, 'O', c_o2_RED), 'ca': (c_o2_c[0] - 60.6, c_o2_c[1] + 35, 'Cα', INK),
+              'n': (c_o2_c[0] + 60.6, c_o2_c[1] + 35, 'N', c_o2_BLU), 'h': (c_o2_c[0] + 60.6, c_o2_c[1] + 100, 'H', INK), 'cb': (c_o2_c[0] + 121.2, c_o2_c[1], 'Cα', INK)}
+    c_o2_ox, c_o2_oy = c_o2_A['o'][:2]; c_o2_nx, c_o2_ny = c_o2_A['n'][:2]
+    c_o2_b.append(f'<polygon points="{c_o2_dx + 58},{62} {c_o2_dx + 298},{62} {c_o2_dx + 270},{280} {c_o2_dx + 30},{280}" fill="#e7f5ff" stroke="#a5d8ff" stroke-width="1.6"/>')
+    c_o2_b.append(txt(c_o2_dx + 262, 272, 'eine Ebene', 'end', 13, True, c_o2_BLU))
+    if c_o2_k == 0:
+        c_o2_b += [c_o2_mol(c_o2_A, [('c', 'o', 2), ('c', 'ca'), ('c', 'n'), ('n', 'h'), ('n', 'cb')], 18),
+                   c_o2_lp(c_o2_ox, c_o2_oy, 210), c_o2_lp(c_o2_ox, c_o2_oy, 330), c_o2_lp(c_o2_nx, c_o2_ny, 270, 18, c_o2_BLU),
+                   c_o2_qarr(c_o2_nx + 3, c_o2_ny - 27, c_o2_nx - 6, c_o2_ny - 62, c_o2_nx - 31, c_o2_ny - 27),
+                   c_o2_qarr(c_o2_ox - 10, c_o2_oy + 36, c_o2_ox - 40, c_o2_oy + 30, c_o2_ox - 14, c_o2_oy + 12),
+                   txt(c_o2_dx + 165, 40, 'Grenzformel 1', 'middle', 15, True)]
+    else:
+        c_o2_b += [c_o2_mol(c_o2_A, [('c', 'o'), ('c', 'ca'), ('c', 'n', 2), ('n', 'h'), ('n', 'cb')], 18),
+                   c_o2_lp(c_o2_ox, c_o2_oy, 180), c_o2_lp(c_o2_ox, c_o2_oy, 270), c_o2_lp(c_o2_ox, c_o2_oy, 0),
+                   c_o2_charge(c_o2_ox + 22, c_o2_oy - 20, -1, c_o2_RED), c_o2_charge(c_o2_nx + 2, c_o2_ny - 26, 1, c_o2_BLU),
+                   txt(c_o2_dx + 165, 40, 'Grenzformel 2', 'middle', 15, True)]
+c_o2_b += [txt(340, 312, 'C–N: 133 pm (Einfachbindung 147 pm): teils Doppelbindung, nicht drehbar', 'middle', 14, True)]
+save('c-amid-mesomerie', 680, 330, c_o2_b)
+
+# c-aromaten-namen: six simple aromatics, substituent at the top vertex, name and formula below
+c_o2_b = []
+for c_o2_k, (c_o2_name, c_o2_sub, c_o2_grp, c_o2_col) in enumerate((
+        ('Benzol', 'C₆H₆', '', INK), ('Toluol', 'Methylbenzol, C₇H₈', 'CH₃', c_o2_GRY), ('Phenol', 'C₆H₅OH', 'OH', c_o2_RED),
+        ('Anilin', 'Aminobenzol, C₆H₅NH₂', 'NH₂', c_o2_BLU), ('Benzoesäure', 'C₆H₅COOH', 'COOH', c_o2_ORA), ('Salicylsäure', '2-Hydroxybenzoesäure', 'COOH', c_o2_ORA))):
+    c_o2_cx, c_o2_cy = 120 + 240 * (c_o2_k % 3), 128 + 210 * (c_o2_k // 3)
+    c_o2_b.append(hexagon(c_o2_cx, c_o2_cy, 38, (), True))
+    if c_o2_grp:
+        c_o2_b.append(c_o2_mol({'v': (c_o2_cx, c_o2_cy - 38, '', INK), 's': (c_o2_cx, c_o2_cy - 74, c_o2_grp, c_o2_col)}, [('v', 's', 1, INK)], 17, 3))
+    if c_o2_k == 5:
+        c_o2_vx, c_o2_vy = c_o2_cx + 38 * math.cos(math.radians(-30)), c_o2_cy - 19
+        c_o2_b += [c_o2_mol({'v': (c_o2_vx, c_o2_vy, '', INK), 's': (c_o2_vx + 36, c_o2_vy - 21, 'OH', c_o2_RED)}, [('v', 's', 1, INK)], 17, 3),
+                   txt(c_o2_cx - 13, c_o2_cy - 44, '1', 'middle', 13, True, c_o2_GRY), txt(c_o2_vx + 4, c_o2_vy + 22, '2', 'start', 13, True, c_o2_GRY)]
+    c_o2_b += [txt(c_o2_cx, c_o2_cy + 68, c_o2_name, 'middle', 17, True), txt(c_o2_cx, c_o2_cy + 90, c_o2_sub, 'middle', 14, False, c_o2_DGR)]
+c_o2_b.append(line(30, 236, 690, 236, c_o2_LGR, 1.5))
+save('c-aromaten-namen', 720, 440, c_o2_b)
+
+# c-glucose-haworth: D-glucose in the Fischer projection closes to the alpha and beta ring (Haworth formulas)
+c_o2_b = [rect(98, 34, 54, 26, 'none', c_o2_GRN, 2.2, 6), rect(169, 220, 40, 26, 'none', c_o2_GRN, 2.2, 6),
+          fischer(125, '', 96, [('H', 'OH'), ('HO', 'H'), ('H', 'OH'), ('H', '')], 'CH₂OH', 46),
+          txt(125, 52, 'CHO', 'middle', 15, True, c_o2_GRN), txt(175, 239, 'OH', 'start', 15, True, c_o2_GRN)]
+for c_o2_k, c_o2_y in enumerate((52, 96, 142, 188, 234, 282)):
+    c_o2_b.append(txt(26, c_o2_y + 5, f'C{c_o2_k + 1}', 'middle', 13, True, c_o2_GRY))
+c_o2_b += [c_o2_carr(226, 196, 312, 196, INK, 2.8, 12), txt(268, 182, 'Ringschluss', 'middle', 14, True),
+           txt(268, 218, 'C5–OH greift', 'middle', 13, False, c_o2_DGR), txt(268, 235, 'C1 an', 'middle', 13, False, c_o2_DGR),
+           rect(16, 330, 290, 62, '#ffffff', c_o2_GRY, 1.6, 8).replace('/>', ' stroke-dasharray="6 4"/>'),
+           txt(161, 355, 'Fischer → Haworth (C2 bis C4):', 'middle', 14, True), txt(161, 377, 'rechts → unten, links → oben', 'middle', 14, False)]
+for c_o2_cy, c_o2_up, c_o2_dn, c_o2_name, c_o2_frac in ((104, 'H', 'OH', 'α-D-Glucose', '≈ 1/3'), (312, 'OH', 'H', 'β-D-Glucose', '≈ 2/3')):
+    c_o2_b += [c_o2_haworth(430, c_o2_cy, {1: (c_o2_up, c_o2_dn, c_o2_GRN if c_o2_up == 'OH' else INK, c_o2_GRN if c_o2_dn == 'OH' else INK),
+                                          2: ('H', 'OH', INK, INK), 3: ('OH', 'H', INK, INK), 4: ('H', 'OH', INK, INK), 5: ('CH₂OH', 'H', INK, INK)}),
+               txt(540, c_o2_cy - 4, c_o2_name, 'start', 16, True), txt(540, c_o2_cy + 18, c_o2_frac, 'start', 15, True, c_o2_GRN)]
+c_o2_b += [c_o2_veq(456, 194, 232), txt(472, 210, 'über die', 'start', 13, False, c_o2_DGR), txt(472, 226, 'offene Kette', 'start', 13, False, c_o2_DGR),
+           txt(540, 50, 'OH am C1 unten', 'start', 13, False, c_o2_DGR), txt(540, 258, 'OH am C1 oben', 'start', 13, False, c_o2_DGR)]
+save('c-glucose-haworth', 720, 420, c_o2_b)
+
+# c-disaccharide: maltose, lactose, sucrose as ring symbols with their glycosidic bond; free anomeric C1 in green
+def c_o2_sug(cx, cy, c_o2_lbl, fill, five=False, nums=()):
+    """Ring symbol: pyranose hexagon (ring O back right, C1 right, C4 left) or furanose pentagon (ring O top, C2 left)."""
+    if five: P = {'O': (0, -26), 2: (-40, -4), 3: (-25, 26), 4: (25, 26), 5: (40, -4)}; order = ('O', 5, 4, 3, 2)
+    else: P = {'O': (22, -24), 1: (48, 0), 2: (22, 24), 3: (-22, 24), 4: (-48, 0), 5: (-22, -24)}; order = ('O', 1, 2, 3, 4, 5)
+    pts = ' '.join(f'{cx + P[k][0]},{cy + P[k][1]}' for k in order)
+    out = [f'<polygon points="{pts}" fill="{fill}" stroke="{INK}" stroke-width="2.6" stroke-linejoin="round"/>', ring(cx + P['O'][0], cy + P['O'][1], 9, 'none', 0, '#ffffff'),
+           txt(cx + P['O'][0], cy + P['O'][1] + 5.5, 'O', 'middle', 15, True, c_o2_RED), txt(cx, cy + 6 + (4 if five else 0), c_o2_lbl, 'middle', 15, True)]
+    for c_o2_n, dx, dy in nums: out.append(txt(cx + P[c_o2_n][0] + dx, cy + P[c_o2_n][1] + dy, str(c_o2_n), 'middle', 13, True, c_o2_GRY))
+    return ''.join(out)
+c_o2_b = []
+for c_o2_k, (c_o2_name, c_o2_parts, c_o2_l, c_o2_r, c_o2_bond, c_o2_down, c_o2_red) in enumerate((
+        ('Maltose', 'Glucose + Glucose', ('Glc', '#d0ebff'), ('Glc', '#d0ebff'), 'α-1,4', True, True),
+        ('Lactose', 'Galactose + Glucose', ('Gal', '#fff3bf'), ('Glc', '#d0ebff'), 'β-1,4', False, True),
+        ('Saccharose', 'Glucose + Fructose', ('Glc', '#d0ebff'), ('Fru', '#ffe8cc'), 'α-1,β-2', True, False))):
+    c_o2_cy = 92 + 140 * c_o2_k
+    c_o2_five = c_o2_r[0] == 'Fru'
+    c_o2_x2 = 438 if c_o2_five else 430
+    c_o2_end = (c_o2_x2 - 40, c_o2_cy - 4) if c_o2_five else (c_o2_x2 - 48, c_o2_cy)
+    c_o2_oy = c_o2_cy + (26 if c_o2_down else -26)
+    c_o2_ox = (288 + c_o2_end[0]) / 2
+    c_o2_b += [txt(24, c_o2_cy, c_o2_name, 'start', 17, True), txt(24, c_o2_cy + 22, c_o2_parts, 'start', 13, False, c_o2_DGR),
+               c_o2_sug(240, c_o2_cy, c_o2_l[0], c_o2_l[1], False, ((1, 4, -14),)),
+               c_o2_sug(c_o2_x2, c_o2_cy, c_o2_r[0], c_o2_r[1], c_o2_five, ((2, -4, -14),) if c_o2_five else ((4, -4, -14), (1, 4, -14))),
+               c_o2_mol({'a': (288, c_o2_cy, '', INK), 'o': (c_o2_ox, c_o2_oy, 'O', INK), 'e': (*c_o2_end, '', INK)}, [('a', 'o'), ('o', 'e')], 16, 2.6),
+               txt(c_o2_ox, c_o2_cy + (-22 if c_o2_down else 30), c_o2_bond, 'middle', 15, True, PUR)]
+    if c_o2_red:
+        c_o2_b += [ring(c_o2_x2 + 48, c_o2_cy, 8, c_o2_GRN, 2, c_o2_GRN), txt(c_o2_x2 + 62, c_o2_cy + 5, 'frei', 'start', 14, True, c_o2_GRN),
+                   txt(560, c_o2_cy + 6, 'reduzierend', 'start', 16, True, c_o2_GRN)]
+    else:
+        c_o2_b.append(txt(548, c_o2_cy + 6, 'nicht reduzierend', 'start', 16, True, c_o2_RED))
+    if c_o2_k: c_o2_b.append(line(20, c_o2_cy - 70, 700, c_o2_cy - 70, c_o2_LGR, 1.5))
+c_o2_b.append(txt(360, 466, 'alle drei: C₁₂H₂₂O₁₁; Saccharose: beide anomeren C-Atome gebunden', 'middle', 14, False, c_o2_DGR))
+save('c-disaccharide', 720, 480, c_o2_b)
+
+# c-polysaccharide: amylose helix with iodine, branched glycogen, cellulose chains linked by hydrogen bonds
+def c_o2_hx(cx, cy, r, fill='#e9ecef', stroke=INK, w=1.6):
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in on_ring(cx, cy, r, 6, 0))}" fill="{fill}" stroke="{stroke}" stroke-width="{w}"/>'
+c_o2_b = [line(240, 30, 240, 330, c_o2_LGR, 1.5), line(480, 30, 480, 330, c_o2_LGR, 1.5)]
+# amylose: six glucose units per turn
+c_o2_P = [(120 + 42 * math.sin(c_o2_t / 6 * 2 * math.pi), 62 + c_o2_t * 15, math.cos(c_o2_t / 6 * 2 * math.pi)) for c_o2_t in range(14)]
+c_o2_S = [(120 + 42 * math.sin(c_o2_t / 60 * 2 * math.pi), 62 + c_o2_t * 1.5, math.cos(c_o2_t / 60 * 2 * math.pi)) for c_o2_t in range(131)]
+for c_o2_front in (False, True):
+    c_o2_part = []
+    for c_o2_x, c_o2_y, c_o2_z in c_o2_S + [(0, 0, -9 if c_o2_front else 9)]:
+        if (c_o2_z > 0) == c_o2_front: c_o2_part.append((c_o2_x, c_o2_y))
+        elif c_o2_part:
+            c_o2_b.append(curve(c_o2_part, '#868e96' if c_o2_front else '#dee2e6', 4)); c_o2_part = []
+    c_o2_b += [c_o2_hx(c_o2_x, c_o2_y, 9, '#e9ecef' if c_o2_front else '#f8f9fa', INK if c_o2_front else '#adb5bd') for c_o2_x, c_o2_y, c_o2_z in c_o2_P if (c_o2_z > 0) == c_o2_front]
+    if not c_o2_front: c_o2_b.append(dots([(120, 80 + 36 * c_o2_k) for c_o2_k in range(6)], 6.5, PUR))
+c_o2_b += [lab(124, 116, 192, 100, 'Iod', 'start', True), txt(28, 70, 'α-1,4', 'start', 15, True),
+           txt(120, 300, 'Amylose', 'middle', 16, True), txt(120, 320, 'Schraube, unverzweigt', 'middle', 13, False, c_o2_DGR)]
+# glycogen: chains of units, a new branch (alpha-1,6) every few units
+c_o2_G = []
+def c_o2_seg(x, y, ang, n):
+    pts = [(x + 15 * c_o2_i * math.cos(math.radians(ang)), y + 15 * c_o2_i * math.sin(math.radians(ang))) for c_o2_i in range(1, n + 1)]
+    c_o2_G.append(((x, y), pts)); return pts
+c_o2_trunk = c_o2_seg(360, 265, -90, 10)
+for c_o2_i, c_o2_ang, c_o2_n, c_o2_subs in ((0, -150, 6, ((3, -90, 3),)), (1, -30, 6, ((3, -90, 3),)), (3, -150, 3, ((1, -90, 2),)), (4, -30, 3, ((1, -90, 2),)), (9, -150, 2, ()), (9, -30, 2, ())):
+    c_o2_br = c_o2_seg(*c_o2_trunk[c_o2_i], c_o2_ang, c_o2_n)
+    for c_o2_j, c_o2_a2, c_o2_m in c_o2_subs: c_o2_seg(*c_o2_br[c_o2_j], c_o2_a2, c_o2_m)
+for (c_o2_x0, c_o2_y0), c_o2_pts in c_o2_G:
+    c_o2_b.append(curve([(c_o2_x0, c_o2_y0)] + c_o2_pts, '#868e96', 2.2))
+c_o2_b += [''.join(ring(c_o2_x, c_o2_y, 6.5, INK, 1.4, '#ced4da') for c_o2_x, c_o2_y in [c_o2_q for _, c_o2_ps in c_o2_G for c_o2_q in c_o2_ps] + [(360, 265)])]
+c_o2_ends = [c_o2_ps[-1] for _, c_o2_ps in c_o2_G]
+c_o2_b += [ring(c_o2_x, c_o2_y, 6.5, INK, 1.4, '#495057') for c_o2_x, c_o2_y in c_o2_ends]
+c_o2_bp = c_o2_trunk[3]
+c_o2_b += [ring(c_o2_bp[0], c_o2_bp[1], 13, c_o2_RED, 2.4), lab(c_o2_bp[0] + 13, c_o2_bp[1] + 2, 418, 254, 'α-1,6', 'start', True),
+           lab(360, 250, 300, 262, 'α-1,4', 'end', True), lab(*max((c_o2_q for c_o2_q in c_o2_ends if c_o2_q[0] > 360), key=lambda c_o2_q: -c_o2_q[1]), 414, 66, 'Enden', 'start', True)]
+c_o2_b += [txt(360, 300, 'Glykogen', 'middle', 16, True), txt(360, 320, 'stark verzweigt, viele Enden', 'middle', 13, False, c_o2_DGR)]
+# cellulose: straight chains, every second unit flipped, H-bridges between the chains
+for c_o2_j, c_o2_y in enumerate((100, 170, 240)):
+    c_o2_b.append(line(500, c_o2_y, 700, c_o2_y, INK, 2))
+    for c_o2_i in range(8):
+        c_o2_x = 509 + c_o2_i * 26
+        c_o2_s = -1 if c_o2_i % 2 == 0 else 1
+        c_o2_b += [line(c_o2_x, c_o2_y, c_o2_x, c_o2_y + c_o2_s * 18, INK, 2), c_o2_hx(c_o2_x, c_o2_y, 10, '#e9ecef')]
+    if c_o2_j < 2:
+        for c_o2_i in range(1, 8, 2):
+            c_o2_x = 509 + c_o2_i * 26
+            c_o2_b.append(line(c_o2_x, c_o2_y + 20, c_o2_x, c_o2_y + 52, c_o2_BLU, 2.2, '4 4'))
+c_o2_b += [txt(600, 64, 'β-1,4', 'middle', 15, True), txt(600, 290, 'Cellulose', 'middle', 16, True), txt(600, 310, 'gestreckt, H-Brücken (blau)', 'middle', 13, False, c_o2_DGR),
+           txt(600, 328, 'jede 2. Einheit gedreht', 'middle', 13, False, c_o2_DGR)]
+save('c-polysaccharide', 720, 350, c_o2_b)
+
+# c-aminosaeure-ladung: glycine below pKs 2.3 cation, between zwitterion, above 9.6 anion; IEP about 6
+c_o2_X = lambda ph: 60 + ph * 42
+c_o2_b = ['<defs><linearGradient id="c-o2-ga"><stop offset="0" stop-color="#ffe3e3"/><stop offset="1" stop-color="#f1f3f5"/></linearGradient>'
+          '<linearGradient id="c-o2-gb"><stop offset="0" stop-color="#f1f3f5"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient></defs>',
+          rect(c_o2_X(0), 62, c_o2_X(2.3) - c_o2_X(0), 186, '#ffe3e3', 'none', 0, 0), rect(c_o2_X(2.3), 62, c_o2_X(9.6) - c_o2_X(2.3), 186, '#f1f3f5', 'none', 0, 0),
+          rect(c_o2_X(9.6), 62, c_o2_X(14) - c_o2_X(9.6), 186, '#e7f5ff', 'none', 0, 0),
+          rect(c_o2_X(1.8), 62, c_o2_X(1) - c_o2_X(0), 186, 'url(#c-o2-ga)', 'none', 0, 0), rect(c_o2_X(9.1), 62, c_o2_X(1) - c_o2_X(0), 186, 'url(#c-o2-gb)', 'none', 0, 0),
+          c_o2_carr(c_o2_X(0), 250, c_o2_X(14) + 22, 250, INK, 2.2), txt(c_o2_X(14) + 30, 256, 'pH', 'start', 16, True)]
+for c_o2_ph in range(0, 15, 2):
+    c_o2_b += [line(c_o2_X(c_o2_ph), 250, c_o2_X(c_o2_ph), 257, INK, 2), txt(c_o2_X(c_o2_ph), 274, str(c_o2_ph), 'middle', 14)]
+for c_o2_ph, c_o2_l in ((2.3, '2,3'), (9.6, '9,6')):
+    c_o2_b += [line(c_o2_X(c_o2_ph), 44, c_o2_X(c_o2_ph), 250, INK, 2, '6 4'),
+               f'<text x="{c_o2_X(c_o2_ph)}" y="36" text-anchor="middle" font-size="15" font-weight="800">pK<tspan font-size="11" dy="4">s</tspan><tspan dy="-4" dx="4">= {c_o2_l}</tspan></text>']
+for c_o2_cx, c_o2_top, c_o2_bot, c_o2_ch, c_o2_tc, c_o2_bc in ((c_o2_X(1.15), 'COOH', 'H₃N⁺', '+1', INK, c_o2_BLU), (c_o2_X(5.95), 'COO⁻', 'H₃N⁺', '0  (Zwitterion)', c_o2_RED, c_o2_BLU),
+                                                        (c_o2_X(11.8), 'COO⁻', 'H₂N', '−1', c_o2_RED, INK)):
+    c_o2_b += [c_o2_mol({'t': (c_o2_cx, 92, c_o2_top, c_o2_tc), 'm': (c_o2_cx, 136, 'CH₂', INK), 'u': (c_o2_cx, 180, c_o2_bot, c_o2_bc)}, [('t', 'm'), ('m', 'u')], 16),
+               txt(c_o2_cx, 230, c_o2_ch, 'middle', 18, True, {'+1': c_o2_BLU, '−1': c_o2_RED}.get(c_o2_ch, INK))]
+c_o2_b += [f'<polygon points="{c_o2_X(6)},{280} {c_o2_X(6) - 7},{292} {c_o2_X(6) + 7},{292}" fill="{PUR}"/>', txt(c_o2_X(6), 310, 'IEP ≈ 6', 'middle', 14, True, PUR)]
+save('c-aminosaeure-ladung', 720, 320, c_o2_b)
+
+# c-denaturierung-hydrolyse: native folded chain of 20 units, unfolded chain (still whole), hydrolysed fragments (still 20 units)
+def c_o2_beads(pts, c_o2_join=True):
+    out = [line(round(pts[c_o2_i][0], 1), round(pts[c_o2_i][1], 1), round(pts[c_o2_i + 1][0], 1), round(pts[c_o2_i + 1][1], 1), INK, 2.4) for c_o2_i in range(len(pts) - 1)] if c_o2_join else []
+    return ''.join(out) + ''.join(ring(round(c_o2_x, 1), round(c_o2_y, 1), 8, INK, 1.8, '#b2f2bb') for c_o2_x, c_o2_y in pts)
+c_o2_N = [(60, 90), (78, 102), (60, 114), (78, 126), (60, 138), (78, 150), (60, 162), (72, 184), (94, 192), (116, 182), (124, 160), (108, 144), (100, 122),
+          (108, 100), (128, 88), (146, 104), (148, 126), (140, 148), (148, 170), (134, 190)]
+c_o2_N = [(102 + (c_o2_x - 104) * 1.25, 146 + (c_o2_y - 140) * 1.25) for c_o2_x, c_o2_y in c_o2_N]
+c_o2_b = [''.join(line(c_o2_N[c_o2_i][0], c_o2_N[c_o2_i][1], c_o2_N[c_o2_j][0], c_o2_N[c_o2_j][1], c_o2_BLU, 2, '3 3') for c_o2_i, c_o2_j in ((0, 3), (2, 5), (3, 12), (10, 17), (9, 19))),
+          c_o2_beads(c_o2_N)]
+c_o2_F = [(280 + 160 * c_o2_t / 400, 150 + 62 * math.sin(c_o2_t / 400 * 3 * math.pi) * (0.6 + 0.4 * math.cos(c_o2_t / 400 * 5))) for c_o2_t in range(401)]
+c_o2_cum = [0]
+for c_o2_i in range(1, 401): c_o2_cum.append(c_o2_cum[-1] + math.dist(c_o2_F[c_o2_i - 1], c_o2_F[c_o2_i]))
+c_o2_D = []
+for c_o2_k in range(20):
+    c_o2_s = c_o2_cum[-1] * c_o2_k / 19
+    c_o2_D.append(c_o2_F[min(range(401), key=lambda c_o2_i: abs(c_o2_cum[c_o2_i] - c_o2_s))])
+c_o2_b.append(c_o2_beads(c_o2_D))
+for c_o2_x0, c_o2_y0, c_o2_a, c_o2_n in ((572, 80, 10, 3), (652, 86, -10, 2), (566, 130, -8, 4), (672, 132, 0, 1),
+                                        (574, 180, 12, 3), (652, 184, -12, 2), (580, 228, 0, 1), (622, 232, -10, 4)):
+    c_o2_b.append(c_o2_beads([(c_o2_x0 + 19 * c_o2_i * math.cos(math.radians(c_o2_a)), c_o2_y0 + 19 * c_o2_i * math.sin(math.radians(c_o2_a))) for c_o2_i in range(c_o2_n)]))
+c_o2_b += [c_o2_carr(176, 150, 266, 150, c_o2_ORA, 3, 12), txt(221, 120, 'Hitze, Säure,', 'middle', 13, True, c_o2_ORA), txt(221, 136, 'Alkohol', 'middle', 13, True, c_o2_ORA),
+           c_o2_carr(456, 150, 552, 150, c_o2_BLU, 3, 12), txt(504, 120, 'Proteasen,', 'middle', 13, True, c_o2_BLU), txt(504, 136, 'Wasser', 'middle', 13, True, c_o2_BLU),
+           txt(102, 34, 'natives Protein', 'middle', 16, True), txt(360, 34, 'denaturiert', 'middle', 16, True), txt(636, 34, 'hydrolysiert', 'middle', 16, True),
+           txt(102, 262, 'gefaltet, H-Brücken', 'middle', 13, False, c_o2_DGR), txt(102, 280, '(blau gestrichelt)', 'middle', 13, False, c_o2_DGR),
+           txt(360, 262, 'entfaltet, Kette ganz', 'middle', 14, True), txt(360, 280, '20 Bausteine verbunden', 'middle', 13, False, c_o2_DGR),
+           txt(636, 262, 'Peptidbindungen', 'middle', 14, True), txt(636, 280, 'gespalten', 'middle', 14, True)]
+save('c-denaturierung-hydrolyse', 720, 300, c_o2_b)
+
+# c-fettsaeure-notation: oleic acid as a skeleton, cis double bond C9=C10, counted from the carboxy C and from the omega end
+c_o2_L = 38
+c_o2_dirs = [(0 if c_o2_i % 2 == 0 else -60) for c_o2_i in range(8)] + [0] + [(60 if (c_o2_i - 9) % 2 == 0 else 0) for c_o2_i in range(9, 17)]
+c_o2_C = [(118, 252)]
+for c_o2_a in c_o2_dirs:
+    c_o2_C.append((c_o2_C[-1][0] + c_o2_L * math.cos(math.radians(c_o2_a)), c_o2_C[-1][1] + c_o2_L * math.sin(math.radians(c_o2_a))))
+c_o2_A = {c_o2_i + 1: (*c_o2_C[c_o2_i], '', INK) for c_o2_i in range(18)}
+c_o2_A[18] = (*c_o2_C[17], 'CH₃', INK)
+c_o2_A['o'] = (c_o2_C[0][0] - 19, c_o2_C[0][1] - 33, 'O', c_o2_RED); c_o2_A['oh'] = (c_o2_C[0][0] - 24, c_o2_C[0][1] + 35, 'HO', c_o2_RED)
+c_o2_B = [(c_o2_i, c_o2_i + 1) for c_o2_i in range(1, 18) if c_o2_i != 9] + [(9, 10, 2, c_o2_RED, 'in'), (1, 'o', 2, c_o2_RED), (1, 'oh', 1, c_o2_RED)]
+c_o2_b = [c_o2_mol(c_o2_A, c_o2_B, 16, 2.8)]
+c_o2_b += [txt(c_o2_C[0][0] + 6, c_o2_C[0][1] + 24, '1', 'middle', 14, True, c_o2_ORA),
+           txt(c_o2_C[8][0] - 2, c_o2_C[8][1] - 14, '9', 'middle', 14, True, c_o2_ORA), txt(c_o2_C[9][0] + 2, c_o2_C[9][1] - 14, '10', 'middle', 14, True, c_o2_ORA),
+           txt(c_o2_C[17][0] + 24, c_o2_C[17][1] + 6, '18', 'start', 14, True, c_o2_ORA),
+           txt(c_o2_C[17][0], c_o2_C[17][1] + 30, 'ω1', 'middle', 14, True, c_o2_BLU), txt(c_o2_C[9][0], c_o2_C[9][1] + 34, 'ω9', 'middle', 14, True, c_o2_BLU)]
+# counting arrows parallel to both arms, offset outwards
+c_o2_n1, c_o2_d1 = (-0.5, -0.866), (0.866, -0.5)
+c_o2_n2, c_o2_d2 = (0.5, -0.866), (0.866, 0.5)
+c_o2_b += [c_o2_carr(c_o2_C[0][0] + 26 * c_o2_d1[0] + 36 * c_o2_n1[0], c_o2_C[0][1] + 26 * c_o2_d1[1] + 36 * c_o2_n1[1],
+                     c_o2_C[8][0] - 6 * c_o2_d1[0] + 36 * c_o2_n1[0], c_o2_C[8][1] - 6 * c_o2_d1[1] + 36 * c_o2_n1[1], c_o2_ORA, 2.6, 11),
+           c_o2_carr(c_o2_C[17][0] + 44 * c_o2_n2[0], c_o2_C[17][1] + 44 * c_o2_n2[1],
+                     c_o2_C[9][0] + 6 * c_o2_d2[0] + 36 * c_o2_n2[0], c_o2_C[9][1] + 6 * c_o2_d2[1] + 36 * c_o2_n2[1], c_o2_BLU, 2.6, 11),
+           txt(40, 74, 'vom Carboxy-C gezählt:', 'start', 14, True, c_o2_ORA), txt(40, 94, 'Doppelbindung bei C9', 'start', 14, False, c_o2_ORA),
+           txt(680, 74, 'vom ω-Ende (CH₃) gezählt:', 'end', 14, True, c_o2_BLU), txt(680, 94, 'C10 ist das 9. C-Atom → ω-9', 'end', 14, False, c_o2_BLU),
+           txt(366, 222, '18:1', 'middle', 26, True), txt(366, 246, '18 C, 1 Doppelbindung', 'middle', 13, False, c_o2_DGR),
+           txt(366, 264, 'cis → Knick', 'middle', 13, True, c_o2_RED)]
+save('c-fettsaeure-notation', 720, 320, c_o2_b)
+
+# c-energiespeicher: the same 390 000 kJ stored as 10 kg fat or as 23 kg glycogen plus 69 kg bound water
+c_o2_Y = lambda m: 300 - m * 2.3
+c_o2_b = [line(110, 300, 560, 300, INK, 2.4), arrow(110, 300, 110, 50, 2.4), c_o2_rot(62, 180, 'Masse in kg')]
+for c_o2_m in range(0, 101, 20):
+    c_o2_b += [line(104, c_o2_Y(c_o2_m), 110, c_o2_Y(c_o2_m), INK, 2), txt(98, c_o2_Y(c_o2_m) + 5, str(c_o2_m), 'end', 14)]
+    if c_o2_m: c_o2_b.append(line(112, c_o2_Y(c_o2_m), 556, c_o2_Y(c_o2_m), '#e9ecef', 1.2))
+c_o2_b += [rect(170, c_o2_Y(10), 100, c_o2_Y(0) - c_o2_Y(10), '#ffe066', INK, 2, 0), txt(220, c_o2_Y(10) - 10, '10 kg', 'middle', 16, True),
+           rect(340, c_o2_Y(23), 100, c_o2_Y(0) - c_o2_Y(23), '#d8b48a', INK, 2, 0), rect(340, c_o2_Y(92), 100, c_o2_Y(23) - c_o2_Y(92), '#a5d8ff', INK, 2, 0),
+           txt(390, c_o2_Y(92) - 10, '92 kg', 'middle', 16, True),
+           txt(452, (c_o2_Y(23) + c_o2_Y(92)) / 2 - 4, '69 kg', 'start', 15, True, c_o2_BLU), txt(452, (c_o2_Y(23) + c_o2_Y(92)) / 2 + 15, 'Wasser', 'start', 14, False, c_o2_BLU),
+           txt(452, (c_o2_Y(0) + c_o2_Y(23)) / 2 - 4, '23 kg', 'start', 15, True, '#8a5a2b'), txt(452, (c_o2_Y(0) + c_o2_Y(23)) / 2 + 15, 'Glykogen', 'start', 14, False, '#8a5a2b'),
+           txt(220, 322, 'Fett', 'middle', 16, True), txt(390, 322, 'Glykogen', 'middle', 16, True),
+           txt(330, 30, 'je 390 000 kJ', 'middle', 17, True),
+           txt(330, 350, 'Fett 39 kJ/g; Glykogen 17 kJ/g, dazu 3 g Wasser je g', 'middle', 13, False, c_o2_DGR)]
+save('c-energiespeicher', 640, 360, c_o2_b)
+
+# c-isomerie-stammbaum: decision tree from "same molecular formula?" to constitutional isomers and stereoisomers
+c_o2_b = []
+c_o2_rows = (('Gleiche Summenformel?', None, 'nein', 'keine Isomere', None, '#e9ecef'),
+             ('Nur Elektronen verschoben?', 'alle Atome am gleichen Platz', 'ja', 'Grenzformeln: ein Stoff', None, '#e9ecef'),
+             ('Atome gleich verknüpft?', None, 'nein', 'Konstitutionsisomere', 'Gerüst, Stellung, Stoffklasse', '#ffe8cc'),
+             ('Durch Drehen gleich?', 'nur um Einfachbindungen', 'ja', 'Konformationen: ein Stoff', None, '#e9ecef'))
+for c_o2_k, (c_o2_q, c_o2_qs, c_o2_side, c_o2_res, c_o2_rs, c_o2_fill) in enumerate(c_o2_rows):
+    c_o2_y = 22 + 80 * c_o2_k
+    c_o2_b += [c_o2_box(40, c_o2_y, 330, 50, c_o2_q, '#ffffff', INK, c_o2_qs), c_o2_carr(370, c_o2_y + 25, 444, c_o2_y + 25, INK, 2.4),
+               txt(407, c_o2_y + 17, c_o2_side, 'middle', 14, True, c_o2_DGR),
+               c_o2_box(446, c_o2_y, 250, 50, c_o2_res, c_o2_fill, c_o2_ORA if c_o2_fill == '#ffe8cc' else c_o2_GRY, c_o2_rs),
+               c_o2_carr(205, c_o2_y + 50, 205, c_o2_y + 80, INK, 2.4), txt(216, c_o2_y + 70, 'nein' if c_o2_side == 'ja' else 'ja', 'start', 14, True, c_o2_DGR)]
+c_o2_b += [c_o2_box(90, 342, 230, 44, 'Stereoisomere', '#d0ebff', c_o2_BLU, None, 16),
+           c_o2_carr(170, 386, 140, 412, INK, 2.2), c_o2_carr(240, 386, 450, 412, INK, 2.2),
+           c_o2_box(20, 412, 260, 52, 'cis-trans-Isomere', '#d0ebff', c_o2_BLU, 'Doppelbindung, Ring'),
+           c_o2_box(330, 412, 366, 52, 'Enantiomere, Diastereomere', '#d0ebff', c_o2_BLU, 'Chiralitätszentren')]
+save('c-isomerie-stammbaum', 720, 480, c_o2_b)
+
+# c-konstitutionsisomere: butane and 2-methylpropane (skeleton), ethanol (H-bridge) and dimethyl ether (function), with boiling points
+c_o2_b = [line(360, 20, 360, 340, c_o2_LGR, 1.5), txt(180, 34, 'C₄H₁₀: Gerüstisomere', 'middle', 16, True), txt(540, 34, 'C₂H₆O: Funktionsisomere', 'middle', 16, True)]
+c_o2_A = {0: (40, 112, 'CH₃', INK), 1: (92, 84, 'CH₂', INK), 2: (144, 112, 'CH₂', INK), 3: (196, 84, 'CH₃', INK)}
+c_o2_b += [c_o2_mol(c_o2_A, [(0, 1), (1, 2), (2, 3)], 16), txt(236, 92, 'Butan', 'start', 16, True), txt(236, 114, 'Sdp. −1 °C', 'start', 15, True, c_o2_RED)]
+c_o2_A = {'c': (110, 210, 'CH', INK), 'a': (52, 210, 'CH₃', INK), 'b': (168, 210, 'CH₃', INK), 'd': (110, 260, 'CH₃', INK)}
+c_o2_b += [c_o2_mol(c_o2_A, [('c', 'a'), ('c', 'b'), ('c', 'd')], 16), txt(212, 206, '2-Methyl-', 'start', 16, True), txt(212, 226, 'propan', 'start', 16, True),
+           txt(212, 250, 'Sdp. −12 °C', 'start', 15, True, c_o2_BLU),
+           txt(180, 312, 'verzweigt: kugeliger,', 'middle', 14, False, c_o2_DGR), txt(180, 330, 'weniger Kontaktfläche', 'middle', 14, False, c_o2_DGR)]
+c_o2_A = {'m1': (400, 84, 'CH₃', INK), 'e1': (456, 84, 'CH₂', INK), 'o1': (508, 84, 'O', c_o2_RED), 'h1': (508, 126, 'H', c_o2_RED),
+          'm2': (400, 190, 'CH₃', INK), 'e2': (456, 190, 'CH₂', INK), 'o2': (508, 190, 'O', c_o2_RED), 'h2': (550, 190, 'H', c_o2_RED)}
+c_o2_b += [c_o2_mol(c_o2_A, [('m1', 'e1'), ('e1', 'o1'), ('o1', 'h1', 1, c_o2_RED), ('m2', 'e2'), ('e2', 'o2'), ('o2', 'h2', 1, c_o2_RED)], 16),
+           line(508, 138, 508, 176, c_o2_BLU, 2.6, '4 4'), txt(518, 162, 'H-Brücke', 'start', 13, True, c_o2_BLU),
+           txt(596, 120, 'Ethanol', 'start', 16, True), txt(596, 142, 'Sdp. 78 °C', 'start', 15, True, c_o2_RED)]
+c_o2_A = {'m1': (430, 264, 'CH₃', INK), 'o': (484, 264, 'O', c_o2_RED), 'm2': (538, 264, 'CH₃', INK)}
+c_o2_b += [c_o2_mol(c_o2_A, [('m1', 'o'), ('o', 'm2')], 16), txt(596, 260, 'Dimethyl-', 'start', 16, True), txt(596, 280, 'ether', 'start', 16, True),
+           txt(596, 304, 'Sdp. −24 °C', 'start', 15, True, c_o2_BLU), txt(484, 312, 'kein H am O:', 'middle', 14, False, c_o2_DGR), txt(484, 330, 'keine H-Brücken', 'middle', 14, False, c_o2_DGR)]
+save('c-konstitutionsisomere', 720, 350, c_o2_b)
+
+# c-cis-trans: cis- and trans-1,2-dichloroethene with bond dipoles; but-1-ene has two H on C1 and no cis/trans
+def c_o2_ene(cx, cy, subs, fs=18):
+    """Planar C=C at (cx, cy); subs = (upper left, lower left, upper right, lower right) as (label, colour); returns (svg, positions)."""
+    c_o2_P = {'c1': (cx - 30, cy, 'C', INK), 'c2': (cx + 30, cy, 'C', INK)}
+    for c_o2_key, (c_o2_dx, c_o2_dy), (c_o2_l, c_o2_c) in zip(('ul', 'll', 'ur', 'lr'), ((-26, -45), (-26, 45), (26, -45), (26, 45)), subs):
+        c_o2_P[c_o2_key] = (cx + (30 if c_o2_dx > 0 else -30) + c_o2_dx, cy + c_o2_dy, c_o2_l, c_o2_c)
+    return c_o2_mol(c_o2_P, [('c1', 'c2', 2), ('c1', 'ul'), ('c1', 'll'), ('c2', 'ur'), ('c2', 'lr')], fs), c_o2_P
+def c_o2_dip(c_o2_P, c_o2_from, c_o2_to, side):
+    """Small grey bond-dipole arrow beside the bond, pointing to the more electronegative atom."""
+    x1, y1 = c_o2_P[c_o2_from][:2]; x2, y2 = c_o2_P[c_o2_to][:2]
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L; nx, ny = -uy * side * 15, ux * side * 15
+    return c_o2_carr(x1 + ux * 6 + nx, y1 + uy * 6 + ny, x2 - ux * 20 + nx, y2 - uy * 20 + ny, c_o2_DGR, 2.2, 8)
+c_o2_Cl, c_o2_H = ('Cl', c_o2_GRN), ('H', INK)
+c_o2_s1, c_o2_P1 = c_o2_ene(120, 160, (c_o2_Cl, c_o2_H, c_o2_Cl, c_o2_H))
+c_o2_s2, c_o2_P2 = c_o2_ene(360, 160, (c_o2_Cl, c_o2_H, c_o2_H, c_o2_Cl))
+c_o2_s3, c_o2_P3 = c_o2_ene(570, 160, (('H', c_o2_ORA), ('H', c_o2_ORA), c_o2_H, ('CH₂', INK)))
+c_o2_b = [txt(240, 28, 'keine Drehung um C=C', 'middle', 15, True), line(480, 20, 480, 320, c_o2_LGR, 1.5),
+          c_o2_s1, c_o2_dip(c_o2_P1, 'c1', 'ul', 1), c_o2_dip(c_o2_P1, 'c2', 'ur', -1), c_o2_carr(120, 140, 120, 84, c_o2_RED, 4, 13),
+          c_o2_s2, c_o2_dip(c_o2_P2, 'c1', 'ul', 1), c_o2_dip(c_o2_P2, 'c2', 'lr', 1),
+          txt(120, 62, 'cis-1,2-Dichlorethen', 'middle', 15, True), txt(360, 62, 'trans-1,2-Dichlorethen', 'middle', 15, True),
+          txt(120, 252, 'Dipole addieren sich:', 'middle', 14, False, c_o2_DGR), txt(120, 272, 'polar, Sdp. 60 °C', 'middle', 15, True, c_o2_RED),
+          txt(360, 252, 'Dipole heben sich auf:', 'middle', 14, False, c_o2_DGR), txt(360, 272, 'unpolar, Sdp. 48 °C', 'middle', 15, True, c_o2_BLU),
+          txt(240, 310, 'grauer Pfeil: zum Cl (δ−); roter Pfeil: Summe', 'middle', 13, False, c_o2_DGR),
+          c_o2_s3, ring(c_o2_P3['ul'][0], c_o2_P3['ul'][1], 15, c_o2_ORA, 2.2), ring(c_o2_P3['ll'][0], c_o2_P3['ll'][1], 15, c_o2_ORA, 2.2),
+          c_o2_mol({'a': c_o2_P3['lr'], 'b': (c_o2_P3['lr'][0] + 58, c_o2_P3['lr'][1], 'CH₃', INK)}, [('a', 'b')], 18),
+          txt(600, 62, 'But-1-en', 'middle', 15, True), txt(600, 252, 'C1 trägt zwei H:', 'middle', 14, False, c_o2_DGR),
+          txt(600, 272, 'kein cis/trans', 'middle', 15, True, c_o2_ORA)]
+save('c-cis-trans', 720, 330, c_o2_b)
+
+# c-zwei-zentren: the four aldotetroses in the Fischer projection; enantiomers across the mirror, C2 and C3 epimers (all diastereomers)
+c_o2_b = [line(320, 44, 320, 500, c_o2_GRY, 2, '3 6'), txt(320, 34, 'Spiegel', 'middle', 14, True, c_o2_DGR)]
+for c_o2_cx, c_o2_y0, c_o2_rows, c_o2_name in ((170, 100, [('H', 'OH'), ('H', 'OH')], 'D-Erythrose'), (470, 100, [('HO', 'H'), ('HO', 'H')], 'L-Erythrose'),
+                                              (170, 336, [('HO', 'H'), ('H', 'OH')], 'D-Threose'), (470, 336, [('H', 'OH'), ('HO', 'H')], 'L-Threose')):
+    c_o2_b += [fischer(c_o2_cx, 'CHO', c_o2_y0, c_o2_rows, 'CH₂OH', 56, 1), txt(c_o2_cx, c_o2_y0 + 138, c_o2_name, 'middle', 16, True)]
+    if c_o2_cx < 320: c_o2_b += [txt(c_o2_cx - 104, c_o2_y0 + 5, 'C2', 'middle', 13, True, c_o2_GRY), txt(c_o2_cx - 104, c_o2_y0 + 61, 'C3', 'middle', 13, True, c_o2_GRY)]
+for c_o2_y in (128, 364):
+    c_o2_b += [c_o2_carr(252, c_o2_y, 388, c_o2_y, c_o2_RED, 2.6, 11, '', True), c_o2_bg(266, c_o2_y - 30, 108, 22), txt(320, c_o2_y - 13, 'Enantiomere', 'middle', 14, True, c_o2_RED)]
+for c_o2_x, c_o2_tx in ((44, 26), (596, 618)):
+    c_o2_b += [c_o2_carr(c_o2_x, 170, c_o2_x, 330, c_o2_BLU, 2.6, 11, '', True), c_o2_rot(c_o2_tx, 250, 'Epimere (C2)', 14, True, c_o2_BLU)]
+c_o2_b += [line(244, 226, 396, 300, c_o2_BLU, 1.8, '6 5'), line(396, 226, 244, 300, c_o2_BLU, 1.8, '6 5'),
+           c_o2_bg(262, 251, 116, 24), txt(320, 268, 'Epimere (C3)', 'middle', 14, True, c_o2_BLU),
+           txt(320, 512, 'Alle Epimere sind Diastereomere. Gelb: C3 entscheidet über D und L', 'middle', 13, False, c_o2_DGR)]
+save('c-zwei-zentren', 640, 520, c_o2_b)
+
+# c-stereo-beziehungen: D-glucose and its relatives (enantiomer, C2 and C4 epimers, ketose isomer, alpha/beta anomers)
+c_o2_b = []
+c_o2_glc = [('H', 'OH'), ('HO', 'H'), ('H', 'OH'), ('H', 'OH')]
+c_o2_b += [rect(300, 92, 160, 238, '#f8f9fa', c_o2_LGR, 1.5, 12), fischer(380, 'CHO', 140, c_o2_glc, 'CH₂OH', 36), txt(380, 324, 'D-Glucose', 'middle', 17, True)]
+for c_o2_cx, c_o2_y0, c_o2_rows, c_o2_name, c_o2_circ in ((100, 84, [('HO', 'H'), ('H', 'OH'), ('HO', 'H'), ('HO', 'H')], 'L-Glucose', None),
+                                                          (660, 84, [('HO', 'H'), ('HO', 'H'), ('H', 'OH'), ('H', 'OH')], 'D-Mannose', 0),
+                                                          (100, 346, [('H', 'OH'), ('HO', 'H'), ('HO', 'H'), ('H', 'OH')], 'D-Galactose', 2)):
+    c_o2_b += [fischer(c_o2_cx, 'CHO', c_o2_y0, c_o2_rows, 'CH₂OH', 36), txt(c_o2_cx, c_o2_y0 + 186, c_o2_name, 'middle', 16, True)]
+    if c_o2_circ is not None: c_o2_b.append(ring(c_o2_cx - 62, c_o2_y0 + 36 * c_o2_circ, 17, c_o2_BLU, 2.4))
+c_o2_b += [fischer(660, '', 374, [('HO', 'H'), ('H', 'OH'), ('H', 'OH')], 'CH₂OH', 36), line(660, 306, 660, 338, INK, 2.5),
+           txt(660, 302, 'CH₂OH', 'middle', 15, True), line(660, 334, 700, 334, c_o2_ORA, 2.5), line(660, 341, 700, 341, c_o2_ORA, 2.5),
+           txt(712, 343, 'O', 'middle', 16, True, c_o2_ORA), txt(660, 548, 'D-Fructose', 'middle', 16, True)]
+c_o2_b += [line(182, 208, 300, 208, c_o2_RED, 2.4), txt(241, 178, 'Enantiomer', 'middle', 14, True, c_o2_RED), txt(241, 196, '(alle 4 Zentren)', 'middle', 13, False, c_o2_RED),
+           line(460, 208, 578, 208, c_o2_BLU, 2.4), txt(519, 196, 'Epimer (C2)', 'middle', 14, True, c_o2_BLU),
+           line(300, 300, 182, 352, c_o2_BLU, 2.4), c_o2_bg(178, 300, 100, 22), txt(228, 316, 'Epimer (C4)', 'middle', 14, True, c_o2_BLU),
+           line(460, 300, 600, 334, c_o2_ORA, 2.4), c_o2_bg(468, 278, 120, 40), txt(530, 294, 'Konstitutions-', 'middle', 14, True, c_o2_ORA),
+           txt(530, 312, 'isomer (Ketose)', 'middle', 13, False, c_o2_ORA),
+           c_o2_carr(380, 336, 380, 384, INK, 2.4, 10), txt(392, 366, 'Ringschluss', 'start', 13, False, c_o2_DGR)]
+for c_o2_cx, c_o2_up, c_o2_dn, c_o2_name in ((250, 'H', 'OH', 'α-D-Glucose'), (490, 'OH', 'H', 'β-D-Glucose')):
+    c_o2_b += [c_o2_haworth(c_o2_cx, 452, {1: (c_o2_up, c_o2_dn, c_o2_GRN if c_o2_up == 'OH' else INK, c_o2_GRN if c_o2_dn == 'OH' else INK),
+                                          2: ('H', 'OH', INK, INK), 3: ('OH', 'H', INK, INK), 4: ('H', 'OH', INK, INK), 5: ('CH₂OH', 'H', INK, INK)},
+                            62, 28, 22, 12, 14), txt(c_o2_cx, 546, c_o2_name, 'middle', 15, True)]
+c_o2_b += [c_o2_eq(340, 400, 452, c_o2_GRN), txt(370, 486, 'Anomere', 'middle', 14, True, c_o2_GRN), txt(370, 502, '(nur C1)', 'middle', 13, False, c_o2_GRN)]
+save('c-stereo-beziehungen', 760, 560, c_o2_b)
+
+# c-r-s-bestimmen: L-alanine: assign ranks, read 1 -> 2 -> 3 (clockwise), reverse because H points to the viewer: S
+def c_o2_rank(x, y, n, c_o2_col):
+    return ring(x, y, 11, c_o2_col, 2, c_o2_col) + txt(x, y + 5, str(n), 'middle', 14, True, '#ffffff')
+c_o2_rk = ((1, c_o2_RED), (2, c_o2_ORA), (3, c_o2_GRN), (4, c_o2_GRY))
+c_o2_b = [line(240, 20, 240, 300, c_o2_LGR, 1.5), line(480, 20, 480, 300, c_o2_LGR, 1.5)]
+for c_o2_k, c_o2_title in enumerate(('Ränge vergeben', 'Richtung ablesen', 'umkehren')):
+    c_o2_b += [badge(120 + 240 * c_o2_k - 70, 32, str(c_o2_k + 1)), txt(120 + 240 * c_o2_k - 52, 37, c_o2_title, 'start', 15, True)]
+for c_o2_cx in (120, 360):
+    c_o2_b += [fischer(c_o2_cx, 'COOH', 160, [('H₂N', 'H')], 'CH₃'),
+               c_o2_rank(c_o2_cx - 96, 155, *c_o2_rk[0]), c_o2_rank(c_o2_cx + 46, 111, *c_o2_rk[1]), c_o2_rank(c_o2_cx + 36, 207, *c_o2_rk[2]), c_o2_rank(c_o2_cx + 78, 155, *c_o2_rk[3])]
+c_o2_b += [txt(120, 258, 'N (7) vor C (6);', 'middle', 13, False, c_o2_DGR), txt(120, 276, 'COOH: C(O,O,O) vor', 'middle', 13, False, c_o2_DGR),
+           txt(120, 294, 'CH₃: C(H,H,H)', 'middle', 13, False, c_o2_DGR),
+           c_o2_arc(360, 160, 100, 192, 432, INK, 2.6, 12), txt(360, 284, 'im Uhrzeigersinn', 'middle', 14, True)]
+c_o2_b += [f'<path d="M560 82 Q580 66 600 82 Q580 98 560 82 Z" fill="#ffffff" stroke="{INK}" stroke-width="2"/>', ring(580, 82, 5, INK, 1, INK),
+           txt(612, 80, 'H (Rang 4)', 'start', 13, True, c_o2_DGR), txt(600, 112, 'waagerecht = zeigt nach vorn', 'middle', 13, False, c_o2_DGR),
+           c_o2_arc(600, 190, 50, -30, -300, c_o2_RED, 3, 13), txt(600, 210, 'S', 'middle', 54, True, c_o2_RED),
+           txt(600, 270, 'gegen den Uhrzeigersinn', 'middle', 14, True, c_o2_RED), txt(600, 290, 'L-Alanin = (S)-Alanin', 'middle', 13, False, c_o2_DGR)]
+save('c-r-s-bestimmen', 720, 310, c_o2_b)
+# ---- end Chemie ----
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
