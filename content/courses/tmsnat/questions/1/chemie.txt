@@ -241,7 +241,7 @@ L Wird CO₂ entzogen, weicht das System aus und bildet CO₂ nach: H⁺ und HCO
 a Nach rechts verschiebt es sich bei CO₂-Zunahme, z. B. beim Luftanhalten.
 b Verschiebung nach rechts würde H⁺ bilden und den pH senken.
 c Bei Verschiebung nach links wird H⁺ verbraucht; der pH kann nicht sinken.
-d Eine Konzentrationsänderung stört das Gleichgewicht immer.
+d Der Entzug von Kohlenstoffdioxid verändert hier den Reaktionsquotienten; das Gleichgewicht muss sich neu einstellen.
 
 #CR4
 I CR4-1
@@ -304,7 +304,7 @@ e 0,9 % bedeutet 9 g/l; das ist eine Massen-, keine Teilchenkonzentration.
 
 #CC3
 I CC3-1
-Q Aus 50 ml einer Glucoselösung mit c = 2 mol/l soll eine Lösung mit c = 0,25 mol/l hergestellt werden. Wie viel Wasser muss zugegeben werden?
+Q Aus 50 ml einer Glucoselösung mit c = 2 mol/l soll eine Lösung mit c = 0,25 mol/l hergestellt werden. Wie viel Wasser muss zugegeben werden (Volumina näherungsweise additiv)?
 A 200 ml
 B 300 ml
 C* 350 ml
@@ -354,7 +354,7 @@ B An der Zinkelektrode findet die Reduktion statt.
 C Die Elektronen fließen im äußeren Draht vom Kupfer zum Zink.
 D Die Kupferelektrode ist der Minuspol.
 E Die Masse der Kupferelektrode nimmt ab.
-L Das unedlere Zink geht als Zn²⁺ in Lösung und gibt Elektronen ab (Oxidation an der Anode). Die Elektronen fließen zum Kupfer, wo Cu²⁺ abgeschieden wird (Reduktion an der Kathode).
+L Das unedlere Zink geht als Zn²⁺ in Lösung und gibt Elektronen ab (Oxidation an der Anode). Die Elektronen fließen zum Kupfer, wo Cu²⁺ zu metallischem Kupfer reduziert wird, das sich abscheidet (Reduktion an der Kathode).
 b Am Zink findet die Oxidation statt.
 c Die Elektronen fließen vom Zink zum Kupfer.
 d Kupfer ist im galvanischen Element der Pluspol.
@@ -384,7 +384,7 @@ C Aldehyd- und Hydroxygruppe
 D Amino- und Carboxygruppe
 E Ester- und Hydroxygruppe
 L CH₃–CH(OH)–COOH trägt am C2 eine Hydroxygruppe (–OH) und am C1 eine Carboxygruppe (–COOH).
-b Keto- und Carboxygruppe hat Brenztraubensäure (Pyruvat), das Oxidationsprodukt.
+b Keto- und Carboxygruppe hat Brenztraubensäure (deren Anion Pyruvat heißt), das Oxidationsprodukt.
 c Aldehyd- und Hydroxygruppen kennzeichnen z. B. Glycerinaldehyd.
 d Amino- und Carboxygruppe kennzeichnen Aminosäuren wie Alanin.
 e Eine Estergruppe liegt nicht vor.
@@ -400,7 +400,7 @@ E C₄H₁₀O
 L Allgemeine Formeln: Alkane CₙH₂ₙ₊₂, Alkene mit einer Doppelbindung CₙH₂ₙ, Alkine CₙH₂ₙ₋₂. Für n = 4 ergibt sich C₄H₈ (Buten).
 a C₄H₁₀ ist Butan, ein Alkan.
 c C₄H₆ passt zu einem Alkin (Butin) oder einem Dien.
-d C₆H₆ ist Benzol, ein Aromat.
+d C₆H₆ ist zum Beispiel die Summenformel von Benzol, einem Aromaten.
 e C₄H₁₀O ist ein Alkohol oder Ether.
 
 #CG3
@@ -441,7 +441,7 @@ C Benzol addiert leicht Brom wie ein Alken.
 D Das Molekül ist sesselförmig gebaut.
 E* Alle C–C-Bindungen sind gleich lang, die sechs π-Elektronen sind delokalisiert.
 L Die mesomeren Grenzformeln beschreiben einen Zustand mit gleichmäßig über den Ring verteilten π-Elektronen. Das stabilisiert das Molekül; typisch ist daher die elektrophile Substitution statt der Addition.
-a Die Grenzformeln sind nur Schreibhilfen; real sind alle Bindungen gleich.
+a Die Grenzformeln sind nur Schreibhilfen; real sind alle sechs C–C-Bindungen gleich lang.
 b Jedes C-Atom trägt genau ein H-Atom.
 c Eine Addition würde das stabile aromatische System zerstören.
 d Benzol ist planar; sesselförmig ist Cyclohexan.
@@ -462,7 +462,7 @@ e Galactose kommt z. B. in Lactose vor, nicht im Glykogen.
 
 #CG7
 I CG7-1
-Q Wodurch wird eine α-Helix als Sekundärstruktur eines Proteins stabilisiert?
+Q Welche Bindungen sind für die α-Helix als Sekundärstruktur kennzeichnend und halten sie hauptsächlich zusammen?
 A* Durch Wasserstoffbrücken zwischen C=O- und N–H-Gruppen des Peptidrückgrats
 B Durch Ionenbindungen zwischen Seitenketten
 C Durch Peptidbindungen zwischen den Seitenketten
@@ -505,7 +505,7 @@ e Grenzformeln beschreiben ein und dasselbe Molekül.
 #CG9S
 I CG9-d5e13a
 Y source:ai-checked tag:zucker
-Q In der Fischer-Projektion eines Monosaccharids steht die OH-Gruppe an dem chiralen C-Atom, das am weitesten von der Carbonylgruppe entfernt ist, links. Was folgt daraus?
+Q In der Fischer-Projektion eines Monosaccharids (Kohlenstoffkette senkrecht, das der Carbonylgruppe nähere Ende oben) steht die OH-Gruppe an dem chiralen C-Atom, das am weitesten von der Carbonylgruppe entfernt ist, links. Was folgt daraus?
 A Der Zucker dreht polarisiertes Licht nach links.
 B Der Zucker ist eine Ketose.
 C* Der Zucker gehört zur L-Reihe.
@@ -651,7 +651,7 @@ L Hydrogencarbonat kann ein Proton abgeben (→ CO₃²⁻) oder eines aufnehmen
 b Ammonium kann nur ein Proton abgeben.
 c Methan gibt in Wasser weder Protonen ab noch nimmt es welche auf.
 d Chlorid ist eine extrem schwache Base und hat kein abgebbares Proton.
-e Na⁺ besitzt kein Proton und nimmt keines auf.
+e Na⁺ besitzt kein abgebbares Proton (kein H-Atom) und nimmt keines auf.
 
 #CS4
 I CS4-1
@@ -724,7 +724,7 @@ K 16/32*2*18 ~ 18
 b 20 g wäre die Summe der Massen; ein Teil des Wasserstoffs reagiert aber nicht.
 c 27 g entspräche 1,5 mol Wasser; dafür reicht der Sauerstoff nicht.
 d 36 g ergäbe sich, wenn der Wasserstoff vollständig reagierte (2 mol H₂O).
-e Hier wurde zusätzlich mit dem Koeffizienten 2 multipliziert.
+e Hier wurde der Sauerstoffmangel übersehen (2 mol Wasser aus dem Wasserstoff) und zusätzlich noch einmal mit dem Koeffizienten 2 multipliziert: 4 mol, also 72 g.
 
 #CR1S
 I CR1-3
@@ -843,7 +843,7 @@ L 60 min sind 3 Halbwertszeiten. Es verbleiben (1/2)³ = 1/8 = 12,5 %; umgesetzt
 K 100-100*0.5**3 ~ 87.5
 a 12,5 % ist der verbleibende, nicht der umgesetzte Anteil.
 b Der Abbau verläuft exponentiell, nicht in gleichen Dritteln.
-c Zwei Drittel passen zu keiner Zahl von Halbwertszeiten: Bei 1. Ordnung fällt je Halbwertszeit die Hälfte des Rests weg (umgesetzt 50 %, 75 %, 87,5 %).
+c Zwei Drittel passen zu keiner ganzzahligen Anzahl von Halbwertszeiten: Bei 1. Ordnung fällt je Halbwertszeit die Hälfte des Rests weg (umgesetzt 50 %, 75 %, 87,5 %).
 d 75 % sind nach zwei Halbwertszeiten (40 min) umgesetzt.
 
 #CA3
@@ -890,7 +890,7 @@ L n = m : M = 1,15 g : 23 g/mol = 0,05 mol, also 0,05 mol/l = 50 mmol/l.
 K 1.15/23*1000 ~ 50
 a Kommafehler: 0,05 mol sind 50 mmol, nicht 5 mmol.
 b Hier wurde mit der molaren Masse von NaCl (58,5 g/mol) gerechnet: 1,15 : 58,5 ≈ 0,02 mol. Gegeben ist aber die Masse des Natriums allein.
-c Masse und molare Masse wurden multipliziert statt dividiert (1,15 · 23 ≈ 26).
+c Masse und molare Masse wurden multipliziert statt dividiert (1,15 · 23 ≈ 26), und die Zahl wurde zusätzlich ohne Umrechnung von mol/l in mmol/l übernommen.
 e Beim Umrechnen wurde das Komma eine Stelle zu weit verschoben: 0,05 mol entsprechen 50 mmol, nicht 500 mmol.
 
 #CC1
@@ -1586,7 +1586,7 @@ K 16/(12/24*40)*100 ~ 80
 a Hier wurde als theoretische Menge 1 mol MgO (40 g) angesetzt, also die Stoffmenge mit dem Koeffizienten 2 verdoppelt; das Verhältnis Mg : MgO ist aber 1 : 1.
 b Hier wurde die Masse des Edukts (12 g) durch die theoretische Produktmasse (20 g) geteilt; verglichen werden muss die erhaltene mit der theoretischen Menge desselben Produkts.
 c Hier wurden die Massen von Edukt und Produkt direkt verglichen (12 : 16); die Masse ändert sich aber, weil Sauerstoff hinzukommt.
-e Hier wurde die Produktmasse durch die Eduktmasse geteilt (16 : 12); eine Ausbeute über 100 % ist ein sicheres Zeichen für einen Rechenfehler.
+e Hier wurde die Produktmasse durch die eingesetzte Magnesiummasse geteilt (16 : 12) statt durch die theoretische MgO-Masse (20 g).
 
 #CR2
 I CR2-63557c
@@ -1629,7 +1629,7 @@ B +110 kJ/mol
 C −350 kJ/mol
 D +1120 kJ/mol
 E −1410 kJ/mol
-L Nur die Bindungen zählen, die sich ändern: Gelöst werden eine C–H- und die Cl–Cl-Bindung, 410 + 240 = 650 kJ (hinein). Gebildet werden eine C–Cl- und eine H–Cl-Bindung, 330 + 430 = 760 kJ (heraus). ΔH ≈ 650 − 760 = −110 kJ/mol; die drei übrigen C–H-Bindungen bleiben erhalten.
+L Für 1 mol Formelumsatz; nur die Bindungen zählen, die sich ändern: Gelöst werden eine C–H- und die Cl–Cl-Bindung, 410 + 240 = 650 kJ (hinein). Gebildet werden eine C–Cl- und eine H–Cl-Bindung, 330 + 430 = 760 kJ (heraus). ΔH ≈ 650 − 760 = −110 kJ/mol; die drei übrigen C–H-Bindungen bleiben erhalten.
 K 410+240-330-430 ~ -110
 b Das Vorzeichen ist vertauscht: ΔH = gelöste minus gebildete Bindungen; hier wird mehr Energie beim Bilden frei, als beim Lösen gebraucht wird, also ist die Reaktion exotherm.
 c Hier fehlt die Cl–Cl-Bindung, die ebenfalls gelöst werden muss (410 − 760 = −350).
@@ -1676,7 +1676,7 @@ B Das Gleichgewicht verschiebt sich zu den Produkten.
 C Die Reaktion wird stärker exotherm.
 D* Mehr Teilchen erreichen die Aktivierungsenergie.
 E Die Teilchen stoßen nur noch richtig ausgerichtet zusammen.
-L Bei höherer Temperatur ist die mittlere Bewegungsenergie der Teilchen größer, und ein größerer Anteil der Zusammenstöße bringt die nötige Mindestenergie mit. Die Aktivierungsenergie selbst bleibt gleich; senken kann sie nur ein Katalysator.
+L Bei höherer Temperatur ist die mittlere Bewegungsenergie der Teilchen größer, und ein größerer Anteil der Zusammenstöße bringt die nötige Mindestenergie mit. Die Aktivierungsenergie des betrachteten Reaktionswegs bleibt gleich; ein Katalysator ermöglicht einen anderen Weg mit niedrigerer Barriere.
 a Die Höhe des Energiebergs hängt vom Reaktionsweg ab; die Temperatur ändert sie nicht, ein Katalysator schon.
 b Die Lage eines Gleichgewichts sagt nichts über die Geschwindigkeit; Erwärmen begünstigt zudem die endotherme Richtung, nicht allgemein die Produkte.
 c Die Reaktionsenthalpie bestimmt nicht die Geschwindigkeit und wird durch Erwärmen nicht nennenswert verändert.
@@ -1713,7 +1713,7 @@ E* Die Reaktion ist 2. Ordnung mit $k = 0{,}03$ l/(mol·s).
 L Die Konzentration steigt auf das Dreifache, die Geschwindigkeit auf das Neunfache ($2{,}7 \cdot 10^{-3} : 3 \cdot 10^{-4} = 9 = 3^2$): 2. Ordnung, $v = k \cdot c^2$. Daraus $k = \frac{v}{c^2} = \frac{3 \cdot 10^{-4}}{0{,}01}$ = 0,03; Einheit: mol/(l·s) geteilt durch $(\text{mol/l})^2$ ergibt l/(mol·s).
 K 3*10**-4/0.1**2 ~ 0.03
 a Bei 1. Ordnung würde die dreifache Konzentration die Geschwindigkeit nur verdreifachen; gemessen ist das Neunfache.
-b Die Ordnung stimmt, aber hier wurde v durch c statt durch $c^2$ geteilt.
+b Die Ordnung stimmt, aber hier wurde v durch c statt durch $c^2$ geteilt (das ergibt den Zahlenwert 0,003 mit der Einheit $\text{s}^{-1}$), und dazu wurde die Einheit der 2. Ordnung angehängt: zwei Fehler.
 c Der Zahlenwert stimmt, die Einheit nicht: mol/(l·s) ist die Einheit von k bei 0. Ordnung; bei 2. Ordnung muss k die Einheit $(\text{mol/l})^2$ zu mol/(l·s) ergänzen, also l/(mol·s).
 d Eine Verdopplung von v gälte für 1. Ordnung; bei 2. Ordnung vervierfacht sich v auf $1{,}2 \cdot 10^{-3}$ mol/(l·s).
 
@@ -1746,8 +1746,8 @@ L 90 mg/dl = 900 mg/l = 0,9 g/l. c = β : M = 0,9 g/l : 180 g/mol = 0,005 mol/l 
 K 90*10/180 ~ 5
 a Deziliter wurden wie Liter behandelt: 90 mg/l : 180 g/mol = 0,5 mmol/l.
 c Für die Umrechnung von dl auf l wurde mit 100 statt mit 10 multipliziert.
-d Masse und molare Masse wurden multipliziert statt dividiert (90 · 180 : 1000).
-e Der Bruch wurde umgekehrt (180 : 90 = 2).
+d Masse und molare Masse wurden multipliziert statt dividiert (90 · 180 : 1000), und zusätzlich fehlt die Umrechnung von dl auf l (Faktor 10).
+e Der Bruch wurde umgekehrt, und die Umrechnung von dl auf l fehlt (180 : 90 = 2; mit der Umrechnung wäre der Kehrwert 180 : 900 = 0,2).
 
 #CC2
 I CC2-d34724
@@ -1785,7 +1785,7 @@ d Hyperton stimmt, aber Wasser strömt zur höheren Teilchenkonzentration, also 
 #CC2O
 I CC2O-39a1f9
 Y source:ai-checked
-Q Welchen osmotischen Druck hat eine Calciumchloridlösung ($\ce{CaCl2}$) mit $c$ = 0,05 mol/l bei 37 °C gegenüber reinem Wasser? Vollständige Dissoziation; $R$ ≈ 8,3 J/(mol·K); 1 bar = $10^{5}$ Pa.
+Q Welchen osmotischen Druck hat näherungsweise (ideales Verhalten) eine Calciumchloridlösung ($\ce{CaCl2}$) mit $c$ = 0,05 mol/l bei 37 °C gegenüber reinem Wasser? Vollständige Dissoziation; $R$ ≈ 8,3 J/(mol·K); 1 bar = $10^{5}$ Pa.
 A 0,0039 bar
 B 0,46 bar
 C 1,3 bar
@@ -1801,7 +1801,7 @@ d Hier wurden nur 2 Teilchen pro Formeleinheit gezählt; $\ce{CaCl2}$ zerfällt 
 #CC2O
 I CC2O-b5920e
 Y source:ai-checked
-Q Welche der folgenden Lösungen (jeweils gelöst in 1 kg Wasser, vollständige Dissoziation der Salze) hat den tiefsten Gefrierpunkt?
+Q Welche der folgenden Lösungen (jeweils gelöst in 1 kg Wasser, vollständige Dissoziation der Salze, ideal gerechnet ohne Wechselwirkungen zwischen den gelösten Teilchen) hat den tiefsten Gefrierpunkt?
 A 0,3 mol Glucose
 B 0,2 mol $\ce{NaCl}$
 C 0,4 mol Harnstoff
@@ -1926,7 +1926,7 @@ e Mit einem Elektron je Kupferatom gerechnet; für Cu²⁺ werden zwei Elektrone
 #CO3
 I CO3-848e69
 Y source:ai-checked
-Q Aluminium wird durch Elektrolyse einer Schmelze gewonnen, die $\ce{Al^3+}$-Ionen enthält. Wie viel Aluminium scheidet ein Strom von 9,65 A in 1000 s an der Kathode ab? ($M(\ce{Al})$ = 27 g/mol, $F$ = 96 500 C/mol)
+Q Aluminium wird durch Elektrolyse einer Schmelze gewonnen, die $\ce{Al^3+}$-Ionen enthält. Wie viel Aluminium scheidet ein Strom von 9,65 A in 1000 s an der Kathode ab? (Stromausbeute 100 %; $M(\ce{Al})$ = 27 g/mol, $F$ = 96 500 C/mol)
 A 0,015 g
 B* 0,9 g
 C 1,35 g
@@ -2027,7 +2027,7 @@ C* $\ce{C5H10O2}$; Carbonsäure
 D $\ce{C5H9O2}$; Carbonsäure
 E $\ce{C5H12O2}$; Carbonsäure
 L C-Atome: P1 bis P4 und das unbeschriftete Ende des Seitenstrichs, also 5 C. H-Atome an C (4 minus Zahl der Striche): P1 hat 1 Strich → 3 H; P2 hat 3 Striche → 1 H; das Ende des Seitenstrichs → 3 H; P3 hat 2 Striche → 2 H; P4 hat einen Strich zu P3, einen Doppelstrich (zählt 2) und einen Strich zu OH, also 4 Bindungen → 0 H. Zusammen 3 + 1 + 3 + 2 + 0 = 9 H an Kohlenstoff, dazu das H der OH-Gruppe: 10 H. Summenformel $\ce{C5H10O2}$. An P4 hängen C=O und OH am selben C-Atom: eine Carboxygruppe, das Molekül ist eine Carbonsäure (3-Methylbutansäure, $\ce{CH3-CH(CH3)-CH2-COOH}$).
-a Das unbeschriftete Ende des Seitenstrichs wurde nicht als C-Atom gezählt. Jedes Linienende ohne Atomsymbol ist ein C-Atom, hier eine $\ce{CH3}$-Gruppe.
+a Der Seitenstrich wurde ganz übersehen: Sein unbeschriftetes Ende fehlt als C-Atom, und P2 bekam mit nur zwei Strichen zwei H statt einem (das ergäbe Butansäure). Jedes Linienende ohne Atomsymbol ist ein C-Atom, hier eine $\ce{CH3}$-Gruppe.
 b Die Formel stimmt, aber C=O und OH am selben C-Atom bilden eine eigene Gruppe, die Carboxygruppe; sie ist nicht „Keton plus Alkohol“ und reagiert sauer.
 d Das H-Atom der OH-Gruppe wurde vergessen. Es wird in der Skelettformel ausgeschrieben und zählt mit.
 e Die H-Zahl wurde nach der Alkanregel $2n + 2$ bestimmt. Die C=O-Doppelbindung kostet zwei H-Atome; an P4 sitzt kein H.
@@ -2066,7 +2066,7 @@ e 10 ist die Zahl der O-Atome; jedes O₂-Molekül bringt zwei davon mit.
 #CG2
 I CG2-7db5bc
 Y source:ai-checked
-Q Welche der folgenden Reaktionen ist eine Eliminierung?
+Q Welche der folgenden Reaktionen ist eine Eliminierung unter Bildung einer C=C-Doppelbindung?
 A $\ce{CH4 + Cl2 -> CH3Cl + HCl}$
 B $\ce{CH2=CH-CH3 + H2O -> CH3-CH(OH)-CH3}$
 C $\ce{CH3-CH(OH)-CH2-CH3 + NAD+ -> CH3-CO-CH2-CH3 + NADH + H+}$
@@ -2088,7 +2088,7 @@ C Octan
 D* 3,4-Dimethylhexan
 E 3,4-Methylhexan
 L Längste Kette suchen: Geradeaus von links nach rechts sind es 5 C. Beginnt man aber links und biegt am vierten C-Atom in die Ethylgruppe ab, läuft die Kette über 4 + 2 = 6 C: Hauptkette Hexan. Übrig bleiben zwei Methylgruppen: der Ast am dritten C von links und das rechte $\ce{CH3}$ am vierten. Vom anderen Ende (Ethylende) gezählt sitzen sie ebenfalls an C3 und C4. Zwei gleiche Reste: Dimethyl. Name: 3,4-Dimethylhexan ($\ce{C8H18}$).
-a Die Kette wurde nur geradeaus abgezählt (5 C). Eine Ethylgruppe an C2 verlängert immer die Hauptkette; „2-Ethyl“ ist am Kettenanfang unmöglich.
+a Die Kette wurde nur geradeaus abgezählt (5 C). Bei einem Alkan verlängert eine Ethylgruppe an C2 immer die Hauptkette; „2-Ethyl“ ist dort am Kettenanfang unmöglich.
 b Die Kette wurde nur geradeaus abgezählt und zudem vom falschen Ende nummeriert; die längste Kette hat 6 C.
 c $\ce{C8H18}$ ist die Summenformel, Octan aber das unverzweigte Isomer. Dieses Molekül ist verzweigt und hat eine Hauptkette aus 6 C.
 e Kommt derselbe Rest zweimal vor, braucht der Name die Vervielfachungssilbe di-: Dimethyl, nicht Methyl.
@@ -2180,10 +2180,10 @@ B* Es ist $\ce{CH3-CH2-CO-NH-CH2-CH3}$ und reagiert praktisch neutral.
 C Es ist $\ce{CH3-CH2-COO-CH2-CH3}$ und reagiert praktisch neutral.
 D Es ist das Salz aus Propanoat und Ethylammonium, verbunden durch eine Amidbindung.
 E Es ist $\ce{CH3-CH2-CO-NH-CH2-CH3}$; die C–N-Bindung ist frei drehbar.
-L Kondensation: Die OH-Gruppe der Säure und ein H der Aminogruppe werden als Wasser abgespalten, das N bindet an das Carbonyl-C: $\ce{CH3-CH2-COOH + H2N-CH2-CH3 -> CH3-CH2-CO-NH-CH2-CH3 + H2O}$ (N-Ethylpropanamid). Das freie Elektronenpaar am N ist mit der C=O-Gruppe delokalisiert und nimmt kein $\ce{H+}$ auf: Das Amid reagiert praktisch neutral.
+L Kondensation: Die OH-Gruppe der Säure und ein H der Aminogruppe werden formal als Wasser abgespalten, das N bindet an das Carbonyl-C. Formale Bilanz (mit einem Säurechlorid würde stattdessen HCl frei): $\ce{CH3-CH2-COOH + H2N-CH2-CH3 -> CH3-CH2-CO-NH-CH2-CH3 + H2O}$ (N-Ethylpropanamid). Das freie Elektronenpaar am N ist mit der C=O-Gruppe delokalisiert und nimmt kein $\ce{H+}$ auf: Das Amid reagiert praktisch neutral.
 a Die Formel stimmt, aber im Amid sitzt das N direkt am Carbonyl-C; sein Elektronenpaar ist mit der C=O-Gruppe geteilt, darum ist es nicht mehr basisch wie das Amin.
 c Das ist ein Ester (Ethylpropanoat) aus Propansäure und Ethanol; der Stickstoff des Amins fehlt.
-d Das Salz entsteht, wenn man Säure und Amin nur mischt (Protonenübergang). Es enthält keine kovalente C–N-Bindung; ein Amid entsteht erst mit aktivierter Säure.
+d Das Salz entsteht, wenn man Säure und Amin nur mischt (Protonenübergang). Zwischen dem Carbonyl-C des Propanoats und dem N des Ethylammoniums besteht keine kovalente Bindung; ein Amid entsteht erst mit aktivierter Säure.
 e Die C–N-Bindung des Amids hat teilweise Doppelbindungscharakter; sie ist eben und nicht frei drehbar.
 
 #CG5
@@ -2281,7 +2281,7 @@ e Gleiche Anteile dieser beiden Formen liegen erst bei pH ≈ 9,6 vor, dem pKs d
 I CG8-c747b7
 Y source:ai-checked
 Q Welche der folgenden Fettsäuren hat den niedrigsten Schmelzpunkt?
-A* Linolensäure (18:3)
+A* α-Linolensäure (18:3, ω-3)
 B Ölsäure (18:1)
 C Stearinsäure (18:0)
 D Linolsäure (18:2)
@@ -2319,7 +2319,7 @@ D 5
 E 6
 L $\ce{C3H5Cl}$ hat zwei H-Atome weniger als das gesättigte $\ce{C3H7Cl}$; offenkettig enthält das Molekül also genau eine C=C-Doppelbindung, Gerüst $\ce{C=C-C}$. Das Cl kann an drei Stellen sitzen: 1-Chlorprop-1-en $\ce{ClCH=CH-CH3}$, 2-Chlorprop-1-en $\ce{CH2=CCl-CH3}$ und 3-Chlorprop-1-en $\ce{CH2=CH-CH2Cl}$, drei Konstitutionsisomere. Nur beim 1-Chlorprop-1-en trägt jedes C-Atom der Doppelbindung zwei verschiedene Reste (H und Cl, H und $\ce{CH3}$); es gibt eine cis- und eine trans-Form. Zusammen 3 + 1 = 4 Isomere.
 K 3+1 ~ 4
-a Hier wurde das Cl nur an den beiden C-Atomen der Doppelbindung platziert; es kann auch am dritten C-Atom sitzen (3-Chlorprop-1-en).
+a Hier wurden zwei Fehler gemacht: Das Cl wurde nur an den beiden C-Atomen der Doppelbindung platziert (es kann auch am dritten C-Atom sitzen, 3-Chlorprop-1-en), und die cis- und trans-Form von 1-Chlorprop-1-en wurden nicht getrennt gezählt.
 b Das sind die drei Konstitutionsisomere; 1-Chlorprop-1-en gibt es aber als cis- und als trans-Form.
 d Hier wurde Chlorcyclopropan mitgezählt; es hat zwar dieselbe Summenformel, ist aber ein Ring und nicht offenkettig.
 e Hier wurden auch bei 2-Chlorprop-1-en und 3-Chlorprop-1-en cis- und trans-Formen angenommen; bei beiden trägt das C1 zwei H-Atome, cis und trans sind nicht möglich.
@@ -2358,7 +2358,7 @@ d Das Carbonyl-C hat wegen der Doppelbindung nur drei Bindungspartner, darunter 
 I CG9S-3101e1
 Y source:ai-checked
 X L-Serin $\ce{HOCH2-CH(NH2)-COOH}$ ist in der Fischer-Projektion so gezeichnet: COOH oben, $\ce{CH2OH}$ unten, $\ce{NH2}$ links, H rechts. Waagerechte Bindungen zeigen zum Betrachter, senkrechte von ihm weg.
-Q Welche Konfiguration hat das Chiralitätszentrum nach den Prioritätsregeln (CIP), und welche Rangfolge liegt zugrunde?
+Q Zusatzaufgabe (über den Themenkatalog hinaus): Welche Konfiguration hat das Chiralitätszentrum nach den Prioritätsregeln (CIP), und welche Rangfolge liegt zugrunde?
 A R; Rangfolge $\ce{NH2}$ vor $\ce{CH2OH}$ vor COOH vor H
 B* S; Rangfolge $\ce{NH2}$ vor COOH vor $\ce{CH2OH}$ vor H
 C R; Rangfolge $\ce{NH2}$ vor COOH vor $\ce{CH2OH}$ vor H
@@ -2411,7 +2411,7 @@ B 5,6
 C 6,1
 D* 7,1
 E 7,4
-L Gelöstes CO₂: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, lg 10 = 1. pH = 6,1 + 1 = 7,1: eine deutliche Azidose (Blut-pH unter 7,35).
+L Gelöstes CO₂: 0,03 · 40 = 1,2 mmol/l. Verhältnis 12 : 1,2 = 10, lg 10 = 1. pH = 6,1 + 1 = 7,1: deutlich unter 7,35 (Azidämie), hier durch eine metabolische Azidose.
 K 12/(0.03*40) ~ 10
 a Der Bruch wurde umgekehrt: lg (1,2 : 12) = −1.
 b Der Faktor 0,03 fehlt: 6,1 + lg (12 : 40) ≈ 6,1 − 0,5 = 5,6.
@@ -2467,7 +2467,7 @@ e Säure und Base vertauscht: HPO₄²⁻ hat ein H⁺ weniger und ist daher die
 #CS3
 I CS3-415c56
 Y source:ai-checked
-X Gegebene $\mathrm{p}K_\text{s}$-Werte (25 °C): $\ce{HCl}$ etwa −6; Essigsäure ($\ce{CH3COOH}$) 4,75; Kohlensäure ($\ce{H2CO3}$, scheinbar) 6,4; Ammonium ($\ce{NH4+}$) 9,25; Phenol ($\ce{C6H5OH}$) 10.
+X Gegebene $\mathrm{p}K_\text{s}$-Werte (25 °C): $\ce{HCl}$ etwa −6; Essigsäure ($\ce{CH3COOH}$) 4,75; Kohlensäure ($\ce{H2CO3}$, steht hier für gelöstes $\ce{CO2}$ und Kohlensäure zusammen, scheinbar) 6,4; Ammonium ($\ce{NH4+}$) 9,25; Phenol ($\ce{C6H5OH}$) 10.
 Q Bei welchem der folgenden Säure-Base-Gleichgewichte liegt das Gleichgewicht weit auf der rechten Seite?
 A $\ce{CH3COO- + NH4+ <=> CH3COOH + NH3}$
 B* $\ce{NH3 + H2CO3 <=> NH4+ + HCO3-}$
@@ -2477,8 +2477,8 @@ E $\ce{NH4+ + HCO3- <=> NH3 + H2CO3}$
 L Ein Säure-Base-Gleichgewicht liegt auf der Seite der schwächeren Säure (größerer $\mathrm{p}K_\text{s}$). In B steht links Kohlensäure (6,4), rechts $\ce{NH4+}$ (9,25): Rechts ist die schwächere Säure, das Gleichgewicht liegt rechts, $K = 10^{9{,}25 - 6{,}4} = 10^{2{,}85}$. In allen anderen Gleichungen steht die schwächere Säure links.
 K 9.25-6.4 ~ 2.85
 a Links steht $\ce{NH4+}$ (9,25), rechts Essigsäure (4,75): Es entstünde die stärkere Säure, das Gleichgewicht liegt links. Die Reaktion von Essigsäure mit Ammoniak läuft, die von $\ce{NH4+}$ mit Acetat kaum.
-c Phenol (10) ist eine schwächere Säure als Kohlensäure (6,4); es kann kein Proton an Hydrogencarbonat abgeben. Hier wurde ein größerer $\mathrm{p}K_\text{s}$ für eine stärkere Säure gehalten.
-d Rechts entstünde $\ce{HCl}$, die stärkste Säure der Liste; $\ce{Cl-}$ ist eine extrem schwache Base und nimmt von Essigsäure kein Proton auf.
+c Phenol (10) ist eine schwächere Säure als Kohlensäure (6,4); es gibt nur in sehr geringem Umfang ein Proton an Hydrogencarbonat ab. Hier wurde ein größerer $\mathrm{p}K_\text{s}$ für eine stärkere Säure gehalten.
+d Rechts entstünde $\ce{HCl}$, die stärkste Säure der Liste; $\ce{Cl-}$ ist eine extrem schwache Base und nimmt von Essigsäure praktisch kein Proton auf.
 e $\ce{NH4+}$ (9,25) müsste ein Proton abgeben, damit die stärkere Säure Kohlensäure (6,4) entsteht; die Regel wurde umgedreht (Gleichgewicht bei der stärkeren statt bei der schwächeren Säure).
 
 #CS4
@@ -2511,7 +2511,7 @@ K 10**-8*(100*10**-8) ~ 10**-14
 a 2 = lg 100: Das Verhältnis wurde direkt als pH-Wert genommen.
 b 6 ist der pOH; mehr OH⁻ als H⁺ bedeutet eine basische Lösung, pH über 7.
 c Bei pH 7 sind beide Konzentrationen gleich, nicht im Verhältnis 100 : 1.
-e Die Wurzel wurde vergessen: 16 ist der negative Exponent von [H⁺]², nicht von [H⁺].
+e Die Wurzel wurde vergessen: 16 ist der Betrag des Exponenten von [H⁺]², nicht von [H⁺].
 
 #CS5
 I CS5-a9ecab
@@ -2541,8 +2541,8 @@ E* NH₃
 L Je schwächer eine Säure, desto stärker ihre konjugierte Base (pKs + pKb = 14). NH₄⁺ ist mit pKs 9,25 die schwächste der Säuren, NH₃ (pKb = 14 − 9,25 = 4,75) deshalb die stärkste Base.
 K 14-9.25 ~ 4.75
 a HCl ist die stärkste Säure, Cl⁻ deshalb eine extrem schwache Base: Die Stärke der Säure wurde auf ihre Base übertragen.
-b Lactat hat pKb = 14 − 3,9 = 10,1 und ist eine schwache Base; hier wurde die mittlere Stärke der Milchsäure auf ihre Base übertragen.
-c Acetat hat pKb = 14 − 4,75 = 9,25: Hier wurde der pKs von NH₄⁺ (9,25) mit dem pKb von Acetat verwechselt; Acetat ist schwächer als NH₃.
+b Lactat hat pKb = 14 − 3,9 = 10,1 und ist eine schwache Base; hier wurde die relative Säurestärke der Milchsäure (stärker als Essigsäure) auf ihre Base übertragen.
+c Acetat hat pKb = 14 − 4,75 = 9,25, Ammoniak dagegen 4,75: Hier wurde die Zahl 9,25 (pKs von NH₄⁺, zugleich pKb von Acetat) der falschen Base zugeordnet; der kleinere pKb kennzeichnet die stärkere Base.
 d Für das angegebene CO₂/H₂CO₃-System ergibt sich ein scheinbarer pKb von 14 − 6,4 = 7,6; HCO₃⁻ ist stärker als Acetat, aber schwächer basisch als NH₃.
 
 #CS6
@@ -2563,18 +2563,18 @@ e 1 · (+2) + 2 · (−3) = −4: Der Index wurde nur beim Anion gesetzt, statt 
 #CS6T
 I CS6T-791fcd
 Y source:ai-checked
-X 30 ml einer einprotonigen schwachen Säure werden mit Natronlauge ($c$ = 0,1 mol/l) titriert. Gemessen werden (Laugenvolumen: pH): 0 ml: 3,5; 6 ml: 5,5; 12 ml: 6,0; 18 ml: 6,5; 22 ml: 7,0; 24 ml: 9,3; 26 ml: 11,5; 30 ml: 12,0.
+X 30 ml einer einprotonigen schwachen Säure werden mit Natronlauge ($c$ = 0,1 mol/l) titriert. Gemessen werden (Laugenvolumen: pH): 0 ml: 3,5; 6 ml: 5,5; 12 ml: 6,0; 18 ml: 6,5; 22 ml: 7,0; 24 ml: 9,3; 26 ml: 11,6; 30 ml: 12,0.
 Q Welche Konzentration und welchen $\mathrm{p}K_\text{s}$ hat die Säure?
 A $c$ = 0,08 mol/l; $\mathrm{p}K_\text{s}$ ≈ 9,3
 B* $c$ = 0,08 mol/l; $\mathrm{p}K_\text{s}$ ≈ 6,0
 C $c$ = 0,04 mol/l; $\mathrm{p}K_\text{s}$ ≈ 6,0
 D $c$ = 0,08 mol/l; $\mathrm{p}K_\text{s}$ ≈ 3,5
 E $c$ = 0,125 mol/l; $\mathrm{p}K_\text{s}$ ≈ 6,0
-L Der steilste Anstieg liegt zwischen 22 und 26 ml (7,0 → 9,3 → 11,5), der Äquivalenzpunkt also bei 24 ml. Stoffmenge der Lauge: 0,1 mol/l · 24 ml = 2,4 mmol = Stoffmenge der Säure; $c$ = 2,4 mmol : 30 ml = 0,08 mol/l. Halbäquivalenzpunkt bei 12 ml: Dort ist $[\ce{A-}] = [\ce{HA}]$, und pH = $\mathrm{p}K_\text{s}$ = 6,0.
+L Der steilste Anstieg liegt zwischen 22 und 26 ml (7,0 → 9,3 → 11,6), der Äquivalenzpunkt also bei 24 ml. Stoffmenge der Lauge: 0,1 mol/l · 24 ml = 2,4 mmol = Stoffmenge der Säure; $c$ = 2,4 mmol : 30 ml = 0,08 mol/l. Halbäquivalenzpunkt bei 12 ml: Dort ist $[\ce{A-}] = [\ce{HA}]$, und pH = $\mathrm{p}K_\text{s}$ = 6,0.
 K 0.1*24/30 ~ 0.08
 a 9,3 ist der pH am Äquivalenzpunkt. Dort ist alle Säure zu $\ce{A-}$ umgesetzt; der $\mathrm{p}K_\text{s}$ gilt beim halben Äquivalenzvolumen.
 c Hier wurde mit dem Volumen am Halbäquivalenzpunkt (12 ml) gerechnet; die Konzentration folgt aus dem ganzen Äquivalenzvolumen.
-d 3,5 ist der Anfangs-pH der reinen Säure; dort liegt noch kein $\ce{A-}$ vor, das Verhältnis ist nicht 1 : 1.
+d 3,5 ist der Anfangs-pH der reinen Säure; dort liegt erst sehr wenig $\ce{A-}$ vor, viel weniger als HA, das Verhältnis ist nicht 1 : 1.
 e Die Volumina wurden vertauscht (0,1 mol/l · 30 ml : 24 ml); die Stoffmenge der Lauge ist 0,1 mol/l mal das verbrauchte Laugenvolumen von 24 ml.
 
 #CS6T
@@ -2587,12 +2587,12 @@ B pH 7,0; Bromthymolblau
 C pH 9,0; Phenolphthalein
 D* pH 5,5; Methylrot
 E pH 10,7; Thymolphthalein
-L Am Äquivalenzpunkt ist alle Base zu $\ce{HB+}$ umgesetzt. Gleiche Konzentrationen bedeuten gleiche Volumina, das Volumen verdoppelt sich: $c(\ce{HB+})$ = 0,01 mol/l. $\ce{HB+}$ ist eine schwache Säure: $\text{pH} \approx \frac{1}{2} \cdot (\mathrm{p}K_\text{s} - \lg c) = \frac{1}{2} \cdot (9{,}0 + 2) = 5{,}5$. Der Umschlagsbereich muss den pH am Äquivalenzpunkt enthalten: Methylrot (4,4 bis 6,2).
+L Am Äquivalenzpunkt ist alle Base zu $\ce{HB+}$ umgesetzt. Gleiche Konzentrationen bedeuten gleiche Volumina, das Volumen verdoppelt sich: $c(\ce{HB+})$ = 0,01 mol/l. $\ce{HB+}$ ist eine schwache Säure: $\text{pH} \approx \frac{1}{2} \cdot (\mathrm{p}K_\text{s} - \lg c) = \frac{1}{2} \cdot (9{,}0 + 2) = 5{,}5$. Der Umschlagsbereich muss im steilen Teil der Titrationskurve um den Äquivalenzpunkt liegen: Methylrot (4,4 bis 6,2) liegt dort und umfasst hier auch den pH am Äquivalenzpunkt.
 K 0.5*(9+2) ~ 5.5
 a Der pH ist richtig, aber Phenolphthalein schlägt zwischen 8,2 und 10,0 um, also lange vor dem Äquivalenzpunkt, mitten im Pufferbereich der Base.
-b Bei 7 liegt der Äquivalenzpunkt nur bei starker Säure und starker Base; hier bleibt die schwache Säure $\ce{HB+}$ übrig, der pH liegt darunter.
+b pH 7 am Äquivalenzpunkt gilt für starke Säure mit starker Base; bei dieser Titration bleibt die schwache Säure $\ce{HB+}$ übrig, der pH liegt darunter.
 c pH = $\mathrm{p}K_\text{s}$ = 9,0 gilt am Halbäquivalenzpunkt, wenn B und $\ce{HB+}$ gleich häufig sind, nicht am Äquivalenzpunkt.
-e pH 10,7 ist der Anfangs-pH der Basenlösung vor der Titration ($\mathrm{p}K_\text{b}$ = 5, pOH ≈ ½ · (5 + 1,7) ≈ 3,3).
+e pH 10,7 ist der Anfangs-pH der Basenlösung vor der Titration ($\mathrm{p}K_\text{b}$ = 5, pOH ≈ ½ · (5 + 1,7) ≈ 3,35, also pH ≈ 10,65 ≈ 10,7).
 
 #CS7
 I CS7-c8955d
