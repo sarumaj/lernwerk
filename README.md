@@ -48,8 +48,8 @@ Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then op
 | Strategie und Testtag                                | 4       | none                 |
 
 - 161 lessons, each with goals, introduction, sections, terms, example, key point, pitfall and
-  self-test; 90 figures (7 of them from Wikimedia Commons); 23 embedded videos. Every lesson is also
-  a PDF study sheet (Lernzettel).
+  self-test; 158 figures (7 of them from Wikimedia Commons); 23 embedded videos. Every lesson is
+  also a PDF study sheet (Lernzettel).
 - 851 questions, each with a worked solution and a note on every wrong option. 475 carry an
   arithmetic check that the build evaluates.
 - All 7 task groups can be simulated with their real size and time, and the whole test day runs in

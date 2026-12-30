@@ -1189,4 +1189,1119 @@ b += [rect(392, 186, 22, 18, '#63e6be', INK, 2, 5), arrow(403, 244, 403, 208, 2.
 b += [badge(92, 40, '1'), badge(222, 172, '2'), badge(334, 180, '3'), badge(232, 290, '4'), badge(430, 222, '5')]
 save('synapse', 900, 350, b)
 
+
+# ---------------------------------------------------------------- Physics and MG5: a figure for every concept (#96)
+
+# ---------------------------------------------------------------- Physics basics, mechanics and MG5: one figure per central idea
+def g1_arr(x1, y1, x2, y2, col=INK, w=2.5):
+    """Arrow like arrow(), in any colour."""
+    ang = math.atan2(y2 - y1, x2 - x1); L = 11
+    p = [(x2, y2), (x2 - L*math.cos(ang - .45), y2 - L*math.sin(ang - .45)), (x2 - L*math.cos(ang + .45), y2 - L*math.sin(ang + .45))]
+    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2 - 6*math.cos(ang):.1f}" y2="{y2 - 6*math.sin(ang):.1f}" stroke="{col}" stroke-width="{w}"/>'
+            f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def g1_sub(base, idx): return f'{base}<tspan baseline-shift="sub" font-size="11">{idx}</tspan>'
+def g1_rtxt(x, y, text, ang, size=14, bold=False, fill=INK):
+    return f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" font-size="{size}" fill="{fill}"{" font-weight=\"800\"" if bold else ""} transform="rotate({ang} {x:.1f} {y:.1f})">{text}</text>'
+def g1_arc(cx, cy, r, a1, a2, col=INK, w=2):
+    """Arc around (cx, cy) from angle a1 to a2 (degrees, counter-clockwise as seen, 0 = right)."""
+    p1 = (cx + r * math.cos(math.radians(a1)), cy - r * math.sin(math.radians(a1)))
+    p2 = (cx + r * math.cos(math.radians(a2)), cy - r * math.sin(math.radians(a2)))
+    return f'<path d="M{p1[0]:.1f} {p1[1]:.1f} A{r} {r} 0 0 0 {p2[0]:.1f} {p2[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+def g1_poly(pts, fill, stroke='none', w=0):
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{fill}" stroke="{stroke}" stroke-width="{w}"/>'
+def g1_box(x, y, w, h, top, bottom, fill='#fff3bf', size=15):
+    return rect(x, y, w, h, fill, INK, 2.2, 12) + txt(x + w/2, y + h/2 - 3, top, 'middle', size, True) + txt(x + w/2, y + h/2 + 18, bottom, 'middle', 13)
+G1B, G1G, G1P, G1R = '#1c7ed6', '#0ca678', '#7048e8', '#e03131'
+
+# PE1 Base units and how derived units are built from them
+b = [txt(20, 32, 'Sieben Basiseinheiten', 'start', 15, True)]
+for i, (u, q) in enumerate([('m', 'Länge'), ('kg', 'Masse'), ('s', 'Zeit'), ('A', 'Stromstärke'), ('K', 'Temperatur'), ('mol', 'Stoffmenge'), ('cd', 'Lichtstärke')]):
+    b += [rect(20 + i * 104, 46, 92, 64, '#e5dbff', INK, 2.2, 12), txt(66 + i * 104, 74, u, 'middle', 19, True), txt(66 + i * 104, 98, q, 'middle', 13)]
+b += [g1_arr(66, 112, 200, 158, GRY, 2), g1_arr(170, 112, 240, 158, GRY, 2), g1_arr(274, 112, 290, 158, GRY, 2),
+      g1_arr(274, 112, 520, 158, GRY, 2), g1_arr(378, 112, 560, 158, GRY, 2),
+      g1_box(150, 160, 240, 62, 'Newton: N = kg · m/s²', 'aus F = m · a'), g1_box(470, 160, 240, 62, 'Coulomb: C = A · s', 'aus Q = I · t'),
+      g1_arr(220, 224, 150, 268, GRY, 2), g1_arr(320, 224, 600, 268, GRY, 2), g1_arr(242, 301, 270, 301, GRY, 2),
+      g1_box(20, 270, 220, 62, 'Joule: J = N · m', 'aus W = F · s', '#d3f9d8'), g1_box(270, 270, 220, 62, 'Watt: W = J/s', 'aus P = W/t', '#d3f9d8'),
+      g1_box(520, 270, 220, 62, 'Pascal: Pa = N/m²', 'aus p = F/A', '#d3f9d8'),
+      txt(380, 362, 'Die Definitionsgleichung verrät die Zerlegung: die Einheiten der rechten Seite einsetzen.', 'middle', 13)]
+save('p-si-einheiten', 760, 380, b)
+
+# PE2 Radian: an arc as long as the radius belongs to 1 rad
+cx, cy, r = 170, 180, 130
+a1 = math.degrees(1)
+px, py = cx + r * math.cos(1), cy - r * math.sin(1)
+b = [ring(cx, cy, r, GRY, 2, '#f8f9fa'), line(cx, cy, cx + r, cy, INK, 3), line(cx, cy, px, py, INK, 3),
+     g1_arc(cx, cy, r, 0, a1, ORA, 7), g1_arc(cx, cy, 40, 0, a1, INK, 2), dots([(cx, cy)], 4, INK),
+     txt(cx + 65, cy + 20, 'r', 'middle', 16, True), txt(cx + 22, cy - 62, 'r', 'end', 16, True),
+     txt(cx + 50, cy - 28, '1 rad', 'start', 14, True), txt(cx + 50, cy - 10, '≈ 57°', 'start', 14),
+     txt(cx + 136, cy - 80, 's = r', 'start', 16, True, ORA),
+     txt(360, 66, 'Bogenmaß: φ = s / r', 'start', 16, True),
+     txt(360, 94, '1 rad: der Bogen ist so lang wie der Radius', 'start', 14),
+     txt(360, 134, 'Vollkreis: Umfang 2π · r', 'start', 14),
+     txt(360, 156, '→ 360° = 2π rad, 180° = π rad', 'start', 14),
+     txt(360, 196, 'Bogenlänge: s = r · φ (φ in rad)', 'start', 14),
+     txt(360, 236, 'kleine Winkel: sin φ ≈ φ', 'start', 14)]
+save('p-bogenmass', 720, 340, b)
+
+# PE2 Sine, cosine and tangent in the right triangle (alpha = 30 degrees)
+A, B = (40, 290), (330, 290)
+C = (330, 290 - 290 * math.tan(math.radians(30)))
+b = [g1_poly([A, B, C], '#fff3bf', INK, 3), f'<path d="M312 290 V272 H330" fill="none" stroke="{INK}" stroke-width="2"/>',
+     g1_arc(40, 290, 60, 0, 30, INK, 2), txt(112, 281, 'α', 'middle', 17, True),
+     txt(185, 318, 'Ankathete', 'middle', 15, True, G1B), txt(342, 215, 'Gegenkathete', 'start', 15, True, G1G),
+     g1_rtxt(177, 194, 'Hypotenuse', -30, 15, True, G1P),
+     txt(490, 80, 'sin α = Gegenkathete / Hypotenuse', 'start', 14, True),
+     txt(490, 108, 'cos α = Ankathete / Hypotenuse', 'start', 14, True),
+     txt(490, 136, 'tan α = Gegenkathete / Ankathete', 'start', 14, True),
+     txt(490, 186, 'Hier ist α = 30°:', 'start', 14, True),
+     txt(490, 210, 'Gegenkathete = ½ · Hypotenuse', 'start', 14),
+     txt(490, 234, 'sin 30° = 0,5; cos 30° ≈ 0,87', 'start', 14),
+     txt(490, 274, 'immer: sin² α + cos² α = 1', 'start', 14)]
+save('p-trig-dreieck', 790, 340, b)
+
+# PE3 Prefixes as a ladder of powers of ten
+pre = [('Giga', 'G = 10⁹', 'WLAN', '2,4 GHz'), ('Mega', 'M = 10⁶', 'UKW-Radio', '100 MHz'), ('Kilo', 'k = 10³', 'Marathon', '42 km'),
+       ('Einheit', '10⁰ = 1', 'Mensch', '≈ 1,8 m'), ('Milli', 'm = 10⁻³', 'Ameise', '≈ 5 mm'), ('Mikro', 'µ = 10⁻⁶', 'Erythrozyt', '≈ 7,5 µm'),
+       ('Nano', 'n = 10⁻⁹', 'Membran', '≈ 7 nm'), ('Piko', 'p = 10⁻¹²', '', '')]
+b = [txt(380, 32, 'Präfixe sind abgekürzte Zehnerpotenzen', 'middle', 15, True)]
+for i, (n, v, e1, e2) in enumerate(pre):
+    x = 14 + i * 92
+    b += [rect(x, 50, 80, 64, '#e5dbff' if i != 3 else '#fff3bf', INK, 2.2, 12), txt(x + 40, 76, n, 'middle', 14, True), txt(x + 40, 100, v, 'middle', 13)]
+    if e1: b += [txt(x + 40, 228, e1, 'middle', 13, True), txt(x + 40, 246, e2, 'middle', 13)]
+b += [g1_arr(30, 140, 730, 140, PUR, 3),
+      txt(380, 166, 'nach rechts: Einheit je Stufe 1000-mal kleiner, die Zahl 1000-mal größer', 'middle', 13, True),
+      txt(380, 186, '(0,02 mm = 20 µm; 3 µm = 3 · 10⁻⁶ m)', 'middle', 13),
+      txt(20, 210, 'Beispiele:', 'start', 13), txt(380, 284, 'dazwischen, ohne Faktor 1000: Zenti c = 10⁻², Dezi d = 10⁻¹', 'middle', 13)]
+save('p-praefixe', 760, 300, b)
+
+# PE3 Area and volume: the prefix is squared or cubed
+b = [g1_poly([(60, 100), (130, 50), (330, 50), (260, 100)], '#d0ebff', INK, 2.5), g1_poly([(260, 100), (330, 50), (330, 250), (260, 300)], '#a5d8ff', INK, 2.5),
+     rect(60, 100, 200, 200, '#e7f5ff', INK, 2.5, 0)]
+b += [line(60 + 20 * k, 100, 60 + 20 * k, 300, '#74c0fc', 1) + line(60, 100 + 20 * k, 260, 100 + 20 * k, '#74c0fc', 1) for k in range(1, 10)]
+b += [g1_poly([(60, 280), (80, 280), (80, 300), (60, 300)], ORA, INK, 1.5), g1_poly([(60, 280), (67, 275), (87, 275), (80, 280)], '#ffc078', INK, 1.5),
+      g1_poly([(80, 280), (87, 275), (87, 295), (80, 300)], '#e8590c', INK, 1.5),
+      txt(160, 322, '10 cm', 'middle', 14, True), txt(50, 205, '10 cm', 'end', 14, True), txt(300, 296, '10 cm', 'start', 14, True),
+      lab(72, 292, 110, 348, '1 cm³ = 1 ml', 'start', True),
+      txt(400, 66, 'Würfel mit 1 dm = 10 cm Kante:', 'start', 14, True),
+      txt(400, 90, '10 · 10 · 10 = 1000 Würfel zu 1 cm³', 'start', 14),
+      txt(400, 116, '1 dm³ = 1000 cm³ = 1 l', 'start', 15, True)]
+b += [rect(420, 160, 100, 100, '#fff3bf', INK, 2.5, 0)] + [line(420 + 10 * k, 160, 420 + 10 * k, 260, '#ffa94d', 1) + line(420, 160 + 10 * k, 520, 160 + 10 * k, '#ffa94d', 1) for k in range(1, 10)]
+b += [rect(420, 160, 100, 100, 'none', INK, 2.5, 0), txt(470, 280, '1 cm', 'middle', 13, True),
+      txt(540, 196, 'Fläche: 1 cm² =', 'start', 14, True), txt(540, 218, '10 · 10 mm² = 100 mm²', 'start', 14),
+      txt(400, 322, 'Länge: Faktor 10 · Fläche: 10² = 100', 'start', 14), txt(400, 344, 'Volumen: 10³ = 1000', 'start', 14)]
+save('p-volumen-wuerfel', 760, 365, b)
+
+# PE4 Decomposing a force of 40 N at 30 degrees (example 1), 8 px per N
+O = (70, 290); T = (70 + 320 * math.cos(math.radians(30)), 290 - 160)
+b = [line(70, 290, 70, 130, GRY, 1.5, '6 5'), line(70, 130, T[0], 130, GRY, 1.5, '6 5'),
+     g1_arr(70, 290, T[0], 290, G1B, 4), g1_arr(T[0], 290, T[0], 130, G1G, 4), g1_arr(70, 290, T[0], T[1], G1P, 4.5),
+     f'<path d="M{T[0]-18:.1f} 290 V272 H{T[0]:.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+     g1_arc(70, 290, 70, 0, 30, INK, 2), txt(150, 280, 'α = 30°', 'start', 14, True),
+     txt(196, 190, 'F = 40 N', 'end', 15, True, G1P),
+     txt(208, 318, f'{g1_sub("F", "x")} = F · cos α ≈ 35 N', 'middle', 15, True, G1B),
+     txt(362, 215, f'{g1_sub("F", "y")} = F · sin α = 20 N', 'start', 15, True, G1G),
+     txt(320, 352, 'Probe mit Pythagoras: 35² + 20² ≈ 40²', 'middle', 13)]
+save('p-vektor-zerlegen', 640, 280, [f'<g transform="translate(0 -90)">'] + b + ['</g>'])
+
+# PE4 Adding vectors: perpendicular (3-4-5) and at 60 degrees (parallelogram, example 4)
+C2 = (400 + 80 + 80, 300 - 160 * math.sin(math.radians(60)))
+B2 = (400 + 80, 300 - 160 * math.sin(math.radians(60)))
+b = [txt(150, 34, 'senkrecht: Pythagoras', 'middle', 15, True),
+     g1_arr(60, 310, 210, 310, G1B, 4), g1_arr(210, 310, 210, 110, G1G, 4), g1_arr(60, 310, 210, 110, G1P, 4.5),
+     f'<path d="M192 310 V292 H210" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+     g1_arc(60, 310, 50, 0, 53.13, INK, 2), txt(118, 297, '≈ 53°', 'start', 13, True),
+     txt(135, 336, '30 N', 'middle', 15, True, G1B), txt(222, 215, '40 N', 'start', 15, True, G1G),
+     txt(122, 196, '50 N', 'end', 16, True, G1P), txt(122, 214, 'nicht 70 N', 'end', 13),
+     txt(150, 364, 'F = √(30² + 40²) N = 50 N', 'middle', 13),
+     line(370, 60, 370, 370, GRY, 1.2, '4 6'),
+     txt(590, 34, 'beliebiger Winkel: Parallelogramm', 'middle', 15, True),
+     line(480, 300, C2[0], C2[1], GRY, 1.8, '6 5'), line(B2[0], B2[1], C2[0], C2[1], GRY, 1.8, '6 5'),
+     g1_arr(400, 300, 480, 300, G1B, 4), g1_arr(400, 300, B2[0], B2[1], G1G, 4), g1_arr(400, 300, C2[0], C2[1], G1P, 4.5),
+     g1_arc(400, 300, 40, 0, 60, INK, 2), txt(447, 291, '60°', 'start', 13, True),
+     txt(440, 326, '10 N', 'middle', 15, True, G1B), txt(428, 222, '20 N', 'end', 15, True, G1G),
+     txt(C2[0] + 10, C2[1] - 2, '≈ 26,5 N', 'start', 16, True, G1P),
+     txt(590, 352, 'Komponenten addieren: x = 20 N, y ≈ 17,4 N', 'middle', 13)]
+save('p-vektor-addieren', 780, 380, b)
+
+# PE4 Crossing a river (example 5): 30 m wide, 1.5 m/s across, current 2 m/s
+b = [rect(0, 58, 480, 22, '#d3f9d8', 'none', 0, 0), rect(0, 260, 480, 22, '#d3f9d8', 'none', 0, 0), rect(0, 80, 480, 180, '#d0ebff', 'none', 0, 0),
+     line(0, 80, 480, 80, INK, 2.5), line(0, 260, 480, 260, INK, 2.5),
+     g1_arr(390, 130, 450, 130, '#4dabf7', 3), g1_arr(390, 210, 450, 210, '#4dabf7', 3), txt(420, 178, 'Strömung', 'middle', 13, True, G1B),
+     line(100, 260, 100, 80, GRY, 1.8, '6 5'), line(100, 260, 340, 80, G1P, 3, '9 5'), ring(100, 260, 8, INK, 2, ORA), ring(340, 80, 8, INK, 2, ORA),
+     txt(90, 175, 'Breite 30 m', 'end', 13, True), g1_rtxt(232, 186, 'Weg über Grund 50 m', -36.87, 13, True, G1P),
+     g1_arr(100, 40, 340, 40, INK, 2), g1_arr(340, 40, 100, 40, INK, 2), txt(220, 30, 'Abdrift 40 m', 'middle', 13, True),
+     txt(640, 120, 'Geschwindigkeiten:', 'middle', 14, True),
+     g1_arr(560, 300, 560, 210, G1G, 4), g1_arr(560, 210, 680, 210, G1B, 4), g1_arr(560, 300, 680, 210, G1P, 4.5),
+     f'<path d="M560 228 H578 V210" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+     txt(548, 262, '1,5 m/s', 'end', 14, True, G1G), txt(548, 280, 'quer', 'end', 13, False, G1G),
+     txt(620, 198, '2 m/s Strömung', 'middle', 14, True, G1B), txt(632, 272, '2,5 m/s', 'start', 14, True, G1P),
+     txt(625, 334, 't = 30 m : 1,5 m/s = 20 s', 'middle', 13), txt(625, 354, 'Abdrift = 2 m/s · 20 s = 40 m', 'middle', 13)]
+save('p-flussueberquerung', 760, 370, b)
+
+# PM1 Position-time diagram: the slope is the velocity
+X1 = lambda t: 90 + 45 * t; Y1 = lambda s: 310 - 4 * s
+b = [axes(90, 310, 640, 50, 'Zeit t in s', 'Ort s in m', 44),
+     curve([(X1(0), Y1(0)), (X1(4), Y1(40)), (X1(6), Y1(40)), (X1(10), Y1(60)), (X1(12), Y1(30))], G1P),
+     line(X1(1), Y1(10), X1(3), Y1(10), ORA, 2.2), line(X1(3), Y1(10), X1(3), Y1(30), ORA, 2.2),
+     txt(X1(2), Y1(10) + 18, 'Δt', 'middle', 14, True, ORA), txt(X1(3) + 7, Y1(20) + 5, 'Δs', 'start', 14, True, ORA),
+     txt(240, 280, 'schnell: steil', 'start', 13, True), txt(X1(5), Y1(40) - 12, 'Stillstand', 'middle', 13, True),
+     txt(450, 145, 'langsam: flacher', 'start', 13, True), txt(X1(12), Y1(30) + 26, 'zurück: v &lt; 0', 'end', 13, True),
+     txt(110, 70, 'Steigung = Geschwindigkeit: v = Δs / Δt', 'start', 14, True)]
+for t in (2, 4, 6, 8, 10, 12): b += [line(X1(t), 306, X1(t), 314, INK, 1.6), txt(X1(t), 332, str(t), 'middle', 13)]
+for s in (20, 40, 60): b += [line(86, Y1(s), 94, Y1(s), INK, 1.6), txt(80, Y1(s) + 5, str(s), 'end', 13)]
+save('p-ort-zeit', 700, 380, b)
+
+# PM1 v-t diagram of the lift (example 5): the area under the curve is the distance
+X2 = lambda t: 90 + 40 * t; Y2 = lambda v: 300 - 60 * v
+b = [g1_poly([(X2(0), Y2(0)), (X2(2), Y2(3)), (X2(2), Y2(0))], '#ffe8cc'), g1_poly([(X2(2), Y2(3)), (X2(10), Y2(3)), (X2(10), Y2(0)), (X2(2), Y2(0))], '#d3f9d8'),
+     g1_poly([(X2(10), Y2(3)), (X2(13), Y2(0)), (X2(10), Y2(0))], '#d0ebff'),
+     line(X2(2), Y2(3), X2(2), 300, GRY, 1.3, '5 5'), line(X2(10), Y2(3), X2(10), 300, GRY, 1.3, '5 5'),
+     axes(90, 300, 640, 60, 'Zeit t in s', 'v in m/s', 40),
+     curve([(X2(0), Y2(0)), (X2(2), Y2(3)), (X2(10), Y2(3)), (X2(13), Y2(0))], G1P),
+     txt(143, 278, '3 m', 'middle', 13, True), txt(X2(6), 215, '8 s · 3 m/s = 24 m', 'middle', 14, True), txt(X2(10.9), 278, '4,5 m', 'middle', 13, True),
+     txt(365, 92, 'Weg = Fläche = 3 m + 24 m + 4,5 m = 31,5 m', 'middle', 14, True)]
+for t in (2, 10, 13): b += [line(X2(t), 296, X2(t), 304, INK, 1.6), txt(X2(t), 322, str(t), 'middle', 13)]
+b += [txt(90, 322, '0', 'middle', 13), line(86, Y2(3), 94, Y2(3), INK, 1.6), txt(80, Y2(3) + 5, '3', 'end', 13)]
+save('p-vt-flaeche', 700, 375, b)
+
+# PM1A Stopping distance at 72 and 144 km/h (example 2): reaction distance doubles, braking distance quadruples
+S = 3.4
+b = [txt(30, 46, '72 km/h = 20 m/s: Anhalteweg 60 m', 'start', 14, True),
+     rect(30, 56, 20 * S, 40, '#a5d8ff', INK, 2, 4), rect(30 + 20 * S, 56, 40 * S, 40, '#ffc078', INK, 2, 4),
+     txt(30 + 10 * S, 81, '20 m', 'middle', 13, True), txt(30 + 40 * S, 81, '40 m', 'middle', 13, True),
+     txt(30, 136, '144 km/h = 40 m/s: Anhalteweg 200 m', 'start', 14, True),
+     rect(30, 146, 40 * S, 40, '#a5d8ff', INK, 2, 4), rect(30 + 40 * S, 146, 160 * S, 40, '#ffc078', INK, 2, 4),
+     txt(30 + 20 * S, 171, '40 m', 'middle', 13, True), txt(30 + 120 * S, 171, '160 m', 'middle', 13, True),
+     rect(30, 214, 18, 18, '#a5d8ff', INK, 1.5, 3), txt(56, 228, 'Reaktionsweg (1 s ungebremst): doppelt so lang', 'start', 13),
+     rect(400, 214, 18, 18, '#ffc078', INK, 1.5, 3), txt(426, 228, 'Bremsweg (5 m/s²): viermal so lang', 'start', 13)]
+save('p-anhalteweg', 740, 250, b)
+
+# PM1A Free fall in steps of one second: 5, 15, 25, 35 m (1 : 3 : 5 : 7), v grows by 10 m/s per second
+b = []
+ys = [50 + 20 * t * t for t in range(5)]
+for t, y in enumerate(ys):
+    b.append(ring(200, y, 10, INK, 2, ORA))
+    if t: b += [g1_arr(228, y, 228, y + 1.2 * 10 * t, G1B, 3)]
+    b.append(txt(260, y + 5, 't = 0: Start aus der Ruhe' if t == 0 else f't = {t} s · gefallen {5 * t * t} m · v = {10 * t} m/s', 'start', 13, t == 0))
+for t in range(4):
+    y0, y1 = ys[t], ys[t + 1]
+    b += [line(162, y0, 162, y1, GRY, 2), line(156, y0, 168, y0, GRY, 2), line(156, y1, 168, y1, GRY, 2), txt(150, (y0 + y1) / 2 + 5, f'{5 * (2 * t + 1)} m', 'end', 13, True)]
+b += [line(156, ys[4], 168, ys[4], GRY, 2), txt(320, 450, 'Wege in den aufeinanderfolgenden Sekunden: 1 : 3 : 5 : 7', 'middle', 14, True),
+      txt(236, 412, 'v', 'start', 14, True, G1B)]
+save('p-freier-fall', 640, 470, b)
+
+# PM1A Horizontal throw from 20 m at 15 m/s (example 4), 12 px per m; the grey ball is dropped at the same moment
+b = [rect(0, 328, 720, 122, '#fff4e6', 'none', 0, 0), line(0, 328, 720, 328, INK, 2.5), rect(20, 72, 100, 256, '#e9ecef', INK, 2.5, 0),
+     curve([(120 + 180 * t / 20, 80 + 60 * (t / 20) ** 2) for t in range(0, 41)], G1P, 2.5, '7 5')]
+for k in range(5):
+    t = k / 2; x, y = 120 + 180 * t, 80 + 60 * t * t
+    yy = y
+    if k: b += [line(136, yy, x - 10, yy, GRY, 1.2, '3 4'), ring(128, yy, 8, INK, 1.8, '#ced4da'), txt(112, yy + 5, f't = {str(t).replace(".", ",").replace(",0", "")} s', 'end', 13, True)]
+    b.append(ring(x, y, 8, INK, 2, ORA))
+b += [txt(110, 70, 't = 0', 'end', 13, True), txt(70, 262, 'h = 20 m', 'middle', 13, True),
+      g1_arr(300, 356, 480, 356, INK, 2), g1_arr(300, 356, 120, 356, INK, 2), txt(300, 348, 'Weite 30 m', 'middle', 13, True),
+      g1_arr(480, 320, 555, 320, G1B, 3.5), g1_arr(555, 320, 555, 420, G1G, 3.5), g1_arr(480, 320, 555, 420, G1P, 4),
+      txt(560, 312, f'{g1_sub("v", "x")} = 15 m/s', 'start', 14, True, G1B), txt(565, 378, f'{g1_sub("v", "y")} = 20 m/s', 'start', 14, True, G1G),
+      txt(530, 418, 'v = 25 m/s', 'end', 14, True, G1P),
+      txt(300, 46, 'waagerecht: gleichförmig mit 15 m/s', 'start', 13), txt(300, 66, 'senkrecht: freier Fall wie der graue Ball', 'start', 13),
+      txt(300, 86, 'Flugzeit = Fallzeit = 2 s', 'start', 13, True)]
+save('p-waagerechter-wurf', 720, 450, b)
+
+# PM1I Same impulse, different contact time (example 2): 6000 N for 0.05 s or 600 N for 0.5 s
+X3 = lambda t: 90 + 1000 * t; Y3 = lambda f: 310 - 0.04 * f
+b = [rect(X3(0), Y3(600), 500, 24, '#a5d8ff', INK, 2, 0), f'<rect x="{X3(0)}" y="{Y3(6000)}" width="50" height="240" fill="#ffc9c9" fill-opacity=".85" stroke="{INK}" stroke-width="2"/>',
+     axes(90, 310, 640, 50, 'Zeit t in s', 'mittlere resultierende Kraft in N', 52),
+     txt(152, 96, 'steife Beine: 6000 N · 0,05 s', 'start', 14, True, G1R), txt(360, 274, 'in die Knie gefedert: 600 N · 0,5 s', 'middle', 14, True, G1B),
+     txt(380, 170, 'gleiche Fläche = Kraftstoß = Δp = 300 N·s', 'middle', 14, True),
+     line(X3(.05), 306, X3(.05), 314, INK, 1.6), txt(X3(.05), 332, '0,05', 'middle', 13), line(X3(.5), 306, X3(.5), 314, INK, 1.6), txt(X3(.5), 332, '0,5', 'middle', 13),
+     txt(90, 332, '0', 'middle', 13), txt(82, Y3(600) + 5, '600', 'end', 13), txt(82, Y3(6000) + 5, '6000', 'end', 13)]
+save('p-kraftstoss', 700, 380, b)
+
+# PM1I Collisions: completely inelastic (example 3) and elastic with equal masses (example 5); 30 px per m/s
+b = [txt(195, 30, 'vorher', 'middle', 15, True), txt(585, 30, 'nachher', 'middle', 15, True), line(390, 74, 390, 226, GRY, 1.2, '4 6'), line(390, 262, 390, 380, GRY, 1.2, '4 6'), line(390, 14, 390, 40, GRY, 1.2, '4 6'),
+     txt(390, 62, 'vollständig unelastisch: Die Körper bleiben zusammen', 'middle', 14, True),
+     rect(40, 80, 90, 60, '#d0bfff', INK, 2.2, 8), txt(85, 116, '80 kg', 'middle', 14, True), g1_arr(134, 110, 224, 110, G1B, 3.5), txt(179, 100, '3 m/s', 'middle', 13, True, G1B),
+     rect(270, 90, 60, 50, '#ffd8a8', INK, 2.2, 8), txt(300, 121, '40 kg', 'middle', 13, True), txt(300, 158, 'ruht', 'middle', 13),
+     rect(430, 80, 90, 60, '#d0bfff', INK, 2.2, 8), txt(475, 116, '80 kg', 'middle', 14, True), rect(520, 90, 60, 50, '#ffd8a8', INK, 2.2, 8), txt(550, 121, '40 kg', 'middle', 13, True),
+     g1_arr(584, 110, 644, 110, G1B, 3.5), txt(614, 100, '2 m/s', 'middle', 13, True, G1B),
+     txt(195, 186, 'p = 80 kg · 3 m/s = 240 kg·m/s', 'middle', 13), txt(195, 206, 'Bewegungsenergie 360 J', 'middle', 13),
+     txt(585, 186, 'p = 120 kg · 2 m/s = 240 kg·m/s', 'middle', 13), txt(585, 206, '240 J; 120 J für Verformung und Wärme', 'middle', 13),
+     txt(390, 250, 'elastisch, gleiche Massen: Die Geschwindigkeiten werden getauscht', 'middle', 14, True),
+     rect(40, 270, 70, 50, '#d0bfff', INK, 2.2, 8), txt(75, 301, 'm', 'middle', 15, True), g1_arr(114, 295, 174, 295, G1B, 3.5), txt(144, 285, '2 m/s', 'middle', 13, True, G1B),
+     rect(260, 270, 70, 50, '#ffd8a8', INK, 2.2, 8), txt(295, 301, 'm', 'middle', 15, True), txt(295, 338, 'ruht', 'middle', 13),
+     rect(430, 270, 70, 50, '#d0bfff', INK, 2.2, 8), txt(465, 301, 'm', 'middle', 15, True), txt(465, 338, 'ruht', 'middle', 13),
+     rect(560, 270, 70, 50, '#ffd8a8', INK, 2.2, 8), txt(595, 301, 'm', 'middle', 15, True), g1_arr(634, 295, 694, 295, G1B, 3.5), txt(664, 285, '2 m/s', 'middle', 13, True, G1B),
+     txt(195, 368, 'p = m · 2 m/s', 'middle', 13), txt(585, 368, 'Impuls und Bewegungsenergie wie vorher', 'middle', 13)]
+save('p-stoesse', 780, 390, b)
+
+# PM2 Circular motion: v along the tangent, the net force towards the centre; on a disc v = omega * r
+b = [ring(190, 200, 130, GRY, 2, 'none', '6 5'), line(190, 200, 190, 70, INK, 2), dots([(190, 200)], 4, INK),
+     g1_arr(190, 70, 290, 70, G1B, 4), line(290, 70, 384, 70, G1B, 1.8, '6 5'), ring(394, 70, 10, GRY, 2, '#e9ecef'),
+     g1_arr(190, 70, 190, 140, G1R, 4), ring(190, 70, 11, INK, 2, ORA),
+     txt(240, 60, 'v', 'middle', 16, True, G1B), txt(200, 115, 'F', 'start', 16, True, G1R), txt(200, 176, 'r', 'start', 16, True),
+     g1_arr(320, 200, 320, 300, G1B, 4), g1_arr(320, 200, 250, 200, G1R, 4), ring(320, 200, 11, INK, 2, ORA),
+     txt(330, 262, 'v', 'start', 16, True, G1B), txt(282, 190, 'F', 'middle', 16, True, G1R),
+     txt(240, 30, 'reißt das Seil: tangential weiter', 'start', 13, True),
+     txt(190, 358, 'F = m · v² / r, zum Mittelpunkt', 'middle', 14, True, G1R),
+     line(450, 40, 450, 370, GRY, 1.2, '4 6'),
+     ring(615, 200, 120, INK, 2.5, '#f3f0ff'), line(615, 200, 615, 100, INK, 2), dots([(615, 200)], 4, INK), ring(615, 150, 7, INK, 2, ORA), ring(615, 100, 7, INK, 2, ORA),
+     g1_arr(615, 150, 650, 150, G1B, 3.5), g1_arr(615, 100, 685, 100, G1B, 3.5), txt(656, 155, 'v', 'start', 15, True, G1B), txt(691, 105, '2v', 'start', 15, True, G1B),
+     txt(605, 155, 'r', 'end', 15, True), txt(605, 105, '2r', 'end', 15, True),
+     f'<path d="M645 200 A30 30 0 0 1 585 200" fill="none" stroke="{INK}" stroke-width="2"/>', g1_poly([(585, 190), (579, 202), (591, 202)], INK),
+     txt(615, 252, 'ω', 'middle', 16, True),
+     txt(615, 344, 'gleiches ω für alle Punkte:', 'middle', 14, True), txt(615, 364, 'v = ω · r wächst mit dem Abstand', 'middle', 14)]
+save('p-kreisbahn', 780, 380, b)
+
+# MG5 Slope: slope triangle on a line (example 1) and tangent versus secant on a curve
+X4 = lambda t: 80 + 25 * t; Y4 = lambda T: 300 - 4 * T
+cx_ = lambda x: 450 + 28 * x; cy_ = lambda x: 300 - 2.2 * x * x
+b = [axes(80, 300, 340, 60, 'Zeit t in min', 'Temperatur in °C', 44), curve([(X4(0), Y4(10)), (X4(10), Y4(60))], G1P),
+     line(X4(2), Y4(20), X4(8), Y4(20), ORA, 2.5), line(X4(8), Y4(20), X4(8), Y4(50), ORA, 2.5), dots([(X4(2), Y4(20)), (X4(8), Y4(50))], 5, INK),
+     txt(X4(5), Y4(20) + 20, 'Δt = 6 min', 'middle', 13, True, ORA), txt(X4(8) + 8, Y4(35) + 5, 'ΔT = 30 °C', 'start', 13, True, ORA),
+     txt(80, 34, 'Steigung m = 30 °C : 6 min = 5 °C/min', 'start', 14, True)]
+for t in (2, 8): b += [line(X4(t), 296, X4(t), 304, INK, 1.6), txt(X4(t), 322, str(t), 'middle', 13)]
+for T in (20, 50): b += [line(76, Y4(T), 84, Y4(T), INK, 1.6), txt(72, Y4(T) + 5, str(T), 'end', 13)]
+k = 4.4 * 5 / 28
+b += [axes(450, 300, 740, 60, 'x', 'y', 26), curve([(cx_(x / 10), cy_(x / 10)) for x in range(0, 101)], G1P),
+      line(cx_(2.5), cy_(5) + k * (cx_(5) - cx_(2.5)), cx_(8.5), cy_(5) - k * (cx_(8.5) - cx_(5)), ORA, 2.8),
+      line(cx_(2), cy_(3) + (cy_(8) - cy_(3)) / (cx_(8) - cx_(3)) * (cx_(3) - cx_(2)) * -1, cx_(9), cy_(3) + (cy_(8) - cy_(3)) / (cx_(8) - cx_(3)) * (cx_(9) - cx_(3)), G1B, 2.2, '8 5'),
+      dots([(cx_(5), cy_(5))], 5, ORA), dots([(cx_(3), cy_(3)), (cx_(8), cy_(8))], 5, G1B),
+      txt(470, 34, 'Sekante: mittlere Steigung', 'start', 14, True, G1B), txt(470, 54, 'Tangente: Steigung an einer Stelle', 'start', 14, True, ORA)]
+save('m-steigung', 780, 370, b)
+
+# MG5 Area under a rate curve: infusion in two steps (example 2) and the trapezoid (example 4)
+X5 = lambda t: 80 + 50 * t; Y5 = lambda r: 300 - 2 * r
+X6 = lambda t: 460 + 50 * t; Y6 = lambda v: 300 - 20 * v
+b = [rect(X5(0), Y5(100), 100, 200, '#d0bfff', INK, 2, 0), rect(X5(2), Y5(60), 150, 120, '#a5d8ff', INK, 2, 0),
+     txt(X5(1), 210, '200 ml', 'middle', 14, True), txt(X5(3.5), 250, '180 ml', 'middle', 14, True),
+     line(X5(0), Y5(76), X5(5), Y5(76), ORA, 2.5, '8 5'), txt(X5(3.5), Y5(76) - 8, 'Mittel 76 ml/h', 'middle', 13, True, ORA),
+     axes(80, 300, 340, 70, 'Zeit in h', 'Rate in ml/h', 44), txt(80, 40, 'Menge = Rate · Zeit = Fläche', 'start', 14, True)]
+for t in (2, 5): b += [line(X5(t), 296, X5(t), 304, INK, 1.6), txt(X5(t), 322, str(t), 'middle', 13)]
+for r in (60, 100): b += [line(76, Y5(r), 84, Y5(r), INK, 1.6), txt(72, Y5(r) + 5, str(r), 'end', 13)]
+b += [g1_poly([(X6(0), Y6(4)), (X6(5), Y6(4)), (X6(5), Y6(0)), (X6(0), Y6(0))], '#d3f9d8'), g1_poly([(X6(0), Y6(4)), (X6(5), Y6(10)), (X6(5), Y6(4))], '#ffe8cc'),
+      line(X6(0), Y6(4), X6(5), Y6(4), GRY, 1.4, '5 5'), line(X6(5), Y6(10), X6(5), 300, INK, 2),
+      axes(460, 300, 720, 70, 'Zeit t in s', 'v in m/s', 36), curve([(X6(0), Y6(4)), (X6(5), Y6(10))], G1P),
+      txt(X6(2.5), 268, '4 m/s · 5 s = 20 m', 'middle', 13, True), txt(X6(3.3), 206, '½ · 5 s · 6 m/s = 15 m', 'middle', 13, True),
+      txt(470, 40, 'Trapez = Rechteck + Dreieck = 35 m', 'start', 14, True),
+      line(X6(5), 296, X6(5), 304, INK, 1.6), txt(X6(5), 322, '5', 'middle', 13)]
+for v in (4, 10): b += [line(456, Y6(v), 464, Y6(v), INK, 1.6), txt(452, Y6(v) + 5, str(v), 'end', 13)]
+save('m-flaeche', 780, 370, b)
+
+
+# ---------------------------------------------------------------- Physics figures, notation and figures pass (group g2)
+def g2_draw():
+    """Group g2 (forces, energy, pressure, flow, heat): kept in a function so its names do not leak into later figures."""
+    G2R, G2B, G2G, G2O, G2P, G2GR, G2W = '#e03131', '#1c7ed6', '#2f9e44', '#f76707', '#7048e8', '#868e96', '#d0ebff'
+    def g2_sub(s): return f'<tspan baseline-shift="sub" font-size="11">{s}</tspan>'
+    def g2_sup(s): return f'<tspan baseline-shift="super" font-size="11">{s}</tspan>'
+    def g2_arr(x1, y1, x2, y2, col=INK, w=3.5, head=13):
+        """Arrow in a colour (force arrows)."""
+        ang = math.atan2(y2 - y1, x2 - x1)
+        p = [(x2, y2), (x2 - head*math.cos(ang - .42), y2 - head*math.sin(ang - .42)), (x2 - head*math.cos(ang + .42), y2 - head*math.sin(ang + .42))]
+        return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2 - head*.7*math.cos(ang):.1f}" y2="{y2 - head*.7*math.sin(ang):.1f}" stroke="{col}" stroke-width="{w}" stroke-linecap="round"/>'
+                f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+    def g2_t(x, y, text, anchor='start', size=14, bold=True, col=INK): return txt(x, y, text, anchor, size, bold, col)
+    def g2_ylabel(x, y, text, size=14): return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="{size}" font-weight="800" transform="rotate(-90 {x} {y})">{text}</text>'
+    def g2_ground(x1, x2, y):
+        return line(x1, y, x2, y, INK, 3) + ''.join(line(x, y, x - 12, y + 12, GRY, 1.5) for x in range(x1 + 14, x2 + 1, 22))
+    FN, FG, FR, FH, FZ = 'F' + g2_sub('Normal'), 'F' + g2_sub('G'), 'F' + g2_sub('Reib'), 'F' + g2_sub('Hang'), 'F' + g2_sub('Zug')
+
+    # PM3K Free-body diagram: all forces on one box, resultant force
+    b = [g2_ground(60, 520, 240), rect(230, 170, 120, 70, '#fff3bf', INK, 3, 6), txt(258, 212, 'Kiste', size=14, bold=True),
+         g2_arr(290, 205, 290, 320, G2R), g2_t(302, 316, FG + ' = m·g', col=G2R),
+         g2_arr(290, 205, 290, 90, G2B), g2_t(302, 100, FN, col=G2B),
+         g2_arr(350, 205, 490, 205, G2G), g2_t(420, 192, FZ + ' = 140 N', 'middle', col=G2G),
+         g2_arr(228, 226, 138, 226, G2O), g2_t(132, 216, FR + ' = 90 N', 'start', col=G2O),
+         line(560, 40, 560, 330, GRY, 1.5, '5 5'),
+         g2_t(580, 64, 'senkrecht:', size=14), g2_t(580, 84, FN + ' und ' + FG, size=13, bold=False), g2_t(580, 102, 'heben sich auf', size=13, bold=False),
+         g2_t(580, 150, 'waagerecht:', size=14), g2_t(580, 170, '140 N − 90 N = 50 N', size=13, bold=False),
+         g2_arr(590, 200, 640, 200, G2P, 4), g2_t(580, 230, 'resultierende Kraft', size=13, col=G2P), g2_t(580, 248, 'a = 50 N : m', size=13, bold=False, col=G2P)]
+    save('p-freikoerperbild', 760, 345, b)
+
+    # PM3K Static and sliding friction against the pushing force
+    X0, Y0 = 110, 300
+    b = [axes(X0, Y0, 640, 50, 'schiebende Kraft', 'Reibungskraft', 40),
+         curve([(X0, Y0), (360, 100)], G2O, 4), line(360, 100, 360, 160, G2O, 3, '6 5'), curve([(360, 160), (630, 160)], G2O, 4),
+         line(X0, 100, 360, 100, GRY, 1.4, '4 4'), line(X0, 160, 360, 160, GRY, 1.4, '4 4'),
+         g2_t(372, 92, 'höchste Haftreibung: µ' + g2_sub('Haft') + '·' + FN, size=13),
+         g2_t(372, 186, 'Gleitreibung: µ' + g2_sub('Gleit') + '·' + FN, size=13),
+         g2_t(372, 206, '(konstant, etwas kleiner)', size=13, bold=False),
+         g2_t(250, 236, 'Haften:', size=14), g2_t(250, 254, 'Reibung = Schubkraft,', size=13, bold=False), g2_t(250, 272, 'der Körper ruht', size=13, bold=False),
+         g2_t(520, 250, 'Gleiten', 'middle', 14), g2_arr(470, 268, 580, 268, INK, 2), g2_t(370, 134, 'Losreißen', 'start', 13, False)]
+    save('p-reibung', 700, 380, b)
+
+    # PM3K Inclined plane: weight split into downhill force and normal component
+    al = math.radians(30)
+    A, Bx, By = (90, 330), 530, 330
+    Cy = By - (Bx - A[0]) * math.tan(al)
+    u = (math.cos(al), -math.sin(al)); n = (-math.sin(al), -math.cos(al))
+    P = (A[0] + 0.55 * (Bx - A[0]), A[1] - 0.55 * (Bx - A[0]) * math.tan(al))
+    c = (P[0] + 30 * n[0], P[1] + 30 * n[1])
+    L = 140; Fh, Fn = L * math.sin(al), L * math.cos(al)
+    down = (c[0], c[1] + L)
+    hang = (c[0] - u[0] * Fh, c[1] - u[1] * Fh)
+    into = (c[0] - n[0] * Fn, c[1] - n[1] * Fn)
+    norm = (c[0] + n[0] * Fn, c[1] + n[1] * Fn)
+    blk = (f'<rect x="{c[0] - 40:.1f}" y="{c[1] - 30:.1f}" width="80" height="60" rx="6" fill="#fff3bf" stroke="{INK}" stroke-width="3" '
+           f'transform="rotate({-math.degrees(al):.1f} {c[0]:.1f} {c[1]:.1f})"/>')
+    b = [f'<polygon points="{A[0]},{A[1]} {Bx},{By} {Bx},{Cy:.1f}" fill="#e9ecef" stroke="{INK}" stroke-width="3"/>', blk,
+         f'<path d="M{A[0] + 70} {A[1]} A70 70 0 0 0 {A[0] + 70 * math.cos(al):.1f} {A[1] - 70 * math.sin(al):.1f}" fill="none" stroke="{INK}" stroke-width="2"/>',
+         g2_t(A[0] + 82, A[1] - 12, 'α', size=17),
+         line(down[0], down[1], hang[0], hang[1], GRY, 1.6, '5 4'), line(down[0], down[1], into[0], into[1], GRY, 1.6, '5 4'),
+         g2_arr(c[0], c[1], down[0], down[1], G2R), g2_arr(c[0], c[1], hang[0], hang[1], G2O), g2_arr(c[0], c[1], into[0], into[1], G2P),
+         g2_arr(c[0], c[1], norm[0], norm[1], G2B),
+         f'<path d="M{c[0]} {c[1] + 46} A46 46 0 0 0 {c[0] - n[0] * 46:.1f} {c[1] - n[1] * 46:.1f}" fill="none" stroke="{INK}" stroke-width="1.8"/>',
+         g2_t(c[0] + 8, c[1] + 64, 'α', size=15),
+         g2_t(down[0] - 10, down[1] + 22, 'm·g', 'middle', col=G2R),
+         g2_t(hang[0] - 8, hang[1] + 4, FH, 'end', col=G2O), g2_t(hang[0] - 8, hang[1] + 22, '= m·g·sin α', 'end', 13, col=G2O),
+         g2_t(into[0] + 10, into[1] - 4, 'm·g·cos α', col=G2P), g2_t(into[0] + 10, into[1] + 14, '(in die Rampe)', size=13, bold=False, col=G2P),
+         g2_t(norm[0] - 6, norm[1] - 10, FN + ' (Rampe drückt zurück)', 'middle', 13, col=G2B),
+         g2_t(Bx + 12, (By + Cy) / 2, 'Höhe', size=13, bold=False), g2_t((A[0] + Bx) / 2, By + 24, 'waagerechte Länge', 'middle', 13, False),
+         g2_t(560, 290, 'sin α = Höhe : Rampenlänge', size=13, bold=False), g2_t(560, 310, 'cos α = waagerecht : Rampenlänge', size=13, bold=False)]
+    save('p-schiefe-ebene', 820, 380, b)
+
+    # PM3 Work with an inclined pulling force: only the component along the path counts
+    al = math.radians(60); L = 150
+    o = (300, 250)
+    tip = (o[0] + L * math.cos(al), o[1] - L * math.sin(al))
+    b = [g2_ground(40, 700, 280), rect(170, 230, 130, 50, '#ffe8cc', INK, 3, 10), txt(235, 261, 'Schlitten', size=14, bold=True),
+         line(o[0], o[1], tip[0] + 30 * math.cos(al), tip[1] - 30 * math.sin(al), '#868e96', 3),
+         line(tip[0], tip[1], tip[0], o[1], GRY, 1.6, '5 4'),
+         g2_arr(o[0], o[1], tip[0], tip[1], G2G), g2_arr(o[0], o[1], tip[0], o[1], G2O), g2_arr(tip[0], o[1], tip[0], tip[1], G2P, 2.5),
+         f'<path d="M{o[0] + 50} {o[1]} A50 50 0 0 0 {o[0] + 50 * math.cos(al):.1f} {o[1] - 50 * math.sin(al):.1f}" fill="none" stroke="{INK}" stroke-width="2"/>',
+         g2_t(o[0] + 56, o[1] - 22, 'α', size=16),
+         g2_t(tip[0] - 14, tip[1] - 6, 'Zugkraft F', 'end', col=G2G),
+         g2_t(tip[0] + 10, o[1] - 52, 'F·sin α', col=G2P), g2_t(tip[0] + 10, o[1] - 34, '(verrichtet keine Arbeit)', size=13, bold=False, col=G2P),
+         g2_arr(170, 318, 470, 318, INK, 2.2), g2_t(320, 342, 'Weg s', 'middle', 14),
+         g2_t(500, 120, 'Nur der Anteil in Wegrichtung', size=14), g2_t(500, 140, 'zählt: W = F·cos α · s', size=14),
+         g2_t(500, 172, 'Beispiel: 50 N, α = 60°, s = 20 m', size=13, bold=False), g2_t(500, 190, 'W = 50 N · 0,5 · 20 m = 500 J', size=13, bold=False)]
+    b.append(g2_t((o[0] + tip[0]) / 2 + 6, o[1] + 24, 'F·cos α', 'middle', 14, col=G2O))
+    save('p-arbeit-schraeg', 820, 360, b)
+
+    # PM3 Energy conservation in free fall: potential energy becomes kinetic energy
+    def g2_bars(x, y, pot, kin, H=150, W=34):
+        """Two energy bars (Epot blue, Ekin orange) with the same total height H, bottom at y."""
+        return (rect(x, y - H * pot, W, H * pot, G2B, INK, 2, 3) if pot else '') + (rect(x + W + 8, y - H * kin, W, H * kin, G2O, INK, 2, 3) if kin else '') + \
+               line(x - 6, y, x + 2 * W + 14, y, INK, 2)
+    b = [line(110, 60, 110, 330, GRY, 1.5, '5 5'), g2_ground(60, 170, 330),
+         ring(110, 60, 16, INK, 2.5, '#ffc9c9'), ring(110, 187, 16, INK, 2.5, '#ffc9c9'), ring(110, 314, 16, INK, 2.5, '#ffc9c9'),
+         g2_arr(80, 314, 80, 60, INK, 2), g2_t(70, 190, 'h', 'end', 16),
+         g2_t(134, 66, 'v = 0', 'start', 13, False), g2_t(134, 193, 'v', 'start', 13, False), g2_t(134, 304, 'v = √(2·g·h)', 'start', 13, False)]
+    for i, (yb, pot, kin, t1, t2) in enumerate([(130, 1, 0, 'oben, in Ruhe:', 'nur E' + g2_sub('pot') + ' = m·g·h'),
+                                                 (245, .5, .5, 'halbe Höhe:', 'je die Hälfte'),
+                                                 (360, 0, 1, 'unten:', 'nur E' + g2_sub('kin') + ' = ½·m·v²')]):
+        x = 270 + i * 165
+        b += [g2_bars(x, 280, pot, kin), g2_t(x + 38, 306, t1, 'middle', 13), g2_t(x + 38, 324, t2, 'middle', 13, False)]
+    b += [g2_t(270, 60, 'Summe E' + g2_sub('pot') + ' + E' + g2_sub('kin') + ' bleibt gleich (ohne Reibung)', size=14),
+          rect(270, 84, 16, 16, G2B, INK, 1.5, 3), g2_t(292, 98, 'E' + g2_sub('pot'), size=13), rect(350, 84, 16, 16, G2O, INK, 1.5, 3), g2_t(372, 98, 'E' + g2_sub('kin'), size=13)]
+    save('p-energie-fall', 740, 350, b)
+
+    # PM3L Air drag: force grows with v², power with v³
+    X0, Y0, SX, SY = 110, 320, 250, 32
+    def g2_pt(v, f): return (X0 + v * SX, Y0 - f * SY)
+    b = [axes(X0, Y0, 640, 50, 'Geschwindigkeit (Vielfaches)', 'Faktor', 46),
+         curve([g2_pt(v / 50, (v / 50) ** 2) for v in range(0, 101)], G2B, 4), curve([g2_pt(v / 50, (v / 50) ** 3) for v in range(0, 101)], G2R, 4)]
+    for f in (1, 2, 4, 8): b += [line(X0 - 5, Y0 - f * SY, X0, Y0 - f * SY, INK, 1.6), txt(X0 - 10, Y0 - f * SY + 5, str(f), 'end', 13)]
+    for v in (1, 2): b += [line(X0 + v * SX, Y0, X0 + v * SX, Y0 + 5, INK, 1.6), txt(X0 + v * SX, Y0 + 22, f'{v}-fach', 'middle', 13)]
+    b += [line(*g2_pt(1, 0), *g2_pt(1, 1), GRY, 1.3, '4 4'), line(*g2_pt(2, 0), *g2_pt(2, 8), GRY, 1.3, '4 4'),
+          dots([g2_pt(1, 1), g2_pt(2, 4), g2_pt(2, 8)], 5, INK),
+          g2_t(g2_pt(2, 8)[0] - 12, g2_pt(2, 8)[1] + 4, 'Leistung · 8', 'end', 14, col=G2R),
+          g2_t(g2_pt(2, 4)[0] + 12, g2_pt(2, 4)[1] + 5, 'Kraft · 4', 'start', 14, col=G2B),
+          g2_t(X0 + 30, 70, 'Luftwiderstandskraft F ∝ v²', size=14, col=G2B), g2_t(X0 + 30, 92, 'Leistung P = F·v ∝ v³', size=14, col=G2R)]
+    save('p-luftwiderstand', 720, 380, b)
+
+    # PM3L Efficiencies in a chain multiply
+    def g2_flow(x1, x2, y, h, col): return f'<rect x="{x1}" y="{y - h / 2:.1f}" width="{x2 - x1}" height="{h:.1f}" fill="{col}" stroke="{INK}" stroke-width="1.5"/>'
+    H = 120; yc = 130
+    b = [g2_flow(40, 160, yc, H, '#ffe066'), box(160, yc - 75, 120, 150, 'Motor', '#e5dbff', 14, True, 'η = 0,8'),
+         g2_flow(280, 420, yc - 0.1 * H, 0.8 * H, '#ffe066'), box(420, yc - 75, 120, 150, 'Getriebe', '#e5dbff', 14, True, 'η = 0,5'),
+         g2_flow(540, 640, yc - 0.3 * H, 0.4 * H, '#ffe066'), g2_arr(640, yc - 0.3 * H, 690, yc - 0.3 * H, INK, 3),
+         f'<path d="M220 {yc + 75} v40" stroke="#ff8787" stroke-width="{0.2 * H:.0f}"/>', g2_arr(220, yc + 100, 220, yc + 140, G2R, 3),
+         f'<path d="M480 {yc + 75} v40" stroke="#ff8787" stroke-width="{0.4 * H:.0f}"/>', g2_arr(480, yc + 100, 480, yc + 140, G2R, 3),
+         g2_t(100, yc + 5, '100 %', 'middle', 15), g2_t(350, yc - 7, '80 %', 'middle', 15), g2_t(590, yc - 31, '40 %', 'middle', 15),
+         g2_t(240, yc + 136, '20 % Wärme', 'start', 13, col=G2R), g2_t(510, yc + 136, '40 % Wärme', 'start', 13, col=G2R),
+         g2_t(100, yc - 80, 'Aufwand', 'middle', 14), g2_t(630, yc - 80, 'Nutzen', 'middle', 14),
+         g2_t(360, 320, 'gesamt: η = 0,8 · 0,5 = 0,4', 'middle', 15)]
+    save('p-wirkungsgrad-kette', 720, 340, b)
+
+    # PM4 Hydraulic press: same pressure, force grows with the area (pistons at the same height)
+    b = [f'<rect x="80" y="110" width="50" height="190" fill="{G2W}"/><rect x="130" y="250" width="230" height="50" fill="{G2W}"/><rect x="360" y="110" width="160" height="190" fill="{G2W}"/>',
+         f'<path d="M80 40 V300 H520 V40 M130 40 V250 H360 V40" fill="none" stroke="{INK}" stroke-width="3"/>',
+         rect(82, 98, 46, 12, '#495057', INK, 2, 2), rect(362, 98, 156, 12, '#495057', INK, 2, 2),
+         rect(380, 44, 120, 54, '#ffc9c9', INK, 2.5, 8), txt(440, 77, 'Last', size=14, bold=True),
+         g2_arr(105, 14, 105, 94, G2G, 3), g2_t(116, 30, 'F₁ klein', col=G2G),
+         g2_arr(545, 150, 545, 60, G2B, 5), g2_t(558, 100, 'F₂ groß', col=G2B),
+         g2_t(105, 330, 'A₁', 'middle', 15), g2_t(440, 330, 'A₂', 'middle', 15),
+         g2_t(245, 282, 'an beiden Kolben derselbe Druck p', 'middle', 13),
+         g2_t(580, 210, 'p = F₁/A₁ = F₂/A₂', size=14), g2_t(580, 232, 'F₂ = F₁ · A₂/A₁', size=14),
+         g2_t(580, 268, 'kleiner Kolben: langer Weg,', size=13, bold=False), g2_t(580, 286, 'großer Kolben: kurzer Weg', size=13, bold=False),
+         g2_t(580, 304, '(A₁·s₁ = A₂·s₂)', size=13, bold=False)]
+    save('p-hydraulik', 800, 350, b)
+
+    # PM4A Buoyancy as the difference of the pressure forces on a block
+    b = [rect(40, 60, 520, 290, G2W, INK, 3, 4), line(40, 60, 560, 60, G2B, 3), g2_t(50, 82, 'Wasseroberfläche', size=13, bold=False),
+         rect(190, 140, 140, 110, '#ffd8a8', INK, 3, 4)]
+    for x in (215, 260, 305): b += [g2_arr(x, 105, x, 138, G2P, 3, 10), g2_arr(x, 310, x, 252, G2P, 3, 10)]
+    for y, L in ((170, 30), (220, 46)): b += [g2_arr(188 - L, y, 188, y, GRY, 2.5, 10), g2_arr(332 + L, y, 332, y, GRY, 2.5, 10)]
+    b += [g2_t(260, 98, 'oben: kleinerer Druck', 'middle', 13, col=G2P), g2_t(260, 332, 'unten: größerer Druck', 'middle', 13, col=G2P),
+          g2_t(56, 250, 'seitlich:', size=13), g2_t(56, 268, 'hebt sich auf', size=13, bold=False),
+          line(410, 60, 410, 140, INK, 1.6), line(402, 140, 418, 140, INK, 1.6), line(190, 140, 402, 140, GRY, 1, '3 3'),
+          line(480, 60, 480, 250, INK, 1.6), line(472, 250, 488, 250, INK, 1.6), line(330, 250, 472, 250, GRY, 1, '3 3'),
+          g2_t(418, 106, 'h' + g2_sub('oben'), size=13), g2_t(488, 200, 'h' + g2_sub('unten'), size=13),
+          g2_arr(640, 260, 640, 130, G2B, 5), g2_t(656, 180, 'Auftrieb', col=G2B), g2_t(656, 198, 'F' + g2_sub('A') + ' = Δp·A', size=13, col=G2B),
+          g2_t(580, 330, 'F' + g2_sub('A') + ' = ρ' + g2_sub('Fl') + '·g·V' + g2_sub('verdrängt'), size=14)]
+    save('p-auftrieb-quader', 780, 370, b)
+
+    # PM4A Floating, hovering, sinking: the densities decide
+    b = [rect(40, 90, 640, 250, G2W, INK, 3, 4), line(40, 90, 680, 90, G2B, 3)]
+    # floating block: density 0.6 → 60 % under water
+    b += [rect(90, 90 - 32, 100, 80, '#ffd8a8', INK, 3, 4), g2_arr(140, 98, 140, 50, G2B, 4), g2_arr(124, 98, 124, 146, G2R, 4),
+          g2_t(150, 48, 'F' + g2_sub('A'), col=G2B), g2_t(84, 146, 'F' + g2_sub('G'), 'end', col=G2R),
+          line(200, 90, 210, 90, INK, 1), g2_t(196, 124, '60 %', 'start', 13, False)]
+    # hovering
+    b += [rect(310, 170, 100, 80, '#ffd8a8', INK, 3, 4), g2_arr(370, 210, 370, 130, G2B, 4), g2_arr(350, 210, 350, 290, G2R, 4),
+          g2_t(382, 146, 'F' + g2_sub('A'), col=G2B), g2_t(338, 286, 'F' + g2_sub('G'), 'end', col=G2R)]
+    # sinking
+    b += [rect(530, 190, 100, 80, '#ced4da', INK, 3, 4), g2_arr(590, 230, 590, 150, G2B, 4), g2_arr(570, 230, 570, 334, G2R, 4),
+          g2_t(602, 164, 'F' + g2_sub('A'), col=G2B), g2_t(558, 328, 'F' + g2_sub('G'), 'end', col=G2R)]
+    b += [g2_t(140, 380, 'schwimmt', 'middle', 15), g2_t(140, 400, 'ρ' + g2_sub('K') + ' &lt; ρ' + g2_sub('Fl'), 'middle', 14, False),
+          g2_t(360, 380, 'schwebt', 'middle', 15), g2_t(360, 400, 'ρ' + g2_sub('K') + ' = ρ' + g2_sub('Fl'), 'middle', 14, False),
+          g2_t(660, 380, 'sinkt', 'end', 15), g2_t(660, 400, 'ρ' + g2_sub('K') + ' &gt; ρ' + g2_sub('Fl'), 'end', 14, False),
+          g2_t(220, 60, 'eingetaucht: Anteil ρ' + g2_sub('K') + ' : ρ' + g2_sub('Fl'), 'start', 13, False)]
+    save('p-schwimmen', 720, 420, b)
+
+    # PM4A Apparent weight: a stone on a spring scale in air and under water (example 3: 75 N, 3 l)
+    def g2_scale(x, y, reading, rope):
+        return (line(x, 20, x, y - 60, INK, 2) + rect(x - 22, y - 60, 44, 60, '#f1f3f5', INK, 2.5, 6) +
+                f'<path d="M{x - 10} {y - 52} l20 6 l-20 6 l20 6 l-20 6 l20 6 l-20 6" fill="none" stroke="{INK}" stroke-width="1.8"/>' +
+                g2_t(x + 30, y - 24, reading, 'start', 15) + line(x, y, x, y + rope, INK, 2))
+    def g2_stone(cx, top): return f'<path d="M{cx - 30} {top + 2} q30 -14 60 0 q16 30 -6 52 q-24 14 -50 0 q-20 -26 -4 -52z" fill="#ced4da" stroke="{INK}" stroke-width="3"/>'
+    b = [g2_scale(150, 110, '75 N', 30), g2_stone(150, 138),
+         g2_arr(150, 168, 150, 258, G2R, 4), g2_t(162, 252, 'F' + g2_sub('G') + ' = 75 N', col=G2R), g2_t(150, 330, 'an Luft', 'middle', 15),
+         rect(330, 150, 290, 170, G2W, INK, 3, 4), line(330, 150, 620, 150, G2B, 3),
+         g2_scale(470, 110, '45 N', 88), g2_stone(470, 196),
+         g2_arr(462, 226, 462, 316, G2R, 4), g2_t(450, 310, 'F' + g2_sub('G') + ' = 75 N', 'end', 13, col=G2R),
+         g2_arr(484, 226, 484, 190, G2B, 4), g2_t(510, 238, 'Auftrieb 30 N', 'start', 13, col=G2B),
+         g2_arr(446, 196, 446, 142, G2G, 3), g2_t(436, 176, 'Seil 45 N', 'end', 13, col=G2G),
+         g2_t(475, 344, 'ganz unter Wasser (3 l verdrängt)', 'middle', 14),
+         g2_t(640, 70, 'scheinbares Gewicht', 'start', 14), g2_t(640, 90, '= Gewicht − Auftrieb', 'start', 13, False), g2_t(640, 110, '= 75 N − 30 N = 45 N', 'start', 13, False)]
+    save('p-scheinbares-gewicht', 830, 360, b)
+
+    # PM4S Continuity: same volume flow, narrow part four times faster
+    b = [f'<path d="M40 80 H300 C350 80 350 130 400 130 H730 M40 280 H300 C350 280 350 230 400 230 H730" fill="none" stroke="{INK}" stroke-width="3"/>',
+         f'<path d="M40 80 H300 C350 80 350 130 400 130 H730 V230 H400 C350 230 350 280 300 280 H40Z" fill="{G2W}" stroke="none"/>',
+         f'<path d="M40 80 H300 C350 80 350 130 400 130 H730 M40 280 H300 C350 280 350 230 400 230 H730" fill="none" stroke="{INK}" stroke-width="3"/>',
+         rect(150, 82, 24, 196, '#ffc078', 'none', 0, 0), rect(410, 132, 96, 96, '#ffc078', 'none', 0, 0),
+         g2_arr(70, 180, 120, 180, G2B, 4), g2_arr(520, 180, 720, 180, G2B, 4),
+         g2_t(95, 168, 'v₁', 'middle', 15, col=G2B), g2_t(620, 168, 'v₂ = 4·v₁', 'middle', 14, col=G2B),
+         g2_t(162, 64, 'gleiches Volumen', 'middle', 13, False), g2_t(458, 116, 'gleiches Volumen', 'middle', 13, False),
+         g2_t(170, 310, 'Querschnitt A₁ (Durchmesser d)', 'middle', 14), g2_t(550, 262, 'A₂ = A₁/4 (Durchmesser d/2)', 'middle', 14),
+         g2_t(370, 344, 'Volumenstrom Q = A₁·v₁ = A₂·v₂ überall gleich', 'middle', 15)]
+    save('p-kontinuitaet', 760, 360, b)
+
+    # PM4S Vessels in series and in parallel, like resistors
+    def g2_vessel(x, y, w, label): return rect(x, y - 13, w, 26, '#ffd8a8', INK, 2.5, 13) + txt(x + w / 2, y + 5, label, 'middle', 14, True)
+    b = [g2_t(190, 34, 'in Reihe', 'middle', 16), line(40, 110, 90, 110, INK, 3), g2_vessel(90, 110, 90, 'R₁'), line(180, 110, 210, 110, INK, 3), g2_vessel(210, 110, 90, 'R₂'), line(300, 110, 340, 110, INK, 3),
+         g2_arr(40, 80, 90, 80, G2B, 3), g2_t(64, 70, 'Q', 'middle', 14, col=G2B), g2_arr(290, 80, 340, 80, G2B, 3), g2_t(316, 70, 'Q', 'middle', 14, col=G2B),
+         g2_t(190, 170, 'R' + g2_sub('ges') + ' = R₁ + R₂', 'middle', 14), g2_t(190, 192, 'gleiches Q in beiden', 'middle', 13, False), g2_t(190, 212, 'Δp' + g2_sub('ges') + ' = Δp₁ + Δp₂', 'middle', 13, False),
+         line(380, 30, 380, 240, GRY, 1.5, '5 5'),
+         g2_t(575, 34, 'parallel', 'middle', 16), line(410, 110, 460, 110, INK, 3), line(460, 70, 460, 150, INK, 3),
+         line(460, 70, 520, 70, INK, 3), g2_vessel(520, 70, 90, 'R₁'), line(610, 70, 670, 70, INK, 3),
+         line(460, 150, 520, 150, INK, 3), g2_vessel(520, 150, 90, 'R₂'), line(610, 150, 670, 150, INK, 3), line(670, 70, 670, 150, INK, 3), line(670, 110, 720, 110, INK, 3),
+         g2_arr(410, 90, 450, 90, G2B, 3), g2_t(426, 80, 'Q', 'middle', 14, col=G2B), g2_t(565, 50, 'Q₁', 'middle', 13, col=G2B), g2_t(565, 186, 'Q₂', 'middle', 13, col=G2B),
+         g2_t(575, 214, '1/R' + g2_sub('ges') + ' = 1/R₁ + 1/R₂', 'middle', 14), g2_t(575, 236, 'gleiches Δp, Q = Q₁ + Q₂', 'middle', 13, False)]
+    save('p-gefaesse', 760, 260, b)
+
+    # PM5 Spring: force grows linearly, the energy is the triangle under the line
+    X0, Y0 = 330, 300
+    b = [axes(X0, Y0, 700, 50, 'Dehnung s', 'Kraft F', 40),
+         f'<polygon points="{X0},{Y0} 600,{Y0} 600,100" fill="#ffe066" stroke="none"/>', curve([(X0, Y0), (660, 56)], G2P, 4),
+         line(600, Y0, 600, 100, INK, 1.4, '4 4'), line(X0, 100, 600, 100, INK, 1.4, '4 4'),
+         txt(600, Y0 + 22, 's', 'middle', 14, True), txt(X0 - 8, 105, 'D·s', 'end', 14, True),
+         g2_t(510, 250, 'Fläche = E', 'middle', 14), g2_t(510, 270, '= ½·D·s²', 'middle', 14),
+         g2_t(470, 150, 'F = D·s', 'end', 14, col=G2P)]
+    # spring sketch, relaxed and stretched
+    b += [line(40, 40, 260, 40, INK, 4), line(80, 40, 80, 60, INK, 2), line(200, 40, 200, 60, INK, 2)]
+    for x, n, L in ((80, 8, 90), (200, 8, 160)):
+        pts = [(x, 60)] + [(x + (12 if k % 2 else -12), 60 + (k + .5) * L / n) for k in range(n)] + [(x, 60 + L)]
+        b.append(curve(pts, INK, 2.2))
+    b += [txt(80, 176, 'ohne Last', 'middle', 13), rect(186, 220, 28, 20, '#ced4da', INK, 2, 3),
+          line(90, 150, 230, 150, GRY, 1.3, '4 4'), g2_arr(240, 150, 240, 220, INK, 2), g2_arr(240, 220, 240, 150, INK, 2), g2_t(250, 192, 's', 'start', 15),
+          g2_arr(200, 240, 200, 290, G2R, 3), g2_t(212, 286, 'F', 'start', 14, col=G2R)]
+    save('p-feder', 760, 360, b)
+
+    # PW1 Kelvin and Celsius: same steps, shifted by 273
+    def g2_ky(k): return 312 - k * 0.66
+    b = [rect(170, g2_ky(400), 20, g2_ky(0) - g2_ky(400), '#f1f3f5', INK, 2, 4), rect(430, g2_ky(400), 20, g2_ky(0) - g2_ky(400), '#f1f3f5', INK, 2, 4),
+         g2_t(180, 26, 'Kelvin', 'middle', 15), g2_t(440, 26, 'Celsius', 'middle', 15)]
+    for k, c, name in ((0, '−273 °C', 'absoluter Nullpunkt'), (273, '0 °C', 'Eis schmilzt'), (310, '37 °C', 'Körper'), (373, '100 °C', 'Wasser siedet')):
+        y = g2_ky(k)
+        b += [line(160, y, 460, y, GRY if k else INK, 1.4, '4 4'), g2_t(152, y + 5, f'{k} K', 'end', 14), g2_t(462, y + 5, c, 'start', 14), g2_t(560, y + 5, name, 'start', 13, False)]
+    b += [g2_arr(250, g2_ky(150), 370, g2_ky(150), G2P, 3), g2_t(310, g2_ky(150) - 10, '− 273', 'middle', 14, col=G2P),
+          g2_arr(370, g2_ky(110), 250, g2_ky(110), G2P, 3), g2_t(310, g2_ky(110) + 22, '+ 273', 'middle', 14, col=G2P),
+          g2_t(310, 345, 'gleiche Schrittweite: 1 K = 1 °C Unterschied', 'middle', 13, False)]
+    save('p-temperaturskalen', 740, 360, b)
+
+    # PW1 Anomaly of water: highest density at 4 °C, a frozen lake
+    RHO = [999.84, 999.90, 999.94, 999.96, 999.97, 999.96, 999.94, 999.90, 999.85, 999.78, 999.70, 999.61, 999.50]
+    X0, Y0 = 120, 300
+    def g2_ax(t): return X0 + t * 30
+    def g2_ay(r): return Y0 - (r - 999.4) * 400
+    b = [axes(X0, Y0, 490, 40, 'Temperatur in °C', 'Dichte in kg/m³', 70), curve([(g2_ax(t), g2_ay(r)) for t, r in enumerate(RHO)], G2B, 4)]
+    for t in (0, 4, 8, 12): b += [line(g2_ax(t), Y0, g2_ax(t), Y0 + 5, INK, 1.6), txt(g2_ax(t), Y0 + 22, str(t), 'middle', 13)]
+    for r in (999.5, 999.7, 999.9): b += [line(X0 - 5, g2_ay(r), X0, g2_ay(r), INK, 1.6), txt(X0 - 8, g2_ay(r) + 5, f'{r:.1f}'.replace('.', ','), 'end', 13)]
+    b += [line(g2_ax(4), Y0, g2_ax(4), g2_ay(999.97), GRY, 1.4, '4 4'), dots([(g2_ax(4), g2_ay(999.97))], 5, INK),
+          g2_t(g2_ax(4) + 10, g2_ay(999.97) - 12, 'größte Dichte bei 4 °C', 'start', 13)]
+    # lake
+    b += [f'<path d="M560 110 H760 L730 300 H590Z" fill="#a5d8ff" stroke="{INK}" stroke-width="2.5"/>', rect(560, 96, 200, 16, '#f8f9fa', INK, 2, 2),
+          g2_t(660, 88, 'Eis, 0 °C', 'middle', 13), g2_t(660, 140, '0 bis 4 °C', 'middle', 13, False), g2_t(660, 240, 'unten 4 °C:', 'middle', 13), g2_t(660, 258, 'dichtestes Wasser', 'middle', 13, False),
+          g2_t(660, 340, 'Der See friert von oben zu', 'middle', 13)]
+    save('p-anomalie', 800, 360, b)
+
+    # PW2 Ways the body loses heat
+    b = [f'<ellipse cx="360" cy="80" rx="30" ry="34" fill="#ffd8a8" stroke="{INK}" stroke-width="3"/>',
+         f'<rect x="312" y="118" width="96" height="150" rx="40" fill="#ffd8a8" stroke="{INK}" stroke-width="3"/>',
+         rect(250, 268, 220, 22, '#adb5bd', INK, 2.5, 4), g2_t(262, 284, 'kalte Bank', 'start', 13, False)]
+    b += [g2_arr(360, 262, 360, 300, G2R, 3), g2_t(250, 320, 'Leitung: direkter Kontakt', 'start', 14, col=G2R)]
+    for k in range(3):
+        y = 140 + k * 40
+        b.append(f'<path d="M418 {y} q10 -8 20 0 t20 0 t20 0 t20 0" fill="none" stroke="{G2O}" stroke-width="3"/>' + g2_arr(498, y, 520, y, G2O, 3, 10))
+    b += [g2_t(530, 166, 'Strahlung (Infrarot)', 'start', 14, col=G2O), g2_t(530, 186, 'auch ohne Luft', 'start', 13, False)]
+    for x in (240, 268):
+        b.append(f'<path d="M{x} 250 q-14 -40 0 -80 q14 -40 0 -80" fill="none" stroke="{G2B}" stroke-width="3"/>' + g2_arr(x, 92, x, 70, G2B, 3, 10))
+    b += [g2_t(220, 120, 'Konvektion:', 'end', 14, col=G2B), g2_t(220, 140, 'warme Luft steigt,', 'end', 13, False), g2_t(220, 158, 'Wind verstärkt sie', 'end', 13, False)]
+    b += [dots([(330, 110), (392, 114), (318, 140)], 4, G2B)]
+    b += [''.join(f'<path d="M{x} {y} q6 -8 0 -16 q-6 -8 0 -16" fill="none" stroke="{G2GR}" stroke-width="2.4"/>' for x, y in ((404, 66), (420, 74), (436, 62))),
+          g2_t(450, 56, 'Verdunstung von Schweiß', 'start', 14, col=G2P), g2_t(450, 76, 'kühlt auch bei Hitze', 'start', 13, False)]
+    save('p-waermetransport', 760, 340, b)
+
+    # PW3 First law: energy into the system counts positive (example 1)
+    b = [rect(230, 92, 220, 168, '#e7f5ff', 'none', 0, 0), f'<path d="M230 40 V260 H450 V40" fill="none" stroke="{INK}" stroke-width="3"/>',
+         rect(232, 70, 216, 22, '#495057', INK, 2, 3), line(340, 10, 340, 70, INK, 4),
+         g2_t(340, 170, 'Gas', 'middle', 16), g2_t(340, 192, 'innere Energie U', 'middle', 14, False),
+         g2_arr(390, 10, 390, 66, G2G, 4), g2_t(402, 30, 'Arbeit am Gas: W = +300 J', 'start', 14, col=G2G),
+         g2_arr(228, 200, 110, 200, G2R, 4), g2_t(170, 188, 'Wärme hinaus:', 'middle', 13, col=G2R), g2_t(170, 226, 'Q = −100 J', 'middle', 14, col=G2R),
+         g2_t(340, 300, 'ΔU = Q + W = −100 J + 300 J = +200 J', 'middle', 15),
+         g2_t(340, 324, 'hinein: positiv · hinaus: negativ (Sicht des Systems)', 'middle', 13, False)]
+    save('p-erster-hauptsatz', 680, 345, b)
+
+    # PW3 Heat engine between two reservoirs, Carnot limit (500 K and 300 K)
+    b = [rect(140, 20, 300, 54, '#ffc9c9', INK, 3, 10), g2_t(290, 54, 'warmer Speicher, 500 K', 'middle', 15),
+         rect(140, 286, 300, 54, '#d0ebff', INK, 3, 10), g2_t(290, 320, 'kalter Speicher, 300 K', 'middle', 15),
+         ring(290, 180, 46, INK, 3, '#e5dbff'), g2_t(290, 176, 'Maschine', 'middle', 13), g2_t(290, 194, 'η ≤ 40 %', 'middle', 13, False),
+         f'<path d="M290 76 V132" stroke="#ffa8a8" stroke-width="40"/>', g2_arr(290, 100, 290, 134, G2R, 3),
+         f'<path d="M336 180 H470" stroke="#b2f2bb" stroke-width="16"/>', g2_arr(450, 180, 520, 180, G2G, 4),
+         f'<path d="M290 228 V284" stroke="#a5d8ff" stroke-width="24"/>', g2_arr(290, 250, 290, 284, G2B, 3),
+         g2_t(320, 110, 'Q' + g2_sub('warm') + ' = 100 %', 'start', 14, col=G2R), g2_t(530, 186, 'Nutzarbeit ≤ 40 %', 'start', 14, col=G2G),
+         g2_t(320, 262, 'Abwärme ≥ 60 %', 'start', 14, col=G2B),
+         g2_t(530, 60, 'η' + g2_sub('max') + ' = 1 − T' + g2_sub('kalt') + '/T' + g2_sub('warm'), 'start', 14),
+         g2_t(530, 82, '= 1 − 300/500 = 0,4', 'start', 14, False), g2_t(530, 112, 'Temperaturen in Kelvin', 'start', 13, False)]
+    save('p-waermekraftmaschine', 780, 360, b)
+
+    # PW4 Isobaric and isochoric changes: straight lines through 0 K, not through 0 °C
+    def g2_kel(x0, y0, yl, name):
+        X = lambda T: x0 + T * 0.62
+        out = [arrow(x0, y0, x0 + 250, y0, 2.2), arrow(x0, y0, x0, y0 - 220, 2.2), g2_ylabel(x0 - 24, y0 - 110, yl),
+               line(X(0), y0, X(373), y0 - 0.5 * 373, G2GR, 2, '6 5'), curve([(X(250), y0 - 0.5 * 250), (X(373), y0 - 0.5 * 373)], G2P, 4),
+               txt(X(30), y0 - 0.5 * 60 - 51, 'verlängert', 'start', 13, False, G2GR)]
+        for T, lb in ((0, '0 K'), (273, '273 K')): out += [line(X(T), y0, X(T), y0 + 6, INK, 1.6), txt(X(T), y0 + 22, lb, 'middle', 13)]
+        out += [txt(X(273), y0 + 40, '(0 °C)', 'middle', 13), txt(x0 + 125, y0 + 64, 'Temperatur T', 'middle', 14, True), txt(x0 + 125, 22, name, 'middle', 15, True)]
+        return out
+    b = g2_kel(70, 250, 'Volumen V', 'p konstant: V/T = konstant') + g2_kel(430, 250, 'Druck p', 'V konstant: p/T = konstant')
+    b += [g2_t(380, 345, 'Doppelte Kelvin-Temperatur heißt doppeltes V oder p, doppelte Celsius-Temperatur nicht', 'middle', 13, False)]
+    save('p-zustandsaenderungen', 760, 360, b)
+
+    # PW4 Partial pressures at sea level and at 5500 m
+    def g2_pbar(y, total, label):
+        s = 0.5; out = []; x = 140
+        for share, col, name in ((0.78, '#a5d8ff', 'N₂ 78 %'), (0.21, '#ffc9c9', 'O₂ 21 %'), (0.01, '#dee2e6', '')):
+            w = total * share * s
+            out += [rect(x, y, w, 40, col, INK, 2, 0)]
+            if name: out.append(txt(x + w / 2, y + 26, name if w > 80 else name.split()[0], 'middle', 13, True))
+            x += w
+        out += [g2_t(130, y + 26, label, 'end', 14), g2_t(x + 10, y + 26, f'{total} hPa', 'start', 14, False)]
+        return out
+    b = g2_pbar(60, 1013, 'Meereshöhe') + g2_pbar(150, 507, '5500 m')
+    b += [g2_t(140, 132, 'O₂-Partialdruck = 21 % von 1013 hPa ≈ 213 hPa', 'start', 13, False),
+          g2_t(140, 222, 'halber Gesamtdruck, gleiche Anteile: O₂ nur noch ≈ 106 hPa', 'start', 13, False)]
+    save('p-partialdruck', 760, 250, b)
+g2_draw()
+
+
+# ---------------------------------------------------------------- Physics: optics, waves, electricity (figure pass for #96)
+def g3_sub(main, idx): return f'{main}<tspan baseline-shift="sub" font-size="11">{idx}</tspan>'
+def g3_arrow(x1, y1, x2, y2, col=INK, w=2.5):
+    ang = math.atan2(y2 - y1, x2 - x1); L = 10
+    p = [(x2, y2), (x2 - L*math.cos(ang - .45), y2 - L*math.sin(ang - .45)), (x2 - L*math.cos(ang + .45), y2 - L*math.sin(ang + .45))]
+    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2 - 6*math.cos(ang):.1f}" y2="{y2 - 6*math.sin(ang):.1f}" stroke="{col}" stroke-width="{w}"/>'
+            f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>')
+def g3_head(x1, y1, x2, y2, col=INK):
+    """Only an arrowhead at the middle of the segment, pointing from (x1, y1) to (x2, y2)."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2; ang = math.atan2(y2 - y1, x2 - x1); L = 11
+    p = [(mx + L/2*math.cos(ang), my + L/2*math.sin(ang)), (mx - L/2*math.cos(ang) - L*.45*math.sin(ang), my - L/2*math.sin(ang) + L*.45*math.cos(ang)),
+         (mx - L/2*math.cos(ang) + L*.45*math.sin(ang), my - L/2*math.sin(ang) - L*.45*math.cos(ang))]
+    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in p)}" fill="{col}"/>'
+def g3_ray(pts, col, w=2.6, dash=''):
+    """A light ray through the points, with an arrowhead on each segment."""
+    return curve(pts, col, w, dash) + ''.join(g3_head(*pts[i], *pts[i + 1], col) for i in range(len(pts) - 1))
+def g3_dim(x1, x2, y, label, col=INK, size=13):
+    """Horizontal dimension line with arrows at both ends and a label above."""
+    return g3_arrow((x1 + x2) / 2, y, x1, y, col, 1.6) + g3_arrow((x1 + x2) / 2, y, x2, y, col, 1.6) + txt((x1 + x2) / 2, y - 7, label, size=size, bold=True, fill=col)
+def g3_vdim(x, y1, y2, label, col=INK, anchor='start', size=13):
+    return g3_arrow(x, (y1 + y2) / 2, x, y1, col, 1.6) + g3_arrow(x, (y1 + y2) / 2, x, y2, col, 1.6) + txt(x + (8 if anchor == 'start' else -8), (y1 + y2) / 2 + 5, label, anchor, size, True, col)
+def g3_convex(x, top, bot, bulge=26, fill='#d0ebff'):
+    m = (top + bot) / 2
+    return f'<path d="M{x} {top} Q{x + bulge} {m} {x} {bot} Q{x - bulge} {m} {x} {top}Z" fill="{fill}" stroke="{INK}" stroke-width="2.5"/>'
+def g3_concave(x, top, bot, w=16, dip=10, fill='#d0ebff'):
+    m = (top + bot) / 2
+    return (f'<path d="M{x - w} {top} H{x + w} Q{x + w - 2*dip} {m} {x + w} {bot} H{x - w} Q{x - w + 2*dip} {m} {x - w} {top}Z" fill="{fill}" stroke="{INK}" stroke-width="2.5"/>')
+def g3_arc(cx, cy, r, a1, a2, col=INK, w=2.2):
+    """Arc of radius r around (cx, cy) from angle a1 to a2 (degrees, mathematical: counter-clockwise, y up)."""
+    p1 = (cx + r*math.cos(math.radians(a1)), cy - r*math.sin(math.radians(a1))); p2 = (cx + r*math.cos(math.radians(a2)), cy - r*math.sin(math.radians(a2)))
+    sweep = 0 if a2 > a1 else 1
+    return f'<path d="M{p1[0]:.1f} {p1[1]:.1f} A{r} {r} 0 0 {sweep} {p2[0]:.1f} {p2[1]:.1f}" fill="none" stroke="{col}" stroke-width="{w}"/>'
+def g3_obj(x, y0, h, col=INK, w=4.5):
+    """Object or image arrow from the axis (y0) to y0 - h (h < 0: pointing down)."""
+    return g3_arrow(x, y0, x, y0 - h, col, w)
+def g3_eye(cx, cy, r=72, lens_rx=10, lens_ry=30):
+    return (ring(cx, cy, r, INK, 3, '#f8f9fa') + f'<path d="M{cx + r*math.cos(math.radians(40)):.1f} {cy - r*math.sin(math.radians(40)):.1f} A{r} {r} 0 0 1 {cx + r*math.cos(math.radians(40)):.1f} {cy + r*math.sin(math.radians(40)):.1f}" fill="none" stroke="#f08c00" stroke-width="6"/>'
+            + f'<ellipse cx="{cx - r + 22}" cy="{cy}" rx="{lens_rx}" ry="{lens_ry}" fill="#d0ebff" stroke="{INK}" stroke-width="2.2"/>')
+def g3_res(x, y, label, vertical=False):
+    return (rect(x - 13, y - 30, 26, 60, '#fff3bf') + txt(x + 22, y + 5, label, 'start', 13, True)) if vertical else (rect(x - 30, y - 13, 60, 26, '#fff3bf') + txt(x, y - 22, label, size=13, bold=True))
+G3_RAINBOW = ['#e03131', '#f76707', '#fab005', '#2f9e44', '#1c7ed6', '#7048e8']
+
+# PO1 Reflection: angles against the normal (lesson example: 25° to the surface = 65° to the normal)
+hx, hy, L = 350, 250, 260; a = math.radians(65)
+px, py = hx - L*math.sin(a), hy - L*math.cos(a); qx = hx + L*math.sin(a)
+b = [f'<rect x="70" y="{hy}" width="560" height="16" fill="#dee2e6" stroke="{INK}" stroke-width="2.5"/>',
+     ''.join(line(x, hy + 16, x - 14, hy + 34, GRY, 2) for x in range(90, 640, 22)), txt(624, hy - 8, 'Spiegel', 'end', 13, True),
+     line(hx, hy, hx, 50, INK, 1.6, '7 5'), txt(hx, 42, 'Lot', size=13, bold=True),
+     g3_ray([(px, py), (hx, hy)], ORA, 3), g3_ray([(hx, hy), (qx, py)], ORA, 3),
+     g3_arc(hx, hy, 70, 90, 155, PUR), txt(hx - 34, hy - 82, 'α = 65°', 'end', 14, True, PUR),
+     g3_arc(hx, hy, 70, 25, 90, PUR), txt(hx + 34, hy - 82, 'α′ = 65°', 'start', 14, True, PUR),
+     g3_arc(hx, hy, 140, 155, 180, GRN), txt(hx - 150, hy - 22, '25°', 'end', 14, True, GRN),
+     txt(px - 6, py - 12, 'einfallender Strahl', 'start', 13), txt(qx + 6, py - 12, 'reflektierter Strahl', 'end', 13),
+     txt(hx, 300, 'Einfallswinkel = Ausfallswinkel, beide gegen das Lot gemessen', size=14, bold=True),
+     txt(hx, 322, '25° zur Oberfläche heißt 90° − 25° = 65° zum Lot', size=13)]
+save('p-reflexion', 700, 340, b)
+
+# PO1 Dispersion in a prism (refractive indices exaggerated so that the colours separate visibly)
+def g3_refract(d, nrm, n1, n2):
+    """Snell's law for unit direction d at a surface with unit normal nrm pointing against d."""
+    c = -(nrm[0]*d[0] + nrm[1]*d[1]); r = n1 / n2; k = 1 - r*r*(1 - c*c)
+    return (r*d[0] + (r*c - math.sqrt(k))*nrm[0], r*d[1] + (r*c - math.sqrt(k))*nrm[1])
+def g3_hit(p, d, a, b_):
+    """Intersection of the ray p + t·d with the line through a and b_."""
+    ex, ey = b_[0] - a[0], b_[1] - a[1]; den = d[0]*ey - d[1]*ex
+    t = ((a[0] - p[0])*ey - (a[1] - p[1])*ex) / den
+    return (p[0] + t*d[0], p[1] + t*d[1])
+A_, L_, R_ = (330, 50), (220, 260), (440, 260)
+def g3_unit(v): n = math.hypot(*v); return (v[0]/n, v[1]/n)
+nl = g3_unit((-(A_[1] - L_[1]), A_[0] - L_[0])); nl = nl if nl[0] < 0 else (-nl[0], -nl[1])          # outward normal of the left face
+nr = g3_unit((-(R_[1] - A_[1]), R_[0] - A_[0])); nr = nr if nr[0] > 0 else (-nr[0], -nr[1])          # outward normal of the right face
+p0 = (40, 200); d0 = g3_unit((1, -0.22)); h1 = g3_hit(p0, d0, A_, L_)
+b = [f'<polygon points="{A_[0]},{A_[1]} {L_[0]},{L_[1]} {R_[0]},{R_[1]}" fill="#e7f5ff" stroke="{INK}" stroke-width="3"/>',
+     curve([p0, h1], INK, 4) + g3_head(*p0, *h1), txt(60, 230, 'weißes Licht', 'start', 14, True)]
+ends = []
+for col, n in zip(G3_RAINBOW, (1.45, 1.49, 1.53, 1.57, 1.61, 1.65)):
+    d1 = g3_refract(d0, nl, 1.0, n); h2 = g3_hit(h1, d1, A_, R_)
+    d2 = g3_refract(d1, (-nr[0], -nr[1]), n, 1.0)             # the normal against d1 is the inward one
+    e = (h2[0] + 190*d2[0], h2[1] + 190*d2[1]); ends.append(e)
+    b += [curve([h1, h2], col, 1.8), curve([h2, e], col, 3)]
+b += [txt(ends[0][0] + 8, ends[0][1] + 5, 'Rot', 'start', 14, True, G3_RAINBOW[0]), txt(ends[-1][0] + 8, ends[-1][1] + 5, 'Violett', 'start', 14, True, G3_RAINBOW[-1]),
+      txt(330, 306, 'Blau und Violett haben im Glas die größere Brechzahl und werden stärker gebrochen', size=13, bold=True),
+      txt(330, 326, '(Unterschiede zur Deutlichkeit übertrieben)', size=12)]
+save('p-prisma', 740, 340, b)
+
+# PO2 Magnifying glass: object inside the focal length (f = 120, g = 70 -> b = -168, B/G = 2.4)
+lx, ay, f_, g_, G_ = 420, 240, 120, 70, 60
+bb = 1 / (1 / f_ - 1 / g_); B_ = G_ * (-bb) / g_
+ox, ix = lx - g_, lx + bb; top = ay - G_; itop = ay - B_
+k1 = (ay - top) / f_                      # slope of the refracted parallel ray (through F')
+k2 = (ay - top) / g_                      # slope of the centre ray
+b = [line(30, ay, 710, ay, INK, 1.6), g3_convex(lx, 60, 330), dots([(lx - f_, ay), (lx + f_, ay)], 4.5, INK),
+     txt(lx - f_, ay + 22, 'F', size=13, bold=True), txt(lx + f_, ay + 22, 'F′', size=13, bold=True),
+     g3_ray([(ox, top), (lx, top), (700, top + k1*(700 - lx))], ORA), curve([(lx, top), (ix, itop)], ORA, 2, '6 5'),
+     g3_ray([(ox, top), (540, top + k2*(540 - ox))], GRN), curve([(ox, top), (ix, itop)], GRN, 2, '6 5'),
+     g3_obj(ox, ay, G_), g3_obj(ix, ay, B_, PUR, 4), txt(ox, ay + 40, 'Gegenstand', size=13, bold=True),
+     txt(ix - 10, itop + 10, 'Bild: virtuell,', 'end', 13, True, PUR), txt(ix - 10, itop + 28, 'aufrecht, vergrößert', 'end', 13, True, PUR),
+     txt(40, 306, 'g &lt; f (Lupe): Hinter der Linse laufen die', 'start', 13), txt(40, 324, 'Strahlen auseinander; das Auge verlängert', 'start', 13),
+     txt(40, 342, 'sie rückwärts zum Bild auf der Gegenstandsseite.', 'start', 13)]
+save('p-lupe', 740, 360, b)
+
+# PO2 Diverging lens: always a virtual, upright, reduced image between F and the lens (f = -120, g = 220)
+lx, ay, f_, g_, G_ = 420, 220, -120, 220, 80
+bb = 1 / (1 / f_ - 1 / g_); B_ = G_ * (-bb) / g_
+ox, ix = lx - g_, lx + bb; top = ay - G_; itop = ay - B_
+k1 = (ay - top) / f_                       # refracted parallel ray: seems to come from F on the object side
+k2 = (ay - top) / g_
+b = [line(30, ay, 710, ay, INK, 1.6), g3_concave(lx, 70, 270), dots([(lx + f_, ay), (lx - f_, ay)], 4.5, INK),
+     txt(lx + f_, ay + 22, 'F', size=13, bold=True), txt(lx - f_, ay + 22, 'F′', size=13, bold=True),
+     g3_ray([(ox, top), (lx, top), (600, top + k1*(600 - lx))], ORA), curve([(lx, top), (lx + f_, ay)], ORA, 2, '6 5'),
+     g3_ray([(ox, top), (560, top + k2*(560 - ox))], GRN),
+     g3_obj(ox, ay, G_), g3_obj(ix, ay, B_, PUR, 4), txt(ox, ay + 22, 'Gegenstand', size=13, bold=True),
+     txt(330, ay + 46, 'Bild: virtuell,', size=13, bold=True, fill=PUR), txt(330, ay + 64, 'aufrecht, verkleinert', size=13, bold=True, fill=PUR),
+     line(70, 300, 100, 300, ORA, 3) + txt(108, 305, 'Parallelstrahl: läuft weg, als käme er von F', 'start', 12),
+     line(70, 322, 100, 322, GRN, 3) + txt(108, 327, 'Mittelpunktstrahl: geradeaus', 'start', 12),
+     line(70, 344, 100, 344, ORA, 2, '6 5') + txt(108, 349, 'rückwärts verlängert: schneidet den Mittelpunktstrahl im Bild', 'start', 12)]
+save('p-zerstreuungslinse', 740, 364, b)
+
+# PO2 Short sight and its correction with a minus lens
+cy = 150
+b = [g3_eye(200, cy, lens_ry=40), txt(200, 262, 'kurzsichtig: Brennpunkt vor der Netzhaut,', size=13, bold=True), txt(200, 280, 'auf der Netzhaut ein unscharfer Fleck', size=13)]
+lens1 = 200 - 72 + 22; focus = (245, cy); ret = 272   # f = 95 px: the same eye as on the right (b = 122 px for a point 430 px in front)
+for h in (-26, -13, 13, 26):
+    y_end = focus[1] - h * (ret - focus[0]) / (focus[0] - lens1)
+    b.append(g3_ray([(30, cy + h), (lens1, cy + h), focus, (ret, y_end)], '#e8590c', 2))
+b += [dots([focus], 4, RED), lab(ret, cy, 330, 60, 'Netzhaut', 'end')]
+b += [g3_eye(600, cy, lens_ry=40), g3_concave(420, 96, 204, 10, 7), txt(600, 262, 'mit Zerstreuungslinse (Minusglas):', size=13, bold=True), txt(600, 280, 'scharf auf der Netzhaut', size=13)]
+lens2 = 600 - 72 + 22
+for h in (-26, -13, 13, 26):
+    y1 = cy + h + h * (lens2 - 420) / 300          # diverging after the minus lens, as if from a point 300 px in front of it (the far point)
+    b.append(g3_ray([(360, cy + h), (420, cy + h), (lens2, y1), (672, cy)], '#e8590c', 2))
+b += [dots([(672, cy)], 4, GRN), txt(420, 84, 'Minusglas', size=13, bold=True)]
+save('p-kurzsichtig', 780, 300, b)
+
+# PO3 Lens equation: g, b, f and the two similar triangles of the centre ray (f = 100, g = 170 -> b = 242.9, B = 100)
+lx, ay, f_, g_, G_ = 380, 180, 100, 170, 70
+bb = 1 / (1 / f_ - 1 / g_); B_ = G_ * bb / g_
+ox, ix = lx - g_, lx + bb; top = ay - G_; ibot = ay + B_
+b = [f'<polygon points="{ox},{ay} {ox},{top} {lx},{ay}" fill="#fff3bf"/>', f'<polygon points="{lx},{ay} {ix:.1f},{ay} {ix:.1f},{ibot:.1f}" fill="#e5dbff"/>',
+     line(40, ay, 720, ay, INK, 1.6), g3_convex(lx, 50, 310), dots([(lx - f_, ay), (lx + f_, ay)], 4.5, INK),
+     txt(lx - f_, ay - 10, 'F', size=13, bold=True), txt(lx + f_ + 4, ay - 10, 'F′', 'start', 13, True),
+     g3_ray([(ox, top), (lx, top), (ix, ibot)], ORA), g3_ray([(ox, top), (ix, ibot)], GRN),
+     g3_obj(ox, ay, G_), g3_obj(ix, ay, -B_, PUR, 4.5), txt(ox - 10, ay - G_ / 2 + 5, 'G', 'end', 15, True), txt(ix + 10, ay + B_ / 2 + 5, 'B', 'start', 15, True, PUR),
+     line(ox, ay + 6, ox, 330, GRY, 1.2, '4 4'), line(lx, 312, lx, 330, GRY, 1.2, '4 4'), line(ix, ibot + 4, ix, 330, GRY, 1.2, '4 4'),
+     g3_dim(ox, lx, 324, 'g'), g3_dim(lx, ix, 324, 'b', PUR), g3_dim(lx, lx + f_, 42, 'f'), line(lx + f_, 46, lx + f_, ay - 26, GRY, 1.2, '4 4'),
+     txt(540, 76, '1/f = 1/g + 1/b', 'start', 16, True), txt(540, 100, 'B : G = b : g', 'start', 15, True), txt(540, 122, '(ähnliche Dreiecke)', 'start', 13)]
+save('p-linsengleichung', 740, 345, b)
+
+# PO3 Accommodation: same image distance, the lens becomes rounder for near objects
+cy = 140
+b = [g3_eye(220, cy, 72, 8, 32), txt(220, 248, 'Ferne: Linse flach, kleine Brechkraft', size=13, bold=True)]
+l1 = 220 - 72 + 22
+for h in (-22, -11, 11, 22): b.append(g3_ray([(30, cy + h), (l1, cy + h), (292, cy)], '#e8590c', 2))
+b += [g3_eye(600, cy, 72, 15, 30), txt(560, 248, 'Nähe: Linse rund, große Brechkraft', size=13, bold=True)]
+l2 = 600 - 72 + 22
+b += [dots([(410, cy)], 5, INK), txt(410, cy - 14, 'naher Gegenstand', size=12)]
+for h in (-22, -11, 11, 22): b.append(g3_ray([(410, cy), (l2, cy + h), (672, cy)], '#e8590c', 2))
+b += [txt(400, 280, 'Die Bildweite (Linse bis Netzhaut) bleibt gleich; die Brechkraft ändert sich.', size=13)]
+save('p-akkommodation', 760, 296, b)
+
+# PO4 Harmonic oscillation: period T between two maxima, amplitude A from the rest position
+x0, y0, Tp, Am = 90, 180, 200, 80
+X3 = lambda t: x0 + t
+b = [g3_arrow(x0, y0, 640, y0, INK, 2), g3_arrow(x0, 300, x0, 50, INK, 2), txt(640, y0 + 24, 'Zeit t', 'end', 14, True),
+     f'<text x="52" y="{y0}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 52 {y0})">Auslenkung</text>',
+     curve([(X3(t), y0 - Am*math.sin(2*math.pi*t/Tp)) for t in range(0, 481, 4)], PUR),
+     line(X3(50), y0 - Am, X3(50), 56, GRY, 1.2, '4 4'), line(X3(250), y0 - Am, X3(250), 56, GRY, 1.2, '4 4'), g3_dim(X3(50), X3(250), 66, 'Periodendauer T'),
+     g3_vdim(X3(450), y0, y0 - Am, 'Amplitude A', ORA), txt(640, y0 - 8, 'Ruhelage', 'end', 13),
+     g3_dim(X3(150), X3(250), y0 + Am + 30, 'T/2', GRN), line(X3(150), y0 + Am, X3(150), y0 + Am + 38, GRY, 1.2, '4 4'), line(X3(250), y0 - Am, X3(250), y0 + Am + 38, GRY, 1.2, '4 4'),
+     txt(X3(200), y0 + Am + 58, 'Umkehrpunkt zu Umkehrpunkt: eine halbe Periode', size=13), txt(470, 40, 'f = 1/T', 'start', 16, True)]
+save('p-schwingung', 680, 330, b)
+
+# PO4 Energy in a pendulum: potential energy at the turning points, kinetic energy at the bottom
+pvx, pvy, Lp, amp = 360, 40, 220, math.radians(35)
+bxl, byl = pvx - Lp*math.sin(amp), pvy + Lp*math.cos(amp); bxr = pvx + Lp*math.sin(amp); bot = pvy + Lp
+b = [line(pvx - 60, pvy, pvx + 60, pvy, INK, 4), f'<path d="M{bxl:.1f} {byl:.1f} A{Lp} {Lp} 0 0 0 {bxr:.1f} {byl:.1f}" fill="none" stroke="{GRY}" stroke-width="2" stroke-dasharray="6 5"/>',
+     line(pvx, pvy, bxl, byl, GRY, 1.6, '4 4'), line(pvx, pvy, bxr, byl, GRY, 1.6, '4 4'), line(pvx, pvy, pvx, bot, INK, 2),
+     ring(bxl, byl, 14, INK, 2.5, '#ffe066'), ring(bxr, byl, 14, INK, 2.5, '#ffe066'), ring(pvx, bot, 14, INK, 2.5, '#ffa94d'),
+     line(bxr + 18, byl, 600, byl, GRY, 1.2, '4 4'), line(pvx + 18, bot, 600, bot, GRY, 1.2, '4 4'), g3_vdim(590, byl, bot, 'h', INK, 'end'),
+     g3_arrow(pvx + 20, bot + 26, pvx + 80, bot + 26, ORA, 3), txt(pvx, bot + 50, 'Ruhelage: v am größten, nur Bewegungsenergie', size=13, bold=True),
+     txt(bxl - 22, byl - 10, 'Umkehrpunkt:', 'end', 13, True), txt(bxl - 22, byl + 8, 'v = 0, nur Lageenergie', 'end', 13),
+     txt(bxr + 22, byl - 30, 'Umkehrpunkt', 'start', 13, True), txt(620, 140, 'm · g · h = ½ · m · v²', 'end', 14, True)]
+save('p-pendel-energie', 700, 330, b)
+
+# PO4 Damping: weak (amplitude decays by the same factor each period), critical and over-damped
+x0, y0, Am, Tp = 90, 170, 110, 120.0
+w0 = 2*math.pi / Tp; gam = 0.07 * w0
+X4 = lambda t: x0 + t
+weak = [(X4(t), y0 - Am*math.exp(-gam*t)*math.cos(math.sqrt(w0*w0 - gam*gam)*t)) for t in range(0, 561, 3)]
+crit = [(X4(t), y0 - Am*(1 + w0*t)*math.exp(-w0*t)) for t in range(0, 561, 3)]
+z = 3.0; r1, r2 = w0*(-z + math.sqrt(z*z - 1)), w0*(-z - math.sqrt(z*z - 1))
+over = [(X4(t), y0 - Am*(r2*math.exp(r1*t) - r1*math.exp(r2*t)) / (r2 - r1)) for t in range(0, 561, 3)]
+b = [g3_arrow(x0, y0, 670, y0, INK, 2), g3_arrow(x0, 300, x0, 40, INK, 2), txt(670, y0 + 46, 'Zeit', 'end', 14, True),
+     f'<text x="52" y="{y0}" text-anchor="middle" font-size="14" font-weight="800" transform="rotate(-90 52 {y0})">Auslenkung</text>',
+     curve([(X4(t), y0 - Am*math.exp(-gam*t)) for t in range(0, 561, 6)], GRY, 1.6, '6 5'), curve([(X4(t), y0 + Am*math.exp(-gam*t)) for t in range(0, 561, 6)], GRY, 1.6, '6 5'),
+     curve(weak, PUR, 3), curve(crit, GRN, 3.5), curve(over, ORA, 3.5),
+     line(120, 316, 150, 316, PUR, 3) + txt(158, 321, 'schwach gedämpft: Takt bleibt, Ausschläge nehmen ab', 'start', 13),
+     line(120, 338, 150, 338, GRN, 3.5) + txt(158, 343, 'aperiodischer Grenzfall: schnellste Rückkehr ohne Überschwingen', 'start', 13),
+     line(120, 360, 150, 360, ORA, 3.5) + txt(158, 365, 'starke Dämpfung: langsames Zurückkriechen (Türschließer)', 'start', 13),
+     txt(560, 56, 'Hüllkurve', 'start', 13, False, '#868e96')]
+save('p-daempfung', 720, 380, b)
+
+# PO4 Resonance curves: amplitude against the driving frequency for three dampings
+X5 = lambda r: 100 + r * 260; Y5 = lambda A: 300 - A * 46
+b = [axes(100, 300, 640, 50, 'Anregungsfrequenz f', 'Amplitude', 46), line(X5(1), 300, X5(1), 56, GRY, 1.3, '5 5'), txt(X5(1), 318, 'f₀', size=14, bold=True),
+     txt(X5(1) + 6, 66, 'Eigenfrequenz', 'start', 13)]
+for zeta, col, name, ty in ((0.1, PUR, 'schwache Dämpfung', 0), (0.25, BLU, 'mittlere', 0), (0.7, ORA, 'starke Dämpfung', 0)):
+    pts = [(X5(r / 100), Y5(1 / math.sqrt((1 - (r/100)**2)**2 + (2*zeta*r/100)**2))) for r in range(0, 210, 1)]
+    b.append(curve(pts, col, 3.2))
+b += [txt(X5(1) - 24, Y5(5.0) + 4, 'schwache Dämpfung:', 'end', 13, True, PUR), txt(X5(1) - 24, Y5(5.0) + 22, 'hohe, scharfe Spitze', 'end', 13, True, PUR),
+      txt(X5(1.24), Y5(2.0) - 4, 'mittlere Dämpfung', 'start', 13, True, BLU),
+      txt(X5(1.55), Y5(0.75) - 10, 'starke Dämpfung', 'start', 13, True, ORA)]
+save('p-resonanz', 680, 360, b)
+
+# PO5 Transverse and longitudinal waves
+b = [txt(30, 32, 'Transversalwelle (Seil): Teilchen schwingen quer zur Ausbreitung', 'start', 14, True)]
+lam = 160
+for i in range(31):
+    x = 60 + i * 18; y = 100 - 32*math.sin(2*math.pi*(x - 60)/lam)
+    b.append(dots([(x, y)], 5, PUR if i != 9 else ORA))
+xq, yq = 60 + 9*18, 100 - 32*math.sin(2*math.pi*(9*18)/lam)
+b += [g3_arrow(xq, yq, xq, yq - 36, ORA, 2), g3_arrow(xq, yq, xq, yq + 36, ORA, 2), dots([(xq, yq)], 5, ORA),
+      g3_arrow(620, 100, 700, 100, INK, 3), txt(700, 126, 'Ausbreitung', 'end', 13)]
+b += [txt(30, 190, 'Longitudinalwelle (Schall): Teilchen schwingen längs der Ausbreitung', 'start', 14, True)]
+for row in (230, 250, 270):
+    for i in range(48):
+        x0_ = 60 + i * 11.6; x = x0_ + 10*math.sin(2*math.pi*(x0_ - 60)/240)
+        b.append(dots([(x, row)], 3.6, ORA if (i == 14 and row == 250) else BLU))
+b += [txt(180, 304, 'Verdichtung', size=13, bold=True), txt(300, 304, 'Verdünnung', size=13, bold=True), txt(420, 304, 'Verdichtung', size=13, bold=True), txt(540, 304, 'Verdünnung', size=13, bold=True),
+      g3_arrow(60 + 14*11.6, 216, 60 + 14*11.6 - 22, 216, ORA, 2), g3_arrow(60 + 14*11.6, 216, 60 + 14*11.6 + 22, 216, ORA, 2),
+      g3_arrow(630, 250, 710, 250, INK, 3), txt(710, 276, 'Ausbreitung', 'end', 13)]
+save('p-quer-laengs', 740, 320, b)
+
+# PO5 Electromagnetic spectrum: all at c, ordered by frequency
+segs = [('Radio', 150, '#d0bfff'), ('Mikrowellen', 100, '#bac8ff'), ('Infrarot', 100, '#ffc9c9'), ('', 30, None), ('UV', 90, '#e5dbff'), ('Röntgen', 100, '#ced4da'), ('Gamma', 110, '#adb5bd')]
+b = ['<defs><linearGradient id="g3spec" x1="0" x2="1"><stop offset="0" stop-color="#e03131"/><stop offset=".2" stop-color="#f76707"/><stop offset=".38" stop-color="#fab005"/>'
+     '<stop offset=".58" stop-color="#2f9e44"/><stop offset=".8" stop-color="#1c7ed6"/><stop offset="1" stop-color="#7048e8"/></linearGradient></defs>']
+x = 40
+for name, w, col in segs:
+    if col: b += [rect(x, 70, w, 50, col, INK, 2, 0), txt(x + w/2, 100, name, size=13, bold=True)]
+    else: vx = x; b.append(f'<rect x="{x}" y="70" width="{w}" height="50" fill="url(#g3spec)" stroke="{INK}" stroke-width="2"/>')
+    x += w
+b += [txt(vx + 15, 58, 'sichtbares Licht', size=13, bold=True),
+      line(vx, 120, 200, 180, GRY, 1.4, '4 4'), line(vx + 30, 120, 560, 180, GRY, 1.4, '4 4'),
+      f'<rect x="200" y="180" width="360" height="34" rx="4" fill="url(#g3spec)" stroke="{INK}" stroke-width="2"/>',
+      txt(200, 236, '750 nm (rot)', 'start', 13, True), txt(560, 236, '400 nm (violett)', 'end', 13, True),
+      g3_arrow(120, 272, 660, 272, INK, 2.5), txt(390, 296, 'Frequenz und Photonenenergie steigen, die Wellenlänge sinkt', size=13, bold=True),
+      txt(390, 34, 'Alle laufen im Vakuum mit c = 3 · 10⁸ m/s', size=14, bold=True)]
+save('p-spektrum', 760, 312, b)
+
+# PO5 Change of medium: frequency stays, wavelength shrinks with the speed
+l1, l2, xb, y0 = 120, 80, 300, 150
+def g3_w(x): return y0 - 48*math.sin(2*math.pi*(x - 60)/l1) if x <= xb else y0 - 48*math.sin(2*math.pi*(xb - 60)/l1 + 2*math.pi*(x - xb)/l2)
+b = [f'<rect x="{xb}" y="50" width="400" height="200" fill="#d0ebff"/>', line(xb, 50, xb, 250, INK, 2.5),
+     txt(60, 70, 'Medium 1: schneller (c₁)', 'start', 13, True), txt(xb + 14, 70, 'Medium 2: langsamer (c₂ &lt; c₁)', 'start', 13, True),
+     line(60, y0, 700, y0, GRY, 1.2), curve([(x, g3_w(x)) for x in range(60, 701, 2)], PUR),
+     g3_dim(90, 90 + l1, 234, 'λ₁'), line(90, y0 - 48, 90, 240, GRY, 1.1, '4 4'), line(90 + l1, y0 - 48, 90 + l1, 240, GRY, 1.1, '4 4'),
+     g3_dim(xb + 20, xb + 20 + l2, 234, 'λ₂'), line(xb + 20, y0 - 48, xb + 20, 240, GRY, 1.1, '4 4'), line(xb + 20 + l2, y0 - 48, xb + 20 + l2, 240, GRY, 1.1, '4 4'),
+     txt(380, 284, 'f bleibt gleich (die Grenzfläche gibt den Takt weiter); λ₂ : λ₁ = c₂ : c₁', size=13, bold=True)]
+save('p-mediumwechsel', 760, 300, b)
+
+# PO5U Echo principle: depth = c · t / 2 (lesson example: 40 µs at 1500 m/s -> 3 cm)
+b = [f'<rect x="40" y="70" width="320" height="250" fill="#ffe3e3"/>', f'<rect x="40" y="230" width="320" height="90" fill="#fcc2d7"/>', line(40, 230, 360, 230, INK, 2.5),
+     rect(150, 34, 100, 36, '#d0bfff', INK, 2.5, 8), txt(200, 57, 'Schallkopf', size=13, bold=True), txt(52, 92, 'Gewebe', 'start', 13, True), txt(52, 252, 'Grenzfläche', 'start', 13, True),
+     g3_arrow(180, 74, 180, 226, ORA, 3), g3_arrow(220, 226, 220, 74, BLU, 3), txt(172, 160, 'Puls hin', 'end', 13, True, ORA), txt(228, 160, 'Echo zurück', 'start', 13, True, BLU),
+     g3_vdim(328, 72, 228, 'd', INK, 'start', 15)]
+X6 = lambda t: 420 + t * 5.2
+pulse = lambda t, t0, a: a * math.exp(-((t - t0) / 1.3) ** 2) * math.sin(2*math.pi*(t - t0) / 1.1)
+b += [g3_arrow(420, 200, 735, 200, INK, 2), g3_arrow(420, 280, 420, 80, INK, 2), txt(735, 188, 'Zeit in µs', 'end', 13, True),
+      curve([(X6(t / 10), 200 - pulse(t / 10, 3, 70) - pulse(t / 10, 43, 34)) for t in range(0, 451)], PUR, 2.4),
+      line(X6(3), 120, X6(3), 236, GRY, 1.2, '4 4'), line(X6(43), 120, X6(43), 236, GRY, 1.2, '4 4'), g3_dim(X6(3), X6(43), 248, 't = 40 µs'),
+      txt(X6(3) + 4, 116, 'Sendepuls', 'start', 12), txt(X6(43) - 4, 150, 'Echo', 'end', 12),
+      txt(570, 300, 'd = c · t / 2 = 1500 m/s · 40 µs / 2 = 3 cm', size=13, bold=True), txt(570, 320, 'die Laufzeit gilt für Hin- und Rückweg', size=13)]
+save('p-echo', 760, 340, b)
+
+# PO5U Doppler effect: wavefronts of a source moving to the right (v = 0.4 c)
+sx, sy, c_, v_ = 440, 170, 30, 12
+b = [ring(sx - v_*a, sy, c_*a, BLU, 2.2) for a in range(1, 6)]
+b += [dots([(sx - v_*a, sy) for a in range(1, 6)], 2.6, GRY), ring(sx, sy, 10, INK, 2.5, '#ffd43b'), g3_arrow(sx + 12, sy, sx + 62, sy, ORA, 3), txt(sx + 40, sy - 10, 'v', size=15, bold=True, fill=ORA),
+      txt(sx + 92, 60, 'vorn: Wellenfronten dichter', 'start', 13, True), txt(sx + 92, 78, '→ kürzere λ, höherer Ton', 'start', 13),
+      txt(sx - 216, 60, 'hinten: weiter auseinander', 'end', 13, True), txt(sx - 216, 78, '→ längere λ, tieferer Ton', 'end', 13),
+      txt(sx - 60, 346, 'Graue Punkte: wo die Quelle die einzelnen Wellenfronten ausgesandt hat', size=13)]
+save('p-doppler', 760, 360, b)
+
+# PO6 Double slit: path difference Δs = λ at the first bright fringe
+s1, s2, scr, lam = (230, 150), (230, 210), 650, 15
+b = [line(scr, 30, scr, 330, INK, 3), txt(scr + 4, 22, 'Schirm', 'middle', 13, True)]
+b += [line(x, 40, x, 320, BLU, 1.6) for x in range(80, 216, lam)]
+for s in (s1, s2):
+    for k in range(1, 9): b.append(f'<path d="M{s[0]} {s[1] - lam*k} A{lam*k} {lam*k} 0 0 1 {s[0]} {s[1] + lam*k}" fill="none" stroke="{BLU}" stroke-width="1.2" opacity=".55"/>')
+b += [rect(222, 30, 16, 112, '#495057', INK, 1, 0), rect(222, 158, 16, 44, '#495057', INK, 1, 0), rect(222, 218, 16, 112, '#495057', INK, 1, 0)]
+ym = (s1[1] + s2[1]) / 2
+def g3_ds(y): return math.hypot(scr - s2[0], y - s2[1]) - math.hypot(scr - s1[0], y - s1[1])
+for y in range(32, 330, 2):
+    I = math.cos(math.pi * g3_ds(y) / lam) ** 2
+    b.append(f'<rect x="{scr + 4}" y="{y}" width="22" height="2" fill="#f59f00" opacity="{I:.2f}"/>')
+yP = min(range(30, 180), key=lambda y: abs(g3_ds(y) - lam))
+d1 = math.hypot(scr - s1[0], yP - s1[1]); u = g3_unit((s2[0] - scr, s2[1] - yP)); foot = (scr + d1*u[0], yP + d1*u[1])   # as far from P as the upper slit
+b += [rect(174, s1[1] - 6, 34, s2[1] - s1[1] + 12, '#ffffff', 'none', 0, 0),
+      curve([s1, (scr, yP)], PUR, 2), curve([s2, (scr, yP)], PUR, 2), f'<path d="M{s1[0]} {s1[1]} A{d1:.1f} {d1:.1f} 0 0 0 {foot[0]:.1f} {foot[1]:.1f}" fill="none" stroke="{GRY}" stroke-width="1.4" stroke-dasharray="3 3"/>', curve([s2, foot], ORA, 5),
+      dots([(scr, yP)], 5, INK), txt(scr - 8, yP - 8, 'P: 1. heller Streifen', 'end', 13, True),
+      txt(foot[0] + 8, foot[1] + 26, 'Δs = λ', 'start', 14, True, ORA), txt(scr - 8, ym + 5, '0. Ordnung (Δs = 0)', 'end', 12),
+      g3_vdim(200, s1[1], s2[1], 'g', INK, 'end', 14), txt(130, 345, 'ebene Welle', size=13, bold=True), txt(440, 345, 'jeder Spalt sendet eine Kreiswelle', size=13)]
+save('p-doppelspalt', 720, 360, b)
+
+# PO6 Standing wave between fixed ends: L = 3 · λ/2
+x0, x1, y0, Am = 80, 620, 140, 60
+b = [rect(x0 - 16, 60, 16, 160, '#adb5bd', INK, 2, 0), rect(x1, 60, 16, 160, '#adb5bd', INK, 2, 0), line(x0, y0, x1, y0, GRY, 1.2)]
+for k, op in ((1, 1), (0.6, .5), (-0.6, .5), (-1, 1)):
+    b.append(f'<g opacity="{op}">' + curve([(x, y0 - k*Am*math.sin(3*math.pi*(x - x0)/(x1 - x0))) for x in range(x0, x1 + 1, 3)], PUR, 2.8) + '</g>')
+kn = [x0 + (x1 - x0)*i/3 for i in range(4)]; ba = [x0 + (x1 - x0)*(i + .5)/3 for i in range(3)]
+b += [dots([(x, y0) for x in kn], 5.5, RED), txt(kn[1], y0 - Am - 12, 'Knoten', size=13, bold=True, fill=RED), txt(kn[2], y0 - Am - 12, 'Knoten', size=13, bold=True, fill=RED),
+      line(kn[1], y0 - Am - 6, kn[1], y0 - 9, RED, 1.2, '3 3'), line(kn[2], y0 - Am - 6, kn[2], y0 - 9, RED, 1.2, '3 3'),
+      txt(ba[1], y0 - Am - 12, 'Bauch', size=13, bold=True, fill=PUR),
+      g3_dim(kn[1], kn[2], 236, 'λ/2'), line(kn[1], y0 + 34, kn[1], 240, GRY, 1.1, '4 4'), line(kn[2], y0 + 34, kn[2], 240, GRY, 1.1, '4 4'),
+      g3_dim(x0, x1, 280, 'L = 3 · λ/2 (2. Oberton)'), txt(350, 316, 'Zwischen festen Enden passen nur L = n · λ/2', size=13)]
+save('p-stehende-welle', 700, 330, b)
+
+# PO7 Inverse-square law: the same power on 1, 4, 9 squares
+sx, sy = 60, 170
+b = [ring(sx, sy, 10, INK, 2.5, '#ffd43b'), txt(sx, sy + 32, 'Quelle', size=13, bold=True)]
+for k, x in ((1, 210), (2, 360), (3, 510)):
+    hs = 20 * k
+    b += [rect(x, sy - hs, 2*hs, 2*hs, ['#fff3bf', '#ffe8cc', '#ffd8a8'][k - 1], INK, 2, 0)]
+    b += [line(x, sy - hs + 40*i, x + 2*hs, sy - hs + 40*i, INK, 1.2) + line(x + 40*i, sy - hs, x + 40*i, sy + hs, INK, 1.2) for i in range(1, k)]
+for yy in (sy - 60, sy + 60): b.append(line(sx, sy, 510, yy, GRY, 1.4, '5 4'))
+b.append(ring(sx, sy, 10, INK, 2.5, '#ffd43b'))
+b += [txt(230, 240, 'Abstand r', size=13, bold=True), txt(230, 258, 'Fläche 1: I', size=13),
+      txt(400, 254, 'Abstand 2r', size=13, bold=True), txt(400, 272, 'Fläche 4: I/4', size=13),
+      txt(570, 270, 'Abstand 3r', size=13, bold=True), txt(570, 288, 'Fläche 9: I/9', size=13),
+      txt(360, 40, 'Dieselbe Leistung verteilt sich auf eine Fläche, die mit r² wächst: I ∝ 1/r²', size=14, bold=True)]
+save('p-abstandsgesetz', 720, 310, b)
+
+# PL1 Field lines: from + to −; single charges and a pair (lines integrated numerically)
+def g3_charge(x, y, sign): return ring(x, y, 15, INK, 2.5, '#ffc9c9' if sign > 0 else '#a5d8ff') + txt(x, y + 6, '+' if sign > 0 else '−', size=20, bold=True)
+b = []
+for cx, sign in ((110, 1), (300, -1)):
+    for k in range(12):
+        a = 2*math.pi*k/12; p1 = (cx + 20*math.cos(a), 160 + 20*math.sin(a)); p2 = (cx + 84*math.cos(a), 160 + 84*math.sin(a))
+        b += [line(*p1, *p2, INK, 1.8), g3_head(*(p1 if sign > 0 else p2), *(p2 if sign > 0 else p1))]
+    b.append(g3_charge(cx, 160, sign))
+qs = [(520, 160, 1), (650, 160, -1)]
+def g3_E(x, y):
+    ex = ey = 0
+    for qx, qy, q in qs:
+        dx, dy = x - qx, y - qy; r3 = (dx*dx + dy*dy) ** 1.5; ex += q*dx/r3; ey += q*dy/r3
+    return ex, ey
+for k in range(14):
+    a = 2*math.pi*(k + .5)/14; x, y = 520 + 17*math.cos(a), 160 + 17*math.sin(a); pts = [(x, y)]
+    for _ in range(900):
+        ex, ey = g3_E(x, y); n = math.hypot(ex, ey); x += 1.5*ex/n; y += 1.5*ey/n; pts.append((x, y))
+        if math.hypot(x - 650, y - 160) < 17 or not (422 < x < 748 and 22 < y < 290): break
+    b.append(curve(pts, INK, 1.8, ''))
+    m = len(pts) // 2
+    if len(pts) > 20: b.append(g3_head(*pts[m - 3], *pts[m + 3]))
+    if math.hypot(x - 650, y - 160) >= 17:   # left the box: its mirror image runs into the minus charge
+        mp = [(1170 - px, py) for px, py in pts]
+        b.append(curve(mp, INK, 1.8, ''))
+        if len(mp) > 20: b.append(g3_head(*mp[m + 3], *mp[m - 3]))
+b += [g3_charge(520, 160, 1), g3_charge(650, 160, -1), line(400, 30, 400, 290, GRY, 1.2, '4 4'),
+      txt(110, 280, 'positive Ladung:', size=13, bold=True), txt(110, 298, 'Feldlinien zeigen weg', size=13),
+      txt(300, 280, 'negative Ladung:', size=13, bold=True), txt(300, 298, 'Feldlinien zeigen hin', size=13),
+      txt(585, 310, 'Plus und Minus: von + nach −, dicht = stark', size=13, bold=True)]
+save('p-feldlinien', 760, 325, b)
+
+# PL1 Homogeneous field between plates: E = U/d, force and energy of a charge
+pl, pr, top, bot = 200, 460, 60, 260
+b = [rect(pl - 14, top, 14, bot - top, '#ffc9c9', INK, 2.5, 3), rect(pr, top, 14, bot - top, '#a5d8ff', INK, 2.5, 3)]
+b += [txt(pl - 7, top + 22 + 32*i, '+', size=16, bold=True) for i in range(6)] + [txt(pr + 7, top + 22 + 32*i, '−', size=16, bold=True) for i in range(6)]
+b += [g3_arrow(pl + 4, y, pr - 4, y, INK, 1.6) for y in range(78, 250, 28)]
+b += [f'<path d="M{pl - 7} {top} V30 H{(pl + pr)/2 - 8} M{(pl + pr)/2 + 8} 30 H{pr + 7} V{top}" fill="none" stroke="{INK}" stroke-width="2.2"/>',
+      line((pl + pr)/2 - 8, 16, (pl + pr)/2 - 8, 44, INK, 3), line((pl + pr)/2 + 8, 22, (pl + pr)/2 + 8, 38, INK, 5),
+      txt((pl + pr)/2 - 16, 22, '+', 'end', 14, True), txt((pl + pr)/2 + 30, 20, 'U', 'start', 15, True),
+      ring(300, 150, 11, INK, 2, '#ffd43b'), txt(300, 155, '+', size=14, bold=True), g3_arrow(312, 150, 380, 150, ORA, 4), txt(346, 181, 'F = Q · E', size=13, bold=True, fill=ORA),
+      g3_dim(pl, pr, 290, 'Abstand d'), txt(500, 110, 'homogenes Feld:', 'start', 14, True), txt(500, 130, 'überall gleich stark', 'start', 13),
+      txt(500, 148, 'und gleich gerichtet', 'start', 13), txt(500, 184, 'E = U / d', 'start', 16, True), txt(500, 214, 'von + nach −', 'start', 13),
+      txt(500, 232, 'gewinnt die Ladung', 'start', 13), txt(500, 250, 'die Energie W = Q · U', 'start', 13)]
+save('p-plattenfeld', 720, 310, b)
+
+# PL1K Energy in a capacitor: area under the U-Q line
+X7 = lambda q: 100 + q * 420; Y7 = lambda u: 290 - u * 220
+b = [f'<polygon points="{X7(0)},{Y7(0)} {X7(1)},{Y7(0)} {X7(1)},{Y7(1)}" fill="#e5dbff"/>', axes(100, 290, 540, 50, 'Ladung Q', 'Spannung U', 40),
+     curve([(X7(0), Y7(0)), (X7(1), Y7(1))], PUR, 3.5), line(X7(1), Y7(1), X7(1), 290, GRY, 1.3, '5 5'), line(100, Y7(1), X7(1), Y7(1), GRY, 1.3, '5 5'),
+     txt(X7(1), 308, 'Q', size=14, bold=True), txt(92, Y7(1) + 5, 'U', 'end', 14, True),
+     rect(X7(.12), Y7(.12), 16, 290 - Y7(.12), '#ffd43b', INK, 1.4, 0), rect(X7(.88), Y7(.88), 16, 290 - Y7(.88), '#ffd43b', INK, 1.4, 0),
+     txt(X7(.66), 230, 'W = ½ · Q · U', size=16, bold=True), txt(X7(.66), 252, '= ½ · C · U²', size=14, bold=True),
+     txt(560, 110, 'U wächst proportional zu Q.', 'start', 13), txt(560, 132, 'Die ersten Ladungen kommen', 'start', 13), txt(560, 150, 'bei kleiner Spannung hinein,', 'start', 13),
+     txt(560, 168, 'die letzten gegen die volle.', 'start', 13), txt(560, 194, 'Fläche unter der Geraden', 'start', 13, True), txt(560, 212, '= gespeicherte Energie', 'start', 13, True)]
+save('p-kondensator-energie', 780, 340, b)
+
+# PL2 Coulomb: attraction and repulsion, and F ∝ 1/r² (lesson example: four times the distance -> 1/16)
+b = [g3_charge(110, 80, 1), g3_charge(230, 80, 1), g3_arrow(94, 80, 40, 80, RED, 3.5), g3_arrow(246, 80, 300, 80, RED, 3.5), txt(170, 124, 'gleichnamig: Abstoßung', size=13, bold=True),
+     g3_charge(90, 200, 1), g3_charge(250, 200, -1), g3_arrow(106, 200, 152, 200, RED, 3.5), g3_arrow(234, 200, 188, 200, RED, 3.5), txt(170, 244, 'ungleichnamig: Anziehung', size=13, bold=True),
+     txt(170, 280, 'beide Kräfte gleich groß, entgegengesetzt', size=12)]
+X8 = lambda r: 380 + (r - 0.5) * 92; Y8 = lambda F: 270 - F * 200
+b += [axes(380, 270, 720, 40, 'Abstand r', 'Kraft F', 24), curve([(X8(r / 100), Y8(min(1.1, 1 / (r / 100) ** 2))) for r in range(96, 431, 2)], PUR, 3.2)]
+for r, name in ((1, 'F'), (2, 'F/4'), (4, 'F/16')):
+    b += [dots([(X8(r), Y8(1 / r**2))], 6, ORA), txt(X8(r), 290, f'{r}·r', size=13), txt(X8(r) + 8, Y8(1 / r**2) - 10, name, 'start', 14, True, ORA)]
+b += [txt(560, 60, 'F = k · |Q₁ · Q₂| / r²', 'start', 14, True)]
+save('p-coulomb', 760, 330, b)
+
+# PL3 Characteristic curves: ohmic lines through the origin and an incandescent lamp
+X9 = lambda u: 100 + u * 38; Y9 = lambda i: 290 - i * 380
+def lamp(u, P=((0, 0), (3, .15), (6, .24), (9, .28), (12, .30))):
+    """Monotone cubic (Fritsch-Carlson) through the lamp of lesson example 5: 150, 240, 280, 300 mA at 3, 6, 9, 12 V."""
+    xs, ys = [p[0] for p in P], [p[1] for p in P]; d = [(ys[i + 1] - ys[i]) / 3 for i in range(4)]
+    m = [d[0]] + [0 if d[i - 1]*d[i] <= 0 else 2 / (1/d[i - 1] + 1/d[i]) for i in range(1, 4)] + [d[3]]
+    i = min(3, int(u // 3)); t = (u - xs[i]) / 3; h00, h10, h01, h11 = 2*t**3 - 3*t**2 + 1, t**3 - 2*t**2 + t, -2*t**3 + 3*t**2, t**3 - t**2
+    return h00*ys[i] + h10*3*m[i] + h01*ys[i + 1] + h11*3*m[i + 1]
+b = [axes(100, 290, 560, 50, 'Spannung U in V', 'Stromstärke I in A', 46)]
+for u in (3, 6, 9, 12): b += [line(X9(u), 286, X9(u), 294, INK, 1.6), txt(X9(u), 312, str(u), size=13)]
+for i in (0.2, 0.4, 0.6): b += [line(96, Y9(i), 104, Y9(i), INK, 1.6), txt(90, Y9(i) + 5, f'{i:.1f}'.replace('.', ','), 'end', 13)]
+b += [curve([(X9(0), Y9(0)), (X9(12), Y9(0.6))], BLU, 3.2), curve([(X9(0), Y9(0)), (X9(12), Y9(0.3))], GRN, 3.2),
+      curve([(X9(u / 20), Y9(lamp(u / 20))) for u in range(0, 241)], ORA, 3.2),
+      curve([(X9(0), Y9(0)), (X9(6), Y9(lamp(6)))], INK, 1.6, '5 4'), dots([(X9(6), Y9(lamp(6)))], 5.5, INK),
+      txt(X9(12) + 8, Y9(0.6) + 18, '20 Ω', 'start', 13, True, BLU), txt(X9(12) + 8, Y9(0.3) + 5, '40 Ω', 'start', 13, True, GRN),
+      txt(X9(2.4), Y9(0.22), 'Glühlampe', 'end', 13, True, ORA)]
+b += [txt(614, 100, 'Ohmscher Widerstand:', 'start', 13, True), txt(614, 118, 'Gerade durch den', 'start', 13), txt(614, 136, 'Ursprung; steiler =', 'start', 13),
+      txt(614, 154, 'kleineres R', 'start', 13),
+      txt(614, 194, 'Glühlampe:', 'start', 13, True), txt(614, 212, 'wird flacher, R wächst', 'start', 13), txt(614, 230, 'mit der Wärme;', 'start', 13),
+      txt(614, 248, 'R = U/I für jeden Punkt', 'start', 13), txt(614, 266, '(gestrichelte Gerade)', 'start', 13)]
+save('p-kennlinie', 800, 340, b)
+
+# PL3 Resistance of a wire: R = ρ · l / A
+def g3_wire(x, y, l, d): return rect(x, y - d/2, l, d, '#ffa94d', INK, 2, d/2) + f'<ellipse cx="{x + l}" cy="{y}" rx="{d/4}" ry="{d/2}" fill="#e8590c" stroke="{INK}" stroke-width="1.6"/>'
+b = [txt(30, 40, 'R = ρ · l / A', 'start', 17, True), txt(200, 40, 'länger → größer, dicker → kleiner', 'start', 14),
+     g3_wire(40, 90, 200, 16), txt(270, 95, 'Länge l, Querschnitt A: Widerstand R', 'start', 13, True),
+     g3_wire(40, 150, 400, 16), txt(470, 155, '2 · l: 2 · R', 'start', 13, True),
+     g3_wire(40, 220, 200, 32), txt(270, 214, 'doppelter Durchmesser: 4 · A', 'start', 13, True), txt(270, 232, '→ R/4', 'start', 13, True)]
+save('p-drahtwiderstand', 720, 260, b)
+
+# PL4 Measuring instruments: ammeter in series, voltmeter in parallel
+def g3_meter(x, y, s, col): return ring(x, y, 20, INK, 2.5, col) + txt(x, y + 6, s, size=17, bold=True)
+def g3_lamp(x, y): return ring(x, y, 20, INK, 2.5, '#fff3bf') + line(x - 14, y - 14, x + 14, y + 14, INK, 2) + line(x - 14, y + 14, x + 14, y - 14, INK, 2)
+b = [f'<path d="M100 184 V70 H260 M300 70 H600 V170 M600 210 V300 H100 V196" fill="none" stroke="{INK}" stroke-width="2.5"/>', battery(100, 190),
+     f'<path d="M430 70 V170 M430 210 V300" fill="none" stroke="{INK}" stroke-width="2.5"/>', dots([(430, 70), (430, 300)], 5, INK),
+     g3_meter(280, 70, 'A', '#d0ebff'), g3_lamp(430, 190), g3_meter(600, 190, 'V', '#d3f9d8'), txt(82, 195, 'U', 'end', 14, True),
+     txt(280, 38, 'Strommesser in Reihe', size=13, bold=True), txt(280, 112, 'sehr kleiner Innenwiderstand', size=12),
+     txt(400, 195, 'Lampe', 'end', 13, True), txt(626, 186, 'Spannungsmesser', 'start', 13, True), txt(626, 204, 'parallel zur Lampe,', 'start', 12),
+     txt(626, 220, 'sehr großer', 'start', 12), txt(626, 236, 'Innenwiderstand', 'start', 12)]
+save('p-messgeraete', 790, 330, b)
+
+# PL4 Mixed circuit (lesson example 5): 4 Ω in series with 10 Ω ∥ 40 Ω at 24 V
+b = [f'<path d="M80 184 V70 H180 M240 70 H500 V136 M500 196 V290 H80 V196" fill="none" stroke="{INK}" stroke-width="2.5"/>', battery(80, 190),
+     f'<path d="M380 70 V136 M380 196 V290" fill="none" stroke="{INK}" stroke-width="2.5"/>', dots([(380, 70), (380, 290)], 5, INK),
+     g3_res(210, 70, '4 Ω'), g3_res(380, 166, '10 Ω', True), g3_res(500, 166, '40 Ω', True), txt(62, 195, '24 V', 'end', 14, True),
+     g3_arrow(120, 70, 160, 70, RED, 2.5), txt(140, 58, '2 A', size=13, bold=True, fill=RED),
+     g3_arrow(380, 96, 380, 126, RED, 2.5), txt(372, 112, '1,6 A', 'end', 13, True, RED), g3_arrow(500, 96, 500, 126, RED, 2.5), txt(492, 112, '0,4 A', 'end', 13, True, RED),
+     txt(210, 112, '8 V', size=13, bold=True, fill=PUR), txt(440, 236, '16 V an beiden', size=13, bold=True, fill=PUR),
+     txt(586, 100, '1. innen: 10 Ω ∥ 40 Ω = 8 Ω', 'start', 13), txt(586, 122, '2. gesamt: 4 Ω + 8 Ω = 12 Ω', 'start', 13),
+     txt(586, 144, '3. I = 24 V : 12 Ω = 2 A', 'start', 13), txt(586, 166, '4. Parallelgruppe: 2 A · 8 Ω = 16 V', 'start', 13),
+     txt(586, 188, '5. 40 Ω: 16 V : 40 Ω = 0,4 A', 'start', 13)]
+save('p-gemischt', 830, 320, b)
+
+# PL5 Energy as area under P(t): kettle 2.3 kW for 3 min
+XA = lambda t: 100 + t * 90; YA = lambda p: 280 - p * 70
+b = [f'<rect x="{XA(0)}" y="{YA(2.3)}" width="{XA(3) - XA(0)}" height="{280 - YA(2.3)}" fill="#ffe8cc"/>', axes(100, 280, 560, 50, 'Zeit t in min', 'Leistung P in kW', 46),
+     curve([(XA(0), YA(2.3)), (XA(3), YA(2.3)), (XA(3), 280)], ORA, 3.5)]
+for t in range(1, 6): b += [line(XA(t), 276, XA(t), 284, INK, 1.6), txt(XA(t), 302, str(t), size=13)]
+for p in (1, 2, 3): b += [line(96, YA(p), 104, YA(p), INK, 1.6), txt(90, YA(p) + 5, str(p), 'end', 13)]
+b += [txt(90, YA(2.3) + 5, '2,3', 'end', 13, True, ORA), txt(XA(1.5), 210, 'Fläche = Energie', size=15, bold=True), txt(XA(1.5), 234, 'W = P · t', size=15, bold=True),
+      txt(590, 110, '2,3 kW · 0,05 h = 0,115 kWh', 'start', 13, True), txt(590, 132, '2300 W · 180 s = 414 kJ', 'start', 13, True), txt(590, 160, '(1 kWh = 3,6 · 10⁶ J)', 'start', 13)]
+save('p-leistung-zeit', 820, 330, b)
+
+# PL6 Transformer: voltages in the ratio of the turns (here 12 : 6, 230 V -> 115 V)
+def g3_coil(x, y0, n, step=14):
+    return ''.join(f'<path d="M{x - 30} {y0 + i*step} Q{x} {y0 + i*step - 8} {x + 30} {y0 + i*step + 6}" fill="none" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>' for i in range(n))
+b = [f'<path d="M260 50 H480 V290 H260Z M296 86 H444 V254 H296Z" fill="#ced4da" fill-rule="evenodd" stroke="{INK}" stroke-width="2.5"/>',
+     g3_coil(278, 90, 12), g3_coil(462, 132, 6),
+     f'<path d="M248 90 H120 V150 M120 190 V{90 + 11*14} H248" fill="none" stroke="{INK}" stroke-width="2.2"/>', ring(120, 170, 20, INK, 2.5, '#fff'), txt(120, 176, '~', size=22, bold=True),
+     f'<path d="M492 138 H620 V150 M620 190 V{132 + 5*14 + 6} H492" fill="none" stroke="{INK}" stroke-width="2.2"/>', g3_res(620, 170, '', True),
+     txt(92, 160, 'U₁ = 230 V', 'end', 13, True), txt(92, 178, 'N₁ = 12', 'end', 13), txt(648, 166, 'U₂ = 115 V', 'start', 13, True), txt(648, 184, 'N₂ = 6', 'start', 13),
+     txt(370, 40, 'Eisenkern', size=13, bold=True), txt(370, 322, 'U₁ : U₂ = N₁ : N₂ und I₁ : I₂ = N₂ : N₁ (Leistung bleibt gleich)', size=13, bold=True),
+     txt(370, 344, 'nur mit Wechselspannung: Nur ein sich änderndes Magnetfeld induziert eine Spannung', size=12)]
+save('p-trafo', 760, 356, b)
+
 print('OK ->', len(list(OUT.glob('*.svg'))), 'figures')
