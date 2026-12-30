@@ -30,6 +30,19 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 button:focus-visible, button.link:focus-visible, a:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
 /* The heading (or main) that takes the focus after a view change, for screen readers: no ring. */
 [data-view-focus]:focus { outline: none; }
+/* Search: the field in the header, the results page, a place in a lesson that a result opened. */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.search input { font: inherit; font-weight: 600; width: min(15rem, 40vw); padding: 7px 12px; border: 2.5px solid var(--edge); border-radius: 14px; background: var(--card); color: var(--ink); }
+.search input:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.search-group h2 { display: flex; align-items: center; gap: 8px; font-size: 1.1rem; margin: 18px 0 6px; }
+.search-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.search-hit { display: grid; gap: 2px; padding: 10px 12px; border: 2px solid var(--soft); border-radius: 14px; color: inherit; text-decoration: none; }
+.search-hit.on, .search-hit:hover { border-color: var(--edge); background: var(--soft); }
+.search-hit .snippet { font-size: .92rem; }
+mark { background: var(--sun); color: #1c1642; border-radius: 4px; padding: 0 2px; }
+.found { animation: found 2.4s ease-out; border-radius: 10px; scroll-margin-top: 16px; }
+@keyframes found { from { box-shadow: 0 0 0 4px var(--sun); } to { box-shadow: 0 0 0 4px transparent; } }
+@media (prefers-reduced-motion: reduce) { .found { animation: none; box-shadow: 0 0 0 4px var(--sun); } }
 button.primary { background: var(--f); color: #fff; }
 button.on { background: var(--sun); color: #1c1642; }
 button.danger { color: var(--no); }

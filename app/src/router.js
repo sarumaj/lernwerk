@@ -1,6 +1,9 @@
 // Hash routes and the browser history. The app is one HTML file, served at one path by the app
 // server (which has no fallback for deep paths) and also opened as a file (file://), so every view
-// lives in the fragment: #/ is the course list, #/c/<course>[/<view>[/<param>]] a view of a course.
+// lives in the fragment: #/ is the course list, #/search[/<words>] the search in every course the
+// person sees, #/c/<course>[/<view>[/<param>]] a view of a course; a lesson may name a place in
+// it (#/c/<course>/lesson/<key>/<place>: s1 a section, t1 a term, q1 a self-test card, e1 an
+// exercise, f1 a figure, example, remember, pitfall).
 //
 // parse() and format() are pure (tested in server/test/router.test.mjs). The rest wraps the History
 // API: each entry made here carries { lw: 1, id, idx, from, data, scroll } as its state, where idx
@@ -11,6 +14,8 @@
 
 /** Views without a parameter. */
 const PLAIN = ['progress', 'sources', 'settings', 'music', 'recall', 'blitz', 'facts', 'testday', 'result']
+/** The places in a lesson a link may point at (see the top). */
+export const PLACE = /^([stqfe][1-9]\d*|example|remember|pitfall)$/
 /** Session kinds: without a parameter, and with one (a subject, a lesson key). */
 const KINDS = ['daily', 'errors', 'traps']
 const KINDS_OF = ['subject', 'lesson']
@@ -24,12 +29,14 @@ function viewOf(parts) {
   if (PLAIN.includes(name)) return a ? null : { name }
   if (b) {
     if (name === 'session' && KINDS_OF.includes(a)) return { name, kind: a, of: b }
+    if (name === 'lesson' && PLACE.test(b)) return { name, k: a, at: b }
     return null
   }
   switch (name) {
     case 'learn': return a ? { name, subject: a } : { name }
     case 'admin': return a ? { name, person: a } : { name }
     case 'lesson': return a ? { name, k: a } : null
+    case 'question': return a ? { name, id: a } : null
     case 'exam': return a ? { name, exam: a } : null
     case 'session': return KINDS.includes(a) ? { name, kind: a } : null
     default: return null
@@ -47,20 +54,26 @@ export function parse(hash) {
   if (!path.startsWith('/')) return { course: null, bad: true }
   const parts = path.slice(1).split('/').map(decode)
   if (parts.length === 1 && parts[0] === '') return { course: null }
+  if (parts[0] === 'search' && parts.length <= 2 && parts[1] !== null) return { course: null, view: { name: 'search', q: parts[1] || '' } }
   if (parts[0] !== 'c' || !parts[1]) return { course: null, bad: true }
   const view = viewOf(parts.slice(2))
   return view ? { course: parts[1], view } : { course: parts[1], view: { name: 'start' }, bad: true }
 }
 
-/** The hash of a route: format(null) is the course list, format(course, view) a view of a course. */
+/**
+ * The hash of a route: format(null) is the course list, format(null, { name: 'search', q }) the
+ * search, format(course, view) a view of a course.
+ */
 export function format(course, view = { name: 'start' }) {
-  if (!course) return '#/'
-  const e = encodeURIComponent, base = `#/c/${e(course)}`
+  const e = encodeURIComponent
+  if (!course) return view.name === 'search' ? (view.q ? `#/search/${e(view.q)}` : '#/search') : '#/'
+  const base = `#/c/${e(course)}`
   switch (view.name) {
     case 'start': return base
     case 'learn': return view.subject ? `${base}/learn/${e(view.subject)}` : `${base}/learn`
     case 'admin': return view.person ? `${base}/admin/${e(view.person)}` : `${base}/admin`
-    case 'lesson': return `${base}/lesson/${e(view.k)}`
+    case 'lesson': return view.at ? `${base}/lesson/${e(view.k)}/${view.at}` : `${base}/lesson/${e(view.k)}`
+    case 'question': return `${base}/question/${e(view.id)}`
     case 'exam': return `${base}/exam/${e(view.exam)}`
     case 'session': return KINDS_OF.includes(view.kind) ? `${base}/session/${view.kind}/${e(view.of)}` : `${base}/session/${view.kind}`
     default: return `${base}/${view.name}`

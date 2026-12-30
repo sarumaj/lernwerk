@@ -15,14 +15,19 @@ export function useRoute() {
  * a screen reader announces the new view; not on the first load, where the page itself is new).
  * A quiet change (a tab within a view) keeps all of it.
  */
-export function useViewChange(now, title) {
+export function useViewChange(now, title, { focus = true } = {}) {
   useEffect(() => { document.title = title }, [title])
   useEffect(() => {
     if (!now || now.how === 'quiet') return
     const y = now.how === 'pop' || now.how === 'load' ? window.history.state?.scroll || 0 : 0
-    window.scrollTo(0, y)
-    if (now.how === 'load') return
-    const target = document.querySelector('main h1') || document.querySelector('main')
+    // A link to a place in a view (a lesson's section): there, unless Back or Forward came back.
+    const at = now.route?.view?.at && document.getElementById(`at-${now.route.view.at}`)
+    if (at && now.how !== 'pop') {
+      at.scrollIntoView({ block: 'start' })
+      at.classList.add('found')
+    } else window.scrollTo(0, y)
+    if (now.how === 'load' || !focus) return
+    const target = at || document.querySelector('main h1') || document.querySelector('main')
     if (!target) return
     if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1')
     target.setAttribute('data-view-focus', '')

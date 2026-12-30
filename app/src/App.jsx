@@ -14,6 +14,7 @@ import { drawExam } from './exam.js'
 import { MusicControl, MusicCredits, useMusic } from './Music.jsx'
 import { current, exit, format, keepData, markDone, mayLeave, navigate, startHistory } from './router.js'
 import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
+import { SearchField, SearchPage } from './Search.jsx'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -85,11 +86,17 @@ export default function Root() {
   const profile = auth.user ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
   const choose = (id) => navigate(format(id))
+  if (route?.view?.name === 'search') {
+    const header = (field) => (
+      <header className="top"><button className="brand" onClick={() => navigate(format(null))} title={t('courses.back')}>Lern<span>werk</span></button>{field}<span className="spacer" /><Profile name={name} auth={auth} /></header>
+    )
+    return <SearchPage now={now} q={route.view.q} courses={courses} header={header} />
+  }
   // A link to a course this person cannot see (a protected one, as a guest): the list, with a note.
   if (!course) return <CourseList now={now} missing={Boolean(route?.course)} profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
   setCourse(course)
   const leave = () => { if (!mayLeave()) return; store(null); navigate(format(null)) }
-  return <CourseApp key={`${profile}:${course.id}`} now={now} profile={profile} name={name} auth={auth} leave={leave} />
+  return <CourseApp key={`${profile}:${course.id}`} now={now} profile={profile} name={name} auth={auth} leave={leave} courses={courses} />
 }
 
 /** The loading indicator, the same markup as index.html's before the app mounts (no jump). */
@@ -118,7 +125,7 @@ function CourseList({ now, missing, profile, name, auth, choose, courses }) {
   useViewChange(now, 'Lernwerk')
   return (
     <div className="shell">
-      <header className="top"><span className="brand">Lern<span>werk</span></span><span className="spacer" /><Profile name={name} auth={auth} /></header>
+      <header className="top"><span className="brand">Lern<span>werk</span></span><SearchField courses={courses} /><span className="spacer" /><Profile name={name} auth={auth} /></header>
       <main>
         <section className="card">
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
@@ -195,6 +202,7 @@ function canShow(view, admin) {
   switch (view.name) {
     case 'learn': return !view.subject || hasLessons(view.subject)
     case 'lesson': return Object.hasOwn(K.CAT, view.k) && Object.hasOwn(K.LESSONS, view.k)
+    case 'question': return K.QUESTIONS.some((q) => q.id === view.id)
     case 'session': return view.kind === 'subject' ? K.SUBJECTS.includes(view.of) : view.kind === 'lesson' ? Object.hasOwn(K.CAT, view.of) : true
     case 'exam': return K.EXAMS.some((e) => e.name === view.exam && e.kind !== 'facts')
     case 'facts': return Boolean(K.FACTS && K.EXAMS.some((e) => e.kind === 'facts'))
@@ -229,14 +237,14 @@ function resolve(now, state, admin, profile) {
 /** The document title of a view. */
 function viewTitle(view) {
   const label = {
-    start: t('nav.today'), learn: view.subject ? `${t('nav.learn')}: ${view.subject}` : t('nav.learn'), lesson: K.CAT[view.k]?.topic,
+    question: t('question.title'), start: t('nav.today'), learn: view.subject ? `${t('nav.learn')}: ${view.subject}` : t('nav.learn'), lesson: K.CAT[view.k]?.topic,
     session: view.title, recall: t('modes.recall'), blitz: t('modes.blitz'), exam: view.exam?.name, facts: t('modes.facts'),
     testday: t('td.title'), result: t('res.title'), progress: t('nav.progress'), sources: t('nav.sources'), settings: t('nav.more'), music: t('music.credits'), admin: t('nav.admin'),
   }[view.name]
   return [label, K.course.title, 'Lernwerk'].filter(Boolean).join(' · ')
 }
 
-function CourseApp({ now, profile, name, auth, leave }) {
+function CourseApp({ now, profile, name, auth, leave, courses }) {
   // The course id is fixed for this component (it is rebuilt on every switch); K follows the open course.
   const course = useRef(K.course.id).current
   const [state, setState] = useState(() => load(profile, course))
@@ -326,6 +334,7 @@ function CourseApp({ now, profile, name, auth, leave }) {
       <header className="top">
         <button className="brand" onClick={leave} title={t('courses.back')}>Lern<span>werk</span></button>
         <button className="course-switch" onClick={leave}>{K.course.icon} {K.course.title} <i>▾</i></button>
+        {!inRun && <SearchField courses={courses} />}
         <span className="spacer" />
         <MusicControl view={view.name} openCredits={() => go('music')} />
         {status !== 'off' && <span className={`sync-state ${status}`} role="status" title={t(SYNC_TEXT[status])} aria-label={t(SYNC_TEXT[status])}>{SYNC_ICON[status]}</span>}
@@ -344,7 +353,8 @@ function CourseApp({ now, profile, name, auth, leave }) {
         <React.Fragment key={resolved ? now.id : 'start'}>
           {view.name === 'start' && <Start state={state} go={go} name={name} />}
           {view.name === 'learn' && <Learn subject={view.subject} state={state} go={go} />}
-          {view.name === 'lesson' && <Lesson key={view.k} k={view.k} state={state} setState={setState} go={go} />}
+          {view.name === 'lesson' && <Lesson key={view.k} k={view.k} at={view.at} state={state} setState={setState} go={go} />}
+          {view.name === 'question' && <QuestionView id={view.id} go={go} />}
           {view.name === 'session' && <Session state={state} setState={setState} qs={view.qs} title={view.title} go={go} />}
           {view.name === 'recall' && <Recall qs={view.qs} setState={setState} go={go} />}
           {view.name === 'blitz' && <Blitz qs={view.qs} setState={setState} go={go} />}
@@ -657,6 +667,28 @@ function Exam({ setState, qs, exam, go, onFinish }) {
         <span className="spacer" />
         <button className="primary" onClick={() => (open === 0 || window.confirm(t('exam.confirm', { n: open }))) && finish()}>{t('exam.submit')}</button>
       </div>
+    </section>
+  )
+}
+
+/** One question with its solution, opened from the search: the stem, the key, every explanation. */
+function QuestionView({ id, go }) {
+  const q = K.QUESTIONS.find((x) => x.id === id), entry = K.CAT[q.cat]
+  return (
+    <section className="card" style={subjectStyle(entry.subject)}>
+      <p className="eyebrow">{K.ICON[entry.subject]} {entry.subject} · {entry.topic}</p>
+      <h1>{t('question.title')}</h1>
+      <QuestionBody q={q} />
+      <div className="opts">
+        {q.opts.map((option, n) => <div key={n} className={`opt ${n === q.a ? 'right' : 'dim'}`}><b>{LETTERS[n]}</b><Rich html={option} /></div>)}
+      </div>
+      <div className="feedback">
+        <h3>{t('fb.solution')}</h3>
+        <Rich as="p" html={q.sol} />
+        <h3>{t('fb.why')}</h3>
+        <ul className="why">{q.opts.map((_, n) => n !== q.a && <li key={n}><b>{LETTERS[n]}</b> <Rich html={q.why[n]} /></li>)}</ul>
+      </div>
+      <div className="row"><button className="primary" onClick={() => go('lesson', { k: q.cat })}>{t('question.lesson', { t: entry.topic })}</button></div>
     </section>
   )
 }
