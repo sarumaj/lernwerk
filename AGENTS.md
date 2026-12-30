@@ -108,6 +108,8 @@ app/                      React 19 + Vite, bundled into one HTML file (vite-plug
   src/router.js           hash routes (#/c/<course>/<view>…) and the browser history: Back/Forward,
                           the question before a run is left, scroll per entry (tested in
                           server/test/router.test.mjs); src/navigation.js its React hooks
+  src/search.js           search in the browser: folding (ä=ae, ß=ss), stems, ranking, snippets
+                          (tested in server/test/search.test.mjs); src/Search.jsx field and page
   src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
@@ -375,7 +377,9 @@ the guest's progress along, and a session that ended leaves a guest. `navigation
 the hash routes: Back and Forward through course, lesson and practice,
 a reload and a direct link on a deep URL (also as a guest), the question before Back drops a
 round, a simulation that Forward does not resume, and the result in place of its simulation;
-`public.spec.js` also signs in from a lesson and comes back to it. `loading.spec.js` checks the
+`public.spec.js` also signs in from a lesson and comes back to it. `search.spec.js` finds
+lessons, terms, sections and questions, opens a result at its place and comes Back to the
+results, also by keyboard and in German. `loading.spec.js` checks the
 loading indicator of `index.html`: in the served page before the bundle's script, visible while
 `config.json` is held back and gone once the app mounted, static under reduced motion, and the
 note instead of it without JavaScript.

@@ -47,12 +47,13 @@ function Sheet({ id, name, className = 'btn', label = t('learn.sheet') }) {
   return <a className={className} href="#" onClick={open}>{label}</a>
 }
 
-function Quiz({ items }) {
-  const [open, setOpen] = useState({})
+/** The self-test; a link to one of its cards (from the search) opens that card's answer. */
+function Quiz({ items, open: linked = -1 }) {
+  const [open, setOpen] = useState(linked >= 0 ? { [linked]: true } : {})
   return (
     <ol className="quiz">
       {items.map(([question, answer], n) => (
-        <li key={n}>
+        <li key={n} id={`at-q${n + 1}`}>
           <Rich className="quiz-q" html={question} />
           {open[n] ? <Rich as="p" className="answer" html={answer} /> : <button className="mini noprint" onClick={() => setOpen({ ...open, [n]: true })}>{t('lesson.reveal')}</button>}
           <Rich as="p" className="answer printonly" html={answer} />
@@ -63,13 +64,14 @@ function Quiz({ items }) {
 }
 
 /** Practice of a lesson: each exercise reveals its hint first, then its worked solution; printing shows both. */
-function Exercises({ items }) {
-  const [open, setOpen] = useState({})
+function Exercises({ items, open: linked = -1 }) {
+  // A link to one exercise (from the search) shows its hint.
+  const [open, setOpen] = useState(linked >= 0 ? { [linked]: 1 } : {})
   const reveal = (n, level) => setOpen({ ...open, [n]: level })
   return (
     <ol className="quiz exercises">
       {items.map(([task, hint, solution], n) => (
-        <li key={n}>
+        <li key={n} id={`at-e${n + 1}`}>
           <Rich className="quiz-q" html={task} />
           {(open[n] || 0) >= 1 && <div className="hint"><b>{t('lesson.hint')}</b><Rich html={hint} /></div>}
           {(open[n] || 0) >= 2 && <div className="answer"><b>{t('lesson.solution')}</b><Rich html={solution} /></div>}
@@ -99,7 +101,7 @@ function Points({ section }) {
 }
 
 /** One lesson: goals, introduction, sections with figures, terms, example, key point, pitfall, exercises, self-test, video, mini check. */
-export function Lesson({ k, state, setState, go }) {
+export function Lesson({ k, at, state, setState, go }) {
   const { CAT, LESSONS, QUESTIONS, ICON } = K
   const entry = CAT[k], lesson = LESSONS[k], i = K.PATH.indexOf(k)
   const inSubject = K.PATH.filter((x) => CAT[x].subject === entry.subject)
@@ -125,22 +127,22 @@ export function Lesson({ k, state, setState, go }) {
       {lesson.intro && <Rich as="p" className="intro" html={lesson.intro} />}
       {lesson.sections.map((section, n) => (
         <React.Fragment key={n}>
-          <h2 className="section-title"><i>{n + 1}</i><Rich html={section.title} /></h2>
+          <h2 className="section-title" id={`at-s${n + 1}`}><i>{n + 1}</i><Rich html={section.title} /></h2>
           <Points section={section} />
           {lesson.figures.filter((f) => f.after === n).map((f, m) => (
-            <figure key={m}>
+            <figure key={m} id={`at-f${lesson.figures.indexOf(f) + 1}`}>
               {f.src ? <div><img src={f.src} alt={f.alt} loading="lazy" /></div> : <div dangerouslySetInnerHTML={{ __html: f.svg }} />}
               <figcaption><Rich html={f.caption} /> <span className="credit">{t('lesson.figure')} {f.link ? <a href={f.link} target="_blank" rel="noreferrer">{f.credit}</a> : f.credit}{f.licenseLink && <> · <a href={f.licenseLink} target="_blank" rel="noreferrer">{f.license}</a></>}</span></figcaption>
             </figure>
           ))}
         </React.Fragment>
       ))}
-      {lesson.terms.length > 0 && (<><h3>{t('lesson.terms')}</h3><dl className="terms">{lesson.terms.map(([term, text]) => <div key={term}><dt><Rich html={term} /></dt><dd><Rich html={text} /></dd></div>)}</dl></>)}
-      {lesson.example && <div className="box example"><b>{t('lesson.example')}</b><Rich html={lesson.example} /></div>}
-      <div className="box remember"><b>{t('lesson.remember')}</b><Rich html={lesson.remember} /></div>
-      <div className="box pitfall"><b>{t('lesson.pitfall')}</b><Rich html={lesson.pitfall} /></div>
-      {lesson.exercises?.length > 0 && (<><h3>{t('lesson.exercises')}</h3><p className="muted small noprint">{t('lesson.exercises.sub')}</p><Exercises items={lesson.exercises} /></>)}
-      {lesson.quiz.length > 0 && (<><h3>{t('lesson.quiz')}</h3><p className="muted small noprint">{t('lesson.quiz.sub')}</p><Quiz items={lesson.quiz} /></>)}
+      {lesson.terms.length > 0 && (<><h3>{t('lesson.terms')}</h3><dl className="terms">{lesson.terms.map(([term, text], n) => <div key={term} id={`at-t${n + 1}`}><dt><Rich html={term} /></dt><dd><Rich html={text} /></dd></div>)}</dl></>)}
+      {lesson.example && <div className="box example" id="at-example"><b>{t('lesson.example')}</b><Rich html={lesson.example} /></div>}
+      <div className="box remember" id="at-remember"><b>{t('lesson.remember')}</b><Rich html={lesson.remember} /></div>
+      <div className="box pitfall" id="at-pitfall"><b>{t('lesson.pitfall')}</b><Rich html={lesson.pitfall} /></div>
+      {lesson.exercises?.length > 0 && (<><h3>{t('lesson.exercises')}</h3><p className="muted small noprint">{t('lesson.exercises.sub')}</p><Exercises items={lesson.exercises} open={/^e\d+$/.test(at || '') ? Number(at.slice(1)) - 1 : -1} /></>)}
+      {lesson.quiz.length > 0 && (<><h3>{t('lesson.quiz')}</h3><p className="muted small noprint">{t('lesson.quiz.sub')}</p><Quiz items={lesson.quiz} open={/^q\d+$/.test(at || '') ? Number(at.slice(1)) - 1 : -1} /></>)}
       <div className="noprint">
         <h3>{t('lesson.video')}</h3>
         <Video video={lesson.video} topic={entry.topic} />

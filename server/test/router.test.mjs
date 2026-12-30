@@ -10,6 +10,9 @@ const ROUTES = [
   ['tmsnat', { name: 'learn' }, '#/c/tmsnat/learn'],
   ['tmsnat', { name: 'learn', subject: 'Mathematik' }, '#/c/tmsnat/learn/Mathematik'],
   ['tmsnat', { name: 'lesson', k: 'M1' }, '#/c/tmsnat/lesson/M1'],
+  ['tmsnat', { name: 'lesson', k: 'M1', at: 's2' }, '#/c/tmsnat/lesson/M1/s2'],
+  ['tmsnat', { name: 'lesson', k: 'M1', at: 'pitfall' }, '#/c/tmsnat/lesson/M1/pitfall'],
+  ['tmsnat', { name: 'question', id: 'M1-a3f9c0' }, '#/c/tmsnat/question/M1-a3f9c0'],
   ['tmsnat', { name: 'session', kind: 'daily' }, '#/c/tmsnat/session/daily'],
   ['tmsnat', { name: 'session', kind: 'errors' }, '#/c/tmsnat/session/errors'],
   ['tmsnat', { name: 'session', kind: 'traps' }, '#/c/tmsnat/session/traps'],
@@ -34,6 +37,15 @@ test('every view has a URL, and parse reads back what format writes', () => {
     assert.equal(format(course, view), hash)
     assert.deepEqual(parse(hash), course ? { course, view } : { course: null })
   }
+})
+
+test('the search has its own route, with the words in the URL', () => {
+  assert.equal(format(null, { name: 'search', q: '' }), '#/search')
+  assert.equal(format(null, { name: 'search', q: 'Fakultät n!' }), '#/search/Fakult%C3%A4t%20n!')
+  assert.deepEqual(parse('#/search'), { course: null, view: { name: 'search', q: '' } })
+  assert.deepEqual(parse('#/search/'), { course: null, view: { name: 'search', q: '' } })
+  assert.deepEqual(parse(format(null, { name: 'search', q: 'a/b #c' })), { course: null, view: { name: 'search', q: 'a/b #c' } })
+  assert.deepEqual(parse('#/search/a/b'), { course: null, bad: true })
 })
 
 test('names with spaces, umlauts, slashes and other signs survive the round trip', () => {
@@ -63,6 +75,9 @@ test('malformed and unknown paths are marked bad, keeping the course where there
   assert.deepEqual(parse('#/c/tmsnat/progress/extra'), start('tmsnat'))
   assert.deepEqual(parse('#/c/tmsnat/lesson'), start('tmsnat'))
   assert.deepEqual(parse('#/c/tmsnat/lesson/M1/more'), start('tmsnat'))
+  assert.deepEqual(parse('#/c/tmsnat/lesson/M1/s0'), start('tmsnat'))
+  assert.deepEqual(parse('#/c/tmsnat/lesson/M1/s2/x'), start('tmsnat'))
+  assert.deepEqual(parse('#/c/tmsnat/question'), start('tmsnat'))
   assert.deepEqual(parse('#/c/tmsnat/session'), start('tmsnat'))
   assert.deepEqual(parse('#/c/tmsnat/session/weekly'), start('tmsnat'))
   assert.deepEqual(parse('#/c/tmsnat/session/subject'), start('tmsnat'))
