@@ -1,89 +1,174 @@
 #TV1
 Z Du kannst einen längeren Fachtext in einem Durchgang so lesen und markieren, dass du Angaben schnell wiederfindest.
 Z Du kannst die Zeit für Text und Fragen einteilen.
-E Im Textverständnis liest du längere wissenschaftliche Texte und beantwortest mehrere Fragen zu jedem Text. Die Texte sind dicht und enthalten viele Fachbegriffe, die erklärt werden. Du musst dir nichts merken, denn der Text liegt die ganze Zeit vor dir. Entscheidend ist, dass du ihn so bearbeitest, dass du jede Angabe in Sekunden wiederfindest.
+E Im Textverständnis liest du längere wissenschaftliche Texte und beantwortest mehrere Fragen zu jedem Text. Die Texte sind dicht und enthalten viele Fachbegriffe, die erklärt werden. Du musst dir nichts merken, denn der Text liegt die ganze Zeit vor dir. Entscheidend ist, dass du ihn so bearbeitest, dass du jede Angabe in Sekunden wiederfindest. Der Engpass ist die Zeit: Wer für jede Frage den ganzen Text neu durchsucht, schafft die Gruppe nicht.
 = Zeit einteilen
 - 50 Minuten für 20 Aufgaben. Wie viele Texte es sind, ist für den TMSnat noch nicht veröffentlicht (im bisherigen TMS: 4 Texte mit je 6 Fragen in 60 Minuten); die App rechnet mit vier Texten, also etwa 12 Minuten je Text mit seinen Fragen
 - Etwa 4 bis 5 Minuten lesen und markieren, dann gut 1 Minute pro Frage
 - Nicht zweimal vollständig lesen: einmal gründlich, danach nur noch gezielt nachschlagen
+- Warum das Lesen so viel Zeit bekommt: Jede Minute, die du in eine gute Markierung steckst, sparst du bei fünf Fragen mehrfach wieder ein. Ein Text, der nur überflogen wurde, muss für jede Frage neu gelesen werden
+- Zwischenzeiten festlegen und auf die Uhr sehen: nach dem ersten Text etwa bei Minute 12 bis 13, nach dem zweiten bei 25, nach dem dritten bei 37. Liegst du deutlich dahinter, beim nächsten Text weniger markieren und schwierige Schlussfragen zurückstellen
 = Beim Lesen markieren
 - Pro Absatz ein Stichwort an den Rand schreiben: Worum geht es hier?
 - Akteure einkreisen (Stoffe, Zellen, Organe), Zahlen und Einheiten unterstreichen
 - Beziehungen mit Pfeilen kennzeichnen: fördert, hemmt, wandelt um
-- Signalwörter beachten: „jedoch", „dagegen", „nur", „außer", „sofern", „erst wenn"
+- Signalwörter beachten: „jedoch“, „dagegen“, „nur“, „außer“, „sofern“, „erst wenn“
 - Sparsam markieren: Wenn alles bunt ist, hilft die Markierung nicht mehr
+- Wozu jede Markierung dient: Die Randnotiz sagt dir, in welchem Absatz du suchen musst; der Kreis zeigt dir in diesem Absatz den gesuchten Akteur; der Pfeil gibt die Richtung einer Wirkung, nach der oft gefragt wird; das Signalwort warnt vor der Einschränkung, an der eine Option scheitert
+- Fachbegriffe, die der Text erklärt, kurz am Rand übersetzen („Zonulafasern = Haltefasern der Linse“). Spätere Absätze benutzen den Begriff dann ohne Erklärung
 = Den Aufbau erkennen
 - Typischer Aufbau: Einführung, Normalfall, Mechanismus im Einzelnen, Störung oder Krankheit, Behandlung
 - Definitionen stehen meist beim ersten Auftreten eines Begriffs
 - Aufzählungen und Vergleiche (A im Unterschied zu B) werden besonders oft abgefragt
+- Den Aufbau zu kennen hilft beim Nachschlagen: Eine Frage nach der Folge einer Krankheit führt dich in den Absatz zur Störung, eine Frage nach dem Ablauf in den Absatz zum Mechanismus. Steht eine Angabe nicht dort, wo der Aufbau sie erwarten lässt, ist das ein guter Kandidat für eine Frage
+= Zusammenhänge und was der TMS fragt
+- Dieselben Lesetechniken helfen im medizinisch-naturwissenschaftlichen Grundverständnis, dort sind die Texte nur kürzer. Wirkungsketten mit + und − notierst du hier genauso
+- Die nächsten beiden Lektionen bauen auf der Markierung auf: Fragen am Text belegen (Textstelle finden) und Schlussfolgerungen ziehen (zwei Textstellen verbinden)
+- Typische Fragen, die direkt an der Markierung hängen: Reihenfolge von Schritten, Unterschied zwischen zwei Formen, Ort eines Vorgangs, Wirkung eines Stoffes
 T Signalwort | Wort, das eine Einschränkung, einen Gegensatz oder eine Bedingung anzeigt
 T Randnotiz | Stichwort neben einem Absatz, das seinen Inhalt benennt
 T Kernaussage | wichtigste Aussage eines Absatzes
-> Beispiel: Randnotizen zu einem Text über die Niere: „Aufbau Nephron", „Filtration", „Rückresorption", „Hormone", „Nierenversagen". Eine Frage zur Wirkung von ADH führt direkt zum vierten Absatz.
+T Zwischenzeit | vorher festgelegter Zeitpunkt, zu dem ein Text mit seinen Fragen fertig sein soll
+> **Beispiel 1: Randnotizen für einen ganzen Text.** Ein Text über das Scharfstellen des Auges hat fünf Absätze: Aufbau von Linse und Ziliarmuskel, Sehen in die Ferne, Sehen in die Nähe, Alterssichtigkeit, Brillen und Linsenoperation. Welche Randnotizen setzt du, und wohin führt dich die Frage „Was geschieht beim Blick in die Nähe mit den Haltefasern?“?
++ 1. Je Absatz ein Stichwort: „Aufbau“, „Ferne“, „Nähe“, „Alter“, „Behandlung“.
++ 2. Die Frage nennt „Nähe“: Du gehst direkt zum dritten Absatz und suchst dort das eingekreiste Wort „Haltefasern“.
++ 3. Ohne Randnotizen hättest du alle fünf Absätze durchsehen müssen, denn die Haltefasern kommen auch im ersten und zweiten Absatz vor.
++
++ **Beispiel 2: Ein Absatz mit Kreisen, Pfeilen und Signalwörtern.** Absatz: „Beim Blick in die Nähe zieht sich der ringförmige Ziliarmuskel zusammen. Dadurch erschlaffen die Zonulafasern, an denen die Linse aufgehängt ist. Die Linse wölbt sich aufgrund ihrer Eigenelastizität stärker und bricht das Licht stärker. Dies gelingt jedoch nur, solange die Linse elastisch ist; mit zunehmendem Alter verliert sie diese Fähigkeit.“ Was markierst du?
++ 1. Akteure einkreisen: Ziliarmuskel, Zonulafasern, Linse.
++ 2. Die Kette mit Pfeilen an den Rand: Ziliarmuskel zieht sich zusammen → Zonulafasern erschlaffen → Linse wölbt sich → Brechung stärker.
++ 3. Signalwörter: „jedoch“ und „nur, solange“ markieren. Hier hängt eine Bedingung, an der eine Option wie „Die Linse kann sich in jedem Alter stärker wölben“ scheitert.
++ 4. „Ringförmig“ beschreibt nur die Form und braucht keine Markierung. „Aufgehängt“ dagegen erklärt, warum erschlaffende Fasern die Linse freigeben: Das gehört in die Kette.
++
++ **Beispiel 3: Die Uhr im Blick.** Nach 30 Minuten bist du erst mit dem zweiten Text fertig. Wie gehst du weiter vor?
++ 1. Soll nach zwei Texten: etwa 25 Minuten. Du liegst 5 Minuten zurück; für zwei Texte bleiben 20 Minuten, also 10 je Text.
++ 2. Beim dritten Text das Lesen auf etwa 3 Minuten kürzen: nur Randnotizen und Signalwörter, Pfeile nur bei Wirkungsketten.
++ 3. Fragen zu Einzelangaben zuerst beantworten, eine schwierige Schlussfrage mit Ausschluss entscheiden statt lange zu prüfen.
++ 4. Den vierten Text auf keinen Fall auslassen: Auch dort gibt es Fragen, die mit einer einzigen Textstelle zu beantworten sind.
 ! Merke: Einmal gründlich lesen und so markieren, dass du nichts suchen musst.
-? Falle: Zuerst alle Fragen lesen und dann den Text nur noch überfliegen; dabei gehen die Zusammenhänge verloren, die für Schlussfolgerungen nötig sind.
+? - Zuerst alle Fragen lesen und dann den Text nur noch überfliegen; dabei gehen die Zusammenhänge verloren, die für Schlussfolgerungen nötig sind.
++ - Zu viel markieren: Ist der halbe Absatz unterstrichen, findest du die eine wichtige Zahl nicht schneller als ohne Markierung.
++ - Ohne Zwischenzeiten arbeiten und erst beim letzten Text merken, dass nur noch wenige Minuten bleiben.
 F Wie viel Zeit planst du für einen Text mit seinen Fragen ein? | Bei vier Texten etwa 12 Minuten; die Aufteilung im TMSnat ist noch nicht veröffentlicht.
 F Was schreibst du beim Lesen an den Rand? | Zu jedem Absatz ein Stichwort, das den Inhalt benennt.
-F Warum sind Wörter wie „nur" und „außer" wichtig? | Sie schränken eine Aussage ein; genau an solchen Stellen setzen viele Fragen an.
+F Warum sind Wörter wie „nur“ und „außer“ wichtig? | Sie schränken eine Aussage ein; genau an solchen Stellen setzen viele Fragen an.
+F Wozu dienen Pfeile am Rand? | Sie halten die Richtung einer Wirkung fest (fördert, hemmt, wandelt um), nach der oft gefragt wird.
+F Du liegst nach zwei Texten deutlich hinter der Zwischenzeit. Was tust du? | Beim nächsten Text knapper markieren, Einzelfragen zuerst beantworten und keinen Text auslassen.
 
 #TV2
-Z Du kannst zu jeder Antwortoption die Textstelle finden, die sie belegt oder widerlegt.
+Z Du kannst für jede Antwortoption die Textstelle finden, die sie belegt oder widerlegt, oder erkennen, dass der Text sie offenlässt.
 Z Du kannst Umformulierungen des Textes als gleichbedeutend oder als verändert erkennen.
-E Die Fragen übernehmen den Text fast nie wörtlich. Sie sagen dasselbe mit anderen Wörtern oder verändern eine Kleinigkeit. Deine Aufgabe ist der Abgleich: Stimmt die Option mit dem Text überein, widerspricht sie ihm, oder steht dazu nichts da?
+E Die Fragen übernehmen den Text fast nie wörtlich. Sie sagen dasselbe mit anderen Wörtern oder verändern eine Kleinigkeit. Deine Aufgabe ist der Abgleich: Stimmt die Option mit dem Text überein, widerspricht sie ihm, oder steht dazu nichts da? Aus dem Gedächtnis gelingt das schlecht: Du erinnerst dich an den Sinn eines Absatzes, nicht an seine Wörter, und gerade dort stecken die Veränderungen.
 = Vorgehen bei jeder Frage
 - Frage genau lesen: Wird nach der richtigen oder nach der falschen Aussage gefragt?
 - Schlüsselbegriff der Option bestimmen und über die Randnotiz die Textstelle aufsuchen
 - Option und Textstelle Wort für Wort vergleichen
 - Erst ankreuzen, wenn die Stelle gefunden ist; nicht aus dem Gedächtnis entscheiden
+- Jede Option bekommt eines von drei Urteilen: belegt, widerlegt oder steht nicht im Text. Bei der Frage nach der zutreffenden Aussage ist nur „belegt“ richtig; „steht nicht im Text“ ist genauso falsch wie „widerlegt“, auch wenn die Aussage fachlich stimmt
+- Als Schlüsselbegriff eignet sich der seltenste Begriff der Option, nicht der häufigste: „Fluorapatit“ führt zu einer Stelle, „Zahn“ zu allen
 = Umformulierungen prüfen
 - Gleichbedeutend: Aktiv wird Passiv, ein Begriff wird durch seine Definition ersetzt
 - Verändert: andere Richtung, anderer Akteur, andere Menge, andere Reihenfolge
 - Verneinungen zählen: „nicht unwahrscheinlich“ heißt nicht „wahrscheinlich“; es schließt nur aus, dass etwas unwahrscheinlich ist, und legt keine Wahrscheinlichkeit fest
 - Zahlenangaben mit Einheit und Bezugsgröße vergleichen
+- Mengenwörter vergleichen: „einige“, „viele“, „die meisten“, „alle“ sind verschiedene Aussagen. Eine Option, die aus „meist“ ein „immer“ macht, ist nicht belegt
+- Ursache und Folge vertauscht ist eine häufige Veränderung: Der Text sagt „A führt zu B“, die Option sagt „B führt zu A“.
 = Fragetypen
 - Einzelangabe: Eine Tatsache aus einer Textstelle
 - Zuordnung: Welcher Stoff, welches Organ hat welche Eigenschaft?
 - Reihenfolge: Welcher Schritt kommt vor welchem?
-- Negativfrage: „Welche Aussage trifft nicht zu?" Hier sind vier Optionen belegt und eine nicht
+- Negativfrage: „Welche Aussage trifft nicht zu?“ oder „… lässt sich NICHT ableiten?“ Hier sind vier Optionen belegt; die fünfte widerspricht dem Text oder steht nicht darin
+- Bei Negativfragen das „nicht“ oder „NICHT“ in der Frage markieren, bevor du die Optionen liest. Dann jede Option als belegt abhaken, bis eine übrig bleibt
 = Aussagen I–III zum Text
 - Drei nummerierte Aussagen, die Optionen nennen Kombinationen („nur II“, „nur I und III“, „I, II und III“, „keine der drei“); Vorgehen wie in der Lektion zum Aufbau der MedNat-Aufgaben
 - Zu jeder Aussage die Textstelle suchen; eine Aussage ohne Textstelle ist nicht ableitbar, auch wenn sie stimmt
 - Mit der Aussage beginnen, deren Stelle du am schnellsten findest, und dann Optionen streichen
 - Aussagen, die zwei Textstellen verbinden, sind hier häufig: Beide Stellen müssen die Verbindung tragen
+- Oft entscheiden schon zwei Aussagen die Aufgabe: Ist I belegt und II widerlegt, bleiben nur noch die Optionen mit I ohne II übrig. Die dritte Aussage prüfst du nur, wenn danach noch mehr als eine Option steht
+= Zusammenhänge und was der TMS fragt
+- Im medizinisch-naturwissenschaftlichen Grundverständnis gilt dieselbe Einteilung in belegt, widerlegt und nicht im Text
+- Typische Fragen: „Welche Aussage trifft nach dem Text zu?“, „Welche Aussage lässt sich NICHT ableiten?“, Zuordnungen zwischen zwei Formen einer Krankheit und Aufgaben mit Aussagen I–III
 T Paraphrase | Wiedergabe mit anderen Worten bei gleichem Inhalt
-T Negativfrage | Frage nach der einen falschen Aussage unter vier richtigen
+T Negativfrage | Frage nach der einen Aussage, die der Text nicht belegt, unter vier belegten
 T Bezugsgröße | das, worauf sich eine Zahl oder ein Anteil bezieht
-> Beispiel: Text: „Glukagon wird bei niedrigem Blutzucker aus den A-Zellen freigesetzt." Gleichbedeutend: „Sinkt der Blutzucker, schütten die A-Zellen Glukagon aus." Verändert: „Glukagon senkt den Blutzucker" (das steht dort nicht).
+T Schlüsselbegriff | seltener Begriff einer Option, der zur passenden Textstelle führt
+> **Beispiel 1: Gleichbedeutend oder verändert?** Text: „Glukagon wird bei niedrigem Blutzucker ausschließlich aus den A-Zellen freigesetzt.“ Prüfe drei Umformulierungen.
++ 1. „Bei niedrigem Blutzucker schütten die A-Zellen Glukagon aus.“ Gleicher Akteur, gleiche Bedingung, Passiv wird Aktiv: gleichbedeutend. (Vorsicht: „Sinkt der Blutzucker …“ wäre schon verändert, denn ein sinkender Blutzucker kann noch hoch sein.)
++ 2. „Glukagon senkt den Blutzucker.“ Der Text nennt den niedrigen Blutzucker als Auslöser, nicht als Wirkung: Das steht dort nicht.
++ 3. „Die B-Zellen geben bei niedrigem Blutzucker Glukagon ab.“ Anderer Akteur: verändert, und wegen „ausschließlich“ vom Text widerlegt. Ohne dieses Wort wäre die Option nur nicht belegt.
++
++ **Beispiel 2: Die Negativfrage.** Text: „Zahnschmelz besteht vor allem aus dem Mineral Hydroxylapatit. Bakterien im Zahnbelag bilden aus Zucker Säuren. Sinkt der pH-Wert am Zahn unter einen kritischen Wert von etwa 5,5, löst sich Mineral aus dem Schmelz. Der Speichel puffert die Säuren und lagert wieder Mineral ein. Fluorid wird dabei in den Schmelz eingebaut; es entsteht Fluorapatit, der sich erst bei niedrigerem pH löst.“ Frage: „Welche Aussage lässt sich NICHT ableiten?“ A Säuren entstehen im Belag aus Zucker. B Unterhalb eines kritischen pH-Werts von etwa 5,5 verliert der Schmelz Mineral. C Speichel wirkt der Säure entgegen. D Fluorid macht den Schmelz säurebeständiger. E Fluorid tötet die Bakterien im Belag ab.
++ 1. „NICHT“ markieren: Gesucht ist die eine Option ohne Beleg.
++ 2. A: Satz 2, belegt (Paraphrase). B: Satz 3, belegt. C: Satz 4, „puffert“ heißt „wirkt entgegen“, belegt.
++ 3. D: Satz 5, Fluorapatit löst sich erst bei niedrigerem pH, also ist es säurebeständiger: belegt.
++ 4. E: Über eine Wirkung von Fluorid auf Bakterien sagt der Text nichts. Gesucht ist E, gleich, was du über Fluorid sonst weißt.
++
++ **Beispiel 3: Aussagen I–III.** Text: „Im vereinfachten Dreischichtenmodell hat der Tränenfilm drei Schichten. Außen liegt eine dünne Fettschicht aus Drüsen am Lidrand; sie bremst die Verdunstung. Darunter liegt die wässrige Schicht aus der Tränendrüse. Nur die Tränendrüse bildet das Enzym Lysozym, das Bakterienwände angreift. Innen haftet eine Schleimschicht an der Hornhaut. Bei jedem Lidschlag wird der Film neu verteilt.“ Welche Aussagen lassen sich ableiten? I Fehlt die Fettschicht, verdunstet der Tränenfilm schneller. II Lysozym stammt aus den Drüsen am Lidrand. III Die Schleimschicht liegt der Hornhaut am nächsten.
++ 1. Am schnellsten zu finden ist II: Laut Text bildet nur die Tränendrüse Lysozym, nicht die Drüsen am Lidrand. II ist widerlegt; alle Optionen mit II fallen weg.
++ 2. III: „Innen haftet eine Schleimschicht an der Hornhaut“: belegt (Paraphrase).
++ 3. I: Die Fettschicht „bremst die Verdunstung“. Fällt die Bremse weg, verdunstet mehr: belegt.
++ 4. Ergebnis: I und III. Kontrolle: Jede der beiden Aussagen hat ihre eigene Textstelle.
 ! Merke: Keine Antwort ohne Textstelle.
-? Falle: Bei Negativfragen die erste richtige Aussage ankreuzen, weil man das „nicht" in der Frage überlesen hat.
+? - Bei Negativfragen die erste richtige Aussage ankreuzen, weil man das „nicht“ in der Frage überlesen hat.
++ - Eine Option ankreuzen, die fachlich stimmt, aber nicht im Text steht.
++ - Vertauschte Ursache und Folge oder ein verschärftes Mengenwort („immer“ statt „meist“) übersehen, weil alle Wörter der Option im Text vorkommen.
 F Was tust du, bevor du eine Option ankreuzt? | Die Textstelle suchen, die sie belegt.
-F Wie viele Optionen sind bei einer Negativfrage durch den Text belegt? | Vier; gesucht ist die eine, die nicht zutrifft.
-F Bei einer Aufgabe mit Aussagen I–III findest du für Aussage I keine Textstelle. Was folgt daraus? | I ist nicht ableitbar; alle Optionen mit I fallen weg.
+F Wie viele Optionen sind bei einer Negativfrage durch den Text belegt? | Vier; gesucht ist die fünfte, die dem Text widerspricht oder nicht in ihm steht.
+F Bei einer Aufgabe mit Aussagen I–III folgt Aussage I weder aus einer Textstelle noch aus der Verbindung zweier Stellen. Was folgt daraus? | I ist nicht ableitbar; bei der Frage nach den ableitbaren Aussagen fallen alle Optionen mit I weg.
 F Woran erkennst du eine veränderte Umformulierung? | Richtung, Akteur, Menge oder Reihenfolge stimmen nicht mehr mit dem Text überein.
+F Welchen Begriff einer Option suchst du im Text? | Den seltensten, denn er führt zu genau einer Stelle.
 
 #TV3
 Z Du kannst Schlussfolgerungen ziehen, die zwei Textstellen verbinden.
 Z Du kannst erkennen, wann eine Option über den Text hinausgeht.
-E Die schwierigeren Fragen verlangen einen Schluss: Die Antwort steht nicht in einem Satz, sondern ergibt sich aus zwei Angaben, oft aus verschiedenen Absätzen. Auch hier gilt: Der Schluss muss zwingend sein. Was nur naheliegt, ist nicht ableitbar.
+E Die schwierigeren Fragen verlangen einen Schluss: Die Antwort steht nicht in einem Satz, sondern ergibt sich aus zwei Angaben, oft aus verschiedenen Absätzen. Auch hier gilt: Der Schluss muss zwingend sein. Was nur naheliegt, ist nicht ableitbar. Diese Fragen sind oft die schwierigsten, weil zwei verschiedene Fehler möglich sind: einen richtigen Schluss zu übersehen, weil keine einzelne Stelle ihn nennt, und einen falschen Schluss zu akzeptieren, weil er plausibel klingt. Gegen beides hilft dieselbe Gewohnheit, die Kette ausdrücklich aufzuschreiben.
 = Zwei Stellen verbinden
 - Typisch: Absatz 2 beschreibt den Normalfall, Absatz 4 eine Störung; gefragt ist die Folge der Störung
 - Beide Stellen aufsuchen und als kurze Kette notieren
 - Anwendungsfragen übertragen den Mechanismus auf einen neuen Fall: Regel aus dem Text nehmen, Fall einsetzen
+- Rechenfragen sind eine Form davon: Der Text nennt eine Beziehung (etwa Herzzeitvolumen = Schlagvolumen · Frequenz) und an anderer Stelle Zahlen; der Schluss ist das Einsetzen
+- Prüffrage für jeden Schluss: Kann jemand, der beide Textstellen für wahr hält, die Option noch bestreiten? Wenn ja, ist sie nicht zwingend
 = Grenzen des Textes
 - Der Text beschreibt, was ist; Bewertungen und Empfehlungen sind selten ableitbar
 - Angaben zu einer Gruppe gelten nicht automatisch für andere Gruppen
 - Zeitliche Abfolge bedeutet nicht Verursachung
-- Was der Text als Vermutung kennzeichnet („möglicherweise", „es wird diskutiert"), darf die Option nicht als Tatsache darstellen
+- Was der Text als Vermutung kennzeichnet („möglicherweise“, „es wird diskutiert“), darf die Option nicht als Tatsache darstellen
+- Ein Zusammenhang in einer Beobachtung („wer A hat, hat häufiger B“) belegt keine Ursache. Eine Option „A verursacht B“ geht darüber hinaus, solange der Text die Ursache nicht selbst feststellt
+- Aus „X ist nötig für Y“ folgt nicht „X reicht für Y“: Fehlt X, fehlt Y; ist X da, kann Y trotzdem fehlen
 = Wenn die Zeit knapp wird
 - Zuerst die Fragen zu Einzelangaben beantworten, sie gehen am schnellsten
 - Bei Schlussfragen zwei Optionen ausschließen und zwischen den übrigen entscheiden
 - Einen Text nie ganz auslassen: Auch im letzten Text gibt es leichte Fragen
+= Zusammenhänge und was der TMS fragt
+- Die Wirkungsketten aus dem medizinisch-naturwissenschaftlichen Grundverständnis (+ und −, Vorzeichen multiplizieren) sind dieselbe Technik in längeren Texten
+- Typische Fragen: „Was ist bei einer Person mit … nach dem Text zu erwarten?“, „Welche Folge lässt sich ableiten?“, Rechnungen mit Angaben aus zwei Absätzen und Aussagen I–III, bei denen eine Aussage zwei Stellen verbindet und eine andere über den Text hinausgeht
 T Schlussfolgerung | Aussage, die aus mehreren Angaben zwingend folgt
 T Anwendungsfrage | Frage, die den Mechanismus des Textes auf einen neuen Fall überträgt
 T Hypothese | Vermutung, die noch nicht belegt ist
-> Beispiel: Absatz 1: „Die Leber kann den Gerinnungsfaktor nur mit Vitamin K in wirksamer Form bilden.“ Absatz 3: „Der Wirkstoff X verhindert, dass verbrauchtes Vitamin K wieder nutzbar wird.“ Schluss: Unter X bildet die Leber weniger wirksamen Gerinnungsfaktor.
+T Notwendige Bedingung | Voraussetzung, ohne die etwas nicht eintritt; ob sie allein genügt, ist damit nicht gesagt
+> **Beispiel 1: Normalfall und Störung verbinden.** Absatz 2: „Beim Blick in die Nähe zieht sich der Ziliarmuskel zusammen, die Haltefasern erschlaffen, und die elastische Linse wölbt sich stärker; so wird das Bild naher Gegenstände scharf.“ Absatz 4: „Mit dem Alter verhärtet die Linse und verliert nach und nach ihre Elastizität.“ Frage: „Was ist bei einer 60-jährigen Person nach dem Text zu erwarten?“
++ 1. Kette aus Absatz 2: Muskel zieht sich zusammen → Fasern erschlaffen → Linse wölbt sich (weil elastisch) → Nahbild scharf.
++ 2. Störung aus Absatz 4: Die Linse ist weniger elastisch und wölbt sich weniger stark; die Kette wird beim Wölben schwächer.
++ 3. Schluss: Nahe Gegenstände werden schlechter scharf gestellt, obwohl der Muskel arbeitet.
++ 4. Nicht ableitbar wäre „Der Ziliarmuskel ist geschwächt“: Der Text nennt die Linse als Ursache, nicht den Muskel. Auch über das Sehen in die Ferne sagt Absatz 4 nichts.
++
++ **Beispiel 2: Vermutung oder Tatsache?** Text: „Bei konzentrierter Arbeit am Bildschirm blinzeln Menschen deutlich seltener als im Gespräch. Da der Tränenfilm bei jedem Lidschlag erneuert wird, trocknet die Augenoberfläche dann leichter aus. Es wird untersucht, ob regelmäßige kurze Blickpausen die Beschwerden zusätzlich lindern.“ Welche Option ist ableitbar? A Kurze Blickpausen lindern die Beschwerden. B Seltener Lidschlag begünstigt trockene Augen. C Im Gespräch trocknen die Augen nie aus.
++ 1. A: Der Text kennzeichnet das mit „es wird untersucht“ als offene Frage. Als Tatsache formuliert ist A nicht ableitbar.
++ 2. B: Satz 1 (seltener Lidschlag) und Satz 2 (Lidschlag erneuert den Film, sonst trocknet die Oberfläche leichter aus) verbinden sich zwingend: ableitbar.
++ 3. C: Aus „seltener als im Gespräch“ folgt nicht „im Gespräch nie“. Das Mengenwort „nie“ geht über den Text hinaus.
++ 4. Antwort: B.
++
++ **Beispiel 3: Nötig ist nicht hinreichend, Gruppe ist nicht Gruppe.** Text: „Für die Bildung der Schilddrüsenhormone T₃ und T₄ ist Jod unentbehrlich. In einer Studie an Erwachsenen hatten Personen mit wenig Jod in der Nahrung häufiger eine vergrößerte Schilddrüse.“ Welche Aussagen lassen sich ableiten? I Ohne Jod kann die Schilddrüse weder T₃ noch T₄ neu bilden. II Wer genug Jod aufnimmt, bildet sicher genug Hormon. III Bei Kindern führt Jodmangel ebenso häufig zu einer vergrößerten Schilddrüse.
++ 1. I: „unentbehrlich“ heißt notwendig. Fehlt Jod, kann kein T₃ oder T₄ neu entstehen: ableitbar. Über schon vorhandenes Hormon sagt der Satz nichts.
++ 2. II: Aus „notwendig“ folgt nicht „hinreichend“. Andere Voraussetzungen nennt der Text nicht, schließt sie aber auch nicht aus: nicht ableitbar.
++ 3. III: Die Studie betraf Erwachsene. Über Kinder sagt der Text nichts: nicht ableitbar, auch wenn es plausibel klingt.
++ 4. Ergebnis: nur I.
 ! Merke: Ein Schluss ist nur richtig, wenn er aus dem Text zwingend folgt.
-? Falle: Eine Vermutung des Textes in der Antwort als gesicherte Tatsache akzeptieren.
+? - Eine Vermutung des Textes in der Antwort als gesicherte Tatsache akzeptieren.
++ - Einen Schluss übersehen, weil keine einzelne Textstelle ihn nennt; die zweite Stelle steht oft zwei Absätze weiter.
++ - Aus einem beobachteten Zusammenhang oder einer zeitlichen Folge eine Ursache machen, oder eine Angabe zu einer Gruppe auf eine andere übertragen.
 F Wie gehst du bei einer Frage vor, deren Antwort in keinem einzelnen Satz steht? | Die beiden beteiligten Textstellen aufsuchen und zu einer Kette verbinden.
-F Der Text sagt „es wird vermutet, dass". Darf die richtige Antwort das als Tatsache formulieren? | Nein.
+F Der Text sagt „es wird vermutet, dass“. Darf die richtige Antwort das als Tatsache formulieren? | Nein.
 F Welche Fragen beantwortest du bei Zeitnot zuerst? | Die Fragen zu Einzelangaben.
+F Der Text nennt X als unentbehrlich für Y. Folgt daraus, dass Y immer eintritt, wenn X vorhanden ist? | Nein; X ist notwendig. Ob X auch hinreichend ist, sagt die Angabe nicht.
+F Eine Studie zeigt, dass Personen mit A häufiger B haben. Ist „A verursacht B“ ableitbar? | Nein; aus dem Zusammenhang allein folgt keine Ursache. Das wäre erst ableitbar, wenn der Text die Ursache selbst feststellt.
