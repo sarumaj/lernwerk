@@ -39,6 +39,7 @@
       "name": "Physik",
       "icon": "⚡",
       "color": "#1f7ae0",
+      "figures": "required",
       "tips": [
         "g ≈ 9,81 m/s². Zum Überschlagen reichen oft 10 m/s².",
         "Reihenschaltung: Widerstände addieren sich. Parallelschaltung: Die Kehrwerte addieren sich.",

@@ -1,11 +1,11 @@
-"""The notation rule (scripts/notation_rule.py).
+"""The notation rule (scripts/notation_rule.py) and the figure rule (build_content.figure_shortfalls).
 
 Run with `python3 -m unittest discover -s tests` from the repository root.
 """
 import pathlib, sys, unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent/'scripts'))
-import notation_rule  # noqa: E402
+import build_content, notation_rule  # noqa: E402
 
 
 def found(text):
@@ -33,6 +33,16 @@ class Notation(unittest.TestCase):
 
     def test_ordinary_text_is_not_flagged(self):
         self.assertEqual(found('- Kurs-Nr. 5, „x“ und A_ allein, ^ allein, ein Gruß _hervorgehoben_'), [])
+
+
+class Figures(unittest.TestCase):
+    def test_required_subjects_fail_others_warn(self):
+        catalog = {'P1': dict(subject='Physik'), 'P2': dict(subject='Physik'), 'B1': dict(subject='Biologie')}
+        lessons = {'P1': dict(figures=[]), 'P2': dict(figures=[{}]), 'B1': dict(figures=[])}
+        subjects = {'Physik': {'figures': 'required'}, 'Biologie': {}}
+        errors, warnings = build_content.figure_shortfalls(catalog, lessons, subjects)
+        self.assertEqual(errors, ['lesson P1: no figure (B line)'])
+        self.assertEqual(warnings, ['lesson B1: no figure (B line)'])
 
 
 if __name__ == '__main__':

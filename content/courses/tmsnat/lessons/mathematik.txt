@@ -329,6 +329,7 @@ E Zwei Fragen stellt man an fast jedes Diagramm: Wie schnell ändert sich etwas,
 P Bei einer Geraden wächst y bei jedem gleichen Schritt in x um denselben Betrag. Dieser Betrag pro x-Einheit ist die **Steigung**: m = Δy / Δx = (y₂ − y₁) / (x₂ − x₁). Weil die Gerade überall gleich steil ist, darf man zwei beliebige Punkte nehmen; am genauesten ist es mit zwei weit auseinanderliegenden Punkten, die genau auf Gitterlinien liegen. Die Steigung ist eine **Rate**, und ihre Einheit ist die Einheit von y geteilt durch die Einheit von x: Steigt die Temperatur in 4 min um 12 °C, ist die Steigung 3 °C/min. Sinkt y, ist die Steigung negativ; eine waagerechte Linie hat die Steigung null, y bleibt gleich.
 - m = (y₂ − y₁) : (x₂ − x₁); Einheit „y-Einheit pro x-Einheit“
 - Steigungsdreieck: von einem Punkt waagerecht nach rechts (Δx), dann senkrecht bis zur Geraden (Δy); m = Δy : Δx
+B m-steigung.svg | Links das Steigungsdreieck aus Beispiel 1: $m = 30\ ^\circ\text{C} : 6\ \text{min} = 5\ ^\circ\text{C/min}$. Rechts eine gekrümmte Kurve: Die Sekante gibt die mittlere Steigung zwischen zwei Punkten, die Tangente die Steigung an einer Stelle.
 - Immer die Werte an den Achsen ablesen, nicht die Kästchen zählen: Die Achsen können verschieden eingeteilt sein
 - Wie steil eine Linie aussieht, hängt vom Maßstab ab; vergleiche zwei Diagramme nur über die ausgerechneten Steigungen
 - Wichtige Steigungen: im Weg-Zeit-Diagramm die Geschwindigkeit (m/s), im Geschwindigkeit-Zeit-Diagramm die Beschleunigung (m/s²), im Temperatur-Zeit-Diagramm die Erwärmungsrate (°C/min), im Volumen-Zeit-Diagramm der Volumenstrom (ml/min)
@@ -350,6 +351,7 @@ P Die meisten Diagramme im Test bestehen aus geraden Stücken. Dann zerlegt man 
 - Rechteck: Breite · Höhe
 - Dreieck: ½ · Breite · Höhe (gleichmäßiger Anstieg von 0 auf die Höhe)
 - Trapez: ½ · (Höhe am Anfang + Höhe am Ende) · Breite = mittlere Höhe · Breite; oder als Rechteck plus Dreieck
+B m-flaeche.svg | Die Fläche unter einer Rate-Zeit-Kurve ist die Menge: links die Infusion aus Beispiel 2 (200 ml + 180 ml, mittlere Rate 76 ml/h), rechts das Trapez aus Beispiel 4 als Rechteck plus Dreieck, 20 m + 15 m = 35 m.
 - Kästchenwert = Breite eines Kästchens in x-Einheiten · Höhe in y-Einheiten; Fläche = Zahl der Kästchen · Kästchenwert
 - Beim Kästchenzählen: volle Kästchen zählen, angeschnittene paarweise zu ganzen zusammenfassen oder als halbe zählen
 - Kontrolle: Die Fläche liegt zwischen „kleinster Wert · Dauer“ und „größter Wert · Dauer“
