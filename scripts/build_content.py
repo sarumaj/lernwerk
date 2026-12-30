@@ -40,7 +40,10 @@ scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
     + text          a line starting with "+ " continues the field above on a new line, so a field
                     can hold block Markdown: lists, tables, fenced code (```python … ```, highlighted)
 Plain Unicode (H₂O, 10⁻³, →) stays allowed and is the better choice for short inline symbols.
-A formula KaTeX cannot parse fails the build with its file and line.
+A formula KaTeX cannot parse fails the build with its file and line. So does a plain-text sub- or
+superscript outside math (m_s, x^2, 10^-3: write $m_s$; scripts/notation_rule.py).
+Figures: every lesson of a subject with "figures": "required" in course.json needs at least one B line;
+in the other subjects a lesson without one is listed as a warning.
 
 Validation: a unique id, five distinct options, exactly one correct, an explanation for every distractor, arithmetic
 checks, every catalog topic has a lesson and (unless its subject is "generated") at least one question;
@@ -69,6 +72,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # python -I le
 import coverage_rule as coverage  # noqa: E402
 import course_summary  # noqa: E402
 import cue_rule  # noqa: E402
+import notation_rule  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
@@ -554,6 +558,17 @@ def read_lessons(course_dir, course_id, catalog, errors):
     return lessons, videos, planned, credits
 
 
+def figure_shortfalls(catalog, lessons, subjects):
+    """(errors, warnings) for the lessons without a figure: errors in the subjects whose course.json
+    entry has "figures": "required", warnings in the others."""
+    errors, warnings = [], []
+    for key, lesson in lessons.items():
+        subject = catalog.get(key, {}).get('subject')
+        if lesson['figures'] or subject not in subjects: continue
+        (errors if subjects[subject].get('figures') == 'required' else warnings).append(f'lesson {key}: no figure (B line)')
+    return errors, warnings
+
+
 def check_format_shares(course, catalog, questions):
     """An exam's formatShare ({"i-iii": 0.6}: at most floor(share x count) questions of that answer
     format per draw, app/src/exam.js) must name a format the course uses and leave enough other
@@ -638,6 +653,9 @@ def build(course_dir, raise_floors=False):
     full = sum(1 for l in lessons.values() if l['goals'] and l['quiz'])
     print(f'lessons: {len(lessons)}/{len(catalog)} ({full} in full format, {sum(len(l["figures"]) for l in lessons.values())} figures)'
           + (f' | missing: {without_lesson}' if without_lesson else '') + f' | videos: {len(videos)}')
+    figure_errors, figure_warnings = figure_shortfalls(catalog, lessons, subjects)
+    errors += figure_errors + notation_rule.check(course_dir)
+    if figure_warnings: print(f'warning: {len(figure_warnings)} lessons without a figure: {", ".join(w.split()[1].rstrip(":") for w in figure_warnings)}')
     if planned:
         pending = sorted(set(planned) - set(credits))
         print(f'external figures: {len(credits)} fetched' + (f' | not fetched yet (scripts/fetch_figures.py): {pending}' if pending else ''))
