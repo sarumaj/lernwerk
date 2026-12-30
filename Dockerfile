@@ -11,7 +11,8 @@ WORKDIR /src
 COPY scripts/markup/package.json scripts/markup/package-lock.json scripts/markup/
 RUN npm ci --prefix scripts/markup --no-audit --no-fund
 COPY scripts/ scripts/
-COPY content/ content/
+# Without the background music: only the runtime stage serves it (copied there).
+COPY --exclude=content/music content/ content/
 RUN mkdir -p app/src app/public && python3 -I scripts/build_content.py
 # The protected courses' packs alone (ciphertext), for the server; their index stays out.
 RUN mkdir -p /packs && find content/packs -maxdepth 1 -name '*.age' -exec cp {} /packs/ \;
@@ -40,7 +41,7 @@ WORKDIR /src
 COPY requirements.txt ./
 RUN pip3 install --no-cache-dir --break-system-packages -r requirements.txt
 COPY scripts/ scripts/
-COPY content/ content/
+COPY --exclude=content/music content/ content/
 COPY --from=content /src/app/src/data.json app/src/data.json
 COPY --from=content /src/app/src/markup.css app/src/markup.css
 COPY --from=app /src/dist/app/ dist/app/
@@ -57,6 +58,9 @@ COPY app/src/progress.js app/src/progress.js
 # with COURSE_PACKS_KEY(_FILE), a secret of the deployment (docs/DESIGN-protected-courses.md).
 # Only the packs: their index (the canaries the image is checked for) is in no layer.
 COPY --from=content /packs/ content/packs/
+# The background music (server/music.mjs): tracks.json, the credits and the audio, streamed to the
+# app on request; never part of the single-file bundle.
+COPY content/music/ content/music/
 COPY --from=pdf /src/dist/app/ dist/app/
 RUN mkdir -p /data && chown node:node /data
 ENV NODE_ENV=production \

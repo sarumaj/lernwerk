@@ -24,7 +24,7 @@ export function csp(scriptHashes, mode, env) {
   const issuer = mode === 'oidc' && env.OIDC_ISSUER ? ` ${new URL(env.OIDC_ISSUER).origin}` : ''
   return [
     "default-src 'self'", `script-src ${scriptHashes.join(' ') || "'none'"}`, "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data:", "font-src 'self' data:", 'frame-src https://www.youtube-nocookie.com', `connect-src 'self'${issuer}`,
+    "img-src 'self' data:", "font-src 'self' data:", "media-src 'self'", 'frame-src https://www.youtube-nocookie.com', `connect-src 'self'${issuer}`,
     "object-src 'none'", "base-uri 'none'", "form-action 'self'", "frame-ancestors 'none'",
   ].join('; ')
 }

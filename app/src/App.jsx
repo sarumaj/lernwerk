@@ -11,6 +11,7 @@ import { Recall, Blitz } from './Practice.jsx'
 import { LETTERS, QuestionBody, Rich, needsMaterial } from './Question.jsx'
 import { generatePatients, factQuestions } from './facts.js'
 import { drawExam } from './exam.js'
+import { MusicControl, MusicCredits, useMusic } from './Music.jsx'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -208,13 +209,14 @@ function CourseApp({ profile, name, auth, leave }) {
   }, [state])
   const go = (viewName, props = {}) => { setView({ name: viewName, ...props }); window.scrollTo(0, 0) }
   const inRun = RUN_VIEWS.includes(view.name)
-  const tab = view.name === 'lesson' ? 'learn' : view.name
+  const tab = view.name === 'lesson' ? 'learn' : view.name === 'music' ? 'settings' : view.name
   return (
     <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--course': K.course.color }}>
       <header className="top">
         <button className="brand" onClick={leave} title={t('courses.back')}>Lern<span>werk</span></button>
         <button className="course-switch" onClick={leave}>{K.course.icon} {K.course.title} <i>▾</i></button>
         <span className="spacer" />
+        <MusicControl view={view.name} openCredits={() => go('music')} />
         {status !== 'off' && <span className={`sync-state ${status}`} role="status" title={t(SYNC_TEXT[status])} aria-label={t(SYNC_TEXT[status])}>{SYNC_ICON[status]}</span>}
         <Profile name={name} auth={auth} />
       </header>
@@ -239,7 +241,8 @@ function CourseApp({ profile, name, auth, leave }) {
         {view.name === 'testday' && <TestDay setState={setState} go={go} />}
         {view.name === 'progress' && <Progress state={state} go={go} />}
         {view.name === 'sources' && <Sources />}
-        {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} />}
+        {view.name === 'settings' && <Settings state={state} setState={setState} profile={profile} go={go} />}
+        {view.name === 'music' && <MusicCredits back={() => go('settings')} />}
         {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} />}
       </main>
       <footer>{K.course.note}{OFFLINE && ` · ${t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}`}</footer>
@@ -674,7 +677,8 @@ function download(name, data) {
   URL.revokeObjectURL(a.href)
 }
 
-function Settings({ state, setState, profile }) {
+function Settings({ state, setState, profile, go }) {
+  const music = useMusic()
   const [msg, setMsg] = useState('')
   const [mito, setMito] = useState(getPrefs())
   useEffect(() => onPrefs(setMito), [])
@@ -738,6 +742,11 @@ function Settings({ state, setState, profile }) {
         <div className="row">
           {['left', 'right'].map((side) => <button key={side} className={mito.side === side ? 'on' : ''} onClick={() => mitoPrefs({ side })}>{t(`set.side.${side}`)}</button>)}
         </div>
+      </>)}
+      {music.available && (<>
+        <h3>{t('set.music')}</h3>
+        <p className="muted">{t('set.music.sub')}</p>
+        <button onClick={() => go('music')}>{t('music.credits')}</button>
       </>)}
       <h3>{t('set.backup')}</h3>
       <p className="muted">{t('set.backup.sub')}</p>

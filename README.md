@@ -75,6 +75,17 @@ drill and the test day. Under "More" it can be hidden, and how much it talks is 
 only taps and milestones; normally; a lot). Its animations follow the system's reduced-motion
 setting.
 
+Background music is optional and off by default: in lessons and free practice the ♪ button in the
+header opens a small player (play or pause, next track, volume; the volume and the shuffle's place
+are kept in the browser). It never starts by itself, pauses on every other page and in timed tasks
+(the exam simulations, the fact-learning drill and the test day, where it says why: the real test
+is silent), and is not part of the single-file app: the app server streams the tracks of
+`content/music/` (`server/music.mjs`) only after the first press of play, so without the server
+(the offline file, `file://`) the button is not shown. Every track is CC0 or CC BY; "More" →
+"Music credits" lists them with artist, licence and source, as does `content/music/CREDITS.md`
+(written from `tracks.json` by `scripts/check_music.py --write`, which CI runs as a check: every
+audio file is a listed track with an allowed licence and its source page).
+
 Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video
 opens in a new tab instead, because YouTube refuses playback there.
 
@@ -185,7 +196,7 @@ confirmed by typing a word; a copy changed since the preview is not overwritten;
 logged), and can delete a person's data; groups are comma-separated; `OIDC_GROUPS_CLAIM`, default
 `groups`, in OIDC mode), `COURSE_PACKS_KEY_FILE` or `COURSE_PACKS_KEY` (the server's age identity
 for the protected courses' packs; without one only the public courses are served) and
-`COURSE_PACKS_DIR` (`content/packs`).
+`COURSE_PACKS_DIR` (`content/packs`), and `MUSIC_DIR` (`content/music`: the background music).
 Only `TRUSTED_PROXY` and `AUTH_PROXY_SECRET` (header mode) or the `OIDC_*` settings and
 `PUBLIC_URL` (OIDC) depend on the deployment, and `LOGOUT_URL` if wanted; everything else has a
 default the app knows itself.
