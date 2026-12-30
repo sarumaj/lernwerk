@@ -1,1 +1,1 @@
-{"name": "lernwerk-server", "private": true, "license": "AGPL-3.0-or-later", "type": "module", "engines": {"node": ">=24"}, "scripts": {"start": "node server.mjs", "test": "node --test"}, "dependencies": {"jose": "^6.0.0"}}
+{"name": "lernwerk-server", "private": true, "license": "AGPL-3.0-or-later", "type": "module", "engines": {"node": ">=24"}, "scripts": {"start": "node server.mjs", "test": "node --test"}, "dependencies": {"age-encryption": "^0.4.0", "jose": "^6.0.0"}}

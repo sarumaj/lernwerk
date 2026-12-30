@@ -1,0 +1,2 @@
+# TEST ONLY: the recipient of e2e/fixtures/packs/test-key.txt, for the test course alone.
+age18g4reuqw4dwlarfqmmyl5zt7mequuvpasal0f64gcfemelc4u5pskae8pd

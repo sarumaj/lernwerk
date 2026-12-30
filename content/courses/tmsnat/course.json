@@ -6,6 +6,7 @@
   "description": "Alle sieben Aufgabengruppen: Lektionen mit Lernzetteln, Aufgaben mit Lösungswegen und der ganze Testtag als Simulation.",
   "icon": "🩺",
   "color": "#6c3bff",
+  "visibility": "public",
   "subjects": [
     {
       "name": "Biologie",

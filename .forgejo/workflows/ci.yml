@@ -96,6 +96,12 @@ jobs:
         working-directory: server
         run: node --test
 
+      # Protected courses are packs (docs/DESIGN-protected-courses.md): content/courses/ holds
+      # public courses only, the packs are ciphertext, and no protected plaintext (found by the
+      # canaries of the packs' index, no key needed) is in what the build made.
+      - name: No protected course in the build
+        run: python3 -I scripts/check_packs.py --repo --scan dist/
+
   # Browser tests (e2e/) against the built app, in Playwright's image (headless Chromium; the same
   # image and digest as the Makefile's e2e target). The image has Node but no Python, which the
   # content build needs.
@@ -197,6 +203,17 @@ jobs:
           for tag in $TAGS; do args+=(-t "$tag"); done
           docker build --pull --no-cache --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "${args[@]}" .
+
+      # Before it is pushed: no protected course's plaintext in any file of the image.
+      - name: No protected course in the image
+        shell: bash
+        env:
+          TAGS: ${{ steps.tags.outputs.tags }}
+        run: |
+          read -ra tags <<< "$TAGS"
+          id=$(docker create "${tags[0]}")
+          trap 'docker rm -f "$id" >/dev/null' EXIT
+          docker export "$id" | python3 -I scripts/check_packs.py --scan-tar -
 
       # The digest the registry gave the image: the deploy job pins the app to it.
       - name: Push

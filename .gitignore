@@ -7,3 +7,5 @@ __pycache__/
 e2e/test-results/
 app/public/config.json
 app/src/markup.css
+# Plaintext of protected courses (docs/DESIGN-protected-courses.md): never committed
+private/

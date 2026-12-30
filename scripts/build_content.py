@@ -53,6 +53,11 @@ An exam's formatShare in course.json ({"i-iii": 0.6}) caps the questions of an a
 (app/src/exam.js); the build checks that the pool can fill the exam within it. A question's format
 label reaches the app as its `format` field.
 With --inline-figures (make offline) external figures become data: URLs inside data.json.
+Visibility (course.json "visibility"): "public", "signed-in" or {"groups": [...]}. Only public
+courses are built into data.json, so only they reach the bundle; content/courses/ holds no other.
+A protected course is built with --pack <course folder> <out.json> (scripts/packs.mjs pack, which
+encrypts the result): the same validation, its figures inlined, nothing written into the app, the
+README or dist/ (docs/DESIGN-protected-courses.md).
 The counts in README.md (lessons, questions, figures per course) are written between marker lines by
 the build (scripts/course_summary.py); with --check it fails instead when README.md is out of date.
 """
@@ -65,7 +70,9 @@ import cue_rule  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # --inline-figures (make offline): external figures as data: URLs, so the single file needs no folder.
-INLINE_FIGURES = '--inline-figures' in sys.argv[1:]
+INLINE_FIGURES = '--inline-figures' in sys.argv[1:] or '--pack' in sys.argv[1:]
+# Who may see a course: everyone, every signed-in person, or the members of some groups.
+GROUP = re.compile(r'^[\w.-]{1,64}$')
 # The options a format:i-iii question chooses five of, in this order: which statements follow.
 I_III_OPTIONS = ['nur I', 'nur II', 'nur III', 'nur I und II', 'nur I und III', 'nur II und III', 'I, II und III', 'keine der drei']
 # "+ " at the start of a line continues the field above; inside a field the break is kept as this
@@ -508,11 +515,12 @@ def read_lessons(course_dir, course_id, catalog, errors):
                     if c and not all(re.match(r'https?://', url) for url in (c['page'], c.get('license_url') or 'https://')):
                         errors.append(f'lesson {key}: figure {name}: source page and licence URL must be http(s) links')
                     if c and external.exists():
-                        target = ROOT/'app/public/figures'/course_id
-                        target.mkdir(parents=True, exist_ok=True)
-                        shutil.copy(external, target/external.name)
-                        src = f'./figures/{course_id}/{external.name}'
                         if INLINE_FIGURES: src = f'data:{MIME[external.suffix]};base64,{base64.b64encode(external.read_bytes()).decode()}'
+                        else:
+                            target = ROOT/'app/public/figures'/course_id
+                            target.mkdir(parents=True, exist_ok=True)
+                            shutil.copy(external, target/external.name)
+                            src = f'./figures/{course_id}/{external.name}'
                         lesson['figures'].append(dict(src=src, file=external.relative_to(ROOT).as_posix(), caption=caption,
                                                       credit=f"{c['title'].rsplit('.', 1)[0]}: {c['author']}, {c['license']}, via Wikimedia Commons",
                                                       link=c['page'], license=c['license'], licenseLink=c.get('license_url', ''), after=after))
@@ -581,6 +589,15 @@ def check_facts(f):
     return errors
 
 
+def visibility_errors(visibility):
+    """What is wrong with a course's visibility: "public", "signed-in" or {"groups": [names]}."""
+    if visibility in ('public', 'signed-in'): return []
+    if isinstance(visibility, dict) and set(visibility) == {'groups'} and isinstance(visibility['groups'], list) \
+            and 0 < len(visibility['groups']) <= 20 and all(isinstance(g, str) and GROUP.match(g) for g in visibility['groups']):
+        return []
+    return [f'visibility must be "public", "signed-in" or {{"groups": [names]}}, not {json.dumps(visibility)}']
+
+
 def build(course_dir, raise_floors=False):
     course = json.loads((course_dir/'course.json').read_text(encoding='utf8'))
     print(f"== course {course['id']} ==")
@@ -588,7 +605,7 @@ def build(course_dir, raise_floors=False):
     for line in (course_dir/'catalog.tsv').read_text(encoding='utf8').splitlines():
         key, subject, section, topic = line.split('\t')
         catalog[key] = dict(subject=subject, section=section, topic=topic)
-    errors = []
+    errors = visibility_errors(course.get('visibility'))
     subjects = {s['name']: s for s in course['subjects']}
     for key, entry in catalog.items():
         if entry['subject'] not in subjects: errors.append(f'{key}: subject {entry["subject"]!r} not in course.json')
@@ -649,8 +666,31 @@ def build(course_dir, raise_floors=False):
     return built, report, summary
 
 
+def pack(course_dir, out):
+    """Builds one protected course into out (JSON) for scripts/packs.mjs, which encrypts it."""
+    result = build(course_dir)
+    if result is None: return 1
+    course = result[0]
+    if course['visibility'] == 'public':
+        print(f'{course["id"]}: a public course belongs in content/courses/, not in a pack'); return 1
+    pathlib.Path(out).write_text(json.dumps(course, ensure_ascii=False), encoding='utf8')
+    print('OK ->', out)
+    return 0
+
+
 if __name__ == '__main__':
-    results = [build(d, '--ratchet' in sys.argv[1:]) for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
+    if '--pack' in sys.argv[1:]:
+        at = sys.argv.index('--pack')
+        sys.exit(pack(pathlib.Path(sys.argv[at + 1]), sys.argv[at + 2]))
+    dirs = [d for d in sorted((ROOT/'content/courses').iterdir()) if (d/'course.json').exists()]
+    # Only public courses reach the bundle: a protected one is a pack (content/packs/). Checked
+    # before anything is built, so none of its figures is copied into the app.
+    hidden = [d.name for d in dirs if json.loads((d/'course.json').read_text(encoding='utf8')).get('visibility') != 'public']
+    if hidden:
+        print(f'not public: {", ".join(hidden)}. content/courses/ holds public courses only; a protected course is '
+              'written in private/courses/<id>/ and packed (node scripts/packs.mjs pack <id>, docs/DESIGN-protected-courses.md)')
+        sys.exit(1)
+    results = [build(d, '--ratchet' in sys.argv[1:]) for d in dirs]
     if None in results: sys.exit(1)
     courses, reports = [c for c, _, _ in results], [r for _, r, _ in results if r]
     stale = course_summary.update(ROOT/'README.md', {c['id']: s for c, _, s in results}, '--check' in sys.argv[1:])

@@ -1,0 +1,13 @@
+{
+  "courses": [
+    {
+      "id": "fixture-protected",
+      "visibility": {
+        "groups": [
+          "testers"
+        ]
+      },
+      "canary": "29099efb760fad95ea802b8748c98414"
+    }
+  ]
+}

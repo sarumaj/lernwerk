@@ -1,0 +1,27 @@
+#L1
+I L1-a1b2c3
+Q Alle Kreise sind Figuren, und k ist ein Kreis. Was folgt?
+A* k ist eine Figur.
+B k ist kein Kreis.
+C Alle Figuren sind Kreise.
+D Nichts folgt.
+E k ist keine Figur.
+L Aus „Alle A sind B“ und „k ist A“ folgt „k ist B“.
+b Das widerspricht der Voraussetzung.
+c Das ist die Umkehrung, die nicht folgt.
+d Es folgt sehr wohl etwas: k ist eine Figur.
+e Das widerspricht dem gültigen Schluss.
+
+#L1
+I L1-d4e5f6
+Q Alle Hunde bellen, und Bello bellt. Was folgt sicher?
+A Bello ist ein Hund.
+B Bello ist keine Katze.
+C* Über Bellos Art folgt nichts.
+D Alle Bellenden sind Hunde.
+E Bello bellt nicht.
+L Aus „Alle A sind B“ und „x ist B“ folgt nichts über A.
+a Das wäre der Fehlschluss von der Folgerung auf die Voraussetzung.
+b Auch das folgt nicht aus den Voraussetzungen.
+d Das ist die Umkehrung der ersten Voraussetzung.
+e Das widerspricht der zweiten Voraussetzung.

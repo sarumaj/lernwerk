@@ -1,0 +1,3 @@
+# TEST ONLY: the identity of the test course's pack (fixture-protected.age), public on purpose.
+# Never a recipient of a real pack, never a server's key (scripts/check_packs.py refuses it in content/packs).
+AGE-SECRET-KEY-18083PKEZG2GR56GKVQDNMGA3JHAR8N0D07HXZEU0KE8YRDP9UW2QN3S0HM

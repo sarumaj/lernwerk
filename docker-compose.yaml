@@ -34,6 +34,10 @@ services:
       OIDC_AUDIENCE: ${OIDC_AUDIENCE:-}
       OIDC_SCOPE: ${OIDC_SCOPE:-}
       OIDC_GROUPS_CLAIM: ${OIDC_GROUPS_CLAIM:-}
+      # Protected courses (docs/DESIGN-protected-courses.md): the server's age identity, a secret
+      # of the deployment; without one only the public courses are served.
+      COURSE_PACKS_KEY: ${COURSE_PACKS_KEY:-}
+      COURSE_PACKS_KEY_FILE: ${COURSE_PACKS_KEY_FILE:-}
     volumes:
       # The progress of every person: belongs in the host's backup.
       - ${LERNWERK_DATA_DIR:-lernwerk-data}:/data

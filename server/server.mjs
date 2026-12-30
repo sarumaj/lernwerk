@@ -11,12 +11,18 @@
 // AUTH_HEADER_USER, AUTH_HEADER_NAME, AUTH_HEADER_GROUPS, LOGOUT_URL, AUTH_OPTIONAL (true: the
 // proxy lets everyone see the app and signs in /api/ alone, so visitors learn as guests); for OIDC
 // OIDC_ISSUER, OIDC_AUDIENCE, OIDC_CLIENT_ID, PUBLIC_URL (the app's URL, the redirect URI),
-// OIDC_SCOPE, OIDC_GROUPS_CLAIM; ADMIN_GROUP (`admins`; members may read everyone's progress and
+// OIDC_SCOPE, OIDC_GROUPS_CLAIM; COURSE_PACKS_DIR (content/packs: the protected courses' encrypted
+// packs) and COURSE_PACKS_KEY or COURSE_PACKS_KEY_FILE (the server's age identity; without one the
+// public courses alone are served); ADMIN_GROUP (`admins`; members may read everyone's progress and
 // delete data); CORS_ORIGIN only if the app is served from another origin (not recommended).
 //
 //   GET    /api/me                              the signed-in person { id, name, admin }
 //   GET    /api/login                           back to the app (../), once the proxy signed the person in
 //   DELETE /api/me                              delete all of one's data
+//   GET    /api/courses                         the protected courses the person may see (list)
+//   GET    /api/courses/<id>                    one of them, built (404 for anyone else)
+//   GET    /api/courses/<id>/files/<path>       its study sheets (PDF)
+//   GET    /api/offline                         the offline file: the app with the person's courses
 //   GET    /api/progress/<course>               { rev, state } (404: nothing stored)
 //   PUT    /api/progress/<course>  { rev, state }  stores if rev is current, else 409 with the current copy
 //   DELETE /api/progress/<course>
@@ -31,6 +37,7 @@ import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { AuthError, fromEnv } from './auth.mjs'
+import { loadPacks, mayRead, packKey, served, summary } from './packs.mjs'
 import { storage } from './storage.mjs'
 import { staticApp } from './static.mjs'
 import { normalize } from '../app/src/progress.js'
@@ -51,14 +58,14 @@ function limiter(perMinute) {
 }
 
 /** Builds the request handler for /api/* and /healthz; returns false for other paths (served elsewhere). */
-export function createApi({ auth, store, courses, corsOrigin = '', log = console }) {
+export function createApi({ auth, store, courses, packs = new Map(), appDir = '', corsOrigin = '', log = console }) {
   const perPerson = limiter(600), perAddress = limiter(120)
   return async function api(req, res) {
     auth?.scrub?.(req)
     const url = new URL(req.url, 'http://x')
+    const cors = corsOrigin ? { 'Access-Control-Allow-Origin': corsOrigin, 'Access-Control-Allow-Headers': 'Authorization, Content-Type, X-Lernwerk-Profile', 'Access-Control-Allow-Methods': 'GET, PUT, DELETE', Vary: 'Origin' } : {}
     const send = (code, body) => {
-      const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }
-      if (corsOrigin) Object.assign(headers, { 'Access-Control-Allow-Origin': corsOrigin, 'Access-Control-Allow-Headers': 'Authorization, Content-Type, X-Lernwerk-Profile', 'Access-Control-Allow-Methods': 'GET, PUT, DELETE', Vary: 'Origin' })
+      const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...cors }
       res.writeHead(code, headers)
       res.end(body === undefined ? '' : JSON.stringify(body))
       return true
@@ -77,7 +84,10 @@ export function createApi({ auth, store, courses, corsOrigin = '', log = console
       if (!perPerson(person.key)) return send(429, { error: 'too many requests' })
       const parts = url.pathname.split('/').slice(2)      // after /api/
       const at = (method, ...pattern) => req.method === method && parts.length === pattern.length && pattern.every((p, i) => p === '*' || p === parts[i])
-      const courseOk = (c) => COURSE.test(c) && courses.includes(c)
+      // A course progress may be stored for: a public one of the build, or a protected one the
+      // person may see (admins: every one).
+      const courseOk = (c) => COURSE.test(c) && (courses.includes(c) || (packs.has(c) && mayRead(packs.get(c).visibility, person)))
+      const visible = [...packs.values()].filter((p) => mayRead(p.visibility, person))
 
       if (at('GET', 'me')) return send(200, { id: person.id, name: person.name, admin: person.admin })
       // The app's sign-in link: the proxy signs the person in on the way here (an API path, which it
@@ -88,6 +98,22 @@ export function createApi({ auth, store, courses, corsOrigin = '', log = console
       const claimed = req.headers['x-lernwerk-profile']
       if (!claimed) return send(400, { error: 'X-Lernwerk-Profile missing' })
       if (claimed !== person.id) return send(409, { error: 'user changed' })
+      // A protected course is answered only to whom may see it; to everyone else it does not exist.
+      if (parts[0] === 'courses' && req.method === 'GET') {
+        const pack = parts[1] && packs.get(parts[1])
+        if (parts.length === 1) return send(200, visible.map(summary))
+        if (!pack || !mayRead(pack.visibility, person)) return send(404, { error: 'unknown course' })
+        if (parts.length === 2) return send(200, served(pack))
+        const name = parts.slice(3).join('/')
+        if (parts[2] === 'files' && Object.hasOwn(pack.files, name)) {
+          const body = Buffer.from(pack.files[name], 'base64')
+          res.writeHead(200, { 'Content-Type': 'application/pdf', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff', ...cors })
+          res.end(body)
+          return true
+        }
+        return send(404, { error: 'unknown file' })
+      }
+      if (at('GET', 'offline')) return offline(res, appDir, person, visible, log, cors)
       if (at('DELETE', 'me')) { await store.removePerson(person.key); return send(200, { ok: true }) }
 
       if (parts[0] === 'progress' && parts.length === 2) {
@@ -131,6 +157,33 @@ export function createApi({ auth, store, courses, corsOrigin = '', log = console
       return res.headersSent ? true : send(500, { error: 'internal error' })
     }
   }
+}
+
+/**
+ * The offline file of one person: the app's page (public courses only) with the protected courses
+ * they may see added as data, which the app reads at start (course.js), and a line naming them and
+ * the date, in the file and shown in the app. Nothing in it they could not open in the app anyway.
+ */
+async function offline(res, appDir, person, visible, log, cors) {
+  let html
+  try { html = readFileSync(path.join(appDir, 'index.html'), 'utf8') } catch { res.writeHead(404).end(); return true }
+  const at = new Date().toISOString()
+  // Without the study sheets: they stay behind the API.
+  const extra = { exportedFor: person.name, exportedAt: at, courses: visible.map((p) => ({ ...served(p), files: [] })) }
+  // As data, never as script: "<" cannot end the element, and the CSP does not apply to it.
+  const data = JSON.stringify(extra).replace(/</g, '\\u003c')
+  // Letters, digits and a few signs; no "--", so the name cannot end the comment.
+  const who = person.name.replace(/[^\p{L}\p{N} ._@'-]+/gu, ' ').replace(/-{2,}/g, '-').trim()
+  const mark = `<!-- Lernwerk offline copy for ${who} (${person.id}), ${at} -->\n`
+  // Right after the charset (which must stay in the first 1024 bytes of a file opened locally),
+  // before the inlined bundle; a function, so the text goes in literally ($ in it is no pattern).
+  const at1 = /<meta charset="utf-8">\n?/i.test(html) ? /<meta charset="utf-8">\n?/i : /<head>\n?/i
+  const body = Buffer.from(html.replace(at1, (m) => `${m.trimEnd()}\n${mark}<script type="application/json" id="lernwerk-extra">${data}</script>\n`))
+  log.info(`offline: ${person.id} downloaded the offline file with ${visible.length} protected course(s)`)
+  res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': body.length, 'Cache-Control': 'private, no-store', 'X-Content-Type-Options': 'nosniff', ...cors,
+    'Content-Disposition': `attachment; filename="lernwerk-offline-${at.slice(0, 10)}.html"` })
+  res.end(body)
+  return true
 }
 
 /** The JSON body (bytes collected and decoded once), 'too large', or null if it is not JSON. */
@@ -178,13 +231,16 @@ export function configFromEnv(env, { readFile } = {}) {
   if (env.AUTH_OPTIONAL === 'true' && auth?.mode !== 'header') throw new Error('AUTH_OPTIONAL=true needs AUTH_MODE=header')
   if (auth?.mode === 'oidc' && (!env.OIDC_CLIENT_ID || !env.PUBLIC_URL)) throw new Error('AUTH_MODE=oidc needs OIDC_CLIENT_ID and PUBLIC_URL for the app')
   return { auth, courses, dataDir: env.DATA_DIR || path.join(here, 'data'), appDir,
+    packsDir: env.COURSE_PACKS_DIR || path.join(here, '../content/packs'),
     port: Number(env.PORT || 8080), corsOrigin: env.CORS_ORIGIN || '' }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const cfg = configFromEnv(process.env)
-  const api = createApi({ auth: cfg.auth, store: storage(cfg.dataDir), courses: cfg.courses, corsOrigin: cfg.corsOrigin })
+  const packs = cfg.auth ? await loadPacks(cfg.packsDir, await packKey(process.env)) : new Map()
+  for (const id of packs.keys()) if (cfg.courses.includes(id)) throw new Error(`pack ${id}: a public course of the build has the same id`)
+  const api = createApi({ auth: cfg.auth, store: storage(cfg.dataDir), courses: cfg.courses, packs, appDir: cfg.appDir, corsOrigin: cfg.corsOrigin })
   const app = staticApp({ dir: cfg.appDir, mode: cfg.auth?.mode, env: process.env })
   http.createServer(async (req, res) => { if (!(await api(req, res))) await app(req, res) })
-    .listen(cfg.port, () => console.log(`Lernwerk API on port ${cfg.port}, auth ${cfg.auth ? cfg.auth.mode : 'none'}, courses ${cfg.courses.join(', ') || '-'}`))
+    .listen(cfg.port, () => console.log(`Lernwerk API on port ${cfg.port}, auth ${cfg.auth ? cfg.auth.mode : 'none'}, courses ${cfg.courses.join(', ') || '-'}, protected ${packs.size}`))
 }

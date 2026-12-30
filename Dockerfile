@@ -13,6 +13,8 @@ RUN npm ci --prefix scripts/markup --no-audit --no-fund
 COPY scripts/ scripts/
 COPY content/ content/
 RUN mkdir -p app/src app/public && python3 -I scripts/build_content.py
+# The protected courses' packs alone (ciphertext), for the server; their index stays out.
+RUN mkdir -p /packs && find content/packs -maxdepth 1 -name '*.age' -exec cp {} /packs/ \;
 
 # ---- app: the single-file bundle --------------------------------------------------------------
 FROM docker.io/library/node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS app
@@ -51,6 +53,10 @@ COPY server/package.json server/package-lock.json server/
 RUN cd server && npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force
 COPY server/*.mjs server/
 COPY app/src/progress.js app/src/progress.js
+# The protected courses' packs: ciphertext, as public as the repository; the server decrypts them
+# with COURSE_PACKS_KEY(_FILE), a secret of the deployment (docs/DESIGN-protected-courses.md).
+# Only the packs: their index (the canaries the image is checked for) is in no layer.
+COPY --from=content /packs/ content/packs/
 COPY --from=pdf /src/dist/app/ dist/app/
 RUN mkdir -p /data && chown node:node /data
 ENV NODE_ENV=production \
