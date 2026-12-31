@@ -150,31 +150,31 @@ e Der Text spricht vom zweiten Kontakt mit demselben Erreger.
 
 #MN1
 I MN1-5
-X Bei intensiver Belastung bildet der Muskel aus Glucose mehr Pyruvat, als seine Mitochondrien verarbeiten können. Der Überschuss wird zu Laktat umgewandelt und ins Blut abgegeben. Die Leber nimmt Laktat auf und baut daraus unter Verbrauch von ATP wieder Glucose auf, die sie ins Blut abgibt. Auch das Herz und wenig beanspruchte Muskeln nehmen Laktat auf; sie wandeln es in Pyruvat zurück und verbrennen es in ihren Mitochondrien.
+X Bei intensiver Belastung bildet der Muskel aus Glucose mehr Pyruvat, als seine Mitochondrien verarbeiten können. Der Überschuss wird zu Lactat umgewandelt und ins Blut abgegeben. Die Leber nimmt Lactat auf und baut daraus unter Verbrauch von ATP wieder Glucose auf, die sie ins Blut abgibt. Auch das Herz und wenig beanspruchte Muskeln nehmen Lactat auf; sie wandeln es in Pyruvat zurück und verbrennen es in ihren Mitochondrien.
 Q Welche Aussage lässt sich aus dem Text ableiten?
-A Laktat ist ein Abfallstoff, den der Körper nur über die Niere ausscheiden kann.
-B Die Leber gewinnt beim Aufbau von Glucose aus Laktat ATP.
-C Das Herz gibt bei Belastung Laktat ab, das der Muskel verbrennt.
-D* Das Herz kann Laktat als Brennstoff nutzen.
-E Laktat entsteht in den Mitochondrien des Muskels.
-L Das Herz nimmt Laktat auf, wandelt es in Pyruvat um und verbrennt es in den Mitochondrien.
-a Der Text beschreibt, dass Leber, Herz und Muskeln Laktat weiterverwerten; die Niere kommt nicht vor.
-b Der Aufbau von Glucose aus Laktat verbraucht ATP.
-c Laut Text nimmt das Herz Laktat auf; abgegeben wird es vom stark arbeitenden Muskel.
-e Laktat entsteht aus dem Pyruvat, das die Mitochondrien nicht mehr verarbeiten können.
+A Lactat ist ein Abfallstoff, den der Körper nur über die Niere ausscheiden kann.
+B Die Leber gewinnt beim Aufbau von Glucose aus Lactat ATP.
+C Das Herz gibt bei Belastung Lactat ab, das der Muskel verbrennt.
+D* Das Herz kann Lactat als Brennstoff nutzen.
+E Lactat entsteht in den Mitochondrien des Muskels.
+L Das Herz nimmt Lactat auf, wandelt es in Pyruvat um und verbrennt es in den Mitochondrien.
+a Der Text beschreibt, dass Leber, Herz und Muskeln Lactat weiterverwerten; die Niere kommt nicht vor.
+b Der Aufbau von Glucose aus Lactat verbraucht ATP.
+c Laut Text nimmt das Herz Lactat auf; abgegeben wird es vom stark arbeitenden Muskel.
+e Lactat entsteht aus dem Pyruvat, das die Mitochondrien nicht mehr verarbeiten können.
 
 #MN3
 I MN3-3
-X Für eine Muskelkontraktion wird ATP gespalten. Der Vorrat an ATP reicht nur für ein bis zwei Sekunden. In den ersten Sekunden einer maximalen Belastung wird ATP aus Kreatinphosphat nachgebildet: Ein Enzym überträgt dessen Phosphatgruppe auf ADP. Sauerstoff ist dafür nicht nötig, und es entsteht kein Laktat. Der Vorrat an Kreatinphosphat ist nach etwa zehn Sekunden weitgehend verbraucht. In der Erholung wird er wieder aufgefüllt, und zwar nur mit ATP aus der Zellatmung.
+X Für eine Muskelkontraktion wird ATP gespalten. Der Vorrat an ATP reicht nur für ein bis zwei Sekunden. In den ersten Sekunden einer maximalen Belastung wird ATP aus Kreatinphosphat nachgebildet: Ein Enzym überträgt dessen Phosphatgruppe auf ADP. Sauerstoff ist dafür nicht nötig, und es entsteht kein Lactat. Der Vorrat an Kreatinphosphat ist nach etwa zehn Sekunden weitgehend verbraucht. In der Erholung wird er wieder aufgefüllt, und zwar nur mit ATP aus der Zellatmung.
 Q Welche Aussage lässt sich aus dem Text ableiten?
 A Ein 100-Meter-Sprint (etwa zehn Sekunden) wird überwiegend durch Zellatmung gedeckt.
-B Kreatinphosphat wird unter Bildung von Laktat gespalten.
+B Kreatinphosphat wird unter Bildung von Lactat gespalten.
 C Kreatinphosphat liefert die Energie direkt an die Myosinköpfe.
 D Ohne Sauerstoff kann aus Kreatinphosphat kein ATP nachgebildet werden.
 E* Das Auffüllen des Kreatinphosphats nach der Belastung setzt Zellatmung voraus.
 L Der Text sagt, dass der Vorrat in der Erholung nur mit ATP aus der Zellatmung aufgefüllt wird; ohne Zellatmung wird er also nicht aufgefüllt.
 a Für die ersten rund zehn Sekunden nennt der Text das Kreatinphosphat als Quelle.
-b Laut Text entsteht dabei kein Laktat.
+b Laut Text entsteht dabei kein Lactat.
 c Die Phosphatgruppe wird auf ADP übertragen; gespalten wird bei der Kontraktion ATP.
 d Sauerstoff ist für diesen Schritt ausdrücklich nicht nötig.
 
@@ -437,7 +437,7 @@ e II ist ableitbar. Wer II streicht, übersieht, dass der Text die Antwort an di
 #MN3
 I MN3-b661bd
 Y format:i-iii source:ai-checked
-X Der Muskel gewinnt Energie für die Kontraktion aus ATP, das bei der Arbeit zu ADP abgebaut wird. Der Vorrat an ATP im Muskel reicht nur für wenige Sekunden. Kreatinphosphat kann seinen Phosphatrest sehr schnell auf ADP übertragen und so ATP zurückbilden; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. Danach stammt das ATP vor allem aus dem Abbau von Glucose. Ohne Sauerstoff wird Glucose nur bis zum Laktat abgebaut; das liefert schnell, aber wenig ATP. Mit Sauerstoff wird Glucose in den Mitochondrien vollständig abgebaut; das liefert viel mehr ATP je Glucose, ist aber langsamer. In der Erholungspause wird Kreatinphosphat mit ATP aus dem Abbau mit Sauerstoff wieder aufgefüllt; je weniger Sauerstoff dabei zur Verfügung steht, desto langsamer geht das.
+X Der Muskel gewinnt Energie für die Kontraktion aus ATP, das bei der Arbeit zu ADP abgebaut wird. Der Vorrat an ATP im Muskel reicht nur für wenige Sekunden. Kreatinphosphat kann seinen Phosphatrest sehr schnell auf ADP übertragen und so ATP zurückbilden; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. Danach stammt das ATP vor allem aus dem Abbau von Glucose. Ohne Sauerstoff wird Glucose nur bis zum Lactat abgebaut; das liefert schnell, aber wenig ATP. Mit Sauerstoff wird Glucose in den Mitochondrien vollständig abgebaut; das liefert viel mehr ATP je Glucose, ist aber langsamer. In der Erholungspause wird Kreatinphosphat mit ATP aus dem Abbau mit Sauerstoff wieder aufgefüllt; je weniger Sauerstoff dabei zur Verfügung steht, desto langsamer geht das.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
 S In den ersten Sekunden eines Sprints trägt Kreatinphosphat dazu bei, ATP zurückzubilden.
 S Der Abbau ohne Sauerstoff liefert je Glucose weniger ATP als der Abbau mit Sauerstoff.
@@ -447,7 +447,7 @@ B nur I und III
 C nur II und III
 D* I, II und III
 E keine der drei
-L I ist ableitbar: Der ATP-Vorrat reicht laut Text nur für wenige Sekunden, und Kreatinphosphat bildet ATP sehr schnell zurück; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. II ist ableitbar: Der Text sagt, dass der Abbau bis zum Laktat wenig, der vollständige Abbau viel mehr ATP je Glucose liefert. III ist ableitbar: Laut Text wird Kreatinphosphat umso langsamer aufgefüllt, je weniger Sauerstoff zur Verfügung steht. Ableitbar sind also alle drei Aussagen.
+L I ist ableitbar: Der ATP-Vorrat reicht laut Text nur für wenige Sekunden, und Kreatinphosphat bildet ATP sehr schnell zurück; sein Vorrat reicht für etwa zehn Sekunden maximaler Arbeit. II ist ableitbar: Der Text sagt, dass der Abbau bis zum Lactat wenig, der vollständige Abbau viel mehr ATP je Glucose liefert. III ist ableitbar: Laut Text wird Kreatinphosphat umso langsamer aufgefüllt, je weniger Sauerstoff zur Verfügung steht. Ableitbar sind also alle drei Aussagen.
 a III ist ableitbar. Wer III streicht, übersieht den letzten Satz, der das Auffüllen an den Sauerstoff bindet.
 b II ist ableitbar. Wer II streicht, verwechselt Geschwindigkeit und Ausbeute: Schneller heißt hier nicht ergiebiger.
 c I ist ableitbar. Wer I streicht, übersieht, dass der Text dem Kreatinphosphat gerade die ersten Sekunden maximaler Arbeit zuschreibt.
@@ -665,20 +665,20 @@ e II ist ableitbar. Wer II streicht, verbindet die Schädigung der Fasern nicht 
 #MN3
 I MN3-613de2
 Y format:i-iii source:ai-checked
-X Arbeitet ein Muskel sehr intensiv, baut er Glucose teilweise ohne Sauerstoff ab, und es entsteht Laktat. Laktat ist kein reines Abfallprodukt. Es gelangt ins Blut und wird von anderen Geweben aufgenommen: Herzmuskel und weniger stark beanspruchte Skelettmuskeln verwerten es mit Sauerstoff zur Energiegewinnung. Die Leber baut aus Laktat wieder Glucose auf, die über das Blut zu den Muskeln zurückkehren kann. Der Blutlaktatwert ergibt sich daraus, wie viel Laktat in das Blut gelangt und wie viel daraus aufgenommen wird. Bei leichter Belastung halten sich beide die Waage; erst wenn die Bildung die Aufnahme übersteigt, steigt der Wert an. Auch in Ruhe ist immer etwas Laktat im Blut.
+X Arbeitet ein Muskel sehr intensiv, baut er Glucose teilweise ohne Sauerstoff ab, und es entsteht Lactat. Lactat ist kein reines Abfallprodukt. Es gelangt ins Blut und wird von anderen Geweben aufgenommen: Herzmuskel und weniger stark beanspruchte Skelettmuskeln verwerten es mit Sauerstoff zur Energiegewinnung. Die Leber baut aus Lactat wieder Glucose auf, die über das Blut zu den Muskeln zurückkehren kann. Der Blutlactatwert ergibt sich daraus, wie viel Lactat in das Blut gelangt und wie viel daraus aufgenommen wird. Bei leichter Belastung halten sich beide die Waage; erst wenn die Bildung die Aufnahme übersteigt, steigt der Wert an. Auch in Ruhe ist immer etwas Lactat im Blut.
 Q Welche der folgenden Aussagen lassen sich aus dem Text ableiten?
-S Ein gleichbleibender Blutlaktatwert schließt nicht aus, dass die Muskeln Laktat bilden.
-S Das Herz kann Laktat aus der arbeitenden Beinmuskulatur als Energiequelle nutzen.
-S Die Leber baut Laktat zu Kohlendioxid und Wasser ab.
+S Ein gleichbleibender Blutlactatwert schließt nicht aus, dass die Muskeln Lactat bilden.
+S Das Herz kann Lactat aus der arbeitenden Beinmuskulatur als Energiequelle nutzen.
+S Die Leber baut Lactat zu Kohlendioxid und Wasser ab.
 A nur I
 B nur II
 C* nur I und II
 D nur I und III
 E I, II und III
-L I ist ableitbar: Laut Text halten sich bei leichter Belastung Bildung und Aufnahme die Waage; der Wert bleibt gleich, obwohl Laktat entsteht. II ist ableitbar: Laktat gelangt ins Blut, und der Herzmuskel verwertet es laut Text mit Sauerstoff. III ist nicht ableitbar: Für die Leber nennt der Text den Aufbau von Glucose aus Laktat, keinen Abbau zu Kohlendioxid und Wasser; die Verwertung mit Sauerstoff schreibt er Herz und Skelettmuskeln zu. Ableitbar sind also I und II.
-a II ist ableitbar. Wer II streicht, hält Laktat für ein reines Abfallprodukt, was der Text ausdrücklich verneint.
+L I ist ableitbar: Laut Text halten sich bei leichter Belastung Bildung und Aufnahme die Waage; der Wert bleibt gleich, obwohl Lactat entsteht. II ist ableitbar: Lactat gelangt ins Blut, und der Herzmuskel verwertet es laut Text mit Sauerstoff. III ist nicht ableitbar: Für die Leber nennt der Text den Aufbau von Glucose aus Lactat, keinen Abbau zu Kohlendioxid und Wasser; die Verwertung mit Sauerstoff schreibt er Herz und Skelettmuskeln zu. Ableitbar sind also I und II.
+a II ist ableitbar. Wer II streicht, hält Lactat für ein reines Abfallprodukt, was der Text ausdrücklich verneint.
 b I ist ableitbar. Wer I streicht, setzt den Blutwert mit der Bildung gleich und übersieht die Aufnahme.
-d II ist ableitbar. Wer II streicht, hält Laktat für ein reines Abfallprodukt, was der Text ausdrücklich verneint. III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rolle der Leber mit der des Herzens.
+d II ist ableitbar. Wer II streicht, hält Lactat für ein reines Abfallprodukt, was der Text ausdrücklich verneint. III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rolle der Leber mit der des Herzens.
 e III ist nicht ableitbar. Wer III mitzählt, verwechselt die Rolle der Leber mit der des Herzens.
 
 #MN2

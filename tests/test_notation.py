@@ -51,6 +51,16 @@ class Notation(unittest.TestCase):
         self.assertEqual(found('- Kurs-Nr. 5, „x“ und A_ allein, ^ allein, ein Gruß _hervorgehoben_'), [])
 
 
+class PlainFields(unittest.TestCase):
+    def test_tips_and_titles_without_math_renderer_take_no_unicode_formulas(self):
+        course = {'subjects': [{'name': 'Chemie', 'tips': ['Ein Mol sind etwa 6 · 10²³ Teilchen.', 'Ganz in Worten.']}]}
+        out = notation_rule.plain_findings(course, 'BM4\tBiologie\tStoffwechsel\tElektronen durch NAD⁺\nBM5\tBiologie\tS\tNAD\n')
+        self.assertEqual(len(out), 2)
+        self.assertTrue(out[0].startswith('course.json subjects[0].tips[0]:'), out[0])
+        self.assertTrue(out[1].startswith('catalog.tsv:1:'), out[1])
+        self.assertEqual(notation_rule.plain_findings({'note': 'Δ und · sind keine Formelzeichen'}, ''), [])
+
+
 class Figures(unittest.TestCase):
     def test_required_subjects_fail_others_warn(self):
         catalog = {'P1': dict(subject='Physik'), 'P2': dict(subject='Physik'), 'B1': dict(subject='Biologie')}

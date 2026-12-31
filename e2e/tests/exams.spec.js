@@ -60,7 +60,8 @@ test('the Text simulation takes whole passages only, with time for every questio
   await openCourse(page)
   // Draw until one simulation holds a passage of more than five questions (each draw has one with
   // about 61 %); every draw is checked on the way. The simulation's link opens its start card.
-  for (let draw = 0; ; draw++) {
+  let six = false
+  for (let draw = 0; draw < 16 && !six; draw++) {
     await page.goto(`/#/c/${course.id}/exam/${encodeURIComponent(exam.name)}`)
     await page.getByRole('button', { name: 'Start the simulation' }).click()
     const head = page.getByText(/^Question 1 of \d+ · \d+ open$/)
@@ -80,13 +81,11 @@ test('the Text simulation takes whole passages only, with time for every questio
     }
     for (const [title, count] of drawn) expect(count, title).toBe(passageSizes.get(title))
     expect([...drawn.values()].reduce((a, b) => a + b, 0)).toBe(n)
-    if ([...drawn.values()].some((count) => count > 5) || draw >= 15) {
-      expect(draw, 'no draw held a passage of six').toBeLessThan(15)
-      break
-    }
+    six = [...drawn.values()].some((count) => count > 5)
     await page.getByRole('button', { name: 'Hand in' }).click()
     await expect(page.getByRole('heading', { name: 'Result of the simulation' })).toBeVisible()
   }
+  expect(six, 'no draw of 16 held a passage of six').toBe(true)
 })
 
 test('an exam is handed in by itself when its time is up', async ({ page }) => {
@@ -126,7 +125,7 @@ test('a complete test day runs every step in order, with the break, and is evalu
   await openCourse(page)
   await simulations(page).getByRole('button', { name: 'Full test day under exam conditions' }).click()
   await expect(page.getByRole('heading', { name: 'Test day under exam conditions' })).toBeVisible()
-  await page.getByRole('button', { name: /^Start test day/ }).click()
+  await page.getByRole('button', { name: /^Start test day \(at least \d+ h \d+ min\)$/ }).click()
   const groups = []
   let drawn = 0
   for (const step of course.testDay) {

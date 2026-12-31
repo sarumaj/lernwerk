@@ -2415,7 +2415,7 @@ P In der Biochemie sieht man selten freie Ionen, und trotzdem sind viele Stoffwe
 = Zusammenhänge und was der TMS fragt
 - Oxidationszahlen als Werkzeug zum Erkennen und Zählen: Lektion „Oxidationszahlen“; Ausgleichen in saurer und alkalischer Lösung ausführlich: Lektion „Reaktionsgleichungen aufstellen und ausgleichen“; Mengen berechnen: Lektion „Stöchiometrisch rechnen“
 - Wer welchen Partner oxidieren kann: Lektion „Spannungsreihe“; räumlich getrennte Halbreaktionen und Strom: Lektion „Galvanisches Element“
-- Stoffwechsel: Lektion „Elektronenübertragung durch $\ce{NAD+}$“ und Lektion „Atmungskette“; die Elektronen der Nährstoffe laufen über $\ce{NADH}$ bis zum Sauerstoff
+- Stoffwechsel: Lektion „Elektronenübertragung durch NAD“ und Lektion „Atmungskette“; die Elektronen der Nährstoffe laufen über $\ce{NADH}$ bis zum Sauerstoff
 - Rosten: Eisen gibt Elektronen an Sauerstoff ab (vereinfacht $\ce{4 Fe + 3 O2 -> 2 Fe2O3}$, Fe von 0 auf +3; echter Rost enthält zusätzlich Wasser, als wasserhaltige Eisenoxide und Eisenoxidhydroxide)
 - Desinfektion: $\ce{H2O2}$ und Chlor töten Keime, weil sie als starke Oxidationsmittel deren Moleküle oxidieren
 - Typische Aufgaben: das Oxidationsmittel oder Reduktionsmittel benennen; die Zahl der übertragenen Elektronen angeben; eine Gleichung über die Elektronenbilanz ausgleichen; aus einer Redoxgleichung ausrechnen, wie viel von einem Stoff mit einer gegebenen Menge des anderen reagiert; eine Stoffwechselreaktion mit $\ce{NADH}$ als Oxidation oder Reduktion einordnen
@@ -3181,7 +3181,7 @@ P Wird ein Alkohol oxidiert, entsteht eine C=O-Gruppe. Dafür müssen zwei H-Ato
 - Sekundärer Alkohol → Keton, nicht weiter (Propan-2-ol → Propanon)
 - Tertiärer Alkohol: keine Oxidation ohne Spaltung einer C–C-Bindung
 - Oxidationszahl des C-Atoms mit der Gruppe: primärer Alkohol −1, Aldehyd +1, Carbonsäure +3; sekundärer Alkohol 0, Keton +2; Methanol −2, Methanal 0, Methansäure +2, $\ce{CO2}$ +4 (Lektion „Oxidationszahlen“)
-- Im Labor oxidieren Kaliumdichromat (orange $\ce{Cr2O7^2-}$ wird grün, $\ce{Cr^3+}$), Kaliumpermanganat oder heißes Kupfer(II)-oxid; im Körper Dehydrogenasen mit $\ce{NAD+}$ (Lektion „Elektronenübertragung durch $\ce{NAD+}$“)
+- Im Labor oxidieren Kaliumdichromat (orange $\ce{Cr2O7^2-}$ wird grün, $\ce{Cr^3+}$), Kaliumpermanganat oder heißes Kupfer(II)-oxid; im Körper Dehydrogenasen mit $\ce{NAD+}$ (Lektion „Elektronenübertragung durch NAD“)
 - Die Umkehrung ist die Reduktion: Aldehyd → primärer Alkohol, Keton → sekundärer Alkohol (mit $\ce{H2}$ und Katalysator oder im Körper mit $\ce{NADH}$)
 - Wasserabspaltung aus einem Alkohol ist keine Oxidation, sondern eine Eliminierung; sie liefert ein Alken (Lektion „Alkane, Alkene, Alkine“)
 B c-oxidationsreihe.svg | Die Oxidationsreihe: Primäre Alkohole werden zum Aldehyd und weiter zur Carbonsäure oxidiert, sekundäre zum Keton, tertiäre gar nicht. Die Oxidationszahl des C-Atoms steigt bei jedem Schritt um 2.
@@ -3201,7 +3201,7 @@ P Das C-Atom der Carbonylgruppe ist positiv teilgeladen. Das O-Atom einer Hydrox
 - Ein Halbacetal kann sich wieder öffnen; darum zeigen Glucose und andere Zucker mit freier Halbacetal-Gruppe die Fehling-Probe
 B c-halbacetal.svg | Ein Alkohol addiert an eine Aldehydgruppe: Es entsteht ein Halbacetal mit OH und O–R am selben C-Atom. Liegen beide Gruppen im selben Molekül, schließt sich ein Ring.
 = Zusammenhänge und was der TMS fragt
-- Alkoholabbau in der Leber: Die Alkoholdehydrogenase oxidiert Ethanol mit $\ce{NAD+}$ zu Ethanal, die Aldehyddehydrogenase Ethanal zu Essigsäure (Acetat); in beiden Schritten wird $\ce{NAD+}$ zu $\ce{NADH}$ reduziert (Lektion „Elektronenübertragung durch $\ce{NAD+}$“)
+- Alkoholabbau in der Leber: Die Alkoholdehydrogenase oxidiert Ethanol mit $\ce{NAD+}$ zu Ethanal, die Aldehyddehydrogenase Ethanal zu Essigsäure (Acetat); in beiden Schritten wird $\ce{NAD+}$ zu $\ce{NADH}$ reduziert (Lektion „Elektronenübertragung durch NAD“)
 - Methanol ist so giftig, weil daraus auf demselben Weg Formaldehyd (Methanal) und Ameisensäure (Methansäure) entstehen; sie schädigen unter anderem den Sehnerv und säuern das Blut an
 - Aceton entsteht im Hungerstoffwechsel und bei entgleistem Diabetes durch Decarboxylierung des Ketonkörpers Acetoacetat (es zählt selbst zu den Ketonkörpern); man riecht es dann im Atem
 - Ringbildung der Zucker und reduzierende Zucker: Lektion „Kohlenhydrate“; Carbonsäuren als Ende der Reihe: Lektion „Carbonsäuren, Ester“; Redox und Oxidationszahlen: Lektionen „Redoxreaktionen“ und „Oxidationszahlen“

@@ -276,7 +276,7 @@ b = [axes(100, 320, 640, 70, 'Belastungsdauer bei maximalem Einsatz', 'Anteil an
      curve([(X(t), V(math.exp(-t / 9))) for t in ts], '#e03131'), curve([(X(t), V(.85 * (t / 28) * math.exp(1 - t / 28))) for t in ts], '#f59f00'), curve([(X(t), V(1 - math.exp(-t / 55))) for t in ts], '#1c7ed6')]
 for t, l in [(0, '0'), (10, '10 s'), (60, '1 min'), (120, '2 min'), (180, '3 min')]: b.append(f'<line x1="{X(t)}" y1="320" x2="{X(t)}" y2="326" stroke="{INK}" stroke-width="2"/>' + txt(X(t), 342, l, 'middle', 13))
 b += [txt(118, 62, 'Kreatinphosphat', 'start', 14, True, '#e03131'), txt(205, 112, 'anaerobe Glykolyse', 'start', 14, True, '#e67700'), txt(430, 96, 'aerob (Glucose, Fettsäuren)', 'start', 14, True, '#1c7ed6'),
-      txt(660, 140, 'Sprint 100 m:', 'start', 13, True), txt(660, 158, 'Kreatinphosphat', 'start', 13), txt(660, 200, '400 m:', 'start', 13, True), txt(660, 218, 'Glykolyse, Laktat', 'start', 13), txt(660, 260, 'ab etwa 2 min:', 'start', 13, True), txt(660, 278, 'überwiegend aerob', 'start', 13),
+      txt(660, 140, 'Sprint 100 m:', 'start', 13, True), txt(660, 158, 'Kreatinphosphat', 'start', 13), txt(660, 200, '400 m:', 'start', 13, True), txt(660, 218, 'Glykolyse, Lactat', 'start', 13), txt(660, 260, 'ab etwa 2 min:', 'start', 13, True), txt(660, 278, 'überwiegend aerob', 'start', 13),
       txt(100, 392, 'Schematische Darstellung; die Systeme arbeiten immer gleichzeitig, nur mit wechselndem Anteil.', 'start', 12)]
 (OUT/'energiesysteme.svg').write_text(svg(810, 404, b), encoding='utf8')
 
@@ -312,7 +312,7 @@ b = [txt(30, 36, 'Stammbaum einer autosomal-rezessiven Erkrankung', 'start', 15,
 # 17 DNA ladder
 FARB = {'A': '#ff8787', 'T': '#74c0fc', 'G': '#8ce99a', 'C': '#ffd43b'}
 b = [f'<rect x="120" y="70" width="18" height="290" rx="9" fill="#868e96"/><rect x="442" y="70" width="18" height="290" rx="9" fill="#868e96"/>',
-     txt(129, 56, "5'", 'middle', 15, True), txt(129, 384, "3'", 'middle', 15, True), txt(451, 56, "3'", 'middle', 15, True), txt(451, 384, "5'", 'middle', 15, True)]
+     txt(129, 56, '5′', 'middle', 15, True), txt(129, 384, '3′', 'middle', 15, True), txt(451, 56, '3′', 'middle', 15, True), txt(451, 384, '5′', 'middle', 15, True)]
 for i, (l, r) in enumerate(['AT', 'GC', 'TA', 'CG', 'AT', 'GC']):
     y = 92 + i * 46; n = 2 if l in 'AT' else 3
     b += [f'<rect x="138" y="{y-14}" width="128" height="28" rx="6" fill="{FARB[l]}" stroke="{INK}" stroke-width="2"/>' + txt(202, y + 5, {'A': 'Adenin', 'T': 'Thymin', 'G': 'Guanin', 'C': 'Cytosin'}[l], 'middle', 13, True),
@@ -320,17 +320,17 @@ for i, (l, r) in enumerate(['AT', 'GC', 'TA', 'CG', 'AT', 'GC']):
     for j in range(n): b.append(f'<line x1="270" y1="{y - 7 * (n - 1) / 2 + j * 7 - 0}" x2="310" y2="{y - 7 * (n - 1) / 2 + j * 7}" stroke="{INK}" stroke-width="2" stroke-dasharray="4 3"/>')
 b += [lab(129, 200, 96, 200, 'Rückgrat', 'end'), txt(96, 218, '(Zucker +', 'end', 13), txt(96, 236, 'Phosphat)', 'end', 13),
       txt(500, 110, 'A paart mit T: 2 Wasserstoffbrücken', 'start', 14, True), txt(500, 150, 'G paart mit C: 3 Wasserstoffbrücken', 'start', 14, True),
-      txt(500, 210, 'Die Stränge laufen gegenläufig', 'start', 14), txt(500, 230, "(antiparallel): 5'→3' und 3'→5'.", 'start', 14),
+      txt(500, 210, 'Die Stränge laufen gegenläufig', 'start', 14), txt(500, 230, '(antiparallel): 5′→3′ und 3′→5′.', 'start', 14),
       txt(500, 290, 'In der Zelle ist die Leiter zur', 'start', 14), txt(500, 310, 'Doppelhelix verdreht.', 'start', 14)]
 (OUT/'dna.svg').write_text(svg(810, 402, b), encoding='utf8')
 
 # 18 Protein biosynthesis
 b = [f'<ellipse cx="170" cy="150" rx="150" ry="112" fill="#e5dbff" stroke="{INK}" stroke-width="3" stroke-dasharray="9 4"/>', txt(170, 66, 'Zellkern', 'middle', 15, True),
-     txt(60, 112, 'DNA (Matrize)', 'start', 13), box(60, 120, 220, 36, "3'- TAC GGA -5'", '#d0ebff', 16), arrow(170, 158, 170, 190), txt(182, 180, 'Transkription', 'start', 13, True),
-     txt(60, 208, 'mRNA', 'start', 13), box(60, 214, 220, 36, "5'- AUG CCU -3'", '#ffe8cc', 16),
+     txt(60, 112, 'DNA (Matrize)', 'start', 13), box(60, 120, 220, 36, '3′- TAC GGA -5′', '#d0ebff', 16), arrow(170, 158, 170, 190), txt(182, 180, 'Transkription', 'start', 13, True),
+     txt(60, 208, 'mRNA', 'start', 13), box(60, 214, 220, 36, '5′- AUG CCU -3′', '#ffe8cc', 16),
      arrow(284, 232, 408, 232), txt(346, 222, 'durch die Kernpore', 'middle', 12),
      txt(560, 66, 'Zytoplasma: Ribosom', 'middle', 15, True), f'<ellipse cx="560" cy="250" rx="150" ry="46" fill="#ffd8a8" stroke="{INK}" stroke-width="2.5"/><ellipse cx="560" cy="196" rx="110" ry="34" fill="#ffe8cc" stroke="{INK}" stroke-width="2.5"/>',
-     box(450, 232, 220, 36, "5'- AUG CCU -3'", '#fff', 16), txt(505, 204, 'UAC', 'middle', 14, True), txt(615, 204, 'GGA', 'middle', 14, True), txt(560, 186, 'Anticodons der tRNA', 'middle', 12),
+     box(450, 232, 220, 36, '5′- AUG CCU -3′', '#fff', 16), txt(505, 204, '3′-UAC-5′', 'middle', 14, True), txt(615, 204, '3′-GGA-5′', 'middle', 14, True), txt(560, 186, 'Anticodons der tRNA', 'middle', 12),
      arrow(560, 158, 560, 124), txt(572, 146, 'Translation', 'start', 13, True),
      box(450, 84, 100, 36, 'Met', '#b2f2bb', 16), f'<line x1="550" y1="102" x2="570" y2="102" stroke="{INK}" stroke-width="3"/>', box(570, 84, 100, 36, 'Pro', '#b2f2bb', 16), txt(684, 106, '… Protein', 'start', 14),
      txt(40, 320, 'Transkription: DNA → mRNA (komplementär, U statt T).', 'start', 14), txt(40, 344, 'Translation: je 3 Basen (Codon) → 1 Aminosäure; AUG ist das Startcodon (Methionin).', 'start', 14)]
@@ -430,12 +430,17 @@ save('mizelle', 740, 330, b)
 # 26 Energy diagram with and without catalyst
 e0, e1 = 230, 320
 hill = lambda top: [(120 + t * 4.6, (e0 if t < 20 else e1 if t > 80 else None) or (e0 + (top - e0) * math.sin(math.pi * (t - 20) / 60) ** 1.0 if t <= 50 else e1 + (top - e1) * math.sin(math.pi * (t - 20) / 60))) for t in range(0, 101)]
-b = [axes(120, 370, 600, 50, 'Reaktionsverlauf', 'Energie', 40), curve(hill(80), PUR), curve(hill(150), GRN, 4, '9 6'),
-     txt(150, e0 - 12, 'Edukte', size=13, bold=True), txt(550, e1 - 12, 'Produkte', size=13, bold=True),
-     line(212, e0, 330, e0, GRY, 1.3, '5 5'), arrow(350, e0, 350, 84, 2), arrow(350, 84, 350, e0, 2), txt(132, 112, 'Aktivierungsenergie', 'start', 13, True), line(262, 116, 346, 150, INK, 1.4),
-     line(488, e0, 640, e0, GRY, 1.3, '5 5'), arrow(620, e0, 620, e1, 2), txt(632, 280, 'ΔH &lt; 0', 'start', 13, True),
-     line(650, 96, 680, 96, PUR, 4), txt(688, 101, 'ohne Katalysator', 'start', 13), line(650, 126, 680, 126, GRN, 4, '9 6'), txt(688, 131, 'mit Katalysator', 'start', 13)]
-save('energiediagramm', 830, 420, b)
+def energy_diagram(name, ylab, edukte, produkte, step, without, with_):
+    """The energy diagram with and without catalyst; chemistry labels it with ΔH, biology (an enzyme,
+    the equilibrium) with the free enthalpy G and ΔG."""
+    b = [axes(120, 370, 600, 50, 'Reaktionsverlauf', ylab, 40), curve(hill(80), PUR), curve(hill(150), GRN, 4, '9 6'),
+         txt(168, e0 - 12, edukte, size=13, bold=True), txt(550, e1 - 12, produkte, size=13, bold=True),
+         line(212, e0, 330, e0, GRY, 1.3, '5 5'), arrow(350, e0, 350, 84, 2), arrow(350, 84, 350, e0, 2), txt(132, 112, 'Aktivierungsenergie', 'start', 13, True), line(262, 116, 346, 150, INK, 1.4),
+         line(488, e0, 640, e0, GRY, 1.3, '5 5'), arrow(620, e0, 620, e1, 2), txt(632, 280, step, 'start', 13, True),
+         line(650, 96, 680, 96, PUR, 4), txt(688, 101, without, 'start', 13), line(650, 126, 680, 126, GRN, 4, '9 6'), txt(688, 131, with_, 'start', 13)]
+    save(name, 830, 420, b)
+energy_diagram('energiediagramm', 'Energie', 'Edukte', 'Produkte', 'ΔH &lt; 0', 'ohne Katalysator', 'mit Katalysator')
+energy_diagram('b-energiediagramm-enzym', 'freie Enthalpie G', 'Substrat', 'Produkt', 'ΔG &lt; 0', 'ohne Enzym', 'mit Enzym')
 
 # 27 Dilution series
 b = []
@@ -1062,9 +1067,9 @@ RED, BLU, GRY = '#e03131', '#1c7ed6', '#495057'
 b = [txt(30, 36, 'Replikationsgabel', 'start', 15, True),
      f'<polyline points="60,110 430,110 500,190 770,190" fill="none" stroke="{GRY}" stroke-width="6" stroke-linejoin="round"/>',
      f'<polyline points="60,290 430,290 500,210 770,210" fill="none" stroke="{GRY}" stroke-width="6" stroke-linejoin="round"/>',
-     txt(46, 116, "3'", 'end', 14, True), txt(46, 296, "5'", 'end', 14, True), txt(784, 196, "5'", 'start', 14, True), txt(784, 216, "3'", 'start', 14, True),
+     txt(46, 116, '3′', 'end', 14, True), txt(46, 296, '5′', 'end', 14, True), txt(784, 196, '5′', 'start', 14, True), txt(784, 216, '3′', 'start', 14, True),
      f'<line x1="70" y1="134" x2="412" y2="134" stroke="{BLU}" stroke-width="6"/>', f'<polygon points="424,134 410,126 410,142" fill="{BLU}"/>',
-     txt(64, 140, "5'", 'end', 13, True), txt(240, 158, 'Leitstrang: durchgehend, in Richtung der Gabel', 'middle', 13, True, BLU)]
+     txt(64, 140, '5′', 'end', 13, True), txt(240, 158, 'Leitstrang: durchgehend, in Richtung der Gabel', 'middle', 13, True, BLU)]
 for x0, x1 in ((420, 300), (290, 170), (160, 70)):
     b += [f'<line x1="{x0}" y1="266" x2="{x1 + 10}" y2="266" stroke="{BLU}" stroke-width="6"/>', f'<polygon points="{x1},266 {x1 + 14},258 {x1 + 14},274" fill="{BLU}"/>']
     if x0 > 200: b.append(f'<rect x="{x0 - 22}" y="259" width="22" height="14" fill="{RED}"/>')
@@ -8693,6 +8698,42 @@ fig_arith_b += [txt(20, 214, 'Ergänzen: 49 · 8 = (50 − 1) · 8   (anderer Ma
                 txt(48, fig_arith_Y2 + 4 * fig_arith_u2 + 5, '8', 'end', 14, True),
                 txt(60 + 50 * fig_arith_u2 + 14, fig_arith_Y2 + 4 * fig_arith_u2 + 5, '= 400 − 8 = 392', 'start', 15, True)]
 save('a-zerlegen-flaeche', 680, 384, fig_arith_b)
+
+# a-zaehlen-einschraenkungen: AP4W, the lesson's central idea: three questions first, then the two ways
+# to count with a restriction: the restricted place first (Beispiel 2: 5 · 8 · 7 · 6 = 1 680) or all minus
+# the forbidden ones (Beispiel 3: 8 · 7 = 56 Besetzungen als Raster, die 2 verbotenen markiert: 54)
+fig_arith_b = [txt(20, 32, 'Erst klären: zählen oder Wahrscheinlichkeit? Reihenfolge ja oder nein? Welche Einschränkung?', 'start', 13, True),
+               txt(20, 74, 'Weg 1: eingeschränkte Stelle zuerst', 'start', 15, True, fig_arith_DBLU),
+               txt(20, 96, 'Code aus 1 bis 9, keine Ziffer doppelt, erste ≥ 5', 'start', 13)]
+for fig_arith_i, (fig_arith_n, fig_arith_h) in enumerate(((5, '5 bis 9'), (8, 'übrig'), (7, 'übrig'), (6, 'übrig'))):
+    fig_arith_x = 30 + fig_arith_i * 74
+    fig_arith_b += [fig_arith_seg(fig_arith_x, 116, 56, 56, fig_arith_ORA if fig_arith_i == 0 else fig_arith_BLU, str(fig_arith_n), 22),
+                    txt(fig_arith_x + 28, 192, fig_arith_h, 'middle', 12, fig_arith_i == 0, fig_arith_DORA if fig_arith_i == 0 else fig_arith_DGR)]
+    if fig_arith_i: fig_arith_b.append(txt(fig_arith_x - 9, 150, '·', 'middle', 20, True))
+fig_arith_b += [txt(30, 226, '5 · 8 · 7 · 6 = 1 680', 'start', 16, True),
+                txt(30, 252, 'Die Stelle mit den wenigsten Möglichkeiten', 'start', 13, False, fig_arith_DGR),
+                txt(30, 270, 'wird zuerst besetzt, dann die freien.', 'start', 13, False, fig_arith_DGR)]
+# Weg 2: 8 x 8 grid, rows = Chef, columns = Co; the diagonal (one person, both posts) is impossible
+fig_arith_c, fig_arith_x0, fig_arith_y0 = 24, 452, 120
+fig_arith_b += [txt(372, 74, 'Weg 2: alle minus die verbotenen', 'start', 15, True, fig_arith_DORA),
+                txt(372, 96, '8 Trainer, Chef und Co; A und B nicht zusammen', 'start', 13),
+                txt(fig_arith_x0 + 4 * fig_arith_c, fig_arith_y0 - 6, 'Co-Trainer', 'middle', 12, True),
+                f'<text x="{fig_arith_x0 - 30}" y="{fig_arith_y0 + 4 * fig_arith_c}" text-anchor="middle" font-size="12" font-weight="800" fill="{INK}" transform="rotate(-90 {fig_arith_x0 - 30} {fig_arith_y0 + 4 * fig_arith_c})">Cheftrainer</text>']
+for fig_arith_r in range(8):
+    fig_arith_b.append(txt(fig_arith_x0 - 8, fig_arith_y0 + fig_arith_r * fig_arith_c + 16, 'ABCDEFGH'[fig_arith_r], 'middle', 11, True, fig_arith_DGR))
+    for fig_arith_k in range(8):
+        fig_arith_fill = fig_arith_GRY if fig_arith_r == fig_arith_k else '#ff8787' if {fig_arith_r, fig_arith_k} == {0, 1} else fig_arith_GRN
+        fig_arith_b.append(rect(fig_arith_x0 + fig_arith_k * fig_arith_c, fig_arith_y0 + fig_arith_r * fig_arith_c, fig_arith_c, fig_arith_c, fig_arith_fill, '#ffffff', 1.5, 2))
+for fig_arith_k in range(8):
+    fig_arith_b.append(txt(fig_arith_x0 + fig_arith_k * fig_arith_c + 12, fig_arith_y0 + 8 * fig_arith_c + 14, 'ABCDEFGH'[fig_arith_k], 'middle', 11, True, fig_arith_DGR))
+fig_arith_lx = fig_arith_x0 + 8 * fig_arith_c + 18
+fig_arith_b += [rect(fig_arith_lx, 128, 16, 16, fig_arith_GRN, INK, 1.2, 2), txt(fig_arith_lx + 22, 141, 'erlaubt', 'start', 12),
+                rect(fig_arith_lx, 154, 16, 16, '#ff8787', INK, 1.2, 2), txt(fig_arith_lx + 22, 167, 'verboten: AB, BA', 'start', 12),
+                rect(fig_arith_lx, 180, 16, 16, fig_arith_GRY, INK, 1.2, 2), txt(fig_arith_lx + 22, 193, 'unmöglich', 'start', 12),
+                txt(fig_arith_lx + 22, 209, '(eine Person,', 'start', 12), txt(fig_arith_lx + 22, 225, 'zwei Ämter)', 'start', 12),
+                txt(372, fig_arith_y0 + 8 * fig_arith_c + 46, '8 · 7 = 56 Besetzungen, 2 verboten: 56 − 2 = 54', 'start', 15, True),
+                txt(372, fig_arith_y0 + 8 * fig_arith_c + 68, 'Falsch: 56 − 1 (nur eine Reihenfolge abgezogen)', 'start', 13, False, '#c92a2a')]
+save('a-zaehlen-einschraenkungen', 800, 420, fig_arith_b)
 
 # fig, rest
 # ---------------------------------------------------------------- Quanti, Fakten lernen, Strategie, group rest (QF2, QF3, FL1, FL2, FL3, ST2, ST3, ST4)

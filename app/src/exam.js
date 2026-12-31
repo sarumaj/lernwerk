@@ -29,18 +29,23 @@ export function drawExam(exam, pool, subjectOf, shuffle) {
   }
   if (exam.kind === 'grouped') {
     // A passage that mixes formats can make one random order fail where another fits: a few tries.
+    // The last one takes the order of the content build's check (fewest capped questions first, file
+    // order among equals), so a pool the build accepts is always filled within the caps.
     const ids = [...new Set(pool.map((q) => q.passage))]
+    const capped = (id) => pool.filter((q) => q.passage === id && q.format in shares).length
+    const LAST = 20
     for (let attempt = 0; ; attempt++) {
       out.length = 0
       for (const f in used) delete used[f]
-      const passages = shuffle(ids).map((id) => pool.filter((q) => q.passage === id))
+      const order = attempt < LAST ? shuffle(ids) : [...ids].sort((a, b) => capped(a) - capped(b))
+      const passages = order.map((id) => pool.filter((q) => q.passage === id))
       const skipped = []
       for (const qs of passages) {
         if (out.length >= n) break
         if (fits(qs)) take(qs, out)
         else skipped.push(qs)
       }
-      if (out.length >= n || attempt >= 20) {
+      if (out.length >= n || attempt >= LAST) {
         for (const qs of skipped) if (out.length < n) out.push(...qs)
         return out
       }

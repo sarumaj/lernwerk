@@ -545,6 +545,7 @@ P Es gibt zwei Wege, Einschränkungen zu berücksichtigen. Der **direkte Weg**: 
 - Direkt: eingeschränkte Stelle zuerst, dann die übrigen; jede Stelle hat so viele Möglichkeiten, wie nach den vorigen Entscheidungen übrig sind
 - Alle minus verbotene: Gesamtzahl ohne Einschränkung, minus die Fälle, die gegen die Bedingung verstoßen. Prüfen, dass kein verbotener Fall doppelt abgezogen wird
 - „Mindestens ein …“ beim Zählen: alle minus „kein …“ (Zweierteams aus 4 Frauen und 3 Männern mit mindestens einem Mann: $\binom{7}{2} - \binom{4}{2} = 21 - 6 = 15$)
+B a-zaehlen-einschraenkungen.svg | Erst die drei Fragen klären, dann mit Einschränkung zählen: entweder die eingeschränkte Stelle zuerst besetzen (5 · 8 · 7 · 6 = 1 680, Beispiel 2) oder alle Besetzungen zählen und die verbotenen abziehen (8 · 7 = 56, beide Reihenfolgen von A und B verboten: 54, Beispiel 3).
 = Wahrscheinlichkeit in Textaufgaben
 - Laplace: günstige : mögliche Ergebnisse, aber nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Bei zwei Würfeln sind das die 36 geordneten Paare, nicht die 11 Augensummen
 - Bei zwei Würfeln hilft die 6 × 6-Tafel: Summe $s$ hat für $s = 2$ bis 7 genau $s - 1$ Paare, für $s = 7$ bis 12 genau $13 - s$ Paare (Summe 7: 6 Paare, Summe 10: 3 Paare)

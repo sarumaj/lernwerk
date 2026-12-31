@@ -575,8 +575,9 @@ def check_format_shares(course, catalog, questions):
     format per draw, app/src/exam.js) must name a format the course uses and leave enough other
     questions (whole passages for a grouped exam, which may take it past count; the cap then
     counts the questions drawn) to fill the exam without breaking the cap. The check fills
-    greedily, fewest capped questions first: exact for one capped format, cautious for several (it
-    may refuse a pool that some other choice of passages could fill)."""
+    greedily, fewest capped questions first, file order among equals. That is cautious: it may refuse
+    a pool that another choice of passages could fill, but a pool it accepts the app can always fill,
+    because the app's last attempt draws in the same order (app/src/exam.js)."""
     errors = []
     for exam in course['exams']:
         shares = exam.get('formatShare')
