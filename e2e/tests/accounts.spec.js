@@ -94,7 +94,7 @@ test('a tab loaded for one person does not save into another person\'s account',
   const a = await device(browser, unique('anna'))
   await a.context.setExtraHTTPHeaders(as(unique('ben')).extraHTTPHeaders)   // the proxy's session changed
   await practise(a.page, 1)
-  await expect(a.page.getByText('Someone else is signed in now')).toBeVisible({ timeout: 10_000 })
+  await expect(a.page.locator('.sync-note').getByText('Someone else is signed in now')).toBeVisible({ timeout: 10_000 })
   await a.context.close()
 })
 
@@ -167,8 +167,9 @@ test('the privacy note and deleting one\'s data', async ({ browser }) => {
   await d.page.locator('.tabsbar').getByRole('button', { name: 'More' }).click()
   await expect(d.page.getByRole('heading', { name: 'Privacy' })).toBeVisible()
   await expect(d.page.getByText(/stored on this app’s server under your account/)).toBeVisible()
-  await d.page.getByRole('button', { name: 'Delete my data' }).click()       // confirm and alert are accepted; the page reloads
-  await d.page.waitForEvent('load')
+  // Confirm and alert are accepted; the page reloads. Waited for from before the click: the cached
+  // loader can finish the reload before the click's promise resolves.
+  await Promise.all([d.page.waitForEvent('load'), d.page.getByRole('button', { name: 'Delete my data' }).click()])
   await expect(d.page.locator('.tabsbar')).toBeVisible()                    // the open course is remembered
   await d.page.locator('.tabsbar').getByRole('button', { name: 'Progress' }).click()
   await expect(worked(d.page)).toHaveText('0')

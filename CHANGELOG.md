@@ -8,6 +8,10 @@ Unreleased section.
 
 ## Unreleased
 
+- **app:** a calmer header: one right-aligned row on every width; the sync state is an icon chip
+  (synced, syncing, offline, a problem) with its text as tooltip and name; name, language, settings and
+  sign-out sit in an account panel behind the avatar; on a phone the search is an icon that opens the field.
+
 ## 0.4.0 - 2026-12-31
 
 The TMSnat course is complete: every concept of every task group is taught in full, every question can be

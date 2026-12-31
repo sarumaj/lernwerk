@@ -51,13 +51,41 @@ button.mini { padding: 4px 10px; font-size: .8rem; border-radius: 10px; box-shad
 .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 14px; } .row.tight { margin: 0 0 8px; }
 
 /* Header and navigation */
-.top { display: flex; align-items: center; gap: 10px; padding: 14px 0; flex-wrap: wrap; }
-.brand { all: unset; cursor: pointer; font-weight: 900; font-size: 1.3rem; letter-spacing: -.02em; }
+/* One row, never wrapped: brand, the middle (course, search; it gives way first), the end (music
+   where it plays, sync state, account; right-aligned). The end's controls share one height (--ctl),
+   outline, radius and shadow. Language, settings and signing in or out are in the account panel. */
+.top { --ctl: 2.25rem; position: relative; display: flex; align-items: center; gap: 10px; padding: 14px 0; }
+.brand { all: unset; flex: none; cursor: pointer; font-weight: 900; font-size: 1.3rem; letter-spacing: -.02em; }
+.brand:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; border-radius: 8px; }
 .brand span { background: var(--sun); color: #1c1642; padding: 0 6px; margin-left: 2px; border-radius: 8px; border: 2px solid var(--edge); display: inline-block; transform: rotate(-3deg); }
-.course-switch { padding: 6px 12px; border-radius: 99px; font-size: .9rem; } .course-switch i { font-style: normal; opacity: .6; }
-.profile { display: flex; align-items: center; gap: 8px; }
-.avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--course); color: #fff; display: grid; place-items: center; font-weight: 900; border: 2.5px solid var(--edge); }
+/* The middle keeps its narrowest size (course switch, search at 7rem): the name gives way instead, so nothing overlaps. */
+.top-mid { flex: 1 20 auto; display: flex; align-items: center; gap: 10px; }
+.top-mid .search { flex: 0 1 17rem; min-width: 7rem; } .top-mid .search input { width: 100%; height: var(--ctl); padding: 4px 12px; border-radius: 12px; }
+.top-end { flex: 0 1 auto; min-width: 0; margin-left: auto; display: flex; align-items: center; gap: 8px; } .top-end > *, .profile > * { flex: none; }
+/* Only the name gives way once the search is at its narrowest. */
+.top-end > .profile, .account-toggle, .account-toggle .profile-name { flex: 0 1 auto; min-width: 0; }
+.course-switch { flex: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; height: var(--ctl); padding: 0 12px; border-radius: 99px; font-size: .9rem; }
+.course-switch i { font-style: normal; opacity: .6; }
+.top button:not(.brand, .account-panel button) { box-shadow: 2px 2px 0 var(--edge); }
+.top button:not(.brand, .account-panel button):hover:not(:disabled) { box-shadow: 3px 3px 0 var(--edge); }
+.top-end button.mini, .top-end .sync-state, .top-end .music-toggle, .account-toggle, .search-toggle, .search-close { height: var(--ctl); border-radius: 12px; }
+.icon { width: 1.15rem; height: 1.15rem; flex: none; display: block; }
+.profile { position: relative; display: flex; align-items: center; gap: 8px; }
+.avatar { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--course); color: #fff; display: grid; place-items: center; font-weight: 900; font-size: .85rem; border: 2px solid var(--edge); }
 .profile-name { font-weight: 800; font-size: .9rem; max-width: 12ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 0 6px 0 4px; }
+.account-toggle .icon { width: 1rem; height: 1rem; opacity: .7; transition: transform .15s; } .account-toggle.open .icon { transform: rotate(180deg); }
+.account-btn { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.account-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: min(17rem, calc(100vw - 32px)); display: grid; gap: 6px; padding: 12px;
+  background: var(--card); color: var(--ink); border: 3px solid var(--edge); border-radius: 16px; box-shadow: 5px 5px 0 var(--edge); }
+.account-who { display: flex; align-items: center; gap: 10px; margin: 0 0 4px; padding-bottom: 10px; border-bottom: 2.5px dashed var(--soft); min-width: 0; }
+.account-who .avatar { width: 2.4rem; height: 2.4rem; font-size: 1.1rem; }
+.account-who > span:last-child { display: grid; min-width: 0; } .account-who b { overflow-wrap: anywhere; } .account-who small { font-size: .8rem; line-height: 1.3; }
+.account-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 700; padding: 4px 2px; }
+.account-item { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 8px 10px; border-radius: 12px; border-width: 0; box-shadow: none; background: transparent; }
+.account-item:hover:not(:disabled) { background: var(--soft); transform: none; box-shadow: none; }
+.account-item:active:not(:disabled) { transform: none; box-shadow: none; }
+.search-toggle, .search-close { display: none; place-items: center; padding: 0; width: var(--ctl); }
 .tabsbar { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
 .tabsbar button { border-radius: 99px; padding: 7px 14px; font-size: .92rem; display: flex; gap: 6px; align-items: center; }
 .tabsbar button.on { background: var(--course); color: #fff; }
@@ -66,7 +94,8 @@ button.mini { padding: 4px 10px; font-size: .8rem; border-radius: 10px; box-shad
   .tabsbar button { flex: 1; flex-direction: column; gap: 0; border: 0; box-shadow: none; background: none; font-size: .68rem; padding: 4px 0; border-radius: 12px; color: var(--muted); }
   .tabsbar button span { font-size: 1.25rem; line-height: 1.2; } .tabsbar button.on { background: var(--soft); color: var(--ink); }
   .tabsbar button:hover:not(:disabled), .tabsbar button:active:not(:disabled) { transform: none; box-shadow: none; }
-  .profile-name { display: none; } h1 { font-size: 1.35rem; } :root { font-size: 16px; }
+  .profile-name { display: none; } .account-btn { padding: 4px 7px; } .account-btn .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  h1 { font-size: 1.35rem; } :root { font-size: 16px; }
 }
 
 /* Cards */
@@ -239,8 +268,10 @@ figure svg, figure img { width: 100%; height: auto; display: block; } .credit { 
 table.testday-table { width: 100%; border-collapse: collapse; margin: 10px 0; } table.testday-table td, table.testday-table th { text-align: left; padding: 8px 6px; border-bottom: 2px dashed var(--soft); } table.testday-table td:not(:first-child), table.testday-table th:not(:first-child) { text-align: right; white-space: nowrap; }
 
 /* Language switch, question material (passage, stimulus, chart, table), fact learning */
-.lang { display: inline-flex; border: 2px solid var(--ink); border-radius: 999px; overflow: hidden; margin-right: 8px; }
+.lang { display: inline-flex; border: 2.5px solid var(--edge); border-radius: 12px; overflow: hidden; background: var(--card); box-shadow: 2px 2px 0 var(--edge); }
 .lang button { border: 0; border-radius: 0; box-shadow: none; padding: 3px 9px; font-size: .78rem; font-weight: 800; background: transparent; color: inherit; }
+.lang button:hover:not(:disabled), .lang button:active:not(:disabled) { transform: none; box-shadow: none; }
+.lang button:focus-visible { outline-offset: -3px; }
 .lang button.on { background: var(--ink); color: var(--card); }
 .passage { border: 2px solid var(--ink); border-radius: 14px; padding: 12px 16px; margin: 10px 0 14px; max-height: 46vh; overflow: auto; background: color-mix(in srgb, var(--card) 88%, var(--ink) 4%); }
 .passage h3 { margin: 0 0 6px; } .passage p { margin: 0 0 .7em; line-height: 1.55; }
@@ -254,8 +285,18 @@ table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text
 .facts-table { width: 100%; border-collapse: collapse; font-size: 1rem; } .facts-table td { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); padding: 7px 8px; }
 .facts-table tr.gap td { border-bottom: 0; height: 12px; padding: 0; } .facts-table td:first-child { font-weight: 800; }
 .facts-table td:nth-child(2) { white-space: nowrap; }
-.sync-state { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 2px solid currentColor; font-weight: 800; font-size: .8rem; margin-right: .4rem; }
-.sync-state.synced { color: #12a15f; } .sync-state.offline { color: #868e96; } .sync-state.error, .sync-state.unsaved, .sync-state.user-changed { color: #d6336c; }
+/* The sync state: a chip shaped like the header's buttons, told apart by icon and colour. */
+.sync-state { flex: none; display: inline-grid; place-items: center; width: var(--ctl, 2.1rem); height: var(--ctl, 2.1rem); border: 2.5px solid var(--edge); border-radius: 12px;
+  box-shadow: 2px 2px 0 var(--edge); background: var(--soft); color: var(--muted); cursor: default; }
+.sync-state { position: relative; }
+.sync-state:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.sync-state:focus-visible::after { content: attr(data-tip); position: absolute; z-index: 30; right: 0; top: calc(100% + 8px); width: max-content; max-width: min(18rem, 80vw);
+  padding: 6px 10px; border: 2.5px solid var(--edge); border-radius: 10px; background: var(--card); color: var(--ink); font-size: .8rem; font-weight: 700; box-shadow: 3px 3px 0 var(--edge); }
+.sync-state.synced { background: var(--ok-soft); color: var(--ok); }
+.sync-state.error, .sync-state.unsaved, .sync-state.user-changed, .sync-state.deleted, .sync-state.expired { background: var(--no-soft); color: var(--no); }
+.sync-state.busy .icon { animation: sync-busy 1.2s ease-in-out infinite; }
+@keyframes sync-busy { 50% { transform: translateY(-2px); opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .sync-state.busy .icon { animation: none; } }
 .sync-note { margin: .5rem 1rem 0; }
 .learners { list-style: none; padding: 0; } .learners li { padding: .6rem 0; border-bottom: 1px dashed #ccc; }
 /* The admin's restore: the preview per person and course, the typed confirmation. */
@@ -267,7 +308,7 @@ table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text
 .restore-confirm input { font: inherit; border: 2.5px solid var(--edge); border-radius: 10px; padding: 6px 10px; background: var(--card); color: var(--ink); }
 /* Background music (Music.jsx): a button in the header with a small panel below it. */
 .music { position: relative; }
-.music-toggle { display: inline-flex; align-items: center; gap: 4px; min-width: 2.6rem; justify-content: center; font-size: 1.05rem; }
+.music-toggle { display: inline-flex; align-items: center; gap: 4px; min-width: var(--ctl, 2.6rem); justify-content: center; font-size: 1rem; padding: 0 10px; box-shadow: 2px 2px 0 var(--edge); }
 .music-toggle.playing { background: var(--sun); color: #1c1642; }
 .music .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: .8rem; }
 .music .eq i { width: 3px; height: 100%; background: currentColor; border-radius: 1px; transform-origin: bottom; animation: eq 1.1s ease-in-out infinite; }
@@ -282,8 +323,22 @@ table.data th, table.data td { border: 1.5px solid #222; padding: 6px 12px; text
 .music-source button { flex: 1; }
 .music-source button.on { background: var(--course); color: #fff; }
 .music-muted { font-size: .85rem; font-weight: 700; color: var(--muted); }
+/* Where the bar is too narrow for it, the note why the music pauses takes a line of its own below it. */
+@media (max-width: 900px) { .top:has(.music-muted) { flex-wrap: wrap; row-gap: 4px; } .top-end > .music-muted { order: 2; flex-basis: 100%; text-align: right; } }
 .music-credits { padding-left: 1.4rem; display: grid; gap: 6px; }
 @media (max-width: 520px) { .music { position: static; } .music-panel { left: 0; right: 0; width: auto; top: 100%; } .top { position: relative; } }
+/* Phone: the course switch keeps its icon, the search is an icon that opens the field over the bar
+   (on the search page the field takes a row of its own), and the gaps narrow. */
+@media (max-width: 520px) {
+  .top { gap: 6px; } .top-mid, .top-end, .profile { gap: 6px; }
+  .course-switch { padding: 0 8px; } .course-switch .course-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .top-mid .search { flex: none; min-width: 0; margin-left: auto; } .music .eq { display: none; }
+  .search:not(.here):not(.open) input { display: none; } .search:not(.here):not(.open) .search-toggle { display: grid; }
+  .search.open:not(.here) { position: absolute; z-index: 25; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex; gap: 6px; background: var(--bg); padding: 4px 0; }
+  .search.open:not(.here) input { flex: 1; min-width: 0; } .search.open:not(.here) .search-close { display: grid; }
+  .top:has(.search.here) { flex-wrap: wrap; row-gap: 10px; } .top:has(.search.here) .top-mid { order: 1; flex-basis: 100%; } .top-mid .search.here { flex: 1 1 auto; }
+  .profile { position: static; } .account-panel { top: calc(100% - 4px); }
+}
 @media (prefers-reduced-motion: reduce) { .music .eq i { animation: none; transform: scaleY(.6); } }
 
 /* Share links: the button on a protected course's card, the dialog, the list, the note in a shared course */

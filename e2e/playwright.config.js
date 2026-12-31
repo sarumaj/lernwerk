@@ -24,9 +24,9 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /accounts|public|protected|share/ },
+    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /accounts|public|protected|share|header/ },
     { name: 'phone', use: { ...devices['Pixel 7'] }, testMatch: /smoke/ },
-    { name: 'accounts', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4174' }, testMatch: /accounts|protected|share/ },
+    { name: 'accounts', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4174' }, testMatch: /accounts|protected|share|header/ },
     { name: 'public', use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:4175' }, testMatch: /public|smoke|learn|exams/ },
   ],
   webServer: [
