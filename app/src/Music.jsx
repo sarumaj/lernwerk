@@ -6,8 +6,8 @@ import { audioContext, hasAudio, hold as holdContext, onDuck } from './audio.js'
 
 // The optional background music, from one of two sources: the tracks the app server lists in
 // /music/tracks.json (server/music.mjs), played by one audio element; or lo-fi generated in the
-// browser (lofi.js, lofiEngine.js), played in the app's AudioContext (audio.js, shared with Mito's
-// sounds), which needs no server and works in the offline file too. Both are made at the first press of play. Off until the learner
+// browser (lofi.js, lofiEngine.js), played in the app's AudioContext (audio.js), which needs no
+// server and works in the offline file too. Both are made at the first press of play. Off until the learner
 // presses play, never started by itself (also not after a reload); it plays in lessons and free
 // practice only and pauses everywhere else (music.js). Without either source (no list and no
 // Web Audio) the control is not shown.
@@ -24,7 +24,7 @@ let attempt = 0               // the latest play() call: an older one's failure 
 let ownPauses = 0             // pause events the player caused itself (a view without music, a new track)
 let ctx = null                // the shared AudioContext; the generator's volume, its gate, its dip under Mito and its player
 let master = null
-let gate = null               // closed while the generator is paused: Mito may run the context meanwhile
+let gate = null               // closed while the generator is paused
 let dip = null
 let lofi = null
 let undip = 0
@@ -81,9 +81,8 @@ const generatorWanted = () => state.wanted && mode === 'play' && state.source ==
 
 /**
  * Brings the generator in line with what is wanted: holding the context and planning ahead, or
- * idle with its gate closed, letting the context go (suspended unless Mito speaks: the notes wait,
- * planned in the context's own time; while Mito speaks over a paused song, its time runs on and
- * the song resumes that much later in its course, a few seconds at most). Run again at each change of the context's state, so a resume
+ * idle with its gate closed, letting the context go (suspended: the notes wait, planned in the
+ * context's own time). Run again at each change of the context's state, so a resume
  * that ends after a pause, or a pause after a resume, is undone.
  */
 function syncGenerator() {

@@ -1,0 +1,68 @@
+{
+  "engine": {
+    "name": "Piper",
+    "package": "piper-tts",
+    "version": "1.9.3",
+    "url": "https://github.com/OHF-Voice/piper1-gpl"
+  },
+  "voices": {
+    "de": {
+      "id": "de_DE-thorsten-medium",
+      "speaker": "Thorsten Müller (Thorsten-Voice)",
+      "dataset": "Thorsten-Voice",
+      "datasetUrl": "https://github.com/thorstenMueller/Thorsten-Voice",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelCard": "https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/MODEL_CARD",
+      "training": "fine-tuned from the rdh base model (nl_BE, CC0)",
+      "model": {
+        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx",
+        "sha256": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f"
+      },
+      "config": {
+        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx.json",
+        "sha256": "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9"
+      },
+      "synthesis": {},
+      "say": {
+        "ATP": "A-T-P",
+        "NAD⁺": "N-A-D plus",
+        "°C": "Grad Celsius",
+        "3′": "3-Strich",
+        "5′": "5-Strich"
+      },
+      "character": {
+        "pitch": 1.8,
+        "formant": 1.14
+      }
+    },
+    "en": {
+      "id": "en_US-ljspeech-high",
+      "speaker": "Linda Johnson (LJ Speech, LibriVox readings)",
+      "dataset": "The LJ Speech Dataset",
+      "datasetUrl": "https://keithito.com/LJ-Speech-Dataset/",
+      "license": "Public domain",
+      "licenseUrl": "https://keithito.com/LJ-Speech-Dataset/",
+      "modelCard": "https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/MODEL_CARD",
+      "training": "trained from scratch on LJ Speech (Bryce Beattie)",
+      "model": {
+        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx",
+        "sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a"
+      },
+      "config": {
+        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json",
+        "sha256": "7e1f4634af596d83cca997fb7a931ba80b70f8a316a2655ee69c55365e0ace14"
+      },
+      "synthesis": {},
+      "character": {
+        "pitch": 1.08,
+        "formant": 1.08
+      },
+      "say": {
+        "NAD⁺": "N A D plus",
+        "°C": "degrees Celsius"
+      }
+    }
+  },
+  "encoding": "opus 24k voip 48 kHz + aac 32k 24 kHz, loudnorm I=-18 LRA=7 TP=-2, v1"
+}

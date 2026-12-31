@@ -1,29 +1,32 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { t } from './i18n.js'
+import { getLang, t } from './i18n.js'
 import { K } from './course.js'
 import { TALK, CELEBRATE, gate, pickIndex, sideOf } from './mito.js'
-import { setSoundOn, silence, speak, unlock } from './mitoAudio.js'
+import { DEFAULT_VOLUME, isSpeaking, onVoice, setVoice, silence, speak, unlock } from './mitoAudio.js'
 
 // Mito, the mascot: a mitochondrion with a headband. Other components report events through say();
 // what may be shown when is decided in mito.js.
 const listeners = new Set()
 
 // Mito's own settings on this device (not part of the synced progress): how much it talks, whether
-// it makes sounds (off by default), the corner it sits in, the day of the last greeting and the time of the last spontaneous line (so the
-// rate limit holds across reloads and tabs).
+// it speaks (off by default; stored as sound before the voice was spoken) and how loud, the corner
+// it sits in, the day of the last greeting and the time of the last spontaneous line (so the rate
+// limit holds across reloads and tabs).
 const PREFS = 'lernwerk:mito'
 const SIDES = ['left', 'right']
 const readPrefs = () => {
   let p = {}
   try { p = JSON.parse(localStorage.getItem(PREFS)) || {} } catch { /* private mode or damaged */ }
   return {
-    talk: TALK.includes(p.talk) ? p.talk : 'normal', sound: p.sound === 'on' ? 'on' : 'off', side: SIDES.includes(p.side) ? p.side : 'right',
+    talk: TALK.includes(p.talk) ? p.talk : 'normal', voice: (p.voice ?? p.sound) === 'on' ? 'on' : 'off',
+    volume: Number.isFinite(p.volume) ? Math.min(1, Math.max(0, p.volume)) : DEFAULT_VOLUME, side: SIDES.includes(p.side) ? p.side : 'right',
     seen: Number.isInteger(p.seen) ? p.seen : null, spokeAt: Number.isFinite(p.spokeAt) ? p.spokeAt : 0,
   }
 }
 let prefs = readPrefs()
-const prefListeners = new Set([(p) => setSoundOn(p.sound === 'on')])
-setSoundOn(prefs.sound === 'on')
+const applyVoice = (p) => setVoice({ on: p.voice === 'on', volume: p.volume })
+const prefListeners = new Set([applyVoice])
+applyVoice(prefs)
 export const getPrefs = () => prefs
 /** Calls fn after every change of Mito's settings (also from another tab); returns the unsubscribe function. */
 export const onPrefs = (fn) => { prefListeners.add(fn); return () => prefListeners.delete(fn) }
@@ -54,6 +57,9 @@ const still = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matc
 
 const MOUTH = { idle: 'M52 68 q9 6 18 0', happy: 'M50 65 q11 13 22 0', party: 'M50 64 q11 16 22 0 z', oops: 'M54 72 q8 -7 16 0', think: 'M56 69 h12', sleep: 'M58 70 q3 3 6 0' }
 const CLOSED = (x) => `M${x - 8} 53 q8 6 16 0`
+/** The mouth while Mito speaks, open by k (0 shut … 1 wide), following the line's loudness. */
+const TALKING = (k) => `M51 67 q10 ${(2 + 12 * k).toFixed(1)} 20 0 q-10 ${(-1 - 3 * k).toFixed(1)} -20 0 z`
+const STEPS = 5
 
 export default function Mascot({ active }) {
   const [msg, setMsg] = useState(null)
@@ -66,6 +72,7 @@ export default function Mascot({ active }) {
   const [waking, setWaking] = useState(false)
   const [party, setParty] = useState(0)
   const [drag, setDrag] = useState(null)
+  const [open, setOpen] = useState(null)       // the mouth while Mito speaks (0..STEPS), null when silent
   const ref = useRef(null), clicks = useRef([]), timers = useRef({}), activeRef = useRef(active)
   const asleep = useRef(false), activeAt = useRef(Date.now()), press = useRef(null), dragged = useRef(false)
   activeRef.current = active
@@ -76,7 +83,7 @@ export default function Mascot({ active }) {
     asleep.current = false; setSleeping(false); setWaking(true)
     later('waking', 1000, () => setWaking(false))
   }
-  const show = ({ event, mood: next, vars = {}, lines }) => {
+  const show = ({ event, mood: next, vars = {}, lines, lang }) => {
     if (!activeRef.current) return false
     const now = Date.now()
     const g = gate({ ...memo, spontaneous: Math.max(memo.spontaneous ?? 0, prefs.spokeAt) || undefined }, event, prefs.talk, now, busy || now - typedAt < TYPING)
@@ -90,9 +97,12 @@ export default function Mascot({ active }) {
     const text = list[i].replace(/\{(\w+)\}/g, (_, name) => vars[name] ?? '')
     wake()
     setMsg(text); setMood(next)
-    speak(event, text)
+    // The line is spoken as written, its placeholders still in it: those sentences stay unspoken.
+    speak(list[i], lang || getLang())
     if (CELEBRATE.has(event)) { setParty(now); later('party', 1800, () => setParty(0)) }
-    later('msg', Math.min(9000, Math.max(4200, text.length * 70)), () => { setMsg(null); setMood('idle'); silence() })
+    // The bubble stays while Mito still speaks.
+    const close = () => { if (isSpeaking()) later('msg', 400, close); else { setMsg(null); setMood('idle') } }
+    later('msg', Math.min(9000, Math.max(4200, text.length * 70)), close)
     return true
   }
   const hush = () => { clearTimeout(timers.current.msg); setMsg(null); setMood('idle'); silence() }
@@ -101,6 +111,18 @@ export default function Mascot({ active }) {
   useEffect(() => { listeners.add(show); return () => listeners.delete(show) }, [])
   useEffect(() => {
     return onPrefs((next) => setSide(next.side))
+  }, [])
+  // The mouth follows the line's loudness while Mito speaks; with reduced motion it stays half open.
+  useEffect(() => {
+    let frame = 0
+    const off = onVoice((state) => {
+      cancelAnimationFrame(frame)
+      if (!state) { setOpen(null); return }
+      if (still()) { setOpen(Math.round(STEPS / 2)); return }
+      const step = () => { setOpen(Math.round(state.level() * STEPS)); frame = requestAnimationFrame(step) }
+      step()
+    })
+    return () => { off(); cancelAnimationFrame(frame) }
   }, [])
   useEffect(() => {
     const move = (e) => {
@@ -124,7 +146,7 @@ export default function Mascot({ active }) {
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerdown', activity)
     window.addEventListener('keydown', key)
-    // Sound needs a learner's action first: the first tap, click or key with sounds on makes it
+    // Sound needs a learner's action first: the first tap, click or key with the voice on prepares it
     // (a touch counts only once lifted, hence the click as well).
     for (const type of ['pointerdown', 'click', 'keydown']) window.addEventListener(type, unlock, true)
     window.addEventListener('scroll', activity, { passive: true })
@@ -150,7 +172,7 @@ export default function Mascot({ active }) {
       show({ event: 'spin', mood: 'party' }); return
     }
     const tips = K.course?.subjects?.find((s) => s.name === subject)?.tips || []
-    if (tips.length && Math.random() < 0.5) show({ event: 'tip', mood: 'think', lines: tips.map((tip) => `${K.ICON[subject] || ''} ${tip}`.trim()) })
+    if (tips.length && Math.random() < 0.5) show({ event: 'tip', mood: 'think', lang: K.course?.lang, lines: tips.map((tip) => `${K.ICON[subject] || ''} ${tip}`.trim()) })
     else show({ event: 'click', mood: 'happy' })
   }
   // Dragging Mito past a few pixels moves it; it lands in the bottom corner of the nearer half.
@@ -200,7 +222,7 @@ export default function Mascot({ active }) {
                     : <><circle cx="76" cy="52" r="9.5" /><circle className="m-pupil" cx={76 + eye[0]} cy={52 + eye[1]} r="4.2" /></>}
                 </g>
               )}
-            <path className="m-mouth" d={MOUTH[face]} />
+            <path className={open === null ? 'm-mouth' : 'm-mouth m-talk'} d={open === null || sleeping ? MOUTH[face] : TALKING(open / STEPS)} />
             {face === 'oops' && <path className="m-drop" d="M96 30 q5 8 0 11 q-5 -3 0 -11z" />}
           </g>
           {sleeping && <g className="m-z"><text x="98" y="22">z</text><text x="108" y="12">z</text></g>}
