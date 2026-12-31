@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { test, expect } from '@playwright/test'
-import { course, openCourse, simulations } from './helpers.js'
+import { course, offlineFile, openCourse, simulations } from './helpers.js'
 
 const tracks = JSON.parse(readFileSync(new URL('../../content/music/tracks.json', import.meta.url), 'utf8')).tracks
 
@@ -105,9 +105,9 @@ test('the test day suspends the generated lo-fi and says why', async ({ page }) 
   await expect.poll(() => contexts(page)).toEqual(['suspended'])
 })
 
-test('the offline file offers the generated lo-fi', async ({ page, request }, testInfo) => {
+test('the offline file offers the generated lo-fi', async ({ page }, testInfo) => {
   const path = testInfo.outputPath('lernwerk.html')
-  writeFileSync(path, await (await request.get('/')).text())
+  writeFileSync(path, offlineFile())
   await page.goto(pathToFileURL(path).href)
   await page.getByRole('button', { name: new RegExp(course.title) }).click()
   await toLearn(page)

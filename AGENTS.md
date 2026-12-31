@@ -75,7 +75,7 @@ in front of the app; progress is stored per person.
     daily goal and streak are part of the design, not decoration. Keep them when changing flows.
 12. **Background music is optional and quiet.** Off by default, never autoplayed (also not after a
     reload), only in lessons and free practice; paused in every timed task with a short note why
-    (the real test is silent). Two sources: tracks, not in the single-file bundle but streamed
+    (the real test is silent). Two sources: tracks, not in the app's bundle but streamed
     from the server after the first play; and lo-fi generated in the browser (fully synthesised,
     seeded, moods focus, night, dreamy), which works offline. Tracks only CC0 or CC BY (no NC, ND,
     SA or "royalty-free" licences, no lyrics), each with its source page checked and credited
@@ -106,7 +106,9 @@ in front of the app; progress is stored per person.
 ## Layout
 
 ```text
-app/                      React 19 + Vite, bundled into one HTML file (vite-plugin-singlefile)
+app/                      React 19 + Vite: the hosted page (index.html, the loader: loader.js, progress bar
+                          and retry) with the code in assets/ (content-hashed), and the same app as one
+                          HTML file (mode offline, vite-plugin-singlefile: offline.html, make offline)
   src/App.jsx             root, course list, start page, session, exam, result, progress, settings,
                           fact-learning drill, test day
   src/Learn.jsx           lesson list and lesson view
@@ -377,7 +379,9 @@ still points at the same questions.
   `dist/app/THIRD-PARTY-NOTICES.txt` and into `index.html` as a comment (`app/vite.config.js`); the
   build fails when a package has no licence file. A new external figure needs its credit
   (`credits.json`: author, licence, licence URL, source page), shown in the app and the PDFs.
-- The single-file bundle is intentional. Study sheets and external figures live next to it in
+- The single-file app stays: the offline copy (`offline.html`, which `/api/offline` hands out, and
+  `make offline`) is one file that runs on its own. The hosted page loads the same app in parts,
+  with a progress bar (`app/loader.js`). Study sheets and external figures live next to it in
   `dist/app/sheets` and `dist/app/figures`; the app refers to them with relative paths.
 - Own figures: add a block to `figures_tmsnat.py` using the existing helpers (`svg`, `txt`, `lab`,
   `arrow`, `axes`, `curve`, `box`, `rect`, `ring`, `line`, `save`). Always render and look at a new
@@ -418,10 +422,13 @@ keyboard and in German. `share.spec.js` (on the header-mode server) shares one m
 protected test course from its card and from the Learn view; a fresh browser without an account
 opens the link and sees that module alone, as a guest; the creator sees the use and revokes it,
 which ends the visitor's copy and shows the expired page. `loading.spec.js` checks the loading
-indicator of `index.html`: in the served page before the bundle's script, visible while
-`config.json` is held back and gone once the app mounted, static under reduced motion, and the note
-instead of it without JavaScript. Timed phases are skipped with `page.clock`. `make e2e` builds the
-app and runs them in Playwright's image (pinned by digest, the same release as `@playwright/test`);
+indicator of `index.html`: in the served page before the loader's script, its progress bar
+counting the bytes while the app's script is held back, a retry after a failed load and a note
+after a stalled one, visible while `config.json` is held back and gone once the app mounted, static
+under reduced motion, the note instead of it without JavaScript, and the app's files cached for
+good (a second visit fetches next to nothing). Timed phases are skipped with `page.clock`.
+`make e2e` builds the app and runs them in Playwright's image (pinned by digest, the same release
+as `@playwright/test`);
 the server and the browser share the container, so no port is published. On a machine with rootless
 Docker, `DOCKER_HOST` must point to its socket. Add a test for every new view or flow; take
 screenshots for a pull request with `page.screenshot` in a scratch spec, and note that an installed
