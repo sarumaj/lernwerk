@@ -2,7 +2,7 @@
 // and the snippet, on a small made-up course.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { buildIndex, fold, plain, queryWords, search, snippet, stem } from '../../app/src/search.js'
+import { buildIndex, fold, plain, queryWords, search, snippet, stem, texText } from '../../app/src/search.js'
 
 const COURSE = {
   id: 'demo',
@@ -48,6 +48,10 @@ test('the readable text of rendered markup: tags, MathML and entities', () => {
   assert.equal(plain('a <span class="tex">x^2 \\cdot \\pi</span> b'), 'a x 2 · π b')
   assert.equal(plain('<span class="tex-display">\\frac{1}{2} &lt; \\sqrt{3} \\&amp; \\text{m}</span>'), '1/2 < √3 & m')
   assert.equal(plain('<span class="tex">\\ce{H2O}</span>'), 'H2O')
+  // Groups inside a fraction: decimal commas, text, a fraction in a fraction.
+  assert.equal(texText('\\frac{0{,}4}{0{,}04}'), '0,4/0,04')
+  assert.equal(texText('\\frac{\\text{m}}{\\text{s}^{2}}').replace(/\s+/g, ''), 'm/s2')
+  assert.equal(texText('\\frac{\\frac{a}{b}}{c}'), 'a/b/c')
 })
 
 test('stemming takes common endings off longer words only, and keeps a stem of five letters', () => {

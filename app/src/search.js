@@ -31,9 +31,15 @@ const SIGNS = {
 
 /** A formula's TeX as text to search and show: signs for the common commands, fractions as a/b. */
 export function texText(tex) {
-  let s = tex
-  for (let before = ''; before !== s;) { before = s; s = s.replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2').replace(/\\sqrt\s*\{([^{}]*)\}/g, '√$1') }
-  return s.replace(/\{,\}/g, ',').replace(/\\[,;:! ]|~|\\\\/g, ' ')
+  // Innermost first: a group or a command's argument unwrapped, then the fraction or root around it.
+  let s = tex.replace(/\{,\}/g, ',')
+  for (let before = ''; before !== s;) {
+    before = s
+    s = s.replace(/\\(?!d?t?frac\b|sqrt\b)[a-zA-Z]+\s*\{([^{}]*)\}/g, (m, inner) => (/^\\(left|right|big)/.test(m) ? m : ` ${inner}`))
+      .replace(/(?<![\\a-zA-Z}])\{([^{}]*)\}/g, '$1')
+      .replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2').replace(/\\sqrt\s*\{([^{}]*)\}/g, '√$1')
+  }
+  return s.replace(/\\[,;:! ]|~|\\\\/g, ' ')
     .replace(/\\([a-zA-Z]+)/g, (_, name) => SIGNS[name] ?? ' ').replace(/(?<!\\)[{}]/g, '').replace(/(?<!\\)[\^_&]/g, ' ')
     .replace(/\\([%$#&{}_])/g, '$1')
 }
