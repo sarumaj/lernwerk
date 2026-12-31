@@ -33,7 +33,9 @@ Lesson files (lessons/*.txt):
     a..e: a second such line in a block fails the build with its file and line.)
 
 Markup in every text field of questions, passages and lessons (rendered at build time by
-scripts/markup/render.mjs, so data.json and the booklets carry finished HTML):
+scripts/markup/render.mjs, so data.json carries finished HTML; each formula is checked there and
+kept as a placeholder with its TeX, rendered by KaTeX in the app, app/src/math.js, and for the
+booklets by build_pdf.py):
     $…$ / $$…$$     LaTeX math, inline / displayed, with KaTeX; \\ce{…} (mhchem) for chemistry; a
                     decimal comma in math is {,} ($6{,}02 \\cdot 10^{23}$); \\$ is a dollar sign
     Markdown        **bold**, *italic*, `code`; raw HTML is shown as text, not interpreted
@@ -399,8 +401,9 @@ def read_questions(course_dir, catalog, errors):
 
 
 def render_markup(course_dir, questions, passages, lessons, errors):
-    """Replaces every text field by its HTML (scripts/markup/render.mjs: KaTeX, mhchem, Markdown), in
-    one call to Node for the whole course, and writes the matching style sheet to app/src/markup.css."""
+    """Replaces every text field by its HTML (scripts/markup/render.mjs: Markdown, each formula checked
+    by KaTeX and kept as a placeholder with its TeX), in one call to Node for the whole course, and
+    writes the matching style sheet to app/src/markup.css."""
     fields, src = [], None
     def add(owner, *keys):
         for key in keys:
@@ -439,6 +442,23 @@ def render_markup(course_dir, questions, passages, lessons, errors):
     css = subprocess.run(['node', str(MARKUP/'render.mjs'), '--css'], capture_output=True, text=True, check=True).stdout
     target = ROOT/'app/src/markup.css'
     if not target.exists() or target.read_text(encoding='utf8') != css: target.write_text(css, encoding='utf8')
+
+
+SVG = re.compile(r'<svg\b.*?</svg>', re.S)
+
+
+def optimize_figures(questions, lessons, errors):
+    """Optimises every inline SVG (own figures, charts) with svgo (scripts/markup/render.mjs --svg),
+    in one call to Node: the same drawings in fewer bytes for the bundle and the booklets."""
+    fields = [(f, 'svg') for lesson in lessons.values() for f in lesson['figures'] if f.get('svg')] + [(q, 'fig') for q in questions if q.get('fig')]
+    svgs = [m.group(0) for owner, key in fields for m in SVG.finditer(owner[key])]
+    if not svgs: return
+    run = subprocess.run(['node', str(MARKUP/'render.mjs'), '--svg'], input=json.dumps(svgs), capture_output=True, text=True, check=False)
+    if run.returncode:
+        errors.append(f'svgo: render.mjs failed: {run.stderr.strip()[-500:]}')
+        return
+    done = iter(json.loads(run.stdout))
+    for owner, key in fields: owner[key] = SVG.sub(lambda _: next(done), owner[key])
 
 
 def locate(where, text):
@@ -680,6 +700,7 @@ def build(course_dir, raise_floors=False):
     for q in questions:
         q.pop('labels', None); q.pop('chart', None)
     render_markup(course_dir, questions, passages, lessons, errors)
+    if not errors: optimize_figures(questions, lessons, errors)
     if errors or without_lesson or uncovered:
         print('\n'.join(errors))
         return None

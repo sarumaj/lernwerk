@@ -1,16 +1,19 @@
-import React from 'react'
+import React, { useMemo } from 'react'
 import { K } from './course.js'
+import { withMath } from './math.js'
 import './markup.css'
 
 export const LETTERS = 'ABCDE'
 const ROMAN = ['I', 'II', 'III']
-const BLOCK = /^<(p|ul|ol|table|pre|h[1-6]|blockquote|span class="katex-display")/
+const BLOCK = /^<(p|ul|ol|table|pre|h[1-6]|blockquote|span class="(?:katex|tex)-display")/
 
 /** A text field of the course: HTML rendered and escaped at build time (scripts/markup/render.mjs),
- * so it is inserted as is. Block Markdown (paragraphs, lists, tables, code) gets a div. */
+ * so it is inserted as is, its formulas rendered with KaTeX (math.js). Block Markdown (paragraphs,
+ * lists, tables, code) and a displayed formula get a div. */
 export function Rich({ html, as: Tag = 'span', className }) {
   const Box = BLOCK.test(html) ? 'div' : Tag
-  return <Box className={className} dangerouslySetInnerHTML={{ __html: html }} />
+  const shown = useMemo(() => withMath(html), [html])
+  return <Box className={className} dangerouslySetInnerHTML={{ __html: shown }} />
 }
 
 /** Everything that belongs to a question above its options: shared passage, stimulus text, chart or table, the question itself

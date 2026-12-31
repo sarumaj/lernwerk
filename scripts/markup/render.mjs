@@ -1,8 +1,15 @@
-// Build-time rendering of course text: LaTeX math with KaTeX (HTML + MathML, mhchem for \ce{})
-// and a small Markdown subset (emphasis, lists, tables, fenced code with highlighting). Nothing of
-// this runs in the browser; the app and the booklets get finished HTML and one style sheet.
+// Build-time rendering of course text: a small Markdown subset (emphasis, lists, tables, fenced
+// code with highlighting) to HTML, and LaTeX math (KaTeX, mhchem for \ce{}) checked here but left
+// as its source in a placeholder, <span class="tex">…</span> (displayed: class="tex-display"),
+// the TeX escaped as text. The app renders the placeholders with KaTeX when it shows a text
+// (app/src/math.js), which keeps the bundle small (KaTeX's markup is about 50 times its source);
+// the booklets get them expanded here (--expand).
 //
 //   node render.mjs < jobs.json > results.json   jobs: [text, …]; results: [{html} | {error}, …]
+//   node render.mjs --expand < in.json > out.json  any JSON: every string's placeholders replaced
+//                                                by KaTeX's HTML and MathML
+//   node render.mjs --svg < svgs.json > out.json  [svg, …]: each optimised by svgo (lossless
+//                                                presets: viewBox, ids, titles and descriptions kept)
 //   node render.mjs --css > markup.css           KaTeX's style sheet with its fonts inlined, plus
 //                                                the code highlighting colours
 //
@@ -18,6 +25,7 @@ import { pathToFileURL } from 'node:url'
 import katex from 'katex'
 import 'katex/contrib/mhchem'
 import MarkdownIt from 'markdown-it'
+import { optimize } from 'svgo'
 import hljs from 'highlight.js/lib/core'
 import bash from 'highlight.js/lib/languages/bash'
 import java from 'highlight.js/lib/languages/java'
@@ -56,11 +64,38 @@ function math(state, silent) {
   return true
 }
 md.inline.ruler.after('escape', 'math', math)
-md.renderer.rules.math = (tokens, i) =>
-  katex.renderToString(tokens[i].content, { displayMode: tokens[i].meta.display, output: 'htmlAndMathml', throwOnError: true, strict: 'ignore' })
+
+/** KaTeX's options, the same in the app (app/src/math.js). */
+export const KATEX = { output: 'htmlAndMathml', strict: 'ignore' }
+const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+const unescape = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+/** A placeholder: the class names the mode, the text is the TeX (app/src/math.js reads it so). */
+export const PLACEHOLDER = /<span class="(tex|tex-display)">([^<]*)<\/span>/g
+
+md.renderer.rules.math = (tokens, i) => {
+  const { content: tex, meta: { display } } = tokens[i]
+  // Rendered once here so that a formula KaTeX cannot parse fails the build.
+  katex.renderToString(tex, { ...KATEX, displayMode: display, throwOnError: true })
+  return `<span class="${display ? 'tex-display' : 'tex'}">${escape(tex)}</span>`
+}
+
+/** The HTML with every placeholder replaced by KaTeX's rendering (the booklets). */
+export function expand(html) {
+  return html.replace(PLACEHOLDER, (_, cls, tex) => katex.renderToString(unescape(tex), { ...KATEX, displayMode: cls === 'tex-display', throwOnError: true }))
+}
 
 export function render(text) {
   return text.includes('\n') ? md.render(text).trim() : md.renderInline(text)
+}
+
+// svgo's default preset, which keeps the viewBox and the titles in svgo 4, without the two of its
+// steps that would drop what the page or a screen reader may use: ids (a CSS or script reference
+// to one would break) and descriptions.
+const SVGO = { multipass: true, plugins: [{ name: 'preset-default', params: { overrides: { cleanupIds: false, removeDesc: false } } }] }
+
+/** An SVG figure as svgo optimises it: the same drawing in fewer bytes. */
+export function svg(text) {
+  return optimize(text, SVGO).data
 }
 
 // The fonts the course's formulas need; the others (calligraphic, fraktur, script, sans-serif,
@@ -78,7 +113,10 @@ export function css() {
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (process.argv.includes('--css')) process.stdout.write(css())
-  else {
+  else if (process.argv.includes('--svg')) process.stdout.write(JSON.stringify(JSON.parse(readFileSync(0, 'utf8')).map(svg)))
+  else if (process.argv.includes('--expand')) {
+    process.stdout.write(JSON.stringify(JSON.parse(readFileSync(0, 'utf8'), (_, v) => (typeof v === 'string' ? expand(v) : v))))
+  } else {
     const jobs = JSON.parse(readFileSync(0, 'utf8'))
     process.stdout.write(JSON.stringify(jobs.map((text) => {
       try { return { html: render(text) } } catch (err) { return { error: err.message.split('\n')[0] } }

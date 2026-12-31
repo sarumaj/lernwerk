@@ -44,6 +44,10 @@ test('the readable text of rendered markup: tags, MathML and entities', () => {
   assert.equal(plain('<p>Die <strong>Fakultät</strong> &amp; mehr</p>'), 'Die Fakultät & mehr')
   assert.equal(plain('a <span class="katex"><math><mi>x</mi></math><span aria-hidden="true">x²</span></span> b'), 'a x² b')
   assert.equal(plain('&#39;n&#x21;&nbsp;'), "'n!")
+  // A formula's placeholder (render.mjs) reads as its signs.
+  assert.equal(plain('a <span class="tex">x^2 \\cdot \\pi</span> b'), 'a x 2 · π b')
+  assert.equal(plain('<span class="tex-display">\\frac{1}{2} &lt; \\sqrt{3} \\&amp; \\text{m}</span>'), '1/2 < √3 & m')
+  assert.equal(plain('<span class="tex">\\ce{H2O}</span>'), 'H2O')
 })
 
 test('stemming takes common endings off longer words only, and keeps a stem of five letters', () => {

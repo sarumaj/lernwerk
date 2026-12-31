@@ -1,7 +1,7 @@
 {
   "name": "lernwerk-markup",
   "private": true,
-  "description": "Build-time rendering of the course text: LaTeX math (KaTeX, mhchem) and a Markdown subset, called by build_content.py",
+  "description": "Build-time rendering of the course text: LaTeX math (KaTeX, mhchem), a Markdown subset and the SVG figures' optimisation (svgo), called by build_content.py",
   "type": "module",
   "license": "AGPL-3.0-or-later",
   "engines": {
@@ -10,6 +10,11 @@
   "dependencies": {
     "highlight.js": "11.13.0",
     "katex": "0.19.4",
-    "markdown-it": "15.2.2"
+    "markdown-it": "15.2.2",
+    "svgo": "4.1.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0"
   }
 }

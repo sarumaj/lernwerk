@@ -117,6 +117,7 @@ app/                      React 19 + Vite, bundled into one HTML file (vite-plug
   src/search.js           search in the browser: folding (ä=ae, ß=ss), stems, ranking, snippets
                           (tested in server/test/search.test.mjs); src/Search.jsx field and page
   src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
+  src/math.js             the formulas' placeholders rendered with KaTeX when a text is shown (memoised)
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
                           and greeting events (tested in server/test/mito.test.mjs)
@@ -157,7 +158,8 @@ content/music/            the background music: tracks.json, CREDITS.md (written
                           and one AAC/M4A file per track (Git LFS); only CC0 and CC BY, never in the bundle
 scripts/check_music.py    the music's rule: every audio file a listed track, CC0/CC BY, source page (CI)
 private/                  git-ignored: plaintext of protected courses while they are edited
-scripts/markup/           build-time rendering of LaTeX math (KaTeX, mhchem) and Markdown in the content
+scripts/markup/           build-time Markdown of the content, formulas checked (KaTeX, mhchem) and kept as
+                          placeholders with their TeX; svgo for the inline SVG figures
 scripts/coverage_rule.py  the coverage rule: targets.tsv against catalogue, lessons and questions
 scripts/cue_rule.py       the answer-length cue: the correct option the longest no more often than chance
 scripts/i_iii.py          writes "Aussagen I–III" questions from a compact spec; splices fixed ones back
@@ -232,10 +234,11 @@ The authoritative description is the docstring of `scripts/build_content.py`. In
 - Markup in every text field of questions, passages and lessons: LaTeX math `$…$` / `$$…$$`
   (KaTeX, mhchem `\ce{}`), Markdown emphasis and code, and, with continuation lines (a line
   starting with a plus and a space continues the field above), block Markdown: lists, tables,
-  fenced code. It is rendered at build time (`scripts/markup/`); a formula KaTeX cannot parse fails
-  the build with file and line. Raw HTML is escaped; links are checked (no `javascript:`), Markdown
-  images are off (figures go through `B` lines with credits). Code spans and fenced code keep `$`
-  literal. In `T`, `F` and `B` lines the first ` | ` separates the two parts.
+  fenced code. It is rendered at build time (`scripts/markup/`), each formula kept as a placeholder
+  with its TeX that KaTeX renders in the app (`app/src/math.js`) and for the PDFs; a formula KaTeX
+  cannot parse fails the build with file and line. Raw HTML is escaped; links are checked (no
+  `javascript:`), Markdown images are off (figures go through `B` lines with credits). Code spans
+  and fenced code keep `$` literal. In `T`, `F` and `B` lines the first ` | ` separates the two parts.
 - "Aussagen I–III" (`Y format:i-iii`): exactly three `S` lines, shown as I, II, III below the
   question, and five options taken in order from `I_III_OPTIONS` in `build_content.py` („nur I“ …
   „I, II und III“, „keine der drei“); the build rejects anything else. Each distractor's

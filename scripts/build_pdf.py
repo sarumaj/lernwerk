@@ -8,11 +8,15 @@
 Usage: build_pdf.py [course-id]. Must run after the app build, because that build empties dist/app.
 The printed labels are German because the course itself is German; they are not user-interface strings.
 """
-import base64, html, json, os, pathlib, re, sys
+import base64, html, json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 course_id = sys.argv[1] if len(sys.argv) > 1 else 'tmsnat'
 course = next(c for c in json.loads((ROOT/'app/src/data.json').read_text(encoding='utf8'))['courses'] if c['id'] == course_id)
+# The formulas arrive as placeholders with their TeX, which the app renders when it shows them; the
+# PDFs get them rendered here, with the same KaTeX (scripts/markup/render.mjs --expand).
+course = json.loads(subprocess.run(['node', str(ROOT/'scripts/markup/render.mjs'), '--expand'], input=json.dumps(course),
+                                   capture_output=True, text=True, check=True).stdout)
 catalog, lessons, title, passages = course['catalog'], course['lessons'], course['title'], course['passages']
 SUBJECTS = [s['name'] for s in course['subjects']]
 COLOR = {s['name']: s['color'] for s in course['subjects']}
