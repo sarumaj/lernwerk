@@ -148,7 +148,8 @@ function precompress() {
     name: 'lernwerk-precompress',
     apply: (_, { command, mode }) => command === 'build' && mode !== 'offline',
     configResolved(config) { dir = path.resolve(config.root, config.build.outDir) },
-    closeBundle: { order: 'post', sequential: true, async handler() {
+    // After every file is written, and only for a build that succeeded.
+    writeBundle: { order: 'post', sequential: true, async handler() {
       const files = (await readdir(dir, { recursive: true, withFileTypes: true }))
         .filter((e) => e.isFile() && TEXT.has(path.extname(e.name))).map((e) => path.join(e.parentPath, e.name))
       await Promise.all(files.map(async (file) => {
