@@ -1,10 +1,10 @@
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdtemp, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { promisify } from 'node:util'
 import zlib from 'node:zlib'
-import { defineConfig } from 'vite'
+import { build, defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 
@@ -13,7 +13,7 @@ import { viteSingleFile } from 'vite-plugin-singlefile'
  * single-file bundle. The app server sends them in its Content-Security-Policy (script-src), so
  * the inline bundle runs and no other script does.
  */
-function cspHashes() {
+function cspHashes({ self = false } = {}) {
   return {
     name: 'lernwerk-csp-hashes',
     // After writing: vite-plugin-singlefile inlines the scripts in its own generateBundle step.
@@ -21,7 +21,8 @@ function cspHashes() {
       const html = readFileSync(path.join(options.dir, 'index.html'), 'utf8')
       const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter(Boolean)
       const script = scripts.map((s) => `'sha256-${createHash('sha256').update(s, 'utf8').digest('base64')}'`)
-      writeFileSync(path.join(options.dir, 'csp.json'), JSON.stringify({ script }) + '\n')
+      // The hosted page's loader adds the app's script files: 'self' (the server serves nothing else).
+      writeFileSync(path.join(options.dir, 'csp.json'), JSON.stringify({ script: self ? ["'self'", ...script] : script }) + '\n')
     },
   }
 }
@@ -65,7 +66,7 @@ function inlineFavicon() {
  * KaTeX's fonts are under the SIL OFL 1.1 (their copyright is in the fonts' metadata), not under
  * KaTeX's MIT licence; the OFL's text is taken from Nunito's package, which ships it.
  */
-function thirdPartyNotices() {
+function thirdPartyNotices({ comment = true } = {}) {
   const markup = path.resolve(import.meta.dirname, '../scripts/markup/node_modules')
   const read = (dir, file) => readFileSync(path.join(dir, file), 'utf8')
   const licence = (dir) => {
@@ -95,7 +96,7 @@ function thirdPartyNotices() {
       const text = `Lernwerk includes the following third-party software and fonts.\n\n${notices.map((n) => n.text).join('\n' + '-'.repeat(72) + '\n\n')}`
       this.emitFile({ type: 'asset', fileName: 'THIRD-PARTY-NOTICES.txt', source: text })
       const html = bundle['index.html']
-      if (html) html.source = String(html.source).replace(/<\/html>\s*$/, `<!--\n${text.replaceAll('--', '- -')}-->\n</html>\n`)
+      if (html && comment) html.source = String(html.source).replace(/<\/html>\s*$/, `<!--\n${text.replaceAll('--', '- -')}-->\n</html>\n`)
     },
   }
 }
@@ -133,7 +134,7 @@ function bundleAfterIndicator() {
  * name.zst (zstd, level 19) and name.gz (gzip, level 9). The app server (server/static.mjs) sends
  * the best one the browser accepts; compressing once here lets it use the slowest, smallest levels.
  * Only files of 1 KB and more, and a copy only where it is smaller. Not for the offline file
- * (make offline, mode offline), which is copied on its own.
+ * (offline.html, make offline: mode offline), which is copied on its own.
  */
 function precompress() {
   const TEXT = new Set(['.html', '.js', '.css', '.json', '.svg', '.txt', '.webmanifest'])
@@ -152,7 +153,7 @@ function precompress() {
     // After every file is written, and only for a build that succeeded.
     writeBundle: { order: 'post', sequential: true, async handler() {
       const files = (await readdir(dir, { recursive: true, withFileTypes: true }))
-        .filter((e) => e.isFile() && TEXT.has(path.extname(e.name))).map((e) => path.join(e.parentPath, e.name))
+        .filter((e) => e.isFile() && TEXT.has(path.extname(e.name)) && e.name !== 'offline.html').map((e) => path.join(e.parentPath, e.name))
       await Promise.all(files.map(async (file) => {
         const body = await readFile(file)
         if (body.length < 1024) return
@@ -165,16 +166,75 @@ function precompress() {
   }
 }
 
+/**
+ * The hosted page (mode other than offline): index.html is the loading indicator and a small
+ * inline loader (app/loader.js), which fetches the app's script and style sheet (content-hashed in
+ * assets/, cached for good by the server) with a progress bar and then starts the app. The tags
+ * Vite writes for them are taken out; the loader gets their URLs and uncompressed sizes.
+ */
+function loader() {
+  const source = readFileSync(path.resolve(import.meta.dirname, 'loader.js'), 'utf8').replace(/^\s*\/\/.*\n/gm, '')
+  return {
+    name: 'lernwerk-loader',
+    enforce: 'post',
+    generateBundle: { order: 'post', handler(_, bundle) {
+      const html = bundle['index.html']
+      if (!html) return
+      let page = String(html.source)
+      const files = []
+      const tags = /<script type="module"[^>]*\ssrc="([^"]+)"[^>]*><\/script>|<link rel="(stylesheet|modulepreload)"[^>]*\shref="([^"]+)"[^>]*>/g
+      page = page.replace(tags, (_tag, script, rel, href) => {
+        const url = script || href
+        const item = bundle[url.replace(/^\.?\//, '')]
+        if (!item) throw new Error(`index.html: ${url} is not a file of the build`)
+        const size = Buffer.byteLength(item.type === 'chunk' ? item.code : item.source)
+        files.push({ url, size, kind: script ? 'script' : rel === 'stylesheet' ? 'style' : 'preload' })
+        return ''
+      })
+      // A preloaded chunk is fetched (and counted) like the others; the entry script imports it.
+      for (const f of files) if (f.kind === 'preload') f.kind = 'fetch'
+      if (!files.some((f) => f.kind === 'script')) throw new Error('index.html: no module script for the loader')
+      const code = source.replace('__LERNWERK_FILES__', () => JSON.stringify(files))
+      html.source = page.replace(/<\/body>/, () => `<script>${code}</script></body>`)
+    } },
+  }
+}
+
+/**
+ * The offline copy of the hosted build: the single-file page (mode offline) as offline.html, which
+ * the server hands out with the person's courses added (GET /api/offline) and never serves itself.
+ */
+function offlineCopy() {
+  let dir
+  return {
+    name: 'lernwerk-offline-copy',
+    configResolved(config) { dir = path.resolve(config.root, config.build.outDir) },
+    writeBundle: { sequential: true, async handler() {
+      // A folder of its own next to the build (rename stays on one file system).
+      const tmp = await mkdtemp(`${dir}-offline-`)
+      try {
+        await build({ configFile: path.resolve(import.meta.dirname, 'vite.config.js'), mode: 'offline', logLevel: 'warn', build: { outDir: tmp, emptyOutDir: true } })
+        await rename(path.join(tmp, 'index.html'), path.join(dir, 'offline.html'))
+      } finally { await rm(tmp, { recursive: true, force: true }) }
+    } },
+  }
+}
+
 const KATEX = path.resolve(import.meta.dirname, '../scripts/markup/node_modules/katex')
 
-// One HTML file as the result: runs by double-click (file://) and on any static host. No module
-// preload polyfill: the single file preloads nothing. KaTeX (math.js) is the content build's own
-// (scripts/markup), so the formulas it checked are rendered by the same release as its style sheet.
-export default defineConfig({
-  plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon(), precompress()],
+// Two builds. Mode offline (make offline, and offline.html of the hosted build): one HTML file that
+// runs by double-click (file://) and on any static host. Otherwise the hosted app: a small page
+// with the loader, the code and styles in assets/. No module preload polyfill. KaTeX (math.js) is
+// the content build's own (scripts/markup), so the formulas it checked are rendered by the same
+// release as its style sheet.
+export default defineConfig(({ mode }) => ({
+  base: './',
+  plugins: mode === 'offline'
+    ? [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()]
+    : [react(), loader(), thirdPartyNotices({ comment: false }), cspHashes({ self: true }), courseIds(), inlineFavicon(), offlineCopy(), precompress()],
   resolve: { alias: [
     { find: /^katex$/, replacement: path.join(KATEX, 'dist/katex.mjs') },
     { find: /^katex\/contrib\/mhchem$/, replacement: path.join(KATEX, 'dist/contrib/mhchem.mjs') },
   ] },
   build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } },
-})
+}))

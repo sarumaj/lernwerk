@@ -67,7 +67,8 @@ async function serve(t) {
   const dir = await mkdtemp(path.join(tmpdir(), 'lernwerk-'))
   const app = path.join(dir, 'app')
   await mkdir(app)
-  await writeFile(path.join(app, 'index.html'), '<!doctype html>\n<html><head><meta charset="utf-8"><title>Lernwerk</title></head><body><div id="root"></div></body></html>\n')
+  // The build's single-file page, which the offline copy starts from (index.html is the loader).
+  await writeFile(path.join(app, 'offline.html'), '<!doctype html>\n<html><head><meta charset="utf-8"><title>Lernwerk</title></head><body><div id="root"></div></body></html>\n')
   const packs = await loadPacks(FIXTURES, await testKey(), { log: quiet })
   const logged = []
   const api = createApi({ auth: headerAuth({ AUTH_PROXY_SECRET: SECRET, TRUSTED_PROXY: '127.0.0.1', ADMIN_GROUP: 'admins' }), store: storage(path.join(dir, 'data')), courses: ['tmsnat'], packs, appDir: app, log: { ...quiet, info: (m) => logged.push(m) } })

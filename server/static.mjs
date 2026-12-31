@@ -111,9 +111,11 @@ export function staticApp({ dir, mode, env, log = console }) {
       res.writeHead(200, { ...headers, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(req.method === 'HEAD' ? undefined : config)
       return
     }
-    if (name === '/csp.json') { res.writeHead(404, headers).end(); return }
     let file = path.join(root, name.endsWith('/') ? `${name}index.html` : name)
     if (file !== root && !file.startsWith(root + path.sep)) { res.writeHead(403, headers).end(); return }
+    // Build files that are no pages of this site, by the normalised path (//csp.json too): csp.json,
+    // and offline.html, the single file for GET /api/offline (its CSP would not be this one).
+    if (['csp.json', 'offline.html'].includes(path.relative(root, file))) { res.writeHead(404, headers).end(); return }
     let info
     try {
       info = await stat(file)
@@ -122,7 +124,8 @@ export function staticApp({ dir, mode, env, log = console }) {
     } catch { res.writeHead(404, headers).end(); return }
     const ext = path.extname(file)
     if (ext === '.html') Object.assign(headers, { 'Content-Security-Policy': await policyNow(), 'Cache-Control': 'no-cache' })
-    else headers['Cache-Control'] = 'public, max-age=3600'
+    // The build's assets/ are named by their content's hash: a changed file has a new name.
+    else headers['Cache-Control'] = name.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600'
     const copies = await copiesOf(file, info)
     const coding = encodingFor(req.headers['accept-encoding'], copies.map((c) => c.name))
     const copy = copies.find((c) => c.name === coding)

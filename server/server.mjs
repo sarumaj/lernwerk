@@ -317,13 +317,14 @@ function shareLinks({ auth, packs, shares, log }) {
 }
 
 /**
- * The offline file of one person: the app's page (public courses only) with the protected courses
+ * The offline file of one person: the app's single-file page (public courses only) with the protected courses
  * they may see added as data, which the app reads at start (course.js), and a line naming them and
  * the date, in the file and shown in the app. Nothing in it they could not open in the app anyway.
  */
 async function offline(res, appDir, person, visible, log, cors) {
   let html
-  try { html = readFileSync(path.join(appDir, 'index.html'), 'utf8') } catch { res.writeHead(404).end(); return true }
+  // The build's single-file page (app/vite.config.js, offlineCopy); index.html is the loader.
+  try { html = readFileSync(path.join(appDir, 'offline.html'), 'utf8') } catch { res.writeHead(404).end(); return true }
   const at = new Date().toISOString()
   // Without the study sheets: they stay behind the API.
   const extra = { exportedFor: person.name, exportedAt: at, courses: visible.map((p) => ({ ...served(p), files: [] })) }

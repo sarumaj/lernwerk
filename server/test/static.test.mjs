@@ -3,7 +3,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import http from 'node:http'
-import { mkdtemp, rm, utimes, writeFile } from 'node:fs/promises'
+import { mkdir, mkdtemp, rm, utimes, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import zlib from 'node:zlib'
@@ -21,6 +21,7 @@ async function serve(t, mode, env) {
   await writeFile(path.join(dir, 'page.html'), PAGE)
   for (const [name, suffix] of [['br', '.br'], ['zstd', '.zst'], ['gzip', '.gz']]) await writeFile(path.join(dir, `page.html${suffix}`), COPIES[name])
   await writeFile(path.join(dir, 'csp.json'), JSON.stringify({ script: ["'sha256-abc='"] }))
+  await writeFile(path.join(dir, 'offline.html'), '<!doctype html><p>offline</p>')
   await writeFile(path.join(dir, '..', 'secret.txt'), 'no')
   const app = staticApp({ dir, mode, env, log: { error() {} } })
   const server = http.createServer(app)
@@ -46,6 +47,23 @@ test('index.html carries the CSP with the script hashes; csp.json itself is not 
   assert.match(r.headers['content-security-policy'], /frame-ancestors 'none'/)
   assert.equal(r.headers['cache-control'], 'no-cache')
   assert.equal((await get('/csp.json')).status, 404)
+  assert.equal((await get('/offline.html')).status, 404)
+  // Also by other spellings of the path ("//csp.json" is a URL of the host csp.json: the page).
+  for (const p of ['//csp.json', '/%2Fcsp.json', '/%2Foffline.html', '/x/../offline.html', '/x/%2e%2e/csp.json']) {
+    const r = await get(p)
+    assert.ok(!/sha256-abc|offline<\/p>/.test(r.body), p)
+  }
+})
+
+test('the content-hashed assets are cached for good, the other files for an hour', async (t) => {
+  const get = await serve(t, 'none', {})
+  await mkdir(path.join(dirs.get(t), 'assets'))
+  await writeFile(path.join(dirs.get(t), 'assets', 'index-AbC123.js'), 'export {}')
+  await writeFile(path.join(dirs.get(t), 'favicon.svg'), '<svg/>')
+  const asset = await get('/assets/index-AbC123.js')
+  assert.equal(asset.headers['cache-control'], 'public, max-age=31536000, immutable')
+  assert.equal(asset.headers['content-type'], 'text/javascript; charset=utf-8')
+  assert.equal((await get('/favicon.svg')).headers['cache-control'], 'public, max-age=3600')
 })
 
 test('config.json comes from the environment', async (t) => {

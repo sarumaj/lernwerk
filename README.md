@@ -5,7 +5,7 @@ course is **TMSnat**, the German admission test for medical studies (first held 
 lessons, practice questions with worked solutions, exam simulations and a full test day. The app
 is built to hold further courses; a course is a folder of plain-text content.
 
-Everything runs in the browser: one HTML file, no account needed (guest mode, progress in the
+Everything runs in the browser, also as one HTML file, no account needed (guest mode, progress in the
 browser). An optional small server adds sign-in through your own identity provider and keeps
 progress in step across devices.
 
@@ -28,7 +28,8 @@ docker compose up --build                                        # http://localh
 ```
 
 Or build without Docker (Node 26, Python 3; see "Architecture"): `make`, then open
-`dist/app/index.html`. `make offline` gives one HTML file that works from a USB stick.
+`dist/app/index.html` (which opens the single file next to it, `offline.html`). `make offline`
+gives one HTML file that works from a USB stick.
 
 ## What the TMSnat course contains
 
@@ -65,9 +66,10 @@ the charts and tables is invented for practice.
 
 Build it first (`make`, see below; `dist/` is not kept in the repository), then open
 `dist/app/index.html` in a browser, or serve the folder `dist/app` from any static web server.
-The folder contains the app (one HTML file), the study sheets (`sheets/`) and the external figures
-(`figures/`). Progress is stored in the browser (localStorage), per profile and course; it can be
-exported and imported as a file under "More".
+The folder contains the app (`index.html`, a small page that loads the code from `assets/` with a
+progress bar; opened as a file, it switches to `offline.html`, the same app as one file), the study
+sheets (`sheets/`) and the external figures (`figures/`). Progress is stored in the browser
+(localStorage), per profile and course; it can be exported and imported as a file under "More".
 
 Mito, the mascot (a mitochondrion), reacts to answers, streaks and milestones, greets once a day
 and gives a short tip for the subject on screen when tapped; it can be dragged to the other bottom
@@ -119,7 +121,7 @@ opens in a new tab instead, because YouTube refuses playback there.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
 - `scripts/fetch_figures.py` fetches figures from Wikimedia Commons together with author and licence.
 - `app/icons/` the icon's SVG sources; `make icons` (libvips) renders the favicon and the app icons
-  into `app/public/`, which are committed. The single-file bundle carries the SVG favicon inline.
+  into `app/public/`, which are committed. The pages carry the SVG favicon inline.
 - `server/server.mjs` optional: serves the app and stores the progress per person (accounts and sync).
 
 ```sh
@@ -250,7 +252,7 @@ device that synced before drops its copy instead of uploading it again.
 
 ## Deployment
 
-The app runs as one container: `Dockerfile` validates the content, builds the single-file app,
+The app runs as one container: `Dockerfile` validates the content, builds the app,
 prints the study sheets with Playwright's Chromium and puts it all behind the app server (Node,
 as the unprivileged user `node`). The server serves the app, `/config.json` (from the
 environment), `/api` (accounts and sync, see above) and `/healthz`; progress is stored in the

@@ -2,6 +2,7 @@
 // third-party notices. CI checks out Git LFS pointers instead of the PNGs, so the PNGs are checked
 // by status and type, not by content.
 import { test, expect } from '@playwright/test'
+import { offlineFile } from './helpers.js'
 
 test('the page links its icons and the manifest, and every icon is served', async ({ page, request }) => {
   await page.goto('/')
@@ -24,11 +25,11 @@ test('the page links its icons and the manifest, and every icon is served', asyn
   }
 })
 
-test('the third-party notices are served and also end the page itself', async ({ request }) => {
+test('the third-party notices are served and also end the single file', async ({ request }) => {
   const notices = await request.get('/THIRD-PARTY-NOTICES.txt')
   expect(notices.status()).toBe(200)
   expect(notices.headers()['content-type']).toBe('text/plain; charset=utf-8')
   const text = await notices.text()
   for (const name of ['react', 'oidc-client-ts', 'katex', '@fontsource-variable/nunito']) expect(text).toContain(`\n${name} `)
-  expect(await (await request.get('/')).text()).toContain('Lernwerk includes the following third-party software and fonts.')
+  expect(offlineFile()).toContain('Lernwerk includes the following third-party software and fonts.')
 })
