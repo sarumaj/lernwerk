@@ -26,6 +26,9 @@ test.beforeEach(async ({ page }) => {
     window.cancelled = 0
     const playing = new WeakSet()
     Object.defineProperty(HTMLMediaElement.prototype, 'paused', { get() { return !playing.has(this) } })
+    // The element only keeps its src: a real load of CI's LFS pointer would fail and fall back.
+    const srcs = new WeakMap()
+    Object.defineProperty(HTMLMediaElement.prototype, 'src', { get() { return srcs.get(this) ?? '' }, set(v) { srcs.set(this, new URL(v, location.href).href) } })
     HTMLMediaElement.prototype.load = function () {}
     HTMLMediaElement.prototype.play = function () {
       window.played.push(new URL(this.src).pathname)
