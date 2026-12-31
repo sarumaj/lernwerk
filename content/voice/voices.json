@@ -1,62 +1,103 @@
 {
   "engine": {
-    "name": "Piper",
-    "package": "piper-tts",
-    "version": "1.9.3",
-    "url": "https://github.com/OHF-Voice/piper1-gpl"
+    "name": "Pocket TTS",
+    "by": "Kyutai",
+    "package": "pocket-tts",
+    "version": "4.0.1",
+    "url": "https://github.com/kyutai-labs/pocket-tts",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/kyutai-labs/pocket-tts/blob/main/LICENSE"
   },
+  "model": {
+    "repo": "kyutai/pocket-tts-without-voice-cloning",
+    "url": "https://huggingface.co/kyutai/pocket-tts",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kyutai"
+  },
+  "speaker": {
+    "name": "jane",
+    "speaker": "p339",
+    "dataset": "CSTR VCTK Corpus 0.92 (Yamagishi, Veaux, MacDonald; University of Edinburgh, CSTR)",
+    "datasetUrl": "https://doi.org/10.7488/ds/2645",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "url": "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/vctk/p339_023_enhanced.wav",
+      "sha256": "2f12e7f155eb3118f55425394f1b049e5b1b67bdc9b3932c8ba4521420aeb84a",
+      "note": "sentence 23, mic 1, enhanced by Kyutai with ai-coustics"
+    }
+  },
+  "seed": 1234,
   "voices": {
     "de": {
-      "id": "de_DE-thorsten-medium",
-      "speaker": "Thorsten Müller (Thorsten-Voice)",
-      "dataset": "Thorsten-Voice",
-      "datasetUrl": "https://github.com/thorstenMueller/Thorsten-Voice",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "modelCard": "https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/MODEL_CARD",
-      "training": "fine-tuned from the rdh base model (nl_BE, CC0)",
-      "model": {
-        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx",
-        "sha256": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f"
+      "language": "german_24l",
+      "files": {
+        "weights": {
+          "file": "languages/german_24l/model.safetensors",
+          "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+          "sha256": "78d0155b017a6d1222989af521c60d7df5b4a179fa70ef65ce0379b5a1a59312"
+        },
+        "tokenizer": {
+          "file": "languages/german_24l/tokenizer.json",
+          "revision": "4e1e0a3e611c51c0b4ed8174fc10f32a54644303",
+          "sha256": "2d77849811e3d1b6ae80e5b11b203f57e1847901104d8a0573b34f46f8dddb53"
+        },
+        "voice": {
+          "file": "languages/german_24l/embeddings/jane.safetensors",
+          "revision": "a7056f505a4a8ca72d8b5fb1440071d6f1a35739",
+          "sha256": "e159b02199a76e44623fd8e7a80f59ae6c0ada1af1cc30dff2f8aa45ea0f66c6"
+        }
       },
-      "config": {
-        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx.json",
-        "sha256": "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9"
-      },
-      "synthesis": {},
       "say": {
         "ATP": "A-T-P",
+        "mRNA": "M-R-N-A",
         "NAD⁺": "N-A-D plus",
+        "Cytosol": "Zytosol",
+        "Glykolyse": "Glükolüse",
+        "ATP-Ernte": "A-T-P, Ernte",
         "°C": "Grad Celsius",
-        "3′": "3-Strich",
-        "5′": "5-Strich"
-      },
-      "character": {
-        "pitch": 1.8,
-        "formant": 1.14
+        "3′": "Drei-Strich",
+        "5′": "Fünf-Strich",
+        "g": "ge",
+        "%": "Prozent",
+        "3": "drei",
+        "4": "vier",
+        "6": "sechs",
+        "7": "sieben",
+        "10": "zehn",
+        "12,5": "zwölfeinhalb",
+        "20": "zwanzig",
+        "23": "dreiundzwanzig",
+        "25": "fünfundzwanzig",
+        "37": "siebenunddreißig",
+        "90": "neunzig",
+        "99": "neunundneunzig",
+        "100": "hundert",
+        "602": "sechshundertzwei",
+        "1000": "tausend",
+        "9,81": "neun Komma acht eins",
+        "100 000": "hunderttausend"
       }
     },
     "en": {
-      "id": "en_US-ljspeech-high",
-      "speaker": "Linda Johnson (LJ Speech, LibriVox readings)",
-      "dataset": "The LJ Speech Dataset",
-      "datasetUrl": "https://keithito.com/LJ-Speech-Dataset/",
-      "license": "Public domain",
-      "licenseUrl": "https://keithito.com/LJ-Speech-Dataset/",
-      "modelCard": "https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/MODEL_CARD",
-      "training": "trained from scratch on LJ Speech (Bryce Beattie)",
-      "model": {
-        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx",
-        "sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a"
-      },
-      "config": {
-        "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json",
-        "sha256": "7e1f4634af596d83cca997fb7a931ba80b70f8a316a2655ee69c55365e0ace14"
-      },
-      "synthesis": {},
-      "character": {
-        "pitch": 1.08,
-        "formant": 1.08
+      "language": "english",
+      "files": {
+        "weights": {
+          "file": "languages/english/model.safetensors",
+          "revision": "a7056f505a4a8ca72d8b5fb1440071d6f1a35739",
+          "sha256": "4c56cbd171c63e8a26ea61f5d48b8a0cd8f3c51f4652c0ab9a19bfcced8c931d"
+        },
+        "tokenizer": {
+          "file": "languages/english/tokenizer.json",
+          "revision": "00eac05ed3d16bdc3f6b5d598874019c34a89214",
+          "sha256": "f498428e1eafee50492f7be13dc9bfafcfc12e508cd0eb1b01c92ecd5d8c6687"
+        },
+        "voice": {
+          "file": "languages/english/embeddings/jane.safetensors",
+          "revision": "a7056f505a4a8ca72d8b5fb1440071d6f1a35739",
+          "sha256": "f802b7b0ce91578dc5448e1cdf4827695e64a34cc6b2f95989dc335082522887"
+        }
       },
       "say": {
         "NAD⁺": "N A D plus",
@@ -64,5 +105,5 @@
       }
     }
   },
-  "encoding": "opus 24k voip 48 kHz + aac 32k 24 kHz, loudnorm I=-18 LRA=7 TP=-2, v1"
+  "encoding": "opus 24k voip 48 kHz + aac 32k 24 kHz, loudnorm I=-18 LRA=7 TP=-2, v2"
 }

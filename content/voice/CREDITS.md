@@ -2,19 +2,8 @@
 
 <!-- markdownlint-disable MD013 -->
 
-Mito’s lines are spoken by [Piper](https://github.com/OHF-Voice/piper1-gpl) 1.9.3 with these
-voices, generated in advance by `scripts/mito_voice.mjs`. Written from `voices.json`; do not edit.
+Mito’s lines are spoken by [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) 4.0.1 by Kyutai (code: [MIT](https://github.com/kyutai-labs/pocket-tts/blob/main/LICENSE)), generated in
+advance by `scripts/mito_voice.mjs`, unaltered. Written from `voices.json`; do not edit.
 
-The voice models come from [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) (MIT).
-
-## de: de_DE-thorsten-medium
-
-- Voice model: [de_DE-thorsten-medium](https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/de/de_DE/thorsten/medium/MODEL_CARD), fine-tuned from the rdh base model (nl_BE, CC0)
-- Dataset: [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), speaker Thorsten Müller (Thorsten-Voice)
-- Licence: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
-
-## en: en_US-ljspeech-high
-
-- Voice model: [en_US-ljspeech-high](https://huggingface.co/rhasspy/piper-voices/blob/8d2c956a41f53fda9e69322732b123196795ab29/en/en_US/ljspeech/high/MODEL_CARD), trained from scratch on LJ Speech (Bryce Beattie)
-- Dataset: [The LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/), speaker Linda Johnson (LJ Speech, LibriVox readings)
-- Licence: [Public domain](https://keithito.com/LJ-Speech-Dataset/)
+- Model: [Pocket TTS](https://huggingface.co/kyutai/pocket-tts) by Kyutai, the language models `german_24l` (de) and `english` (en) from `kyutai/pocket-tts-without-voice-cloning`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Voice: Pocket TTS’s preset voice “jane”, speaker p339 of the [CSTR VCTK Corpus 0.92 (Yamagishi, Veaux, MacDonald; University of Edinburgh, CSTR)](https://doi.org/10.7488/ds/2645), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [the recording](https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/vctk/p339_023_enhanced.wav), sentence 23, mic 1, enhanced by Kyutai with ai-coustics

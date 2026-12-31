@@ -1,26 +1,24 @@
 #!/usr/bin/env node
-// Mito's voice: one audio file per spoken line and language, generated in advance with Piper
-// (content/voice/voices.json names each voice, its source, licence and checksums).
+// Mito's voice: one audio file per spoken line and language, generated in advance with Kyutai's
+// Pocket TTS (content/voice/voices.json names the engine, the model's files per language with
+// their revisions and checksums, the preset voice, its source and licence, and the seed).
 //
 //   node scripts/mito_voice.mjs list                 the lines, their spoken text and file (JSON)
 //   node scripts/mito_voice.mjs check                every line has its files, every file a line (CI)
 //   node scripts/mito_voice.mjs generate [options]   speak the lines that have no file yet, remove
 //                                                    the files of lines that are gone
-//   node scripts/mito_voice.mjs sample --out <dir> [--lang l] [--pitch p --formant f] [options]
-//                                                    two lines per language for listening, with
-//                                                    voices.json's character or the one given
+//   node scripts/mito_voice.mjs sample --out <dir> [--lang l] [options]
+//                                                    two lines per language for listening
 //
-// Mito's character: a voice's "character" in voices.json, { pitch, formant }, raises the pitch by
-// pitch and the formants by formant (a smaller body, not a sped-up adult) at a natural tempo:
-// resampled by formant (pitch, formants and tempo up), then Rubber Band brings the tempo back and
-// the pitch on to pitch with the formants kept (ffmpeg's rubberband filter). Part of each file's
-// name, so a new character speaks every line again.
+// The voice: Pocket TTS's preset voice "jane" (a VCTK speaker), the same in German and English,
+// unaltered. Its embedding per language model comes with the model, so nothing is cloned here.
 //
-// generate options: --models <dir> (the voice models, outside the repository; default
-// $MITO_VOICE_MODELS), --python <path> (a Python with piper-tts; default $PIPER_PYTHON or
-// python3), --download (fetch missing models from voices.json's URLs), --force (speak every line
-// again; after a change of the encoding below, change voices.json's encoding instead, which renames
-// every file, so no browser keeps a stale copy). Needs ffmpeg with libopus.
+// generate options: --python <path> (a Python with pocket-tts; default $MITO_VOICE_PYTHON or
+// python3), --download (fetch the model's files into the Hugging Face cache, $HF_HOME, if
+// missing), --force (speak every line again; after a change of the encoding below, change
+// voices.json's encoding instead, which renames every file, so no browser keeps a stale copy).
+// Some 5 s per English and 15 s per German line on two CPU threads, with 3 GB of memory. Needs
+// ffmpeg with libopus.
 //
 // The lines are the app's (mascot.* in app/src/i18n.js, per interface language) and the tips of
 // every public course (content/courses/<id>/course.json, in the course's language). A line with a
@@ -32,7 +30,6 @@
 // for browsers without Opus in WebM), committed through Git LFS; lines.json, each file's spoken
 // text and loudness envelope (the mouth's movement); CREDITS.md, written from voices.json.
 import { execFileSync, spawnSync } from 'node:child_process'
-import { createHash } from 'node:crypto'
 import { existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -43,7 +40,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const VOICE = path.join(ROOT, 'content/voice')
 const FILES = path.join(VOICE, 'files')
 const FORMATS = ['webm', 'm4a']
-const LICENCES = new Set(['Public domain', 'CC0 1.0', 'CC BY 4.0'])
+const LICENCES = new Set(['MIT', 'Apache-2.0', 'Public domain', 'CC0 1.0', 'CC BY 4.0'])
 const NAME = /^[a-z]{2}\/[0-9a-f]{16}$/
 
 const [command, ...rest] = process.argv.slice(2)
@@ -76,29 +73,31 @@ function filesOnDisk() {
   return found
 }
 
-/** The credits of the voices, written from voices.json. */
+/** The credits of the voice, written from voices.json. */
 function credits() {
-  const rows = Object.entries(voices.voices).map(([lang, v]) => [
-    `## ${lang}: ${v.id}`, '',
-    `- Voice model: [${v.id}](${v.modelCard}), ${v.training}`,
-    `- Dataset: [${v.dataset}](${v.datasetUrl}), speaker ${v.speaker}`,
-    `- Licence: [${v.license}](${v.licenseUrl})`, '',
-  ].join('\n'))
+  const { engine: e, model: m, speaker: s } = voices
+  const models = Object.entries(voices.voices).map(([lang, v]) => `\`${v.language}\` (${lang})`).join(' and ')
   return [
     '# Mito’s voice', '', '<!-- markdownlint-disable MD013 -->', '',
-    `Mito’s lines are spoken by [${voices.engine.name}](${voices.engine.url}) ${voices.engine.version} with these`,
-    'voices, generated in advance by `scripts/mito_voice.mjs`. Written from `voices.json`; do not edit.', '',
-    'The voice models come from [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices) (MIT).', '',
-    ...rows,
-  ].join('\n').replace(/\n+$/, '\n')
+    `Mito’s lines are spoken by [${e.name}](${e.url}) ${e.version} by ${e.by} (code: [${e.license}](${e.licenseUrl})), generated in`,
+    'advance by `scripts/mito_voice.mjs`, unaltered. Written from `voices.json`; do not edit.', '',
+    `- Model: [${e.name}](${m.url}) by ${m.attribution}, the language models ${models} from \`${m.repo}\`, [${m.license}](${m.licenseUrl})`,
+    `- Voice: ${e.name}’s preset voice “${s.name}”, speaker ${s.speaker} of the [${s.dataset}](${s.datasetUrl}), [${s.license}](${s.licenseUrl}); [the recording](${s.source.url}), ${s.source.note}`,
+    '',
+  ].join('\n')
 }
 
 /** Problems of content/voice: voices, lines, files, credits. */
 function problems() {
   const out = []
+  for (const part of ['engine', 'model', 'speaker']) if (!LICENCES.has(voices[part]?.license)) out.push(`voices.json: the ${part}'s licence ${voices[part]?.license} is not one of ${[...LICENCES].join(', ')}`)
+  if (!Number.isInteger(voices.seed)) out.push('voices.json: no fixed seed')
   for (const [lang, v] of Object.entries(voices.voices)) {
-    if (!LICENCES.has(v.license)) out.push(`voice ${lang}: licence ${v.license} is not public domain, CC0 1.0 or CC BY 4.0`)
-    for (const part of ['model', 'config']) if (!/^[0-9a-f]{64}$/.test(v[part]?.sha256 || '') || !/^https:\/\//.test(v[part]?.url || '')) out.push(`voice ${lang}: ${part} needs url and sha256`)
+    if (!v.language) out.push(`voice ${lang}: no language model`)
+    for (const part of ['weights', 'tokenizer', 'voice']) {
+      const f = v.files?.[part]
+      if (!f?.file || !/^[0-9a-f]{40}$/.test(f.revision || '') || !/^[0-9a-f]{64}$/.test(f.sha256 || '')) out.push(`voice ${lang}: ${part} needs file, a pinned revision and sha256`)
+    }
   }
   const index = readJson(path.join(VOICE, 'lines.json'), {})
   const files = filesOnDisk()
@@ -142,71 +141,37 @@ function problems() {
   return [...new Set(out)]
 }
 
-const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex')
-
-/** The paths of a voice's model and config, checked against voices.json (downloaded with --download). */
-function model(v, dir) {
-  const out = {}
-  for (const part of ['model', 'config']) {
-    const file = path.join(dir, path.basename(new URL(v[part].url).pathname))
-    if (!existsSync(file)) {
-      if (!flag('--download')) fail(`${file} missing: run with --download, or fetch ${v[part].url}`)
-      execFileSync('curl', ['-fsSL', '-o', file, v[part].url], { stdio: 'inherit' })
-    }
-    if (sha256(file) !== v[part].sha256) fail(`${file}: SHA-256 is not the one voices.json names`)
-    out[part] = file
-  }
-  return out
-}
-
-/** ffmpeg's filters for a voice's character (see the header) on audio at rate Hz; [] without one. */
-function characterFilters(character, rate) {
-  if (!character?.pitch) return []
-  const formant = character.formant || 1
-  return [`asetrate=${Math.round(rate * formant)}`, `aresample=${rate}`,
-    `rubberband=tempo=${(1 / formant).toFixed(4)}:pitch=${(character.pitch / formant).toFixed(4)}:formant=preserved:pitchq=quality`]
-}
-
 /** Encodes a WAV into a line's two files (base: the path without the extension). */
-function encode(wav, base, character) {
-  const rate = readFileSync(wav).readUInt32LE(24)
+function encode(wav, base) {
   // Loudness-normalised, so every line is as loud as the next; no metadata, so a file depends
   // only on its line.
-  const filters = [...characterFilters(character, rate), 'loudnorm=I=-18:LRA=7:TP=-2'].join(',')
-  const common = ['-v', 'error', '-y', '-i', wav, '-af', filters, '-ac', '1', '-map_metadata', '-1', '-fflags', '+bitexact']
+  const common = ['-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-18:LRA=7:TP=-2', '-ac', '1', '-map_metadata', '-1', '-fflags', '+bitexact']
   execFileSync('ffmpeg', [...common, '-ar', '48000', '-c:a', 'libopus', '-b:a', '24k', '-application', 'voip', '-flags', '+bitexact', `${base}.webm`])
   execFileSync('ffmpeg', [...common, '-ar', '24000', '-c:a', 'aac', '-b:a', '32k', '-flags', '+bitexact', '-movflags', '+faststart', `${base}.m4a`])
 }
 
-/** Speaks jobs ({ lang, text, wav }) with Piper, each voice's model loaded once. */
-function speakAll(jobs, dir) {
-  const models = Object.fromEntries([...new Set(jobs.map((j) => j.lang))].map((lang) => [lang, model(voices.voices[lang], dir)]))
-  const input = jobs.map((j) => ({ ...models[j.lang], synthesis: voices.voices[j.lang].synthesis || {}, text: pronounce(j.text, voices.voices[j.lang].say), wav: j.wav }))
-  const python = option('--python', process.env.PIPER_PYTHON || 'python3')
+/** Speaks jobs ({ lang, text, wav }) with Pocket TTS, each language's model loaded once. */
+function speakAll(jobs) {
+  const input = {
+    repo: voices.model.repo, version: voices.engine.version, seed: voices.seed, download: flag('--download'), voices: voices.voices,
+    jobs: jobs.map((j) => ({ lang: j.lang, text: pronounce(j.text, voices.voices[j.lang].say), wav: j.wav })),
+  }
+  const python = option('--python', process.env.MITO_VOICE_PYTHON || 'python3')
   const run = spawnSync(python, ['-I', path.join(ROOT, 'scripts/mito_voice_tts.py')], { input: JSON.stringify(input), stdio: ['pipe', 'inherit', 'inherit'] })
-  if (run.status !== 0) fail('Piper failed')
+  if (run.status !== 0) fail('Pocket TTS failed')
 }
 
-function modelsDir() {
-  const dir = option('--models', process.env.MITO_VOICE_MODELS)
-  if (!dir) fail('--models <dir> or MITO_VOICE_MODELS: where the voice models are (outside the repository)')
-  mkdirSync(dir, { recursive: true })
-  return dir
-}
-
-/** Two lines per language, for listening to a character before it is chosen. */
+/** Two lines per language, for listening to the voice. */
 function sample() {
   const out = option('--out')
   if (!out) fail('sample needs --out <dir>')
   mkdirSync(out, { recursive: true })
-  const pitch = Number(option('--pitch', NaN)), formant = Number(option('--formant', 1))
   const picks = ['mascot.welcome', 'mascot.spin']
   const langs = option('--lang') ? [option('--lang')] : Object.keys(voices.voices)
   const jobs = langs.flatMap((lang) => picks.map((key, n) => ({ lang, text: spokenText(STRINGS[lang][key][0]), wav: path.join(out, `${lang}-${n + 1}.wav`) })))
-  speakAll(jobs, modelsDir())
+  speakAll(jobs)
   for (const j of jobs) {
-    const character = Number.isFinite(pitch) ? { pitch, formant } : voices.voices[j.lang].character
-    encode(j.wav, j.wav.replace(/\.wav$/, ''), character)
+    encode(j.wav, j.wav.replace(/\.wav$/, ''))
     rmSync(j.wav)
   }
   console.log(`samples in ${out}`)
@@ -233,7 +198,6 @@ function envelope(wav) {
 }
 
 function generate() {
-  const dir = modelsDir()
   const index = readJson(path.join(VOICE, 'lines.json'), {})
   const files = filesOnDisk()
   const todo = lines.filter((l) => flag('--force') || !index[l.name] || FORMATS.some((ext) => !(files.get(l.name) || []).includes(ext)))
@@ -241,11 +205,11 @@ function generate() {
   try {
     if (todo.length) {
       const jobs = todo.map((l, n) => ({ lang: l.lang, text: l.spoken, wav: path.join(tmp, `${n}.wav`) }))
-      speakAll(jobs, dir)
+      speakAll(jobs)
       todo.forEach((l, n) => {
         const wav = jobs[n].wav
         mkdirSync(path.join(FILES, l.lang), { recursive: true })
-        encode(wav, path.join(FILES, l.name), voices.voices[l.lang].character)
+        encode(wav, path.join(FILES, l.name))
         index[l.name] = { text: l.spoken, envelope: envelope(wav) }
       })
     }

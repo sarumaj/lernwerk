@@ -53,8 +53,8 @@ jobs:
         run: python3 -I scripts/check_music.py
 
       # Mito's voice: every line (the app's, every public course's tips) has its audio files and
-      # every file a line; the voices' licences are public domain, CC0 or CC BY. No Piper needed (LFS
-      # pointers suffice).
+      # every file a line; the engine, model and voice are under open licences, their files pinned.
+      # No Pocket TTS needed (LFS pointers suffice).
       - name: Mito's voice files
         run: node scripts/mito_voice.mjs check
 

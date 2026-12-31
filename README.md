@@ -78,14 +78,15 @@ drill and the test day. Under "More" it can be hidden, and how much it talks is 
 only taps and milestones; normally; a lot). Its animations follow the system's reduced-motion
 setting. Mito can also speak its lines (off by default, switched on under "More", with its own
 volume): each line was spoken in advance by an open voice model
-([Piper](https://github.com/OHF-Voice/piper1-gpl), voices with CC0 and public-domain datasets,
-raised in pitch and formants to one small character; `content/voice/CREDITS.md`), so it sounds the
-same everywhere; a line's small audio file is fetched only when Mito says it. A count or a name that
-changes (a streak, a subject) is shown in the bubble, not spoken. Lines without a file (the offline
-file, protected courses) are spoken by the browser's own speech. The music dips under it, and it is
-silent in timed tasks and while the page is hidden. After changing a line, `node
-scripts/mito_voice.mjs generate --models <dir> --python <python with piper-tts> --download` speaks
-the new lines and removes the files of old ones; CI checks that every line has its file.
+([Pocket TTS](https://github.com/kyutai-labs/pocket-tts) by Kyutai, CC BY 4.0, with its preset voice
+"jane", a speaker of the CC BY 4.0 VCTK corpus, the same in German and English;
+`content/voice/CREDITS.md`), so it sounds the same everywhere; a line's small audio file is
+fetched only when Mito says it. A count or a name that changes (a streak, a subject) is shown in
+the bubble, not spoken. Lines without a file (the offline file, protected courses) are spoken by
+the browser's own speech. The music dips under it, and it is silent in timed tasks and while the
+page is hidden. After changing a line, `node scripts/mito_voice.mjs generate --python <python with
+pocket-tts 4.0.1> --download` speaks the new lines and removes the files of old ones; CI checks that
+every line has its file.
 
 Background music is optional and off by default: in lessons and free practice the ♪ button in the
 header opens a small player (tracks or generated, play or pause, next, volume; volume, source,

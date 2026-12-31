@@ -63,20 +63,21 @@ in front of the app; progress is stored per person.
    lines are short, friendly, and any science in them must be correct; no medical advice. Motion
    follows `prefers-reduced-motion`; the bubble is `role="status"` and never takes the focus.
    Mito speaks (owner's decision, 2026-12-31, replacing the babble of 2026-12-30): every line is
-   generated in advance with an open voice model (Piper; voices with a public-domain, CC0 or CC BY
-   dataset and a training chain free of other licences, one per interface language,
-   `content/voice/voices.json`), made one small, friendly character by raising pitch and formants to
-   the same pitch in both languages (each voice's `character`; listen with `mito_voice.mjs sample`),
-   one small audio file per line and language, fetched only when Mito says it; the same voice on
-   every device. The browser's speech synthesis is only the fallback for a line without a file (a
-   protected course's tip, the offline file). Sentences with a placeholder (`{n}`, `{s}`) are not
+   generated in advance with an open voice model (Kyutai's Pocket TTS, weights CC BY 4.0, code MIT;
+   `content/voice/voices.json`, the files pinned by revision and SHA-256; owner's choice of
+   2026-12-31 over Piper): its preset voice "jane" (VCTK speaker p339, CC BY 4.0; a preset, never a
+   cloned voice), the same voice in German (`german_24l`) and English, unaltered (no pitch or
+   formant effect), with a fixed seed; listen with `mito_voice.mjs sample`. One small audio file
+   per line and language, fetched only when Mito says it; the same voice on every device. The
+   browser's speech synthesis is only the fallback for a line without a file (a protected course's
+   tip, the offline file). Sentences with a placeholder (`{n}`, `{s}`) are not
    spoken, the bubble shows them; a line needs a sentence without one. Tips are spoken in the
    course's language, the other lines in the interface's. Off by default (a setting per device, with
    its volume), never before a learner's action, one line at a time, silent in timed tasks and while
    the page is hidden, the music dipping under it; the mouth follows the line's loudness. A changed
-   line needs its new audio (`node scripts/mito_voice.mjs generate --models <dir> --python <python
-   with piper-tts> --download`; ffmpeg with libopus and the Rubber Band filter; committed through
-   Git LFS); CI's check fails otherwise.
+   line needs its new audio (`node scripts/mito_voice.mjs generate --python <python with
+   pocket-tts 4.0.1> --download`; some 5–15 s per line on two CPU threads, 3 GB of memory;
+   ffmpeg with libopus; committed through Git LFS); CI's check fails otherwise.
 10. **Sign-in is generic and configurable.** Either a trusted header set by an authenticating reverse
     proxy (forward auth) or OpenID Connect (authorization code + PKCE, public client). Guest mode
     must keep working without any configuration.
@@ -166,10 +167,10 @@ scripts/packs.mjs         protected courses: keygen, pack (encrypt to content/pa
                           unpack (into the git-ignored private/courses/<id>/)
 scripts/check_packs.py    no protected plaintext in the repository, dist/ or the image (CI; no key)
 content/packs/            the protected courses' age-encrypted packs, index.json, recipients.txt
-content/voice/            Mito's voice: voices.json (voices, sources, licences, SHA-256), lines.json
+content/voice/            Mito's voice: voices.json (engine, model files, voice, licences, SHA-256), lines.json
                           (each line's text and loudness envelope), CREDITS.md, files/<lang>/ one
                           Opus/WebM and one AAC/M4A file per line (Git LFS); never in the bundle
-scripts/mito_voice.mjs    lists, checks (CI) and generates Mito's audio (Piper via mito_voice_tts.py)
+scripts/mito_voice.mjs    lists, checks (CI) and generates Mito's audio (Pocket TTS via mito_voice_tts.py)
 content/music/            the background music: tracks.json, CREDITS.md (written from it), one Opus/WebM
                           and one AAC/M4A file per track (Git LFS); only CC0 and CC BY, never in the bundle
 scripts/check_music.py    the music's rule: every audio file a listed track, CC0/CC BY, source page (CI)

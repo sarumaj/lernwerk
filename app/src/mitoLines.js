@@ -29,11 +29,12 @@ const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /**
  * The text as the voice model gets it: the voice's own pronunciations (say: { written: spoken },
- * such as "ATP" -> "A T P") replaced where they stand as whole words.
+ * such as "ATP" -> "A T P" or "37" -> "siebenunddreißig") replaced where they stand as whole
+ * words, the longest written form first, so "3′" wins over "3".
  */
 export function pronounce(text, say = {}) {
   let out = text
-  for (const [from, to] of Object.entries(say)) {
+  for (const [from, to] of Object.entries(say).sort(([a], [b]) => b.length - a.length)) {
     out = out.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escape(from)}(?![\\p{L}\\p{N}])`, 'gu'), to)
   }
   return out
@@ -53,10 +54,11 @@ export function hash64(text) {
 export function voiceFile(lang, spoken, voices) {
   const voice = voices?.voices?.[lang]
   if (!voice || !spoken) return null
-  // Everything that shapes the sound is in the name (engine, model, settings, character, encoding):
+  // Everything that shapes the sound is in the name (engine, model and voice files, seed, encoding):
   // a file's content never changes under its name, so it can be cached for good.
-  const key = [voices.engine?.version || '', voice.id, voice.model?.sha256 || '', voice.config?.sha256 || '', JSON.stringify(voice.synthesis || {}),
-    JSON.stringify(voice.character || {}), voices.encoding || '', pronounce(spoken, voice.say)].join('\n')
+  const sums = Object.values(voice.files || {}).map((f) => f.sha256)
+  const key = [voices.engine?.version || '', voice.language || '', sums.join(' '), String(voices.seed ?? ''),
+    voices.encoding || '', pronounce(spoken, voice.say)].join('\n')
   return `${lang}/${hash64(key)}`
 }
 

@@ -6,7 +6,8 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { allLines, hash64, openness, pronounce, spokenText, voiceFile } from '../../app/src/mitoLines.js'
 
-const VOICES = { voices: { de: { id: 'de-voice', say: { ATP: 'A-T-P' } }, en: { id: 'en-voice' } } }
+const FILES = { weights: { sha256: 'a' }, voice: { sha256: 'b' } }
+const VOICES = { seed: 1, voices: { de: { language: 'german', files: FILES, say: { ATP: 'A-T-P' } }, en: { language: 'english', files: FILES } } }
 
 test('sentences with a placeholder and emoji are not spoken', () => {
   assert.equal(spokenText('{n} in a row! I am running hot.'), 'I am running hot.')
@@ -24,6 +25,9 @@ test('pronunciations replace whole words only', () => {
   assert.equal(pronounce('ATPase und dATP', say), 'ATPase und dATP')
   assert.equal(pronounce('Bei 37 °C, von 5′ nach 3′.', say), 'Bei 37 Grad Celsius, von 5-Strich nach 3′.')
   assert.equal(pronounce('Hallo.', undefined), 'Hallo.')
+  // Numeric keys come first in an object's order; the longer written form still wins.
+  assert.equal(pronounce('Von 5′ nach 3′, 3 Mal, 10 %.', { 3: 'drei', 10: 'zehn', '%': 'Prozent', '3′': 'Drei-Strich' }),
+    'Von 5′ nach Drei-Strich, drei Mal, zehn Prozent.')
 })
 
 test('the hash is 64-bit FNV-1a over UTF-8', () => {
@@ -33,15 +37,18 @@ test('the hash is 64-bit FNV-1a over UTF-8', () => {
   assert.notEqual(hash64('ä'), hash64('a'))
 })
 
-test('a file per voice and spoken text: other voice, settings or pronunciation, other file', () => {
+test('a file per voice and spoken text: other model, voice, seed or pronunciation, other file', () => {
   const name = voiceFile('de', 'Mehr ATP.', VOICES)
+  const de = (change) => voiceFile('de', 'Mehr ATP.', { ...VOICES, voices: { de: { ...VOICES.voices.de, ...change } } })
   assert.match(name, /^de\/[0-9a-f]{16}$/)
   assert.equal(voiceFile('de', 'Mehr ATP.', VOICES), name)
   assert.notEqual(voiceFile('de', 'Mehr ATP!', VOICES), name)
-  assert.notEqual(voiceFile('de', 'Mehr ATP.', { voices: { de: { ...VOICES.voices.de, id: 'other' } } }), name)
-  assert.notEqual(voiceFile('de', 'Mehr ATP.', { voices: { de: { ...VOICES.voices.de, synthesis: { length_scale: 1.1 } } } }), name)
-  assert.notEqual(voiceFile('de', 'Mehr ATP.', { voices: { de: { id: 'de-voice' } } }), name)
-  assert.notEqual(voiceFile('de', 'Mehr ATP.', { voices: { de: { ...VOICES.voices.de, character: { pitch: 1.5 } } } }), name)
+  assert.notEqual(de({ language: 'german_24l' }), name)
+  assert.notEqual(de({ files: { ...FILES, weights: { sha256: 'c' } } }), name, 'other weights')
+  assert.notEqual(de({ files: { ...FILES, voice: { sha256: 'c' } } }), name, 'another preset voice')
+  assert.notEqual(de({ say: {} }), name, 'another pronunciation')
+  assert.notEqual(voiceFile('de', 'Mehr ATP.', { ...VOICES, seed: 2 }), name)
+  assert.notEqual(voiceFile('de', 'Mehr ATP.', { ...VOICES, engine: { version: '4.1' } }), name)
   assert.notEqual(voiceFile('de', 'Mehr ATP.', { ...VOICES, encoding: 'v2' }), name, 'a new encoding renames every file')
   assert.equal(voiceFile('pl', 'Cześć.', VOICES), null, 'no voice for the language')
   assert.equal(voiceFile('de', '', VOICES), null, 'nothing to say')
