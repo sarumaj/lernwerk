@@ -8,6 +8,8 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.4.0 - 2026-12-31
+
 The TMSnat course is complete: every concept of every task group is taught in full, every question can be
 solved from the lessons alone, every formula is KaTeX and every lesson has its own figure.
 
