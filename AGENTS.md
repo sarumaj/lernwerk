@@ -171,7 +171,8 @@ scripts/build_pdf.py      question booklets, script, study sheets (Chromium via 
 scripts/figures_tmsnat.py draws the course's own SVG figures
 scripts/fetch_figures.py  fetches figures from Wikimedia Commons with credits
 scripts/build_icons.py    renders app/icons/*.svg into app/public/ (libvips), writes favicon.ico
-server/                   app server: static app, config.json, CSP, API (auth modes, sync, admin),
+server/                   app server: static app (static.mjs: the build's Brotli/zstd/gzip copies by
+                          Accept-Encoding, ETag and 304), config.json, CSP, API (auth modes, sync, admin),
                           the music's files (music.mjs: Range requests, only listed tracks), the share
                           links of protected courses (shares.mjs: /api/shares, the visitor's /s/ paths)
 app/src/progress.js       progress document: version, migration, validation, merge (app and server)
