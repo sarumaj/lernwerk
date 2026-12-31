@@ -109,8 +109,11 @@ opens in a new tab instead, because YouTube refuses playback there.
   `scripts/coverage_rule.py` it checks a course's `targets.tsv` and reports in `dist/coverage.md`.
 - `scripts/markup/render.mjs` renders the markup of the course text at build time: LaTeX math
   (`$…$`, `$$…$$`, KaTeX, with `\ce{…}` from mhchem for chemistry) and a Markdown subset (emphasis,
-  lists, tables, highlighted code). The app and the booklets receive finished HTML and MathML plus
-  one style sheet (`app/src/markup.css`, KaTeX's fonts inlined); no KaTeX code runs in the browser.
+  lists, tables, highlighted code). It checks every formula and leaves it as a placeholder holding
+  its TeX, which the app renders with KaTeX when it shows the text (`app/src/math.js`, the same
+  KaTeX release) and `build_pdf.py` has rendered for the booklets (`render.mjs --expand`); about a
+  fiftieth of the size of KaTeX's markup. One style sheet (`app/src/markup.css`, KaTeX's fonts
+  inlined). It also optimises the inline SVG figures with svgo (`--svg`, lossless presets).
 - `scripts/build_pdf.py` renders question booklets, the script and the study sheets with headless
   Chromium.
 - `scripts/figures_tmsnat.py` draws the course's own SVG figures.
@@ -350,9 +353,10 @@ The built app and the server include:
 | oidc-client-ts                             | Apache-2.0   | app (used in OIDC mode)                     |
 | jwt-decode                                 | MIT          | app (used by oidc-client-ts)                |
 | Nunito (via `@fontsource-variable/nunito`) | OFL-1.1      | app (font, inlined)                         |
-| KaTeX (style sheet), mhchem; KaTeX fonts   | MIT; OFL-1.1 | build-time rendering; CSS and fonts inlined |
+| KaTeX, mhchem; KaTeX fonts                 | MIT; OFL-1.1 | app (formulas); CSS and fonts inlined       |
 | highlight.js                               | BSD-3-Clause | build-time code highlighting                |
 | markdown-it                                | MIT          | build-time Markdown                         |
+| svgo                                       | MIT          | build-time SVG optimisation                 |
 | Vite (helper for loading code on demand)   | MIT          | app                                         |
 | jose                                       | MIT          | server (OIDC tokens)                        |
 

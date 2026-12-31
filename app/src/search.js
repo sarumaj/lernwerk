@@ -21,12 +21,39 @@ export const words = (s) => (fold(s).match(WORD) || [])
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" }
 
+// TeX commands read as the sign they show; the others (\text, \mathrm, \ce, \left …) drop out.
+const SIGNS = {
+  cdot: '·', times: '×', div: '÷', pm: '±', approx: '≈', le: '≤', leq: '≤', ge: '≥', geq: '≥', ne: '≠', neq: '≠',
+  to: '→', rightarrow: '→', leftarrow: '←', infty: '∞', circ: '°', degree: '°', pi: 'π', alpha: 'α', beta: 'β',
+  gamma: 'γ', delta: 'δ', Delta: 'Δ', epsilon: 'ε', varepsilon: 'ε', eta: 'η', theta: 'θ', lambda: 'λ', mu: 'μ',
+  nu: 'ν', rho: 'ρ', sigma: 'σ', Sigma: 'Σ', tau: 'τ', phi: 'φ', varphi: 'φ', omega: 'ω', Omega: 'Ω',
+}
+
+/** A formula's TeX as text to search and show: signs for the common commands, fractions as a/b. */
+export function texText(tex) {
+  // Innermost first: a group or a command's argument unwrapped, then the fraction or root around it.
+  let s = tex.replace(/\{,\}/g, ',')
+  for (let before = ''; before !== s;) {
+    before = s
+    s = s.replace(/\\(?!d?t?frac\b|sqrt\b)[a-zA-Z]+\s*\{([^{}]*)\}/g, (m, inner) => (/^\\(left|right|big)/.test(m) ? m : ` ${inner}`))
+      .replace(/(?<![\\a-zA-Z}])\{([^{}]*)\}/g, '$1')
+      .replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2').replace(/\\sqrt\s*\{([^{}]*)\}/g, '√$1')
+  }
+  return s.replace(/\\[,;:! ]|~|\\\\/g, ' ')
+    .replace(/\\([a-zA-Z]+)/g, (_, name) => SIGNS[name] ?? ' ').replace(/(?<!\\)[{}]/g, '').replace(/(?<!\\)[\^_&]/g, ' ')
+    .replace(/\\([%$#&{}_])/g, '$1')
+}
+
 /**
- * The readable text of the rendered markup of the content (rendered at build time): MathML is
- * dropped (KaTeX keeps a visible copy of each formula next to it), tags become spaces.
+ * The readable text of the rendered markup of the content (rendered at build time): a formula's
+ * placeholder (scripts/markup/render.mjs) as texText, MathML of a formula rendered already dropped
+ * (KaTeX keeps a visible copy of each formula next to it), tags become spaces.
  */
 export function plain(html) {
   return String(html || '')
+    // Unescaped for texText, escaped again for the steps below, which take tags out.
+    .replace(/<span class="tex(?:-display)?">([^<]*)<\/span>/g, (_, tex) => ` ${texText(tex.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'))
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} `)
     .replace(/<math[\s\S]*?<\/math>/g, '').replace(/<(svg|style|script)[\s\S]*?<\/\1>/g, '')
     .replace(/<[^>]*>/g, ' ')
     .replace(/&(#\d+|#x[\da-f]+|\w+);/gi, (m, e) => (e[0] === '#' ? String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1))) : ENTITIES[e] ?? m))

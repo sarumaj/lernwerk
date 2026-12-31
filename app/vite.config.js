@@ -58,7 +58,8 @@ function inlineFavicon() {
  * The licences of the third-party code and fonts the bundle carries: written as
  * THIRD-PARTY-NOTICES.txt next to index.html and as a comment at the end of index.html, so the
  * single file keeps them when it is copied on its own. The packages are those of the module graph
- * plus KaTeX and highlight.js, whose style sheet and fonts reach the bundle through markup.css,
+ * (KaTeX's code among them) plus KaTeX and highlight.js, whose style sheet and fonts reach the
+ * bundle through markup.css,
  * Vite, whose helper for loading the OIDC client on demand is part of the bundle, and Rolldown,
  * Vite's bundler, whose runtime helpers (CommonJS interop for React) are too.
  * KaTeX's fonts are under the SIL OFL 1.1 (their copyright is in the fonts' metadata), not under
@@ -148,7 +149,8 @@ function precompress() {
     name: 'lernwerk-precompress',
     apply: (_, { command, mode }) => command === 'build' && mode !== 'offline',
     configResolved(config) { dir = path.resolve(config.root, config.build.outDir) },
-    closeBundle: { order: 'post', sequential: true, async handler() {
+    // After every file is written, and only for a build that succeeded.
+    writeBundle: { order: 'post', sequential: true, async handler() {
       const files = (await readdir(dir, { recursive: true, withFileTypes: true }))
         .filter((e) => e.isFile() && TEXT.has(path.extname(e.name))).map((e) => path.join(e.parentPath, e.name))
       await Promise.all(files.map(async (file) => {
@@ -163,6 +165,16 @@ function precompress() {
   }
 }
 
+const KATEX = path.resolve(import.meta.dirname, '../scripts/markup/node_modules/katex')
+
 // One HTML file as the result: runs by double-click (file://) and on any static host. No module
-// preload polyfill: the single file preloads nothing.
-export default defineConfig({ plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon(), precompress()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
+// preload polyfill: the single file preloads nothing. KaTeX (math.js) is the content build's own
+// (scripts/markup), so the formulas it checked are rendered by the same release as its style sheet.
+export default defineConfig({
+  plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon(), precompress()],
+  resolve: { alias: [
+    { find: /^katex$/, replacement: path.join(KATEX, 'dist/katex.mjs') },
+    { find: /^katex\/contrib\/mhchem$/, replacement: path.join(KATEX, 'dist/contrib/mhchem.mjs') },
+  ] },
+  build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } },
+})

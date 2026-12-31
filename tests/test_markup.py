@@ -1,12 +1,21 @@
 """Markup in the course text: LaTeX math (KaTeX, mhchem) and Markdown, rendered at build time by
-scripts/markup/render.mjs through build_content.render_markup. Needs `npm ci --prefix scripts/markup`.
+scripts/markup/render.mjs through build_content.render_markup; a formula is checked there and kept as
+a placeholder with its TeX, which render.mjs --expand (the booklets) and the app render. Needs
+`npm ci --prefix scripts/markup`.
 
 Run with `python3 -m unittest discover -s tests` from the repository root.
 """
-import pathlib, sys, tempfile, unittest
+import json, pathlib, subprocess, sys, tempfile, unittest
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent/'scripts'))
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT/'scripts'))
 import build_content  # noqa: E402
+
+
+def expand(html):
+    """The HTML with its formulas rendered, as the booklets get it (render.mjs --expand)."""
+    run = subprocess.run(['node', str(ROOT/'scripts/markup/render.mjs'), '--expand'], input=json.dumps([html]), capture_output=True, text=True, check=True)
+    return json.loads(run.stdout)[0]
 
 QUESTION = '''#BZ1
 I BZ1-1
@@ -36,17 +45,26 @@ class Markup(unittest.TestCase):
         build_content.render_markup(pathlib.Path(tmp.name), questions, passages, {}, errors)
         return questions[0], errors
 
-    def test_inline_math_becomes_html_and_mathml(self):
-        q, errors = self.build(r'Was ist $6{,}02 \cdot 10^{23}$?')
+    def test_inline_math_becomes_a_placeholder_that_expands_to_html_and_mathml(self):
+        q, errors = self.build(r'Was ist $6{,}02 \cdot 10^{23}$ und $a < b$?')
         self.assertEqual(errors, [])
-        self.assertIn('class="katex"', q['q'])
-        self.assertIn('<math', q['q'])
-        self.assertIn('<mn>6,02</mn>', q['q'])
+        self.assertEqual(q['q'], r'Was ist <span class="tex">6{,}02 \cdot 10^{23}</span> und <span class="tex">a &lt; b</span>?')
+        html = expand(q['q'])
+        self.assertIn('class="katex"', html)
+        self.assertIn('<math', html)
+        self.assertIn('<mn>6,02</mn>', html)
+        self.assertNotIn('class="tex"', html)
+
+    def test_displayed_math_has_its_own_placeholder(self):
+        q, errors = self.build(r'$$x^2$$')
+        self.assertEqual(errors, [])
+        self.assertEqual(q['q'], '<span class="tex-display">x^2</span>')
+        self.assertIn('class="katex-display"', expand(q['q']))
 
     def test_chemistry_with_mhchem(self):
         q, errors = self.build(r'$\ce{2 H2 + O2 -> 2 H2O}$')
         self.assertEqual(errors, [])
-        self.assertIn('class="katex"', q['q'])
+        self.assertIn('class="katex"', expand(q['q']))
 
     def test_a_formula_katex_cannot_parse_fails_with_file_and_line(self):
         _, errors = self.build(r'Kaputt: $\frac{1}{$')
@@ -57,7 +75,7 @@ class Markup(unittest.TestCase):
         self.assertTrue(any('unpaired $' in e for e in errors), errors)
         q, errors = self.build(r'Das kostet 5 \$ und $x$')
         self.assertEqual(errors, [])
-        self.assertTrue(q['q'].startswith('Das kostet 5 $ und <span class="katex">'), q['q'])
+        self.assertEqual(q['q'], 'Das kostet 5 $ und <span class="tex">x</span>')
 
     def test_html_is_escaped_and_markdown_inline_applies(self):
         q, errors = self.build('<b>roh</b> & **fett** a < b')
@@ -77,7 +95,7 @@ class Markup(unittest.TestCase):
         self.assertEqual(q['q'], '<code>$HOME</code> und <code>$x$</code>')
         q, errors = self.build(r'\\$x$')
         self.assertEqual(errors, [])
-        self.assertTrue(q['q'].startswith('\\<span class="katex">'), q['q'])
+        self.assertEqual(q['q'], '\\<span class="tex">x</span>')
 
     def test_math_never_lands_in_an_attribute_and_images_are_off(self):
         q, errors = self.build('[a](https://example.org "$x$") ![b](x.png) [c](javascript:alert(1))')

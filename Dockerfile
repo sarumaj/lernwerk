@@ -44,6 +44,8 @@ COPY scripts/ scripts/
 COPY --exclude=content/music content/ content/
 COPY --from=content /src/app/src/data.json app/src/data.json
 COPY --from=content /src/app/src/markup.css app/src/markup.css
+# KaTeX for the formulas' placeholders, which build_pdf.py has rendered (render.mjs --expand).
+COPY --from=content /src/scripts/markup/node_modules/ scripts/markup/node_modules/
 COPY --from=app /src/dist/app/ dist/app/
 RUN python3 -I scripts/build_pdf.py tmsnat
 
