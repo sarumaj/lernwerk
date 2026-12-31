@@ -52,6 +52,12 @@ jobs:
       - name: Music licences
         run: python3 -I scripts/check_music.py
 
+      # Mito's voice: every line (the app's, every public course's tips) has its audio files and
+      # every file a line; the engine, model and voice are under open licences, their files pinned.
+      # No Pocket TTS needed (LFS pointers suffice).
+      - name: Mito's voice files
+        run: node scripts/mito_voice.mjs check
+
       # The coverage floors of targets.tsv only rise (and the cue ceilings of cues.tsv only fall): compared with the pull request's base, or
       # with the commit before a push. Removing a question on purpose shows up here as a failure.
       - name: Coverage floors only rise, cue ceilings only fall

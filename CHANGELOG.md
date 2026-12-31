@@ -11,6 +11,13 @@ Unreleased section.
 - **app:** a calmer header: one right-aligned row on every width; the sync state is an icon chip
   (synced, syncing, offline, a problem) with its text as tooltip and name; name, language, settings and
   sign-out sit in an account panel behind the avatar; on a phone the search is an icon that opens the field.
+- **mascot:** Mito truly speaks: every line (and every tip, in its course's language) generated in
+  advance with Kyutai's Pocket TTS (CC BY 4.0) in its preset voice "jane" (VCTK speaker p339,
+  CC BY 4.0), the same voice in German and English and unaltered, one small Opus/AAC file per line
+  fetched only when Mito says it, the mouth moving with the line's loudness; the browser's speech
+  only for a line without a file. The setting "Mito's voice" (with a volume) replaces "Mito's
+  sounds", which it carries over; the babble and the sound effects are gone. Sentences with a
+  changing count or name stay unspoken, so "New personal best" now comes before its number
 
 ## 0.4.0 - 2026-12-31
 

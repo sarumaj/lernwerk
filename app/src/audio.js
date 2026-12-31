@@ -1,6 +1,5 @@
-// The app's one AudioContext, shared by the generated lo-fi (Music.jsx) and Mito's sounds
-// (mitoAudio.js). It is made at the first sound a learner asks for (in a click or a key press:
-// browsers allow sound only then) and runs while any of its users holds it; with none it is
+// The app's one AudioContext, used by the generated lo-fi (Music.jsx). It is made at the first
+// sound a learner asks for (in a click or a key press: browsers allow sound only then) and runs while any of its users holds it; with none it is
 // suspended, which freezes the lo-fi's planned notes in time. Music can be lowered for a moment
 // (duck) while Mito speaks.
 

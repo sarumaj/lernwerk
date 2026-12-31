@@ -71,17 +71,22 @@ progress bar; opened as a file, it switches to `offline.html`, the same app as o
 sheets (`sheets/`) and the external figures (`figures/`). Progress is stored in the browser
 (localStorage), per profile and course; it can be exported and imported as a file under "More".
 
-Mito, the mascot (a mitochondrion), reacts to answers, streaks and milestones, greets once a day
-and gives a short tip for the subject on screen when tapped; it can be dragged to the other bottom
+Mito, the mascot (a mitochondrion), reacts to answers, streaks and milestones, greets once a day and
+gives a short tip for the subject on screen when tapped; it can be dragged to the other bottom
 corner, dozes off when the page is idle and stays away during exam simulations, the fact-learning
 drill and the test day. Under "More" it can be hidden, and how much it talks is set there (quietly:
 only taps and milestones; normally; a lot). Its animations follow the system's reduced-motion
-setting. Mito can also make sounds (off by default, switched on under "More"): a babbling voice of
-its own, in the style of Animal Crossing (pitched syllables timed to its line, the same line always
-the same, livelier after a right answer, lower after a mistake, sleepy at night), and short sounds
-for a tap, a tickle, a spin, the confetti and waking up. All of it is synthesised with Web Audio
-(`app/src/mitoVoice.js` decides, `app/src/mitoSound.js` plays), no speech and no audio files; it
-is quiet, the music dips under it, and it is silent in timed tasks and while the page is hidden.
+setting. Mito can also speak its lines (off by default, switched on under "More", with its own
+volume): each line was spoken in advance by an open voice model
+([Pocket TTS](https://github.com/kyutai-labs/pocket-tts) by Kyutai, CC BY 4.0, with its preset voice
+"jane", a speaker of the CC BY 4.0 VCTK corpus, the same in German and English;
+`content/voice/CREDITS.md`), so it sounds the same everywhere; a line's small audio file is
+fetched only when Mito says it. A count or a name that changes (a streak, a subject) is shown in
+the bubble, not spoken. Lines without a file (the offline file, protected courses) are spoken by
+the browser's own speech. The music dips under it, and it is silent in timed tasks and while the
+page is hidden. After changing a line, `node scripts/mito_voice.mjs generate --python <python with
+pocket-tts 4.0.1> --download` speaks the new lines and removes the files of old ones; CI checks that
+every line has its file.
 
 Background music is optional and off by default: in lessons and free practice the ♪ button in the
 header opens a small player (tracks or generated, play or pause, next, volume; volume, source,

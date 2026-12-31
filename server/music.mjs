@@ -83,26 +83,34 @@ export function musicFiles({ dir, log = console }) {
     }
     const m = NAME.exec(name)
     if (!m || !list.ids.has(m[1])) return notFound()
-    const file = path.join(root, m[1] + m[2])
-    let info
-    // lstat: a symbolic link in the folder (to a file elsewhere) is not followed.
-    try { info = await lstat(file) } catch { return notFound() }
-    if (!info.isFile()) return notFound()
-    const etag = `"${info.size.toString(16)}-${Math.floor(info.mtimeMs).toString(16)}"`
-    Object.assign(headers, { 'Content-Type': TYPES[m[2]], 'Cache-Control': url.searchParams.has('v') ? VERSIONED : UNVERSIONED, 'Accept-Ranges': 'bytes', ETag: etag, 'Last-Modified': info.mtime.toUTCString() })
-    if (matches(req.headers['if-none-match'], etag)) { res.writeHead(304, headers).end(); return true }
-    // Range only for GET; with If-Range naming another validator the file changed and comes whole.
-    const ifRange = req.headers['if-range']
-    const range = req.method !== 'GET' || (ifRange && ifRange !== etag) ? null : byteRange(req.headers.range, info.size)
-    if (range === 'unsatisfiable') { res.writeHead(416, { ...headers, 'Content-Range': `bytes */${info.size}` }).end(); return true }
-    const { start, end } = range || { start: 0, end: info.size - 1 }
-    if (range) headers['Content-Range'] = `bytes ${start}-${end}/${info.size}`
-    res.writeHead(range ? 206 : 200, { ...headers, 'Content-Length': info.size === 0 ? 0 : end - start + 1 })
-    if (req.method === 'HEAD' || info.size === 0) { res.end(); return true }
-    const stream = createReadStream(file, { start, end })
-    stream.on('error', (err) => { log.error(`music: ${err.message}`); res.destroy() })
-    res.on('close', () => stream.destroy())
-    stream.pipe(res)
-    return true
+    return sendFile(req, res, path.join(root, m[1] + m[2]), { ...headers, 'Content-Type': TYPES[m[2]], 'Cache-Control': url.searchParams.has('v') ? VERSIONED : UNVERSIONED }, log)
   }
+}
+
+/**
+ * Sends a media file: an ETag, 304 for a matching If-None-Match, Range requests (206, 416), HEAD.
+ * headers: those of the answer (type and caching included). A symbolic link, a folder or a missing
+ * file is a 404. Resolves to true once answered.
+ */
+export async function sendFile(req, res, file, headers, log = console) {
+  let info
+  // lstat: a symbolic link in the folder (to a file elsewhere) is not followed.
+  try { info = await lstat(file) } catch { info = null }
+  if (!info?.isFile()) { res.writeHead(404, { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Cache-Control': 'no-store' }).end(); return true }
+  const etag = `"${info.size.toString(16)}-${Math.floor(info.mtimeMs).toString(16)}"`
+  headers = { ...headers, 'Accept-Ranges': 'bytes', ETag: etag, 'Last-Modified': info.mtime.toUTCString() }
+  if (matches(req.headers['if-none-match'], etag)) { res.writeHead(304, headers).end(); return true }
+  // Range only for GET; with If-Range naming another validator the file changed and comes whole.
+  const ifRange = req.headers['if-range']
+  const range = req.method !== 'GET' || (ifRange && ifRange !== etag) ? null : byteRange(req.headers.range, info.size)
+  if (range === 'unsatisfiable') { res.writeHead(416, { ...headers, 'Content-Range': `bytes */${info.size}` }).end(); return true }
+  const { start, end } = range || { start: 0, end: info.size - 1 }
+  if (range) headers['Content-Range'] = `bytes ${start}-${end}/${info.size}`
+  res.writeHead(range ? 206 : 200, { ...headers, 'Content-Length': info.size === 0 ? 0 : end - start + 1 })
+  if (req.method === 'HEAD' || info.size === 0) { res.end(); return true }
+  const stream = createReadStream(file, { start, end })
+  stream.on('error', (err) => { log.error(`media: ${err.message}`); res.destroy() })
+  res.on('close', () => stream.destroy())
+  stream.pipe(res)
+  return true
 }

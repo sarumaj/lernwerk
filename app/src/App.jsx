@@ -5,7 +5,7 @@ import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, to
 import { envelope, normalize, peopleBackup, readPeople, same, storable, takeIn, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
 import Mascot, { say, setBusy, setSubject, getPrefs, setPrefs, onPrefs } from './Mascot.jsx'
-import { unlock as unlockSound } from './mitoAudio.js'
+import { unlock as unlockVoice } from './mitoAudio.js'
 import { TALK, DAY_MILESTONES, answerEvent, greetingEvent, isPersonalBest } from './mito.js'
 import { Learn, Lesson } from './Learn.jsx'
 import { Recall, Blitz } from './Practice.jsx'
@@ -925,11 +925,16 @@ function Settings({ state, setState, profile, go, auth, courses }) {
           {TALK.map((level) => <button key={level} className={mito.talk === level ? 'on' : ''} onClick={() => mitoPrefs({ talk: level })}>{t(`set.talk.${level}`)}</button>)}
         </div>
         <p className="muted small">{t('set.talk.sub')}</p>
-        <h3>{t('set.sound')}</h3>
+        <h3>{t('set.voice')}</h3>
         <div className="row">
-          {['on', 'off'].map((x) => <button key={x} className={mito.sound === x ? 'on' : ''} aria-pressed={mito.sound === x} onClick={() => { mitoPrefs({ sound: x }); unlockSound() }}>{t(`set.sound.${x}`)}</button>)}
+          {['on', 'off'].map((x) => <button key={x} className={mito.voice === x ? 'on' : ''} aria-pressed={mito.voice === x} onClick={() => { mitoPrefs({ voice: x }); unlockVoice() }}>{t(`set.voice.${x}`)}</button>)}
         </div>
-        <p className="muted small">{t('set.sound.sub')}</p>
+        {mito.voice === 'on' && (
+          <label className="music-volume">{t('set.voice.volume')}
+            <input type="range" min="0" max="1" step="0.05" value={mito.volume} onChange={(e) => mitoPrefs({ volume: Number(e.target.value) })} />
+          </label>
+        )}
+        <p className="muted small">{t('set.voice.sub')}</p>
         <h3>{t('set.side')}</h3>
         <div className="row">
           {['left', 'right'].map((side) => <button key={side} className={mito.side === side ? 'on' : ''} onClick={() => mitoPrefs({ side })}>{t(`set.side.${side}`)}</button>)}

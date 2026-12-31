@@ -62,12 +62,22 @@ in front of the app; progress is stored per person.
    gap of the talk level and never while a question is open or the learner types (`mito.js`). Its
    lines are short, friendly, and any science in them must be correct; no medical advice. Motion
    follows `prefers-reduced-motion`; the bubble is `role="status"` and never takes the focus.
-   Mito's sounds (owner's decision, 2026-12-30): its own creature voice, a babble of pitched
-   syllables synthesised with Web Audio, and short effects; no speech synthesis, no recorded
-   speech, no audio files; the lines' text is unchanged by it. Off by default (a setting per
-   device), made only after a learner's action, silent in timed tasks and while the page is
-   hidden, quiet, the music dipping under it. Changes to its sound are checked by listening to a
-   rendered sample (`e2e/tests/mito-sound.spec.js` with `MITO_SAMPLE`).
+   Mito speaks (owner's decision, 2026-12-31, replacing the babble of 2026-12-30): every line is
+   generated in advance with an open voice model (Kyutai's Pocket TTS, weights CC BY 4.0, code MIT;
+   `content/voice/voices.json`, the files pinned by revision and SHA-256; owner's choice of
+   2026-12-31 over Piper): its preset voice "jane" (VCTK speaker p339, CC BY 4.0; a preset, never a
+   cloned voice), the same voice in German (`german_24l`) and English, unaltered (no pitch or
+   formant effect), with a fixed seed; listen with `mito_voice.mjs sample`. One small audio file
+   per line and language, fetched only when Mito says it; the same voice on every device. The
+   browser's speech synthesis is only the fallback for a line without a file (a protected course's
+   tip, the offline file). Sentences with a placeholder (`{n}`, `{s}`) are not
+   spoken, the bubble shows them; a line needs a sentence without one. Tips are spoken in the
+   course's language, the other lines in the interface's. Off by default (a setting per device, with
+   its volume), never before a learner's action, one line at a time, silent in timed tasks and while
+   the page is hidden, the music dipping under it; the mouth follows the line's loudness. A changed
+   line needs its new audio (`node scripts/mito_voice.mjs generate --python <python with
+   pocket-tts 4.0.1> --download`; some 5–15 s per line on two CPU threads, 3 GB of memory;
+   ffmpeg with libopus; committed through Git LFS); CI's check fails otherwise.
 10. **Sign-in is generic and configurable.** Either a trusted header set by an authenticating reverse
     proxy (forward auth) or OpenID Connect (authorization code + PKCE, public client). Guest mode
     must keep working without any configuration.
@@ -125,11 +135,10 @@ app/                      React 19 + Vite: the hosted page (index.html, the load
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
                           and greeting events (tested in server/test/mito.test.mjs)
-  src/mitoVoice.js        Mito's voice without sound: mood and effect per event, the seeded babble
-                          of a line (tested in server/test/mito-voice.test.mjs)
-  src/mitoSound.js        its synthesis in Web Audio (server/test/mito-sound.test.mjs); src/mitoAudio.js
-                          the page side: the setting, a learner's action first, hidden page, ducking
-  src/audio.js            the app's one AudioContext, shared by the lo-fi and Mito, run while held
+  src/mitoLines.js        Mito's spoken lines: the text spoken, the file per voice and text, every line
+                          (tested in server/test/mito-lines.test.mjs); src/mitoAudio.js plays them:
+                          the setting, a learner's action first, one line at a time, the fallback
+  src/audio.js            the app's one AudioContext (the lo-fi), run while held; the music's dip
   src/course.js           the active course (K) and helpers
   src/store.js            progress state, migration, Leitner grading, sync client
   src/facts.js            generator for fact-learning patients and questions
@@ -158,6 +167,10 @@ scripts/packs.mjs         protected courses: keygen, pack (encrypt to content/pa
                           unpack (into the git-ignored private/courses/<id>/)
 scripts/check_packs.py    no protected plaintext in the repository, dist/ or the image (CI; no key)
 content/packs/            the protected courses' age-encrypted packs, index.json, recipients.txt
+content/voice/            Mito's voice: voices.json (engine, model files, voice, licences, SHA-256), lines.json
+                          (each line's text and loudness envelope), CREDITS.md, files/<lang>/ one
+                          Opus/WebM and one AAC/M4A file per line (Git LFS); never in the bundle
+scripts/mito_voice.mjs    lists, checks (CI) and generates Mito's audio (Pocket TTS via mito_voice_tts.py)
 content/music/            the background music: tracks.json, CREDITS.md (written from it), one Opus/WebM
                           and one AAC/M4A file per track (Git LFS); only CC0 and CC BY, never in the bundle
 scripts/check_music.py    the music's rule: every audio file a listed track, CC0/CC BY, source page (CI)
@@ -366,7 +379,8 @@ still points at the same questions.
   `/api/me`), `…:sync` (server revision, unsent changes), `…:damaged` (a stored copy that did not
   validate, kept aside), `lernwerk:course`, `lernwerk:lang`, `lernwerk:signin` (header mode: this
   browser signed in before). The old guest key `lernwerk:gast:<course>` is still read.
-  `lernwerk:mito` holds the mascot's settings on this device (talk level, sounds on or off, corner,
+  `lernwerk:mito` holds the mascot's settings on this device (talk level, voice on or off and its
+  volume (`sound` before the voice was spoken is still read), corner,
   day of the last greeting, time of the last spontaneous line); it is not part of the synced
   progress. Guest progress is taken over into a profile only after asking.
 - Sign-in (`auth.js`, `server/auth.mjs`): `header` mode is the main path; keep the browser free of
@@ -405,9 +419,10 @@ languages (also on a phone viewport), a lesson, a practice session with its stor
 recall and the blitz, every exam format of `course.json` (read from the course, not hard-coded), an
 exam that runs out of time, the fact-learning drill, a complete test day, a guest's backup moved to
 another browser (`backup.spec.js`) and the mascot (`mito.spec.js`: greetings, tips, taps, the talk
-setting, dragging, sleep, confetti, reduced motion; `Math.random` pinned; `mito-sound.spec.js`: the
-sound setting, sound after a tap in a real AudioContext, silence in a timed task, one context shared
-with the lo-fi, and a listening sample rendered offline, written to the file `MITO_SAMPLE` names). A
+setting, dragging, sleep, confetti, reduced motion; `Math.random` pinned; `mito-voice.spec.js`: the
+voice setting, a tap playing its line's own file (playback stood in), a tip in the course's
+language, the mouth, one line at a time, the fallback to the browser's speech, silence in a timed
+task). A
 second server in header mode runs `accounts.spec.js`, where each test sets the proxy's headers (with
 its shared secret) itself: sync across two devices, a tab of another person, the admin view, the
 admin's restore (merge and replace, from the downloaded files), deleting one's data, no CSP

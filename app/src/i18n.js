@@ -1,6 +1,6 @@
 // User-interface strings in English and German. Course content is not translated here; it comes from
 // the course data in the language of the course.
-const STRINGS = {
+export const STRINGS = {
   en: {
     'loading': 'Loading …', 'guest': 'Guest', 'profile': 'Profile', 'signIn': 'Sign in', 'signOut': 'Sign out',
     'auth.failed': 'Sign-in is not possible: {msg}',
@@ -93,8 +93,8 @@ const STRINGS = {
     'set.music': 'Music', 'set.music.sub': 'Optional calm background music in lessons and free practice, off until you press ♪ and play. Choose recorded tracks or lo-fi generated in your browser (also offline). It pauses in timed tasks, the exam simulations and the test day. Volume, source and mood are saved in this browser.',
     'set.title': 'Settings', 'set.lang': 'Language', 'set.goal': 'Daily goal', 'set.goal.n': '{n} questions', 'set.mascot': 'Mascot', 'set.mascot.on': 'Show Mito', 'set.mascot.off': 'Hide Mito',
     'set.talk': 'Mito talks', 'set.talk.quiet': 'Quietly', 'set.talk.normal': 'Normally', 'set.talk.chatty': 'A lot', 'set.talk.sub': 'Quietly: only when you tap Mito, and for milestones. Normally: reactions to your answers and now and then a greeting. A lot: more often. Never in exam simulations, the fact-learning drill or the test day. Saved on this device.',
-    'set.sound': 'Mito’s sounds', 'set.sound.on': 'Sounds on', 'set.sound.off': 'Sounds off',
-    'set.sound.sub': 'A babbling voice of its own and small sounds for taps, spins and confetti; no words, quiet. Never in exam simulations, the fact-learning drill or the test day, nor while the page is hidden; the music dips while Mito speaks. Saved on this device.',
+    'set.voice': 'Mito’s voice', 'set.voice.on': 'Voice on', 'set.voice.off': 'Voice off', 'set.voice.volume': 'Volume',
+    'set.voice.sub': 'Mito says its lines aloud, with a voice made in advance by an open voice model; a count or a name that changes (a streak, a subject) is shown in the bubble, not spoken. Never in exam simulations, the fact-learning drill or the test day, nor while the page is hidden; the music dips while Mito speaks. Saved on this device.',
     'set.side': 'Mito sits', 'set.side.left': 'Bottom left', 'set.side.right': 'Bottom right',
     'set.backup': 'Back up progress', 'set.backup.sub': 'Progress is stored in this browser, separately per profile and course. A backup file moves it to another device.',
     'set.export': 'Download backup', 'set.import': 'Load backup', 'set.loaded': 'Progress has been loaded.', 'set.invalid': 'The file is not a valid backup.',
@@ -186,7 +186,7 @@ const STRINGS = {
     'mascot.read': ['Lesson read! Test yourself now, while it is fresh.', 'Read and ticked off. The mini check shows what stuck.'],
     'mascot.goal': ['Daily goal reached! That earns an extra portion of ATP.', 'Goal reached! Confetti from my matrix.', 'Daily goal done. Anything more is a bonus.'],
     'mascot.dayStreak': ['{n} days in a row! This is exactly how habits form.', 'Day {n} of your streak! Regular practice is turning into a habit.'],
-    'mascot.best': ['New personal best: {n} answers today!', '{n} today, more than ever before. Remember to take breaks, too.'],
+    'mascot.best': ['New personal best! {n} answers today.', '{n} today, more than ever before. Remember to take breaks, too.'],
     'mascot.learn': ['Read first, then test yourself. I will wait here and stretch.', 'Look at the learning goals first: they tell you what matters.', 'Tip: cover the “Remember” box and try to put it in your own words.'],
     'mascot.video': ['I have no popcorn, but glucose will do.', 'Watch actively: pause and predict what comes next.'],
     'mascot.welcome': ['Hi, I am Mito! Tap me for tips, or drag me to the other corner if I am in the way.'],
@@ -289,8 +289,8 @@ const STRINGS = {
     'set.music': 'Musik', 'set.music.sub': 'Optionale ruhige Hintergrundmusik in Lektionen und beim freien Üben, aus, bis du ♪ und Abspielen drückst. Wähle aufgenommene Titel oder in deinem Browser generierten Lo-Fi (auch offline). In Aufgaben mit Zeitlimit, den Simulationen und am Testtag pausiert sie. Lautstärke, Quelle und Stimmung werden in diesem Browser gespeichert.',
     'set.title': 'Einstellungen', 'set.lang': 'Sprache', 'set.goal': 'Tagesziel', 'set.goal.n': '{n} Aufgaben', 'set.mascot': 'Maskottchen', 'set.mascot.on': 'Mito zeigen', 'set.mascot.off': 'Mito ausblenden',
     'set.talk': 'Mito spricht', 'set.talk.quiet': 'Wenig', 'set.talk.normal': 'Normal', 'set.talk.chatty': 'Viel', 'set.talk.sub': 'Wenig: nur wenn du Mito antippst, und bei Meilensteinen. Normal: Reaktionen auf deine Antworten und ab und zu ein Gruß. Viel: öfter. Nie in Simulationen, beim Fakten-Lernen und am Testtag. Auf diesem Gerät gespeichert.',
-    'set.sound': 'Mitos Töne', 'set.sound.on': 'Töne an', 'set.sound.off': 'Töne aus',
-    'set.sound.sub': 'Eine eigene plappernde Stimme und kleine Töne beim Antippen, Drehen und Konfetti; keine Wörter, leise. Nie in Simulationen, beim Fakten-Lernen und am Testtag, auch nicht, solange die Seite verborgen ist; die Musik wird leiser, während Mito spricht. Auf diesem Gerät gespeichert.',
+    'set.voice': 'Mitos Stimme', 'set.voice.on': 'Stimme an', 'set.voice.off': 'Stimme aus', 'set.voice.volume': 'Lautstärke',
+    'set.voice.sub': 'Mito spricht seine Sprüche laut, mit einer vorab erzeugten Stimme aus einem offenen Sprachsynthese-Modell; wechselnde Zahlen und Namen (eine Serie, ein Fach) stehen nur in der Sprechblase. Nie in Simulationen, beim Fakten-Lernen und am Testtag, auch nicht, solange die Seite verborgen ist; die Musik wird leiser, während Mito spricht. Auf diesem Gerät gespeichert.',
     'set.side': 'Mito sitzt', 'set.side.left': 'Unten links', 'set.side.right': 'Unten rechts',
     'set.backup': 'Fortschritt sichern', 'set.backup.sub': 'Der Fortschritt wird in diesem Browser gespeichert, getrennt nach Profil und Kurs. Mit einer Sicherungsdatei lässt er sich auf ein anderes Gerät übertragen.',
     'set.export': 'Sicherung herunterladen', 'set.import': 'Sicherung laden', 'set.loaded': 'Fortschritt wurde geladen.', 'set.invalid': 'Die Datei ist keine gültige Sicherung.',
@@ -383,7 +383,7 @@ const STRINGS = {
     'mascot.read': ['Lektion gelesen! Jetzt abfragen, solange es frisch ist.', 'Gelesen und abgehakt. Der Mini-Check zeigt, was hängen geblieben ist.'],
     'mascot.goal': ['Tagesziel erreicht! Dafür gibt es eine Extraportion ATP.', 'Ziel erreicht! Konfetti aus meiner Matrix.', 'Tagesziel geschafft. Alles Weitere ist Bonus.'],
     'mascot.dayStreak': ['{n} Tage am Stück! Genau so entstehen Gewohnheiten.', 'Tag {n} deiner Serie! Regelmäßiges Üben wird zur Gewohnheit.'],
-    'mascot.best': ['Neuer persönlicher Rekord: {n} Antworten heute!', '{n} heute, so viele wie noch nie. Pausen nicht vergessen.'],
+    'mascot.best': ['Neuer persönlicher Rekord! {n} Antworten heute.', '{n} heute, so viele wie noch nie. Pausen nicht vergessen.'],
     'mascot.learn': ['Erst lesen, dann abfragen. Ich warte hier und mache Dehnübungen.', 'Schau zuerst auf die Lernziele, dann weißt du, worauf es ankommt.', 'Tipp: Das „Merke“ abdecken und in eigenen Worten formulieren.'],
     'mascot.video': ['Popcorn habe ich keins, aber Glucose tut es auch.', 'Aktiv schauen: Pause drücken und vorhersagen, was als Nächstes kommt.'],
     'mascot.welcome': ['Hallo, ich bin Mito! Tipp mich an für Tipps, oder zieh mich in die andere Ecke, wenn ich störe.'],
