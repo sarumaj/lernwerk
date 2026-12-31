@@ -21,10 +21,11 @@ icons:
 	python3 scripts/build_icons.py
 # The app as one HTML file that works on its own (file://, no server): external figures inlined.
 # Study sheets (PDF) are not part of it. Result: dist/offline/index.html. Afterwards make content
-# (or make app) restores the hosted build's data.json.
+# (or make app) restores the hosted build's data.json. Mode offline: no compressed copies (.br, .gz,
+# .zst), which only the app server sends.
 offline: scripts/markup/node_modules
 	python3 scripts/build_content.py --inline-figures
-	cd app && npm ci --no-audit --no-fund && npx vite build --outDir ../dist/offline --emptyOutDir
+	cd app && npm ci --no-audit --no-fund && npx vite build --mode offline --outDir ../dist/offline --emptyOutDir
 test: scripts/markup/node_modules
 	python3 -m unittest discover -s tests
 # Browser tests (e2e/) of the built app, in Playwright's image: headless Chromium, the app served

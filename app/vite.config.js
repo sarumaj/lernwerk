@@ -1,6 +1,9 @@
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { readdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import { promisify } from 'node:util'
+import zlib from 'node:zlib'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { viteSingleFile } from 'vite-plugin-singlefile'
@@ -124,6 +127,42 @@ function bundleAfterIndicator() {
   }
 }
 
+/**
+ * Writes compressed copies of the build's text files next to them: name.br (Brotli, quality 11),
+ * name.zst (zstd, level 19) and name.gz (gzip, level 9). The app server (server/static.mjs) sends
+ * the best one the browser accepts; compressing once here lets it use the slowest, smallest levels.
+ * Only files of 1 KB and more, and a copy only where it is smaller. Not for the offline file
+ * (make offline, mode offline), which is copied on its own.
+ */
+function precompress() {
+  const TEXT = new Set(['.html', '.js', '.css', '.json', '.svg', '.txt', '.webmanifest'])
+  const { constants: c } = zlib
+  const coders = [
+    ['.br', promisify(zlib.brotliCompress), (size) => ({ params: { [c.BROTLI_PARAM_QUALITY]: 11, [c.BROTLI_PARAM_SIZE_HINT]: size } })],
+    // Window at most 8 MB (log 23): browsers refuse zstd frames that need a larger one.
+    ...(zlib.zstdCompress ? [['.zst', promisify(zlib.zstdCompress), () => ({ params: { [c.ZSTD_c_compressionLevel]: 19, [c.ZSTD_c_windowLog]: 23 } })]] : []),
+    ['.gz', promisify(zlib.gzip), () => ({ level: 9 })],
+  ]
+  let dir
+  return {
+    name: 'lernwerk-precompress',
+    apply: (_, { command, mode }) => command === 'build' && mode !== 'offline',
+    configResolved(config) { dir = path.resolve(config.root, config.build.outDir) },
+    closeBundle: { order: 'post', sequential: true, async handler() {
+      const files = (await readdir(dir, { recursive: true, withFileTypes: true }))
+        .filter((e) => e.isFile() && TEXT.has(path.extname(e.name))).map((e) => path.join(e.parentPath, e.name))
+      await Promise.all(files.map(async (file) => {
+        const body = await readFile(file)
+        if (body.length < 1024) return
+        await Promise.all(coders.map(async ([suffix, compress, options]) => {
+          const packed = await compress(body, options(body.length))
+          if (packed.length < body.length) await writeFile(file + suffix, packed)
+        }))
+      }))
+    } },
+  }
+}
+
 // One HTML file as the result: runs by double-click (file://) and on any static host. No module
 // preload polyfill: the single file preloads nothing.
-export default defineConfig({ plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
+export default defineConfig({ plugins: [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon(), precompress()], build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } } })
