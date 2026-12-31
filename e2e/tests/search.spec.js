@@ -2,7 +2,7 @@
 // either way; results grouped and marked; a result opens its place, and Back returns to the
 // results with the words kept in the URL; the keyboard: "/", arrows, Enter, Escape.
 import { test, expect } from '@playwright/test'
-import { course, openCourse } from './helpers.js'
+import { chooseLanguage, course, openCourse } from './helpers.js'
 
 const field = (page) => page.getByRole('combobox', { name: 'Search the courses' })
 const options = (page) => page.getByRole('listbox', { name: 'Search results' }).getByRole('option')
@@ -114,7 +114,7 @@ test('the index is built in the browser on the first search: how long it takes',
 
 test('the German interface searches too', async ({ page }) => {
   await openCourse(page)
-  await page.getByRole('button', { name: 'DE', exact: true }).click()
+  await chooseLanguage(page, 'DE')
   await page.getByRole('combobox', { name: 'Kurse durchsuchen' }).fill('Mitose')
   await expect(page.getByRole('status').filter({ hasText: /Treffer für „Mitose“/ })).toBeVisible()
   await expect(page.locator('.search-hit mark').first()).toHaveText(/^Mitose/i)

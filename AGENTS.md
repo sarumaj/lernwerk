@@ -120,6 +120,8 @@ app/                      React 19 + Vite: the hosted page (index.html, the load
                           (tested in server/test/search.test.mjs); src/Search.jsx field and page
   src/Question.jsx        shared rendering of passage, stimulus, chart/table and question text
   src/math.js             the formulas' placeholders rendered with KaTeX when a text is shown (memoised)
+  src/Header.jsx          the header's controls: line icons, the sync state, the account panel (name,
+                          language, settings, sign-in/out); the bar keeps brand, course, search, music, sync
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
                           and greeting events (tested in server/test/mito.test.mjs)
@@ -421,7 +423,10 @@ terms, sections and questions, opens a result at its place and comes Back to the
 keyboard and in German. `share.spec.js` (on the header-mode server) shares one module of the
 protected test course from its card and from the Learn view; a fresh browser without an account
 opens the link and sees that module alone, as a guest; the creator sees the use and revokes it,
-which ends the visitor's copy and shows the expired page. `loading.spec.js` checks the loading
+which ends the visitor's copy and shows the expired page. `header.spec.js` (header-mode server)
+keeps the header on one right-aligned row at 1280 and 800 px and inside 390 px (the search an icon
+there), signed in and as a guest, names the sync state, and drives the account panel by keyboard
+(focus kept inside, Escape returns it). `loading.spec.js` checks the loading
 indicator of `index.html`: in the served page before the loader's script, its progress bar
 counting the bytes while the app's script is held back, a retry after a failed load and a note
 after a stalled one, visible while `config.json` is held back and gone once the app mounted, static

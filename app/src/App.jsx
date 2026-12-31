@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { COURSES, K, OFFLINE, setCourse, subjectStyle, subjectOf, targetSecs } from './course.js'
-import { api, canSignIn, initAuth, login, logout } from './auth.js'
+import { api, canSignIn, initAuth, login } from './auth.js'
 import { load, save, sync, markDirty, guestCopy, forget, empty, merge, grade, today, streak, shuffle, INTERVALS } from './store.js'
 import { envelope, normalize, peopleBackup, readPeople, same, storable, takeIn, unwrap } from './progress.js'
 import { t, unit, getLang, setLang, onLangChange, LANGUAGES } from './i18n.js'
@@ -18,6 +18,7 @@ import { MyShares, ShareButton, SharedNote } from './Share.jsx'
 import { current, exit, format, keepData, markDone, mayLeave, navigate, startHistory } from './router.js'
 import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
 import { SearchField, SearchPage } from './Search.jsx'
+import { Account, SyncState, syncText } from './Header.jsx'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -109,7 +110,7 @@ export default function Root() {
   const choose = (id) => navigate(format(id))
   if (route?.view?.name === 'search') {
     const header = (field) => (
-      <header className="top"><button className="brand" onClick={() => navigate(format(null))} title={t('courses.back')}>Lern<span>werk</span></button>{field}<span className="spacer" /><Profile name={name} auth={auth} /></header>
+      <header className="top"><button className="brand" onClick={() => navigate(format(null))} title={t('courses.back')}>Lern<span>werk</span></button><span className="top-mid">{field}</span><span className="top-end"><Account name={name} auth={auth} /></span></header>
     )
     return <SearchPage now={now} q={route.view.q} courses={courses} header={header} />
   }
@@ -125,28 +126,11 @@ export function Spinner() {
   return <div className="boot" role="status" aria-live="polite"><span className="boot-ring" aria-hidden="true" /><span>{t('loading')}</span></div>
 }
 
-function LangSwitch() {
-  return <span className="lang">{LANGUAGES.map((l) => <button key={l} className={getLang() === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>)}</span>
-}
-
-function Profile({ name, auth }) {
-  const shown = name || t('guest')
-  return (
-    <span className="profile">
-      <LangSwitch />
-      <span className="avatar">{shown.slice(0, 1).toUpperCase()}</span>
-      <span className="profile-name">{shown}</span>
-      {!auth.user && canSignIn() && <button className="mini" onClick={login}>{t('signIn')}</button>}
-      {auth.user && (auth.mode === 'oidc' || auth.cfg.logoutUrl) && <button className="mini" onClick={logout}>{t('signOut')}</button>}
-    </span>
-  )
-}
-
 function CourseList({ now, missing, profile, name, auth, choose, courses }) {
   useViewChange(now, 'Lernwerk')
   return (
     <div className="shell">
-      <header className="top"><span className="brand">Lern<span>werk</span></span><SearchField courses={courses} /><span className="spacer" /><Profile name={name} auth={auth} /></header>
+      <header className="top"><span className="brand">Lern<span>werk</span></span><span className="top-mid"><SearchField courses={courses} /></span><span className="top-end"><Account name={name} auth={auth} /></span></header>
       <main>
         <section className="card">
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
@@ -184,8 +168,6 @@ function CourseList({ now, missing, profile, name, auth, choose, courses }) {
 const randomId = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('')
 
 const NAV = [['start', '🏠', 'nav.today'], ['learn', '📖', 'nav.learn'], ['progress', '📈', 'nav.progress'], ['sources', '🔗', 'nav.sources'], ['settings', '⚙️', 'nav.more'], ['admin', '👥', 'nav.admin']]
-const SYNC_TEXT = { synced: 'sync.synced', offline: 'sync.offline', error: 'sync.error', unsaved: 'sync.unsaved', 'user-changed': 'sync.userChanged', deleted: 'sync.deleted', expired: 'sync.expired' }
-const SYNC_ICON = { synced: '✓', offline: '⏸', error: '!', unsaved: '!', 'user-changed': '!', deleted: '!', expired: '!' }
 const RUN_VIEWS = ['session', 'exam', 'recall', 'blitz', 'testday', 'facts']
 
 // The questions a view keeps in its history entry (router.js keepData): ids, and the generated
@@ -274,12 +256,18 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
   // The course id is fixed for this component (it is rebuilt on every switch); K follows the open course.
   const course = useRef(K.course.id).current
   const [state, setState] = useState(() => load(profile, course))
-  const [status, setStatus] = useState('off')        // off | synced | offline | error | unsaved | user-changed | deleted | expired
-  const latest = useRef(state), first = useRef(true), timer = useRef(null), stopped = useRef(false)
+  // off | syncing (before the first answer of the server) | synced | offline | error | unsaved | user-changed | deleted | expired.
+  // A signed-in person sees the state from the start, so the header does not shift when it arrives.
+  const [status, setStatus] = useState(profile === 'guest' ? 'off' : 'syncing')
+  // A request in flight: shown by the icon alone, the announced state stays (no chatter per answer).
+  const [busy, setBusy] = useState(false)
+  const latest = useRef(state), first = useRef(true), timer = useRef(null), stopped = useRef(false), inFlight = useRef(0)
   // Pull, merge and push (store.sync); answers given while it runs are merged in, not dropped.
   const runSync = useCallback(async () => {
     if (stopped.current) return
-    const r = await sync(profile, course, latest.current)
+    inFlight.current += 1
+    setBusy(true)
+    const r = await sync(profile, course, latest.current).finally(() => { inFlight.current -= 1; if (!inFlight.current) setBusy(false) })
     if (r.status === 'user-changed' || r.status === 'expired') { stopped.current = true; setStatus(r.status); return }
     if (r.status === 'deleted') { stopped.current = true; forget(profile, course); setStatus(r.status); return }
     setStatus((old) => (old === 'unsaved' ? old : r.status))
@@ -359,15 +347,18 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
     <div className={`shell ${inRun ? 'in-run' : ''}`} style={{ '--course': K.course.color }}>
       <header className="top">
         <button className="brand" onClick={leave} title={t('courses.back')}>Lern<span>werk</span></button>
-        <button className="course-switch" onClick={leave}>{K.course.icon} {K.course.title} <i>▾</i></button>
-        {!inRun && <SearchField courses={courses} />}
-        <span className="spacer" />
-        <MusicControl view={view.name} openCredits={() => go('music')} />
-        {status !== 'off' && <span className={`sync-state ${status}`} role="status" title={t(SYNC_TEXT[status])} aria-label={t(SYNC_TEXT[status])}>{SYNC_ICON[status]}</span>}
-        <Profile name={name} auth={auth} />
+        <span className="top-mid">
+          <button className="course-switch" onClick={leave}>{K.course.icon} <span className="course-title">{K.course.title}</span> <i>▾</i></button>
+          {!inRun && <SearchField courses={courses} />}
+        </span>
+        <span className="top-end">
+          <MusicControl view={view.name} openCredits={() => go('music')} />
+          {status !== 'off' && <SyncState status={status} busy={busy} />}
+          <Account name={name} auth={auth} openSettings={() => view.name !== 'settings' && mayLeave() && go('settings')} />
+        </span>
       </header>
       {['unsaved', 'user-changed', 'error', 'deleted', 'expired'].includes(status) && (
-        <p className="note warn sync-note">{t(SYNC_TEXT[status])} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}{status === 'expired' && <button className="mini" onClick={login}>{t('signIn')}</button>}</p>
+        <p className="note warn sync-note">{syncText(status)} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}{status === 'expired' && <button className="mini" onClick={login}>{t('signIn')}</button>}</p>
       )}
       {K.course.shared && !inRun && <SharedNote shared={K.course.shared} />}
       {!inRun && (

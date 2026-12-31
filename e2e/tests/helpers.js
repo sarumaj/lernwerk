@@ -34,3 +34,11 @@ export async function saved(page, click) {
   for await (const chunk of await download.createReadStream()) chunks.push(chunk)
   return Buffer.concat(chunks).toString('utf8')
 }
+
+/** Switches the interface language in the header's account panel ('EN', 'DE') and closes it. */
+export async function chooseLanguage(page, code) {
+  await page.locator('.account-toggle').click()
+  await page.locator('.account-panel').getByRole('button', { name: code, exact: true }).click()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.account-panel')).toHaveCount(0)
+}

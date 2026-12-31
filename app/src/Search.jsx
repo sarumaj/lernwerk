@@ -3,6 +3,7 @@ import { t } from './i18n.js'
 import { useViewChange } from './navigation.js'
 import { format, keepData, navigate } from './router.js'
 import { buildIndex, KINDS, search, snippet } from './search.js'
+import { Icon, ICONS } from './Header.jsx'
 
 // The index of the courses on screen, built on the first search (or when the field takes the
 // focus) and kept while they stay the same: the courses' texts are in the bundle already.
@@ -23,11 +24,22 @@ const FIELD = 'lw-search'
  * "/" anywhere outside a text field puts the focus here.
  */
 export function SearchField({ q = '', courses, onKeyDown, active, expanded = false, here = false }) {
-  const input = useRef(null)
+  const input = useRef(null), box = useRef(null)
+  // On a phone the field is an icon until it is opened; it closes again on Escape or when the
+  // focus leaves it. Elsewhere (and on the search page) it is always open.
+  const [opened, setOpened] = useState(false)
+  const back = useRef(false)          // closed by Escape or its button: the focus goes back to the icon
+  const close = () => { back.current = true; setOpened(false) }
+  useEffect(() => {
+    if (opened) input.current?.focus()
+    else if (back.current) { back.current = false; box.current?.querySelector('.search-toggle')?.focus() }
+  }, [opened])
   useEffect(() => {
     const slash = (e) => {
       if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return
+      if (document.querySelector('.account-panel, dialog[open]')) return   // a panel or dialog keeps the focus
       e.preventDefault()
+      setOpened(true)
       input.current?.focus()
     }
     window.addEventListener('keydown', slash)
@@ -41,12 +53,16 @@ export function SearchField({ q = '', courses, onKeyDown, active, expanded = fal
   }, [])
   const type = (value) => navigate(format(null, { name: 'search', q: value }), here ? { quiet: true } : {})
   return (
-    <span className="search" role="search">
+    <span className={`search ${opened ? 'open' : ''} ${here ? 'here' : ''}`} role="search" ref={box}
+      onBlur={(e) => { if (!here && !box.current?.contains(e.relatedTarget)) setOpened(false) }}>
+      <button type="button" className="search-toggle" aria-label={t('search.open')} title={t('search.open')} aria-expanded={opened} onClick={() => setOpened(true)}><Icon d={ICONS.search} /></button>
       <label htmlFor={FIELD} className="sr-only">{t('search.label')}</label>
       <input id={FIELD} ref={input} type="search" value={q} placeholder={t('search.placeholder')} autoComplete="off" spellCheck="false"
         role="combobox" aria-expanded={here && expanded} aria-controls={here ? 'search-results' : undefined} aria-autocomplete="list"
         aria-activedescendant={here && active ? active : undefined} aria-keyshortcuts="/"
-        onFocus={() => setTimeout(() => indexOf(courses), 0)} onChange={(e) => type(e.target.value)} onKeyDown={onKeyDown} />
+        onFocus={() => setTimeout(() => indexOf(courses), 0)} onChange={(e) => type(e.target.value)}
+        onKeyDown={(e) => { if (e.key === 'Escape' && opened && !here) close(); onKeyDown?.(e) }} />
+      {opened && !here && <button type="button" className="search-close" aria-label={t('search.close')} title={t('search.close')} onClick={close}><Icon d={ICONS.close} /></button>}
     </span>
   )
 }
