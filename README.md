@@ -12,9 +12,9 @@ progress in step across devices.
 The source code is in English. The user interface is available in English and German. Course content
 is written in the language of the course (TMSnat: German, because the test is held in German).
 
-| Start page                                        | Lesson with a figure                                         |
-|---------------------------------------------------|--------------------------------------------------------------|
-| ![Start page](docs/screenshots/desktop-today.png) | ![Lesson with a figure](docs/screenshots/desktop-lesson.png) |
+| Start page                                        | Lesson with a figure                                         | About                                        |
+|---------------------------------------------------|--------------------------------------------------------------|----------------------------------------------|
+| ![Start page](docs/screenshots/desktop-today.png) | ![Lesson with a figure](docs/screenshots/desktop-lesson.png) | ![About](docs/screenshots/desktop-about.png) |
 
 | Question with worked solution                                           | Phone                                      | Phone, question                                         |
 |-------------------------------------------------------------------------|--------------------------------------------|---------------------------------------------------------|
