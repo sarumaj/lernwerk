@@ -8,6 +8,16 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.6.0 - 2027-01-01
+
+### Added
+
+- **app:** version in the footer, an about page and a notice when a newer version is served
+
+### Fixed
+
+- **app:** one version check at a time, clearer labels for a same-release build
+
 ## 0.5.0 - 2026-12-31
 
 - **app:** a calmer header: one right-aligned row on every width; the sync state is an icon chip
