@@ -124,6 +124,8 @@ export function staticApp({ dir, mode, env, log = console }) {
     } catch { res.writeHead(404, headers).end(); return }
     const ext = path.extname(file)
     if (ext === '.html') Object.assign(headers, { 'Content-Security-Policy': await policyNow(), 'Cache-Control': 'no-cache' })
+    // version.json names the build served now: open tabs poll it for a newer one (app/src/About.jsx).
+    else if (path.relative(root, file) === 'version.json') headers['Cache-Control'] = 'no-cache'
     // The build's assets/ are named by their content's hash: a changed file has a new name.
     else headers['Cache-Control'] = name.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600'
     const copies = await copiesOf(file, info)

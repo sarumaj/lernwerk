@@ -4,6 +4,7 @@ import { useViewChange } from './navigation.js'
 import { format, keepData, navigate } from './router.js'
 import { buildIndex, KINDS, search, snippet } from './search.js'
 import { Icon, ICONS } from './Header.jsx'
+import { Footer, UpdateNotice } from './About.jsx'
 
 // The index of the courses on screen, built on the first search (or when the field takes the
 // focus) and kept while they stay the same: the courses' texts are in the bundle already.
@@ -113,6 +114,7 @@ export function SearchPage({ now, q, courses, header }) {
   return (
     <div className="shell">
       {header(<SearchField q={q} courses={courses} onKeyDown={keys} active={active >= 0 ? id(active) : null} expanded={options.length > 0} here />)}
+      <UpdateNotice />
       <main>
         <section className="card search-page">
           <h1>{t('search.title')}</h1>
@@ -147,6 +149,7 @@ export function SearchPage({ now, q, courses, header }) {
           </div>
         </section>
       </main>
+      <Footer />
     </div>
   )
 }

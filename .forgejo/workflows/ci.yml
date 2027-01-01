@@ -191,14 +191,17 @@ jobs:
         shell: bash
         run: |
           image="${GITHUB_SERVER_URL#https://}/${GITHUB_REPOSITORY,,}"
+          version=""
           if [[ $GITHUB_REF == refs/tags/* ]]; then
             [[ $GITHUB_REF =~ ^refs/tags/v([0-9]+\.[0-9]+\.[0-9]+)$ ]] || { echo "Not a version tag"; exit 1; }
-            tags="$image:${BASH_REMATCH[1]} $image:latest"
+            version=${BASH_REMATCH[1]}
+            tags="$image:$version $image:latest"
           else
             tags="$image:main $image:sha-${GITHUB_SHA::12}"
           fi
           echo "image=$image" >> "$GITHUB_OUTPUT"
           echo "tags=$tags" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: Sign in to the registry
         shell: bash
@@ -208,15 +211,20 @@ jobs:
           printf '%s' "$PACKAGES_TOKEN"
           | docker login "${GITHUB_SERVER_URL#https://}" -u "${GITHUB_REPOSITORY_OWNER}" --password-stdin
 
+      # The app shows its version, commit and source (app/vite.config.js); on main the version is
+      # the changelog's newest release, the commit tells the builds apart.
       - name: Build
         shell: bash
         env:
           TAGS: ${{ steps.tags.outputs.tags }}
+          VERSION: ${{ steps.tags.outputs.version }}
         run: |
           args=()
           for tag in $TAGS; do args+=(-t "$tag"); done
           docker build --pull --no-cache --label "org.opencontainers.image.revision=$GITHUB_SHA" \
-            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "${args[@]}" .
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            --build-arg "LERNWERK_VERSION=$VERSION" --build-arg "LERNWERK_COMMIT=$GITHUB_SHA" \
+            --build-arg "LERNWERK_SOURCE_URL=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "${args[@]}" .
 
       # Before it is pushed: no protected course's plaintext in any file of the image.
       - name: No protected course in the image

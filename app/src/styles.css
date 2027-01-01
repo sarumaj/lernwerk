@@ -229,6 +229,13 @@ textarea { width: 100%; font: inherit; color: var(--ink); background: var(--soft
 @media (max-width: 700px) { .mascot { right: 8px; bottom: 74px; } .mascot-left { right: auto; left: 8px; } .mascot-btn { width: 68px; } .in-run .mascot { bottom: 8px; } .bubble { max-width: 200px; font-size: .85rem; } .confetti { right: 34px; bottom: 40px; } .mascot-left .confetti { left: 34px; } }
 @media (prefers-reduced-motion: reduce) { .m-all, .m-eyes, .clock.late, .bubble, .m-z text, .mascot.mascot-spin .m-all, .mascot.mascot-waking .m-all { animation: none !important; } .confetti { display: none; } .m-z text { opacity: 1; } }
 footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 12px 0; }
+/* The app's version (About.jsx): quiet, in the footer of every page; the notice of a newer one under the header. */
+footer .app-version { display: inline-block; margin-top: 4px; color: var(--muted) !important; font-weight: 700; text-decoration: none; font-variant-numeric: tabular-nums; }
+footer .app-version:hover { text-decoration: underline; }
+.update-note { margin: .5rem 1rem 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .update-note span { flex: 1 1 14em; }
+.update-note .update-close { min-width: 2em; }
+.about h2 { margin-top: 22px; } .about-facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; } .about-facts dt { font-weight: 800; } .about-facts dd { margin: 0; }
+.about-credits { padding-left: 20px; } .about-credits li { margin: 6px 0; } .release-notes h3 { font-size: 1rem; margin: 12px 0 4px; } .release-notes ul { padding-left: 20px; } .release-notes li { margin: 4px 0; }
 
 /* Lesson: sections, figures, terms, self-test, print */
 a.btn { display: inline-block; text-decoration: none; color: #1c1642 !important; background: var(--sun); border: 2.5px solid var(--edge); border-radius: 14px; padding: 9px 16px; box-shadow: 3px 3px 0 var(--edge); font-weight: 800; }

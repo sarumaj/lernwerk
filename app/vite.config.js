@@ -1,5 +1,6 @@
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { mkdtemp, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { promisify } from 'node:util'
@@ -7,6 +8,37 @@ import zlib from 'node:zlib'
 import { build, defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { viteSingleFile } from 'vite-plugin-singlefile'
+import { changelogVersion, releaseNotes, webUrl } from './src/version.js'
+
+/**
+ * The build's identity: the version (LERNWERK_VERSION, else the newest release of CHANGELOG.md,
+ * which the release bot writes in the release commit it tags), the commit (LERNWERK_COMMIT, else
+ * Git's HEAD), the source repository's web address (LERNWERK_SOURCE_URL, else Git's origin) and
+ * that version's release notes. The image build has no .git: CI passes the three as build
+ * arguments (Dockerfile); without them the image still knows its version from the changelog.
+ */
+function resolveBuild(env = process.env) {
+  const root = path.resolve(import.meta.dirname, '..')
+  const git = (...args) => { try { return execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() } catch { return '' } }
+  const changelog = existsSync(path.join(root, 'CHANGELOG.md')) ? readFileSync(path.join(root, 'CHANGELOG.md'), 'utf8') : ''
+  const version = (env.LERNWERK_VERSION || '').replace(/^v/, '') || changelogVersion(changelog) || 'dev'
+  const commit = (env.LERNWERK_COMMIT || git('rev-parse', 'HEAD')).slice(0, 12)
+  const source = webUrl(env.LERNWERK_SOURCE_URL || git('remote', 'get-url', 'origin'))
+  return { version, commit, source, notes: releaseNotes(changelog, version) }
+}
+
+/**
+ * Writes version.json next to index.html ({ version, commit }): what the server serves now, which
+ * an open tab compares with the build it runs (About.jsx) to offer a reload.
+ */
+function versionFile(build) {
+  return {
+    name: 'lernwerk-version',
+    writeBundle(options) {
+      writeFileSync(path.join(options.dir, 'version.json'), JSON.stringify({ version: build.version, commit: build.commit }) + '\n')
+    },
+  }
+}
 
 /**
  * Writes csp.json next to index.html: the SHA-256 hashes of the inline scripts of the finished
@@ -227,14 +259,20 @@ const KATEX = path.resolve(import.meta.dirname, '../scripts/markup/node_modules/
 // with the loader, the code and styles in assets/. No module preload polyfill. KaTeX (math.js) is
 // the content build's own (scripts/markup), so the formulas it checked are rendered by the same
 // release as its style sheet.
-export default defineConfig(({ mode }) => ({
-  base: './',
-  plugins: mode === 'offline'
-    ? [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()]
-    : [react(), loader(), thirdPartyNotices({ comment: false }), cspHashes({ self: true }), courseIds(), inlineFavicon(), offlineCopy(), precompress()],
-  resolve: { alias: [
-    { find: /^katex$/, replacement: path.join(KATEX, 'dist/katex.mjs') },
-    { find: /^katex\/contrib\/mhchem$/, replacement: path.join(KATEX, 'dist/contrib/mhchem.mjs') },
-  ] },
-  build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } },
-}))
+// Both builds carry the version (__LERNWERK_BUILD__, version.js); only the hosted one writes
+// version.json, which its tabs poll.
+export default defineConfig(({ mode }) => {
+  const build = resolveBuild()
+  return {
+    base: './',
+    define: { __LERNWERK_BUILD__: JSON.stringify(build) },
+    plugins: mode === 'offline'
+      ? [react(), viteSingleFile(), bundleAfterIndicator(), thirdPartyNotices(), cspHashes(), courseIds(), inlineFavicon()]
+      : [react(), loader(), thirdPartyNotices({ comment: false }), cspHashes({ self: true }), courseIds(), inlineFavicon(), versionFile(build), offlineCopy(), precompress()],
+    resolve: { alias: [
+      { find: /^katex$/, replacement: path.join(KATEX, 'dist/katex.mjs') },
+      { find: /^katex\/contrib\/mhchem$/, replacement: path.join(KATEX, 'dist/contrib/mhchem.mjs') },
+    ] },
+    build: { outDir: '../dist/app', emptyOutDir: true, modulePreload: { polyfill: false } },
+  }
+})
