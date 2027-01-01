@@ -102,6 +102,17 @@ no samples, about 10 kB in the bundle), so it works without the server and in th
 (written from `tracks.json` by `scripts/check_music.py --write`, which CI runs as a check: every
 audio file is a listed track with an allowed licence and its source page).
 
+The footer of every page names the app's version (its release and commit) and opens "About":
+what Lernwerk is, its licence, the source repository, the release notes of this version (its
+section of `CHANGELOG.md`) and the credits. An open tab asks the server for `version.json` a few
+seconds after it starts, every hour, when it is shown again and when the connection returns; when
+the server has a newer build than the one the tab runs (a later release, or the same one from
+another commit), a notice under the header offers a reload ("Later" closes it until the next
+build). The version is the newest release of `CHANGELOG.md` unless `LERNWERK_VERSION` is set; the
+commit and the source address come from `LERNWERK_COMMIT` and `LERNWERK_SOURCE_URL`, else from
+Git (HEAD, the remote `origin`). The image build has no `.git`: CI passes all three as build
+arguments; a plain `docker build` shows the version alone. None of them is needed.
+
 Videos are embedded from YouTube and only loaded after a click. Opened from `file://`, a video
 opens in a new tab instead, because YouTube refuses playback there.
 

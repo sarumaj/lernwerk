@@ -16,12 +16,15 @@ const ABOUT = '#/about'
 
 let served = null          // { version, commit } of the last version.json read
 let dismissed = null       // the served build whose notice was closed: it stays closed until a newer one
-let checkedAt = 0, started = false
+let checkedAt = 0, started = false, inFlight = false
 const listeners = new Set()
 const changed = () => listeners.forEach((fn) => fn())
 const key = (b) => `${b.version} ${b.commit}`
 
+// One request at a time: an older answer arriving after a newer one would overwrite it.
 async function check() {
+  if (inFlight) return
+  inFlight = true
   checkedAt = Date.now()
   try {
     const r = await fetch(new URL('version.json', document.baseURI), { cache: 'no-store' })
@@ -30,7 +33,7 @@ async function check() {
     if (typeof v?.version !== 'string') return
     const next = { version: v.version, commit: typeof v.commit === 'string' ? v.commit : '' }
     if (!served || key(served) !== key(next)) { served = next; changed() }
-  } catch { /* offline, or no version.json (the dev server): ask again later */ }
+  } catch { /* offline, or no version.json (the dev server): ask again later */ } finally { inFlight = false }
 }
 
 function start() {
@@ -58,7 +61,7 @@ function useNewer() {
 const openAbout = (e) => {
   if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
   e.preventDefault()
-  if (mayLeave()) navigate(ABOUT)
+  if (window.location.hash !== ABOUT && mayLeave()) navigate(ABOUT)
 }
 
 /** The page's footer: what the page passes (a course's note), then the version, linking to the about page. */
@@ -68,7 +71,7 @@ export function Footer({ children }) {
     <footer>
       {children && <div>{children}</div>}
       <a className="app-version" href={ABOUT} onClick={openAbout} title={t('about.open')}>
-        Lernwerk {newer ? `${BUILD.version} → ${newer.version}` : versionLabel(BUILD)}
+        Lernwerk {!newer ? versionLabel(BUILD) : newer.version === BUILD.version ? `${versionLabel(BUILD)} → ${versionLabel(newer)}` : `${BUILD.version} → ${newer.version}`}
       </a>
     </footer>
   )

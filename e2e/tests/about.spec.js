@@ -62,7 +62,7 @@ test('a newer build on the server shows a notice with a reload, which can be put
   const next = `${major}.${minor + 1}.0`
   await page.route('**/version.json', (route) => route.fulfill({ json: { version: next, commit: 'f'.repeat(12) } }))
   await page.goto('/')
-  const notice = page.getByRole('status').filter({ hasText: `A new version of Lernwerk is available (${next}).` })
+  const notice = page.getByRole('status').filter({ hasText: `A new version of Lernwerk is available: ${next}.` })
   await expect(notice).toBeVisible({ timeout: 10_000 })
   await expect(page.locator('footer .app-version')).toHaveText(`Lernwerk ${build.version} → ${next}`)
 
@@ -89,4 +89,13 @@ test('an older build on the server (a rollback) shows no notice', async ({ page 
   await expect.poll(() => asked, { timeout: 10_000 }).toBe(true)
   await page.waitForTimeout(300)
   await expect(page.locator('.update-note')).toHaveCount(0)
+})
+
+test('the same release built from another commit (main between releases) offers a reload too', async ({ page, request }) => {
+  const build = await served(request)
+  const other = { version: build.version, commit: 'e'.repeat(12) }
+  await page.route('**/version.json', (route) => route.fulfill({ json: other }))
+  await page.goto('/')
+  await expect(page.getByRole('status').filter({ hasText: `A new version of Lernwerk is available: ${build.version} (eeeeeee).` })).toBeVisible({ timeout: 10_000 })
+  await expect(page.locator('footer .app-version')).toHaveText(`${label(build)} → ${other.version} (eeeeeee)`)
 })

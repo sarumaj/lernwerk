@@ -100,8 +100,10 @@ export function webUrl(remote) {
   const s = String(remote || '').trim()
   const scp = /^[\w.-]+@([\w.-]+):(?!\/)(.+)$/.exec(s)
   let url
-  try { url = scp ? new URL(`https://${scp[1]}/${scp[2]}`) : new URL(s) } catch { return '' }
-  if (url.protocol === 'ssh:') url = new URL(`https://${url.hostname}${url.pathname}`)
-  if (url.protocol !== 'https:' && url.protocol !== 'http:') return ''
+  try {
+    url = scp ? new URL(`https://${scp[1]}/${scp[2]}`) : new URL(s)
+    if (url.protocol === 'ssh:') url = url.hostname ? new URL(`https://${url.hostname}${url.pathname}`) : null
+  } catch { return '' }
+  if (!url?.hostname || (url.protocol !== 'https:' && url.protocol !== 'http:')) return ''
   return `${url.protocol}//${url.host}${url.pathname.replace(/\/+$/, '').replace(/\.git$/, '')}`
 }

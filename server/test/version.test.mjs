@@ -100,4 +100,8 @@ test('the source address comes from a Git remote, without credentials or .git', 
   assert.equal(webUrl('/home/me/lernwerk'), '')
   assert.equal(webUrl('file:///home/me/lernwerk'), '')
   assert.equal(webUrl(''), '')
+  // Malformed or hostless: nothing, never an exception.
+  assert.equal(webUrl('ssh://'), '')
+  assert.equal(webUrl('ssh:///home/me/lernwerk.git'), '')
+  assert.equal(webUrl('https://ci:secret@git.example.org:8443/owner/lernwerk.git?token=x#y'), 'https://git.example.org:8443/owner/lernwerk')
 })

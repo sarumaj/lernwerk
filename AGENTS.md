@@ -132,6 +132,10 @@ app/                      React 19 + Vite: the hosted page (index.html, the load
   src/math.js             the formulas' placeholders rendered with KaTeX when a text is shown (memoised)
   src/Header.jsx          the header's controls: line icons, the sync state, the account panel (name,
                           language, settings, sign-in/out); the bar keeps brand, course, search, music, sync
+  src/About.jsx           the version in every page's footer, the about page (#/about: version, licence,
+                          source, this version's release notes, credits) and the notice of a newer
+                          build (polls version.json); src/version.js the build's version, the check
+                          and the changelog's notes (tested in server/test/version.test.mjs)
   src/Mascot.jsx          the mascot and the say() event channel; its device settings (lernwerk:mito)
   src/mito.js             the mascot's decisions: rate limit per talk level, line picking, answer
                           and greeting events (tested in server/test/mito.test.mjs)
