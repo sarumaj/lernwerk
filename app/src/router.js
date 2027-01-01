@@ -1,9 +1,9 @@
 // Hash routes and the browser history. The app is one HTML file, served at one path by the app
 // server (which has no fallback for deep paths) and also opened as a file (file://), so every view
 // lives in the fragment: #/ is the course list, #/search[/<words>] the search in every course the
-// person sees, #/c/<course>[/<view>[/<param>]] a view of a course; a lesson may name a place in
-// it (#/c/<course>/lesson/<key>/<place>: s1 a section, t1 a term, q1 a self-test card, e1 an
-// exercise, f1 a figure, example, remember, pitfall).
+// person sees, #/about the app's version, licence and credits, #/c/<course>[/<view>[/<param>]] a
+// view of a course; a lesson may name a place in it (#/c/<course>/lesson/<key>/<place>: s1 a
+// section, t1 a term, q1 a self-test card, e1 an exercise, f1 a figure, example, remember, pitfall).
 //
 // parse() and format() are pure (tested in server/test/router.test.mjs). The rest wraps the History
 // API: each entry made here carries { lw: 1, id, idx, from, data, scroll } as its state, where idx
@@ -55,6 +55,7 @@ export function parse(hash) {
   const parts = path.slice(1).split('/').map(decode)
   if (parts.length === 1 && parts[0] === '') return { course: null }
   if (parts[0] === 'search' && parts.length <= 2 && parts[1] !== null) return { course: null, view: { name: 'search', q: parts[1] || '' } }
+  if (parts[0] === 'about' && parts.length === 1) return { course: null, view: { name: 'about' } }
   if (parts[0] !== 'c' || !parts[1]) return { course: null, bad: true }
   const view = viewOf(parts.slice(2))
   return view ? { course: parts[1], view } : { course: parts[1], view: { name: 'start' }, bad: true }
@@ -62,11 +63,11 @@ export function parse(hash) {
 
 /**
  * The hash of a route: format(null) is the course list, format(null, { name: 'search', q }) the
- * search, format(course, view) a view of a course.
+ * search, format(null, { name: 'about' }) the about page, format(course, view) a view of a course.
  */
 export function format(course, view = { name: 'start' }) {
   const e = encodeURIComponent
-  if (!course) return view.name === 'search' ? (view.q ? `#/search/${e(view.q)}` : '#/search') : '#/'
+  if (!course) return view.name === 'search' ? (view.q ? `#/search/${e(view.q)}` : '#/search') : view.name === 'about' ? '#/about' : '#/'
   const base = `#/c/${e(course)}`
   switch (view.name) {
     case 'start': return base

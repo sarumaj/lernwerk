@@ -55,15 +55,20 @@ test('index.html carries the CSP with the script hashes; csp.json itself is not 
   }
 })
 
-test('the content-hashed assets are cached for good, the other files for an hour', async (t) => {
+test('the content-hashed assets are cached for good, the other files for an hour, version.json never unchecked', async (t) => {
   const get = await serve(t, 'none', {})
   await mkdir(path.join(dirs.get(t), 'assets'))
   await writeFile(path.join(dirs.get(t), 'assets', 'index-AbC123.js'), 'export {}')
   await writeFile(path.join(dirs.get(t), 'favicon.svg'), '<svg/>')
+  await writeFile(path.join(dirs.get(t), 'version.json'), '{"version":"1.2.3","commit":"abc"}')
   const asset = await get('/assets/index-AbC123.js')
   assert.equal(asset.headers['cache-control'], 'public, max-age=31536000, immutable')
   assert.equal(asset.headers['content-type'], 'text/javascript; charset=utf-8')
   assert.equal((await get('/favicon.svg')).headers['cache-control'], 'public, max-age=3600')
+  // Open tabs poll it for a newer build: every read is checked with the server.
+  const version = await get('/version.json')
+  assert.equal(version.headers['cache-control'], 'no-cache')
+  assert.deepEqual(JSON.parse(version.body), { version: '1.2.3', commit: 'abc' })
 })
 
 test('config.json comes from the environment', async (t) => {

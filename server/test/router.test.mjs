@@ -48,6 +48,12 @@ test('the search has its own route, with the words in the URL', () => {
   assert.deepEqual(parse('#/search/a/b'), { course: null, bad: true })
 })
 
+test('the about page has its own route outside every course', () => {
+  assert.equal(format(null, { name: 'about' }), '#/about')
+  assert.deepEqual(parse('#/about'), { course: null, view: { name: 'about' } })
+  assert.deepEqual(parse('#/about/x'), { course: null, bad: true })
+})
+
 test('names with spaces, umlauts, slashes and other signs survive the round trip', () => {
   for (const name of ['Medizinisch-naturwissenschaftliches Grundverständnis', 'Quantitative / formale Probleme', 'Text & Diagramme?', '50 % #1']) {
     const hash = format('tmsnat', { name: 'exam', exam: name })

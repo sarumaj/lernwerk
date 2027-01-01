@@ -31,6 +31,11 @@ COPY --from=content /src/app/public/figures/ public/figures/
 # KaTeX's and highlight.js's licences for the bundle's third-party notices (their style sheet
 # and fonts reach the bundle through markup.css).
 COPY --from=content /src/scripts/markup/node_modules/ ../scripts/markup/node_modules/
+# The version (app/vite.config.js): the newest release of CHANGELOG.md unless LERNWERK_VERSION says
+# otherwise; the commit and the source repository's address only from the build arguments (there
+# is no .git here). CI passes all three; a plain docker build shows the version alone.
+COPY CHANGELOG.md ../CHANGELOG.md
+ARG LERNWERK_VERSION="" LERNWERK_COMMIT="" LERNWERK_SOURCE_URL=""
 RUN npx vite build
 
 # ---- pdf: study sheets (into dist/app/sheets) and booklets, printed by Playwright's Chromium ----

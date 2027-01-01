@@ -19,6 +19,7 @@ import { current, exit, format, keepData, markDone, mayLeave, navigate, startHis
 import { useLeaveGuard, useRoute, useViewChange } from './navigation.js'
 import { SearchField, SearchPage } from './Search.jsx'
 import { Account, SyncState, syncText } from './Header.jsx'
+import { AboutPage, Footer, UpdateNotice } from './About.jsx'
 
 const mmss = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
@@ -108,12 +109,11 @@ export default function Root() {
   const profile = auth.user && !course?.shared ? `u:${auth.user.id}` : 'guest'
   const name = auth.user ? auth.user.name || t('profile') : null
   const choose = (id) => navigate(format(id))
-  if (route?.view?.name === 'search') {
-    const header = (field) => (
-      <header className="top"><button className="brand" onClick={() => navigate(format(null))} title={t('courses.back')}>Lern<span>werk</span></button><span className="top-mid">{field}</span><span className="top-end"><Account name={name} auth={auth} /></span></header>
-    )
-    return <SearchPage now={now} q={route.view.q} courses={courses} header={header} />
-  }
+  const header = (field) => (
+    <header className="top"><button className="brand" onClick={() => navigate(format(null))} title={t('courses.back')}>Lern<span>werk</span></button><span className="top-mid">{field}</span><span className="top-end"><Account name={name} auth={auth} /></span></header>
+  )
+  if (route?.view?.name === 'search') return <SearchPage now={now} q={route.view.q} courses={courses} header={header} />
+  if (route?.view?.name === 'about') return <AboutPage now={now} header={header(<SearchField courses={courses} />)} />
   // A link to a course this person cannot see (a protected one, as a guest): the list, with a note.
   if (!course) return <CourseList now={now} missing={Boolean(route?.course)} profile={profile} name={name} auth={auth} choose={choose} courses={courses} />
   setCourse(course)
@@ -131,6 +131,7 @@ function CourseList({ now, missing, profile, name, auth, choose, courses }) {
   return (
     <div className="shell">
       <header className="top"><span className="brand">Lern<span>werk</span></span><span className="top-mid"><SearchField courses={courses} /></span><span className="top-end"><Account name={name} auth={auth} /></span></header>
+      <UpdateNotice />
       <main>
         <section className="card">
           <h1>{t('courses.hello', { name: name ? ` ${name}` : '' })}</h1>
@@ -160,6 +161,7 @@ function CourseList({ now, missing, profile, name, auth, choose, courses }) {
           })}
         </div>
       </main>
+      <Footer />
     </div>
   )
 }
@@ -360,6 +362,7 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
       {['unsaved', 'user-changed', 'error', 'deleted', 'expired'].includes(status) && (
         <p className="note warn sync-note">{syncText(status)} {['user-changed', 'deleted'].includes(status) && <button className="mini" onClick={() => window.location.reload()}>{t('sync.reload')}</button>}{status === 'expired' && <button className="mini" onClick={login}>{t('signIn')}</button>}</p>
       )}
+      {!inRun && <UpdateNotice />}
       {K.course.shared && !inRun && <SharedNote shared={K.course.shared} />}
       {!inRun && (
         <nav className="tabsbar">
@@ -387,7 +390,7 @@ function CourseApp({ now, profile, name, auth, leave, courses }) {
           {view.name === 'admin' && auth.user?.admin && <Learners profile={profile} person={view.person} go={go} />}
         </React.Fragment>
       </main>
-      <footer>{K.course.note}{OFFLINE && ` · ${t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}`}</footer>
+      <Footer>{K.course.note}{OFFLINE && ` · ${t('offline.copy', { n: OFFLINE.name, d: new Date(OFFLINE.at).toLocaleString(getLang()) })}`}</Footer>
       <Mascot active={state.mascot && !['testday', 'facts', 'exam'].includes(view.name)} />
     </div>
   )
